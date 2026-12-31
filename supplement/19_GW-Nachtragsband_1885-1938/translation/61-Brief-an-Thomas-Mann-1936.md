@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-61-0001 -->
 
-<a id="freud-nb-61-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=5)
 
 <!-- id: freud-nb-61-0002 -->
-
-<a id="freud-nb-61-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-61-0003 -->
 
-<a id="freud-nb-61-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -47,8 +41,6 @@
 [↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=5)
 
 <!-- id: freud-nb-61-0004 -->
-
-<a id="freud-nb-61-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -63,8 +55,6 @@
 
 <!-- id: freud-nb-61-0005 -->
 
-<a id="freud-nb-61-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -75,8 +65,6 @@
 [↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=5)
 
 <!-- id: freud-nb-61-0006 -->
-
-<a id="freud-nb-61-0006"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
@@ -91,8 +79,6 @@
 
 <!-- id: freud-nb-61-0007 -->
 
-<a id="freud-nb-61-0007"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
@@ -103,8 +89,6 @@
 [↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=6)
 
 <!-- id: freud-nb-61-0008 -->
-
-<a id="freud-nb-61-0008"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
@@ -119,8 +103,6 @@ b) 在另一个层次里，年轻的拿破仑（N.）温情地依恋着母亲，
 
 <!-- id: freud-nb-61-0009 -->
 
-<a id="freud-nb-61-0009"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
@@ -133,8 +115,6 @@ c) 由于这个名字，他对约瑟芬·B.（Josefine）的迷恋便不可避�
 [↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=6)
 
 <!-- id: freud-nb-61-0010 -->
-
-<a id="freud-nb-61-0010"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
@@ -151,8 +131,6 @@ d) 当初驱使拿破仑到埃及去的意图，到了后来，在欧洲实现�
 
 <!-- id: freud-nb-61-0011 -->
 
-<a id="freud-nb-61-0011"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
@@ -165,8 +143,6 @@ d) 当初驱使拿破仑到埃及去的意图，到了后来，在欧洲实现�
 [↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=7)
 
 <!-- id: freud-nb-61-0012 -->
-
-<a id="freud-nb-61-0012"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->

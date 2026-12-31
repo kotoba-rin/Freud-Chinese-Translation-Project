@@ -16,8 +16,6 @@ GW VIII, 429–439 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 <!-- id: freud-08-23-0001 -->
 
-<a id="freud-08-23-0001"></a>
-
 <!-- gw-pages: 430 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -26,8 +24,6 @@ GW VIII, 429–439 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 Ich möchte mit wenigen Worten und so klar als möglich darlegen, welcher Sinn dem Ausdruck „Unbewußtes“ in der Psychoanalyse, nur in der Psychoanalyse, zukommt.
 
 <!-- id: freud-08-23-0002 -->
-
-<a id="freud-08-23-0002"></a>
 
 <!-- gw-pages: 430 -->
 <!-- gw-status: collated -->
@@ -38,8 +34,6 @@ Eine Vorstellung — oder jedes andere psychische Element — kann jetzt in mein
 
 <!-- id: freud-08-23-0003 -->
 
-<a id="freud-08-23-0003"></a>
-
 <!-- gw-pages: 430,431 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -48,8 +42,6 @@ Eine Vorstellung — oder jedes andere psychische Element — kann jetzt in mein
 An diesem Punkte müssen wir darauf gefaßt sein, dem philosophischen Einwurf zu begegnen, daß die latente Vorstellung nicht als Objekt der Psychologie vorhanden gewesen sei, sondern nur als physische Disposition für den Wiederablauf desselben psychischen Phänomens, nämlich eben jener Vorstellung. Aber wir können darauf erwidern, daß eine solche Theorie das Gebiet der eigentlichen Psychologie weit überschreitet, daß sie das Problem einfach umgeht, indem sie daran festhält, daß „bewußt“ und „psychisch“ identische Begriffe sind, und daß sie offenbar im Unrecht ist, wenn sie der Psychologie das Recht bestreitet, eine ihrer gewöhnlichsten Tatsachen, wie das Gedächtnis, durch ihre eigenen Hilfsmittel zu erklären.
 
 <!-- id: freud-08-23-0004 -->
-
-<a id="freud-08-23-0004"></a>
 
 <!-- gw-pages: 431 -->
 <!-- gw-status: collated -->
@@ -60,8 +52,6 @@ Wir wollen nun die Vorstellung, die in unserem Bewußtsein gegenwärtig ist und 
 
 <!-- id: freud-08-23-0005 -->
 
-<a id="freud-08-23-0005"></a>
-
 <!-- gw-pages: 431 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -70,8 +60,6 @@ Wir wollen nun die Vorstellung, die in unserem Bewußtsein gegenwärtig ist und 
 Eine unbewußte Vorstellung ist dann eine solche, die wir nicht bemerken, deren Existenz wir aber trotzdem auf Grund anderweitiger Anzeichen und Beweise zuzugeben bereit sind.
 
 <!-- id: freud-08-23-0006 -->
-
-<a id="freud-08-23-0006"></a>
 
 <!-- gw-pages: 431 -->
 <!-- gw-status: collated -->
@@ -82,8 +70,6 @@ Dies könnte als eine recht uninteressante deskriptive oder klassifikatorische A
 
 <!-- id: freud-08-23-0007 -->
 
-<a id="freud-08-23-0007"></a>
-
 <!-- gw-pages: 431,432 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -92,8 +78,6 @@ Dies könnte als eine recht uninteressante deskriptive oder klassifikatorische A
 Bei diesem Experiment, wie es Bernheim ausgeführt hat, wird eine Person in einen hypnotischen Zustand versetzt und dann daraus erweckt. Während sie sich in dem hypnotischen Zustande, unter dem Einflusse des Arztes, befand, wurde ihr der Auftrag erteilt, eine bestimmte Handlung zu einem genau bestimmten Zeitpunkt, z. B. eine halbe Stunde später, auszuführen. Nach dem Erwachen ist allem Anscheine nach volles Bewußtsein und die gewöhnliche Geistesverfassung wiederum eingetreten, eine Erinnerung an den hypnotischen Zustand ist nicht vorhanden, und trotzdem drängt sich in dem vorher festgesetzten Augenblick der Impuls, dieses oder jenes zu tun, dem Geiste auf, und die Handlung wird mit Bewußtsein, wenn auch ohne zu wissen weshalb, ausgeführt. Es dürfte kaum möglich sein, eine andere Beschreibung des Phänomens zu geben, als mit den Worten, daß der Vorsatz im Geiste jener Person in latenter Form oder unbewußt vorhanden war, bis der gegebene Moment kam, in dem er dann bewußt geworden ist. Aber nicht in seiner Gänze ist er im Bewußtsein aufgetaucht, sondern nur die Vorstellung des auszuführenden Aktes. Alle anderen mit dieser Vorstellung assoziierten Ideen — der Auftrag, der Einfluß des Arztes, die Erinnerung an den hypnotischen Zustand, blieben auch dann noch unbewußt.
 
 <!-- id: freud-08-23-0008 -->
-
-<a id="freud-08-23-0008"></a>
 
 <!-- gw-pages: 432 -->
 <!-- gw-status: collated -->
@@ -104,8 +88,6 @@ Wir können aber aus einem solchen Experiment noch mehr lernen. Wir werden von e
 
 <!-- id: freud-08-23-0009 -->
 
-<a id="freud-08-23-0009"></a>
-
 <!-- gw-pages: 432 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -114,8 +96,6 @@ Wir können aber aus einem solchen Experiment noch mehr lernen. Wir werden von e
 Dennoch wurde dieser letztere Gedanke nicht ins Bewußtsein aufgenommen, wie es mit seinem Abkömmling, der Idee der Handlung, geschah; er verblieb unbewußt und war daher gleichzeitig wirksam und unbewußt.
 
 <!-- id: freud-08-23-0010 -->
-
-<a id="freud-08-23-0010"></a>
 
 <!-- gw-pages: 432 -->
 <!-- gw-status: collated -->
@@ -126,8 +106,6 @@ Die posthypnotische Suggestion ist ein Produkt des Laboratoriums, eine künstlic
 
 <!-- id: freud-08-23-0011 -->
 
-<a id="freud-08-23-0011"></a>
-
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -136,8 +114,6 @@ Die posthypnotische Suggestion ist ein Produkt des Laboratoriums, eine künstlic
 Das Seelenleben des hysterischen Patienten ist erfüllt mit wirksamen, aber unbewußten Gedanken; von ihnen stammen alle Symptome ab. Es ist in der Tat der auffälligste Charakterzug der hysterischen Geistesverfassung, daß sie von unbewußten Vorstellungen beherrscht wird. Wenn eine hysterische Frau erbricht, so kann sie dies wohl infolge der Idee tun, daß sie schwanger sei. Dennoch hat sie von dieser Idee keine Kenntnis, obwohl dieselbe durch eine der technischen Prozeduren der Psychoanalyse leicht in ihrem Seelenleben entdeckt und für sie bewußt gemacht werden kann. Wenn sie die Zuckungen und Gesten ausführt, die ihren „Anfall“ ausmachen, so stellt sie sich nicht einmal die von ihr beabsichtigten Aktionen bewußt vor und beobachtet sie vielleicht mit den Gefühlen eines unbeteiligten Zuschauers. Nichtsdestoweniger vermag die Analyse nachzuweisen, daß sie ihre Rolle in der dramatischen Wiedergabe einer Szene aus ihrem Leben spielte, deren Erinnerung während der Attacke unbewußt wirksam war. Dasselbe Vorwalten wirksamer unbewußter Ideen wird durch die Analyse als das Wesentliche in der Psychologie aller anderen Formen von Neurose enthüllt.
 
 <!-- id: freud-08-23-0012 -->
-
-<a id="freud-08-23-0012"></a>
 
 <!-- gw-pages: 433,434 -->
 <!-- gw-status: collated -->
@@ -148,8 +124,6 @@ Wir lernen also aus der Analyse neurotischer Phänomene, daß ein latenter oder 
 
 <!-- id: freud-08-23-0013 -->
 
-<a id="freud-08-23-0013"></a>
-
 <!-- gw-pages: 434 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -158,8 +132,6 @@ Wir lernen also aus der Analyse neurotischer Phänomene, daß ein latenter oder 
 Ehe ich meine Auseinandersetzungen fortführe, will ich auf zwei Einwendungen Bezug. nehmen, die sich voraussichtlich an diesem Punkte erheben. Die erste kann folgendermaßen formuliert werden: anstatt uns die Hypothese der unbewußten Gedanken, von denen wir nichts wissen, anzueignen, täten wir besser anzunehmen, daß das Bewußtsein geteilt werden kann, so daß einzelne Gedanken oder andere Seelenvorgänge ein gesondertes Bewußtsein bilden können, das von der Hauptmasse bewußter psychischer Tätigkeit losgelöst und ihr entfremdet wurde. Wohlbekannte pathologische Fälle, wie jener des Dr. Azam, scheinen sehr geeignet zu sein, zu beweisen, daß die Teilung des Bewußtseins keine phantastische Einbildung ist.
 
 <!-- id: freud-08-23-0014 -->
-
-<a id="freud-08-23-0014"></a>
 
 <!-- gw-pages: 434,435 -->
 <!-- gw-status: collated -->
@@ -170,8 +142,6 @@ Ich gestatte mir, dieser Theorie entgegenzuhalten, daß sie einfach aus dem Miß
 
 <!-- id: freud-08-23-0015 -->
 
-<a id="freud-08-23-0015"></a>
-
 <!-- gw-pages: 435 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -180,8 +150,6 @@ Ich gestatte mir, dieser Theorie entgegenzuhalten, daß sie einfach aus dem Miß
 Der andere Einwand, der voraussichtlich erhoben werden wird, wäre der, daß wir auf die Psychologie der Normalen Folgerungen anwenden, die hauptsächlich aus dem Studium pathologischer Zustände stammen. Wir können ihn durch eine Tatsache erledigen, deren Kenntnis wir der Psychoanalyse verdanken. Gewisse Funktionsstörungen, die sich bei Gesunden höchst häufig ereignen, z. B. Lapsus linguae, Gedächtnis- und Sprachirrtümer, Namenvergessen usw. können leicht auf die Wirksamkeit starker unbewußter Gedanken zurückgeführt werden, gerade so wie die neurotischen Symptome. Wir werden mit einem zweiten, noch überzeugenderen Argument in einem späteren Abschnitt dieser Erörterung zusammentreffen.
 
 <!-- id: freud-08-23-0016 -->
-
-<a id="freud-08-23-0016"></a>
 
 <!-- gw-pages: 435 -->
 <!-- gw-status: collated -->
@@ -192,8 +160,6 @@ Durch die Auseinanderhaltung vorbewußter und unbewußter Gedanken werden wir da
 
 <!-- id: freud-08-23-0017 -->
 
-<a id="freud-08-23-0017"></a>
-
 <!-- gw-pages: 435,436 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -202,8 +168,6 @@ Durch die Auseinanderhaltung vorbewußter und unbewußter Gedanken werden wir da
 Wir wissen nicht, ob diese zwei Arten psychischer Tätigkeit von Anfang an identisch oder ihrem Wesen nach entgegengesetzt sind, aber wir können uns fragen, warum sie im Verlaufe der psychischen Vorgänge verschieden geworden sein sollten. Auf diese Frage gibt uns die Psychoanalyse ohne Zögern klare Antwort. Es ist dem Erzeugnis des wirksamen Unbewußten keineswegs unmöglich, ins Bewußtsein einzudringen, aber zu dieser Leistung ist ein gewisser Aufwand von Anstrengung notwendig. Wenn wir es an uns selbst versuchen, erhalten wir das deutliche Gefühl einer Abwehr, die bewältigt werden muß, und wenn wir es bei einem Patienten hervorrufen, so erhalten wir die unzweideutigsten Anzeichen von dem, was wir Widerstand dagegen nennen. So lernen wir, daß der unbewußte Gedanke vom Bewußtsein durch lebendige Kräfte ausgeschlossen wird, die sich seiner Aufnahme entgegenstellen, während sie anderen Gedanken, den vorbewußten, nichts in den Weg legen. Die Psychoanalyse läßt keine Möglichkeit übrig, daran zu zweifeln, daß die Abweisung unbewußter Gedanken bloß durch die in ihrem Inhalt verkörperten Tendenzen hervorgerufen wird. Die nächstliegende und wahrscheinlichste Theorie, die wir in diesem Stadium unseres Wissens bilden können, ist die folgende: Das Unbewußte ist eine regelmäßige und unvermeidliche Phase in den Vorgängen, die unsere psychische Tätigkeit begründen; jeder psychische Akt beginnt als unbewußter und kann entweder so bleiben oder sich weiter entwickelnd zum Bewußtsein fortschreiten, je nachdem, ob er auf Widerstand trifft oder nicht. Die Unterscheidung zwischen vorbewußter und unbewußter Tätigkeit ist keine primäre, sondern wird erst hergestellt, nachdem die „Abwehr“ ins Spiel getreten ist. Erst dann gewinnt der Unterschied zwischen vorbewußten Gedanken, die im Bewußtsein erscheinen und jederzeit dahin zurückkehren können, und unbewußten Gedanken, denen dies versagt bleibt, theoretischen sowie praktischen Wert. Eine grobe, aber ziemlich angemessene Analogie dieses supponierten Verhältnisses der bewußten Tätigkeit zur unbewußten bietet das Gebiet der gewöhnlichen Photographie. Das erste Stadium der Photographie ist das Negativ; jedes photographische Bild muß den „Negativprozeß“ durchmachen, und einige dieser Negative, die in der Prüfung gut bestanden haben, werden zu dem „Positivprozeß“ zugelassen, der mit dem Bilde endigt.
 
 <!-- id: freud-08-23-0018 -->
-
-<a id="freud-08-23-0018"></a>
 
 <!-- gw-pages: 436,437 -->
 <!-- gw-status: collated -->
@@ -214,8 +178,6 @@ Aber die Unterscheidung zwischen vorbewußter und unbewußter Tätigkeit und die
 
 <!-- id: freud-08-23-0019 -->
 
-<a id="freud-08-23-0019"></a>
-
 <!-- gw-pages: 437 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -224,8 +186,6 @@ Aber die Unterscheidung zwischen vorbewußter und unbewußter Tätigkeit und die
 1&#41; die Gedanken haben eine Verwandlung, Verkleidung und Entstellung durchgemacht, welche den Anteil des unbewußten Bundesgenossen darstellt;
 
 <!-- id: freud-08-23-0020 -->
-
-<a id="freud-08-23-0020"></a>
 
 <!-- gw-pages: 437 -->
 <!-- gw-status: collated -->
@@ -236,8 +196,6 @@ Aber die Unterscheidung zwischen vorbewußter und unbewußter Tätigkeit und die
 
 <!-- id: freud-08-23-0021 -->
 
-<a id="freud-08-23-0021"></a>
-
 <!-- gw-pages: 437 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -246,8 +204,6 @@ Aber die Unterscheidung zwischen vorbewußter und unbewußter Tätigkeit und die
 3&#41; ein Stück des Unbewußten, dem dies sonst unmöglich gewesen wäre, ist im Bewußtsein aufgetaucht.
 
 <!-- id: freud-08-23-0022 -->
-
-<a id="freud-08-23-0022"></a>
 
 <!-- gw-pages: 437 -->
 <!-- gw-status: collated -->
@@ -258,8 +214,6 @@ Wir haben die Kunst gelernt, die „Tagesreste“ und die latenten Traumgedanken
 
 <!-- id: freud-08-23-0023 -->
 
-<a id="freud-08-23-0023"></a>
-
 <!-- gw-pages: 438 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -268,8 +222,6 @@ Wir haben die Kunst gelernt, die „Tagesreste“ und die latenten Traumgedanken
 Die latenten Traumgedanken unterscheiden sich in keiner Weise von den Erzeugnissen unserer gewöhnlichen bewußten Seelentätigkeit. Sie verdienen den Namen von vorbewußten Gedanken und können in der Tat in einem Zeitpunkte des Wachlebens bewußt gewesen sein. Aber durch die Verbindung mit den unbewußten Strebungen, die sie während der Nacht eingegangen sind, wurden sie den letzteren assimiliert, gewissermaßen auf den Zustand unbewußter Gedanken herabgedrückt und den Gesetzen, durch welche die unbewußte Tätigkeit geregelt wird, unterworfen. Hier ergibt sich die Gelegenheit zu lernen, was wir auf Grund von Überlegungen oder aus irgend einer anderen Quelle empirischen Wissens nicht hätten erraten können, daß die Gesetze der unbewußten Seelentätigkeit sich im weiten Ausmaß von jenen der bewußten unterscheiden. Wir gewinnen durch Detailarbeit die Kenntnis der Eigentümlichkeiten des Unbewußten und können hoffen, daß wir durch gründlichere Erforschung der Vorgänge bei der Traumbildung noch mehr lernen werden.
 
 <!-- id: freud-08-23-0024 -->
-
-<a id="freud-08-23-0024"></a>
 
 <!-- gw-pages: 438 -->
 <!-- gw-status: collated -->
@@ -280,8 +232,6 @@ Diese Untersuchung ist noch kaum zur Hälfte beendet und eine Darlegung der bis 
 
 <!-- id: freud-08-23-0025 -->
 
-<a id="freud-08-23-0025"></a>
-
 <!-- gw-pages: 438,439 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -290,8 +240,6 @@ Diese Untersuchung ist noch kaum zur Hälfte beendet und eine Darlegung der bis 
 Das Unbewußte schien uns anfangs bloß ein rätselhafter Charakter eines bestimmten psychischen Vorganges; nun bedeutet es uns mehr, es ist ein Anzeichen dafür, daß dieser Vorgang an der Natur einer gewissen psychischen Kategorie teilnimmt, die uns durch andere bedeutsamere Charakterzüge bekannt ist, und daß er zu einem System psychischer Tätigkeit gehört, das unsere vollste Aufmerksamkeit verdient. Der Wert des Unbewußten als Index hat seine Bedeutung als Eigenschaft bei weitem hinter sich gelassen. Das System, welches sich uns durch das Kennzeichen kundgibt, daß die einzelnen Vorgänge, die es zusammensetzen, unbewußt sind, belegen wir mit dem Namen „das Unbewußte“, in Ermangelung eines besseren und weniger zweideutigen Ausdruckes. Ich schlage als Bezeichnung dieses Systems die Buchstaben „Ubw“, eine Abkürzung des Wortes „Unbewußt“ vor.
 
 <!-- id: freud-08-23-0026 -->
-
-<a id="freud-08-23-0026"></a>
 
 <!-- gw-pages: 439 -->
 <!-- gw-status: collated -->

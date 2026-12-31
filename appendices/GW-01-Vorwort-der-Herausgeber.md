@@ -11,8 +11,6 @@
 
 <!-- id: gw-ed-01-0001 -->
 
-<a id="gw-ed-01-0001"></a>
-
 <!-- gw-pages: v -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -21,8 +19,6 @@
 Die ersten „Gesammelten Schriften von Sigm. Freud“ erschienen im Internationalen Psychoanalytischen Verlag, Wien, in den Jahren 1924–1934, geplant, zusammengestellt und herausgegeben von A. J. Storfer, dem damaligen Leiter des Verlags. Die Ausgabe war äußerlich ausgezeichnet ausgestattet, 12bändig, in Quartformat und mit wenigen Ausnahmen nach Themen geordnet, um den Verkauf von Einzelbänden sowie die photostatische Reproduktion einzelner Bände in Taschenformat zu ermöglichen. Bei der zwangsweisen Liquidierung des Verlags unter den Nationalsozialisten im März 1938 wurden mit den anderen Verlagsbeständen auch mehrere tausend Exemplare der „Gesammelten Schriften“ eingestampft.
 
 <!-- id: gw-ed-01-0002 -->
-
-<a id="gw-ed-01-0002"></a>
 
 <!-- gw-pages: v,vi -->
 <!-- gw-status: read -->
@@ -33,8 +29,6 @@ Zum Ersatz für diese vernichtete Ausgabe begannen im Herbst 1938 im Rahmen der 
 
 <!-- id: gw-ed-01-0003 -->
 
-<a id="gw-ed-01-0003"></a>
-
 <!-- gw-pages: vi -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -43,8 +37,6 @@ Zum Ersatz für diese vernichtete Ausgabe begannen im Herbst 1938 im Rahmen der 
 Die Umstände, unter denen die Vorarbeiten für die neue Ausgabe im Jahre 1938/39 begonnen hatten und die Bände VI, IX, XI und XIV veröffentlicht wurden, veränderten sich infolge des Kriegsausbruchs im September 1939 in verschiedenen Beziehungen. Dr. Edward Bibring und Dr. Ernst Kris wanderten im Jahre 1940/41 nach Amerika aus und mußten ihre Mitarbeit einschränken; Dr. Willi Hoffer (London) und Dr. Otto Isakower (New York) wurden in das Herausgeberkomitee kooptiert. Der Kriegsbetrieb im Druckerei- und Buchbindergewerbe führte zu endlosen Verzögerungen. Druck und Papierpreise stiegen auf ein Vielfaches der veranschlagten Kosten. Daß trotz dieser fast unüberwindlichen Hindernisse die Publikation der „Gesammelten Werke“ fortgesetzt werden konnte und die Ausgabe heute fertig vorliegt, verdankt sie einer kleinen Anzahl gelegentlicher privater Spender, der nicht erschütterten Geduld und Zuversicht des Leiters der Imago Publishing Co., Mr. John Rodker, und vor allem der unermüdlichen und uneigennützigen Herausgeberarbeit von Dr. Willi Hoffer.
 
 <!-- id: gw-ed-01-0004 -->
-
-<a id="gw-ed-01-0004"></a>
 
 <!-- gw-pages: vi,vii -->
 <!-- gw-status: read -->
@@ -55,8 +47,6 @@ Der Ungunst der äußeren Verhältnisse sind, neben der Verlangsamung des Ersche
 
 <!-- id: gw-ed-01-0005 -->
 
-<a id="gw-ed-01-0005"></a>
-
 <!-- gw-pages: vii -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -65,8 +55,6 @@ Der Ungunst der äußeren Verhältnisse sind, neben der Verlangsamung des Ersche
 Zur Durchführung der chronologischen Anordnung des Materials sind folgende Bemerkungen zu machen:
 
 <!-- id: gw-ed-01-0006 -->
-
-<a id="gw-ed-01-0006"></a>
 
 <!-- gw-pages: vii -->
 <!-- gw-status: read -->
@@ -77,8 +65,6 @@ Das chronologische Prinzip wurde nur an einer einzigen Stelle absichtlich durchb
 
 <!-- id: gw-ed-01-0007 -->
 
-<a id="gw-ed-01-0007"></a>
-
 <!-- gw-pages: vii -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -87,8 +73,6 @@ Das chronologische Prinzip wurde nur an einer einzigen Stelle absichtlich durchb
 Zwei weitere Verstöße gegen die chronologische Ordnung beruhen auf Versehen. Das „Vorwort zur Sammlung kleiner Schriften zur Neurosenlehre“, 1906 (in den VII. Band gehörig) und „Einige Nachträge zum Ganzen der Traumdeutung“, 1924 (in den XIV. Band gehörig) wurden beim Druck dieser Bände ausgelassen. Sie finden sich unter separatem Titel (Zusatz zum VII., resp. XIV. Band) am Ende des zuletzt gedruckten I. Bandes.
 
 <!-- id: gw-ed-01-0008 -->
-
-<a id="gw-ed-01-0008"></a>
 
 <!-- gw-pages: vii -->
 <!-- gw-status: read -->
@@ -99,8 +83,6 @@ Die Herausgeber benützen die Gelegenheit, um Mr. James Strachey für wertvolle 
 
 <!-- id: gw-ed-01-0009 -->
 
-<a id="gw-ed-01-0009"></a>
-
 <!-- gw-pages: vii -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -110,8 +92,6 @@ Für die Herausgeber:
 ANNA FREUD
 
 <!-- id: gw-ed-01-0010 -->
-
-<a id="gw-ed-01-0010"></a>
 
 <!-- gw-pages: vii -->
 <!-- gw-status: read -->

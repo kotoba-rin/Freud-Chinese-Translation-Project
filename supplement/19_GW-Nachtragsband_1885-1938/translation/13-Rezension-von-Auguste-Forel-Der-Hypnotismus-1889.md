@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-13-0001 -->
 
-<a id="freud-nb-13-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-note-number: 1 -->
@@ -32,8 +30,6 @@ I.
 
 <!-- id: freud-nb-13-0002 -->
 
-<a id="freud-nb-13-0002"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
@@ -46,8 +42,6 @@ I.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=1)
 
 <!-- id: freud-nb-13-0025 -->
-
-<a id="freud-nb-13-0025"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
@@ -63,8 +57,6 @@ I.
 
 <!-- id: freud-nb-13-0026 -->
 
-<a id="freud-nb-13-0026"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
@@ -76,8 +68,6 @@ I.
 
 <!-- id: freud-nb-13-0003 -->
 
-<a id="freud-nb-13-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -88,8 +78,6 @@ I.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=1)
 
 <!-- id: freud-nb-13-0027 -->
-
-<a id="freud-nb-13-0027"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
@@ -105,8 +93,6 @@ I.
 
 <!-- id: freud-nb-13-0004 -->
 
-<a id="freud-nb-13-0004"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
@@ -117,8 +103,6 @@ I.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=1)
 
 <!-- id: freud-nb-13-0005 -->
-
-<a id="freud-nb-13-0005"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
@@ -131,8 +115,6 @@ I.
 
 <!-- id: freud-nb-13-0006 -->
 
-<a id="freud-nb-13-0006"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
@@ -143,8 +125,6 @@ I.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=2)
 
 <!-- id: freud-nb-13-0007 -->
-
-<a id="freud-nb-13-0007"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
@@ -157,8 +137,6 @@ I.
 
 <!-- id: freud-nb-13-0008 -->
 
-<a id="freud-nb-13-0008"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
@@ -170,8 +148,6 @@ I.
 
 <!-- id: freud-nb-13-0009 -->
 
-<a id="freud-nb-13-0009"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
@@ -182,8 +158,6 @@ I.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=2)
 
 <!-- id: freud-nb-13-0028 -->
-
-<a id="freud-nb-13-0028"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 13 -->
@@ -201,8 +175,6 @@ I.
 
 <!-- id: freud-nb-13-0010 -->
 
-<a id="freud-nb-13-0010"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 14 -->
 <!-- gw-type: body -->
@@ -213,8 +185,6 @@ I.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=2)
 
 <!-- id: freud-nb-13-0011 -->
-
-<a id="freud-nb-13-0011"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 15 -->
@@ -237,8 +207,6 @@ II.
 
 <!-- id: freud-nb-13-0012 -->
 
-<a id="freud-nb-13-0012"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 16 -->
 <!-- gw-type: body -->
@@ -249,8 +217,6 @@ II.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=4)
 
 <!-- id: freud-nb-13-0013 -->
-
-<a id="freud-nb-13-0013"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 17 -->
@@ -263,8 +229,6 @@ II.
 
 <!-- id: freud-nb-13-0014 -->
 
-<a id="freud-nb-13-0014"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
@@ -275,8 +239,6 @@ II.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=4)
 
 <!-- id: freud-nb-13-0015 -->
-
-<a id="freud-nb-13-0015"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 19 -->
@@ -289,8 +251,6 @@ II.
 
 <!-- id: freud-nb-13-0016 -->
 
-<a id="freud-nb-13-0016"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 20 -->
 <!-- gw-type: body -->
@@ -302,8 +262,6 @@ II.
 
 <!-- id: freud-nb-13-0017 -->
 
-<a id="freud-nb-13-0017"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 21 -->
 <!-- gw-type: body -->
@@ -314,8 +272,6 @@ II.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=4)
 
 <!-- id: freud-nb-13-0018 -->
-
-<a id="freud-nb-13-0018"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 22 -->
@@ -330,8 +286,6 @@ II.
 
 <!-- id: freud-nb-13-0019 -->
 
-<a id="freud-nb-13-0019"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 23 -->
 <!-- gw-type: body -->
@@ -342,8 +296,6 @@ II.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=4) [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=5)
 
 <!-- id: freud-nb-13-0020 -->
-
-<a id="freud-nb-13-0020"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 24 -->
@@ -356,8 +308,6 @@ II.
 
 <!-- id: freud-nb-13-0021 -->
 
-<a id="freud-nb-13-0021"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 25 -->
 <!-- gw-type: body -->
@@ -368,8 +318,6 @@ II.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=5)
 
 <!-- id: freud-nb-13-0022 -->
-
-<a id="freud-nb-13-0022"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 26 -->
@@ -384,8 +332,6 @@ II.
 
 <!-- id: freud-nb-13-0023 -->
 
-<a id="freud-nb-13-0023"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 27 -->
 <!-- gw-type: body -->
@@ -396,8 +342,6 @@ II.
 [↗](../../../sources/nb/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.pdf#page=5)
 
 <!-- id: freud-nb-13-0024 -->
-
-<a id="freud-nb-13-0024"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 28 -->

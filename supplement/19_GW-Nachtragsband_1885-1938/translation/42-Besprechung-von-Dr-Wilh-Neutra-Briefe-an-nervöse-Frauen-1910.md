@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-42-0001 -->
 
-<a id="freud-nb-42-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -22,8 +20,6 @@
 
 <!-- id: freud-nb-42-0002 -->
 
-<a id="freud-nb-42-0002"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
@@ -34,8 +30,6 @@
 [↗](../../../sources/nb/42-Besprechung-von-Dr-Wilh-Neutra-Briefe-an-nerv%C3%B6se-Frauen-1910.pdf#page=1)
 
 <!-- id: freud-nb-42-0003 -->
-
-<a id="freud-nb-42-0003"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->

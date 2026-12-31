@@ -14,8 +14,6 @@ GW I, 489–516 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n502
 
 <!-- id: freud-01-13-0001 -->
 
-<a id="freud-01-13-0001"></a>
-
 <!-- gw-pages: 491 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW I, 489–516 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n502
 Durch eingehende Untersuchungen bin ich in den letzten Jahren zur Erkenntnis gelangt, daß Momente aus dem Sexualleben die nächsten und praktisch bedeutsamsten Ursachen eines jeden Falles von neurotischer Erkrankung darstellen. Diese Lehre ist nicht völlig neu; eine gewisse Bedeutung ist den sexuellen Momenten in der Ätiologie der Neurosen von jeher und von allen Autoren eingeräumt worden; für manche Unterströmungen in der Medizin ist die Heilung von „Sexualbeschwerden“ und von „Nervenschwäche“ immer in einem einzigen Versprechen vereint gewesen. Es wird also nicht schwer halten, dieser Lehre die Originalität zu bestreiten, wenn man einmal darauf verzichtet haben wird, ihre Triftigkeit zu leugnen.
 
 <!-- id: freud-01-13-0002 -->
-
-<a id="freud-01-13-0002"></a>
 
 <!-- gw-pages: 491,492 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ In einigen kürzeren Aufsätzen, die in den letzten Jahren im „Neurologischen 
 
 <!-- id: freud-01-13-0003 -->
 
-<a id="freud-01-13-0003"></a>
-
 <!-- gw-pages: 492 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ In einigen kürzeren Aufsätzen, die in den letzten Jahren im „Neurologischen 
 Ich weiß, daß es an Bemühungen nicht fehlen wird, den Arzt durch ethisch gefärbte Argumente von der Verfolgung dieses Gegenstandes abzuhalten. Wer sich bei seinen Kranken überzeugen will, ob ihre Neurosen wirklich mit ihrem Sexualleben zusammenhängen, der kann es nicht vermeiden, sich bei ihnen nach ihrem Sexualleben zu erkundigen und auf wahrheitsgetreue Aufklärung über dasselbe zu dringen. Darin soll aber die Gefahr für den einzelnen wie für die Gesellschaft liegen. Der Arzt, höre ich sagen, hat kein Recht, sich in die sexuellen Geheimnisse seiner Patienten einzudrängen, ihre Schamhaftigkeit — besonders der weiblichen Personen — durch solches Examen gröblich zu verletzen. Seine ungeschickte Hand kann nur Familienglück zerstören, bei jugendlichen Personen die Unschuld beleidigen und der Autorität der Eltern vorgreifen; bei Erwachsenen wird er unbequeme Mitwisserschaft erwerben und sein eigenes Verhältnis zu seinen Kranken zerstören. Es sei also seine ethische Pflicht, der ganzen sexuellen Angelegenheit ferne zu bleiben.
 
 <!-- id: freud-01-13-0004 -->
-
-<a id="freud-01-13-0004"></a>
 
 <!-- gw-pages: 492,493 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Man darf wohl antworten: Das ist die Äußerung einer des Arztes unwürdigen Pr�
 
 <!-- id: freud-01-13-0005 -->
 
-<a id="freud-01-13-0005"></a>
-
 <!-- gw-pages: 493 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Man darf wohl antworten: Das ist die Äußerung einer des Arztes unwürdigen Pr�
 Es ist nicht richtig, daß das Examen und die Mitwisserschaft in sexuellen Dingen dem Arzt eine gefährliche Machtfülle gegen seine Patienten verschafft. Derselbe Einwand konnte sich mit mehr Berechtigung seinerzeit gegen die Anwendung der Narkose richten, durch welche der Kranke seines Bewußtseins und seiner Willensbestimmung beraubt, und es in die Hand des Arztes gelegt wird, ob und wann er sie wieder erlangen soll. Doch ist uns heute die Narkose unentbehrlich geworden, weil sie dem ärztlichen Bestreben zu helfen dienlich ist wie nichts anderes, und der Arzt hat die Verantwortlichkeit für die Narkose unter seine anderen ernsten Verpflichtungen aufgenommen.
 
 <!-- id: freud-01-13-0006 -->
-
-<a id="freud-01-13-0006"></a>
 
 <!-- gw-pages: 493,494 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Der Arzt kann in allen Fällen Schaden stiften, wenn er ungeschickt oder gewisse
 
 <!-- id: freud-01-13-0007 -->
 
-<a id="freud-01-13-0007"></a>
-
 <!-- gw-pages: 494 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Der Arzt kann in allen Fällen Schaden stiften, wenn er ungeschickt oder gewisse
 Es ist auch nicht richtig, daß die Kranken einer Erforschung ihres Sexuallebens unüberwindliche Hindernisse entgegensetzen. Erwachsene pflegen sich nach kurzem Zögern mit den Worten zurechtzurücken: Ich bin doch beim Arzte, dem darf man alles sagen. Zahlreiche Frauen, die an der Aufgabe, ihre sexuellen Gefühle zu verbergen, schwer genug durchs Leben zu tragen haben, finden sich erleichtert, wenn sie beim Arzte merken, daß hier keine andere Rücksicht über die ihrer Heilung gesetzt ist, und danken es ihm, daß sie sich auch einmal in sexuellen Dingen rein menschlich gebärden dürfen. Eine dunkle Kenntnis der vorwaltenden Bedeutung sexueller Momente für die Entstehung der Nervosität, wie ich sie für die Wissenschaft neu zu gewinnen suche, scheint im Bewußtsein der Laien überhaupt nie untergegangen zu sein. Wie oft erlebt man Szenen wie die folgende: Man hat ein Ehepaar vor sich, von dem ein Teil an Neurose leidet. Nach vielen Einleitungen und Entschuldigungen, daß es für den Arzt, der in solchen Fällen helfen will, konventionelle Schranken nicht geben darf u. dgl., teilt man den beiden mit, man vermute, der Grund der Krankheit liege in der unnatürlichen und schädlichen Art des sexuellen Verkehrs, die sie seit der letzten Entbindung der Frau gewählt haben dürften. Die Ärzte pflegen sich um diese Verhältnisse in der Regel nicht zu kümmern, allein das sei nur verwerflich, wenn auch die Kranken nicht gerne davon hören usw. Dann stößt der eine Teil den andern an und sagt: Siehst du, ich habe es dir gleich gesagt, das wird mich krank machen. Und der andere antwortet: Ich hab’ mir’s ja auch gedacht, aber was soll man tun?
 
 <!-- id: freud-01-13-0008 -->
-
-<a id="freud-01-13-0008"></a>
 
 <!-- gw-pages: 494,495 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Unter gewissen anderen Umständen, etwa bei jungen Mädchen, die ja systematisch
 
 <!-- id: freud-01-13-0009 -->
 
-<a id="freud-01-13-0009"></a>
-
 <!-- gw-pages: 495 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Unter gewissen anderen Umständen, etwa bei jungen Mädchen, die ja systematisch
 Es ware von großem Vorteile, wenn die Kranken besser wüßten, mit welcher Sicherheit dem Arzte die Deutung ihrer neurotischen Beschwerden und der Rückschluß von ihnen auf die wirksame sexuelle Ätiologie nunmehr möglich ist. Es wäre sicherlich ein Antrieb für sie, auf die Heimlichkeit von dem Augenblicke an zu verzichten, da sie sich entschlossen haben, für ihr Leiden um Hilfe zu bitten. Wir haben aber alle ein Interesse daran, daß auch in sexuellen Dingen ein höherer Grad von Aufrichtigkeit unter den Menschen Pflicht werde, als er bis jetzt verlangt wird. Die sexuelle Sittlichkeit kann dabei nur gewinnen. Gegenwärtig sind wir in Sachen der Sexualität samt und sonders Heuchler, Kranke wie Gesunde. Es wird uns nur zugute kommen, wenn im Gefolge der allgemeinen Aufrichtigkeit ein gewisses Maß von Duldung in sexuellen Dingen zur Geltung gelangt.
 
 <!-- id: freud-01-13-0010 -->
-
-<a id="freud-01-13-0010"></a>
 
 <!-- gw-pages: 495,496 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Der Arzt hat gewöhnlich ein sehr geringes Interesse an manchen der Fragen, welc
 
 <!-- id: freud-01-13-0011 -->
 
-<a id="freud-01-13-0011"></a>
-
 <!-- gw-pages: 496,497 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Der Arzt hat gewöhnlich ein sehr geringes Interesse an manchen der Fragen, welc
 Die bedeutsame Entscheidung nun, die jedesmal durch sorgfältige Würdigung der Symptome sicher getroffen werden kann, geht dahin, ob der Fall die Charaktere einer Neurasthenie oder einer Psychoneurose (Hysterie, Zwangsvorstellen) an sich trägt. (Es kommen ungemein häufig Mischfälle vor, in denen Zeichen der Neurasthenie mit denen einer Psychoneurose vereinigt sind; wir wollen aber deren Würdigung für später aufsparen.) Nur bei den Neurasthenien hat das Examen der Kranken den Erfolg, die ätiologischen Momente aus dem Sexualleben aufzudecken; dieselben sind dem Kranken, wie natürlich, bekannt und gehören der Gegenwart, richtiger der Lebenszeit seit der Geschlechtsreife an (wenngleich auch diese Abgrenzung nicht alle Fälle einzuschließen gestattet). Bei den Psychoneurosen leistet ein solches Examen wenig; es verschafft uns etwa die Kenntnis von Momenten, die man als Veranlassungen anerkennen muß, und die mit dem Sexualleben zusammenhängen oder auch nicht; im ersteren Falle zeigen sie sich dann nicht von anderer Art als die atiologischen Momente der Neurasthenie, lassen also eine spezifische Beziehung zur Verursachung der Psychoneurose durchaus vermissen. Und doch liegt auch die Ätiologie der Psychoneurosen in jedem Falle wiederum im Sexuellen. Auf einem merkwürdigen Umwege, von dem später die Rede sein wird, kann man zur Kenntnis dieser Ätiologie gelangen und begreiflich finden, daß der Kranke uns von ihr nichts zu sagen wußte. Die Ereignisse und Einwirkungen nämlich, welche jeder Psychoneurose zugrunde liegen, gehören nicht der Aktualität an, sondern einer längst vergangenen, sozusagen prähistorischen Lebensepoche, der frühen Kindheit, und darum sind sie auch dem Kranken nicht bekannt. Er hat sie — in einem bestimmten Sinne nur — vergessen.
 
 <!-- id: freud-01-13-0012 -->
-
-<a id="freud-01-13-0012"></a>
 
 <!-- gw-pages: 497,498 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Sexuelle Ätiologie also in allen Fällen von Neurose; aber bei den Neurasthenie
 
 <!-- id: freud-01-13-0013 -->
 
-<a id="freud-01-13-0013"></a>
-
 <!-- gw-pages: 498 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Sexuelle Ätiologie also in allen Fällen von Neurose; aber bei den Neurasthenie
 Wo in einem Falle Symptome der Neurasthenie und der Angstneurose vereinigt sind, also ein Mischfall vorliegt, da hält man sich an den empirisch gefundenen Satz, daß einer Vermengung von Neurosen ein Zusammenwirken von mehreren ätiologischen Momenten entspricht, und wird seine Erwartung jedesmal bestätigt finden. Wie oft diese ätiologischen Momente durch den Zusammenhang der sexuellen Vorgänge organisch miteinander verknüpft sind, z. B. Coitus interruptus oder ungenügende Potenz des Mannes mit der Masturbation, dies wäre einer Ausführung im einzelnen wohl würdig.
 
 <!-- id: freud-01-13-0014 -->
-
-<a id="freud-01-13-0014"></a>
 
 <!-- gw-pages: 498,499 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ Wenn man den vorliegenden Fall von neurasthenischer Neurose sicher diagnostizier
 
 <!-- id: freud-01-13-0015 -->
 
-<a id="freud-01-13-0015"></a>
-
 <!-- gw-pages: 499 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Wenn man den vorliegenden Fall von neurasthenischer Neurose sicher diagnostizier
 Verfährt man in dieser Weise mit seinen Kranken, so erwirbt man sich auch die Überzeugung, daß es für die Lehre von der sexuellen Ätiologie der Neurasthenie negative Fälle nicht gibt. Bei mir wenigstens ist diese Überzeugung so sicher geworden, daß ich auch den negativen Ausfall des Examens diagnostisch verwertet habe, nämlich um mir zu sagen, daß solche Fälle keine Neurasthenie sein können. So kam ich mehrmals dazu, eine progressive Paralyse anstatt einer Neurasthenie anzunehmen, weil es mir nicht gelungen war, die nach meiner Lehre erforderliche ausgiebige Masturbation nachzuweisen, und der Verlauf dieser Fälle gab mir nachträglich Recht. Ein andermal, wo der Kranke, bei Abwesenheit deutlicher organischer Veränderungen, über Kopfdruck, Kopfschmerzen, Dyspepsie klagte und meinen sexuellen Verdächtigungen mit Aufrichtigkeit und überlegener Sicherheit begegnete, fiel es mir ein, eine latente Eiterung in einer der Nebenhöhlen der Nase zu vermuten, und ein spezialistisch geschulter Kollege bestätigte diesen aus dem sexuell negativen Examen gezogenen Schluß, indem er den Kranken durch Entleerung von fötidem Eiter aus einer Highmorshöhle von seinen Beschwerden befreite.
 
 <!-- id: freud-01-13-0016 -->
-
-<a id="freud-01-13-0016"></a>
 
 <!-- gw-pages: 499,500 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Der Anschein, als ob es dennoch „negative Fälle“ gäbe, kann auch auf ander
 
 <!-- id: freud-01-13-0017 -->
 
-<a id="freud-01-13-0017"></a>
-
 <!-- gw-pages: 500 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Der Anschein, als ob es dennoch „negative Fälle“ gäbe, kann auch auf ander
 Vielleicht wird nun mancher, der gerne bereit ist, der sexuellen Ätiologie bei seinen neurasthenisch Kranken Rechnung zu tragen, es doch als eine Einseitigkeit rügen, wenn er nicht aufgefordert wird, auch den anderen Momenten, die als Ursachen der Neurasthenie bei den Autoren allgemein erwähnt sind, seine Aufmerksamkeit zu schenken. Es fällt mir nun nicht ein, die sexuelle Ätiologie bei den Neurosen jeder anderen zu substituieren, so daß ich deren Wirksamkeit für aufgehoben erklären würde. Das wäre ein Mißverständnis. Ich meine vielmehr, zu all den bekannten und wahrscheinlich mit Recht anerkannten ätiologischen Momenten der Autoren für die Entstehung der Neurasthenie kommen die sexuellen, die bisher nicht hinreichend gewürdigt worden sind, noch hinzu. Diese verdienen aber, nach meiner Schätzung, daß man ihnen in der ätiologischen Reihe eine besondere Stellung anweise. Denn sie allein werden in keinem Falle von Neurasthenie vermißt, sie allein vermögen es, die Neurose ohne weitere Beihilfe zu erzeugen, so daß diese anderen Momente zur Rolle einer Hilfs- und Supplementärätiologie herabgedrückt scheinen; sie allein gestatten dem Arzte, sichere Beziehungen zwischen ihrer Mannigfaltigkeit und der Vielheit der Krankheitsbilder zu erkennen. Wenn ich dagegen die Fälle zusammenstelle, die angeblich durch Überarbeitung, Gemütsaufregung, nach einem Typhus u. dgl. neurasthenisch geworden sind, so zeigen sie mir in den Symptomen nichts Gemeinsames, ich wüßte aus der Art der Ätiologie keine Erwartung in betreff der Symptome zu bilden, wie umgekehrt aus dem Krankheitsbilde nicht auf die einwirkende Ätiologie zu schließen.
 
 <!-- id: freud-01-13-0018 -->
-
-<a id="freud-01-13-0018"></a>
 
 <!-- gw-pages: 500,501,502 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ Die sexuellen Ursachen sind auch jene, welche dem Arzte am ehesten einen Anhalt 
 
 <!-- id: freud-01-13-0019 -->
 
-<a id="freud-01-13-0019"></a>
-
 <!-- gw-pages: 502 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Die sexuellen Ursachen sind auch jene, welche dem Arzte am ehesten einen Anhalt 
 Nur die sexuelle Ätiologie ermöglicht uns ferner das Verständnis aller Einzelheiten der Krankengeschichten bei Neurasthenikern, der rätselhaften Besserungen mitten im Krankheitsverlaufe und der ebenso unbegreiflichen Verschlimmerungen, die von Ärzten und Kranken dann gewöhnlich mit der eingeschlagenen Therapie in Beziehung gebracht werden. In meiner mehr als zweihundert Fälle umfassenden Sammlung ist z. B. die Geschichte eines Mannes verzeichnet, der, nachdem ihm die hausärztliche Behandlung nichts genützt hatte, zu Pfarrer Kneipp ging und von dieser Kur an ein Jahr von außerordentlicher Besserung mitten in seinen Leiden zu verzeichnen hatte. Als aber ein Jahr später die Beschwerden sich wieder verstärkten und er neuerdings Hilfe in Wörishofen suchte, blieb der Erfolg dieser zweiten Kur aus. Ein Blick in die Familienchronik dieses Patienten löst das zweifache Rätsel auf: sechseinhalb Monate nach der ersten Rückkehr aus Wörishofen wurde dem Kranken von seiner Frau ein Kind geboren; er hatte sie also zu Beginn einer noch unerkannten Gravidität verlassen und durfte nach seiner Wiederkunft natürlichen Verkehr mit ihr pflegen. Als nach Ablauf dieser für ihn heilsamen Zeit seine Neurose durch neuerlichen Coitus interruptus wieder angefacht war, mußte sich die zweite Kur erfolglos erweisen, da jene oben erwähnte Gravidität die letzte blieb.
 
 <!-- id: freud-01-13-0020 -->
-
-<a id="freud-01-13-0020"></a>
 
 <!-- gw-pages: 502,503 -->
 <!-- gw-status: collated -->
@@ -234,8 +194,6 @@ Ein ähnlicher Fall, in dem gleichfalls eine unerwartete Einwirkung der Therapie
 
 <!-- id: freud-01-13-0021 -->
 
-<a id="freud-01-13-0021"></a>
-
 <!-- gw-pages: 503,504 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Ein ähnlicher Fall, in dem gleichfalls eine unerwartete Einwirkung der Therapie
 Die gegenwärtige Therapie der Neurasthenie, wie sie wohl am günstigsten in den Wasserheilanstalten geübt wird, setzt sich das Ziel, die Besserung des nervösen Zustandes durch zwei Momente: Schonung und Stärkung des Patienten zu erreichen. Ich wüßte nichts anderes gegen diese Therapie vorzubringen, als daß sie den sexuellen Bedingungen des Falles keine Rechnung trägt. Nach meiner Erfahrung ist es höchst wünschenswert, daß die ärztlichen Leiter solcher Anstalten sich genügend klar machen, daß sie es nicht mit Opfern der Zivilisation oder der Heredität, sondern ' — sit venia verbo — mit Sexualitätskrüppeln zu tun haben. Sie würden sich dann einerseits ihre Erfolge wie ihre Mißerfolge leichter erklären, anderseits aber neue Erfolge erzielen, die bis jetzt dem Zufalle oder dem unbeeinflußten Verhalten des Kranken anheimgegeben sind. Wenn man eine ängstlich-neurasthenische Frau von ihrem Hause weg in die Wasserheilanstalt schickt, sie dort, aller Pflichten ledig, baden, turnen und sich reichlich ernähren läßt, so wird man gewiß geneigt sein, die oft glänzende Besserung, die so in einigen Wochen oder Monaten erreicht wird, auf Rechnung der Ruhe, welche die Kranke genossen hat, und der Stärkung, die ihr die Hydrotherapie gebracht hat, zu setzen. Das mag so sein; man übersieht aber dabei, daß mit der Entfernung vom Hause für die Patientin auch eine Unterbrechung des ehelichen Verkehrs gegeben ist, und daß erst diese zeitweilige Ausschaltung der krankmachenden Ursache ihr die Möglichkeit gibt, sich bei zweckmäßiger Therapie zu erholen. Die Vernachlässigung dieses ätiologischen Gesichtspunktes rächt sich nachträglich, indem der scheinbar so befriedigende Heilerfolg sich als sehr flüchtig erweist. Kurze Zeit, nachdem der Patient in seine Lebensverhältnisse zurückgekehrt ist, stellen sich die Symptome des Leidens wieder ein und nötigen ihn, entweder immer von Zeit zu Zeit einen Teil seiner Existenz unproduktiv in solchen Anstalten zu verbringen, oder veranlassen ihn, seine Hoffnungen auf Heilung anderswohin zu richten. Es ist also klar, daß die therapeutischen Aufgaben bei der Neurasthenie nicht in den Wasserheilanstalten, sondern innerhalb der Lebensverhältnisse der Kranken in Angriff zu nehmen sind.
 
 <!-- id: freud-01-13-0022 -->
-
-<a id="freud-01-13-0022"></a>
 
 <!-- gw-pages: 505 -->
 <!-- gw-status: collated -->
@@ -256,8 +212,6 @@ Bei anderen Fällen kann unsere ätiologische Lehre dem Anstaltsarzte Aufklärun
 
 <!-- id: freud-01-13-0023 -->
 
-<a id="freud-01-13-0023"></a>
-
 <!-- gw-pages: 505,506 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Bei anderen Fällen kann unsere ätiologische Lehre dem Anstaltsarzte Aufklärun
 Die Abgewöhnung der Masturbation ist nur eine der neuen therapeutischen Aufgaben, welche dem Arzte aus der Berücksichtigung der sexuellen Ätiologie erwachsen, und diese Aufgabe gerade scheint wie jede andere Abgewöhnung nur in einer Krankenanstalt und unter beständiger Aufsicht des Arztes lösbar. Sich selbst überlassen, pflegt der Masturbant bei jeder verstimmenden Einwirkung auf die ihm bequeme Befriedigung zurückzugreifen. Die ärztliche Behandlung kann sich hier kein anderes Ziel stecken, als den wieder gekräftigten Neurastheniker dem normalen Geschlechtsverkehre zuzuführen, denn das einmal geweckte und durch eine geraume Zeit befriedigte Sexualbedürfnis läßt sich nicht mehr zum Schweigen bringen, sondern bloß auf einen anderen Weg verschieben. Eine ganz analoge Bemerkung gilt übrigens auch für alle anderen Abstinenzkuren, die so lange nur scheinbar gelingen werden, so lange sich der Arzt damit begnügt, dem Kranken das narkotische Mittel zu entziehen, ohne sich um die Quelle zu kümmern, aus welcher das imperative Bedürfnis nach einem solchen entspringt. „Gewöhnung“ ist eine bloße Redensart ohne aufklärenden Wert; nicht jedermann, der eine Zeitlang Morphium, Kokain, Chloralhydrat u. dgl. zu nehmen Gelegenheit hat, erwirbt hiedurch die „Sucht“ nach diesen Dingen. Genauere Untersuchung weist in der Regel nach, daß diese Narkotika zum Ersatze — direkt oder auf Umwegen — des mangelnden Sexualgenusses bestimmt sind, und wo sich normales Sexualleben nicht mehr herstellen läßt, da darf man den Rückfall des Entwöhnten mit Sicherheit erwarten.
 
 <!-- id: freud-01-13-0024 -->
-
-<a id="freud-01-13-0024"></a>
 
 <!-- gw-pages: 506 -->
 <!-- gw-status: collated -->
@@ -278,8 +230,6 @@ Die andere Aufgabe wird dem Arzte durch die Ätiologie der ‚Angstneurose geste
 
 <!-- id: freud-01-13-0025 -->
 
-<a id="freud-01-13-0025"></a>
-
 <!-- gw-pages: 506,507 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Die andere Aufgabe wird dem Arzte durch die Ätiologie der ‚Angstneurose geste
 Da es sich hiebei zumeist um Ehepaare handelt, stößt das Bemühen des Arztes alsbald mit den malthusianischen Tendenzen, die Anzahl der Konzeptionen in der Ehe einzuschränken, zusammen. Es scheint mir unzweifelhaft, daß diese Vorsätze in unserem Mittelstande immer mehr an Ausbreitung gewinnen; ich bin Ehepaaren begegnet, die schon nach dem ersten Kinde die Verhütung der Konzeption durchzuführen begannen, und anderen, deren sexueller Verkehr von der Hochzeitsnacht an diesem Vorsatze Rechnung tragen wollte. Das Problem des Malthusianismus ist weitläufig und kompliziert; ich habe nicht die Absicht, es hier erschöpfend zu behandeln, wie es für die Therapie der Neurosen eigentlich erforderlich wäre. Ich gedenke nur zu erörtern, welche Stellung der Arzt, der die sexuelle Ätiologie der Neurosen anerkennt, zu diesem Problem am besten einnehmen kann.
 
 <!-- id: freud-01-13-0026 -->
-
-<a id="freud-01-13-0026"></a>
 
 <!-- gw-pages: 507 -->
 <!-- gw-status: collated -->
@@ -300,8 +248,6 @@ Das Verkehrteste ist es offenbar, wenn er dasselbe — unter welchen Vorwänden 
 
 <!-- id: freud-01-13-0027 -->
 
-<a id="freud-01-13-0027"></a>
-
 <!-- gw-pages: 507,508 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Das Verkehrteste ist es offenbar, wenn er dasselbe — unter welchen Vorwänden 
 Der einsichtsvolle Arzt wird es also auf sich nehmen zu entscheiden, unter welchen Verhältnissen die Anwendung von Maßregeln zur Verhütung der Konzeption gerechtfertigt ist, und wird die schädlichen unter diesen Hilfsmitteln von den harmlosen zu sondern haben. Schädlich ist alles, was das Zustandekommen der Befriedigung hindert; bekanntlich besitzen wir aber derzeit kein Schutzmittel gegen die Konzeption, welches allen berechtigten Anforderungen genügen würde, d. h. sicher, bequem ist, der Lustempfindung beim Koitus nicht Eintrag tut und das Feingefühl der Frau nicht verletzt. Hier ist den Ärzten eine praktische Aufgabe gestellt, an deren Lösung sie ihre Kräfte dankbringend setzen können. Wer jene Lücke in unserer ärztlichen Technik ausfüllt, der hat Unzähligen den Lebensgenuß erhalten und die Gesundheit bewahrt, freilich dabei auch eine tief einschneidende Veränderung in unseren gesellschaftlichen Zuständen angebahnt.
 
 <!-- id: freud-01-13-0028 -->
-
-<a id="freud-01-13-0028"></a>
 
 <!-- gw-pages: 508,509 -->
 <!-- gw-status: collated -->
@@ -322,8 +266,6 @@ Hiemit sind die Anregungen nicht erschöpft, die aus der Erkenntnis einer sexuel
 
 <!-- id: freud-01-13-0029 -->
 
-<a id="freud-01-13-0029"></a>
-
 <!-- gw-pages: 509 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Hiemit sind die Anregungen nicht erschöpft, die aus der Erkenntnis einer sexuel
 Der Wert einer richtigen diagnostischen Scheidung der Psychoneurosen von der Neurasthenie bezeigt sich auch darin, daß die ersteren eine andere praktische Würdigung und besondere therapeutische Maßnahmen erfordern. Die Psychoneurosen treten unter zweierlei Bedingungen auf, entweder selbständig oder im Gefolge der Aktualneurosen (Neurasthenie und Angstneurose). Im letzteren Falle hat man es mit einem neuen, übrigens sehr häufigen Typus von gemischten Neurosen zu tun. Die Ätiologie der Aktualneurose ist zur Hilfsätiologie der Psychoneurose geworden; es ergibt sich ein Krankheitsbild, in dem etwa die Angstneurose vorherrscht, das aber sonst Züge der echten Neurasthenie, der Hysterie und der Zwangsneurose enthält. Man tut nicht gut, angesichts einer solchen Vermengung etwa auf eine Sonderung der einzelnen neurotischen Krankheitsbilder zu verzichten, da es doch nicht schwer ist, sich den Fall in folgender Weise zurechtzulegen: Wie die vorwiegende Ausbildung der Angstneurose beweist, ist hier die Erkrankung unter dem ätiologischen Einfluß einer aktuellen sexuellen Schädlichkeit entstanden. Das betreffende Individuum war aber außerdem zu einer oder mehreren Psychoneurosen durch eine besondere Ätiologie disponiert und wäre irgend einmal spontan oder bei Hinzutritt eines andern schwächenden Moments an Psychoneurose erkrankt. Nun ist die noch fehlende Hilfsätiologie für die Psychoneurose durch die aktuelle Ätiologie der Angstneurose hinzugefügt worden.
 
 <!-- id: freud-01-13-0030 -->
-
-<a id="freud-01-13-0030"></a>
 
 <!-- gw-pages: 509,510 -->
 <!-- gw-status: collated -->
@@ -344,8 +284,6 @@ Für solche Fälle hat sich mit Recht die therapeutische Übung eingebürgert, v
 
 <!-- id: freud-01-13-0031 -->
 
-<a id="freud-01-13-0031"></a>
-
 <!-- gw-pages: 510,511 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Für solche Fälle hat sich mit Recht die therapeutische Übung eingebürgert, v
 Wie bekannt, ist es diese Lücke, welche man versucht hat, durch die Annahme einer besonderen neuropathischen Disposition auszufüllen, deren Existenz einer Therapie solcher Krankheitszustände freilich nicht viel Aussicht auf Erfolg übrig ließe. Die neuropathische Disposition selbst wird als Zeichen einer allgemeinen Degeneration aufgefaßt, und somit gelangt dieses bequeme Kunstwort zu einer überreichlichen Verwendung gegen die armen Kranken, denen zu helfen die Ärzte recht ohnmächtig sind. Zum Glück steht es anders. Die neuropathische Disposition existiert wohl, aber ich muß bestreiten, daß sie zur Erzeugung der Psychoneurose hinreicht. Ich muß ferner bestreiten, daß das Zusammentreffen von neuropathischer Disposition und veranlassenden Ursachen des späteren Lebens eine ausreichende Ätiologie der Psychoneurosen darstellt. Man ist in der Zurückführung der Krankheitsschicksale des einzelnen auf die Erlebnisse seiner Ahnen zu weit gegangen und hat daran vergessen, daß zwischen der Empfängnis und der Reife des Individuums ein langer und bedeutsamer Lebensabschnitt liegt, die Kindheit, in welcher die Keime zu späterer Erkrankung erworben werden können. So ist es tatsächlich bei der Psychoneurose. Ihre wirkliche Ätiologie ist zu finden in Erlebnissen der Kindheit, und zwar wiederum — und ausschließlich — in Eindrücken, die das sexuelle Leben betreffen. Man tut Unrecht daran, das Sexualleben der Kinder völlig zu vernachlässigen; sie sind, so viel ich erfahren habe, aller psychischen und vieler somatischen Sexualleistungen fähig. So wenig die äußeren Genitalien und die beiden Keimdrüsen den ganzen Geschlechtsapparat des Menschen darstellen, ebensowenig beginnt sein Geschlechtsleben erst mit der Pubertät, wie es der groben Beobachtung erscheinen mag. Es ist aber richtig, daß die Organisation und Entwicklung der Spezies Mensch eine ausgiebigere sexuelle Betätigung im Kindesalter zu vermeiden strebt; es scheint, daß die sexuellen Triebkräfte beim Menschen aufgespeichert werden sollen, um dann bei ihrer Entfesselung zur Zeit der Pubertät großen kulturellen Zwecken zu dienen. (Wilh. Fließ.) Aus einem derartigen Zusammenhange läßt sich etwa verstehen, warum sexuelle Erlebnisse des Kindesalters pathogen wirken müssen. Sie entfalten ihre Wirkung aber nur zum geringsten Maße zur Zeit, da sie vorfallen; weit bedeutsamer ist ihre nachträgliche Wirkung, die erst in späteren Perioden der Reifung eintreten kann. Diese nachträgliche Wirkung geht, wie nicht anders möglich, von den psychischen Spuren aus, welche die infantilen Sexualerlebnisse zurückgelassen haben. In dem Intervall zwischen dem Erleben dieser Eindrücke und deren Reproduktion (vielmehr dem Erstarken der von ihnen ausgehenden libidinösen Impulse) hat nicht nur der somatische Sexualapparat, sondern auch der psychische Apparat eine bedeutsame Ausgestaltung erfahren, und darum erfolgt auf die Einwirkung jener früheren sexuellen Erlebnisse nun eine abnorme psychische Reaktion, es entstehen psychopathologische Bildungen.
 
 <!-- id: freud-01-13-0032 -->
-
-<a id="freud-01-13-0032"></a>
 
 <!-- gw-pages: 511,512 -->
 <!-- gw-status: collated -->
@@ -366,8 +302,6 @@ In diesen Andeutungen konnte ich nur die Hauptmomente anführen, auf welche sich
 
 <!-- id: freud-01-13-0033 -->
 
-<a id="freud-01-13-0033"></a>
-
 <!-- gw-pages: 512,513 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ In diesen Andeutungen konnte ich nur die Hauptmomente anführen, auf welche sich
 Da die Erscheinungen der Psychoneurosen vermittels der Nachträglichkeit von unbewußten psychischen Spuren aus entstehen, werden sie der Psychotherapie zugänglich, die allerdings hier andere Wege einschlagen muß als den bis jetzt einzig begangenen der Suggestion mit oder ohne Hypnose. Auf der von J. Breuer angegebenen „kathartischen“ Methode fußend, habe ich in den letzten Jahren ein therapeutisches Verfahren nahezu ausgearbeitet, welches ich das „psychoanalytische“ heißen will, und dem ich zahlreiche Erfolge verdanke, während ich hoffen darf, seine Wirksamkeit noch erheblich zu steigern. In den 1895 veröffentlichten Studien über Hysterie (mit J. Breuer) sind die ersten Mitteilungen über Technik und Tragweite der Methode gegeben worden. Seither hat sich manches, wie ich behaupten darf, zum Besseren daran geändert. Während wir damals bescheiden aussagten, daß wir nur die Beseitigung von hysterischen Symptomen, nicht die Heilung der Hysterie selbst in Angriff nehmen könnten, hat sich mir seither diese Unterscheidung als inhaltslos herausgestellt, also die Aussicht auf wirkliche Heilung der Hysterie und Zwangsvorstellungen ergeben. Es hat mich darum recht lebhaft interessiert, in den Publikationen von Fachgenossen zu lesen: In diesem Falle habe das sinnreiche, von Breuer und Freud ersonnene Verfahren versagt, oder: Die Methode habe nicht gehalten, was sie zu versprechen schien. Ich hatte dabei etwa die Empfindungen eines Menschen, der in der Zeitung seine Todesanzeige findet, sich aber dabei in seinem Besserwissen beruhigt fühlen darf. Das Verfahren ist nämlich so schwierig, daß es durchaus erlernt werden muß; und ich kann mich nicht besinnen, daß es einer meiner Kritiker von mir hätte erlernen wollen, glaube auch nicht, daß sie sich, ähnlich wie ich, genug intensiv damit beschäftigt haben, um es selbständig auffinden zu können. Die Bemerkungen in den Studien über Hysterie sind vollkommen unzureichend, um einem Leser die Beherrschung dieser Technik zu ermöglichen, streben solche vollständige Unterweisung auch keineswegs an.
 
 <!-- id: freud-01-13-0034 -->
-
-<a id="freud-01-13-0034"></a>
 
 <!-- gw-pages: 513 -->
 <!-- gw-status: collated -->
@@ -388,8 +320,6 @@ Die psychoanalytische Therapie ist derzeit nicht allgemein anwendbar; ich kenne 
 
 <!-- id: freud-01-13-0035 -->
 
-<a id="freud-01-13-0035"></a>
-
 <!-- gw-pages: 514 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -399,8 +329,6 @@ Daß die Methode in diese Schranken gebannt ist, erklärt sich zum guten Teil au
 
 <!-- id: freud-01-13-0036 -->
 
-<a id="freud-01-13-0036"></a>
-
 <!-- gw-pages: 514,515 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -409,8 +337,6 @@ Daß die Methode in diese Schranken gebannt ist, erklärt sich zum guten Teil au
 Die wesentlichen Schwierigkeiten, die sich jetzt noch der psychoanalytischen Heilmethode entgegensetzen, liegen nicht an ihr selbst, sondern in dem Mangel an Verständnis für das Wesen der Psychoneurosen bei Ärzten und Laien. Es ist nur das notwendige Korrelat zu dieser vollen Unwissenheit, wenn sich die Ärzte für berechtigt halten, den Kranken durch die unzutreffendsten Versicherungen zu trösten oder zu therapeutischen Maßnahmen zu veranlassen, „Kommen Sie für sechs Wochen in meine Anstalt und Sie werden Ihre Symptome (Reiseangst, Zwangsvorstellungen usw.) verloren haben. “ Tatsächlich ist die Anstalt unentbehrlich für die Beruhigung akuter Zufälle im Verlaufe einer Psychoneurose durch Ablenkung, Pflege und Schonung; zur Beseitigung chronischer Zustände leistet sie — nichts, und zwar die vornehmen, angeblich wissenschaftlich geleiteten Sanatorien ebensowenig wie die gemeinen Wasserheilanstalten.
 
 <!-- id: freud-01-13-0037 -->
-
-<a id="freud-01-13-0037"></a>
 
 <!-- gw-pages: 515,516 -->
 <!-- gw-status: collated -->

@@ -14,8 +14,6 @@ GW XII, 316–318 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 
 <!-- id: freud-12-12-0001 -->
 
-<a id="freud-12-12-0001"></a>
-
 <!-- gw-pages: 316 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XII, 316–318 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 Zu den glücklicherweise nicht zahlreichen Opfern, die der Krieg in den Reihen der Psychoanalytiker gefordert hat, muß man auch den ungewöhnlich begabten Wiener Nervenarzt rechnen, der — noch ehe der Frieden zum Abschluß gelangte — freiwillig aus dem Leben geschieden ist.
 
 <!-- id: freud-12-12-0002 -->
-
-<a id="freud-12-12-0002"></a>
 
 <!-- gw-pages: 316 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Dr. Tausk, der erst im zweiundvierzigsten Lebensjahre stand, gehörte seit mehr 
 
 <!-- id: freud-12-12-0003 -->
 
-<a id="freud-12-12-0003"></a>
-
 <!-- gw-pages: 316,317 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Dr. Tausk, der erst im zweiundvierzigsten Lebensjahre stand, gehörte seit mehr 
 Kurz vor Ausbruch des Weltkrieges hatte Tausk das zweite Doktorat erworben und etablierte sich als Nervenarzt in Wien, wo er nach verhältnismäßig kurzer Zeit im Begriffe war, sich eine ansehnliche Praxis zu schaffen, in der er schöne Erfolge erzielte. Aus dieser Tätigkeit, die dem ehrgeizigen jungen Arzt volle Befriedigung und Existenzmöglichkeit verhieß, wurde er durch den Krieg plötzlich gewaltsam gerissen. Sofort zur aktiven Dienstleistung einberufen hat Dr. Tausk, der bald zum Oberarzt avancierte, auf den verschiedenen Kriegsschauplätzen im Norden und auf dem Balkan (zuletzt in Belgrad) seine ärztlichen Pflichten mit Aufopferung erfüllt und dafür auch offizielle Anerkennung geerntet. Es muß hier rühmend hervorgehoben werden, daß Dr. Tausk während des Krieges mit Einsetzung seiner ganzen Persönlichkeit und mit Zurücksetzung aller Rücksichten gegen die zahlreichen Mißbräuche offen aufgetreten ist, die leider so viele Ärzte stillschweigend geduldet oder sogar mitverschuldet haben.
 
 <!-- id: freud-12-12-0004 -->
-
-<a id="freud-12-12-0004"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Die mehrjährige aufreibende Felddienstleistung konnte an dem äußerst gewissen
 
 <!-- id: freud-12-12-0005 -->
 
-<a id="freud-12-12-0005"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Die mehrjährige aufreibende Felddienstleistung konnte an dem äußerst gewissen
 Als Dr. Tausk dann bald darauf, im Spätherbst vorigen Jahres, aus dem Militärdienst schied und nach Wien zurückkehrte, stand der innerlich Erschöpfte vor der schwierigen Aufgabe, sich zum drittenmal — diesmal unter den ungünstigsten äußeren und inneren Verhältnissen — eine neue Existenz zu gründen. Dazu kam, daß Dr. Tausk, der zwei herangewachsene Söhne hinterläßt, denen er ein fürsorglicher Vater war, vor einer neuen Eheschließung stand. Den vielfachen Anforderungen, welche die harte Wirklichkeit an den Leidenden stellte, war er nun nicht mehr gewachsen. Am Morgen des 3. Juli machte er seinem Leben ein Ende.
 
 <!-- id: freud-12-12-0006 -->
-
-<a id="freud-12-12-0006"></a>
 
 <!-- gw-pages: 317,318 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Dr. Tausk, der seit dem Herbst 1909 Mitglied der Wiener Psychoanalytischen Verei
 
 <!-- id: freud-12-12-0007 -->
 
-<a id="freud-12-12-0007"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Dr. Tausk, der seit dem Herbst 1909 Mitglied der Wiener Psychoanalytischen Verei
 Neben seiner philosophischen Begabung und Neigung zeigte Tausk auch ganz hervorragende medizinisch-psychologische Fähigkeiten und hatte auch auf diesem Gebiete schöne Leistungen aufzuweisen. Seine klinische Tätigkeit, der wir wertvolle Untersuchungen über verschiedene Psychosen (Melancholie, Schizophrenie) verdanken, berechtigte zu den schönsten Hoffnungen und gab ihm die Anwartschaft auf eine Dozentur, um die er in Bewerbung stand.
 
 <!-- id: freud-12-12-0008 -->
-
-<a id="freud-12-12-0008"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Ein ganz besonderes Verdienst um die Psychoanalyse hat sich Dr. Tausk, der über
 
 <!-- id: freud-12-12-0009 -->
 
-<a id="freud-12-12-0009"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Ein ganz besonderes Verdienst um die Psychoanalyse hat sich Dr. Tausk, der über
 Alle, die den Verstorbenen näher kannten, schätzten seinen lauteren Charakter, seine Ehrlichkeit gegen sich und andere und seine vornehme Natur, die ein Bestreben nach dem Vollendeten und Edlen auszeichnete. Sein leidenschaftliches Temperament äußerte sich in scharfer, manchmal überscharfer Kritik, die sich aber mit einer glänzenden Darstellungsgabe verband. Diese persönlichen Eigenartigkeiten hatten für viele eine große Anziehung, mögen aber auch manche abgestoßen haben. Keiner jedoch konnte sich dem Eindruck entziehen, daß er einen bedeutenden Menschen vor sich habe.
 
 <!-- id: freud-12-12-0010 -->
-
-<a id="freud-12-12-0010"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: read -->

@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-14-0001 -->
 
-<a id="gw-bib-14-0001"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -22,8 +20,6 @@
 ## Notiz über den „Wunderblock“
 
 <!-- id: gw-bib-14-0002 -->
-
-<a id="gw-bib-14-0002"></a>
 
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
@@ -35,8 +31,6 @@
 
 <!-- id: gw-bib-14-0003 -->
 
-<a id="gw-bib-14-0003"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -46,8 +40,6 @@
 1925 In „Int. Zeitschrift für Psychoanalyse“, Band XI.
 
 <!-- id: gw-bib-14-0004 -->
-
-<a id="gw-bib-14-0004"></a>
 
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
@@ -59,8 +51,6 @@
 
 <!-- id: gw-bib-14-0005 -->
 
-<a id="gw-bib-14-0005"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -70,8 +60,6 @@
 1931 In „Theoretische Schriften“, Kleinoktavausgabe, im gleichen Verlag.
 
 <!-- id: gw-bib-14-0006 -->
-
-<a id="gw-bib-14-0006"></a>
 
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
@@ -83,8 +71,6 @@
 
 <!-- id: gw-bib-14-0007 -->
 
-<a id="gw-bib-14-0007"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@
 1940 Übersetzt von James Strachey in „The International Journal of Psycho-Analysis“, Vol. XXI, S.469-477.
 
 <!-- id: gw-bib-14-0008 -->
-
-<a id="gw-bib-14-0008"></a>
 
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
@@ -107,8 +91,6 @@
 
 <!-- id: gw-bib-14-0009 -->
 
-<a id="gw-bib-14-0009"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -118,8 +100,6 @@
 1930 Übersetzt von Luis Lopez Ballesteros y de Torres, in „Obras Completas“, Band XIV, Biblioteca Nueva, Madrid.
 
 <!-- id: gw-bib-14-0010 -->
-
-<a id="gw-bib-14-0010"></a>
 
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
@@ -131,8 +111,6 @@
 
 <!-- id: gw-bib-14-0011 -->
 
-<a id="gw-bib-14-0011"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -142,8 +120,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0012 -->
-
-<a id="gw-bib-14-0012"></a>
 
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
@@ -155,8 +131,6 @@
 
 <!-- id: gw-bib-14-0013 -->
 
-<a id="gw-bib-14-0013"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -166,8 +140,6 @@
 1928 In „Gesammelte Schriften“, Band XI, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-14-0014 -->
-
-<a id="gw-bib-14-0014"></a>
 
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
@@ -179,8 +151,6 @@
 
 <!-- id: gw-bib-14-0015 -->
 
-<a id="gw-bib-14-0015"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -190,8 +160,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0016 -->
-
-<a id="gw-bib-14-0016"></a>
 
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
@@ -203,8 +171,6 @@
 
 <!-- id: gw-bib-14-0017 -->
 
-<a id="gw-bib-14-0017"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -214,8 +180,6 @@
 ## Einige psychische Folgen des anatomischen Geschlechtsunterschieds
 
 <!-- id: gw-bib-14-0018 -->
-
-<a id="gw-bib-14-0018"></a>
 
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
@@ -227,8 +191,6 @@
 
 <!-- id: gw-bib-14-0019 -->
 
-<a id="gw-bib-14-0019"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -238,8 +200,6 @@
 1925 In „Int. Zeitschrift für Psychoanalyse“, Band XI.
 
 <!-- id: gw-bib-14-0020 -->
-
-<a id="gw-bib-14-0020"></a>
 
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
@@ -251,8 +211,6 @@
 
 <!-- id: gw-bib-14-0021 -->
 
-<a id="gw-bib-14-0021"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -263,8 +221,6 @@
 
 <!-- id: gw-bib-14-0022 -->
 
-<a id="gw-bib-14-0022"></a>
-
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
 <!-- gw-status: read -->
@@ -274,8 +230,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0023 -->
-
-<a id="gw-bib-14-0023"></a>
 
 <!-- gw-pages: 575 -->
 <!-- gw-scan: GW-14.pdf -->
@@ -289,8 +243,6 @@
 
 <!-- id: gw-bib-14-0024 -->
 
-<a id="gw-bib-14-0024"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -300,8 +252,6 @@
 ## „Selbstdarstellung“
 
 <!-- id: gw-bib-14-0025 -->
-
-<a id="gw-bib-14-0025"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -313,8 +263,6 @@
 
 <!-- id: gw-bib-14-0026 -->
 
-<a id="gw-bib-14-0026"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -324,8 +272,6 @@
 1925 Erschienen im IV. Band des Sammelwerkes „Die Medizin der Gegenwart in Selbstdarstellungen“, herausgegeben von Prof. Dr. L. R. Grote, Verlag von Felix Meiner, Leipzig.
 
 <!-- id: gw-bib-14-0027 -->
-
-<a id="gw-bib-14-0027"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -337,8 +283,6 @@
 
 <!-- id: gw-bib-14-0028 -->
 
-<a id="gw-bib-14-0028"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -348,8 +292,6 @@
 1934 In Buchform, im gleichen Verlag.
 
 <!-- id: gw-bib-14-0029 -->
-
-<a id="gw-bib-14-0029"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -361,8 +303,6 @@
 
 <!-- id: gw-bib-14-0030 -->
 
-<a id="gw-bib-14-0030"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -372,8 +312,6 @@
 1946 Neudruck im Verlag Imago Publishing Co., Ltd., London.
 
 <!-- id: gw-bib-14-0031 -->
-
-<a id="gw-bib-14-0031"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -385,8 +323,6 @@
 
 <!-- id: gw-bib-14-0032 -->
 
-<a id="gw-bib-14-0032"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -396,8 +332,6 @@
 1927 Übersetzt von James Strachey (gemeinsam mit „The Problem of Lay-Analyses“), Brentano’s, New York.
 
 <!-- id: gw-bib-14-0033 -->
-
-<a id="gw-bib-14-0033"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -409,8 +343,6 @@
 
 <!-- id: gw-bib-14-0034 -->
 
-<a id="gw-bib-14-0034"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -420,8 +352,6 @@
 *In französischer Sprache:*
 
 <!-- id: gw-bib-14-0035 -->
-
-<a id="gw-bib-14-0035"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -433,8 +363,6 @@
 
 <!-- id: gw-bib-14-0036 -->
 
-<a id="gw-bib-14-0036"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -444,8 +372,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-14-0037 -->
-
-<a id="gw-bib-14-0037"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -457,8 +383,6 @@
 
 <!-- id: gw-bib-14-0038 -->
 
-<a id="gw-bib-14-0038"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -468,8 +392,6 @@
 1933 Übersetzt von Kenji Ohtsuki, Shunyodo Ausgabe, Tokio.
 
 <!-- id: gw-bib-14-0039 -->
-
-<a id="gw-bib-14-0039"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -481,8 +403,6 @@
 
 <!-- id: gw-bib-14-0040 -->
 
-<a id="gw-bib-14-0040"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -492,8 +412,6 @@
 *In spanischer Sprache:*
 
 <!-- id: gw-bib-14-0041 -->
-
-<a id="gw-bib-14-0041"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -505,8 +423,6 @@
 
 <!-- id: gw-bib-14-0042 -->
 
-<a id="gw-bib-14-0042"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -516,8 +432,6 @@
 *In tschechischer Sprache:*
 
 <!-- id: gw-bib-14-0043 -->
-
-<a id="gw-bib-14-0043"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -529,8 +443,6 @@
 
 <!-- id: gw-bib-14-0044 -->
 
-<a id="gw-bib-14-0044"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -540,8 +452,6 @@
 1937 Zweite Auflage.
 
 <!-- id: gw-bib-14-0045 -->
-
-<a id="gw-bib-14-0045"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -553,8 +463,6 @@
 
 <!-- id: gw-bib-14-0046 -->
 
-<a id="gw-bib-14-0046"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -564,8 +472,6 @@
 1925 Übersetzt von Ignotus in „Nyugat“, Jahrgang 18, Budapest.
 
 <!-- id: gw-bib-14-0047 -->
-
-<a id="gw-bib-14-0047"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -577,8 +483,6 @@
 
 <!-- id: gw-bib-14-0048 -->
 
-<a id="gw-bib-14-0048"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -588,8 +492,6 @@
 *Im Blindenpunktdruck:*
 
 <!-- id: gw-bib-14-0049 -->
-
-<a id="gw-bib-14-0049"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -601,8 +503,6 @@
 
 <!-- id: gw-bib-14-0050 -->
 
-<a id="gw-bib-14-0050"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -613,8 +513,6 @@
 
 <!-- id: gw-bib-14-0051 -->
 
-<a id="gw-bib-14-0051"></a>
-
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -624,8 +522,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0052 -->
-
-<a id="gw-bib-14-0052"></a>
 
 <!-- gw-pages: 576 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -639,8 +535,6 @@
 
 <!-- id: gw-bib-14-0053 -->
 
-<a id="gw-bib-14-0053"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -650,8 +544,6 @@
 1928 In „Gesammelte Schriften“, Band XI, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-14-0054 -->
-
-<a id="gw-bib-14-0054"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -663,8 +555,6 @@
 
 <!-- id: gw-bib-14-0055 -->
 
-<a id="gw-bib-14-0055"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -674,8 +564,6 @@
 1925 In „La Revue Juive“.
 
 <!-- id: gw-bib-14-0056 -->
-
-<a id="gw-bib-14-0056"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -687,8 +575,6 @@
 
 <!-- id: gw-bib-14-0057 -->
 
-<a id="gw-bib-14-0057"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -698,8 +584,6 @@
 1930 Übersetzt von Kristian Schjelderup, im Sammelband „Psykoanalysen I Praksis“, Verlag Gyldendal Norsk, Oslo.
 
 <!-- id: gw-bib-14-0058 -->
-
-<a id="gw-bib-14-0058"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -711,8 +595,6 @@
 
 <!-- id: gw-bib-14-0059 -->
 
-<a id="gw-bib-14-0059"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -722,8 +604,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0060 -->
-
-<a id="gw-bib-14-0060"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -735,8 +615,6 @@
 
 <!-- id: gw-bib-14-0061 -->
 
-<a id="gw-bib-14-0061"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -746,8 +624,6 @@
 1928 In „Gesammelte Schriften“, Band XI, im gleichen Verlag.
 
 <!-- id: gw-bib-14-0062 -->
-
-<a id="gw-bib-14-0062"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -759,8 +635,6 @@
 
 <!-- id: gw-bib-14-0063 -->
 
-<a id="gw-bib-14-0063"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -770,8 +644,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0064 -->
-
-<a id="gw-bib-14-0064"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -783,8 +655,6 @@
 
 <!-- id: gw-bib-14-0065 -->
 
-<a id="gw-bib-14-0065"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -794,8 +664,6 @@
 1936 Übersetzt von H. A. Bunker, veröffentlicht unter dem Titel „The Problem of Anxiety“. Verlag The Psychoanalytic Quarterly Press and W. W. Norton & Co., New York. Die gleiche Übersetzung wurde auch unter dem Titel „Inhibitions, Symptoms and Anxiety“ in „The Psychoanalytic Quarterly“ 1935, Vol. IV, No. 4, und 1936, Vol. V, No. 1-3, veröffentlicht.
 
 <!-- id: gw-bib-14-0066 -->
-
-<a id="gw-bib-14-0066"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -807,8 +675,6 @@
 
 <!-- id: gw-bib-14-0067 -->
 
-<a id="gw-bib-14-0067"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -818,8 +684,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-14-0068 -->
-
-<a id="gw-bib-14-0068"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -831,8 +695,6 @@
 
 <!-- id: gw-bib-14-0069 -->
 
-<a id="gw-bib-14-0069"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -842,8 +704,6 @@
 1932 Übersetzt von Hayasi Takasi, Ars-Ausgabe, Tokio.
 
 <!-- id: gw-bib-14-0070 -->
-
-<a id="gw-bib-14-0070"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -855,8 +715,6 @@
 
 <!-- id: gw-bib-14-0071 -->
 
-<a id="gw-bib-14-0071"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -866,8 +724,6 @@
 *In russischer Sprache:*
 
 <!-- id: gw-bib-14-0072 -->
-
-<a id="gw-bib-14-0072"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -879,8 +735,6 @@
 
 <!-- id: gw-bib-14-0073 -->
 
-<a id="gw-bib-14-0073"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -890,8 +744,6 @@
 *In spanischer Sprache:*
 
 <!-- id: gw-bib-14-0074 -->
-
-<a id="gw-bib-14-0074"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -903,8 +755,6 @@
 
 <!-- id: gw-bib-14-0075 -->
 
-<a id="gw-bib-14-0075"></a>
-
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -914,8 +764,6 @@
 *Im Blindenpunktdruck:*
 
 <!-- id: gw-bib-14-0076 -->
-
-<a id="gw-bib-14-0076"></a>
 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -929,8 +777,6 @@
 
 <!-- id: gw-bib-14-0077 -->
 
-<a id="gw-bib-14-0077"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -940,8 +786,6 @@
 ## Die Frage der Laienanalyse
 
 <!-- id: gw-bib-14-0078 -->
-
-<a id="gw-bib-14-0078"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -953,8 +797,6 @@
 
 <!-- id: gw-bib-14-0079 -->
 
-<a id="gw-bib-14-0079"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -964,8 +806,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0080 -->
-
-<a id="gw-bib-14-0080"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -977,8 +817,6 @@
 
 <!-- id: gw-bib-14-0081 -->
 
-<a id="gw-bib-14-0081"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -988,8 +826,6 @@
 1928 In „Gesammelte Schriften“, Band XI, im gleichen Verlag.
 
 <!-- id: gw-bib-14-0082 -->
-
-<a id="gw-bib-14-0082"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1001,8 +837,6 @@
 
 <!-- id: gw-bib-14-0083 -->
 
-<a id="gw-bib-14-0083"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1012,8 +846,6 @@
 1927 Übersetzt von A. Paul Marker-Branden. Veröffentlicht unter dem Titel „The Problem of Lay-Analyses“, mit einem Vorwort von Dr. S. Ferenczi, Brentano’s, New York.
 
 <!-- id: gw-bib-14-0084 -->
-
-<a id="gw-bib-14-0084"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1025,8 +857,6 @@
 
 <!-- id: gw-bib-14-0085 -->
 
-<a id="gw-bib-14-0085"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1036,8 +866,6 @@
 1947 Übersetzt von Nancy Procter-Gregg. Mit einem Vorwort von Ernest Jones, Imago Publishing Co., Ltd., London.
 
 <!-- id: gw-bib-14-0086 -->
-
-<a id="gw-bib-14-0086"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1049,8 +877,6 @@
 
 <!-- id: gw-bib-14-0087 -->
 
-<a id="gw-bib-14-0087"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1060,8 +886,6 @@
 1932 Übersetzt von Kimura Kinji and Naito Yosibumi, Ars-Ausgabe, Tokio.
 
 <!-- id: gw-bib-14-0088 -->
-
-<a id="gw-bib-14-0088"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1073,8 +897,6 @@
 
 <!-- id: gw-bib-14-0089 -->
 
-<a id="gw-bib-14-0089"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1084,8 +906,6 @@
 1936 Zweite Auflage.
 
 <!-- id: gw-bib-14-0090 -->
-
-<a id="gw-bib-14-0090"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1097,8 +917,6 @@
 
 <!-- id: gw-bib-14-0091 -->
 
-<a id="gw-bib-14-0091"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1108,8 +926,6 @@
 1928 Übersetzt von Marie Bonaparte in „Les documents bleus“, No. 45, Librairie Gallimard, Paris.
 
 <!-- id: gw-bib-14-0092 -->
-
-<a id="gw-bib-14-0092"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1121,8 +937,6 @@
 
 <!-- id: gw-bib-14-0093 -->
 
-<a id="gw-bib-14-0093"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1132,8 +946,6 @@
 1928 Übersetzt von Luis Lopez Ballesteros y de Torres, in „Obras Completas“, Band XII, Biblioteca Nueva, Madrid.
 
 <!-- id: gw-bib-14-0094 -->
-
-<a id="gw-bib-14-0094"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1145,8 +957,6 @@
 
 <!-- id: gw-bib-14-0095 -->
 
-<a id="gw-bib-14-0095"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1156,8 +966,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0096 -->
-
-<a id="gw-bib-14-0096"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1169,8 +977,6 @@
 
 <!-- id: gw-bib-14-0097 -->
 
-<a id="gw-bib-14-0097"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1180,8 +986,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0098 -->
-
-<a id="gw-bib-14-0098"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1193,8 +997,6 @@
 
 <!-- id: gw-bib-14-0099 -->
 
-<a id="gw-bib-14-0099"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1204,8 +1006,6 @@
 1929 In der gleichen Ausgabe, XIVth Edition, Vol. XVIII.
 
 <!-- id: gw-bib-14-0100 -->
-
-<a id="gw-bib-14-0100"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1217,8 +1017,6 @@
 
 <!-- id: gw-bib-14-0101 -->
 
-<a id="gw-bib-14-0101"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1228,8 +1026,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0102 -->
-
-<a id="gw-bib-14-0102"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1241,8 +1037,6 @@
 
 <!-- id: gw-bib-14-0103 -->
 
-<a id="gw-bib-14-0103"></a>
-
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1252,8 +1046,6 @@
 1928 In „Gesammelte Schriften“, Band XI, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-14-0104 -->
-
-<a id="gw-bib-14-0104"></a>
 
 <!-- gw-pages: 578 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1267,8 +1059,6 @@
 
 <!-- id: gw-bib-14-0105 -->
 
-<a id="gw-bib-14-0105"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1278,8 +1068,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0106 -->
-
-<a id="gw-bib-14-0106"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1291,8 +1079,6 @@
 
 <!-- id: gw-bib-14-0107 -->
 
-<a id="gw-bib-14-0107"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1302,8 +1088,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-14-0108 -->
-
-<a id="gw-bib-14-0108"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1315,8 +1099,6 @@
 
 <!-- id: gw-bib-14-0109 -->
 
-<a id="gw-bib-14-0109"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1326,8 +1108,6 @@
 1932 Übersetzt von Kenji Ohtsuki, Shunyodo Ausgabe, Tokio.
 
 <!-- id: gw-bib-14-0110 -->
-
-<a id="gw-bib-14-0110"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1339,8 +1119,6 @@
 
 <!-- id: gw-bib-14-0111 -->
 
-<a id="gw-bib-14-0111"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1350,8 +1128,6 @@
 ## Nachtrag zur Arbeit über den Moses des Michelangelo
 
 <!-- id: gw-bib-14-0112 -->
-
-<a id="gw-bib-14-0112"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1363,8 +1139,6 @@
 
 <!-- id: gw-bib-14-0113 -->
 
-<a id="gw-bib-14-0113"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1374,8 +1148,6 @@
 1927 In „Imago“, Band XIII.
 
 <!-- id: gw-bib-14-0114 -->
-
-<a id="gw-bib-14-0114"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1387,8 +1159,6 @@
 
 <!-- id: gw-bib-14-0115 -->
 
-<a id="gw-bib-14-0115"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1398,8 +1168,6 @@
 *In französischer Sprache:*
 
 <!-- id: gw-bib-14-0116 -->
-
-<a id="gw-bib-14-0116"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1411,8 +1179,6 @@
 
 <!-- id: gw-bib-14-0117 -->
 
-<a id="gw-bib-14-0117"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1422,8 +1188,6 @@
 1933 In „Essais de Psychanalyse Appliquée“, „Les documents bleus“, No. 54, Librairie Gallimard, Paris.
 
 <!-- id: gw-bib-14-0118 -->
-
-<a id="gw-bib-14-0118"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1435,8 +1199,6 @@
 
 <!-- id: gw-bib-14-0119 -->
 
-<a id="gw-bib-14-0119"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1446,8 +1208,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0120 -->
-
-<a id="gw-bib-14-0120"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1459,8 +1219,6 @@
 
 <!-- id: gw-bib-14-0121 -->
 
-<a id="gw-bib-14-0121"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1470,8 +1228,6 @@
 1928 Zweite Auflage, im gleichen Verlag.
 
 <!-- id: gw-bib-14-0122 -->
-
-<a id="gw-bib-14-0122"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1483,8 +1239,6 @@
 
 <!-- id: gw-bib-14-0123 -->
 
-<a id="gw-bib-14-0123"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1494,8 +1248,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0124 -->
-
-<a id="gw-bib-14-0124"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1507,8 +1259,6 @@
 
 <!-- id: gw-bib-14-0125 -->
 
-<a id="gw-bib-14-0125"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1518,8 +1268,6 @@
 *In französischer Sprache:*
 
 <!-- id: gw-bib-14-0126 -->
-
-<a id="gw-bib-14-0126"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1531,8 +1279,6 @@
 
 <!-- id: gw-bib-14-0127 -->
 
-<a id="gw-bib-14-0127"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1542,8 +1288,6 @@
 *In holländischer Sprache:*
 
 <!-- id: gw-bib-14-0128 -->
-
-<a id="gw-bib-14-0128"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1555,8 +1299,6 @@
 
 <!-- id: gw-bib-14-0129 -->
 
-<a id="gw-bib-14-0129"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1566,8 +1308,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-14-0130 -->
-
-<a id="gw-bib-14-0130"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1579,8 +1319,6 @@
 
 <!-- id: gw-bib-14-0131 -->
 
-<a id="gw-bib-14-0131"></a>
-
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1590,8 +1328,6 @@
 1937 Zweite Auflage.
 
 <!-- id: gw-bib-14-0132 -->
-
-<a id="gw-bib-14-0132"></a>
 
 <!-- gw-pages: 579 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1605,8 +1341,6 @@
 
 <!-- id: gw-bib-14-0133 -->
 
-<a id="gw-bib-14-0133"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1616,8 +1350,6 @@
 *In schwedischer Sprache:*
 
 <!-- id: gw-bib-14-0134 -->
-
-<a id="gw-bib-14-0134"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1629,8 +1361,6 @@
 
 <!-- id: gw-bib-14-0135 -->
 
-<a id="gw-bib-14-0135"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1640,8 +1370,6 @@
 *In spanischer Sprache:*
 
 <!-- id: gw-bib-14-0136 -->
-
-<a id="gw-bib-14-0136"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1653,8 +1381,6 @@
 
 <!-- id: gw-bib-14-0137 -->
 
-<a id="gw-bib-14-0137"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1664,8 +1390,6 @@
 *In tschechischer Sprache:*
 
 <!-- id: gw-bib-14-0138 -->
-
-<a id="gw-bib-14-0138"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1677,8 +1401,6 @@
 
 <!-- id: gw-bib-14-0139 -->
 
-<a id="gw-bib-14-0139"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1688,8 +1410,6 @@
 *In ungarischer Sprache:*
 
 <!-- id: gw-bib-14-0140 -->
-
-<a id="gw-bib-14-0140"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1701,8 +1421,6 @@
 
 <!-- id: gw-bib-14-0141 -->
 
-<a id="gw-bib-14-0141"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1712,8 +1430,6 @@
 ## Der Humor
 
 <!-- id: gw-bib-14-0142 -->
-
-<a id="gw-bib-14-0142"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1725,8 +1441,6 @@
 
 <!-- id: gw-bib-14-0143 -->
 
-<a id="gw-bib-14-0143"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1736,8 +1450,6 @@
 1928 In „Imago“, Band XIV.
 
 <!-- id: gw-bib-14-0144 -->
-
-<a id="gw-bib-14-0144"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1749,8 +1461,6 @@
 
 <!-- id: gw-bib-14-0145 -->
 
-<a id="gw-bib-14-0145"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1760,8 +1470,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0146 -->
-
-<a id="gw-bib-14-0146"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1773,8 +1481,6 @@
 
 <!-- id: gw-bib-14-0147 -->
 
-<a id="gw-bib-14-0147"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1784,8 +1490,6 @@
 *In französischer Sprache:*
 
 <!-- id: gw-bib-14-0148 -->
-
-<a id="gw-bib-14-0148"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1797,8 +1501,6 @@
 
 <!-- id: gw-bib-14-0149 -->
 
-<a id="gw-bib-14-0149"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1808,8 +1510,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-14-0150 -->
-
-<a id="gw-bib-14-0150"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1821,8 +1521,6 @@
 
 <!-- id: gw-bib-14-0151 -->
 
-<a id="gw-bib-14-0151"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1832,8 +1530,6 @@
 1937 Zweite Auflage.
 
 <!-- id: gw-bib-14-0152 -->
-
-<a id="gw-bib-14-0152"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1845,8 +1541,6 @@
 
 <!-- id: gw-bib-14-0153 -->
 
-<a id="gw-bib-14-0153"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1856,8 +1550,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0154 -->
-
-<a id="gw-bib-14-0154"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1869,8 +1561,6 @@
 
 <!-- id: gw-bib-14-0155 -->
 
-<a id="gw-bib-14-0155"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1880,8 +1570,6 @@
 1928 In „Gesammelte Schriften“, Band XI, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-14-0156 -->
-
-<a id="gw-bib-14-0156"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1893,8 +1581,6 @@
 
 <!-- id: gw-bib-14-0157 -->
 
-<a id="gw-bib-14-0157"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1905,8 +1591,6 @@
 
 <!-- id: gw-bib-14-0158 -->
 
-<a id="gw-bib-14-0158"></a>
-
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1916,8 +1600,6 @@
 *In spanischer Sprache:*
 
 <!-- id: gw-bib-14-0159 -->
-
-<a id="gw-bib-14-0159"></a>
 
 <!-- gw-pages: 580 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1931,8 +1613,6 @@
 
 <!-- id: gw-bib-14-0160 -->
 
-<a id="gw-bib-14-0160"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1942,8 +1622,6 @@
 ## Dostojewski und die Vatertötung
 
 <!-- id: gw-bib-14-0161 -->
-
-<a id="gw-bib-14-0161"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1955,8 +1633,6 @@
 
 <!-- id: gw-bib-14-0162 -->
 
-<a id="gw-bib-14-0162"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1966,8 +1642,6 @@
 1928 Veröffentlicht als einleitende Studie des Bandes „Die Urgestalt der Brüder Karamasoff“, herausgegeben von Fritz Eckstein und René Fülöp-Miller, Verlag R. Piper & Co., München.
 
 <!-- id: gw-bib-14-0163 -->
-
-<a id="gw-bib-14-0163"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -1979,8 +1653,6 @@
 
 <!-- id: gw-bib-14-0164 -->
 
-<a id="gw-bib-14-0164"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1990,8 +1662,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0165 -->
-
-<a id="gw-bib-14-0165"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2003,8 +1673,6 @@
 
 <!-- id: gw-bib-14-0166 -->
 
-<a id="gw-bib-14-0166"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2014,8 +1682,6 @@
 1945 In „The International Journal of Psycho-Analysis“, Vol. XXVI, S. 1-8.
 
 <!-- id: gw-bib-14-0167 -->
-
-<a id="gw-bib-14-0167"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2027,8 +1693,6 @@
 
 <!-- id: gw-bib-14-0168 -->
 
-<a id="gw-bib-14-0168"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2038,8 +1702,6 @@
 ## Das Unbehagen in der Kultur
 
 <!-- id: gw-bib-14-0169 -->
-
-<a id="gw-bib-14-0169"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2051,8 +1713,6 @@
 
 <!-- id: gw-bib-14-0170 -->
 
-<a id="gw-bib-14-0170"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2062,8 +1722,6 @@
 1930 In Buchform, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-14-0171 -->
-
-<a id="gw-bib-14-0171"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2075,8 +1733,6 @@
 
 <!-- id: gw-bib-14-0172 -->
 
-<a id="gw-bib-14-0172"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2086,8 +1742,6 @@
 1934 In „Gesammelte Schriften“, Band XII, im gleichen Verlag.
 
 <!-- id: gw-bib-14-0173 -->
-
-<a id="gw-bib-14-0173"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2099,8 +1753,6 @@
 
 <!-- id: gw-bib-14-0174 -->
 
-<a id="gw-bib-14-0174"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2110,8 +1762,6 @@
 1930 Übersetzt von Joan Riviere, The International Psycho-Analytical Library, No. 17, The Hogarth Press, London; Cape & Smith, New York.
 
 <!-- id: gw-bib-14-0175 -->
-
-<a id="gw-bib-14-0175"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2123,8 +1773,6 @@
 
 <!-- id: gw-bib-14-0176 -->
 
-<a id="gw-bib-14-0176"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2134,8 +1782,6 @@
 1932 Übersetzt von Isinaka Shioji, Ars-Ausgabe, Tokio.
 
 <!-- id: gw-bib-14-0177 -->
-
-<a id="gw-bib-14-0177"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2147,8 +1793,6 @@
 
 <!-- id: gw-bib-14-0178 -->
 
-<a id="gw-bib-14-0178"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2158,8 +1802,6 @@
 1937 Zweite Auflage.
 
 <!-- id: gw-bib-14-0179 -->
-
-<a id="gw-bib-14-0179"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2171,8 +1813,6 @@
 
 <!-- id: gw-bib-14-0180 -->
 
-<a id="gw-bib-14-0180"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2182,8 +1822,6 @@
 1932 Übersetzt von S. J. S., Albert Bonniers Förlag, Stockholm.
 
 <!-- id: gw-bib-14-0181 -->
-
-<a id="gw-bib-14-0181"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2195,8 +1833,6 @@
 
 <!-- id: gw-bib-14-0182 -->
 
-<a id="gw-bib-14-0182"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2206,8 +1842,6 @@
 1936 Übersetzt von A. Novoda C., Ediciones Extra, Empresa Letras, Santiago de Chile.
 
 <!-- id: gw-bib-14-0183 -->
-
-<a id="gw-bib-14-0183"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2219,8 +1853,6 @@
 
 <!-- id: gw-bib-14-0184 -->
 
-<a id="gw-bib-14-0184"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2230,8 +1862,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0185 -->
-
-<a id="gw-bib-14-0185"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2243,8 +1873,6 @@
 
 <!-- id: gw-bib-14-0186 -->
 
-<a id="gw-bib-14-0186"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2255,8 +1883,6 @@
 
 <!-- id: gw-bib-14-0187 -->
 
-<a id="gw-bib-14-0187"></a>
-
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2266,8 +1892,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0188 -->
-
-<a id="gw-bib-14-0188"></a>
 
 <!-- gw-pages: 581 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2281,8 +1905,6 @@
 
 <!-- id: gw-bib-14-0189 -->
 
-<a id="gw-bib-14-0189"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2292,8 +1914,6 @@
 1932 Übersetzt von Edith B. Jackson, in „The Psychoanalytic Quarterly“, Vol. I, p. 3-6.
 
 <!-- id: gw-bib-14-0190 -->
-
-<a id="gw-bib-14-0190"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2305,8 +1925,6 @@
 
 <!-- id: gw-bib-14-0191 -->
 
-<a id="gw-bib-14-0191"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2316,8 +1934,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0192 -->
-
-<a id="gw-bib-14-0192"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2329,8 +1945,6 @@
 
 <!-- id: gw-bib-14-0193 -->
 
-<a id="gw-bib-14-0193"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2340,8 +1954,6 @@
 1934 In „Gesammelte Schriften“, Band XII, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-14-0194 -->
-
-<a id="gw-bib-14-0194"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2353,8 +1965,6 @@
 
 <!-- id: gw-bib-14-0195 -->
 
-<a id="gw-bib-14-0195"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2364,8 +1974,6 @@
 1932 Übersetzt von James Strachey, in „The International Journal of Psycho-Analysis“, Vol. XIII, S. 281-297.
 
 <!-- id: gw-bib-14-0196 -->
-
-<a id="gw-bib-14-0196"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2377,8 +1985,6 @@
 
 <!-- id: gw-bib-14-0197 -->
 
-<a id="gw-bib-14-0197"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2388,8 +1994,6 @@
 ## Das Fakultätsgutachten im Prozess Halsmann
 
 <!-- id: gw-bib-14-0198 -->
-
-<a id="gw-bib-14-0198"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2401,8 +2005,6 @@
 
 <!-- id: gw-bib-14-0199 -->
 
-<a id="gw-bib-14-0199"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2412,8 +2014,6 @@
 1931 In „Psychoanalytische Bewegung“, Band III.
 
 <!-- id: gw-bib-14-0200 -->
-
-<a id="gw-bib-14-0200"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2425,8 +2025,6 @@
 
 <!-- id: gw-bib-14-0201 -->
 
-<a id="gw-bib-14-0201"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2436,8 +2034,6 @@
 ## Goethe-Preis 1930
 
 <!-- id: gw-bib-14-0202 -->
-
-<a id="gw-bib-14-0202"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2449,8 +2045,6 @@
 
 <!-- id: gw-bib-14-0203 -->
 
-<a id="gw-bib-14-0203"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2460,8 +2054,6 @@
 1930 In „Psychoanalytische Bewegung“, Band II.
 
 <!-- id: gw-bib-14-0204 -->
-
-<a id="gw-bib-14-0204"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2473,8 +2065,6 @@
 
 <!-- id: gw-bib-14-0205 -->
 
-<a id="gw-bib-14-0205"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2484,8 +2074,6 @@
 ## An Romain Rolland
 
 <!-- id: gw-bib-14-0206 -->
-
-<a id="gw-bib-14-0206"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2497,8 +2085,6 @@
 
 <!-- id: gw-bib-14-0207 -->
 
-<a id="gw-bib-14-0207"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2508,8 +2094,6 @@
 1926 Erschienen in „Liber amicorum Romain Rolland“ zu Rollands 60. Geburtstag, im Rotapfel Verlag, Zürich.
 
 <!-- id: gw-bib-14-0208 -->
-
-<a id="gw-bib-14-0208"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2521,8 +2105,6 @@
 
 <!-- id: gw-bib-14-0209 -->
 
-<a id="gw-bib-14-0209"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2532,8 +2114,6 @@
 ## Ernest Jones zum 50. Geburtstag
 
 <!-- id: gw-bib-14-0210 -->
-
-<a id="gw-bib-14-0210"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2545,8 +2125,6 @@
 
 <!-- id: gw-bib-14-0211 -->
 
-<a id="gw-bib-14-0211"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2556,8 +2134,6 @@
 1929 In „Int. Zeitschrift für Psychoanalyse“, Band XV.
 
 <!-- id: gw-bib-14-0212 -->
-
-<a id="gw-bib-14-0212"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2569,8 +2145,6 @@
 
 <!-- id: gw-bib-14-0213 -->
 
-<a id="gw-bib-14-0213"></a>
-
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2580,8 +2154,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0214 -->
-
-<a id="gw-bib-14-0214"></a>
 
 <!-- gw-pages: 582 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2595,8 +2167,6 @@
 
 <!-- id: gw-bib-14-0215 -->
 
-<a id="gw-bib-14-0215"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2606,8 +2176,6 @@
 ## Brief an den Herausgeber der „Jüdischen Presszentrale Zürich“
 
 <!-- id: gw-bib-14-0216 -->
-
-<a id="gw-bib-14-0216"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2619,8 +2187,6 @@
 
 <!-- id: gw-bib-14-0217 -->
 
-<a id="gw-bib-14-0217"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2630,8 +2196,6 @@
 1925 In „Jüdische Presszentrale Zürich“, 26. Februar 1925.
 
 <!-- id: gw-bib-14-0218 -->
-
-<a id="gw-bib-14-0218"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2643,8 +2207,6 @@
 
 <!-- id: gw-bib-14-0219 -->
 
-<a id="gw-bib-14-0219"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2654,8 +2216,6 @@
 ## To the Opening of the Hebrew University
 
 <!-- id: gw-bib-14-0220 -->
-
-<a id="gw-bib-14-0220"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2667,8 +2227,6 @@
 
 <!-- id: gw-bib-14-0221 -->
 
-<a id="gw-bib-14-0221"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2678,8 +2236,6 @@
 1925 Veröffentlicht in der Halbmonatsschrift „New Judaea“, 27. März 1925.
 
 <!-- id: gw-bib-14-0222 -->
-
-<a id="gw-bib-14-0222"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2691,8 +2247,6 @@
 
 <!-- id: gw-bib-14-0223 -->
 
-<a id="gw-bib-14-0223"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2702,8 +2256,6 @@
 ## Brief an Maxim Leroy über einen Traum des Cartesius
 
 <!-- id: gw-bib-14-0224 -->
-
-<a id="gw-bib-14-0224"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2715,8 +2267,6 @@
 
 <!-- id: gw-bib-14-0225 -->
 
-<a id="gw-bib-14-0225"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2726,8 +2276,6 @@
 1929 Veröffentlicht in Maxim Leroy’s „Descartes, le philosophe au masque“, Les Editions Rieder, Paris.
 
 <!-- id: gw-bib-14-0226 -->
-
-<a id="gw-bib-14-0226"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2739,8 +2287,6 @@
 
 <!-- id: gw-bib-14-0227 -->
 
-<a id="gw-bib-14-0227"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2750,8 +2296,6 @@
 ## Brief an den bürgermeister der Stadt Přibor
 
 <!-- id: gw-bib-14-0228 -->
-
-<a id="gw-bib-14-0228"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2763,8 +2307,6 @@
 
 <!-- id: gw-bib-14-0229 -->
 
-<a id="gw-bib-14-0229"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2774,8 +2316,6 @@
 1931 In „Psychoanalytische Bewegung“, Band III.
 
 <!-- id: gw-bib-14-0230 -->
-
-<a id="gw-bib-14-0230"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2787,8 +2327,6 @@
 
 <!-- id: gw-bib-14-0231 -->
 
-<a id="gw-bib-14-0231"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2798,8 +2336,6 @@
 ## Josef Breuer†
 
 <!-- id: gw-bib-14-0232 -->
-
-<a id="gw-bib-14-0232"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2811,8 +2347,6 @@
 
 <!-- id: gw-bib-14-0233 -->
 
-<a id="gw-bib-14-0233"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2822,8 +2356,6 @@
 1925 In „Int. Zeitschrift für Psychoanalyse“, Band XI.
 
 <!-- id: gw-bib-14-0234 -->
-
-<a id="gw-bib-14-0234"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2835,8 +2367,6 @@
 
 <!-- id: gw-bib-14-0235 -->
 
-<a id="gw-bib-14-0235"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2846,8 +2376,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0236 -->
-
-<a id="gw-bib-14-0236"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2859,8 +2387,6 @@
 
 <!-- id: gw-bib-14-0237 -->
 
-<a id="gw-bib-14-0237"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2870,8 +2396,6 @@
 ## Karl Abraham†
 
 <!-- id: gw-bib-14-0238 -->
-
-<a id="gw-bib-14-0238"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2883,8 +2407,6 @@
 
 <!-- id: gw-bib-14-0239 -->
 
-<a id="gw-bib-14-0239"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2894,8 +2416,6 @@
 1926 In „Int. Zeitschrift für Psychoanalyse“, Band XII.
 
 <!-- id: gw-bib-14-0240 -->
-
-<a id="gw-bib-14-0240"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2907,8 +2427,6 @@
 
 <!-- id: gw-bib-14-0241 -->
 
-<a id="gw-bib-14-0241"></a>
-
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2918,8 +2436,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0242 -->
-
-<a id="gw-bib-14-0242"></a>
 
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2933,8 +2449,6 @@
 
 <!-- id: gw-bib-14-0243 -->
 
-<a id="gw-bib-14-0243"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2944,8 +2458,6 @@
 ## Geleitwort zu August Aichhorns „Verwahrloste Jugend“
 
 <!-- id: gw-bib-14-0244 -->
-
-<a id="gw-bib-14-0244"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2957,8 +2469,6 @@
 
 <!-- id: gw-bib-14-0245 -->
 
-<a id="gw-bib-14-0245"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2968,8 +2478,6 @@
 1925 In „Verwahrloste Jugend, Die Psychoanalyse in der Fürsorgeerziehung, 10 Vorträge zur ersten Einführung“ von August Aichhorn. Int. Psychoanalytische Bibliothek, No. 19, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-14-0246 -->
-
-<a id="gw-bib-14-0246"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -2981,8 +2489,6 @@
 
 <!-- id: gw-bib-14-0247 -->
 
-<a id="gw-bib-14-0247"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -2992,8 +2498,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0248 -->
-
-<a id="gw-bib-14-0248"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3005,8 +2509,6 @@
 
 <!-- id: gw-bib-14-0249 -->
 
-<a id="gw-bib-14-0249"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3016,8 +2518,6 @@
 1936 Putnam & Co., Ltd., London.
 
 <!-- id: gw-bib-14-0250 -->
-
-<a id="gw-bib-14-0250"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3029,8 +2529,6 @@
 
 <!-- id: gw-bib-14-0251 -->
 
-<a id="gw-bib-14-0251"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3040,8 +2538,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0252 -->
-
-<a id="gw-bib-14-0252"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3053,8 +2549,6 @@
 
 <!-- id: gw-bib-14-0253 -->
 
-<a id="gw-bib-14-0253"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3064,8 +2558,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0254 -->
-
-<a id="gw-bib-14-0254"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3077,8 +2569,6 @@
 
 <!-- id: gw-bib-14-0255 -->
 
-<a id="gw-bib-14-0255"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3088,8 +2578,6 @@
 ## Vorrede zur hebraischen Ausgabe von „Totem und Tabu“
 
 <!-- id: gw-bib-14-0256 -->
-
-<a id="gw-bib-14-0256"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3101,8 +2589,6 @@
 
 <!-- id: gw-bib-14-0257 -->
 
-<a id="gw-bib-14-0257"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3112,8 +2598,6 @@
 1934 In „Gesammelte Schriften“, Band XII, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-14-0258 -->
-
-<a id="gw-bib-14-0258"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3125,8 +2609,6 @@
 
 <!-- id: gw-bib-14-0259 -->
 
-<a id="gw-bib-14-0259"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3136,8 +2618,6 @@
 1939 Übersetzt v. J. Devosis. Verlag Kirjeith Zefer, Jerusalem.
 
 <!-- id: gw-bib-14-0260 -->
-
-<a id="gw-bib-14-0260"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3149,8 +2629,6 @@
 
 <!-- id: gw-bib-14-0261 -->
 
-<a id="gw-bib-14-0261"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3160,8 +2638,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-14-0262 -->
-
-<a id="gw-bib-14-0262"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3173,8 +2649,6 @@
 
 <!-- id: gw-bib-14-0263 -->
 
-<a id="gw-bib-14-0263"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3184,8 +2658,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-14-0264 -->
-
-<a id="gw-bib-14-0264"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3197,8 +2669,6 @@
 
 <!-- id: gw-bib-14-0265 -->
 
-<a id="gw-bib-14-0265"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3208,8 +2678,6 @@
 ## Vorwort zu „10 Jahre Berliner Psychoanalytisches Institut“
 
 <!-- id: gw-bib-14-0266 -->
-
-<a id="gw-bib-14-0266"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3221,8 +2689,6 @@
 
 <!-- id: gw-bib-14-0267 -->
 
-<a id="gw-bib-14-0267"></a>
-
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3232,8 +2698,6 @@
 1930 Als Brochüre, im Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-14-0268 -->
-
-<a id="gw-bib-14-0268"></a>
 
 <!-- gw-pages: 584 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3247,8 +2711,6 @@
 
 <!-- id: gw-bib-14-0269 -->
 
-<a id="gw-bib-14-0269"></a>
-
 <!-- gw-pages: 585 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3258,8 +2720,6 @@
 ## Geleitwort zu Edoardo Weiss „Elementi di Psicoanalisi“
 
 <!-- id: gw-bib-14-0270 -->
-
-<a id="gw-bib-14-0270"></a>
 
 <!-- gw-pages: 585 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3271,8 +2731,6 @@
 
 <!-- id: gw-bib-14-0271 -->
 
-<a id="gw-bib-14-0271"></a>
-
 <!-- gw-pages: 585 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3282,8 +2740,6 @@
 1934 In „Gesammelte Schriften“, Band XII, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-14-0272 -->
-
-<a id="gw-bib-14-0272"></a>
 
 <!-- gw-pages: 585 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
@@ -3295,8 +2751,6 @@
 
 <!-- id: gw-bib-14-0273 -->
 
-<a id="gw-bib-14-0273"></a>
-
 <!-- gw-pages: 585 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -3306,8 +2760,6 @@
 1931 Im Verlag Ulrico Hoepli, Milano.
 
 <!-- id: gw-bib-14-0274 -->
-
-<a id="gw-bib-14-0274"></a>
 
 <!-- gw-pages: 585 -->
 <!-- gw-scan: GW-14-Bibliographie.pdf -->

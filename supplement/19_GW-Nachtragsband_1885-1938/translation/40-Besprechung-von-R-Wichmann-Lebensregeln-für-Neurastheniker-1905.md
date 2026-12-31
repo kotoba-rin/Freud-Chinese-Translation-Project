@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-40-0001 -->
 
-<a id="freud-nb-40-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/40-Besprechung-von-R-Wichmann-Lebensregeln-f%C3%BCr-Neurastheniker-1905.pdf#page=1)
 
 <!-- id: freud-nb-40-0002 -->
-
-<a id="freud-nb-40-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->

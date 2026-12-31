@@ -43,7 +43,8 @@ def target(href, key, pages):
         if chapter.match("supplement/*/original/*.md") and key.startswith("freud-nb-"):
             return None
         raise ValueError(f"Missing published chapter: {href}")
-    if f'id="{key}"' not in pages[chapter]:
+    # This check runs on manuscripts, before the reader creates HTML anchors.
+    if not any(f"<!-- {name}: {key} -->" in pages[chapter] for name in ("id", "gw-alias")):
         raise ValueError(f"Missing paragraph: {href}")
     return path.replace(" ", "%20") + "#" + key
 

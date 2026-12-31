@@ -14,8 +14,6 @@ GW XIII, 429–432 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-16-0001 -->
 
-<a id="freud-13-16-0001"></a>
-
 <!-- gw-pages: 431 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ Vor einigen Monaten — im Frühjahr des Jahres 1922 — stellte sich mir ein ju
 
 <!-- id: freud-13-16-0002 -->
 
-<a id="freud-13-16-0002"></a>
-
 <!-- gw-pages: 431 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ Vor einigen Monaten — im Frühjahr des Jahres 1922 — stellte sich mir ein ju
 Nichts von all diesen Befürchtungen ist aber eingetroffen. Der kleine Hans war jetzt ein stattlicher Jüngling von 19 Jahren. Er behauptete, sich durchaus wohl zu befinden und an keinerlei Beschwerden oder Hemmungen zu leiden. Er war nicht nur ohne Schädigung durch die Pubertät gegangen, sondern hatte auch eine der schwersten Belastungsproben für sein Gefühlsleben gut bestanden. Seine Eltern hatten sich voneinander geschieden und jeder Teil eine neue Ehe geschlossen. Er lebe infolgedessen allein, stehe aber mit beiden Eltern gut und bedaure nur, daß er durch die Auflösung der Familie von seiner lieben jüngeren Schwester getrennt worden sei.
 
 <!-- id: freud-13-16-0003 -->
-
-<a id="freud-13-16-0003"></a>
 
 <!-- gw-pages: 432 -->
 <!-- gw-status: collated -->

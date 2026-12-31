@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-06-0001 -->
 
-<a id="gw-bib-06-0001"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
 <!-- gw-status: read -->
@@ -22,8 +20,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-06-0002 -->
-
-<a id="gw-bib-06-0002"></a>
 
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
@@ -35,8 +31,6 @@
 
 <!-- id: gw-bib-06-0003 -->
 
-<a id="gw-bib-06-0003"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
 <!-- gw-status: read -->
@@ -46,8 +40,6 @@
 1912 2. Auflage, im gleichen Verlag.
 
 <!-- id: gw-bib-06-0004 -->
-
-<a id="gw-bib-06-0004"></a>
 
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
@@ -59,8 +51,6 @@
 
 <!-- id: gw-bib-06-0005 -->
 
-<a id="gw-bib-06-0005"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
 <!-- gw-status: read -->
@@ -70,8 +60,6 @@
 1925 4. Auflage, im gleichen Verlag, ferner als Band IX der “Gesammelten Schriften.” Int. Psa. Verl., Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-06-0006 -->
-
-<a id="gw-bib-06-0006"></a>
 
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
@@ -83,8 +71,6 @@
 
 <!-- id: gw-bib-06-0007 -->
 
-<a id="gw-bib-06-0007"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@
 1916 Übersetzt von A. A. Brill. Moffat, Yard & Co., New York.
 
 <!-- id: gw-bib-06-0008 -->
-
-<a id="gw-bib-06-0008"></a>
 
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
@@ -107,8 +91,6 @@
 
 <!-- id: gw-bib-06-0009 -->
 
-<a id="gw-bib-06-0009"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
 <!-- gw-status: read -->
@@ -118,8 +100,6 @@
 1938 In “The Basic Writings of Sigmund Freud”, übersetzt und herausgegeben von A. A. Brill. The Modern Library, New York.
 
 <!-- id: gw-bib-06-0010 -->
-
-<a id="gw-bib-06-0010"></a>
 
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
@@ -131,8 +111,6 @@
 
 <!-- id: gw-bib-06-0011 -->
 
-<a id="gw-bib-06-0011"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
 <!-- gw-status: read -->
@@ -142,8 +120,6 @@
 O. J. Übersetzt von Marie Bonaparte und M. Nathan. L’Homme, No. 19, Verlag Gallimard, Paris.
 
 <!-- id: gw-bib-06-0012 -->
-
-<a id="gw-bib-06-0012"></a>
 
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
@@ -155,8 +131,6 @@ O. J. Übersetzt von Marie Bonaparte und M. Nathan. L’Homme, No. 19, Verlag Ga
 
 <!-- id: gw-bib-06-0013 -->
 
-<a id="gw-bib-06-0013"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
 <!-- gw-status: read -->
@@ -166,8 +140,6 @@ O. J. Übersetzt von Marie Bonaparte und M. Nathan. L’Homme, No. 19, Verlag Ga
 1930 Als II. Band der Ars-Ausgabe. Übersetzt v. Fujokju Misaki. Ars-Verlag, Tokio.
 
 <!-- id: gw-bib-06-0014 -->
-
-<a id="gw-bib-06-0014"></a>
 
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
@@ -179,8 +151,6 @@ O. J. Übersetzt von Marie Bonaparte und M. Nathan. L’Homme, No. 19, Verlag Ga
 
 <!-- id: gw-bib-06-0015 -->
 
-<a id="gw-bib-06-0015"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
 <!-- gw-status: read -->
@@ -191,8 +161,6 @@ O. J. Übersetzt von Marie Bonaparte und M. Nathan. L’Homme, No. 19, Verlag Ga
 
 <!-- id: gw-bib-06-0016 -->
 
-<a id="gw-bib-06-0016"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->
 <!-- gw-status: read -->
@@ -202,8 +170,6 @@ O. J. Übersetzt von Marie Bonaparte und M. Nathan. L’Homme, No. 19, Verlag Ga
 *In spanischer Sprache:*
 
 <!-- id: gw-bib-06-0017 -->
-
-<a id="gw-bib-06-0017"></a>
 
 <!-- gw-pages: 271 -->
 <!-- gw-scan: GW-06.pdf -->

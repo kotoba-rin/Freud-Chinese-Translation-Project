@@ -14,8 +14,6 @@ GW X, 393–395 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n40
 
 <!-- id: freud-10-19-0001 -->
 
-<a id="freud-10-19-0001"></a>
-
 <!-- gw-pages: 394,395 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 393–395 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n40
 Der Hut als Symbol des Genitales, vorwiegend des männlichen, ist durch die Erfahrung der Traumanalysen hinreichend sichergestellt. Man kann aber nicht behaupten, daß dieses Symbol zu den begreiflichen gehört. In Phantasien wie in mannigfachen Symptomen erscheint auch der Kopf als Symbol des männlichen Genitales, oder wenn man will, als Vertretung desselben. Mancher Analytiker wird bemerkt haben, daß seine zwangsleidenden Patienten ein Maß von Abscheu und Entrüstung gegen die Strafe des Köpfens äußern wie weitaus gegen keine andere Todesart, und wird sich veranlaßt gesehen haben, ihnen zu erklären, daß sie das Geköpftwerden wie einen Ersatz des Kastriertwerdens behandeln. Wiederholt sind Träume jugendlicher Personen oder aus jungen Jahren analysiert und auch mitgeteilt worden, die das Thema der Kastration betrafen, und in denen von einer Kugel die Rede war, welche man als den Kopf des Vaters deuten mußte. Ich habe kürzlich ein Zeremoniell vor dem Einschlafen auflösen können, in dem es vorgeschrieben war, daß das kleine Kopfpolster rautenförmig auf den anderen Polstern liegen und der Kopf der Schlafenden genau im langen Durchmesser der Raute ruhen sollte. Die Raute hatte die bekannte, aus Mauerzeichnungen vertraute Bedeutung, der Kopf sollte ein männliches Glied darstellen.
 
 <!-- id: freud-10-19-0002 -->
-
-<a id="freud-10-19-0002"></a>
 
 <!-- gw-pages: 395 -->
 <!-- gw-status: read -->

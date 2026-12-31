@@ -14,8 +14,6 @@ GW XVI, 35–39 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n44
 
 <!-- id: freud-16-04-0001 -->
 
-<a id="freud-16-04-0001"></a>
-
 <!-- gw-pages: 37 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XVI, 35–39 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n44
 Ich bereite ein Geburtstagsgeschenk für eine Freundin vor, eine kleine Gemme, die zu einem Ring verarbeitet werden soll. Auf eine steife Karte, in deren Mitte das Steinchen befestigt ist, schreibe ich: „Bon für einen Goldring bei Uhrmacher L. anzufertigen . . . für beigelegten Stein, der ein Schiff mit Segel und Rudern zeigt.“ An der Stelle, die im Druck freigeblieben ist, zwischen „anzufertigen“ und „für“, stand aber ein Wort, das ich dann als völlig unzugehörig durchstreichen mußte, das kleine Wort „bis“. Ja, warum habe ich das überhaupt geschrieben?
 
 <!-- id: freud-16-04-0002 -->
-
-<a id="freud-16-04-0002"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Beim Durchlesen des kurzen Textes fällt mir auf, daß er zweimal bald nacheinan
 
 <!-- id: freud-16-04-0003 -->
 
-<a id="freud-16-04-0003"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Beim Durchlesen des kurzen Textes fällt mir auf, daß er zweimal bald nacheinan
 Aber vielleicht ist das Wörtchen „bis“ überhaupt nicht die eine Zeitgrenze bestimmende Präposition, sondern etwas ganz anderes. Es ist das lateinische bis (zum zweiten Mal), das mit der gleichen Bedeutung ins Französische übergegangen ist. Ne bis in idem heißt es im römischen Recht. Bis, bis, ruft der Franzose, wenn er die Wiederholung eines Vortragsstücks verlangt. Das ist also die Erklärung meines unsinnigen Verschreibens. Vor dem zweiten „für“, bekam ich die Warnung, das nämliche Wort nicht zu wiederholen. Also etwas anderes an Stelle von „für“! Der zufällige Gleichklang des fremdsprachigen bis im Einwand gegen die ursprüngliche Diktion mit der deutschen Präposition macht es nun möglich, das „für“ wie in einem Irrtum durch „bis“ zu ersetzen. Aber diese Fehlleistung erreicht ihre Absicht, nicht, indem sie sich durchsetzt, sondern erst, wenn sie gutgemacht wird. Ich muß das „bis“ wieder durchstreichen und damit habe ich gleichsam die mich störende Wiederholung selbst beseitigt. Eine nicht uninteressante Variante im Mechanismus einer Fehlleistung!
 
 <!-- id: freud-16-04-0004 -->
-
-<a id="freud-16-04-0004"></a>
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Ich bin von dieser Lösung sehr befriedigt, aber bei Selbstanalysen ist die Gefa
 
 <!-- id: freud-16-04-0005 -->
 
-<a id="freud-16-04-0005"></a>
-
 <!-- gw-pages: 38,39 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Ich bin von dieser Lösung sehr befriedigt, aber bei Selbstanalysen ist die Gefa
 Denn die weitere Fortsetzung ist leicht zu finden. Ich suche ein Motiv, um diese Gemme nicht zu schenken. Es findet sich in der Erwägung, ich habe ja schon früher einmal dasselbe — etwas sehr Ähnliches — geschenkt. Warum versteckt und verkleidet sich dieser Einwand? Es muß da etwas geben, was das Licht zu scheuen hat. Und sehr bald sehe ich klar, was es ist. Ich will diese kleine Gemme überhaupt nicht verschenken, sie gefällt mir selbst sehr gut.
 
 <!-- id: freud-16-04-0006 -->
-
-<a id="freud-16-04-0006"></a>
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: read -->

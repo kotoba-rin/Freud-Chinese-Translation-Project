@@ -14,8 +14,6 @@ GW X, 39–42 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n48/m
 
 <!-- id: freud-10-04-0001 -->
 
-<a id="freud-10-04-0001"></a>
-
 <!-- gw-pages: 40 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 39–42 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n48/m
 Die Sammlung kleiner Beiträge, von welcher wir hier ein erstes Stück bringen,[¹](#freud-10-04-0004) bedarf einiger einführender Worte: Die Krankheitsfälle, an denen der Psychoanalytiker seine Beobachtungen macht, sind für die Bereicherung seiner Kenntnis natürlich ungleichwertig. Es gibt solche, bei denen er alles in Verwendung bringen muß, was er weiß, und nichts Neues lernt; andere, welche ihm das bereits Bekannte in besonders deutlicher Ausprägung und schöner Isolierung zeigen, so daß er diesen Kranken nicht nur Bestätigungen, sondern auch Erweiterungen seines Wissens verdankt. Man ist berechtigt zu vermuten, daß die psychischen Vorgänge, die man studieren will, bei den Fällen der ersteren Art keine anderen sind als bei denen der letzteren, aber man wird sie am liebsten an solchen günstigen und durchsichtigen Fällen beschreiben. Die Entwicklungsgeschichte nimmt ja auch an, daß die Furchung des tierischen Eis sich bei den pigmentstarken und für die Untersuchung ungünstigen Objekten nicht anders vollziehe als bei den durchsichtigen pigmentarmen, welche sie für ihre Untersuchungen auswählt.
 
 <!-- id: freud-10-04-0004 -->
-
-<a id="freud-10-04-0004"></a>
 
 <!-- gw-pages: 40 -->
 <!-- gw-status: read -->
@@ -39,8 +35,6 @@ Die Sammlung kleiner Beiträge, von welcher wir hier ein erstes Stück bringen,[
 
 <!-- id: freud-10-04-0002 -->
 
-<a id="freud-10-04-0002"></a>
-
 <!-- gw-pages: 40 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -49,8 +43,6 @@ Die Sammlung kleiner Beiträge, von welcher wir hier ein erstes Stück bringen,[
 Die zahlreichen schönen Beispiele, welche dem Analytiker in der täglichen Arbeit das ihm Bekannte bestätigen, gehen aber zumeist verloren, da deren Einreihung in einen Zusammenhang oft lange Zeit aufgeschoben werden muß. Es hat darum einen gewissen Wert, wenn man eine Form angibt, wie solche Erfahrungen und Beispiele veröffentlicht und der allgemeinen Kenntnis zugeführt werden können, ohne eine Bearbeitung von übergeordneten Gesichtspunkten her abzuwarten.
 
 <!-- id: freud-10-04-0003 -->
-
-<a id="freud-10-04-0003"></a>
 
 <!-- gw-pages: 40 -->
 <!-- gw-status: read -->
@@ -61,8 +53,6 @@ Die hier eingeführte Rubrik will den Raum für eine Unterbringung dieses Materi
 
 <!-- id: freud-10-04-0005 -->
 
-<a id="freud-10-04-0005"></a>
-
 <!-- gw-pages: 41 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -71,8 +61,6 @@ Die hier eingeführte Rubrik will den Raum für eine Unterbringung dieses Materi
 ## Verschämte Füße (Schuhe)
 
 <!-- id: freud-10-04-0006 -->
-
-<a id="freud-10-04-0006"></a>
 
 <!-- gw-pages: 41 -->
 <!-- gw-status: read -->
@@ -83,8 +71,6 @@ Die Patientin berichtet nach mehreren Tagen Widerstand, sie habe sich so sehr ge
 
 <!-- id: freud-10-04-0007 -->
 
-<a id="freud-10-04-0007"></a>
-
 <!-- gw-pages: 41 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ Die Patientin berichtet nach mehreren Tagen Widerstand, sie habe sich so sehr ge
 ## Selbstkritik der Neurotiker
 
 <!-- id: freud-10-04-0008 -->
-
-<a id="freud-10-04-0008"></a>
 
 <!-- gw-pages: 41 -->
 <!-- gw-status: read -->
@@ -105,8 +89,6 @@ Es ist immer auffällig und verdient besondere Aufmerksamkeit, wenn ein Neurotik
 
 <!-- id: freud-10-04-0009 -->
 
-<a id="freud-10-04-0009"></a>
-
 <!-- gw-pages: 41 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -115,8 +97,6 @@ Es ist immer auffällig und verdient besondere Aufmerksamkeit, wenn ein Neurotik
 ## Rücksicht auf Darstellbarkeit
 
 <!-- id: freud-10-04-0010 -->
-
-<a id="freud-10-04-0010"></a>
 
 <!-- gw-pages: 41,42 -->
 <!-- gw-status: read -->
@@ -127,8 +107,6 @@ Der Träumer zieht eine Frau hinter dem Bette hervor: — er gibt ihr den Vorzug
 
 <!-- id: freud-10-04-0011 -->
 
-<a id="freud-10-04-0011"></a>
-
 <!-- gw-pages: 42 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -137,8 +115,6 @@ Der Träumer zieht eine Frau hinter dem Bette hervor: — er gibt ihr den Vorzug
 ## Auftreten von Krankheitssymptomen im Traume
 
 <!-- id: freud-10-04-0012 -->
-
-<a id="freud-10-04-0012"></a>
 
 <!-- gw-pages: 42 -->
 <!-- gw-status: read -->

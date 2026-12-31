@@ -16,8 +16,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 
 <!-- id: freud-17-11-0002 -->
 
-<a id="freud-17-11-0002"></a>
-
 <!-- gw-pages: 150 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 
 <!-- id: freud-17-11-0001 -->
 
-<a id="freud-17-11-0001"></a>
-
 <!-- gw-pages: 149 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -38,8 +34,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 ## (LONDON, JUNI 1938)
 
 <!-- id: freud-17-11-0003 -->
-
-<a id="freud-17-11-0003"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 
 <!-- id: freud-17-11-0004 -->
 
-<a id="freud-17-11-0004"></a>
-
 <!-- gw-pages: 151 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 12.VII. In Ersatz des Penisneides Identifizierung mit Klitoris, schönster Ausdruck der Minderwertigkeit, Quelle aller Hemmungen. Dabei — bei Fall X. — Verleugnung der Entdeckung, dass auch die anderen Frauen keinen Penis haben.
 
 <!-- id: freud-17-11-0005 -->
-
-<a id="freud-17-11-0005"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: read -->
@@ -72,8 +62,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 
 <!-- id: freud-17-11-0006 -->
 
-<a id="freud-17-11-0006"></a>
-
 <!-- gw-pages: 151 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 12.VII. Beim Neurotiker ist man wie in einer praehistorischen Landschaft, z.B. im Jura. Die grossen Saurier tummeln sich noch herum, und die Schachtelhalme sind palmenhoch (?).
 
 <!-- id: freud-17-11-0007 -->
-
-<a id="freud-17-11-0007"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 
 <!-- id: freud-17-11-0008 -->
 
-<a id="freud-17-11-0008"></a>
-
 <!-- gw-pages: 152 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 20.VII. Dass das Individuum an seinen inneren Konflikten zugrunde geht, die Art im Kampf mit Aussenwelt, an die sie nicht mehr angepasst ist, verdient Aufnahme im Moses.
 
 <!-- id: freud-17-11-0009 -->
-
-<a id="freud-17-11-0009"></a>
 
 <!-- gw-pages: 152 -->
 <!-- gw-status: read -->
@@ -116,8 +98,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 
 <!-- id: freud-17-11-0010 -->
 
-<a id="freud-17-11-0010"></a>
-
 <!-- gw-pages: 152 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -127,8 +107,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 
 <!-- id: freud-17-11-0011 -->
 
-<a id="freud-17-11-0011"></a>
-
 <!-- gw-pages: 152 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -137,8 +115,6 @@ GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 22.VIII. Räumlichkeit mag die Projektion der Ausdehnung des psychischen Apparats sein. Keine andere Ableitung wahrscheinlich. Anstatt Kants a priori Bedingungen unseres psychischen Apparats. Psyche ist ausgedehnt, weiss nichts davon.
 
 <!-- id: freud-17-11-0012 -->
-
-<a id="freud-17-11-0012"></a>
 
 <!-- gw-pages: 152 -->
 <!-- gw-status: read -->

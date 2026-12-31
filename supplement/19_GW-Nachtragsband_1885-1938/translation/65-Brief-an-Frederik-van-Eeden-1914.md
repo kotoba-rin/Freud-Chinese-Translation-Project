@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-65-0001 -->
 
-<a id="freud-nb-65-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/65-Brief-an-Frederik-van-Eeden-1914.pdf#page=1)
 
 <!-- id: freud-nb-65-0002 -->
-
-<a id="freud-nb-65-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-65-0003 -->
 
-<a id="freud-nb-65-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -47,8 +41,6 @@
 [↗](../../../sources/nb/65-Brief-an-Frederik-van-Eeden-1914.pdf#page=1)
 
 <!-- id: freud-nb-65-0004 -->
-
-<a id="freud-nb-65-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -61,8 +53,6 @@
 
 <!-- id: freud-nb-65-0005 -->
 
-<a id="freud-nb-65-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -73,8 +63,6 @@
 [↗](../../../sources/nb/65-Brief-an-Frederik-van-Eeden-1914.pdf#page=1)
 
 <!-- id: freud-nb-65-0006 -->
-
-<a id="freud-nb-65-0006"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
@@ -89,8 +77,6 @@
 
 <!-- id: freud-nb-65-0007 -->
 
-<a id="freud-nb-65-0007"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
@@ -104,8 +90,6 @@
 
 <!-- id: freud-nb-65-0008 -->
 
-<a id="freud-nb-65-0008"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
@@ -117,8 +101,6 @@
 
 <!-- id: freud-nb-65-0009 -->
 
-<a id="freud-nb-65-0009"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
@@ -129,8 +111,6 @@
 [↗](../../../sources/nb/65-Brief-an-Frederik-van-Eeden-1914.pdf#page=1)
 
 <!-- id: freud-nb-65-0010 -->
-
-<a id="freud-nb-65-0010"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->

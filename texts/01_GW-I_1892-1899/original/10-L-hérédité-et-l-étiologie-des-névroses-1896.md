@@ -16,8 +16,6 @@ GW I, 405–422 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n418
 
 <!-- id: freud-01-10-0001 -->
 
-<a id="freud-01-10-0001"></a>
-
 <!-- gw-pages: 407 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -26,8 +24,6 @@ GW I, 405–422 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n418
 Je m’adresse spécialement aux disciples de J.-M. Charcot pour faire valoir quelques objections contre la théorie étiologique des névroses qui nous a été transmise par notre maître.
 
 <!-- id: freud-01-10-0002 -->
-
-<a id="freud-01-10-0002"></a>
 
 <!-- gw-pages: 407 -->
 <!-- gw-status: read -->
@@ -38,8 +34,6 @@ On sait quel est le rôle attribué à l’hérédité nerveuse dans cette théo
 
 <!-- id: freud-01-10-0003 -->
 
-<a id="freud-01-10-0003"></a>
-
 <!-- gw-pages: 407 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -48,8 +42,6 @@ On sait quel est le rôle attribué à l’hérédité nerveuse dans cette théo
 Ainsi le maître lui-même et ses élèves, MM. Guinon, Gilles de la Tourette, Janet et d’autres l’ont énoncée pour la grande névrose, l’hystérie et, je crois, la même opinion est soutenue en France et un peu partout pour les autres névroses, bien qu’elle n’ait pas été émise d’une manière aussi solennelle et décidée pour ces états analogues à l’hystérie.
 
 <!-- id: freud-01-10-0004 -->
-
-<a id="freud-01-10-0004"></a>
 
 <!-- gw-pages: 407 -->
 <!-- gw-status: read -->
@@ -60,8 +52,6 @@ C’est depuis longtemps que j’entretiens quelques soupçons dans cette matiè
 
 <!-- id: freud-01-10-0005 -->
 
-<a id="freud-01-10-0005"></a>
-
 <!-- gw-pages: 408 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -70,8 +60,6 @@ C’est depuis longtemps que j’entretiens quelques soupçons dans cette matiè
 ## I
 
 <!-- id: freud-01-10-0006 -->
-
-<a id="freud-01-10-0006"></a>
 
 <!-- gw-pages: 408 -->
 <!-- gw-status: read -->
@@ -82,8 +70,6 @@ a) On a parfois jugé comme nerveuses et démonstratives d’une tendance névro
 
 <!-- id: freud-01-10-0007 -->
 
-<a id="freud-01-10-0007"></a>
-
 <!-- gw-pages: 408 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -92,8 +78,6 @@ a) On a parfois jugé comme nerveuses et démonstratives d’une tendance névro
 b) On a accepté comme donnant lieu à la charge de tare nerveuse héréditaire pour le malade en question toutes les affections nerveuses trouvées dans sa famille sans en compter la fréquence et la gravité. N’est-ce pas que cette manière de voir semble contenir une séparation nette entre les familles indemnes de toute prédisposition nerveuse et les familles qui y sont sujettes sans borne ni restriction? Et les faits ne plaident-ils pas plutôt en faveur de l’opinion opposée, savoir qu’il y ait des transitions et des degrés de disposition nerveuse et qu’aucune famille n’y échappe tout à fait?
 
 <!-- id: freud-01-10-0008 -->
-
-<a id="freud-01-10-0008"></a>
 
 <!-- gw-pages: 408,409 -->
 <!-- gw-status: read -->
@@ -104,8 +88,6 @@ c) Assurément notre opinion sur le rôle étiologique de l’hérédité dans l
 
 <!-- id: freud-01-10-0009 -->
 
-<a id="freud-01-10-0009"></a>
-
 <!-- gw-pages: 409 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -114,8 +96,6 @@ c) Assurément notre opinion sur le rôle étiologique de l’hérédité dans l
 d) Ceux qui se sont attachés à M. Fournier et à M. Erb concernant le rôle étiologique de la syphilis dans le tabes dorsal et la paralysie progressive, ont appris qu’il faut reconnaître des influences étiologiques puissantes dont la collaboration est indispensable pour la pathogénie de certaines maladies, que l’hérédité à elle seule ne saurait produire. Cependant M. Charcot est demeuré jusqu’à son dernier temps, comme j’ai su par une lettre privée du maître, en stricte opposition à la théorie de Fournier qui pourtant gagne du terrain de jour en jour.
 
 <!-- id: freud-01-10-0010 -->
-
-<a id="freud-01-10-0010"></a>
 
 <!-- gw-pages: 409 -->
 <!-- gw-status: read -->
@@ -126,8 +106,6 @@ e) Il n’est pas douteux que certaines névropathies peuvent se développer che
 
 <!-- id: freud-01-10-0011 -->
 
-<a id="freud-01-10-0011"></a>
-
 <!-- gw-pages: 409,410 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -136,8 +114,6 @@ e) Il n’est pas douteux que certaines névropathies peuvent se développer che
 f) Il y a, dans la pathologie nerveuse, l’hérédité similaire et l’hérédité dite dissimilaire. Pour la première on ne trouvera rien à redire; c’est même très remarquable que dans les affections qui dépendent de l’hérédité similaire (maladie de Thomsen, de Friedreich; myopathies, chorée de Huntington etc.) on ne rencontre jamais la trace d’une autre influence étiologique accessoire. Mais l’hérédité dissimilaire, beaucoup plus importante que l’autre, laisse des lacunes qu’il faudrait combler pour arriver à une solution satisfaisante des problèmes étiologiques. Elle consiste dans le fait que les membres de la même famille se montrent atteints par les névropathies les plus diverses, fonctionnelles et organiques, sans qu’on puisse dévoiler une loi qui dirige la substitution d’une maladie à une autre ou l’ordre de leur succession à travers les générations. A côté des individus malades il y a dans ces familles des personnes qui restent saines, et la théorie de l’hérédité dissimilaire ne nous dit pas pourquoi cette personne supporte la même charge héréditaire sans y succomber, ni pourquoi une autre personne malade aura choisi, parmi les affections qui constituent la grande famille névropathique, une telle affection nerveuse au lieu d’en avoir choisi une autre, l’hystérie au lieu de l’épilepsie, de la vésanie, etc. Comme il n’y a rien de fortuit en pathogénie nerveuse pas plus qu’ailleurs, il faut bien concéder que ce n’est pas l’hérédité qui préside au choix de la névropathie qui se développera chez le membre d’une famille prédisposé, mais qu’il y a lieu de soupçonner l’existence d’autres influences étiologiques, d’une nature moins compréhensible, qui mériteraient alors le nom d’étiologie spécifique de telle ou telle affection nerveuse. Sans l’existence de ce facteur étiologique spécial l’hérédité n’aurait pu rien faire; elle se serait prêtée à la production d’une autre névropathie si l’étiologie spécifique en question avait été remplacée par une influence quelqu’autre.
 
 <!-- id: freud-01-10-0012 -->
-
-<a id="freud-01-10-0012"></a>
 
 <!-- gw-pages: 410 -->
 <!-- gw-status: read -->
@@ -148,8 +124,6 @@ f) Il y a, dans la pathologie nerveuse, l’hérédité similaire et l’héréd
 
 <!-- id: freud-01-10-0013 -->
 
-<a id="freud-01-10-0013"></a>
-
 <!-- gw-pages: 410 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -158,8 +132,6 @@ f) Il y a, dans la pathologie nerveuse, l’hérédité similaire et l’héréd
 On a trop peu recherché ces causes spécifiques et déterminantes des névropathies, l’attention des médecins demeurant éblouie par la grandiose perspective de la condition étiologique héréditaire.
 
 <!-- id: freud-01-10-0014 -->
-
-<a id="freud-01-10-0014"></a>
 
 <!-- gw-pages: 410 -->
 <!-- gw-status: read -->
@@ -170,8 +142,6 @@ Néanmoins elles méritent bien qu’on les prenne pour objet d’une étude ass
 
 <!-- id: freud-01-10-0015 -->
 
-<a id="freud-01-10-0015"></a>
-
 <!-- gw-pages: 410,411 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -180,8 +150,6 @@ Néanmoins elles méritent bien qu’on les prenne pour objet d’une étude ass
 Je me suis engagé depuis des années dans la recherche de l’étiologie des grandes névroses (états nerveux fonctionnels analogues à l’hystérie) et c’est le résultat de ces études que je rapporterai dans les lignes qui vont suivre. Pour éviter tout malentendu possible j’exposerai d’abord deux remarques sur la nosographie des névroses et sur l’étiologie des névroses en général.
 
 <!-- id: freud-01-10-0016 -->
-
-<a id="freud-01-10-0016"></a>
 
 <!-- gw-pages: 411 -->
 <!-- gw-status: read -->
@@ -192,8 +160,6 @@ Il m’a fallu commencer mon travail par une innovation nosographique. A côté 
 
 <!-- id: freud-01-10-0017 -->
 
-<a id="freud-01-10-0017"></a>
-
 <!-- gw-pages: 411 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -202,8 +168,6 @@ Il m’a fallu commencer mon travail par une innovation nosographique. A côté 
 Hystérie et névrose d’obsessions forment le premier groupe des grandes névroses, que j’ai étudiées. Le second contient la neurasthénie de Beard que j’ai décomposée en deux états fonctionnels séparés par l’étiologie comme par l’aspect symptomatique, la neurasthénie propre et la névrose d’angoisse (Angstneurose), dénomination qui, soit dit en passant, ne me convient pas à moi-même. J’ai donné les raisons de cette séparation, que je crois nécessaire, en détail dans un mémoire publié en 1895 (Neurologisches Zentralblatt, n° 10—11).
 
 <!-- id: freud-01-10-0018 -->
-
-<a id="freud-01-10-0018"></a>
 
 <!-- gw-pages: 411,412 -->
 <!-- gw-status: read -->
@@ -214,8 +178,6 @@ Quant à l’étiologie des névroses, je pense qu’on doit reconnaître en th�
 
 <!-- id: freud-01-10-0019 -->
 
-<a id="freud-01-10-0019"></a>
-
 <!-- gw-pages: 412 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -224,8 +186,6 @@ Quant à l’étiologie des névroses, je pense qu’on doit reconnaître en th�
 Eh bien, dans la pathogenèse des grandes névroses l’hérédité remplit le rôle d’une condition, puissante dans tous les cas et même indispensable dans la plupart des cas. Elle ne saurait se passer de la collaboration des causes spécifiques, mais l’importance de la disposition héréditaire se trouve démontrée par le fait que les mêmes causes spécifiques agissant sur un individu sain ne produiraient aucun effet pathologique manifeste pendant que chez une personne prédisposée leur action fera éclore la névrose, de laquelle le développement en intensité et étendue sera conforme au degré de cette condition héréditaire.
 
 <!-- id: freud-01-10-0020 -->
-
-<a id="freud-01-10-0020"></a>
 
 <!-- gw-pages: 412 -->
 <!-- gw-status: read -->
@@ -236,8 +196,6 @@ L’action de l’hérédité est donc comparable à celle du fil multiplicateur
 
 <!-- id: freud-01-10-0021 -->
 
-<a id="freud-01-10-0021"></a>
-
 <!-- gw-pages: 412 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -246,8 +204,6 @@ L’action de l’hérédité est donc comparable à celle du fil multiplicateur
 Dans les relations qui existent entre la condition héréditaire et les causes spécifiques des névroses il y a encore autre chose à noter. L’expérience montre, ce qu’on aurait pu supposer d’avance, qu’on ne devrait pas négliger dans ces questions d’étiologie les quantités relatives pour ainsi dire des influences étiologiques. Mais on n’aurait pas deviné le fait suivant, qui semble découler de mes observations, que l’hérédité et les causes spécifiques peuvent se remplacer par le côté quantitatif, que le même effet pathologique sera produit par la concurrence d’une étiologie spécifique très sérieuse avec une disposition médiocre ou d’une hérédité nerveuse chargée avec une influence spécifique légère. Alors ce n’est qu’un extrême bien plausible de cette série, qu’on rencontre aussi des cas de névroses où on cherchera en vain un degré appréciable de disposition héréditaire, pourvu que ce manque soit compensé par une puissante influence spécifique.
 
 <!-- id: freud-01-10-0022 -->
-
-<a id="freud-01-10-0022"></a>
 
 <!-- gw-pages: 412,413 -->
 <!-- gw-status: read -->
@@ -258,8 +214,6 @@ Comme causes concurrentes ou accessoires des névroses, on peut énumérer tous 
 
 <!-- id: freud-01-10-0023 -->
 
-<a id="freud-01-10-0023"></a>
-
 <!-- gw-pages: 413 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -268,8 +222,6 @@ Comme causes concurrentes ou accessoires des névroses, on peut énumérer tous 
 Je ne veux pas déprécier l’importance étiologique de ces agents banals. Ils sont très variés, d’une occurrence fréquente, et accusés le plus souvent par les malades mêmes, ils se rendent plus évidents que les causes spécifiques des névroses, étiologie ou cachée ou ignorée. Ils remplissent assez souvent la fonction des agents provocateurs qui rendent manifeste la névrose jusque là latente, et un intérêt pratique se rattache à eux, parce que la considération de ces causes banales peut prêter des points d’appui à une thérapie qui ne vise pas la guérison radicale, et qui se contente de refouler l’affection à son état antérieur de latence.
 
 <!-- id: freud-01-10-0024 -->
-
-<a id="freud-01-10-0024"></a>
 
 <!-- gw-pages: 413 -->
 <!-- gw-status: read -->
@@ -280,8 +232,6 @@ Mais on n’arrive pas à constater une relation constante et étroite entre une
 
 <!-- id: freud-01-10-0025 -->
 
-<a id="freud-01-10-0025"></a>
-
 <!-- gw-pages: 413,414 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -290,8 +240,6 @@ Mais on n’arrive pas à constater une relation constante et étroite entre une
 Les causes concurrentes banales pourront aussi remplacer l’étiologie spécifique en rapport de quantité, mais jamais la substituer complètement. Il y a nombre de cas où toutes les influences étiologiques sont représentées par la condition héréditaire et la cause spécifique, les causes banales faisant défaut. Dans les autres cas, les facteurs étiologiques indispensables ne suffisent pas par leur quantité à eux pour faire éclater la névrose, un état de santé apparente peut être maintenu pour longtemps, qui est en vérité un état de prédisposition névrosique; il suffit alors qu’une cause banale surajoute son action, la névrose devient manifeste. Mais il faut bien remarquer, dans de telles conditions, que la nature de l’agent banal survenant est tout à fait indifférente, émotion, traumatisme, maladie infectieuse ou autre; l’effet pathologique ne sera pas modifié selon cette variation, la nature de la névrose sera toujours dominée par la cause spécifique préexistante.
 
 <!-- id: freud-01-10-0026 -->
-
-<a id="freud-01-10-0026"></a>
 
 <!-- gw-pages: 414 -->
 <!-- gw-status: read -->
@@ -302,8 +250,6 @@ Quelles sont donc ces causes spécifiques des névroses? Est-ce une seule ou y e
 
 <!-- id: freud-01-10-0027 -->
 
-<a id="freud-01-10-0027"></a>
-
 <!-- gw-pages: 414 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -312,8 +258,6 @@ Quelles sont donc ces causes spécifiques des névroses? Est-ce une seule ou y e
 Je veux maintenir, appuyé sur un examen laborieux des faits, que cette dernière supposition correspond bien à la réalité, que chacune des grandes névroses énumérées a pour cause immédiate un trouble particulier de l’économie nerveuse, et que ces modifications pathologiques fonctionnelles reconnaissent comme source commune la vie sexuelle de l’individu, soit désordre de la vie sexuelle actuelle, soit événements importants de la vie passée.
 
 <!-- id: freud-01-10-0028 -->
-
-<a id="freud-01-10-0028"></a>
 
 <!-- gw-pages: 414 -->
 <!-- gw-status: read -->
@@ -324,8 +268,6 @@ Ce n’est pas, à vrai dire, une proposition nouvelle, inouïe. On a toujours a
 
 <!-- id: freud-01-10-0029 -->
 
-<a id="freud-01-10-0029"></a>
-
 <!-- gw-pages: 415 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -334,8 +276,6 @@ Ce n’est pas, à vrai dire, une proposition nouvelle, inouïe. On a toujours a
 Je suis bien sûr que cette théorie évoquera un orage de contradictions de la part des médecins contemporains. Mais ce n’est pas ici le lieu de donner les documents et les expériences qui m’ont imposé ma conviction, ni d’expliquer le vrai sens de l’expression un peu vague „désordres de l’économie nerveuse“. Ce sera fait, j’espère le plus amplement, dans un ouvrage que je prépare sur la matière. Dans le mémoire présent je me borne à énoncer mes résultats.
 
 <!-- id: freud-01-10-0030 -->
-
-<a id="freud-01-10-0030"></a>
 
 <!-- gw-pages: 415 -->
 <!-- gw-status: read -->
@@ -346,8 +286,6 @@ La neurasthénie propre, d’un aspect clinique très monotone, si l’on a mis 
 
 <!-- id: freud-01-10-0031 -->
 
-<a id="freud-01-10-0031"></a>
-
 <!-- gw-pages: 415 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -357,8 +295,6 @@ C’est l’action prolongée et intensive de cette satisfaction sexuelle pernic
 
 <!-- id: freud-01-10-0032 -->
 
-<a id="freud-01-10-0032"></a>
-
 <!-- gw-pages: 415,416 -->
 <!-- gw-status: read -->
 <!-- gw-order: 32 -->
@@ -367,8 +303,6 @@ C’est l’action prolongée et intensive de cette satisfaction sexuelle pernic
 La névrose d’angoisse, de laquelle le tableau clinique est beaucoup plus riche (irritabilité, état d’attente anxieuse, phobies, attaques d’angoisse complètes ou rudimentaires, de peur, de vertige, tremblements, sueurs, congestion, dyspnée, tachycardie etc.; diarrhée chronique, vertige chronique de locomotion, hyperesthésie, insomnies etc.)[¹](#freud-01-10-0033), est facilement dévoilée comme l’effet spécifique de divers désordres de la vie sexuelle, qui ne manquent pas d’un caractère commun à eux tous. L’abstinence forcée, l’irritation génitale fruste (qui n’est pas assouvie par l’acte sexuel), le coït imparfait ou interrompu (qui n’aboutit pas à la jouissance), les efforts sexuels qui surpassent la capacité psychique du sujet etc., tous ces agents, qui sont d’une occurrence trop fréquente dans la vie moderne, semblent convenir en ce qu’ils troublent l’équilibre des fonctions psychiques et somatiques dans les actes sexuels, et qu’ils empêchent la participation psychique nécessaire pour délivrer l’économie nerveuse de la tension génésique.
 
 <!-- id: freud-01-10-0033 -->
-
-<a id="freud-01-10-0033"></a>
 
 <!-- gw-pages: 415 -->
 <!-- gw-status: read -->
@@ -382,8 +316,6 @@ La névrose d’angoisse, de laquelle le tableau clinique est beaucoup plus rich
 
 <!-- id: freud-01-10-0034 -->
 
-<a id="freud-01-10-0034"></a>
-
 <!-- gw-pages: 416 -->
 <!-- gw-status: read -->
 <!-- gw-order: 34 -->
@@ -392,8 +324,6 @@ La névrose d’angoisse, de laquelle le tableau clinique est beaucoup plus rich
 Ces remarques, qui contiennent peut-être le germe d’une explication théorique du mécanisme fonctionnel de la névrose en question, laissent déjà soupçonner qu’une exposition complète et vraiment scientifique de la matière ne soit pas possible actuellement et qu’il faudrait avant tout aborder le problème physiologique de la vie sexuelle sous un point de vue nouveau.
 
 <!-- id: freud-01-10-0035 -->
-
-<a id="freud-01-10-0035"></a>
 
 <!-- gw-pages: 416 -->
 <!-- gw-status: read -->
@@ -404,8 +334,6 @@ Je finis par dire que la pathogénèse de la neurasthénie et de la névrose d�
 
 <!-- id: freud-01-10-0036 -->
 
-<a id="freud-01-10-0036"></a>
-
 <!-- gw-pages: 416,417 -->
 <!-- gw-status: read -->
 <!-- gw-order: 36 -->
@@ -414,8 +342,6 @@ Je finis par dire que la pathogénèse de la neurasthénie et de la névrose d�
 Pour la deuxième classe des grandes névroses, hystérie et névrose d’obsessions, la solution de la question étiologique est d’une simplicité et uniformité surprenante. Je dois mes résultats à l’emploi d’une nouvelle méthode de psychoanalyse, au procédé explorateur de J. Breuer, un peu subtil, mais qu’on ne saurait remplacer, tant il s’est montré fertile pour éclaircir les voies obscures de l’idéation inconsciente. Au moyen de ce procédé — qu’il ne faut pas décrire à cet endroit[²](#freud-01-10-0037) — on poursuit les symptômes hystériques jusqu’à leur origine qu’on trouve toutes les fois dans un événement de la vie sexuelle du sujet bien propre à produire une émotion pénible. Remontant en arrière dans le passé du malade, de pas en pas et toujours dirigé par l’enchaînement organique des symptômes, des souvenirs et des pensées éveillés, je suis arrivé enfin au point de départ du processus pathologique et il m’a fallu voir qu’il y avait au fond la même chose dans tous les cas soumis à l’analyse, l’action d’un agent, qu’il faut accepter comme cause spécifique de l’hystérie.
 
 <!-- id: freud-01-10-0037 -->
-
-<a id="freud-01-10-0037"></a>
 
 <!-- gw-pages: 416 -->
 <!-- gw-status: read -->
@@ -429,8 +355,6 @@ Pour la deuxième classe des grandes névroses, hystérie et névrose d’obsess
 
 <!-- id: freud-01-10-0038 -->
 
-<a id="freud-01-10-0038"></a>
-
 <!-- gw-pages: 417 -->
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
@@ -439,8 +363,6 @@ Pour la deuxième classe des grandes névroses, hystérie et névrose d’obsess
 C’est bien un souvenir qui se rapporte à la vie sexuelle, mais qui offre deux caractères de la dernière importance. L’événement duquel le sujet a gardé le souvenir inconscient est une expérience précoce de rapports sexuels avec irritation véritable des parties génitales, suite d’abus sexuel pratiqué par une autre personne et la période de la vie qui renferme cet événement funeste est la première jeunesse, les années jusqu’à l’âge de huit à dix ans, avant que l’enfant soit arrivé à la maturité sexuelle.
 
 <!-- id: freud-01-10-0039 -->
-
-<a id="freud-01-10-0039"></a>
 
 <!-- gw-pages: 417 -->
 <!-- gw-status: read -->
@@ -451,8 +373,6 @@ Expérience de passivité sexuelle avant la puberté: telle est donc l’étiolo
 
 <!-- id: freud-01-10-0040 -->
 
-<a id="freud-01-10-0040"></a>
-
 <!-- gw-pages: 417,418 -->
 <!-- gw-status: read -->
 <!-- gw-order: 40 -->
@@ -461,8 +381,6 @@ Expérience de passivité sexuelle avant la puberté: telle est donc l’étiolo
 Je joindrai sans retard quesques détails de faits et quelques remarques commentaires au résultat énoncé, pour combattre la méfiance à laquelle je m’attends. J’ai pu pratiquer la psychoanalyse complète en treize cas d’hystérie, trois de ce nombre combinaisons vraies d’hystérie avec névrose d’obsessions (je ne dis pas: hystérie avec obsessions). Dans aucun de ces cas ne manquait l’événement caractérisé là-haut; il était représenté ou par un attentat brutal commis par une personne adulte ou par une séduction moins rapide, et moins repoussante, mais aboutissant à la même fin. Sept fois sur treize il s’agissait d’une liaison infantile des deux côtés, de rapports sexuels entre une petite fille et un garçon un peu plus âgé, le plus souvent son frère, et lui-même victime d’une séduction antérieure. Ces liaisons s’étaient continuées quelquefois pendant des années jusqu’à la puberté des petits coupables, le garçon répétant toujours et sans innovation sur la petite fille les mêmes pratiques, qu’il avait subi lui-même de la part d’une servante ou gouvernante, et qui pour cause de cette origine étaient souvent de nature dégoûtante. Dans quelques cas il y avait concurrence d’attentat et de liaison infantile, ou abus brutal réitéré.
 
 <!-- id: freud-01-10-0041 -->
-
-<a id="freud-01-10-0041"></a>
 
 <!-- gw-pages: 418 -->
 <!-- gw-status: read -->
@@ -473,8 +391,6 @@ La date de l’expérience précoce était variable: en deux cas la série comme
 
 <!-- id: freud-01-10-0042 -->
 
-<a id="freud-01-10-0042"></a>
-
 <!-- gw-pages: 418 -->
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
@@ -483,8 +399,6 @@ La date de l’expérience précoce était variable: en deux cas la série comme
 Comment peut-on rester convaincu de la réalité de ces confessions d’analyse qui prétendent être des souvenirs conservés depuis la première enfance, et comment se prémunir contre l’inclination à mentir et la facilité d’invention attribuées aux hystériques? Je m’accuserais de crédulité blâmable moi-même, si je ne disposais de preuves plus concluantes. Mais c’est que les malades ne racontent jamais ces histoires spontanément, ni ne vont jamais dans le cours d’un traitement offrir au médecin tout d’un coup le souvenir complet d’une telle scène. On ne réussit à réveiller la trace psychique de l’événement sexuel précoce que sous la pression la plus énergique du procédé analyseur et contre une résistance énorme, aussi faut-il leur arracher le souvenir morceau par morceau, et pendant qu’il s’éveille dans leur conscience, ils deviennent la proie d’une émotion difficile à contrefaire.
 
 <!-- id: freud-01-10-0043 -->
-
-<a id="freud-01-10-0043"></a>
 
 <!-- gw-pages: 418 -->
 <!-- gw-status: read -->
@@ -495,8 +409,6 @@ On finira même par se convaincre si l’on n’est pas influencé par la condui
 
 <!-- id: freud-01-10-0044 -->
 
-<a id="freud-01-10-0044"></a>
-
 <!-- gw-pages: 418 -->
 <!-- gw-status: read -->
 <!-- gw-order: 44 -->
@@ -505,8 +417,6 @@ On finira même par se convaincre si l’on n’est pas influencé par la condui
 L’événement précoce en question a laissé une empreinte impérissable dans l’histoire du cas, il y est représenté par une foule de symptômes et de traits particuliers, qu’on ne saurait expliquer autrement; il est régi d’une manière péremptoire par l’enchaînement subtil mais solide de la structure intrinsèque de la névrose; l’effet thérapeutique de l’analyse reste en retard, si l’on n’a pas pénétré aussi loin; alors on n’a pas d’autre choix que de réfuter ou de croire le tout ensemble.
 
 <!-- id: freud-01-10-0045 -->
-
-<a id="freud-01-10-0045"></a>
 
 <!-- gw-pages: 419 -->
 <!-- gw-status: read -->
@@ -517,8 +427,6 @@ Peut-on comprendre qu’une telle expérience sexuelle précoce, subie par un in
 
 <!-- id: freud-01-10-0046 -->
 
-<a id="freud-01-10-0046"></a>
-
 <!-- gw-pages: 419 -->
 <!-- gw-status: read -->
 <!-- gw-order: 46 -->
@@ -527,8 +435,6 @@ Peut-on comprendre qu’une telle expérience sexuelle précoce, subie par un in
 Autant que je vois, ce réveil du souvenir sexuel après la puberté, l’événement même étant arrivé en un temps reculé avant cette période, constitue la seule éventualité psychologique pour que l’action immédiate d’un souvenir surpasse celle de l’événement actuel. Mais c’est là une constellation anormale, qui atteint un côté faible du mécanisme psychique et produit nécessairement un effet psychique pathologique.
 
 <!-- id: freud-01-10-0047 -->
-
-<a id="freud-01-10-0047"></a>
 
 <!-- gw-pages: 419 -->
 <!-- gw-status: read -->
@@ -539,8 +445,6 @@ Je crois comprendre que cette relation inverse entre l’effet psychique du souv
 
 <!-- id: freud-01-10-0048 -->
 
-<a id="freud-01-10-0048"></a>
-
 <!-- gw-pages: 419 -->
 <!-- gw-status: read -->
 <!-- gw-order: 48 -->
@@ -549,8 +453,6 @@ Je crois comprendre que cette relation inverse entre l’effet psychique du souv
 On arrive ainsi à un problème psychique très complexe, mais qui dûment apprécié promet de jeter un jour, une lumière vive sur les questions les plus délicates de la vie psychique.
 
 <!-- id: freud-01-10-0049 -->
-
-<a id="freud-01-10-0049"></a>
 
 <!-- gw-pages: 419,420 -->
 <!-- gw-status: read -->
@@ -561,8 +463,6 @@ Les idées ici exposées, ayant pour point de départ le résultat de la psychoa
 
 <!-- id: freud-01-10-0050 -->
 
-<a id="freud-01-10-0050"></a>
-
 <!-- gw-pages: 420 -->
 <!-- gw-status: read -->
 <!-- gw-order: 50 -->
@@ -571,8 +471,6 @@ Les idées ici exposées, ayant pour point de départ le résultat de la psychoa
 Tous les événements postérieurs à la puberté, auxquels il faut attribuer une influence sur le développement de la névrose hystérique et sur la formation de ses symptômes, ne sont vraiment que des causes concurrentes, „agents provocateurs“ comme disait Charcot, pour qui l’hérédité nerveuse occupait la place que je réclame pour l’expérience sexuelle précoce. Ces agents accessoires ne sont pas sujets aux conditions strictes qui pèsent sur les causes spécifiques; l’analyse démontre d’une manière irréfutable qu’ils ne jouissent d’une influence pathogène pour l’hystérie que par leur faculté d’éveiller la trace psychique inconsciente de l’événement infantile. C’est aussi grâce à leur connexion avec l’empreinte pathogène primaire et aspirés par elle, que leurs souvenirs deviendront inconscients à leur tour et pourront aider à l’accroissement d’une activité psychique soustraite au pouvoir des fonctions conscientes.
 
 <!-- id: freud-01-10-0051 -->
-
-<a id="freud-01-10-0051"></a>
 
 <!-- gw-pages: 420,421 -->
 <!-- gw-status: read -->
@@ -583,8 +481,6 @@ La névrose d’obsessions (Zwangsneurose) relève d’une cause spécifique tr�
 
 <!-- id: freud-01-10-0052 -->
 
-<a id="freud-01-10-0052"></a>
-
 <!-- gw-pages: 421 -->
 <!-- gw-status: read -->
 <!-- gw-order: 52 -->
@@ -593,8 +489,6 @@ La névrose d’obsessions (Zwangsneurose) relève d’une cause spécifique tr�
 Le fait même, que de telles agressions sexuelles se passent dans un âge aussi tendre, semble dénoncer l’influence d’une séduction antérieure, de laquelle la précocité du désir sexuel soit la conséquence. L’analyse vient confirmer ce soupçon, dans les cas analysés par moi. On s’explique de cette manière un fait intéressant toujours présent dans ces cas d’obsessions, la complication régulière du cadre symptomatique par un certain nombre de symptômes simplement hystériques.
 
 <!-- id: freud-01-10-0053 -->
-
-<a id="freud-01-10-0053"></a>
 
 <!-- gw-pages: 421 -->
 <!-- gw-status: read -->
@@ -605,8 +499,6 @@ L’importance de l’élément actif de la vie sexuelle pour la cause des obses
 
 <!-- id: freud-01-10-0054 -->
 
-<a id="freud-01-10-0054"></a>
-
 <!-- gw-pages: 421 -->
 <!-- gw-status: read -->
 <!-- gw-order: 54 -->
@@ -615,8 +507,6 @@ L’importance de l’élément actif de la vie sexuelle pour la cause des obses
 Il y a sans doute des cas d’hystérie ou d’obsession purs et isolés, indépendants de neurasthénie ou névrose d’angoisse; mais ce n’est pas la règle. Plus souvent la psycho-névrose se présente comme accessoire aux névroses neurasthéniques, évoquée par elles et suivant leur décours. C’est parce que les causes spécifiques de ces dernières, les désordres actuels de la vie sexuelle, agissent en même temps comme causes accessoires des psycho-névroses, dont ils éveillent et raniment la cause spécifique, le souvenir de l’expérience sexuelle précoce.
 
 <!-- id: freud-01-10-0055 -->
-
-<a id="freud-01-10-0055"></a>
 
 <!-- gw-pages: 421,422 -->
 <!-- gw-status: read -->

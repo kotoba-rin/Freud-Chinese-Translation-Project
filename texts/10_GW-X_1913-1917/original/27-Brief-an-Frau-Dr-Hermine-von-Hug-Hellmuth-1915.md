@@ -14,8 +14,6 @@ GW X, 456 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n467/mode
 
 <!-- id: freud-10-27-0001 -->
 
-<a id="freud-10-27-0001"></a>
-
 <!-- gw-pages: 456 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ GW X, 456 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n467/mode
 
 <!-- id: freud-10-27-0002 -->
 
-<a id="freud-10-27-0002"></a>
-
 <!-- gw-pages: 456 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ GW X, 456 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n467/mode
 Das Tagebuch ist ein kleines Juwel. Wirklich, ich glaube, noch niemals hat man in solcher Klarheit und Wahrhaftigkeit in die Seelenregungen hineinblicken können, welche die Entwicklung des Mädchens unserer Gesellschafts- und Kulturstufe in den Jahren der Vorpubertät kennzeichnen. Wie die Gefühle aus dem kindlich Egoistischen hervorwachsen, bis sie die soziale Reife erreichen, wie die Beziehungen zu Eltern und Geschwistern zuerst aussehen, und dann allmählich an Ernst und Innigkeit gewinnen, wie Freundschaften angesponnen und verlassen werden, die Zärtlichkeit nach ihren ersten Objekten tastet, und vor allem, wie das Geheimnis des Geschlechtslebens erst verschwommen auftaucht, um dann von der kindlichen Seele ganz Besitz zu nehmen, wie dieses Kind unter dem Bewußtsein seines geheimen Wissens Schaden leidet und ihn allmählich überwindet, das ist so reizend, natürlich und so ernsthaft in diesen kunstlosen Aufzeichnungen zum Ausdruck gekommen, daß es Erziehern und Psychologen das höchste Interesse einflößen muß.
 
 <!-- id: freud-10-27-0003 -->
-
-<a id="freud-10-27-0003"></a>
 
 <!-- gw-pages: 456 -->
 <!-- gw-status: read -->

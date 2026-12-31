@@ -14,8 +14,6 @@ GW XIV, 515–537 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-17-0001 -->
 
-<a id="freud-14-17-0001"></a>
-
 <!-- gw-pages: 517 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 515–537 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 ## I
 
 <!-- id: freud-14-17-0002 -->
-
-<a id="freud-14-17-0002"></a>
 
 <!-- gw-pages: 517 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ In der Phase des normalen Ödipuskomplexes finden wir das Kind an den gegengesch
 
 <!-- id: freud-14-17-0003 -->
 
-<a id="freud-14-17-0003"></a>
-
 <!-- gw-pages: 518 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ In der Phase des normalen Ödipuskomplexes finden wir das Kind an den gegengesch
 Frauen mit starker Vaterbindung sind bekanntlich sehr häufig; sie brauchen auch keineswegs neurotisch zu sein. An solchen Frauen habe ich die Beobachtungen gemacht, über die ich hier berichte und die mich zu einer gewissen Auffassung der weiblichen Sexualität veranlaßt haben. Zwei Tatsachen sind mir da vor allem aufgefallen. Die erste war: wo eine besonders intensive Vaterbindung bestand, da hatte es nach dem Zeugnis der Analyse vorher eine Phase von ausschließlicher Mutterbindung gegeben von gleicher Intensität und Leidenschaftlichkeit. Die zweite Phase hatte bis auf den Wechsel des Objekts dem Liebesleben kaum einen neuen Zug hinzugefügt. Die primäre Mutterbeziehung war sehr reich und vielseitig ausgebaut gewesen.
 
 <!-- id: freud-14-17-0004 -->
-
-<a id="freud-14-17-0004"></a>
 
 <!-- gw-pages: 518 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Die zweite Tatsache lehrte, daß man auch die Zeitdauer dieser Mutterbindung sta
 
 <!-- id: freud-14-17-0005 -->
 
-<a id="freud-14-17-0005"></a>
-
 <!-- gw-pages: 518 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Die zweite Tatsache lehrte, daß man auch die Zeitdauer dieser Mutterbindung sta
 Die präödipale Phase des Weibes rückt hiemit zu einer Bedeutung auf, die wir ihr bisher nicht zugeschrieben haben.
 
 <!-- id: freud-14-17-0006 -->
-
-<a id="freud-14-17-0006"></a>
 
 <!-- gw-pages: 518,519 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Da sie für alle Fixierungen und Verdrängungen Raum hat, auf die wir die Entste
 
 <!-- id: freud-14-17-0007 -->
 
-<a id="freud-14-17-0007"></a>
-
 <!-- gw-pages: 519 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -91,8 +77,6 @@ Die Einsicht in die präödipale Vorzeit des Mädchens wirkt als Überraschung, 
 
 <!-- id: freud-14-17-0008 -->
 
-<a id="freud-14-17-0008"></a>
-
 <!-- gw-pages: 519,520 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -101,8 +85,6 @@ Die Einsicht in die präödipale Vorzeit des Mädchens wirkt als Überraschung, 
 Alles auf dem Gebiet dieser ersten Mutterbindung erschien mir so schwer analytisch zu erfassen, so altersgrau, schattenhaft, kaum wiederbelebbar, als ob es einer besonders unerbittlichen Verdrängung erlegen wäre. Vielleicht kam dieser Eindruck aber davon, daß die Frauen in der Analyse bei mir an der nämlichen Vaterbindung festhalten konnten, zu der sie sich aus der in Rede stehenden Vorzeit geflüchtet hatten. Es scheint wirklich, daß weibliche Analytiker, wie Jeanne Lampl-de Groot und Helene Deutsch, diese Tatbestände leichter und deutlicher wahrnehmen konnten, weil ihnen bei ihren Gewährspersonen die Übertragung auf einen geeigneten Mutterersatz zu Hilfe kam. Ich habe es auch nicht dahin gebracht, einen Fall vollkommen zu durchschauen, beschränke mich daher auf die Mitteilung der allgemeinsten Ergebnisse und führe nur wenige Proben aus meinen neuen Einsichten an. Dahin gehört, daß diese Phase der Mutterbindung eine besonders intime Beziehung zur Ätiologie der Hysterie vermuten läßt, was nicht überraschen kann, wenn man erwägt, daß beide, die Phase wie die Neurose, zu den besonderen Charakteren der Weiblichkeit gehören, ferner auch, daß man in dieser Mutterabhängigkeit den Keim der späteren Paranoia des Weibes findet.[¹](#freud-14-17-0044) Denn dies scheint die überraschende, aber regelmäßig angetroffene Angst, von der Mutter umgebracht (aufgefressen?) zu werden, wohl zu sein. Es liegt nahe, anzunehmen, daß diese Angst einer Feindseligkeit entspricht, die sich im Kind gegen die Mutter infolge der vielfachen Einschränkungen der Erziehung und Körperpflege entwickelt, und daß der Mechanismus der Projektion durch die Frühzeit der psychischen Organisation begünstigt wird.
 
 <!-- id: freud-14-17-0044 -->
-
-<a id="freud-14-17-0044"></a>
 
 <!-- gw-pages: 519 -->
 <!-- gw-status: collated -->
@@ -116,8 +98,6 @@ Alles auf dem Gebiet dieser ersten Mutterbindung erschien mir so schwer analytis
 
 <!-- id: freud-14-17-0009 -->
 
-<a id="freud-14-17-0009"></a>
-
 <!-- gw-pages: 520 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -126,8 +106,6 @@ Alles auf dem Gebiet dieser ersten Mutterbindung erschien mir so schwer analytis
 ## II
 
 <!-- id: freud-14-17-0010 -->
-
-<a id="freud-14-17-0010"></a>
 
 <!-- gw-pages: 520 -->
 <!-- gw-status: collated -->
@@ -138,8 +116,6 @@ Ich habe die beiden Tatsachen vorangestellt, die mir als neu aufgefallen sind, d
 
 <!-- id: freud-14-17-0011 -->
 
-<a id="freud-14-17-0011"></a>
-
 <!-- gw-pages: 520,521 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -148,8 +124,6 @@ Ich habe die beiden Tatsachen vorangestellt, die mir als neu aufgefallen sind, d
 Zunächst ist es unverkennbar, daß die für die menschliche Anlage behauptete Bisexualität beim Weib viel deutlicher hervortritt als beim Mann. Der Mann hat doch nur eine leitende Geschlechtszone, ein Geschlechtsorgan, während das Weib deren zwei besitzt: die eigentlich weibliche Vagina und die dem männlichen Glied analoge Klitoris. Wir halten uns für berechtigt anzunehmen, daß die Vagina durch lange Jahre so gut wie nicht vorhanden ist, vielleicht erst zur Zeit der Pubertät Empfindungen liefert. In letzter Zeit mehren sich allerdings die Stimmen der Beobachter, die vaginale Regungen auch in diese frühen Jahre verlegen. Das Wesentliche, was also an Genitalität in der Kindheit vorgeht, muß sich beim Weibe an der Klitoris abspielen. Das Geschlechtsleben des Weibes zerfällt regelmäßig in zwei Phasen, von denen die erste männlichen Charakter hat; erst die zweite ist die spezifisch weibliche. In der weiblichen Entwicklung gibt es so einen Prozeß der Überführung der einen Phase in die andere, dem beim Manne nichts analog ist. Eine weitere Komplikation entsteht daraus, daß sich die Funktion der virilen Klitoris in das spätere weibliche Geschlechtsleben fortsetzt in einer sehr wechselnden und gewiß nicht befriedigend verstandenen Weise. Natürlich wissen wir nicht, wie sich diese Besonderheiten des Weibes biologisch begründen; noch weniger können wir ihnen teleologische Absicht unterlegen.
 
 <!-- id: freud-14-17-0012 -->
-
-<a id="freud-14-17-0012"></a>
 
 <!-- gw-pages: 521 -->
 <!-- gw-status: collated -->
@@ -160,8 +134,6 @@ Parallel dieser ersten großen Differenz läuft die andere auf dem Gebiet der Ob
 
 <!-- id: freud-14-17-0013 -->
 
-<a id="freud-14-17-0013"></a>
-
 <!-- gw-pages: 521,522 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -171,8 +143,6 @@ Wir haben auch bereits erkannt, daß eine weitere Differenz der Geschlechter sic
 
 <!-- id: freud-14-17-0014 -->
 
-<a id="freud-14-17-0014"></a>
-
 <!-- gw-pages: 522,523 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -181,8 +151,6 @@ Wir haben auch bereits erkannt, daß eine weitere Differenz der Geschlechter sic
 Beim Manne erübrigt vom Einfluß des Kastrationskomplexes auch ein Maß von Geringschätzung für das als kastriert erkannte Weib. Aus dieser entwickelt sich im Extrem eine Hemmung der Objektwahl und bei Unterstützung durch organische Faktoren ausschließliche Homosexualität. Ganz andere sind die Wirkungen des Kastrationskomplexes beim Weib. Das Weib anerkennt die Tatsache seiner Kastration und damit auch die Überlegenheit des Mannes und seine eigene Minderwertigkeit, aber es sträubt sich auch gegen diesen unliebsamen Sachverhalt. Aus dieser zwiespältigen Einstellung leiten sich drei Entwicklungsrichtungen ab. Die erste führt zur allgemeinen Abwendung von der Sexualität. Das kleine Weib, durch den Vergleich mit dem Knaben geschreckt, wird mit seiner Klitoris unzufrieden, verzichtet auf seine phallische Betätigung und damit auf die Sexualität überhaupt wie auf ein gutes Stück seiner Männlichkeit auf anderen Gebieten. Die zweite Richtung hält in trotziger Selbstbehauptung an der bedrohten Männlichkeit fest; die Hoffnung, noch einmal einen Penis zu bekommen, bleibt bis in unglaublich späte Zeiten aufrecht, wird zum Lebenszweck erhoben, und die Phantasie, trotz alledem ein Mann zu sein, bleibt oft gestaltend für lange Lebensperioden. Auch dieser „Männlichkeitskomplex“ des Weibes kann in manifest homosexuelle Objektwahl ausgehen. Erst eine dritte, recht umwegige Entwicklung mündet in die normal weibliche Endgestaltung aus, die den Vater als Objekt nimmt und so die weibliche Form des Ödipuskomplexes findet. Der Ödipuskomplex ist also beim Weib das Endergebnis einer längeren Entwicklung, er wird durch den Einfluß der Kastration nicht zerstört, sondern durch ihn geschaffen, er entgeht den starken feindlichen Einflüssen, die beim Mann zerstörend auf ihn einwirken, ja er wird allzuhäufig vom Weib überhaupt nicht überwunden. Darum sind auch die kulturellen Ergebnisse seines Zerfalls geringfügiger und weniger belangreich. Man geht wahrscheinlich nicht fehl, wenn man aussagt, daß dieser Unterschied in der gegenseitigen Beziehung von Ödipus- und Kastrationskomplex den Charakter des Weibes als soziales Wesen prägt.[²](#freud-14-17-0045)
 
 <!-- id: freud-14-17-0045 -->
-
-<a id="freud-14-17-0045"></a>
 
 <!-- gw-pages: 523 -->
 <!-- gw-status: collated -->
@@ -196,8 +164,6 @@ Beim Manne erübrigt vom Einfluß des Kastrationskomplexes auch ein Maß von Ger
 
 <!-- id: freud-14-17-0015 -->
 
-<a id="freud-14-17-0015"></a>
-
 <!-- gw-pages: 523 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -206,8 +172,6 @@ Beim Manne erübrigt vom Einfluß des Kastrationskomplexes auch ein Maß von Ger
 Die Phase der ausschließlichen Mutterbindung, die präödipal genannt werden kann, beansprucht also beim Weib eine weitaus größere Bedeutung, als ihr beim Mann zukommen kann. Viele Erscheinungen des weiblichen Sexuallebens, die früher dem Verständnis nicht recht zugänglich waren, finden in der Zurückführung auf sie ihre volle Aufklärung. Wir haben z. B. längst bemerkt, daß viele Frauen, die ihren Mann nach dem Vatervorbild gewählt oder ihn an die Vaterstelle gesetzt haben, doch in der Ehe an ihm ihr schlechtes Verhältnis zur Mutter wiederholen. Er sollte die Vaterbeziehung erben und in Wirklichkeit erbt er die Mutterbeziehung. Das versteht man leicht als einen naheliegenden Fall von Regression. Die Mutterbeziehung war die ursprüngliche, auf sie war die Vaterbindung aufgebaut, und nun kommt in der Ehe das Ursprüngliche aus der Verdrängung zum Vorschein. Die Überschreibung affektiver Bindungen vom Mutter- auf das Vaterobjekt bildete ja den Hauptinhalt der zum Weibtum führenden Entwicklung.
 
 <!-- id: freud-14-17-0016 -->
-
-<a id="freud-14-17-0016"></a>
 
 <!-- gw-pages: 523,524 -->
 <!-- gw-status: collated -->
@@ -218,8 +182,6 @@ Wenn wir bei so vielen Frauen den Eindruck bekommen, daß ihre Reifezeit vom Kam
 
 <!-- id: freud-14-17-0017 -->
 
-<a id="freud-14-17-0017"></a>
-
 <!-- gw-pages: 524 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -228,8 +190,6 @@ Wenn wir bei so vielen Frauen den Eindruck bekommen, daß ihre Reifezeit vom Kam
 Unter ihnen treten einige hervor, die durch die Verhältnisse der infantilen Sexualität überhaupt bedingt sind, also in gleicher Weise für das Liebesleben des Knaben gelten. In erster Linie ist hier die Eifersucht auf andere Personen zu nennen, auf Geschwister, Rivalen, neben denen auch der Vater Platz findet. Die kindliche Liebe ist maßlos, verlangt Ausschließlichkeit, gibt sich nicht mit Anteilen zufrieden. Ein zweiter Charakter ist aber, daß diese Liebe auch eigentlich ziellos, einer vollen Befriedigung unfähig ist, und wesentlich darum ist sie dazu verurteilt, in Enttäuschung auszugehen und einer feindlichen Einstellung Platz zu machen. In späteren Lebenszeiten kann das Ausbleiben einer Endbefriedigung einen anderen Ausgang begünstigen. Dies Moment mag wie bei den zielgehemmten Liebesbeziehungen die ungestörte Fortdauer der Libidobesetzung versichern, aber im Drang der Entwicklungsvorgänge ereignet es sich regelmäßig, daß die Libido die unbefriedigende Position verläßt, um eine neue aufzusuchen.
 
 <!-- id: freud-14-17-0018 -->
-
-<a id="freud-14-17-0018"></a>
 
 <!-- gw-pages: 524,525 -->
 <!-- gw-status: collated -->
@@ -240,8 +200,6 @@ Ein anderes weit mehr spezifisches Motiv zur Abwendung von der Mutter ergibt sic
 
 <!-- id: freud-14-17-0019 -->
 
-<a id="freud-14-17-0019"></a>
-
 <!-- gw-pages: 525 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -250,8 +208,6 @@ Ein anderes weit mehr spezifisches Motiv zur Abwendung von der Mutter ergibt sic
 Die eigene phallische Betätigung, Masturbation an der Klitoris, wird vom kleinen Mädchen meist spontan gefunden, ist gewiß zunächst phantasielos. Dem Einfluß der Körperpflege an ihrer Erweckung wird durch die so häufige Phantasie Rechnung getragen, die Mutter, Amme oder Kinderfrau zur Verführerin macht. Ob die Onanie der Mädchen seltener und von Anfang an weniger energisch ist als die der Knaben, bleibt dahingestellt; es wäre wohl möglich. Auch wirkliche Verführung ist häufig genug, sie geht entweder von anderen Kindern oder von Pflegepersonen aus, die das Kind beschwichtigen, einschläfern oder von sich abhängig machen wollen. Wo Verführung einwirkt, stört sie regelmäßig den natürlichen Ablauf der Entwicklungsvorgänge; oft hinterläßt sie weitgehende und andauernde Konsequenzen.
 
 <!-- id: freud-14-17-0020 -->
-
-<a id="freud-14-17-0020"></a>
 
 <!-- gw-pages: 525,526 -->
 <!-- gw-status: collated -->
@@ -262,8 +218,6 @@ Das Verbot der Masturbation wird, wie wir gehört haben, zum Anlaß, sie aufzuge
 
 <!-- id: freud-14-17-0021 -->
 
-<a id="freud-14-17-0021"></a>
-
 <!-- gw-pages: 526 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -272,8 +226,6 @@ Das Verbot der Masturbation wird, wie wir gehört haben, zum Anlaß, sie aufzuge
 Wenn das kleine Mädchen durch den Anblick eines männlichen Genitales seinen eigenen Defekt erfährt, nimmt sie die unerwünschte Belehrung nicht ohne Zögern und ohne Sträuben an. Wie wir gehört haben, wird die Erwartung, auch einmal ein solches Genitale zu bekommen, hartnäckig festgehalten, und der Wunsch danach überlebt die Hoffnung noch um lange Zeit. In allen Fällen hält das Kind die Kastration zunächst nur für ein individuelles Mißgeschick, erst später dehnt es dieselbe auch auf einzelne Kinder, endlich auf einzelne Erwachsene aus. Mit der Einsicht in die Allgemeinheit dieses negativen Charakters stellt sich eine große Entwertung der Weiblichkeit, also auch der Mutter, her.
 
 <!-- id: freud-14-17-0022 -->
-
-<a id="freud-14-17-0022"></a>
 
 <!-- gw-pages: 526,527 -->
 <!-- gw-status: collated -->
@@ -284,8 +236,6 @@ Es ist sehr wohl möglich, daß die vorstehende Schilderung, wie sich das kleine
 
 <!-- id: freud-14-17-0023 -->
 
-<a id="freud-14-17-0023"></a>
-
 <!-- gw-pages: 527,528 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -294,8 +244,6 @@ Es ist sehr wohl möglich, daß die vorstehende Schilderung, wie sich das kleine
 Wie dem auch sein mag, am Ende dieser ersten Phase der Mutterbindung taucht als das stärkste Motiv zur Abwendung von der Mutter der Vorwurf auf, daß sie dem Kind kein richtiges Genitale mitgegeben, d. h. es als Weib geboren hat. Nicht ohne Überraschung vernimmt man einen anderen Vorwurf, der etwas weniger weit zurückgreift: die Mutter hat dem Kind zu wenig Milch gegeben, es nicht lange genug genährt. Das mag in unseren kulturellen Verhältnissen recht oft zutreffen, aber gewiß nicht so oft, als es in der Analyse behauptet wird. Es scheint vielmehr, als sei diese Anklage ein Ausdruck der allgemeinen Unzufriedenheit der Kinder, die unter den kulturellen Bedingungen der Monogamie nach sechs bis neun Monaten der Mutterbrust entwöhnt werden, während die primitive Mutter sich zwei bis drei Jahre lang ausschließlich ihrem Kinde widmet, als wären unsere Kinder für immer ungesättigt geblieben, als hätten sie nie lang genug an der Mutterbrust gesogen. Ich bin aber nicht sicher, ob man nicht bei der Analyse von Kindern, die solange gesäugt worden sind wie die Kinder der Primitiven, auf dieselbe Klage stoßen würde. So groß ist die Gier der kindlichen Libido! Überblickt man die ganze Reihe der Motivierungen, welche die Analyse für die Abwendung von der Mutter aufdeckt, daß sie es unterlassen hat, das Mädchen mit dem einzig richtigen Genitale auszustatten, daß sie es ungenügend ernährt hat, es gezwungen hat, die Mutterliebe mit anderen zu teilen, daß sie nie alle Liebeserwartungen erfüllt, und endlich, daß sie die eigene Sexualbetätigung zuerst angeregt und dann verboten hat, so scheinen sie alle zur Rechtfertigung der endlichen Feindseligkeit unzureichend. Die einen von ihnen sind unvermeidliche Abfolgen aus der Natur der infantilen Sexualität, die anderen nehmen sich aus wie später zurechtgemachte Rationalisierungen der unverstandenen Gefühlswandlung. Vielleicht geht es eher so zu, daß die Mutterbindung zugrunde gehen muß, gerade darum, weil sie die erste und so intensiv ist, ähnlich wie man es so oft an den ersten, in stärkster Verliebtheit geschlossenen Ehen der jungen Frauen beobachten kann. Hier wie dort würde die Liebeseinstellung an den unausweichlichen Enttäuschungen und an der Anhäufung der Anlässe zur Aggression scheitern. Zweite Ehen gehen in der Regel weit besser aus.
 
 <!-- id: freud-14-17-0024 -->
-
-<a id="freud-14-17-0024"></a>
 
 <!-- gw-pages: 528 -->
 <!-- gw-status: collated -->
@@ -306,8 +254,6 @@ Wir können nicht so weit gehen zu behaupten, daß die Ambivalenz der Gefühlsbe
 
 <!-- id: freud-14-17-0025 -->
 
-<a id="freud-14-17-0025"></a>
-
 <!-- gw-pages: 528,529 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -316,8 +262,6 @@ Wir können nicht so weit gehen zu behaupten, daß die Ambivalenz der Gefühlsbe
 Gegen diesen Erklärungsversuch erhebt sich sofort die Frage: Wie wird es aber den Knaben möglich, ihre gewiß nicht weniger intensive Mutterbindung unangefochten festzuhalten? Ebenso rasch ist die Antwort bereit: Weil es ihnen ermöglicht ist, ihre Ambivalenz gegen die Mutter zu erledigen, indem sie all ihre feindseligen Gefühle beim Vater unterbringen. Aber erstens soll man diese Antwort nicht geben, ehe man die präödipale Phase der Knaben eingehend studiert hat, und zweitens ist es wahrscheinlich überhaupt vorsichtiger, sich einzugestehen, daß man diese Vorgänge, die man eben kennen gelernt hat, noch gar nicht gut durchschaut.
 
 <!-- id: freud-14-17-0046 -->
-
-<a id="freud-14-17-0046"></a>
 
 <!-- gw-pages: 529 -->
 <!-- gw-status: collated -->
@@ -328,8 +272,6 @@ Gegen diesen Erklärungsversuch erhebt sich sofort die Frage: Wie wird es aber d
 
 <!-- id: freud-14-17-0027 -->
 
-<a id="freud-14-17-0027"></a>
-
 <!-- gw-pages: 529,530 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -338,8 +280,6 @@ Gegen diesen Erklärungsversuch erhebt sich sofort die Frage: Wie wird es aber d
 Eine weitere Frage lautet: Was verlangt das kleine Mädchen von der Mutter? Welcher Art sind seine Sexualziele in jener Zeit der ausschließlichen Mutterbindung? Die Antwort, die man aus dem analytischen Material entnimmt, stimmt ganz mit unseren Erwartungen überein. Die .Sexualziele des Mädchens bei der Mutter sind aktiver wie passiver Natur, und sie werden durch die Libidophasen bestimmt, die das Kind durchläuft. Das Verhältnis der Aktivität zur Passivität verdient hier unser besonderes Interesse. Es ist leicht zu beobachten, daß auf jedem Gebiet des seelischen Erlebens, nicht nur auf dem der Sexualität, ein passiv empfangener Eindruck beim Kind die Tendenz zu einer aktiven Reaktion hervorruft. Es versucht, das selbst zu machen, was vorhin an oder mit ihm gemacht worden ist. Es ist das ein Stück der Bewältigungsarbeit an der Außenwelt, die ihm auferlegt ist, und kann selbst dazu führen, daß es sich um die Wiederholung solcher Eindrücke bemüht, die es wegen ihres peinlichen Inhalts zu vermeiden Anlaß hätte. Auch das Kinderspiel wird in den Dienst dieser Absicht gestellt, ein passives Erlebnis durch eine aktive Handlung zu ergänzen und es gleichsam auf diese Art aufzuheben. Wenn der Doktor dem sich sträubenden Kind den Mund geöffnet hat, um ihm in den Hals zu schauen, so wird nach seinem Fortgehen das Kind den Doktor spielen und die gewalttätige Prozedur an einem kleinen Geschwisterchen wiederholen, das ebenso hilflos gegen es ist, wie es selbst gegen den Doktor war. Eine Auflehnung gegen die Passivität und eine Bevorzugung der aktiven Rolle ist dabei unverkennbar. Nicht bei allen Kindern wird diese Schwenkung von der Passivität zur Aktivität gleich regelmäßig und energisch ausfallen, bei manchen mag sie ausbleiben. Aus diesem Verhalten des Kindes mag man einen Schluß auf die relative Stärke der Männlichkeit und Weiblichkeit ziehen, die das Kind in seiner Sexualität an den Tag legen wird.
 
 <!-- id: freud-14-17-0028 -->
-
-<a id="freud-14-17-0028"></a>
 
 <!-- gw-pages: 530 -->
 <!-- gw-status: collated -->
@@ -350,8 +290,6 @@ Die ersten sexuellen und sexuell mitbetonten Erlebnisse des Kindes bei der Mutte
 
 <!-- id: freud-14-17-0029 -->
 
-<a id="freud-14-17-0029"></a>
-
 <!-- gw-pages: 530,531 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -360,8 +298,6 @@ Die ersten sexuellen und sexuell mitbetonten Erlebnisse des Kindes bei der Mutte
 Man hört selten davon, daß das kleine Mädchen die Mutter waschen, ankleiden oder zur Verrichtung ihrer exkrementellen Bedürfnisse mahnen will. Es sagt zwar gelegentlich: jetzt wollen wir spielen, daß ich die Mutter bin und du das Kind, — aber zumeist erfüllt es sich diese aktiven Wünsche in indirekter Weise im Spiel mit der Puppe, in dem es selbst die Mutter darstellt wie die Puppe das Kind. Die Bevorzugung des Spiels mit der Puppe beim Mädchen im Gegensatz zum Knaben wird gewöhnlich als Zeichen der früh erwachten Weiblichkeit aufgefaßt. Nicht mit Unrecht, allein man soll nicht übersehen, daß es die Aktivität der Weiblichkeit ist, die sich hier äußert, und daß diese Vorliebe des Mädchens wahrscheinlich die Ausschließlichkeit der Bindung an die Mutter bei voller Vernachlässigung des Vaterobjekts bezeugt.
 
 <!-- id: freud-14-17-0030 -->
-
-<a id="freud-14-17-0030"></a>
 
 <!-- gw-pages: 531 -->
 <!-- gw-status: collated -->
@@ -372,8 +308,6 @@ Die so überraschende sexuelle Aktivität des Mädchens gegen die Mutter äußer
 
 <!-- id: freud-14-17-0031 -->
 
-<a id="freud-14-17-0031"></a>
-
 <!-- gw-pages: 531,532 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -382,8 +316,6 @@ Die so überraschende sexuelle Aktivität des Mädchens gegen die Mutter äußer
 Die weiblichen Personen mit starker Mutterbindung, an denen ich die präödipale Phase studieren konnte, haben übereinstimmend berichtet, daß sie den Klystieren und Darmeingießungen, die die Mutter bei ihnen vornahm, größten Widerstand entgegenzusetzen und mit Angst und Wutgeschrei darauf zu reagieren pflegten. Dies kann wohl ein sehr häufiges oder selbst regelmäßiges Verhalten der Kinder sein. Die Einsicht in die Begründung dieses besonders heftigen Sträubens gewann ich erst durch eine Bemerkung von Ruth Mack Brunswick, die sich gleichzeitig mit den nämlichen Problemen beschäftigte, sie möchte den Wutausbruch nach dem Klysma dem Orgasmus nach genitaler Reizung vergleichen. Die Angst dabei wäre als Umsetzung der rege gemachten Aggressionslust zu verstehen. Ich meine, daß es wirklich so ist und daß auf der sadistisch-analen Stufe die intensive passive Reizung der Darmzone durch einen Ausbruch von Aggressionslust beantwortet wird, die sich direkt als Wut oder infolge ihrer Unterdrückung als Angst kundgibt. Diese Reaktion scheint in späteren Jahren zu versiegen.
 
 <!-- id: freud-14-17-0032 -->
-
-<a id="freud-14-17-0032"></a>
 
 <!-- gw-pages: 532 -->
 <!-- gw-status: collated -->
@@ -394,8 +326,6 @@ Unter den passiven Regungen der phallischen Phase hebt sich hervor, daß das Mä
 
 <!-- id: freud-14-17-0033 -->
 
-<a id="freud-14-17-0033"></a>
-
 <!-- gw-pages: 532,533 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -404,8 +334,6 @@ Unter den passiven Regungen der phallischen Phase hebt sich hervor, daß das Mä
 In der phallischen Phase kommen endlich auch intensive aktive Wunschregungen gegen die Mutter zustande. Die Sexualbetätigung dieser Zeit gipfelt in der Masturbation an der Klitoris, dabei wird wahrscheinlich die Mutter vorgestellt, aber ob es das Kind zur Vorstellung eines Sexualziels bringt und welches dies Ziel ist, ist aus meiner Erfahrung nicht zu erraten. Erst wenn alle Interessen des Kindes durch die Ankunft eines Geschwisterchens einen neuen Antrieb erhalten haben, läßt sich ein solches Ziel klar erkennen. Das kleine Mädchen will der Mutter dies neue Kind gemacht haben, ganz so wie der Knabe, und auch seine Reaktion auf dies Ereignis und sein Benehmen gegen das Kind ist dasselbe. Das klingt ja absurd genug, aber vielleicht nur darum, weil es uns so ungewohnt klingt.
 
 <!-- id: freud-14-17-0034 -->
-
-<a id="freud-14-17-0034"></a>
 
 <!-- gw-pages: 533 -->
 <!-- gw-status: collated -->
@@ -416,8 +344,6 @@ Die Abwendung von der Mutter ist ein höchst bedeutsamer Schritt auf dem Entwick
 
 <!-- id: freud-14-17-0035 -->
 
-<a id="freud-14-17-0035"></a>
-
 <!-- gw-pages: 533 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -426,8 +352,6 @@ Die Abwendung von der Mutter ist ein höchst bedeutsamer Schritt auf dem Entwick
 Überblickt man nun das hier beschriebene Stück der weiblichen Sexualentwicklung, so kann man ein bestimmtes Urteil über das Ganze der Weiblichkeit nicht zurückdrängen. Man hat die nämlichen libidinösen Kräfte wirksam gefunden wie beim männlichen Kind, konnte sich überzeugen, daß sie eine Zeitlang hier wie dort dieselben Wege einschlagen und zu den gleichen Ergebnissen kommen.
 
 <!-- id: freud-14-17-0036 -->
-
-<a id="freud-14-17-0036"></a>
 
 <!-- gw-pages: 533,534 -->
 <!-- gw-status: collated -->
@@ -438,8 +362,6 @@ Es sind dann biologische Faktoren, die sie von ihren anfänglichen Zielen ablenk
 
 <!-- id: freud-14-17-0037 -->
 
-<a id="freud-14-17-0037"></a>
-
 <!-- gw-pages: 534 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -448,8 +370,6 @@ Es sind dann biologische Faktoren, die sie von ihren anfänglichen Zielen ablenk
 Es muß auch in der Sexualchemie etwas komplizierter zugehen. Für die Psychologie ist es aber gleichgültig, ob es einen einzigen sexuell erregenden Stoff im Körper gibt oder deren zwei oder eine Unzahl davon. Die Psychoanalyse lehrt uns, mit einer einzigen Libido auszukommen, die allerdings aktive und passive Ziele, also Befriedigungsarten, kennt. In diesem Gegensatz, vor allem in der Existenz von Libidostrebungen mit passiven Zielen, ist der Rest des Problems enthalten.
 
 <!-- id: freud-14-17-0038 -->
-
-<a id="freud-14-17-0038"></a>
 
 <!-- gw-pages: 534 -->
 <!-- gw-status: collated -->
@@ -460,8 +380,6 @@ Es muß auch in der Sexualchemie etwas komplizierter zugehen. Für die Psycholog
 
 <!-- id: freud-14-17-0039 -->
 
-<a id="freud-14-17-0039"></a>
-
 <!-- gw-pages: 534,535 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -471,8 +389,6 @@ Wenn man die analytische Literatur unseres Gegenstandes einsieht, überzeugt man
 
 <!-- id: freud-14-17-0040 -->
 
-<a id="freud-14-17-0040"></a>
-
 <!-- gw-pages: 535,536 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
@@ -481,8 +397,6 @@ Wenn man die analytische Literatur unseres Gegenstandes einsieht, überzeugt man
 In die eigentlich noch unübertroffene Schilderung Abrahams der „Äußerungsformen des weiblichen Kastrationskomplexes" (Internat. Zeitschr. f. PsA., VII, 1921) möchte man gerne das Moment der anfänglich ausschließlichen Mutterbindung eingefügt wissen. Der wichtigen Arbeit von Jeanne[³](#freud-14-17-0047) Lampl-de Groot[⁴](#freud-14-17-0048) muß ich in den wesentlichen Punkten zustimmen. Hier wird die volle Identität der präödipalen Phase bei Knaben und Mädchen erkannt, die sexuelle (phallische) Aktivität des Mädchens gegen die Mutter behauptet und durch Beobachtungen erwiesen. Die Abwendung von der Mutter wird auf den Einfluß der zur Kenntnis genommenen Kastration zurückgeführt, die das Kind dazu nötigt, das Sexualobjekt und damit auch oft die Onanie aufzugeben, für die ganze Entwicklung die Formel geprägt, daß das Mädchen eine Phase des „negativen“ Ödipuskomplexes durchmacht, ehe sie in den positiven eintreten kann. Eine Unzulänglichkeit dieser Arbeit finde ich darin, daß sie die Abwendung von der Mutter als bloßen Objektwechsel darstellt und nicht darauf eingeht, daß sie sich unter den deutlichsten Zeichen von Feindseligkeit vollzieht. Diese Feindseligkeit findet volle Würdigung in der letzten Arbeit von Helene Deutsch (Der feminine Masochismus und seine Beziehung zur Frigidität, Internat. Zeitschr. f. PsA., XVI, 1930), woselbst auch die phallische Aktivität des Mädchens und die Intensität seiner Mutterbindung anerkannt werden. H. Deutsch gibt auch an, daß die Wendung zum Vater auf dem Weg der (bereits bei der Mutter rege gewordenen) passiven Strebungen geschieht. In ihrem früher (1925) veröffentlichten Buch „Psychoanalyse der weiblichen Sexualfunktionen“ hatte die Autorin sich von der Anwendung des Ödipusschemas auch auf die präödipale Phase noch nicht frei gemacht und darum die phallische Aktivität des Mädchens als Identifizierung mit dem Vater gedeutet.
 
 <!-- id: freud-14-17-0047 -->
-
-<a id="freud-14-17-0047"></a>
 
 <!-- gw-pages: 535 -->
 <!-- gw-status: collated -->
@@ -496,8 +410,6 @@ In die eigentlich noch unübertroffene Schilderung Abrahams der „Äußerungsfo
 
 <!-- id: freud-14-17-0048 -->
 
-<a id="freud-14-17-0048"></a>
-
 <!-- gw-pages: 535 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -510,8 +422,6 @@ In die eigentlich noch unübertroffene Schilderung Abrahams der „Äußerungsfo
 
 <!-- id: freud-14-17-0041 -->
 
-<a id="freud-14-17-0041"></a>
-
 <!-- gw-pages: 536 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -521,8 +431,6 @@ Fenichel (Zur prägenitalen Vorgeschichte des Ödipuskomplexes, Internat. Zeitsc
 
 <!-- id: freud-14-17-0042 -->
 
-<a id="freud-14-17-0042"></a>
-
 <!-- gw-pages: 536,537 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 46 -->
@@ -531,8 +439,6 @@ Fenichel (Zur prägenitalen Vorgeschichte des Ödipuskomplexes, Internat. Zeitsc
 Bei manchen Autoren zeigt sich die Neigung, die Bedeutung der ersten ursprünglichsten Libidoregungen des Kindes zugunsten späterer Entwicklungsvorgänge herabzudrücken, so daß jenen — extrem ausgedrückt — die Rolle verbliebe, nur gewisse Richtungen anzugeben, während die Intensitäten, welche diese Wege einschlagen, von späteren Regressionen und Reaktionsbildungen bestritten werden. So z. B. wenn K. Horney (Flucht aus der Weiblichkeit, Internat. Zeitschr. f. PsA., XII, 1926) meint, daß der primäre Penisneid des Mädchens von uns weit überschäzt wird, während die Intensität des später entfalteten Männlichkeitsstrebens einem sekundären Penisneid zuzuschreiben ist, der zur Abwehr der weiblichen Regungen, speziell der weiblichen Bindung an den Vater, gebraucht wird. Das entspricht nicht meinen Eindrücken. So sicher die Tatsache späterer Verstärkungen durch Regression und Reaktionsbildung ist, so schwierig es auch sein mag, die relative Abschätzung der zusammenströmenden Libidokomponenten vorzunehmen, so meine ich doch, wir sollen nicht übersehen, daß jenen ersten Libidoregungen eine Intensität eigen ist, die allen späteren überlegen bleibt, eigentlich inkommensurabel genannt werden darf. Es ist gewiß richtig, daß zwischen der Vaterbindung und dem Männlichkeitskomplex eine Gegensätzlichkeit besteht, — es ist der allgemeine Gegensatz zwischen Aktivität und Passivität, Männlichkeit und Weiblichkeit, — aber es gibt uns kein Recht anzunehmen, nur das eine sei primär, das andere verdanke seine Stärke nur der Abwehr. Und wenn die Abwehr gegen die Weiblichkeit so energisch ausfällt, woher kann sie sonst ihre Kraft beziehen als aus dem Männlichkeitsstreben, das seinen ersten Ausdruck im Penisneid des Kindes gefunden hat und darum nach ihm benannt zu werden verdient?
 
 <!-- id: freud-14-17-0043 -->
-
-<a id="freud-14-17-0043"></a>
 
 <!-- gw-pages: 537 -->
 <!-- gw-status: collated -->

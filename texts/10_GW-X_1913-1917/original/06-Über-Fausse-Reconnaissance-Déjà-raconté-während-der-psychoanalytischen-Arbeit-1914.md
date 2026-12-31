@@ -14,8 +14,6 @@ GW X, 115–123 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n12
 
 <!-- id: freud-10-06-0001 -->
 
-<a id="freud-10-06-0001"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 115–123 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n12
 Es ereignet sich nicht selten während der Arbeit der Analyse, daß der Patient die Mitteilung eines von ihm erinnerten Faktums mit der Bemerkung begleitet, „das habe ich Ihnen aber schon erzählt“, während man selbst sicher zu sein glaubt, diese Erzählung von ihm noch niemals vernommen zu haben. Äußert man diesen Widerspruch gegen den Patienten, so wird er häufig energisch versichern, er wisse es ganz gewiß, er sei bereit, es zu beschwören, usw.; in demselben Maße wird aber die eigene Überzeugung von der Neuheit des Gehörten stärker. Es wäre nun ganz unpsychologisch, einen solchen Streit durch Überschreien oder Überbieten mit Beteuerungen entscheiden zu wollen. Ein solches Überzeugungsgefühl von der Treue seines Gedächtnisses hat bekanntlich keinen objektiven Wert, und da einer von beiden sich notwendigerweise irren muß, kann es ebensowohl der Arzt wie der Analysierte sein, welcher der Paramnesie verfallen ist. Man gesteht dies dem Patienten zu, bricht den Streit ab und verschiebt dessen Erledigung auf eine spätere Gelegenheit.
 
 <!-- id: freud-10-06-0002 -->
-
-<a id="freud-10-06-0002"></a>
 
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ In einer Minderzahl von Fällen erinnert man sich dann selbst, die fragliche Mit
 
 <!-- id: freud-10-06-0003 -->
 
-<a id="freud-10-06-0003"></a>
-
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ Ich lasse-nun alle die Fälle beiseite, in denen der Sachverhalt irgendwie zweif
 
 <!-- id: freud-10-06-0004 -->
 
-<a id="freud-10-06-0004"></a>
-
 <!-- gw-pages: 117,118 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -57,8 +49,6 @@ Ich lasse-nun alle die Fälle beiseite, in denen der Sachverhalt irgendwie zweif
 Das Phänomen, welches der Analysierte in solchen Fällen bietet, hat Anspruch darauf, eine „fausse reconnaissance“ genannt zu werden, und ist durchaus analog den anderen Fällen, in denen man spontan die Empfindung hat: In dieser Situation war ich schon einmal, das habe ich schon einmal erlebt (das „deja vu“), ohne daß man je in die Lage käme, diese Überzeugung durch das Wiederauffinden jenes früheren Males im Gedächtnisse zu bewahrheiten. Es ist bekannt, daß dies Phänomen eine Fülle von Erklärungsversuchen hervorgerufen hat, die sich im allgemeinen in zwei Gruppen bringen lassen.[¹](#freud-10-06-0022) In der einen wird der im Phänomen enthaltenen Empfindung Glauben geschenkt und angenommen, es handle sich wirklich darum, daß etwas erinnert werde; die Frage bleibt nur, was. Zu einer bei weitem zahlreicheren Gruppe treten jene Erklärungen zusammen, die vielmehr behaupten, daß hier eine Täuschung der Erinnerung vorliege, und die nun die Aufgabe haben, nachzuspüren, wie es zu dieser paramnestischen Fehlleistung kommen könne. Im übrigen umfassen diese Versuche einen weiten Umkreis von Motiven, beginnend mit der uralten, dem. Pythagoras zugeschriebenen Auffassung, daß das Phänomen des déjà vu einen Beweis für eine frühere individuelle Existenz enthalte, fortgesetzt über die auf die Anatomie gestützte Hypothese, daß ein zeitliches Auseinanderweichen in der Tätigkeit der beiden Hirnhemisphären das Phänomen begründe (Wigan 1860), bis auf die rein psychologischen Theorien der meisten neueren Autoren, welche im déjà vu eine Äußerung einer Apperzeptionsschwäche erblicken und Ermüdung, Erschöpfung, Zerstreutheit für dasselbe verantwortlich machen.
 
 <!-- id: freud-10-06-0022 -->
-
-<a id="freud-10-06-0022"></a>
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
@@ -72,8 +62,6 @@ Das Phänomen, welches der Analysierte in solchen Fällen bietet, hat Anspruch d
 
 <!-- id: freud-10-06-0005 -->
 
-<a id="freud-10-06-0005"></a>
-
 <!-- gw-pages: 118,119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Das Phänomen, welches der Analysierte in solchen Fällen bietet, hat Anspruch d
 Grasset[²](#freud-10-06-0023) hat im Jahre 1904 eine Erklärung des deja vu gegeben, welche zu den „gläubigen“ gerechnet werden muß. Er meinte, das Phänomen weise darauf hin, daß früher einmal eine unbewußte Wahrnehmung gemacht worden sei, welche erst jetzt unter dem Einfluß eines neuen und ähnlichen Eindruckes das Bewußtsein erreiche. Mehrere andere Autoren haben sich ihm angeschlossen und die Erinnerung an vergessenes Geträumtes zur Grundlage des Phänomens gemacht. In beiden Fällen würde es sich um die Belebung eines unbewußten Eindruckes handeln.
 
 <!-- id: freud-10-06-0023 -->
-
-<a id="freud-10-06-0023"></a>
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
@@ -97,8 +83,6 @@ Grasset[²](#freud-10-06-0023) hat im Jahre 1904 eine Erklärung des deja vu geg
 
 <!-- id: freud-10-06-0006 -->
 
-<a id="freud-10-06-0006"></a>
-
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -107,8 +91,6 @@ Grasset[²](#freud-10-06-0023) hat im Jahre 1904 eine Erklärung des deja vu geg
 Ich habe im Jahre 1907, in der zweiten Auflage meiner „Psychopathologie des Alltagslebens“, eine ganz ähnliche Erklärung der angeblichen Paramnesie vertreten, ohne die Arbeit von Grasset zu kennen oder zu erwähnen. Zu meiner Entschuldigung mag dienen, daß ich meine Theorie als Ergebnis einer psychoanalytischen Untersuchung gewann, die ich an einem sehr deutlichen, aber etwa 28 Jahre zurückliegenden Falle von deja vu bei einer Patientin vornehmen konnte. Ich will die kleine Analyse hier nicht wiederholen. Sie ergab, daß die Situation, in welcher das déjà vu auftrat, wirklich geeignet war, die Erinnerung an ein früheres Erlebnis der Analysierten zu wecken. In der Familie, welche das damals zwölfjährige Kind besuchte, befand sich ein schwerkranker, dem Tode verfallener Bruder, und ihr eigener Bruder war einige Monate vorher in derselben Gefahr gewesen. An dies Gemeinsame hatte sich aber im Falle des ersteren Erlebnisses eine bewußtseinsunfähige Phantasie geknüpft, — der Wunsch, der Bruder solle sterben — und darum konnte die Analogie der beiden Fälle nicht bewußt werden. Die Empfindung derselben ersetzte sich durch das Phänomen des Schon-einmal-erlebt-habens, indem sich die Identität von dem Gemeinsamen auf die Lokalität verschob.
 
 <!-- id: freud-10-06-0007 -->
-
-<a id="freud-10-06-0007"></a>
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
@@ -119,8 +101,6 @@ Man weiß, daß der Name „déjà vu“ für eine ganze Reihe analoger Phänome
 
 <!-- id: freud-10-06-0008 -->
 
-<a id="freud-10-06-0008"></a>
-
 <!-- gw-pages: 119,120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -129,8 +109,6 @@ Man weiß, daß der Name „déjà vu“ für eine ganze Reihe analoger Phänome
 Ein Patient erzählt im Laufe seiner Assoziationen: „Wie ich damals im Alter von fünf Jahren im Garten mit einem Messer gespielt und mir dabei den kleinen Finger durchgeschnitten habe — oh, ich habe nur geglaubt, daß er durchgeschnitten ist, — aber das habe ich Ihnen ja schon erzählt.“
 
 <!-- id: freud-10-06-0009 -->
-
-<a id="freud-10-06-0009"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -141,8 +119,6 @@ Ich versichere, daß ich mich an nichts Ähnliches zu erinnern weiß. Er beteuer
 
 <!-- id: freud-10-06-0010 -->
 
-<a id="freud-10-06-0010"></a>
-
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -151,8 +127,6 @@ Ich versichere, daß ich mich an nichts Ähnliches zu erinnern weiß. Er beteuer
 „Als ich fünf Jahre alt war, spielte ich im Garten neben meiner Kinderfrau und schnitzelte mit meinem Taschenmesser an der Rinde eines jener Nußbäume, die auch in meinem Traum[³](#freud-10-06-0024) eine Rolle spielen.[⁴](#freud-10-06-0025) Plötzlich bemerkte ich mit unaussprechlichem Schrecken, daß ich mir den kleinen Finger der (rechten oder linken?) Hand so durchgeschnitten hatte, daß er nur noch an der Haut hing. Schmerz spürte ich keinen, aber eine große Angst. Ich getraute mich nicht, der wenige Schritte entfernten Kinderfrau etwas zu sagen, sank auf die nächste Bank und blieb da sitzen, unfähig, noch einen Blick auf den Finger zu werfen. Endlich wurde ich ruhig, faßte den Finger ins Auge, und siehe da, er war ganz unverletzt.‘
 
 <!-- id: freud-10-06-0024 -->
-
-<a id="freud-10-06-0024"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -166,8 +140,6 @@ Ich versichere, daß ich mich an nichts Ähnliches zu erinnern weiß. Er beteuer
 
 <!-- id: freud-10-06-0025 -->
 
-<a id="freud-10-06-0025"></a>
-
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -180,8 +152,6 @@ Ich versichere, daß ich mich an nichts Ähnliches zu erinnern weiß. Er beteuer
 
 <!-- id: freud-10-06-0011 -->
 
-<a id="freud-10-06-0011"></a>
-
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -190,8 +160,6 @@ Ich versichere, daß ich mich an nichts Ähnliches zu erinnern weiß. Er beteuer
 Wir einigten uns bald darüber, daß er mir diese Vision oder Halluzination doch nicht erzählt haben könne. Er verstand sehr wohl, daß ich einen solchen Beweis für die Existenz der Kastrationsangst in seinem fünften Jahr doch nicht unverwertet gelassen hätte. Sein Widerstand gegen die Annahme des Kastrationskomplexes war damit gebrochen, aber er warf die Frage auf: ‘Warum habe ich so sicher geglaubt, daß ich diese Erinnerung schon erzählt habe?
 
 <!-- id: freud-10-06-0012 -->
-
-<a id="freud-10-06-0012"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -202,8 +170,6 @@ Dann fiel uns beiden ein, daß er wiederholt, bei verschiedenen Anlässen, aber 
 
 <!-- id: freud-10-06-0013 -->
 
-<a id="freud-10-06-0013"></a>
-
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -212,8 +178,6 @@ Dann fiel uns beiden ein, daß er wiederholt, bei verschiedenen Anlässen, aber 
 „Als der Onkel einmal verreiste, fragte er mich und die Schwester, was er uns mitbringen solle. Die Schwester wünschte sich ein Buch, ich ein Taschenmesser.“ Nun verstanden wir diesen Monate vorher aufgetauchten Einfall als Deckerinnerung für die verdrängte Erinnerung und als Ansatz zu der infolge des Widerstandes unterbliebenen Erzählung vom vermeintlichen Verlust des kleinen Fingers (eines unverkennbaren Penisäquivalents). Das Messer, welches ihm der Onkel auch wirklich mitgebracht hatte, war nach seiner sicheren Erinnerung das nämliche, welches in der lange unterdrückten Mitteilung vorkam.
 
 <!-- id: freud-10-06-0014 -->
-
-<a id="freud-10-06-0014"></a>
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
@@ -224,8 +188,6 @@ Ich glaube, es ist überflüssig, zur Deutung dieser kleinen Erfahrung, soweit s
 
 <!-- id: freud-10-06-0015 -->
 
-<a id="freud-10-06-0015"></a>
-
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -234,8 +196,6 @@ Ich glaube, es ist überflüssig, zur Deutung dieser kleinen Erfahrung, soweit s
 Im Jahre 1911 stellte mir ein akademisch Gebildeter aus einer deutschen Universitätsstadt, den ich nicht kenne, dessen Alter mir unbekannt ist, folgende Mitteilung aus seiner Kindheit zur freien Verfügung:
 
 <!-- id: freud-10-06-0016 -->
-
-<a id="freud-10-06-0016"></a>
 
 <!-- gw-pages: 121,122 -->
 <!-- gw-status: collated -->
@@ -246,8 +206,6 @@ Im Jahre 1911 stellte mir ein akademisch Gebildeter aus einer deutschen Universi
 
 <!-- id: freud-10-06-0017 -->
 
-<a id="freud-10-06-0017"></a>
-
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -257,8 +215,6 @@ Im Jahre 1911 stellte mir ein akademisch Gebildeter aus einer deutschen Universi
 
 <!-- id: freud-10-06-0018 -->
 
-<a id="freud-10-06-0018"></a>
-
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -267,8 +223,6 @@ Im Jahre 1911 stellte mir ein akademisch Gebildeter aus einer deutschen Universi
 „Diese Erinnerung, die mir — wie bereits erwähnt — durch ihre Beziehung zu meiner Mutter immer von größter Wichtigkeit war, habe ich oft zu deuten versucht: keine dieser Deutungen hat mich aber befriedigt. Erst jetzt — nach Lektüre Ihrer Schrift — ahne ich eine einfache, befriedigende Lösung des Rätsels.“
 
 <!-- id: freud-10-06-0019 -->
-
-<a id="freud-10-06-0019"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->

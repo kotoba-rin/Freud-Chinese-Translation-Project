@@ -14,8 +14,6 @@ GW XII, 195–226 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 
 <!-- id: freud-12-06-0001 -->
 
-<a id="freud-12-06-0001"></a>
-
 <!-- gw-pages: 197 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XII, 195–226 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 ## BEITRAG ZUR KENNTNIS DER ENTSTEHUNG SEXUELLER PERVERSIONEN
 
 <!-- id: freud-12-06-0002 -->
-
-<a id="freud-12-06-0002"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ GW XII, 195–226 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 
 <!-- id: freud-12-06-0003 -->
 
-<a id="freud-12-06-0003"></a>
-
 <!-- gw-pages: 197 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ GW XII, 195–226 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 Die Phantasievorstellung: „ein Kind wird geschlagen“ wird mit überraschender Häufigkeit von Personen eingestanden, die wegen einer Hysterie oder einer Zwangsneurose die analytische Behandlung aufgesucht haben. Es ist recht wahrscheinlich, daß sie noch öfter bei anderen vorkommt, die nicht durch manifeste Erkrankung zu diesem Entschluß genötigt worden sind.
 
 <!-- id: freud-12-06-0004 -->
-
-<a id="freud-12-06-0004"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ An diese Phantasie sind Lustgefühle geknüpft, wegen welcher sie ungezählte Ma
 
 <!-- id: freud-12-06-0005 -->
 
-<a id="freud-12-06-0005"></a>
-
 <!-- gw-pages: 197 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ An diese Phantasie sind Lustgefühle geknüpft, wegen welcher sie ungezählte Ma
 Das Eingeständnis dieser Phantasie erfolgt nur zögernd, die Erinnerung an ihr erstes Auftreten ist unsicher, der analytischen Behandlung des Gegenstandes tritt ein unzweideutiger Widerstand entgegen, Schämen und Schuldbewußtsein regen sich hiebei vielleicht kräftiger als bei ähnlichen Mitteilungen über die erinnerten Anfänge des Sexuallebens.
 
 <!-- id: freud-12-06-0006 -->
-
-<a id="freud-12-06-0006"></a>
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Es läßt sich endlich feststellen, daß die ersten Phantasien dieser Art sehr f
 
 <!-- id: freud-12-06-0007 -->
 
-<a id="freud-12-06-0007"></a>
-
 <!-- gw-pages: 198 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Es läßt sich endlich feststellen, daß die ersten Phantasien dieser Art sehr f
 Hörte das Schlagen der Kinder in höheren Schulklassen auf, so wurde dessen Einfluß durch die Einwirkung der bald zu Bedeutung kommenden Lektüre mehr als nur ersetzt. In dem Milieu meiner Patienten waren es fast immer die nämlichen, der Jugend zugänglichen Bücher, aus deren Inhalt sich die Schlagephantasien neue Anregungen holten: die sogenannte Bibliothèque rose, Onkel Toms Hütte und dergleichen. Im Wetteifer mit diesen Dichtungen begann die eigene Phantasietätigkeit des Kindes, einen Reichtum von Situationen und Institutionen zu erfinden, in denen Kinder wegen ihrer Schlimmheit und ihrer Unarten geschlagen oder in anderer Weise bestraft und gezüchtigt werden.
 
 <!-- id: freud-12-06-0008 -->
-
-<a id="freud-12-06-0008"></a>
 
 <!-- gw-pages: 198,199 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Da die Phantasievorstellung, ein Kind wird geschlagen, regelmäßig mit hoher Lu
 
 <!-- id: freud-12-06-0009 -->
 
-<a id="freud-12-06-0009"></a>
-
 <!-- gw-pages: 199 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Da die Phantasievorstellung, ein Kind wird geschlagen, regelmäßig mit hoher Lu
 Man mußte die Frage aufwerfen, welche Beziehung zwischen der Bedeutung der Schlagephantasien und der Rolle bestehen möge, die reale körperliche Züchtigungen in der häuslichen Erziehung des Kindes gespielt hätten. Die nächstliegende Vermutung, es werde sich hiebei eine umgekehrte Relation ergeben, ließ sich infolge der Einseitigkeit des Materials nicht erweisen. Die Personen, die den Stoff für diese Analysen hergaben, waren in ihrer Kindheit sehr selten geschlagen, waren jedenfalls nicht mit Hilfe von Prügeln erzogen worden. Jedes dieser Kinder hatte natürlich doch irgendeinmal die überlegene Körperkraft seiner Eltern oder Erzieher zu spüren bekommen; daß es an Schlägereien zwischen den Kindern selbst in keiner Kinderstube gefehlt, bedarf keiner ausdrücklichen Hervorhebung.
 
 <!-- id: freud-12-06-0010 -->
-
-<a id="freud-12-06-0010"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Bei jenen frühzeitigen und simplen Phantasien, die nicht offenkundig auf den Ei
 
 <!-- id: freud-12-06-0011 -->
 
-<a id="freud-12-06-0011"></a>
-
 <!-- gw-pages: 199,200 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Bei jenen frühzeitigen und simplen Phantasien, die nicht offenkundig auf den Ei
 Erkundigungen nach dem Geschlecht des geschlagenen Kindes hatten mehr Erfolg, brachten aber auch kein Verständnis. Manchmal wurde geantwortet: Immer nur Buben, oder: Nur Mädel; öfter hieß es: Das weiß ich nicht, oder: Das ist gleichgültig. Das, worauf es dem Fragenden ankam, eine konstante Beziehung zwischen dem Geschlecht des phantasierenden und dem des geschlagenen Kindes, stellte sich niemals heraus. Gelegentlich einmal kam noch ein charakteristisches Detail aus dem Inhalt der Phantasie zum Vorschein: Das kleine Kind wird auf den nackten Popo geschlagen.
 
 <!-- id: freud-12-06-0012 -->
-
-<a id="freud-12-06-0012"></a>
 
 <!-- gw-pages: 200 -->
 <!-- gw-status: read -->
@@ -146,8 +122,6 @@ Unter diesen Umständen konnte man vorerst nicht einmal entscheiden, ob die an d
 
 <!-- id: freud-12-06-0013 -->
 
-<a id="freud-12-06-0013"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Unter diesen Umständen konnte man vorerst nicht einmal entscheiden, ob die an d
 ## II
 
 <!-- id: freud-12-06-0014 -->
-
-<a id="freud-12-06-0014"></a>
 
 <!-- gw-pages: 200,201 -->
 <!-- gw-status: read -->
@@ -168,8 +140,6 @@ Die Auffassung einer solchen, im frühen Kindesalter vielleicht bei zufälligen 
 
 <!-- id: freud-12-06-0015 -->
 
-<a id="freud-12-06-0015"></a>
-
 <!-- gw-pages: 201 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Die Auffassung einer solchen, im frühen Kindesalter vielleicht bei zufälligen 
 Wenn die frühzeitig losgerissene Sexualkomponente die sadistische ist, so bilden wir auf Grund anderswo gewonnener Einsicht die Erwartung, daß durch spätere Verdrängung derselben eine Disposition zur Zwangsneurose geschaffen werde. Man kann nicht sagen, daß dieser Erwartung durch das Ergebnis der Untersuchung widersprochen wird. Unter den sechs Fällen, auf deren eingehendem Studium diese kleine Mitteilung aufgebaut ist (vier Frauen, zwei Männer) befanden sich Fälle von Zwangsneurose, ein allerschwerster, lebenszerstörender, und ein mittelschwerer, der Beeinflussung gut zugänglicher, ferner ein dritter, der wenigstens einzelne deutliche Züge der Zwangsneurose aufwies. Ein vierter Fall war freilich eine glatte Hysterie mit Schmerzen und Hemmungen, und ein fünfter, der die Analyse bloß wegen Unschlüssigkeiten im Leben aufsuchte, wäre von grober klinischer Diagnostik überhaupt nicht klassifiziert oder als „Psychasthenie“ abgetan worden. Man darf in dieser Statistik keine Enttäuschung erblicken, denn erstens wissen wir, daß nicht jegliche Disposition sich zur Affektion weiter entwickeln muß, und zweitens darf es uns genügen zu erklären, was vorhanden ist, und dürfen wir uns der Aufgabe, auch verstehen zu lassen, warum etwas nicht zustande gekommen ist, im allgemeinen entziehen.
 
 <!-- id: freud-12-06-0016 -->
-
-<a id="freud-12-06-0016"></a>
 
 <!-- gw-pages: 202 -->
 <!-- gw-status: read -->
@@ -190,8 +158,6 @@ So weit und nicht weiter würden uns unsere gegenwärtigen Einsichten ins Verst�
 
 <!-- id: freud-12-06-0017 -->
 
-<a id="freud-12-06-0017"></a>
-
 <!-- gw-pages: 202 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ So weit und nicht weiter würden uns unsere gegenwärtigen Einsichten ins Verst�
 ## III
 
 <!-- id: freud-12-06-0018 -->
-
-<a id="freud-12-06-0018"></a>
 
 <!-- gw-pages: 202 -->
 <!-- gw-status: read -->
@@ -212,8 +176,6 @@ Streng genommen — und warum sollte man dies nicht so streng als möglich nehme
 
 <!-- id: freud-12-06-0019 -->
 
-<a id="freud-12-06-0019"></a>
-
 <!-- gw-pages: 202,203 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Streng genommen — und warum sollte man dies nicht so streng als möglich nehme
 Die Kinderzeit zwischen zwei und vier oder fünf Jahren ist diejenige, in welcher die mitgebrachten libidinösen Faktoren von den Erlebnissen zuerst geweckt und an gewisse Komplexe gebunden werden. Die hier behandelten Schlagephantasien zeigen sich erst zu Ende oder nach Ablauf dieser Zeit. Es könnte also wohl sein, daß sie eine Vorgeschichte haben, eine Entwicklung durchmachen, einem Endausgang, nicht einer Anfangsäußerung entsprechen.
 
 <!-- id: freud-12-06-0020 -->
-
-<a id="freud-12-06-0020"></a>
 
 <!-- gw-pages: 203 -->
 <!-- gw-status: read -->
@@ -234,8 +194,6 @@ Diese Vermutung wird durch die Analyse bestätigt. Die konsequente Anwendung der
 
 <!-- id: freud-12-06-0021 -->
 
-<a id="freud-12-06-0021"></a>
-
 <!-- gw-pages: 203 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Diese Vermutung wird durch die Analyse bestätigt. Die konsequente Anwendung der
 Zur leichteren Verfolgung dieser Wandlungen in den Schlagephantasien werde ich mir nun gestatten, meine Beschreibungen auf die weiblichen Personen einzuschränken, die ohnedies (vier gegen zwei) die Mehrheit meines Materials ausmachen. An die Schlagephantasien der Männer knüpft außerdem ein anderes Thema an, das ich in dieser Mitteilung beiseite lassen will. Ich werde mich dabei bemühen, nicht mehr zu schematisieren, als zur Darstellung eines durchschnittlichen Sachverhaltes unvermeidlich ist. Mag dann weitere Beobachtung auch eine größere Mannigfaltigkeit der Verhältnisse ergeben, so bin ich doch sicher, ein typisches Vorkommnis, und zwar nicht von seltener Art, erfaßt zu haben.
 
 <!-- id: freud-12-06-0022 -->
-
-<a id="freud-12-06-0022"></a>
 
 <!-- gw-pages: 203,204 -->
 <!-- gw-status: read -->
@@ -256,8 +212,6 @@ Die erste Phase der Schlagephantasien bei Mädchen also muß einer sehr frühen 
 
 <!-- id: freud-12-06-0023 -->
 
-<a id="freud-12-06-0023"></a>
-
 <!-- gw-pages: 204 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Die erste Phase der Schlagephantasien bei Mädchen also muß einer sehr frühen 
 Diese erste Phase der Schlagephantasie wird also voll wiedergegeben durch den Satz: Der Vater schlägt das Kind. Ich verrate viel von dem später aufzuzeigenden Inhalt, wenn ich anstatt dessen sage: Der Vater schlägt das mir verhaßte Kind. Man kann übrigens schwankend werden, ob man dieser Vorstufe der späteren Schlagephantasie auch schon den Charakter einer „Phantasie“ zuerkennen soll. Es handelt sich vielleicht eher um Erinnerungen an solche Vorgänge, die man mitangesehen hat, an Wünsche, die bei verschiedenen Anlässen aufgetreten sind, aber diese Zweifel haben keine Wichtigkeit.
 
 <!-- id: freud-12-06-0024 -->
-
-<a id="freud-12-06-0024"></a>
 
 <!-- gw-pages: 204 -->
 <!-- gw-status: read -->
@@ -278,8 +230,6 @@ Zwischen dieser ersten und der nächsten Phase haben sich große Umwandlungen vo
 
 <!-- id: freud-12-06-0025 -->
 
-<a id="freud-12-06-0025"></a>
-
 <!-- gw-pages: 204 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Zwischen dieser ersten und der nächsten Phase haben sich große Umwandlungen vo
 Diese zweite Phase ist die wichtigste und folgenschwerste von allen. Aber man kann in gewissem Sinne von ihr sagen, sie habe niemals eine reale Existenz gehabt. Sie wird in keinem Falle erinnert, sie hat es nie zum Bewußtwerden gebracht. Sie ist eine Konstruktion der Analyse, aber darum nicht minder eine Notwendigkeit.
 
 <!-- id: freud-12-06-0026 -->
-
-<a id="freud-12-06-0026"></a>
 
 <!-- gw-pages: 205 -->
 <!-- gw-status: read -->
@@ -300,8 +248,6 @@ Die dritte Phase ähnelt wiederum der ersten. Sie hat den aus der Mitteilung der
 
 <!-- id: freud-12-06-0027 -->
 
-<a id="freud-12-06-0027"></a>
-
 <!-- gw-pages: 205 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Die dritte Phase ähnelt wiederum der ersten. Sie hat den aus der Mitteilung der
 Wir verhehlen uns auch nicht, daß Zusammenhang und Aufeinanderfolge der drei Phasen der Schlagephantasie wie alle ihre anderen Eigentümlichkeiten bisher ganz unverständlich geblieben sind.
 
 <!-- id: freud-12-06-0028 -->
-
-<a id="freud-12-06-0028"></a>
 
 <!-- gw-pages: 205 -->
 <!-- gw-status: read -->
@@ -322,8 +266,6 @@ Wir verhehlen uns auch nicht, daß Zusammenhang und Aufeinanderfolge der drei Ph
 
 <!-- id: freud-12-06-0029 -->
 
-<a id="freud-12-06-0029"></a>
-
 <!-- gw-pages: 205 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Wir verhehlen uns auch nicht, daß Zusammenhang und Aufeinanderfolge der drei Ph
 Führt man die Analyse durch jene frühen Zeiten, in die die Schlagephantasie verlegt und aus denen sie erinnert wird, so zeigt sie das Kind in die Erregungen seines Elternkomplexes verstrickt.
 
 <!-- id: freud-12-06-0030 -->
-
-<a id="freud-12-06-0030"></a>
 
 <!-- gw-pages: 206 -->
 <!-- gw-status: read -->
@@ -344,8 +284,6 @@ Das kleine Mädchen ist zärtlich an den Vater fixiert, der wahrscheinlich alles
 
 <!-- id: freud-12-06-0031 -->
 
-<a id="freud-12-06-0031"></a>
-
 <!-- gw-pages: 206,207 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Das kleine Mädchen ist zärtlich an den Vater fixiert, der wahrscheinlich alles
 Dies ist also Inhalt und Bedeutung der Schlagephantasie in ihrer ersten Phase. Die Phantasie befriedigt offenbar die Eifersucht des Kindes und hängt von seinem Liebesleben ab, aber sie wird auch von dessen egoistischen Interessen kräftig gestützt. Es bleibt also zweifelhaft, ob man sie als eine rein „sexuelle“ bezeichnen darf; auch eine „sadistische“ getraut man sich nicht, sie zu nennen. Man weiß ja. daß gegen den Ursprung hin alle die Kennzeichen zu verschwimmen pflegen, auf welche wir unsere Unterscheidungen aufzubauen gewohnt sind. Also vielleicht ähnlich wie die Verheißung der drei Schicksalsschwestern an Banquo lautete: nicht sicher sexuell, nicht selbst sadistisch, aber doch der Stoff, aus dem später beides werden soll. Keinesfalls aber liegt ein Grund zur Vermutung vor, daß schon diese erste Phase der Phantasie einer Erregung dient, welche sich unter Inanspruchnahme der Genitalien Abfuhr in einem onanistischen Akt zu verschaffen lernt.
 
 <!-- id: freud-12-06-0032 -->
-
-<a id="freud-12-06-0032"></a>
 
 <!-- gw-pages: 207 -->
 <!-- gw-status: read -->
@@ -366,8 +302,6 @@ In dieser vorzeitigen Objektwahl der inzestuösen Liebe erreicht das Sexualleben
 
 <!-- id: freud-12-06-0033 -->
 
-<a id="freud-12-06-0033"></a>
-
 <!-- gw-pages: 207,208 -->
 <!-- gw-status: read -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ In dieser vorzeitigen Objektwahl der inzestuösen Liebe erreicht das Sexualleben
 Allein es kommt die Zeit, zu der diese frühe Blüte vom Frost geschädigt wird; keine dieser inzestuösen Verliebtheiten kann dem Verhängnis der Verdrängung entgehen. Sie verfallen ihr entweder bei nachweisbaren äußeren Anlässen, die eine Enttäuschung hervorrufen, bei unerwarteten Kränkungen, bei der unerwünschten Geburt eines neuen Geschwisterchens, die als Treulosigkeit empfunden wird usw., oder ohne solche Veranlassungen, von innen heraus, vielleicht nur infolge des Ausbleibens der zu lange ersehnten Erfüllung. Es ist unverkennbar, daß die Veranlassungen nicht die wirkenden Ursachen sind, sondern daß es diesen Liebesbeziehungen bestimmt ist, irgend einmal unterzugehen, wir können nicht sagen, woran. Am wahrscheinlichsten ist es, daß sie vergehen, weil ihre Zeit um ist, weil die Kinder in eine neue Entwicklungsphase eintreten, in welcher sie genötigt sind, die Verdrängung der inzestuösen Objektwahl aus der Menschheitsgeschichte zu wiederholen, wie sie vorher gedrängt waren, solche Objektwahl vorzunehmen. (Siehe das Schicksal in der Ödipusmythe.) Was als psychisches Ergebnis der inzestuösen Liebesregungen unbewußt vorhanden ist, wird vom Bewußtsein der neuen Phase nicht mehr übernommen, was davon bereits bewußt geworden war, wieder herausgedrängt. Gleichzeitig mit diesem Verdrängungsvorgang erscheint ein Schuldbewußtsein, auch dieses unbekannter Herkunft, aber ganz unzweifelhaft an jene Inzestwünsche geknüpft und durch deren Fortdauer im Unbewußten gerechtfertigt.[¹](#freud-12-06-0065)
 
 <!-- id: freud-12-06-0065 -->
-
-<a id="freud-12-06-0065"></a>
 
 <!-- gw-pages: 208 -->
 <!-- gw-status: read -->
@@ -391,8 +323,6 @@ Allein es kommt die Zeit, zu der diese frühe Blüte vom Frost geschädigt wird;
 
 <!-- id: freud-12-06-0034 -->
 
-<a id="freud-12-06-0034"></a>
-
 <!-- gw-pages: 208,209 -->
 <!-- gw-status: read -->
 <!-- gw-order: 35 -->
@@ -401,8 +331,6 @@ Allein es kommt die Zeit, zu der diese frühe Blüte vom Frost geschädigt wird;
 Die Phantasie der inzestuösen Liebeszeit hatte gesagt: Er (der Vater) liebt nur mich, nicht das andere Kind, denn dieses schlägt er ja. Das Schuldbewußtsein weiß keine härtere Strafe zu finden als die Umkehrung dieses Triumphes: „Nein, er liebt dich nicht, denn er schlägt dich.“ So würde die Phantasie der zweiten Phase, selbst vom Vater geschlagen zu werden, zum direkten Ausdruck des Schuldbewußtseins, dem nun die Liebe zum Vater unterliegt. Sie ist also masochistisch geworden; meines Wissens ist es immer so, jedesmal ist das Schuldbewußtsein das Moment, welches den Sadismus zum Masochismus umwandelt. Dies ist aber gewiß nicht der ganze Inhalt des Masochismus. Das Schuldbewußtsein kann nicht allein das Feld behauptet haben; der Liebesregung muß auch ihr Anteil werden. Erinnern wir uns daran, daß es sich um Kinder handelt, bei denen die sadistische Komponente aus konstitutionellen Gründen vorzeitig und isoliert hervortreten konnte. Wir brauchen diesen Gesichtspunkt nicht aufzugeben. Bei eben diesen Kindern ist ein Rückgreifen auf die prägenitale, sadistisch-anale Organisation des Sexuallebens besonders erleichtert. Wenn die kaum erreichte genitale Organisation von der Verdrängung betroffen wird, so tritt nicht nur die eine Folge auf, daß jegliche psychische Vertretung der inzestuösen Liebe unbewußt wird oder bleibt, sondern es kommt noch als andere Folge hinzu, daß die Genitalorganisation selbst eine regressive Erniedrigung erfährt. Das: Der Vater liebt mich, war im genitalen Sinne gemeint; durch die Regression verwandelt es sich in: Der Vater schlägt mich (ich werde vom Vater geschlagen). Dies Geschlagenwerden ist nun ein Zusammentreffen von Schuldbewußtsein und Erotik; es ist nicht nur die Strafe für die verpönte genitale Beziehung, sondern auch der regressive Ersatz für sie, und aus dieser letzteren Quelle bezieht es die libidinöse Erregung, die ihm von nun anhaften und in onanistischen Akten Abfuhr finden wird. Dies ist aber erst das Wesen des Masochismus.
 
 <!-- id: freud-12-06-0035 -->
-
-<a id="freud-12-06-0035"></a>
 
 <!-- gw-pages: 209,210 -->
 <!-- gw-status: read -->
@@ -413,8 +341,6 @@ Die Phantasie der zweiten Phase, selbst vom Vater geschlagen zu werden, bleibt i
 
 <!-- id: freud-12-06-0036 -->
 
-<a id="freud-12-06-0036"></a>
-
 <!-- gw-pages: 210 -->
 <!-- gw-status: read -->
 <!-- gw-order: 37 -->
@@ -423,8 +349,6 @@ Die Phantasie der zweiten Phase, selbst vom Vater geschlagen zu werden, bleibt i
 In zweien meiner vier weiblichen Fälle hatte sich über der masochistischen Schlagephantasie ein kunstvoller, für das Leben der Betreffenden sehr bedeutsamer Überbau von Tagträumen entwickelt, dem die Funktion zufiel, das Gefühl der befriedigten Erregung auch bei Verzicht auf den onanistischen Akt möglich zu machen. In einem dieser Fälle durfte der Inhalt, vom Vater geschlagen zu werden, sich wieder ins Bewußtsein wagen, wenn das eigene Ich durch leichte Verkleidung unkenntlich gemacht war. Der Held dieser Geschichten wurde regelmäßig vom Vater geschlagen, später nur gestraft, gedemütigt usw.
 
 <!-- id: freud-12-06-0037 -->
-
-<a id="freud-12-06-0037"></a>
 
 <!-- gw-pages: 210 -->
 <!-- gw-status: read -->
@@ -435,8 +359,6 @@ Ich wiederhole aber, in der Regel bleibt die Phantasie unbewußt und muß erst i
 
 <!-- id: freud-12-06-0038 -->
 
-<a id="freud-12-06-0038"></a>
-
 <!-- gw-pages: 210,211 -->
 <!-- gw-status: read -->
 <!-- gw-order: 39 -->
@@ -445,8 +367,6 @@ Ich wiederhole aber, in der Regel bleibt die Phantasie unbewußt und muß erst i
 Als solchen Ersatz fassen wir dann die bekannte Schlagephantasie der dritten Phase auf, die endgültige Gestaltung derselben, in der das phantasierende Kind höchstens noch als Zuschauer vorkommt, der Vater in der Person eines Lehrers oder sonstigen Vorgesetzten erhalten ist. Die Phantasie, die nun jener der ersten Phase ähnlich ist, scheint sich wieder ins Sadistische gewendet zu haben. Es macht den Eindruck, als wäre in dem Satze: Der Vater schlägt das andere Kind, er liebt nur mich, der Akzent auf den ersten Teil zurückgewichen, nachdem der zweite der Verdrängung erlegen ist. Allein nur die Form dieser Phantasie ist sadistisch, die Befriedigung, die aus ihr gewonnen wird, ist eine masochistische, ihre Bedeutung liegt darin, daß sie die libidinöse Besetzung des verdrängten Anteils übernommen hat und mit dieser auch das am Inhalt haftende Schuldbewußtsein. Alle die vielen unbestimmten Kinder, die vom Lehrer geschlagen werden, sind doch nur Ersetzungen der eigenen Person.
 
 <!-- id: freud-12-06-0039 -->
-
-<a id="freud-12-06-0039"></a>
 
 <!-- gw-pages: 211 -->
 <!-- gw-status: read -->
@@ -457,8 +377,6 @@ Hier zeigt sich auch zum erstenmal etwas wie eine Konstanz des Geschlechtes bei 
 
 <!-- id: freud-12-06-0040 -->
 
-<a id="freud-12-06-0040"></a>
-
 <!-- gw-pages: 212 -->
 <!-- gw-status: read -->
 <!-- gw-order: 41 -->
@@ -467,8 +385,6 @@ Hier zeigt sich auch zum erstenmal etwas wie eine Konstanz des Geschlechtes bei 
 ## V
 
 <!-- id: freud-12-06-0041 -->
-
-<a id="freud-12-06-0041"></a>
 
 <!-- gw-pages: 212 -->
 <!-- gw-status: read -->
@@ -479,8 +395,6 @@ Ich hoffe, ich habe meine analytischen Erfahrungen detailliert genug vorgetragen
 
 <!-- id: freud-12-06-0042 -->
 
-<a id="freud-12-06-0042"></a>
-
 <!-- gw-pages: 212 -->
 <!-- gw-status: read -->
 <!-- gw-order: 43 -->
@@ -489,8 +403,6 @@ Ich hoffe, ich habe meine analytischen Erfahrungen detailliert genug vorgetragen
 Das augenfälligste Ergebnis einer solchen Diskussion betrifft die Entstehung der Perversionen. An der Auffassung, die bei ihnen die konstitutionelle Verstärkung oder Voreiligkeit einer Sexualkomponente in den Vordergrund rückt, wird zwar nicht gerüttelt, aber damit ist nicht alles gesagt. Die Perversion steht nicht mehr isoliert im Sexualleben des Kindes, sondern sie wird in den Zusammenhang der uns bekannten typischen — um nicht zu sagen: normalen — Entwicklungsvorgänge aufgenommen. Sie wird in Beziehung zur inzestuösen Objektliebe des Kindes, zum Ödipuskomplex desselben, gebracht, tritt auf dem Boden dieses Komplexes zuerst hervor, und nachdem er zusammengebrochen ist, bleibt sie, oft allein, von ihm übrig, als Erbe seiner libidinösen Ladung und belastet mit dem an ihm haftenden Schuldbewußtsein. Die abnorme Sexualkonstitution hat schließlich ihre Stärke darin gezeigt, daß sie den Ödipuskomplex in eine besondere Richtung gedrängt und ihn zu einer ungewöhnlichen Resterscheinung gezwungen hat.
 
 <!-- id: freud-12-06-0043 -->
-
-<a id="freud-12-06-0043"></a>
 
 <!-- gw-pages: 212,213 -->
 <!-- gw-status: read -->
@@ -501,8 +413,6 @@ Die kindliche Perversion kann, wie bekannt, das Fundament für die Ausbildung ei
 
 <!-- id: freud-12-06-0044 -->
 
-<a id="freud-12-06-0044"></a>
-
 <!-- gw-pages: 213 -->
 <!-- gw-status: read -->
 <!-- gw-order: 45 -->
@@ -511,8 +421,6 @@ Die kindliche Perversion kann, wie bekannt, das Fundament für die Ausbildung ei
 Es wäre natürlich wichtig zu wissen, ob man die Entstehung der infantilen Perversionen aus dem Ödipuskomplex ganz allgemein behaupten darf. Das kann ja ohne weitere Untersuchungen nicht entschieden werden, aber unmöglich erschiene es nicht. Wenn wir der Anamnesen gedenken, die von den Perversionen Erwachsener gewonnen wurden, so merken wir doch, daß der maßgebende Eindruck, das „erste Erlebnis“, all dieser Perversen, Fetischisten und dergleichen fast niemals in Zeiten früher als das sechste Jahr verlegt wird. Um diese Zeit ist die Herrschaft des Ödipuskomplexes aber bereits abgelaufen; das erinnerte, in so rätselhafter Weise wirksame Erlebnis könnte sehr wohl die Erbschaft desselben vertreten haben. Die Beziehungen zwischen ihm und dem nun verdrängten Komplex müssen dunkle bleiben, solange nicht die Analyse in die Zeit hinter dem ersten „pathogenen“ Eindruck Licht getragen hat. Man erwäge nun, wie wenig Wert zum Beispiel die Behauptung einer angeborenen Homosexualität hat, die sich auf die Mitteilung stützt, die betreffende Person habe schon vom achten oder vom sechsten Jahre an nur Zuneigung zum gleichen Geschlecht verspürt.
 
 <!-- id: freud-12-06-0045 -->
-
-<a id="freud-12-06-0045"></a>
 
 <!-- gw-pages: 213,214 -->
 <!-- gw-status: read -->
@@ -523,8 +431,6 @@ Wenn aber die Ableitung der Perversionen aus dem Ödipuskomplex allgemein durchf
 
 <!-- id: freud-12-06-0046 -->
 
-<a id="freud-12-06-0046"></a>
-
 <!-- gw-pages: 214,215 -->
 <!-- gw-status: read -->
 <!-- gw-order: 47 -->
@@ -533,8 +439,6 @@ Wenn aber die Ableitung der Perversionen aus dem Ödipuskomplex allgemein durchf
 Zur Genese des Masochismus liefert die Diskussion unserer Schlagephantasien nur spärliche Beiträge. Es scheint sich zunächst zu bestätigen, daß der Masochismus keine primäre Triebäußerung ist, sondern aus einer Rückwendung des Sadismus gegen die eigene Person, also durch Regression vom Objekt aufs Ich entsteht. (Vgl. „Triebe und Triebschicksale“ in Sammlung kleiner Schriften, IV. Folge, 1918 &#91;enthalten im X. Band der Ges. Werke&#93;.) Triebe mit passivem Ziele sind, zumal beim Weibe, von Anfang zuzugeben, aber die Passivität ist noch nicht das Ganze des Masochismus; es gehört noch der Unlustcharakter dazu, der bei einer Trieberfüllung so befremdlich ist. Die Umwandlung des Sadismus in Masochismus scheint durch den Einfluß des am Verdrängungsakt beteiligten Schuldbewußtseins zu geschehen. Die Verdrängung äußert sich also hier in dreierlei Wirkungen; sie macht die Erfolge der Genitalorganisation unbewußt, nötigt diese selbst zur Regression auf die frühere sadistisch-anale Stufe und verwandelt deren Sadismus in den passiven, in gewissem Sinne wiederum narzißtischen Masochismus. Der mittlere dieser drei Erfolge wird durch die in diesen Fällen anzunehmende Schwäche der Genitalorganisation ermöglicht; der dritte wird notwendig, weil das Schuldbewußtsein am Sadismus ähnlichen Anstoß nimmt wie an der genital gefaßten inzestuösen Objektwahl. Woher das Schuldbewußtsein selbst stammt, sagen wiederum die Analysen nicht. Es scheint von der neuen Phase, in die das Kind eintritt, mitgebracht zu werden, und wenn es von da an verbleibt, einer ähnlichen Narbenbildung, wie es das Minderwertigkeitsgefühl ist, zu entsprechen. Nach unserer bisher noch unsicheren Orientierung in der Struktur des Ichs, würden wir es jener Instanz zuteilen, die sich als kritisches Gewissen dem übrigen Ich entgegenstellt, im Traum das Silberersche funktionale Phänomen erzeugt und sich im Beachtungswahn vom Ich ablöst.
 
 <!-- id: freud-12-06-0047 -->
-
-<a id="freud-12-06-0047"></a>
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: read -->
@@ -545,8 +449,6 @@ Im Vorbeigehen wollen wir auch zur Kenntnis nehmen, daß die Analyse der hier be
 
 <!-- id: freud-12-06-0048 -->
 
-<a id="freud-12-06-0048"></a>
-
 <!-- gw-pages: 215,216 -->
 <!-- gw-status: read -->
 <!-- gw-order: 49 -->
@@ -555,8 +457,6 @@ Im Vorbeigehen wollen wir auch zur Kenntnis nehmen, daß die Analyse der hier be
 Ich habe bereits ausgeführt, welche Bedeutung die dritte, scheinbar sadistische Phase der Schlagephantasie als Träger der zur Onanie drängenden Erregung gewinnen, und zu welcher teils gleichsinnig fortsetzenden, teils kompensatorisch aufhebenden Phantasietätigkeit sie anzuregen pflegt. Doch ist die zweite, unbewußte und masochistische Phase, die Phantasie, selbst vom Vater geschlagen zu werden, die ungleich wichtigere. Nicht nur, daß sie ja durch Vermittlung der sie ersetzenden fortwirkt; es sind auch Wirkungen auf den Charakter nachzuweisen, welche sich unmittelbar von ihrer unbewußten Fassung ableiten. Menschen, die eine solche Phantasie bei sich tragen, entwickeln eine besondere Empfindlichkeit und Reizbarkeit gegen Personen, die sie in die Vaterreihe einfügen können; sie lassen sich leicht von ihnen kränken und bringen so die Verwirklichung der phantasierten Situation, daß sie vom Vater geschlagen werden, zu ihrem Leid und Schaden zustande. Ich würde nicht verwundert sein, wenn es einmal gelänge, dieselbe Phantasie als Grundlage des paranoischen Querulantenwahns nachzuweisen.
 
 <!-- id: freud-12-06-0049 -->
-
-<a id="freud-12-06-0049"></a>
 
 <!-- gw-pages: 216 -->
 <!-- gw-status: read -->
@@ -567,8 +467,6 @@ Ich habe bereits ausgeführt, welche Bedeutung die dritte, scheinbar sadistische
 
 <!-- id: freud-12-06-0050 -->
 
-<a id="freud-12-06-0050"></a>
-
 <!-- gw-pages: 216,217 -->
 <!-- gw-status: read -->
 <!-- gw-order: 51 -->
@@ -577,8 +475,6 @@ Ich habe bereits ausgeführt, welche Bedeutung die dritte, scheinbar sadistische
 Die Beschreibung der infantilen Schlagephantasien wäre völlig unübersichtlich geraten, wenn ich sie nicht, von wenigen Beziehungen abgesehen, auf die Verhältnisse bei weiblichen Personen eingeschränkt hätte. Ich wiederhole kurz die Ergebnisse: Die Schlagephantasie der kleinen Mädchen macht drei Phasen durch, von denen die erste und letzte als bewußt erinnert werden, die mittlere unbewußt bleibt. Die beiden bewußten scheinen sadistisch, die mittlere, unbewußte, ist unzweifelhaft masochistischer Natur; ihr Inhalt ist, vom Vater geschlagen zu werden, an ihr hängt die libidinöse Ladung und das Schuldbewußtsein. Das geschlagene Kind ist in den beiden ersteren Phantasien stets ein anderes, in der mittleren Phase nur die eigene Person, in der dritten, bewußten Phase sind es weit überwiegend nur Knaben, die geschlagen werden. Die schlagende Person ist von Anfang an der Vater, später ein Stellvertreter aus der Vaterreihe. Die unbewußte Phantasie der mittleren Phase hatte ursprünglich genitale Bedeutung, ist durch Verdrängung und Regression aus dem inzestuösen Wunsch, vom Vater geliebt zu werden, hervorgegangen. In anscheinend lockerem Zusammenhange schließt sich an, daß die Mädchen zwischen der zweiten und dritten Phase ihr Geschlecht wechseln, indem sie sich zu Knaben phantasieren.
 
 <!-- id: freud-12-06-0051 -->
-
-<a id="freud-12-06-0051"></a>
 
 <!-- gw-pages: 217 -->
 <!-- gw-status: read -->
@@ -589,8 +485,6 @@ In der Kenntnis der Schlagephantasien der Knaben bin ich, vielleicht nur durch d
 
 <!-- id: freud-12-06-0052 -->
 
-<a id="freud-12-06-0052"></a>
-
 <!-- gw-pages: 217,218 -->
 <!-- gw-status: read -->
 <!-- gw-order: 53 -->
@@ -600,8 +494,6 @@ Mein männliches Material umfaßte nur wenige Fälle mit infantiler Schlagephant
 
 <!-- id: freud-12-06-0053 -->
 
-<a id="freud-12-06-0053"></a>
-
 <!-- gw-pages: 218,219 -->
 <!-- gw-status: read -->
 <!-- gw-order: 54 -->
@@ -610,8 +502,6 @@ Mein männliches Material umfaßte nur wenige Fälle mit infantiler Schlagephant
 Bei diesen masochistischen Männern macht man nun eine Entdeckung, welche uns mahnt, die Analogie mit den Verhältnissen beim Weibe vorerst nicht weiter zu verfolgen, sondern den Sachverhalt selbständig zu beurteilen. Es stellt sich nämlich heraus, daß sie in den masochistischen Phantasien wie bei den Veranstaltungen zur Realisierung derselben sich regelmäßig in die Rolle von Weibern versetzen, daß also ihr Masochismus mit einer femininen Einstellung zusammenfällt. Dies ist aus den Einzelheiten der Phantasien leicht nachzuweisen; viele Patienten wissen es aber auch und äußern es als eine subjektive Gewißheit. Daran wird nichts geändert, wenn der spielerische Aufputz der masochistischen Szene an der Fiktion eines unartigen Knaben, Pagen oder Lehrlings, der gestraft werden soll, festhält. Die züchtigenden Personen sind aber in den Phantasien wie in den Veranstaltungen jedesmal Frauen. Das ist verwirrend genug; man möchte auch wissen, ob schon der Masochismus der infantilen Schlagephantasie auf solcher femininen Einstellung beruht[²](#freud-12-06-0066)
 
 <!-- id: freud-12-06-0066 -->
-
-<a id="freud-12-06-0066"></a>
 
 <!-- gw-pages: 219 -->
 <!-- gw-status: read -->
@@ -625,8 +515,6 @@ Bei diesen masochistischen Männern macht man nun eine Entdeckung, welche uns ma
 
 <!-- id: freud-12-06-0054 -->
 
-<a id="freud-12-06-0054"></a>
-
 <!-- gw-pages: 219 -->
 <!-- gw-status: read -->
 <!-- gw-order: 56 -->
@@ -635,8 +523,6 @@ Bei diesen masochistischen Männern macht man nun eine Entdeckung, welche uns ma
 Lassen wir darum die schwer aufzuklärenden Verhältnisse des Masochismus der Erwachsenen beiseite und wenden uns zu den infantilen Schlagephantasien beim männlichen Geschlecht. Hier gestattet uns die Analyse der frühesten Kinderzeit wiederum, einen überraschenden Fund zu machen: Die bewußte oder bewußtseinsfähige Phantasie des Inhalts, von der Mutter geschlagen zu werden, ist nicht primär. Sie hat ein Vorstadium, das regelmäßig unbewußt ist und das den Inhalt hat: Ich werde vom Vater geschlagen. Dieses Vorstadium entspricht also wirklich der zweiten Phase der Phantasie beim Mädchen. Die bekannte und bewußte Phantasie: Ich werde von der Mutter geschlagen, steht an der Stelle der dritten Phase beim Mädchen, in der, wie erwähnt, unbekannte Knaben die geschlagenen Objekte sind. Ein der ersten Phase beim Mädchen vergleichbares Vorstadium sadistischer Natur konnte ich beim Knaben nicht nachweisen, aber ich will hier keine endgültige Ablehnung aussprechen, denn ich sehe die Möglichkeit komplizierterer Typen wohl ein.
 
 <!-- id: freud-12-06-0055 -->
-
-<a id="freud-12-06-0055"></a>
 
 <!-- gw-pages: 219,220 -->
 <!-- gw-status: read -->
@@ -647,8 +533,6 @@ Das Geschlagenwerden der männlichen Phantasie, wie ich sie kurz und hoffentlich
 
 <!-- id: freud-12-06-0056 -->
 
-<a id="freud-12-06-0056"></a>
-
 <!-- gw-pages: 220,221 -->
 <!-- gw-status: read -->
 <!-- gw-order: 58 -->
@@ -657,8 +541,6 @@ Das Geschlagenwerden der männlichen Phantasie, wie ich sie kurz und hoffentlich
 Es wird der Übersichtlichkeit dienen, wenn ich hier die anderen Übereinstimmungen und Verschiedenheiten zwischen den Schlagephantasien der beiden Geschlechter anfüge. Beim Mädchen geht die unbewußte masochistische Phantasie von der normalen Ödipuseinstellung aus; beim Knaben von der verkehrten, die den Vater zum Liebesobjekt nimmt. Beim Mädchen hat die Phantasie eine Vorstufe (die erste Phase), in welcher das Schlagen in seiner indifferenten Bedeutung auftritt und eine eifersüchtig gehaßte Person betrifft; beides entfällt beim Knaben, doch könnte gerade diese Differenz durch glücklichere Beobachtung beseitigt werden. Beim Übergang zur ersetzenden bewußten Phantasie hält das Mädchen die Person des Vaters und somit das Geschlecht der schlagenden Person fest; es ändert aber die geschlagene Person und ihr Geschlecht, so daß am Ende ein Mann männliche Kinder schlägt; der Knabe ändert im Gegenteil Person und Geschlecht des Schlagenden, indem er Vater durch Mutter ersetzt, und behält seine Person bei, so daß am Ende der Schlagende und die geschlagene Person verschiedenen Geschlechts sind. Beim Mädchen wird die ursprünglich masochistische (passive) Situation durch die Verdrängung in eine sadistische umgewandelt, deren sexueller Charakter sehr verwischt ist, beim Knaben bleibt sie masochistisch und bewahrt infolge der Geschlechtsdifferenz zwischen schlagender und geschlagener Person mehr Ähnlichkeit mit der ursprünglichen, genital gemeinten Phantasie. Der Knabe entzieht sich durch die Verdrängung und Umarbeitung der unbewußten Phantasie seiner Homosexualität; das Merkwürdige an seiner späteren bewußten Phantasie ist, daß sie feminine Einstellung ohne homosexuelle Objektwahl zum Inhalt hat. Das Mädchen dagegen entläuft bei dem gleichen Vorgang dem Anspruch des Liebeslebens überhaupt, phantasiert sich zum Manne, ohne selbst männlich aktiv zu werden, und wohnt dem Akt, welcher einen sexuellen ersetzt, nur mehr als Zuschauer bei.
 
 <!-- id: freud-12-06-0057 -->
-
-<a id="freud-12-06-0057"></a>
 
 <!-- gw-pages: 221 -->
 <!-- gw-status: read -->
@@ -669,8 +551,6 @@ Wir sind berechtigt anzunehmen, daß durch die Verdrängung der ursprünglichen 
 
 <!-- id: freud-12-06-0058 -->
 
-<a id="freud-12-06-0058"></a>
-
 <!-- gw-pages: 221,222 -->
 <!-- gw-status: read -->
 <!-- gw-order: 60 -->
@@ -679,8 +559,6 @@ Wir sind berechtigt anzunehmen, daß durch die Verdrängung der ursprünglichen 
 Ich weiß, daß die hier beschriebenen Unterschiede im Verhalten der Schlagephantasie bei beiden Geschlechtern nicht genügend aufgeklärt sind, unterlasse aber den Versuch, diese Komplikationen durch Verfolgung ihrer Abhängigkeit von anderen Momenten zu entwirren, weil ich selbst das Material der Beobachtung nicht für erschöpfend halte. Soweit es aber vorliegt, möchte ich es zur Prüfung zweier Theorien benützen, die, einander entgegengesetzt, beide die Beziehung der Verdrängung zum Geschlechtscharakter behandeln und dieselbe, jede in ihrem Sinne, als eine sehr innige darstellen. Ich schicke voraus, daß ich beide immer für unzutreffend und irreführend gehalten habe.
 
 <!-- id: freud-12-06-0059 -->
-
-<a id="freud-12-06-0059"></a>
 
 <!-- gw-pages: 222 -->
 <!-- gw-status: read -->
@@ -691,8 +569,6 @@ Die erste dieser Theorien ist anonym; sie wurde mir vor vielen Jahren von einem 
 
 <!-- id: freud-12-06-0060 -->
 
-<a id="freud-12-06-0060"></a>
-
 <!-- gw-pages: 222,223 -->
 <!-- gw-status: read -->
 <!-- gw-order: 62 -->
@@ -701,8 +577,6 @@ Die erste dieser Theorien ist anonym; sie wurde mir vor vielen Jahren von einem 
 Die zweite Theorie ist neuerer Herkunft; sie stimmt mit der ersten darin überein, daß sie wiederum den Kampf der beiden Geschlechter als entscheidend für die Verdrängung hinstellt. Im übrigen muß sie mit der ersteren in Gegensatz geraten; sie beruft sich auch nicht auf biologische, sondern auf soziologische Stützen. Diese von Alf. Adler ausgesprochene Theorie des „männlichen Protestes“ hat zum Inhalt, daß jedes Individuum sich sträubt, auf der minderwertigen „weiblichen Linie“ zu verbleiben und zur allein befriedigenden männlichen Linie hindrängt. Aus diesem männlichen Protest erklärt Adler ganz allgemein die Charakter- wie die Neurosenbildung. Leider sind die beiden, doch gewiß auseinander zu haltenden Vorgänge bei Adler so wenig scharf geschieden und wird die Tatsache der Verdrängung überhaupt so wenig gewürdigt, daß man sich der Gefahr eines Mißverständnisses aussetzt, wenn man die Lehre vom männlichen Protest auf die Verdrängung anzuwenden versucht. Ich meine, dieser Versuch müßte ergeben, daß der männliche Protest, das Abrückenwollen von der weiblichen Linie, in allen Fällen das Motiv der Verdrängung ist. Das Verdrängende wäre also stets eine männliche, das Verdrängte eine weibliche Triebregung. Aber auch das Symptom wäre Ergebnis einer weiblichen Regung, denn wir können den Charakter des Symptoms, daß es ein Ersatz des Verdrängten sei, der sich der Verdrängung zum Trotze durchgesetzt hat, nicht aufgeben.
 
 <!-- id: freud-12-06-0061 -->
-
-<a id="freud-12-06-0061"></a>
 
 <!-- gw-pages: 223,224 -->
 <!-- gw-status: read -->
@@ -713,8 +587,6 @@ Erproben wir nun die beiden Theorien, denen sozusagen die Sexualisierung des Ver
 
 <!-- id: freud-12-06-0062 -->
 
-<a id="freud-12-06-0062"></a>
-
 <!-- gw-pages: 224,225 -->
 <!-- gw-status: read -->
 <!-- gw-order: 64 -->
@@ -724,8 +596,6 @@ Sehr viel besser scheint sich die Theorie des männlichen Protestes gegen die Pr
 
 <!-- id: freud-12-06-0063 -->
 
-<a id="freud-12-06-0063"></a>
-
 <!-- gw-pages: 225 -->
 <!-- gw-status: read -->
 <!-- gw-order: 65 -->
@@ -734,8 +604,6 @@ Sehr viel besser scheint sich die Theorie des männlichen Protestes gegen die Pr
 Ehe wir noch aus dieser Schwierigkeit die Vermutung schöpfen, daß die ganze Betrachtungsweise des männlichen Protestes den Problemen der Neurosen und Perversionen unangemessen und in ihrer Anwendung auf sie unfruchtbar sei, werden wir unseren Blick von den passiven Schlagephantasien weg zu anderen Triebäußerungen des kindlichen Sexuallebens richten, die gleichfalls der Verdrängung unterliegen. Es kann doch niemand daran zweifeln, daß es auch Wünsche und Phantasien gibt, die von vornherein die männliche Linie einhalten und Ausdruck männlicher Triebregungen sind, z. B. sadistische Impulse oder die aus dem normalen Ödipuskomplex hervorgehenden Gelüste des Knaben gegen seine Mutter. Es ist ebensowenig zweifelhaft, daß auch diese von der Verdrängung befallen werden; wenn der männliche Protest die Verdrängung der passiven, später masochistischen Phantasien gut erklärt haben sollte, so wird er eben dadurch für den entgegengesetzten Fall der aktiven Phantasien völlig unbrauchbar. Das heißt: die Lehre vom männlichen Protest ist mit der Tatsache der Verdrängung überhaupt unvereinbar. Nur wer bereit ist, alle psychologischen Erwerbungen von sich zu werfen, die seit der ersten kathartischen Kur Breuers und durch sie gemacht worden sind, kann erwarten, daß dem Prinzip des männlichen Protestes in der Aufklärung der Neurosen und Perversionen eine Bedeutung zukommen wird.
 
 <!-- id: freud-12-06-0064 -->
-
-<a id="freud-12-06-0064"></a>
 
 <!-- gw-pages: 225,226 -->
 <!-- gw-status: read -->

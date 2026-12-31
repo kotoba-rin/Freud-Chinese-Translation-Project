@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-83-0001 -->
 
-<a id="freud-nb-83-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/83-Geleitwort-zu-R-de-Saussure-La-m%C3%A9thode-psychanalytique-1922.pdf#page=1)
 
 <!-- id: freud-nb-83-0002 -->
-
-<a id="freud-nb-83-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -39,8 +35,6 @@
 
 <!-- id: freud-nb-83-0003 -->
 
-<a id="freud-nb-83-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -51,8 +45,6 @@
 [↗](../../../sources/nb/83-Geleitwort-zu-R-de-Saussure-La-m%C3%A9thode-psychanalytique-1922.pdf#page=1) [↗](../../../sources/nb/83-Geleitwort-zu-R-de-Saussure-La-m%C3%A9thode-psychanalytique-1922.pdf#page=2)
 
 <!-- id: freud-nb-83-0004 -->
-
-<a id="freud-nb-83-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -65,8 +57,6 @@
 
 <!-- id: freud-nb-83-0005 -->
 
-<a id="freud-nb-83-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -77,8 +67,6 @@
 [↗](../../../sources/nb/83-Geleitwort-zu-R-de-Saussure-La-m%C3%A9thode-psychanalytique-1922.pdf#page=2)
 
 <!-- id: freud-nb-83-0006 -->
-
-<a id="freud-nb-83-0006"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
@@ -91,8 +79,6 @@
 
 <!-- id: freud-nb-83-0007 -->
 
-<a id="freud-nb-83-0007"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
@@ -103,8 +89,6 @@
 [↗](../../../sources/nb/83-Geleitwort-zu-R-de-Saussure-La-m%C3%A9thode-psychanalytique-1922.pdf#page=2)
 
 <!-- id: freud-nb-83-0008 -->
-
-<a id="freud-nb-83-0008"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->

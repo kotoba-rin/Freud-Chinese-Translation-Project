@@ -14,8 +14,6 @@ GW XIV, 556 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n569/mo
 
 <!-- id: freud-14-22-0001 -->
 
-<a id="freud-14-22-0001"></a>
-
 <!-- gw-pages: 556 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 556 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n569/mo
 „. . . Ich kann sagen, daß ich der jüdischen Religion so ferne stehe wie allen anderen Religionen, d. h., sie sind mir als Gegenstand wissenschaftlichen Interesses hochbedeutsam, gefühlsmäßig bin ich an ihnen nicht beteiligt. Dagegen habe ich immer ein starkes Gefühl von Zusammengehörigkeit mit meinem Volke gehabt und es auch bei meinen Kindern genährt. Wir sind alle in der jüdischen Konfession verblieben.
 
 <!-- id: freud-14-22-0002 -->
-
-<a id="freud-14-22-0002"></a>
 
 <!-- gw-pages: 556 -->
 <!-- gw-status: read -->

@@ -14,8 +14,6 @@ GW I, 517–527 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n530
 
 <!-- id: freud-01-14-0001 -->
 
-<a id="freud-01-14-0001"></a>
-
 <!-- gw-pages: 519,520 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ Wohl jederman hat an sich selbst das Phänomen von Vergesslichkeit erlebt, oder 
 
 <!-- id: freud-01-14-0002 -->
 
-<a id="freud-01-14-0002"></a>
-
 <!-- gw-pages: 520 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ Wohl jederman hat an sich selbst das Phänomen von Vergesslichkeit erlebt, oder 
 Das beste Verfahren, sich des gesuchten Namens zu bemächtigen, besteht bekanntlich darin, „nicht an ihn zu denken“, d.h. den Teil der Aufmerksamkeit, über den man willkürlich verfügt, von der Aufgabe abzulenken. Nach einer Weile „schiesst“ einem dann der gesuchte Name ein; man kann sich nicht enthalten ihn herauszuschreien, zur grossen Verwunderung des Partners, der den Zwischenfall bereits vergessen und an den Bemühungen des Redners überhaupt geringen Anteil genommen hat. „Es ist doch gleichgültig, wie der Mann heisst. Erzählen Sie nur weiter“, pflegt jener sich zu äussern. Während der ganzen Zeit bis zur Erledigung und auch nach der absichtlichen Ablenkung fühlt man sich in einem Masse präokkupiert, das durch das Interesse der ganzen Angelegenheit in der Tat nicht aufzuklären ist.[¹](#freud-01-14-0004)
 
 <!-- id: freud-01-14-0004 -->
-
-<a id="freud-01-14-0004"></a>
 
 <!-- gw-pages: 520 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ Das beste Verfahren, sich des gesuchten Namens zu bemächtigen, besteht bekanntl
 
 <!-- id: freud-01-14-0003 -->
 
-<a id="freud-01-14-0003"></a>
-
 <!-- gw-pages: 520,521 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ Das beste Verfahren, sich des gesuchten Namens zu bemächtigen, besteht bekanntl
 In einigen selbsterlebten Fällen von solchem Namenvergessen habe ich mir durch psychische Analyse Rechenschaft von dem dabei statthabenden Hergang geben können, und will den einfachsten und durchsichtigsten Fall dieser Art ausführlich berichten: Während der Sommerferien unternahm ich einmal von dem schönen Ragusa aus eine Wagenfahrt nach einer benachbarten Stadt in der Herzegowina; das Gespräch mit meinem Begleiter beschäftigte sich, wie begreiflich, mit dem Zustand der beiden Länder (Bosnien und Herzegowina) und mit dem Charakter ihrer Einwohner. Ich erzählte von verschiedenen Eigentümlichkeiten der dort lebenden Türken, wie ich sie vor Jahren von einem lieben Kollegen hatte schildern hören, der unter ihnen lange Zeit als Arzt gelebt hatte. Eine Weile später wandte sich unsere Unterhaltung auf Italien und auf Bilder, und ich hatte Anlass, meinem Gesellschafter dringend zu empfehlen, einmal nach Orvieto zu gehen, um sich dort die Fresken vom Weltuntergang und letzten Gericht anzusehen, mit denen ein grosser Maler eine Kapelle im Dom ausgeschmückt. Der Name des Malers aber entfiel mir und war nicht wieder zu haben. Ich strengte mein Gedächtnis an, liess alle Details des in Orvieto verbrachten Tages vor meiner Erinnerung vorüberziehen, überzeugte mich, dass nicht das Mindeste davon verlöscht oder undeutlich sei. Im Gegenteile, ich konnte mir die Bilder sinnlich lebhafter vorstellen, als ich es sonst vermag; und besonders scharf stand vor meinen Augen das Selbstbildnis des Malers, — das ernste Gesicht, die verschränkten Hände, — welches er in die Ecke des einen Bildes neben dem Portrait seines Vorgängers in der Arbeit, des Fra Angelico da Fiesole, hingestellt hat; aber der mir sonst so geläufige Name des Künstlers verbarg sich hartnäckig. Mein Reisegefährte konnte mir nicht aushelfen; meine fortgesetzten Bemühungen hatten keinen anderen Erfolg als den, zwei andere Künstlernamen auftauchen zu lassen, von denen ich doch wusste, dass sie nicht die richtigen sein könnten: Botticelli und in zweiter Linie Boltraffio[²](#freud-01-14-0006). Die Wiederkehr der Lautverbindung Bo in den beiden ersetzenden Namen hätte einen Unkundigen vielleicht zur Vermutung bringen können, dass dieselbe auch dem gesuchten Namen angehöre; aber ich hütete mich wohl, dieser Erwartung Raum zu geben.
 
 <!-- id: freud-01-14-0006 -->
-
-<a id="freud-01-14-0006"></a>
 
 <!-- gw-pages: 521 -->
 <!-- gw-status: read -->
@@ -75,8 +65,6 @@ In einigen selbsterlebten Fällen von solchem Namenvergessen habe ich mir durch 
 
 <!-- id: freud-01-14-0005 -->
 
-<a id="freud-01-14-0005"></a>
-
 <!-- gw-pages: 521 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -85,8 +73,6 @@ In einigen selbsterlebten Fällen von solchem Namenvergessen habe ich mir durch 
 Da ich auf der Reise keinen Zugang zu Nachschlagebüchern hatte, musste ich mir diesen Ausfall der Erinnerung und die damit verbundene, mehrmals am Tage wiederkehrende innere Qual durch mehrere Tage gefallen lassen, bis ich mit einem gebildeten Italiener zusammentraf, der mich durch die Mitteilung des Namens: Signorelli befreite. Ich konnte dann aus Eigenem den Vornamen des Mannes, Luca, hinzufügen. Die überdeutliche Erinnerung an die Gesichtszüge des Meisters auf seinem Bilde verblasste bald.
 
 <!-- id: freud-01-14-0007 -->
-
-<a id="freud-01-14-0007"></a>
 
 <!-- gw-pages: 522 -->
 <!-- gw-status: read -->
@@ -97,8 +83,6 @@ Welche Einflüsse hatten mich nun den Namen Signorelli vergessen lassen, der mir
 
 <!-- id: freud-01-14-0008 -->
 
-<a id="freud-01-14-0008"></a>
-
 <!-- gw-pages: 522 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -108,8 +92,6 @@ Ich hatte, kurz ehe ich auf das Thema der Fresken im Dom von Orvieto kam, meinem
 
 <!-- id: freud-01-14-0009 -->
 
-<a id="freud-01-14-0009"></a>
-
 <!-- gw-pages: 522,523 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -118,8 +100,6 @@ Ich hatte, kurz ehe ich auf das Thema der Fresken im Dom von Orvieto kam, meinem
 Der Einfluss, der den Namen Signorelli der Erinnerung unzugänglich gemacht oder, wie ich zu sagen gewohnt bin, „verdrängt“ hatte, konnte nur von jener unterdrückten Geschichte über die Wertschätzung von Tod und Sexualgenuss ausgehen. War dem so, so mussten sich die Zwischenvorstellungen nachweisen lassen, die zur Verknüpfung der beiden Themata gedient hatten. Die inhaltliche Verwandtschaft — hier letztes Gericht, „jüngster Tag“, dort Tod und Sexualität — scheint geringfügig; da es sich um die Verdrängung eines Namens aus dem Gedächtnisse handelte, war es von vorneherein wahrscheinlich, dass die Verknüpfung zwischen Namen und Namen vor sich gegangen war. Nun bedeutet Signor-Herr; das „Herr“ findet sich aber wieder im Namen Herzegowina. Überdies war es gewiss nicht ohne Belang, dass beide Reden der Patienten, die ich zu erinnern hatte, ein Herr als Anrede an den Arzt enthielten. Die Übersetzung von Signor in Herr war also der Weg, auf welchem die von mir unterdrückte Geschichte den von mir gesuchten Namen in die Verdrängung nachgezogen hatte. Der ganze Vorgang wurde offenbar dadurch erleichtert, dass ich die letzten Tage in Ragusa beständig italienisch gesprochen, d.h. mich gewöhnt hatte, in meinem Kopf aus dem Deutschen in’s Italienische zu übersetzen.[³](#freud-01-14-0012)
 
 <!-- id: freud-01-14-0012 -->
-
-<a id="freud-01-14-0012"></a>
 
 <!-- gw-pages: 523 -->
 <!-- gw-status: read -->
@@ -133,8 +113,6 @@ Der Einfluss, der den Namen Signorelli der Erinnerung unzugänglich gemacht oder
 
 <!-- id: freud-01-14-0010 -->
 
-<a id="freud-01-14-0010"></a>
-
 <!-- gw-pages: 523 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -143,8 +121,6 @@ Der Einfluss, der den Namen Signorelli der Erinnerung unzugänglich gemacht oder
 Als ich mich nun bemühte, den Namen des Malers wiederzufinden, ihn aus der Verdrängung zurückzurufen, musste sich der Einfluss der Bindung geltend machen, in welche jener unterdes geraten war. Ich fand zwar einen Künstlernamen, aber nicht den richtigen, sondern einen verschobenen, und die Richtschnur der Verschiebung war durch die in dem verdrängten Thema enthaltenen Namen gegeben. Botticelli enthält dieselben Endsilben wie Signorelli; es waren also die Endsilben wiedergekommen, die nicht wie das Anfangsstück Signor eine direkte Beziehung zu dem Namen Herzegowina knüpfen konnten; der mit dem Namen Herzegowina aber regelmässig verknüpfte Name Bosnien hatte seinen Einfluss darin gezeigt, dass er die Substitution auf zwei Künstlernamen lenkte, die mit dem gleichen Bo beginnen: Botticelli und dann Boltraffio. Die Findung des Namens Signorelli erwies sich also durch das dahinter liegende Thema, in dem die Namen Bosnien und Herzegowina vorkommen, gestört.
 
 <!-- id: freud-01-14-0011 -->
-
-<a id="freud-01-14-0011"></a>
 
 <!-- gw-pages: 523,524 -->
 <!-- gw-status: read -->
@@ -160,8 +136,6 @@ Signorelli · GW I, 524
 
 <!-- id: freud-01-14-0013 -->
 
-<a id="freud-01-14-0013"></a>
-
 <!-- gw-pages: 525 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -171,8 +145,6 @@ Es ist vielleicht an sich nicht ohne Interesse, den Hergang eines derartigen psy
 
 <!-- id: freud-01-14-0014 -->
 
-<a id="freud-01-14-0014"></a>
-
 <!-- gw-pages: 525,526 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -181,8 +153,6 @@ Es ist vielleicht an sich nicht ohne Interesse, den Hergang eines derartigen psy
 Unter den mannigfachen Faktoren, welche zum Zustandekommen einer Gedächtnisschwäche oder eines Erinnerungsausfalles mitwirken, ist also der Anteil der Verdrängung nicht zu übersehen, der aber nicht nur bei Neurotikern, sondern in qualitativ ähnlicher Weise auch bei normalen Menschen aufgezeigt werden kann. Man darf ganz allgemein behaupten, die Leichtigkeit — in fernerer Linie auch die Treue —, mit welcher wir einen gewissen Eindruck im Gedächtnis wachrufen, hängt nicht nur ab von der psychischen Konstitution des Einzelnen, der Stärke des Eindrucks zur Zeit, als er rezent war, dem Interesse, das sich damals ihm zuwendete, der gegenwärtigen psychischen Konstellation, dem Interesse, das jetzt der Erweckung gewidmet wird, den Verknüpfungen, in welche der Eindruck einbezogen wurde u.s.w., sondern auch von der Gunst oder Missgunst eines besonderen psychischen Faktors, der sich dagegen sträubte, etwas zu reproduzieren, was Unlust entbinden oder in weiterer Folge zur Unlustentbindung führen kann. Die Funktion des Gedächtnisses, welches wir uns gerne wie ein allen Wissbegierigen geöffnetes Archiv vorstellen, unterliegt so der Beeinträchtigung durch eine Willenstendenz, gerade so wie irgendein Stück unseres auf die Aussenwelt gerichteten Handelns. Das Halbe des Geheimnisses der hysterischen Amnesie ist damit aufgedeckt, dass wir sagen, die Hysterischen wissen nicht, was sie nicht wissen wollen, und die psychoanalytische Kur, welche solche Erinnerungslücken auszufüllen auf ihrem Wege bemüssigt wird, gelangt zur Einsicht, dass der Wiederbringung jeder solchen verlorenen Erinnerung ein gewisser, nach seiner Grösse durch Arbeit aufzuwiegender, Widerstand entgegenwirkt. Bei den im Ganzen normalen psychischen Vorgängen kann natürlich die Forderung nicht erhoben werden, dass der Einfluss dieses parteiischen Faktors der Wiederbelebung im Gedächtnis irgendwie regelmässig alle anderen in Betracht kommenden Momente überwinde.[⁴](#freud-01-14-0016)
 
 <!-- id: freud-01-14-0016 -->
-
-<a id="freud-01-14-0016"></a>
 
 <!-- gw-pages: 526 -->
 <!-- gw-status: read -->
@@ -195,8 +165,6 @@ Unter den mannigfachen Faktoren, welche zum Zustandekommen einer Gedächtnisschw
 > [4)](#freud-01-14-0014) Es wäre irrig zu glauben, dass der oben aufgedeckte Mechanismus nur für seltene Fälle gilt. Er ist vielmehr ein sehr häufiger, z.B.: während ich einmal dieselbe kleine Begebenheit einem Kollegen erzählen will, entfällt mir plötzlich der Name meines Gewährsmannes für die Geschichten aus Bosnien. Lösung: Ich hatte unmittelbar vorher Karten gespielt. Der Gewährsmann heisst Pick; Pick und Herz sind zwei der vier im Spiel vorkommenden Farbennamen, überdies durch eine kleine Anekdote verbunden, in welcher der Betreffende auf sich zeigt und dann sagt: Ich heisse ja nicht Herz, ich heisse Pick. Herz findet sich wieder im Namen Herzegowina; das Herz als krankes Organ spielt selbst eine Rolle in den von mir als verdrängt bezeichneten Gedanken.
 
 <!-- id: freud-01-14-0015 -->
-
-<a id="freud-01-14-0015"></a>
 
 <!-- gw-pages: 526,527 -->
 <!-- gw-status: read -->

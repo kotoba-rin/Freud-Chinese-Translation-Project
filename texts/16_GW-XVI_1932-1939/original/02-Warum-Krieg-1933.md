@@ -14,8 +14,6 @@ GW XVI, 11–27 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n20
 
 <!-- id: freud-16-02-0022 -->
 
-<a id="freud-16-02-0022"></a>
-
 <!-- gw-pages: 12 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XVI, 11–27 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n20
 Im Jahre 1931 hat das „Comite permanent des Lettres et des Arts de la Societe des Nations“ die Internationale Kommission für geistige Zusammenarbeit aufgefordert, „einen Briefwechsel zwischen den repräsentativen Vertretern des Geisteslebens anzuregen, ähnlich jenem Gedankenaustausch, der in dieser Form stets, vor allem in den großen Epochen der europäischen Geschichte stattgefunden hat; dafür Themen auszuwählen, die am besten geeignet sind, den gemeinsamen Interessen des Völkerbundes und des geistigen Lebens zu dienen; und diesen Briefwechsel periodisch zu veröffentlichen.“
 
 <!-- id: freud-16-02-0023 -->
-
-<a id="freud-16-02-0023"></a>
 
 <!-- gw-pages: 12 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ In Ausführung dieses Beschlusses gab das Völkerbundsinstitut für geistige Zus
 
 <!-- id: freud-16-02-0024 -->
 
-<a id="freud-16-02-0024"></a>
-
 <!-- gw-pages: 12 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ In Ausführung dieses Beschlusses gab das Völkerbundsinstitut für geistige Zus
 Albert Einstein hat in seinem vom 30. Juli 1932 datierten Brief an den Verfasser den Gegenstand des Briefaustausches in der Frage umrissen: „Gibt es einen Weg, die Menschen vom Verhängnis des Krieges zu befreien?“ Hier entstünden Probleme, die nur der Psychologe beleuchten kann. Albert Einstein entwickelt sodann seine Gedanken zur Aufgabe der Kriegsverhütung; er führt aus, daß ihm „die äußere, bzw. organisatorische Seite des Problems“ einfach erscheine: „Die Staaten schaffen eine legislative und gerichtliche Behörde zur Schlichtung aller zwischen ihnen entstehenden Konflikte“ und übernehmen die Verpflichtung, sich der Autorität dieser Behörde zu fügen. Hier begegne man der ersten Schwierigkeit: das Gericht, als menschliche Einrichtung, sei außerrechtlichen Einrichtungen umso zugänglicher, je weniger Macht es besitze. Wir seien aber derzeit weit davon entfernt, eine überstaatliche Organisation zu besitzen, die der Exekution ihres Erkenntnisses absoluten Gehorsam zu erzwingen imstande wäre. Im einzelnen ‚formuliert Einstein folgende Fragen: „Wie ist es möglich, daß die soeben genannte Minderheit“ (sc. der Herrschenden) „die Masse des Volkes ihren Gelüsten dienstbar machen kann, die durch einen Krieg nur zu leiden und zu verlieren hat?“ ... „Wie ist es möglich, daß sich die Masse durch die genannten Mittel“ (i.e. die Minderheit der jeweils Herrschenden habe vor allem die Schule, die Presse und meistens auch die religiösen Organisationen in ihrer Hand) „bis zur Raserei und Selbstaufopferung entflammen läßt?“ ... „Gibt es eine Möglichkeit, die psychische Entwicklung der Menschen so zu leiten, daß sie den Psychosen des Hasses und des Vernichtens gegenüber widerstandsfähiger werden?“
 
 <!-- id: freud-16-02-0002 -->
-
-<a id="freud-16-02-0002"></a>
 
 <!-- gw-pages: 13 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Lieber Herr Einstein!
 
 <!-- id: freud-16-02-0003 -->
 
-<a id="freud-16-02-0003"></a>
-
 <!-- gw-pages: 13 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Lieber Herr Einstein!
 Als ich hörte, daß Sie die Absicht haben, mich zum Gedankenaustausch über ein Thema aufzufordern, dem Sie Ihr Interesse schenken und das Ihnen auch des Interesses Anderer würdig erscheint, stimmte ich bereitwillig zu. Ich erwartete, Sie würden ein Problem an der Grenze des heute Wißbaren wählen, zu dem ein jeder von uns, der Physiker wie der Psycholog, sich seinen besonderen Zugang bahnen könnte, so daß sie sich von verschiedenen Seiten her auf demselben Boden träfen. Sie haben mich dann durch die Fragestellung überrascht, was man tun könne, um das Verhängnis des Krieges von den Menschen abzuwehren. Ich erschrak zunächst unter dem Eindruck meiner — fast hätte ich gesagt: unserer — Inkompetenz, denn das erschien mir als eine praktische Aufgabe, die den Staatsmännern zufällt. Ich verstand dann aber, daß Sie die Frage nicht als Naturforscher und Physiker erhoben haben, sondern als Menschenfreund, der den Anregungen des Völkerbunds gefolgt war, ähnlich wie der Polarforscher Fridtjof Nansen es auf sich genommen hatte, den Hungernden und den heimatlosen Opfern des Weltkrieges Hilfe zu bringen. Ich besann mich auch, daß mir nicht zugemutet wird, praktische Vorschläge zu machen, sondern daß ich nur angeben soll, wie sich das Problem der Kriegsverhütung einer psychologischen Betrachtung darstellt.
 
 <!-- id: freud-16-02-0004 -->
-
-<a id="freud-16-02-0004"></a>
 
 <!-- gw-pages: 13,14 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Aber auch hierüber haben Sie in Ihrem Schreiben das meiste gesagt. Sie haben mi
 
 <!-- id: freud-16-02-0005 -->
 
-<a id="freud-16-02-0005"></a>
-
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Aber auch hierüber haben Sie in Ihrem Schreiben das meiste gesagt. Sie haben mi
 Sie beginnen mit dem Verhältnis von Recht und Macht. Das ist gewiß der richtige Ausgangspunkt für unsere Untersuchung. Darf ich das Wort „Macht“ durch das grellere, härtere Wort „Gewalt“ ersetzen? Recht und Gewalt sind uns heute Gegensätze. Es ist leicht zu zeigen, daß sich das eine aus dem anderen entwickelt hat, und wenn wir auf die Uranfänge zurückgehen und nachsehen, wie das zuerst geschehen ist, so fällt uns die Lösung des Problems mühelos zu. Entschuldigen Sie mich aber, wenn ich im folgenden allgemein Bekanntes und Anerkanntes erzähle, als ob es neu wäre; der Zusammenhang nötigt mich dazu.
 
 <!-- id: freud-16-02-0006 -->
-
-<a id="freud-16-02-0006"></a>
 
 <!-- gw-pages: 14,15 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Interessenkonflikte unter den Menschen werden also prinzipiell durch die Anwendu
 
 <!-- id: freud-16-02-0007 -->
 
-<a id="freud-16-02-0007"></a>
-
 <!-- gw-pages: 15,16 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Interessenkonflikte unter den Menschen werden also prinzipiell durch die Anwendu
 Das ist also der ursprüngliche Zustand, die Herrschaft der größeren Macht, der rohen oder intellektuell gestützten Gewalt. Wir wissen, dies Regime ist im Laufe der Entwicklung abgeändert worden, es führte ein Weg von der Gewalt zum Recht, aber welcher? Nur ein einziger, meine ich. Er führte über die Tatsache, daß die größere Stärke des Einen wettgemacht werden konnte durch die Vereinigung mehrerer Schwachen. „L’union fait la force.“ Gewalt wird gebrochen durch Einigung, die Macht dieser Geeinigten stellt nun das Recht dar im Gegensatz zur Gewalt des Einzelnen. Wir sehen, das Recht ist die Macht einer Gemeinschaft. Es ist noch immer Gewalt, bereit sich gegen jeden Einzelnen zu wenden, der sich ihr widersetzt, arbeitet mit denselben Mitteln, verfolgt dieselben Zwecke; der Unterschied liegt wirklich nur darin, daß es nicht mehr die Gewalt eines Einzelnen ist, die sich durchsetzt, sondern die der Gemeinschaft. Aber damit sich dieser Übergang von der Gewalt zum neuen Recht vollziehe, muß eine psychologische Bedingung erfüllt werden. Die Einigung der Mehreren muß eine beständige, dauerhafte sein. Stellte sie sich nur zum Zweck der Bekämpfung des einen Übermächtigen her und zerfiele nach seiner Überwältigung, so wäre nichts erreicht. Der nächste, der sich für stärker hält, würde wiederum eine Gewaltherrschaft anstreben, und das Spiel würde sich endlos wiederholen. Die Gemeinschaft muß permanent erhalten werden, sich organisieren, Vorschriften schaffen, die den gefürchteten Auflehnungen vorbeugen, Organe bestimmen, die über die Einhaltung der Vorschriften — Gesetze — wachen und die Ausführung der rechtmäßigen Gewaltakte besorgen. In der Anerkennung einer solchen Interessengemeinschaft stellen sich unter den Mitgliedern einer geeinigten Menschengruppe Gefühlsbindungen her, Gemeinschaftsgefühle, in denen ihre eigentliche Stärke beruht.
 
 <!-- id: freud-16-02-0008 -->
-
-<a id="freud-16-02-0008"></a>
 
 <!-- gw-pages: 16,17 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Damit, denke ich, ist alles Wesentliche bereits gegeben: die Überwindung der Ge
 
 <!-- id: freud-16-02-0009 -->
 
-<a id="freud-16-02-0009"></a>
-
 <!-- gw-pages: 17,18 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Damit, denke ich, ist alles Wesentliche bereits gegeben: die Überwindung der Ge
 Wir sehen also, auch innerhalb eines Gemeinwesens ist die gewaltsame Erledigung von Interessenkonflikten nicht vermieden worden. Aber die Notwendigkeiten und Gemeinsamkeiten, die sich aus dem Zusammenleben auf demselben Boden ableiten, sind einer raschen Beendigung solcher Kämpfe günstig und die Wahrscheinlichkeit friedlicher Lösungen unter diesen Bedingungen nimmt stetig zu. Ein Blick in die Menschheitsgeschichte zeigt uns aber eine unaufhörliche Reihe von Konflikten zwischen einem Gemeinwesen und einem oder mehreren anderen, zwischen größeren und kleineren Einheiten, Stadtgebieten, Landschaften, Stämmen, Völkern, Reichen, die fast immer durch die Kraftprobe des Krieges entschieden werden. Solche Kriege gehen entweder in Beraubung oder in volle Unterwerfung, Eroberung des einen Teils, aus. Man kann die Eroberungskriege nicht einheitlich beurteilen. Manche, wie die der Mongolen und Türken, haben nur Unheil gebracht, andere im Gegenteil zur Umwandlung von Gewalt in Recht beigetragen, indem sie größere Einheiten herstellten, innerhalb deren nun die Möglichkeit der Gewaltanwendung aufgehört hatte und eine neue Rechtsordnung die Konflikte schlichtete. So haben die Eroberungen der Römer den Mittelmeerländern die kostbare pax romana gegeben. Die Vergrößerungslust der französischen Könige hat ein friedlich geeinigtes, blühendes Frankreich geschaffen. So paradox es klingt, man muß doch zugestehen, der Krieg wäre kein ungeeignetes Mittel zur Herstellung des ersehnten „ewigen“ Friedens, weil er imstande ist, jene großen Einheiten zu schaffen, innerhalb deren eine starke Zentralgewalt weitere Kriege unmöglich macht. Aber er taugt doch nicht dazu, denn die Erfolge der Eroberung sind in der Regel nicht dauerhaft; die neu geschaffenen Einheiten zerfallen wieder, meist infolge des mangelnden Zusammenhalts der gewaltsam geeinigten Teile. Und außerdem konnte die Eroberung bisher nur partielle Einigungen, wenn auch von größerem Umfang, schaffen, deren Konflikte die gewaltsame Entscheidung erst recht herausforderten. So ergab sich als die Folge all dieser kriegerischen Anstrengungen nur, daß die Menschheit zahlreiche, ja unaufhörliche Kleinkriege gegen seltene, aber umsomehr verheerende Großkriege eintauschte.
 
 <!-- id: freud-16-02-0010 -->
-
-<a id="freud-16-02-0010"></a>
 
 <!-- gw-pages: 18,19,20 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Auf unsere Gegenwart angewendet ergibt sich das gleiche Resultat, zu dem Sie auf
 
 <!-- id: freud-16-02-0011 -->
 
-<a id="freud-16-02-0011"></a>
-
 <!-- gw-pages: 20,21 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -157,8 +131,6 @@ Ich kann nun daran gehen, einen anderen Ihrer Sätze zu glossieren. Sie verwunde
 
 <!-- id: freud-16-02-0012 -->
 
-<a id="freud-16-02-0012"></a>
-
 <!-- gw-pages: 21,22 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -167,8 +139,6 @@ Ich kann nun daran gehen, einen anderen Ihrer Sätze zu glossieren. Sie verwunde
 Wenn Sie mit mir ein Stück weitergehen wollen, so hören Sie, daß die menschlichen Handlungen noch eine Komplikation von anderer Art erkennen lassen. Ganz selten ist die Handlung das Werk einer einzigen Triebregung, die an und für sich bereits aus Eros und Destruktion zusammengesetzt sein muß. In der Regel müssen mehrere in der gleichen Weise aufgebaute Motive zusammentreffen, um die Handlung zu ermöglichen. Einer Ihrer Fachgenossen hat das bereits gewußt, ein Prof. G. Ch. Lichtenberg, der zur Zeit unserer Klassiker in Göttingen Physik lehrte; aber vielleicht war er als Psycholog noch bedeutender denn als Physiker. Er erfand die Motivenrose, indem er sagte: „Die Bewegungsgründe[¹](#freud-16-02-0025) woraus man etwas tut, könnten so wie die 32 Winde geordnet und ihre Namen auf eine ähnliche Art formiert werden, z. B. Brot— Brot— Ruhm oder Ruhm — Ruhm — Brot“. Wenn also die Menschen zum Krieg aufgefordert werden, so mögen eine ganze Anzahl von Motiven in ihnen zustimmend antworten, edle und gemeine, solche, von denen man laut spricht, und andere, die man beschweigt. Wir haben keinen Anlaß sie alle bloßzulegen. Die Lust an der Aggression und Destruktion ist gewiß darunter; ungezählte Grausamkeiten der Geschichte und des Alltags bekräftigen ihre Existenz und ihre Stärke. Die Verquickung dieser destruktiven Strebungen mit anderen, erotischen und ideellen, erleichtert natürlich deren Befriedigung. Manchmal haben wir, wenn wir von den Greueltaten der Geschichte hören, den Eindruck, die ideellen Motive hätten den destruktiven Gelüsten nur als Vorwände gedient, andere Male, z. B. bei den Grausamkeiten der heiligen Inquisition, meinen wir, die ideellen Motive hätten sich im Bewußtsein vorgedrängt, die destruktiven ihnen eine unbewußte Verstärkung gebracht. Beides ist möglich.
 
 <!-- id: freud-16-02-0025 -->
-
-<a id="freud-16-02-0025"></a>
 
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
@@ -182,8 +152,6 @@ Wenn Sie mit mir ein Stück weitergehen wollen, so hören Sie, daß die menschli
 
 <!-- id: freud-16-02-0013 -->
 
-<a id="freud-16-02-0013"></a>
-
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -192,8 +160,6 @@ Wenn Sie mit mir ein Stück weitergehen wollen, so hören Sie, daß die menschli
 Ich habe Bedenken, Ihr Interesse zu mißbrauchen, das ja der Kriegsverhütung gilt, nicht unseren Theorien. Doch möchte ich noch einen Augenblick bei unserem Destruktionstrieb verweilen, dessen Beliebtheit keineswegs Schritt hält mit seiner Bedeutung. Mit etwas Aufwand von Spekulation sind wir nämlich zu der Auffassung gelangt, daß dieser Trieb innerhalb jedes lebenden Wesens arbeitet und dann das Bestreben hat, es zum Zerfall zu bringen, das Leben zum Zustand der unbelebten Materie zurückzuführen. Er verdiente in allem Ernst den Namen eines Todestriebes, während die erotischen Triebe die Bestrebungen zum Leben repräsentieren. Der Todestrieb wird zum Destruktionstrieb, indem er mit Hilfe besonderer Organe nach außen, gegen die Objekte, gewendet wird. Das Lebewesen bewahrt sozusagen sein eigenes Leben dadurch, daß es fremdes zerstört. Ein Anteil des Todestriebes verbleibt aber im Innern des Lebewesens tätig und wir haben versucht, eine ganze Anzahl von normalen und pathologischen Phänomenen von dieser Verinnerlichung des Destruktionstriebes abzuleiten. Wir haben sogar die Ketzerei begangen, die Entstehung unseres Gewissens durch eine solche Wendung der Aggression nach innen zu erklären. Sie merken, es ist gar nicht so unbedenklich, wenn sich dieser Vorgang in allzu großem Ausmaß vollzieht, es ist direkt ungesund, während die Wendung dieser Triebkräfte zur Destruktion in der Außenwelt das Lebewesen entlastet, wohltuend wirken muß. Das diene zur biologischen Entschuldigung all der häßlichen und gefährlichen Strebungen, gegen die wir ankämpfen. Man muß zugeben, sie sind der Natur näher als unser Widerstand dagegen, für den wir auch noch eine Erklärung finden müssen. Vielleicht haben Sie den Eindruck, unsere Theorien seien eine Art von Mythologie, nicht einmal eine erfreuliche in diesem Fall. Aber läuft nicht jede Naturwissenschaft auf eine solche Art von Mythologie hinaus? Geht es Ihnen heute in der Physik anders?
 
 <!-- id: freud-16-02-0014 -->
-
-<a id="freud-16-02-0014"></a>
 
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
@@ -204,8 +170,6 @@ Aus dem Vorstehenden entnehmen wir für unsere nächsten Zwecke soviel, daß es 
 
 <!-- id: freud-16-02-0015 -->
 
-<a id="freud-16-02-0015"></a>
-
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -214,8 +178,6 @@ Aus dem Vorstehenden entnehmen wir für unsere nächsten Zwecke soviel, daß es 
 Von unserer mythologischen Trieblehre her finden wir leicht eine Formel für die indirekten Wege zur Bekämpfung des Krieges. Wenn die Bereitwilligkeit zum Krieg ein Ausfluß des Destruktionstriebs ist, so liegt es nahe, gegen sie den Gegenspieler dieses Triebes, den Eros, anzurufen. Alles, was Gefühlsbindungen unter den Menschen herstellt, muß dem Krieg entgegenwirken. Diese Bindungen können von zweierlei Art sein. Erstens Beziehungen wie zu einem Liebesobjekt, wenn auch ohne sexuelle Ziele. Die Psychoanalyse braucht sich nicht zu schämen, wenn sie hier von Liebe spricht, denn die Religion sagt dasselbe: Liebe Deinen Nächsten wie Dich selbst. Das ist nun leicht gefordert, aber schwer zu erfüllen. Die andere Art von Gefühlsbindung ist die durch Identifizierung. Alles was bedeutsame Gemeinsamkeiten unter den Menschen herstellt, ruft solche Gemeingefühle, Identifizierungen, hervor. Auf ihnen ruht zum guten Teil der Aufbau der menschlichen Gesellschaft.
 
 <!-- id: freud-16-02-0016 -->
-
-<a id="freud-16-02-0016"></a>
 
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
@@ -226,8 +188,6 @@ Einer Klage von Ihnen über den Mißbrauch der Autorität entnehme ich einen zwe
 
 <!-- id: freud-16-02-0017 -->
 
-<a id="freud-16-02-0017"></a>
-
 <!-- gw-pages: 24,25 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -236,8 +196,6 @@ Einer Klage von Ihnen über den Mißbrauch der Autorität entnehme ich einen zwe
 Sie sehen, es kommt nicht viel dabei heraus, wenn man bei dringenden praktischen Aufgaben den weltfremden Theoretiker zu Rate zieht. Besser, man bemüht sich in jedem einzelnen Fall, der Gefahr zu begegnen mit den Mitteln, die eben zur Hand sind. Ich möchte aber noch eine Frage behandeln, die Sie in Ihrem Schreiben nicht aufwerfen und die mich besonders interessiert. Warum empören wir uns so sehr gegen den Krieg, Sie und ich und so viele andere, warum nehmen wir ihn nicht hin wie eine andere der vielen peinlichen Notlagen des Lebens? Er scheint doch naturgemäß, biologisch wohl begründet, praktisch kaum vermeidbar. Entsetzen Sie sich nicht über meine Fragestellung. Zum Zweck einer Untersuchung darf man vielleicht die Maske einer Überlegenheit vornehmen, über die man in Wirklichkeit nicht verfügt. Die Antwort wird lauten, weil jeder Mensch ein Recht auf sein eigenes Leben hat, weil der Krieg hoffnungsvolle Menschenleben vernichtet, den einzelnen Menschen in Lagen bringt, die ihn entwürdigen, ihn zwingt, andere zu morden, was er nicht will, kostbare materielle Werte, Ergebnis von Menschenarbeit, zerstört, und anderes mehr. Auch daß der Krieg in seiner gegenwärtigen Gestaltung keine Gelegenheit mehr gibt, das alte heldische Ideal zu erfüllen, und daß ein zukünftiger Krieg infolge der Vervollkommnung der Zerstörungsmittel die Ausrottung eines oder vielleicht beider Gegner bedeuten würde. Das ist alles wahr und scheint so unbestreitbar, daß man sich nur verwundert, wenn das Kriegführen noch nicht durch allgemeine menschliche Übereinkunft verworfen worden ist. Man kann zwar über einzelne dieser Punkte diskutieren. Es ist fraglich, ob die Gemeinschaft nicht auch ein Recht auf das Leben des Einzelnen haben soll; man kann nicht alle Arten von Krieg in gleichem Maß verdammen; solange es Reiche und Nationen gibt, die zur rücksichtslosen Vernichtung anderer bereit sind, müssen diese anderen zum Krieg gerüstet sein. Aber wir wollen über all das rasch hinweggehen, das ist nicht die Diskussion, zu der Sie mich aufgefordert haben. Ich ziele auf etwas anderes hin; ich glaube, der Hauptgrund, weshalb wir uns gegen den Krieg empören, ist, daß wir nicht anders können. Wir sind Pazifisten, weil wir es aus organischen Gründen sein müssen. Wir haben es dann leicht, unsere Einstellung durch Argumente zu rechtfertigen.
 
 <!-- id: freud-16-02-0018 -->
-
-<a id="freud-16-02-0018"></a>
 
 <!-- gw-pages: 25,26 -->
 <!-- gw-status: collated -->
@@ -248,8 +206,6 @@ Das ist wohl ohne Erklärung nicht zu verstehen. Ich meine das Folgende: Seit un
 
 <!-- id: freud-16-02-0019 -->
 
-<a id="freud-16-02-0019"></a>
-
 <!-- gw-pages: 26,27 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -258,8 +214,6 @@ Das ist wohl ohne Erklärung nicht zu verstehen. Ich meine das Folgende: Seit un
 Wie lange müssen wir nun warten, bis auch die Anderen Pazifisten werden? Es ist nicht zu sagen, aber vielleicht ist es keine utopische Hoffnung, daß der Einfluß dieser beiden Momente, der kulturellen Einstellung und der berechtigten Angst vor den Wirkungen eines Zukunftskrieges, dem Kriegführen in absehbarer Zeit ein Ende setzen wird. Auf welchen Wegen oder Umwegen, können wir nicht erraten. Unterdes dürfen wir uns sagen: Alles, was die Kulturentwicklung fördert, arbeitet auch gegen den Krieg.
 
 <!-- id: freud-16-02-0020 -->
-
-<a id="freud-16-02-0020"></a>
 
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
@@ -270,8 +224,6 @@ Ich grüße Sie herzlich und bitte Sie um Verzeihung, wenn meine Ausführungen S
 
 <!-- id: freud-16-02-0026 -->
 
-<a id="freud-16-02-0026"></a>
-
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -280,8 +232,6 @@ Ich grüße Sie herzlich und bitte Sie um Verzeihung, wenn meine Ausführungen S
 Ihr
 
 <!-- id: freud-16-02-0027 -->
-
-<a id="freud-16-02-0027"></a>
 
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->

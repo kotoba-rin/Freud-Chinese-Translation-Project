@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-92-0001 -->
 
-<a id="freud-nb-92-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/92-E-T-A-Hoffmann-%C3%BCber-die-Bewu%C3%9Ftseinsfunktion-1919.pdf#page=1)
 
 <!-- id: freud-nb-92-0002 -->
-
-<a id="freud-nb-92-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->

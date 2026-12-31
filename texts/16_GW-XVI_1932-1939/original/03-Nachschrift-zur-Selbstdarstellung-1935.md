@@ -17,8 +17,6 @@ GW XVI, 29–34 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n38
 
 <!-- id: freud-16-03-0002 -->
 
-<a id="freud-16-03-0002"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -31,8 +29,6 @@ GW XVI, 29–34 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n38
 
 <!-- id: freud-16-03-0001 -->
 
-<a id="freud-16-03-0001"></a>
-
 <!-- gw-pages: 31,32,33 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -41,8 +37,6 @@ GW XVI, 29–34 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n38
 Der Herausgeber dieser Sammlung von „Selbstdarstellungen“ hatte es meines Wissens nicht in Aussicht genommen, daß eine derselben nach Ablauf eines gewissen Zeitraums eine Fortsetzung finden sollte. Es ist möglich, daß es hier zum ersten Mal geschieht. Anlaß zu diesem Unternehmen wurde der Wunsch des amerikanischen Verlegers, die kleine Schrift seinem Publikum in einer neuen Ausgabe vorzulegen. Sie war zuerst im Jahre 1927 in Amerika (bei Brentano) erschienen unter dem Titel „An Autobiographical Study“, aber ungeschickter Weise mit einem anderen Essay verkoppelt und durch dessen Titel „The Problem of Lay-Analyses“ verdeckt. Zwei Themen ziehen sich durch diese Arbeit, das meiner Lebensschicksale und das der Geschichte der Psychoanalyse. Sie treten in die innigste Verbindung zueinander. Die „Selbstdarstellung“ zeigt, wie die Psychoanalyse mein Lebensinhalt wird, und folgt dann der berechtigten Annahme, daß nichts; was mir persönlich begegnet ist, neben meinen Beziehungen zur Wissenschaft Interesse verdient. Kurz vor der Abfassung der „Selbstdarstellung“ hatte es den Anschein gehabt, als würde mein Leben durch die Rezidive einer bösartigen Erkrankung zu einem baldigen Abschluß kommen; allein die Kunst des Chirurgen hatte mir 1923 Rettung gebracht und ich blieb lebens- und leistungsfähig, wenn auch nie mehr beschwerdefrei. In den mehr als zehn Jahren seither habe ich nicht aufgehört, analytisch zu arbeiten und zu publizieren, wie meine mit dem XII. Band abgeschlossenen „Gesammelten Schriften“ (beim Internat. Psychoanalyt. Verlag in Wien) erweisen. Aber ich finde selbst einen bedeutsamen Unterschied gegen früher. Fäden, die sich in meiner Entwicklung miteinander verschlungen hatten, begannen sich voneinander zu lösen, später erworbene Interessen sind zurückgetreten und ältere, ursprünglichere, haben sich wieder durchgesetzt. Zwar habe ich in diesem letzten Dezennium noch manch wichtiges Stück analytischer Arbeit unternommen, wie die Revision des Angstproblems in der Schrift „Hemmung, Symptom und Angst“ 1926, oder es gelang mir 1927 die glatte Aufklärung des sexuellen „Fetischismus“; aber es ist doch richtig zu sagen, daß ich seit der Aufstellung der zwei Triebarten (Eros und Todestrieb) und der Zerlegung der psychischen Persönlichkeit in Ich, Über-Ich und Es (1923) keine entscheidenden Beiträge mehr zur Psychoanalyse geliefert, und was ich später geschrieben habe, hätte schadlos wegbleiben können oder wäre bald von anderer Seite beigebracht worden. Dies hing mit einer Wandlung bei mir zusammen, mit einem Stück regressiver Entwicklung, wenn man es so nennen will. Nach dem lebenslangen Umweg über die Naturwissenschaften, Medizin und Psychotherapie war mein Interesse zu jenen kulturellen Problemen zurückgekehrt, die dereinst den kaum zum Denken erwachten Jüngling gefesselt hatten. Bereits mitten auf der Höhe der psychoanalytischen Arbeit, im Jahre 1912, hatte ich in „Totem und Tabu“ den Versuch gemacht, die neu gewonnenen analytischen Einsichten zur Erforschung der Ursprünge von Religion und Sittlichkeit auszunützen. Zwei spätere Essays „Die Zukunft einer Illusion“ 1927 und „Das Unbehagen in der Kultur“ 1930 setzten dann diese Arbeitsrichtung fort. Immer klarer erkannte ich, daß die Geschehnisse der Menschheitsgeschichte, die Wechselwirkungen zwischen Menschennatur, Kulturentwicklung und jenen Niederschlägen urzeitlicher Erlebnisse, als deren Vertretung sich die Religion vordrängt, nur die Spiegelung der dynamischen Konflikte zwischen Ich, Es und Über-Ich sind, welche die Psychoanalyse beim Einzelmenschen studiert, die gleichen Vorgänge, auf einer weiteren Bühne wiederholt. In der „Zukunft einer Illusion“ hatte ich die Religion hauptsächlich negativ gewürdigt; ich fand später die Formel, die ihr bessere Gerechtigkeit erweist: ihre Macht beruhe allerdings auf ihrem Wahrheitsgehalt, aber diese Wahrheit sei keine materielle, sondern eine historische.
 
 <!-- id: freud-16-03-0003 -->
-
-<a id="freud-16-03-0003"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
@@ -53,8 +47,6 @@ Diese von der Psychoanalyse ausgehenden, aber weit über sie hinausgreifenden St
 
 <!-- id: freud-16-03-0004 -->
 
-<a id="freud-16-03-0004"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -63,8 +55,6 @@ Diese von der Psychoanalyse ausgehenden, aber weit über sie hinausgreifenden St
 Hier darf ich mir gestatten, meine autobiographischen Mitteilungen abzuschließen. Was sonst meine persönlichen Verhältnisse, meine Kämpfe, Enttäuschungen und Erfolge betrifft, so hat die Öffentlichkeit kein Recht, mehr davon zu erfahren. Ich bin ohnedies in einigen meiner Schriften — Traumdeutung, Alltagsleben — offenherziger und aufrichtiger gewesen, als Personen zu sein pflegen, die ihr Leben für die Mit- oder Nachwelt beschreiben. Man hat mir wenig Dank dafür gewußt; ich kann nach meinen Erfahrungen niemand raten, es mir gleichzutun.
 
 <!-- id: freud-16-03-0005 -->
-
-<a id="freud-16-03-0005"></a>
 
 <!-- gw-pages: 33,34 -->
 <!-- gw-status: read -->

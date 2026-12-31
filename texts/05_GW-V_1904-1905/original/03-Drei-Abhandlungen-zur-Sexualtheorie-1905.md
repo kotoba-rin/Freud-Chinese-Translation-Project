@@ -14,8 +14,6 @@ GW V, 27–145 · [Imago](https://archive.org/details/freud-1942-gw-5/page/n36/m
 
 <!-- id: freud-05-03-0005 -->
 
-<a id="freud-05-03-0005"></a>
-
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW V, 27–145 · [Imago](https://archive.org/details/freud-1942-gw-5/page/n36/m
 ## VORWORT ZUR DRITTEN AUFLAGE
 
 <!-- id: freud-05-03-0006 -->
-
-<a id="freud-05-03-0006"></a>
 
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Nachdem ich durch ein Jahrzehnt Aufnahme und Wirkung dieses Buches beobachtet, m
 
 <!-- id: freud-05-03-0007 -->
 
-<a id="freud-05-03-0007"></a>
-
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Nachdem ich durch ein Jahrzehnt Aufnahme und Wirkung dieses Buches beobachtet, m
 Die Abhängigkeit dieser Schrift von den psychoanalytischen Erfahrungen, die zu ihrer Abfassung angeregt haben, zeigt sich aber nicht nur in der Auswahl, sondern auch in der Anordnung des Stoffes. Überall wird ein gewisser Instanzenzug eingehalten, werden die akzidentellen Momente vorangestellt, die dispositionellen im Hintergrunde gelassen und wird die ontogenetische Entwicklung vor der phylogenetischen berücksichtigt. Das Akzidentelle spielt nämlich die Hauptrolle in der Analyse, es wird durch sie fast restlos bewältigt; das Dispositionelle kommt erst hinter ihm zum Vorschein als etwas, was durch das Erleben geweckt wird, dessen Würdigung aber weit über das Arbeitsgebiet der Psychoanalyse hinausführt.
 
 <!-- id: freud-05-03-0008 -->
-
-<a id="freud-05-03-0008"></a>
 
 <!-- gw-pages: 29,30 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Ein ähnliches Verhältnis beherrscht die Relation zwischen Onto- und Phylogenes
 
 <!-- id: freud-05-03-0009 -->
 
-<a id="freud-05-03-0009"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Ein ähnliches Verhältnis beherrscht die Relation zwischen Onto- und Phylogenes
 Neben der durchgängigen Abhängigkeit von der psychoanalytischen Forschung muß ich die vorsätzliche Unabhängigkeit von der biologischen Forschung als Charakter dieser meiner Arbeit hervorheben. Ich habe es sorgfältig vermieden, wissenschaftliche Erwartungen aus der allgemeinen Sexualbiologie oder aus der spezieller Tierarten in das Studium einzutragen, welches uns an der Sexualfunktion des Menschen durch die Technik der Psychoanalyse ermöglicht wird. Mein Ziel war allerdings zu erkunden, wieviel zur Biologie des menschlichen Sexuallebens mit den Mitteln der psychologischen Erforschung zu erraten ist; ich durfte auf Anschlüsse und Übereinstimmungen hinweisen, die sich bei dieser Untersuchung ergaben, aber ich brauchte mich nicht beirren zu lassen, wenn die psychoanalytische Methode in manchen wichtigen Punkten zu Ansichten und Ergebnissen führte, die von den bloß biologisch gestützten erheblich abwichen.
 
 <!-- id: freud-05-03-0010 -->
-
-<a id="freud-05-03-0010"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Ich habe in dieser dritten Auflage reichliche Einschaltungen vorgenommen, aber d
 
 <!-- id: freud-05-03-0011 -->
 
-<a id="freud-05-03-0011"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Ich habe in dieser dritten Auflage reichliche Einschaltungen vorgenommen, aber d
 Wien, im Oktober 1914.
 
 <!-- id: freud-05-03-0012 -->
-
-<a id="freud-05-03-0012"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Wien, im Oktober 1914.
 
 <!-- id: freud-05-03-0013 -->
 
-<a id="freud-05-03-0013"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Wien, im Oktober 1914.
 Nachdem die Fluten der Kriegszeit sich verzogen haben, darf man mit Befriedigung feststellen, daß das Interesse für die psychoanalytische Forschung in der großen Welt ungeschädigt geblieben ist. Doch haben nicht alle Teile der Lehre das gleiche Schicksal erfahren. Die rein psychologischen Aufstellungen und Ermittlungen der Psychoanalyse über das Unbewußte, die Verdrängung, den Konflikt, der zur Krankheit führt, den Krankheitsgewinn, die Mechanismen der Symptombildung u. a. erfreuen sich wachsender Anerkennung und finden selbst bei prinzipiellen Gegnern Beachtung. Das an die Biologie angrenzende Stück der Lehre, dessen Grundlage in dieser kleinen Schrift gegeben wird, ruft noch immer unverminderten Widerspruch hervor und hat selbst Personen, die sich eine Zeitlang intensiv mit der Psychoanalyse beschäftigt hatten, zum Abfall von ihr und zu neuen Auffassungen bewogen, durch welche die Rolle des sexuellen Moments für das normale und krankhafte Seelenleben wieder eingeschränkt werden sollte.
 
 <!-- id: freud-05-03-0014 -->
-
-<a id="freud-05-03-0014"></a>
 
 <!-- gw-pages: 31,32 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Ich kann mich trotzdem nicht zur Annahme entschließen, daß dieser Teil der psy
 
 <!-- id: freud-05-03-0015 -->
 
-<a id="freud-05-03-0015"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Ich kann mich trotzdem nicht zur Annahme entschließen, daß dieser Teil der psy
 Dann aber muß man sich daran erinnern, daß einiges vom Inhalt dieser Schrift, die Betonung der Bedeutung des Sexuallebens für alle menschlichen Leistungen und die hier versuchte Erweiterung des Begriffes der Sexualität, von jeher die stärksten Motive für den Widerstand gegen die Psychoanalyse abgegeben hat. In dem Bedürfnis nach volltönenden Schlagworten ist man soweit gegangen, von dem „Pansexualismus“ der Psychoanalyse zu reden und ihr den unsinnigen Vorwurf zu machen, sie erkläre „alles“ aus der Sexualität. Man könnte sich darüber verwundern, wenn man imstande wäre, an die verwirrende und vergeßlich machende Wirkung affektiver Momente selbst zu vergessen. Denn der Philosoph Arthur Schopenhauer hat bereits vor geraumer Zeit den Menschen vorgehalten, in welchem Maß ihr Tun und Trachten durch sexuelle Strebungen — im gewohnten Sinne des Wortes — bestimmt wird, und eine Welt von Lesern sollte doch unfähig gewesen sein, sich eine so packende Mahnung so völlig aus dem Sinne zu schlagen! Was aber die „Ausdehnung“ des Begriffes der Sexualität betrifft, die durch die Analyse von Kindern und von sogenannten Perversen notwendig wird, so mögen alle, die von ihrem höheren Standpunkt verächtlich auf die Psychoanalyse herabschauen, sich erinnern lassen, wie nahe die erweiterte Sexualität der Psychoanalyse mit dem Eros des göttlichen Plato zusammentrifft. (S. Nachmansohn, Freuds Libidotheorie verglichen mit der Eroslehre Platos, Intern. Zeitschr. f. Psychoanalyse, III., 1915.)
 
 <!-- id: freud-05-03-0016 -->
-
-<a id="freud-05-03-0016"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Wien, im Mai 1920.
 
 <!-- id: freud-05-03-0291 -->
 
-<a id="freud-05-03-0291"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -157,8 +131,6 @@ Wien, im Mai 1920.
 
 <!-- id: freud-05-03-0292 -->
 
-<a id="freud-05-03-0292"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -167,8 +139,6 @@ Wien, im Mai 1920.
 ## DIE SEXUELLEN ABIRRUNGEN[¹](#freud-05-03-0293)
 
 <!-- id: freud-05-03-0293 -->
-
-<a id="freud-05-03-0293"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
@@ -182,8 +152,6 @@ Wien, im Mai 1920.
 
 <!-- id: freud-05-03-0019 -->
 
-<a id="freud-05-03-0019"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -192,8 +160,6 @@ Wien, im Mai 1920.
 Die Tatsache geschlechtlicher Bedürfnisse bei Mensch und Tier drückt man in der Biologie durch die Annahme eines „Geschlechtstriebes“ aus. Man folgt dabei der Analogie mit dem Trieb nach Nahrungsaufnahme, dem Hunger. Eine dem Worte „Hunger“ entsprechende Bezeichnung fehlt der Volkssprache; die Wissenschaft gebraucht als solche „Libido“.[²](#freud-05-03-0294)
 
 <!-- id: freud-05-03-0294 -->
-
-<a id="freud-05-03-0294"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
@@ -207,8 +173,6 @@ Die Tatsache geschlechtlicher Bedürfnisse bei Mensch und Tier drückt man in de
 
 <!-- id: freud-05-03-0020 -->
 
-<a id="freud-05-03-0020"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -217,8 +181,6 @@ Die Tatsache geschlechtlicher Bedürfnisse bei Mensch und Tier drückt man in de
 Die populäre Meinung macht sich ganz bestimmte Vorstellungen von der Natur und den Eigenschaften dieses Geschlechtstriebes. Er soll der Kindheit fehlen, sich um die Zeit und im Zusammenhang mit dem Reifungsvorgang der Pubertät einstellen, sich in den Erscheinungen unwiderstehlicher Anziehung äußern, die das eine Geschlecht auf das andere ausübt, und sein Ziel soll die geschlechtliche Vereinigung sein oder wenigstens solche Handlungen, welche auf dem Wege zu dieser liegen.
 
 <!-- id: freud-05-03-0021 -->
-
-<a id="freud-05-03-0021"></a>
 
 <!-- gw-pages: 33,34 -->
 <!-- gw-status: collated -->
@@ -229,8 +191,6 @@ Wir haben aber allen Grund, in diesen Angaben ein sehr ungetreues Abbild der Wir
 
 <!-- id: freud-05-03-0022 -->
 
-<a id="freud-05-03-0022"></a>
-
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -239,8 +199,6 @@ Wir haben aber allen Grund, in diesen Angaben ein sehr ungetreues Abbild der Wir
 Führen wir zwei Termini ein: heißen wir die Person, von welcher die geschlechtliche Anziehung ausgeht, das Sexualobjekt, die Handlung, nach welcher der Trieb drängt, das Sexualziel, so weist uns die wissenschaftlich gesichtete Erfahrung zahlreiche Abweichungen in Bezug auf beide, Sexualobjekt und Sexualziel, nach, deren Verhältnis zur angenommenen Norm eingehende Untersuchung fordert.
 
 <!-- id: freud-05-03-0023 -->
-
-<a id="freud-05-03-0023"></a>
 
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
@@ -251,8 +209,6 @@ Führen wir zwei Termini ein: heißen wir die Person, von welcher die geschlecht
 
 <!-- id: freud-05-03-0024 -->
 
-<a id="freud-05-03-0024"></a>
-
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -261,8 +217,6 @@ Führen wir zwei Termini ein: heißen wir die Person, von welcher die geschlecht
 Der populären Theorie des Geschlechtstriebes entspricht am schönsten die poetische Fabel von der Teilung des Menschen in zwei Hälften — Mann und Weib —, die sich in der Liebe wieder zu vereinigen streben. Es wirkt darum wie eine große Überraschung zu hören, daß es Männer gibt, für die nicht das Weib, sondern der Mann, Weiber, für die nicht der Mann, sondern das Weib das Sexualobjekt darstellt. Man heißt solche Personen Konträrsexuale oder besser Invertierte, die Tatsache die der Inversion. Die Zahl solcher Personen ist sehr erheblich, wiewohl deren sichere Ermittlung Schwierigkeiten unterliegt.[³](#freud-05-03-0296)
 
 <!-- id: freud-05-03-0296 -->
-
-<a id="freud-05-03-0296"></a>
 
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
@@ -276,8 +230,6 @@ Der populären Theorie des Geschlechtstriebes entspricht am schönsten die poeti
 
 <!-- id: freud-05-03-0025 -->
 
-<a id="freud-05-03-0025"></a>
-
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -286,8 +238,6 @@ Der populären Theorie des Geschlechtstriebes entspricht am schönsten die poeti
 ## A) Die Inversion
 
 <!-- id: freud-05-03-0295 -->
-
-<a id="freud-05-03-0295"></a>
 
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
@@ -298,8 +248,6 @@ Der populären Theorie des Geschlechtstriebes entspricht am schönsten die poeti
 
 <!-- id: freud-05-03-0026 -->
 
-<a id="freud-05-03-0026"></a>
-
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -308,8 +256,6 @@ Der populären Theorie des Geschlechtstriebes entspricht am schönsten die poeti
 Die betreffenden Personen verhalten sich nach verschiedenen Richtungen ganz verschieden.
 
 <!-- id: freud-05-03-0027 -->
-
-<a id="freud-05-03-0027"></a>
 
 <!-- gw-pages: 34,35 -->
 <!-- gw-status: collated -->
@@ -320,8 +266,6 @@ a) Sie sind absolut invertiert, das heißt ihr Sexualobjekt kann nur gleichgesch
 
 <!-- id: freud-05-03-0028 -->
 
-<a id="freud-05-03-0028"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -330,8 +274,6 @@ a) Sie sind absolut invertiert, das heißt ihr Sexualobjekt kann nur gleichgesch
 b) Sie sind amphigen invertiert (psychosexuell-hermaphroditisch), das heißt ihr Sexualobjekt kann ebensowohl dem gleichen wie dem anderen Geschlecht angehören; der Inversion fehlt also der Charakter der Ausschließlichkeit.
 
 <!-- id: freud-05-03-0029 -->
-
-<a id="freud-05-03-0029"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
@@ -342,8 +284,6 @@ c) Sie sind okkasionell invertiert, das heißt unter gewissen äußeren Bedingun
 
 <!-- id: freud-05-03-0030 -->
 
-<a id="freud-05-03-0030"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -352,8 +292,6 @@ c) Sie sind okkasionell invertiert, das heißt unter gewissen äußeren Bedingun
 Die Invertierten zeigen ferner ein mannigfaltiges Verhalten in ihrem Urteil über die Besonderheit ihres Geschlechtstriebes. Die einen nehmen die Inversion als selbstverständlich hin wie der Normale die Richtung seiner Libido, und vertreten mit Schärfe deren Gleichberechtigung mit der normalen. Andere aber lehnen sich gegen die Tatsache ihrer Inversion auf und empfinden dieselbe als krankhaften Zwang.[⁴](#freud-05-03-0297)
 
 <!-- id: freud-05-03-0297 -->
-
-<a id="freud-05-03-0297"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
@@ -367,8 +305,6 @@ Die Invertierten zeigen ferner ein mannigfaltiges Verhalten in ihrem Urteil übe
 
 <!-- id: freud-05-03-0031 -->
 
-<a id="freud-05-03-0031"></a>
-
 <!-- gw-pages: 35,36 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -377,8 +313,6 @@ Die Invertierten zeigen ferner ein mannigfaltiges Verhalten in ihrem Urteil übe
 Weitere Variationen betreffen die zeitlichen Verhältnisse. Die Eigentümlichkeit der Inversion datiert bei dem Individuum entweder von jeher, soweit seine Erinnerung zurückreicht, oder dieselbe hat sich ihm erst zu einer bestimmten Zeit vor oder nach der Pubertät bemerkbar gemacht.[⁵](#freud-05-03-0298) Der Charakter bleibt entweder durchs ganze Leben erhalten oder tritt zeitweise zurück oder stellt eine Episode auf dem Wege zur normalen Entwicklung dar; ja er kann sich erst spät im Leben nach Ablauf einer langen Periode normaler Sexualtätigkeit äußern. Auch ein periodisches Schwanken zwischen dem normalen und dem invertierten Sexualobjekt ist beobachtet worden. Besonders interessant sind Fälle, in denen sich die Libido im Sinne der Inversion ändert, nachdem eine peinliche Erfahrung mit dem normalen Sexualobjekt gemacht worden ist.
 
 <!-- id: freud-05-03-0298 -->
-
-<a id="freud-05-03-0298"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
@@ -392,8 +326,6 @@ Weitere Variationen betreffen die zeitlichen Verhältnisse. Die Eigentümlichkei
 
 <!-- id: freud-05-03-0032 -->
 
-<a id="freud-05-03-0032"></a>
-
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -402,8 +334,6 @@ Weitere Variationen betreffen die zeitlichen Verhältnisse. Die Eigentümlichkei
 Diese verschiedenen Reihen von Variationen bestehen im allgemeinen unabhängig nebeneinander. Von der extremsten Form kann man etwa regelmäßig annehmen, daß die Inversion seit sehr früher Zeit bestanden hat, und daß die Person sich mit ihrer Eigentümlichkeit einig fühlt.
 
 <!-- id: freud-05-03-0033 -->
-
-<a id="freud-05-03-0033"></a>
 
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
@@ -414,8 +344,6 @@ Viele Autoren würden sich weigern, die hier aufgezählten Fälle zu einer Einhe
 
 <!-- id: freud-05-03-0299 -->
 
-<a id="freud-05-03-0299"></a>
-
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -424,8 +352,6 @@ Viele Autoren würden sich weigern, die hier aufgezählten Fälle zu einer Einhe
 ## Auffassung der Inversion
 
 <!-- id: freud-05-03-0034 -->
-
-<a id="freud-05-03-0034"></a>
 
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
@@ -436,8 +362,6 @@ Die erste Würdigung der Inversion bestand in der Auffassung, sie sei ein angebo
 
 <!-- id: freud-05-03-0300 -->
 
-<a id="freud-05-03-0300"></a>
-
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -446,8 +370,6 @@ Die erste Würdigung der Inversion bestand in der Auffassung, sie sei ein angebo
 ## Degeneration
 
 <!-- id: freud-05-03-0035 -->
-
-<a id="freud-05-03-0035"></a>
 
 <!-- gw-pages: 36,37 -->
 <!-- gw-status: collated -->
@@ -458,8 +380,6 @@ Die Degeneration unterliegt den Einwänden, die sich gegen die wahllose Verwendu
 
 <!-- id: freud-05-03-0036 -->
 
-<a id="freud-05-03-0036"></a>
-
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -469,8 +389,6 @@ Die Degeneration unterliegt den Einwänden, die sich gegen die wahllose Verwendu
 
 <!-- id: freud-05-03-0037 -->
 
-<a id="freud-05-03-0037"></a>
-
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -479,8 +397,6 @@ Die Degeneration unterliegt den Einwänden, die sich gegen die wahllose Verwendu
 2&#41; wo nicht Leistungs- und Existenzfähigkeit im allgemeinen schwer geschädigt erscheinen.[⁶](#freud-05-03-0301)
 
 <!-- id: freud-05-03-0301 -->
-
-<a id="freud-05-03-0301"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
@@ -494,8 +410,6 @@ Die Degeneration unterliegt den Einwänden, die sich gegen die wahllose Verwendu
 
 <!-- id: freud-05-03-0038 -->
 
-<a id="freud-05-03-0038"></a>
-
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -504,8 +418,6 @@ Die Degeneration unterliegt den Einwänden, die sich gegen die wahllose Verwendu
 Daß die Invertierten nicht Degenerierte in diesem berechtigten Sinne sind, geht aus mehreren Tatsachen hervor:
 
 <!-- id: freud-05-03-0039 -->
-
-<a id="freud-05-03-0039"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
@@ -516,8 +428,6 @@ Daß die Invertierten nicht Degenerierte in diesem berechtigten Sinne sind, geht
 
 <!-- id: freud-05-03-0040 -->
 
-<a id="freud-05-03-0040"></a>
-
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -526,8 +436,6 @@ Daß die Invertierten nicht Degenerierte in diesem berechtigten Sinne sind, geht
 2&#41; desgleichen bei Personen, deren Leistungsfähigkeit nicht gestört ist, ja, die sich durch besonders hohe intellektuelle Entwicklung und ethische Kultur auszeichnen.[⁷](#freud-05-03-0302)
 
 <!-- id: freud-05-03-0302 -->
-
-<a id="freud-05-03-0302"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
@@ -541,8 +449,6 @@ Daß die Invertierten nicht Degenerierte in diesem berechtigten Sinne sind, geht
 
 <!-- id: freud-05-03-0041 -->
 
-<a id="freud-05-03-0041"></a>
-
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -551,8 +457,6 @@ Daß die Invertierten nicht Degenerierte in diesem berechtigten Sinne sind, geht
 3&#41; Wenn man von den Patienten seiner ärztlichen Erfahrung absieht und einen weiteren Gesichtskreis zu umfassen strebt, stößt man nach zwei Richtungen auf Tatsachen, welche die Inversion als Degenerationszeichen aufzufassen verbieten.
 
 <!-- id: freud-05-03-0042 -->
-
-<a id="freud-05-03-0042"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
@@ -563,8 +467,6 @@ a) Man muß Wert darauf legen, daß die Inversion eine häufige Erscheinung, fas
 
 <!-- id: freud-05-03-0043 -->
 
-<a id="freud-05-03-0043"></a>
-
 <!-- gw-pages: 37,38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -573,8 +475,6 @@ a) Man muß Wert darauf legen, daß die Inversion eine häufige Erscheinung, fas
 b) man findet sie ungemein verbreitet bei vielen wilden und primitiven Völkern, während man den Begriff der Degeneration auf die hohe Zivilisation zu beschränken gewohnt ist (I. Bloch); selbst unter den zivilisierten Völkern Europas haben Klima und Rasse auf die Verbreitung und die Beurteilung der Inversion den mächtigsten Einfluß.[⁸](#freud-05-03-0304)
 
 <!-- id: freud-05-03-0304 -->
-
-<a id="freud-05-03-0304"></a>
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
@@ -588,8 +488,6 @@ b) man findet sie ungemein verbreitet bei vielen wilden und primitiven Völkern,
 
 <!-- id: freud-05-03-0303 -->
 
-<a id="freud-05-03-0303"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 51 -->
@@ -598,8 +496,6 @@ b) man findet sie ungemein verbreitet bei vielen wilden und primitiven Völkern,
 ## Angeborensein
 
 <!-- id: freud-05-03-0044 -->
-
-<a id="freud-05-03-0044"></a>
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
@@ -610,8 +506,6 @@ Das Angeborensein ist, wie begreiflich, nur für die erste, extremste Klasse der
 
 <!-- id: freud-05-03-0045 -->
 
-<a id="freud-05-03-0045"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -620,8 +514,6 @@ Das Angeborensein ist, wie begreiflich, nur für die erste, extremste Klasse der
 Den Gegensatz zu dieser Auffassung bildet die andere, daß die Inversion ein erworbener Charakter des Geschlechtstriebes sei. Sie stützt sich darauf, daß
 
 <!-- id: freud-05-03-0046 -->
-
-<a id="freud-05-03-0046"></a>
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
@@ -632,8 +524,6 @@ Den Gegensatz zu dieser Auffassung bildet die andere, daß die Inversion ein erw
 
 <!-- id: freud-05-03-0047 -->
 
-<a id="freud-05-03-0047"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
@@ -642,8 +532,6 @@ Den Gegensatz zu dieser Auffassung bildet die andere, daß die Inversion ein erw
 2&#41; daß bei vielen anderen sich die äußeren begünstigenden und hemmenden Einflüsse des Lebens aufzeigen lassen, die zu einer früheren oder späteren Zeit zur Fixierung der Inversion geführt haben (ausschließlicher Verkehr mit dem gleichen Geschlecht, Gemeinschaft im Kriege, Detention in Gefängnissen, Gefahren des heterosexuellen Verkehrs, Zölibat, geschlechtliche Schwäche usw.),
 
 <!-- id: freud-05-03-0048 -->
-
-<a id="freud-05-03-0048"></a>
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
@@ -654,8 +542,6 @@ Den Gegensatz zu dieser Auffassung bildet die andere, daß die Inversion ein erw
 
 <!-- id: freud-05-03-0049 -->
 
-<a id="freud-05-03-0049"></a>
-
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
@@ -664,8 +550,6 @@ Den Gegensatz zu dieser Auffassung bildet die andere, daß die Inversion ein erw
 Vom Standpunkt dieser Anschauung kann man die Sicherheit des Vorkommens einer angeborenen Inversion überhaupt bestreiten. Man kann einwenden (Havelock Ellis), daß ein genaueres Examen der für angeborene Inversion in Anspruch genommenen Fälle wahrscheinlich gleichfalls ein für die Richtung der Libido bestimmendes Erlebnis der frühen Kindheit zutage fördern würde, welches bloß im bewußten Gedächtnis der Person nicht bewahrt worden ist, aber durch geeignete Beeinflussung zur Erinnerung gebracht werden könnte. Die Inversion könnte man nach diesen Autoren nur als eine häufige Variation des Geschlechtstriebes bezeichnen, die durch eine Anzahl äußerer Lebensumstände bestimmt werden kann.
 
 <!-- id: freud-05-03-0050 -->
-
-<a id="freud-05-03-0050"></a>
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
@@ -676,8 +560,6 @@ Der scheinbar so gewonnenen Sicherheit macht aber die Gegenbemerkung ein Ende, d
 
 <!-- id: freud-05-03-0305 -->
 
-<a id="freud-05-03-0305"></a>
-
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 59 -->
@@ -686,8 +568,6 @@ Der scheinbar so gewonnenen Sicherheit macht aber die Gegenbemerkung ein Ende, d
 ## Erklärung der Inversion
 
 <!-- id: freud-05-03-0051 -->
-
-<a id="freud-05-03-0051"></a>
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
@@ -698,8 +578,6 @@ Weder mit der Annahme, die Inversion sei angeboren, noch mit der anderen, sie we
 
 <!-- id: freud-05-03-0052 -->
 
-<a id="freud-05-03-0052"></a>
-
 <!-- gw-pages: 40 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
@@ -708,8 +586,6 @@ Weder mit der Annahme, die Inversion sei angeboren, noch mit der anderen, sie we
 Zur Erklärung der Möglichkeit einer sexuellen Inversion ist seit Frank Lydstone, Kiernan und Chevalier eine Gedankenreihe herangezogen worden, welche einen neuen Widerspruch gegen die populäre Meinung enthält. Dieser gilt ein Mensch entweder als Mann oder als Weib. Die Wissenschaft kennt aber Fälle, in denen die Geschlechtscharaktere verwischt erscheinen und somit die Geschlechtsbestimmung erschwert wird; zunächst auf anatomischem Gebiet. Die Genitalien dieser Personen vereinigen männliche und weibliche Charaktere (Hermaphroditismus). In seltenen Fällen sind nebeneinander beiderlei Geschlechtsapparate ausgebildet (wahrer Hermaphroditismus); zu allermeist findet man beiderseitige Verkümmerung.[⁹](#freud-05-03-0306)
 
 <!-- id: freud-05-03-0306 -->
-
-<a id="freud-05-03-0306"></a>
 
 <!-- gw-pages: 40 -->
 <!-- gw-status: collated -->
@@ -723,8 +599,6 @@ Zur Erklärung der Möglichkeit einer sexuellen Inversion ist seit Frank Lydston
 
 <!-- id: freud-05-03-0053 -->
 
-<a id="freud-05-03-0053"></a>
-
 <!-- gw-pages: 40 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 63 -->
@@ -733,8 +607,6 @@ Zur Erklärung der Möglichkeit einer sexuellen Inversion ist seit Frank Lydston
 Das Bedeutsame an diesen Abnormitäten ist aber, daß sie in unerwarteter Weise das Verständnis der normalen Bildung erleichtern. Ein gewisser Grad von anatomischem Hermaphroditismus gehört nämlich der Norm an; bei keinem normal gebildeten männlichen oder weiblichen Individuum werden die Spuren vom Apparat des anderen Geschlechtes vermißt, die entweder funktionslos als rudimentäre Organe fortbestehen oder selbst zur Übernahme anderer Funktionen umgebildet worden sind.
 
 <!-- id: freud-05-03-0054 -->
-
-<a id="freud-05-03-0054"></a>
 
 <!-- gw-pages: 40 -->
 <!-- gw-status: collated -->
@@ -745,8 +617,6 @@ Die Auffassung, die sich aus diesen lange bekannten anatomischen Tatsachen ergib
 
 <!-- id: freud-05-03-0055 -->
 
-<a id="freud-05-03-0055"></a>
-
 <!-- gw-pages: 40,41 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
@@ -755,8 +625,6 @@ Die Auffassung, die sich aus diesen lange bekannten anatomischen Tatsachen ergib
 Es lag nahe, diese Auffassung aufs psychische Gebiet zu übertragen und die Inversion in ihren Abarten als Ausdruck eines psychischen Hermaphroditismus zu verstehen. Um die Frage zu entscheiden, bedurfte es nur noch eines regelmäßigen Zusammentreffens der Inversion mit den seelischen und somatischen Zeichen des Hermaphroditismus.
 
 <!-- id: freud-05-03-0056 -->
-
-<a id="freud-05-03-0056"></a>
 
 <!-- gw-pages: 41 -->
 <!-- gw-status: collated -->
@@ -767,8 +635,6 @@ Allein diese nächste Erwartung schlägt fehl. So nahe darf man sich die Beziehu
 
 <!-- id: freud-05-03-0057 -->
 
-<a id="freud-05-03-0057"></a>
-
 <!-- gw-pages: 41 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
@@ -778,8 +644,6 @@ Man hat ferner großen Wert auf die sogenannten sekundären und tertiären Gesch
 
 <!-- id: freud-05-03-0058 -->
 
-<a id="freud-05-03-0058"></a>
-
 <!-- gw-pages: 41,42 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 68 -->
@@ -788,8 +652,6 @@ Man hat ferner großen Wert auf die sogenannten sekundären und tertiären Gesch
 Der psychische Hermaphroditismus würde an Leibhaftigkeit gewinnen, wenn mit der Inversion des Sexualobjektes wenigstens ein Umschlag der sonstigen seelischen Eigenschaften, Triebe und Charakterzüge in die fürs andere Geschlecht bezeichnende Abänderung parallel liefe. Allein eine solche Charakterinversion darf man mit einiger Regelmäßigkeit nur bei den invertierten Frauen erwarten, bei den Männern ist die vollste seelische Männlichkeit mit der Inversion vereinbar. Hält man an der Aufstellung eines seelischen Hermaphroditismus fest, so muß man hinzufügen, daß dessen Äußerungen auf verschiedenen Gebieten eine nur geringe gegenseitige Bedingtheit erkennen lassen. Das gleiche gilt übrigens auch für das somatische Zwittertum; nach Halban[¹⁰](#freud-05-03-0307) sind auch die einzelnen Organverkümmerungen und sekundären Geschlechtscharaktere in ihrem Auftreten ziemlich unabhängig voneinander.
 
 <!-- id: freud-05-03-0307 -->
-
-<a id="freud-05-03-0307"></a>
 
 <!-- gw-pages: 41 -->
 <!-- gw-status: collated -->
@@ -803,8 +665,6 @@ Der psychische Hermaphroditismus würde an Leibhaftigkeit gewinnen, wenn mit der
 
 <!-- id: freud-05-03-0059 -->
 
-<a id="freud-05-03-0059"></a>
-
 <!-- gw-pages: 42 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 70 -->
@@ -813,8 +673,6 @@ Der psychische Hermaphroditismus würde an Leibhaftigkeit gewinnen, wenn mit der
 Die Bisexualitätslehre ist in ihrer rohesten Form von einem Wortführer der männlichen Invertierten ausgesprochen worden: weibliches Gehirn im männlichen Körper. Allein wir kennen die Charaktere eines „weiblichen Gehirns“ nicht. Der Ersatz des psychologischen Problems durch das anatomische ist ebenso müßig wie unberechtigt. Der Erklärungsversuch v. Krafft-Ebings scheint exakter gefaßt als der Ulrichs’, ist aber im Wesen von ihm nicht verschieden; v. Krafft-Ebing meint, daß die bisexuelle Anlage dem Individuum ebenso männliche und weibliche Gehirnzentren mitgibt wie somatische Geschlechtsorgane. Diese Zentren entwickeln sich erst zur Zeit der Pubertät, zumeist unter dem Einflusse der von ihnen in der Anlage unabhängigen Geschlechtsdrüse. Von den männlichen und weiblichen „Zentren“ gilt aber dasselbe wie vom männlichen und weiblichen Gehirn, und nebenbei wissen wir nicht einmal, ob wir für die Geschlechtsfunktionen abgegrenzte Gehirnstellen („Zentren“) wie etwa für die Sprache annehmen dürfen.[¹¹](#freud-05-03-0308)
 
 <!-- id: freud-05-03-0308 -->
-
-<a id="freud-05-03-0308"></a>
 
 <!-- gw-pages: 42,43 -->
 <!-- gw-status: collated -->
@@ -828,8 +686,6 @@ Die Bisexualitätslehre ist in ihrer rohesten Form von einem Wortführer der mä
 
 <!-- id: freud-05-03-0060 -->
 
-<a id="freud-05-03-0060"></a>
-
 <!-- gw-pages: 42 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 72 -->
@@ -838,8 +694,6 @@ Die Bisexualitätslehre ist in ihrer rohesten Form von einem Wortführer der mä
 Zwei Gedanken bleiben nach diesen Erörterungen immerhin bestehen: daß auch für die Inversion eine bisexuelle Veranlagung in Betracht kommt, nur daß wir nicht wissen, worin diese Anlage über die anatomische Gestaltung hinaus besteht, und daß es sich um Störungen handelt, welche den Geschlechtstrieb in seiner Entwicklung betreffen.
 
 <!-- id: freud-05-03-0061 -->
-
-<a id="freud-05-03-0061"></a>
 
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
@@ -850,8 +704,6 @@ Die Theorie des psychischen Hermaphroditismus setzt voraus, daß das Sexualobjek
 
 <!-- id: freud-05-03-0062 -->
 
-<a id="freud-05-03-0062"></a>
-
 <!-- gw-pages: 43,44 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 74 -->
@@ -860,8 +712,6 @@ Die Theorie des psychischen Hermaphroditismus setzt voraus, daß das Sexualobjek
 Aber wiewohl dies für eine ganze Reihe von Invertierten zutrifft, so ist es doch weit entfernt, einen allgemeinen Charakter der Inversion zu verraten. Es ist kein Zweifel, daß ein großer Teil der männlichen Invertierten den psychischen Charakter der Männlichkeit bewahrt hat, verhältnismäßig wenig sekundäre Charaktere des anderen Geschlechtes an sich trägt und in seinem Sexualobjekt eigentlich weibliche psychische Züge sucht. Wäre dies anders, so bliebe es unverständlich, wozu die männliche Prostitution, die sich den Invertierten anbietet, — heute wie im Altertum, — in allen Äußerlichkeiten der Kleidung und Haltung die Weiber kopiert; diese Nachahmung müßte ja sonst das Ideal der Invertierten beleidigen. Bei den Griechen, wo die männlichsten Männer unter den Invertierten erscheinen, ist es klar, daß nicht der männliche Charakter des Knaben, sondern seine körperliche Annäherung an das Weib sowie seine weiblichen seelischen Eigenschaften, Schüchternheit, Zurückhaltung, Lern- und Hilfsbedürftigkeit die Liebe des Mannes entzündeten. Sobald der Knabe ein Mann wurde, hörte er auf, ein Sexualobjekt für den Mann zu sein, und wurde etwa selbst ein Knabenliebhaber. Das Sexualobjekt ist also in diesem Falle, wie in vielen anderen, nicht das gleiche Geschlecht, sondern die Vereinigung beider Geschlechtscharaktere, das Kompromiß etwa zwischen einer Regung, die nach dem Manne, und einer, die nach dem Weibe verlangt, mit der festgehaltenen Bedingung der Männlichkeit des Körpers (der Genitalien), sozusagen die Spiegelung der eigenen bisexuellen Natur.[¹²](#freud-05-03-0309)
 
 <!-- id: freud-05-03-0309 -->
-
-<a id="freud-05-03-0309"></a>
 
 <!-- gw-pages: 44 -->
 <!-- gw-status: collated -->
@@ -880,7 +730,7 @@ Aber wiewohl dies für eine ganze Reihe von Invertierten zutrifft, so ist es doc
 > <!-- gw-note-anchor: freud-05-03-0062 -->
 > <!-- gw-note-head: freud-05-03-0309 -->
 > <!-- gw-type: note -->
-> <a id="freud-05-03-0310"></a>Die psychoanalytische Forschung widersetzt sich mit aller Entschiedenheit dem Versuche, die Homosexuellen als eine besonders geartete Gruppe von den anderen Menschen abzutrennen. Indem sie auch andere als die manifest kundgegebenen Sexualerregungen studiert, erfährt sie, daß alle Menschen der gleichgeschlechtlichen Objektwahl fähig sind und dieselbe auch im Unbewußten vollzogen haben. Ja die Bindungen libidinöser Gefühle an Personen des gleichen Geschlechtes spielen als Faktoren im normalen Seelenleben keine geringere, und als Motoren der Erkrankung eine größere Rolle als die, welche dem entgegengesetzten Geschlecht gelten. Der Psychoanalyse erscheint vielmehr die Unabhängigkeit der Objektwahl vom Geschlecht des Objektes, die gleich freie Verfügung über männliche und weibliche Objekte, wie sie im Kindesalter, in primitiven Zuständen und frühhistorischen Zeiten zu beobachten ist, als das Ursprüngliche, aus dem sich durch Einschränkung nach der einen oder der anderen Seite der normale wie der Inversionstypus entwickeln. Im Sinne der Psychoanalyse ist also auch das ausschließliche sexuelle Interesse des Mannes für das Weib ein der Aufklärung bedürftiges Problem und keine Selbstverständlichkeit, der eine im Grunde chemische Anziehung zu unterlegen ist. Die Entscheidung über das endgültige Sexualverhalten fällt erst nach der Pubertät und ist das Ergebnis einer noch nicht übersehbaren Reihe von Faktoren, die teils konstitutioneller, teils aber akzidenteller Natur sind. Gewiß können einzelne dieser Faktoren so übergroß ausfallen, daß sie das Resultat in ihrem Sinne beeinflussen. Im allgemeinen aber wird die Vielheit der bestimmenden Momente durch die Mannigfaltigkeit der Ausgänge im manifesten Sexualverhalten der Menschen gespiegelt. Bei den Inversionstypen ist durchwegs das Vorherrschen archaischer Konstitutionen und primitiver psychischer Mechanismen zu bestätigen. Die Geltung der narzißtischen Objektwahl und die Festhaltung der erotischen Bedeutung der Analzone erscheinen als deren wesentlichste Charaktere. Man gewinnt aber nichts, wenn man auf Grund solcher konstitutioneller Eigenheiten die extremsten Inversionstypen von den anderen sondert. Was sich bei diesen als anscheinend zureichende Begründung findet, läßt sich ebenso, nur in geringerer Stärke, in der Konstitution von Übergangstypen und bei manifest Normalen nachweisen. Die Unterschiede in den Ergebnissen mögen qualitativer Natur sein: die Analyse zeigt, daß die Unterschiede in den Bedingungen nur quantitative sind. Unter den akzidentellen Beeinflussungen der Objektwahl haben wir die Versagung (die frühzeitige Sexualeinschüchterung) bemerkenswert gefunden und sind auch darauf aufmerksam geworden, daß das Vorhandensein beider Elternteile eine wichtige Rolle spielt. Der Wegfall eines starken Vaters in der Kindheit begünstigt nicht selten die Inversion. Man darf endlich die Forderung aufstellen, daß die Inversion des Sexualobjektes von der Mischung der Geschlechtscharaktere im Subjekt begrifflich strenge zu sondern ist. Ein gewisses Maß von Unabhängigkeit ist auch in dieser Relation unverkennbar.
+> Die psychoanalytische Forschung widersetzt sich mit aller Entschiedenheit dem Versuche, die Homosexuellen als eine besonders geartete Gruppe von den anderen Menschen abzutrennen. Indem sie auch andere als die manifest kundgegebenen Sexualerregungen studiert, erfährt sie, daß alle Menschen der gleichgeschlechtlichen Objektwahl fähig sind und dieselbe auch im Unbewußten vollzogen haben. Ja die Bindungen libidinöser Gefühle an Personen des gleichen Geschlechtes spielen als Faktoren im normalen Seelenleben keine geringere, und als Motoren der Erkrankung eine größere Rolle als die, welche dem entgegengesetzten Geschlecht gelten. Der Psychoanalyse erscheint vielmehr die Unabhängigkeit der Objektwahl vom Geschlecht des Objektes, die gleich freie Verfügung über männliche und weibliche Objekte, wie sie im Kindesalter, in primitiven Zuständen und frühhistorischen Zeiten zu beobachten ist, als das Ursprüngliche, aus dem sich durch Einschränkung nach der einen oder der anderen Seite der normale wie der Inversionstypus entwickeln. Im Sinne der Psychoanalyse ist also auch das ausschließliche sexuelle Interesse des Mannes für das Weib ein der Aufklärung bedürftiges Problem und keine Selbstverständlichkeit, der eine im Grunde chemische Anziehung zu unterlegen ist. Die Entscheidung über das endgültige Sexualverhalten fällt erst nach der Pubertät und ist das Ergebnis einer noch nicht übersehbaren Reihe von Faktoren, die teils konstitutioneller, teils aber akzidenteller Natur sind. Gewiß können einzelne dieser Faktoren so übergroß ausfallen, daß sie das Resultat in ihrem Sinne beeinflussen. Im allgemeinen aber wird die Vielheit der bestimmenden Momente durch die Mannigfaltigkeit der Ausgänge im manifesten Sexualverhalten der Menschen gespiegelt. Bei den Inversionstypen ist durchwegs das Vorherrschen archaischer Konstitutionen und primitiver psychischer Mechanismen zu bestätigen. Die Geltung der narzißtischen Objektwahl und die Festhaltung der erotischen Bedeutung der Analzone erscheinen als deren wesentlichste Charaktere. Man gewinnt aber nichts, wenn man auf Grund solcher konstitutioneller Eigenheiten die extremsten Inversionstypen von den anderen sondert. Was sich bei diesen als anscheinend zureichende Begründung findet, läßt sich ebenso, nur in geringerer Stärke, in der Konstitution von Übergangstypen und bei manifest Normalen nachweisen. Die Unterschiede in den Ergebnissen mögen qualitativer Natur sein: die Analyse zeigt, daß die Unterschiede in den Bedingungen nur quantitative sind. Unter den akzidentellen Beeinflussungen der Objektwahl haben wir die Versagung (die frühzeitige Sexualeinschüchterung) bemerkenswert gefunden und sind auch darauf aufmerksam geworden, daß das Vorhandensein beider Elternteile eine wichtige Rolle spielt. Der Wegfall eines starken Vaters in der Kindheit begünstigt nicht selten die Inversion. Man darf endlich die Forderung aufstellen, daß die Inversion des Sexualobjektes von der Mischung der Geschlechtscharaktere im Subjekt begrifflich strenge zu sondern ist. Ein gewisses Maß von Unabhängigkeit ist auch in dieser Relation unverkennbar.
 >
 > <!-- id: freud-05-03-0312 -->
 > <!-- gw-pages: 45,46 -->
@@ -889,7 +739,7 @@ Aber wiewohl dies für eine ganze Reihe von Invertierten zutrifft, so ist es doc
 > <!-- gw-note-anchor: freud-05-03-0062 -->
 > <!-- gw-note-head: freud-05-03-0309 -->
 > <!-- gw-type: note -->
-> <a id="freud-05-03-0312"></a>Eine Reihe bedeutsamer Gesichtspunkte zur Frage der Inversion hat Ferenczi in einem Aufsatz: Zur Nosologie der männlichen Homosexualität (Homoerotik) (Intern. Zeitschr. f. PsA., II, 1914) vorgebracht. Ferenczi rügt mit Recht, daß man unter dem Namen „Homosexualität“, den er durch den besseren „Homoerotik“ ersetzen will, eine Anzahl von sehr verschiedenen, in organischer wie in psychischer Hinsicht ungleichwertigen, Zuständen zusammenwirft, weil sie das Symptom der Inversion gemeinsam haben. Er fordert scharfe Unterscheidung wenigstens zwischen den beiden Typen des Subjekthomoerotikers, der sich als Weib fühlt und benimmt, und des Objekthomoerotikers, der durchaus männlich ist und nur das weibliche Objekt gegen ein gleichgeschlechtliches vertauscht hat. Den ersteren anerkennt er als richtige „sexuelle Zwischenstufe“ im Sinne von Magnus Hirschfeld, den zweiten bezeichnet er — minder glücklich — als Zwangsneurotiker. Das Sträuben gegen die Inversionsneigung sowie die Möglichkeit psychischer Beeinflussung kämen nur beim Objekthomoerotiker in Betracht. Auch nach Anerkennung dieser beiden Typen darf man hinzufügen, daß bei vielen Personen ein Maß von Subjekthomoerotik mit einem Anteil von Objekthomoerotik vermengt gefunden wird.
+> Eine Reihe bedeutsamer Gesichtspunkte zur Frage der Inversion hat Ferenczi in einem Aufsatz: Zur Nosologie der männlichen Homosexualität (Homoerotik) (Intern. Zeitschr. f. PsA., II, 1914) vorgebracht. Ferenczi rügt mit Recht, daß man unter dem Namen „Homosexualität“, den er durch den besseren „Homoerotik“ ersetzen will, eine Anzahl von sehr verschiedenen, in organischer wie in psychischer Hinsicht ungleichwertigen, Zuständen zusammenwirft, weil sie das Symptom der Inversion gemeinsam haben. Er fordert scharfe Unterscheidung wenigstens zwischen den beiden Typen des Subjekthomoerotikers, der sich als Weib fühlt und benimmt, und des Objekthomoerotikers, der durchaus männlich ist und nur das weibliche Objekt gegen ein gleichgeschlechtliches vertauscht hat. Den ersteren anerkennt er als richtige „sexuelle Zwischenstufe“ im Sinne von Magnus Hirschfeld, den zweiten bezeichnet er — minder glücklich — als Zwangsneurotiker. Das Sträuben gegen die Inversionsneigung sowie die Möglichkeit psychischer Beeinflussung kämen nur beim Objekthomoerotiker in Betracht. Auch nach Anerkennung dieser beiden Typen darf man hinzufügen, daß bei vielen Personen ein Maß von Subjekthomoerotik mit einem Anteil von Objekthomoerotik vermengt gefunden wird.
 >
 > <!-- id: freud-05-03-0314 -->
 > <!-- gw-pages: 46 -->
@@ -898,7 +748,7 @@ Aber wiewohl dies für eine ganze Reihe von Invertierten zutrifft, so ist es doc
 > <!-- gw-note-anchor: freud-05-03-0062 -->
 > <!-- gw-note-head: freud-05-03-0309 -->
 > <!-- gw-type: note -->
-> <a id="freud-05-03-0314"></a>In den letzten Jahren haben Arbeiten von Biologen, in erster Linie die von Eugen Steinach, ein helles Licht auf die organischen Bedingungen der Homoerotik sowie der Geschlechtscharaktere überhaupt geworfen.
+> In den letzten Jahren haben Arbeiten von Biologen, in erster Linie die von Eugen Steinach, ein helles Licht auf die organischen Bedingungen der Homoerotik sowie der Geschlechtscharaktere überhaupt geworfen.
 >
 > <!-- id: freud-05-03-0315 -->
 > <!-- gw-pages: 46 -->
@@ -907,7 +757,7 @@ Aber wiewohl dies für eine ganze Reihe von Invertierten zutrifft, so ist es doc
 > <!-- gw-note-anchor: freud-05-03-0062 -->
 > <!-- gw-note-head: freud-05-03-0309 -->
 > <!-- gw-type: note -->
-> <a id="freud-05-03-0315"></a>Durch das experimentelle Verfahren der Kastration mit nachfolgender Einpflanzung von Keimdrüsen des anderen Geschlechtes gelang es, bei verschiedenen Säugetierarten Männchen in Weibchen zu verwandeln und umgekehrt. Die Verwandlung betraf mehr oder minder vollständig die somatischen Geschlechtscharaktere und das psychosexuelle Verhalten (also Subjekt- und Objekterotik). Als Träger dieser geschlechtsbestimmenden Kraft wird nicht der Anteil der Keimdrüse betrachtet, welcher die Geschlechtszellen bildet, sondern das sogenannte interstitielle Gewebe des Organes (die „Pubertätsdrüse“).
+> Durch das experimentelle Verfahren der Kastration mit nachfolgender Einpflanzung von Keimdrüsen des anderen Geschlechtes gelang es, bei verschiedenen Säugetierarten Männchen in Weibchen zu verwandeln und umgekehrt. Die Verwandlung betraf mehr oder minder vollständig die somatischen Geschlechtscharaktere und das psychosexuelle Verhalten (also Subjekt- und Objekterotik). Als Träger dieser geschlechtsbestimmenden Kraft wird nicht der Anteil der Keimdrüse betrachtet, welcher die Geschlechtszellen bildet, sondern das sogenannte interstitielle Gewebe des Organes (die „Pubertätsdrüse“).
 >
 > <!-- id: freud-05-03-0316 -->
 > <!-- gw-pages: 46 -->
@@ -916,7 +766,7 @@ Aber wiewohl dies für eine ganze Reihe von Invertierten zutrifft, so ist es doc
 > <!-- gw-note-anchor: freud-05-03-0062 -->
 > <!-- gw-note-head: freud-05-03-0309 -->
 > <!-- gw-type: note -->
-> <a id="freud-05-03-0316"></a>In einem Falle gelang die geschlechtliche Umstimmung auch bei einem Manne, der seine Hoden durch tuberkulöse Erkrankung eingebüßt hatte. Er hatte sich im Geschlechtsleben als passiver Homosexueller weiblich benommen und zeigte sehr deutlich ausgeprägte weibliche Geschlechtscharaktere sekundärer Art (in Behaarung, Bartwuchs, Fettansatz an Mammae und Hüften). Nach der Einpflanzung eines kryptorchen Menschenhodens begann dieser Mann sich in männlicher Weise zu benehmen und seine Libido in normaler Weise aufs Weib zu richten. Gleichzeitig schwanden die somatischen femininen Charaktere. (A. Lipschütz, Die Pubertätsdrüse und ihre Wirkungen, Bern, 1919.)
+> In einem Falle gelang die geschlechtliche Umstimmung auch bei einem Manne, der seine Hoden durch tuberkulöse Erkrankung eingebüßt hatte. Er hatte sich im Geschlechtsleben als passiver Homosexueller weiblich benommen und zeigte sehr deutlich ausgeprägte weibliche Geschlechtscharaktere sekundärer Art (in Behaarung, Bartwuchs, Fettansatz an Mammae und Hüften). Nach der Einpflanzung eines kryptorchen Menschenhodens begann dieser Mann sich in männlicher Weise zu benehmen und seine Libido in normaler Weise aufs Weib zu richten. Gleichzeitig schwanden die somatischen femininen Charaktere. (A. Lipschütz, Die Pubertätsdrüse und ihre Wirkungen, Bern, 1919.)
 >
 > <!-- id: freud-05-03-0317 -->
 > <!-- gw-pages: 46 -->
@@ -925,11 +775,9 @@ Aber wiewohl dies für eine ganze Reihe von Invertierten zutrifft, so ist es doc
 > <!-- gw-note-anchor: freud-05-03-0062 -->
 > <!-- gw-note-head: freud-05-03-0309 -->
 > <!-- gw-type: note -->
-> <a id="freud-05-03-0317"></a>Es wäre ungerechtfertigt zu behaupten, daß durch diese schönen Versuche die Lehre von der Inversion auf eine neue Basis gestellt wird und voreilig von ihnen geradezu einen Weg zur allgemeinen „Heilung“ der Homosexualität zu erwarten. W. Fließ hat mit Recht betont, daß diese experimentellen Erfahrungen die Lehre von der allgemeinen bisexuellen Anlage der höheren Tiere nicht entwerten. Es erscheint mir vielmehr wahrscheinlich, daß sich aus weiteren solchen Untersuchungen eine direkte Bestätigung der angenommenen Bisexualität ergeben wird.
+> Es wäre ungerechtfertigt zu behaupten, daß durch diese schönen Versuche die Lehre von der Inversion auf eine neue Basis gestellt wird und voreilig von ihnen geradezu einen Weg zur allgemeinen „Heilung“ der Homosexualität zu erwarten. W. Fließ hat mit Recht betont, daß diese experimentellen Erfahrungen die Lehre von der allgemeinen bisexuellen Anlage der höheren Tiere nicht entwerten. Es erscheint mir vielmehr wahrscheinlich, daß sich aus weiteren solchen Untersuchungen eine direkte Bestätigung der angenommenen Bisexualität ergeben wird.
 
 <!-- id: freud-05-03-0070 -->
-
-<a id="freud-05-03-0070"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
@@ -940,8 +788,6 @@ Eindeutiger sind die Verhältnisse beim Weibe, wo die aktiv Invertierten besonde
 
 <!-- id: freud-05-03-0311 -->
 
-<a id="freud-05-03-0311"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -950,8 +796,6 @@ Eindeutiger sind die Verhältnisse beim Weibe, wo die aktiv Invertierten besonde
 ## Sexualziel der Invertierten
 
 <!-- id: freud-05-03-0071 -->
-
-<a id="freud-05-03-0071"></a>
 
 <!-- gw-pages: 45,46 -->
 <!-- gw-status: collated -->
@@ -962,8 +806,6 @@ Die wichtige festzuhaltende Tatsache ist, daß das Sexualziel bei der Inversion 
 
 <!-- id: freud-05-03-0313 -->
 
-<a id="freud-05-03-0313"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
@@ -972,8 +814,6 @@ Die wichtige festzuhaltende Tatsache ist, daß das Sexualziel bei der Inversion 
 ## Schlußfolgerung
 
 <!-- id: freud-05-03-0072 -->
-
-<a id="freud-05-03-0072"></a>
 
 <!-- gw-pages: 46,47 -->
 <!-- gw-status: collated -->
@@ -984,8 +824,6 @@ Wir sehen uns zwar außerstande, die Entstehung der Inversion aus dem bisher vor
 
 <!-- id: freud-05-03-0073 -->
 
-<a id="freud-05-03-0073"></a>
-
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
@@ -994,8 +832,6 @@ Wir sehen uns zwar außerstande, die Entstehung der Inversion aus dem bisher vor
 ## B) Geschlechtsunreife und Tiere als Sexualobjekte
 
 <!-- id: freud-05-03-0074 -->
-
-<a id="freud-05-03-0074"></a>
 
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
@@ -1006,8 +842,6 @@ Während die Personen, deren Sexualobjekte nicht dem normalerweise dazu geeignet
 
 <!-- id: freud-05-03-0075 -->
 
-<a id="freud-05-03-0075"></a>
-
 <!-- gw-pages: 47,48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 89 -->
@@ -1016,8 +850,6 @@ Während die Personen, deren Sexualobjekte nicht dem normalerweise dazu geeignet
 Aus ästhetischen Gründen möchte man gern diese wie andere schwere Verirrungen des Geschlechtstriebes den Geisteskranken zuweisen, aber dies geht nicht an. Die Erfahrung lehrt, daß man bei diesen letzteren keine anderen Störungen des Geschlechtstriebes beobachtet als bei Gesunden, ganzen Rassen und Ständen. So findet sich sexueller Mißbrauch von Kindern mit unheimlicher Häufigkeit bei Lehrern und Wartepersonen, bloß weil sich diesen die beste Gelegenheit dazu bietet. Die Geisteskranken zeigen die betreffende Verirrung nur etwa gesteigert oder, was besonders bedeutsam ist, zur Ausschließlichkeit erhoben und an Stelle der normalen Sexualbefriedigung gerückt.
 
 <!-- id: freud-05-03-0076 -->
-
-<a id="freud-05-03-0076"></a>
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
@@ -1028,8 +860,6 @@ Dieses sehr merkwürdige Verhältnis der sexuellen Variationen zur Stufenleiter 
 
 <!-- id: freud-05-03-0077 -->
 
-<a id="freud-05-03-0077"></a>
-
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 91 -->
@@ -1038,8 +868,6 @@ Dieses sehr merkwürdige Verhältnis der sexuellen Variationen zur Stufenleiter 
 Als allgemeinstes Ergebnis dieser Erörterungen würden wir aber die Einsicht herausgreifen, daß unter einer großen Anzahl von Bedingungen und bei überraschend viel Individuen die Art und der Wert des Sexualobjektes in den Hintergrund treten. Etwas anderes ist am Sexualtrieb das Wesentliche und Konstante.[¹³](#freud-05-03-0318)
 
 <!-- id: freud-05-03-0318 -->
-
-<a id="freud-05-03-0318"></a>
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
@@ -1053,8 +881,6 @@ Als allgemeinstes Ergebnis dieser Erörterungen würden wir aber die Einsicht he
 
 <!-- id: freud-05-03-0078 -->
 
-<a id="freud-05-03-0078"></a>
-
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 93 -->
@@ -1063,8 +889,6 @@ Als allgemeinstes Ergebnis dieser Erörterungen würden wir aber die Einsicht he
 ## 2&#41; Abweichungen in Bezug auf das Sexualziel
 
 <!-- id: freud-05-03-0079 -->
-
-<a id="freud-05-03-0079"></a>
 
 <!-- gw-pages: 48,49 -->
 <!-- gw-status: collated -->
@@ -1075,8 +899,6 @@ Als normales Sexualziel gilt die Vereinigung der Genitalien in dem als Begattung
 
 <!-- id: freud-05-03-0080 -->
 
-<a id="freud-05-03-0080"></a>
-
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
@@ -1085,8 +907,6 @@ Als normales Sexualziel gilt die Vereinigung der Genitalien in dem als Begattung
 ## a) Anatomische Überschreitungen
 
 <!-- id: freud-05-03-0319 -->
-
-<a id="freud-05-03-0319"></a>
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
@@ -1097,8 +917,6 @@ Als normales Sexualziel gilt die Vereinigung der Genitalien in dem als Begattung
 
 <!-- id: freud-05-03-0081 -->
 
-<a id="freud-05-03-0081"></a>
-
 <!-- gw-pages: 49,50 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
@@ -1107,8 +925,6 @@ Als normales Sexualziel gilt die Vereinigung der Genitalien in dem als Begattung
 Die psychische Wertschätzung, deren das Sexualobjekt als Wunschziel des Sexualtriebes teilhaftig wird, beschränkt sich in den seltensten Fällen auf dessen Genitalien, sondern greift auf den ganzen Körper desselben über und hat die Tendenz, alle vom Sexualobjekt ausgehenden Sensationen mit einzubeziehen. Die gleiche Überschätzung strahlt auf das psychische Gebiet aus und zeigt sich als logische Verblendung (Urteilsschwäche) angesichts der seelischen Leistungen und Vollkommenheiten des Sexualobjektes sowie als gläubige Gefügigkeit gegen die von letzterem ausgehenden Urteile. Die Gläubigkeit der Liebe wird so zu einer wichtigen, wenn nicht zur uranfänglichen Quelle der Autorität.[¹⁴](#freud-05-03-0320)
 
 <!-- id: freud-05-03-0320 -->
-
-<a id="freud-05-03-0320"></a>
 
 <!-- gw-pages: 50 -->
 <!-- gw-status: collated -->
@@ -1122,8 +938,6 @@ Die psychische Wertschätzung, deren das Sexualobjekt als Wunschziel des Sexualt
 
 <!-- id: freud-05-03-0082 -->
 
-<a id="freud-05-03-0082"></a>
-
 <!-- gw-pages: 50 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1132,8 +946,6 @@ Die psychische Wertschätzung, deren das Sexualobjekt als Wunschziel des Sexualt
 Diese Sexualüberschätzung ist es nun, welche sich mit der Einschränkung des Sexualzieles auf die Vereinigung der eigentlichen Genitalien so schlecht verträgt und Vornahmen an anderen Körperteilen zu Sexualzielen erheben hilft.[¹⁵](#freud-05-03-0321)
 
 <!-- id: freud-05-03-0321 -->
-
-<a id="freud-05-03-0321"></a>
 
 <!-- gw-pages: 50 -->
 <!-- gw-status: collated -->
@@ -1147,8 +959,6 @@ Diese Sexualüberschätzung ist es nun, welche sich mit der Einschränkung des S
 
 <!-- id: freud-05-03-0083 -->
 
-<a id="freud-05-03-0083"></a>
-
 <!-- gw-pages: 50 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1157,8 +967,6 @@ Diese Sexualüberschätzung ist es nun, welche sich mit der Einschränkung des S
 Die Bedeutung des Moments der Sexualüberschätzung läßt sich am ehesten beim Manne studieren, dessen Liebesleben allein der Erforschung zugänglich geworden ist, während das des Weibes zum Teil infolge der Kulturverkümmerung, zum anderen Teil durch die konventionelle Verschwiegenheit und Unaufrichtigkeit der Frauen in ein noch undurchdringliches Dunkel gehüllt ist.[¹⁶](#freud-05-03-0322)
 
 <!-- id: freud-05-03-0322 -->
-
-<a id="freud-05-03-0322"></a>
 
 <!-- gw-pages: 50 -->
 <!-- gw-status: collated -->
@@ -1172,8 +980,6 @@ Die Bedeutung des Moments der Sexualüberschätzung läßt sich am ehesten beim 
 
 <!-- id: freud-05-03-0084 -->
 
-<a id="freud-05-03-0084"></a>
-
 <!-- gw-pages: 50,51 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 103 -->
@@ -1182,8 +988,6 @@ Die Bedeutung des Moments der Sexualüberschätzung läßt sich am ehesten beim 
 Die Verwendung des Mundes als Sexualorgan gilt als Perversion, wenn die Lippen (Zunge) der einen Person mit den Genitalien der anderen in Berührung gebracht werden, nicht aber, wenn beider Teile Lippenschleimhäute einander berühren. In letzterer Ausnahme liegt die Anknüpfung ans Normale. Wer die anderen wohl seit den Urzeiten der Menschheit gebräuchlichen Praktiken als Perversionen verabscheut, der gibt dabei einem deutlichen Ekelgefühl nach, welches ihn vor der Annahme eines solchen Sexualzieles schützt. Die Grenze dieses Ekels ist aber häufig rein konventionell; wer etwa mit Inbrunst die Lippen eines schönen Mädchens küßt, wird vielleicht das Zahnbürstchen desselben nur mit Ekel gebrauchen können, wenngleich kein Grund zur Annahme vorliegt, daß seine eigene Mundhöhle, vor der ihm nicht ekelt, reinlicher sei als die des Mädchens. Man wird hier auf das Moment des Ekels aufmerksam, welches der libidinösen Überschätzung des Sexualobjekts in den Weg tritt, seinerseits aber durch die Libido überwunden werden kann. In dem Ekel möchte man eine der Mächte erblicken, welche die Einschränkung des Sexualzieles zustande gebracht haben. In der Regel machen diese vor den Genitalien selbst Halt. Es ist aber kein Zweifel, daß auch die Genitalien des anderen Geschlechts an und für sich Gegenstand des Ekels sein können, und daß dieses Verhalten zur Charakteristik aller Hysterischen (zumal der weiblichen) gehört. Die Stärke des Sexualtriebes liebt es, sich in der Überwindung dieses Ekels zu betätigen. (S. u.)
 
 <!-- id: freud-05-03-0323 -->
-
-<a id="freud-05-03-0323"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
@@ -1194,8 +998,6 @@ Die Verwendung des Mundes als Sexualorgan gilt als Perversion, wenn die Lippen (
 
 <!-- id: freud-05-03-0085 -->
 
-<a id="freud-05-03-0085"></a>
-
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 105 -->
@@ -1204,8 +1006,6 @@ Die Verwendung des Mundes als Sexualorgan gilt als Perversion, wenn die Lippen (
 Klarer noch als im früheren Falle erkennt man bei der Inanspruchnahme des Afters, daß es der Ekel ist, welcher dieses Sexualziel zur Perversion stempelt. Man lege mir aber die Bemerkung nicht als Parteinahme aus, daß die Begründung dieses Ekels, diese Körperpartie diene der Exkretion und komme mit dem Ekelhaften an sich — den Exkrementen — in Berührung, nicht viel stichhältiger ist als etwa die Begründung, welche hysterische Mädchen für ihren Ekel vor dem männlichen Genitale abgeben: es diene der Harnentleerung.
 
 <!-- id: freud-05-03-0086 -->
-
-<a id="freud-05-03-0086"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
@@ -1216,8 +1016,6 @@ Die sexuelle Rolle der Afterschleimhaut ist keineswegs auf den Verkehr zwischen 
 
 <!-- id: freud-05-03-0324 -->
 
-<a id="freud-05-03-0324"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1226,8 +1024,6 @@ Die sexuelle Rolle der Afterschleimhaut ist keineswegs auf den Verkehr zwischen 
 ## Bedeutung anderer Körperstellen
 
 <!-- id: freud-05-03-0087 -->
-
-<a id="freud-05-03-0087"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
@@ -1238,8 +1034,6 @@ Das sexuelle Übergreifen auf andere Körperstellen bietet in all seinen Variati
 
 <!-- id: freud-05-03-0325 -->
 
-<a id="freud-05-03-0325"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1248,8 +1042,6 @@ Das sexuelle Übergreifen auf andere Körperstellen bietet in all seinen Variati
 ## Ungeeigneter Ersatz des Sexualobjektes — Fetischismus
 
 <!-- id: freud-05-03-0088 -->
-
-<a id="freud-05-03-0088"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
@@ -1260,8 +1052,6 @@ Einen ganz besonderen Eindruck ergeben jene Fälle, in denen das normale Sexualo
 
 <!-- id: freud-05-03-0089 -->
 
-<a id="freud-05-03-0089"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1271,8 +1061,6 @@ Der Ersatz für das Sexualobjekt ist ein im allgemeinen für sexuelle Zwecke seh
 
 <!-- id: freud-05-03-0090 -->
 
-<a id="freud-05-03-0090"></a>
-
 <!-- gw-pages: 52,53 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 112 -->
@@ -1281,8 +1069,6 @@ Der Ersatz für das Sexualobjekt ist ein im allgemeinen für sexuelle Zwecke seh
 Den Übergang zu den Fällen von Fetischismus mit Verzicht auf ein normales oder perverses Sexualziel bilden Fälle, in denen eine fetischistische Bedingung am Sexualobjekt erfordert wird, wenn das Sexualziel erreicht werden soll. (Bestimmte Haarfarbe, Kleidung, selbst Körperfehler.) Keine andere ans Pathologische streifende Variation des Sexualtriebes hat so viel Anspruch auf unser Interesse wie diese durch die Sonderbarkeit der durch sie veranlaßten Erscheinungen. Eine gewisse Herabsetzung des Strebens nach dem normalen Sexualziel scheint für alle Fälle Voraussetzung (exekutive Schwäche des Sexualapparates).[¹⁷](#freud-05-03-0326) Die Anknüpfung ans Normale wird durch die psychologisch notwendige Überschätzung des Sexualobjektes vermittelt, welche unvermeidlich auf alles mit demselben assoziativ Verbundene übergreift. Ein gewisser Grad von solchem Fetischismus ist daher dem normalen Lieben regelmäßig eigen, besonders in jenen Stadien der Verliebtheit, in welchen das normale Sexualziel unerreichbar oder dessen Erfüllung aufgehoben erscheint.
 
 <!-- id: freud-05-03-0326 -->
-
-<a id="freud-05-03-0326"></a>
 
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
@@ -1296,8 +1082,6 @@ Den Übergang zu den Fällen von Fetischismus mit Verzicht auf ein normales oder
 
 <!-- id: freud-05-03-0091 -->
 
-<a id="freud-05-03-0091"></a>
-
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 114 -->
@@ -1306,8 +1090,6 @@ Den Übergang zu den Fällen von Fetischismus mit Verzicht auf ein normales oder
 „Schaff’ mir ein Halstuch von ihrer Brust,<br>Ein Strumpfband meiner Liebeslust!“ (Faust)
 
 <!-- id: freud-05-03-0092 -->
-
-<a id="freud-05-03-0092"></a>
 
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
@@ -1318,8 +1100,6 @@ Der pathologische Fall tritt erst ein, wenn sich das Streben nach dem Fetisch ü
 
 <!-- id: freud-05-03-0093 -->
 
-<a id="freud-05-03-0093"></a>
-
 <!-- gw-pages: 53,54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 116 -->
@@ -1328,8 +1108,6 @@ Der pathologische Fall tritt erst ein, wenn sich das Streben nach dem Fetisch ü
 In der Auswahl des Fetisch zeigt sich, wie Binet zuerst behauptet hat und dann später durch zahlreiche Belege erwiesen worden ist, der fortwirkende Einfluß eines zumeist in früher Kindheit empfangenen sexuellen Eindruckes, was man der sprichwörtlichen Haftfähigkeit einer ersten Liebe beim Normalen („on revient toujours à ses premiers amours“) an die Seite stellen darf. Eine solche Ableitung ist besonders deutlich bei Fällen mit bloß fetischistischer Bedingtheit des Sexualobjektes. Der Bedeutung frühzeitiger sexueller Eindrücke werden wir noch an anderer Stelle begegnen.[¹⁸](#freud-05-03-0327)
 
 <!-- id: freud-05-03-0327 -->
-
-<a id="freud-05-03-0327"></a>
 
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
@@ -1343,8 +1121,6 @@ In der Auswahl des Fetisch zeigt sich, wie Binet zuerst behauptet hat und dann s
 
 <!-- id: freud-05-03-0094 -->
 
-<a id="freud-05-03-0094"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 118 -->
@@ -1353,8 +1129,6 @@ In der Auswahl des Fetisch zeigt sich, wie Binet zuerst behauptet hat und dann s
 In anderen Fällen ist es eine dem Betroffenen meist nicht bewußte symbolische Gedankenverbindung, welche zum Ersatz des Objektes durch den Fetisch geführt hat. Die Wege dieser Verbindungen sind nicht immer mit Sicherheit nachzuweisen (der Fuß ist ein uraltes sexuelles Symbol, schon im Mythus,[¹⁹](#freud-05-03-0328) „Pelz“ verdankt seine Fetischrolle wohl der Assoziation mit der Behaarung des mons veneris); doch scheint auch solche Symbolik nicht immer unabhängig von sexuellen Erlebnissen der Kinderzeit.[²⁰](#freud-05-03-0329)
 
 <!-- id: freud-05-03-0328 -->
-
-<a id="freud-05-03-0328"></a>
 
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
@@ -1368,8 +1142,6 @@ In anderen Fällen ist es eine dem Betroffenen meist nicht bewußte symbolische 
 
 <!-- id: freud-05-03-0329 -->
 
-<a id="freud-05-03-0329"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 120 -->
@@ -1382,8 +1154,6 @@ In anderen Fällen ist es eine dem Betroffenen meist nicht bewußte symbolische 
 
 <!-- id: freud-05-03-0095 -->
 
-<a id="freud-05-03-0095"></a>
-
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 121 -->
@@ -1392,8 +1162,6 @@ In anderen Fällen ist es eine dem Betroffenen meist nicht bewußte symbolische 
 ## b) Fixierungen von vorläufigen Sexualzielen
 
 <!-- id: freud-05-03-0330 -->
-
-<a id="freud-05-03-0330"></a>
 
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
@@ -1404,8 +1172,6 @@ In anderen Fällen ist es eine dem Betroffenen meist nicht bewußte symbolische 
 
 <!-- id: freud-05-03-0096 -->
 
-<a id="freud-05-03-0096"></a>
-
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 123 -->
@@ -1414,8 +1180,6 @@ In anderen Fällen ist es eine dem Betroffenen meist nicht bewußte symbolische 
 Alle äußeren und inneren Bedingungen, welche das Erreichen des normalen Sexualzieles erschweren oder in die Ferne rücken (Impotenz, Kostbarkeit des Sexualobjektes, Gefahren des Sexualaktes), unterstützen wie begreiflich die Neigung, bei den vorbereitenden Akten zu verweilen und neue Sexualziele aus ihnen zu gestalten, die an die Stelle des normalen treten können. Bei näherer Prüfung zeigt sich stets, daß die anscheinend fremdartigsten dieser neuen Absichten doch bereits beim normalen Sexualvorgang angedeutet sind.
 
 <!-- id: freud-05-03-0331 -->
-
-<a id="freud-05-03-0331"></a>
 
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
@@ -1426,8 +1190,6 @@ Alle äußeren und inneren Bedingungen, welche das Erreichen des normalen Sexual
 
 <!-- id: freud-05-03-0097 -->
 
-<a id="freud-05-03-0097"></a>
-
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 125 -->
@@ -1437,8 +1199,6 @@ Ein gewisses Maß von Tasten ist wenigstens für den Menschen zur Erreichung des
 
 <!-- id: freud-05-03-0098 -->
 
-<a id="freud-05-03-0098"></a>
-
 <!-- gw-pages: 55,56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 126 -->
@@ -1447,8 +1207,6 @@ Ein gewisses Maß von Tasten ist wenigstens für den Menschen zur Erreichung des
 Ähnlich ist es mit dem in letzter Linie vom Tasten abgeleiteten Sehen. Der optische Eindruck bleibt der Weg, auf dem die libidinöse Erregung am häufigsten geweckt wird, und auf dessen Gangbarkeit — wenn diese teleologische Betrachtungsweise zulässig ist — die Zuchtwahl rechnet, indem sie das Sexualobjekt sich zur Schönheit entwickeln läßt. Die mit der Kultur fortschreitende Verhüllung des Körpers hält die sexuelle Neugierde wach, welche danach strebt, sich das Sexualobjekt durch Enthüllung der verborgenen Teile zu ergänzen, die aber ins Künstlerische abgelenkt („sublimiert“) werden kann, wenn man ihr Interesse von den Genitalien weg auf die Körperbildung im ganzen zu lenken vermag.[²¹](#freud-05-03-0332) Ein Verweilen bei diesem intermediären Sexualziel des sexuell betonten Schauens kommt in gewissem Grade den meisten Normalen zu, ja es gibt ihnen die Möglichkeit, einen gewissen Betrag ihrer Libido auf höhere künstlerische Ziele zu richten. Zur Perversion wird die Schaulust im Gegenteil, a) wenn sie sich ausschließlich auf die Genitalien einschränkt, b) wenn sie sich mit der Überwindung des Ekels verbindet (Voyeurs: Zuschauer bei den Exkretionsfunktionen), c) wenn sie das normale Sexualziel, anstatt es vorzubereiten, verdrängt. Letzteres ist in ausgeprägter Weise bei den Exhibitionisten der Fall, die, wenn ich nach mehreren Analysen schließen darf, ihre Genitalien zeigen, um als Gegenleistung die Genitalien des anderen Teiles zu Gesicht zu bekommen.[²²](#freud-05-03-0334)
 
 <!-- id: freud-05-03-0332 -->
-
-<a id="freud-05-03-0332"></a>
 
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
@@ -1462,8 +1220,6 @@ Ein gewisses Maß von Tasten ist wenigstens für den Menschen zur Erreichung des
 
 <!-- id: freud-05-03-0334 -->
 
-<a id="freud-05-03-0334"></a>
-
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 128 -->
@@ -1476,8 +1232,6 @@ Ein gewisses Maß von Tasten ist wenigstens für den Menschen zur Erreichung des
 
 <!-- id: freud-05-03-0099 -->
 
-<a id="freud-05-03-0099"></a>
-
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 129 -->
@@ -1486,8 +1240,6 @@ Ein gewisses Maß von Tasten ist wenigstens für den Menschen zur Erreichung des
 Bei der Perversion, deren Streben das Schauen und Beschautwerden ist, tritt ein sehr merkwürdiger Charakter hervor, der uns bei der nächstfolgenden Abirrung noch intensiver beschäftigen wird. Das Sexualziel ist hiebei nämlich in zweifacher Ausbildung vorhanden, in aktiver und in passiver Form.
 
 <!-- id: freud-05-03-0100 -->
-
-<a id="freud-05-03-0100"></a>
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
@@ -1498,8 +1250,6 @@ Die Macht, welche der Schaulust entgegensteht und eventuell durch sie aufgehoben
 
 <!-- id: freud-05-03-0333 -->
 
-<a id="freud-05-03-0333"></a>
-
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 131 -->
@@ -1508,8 +1258,6 @@ Die Macht, welche der Schaulust entgegensteht und eventuell durch sie aufgehoben
 ## Sadismus und Masochismus
 
 <!-- id: freud-05-03-0101 -->
-
-<a id="freud-05-03-0101"></a>
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
@@ -1520,8 +1268,6 @@ Die Neigung, dem Sexualobjekt Schmerz zuzufügen und ihr Gegenstück, diese häu
 
 <!-- id: freud-05-03-0102 -->
 
-<a id="freud-05-03-0102"></a>
-
 <!-- gw-pages: 57 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 133 -->
@@ -1530,8 +1276,6 @@ Die Neigung, dem Sexualobjekt Schmerz zuzufügen und ihr Gegenstück, diese häu
 Für die aktive Algolagnie, den Sadismus, sind die Wurzeln im Normalen leicht nachzuweisen. Die Sexualität der meisten Männer zeigt eine Beimengung von Aggression, von Neigung zur Überwältigung, deren biologische Bedeutung in der Notwendigkeit liegen dürfte, den Widerstand des Sexualobjektes noch anders als durch die Akte der Werbung zu überwinden. Der Sadismus entspräche dann einer selbständig gewordenen, übertriebenen, durch Verschiebung an die Hauptstelle gerückten aggressiven Komponente des Sexualtriebes.
 
 <!-- id: freud-05-03-0103 -->
-
-<a id="freud-05-03-0103"></a>
 
 <!-- gw-pages: 57 -->
 <!-- gw-status: collated -->
@@ -1542,8 +1286,6 @@ Der Begriff des Sadismus schwankt im Sprachgebrauch von einer bloß aktiven, sod
 
 <!-- id: freud-05-03-0104 -->
 
-<a id="freud-05-03-0104"></a>
-
 <!-- gw-pages: 57,58 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 135 -->
@@ -1552,8 +1294,6 @@ Der Begriff des Sadismus schwankt im Sprachgebrauch von einer bloß aktiven, sod
 In ähnlicher Weise umfaßt die Bezeichnung Masochismus alle passiven Einstellungen zum Sexualleben und Sexualobjekt, als deren äußerste die Bindung der Befriedigung an das Erleiden von physischem oder seelischem Schmerz von seiten des Sexualobjektes erscheint. Der Masochismus als Perversion scheint sich vom normalen Sexualziel weiter zu entfernen als sein Gegenstück; es darf zunächst bezweifelt werden, ob er jemals primär auftritt oder nicht vielmehr regelmäßig durch Umbildung aus dem Sadismus entsteht.[²³](#freud-05-03-0335) Häufig läßt sich erkennen, daß der Masochismus nichts anderes ist als eine Fortsetzung des Sadismus in Wendung gegen die eigene Person, welche dabei zunächst die Stelle des Sexualobjekts vertritt. Die klinische Analyse extremer Fälle von masochistischer Perversion führt auf das Zusammenwirken einer großen Reihe von Momenten, welche die ursprüngliche passive Sexualeinstellung übertreiben und fixieren. (Kastrationskomplex, Schuldbewußtsein.)
 
 <!-- id: freud-05-03-0335 -->
-
-<a id="freud-05-03-0335"></a>
 
 <!-- gw-pages: 57 -->
 <!-- gw-status: collated -->
@@ -1567,8 +1307,6 @@ In ähnlicher Weise umfaßt die Bezeichnung Masochismus alle passiven Einstellun
 
 <!-- id: freud-05-03-0105 -->
 
-<a id="freud-05-03-0105"></a>
-
 <!-- gw-pages: 58 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 137 -->
@@ -1577,8 +1315,6 @@ In ähnlicher Weise umfaßt die Bezeichnung Masochismus alle passiven Einstellun
 Der Schmerz, der hiebei überwunden wird, reiht sich dem Ekel und der Scham an, die sich der Libido als Widerstände entgegengestellt hatten.
 
 <!-- id: freud-05-03-0106 -->
-
-<a id="freud-05-03-0106"></a>
 
 <!-- gw-pages: 58 -->
 <!-- gw-status: collated -->
@@ -1589,8 +1325,6 @@ Sadismus und Masochismus nehmen unter den Perversionen eine besondere Stellung e
 
 <!-- id: freud-05-03-0107 -->
 
-<a id="freud-05-03-0107"></a>
-
 <!-- gw-pages: 58 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 139 -->
@@ -1599,8 +1333,6 @@ Sadismus und Masochismus nehmen unter den Perversionen eine besondere Stellung e
 Daß Grausamkeit und Sexualtrieb innigst zusammengehören, lehrt die Kulturgeschichte der Menschheit über jeden Zweifel, aber in der Aufklärung dieses Zusammenhanges ist man über die Betonung des aggressiven Moments der Libido nicht hinausgekommen. Nach einigen Autoren ist diese dem Sexualtrieb beigemengte Aggression eigentlich ein Rest kannibalischer Gelüste, also eine Mitbeteiligung des Bemächtigungsapparates, welcher der Befriedigung des anderen, ontogenetisch älteren, großen Bedürfnisses dient.[²⁴](#freud-05-03-0336) Es ist auch behauptet worden, daß jeder Schmerz an und für sich die Möglichkeit einer Lustempfindung enthalte. Wir wollen uns mit dem Eindruck begnügen, daß die Aufklärung dieser Perversion keineswegs befriedigend gegeben ist, und daß möglicherweise hiebei mehrere seelische Strebungen sich zu einem Effekt vereinigen.[²⁵](#freud-05-03-0337)
 
 <!-- id: freud-05-03-0336 -->
-
-<a id="freud-05-03-0336"></a>
 
 <!-- gw-pages: 58 -->
 <!-- gw-status: collated -->
@@ -1614,8 +1346,6 @@ Daß Grausamkeit und Sexualtrieb innigst zusammengehören, lehrt die Kulturgesch
 
 <!-- id: freud-05-03-0337 -->
 
-<a id="freud-05-03-0337"></a>
-
 <!-- gw-pages: 58 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 141 -->
@@ -1628,8 +1358,6 @@ Daß Grausamkeit und Sexualtrieb innigst zusammengehören, lehrt die Kulturgesch
 
 <!-- id: freud-05-03-0108 -->
 
-<a id="freud-05-03-0108"></a>
-
 <!-- gw-pages: 58,59 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 142 -->
@@ -1638,8 +1366,6 @@ Daß Grausamkeit und Sexualtrieb innigst zusammengehören, lehrt die Kulturgesch
 Die auffälligste Eigentümlichkeit dieser Perversion liegt aber darin, daß ihre aktive und ihre passive Form regelmäßig bei der nämlichen Person mitsammen angetroffen werden. Wer Lust daran empfindet, anderen Schmerz in sexueller Relation zu erzeugen, der ist auch befähigt, den Schmerz als Lust zu genießen, der ihm aus sexuellen Beziehungen erwachsen kann. Ein Sadist ist immer auch gleichzeitig ein Masochist, wenngleich die aktive oder die passive Seite der Perversion bei ihm stärker ausgebildet sein und seine vorwiegend sexuelle Betätigung darstellen kann.[²⁶](#freud-05-03-0339)
 
 <!-- id: freud-05-03-0339 -->
-
-<a id="freud-05-03-0339"></a>
 
 <!-- gw-pages: 59 -->
 <!-- gw-status: collated -->
@@ -1653,8 +1379,6 @@ Die auffälligste Eigentümlichkeit dieser Perversion liegt aber darin, daß ihr
 
 <!-- id: freud-05-03-0109 -->
 
-<a id="freud-05-03-0109"></a>
-
 <!-- gw-pages: 59 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 144 -->
@@ -1663,8 +1387,6 @@ Die auffälligste Eigentümlichkeit dieser Perversion liegt aber darin, daß ihr
 Wir sehen so gewisse der Perversionsneigungen regelmäßig als Gegensatzpaare auftreten, was mit Hinblick auf später beizubringendes Material eine hohe theoretische Bedeutung beanspruchen darf.[²⁷](#freud-05-03-0340) Es ist ferner einleuchtend, daß die Existenz des Gegensatzpaares Sadismus — Masochismus aus der Aggressionsbeimengung nicht ohneweiters ableitbar ist. Dagegen wäre man versucht, solche gleichzeitig vorhandene Gegensätze mit dem in der Bisexualität vereinten Gegensatz von männlich und weiblich in Beziehung zu setzen, für welchen in der Psychoanalyse häufig der von aktiv und passiv einzusetzen ist.
 
 <!-- id: freud-05-03-0340 -->
-
-<a id="freud-05-03-0340"></a>
 
 <!-- gw-pages: 59 -->
 <!-- gw-status: collated -->
@@ -1678,8 +1400,6 @@ Wir sehen so gewisse der Perversionsneigungen regelmäßig als Gegensatzpaare au
 
 <!-- id: freud-05-03-0110 -->
 
-<a id="freud-05-03-0110"></a>
-
 <!-- gw-pages: 59 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 146 -->
@@ -1688,8 +1408,6 @@ Wir sehen so gewisse der Perversionsneigungen regelmäßig als Gegensatzpaare au
 ## 3&#41; Allgemeines über alle Perversionen
 
 <!-- id: freud-05-03-0338 -->
-
-<a id="freud-05-03-0338"></a>
 
 <!-- gw-pages: 59 -->
 <!-- gw-status: collated -->
@@ -1700,8 +1418,6 @@ Wir sehen so gewisse der Perversionsneigungen regelmäßig als Gegensatzpaare au
 
 <!-- id: freud-05-03-0111 -->
 
-<a id="freud-05-03-0111"></a>
-
 <!-- gw-pages: 59,60 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 148 -->
@@ -1710,8 +1426,6 @@ Wir sehen so gewisse der Perversionsneigungen regelmäßig als Gegensatzpaare au
 Die Ärzte, welche die Perversionen zuerst an ausgeprägten Beispielen und unter besonderen Bedingungen studiert haben, sind natürlich geneigt gewesen, ihnen den Charakter eines Krankheits- oder Degenerationszeichens zuzusprechen, ganz ähnlich wie bei der Inversion. Indes ist es hier leichter als dort, diese Auffassung abzulehnen. Die alltägliche Erfahrung hat gezeigt, daß die meisten dieser Überschreitungen, wenigstens die minder argen unter ihnen, einen selten fehlenden Bestandteil des Sexuallebens der Gesunden bilden und von ihnen wie andere Intimitäten auch beurteilt werden. Wo die Verhältnisse es begünstigen, kann auch der Normale eine solche Perversion eine ganze Zeitlang an die Stelle des normalen Sexualzieles setzen oder ihr einen Platz neben diesem einräumen. Bei keinem Gesunden dürfte irgendein pervers zu nennender Zusatz zum normalen Sexualziel fehlen und diese Allgemeinheit genügt für sich allein, um die Unzweckmäßigkeit einer vorwurfsvollen Verwendung des Namens Perversion darzutun. Gerade auf dem Gebiete des Sexuallebens stößt man auf besondere, eigentlich derzeit unlösbare Schwierigkeiten, wenn man eine scharfe Grenze zwischen bloßer Variation innerhalb der physiologischen Breite und krankhaften Symptomen ziehen will.
 
 <!-- id: freud-05-03-0112 -->
-
-<a id="freud-05-03-0112"></a>
 
 <!-- gw-pages: 60 -->
 <!-- gw-status: collated -->
@@ -1722,8 +1436,6 @@ Bei manchen dieser Perversionen ist immerhin die Qualität des neuen Sexualziele
 
 <!-- id: freud-05-03-0113 -->
 
-<a id="freud-05-03-0113"></a>
-
 <!-- gw-pages: 60,61 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 150 -->
@@ -1732,8 +1444,6 @@ Bei manchen dieser Perversionen ist immerhin die Qualität des neuen Sexualziele
 In der Mehrzahl der Fälle können wir den Charakter des Krankhaften bei der Perversion nicht im Inhalt des neuen Sexualzieles, sondern in dessen Verhältnis zum Normalen finden. Wenn die Perversion nicht neben dem Normalen (Sexualziel und Objekt) auftritt, wo günstige Umstände dieselbe fördern und ungünstige das Normale verhindern, sondern wenn sie das Normale unter allen Umständen verdrängt und ersetzt hat; — in der Ausschließlichkeit und in der Fixierung also der Perversion sehen wir zu allermeist die Berechtigung, sie als ein krankhaftes Symptom zu beurteilen.
 
 <!-- id: freud-05-03-0341 -->
-
-<a id="freud-05-03-0341"></a>
 
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
@@ -1744,8 +1454,6 @@ In der Mehrzahl der Fälle können wir den Charakter des Krankhaften bei der Per
 
 <!-- id: freud-05-03-0114 -->
 
-<a id="freud-05-03-0114"></a>
-
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 152 -->
@@ -1754,8 +1462,6 @@ In der Mehrzahl der Fälle können wir den Charakter des Krankhaften bei der Per
 Vielleicht gerade bei den abscheulichsten Perversionen muß man die ausgiebigste psychische Beteiligung zur Umwandlung des Sexualtriebes anerkennen. Es ist hier ein Stück seelischer Arbeit geleistet, dem man trotz seines greulichen Erfolges den Wert einer Idealisierung des Triebes nicht absprechen kann. Die Allgewalt der Liebe zeigt sich vielleicht nirgends stärker als in diesen ihren Verirrungen. Das Höchste und das Niedrigste hängen in der Sexualität überall am innigsten aneinander („vom Himmel durch die Welt zur Hölle“).
 
 <!-- id: freud-05-03-0342 -->
-
-<a id="freud-05-03-0342"></a>
 
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
@@ -1766,8 +1472,6 @@ Vielleicht gerade bei den abscheulichsten Perversionen muß man die ausgiebigste
 
 <!-- id: freud-05-03-0115 -->
 
-<a id="freud-05-03-0115"></a>
-
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 154 -->
@@ -1776,8 +1480,6 @@ Vielleicht gerade bei den abscheulichsten Perversionen muß man die ausgiebigste
 Bei dem Studium der Perversionen hat sich uns die Einsicht ergeben, daß der Sexualtrieb gegen gewisse seelische Mächte als Widerstände anzukämpfen hat, unter denen Scham und Ekel am deutlichsten hervorgetreten sind. Es ist die Vermutung gestattet, daß diese Mächte daran beteiligt sind, den Trieb innerhalb der als normal geltenden Schranken zu bannen, und wenn sie sich im Individuum früher entwickelt haben, ehe der Sexualtrieb seine volle Stärke erlangte, so waren sie es wohl, die ihm die Richtung seiner Entwicklung angewiesen haben.[²⁸](#freud-05-03-0343)
 
 <!-- id: freud-05-03-0343 -->
-
-<a id="freud-05-03-0343"></a>
 
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
@@ -1791,8 +1493,6 @@ Bei dem Studium der Perversionen hat sich uns die Einsicht ergeben, daß der Sex
 
 <!-- id: freud-05-03-0116 -->
 
-<a id="freud-05-03-0116"></a>
-
 <!-- gw-pages: 61,62 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 156 -->
@@ -1801,8 +1501,6 @@ Bei dem Studium der Perversionen hat sich uns die Einsicht ergeben, daß der Sex
 Wir haben ferner die Bemerkung gemacht, daß einige der untersuchten Perversionen nur durch das Zusammentreten von mehreren Motiven verständlich werden. Wenn sie eine Analyse — Zersetzung — zulassen, müssen sie zusammengesetzter Natur sein. Hieraus können wir einen Wink entnehmen, daß vielleicht der Sexualtrieb selbst nichts Einfaches, sondern aus Komponenten zusammengesetzt ist, die sich in den Perversionen wieder von ihm ablösen. Die Klinik hätte uns so auf Verschmelzungen aufmerksam gemacht, die in dem gleichförmigen normalen Verhalten ihren Ausdruck eingebüßt haben.[²⁹](#freud-05-03-0345)
 
 <!-- id: freud-05-03-0345 -->
-
-<a id="freud-05-03-0345"></a>
 
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
@@ -1816,8 +1514,6 @@ Wir haben ferner die Bemerkung gemacht, daß einige der untersuchten Perversione
 
 <!-- id: freud-05-03-0117 -->
 
-<a id="freud-05-03-0117"></a>
-
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 158 -->
@@ -1826,8 +1522,6 @@ Wir haben ferner die Bemerkung gemacht, daß einige der untersuchten Perversione
 ## 4&#41; Der Sexualtrieb bei den Neurotikern
 
 <!-- id: freud-05-03-0344 -->
-
-<a id="freud-05-03-0344"></a>
 
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
@@ -1838,8 +1532,6 @@ Wir haben ferner die Bemerkung gemacht, daß einige der untersuchten Perversione
 
 <!-- id: freud-05-03-0118 -->
 
-<a id="freud-05-03-0118"></a>
-
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 160 -->
@@ -1849,8 +1541,6 @@ Einen wichtigen Beitrag zur Kenntnis des Sexualtriebes bei Personen, die den Nor
 
 <!-- id: freud-05-03-0119 -->
 
-<a id="freud-05-03-0119"></a>
-
 <!-- gw-pages: 62,63 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 161 -->
@@ -1859,8 +1549,6 @@ Einen wichtigen Beitrag zur Kenntnis des Sexualtriebes bei Personen, die den Nor
 Ich muß vorausschicken, respektive aus anderen Veröffentlichungen wiederholen, daß diese Psychoneurosen, soweit meine Erfahrungen reichen, auf sexuellen Triebkräften beruhen. Ich meine dies nicht etwa so, daß die Energie des Sexualtriebes einen Beitrag zu den Kräften liefert, welche die krankhaften Erscheinungen (Symptome) unterhalten, sondern ich will ausdrücklich behaupten, daß dieser Anteil der einzig konstante und die wichtigste Energiequelle der Neurose ist, so daß das Sexualleben der betreffenden Personen sich entweder ausschließlich oder vorwiegend oder nur teilweise in diesen Symptomen äußert. Die Symptome sind, wie ich es an anderer Stelle ausgedrückt habe, die Sexualbetätigung der Kranken. Den Beweis für diese Behauptung hat mir eine seit fünfundzwanzig Jahren sich mehrende Anzahl von Psychoanalysen hysterischer und anderer Nervöser geliefert, über deren Ergebnisse im einzelnen ich an anderen Orten ausführliche Rechenschaft gegeben habe und noch weiter geben werde.[³⁰](#freud-05-03-0347)
 
 <!-- id: freud-05-03-0347 -->
-
-<a id="freud-05-03-0347"></a>
 
 <!-- gw-pages: 63 -->
 <!-- gw-status: collated -->
@@ -1874,8 +1562,6 @@ Ich muß vorausschicken, respektive aus anderen Veröffentlichungen wiederholen,
 
 <!-- id: freud-05-03-0120 -->
 
-<a id="freud-05-03-0120"></a>
-
 <!-- gw-pages: 63 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 163 -->
@@ -1884,8 +1570,6 @@ Ich muß vorausschicken, respektive aus anderen Veröffentlichungen wiederholen,
 Die Psychoanalyse beseitigt die Symptome Hysterischer unter der Voraussetzung, daß dieselben der Ersatz — die Transkription gleichsam — für eine Reihe von affektbesetzten seelischen Vorgängen, Wünschen und Strebungen sind, denen durch einen besonderen psychischen Prozeß (die Verdrängung) der Zugang zur Erledigung durch bewußtseinsfähige psychische Tätigkeit versagt worden ist. Diese also im Zustande des Unbewußten zurückgehaltenen Gedankenbildungen streben nach einem ihrem Affektwert gemäßen Ausdruck, einer Abfuhr, und finden eine solche bei der Hysterie durch den Vorgang der Konversion in somatischen Phänomenen — eben den hysterischen Symptomen. Bei der kunstgerechten, mit Hilfe einer besonderen Technik durchgeführten Rückverwandlung der Symptome in nun bewußt gewordene, affektbesetzte Vorstellungen ist man also imstande, über die Natur und die Abkunft dieser früher unbewußten psychischen Bildungen das Genaueste zu erfahren.
 
 <!-- id: freud-05-03-0346 -->
-
-<a id="freud-05-03-0346"></a>
 
 <!-- gw-pages: 63 -->
 <!-- gw-status: collated -->
@@ -1896,8 +1580,6 @@ Die Psychoanalyse beseitigt die Symptome Hysterischer unter der Voraussetzung, d
 
 <!-- id: freud-05-03-0121 -->
 
-<a id="freud-05-03-0121"></a>
-
 <!-- gw-pages: 63,64 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 165 -->
@@ -1906,8 +1588,6 @@ Die Psychoanalyse beseitigt die Symptome Hysterischer unter der Voraussetzung, d
 Es ist auf diese Weise in Erfahrung gebracht worden, daß die Symptome einen Ersatz für Strebungen darstellen, die ihre Kraft der Quelle des Sexualtriebes entnehmen. Im vollen Einklange damit steht, was wir über den Charakter der hier zum Muster für alle Psychoneurotiker genommenen Hysteriker vor ihrer Erkrankung und über die Anlässe zur Erkrankung wissen. Der hysterische Charakter läßt ein Stück Sexualverdrängung erkennen, welches über das normale Maß hinausgeht, eine Steigerung der Widerstände gegen den Sexualtrieb, die uns als Scham, Ekel und Moral bekannt geworden sind, eine wie instinktive Flucht vor der intellektuellen Beschäftigung mit dem Sexualproblem, welche in ausgeprägten Fällen den Erfolg hat, die volle sexuelle Unwissenheit noch bis in die Jahre der erlangten Geschlechtsreife zu bewahren.[³¹](#freud-05-03-0348)
 
 <!-- id: freud-05-03-0348 -->
-
-<a id="freud-05-03-0348"></a>
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: collated -->
@@ -1921,8 +1601,6 @@ Es ist auf diese Weise in Erfahrung gebracht worden, daß die Symptome einen Ers
 
 <!-- id: freud-05-03-0122 -->
 
-<a id="freud-05-03-0122"></a>
-
 <!-- gw-pages: 64 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 167 -->
@@ -1931,8 +1609,6 @@ Es ist auf diese Weise in Erfahrung gebracht worden, daß die Symptome einen Ers
 Dieser für die Hysterie wesentliche Charakterzug wird für die grobe Beobachtung nicht selten durch das Vorhandensein des zweiten konstitutionellen Faktors der Hysterie, durch die übermächtige Ausbildung des Sexualtriebes verdeckt, allein die psychologische Analyse weiß ihn jedesmal aufzudecken und die widerspruchsvolle Rätselhaftigkeit der Hysterie durch die Feststellung des Gegensatzpaares von übergroßem sexuellen Bedürfnis und zu weit getriebener Sexualablehnung zu lösen.
 
 <!-- id: freud-05-03-0123 -->
-
-<a id="freud-05-03-0123"></a>
 
 <!-- gw-pages: 64,65 -->
 <!-- gw-status: collated -->
@@ -1943,8 +1619,6 @@ Der Anlaß zur Erkrankung ergibt sich für die hysterisch disponierte Person, we
 
 <!-- id: freud-05-03-0349 -->
 
-<a id="freud-05-03-0349"></a>
-
 <!-- gw-pages: 65 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 169 -->
@@ -1954,8 +1628,6 @@ Der Anlaß zur Erkrankung ergibt sich für die hysterisch disponierte Person, we
 
 <!-- id: freud-05-03-0124 -->
 
-<a id="freud-05-03-0124"></a>
-
 <!-- gw-pages: 65 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 170 -->
@@ -1964,8 +1636,6 @@ Der Anlaß zur Erkrankung ergibt sich für die hysterisch disponierte Person, we
 Ein guter Teil des Widerspruches gegen diese meine Aufstellungen erklärt sich wohl daraus, daß man die Sexualität, von welcher ich die psychoneurotischen Symptome ableite, mit dem normalen Sexualtrieb zusammenfallen ließ. Allein die Psychoanalyse lehrt noch mehr. Sie zeigt, daß die Symptome keineswegs allein auf Kosten des sogenannten normalen Sexualtriebes entstehen (wenigstens nicht ausschließlich oder vorwiegend), sondern den konvertierten Ausdruck von Trieben darstellen, welche man als perverse (im weitesten Sinne) bezeichnen würde, wenn sie sich ohne Ablenkung vom Bewußtsein direkt in Phantasievorsätzen und Taten äußern könnten. Die Symptome bilden sich also zum Teil auf Kosten abnormer Sexualität; die Neurose ist sozusagen das Negativ der Perversion.[³²](#freud-05-03-0350)
 
 <!-- id: freud-05-03-0350 -->
-
-<a id="freud-05-03-0350"></a>
 
 <!-- gw-pages: 65 -->
 <!-- gw-status: collated -->
@@ -1979,8 +1649,6 @@ Ein guter Teil des Widerspruches gegen diese meine Aufstellungen erklärt sich w
 
 <!-- id: freud-05-03-0125 -->
 
-<a id="freud-05-03-0125"></a>
-
 <!-- gw-pages: 65 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 172 -->
@@ -1990,8 +1658,6 @@ Der Sexualtrieb der Psychoneurotiker läßt alle die Abirrungen erkennen, die wi
 
 <!-- id: freud-05-03-0126 -->
 
-<a id="freud-05-03-0126"></a>
-
 <!-- gw-pages: 65 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 173 -->
@@ -2000,8 +1666,6 @@ Der Sexualtrieb der Psychoneurotiker läßt alle die Abirrungen erkennen, die wi
 a) Bei allen Neurotikern (ohne Ausnahme) finden sich im unbewußten Seelenleben Regungen von Inversion, Fixierung von Libido auf Personen des gleichen Geschlechts. Ohne tief eindringende Erörterung ist es nicht möglich, die Bedeutung dieses Moments für die Gestaltung des Krankheitsbildes entsprechend zu würdigen; ich kann nur versichern, daß die unbewußte Inversionsneigung niemals fehlt und insbesondere zur Aufklärung der männlichen Hysterie die größten Dienste leistet.[³³](#freud-05-03-0351)
 
 <!-- id: freud-05-03-0351 -->
-
-<a id="freud-05-03-0351"></a>
 
 <!-- gw-pages: 65,66 -->
 <!-- gw-status: collated -->
@@ -2015,8 +1679,6 @@ a) Bei allen Neurotikern (ohne Ausnahme) finden sich im unbewußten Seelenleben 
 
 <!-- id: freud-05-03-0127 -->
 
-<a id="freud-05-03-0127"></a>
-
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 175 -->
@@ -2025,8 +1687,6 @@ a) Bei allen Neurotikern (ohne Ausnahme) finden sich im unbewußten Seelenleben 
 b) Es sind bei den Psychoneurotikern alle Neigungen zu den anatomischen Überschreitungen im Unbewußten und als Symptombildner nachweisbar, unter ihnen mit besonderer Häufigkeit und Intensität diejenigen, welche für Mund- und Afterschleimhaut die Rolle von Genitalien in Anspruch nehmen.
 
 <!-- id: freud-05-03-0128 -->
-
-<a id="freud-05-03-0128"></a>
 
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
@@ -2037,8 +1697,6 @@ c) Eine ganz hervorragende Rolle unter den Symptombildnern der Psychoneurosen sp
 
 <!-- id: freud-05-03-0129 -->
 
-<a id="freud-05-03-0129"></a>
-
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 177 -->
@@ -2047,8 +1705,6 @@ c) Eine ganz hervorragende Rolle unter den Symptombildnern der Psychoneurosen sp
 Das Interesse an diesen Ergebnissen wird noch durch einige Besonderheiten des Tatbestandes erhöht.
 
 <!-- id: freud-05-03-0130 -->
-
-<a id="freud-05-03-0130"></a>
 
 <!-- gw-pages: 66,67 -->
 <!-- gw-status: collated -->
@@ -2059,8 +1715,6 @@ Das Interesse an diesen Ergebnissen wird noch durch einige Besonderheiten des Ta
 
 <!-- id: freud-05-03-0131 -->
 
-<a id="freud-05-03-0131"></a>
-
 <!-- gw-pages: 67 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 179 -->
@@ -2069,8 +1723,6 @@ Das Interesse an diesen Ergebnissen wird noch durch einige Besonderheiten des Ta
 β) In einem ausgeprägteren Falle von Psychoneurose findet man nur selten einen einzigen dieser perversen Triebe entwickelt, meist eine größere Anzahl derselben und in der Regel Spuren von allen; der einzelne Trieb ist aber in seiner Intensität unabhängig von der Ausbildung der anderen. Auch dazu ergibt uns das Studium der positiven Perversionen das genaue Gegenstück.
 
 <!-- id: freud-05-03-0132 -->
-
-<a id="freud-05-03-0132"></a>
 
 <!-- gw-pages: 67 -->
 <!-- gw-status: collated -->
@@ -2081,8 +1733,6 @@ Das Interesse an diesen Ergebnissen wird noch durch einige Besonderheiten des Ta
 
 <!-- id: freud-05-03-0133 -->
 
-<a id="freud-05-03-0133"></a>
-
 <!-- gw-pages: 67 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 181 -->
@@ -2091,8 +1741,6 @@ Das Interesse an diesen Ergebnissen wird noch durch einige Besonderheiten des Ta
 Halten wir zusammen, was wir aus der Untersuchung der positiven und der negativen Perversionen erfahren haben, so liegt es nahe, dieselben auf eine Reihe von „Partialtrieben“ zurückzuführen, die aber nichts Primäres sind, sondern eine weitere Zerlegung zulassen. Unter einem „Trieb“ können wir zunächst nichts anderes verstehen als die psychische Repräsentanz einer kontinuierlich fließenden, innersomatischen Reizquelle, zum Unterschiede vom „Reiz“, der durch vereinzelte und von außen kommende Erregungen hergestellt wird. Trieb ist so einer der Begriffe der Abgrenzung des Seelischen vom Körperlichen. Die einfachste und nächstliegende Annahme über die Natur der Triebe wäre, daß sie an sich keine Qualität besitzen, sondern nur als Maße von Arbeitsanforderung für das Seelenleben in Betracht kommen. Was die Triebe voneinander unterscheidet und mit spezifischen Eigenschaften ausstattet, ist deren Beziehung zu ihren somatischen Quellen und ihren Zielen. Die Quelle des Triebes ist ein erregender Vorgang in einem Organ und das nächste Ziel des Triebes liegt in der Aufhebung dieses Organreizes.[³⁴](#freud-05-03-0352)
 
 <!-- id: freud-05-03-0352 -->
-
-<a id="freud-05-03-0352"></a>
 
 <!-- gw-pages: 67 -->
 <!-- gw-status: collated -->
@@ -2106,8 +1754,6 @@ Halten wir zusammen, was wir aus der Untersuchung der positiven und der negative
 
 <!-- id: freud-05-03-0134 -->
 
-<a id="freud-05-03-0134"></a>
-
 <!-- gw-pages: 68 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 183 -->
@@ -2116,8 +1762,6 @@ Halten wir zusammen, was wir aus der Untersuchung der positiven und der negative
 Eine weitere vorläufige Annahme in der Trieblehre, welcher wir uns nicht entziehen können, besagt, daß von den Körperorganen Erregungen von zweierlei Art geliefert werden, die in Differenzen chemischer Natur begründet sind. Die eine dieser Arten von Erregung bezeichnen wir als die spezifisch sexuelle und das betreffende Organ als die „erogene Zone“ des von ihm ausgehenden sexuellen Partialtriebes.[³⁵](#freud-05-03-0353)
 
 <!-- id: freud-05-03-0353 -->
-
-<a id="freud-05-03-0353"></a>
 
 <!-- gw-pages: 68 -->
 <!-- gw-status: collated -->
@@ -2131,8 +1775,6 @@ Eine weitere vorläufige Annahme in der Trieblehre, welcher wir uns nicht entzie
 
 <!-- id: freud-05-03-0135 -->
 
-<a id="freud-05-03-0135"></a>
-
 <!-- gw-pages: 68 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 185 -->
@@ -2142,8 +1784,6 @@ Bei den Perversionsneigungen, die für Mundhöhle und Afteröffnung sexuelle Bed
 
 <!-- id: freud-05-03-0136 -->
 
-<a id="freud-05-03-0136"></a>
-
 <!-- gw-pages: 68,69 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 186 -->
@@ -2152,8 +1792,6 @@ Bei den Perversionsneigungen, die für Mundhöhle und Afteröffnung sexuelle Bed
 Die Bedeutung der erogenen Zonen als Nebenapparate und Surrogate der Genitalien tritt unter den Psychoneurosen bei der Hysterie am deutlichsten hervor, womit aber nicht behauptet werden soll, daß sie für die anderen Erkrankungsformen geringer einzuschätzen ist. Sie ist hier nur unkenntlicher, weil sich bei diesen (Zwangsneurose, Paranoia) die Symptombildung in Regionen des seelischen Apparates vollzieht, die weiter ab von den einzelnen Zentralstellen für die Körperbeherrschung liegen. Bei der Zwangsneurose ist die Bedeutung der Impulse, welche neue Sexualziele schaffen und von erogenen Zonen unabhängig erscheinen, das Auffälligere. Doch entspricht bei der Schau- und Exhibitionslust das Auge einer erogenen Zone, bei der Schmerz- und Grausamkeitskomponente des Sexualtriebes ist es die Haut, welche die gleiche Rolle übernimmt, die Haut, die sich an besonderen Körperstellen zu Sinnesorganen differenziert und zur Schleimhaut modifiziert hat, also die erogene Zone κατ’ ἐξοχήν.[³⁶](#freud-05-03-0354)
 
 <!-- id: freud-05-03-0354 -->
-
-<a id="freud-05-03-0354"></a>
 
 <!-- gw-pages: 69 -->
 <!-- gw-status: collated -->
@@ -2167,8 +1805,6 @@ Die Bedeutung der erogenen Zonen als Nebenapparate und Surrogate der Genitalien 
 
 <!-- id: freud-05-03-0137 -->
 
-<a id="freud-05-03-0137"></a>
-
 <!-- gw-pages: 69 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 188 -->
@@ -2177,8 +1813,6 @@ Die Bedeutung der erogenen Zonen als Nebenapparate und Surrogate der Genitalien 
 ## 6&#41; Erklärung des scheinbaren Überwiegens perverser Sexualität bei den Psychoneurosen
 
 <!-- id: freud-05-03-0138 -->
-
-<a id="freud-05-03-0138"></a>
 
 <!-- gw-pages: 69,70 -->
 <!-- gw-status: collated -->
@@ -2189,8 +1823,6 @@ Durch die vorstehenden Erörterungen ist die Sexualität der Psychoneurotiker in
 
 <!-- id: freud-05-03-0139 -->
 
-<a id="freud-05-03-0139"></a>
-
 <!-- gw-pages: 70 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 190 -->
@@ -2199,8 +1831,6 @@ Durch die vorstehenden Erörterungen ist die Sexualität der Psychoneurotiker in
 In den einzelnen Fällen von Neurose mag es sich hierin verschieden verhalten, das einemal die angeborene Höhe der Perversionsneigung, das anderemal die kollaterale Hebung derselben durch die Abdrängung der Libido vom normalen Sexualziel und Sexualobjekt das Maßgebendere sein. Es wäre unrecht, eine Gegensätzlichkeit zu konstruieren, wo ein Kooperationsverhältnis vorliegt. Ihre größten Leistungen wird die Neurose jedesmal zustande bringen, wenn Konstitution und Erleben in demselben Sinne zusammenwirken. Eine ausgesprochene Konstitution wird etwa der Unterstützung durch die Lebenseindrücke entbehren können, eine ausgiebige Erschütterung im Leben etwa die Neurose auch bei durchschnittlicher Konstitution zustande bringen. Diese Gesichtspunkte gelten übrigens in gleicher Weise für die ätiologische Bedeutung von Angeborenem und akzidentell Erlebtem auch auf anderen Gebieten.
 
 <!-- id: freud-05-03-0140 -->
-
-<a id="freud-05-03-0140"></a>
 
 <!-- gw-pages: 70 -->
 <!-- gw-status: collated -->
@@ -2211,8 +1841,6 @@ Bevorzugt man die Annahme, daß eine besonders ausgebildete Neigung zu Perversio
 
 <!-- id: freud-05-03-0141 -->
 
-<a id="freud-05-03-0141"></a>
-
 <!-- gw-pages: 71 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 192 -->
@@ -2221,8 +1849,6 @@ Bevorzugt man die Annahme, daß eine besonders ausgebildete Neigung zu Perversio
 ## 7&#41; Verweis auf den Infantilismus der Sexualität
 
 <!-- id: freud-05-03-0142 -->
-
-<a id="freud-05-03-0142"></a>
 
 <!-- gw-pages: 71 -->
 <!-- gw-status: collated -->
@@ -2233,8 +1859,6 @@ Durch den Nachweis der perversen Regungen als Symptombildner bei den Psychoneuro
 
 <!-- id: freud-05-03-0143 -->
 
-<a id="freud-05-03-0143"></a>
-
 <!-- gw-pages: 71 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 194 -->
@@ -2243,8 +1867,6 @@ Durch den Nachweis der perversen Regungen als Symptombildner bei den Psychoneuro
 Wir haben gehört, daß es strittig ist, ob die Perversionen auf angeborene Bedingungen zurückgehen oder durch zufällige Erlebnisse entstehen, wie es Binet für den Fetischismus angenommen hat. Nun bietet sich uns die Entscheidung, daß den Perversionen allerdings etwas Angeborenes zugrunde liegt, aber etwas, was allen Menschen angeboren ist, als Anlage in seiner Intensität schwanken mag und der Hervorhebung durch Lebenseinflüsse wartet. Es handelt sich um angeborene, in der Konstitution gegebene Wurzeln des Sexualtriebes, die sich in der einen Reihe von Fällen zu den wirklichen Trägern der Sexualtätigkeit entwickeln (Perverse), andere Male eine ungenügende Unterdrückung (Verdrängung) erfahren, so daß sie auf einem Umweg als Krankheitssymptome einen beträchtlichen Teil der sexuellen Energie an sich ziehen können, während sie in den günstigsten Fällen zwischen beiden Extremen durch wirksame Einschränkung und sonstige Verarbeitung das sogenannte normale Sexualleben entstehen lassen.
 
 <!-- id: freud-05-03-0144 -->
-
-<a id="freud-05-03-0144"></a>
 
 <!-- gw-pages: 71,72 -->
 <!-- gw-status: collated -->
@@ -2255,8 +1877,6 @@ Wir werden uns aber ferner sagen, daß die angenommene Konstitution, welche die 
 
 <!-- id: freud-05-03-0355 -->
 
-<a id="freud-05-03-0355"></a>
-
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 196 -->
@@ -2265,8 +1885,6 @@ Wir werden uns aber ferner sagen, daß die angenommene Konstitution, welche die 
 ## II
 
 <!-- id: freud-05-03-0356 -->
-
-<a id="freud-05-03-0356"></a>
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
@@ -2277,8 +1895,6 @@ Wir werden uns aber ferner sagen, daß die angenommene Konstitution, welche die 
 
 <!-- id: freud-05-03-0357 -->
 
-<a id="freud-05-03-0357"></a>
-
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 198 -->
@@ -2287,8 +1903,6 @@ Wir werden uns aber ferner sagen, daß die angenommene Konstitution, welche die 
 ## Vernachlässigung des Infantilen
 
 <!-- id: freud-05-03-0146 -->
-
-<a id="freud-05-03-0146"></a>
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
@@ -2299,8 +1913,6 @@ Es ist ein Stück der populären Meinung über den Geschlechtstrieb, daß er der
 
 <!-- id: freud-05-03-0147 -->
 
-<a id="freud-05-03-0147"></a>
-
 <!-- gw-pages: 73,74 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 200 -->
@@ -2309,8 +1921,6 @@ Es ist ein Stück der populären Meinung über den Geschlechtstrieb, daß er der
 Es ist bemerkenswert, daß die Autoren, welche sich mit der Erklärung der Eigenschaften und Reaktionen des erwachsenen Individuums beschäftigen, jener Vorzeit, welche durch die Lebensdauer der Ahnen gegeben ist, so viel mehr Aufmerksamkeit geschenkt, also der Erblichkeit so viel mehr Einfluß zugesprochen haben, als der anderen Vorzeit, welche bereits in die individuelle Existenz der Person fällt, der Kindheit nämlich. Man sollte doch meinen, der Einfluß dieser Lebensperiode wäre leichter zu verstehen und hätte ein Anrecht, vor dem der Erblichkeit berücksichtigt zu werden.[³⁷](#freud-05-03-0358) Man findet zwar in der Literatur gelegentliche Notizen über frühzeitige Sexualbetätigung bei kleinen Kindern, über Erektionen, Masturbation und selbst koitusähnliche Vornahmen, aber immer nur als ausnahmsweise Vorgänge, als Kuriosa oder als abschreckende Beispiele voreiliger Verderbtheit angeführt. Kein Autor hat meines Wissens die Gesetzmäßigkeit eines Sexualtriebes in der Kindheit klar erkannt und in den zahlreich gewordenen Schriften über die Entwicklung des Kindes wird das Kapitel „Sexuelle Entwicklung“ meist übergangen.[³⁸](#freud-05-03-0359)
 
 <!-- id: freud-05-03-0358 -->
-
-<a id="freud-05-03-0358"></a>
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
@@ -2323,8 +1933,6 @@ Es ist bemerkenswert, daß die Autoren, welche sich mit der Erklärung der Eigen
 > [37)](#freud-05-03-0147) Es ist ja auch nicht möglich, den der Erblichkeit gebührenden Anteil richtig zu erkennen, ehe man den der Kindheit zugehörigen gewürdigt hat.
 
 <!-- id: freud-05-03-0359 -->
-
-<a id="freud-05-03-0359"></a>
 
 <!-- gw-pages: 74 -->
 <!-- gw-status: collated -->
@@ -2343,11 +1951,9 @@ Es ist bemerkenswert, daß die Autoren, welche sich mit der Erklärung der Eigen
 > <!-- gw-note-anchor: freud-05-03-0147 -->
 > <!-- gw-note-head: freud-05-03-0359 -->
 > <!-- gw-type: note -->
-> <a id="freud-05-03-0360"></a>Das obenstehende Urteil über die Literatur der infantilen Sexualität braucht seit dem Erscheinen des groß angelegten Werkes von Stanley Hall (Adolescence, its psychology and its relations to physiology, anthropology, sociology, sex, crime, religion and education. Two volumes, New York, 1908) nicht mehr aufrecht erhalten zu werden. — Das rezente Buch von A. Moll, Das Sexualleben des Kindes, Berlin 1909, bietet keinen Anlaß zu einer solchen Modifikation. Siehe dagegen: Bleuler, Sexuelle Abnormitäten der Kinder. (Jahrbuch der schweizerischen Gesellschaft für Schulgesundheitspflege, IX, 1908.) — Ein Buch von Frau Dr. H. v. Hug-Hellmuth, Aus dem Seelenleben des Kindes, 1913, hat seither dem vernachlässigten sexuellen Faktor vollauf Rechnung getragen.
+> Das obenstehende Urteil über die Literatur der infantilen Sexualität braucht seit dem Erscheinen des groß angelegten Werkes von Stanley Hall (Adolescence, its psychology and its relations to physiology, anthropology, sociology, sex, crime, religion and education. Two volumes, New York, 1908) nicht mehr aufrecht erhalten zu werden. — Das rezente Buch von A. Moll, Das Sexualleben des Kindes, Berlin 1909, bietet keinen Anlaß zu einer solchen Modifikation. Siehe dagegen: Bleuler, Sexuelle Abnormitäten der Kinder. (Jahrbuch der schweizerischen Gesellschaft für Schulgesundheitspflege, IX, 1908.) — Ein Buch von Frau Dr. H. v. Hug-Hellmuth, Aus dem Seelenleben des Kindes, 1913, hat seither dem vernachlässigten sexuellen Faktor vollauf Rechnung getragen.
 
 <!-- id: freud-05-03-0361 -->
-
-<a id="freud-05-03-0361"></a>
 
 <!-- gw-pages: 75 -->
 <!-- gw-status: collated -->
@@ -2358,8 +1964,6 @@ Es ist bemerkenswert, daß die Autoren, welche sich mit der Erklärung der Eigen
 
 <!-- id: freud-05-03-0148 -->
 
-<a id="freud-05-03-0148"></a>
-
 <!-- gw-pages: 75 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 205 -->
@@ -2368,8 +1972,6 @@ Es ist bemerkenswert, daß die Autoren, welche sich mit der Erklärung der Eigen
 Den Grund für diese merkwürdige Vernachlässigung suche ich zum Teil in den konventionellen Rücksichten, denen die Autoren infolge ihrer eigenen Erziehung Rechnung tragen, zum anderen Teil in einem psychischen Phänomen, welches sich bis jetzt selbst der Erklärung entzogen hat. Ich meine hiemit die eigentümliche Amnesie, welche den meisten Menschen (nicht allen!) die ersten Jahre ihrer Kindheit bis zum 6. oder 8. Lebensjahre verhüllt. Es ist uns bisher noch nicht eingefallen, uns über die Tatsache dieser Amnesie zu verwundern; aber wir hätten guten Grund dazu. Denn man berichtet uns, daß wir in diesen Jahren, von denen wir später nichts im Gedächtnis behalten haben als einige unverständliche Erinnerungsbrocken, lebhaft auf Eindrücke reagiert hätten, daß wir Schmerz und Freude in menschlicher Weise zu äußern verstanden, Liebe, Eifersucht und andere Leidenschaften gezeigt, die uns damals heftig bewegten, ja daß wir Aussprüche getan, die von den Erwachsenen als gute Beweise für Einsicht und beginnende Urteilsfähigkeit gemerkt wurden. Und von alledem wissen wir als Erwachsene aus eigenem nichts. Warum bleibt unser Gedächtnis so sehr hinter unseren anderen seelischen Tätigkeiten zurück? Wir haben doch Grund zu glauben, daß es zu keiner anderen Lebenszeit aufnahms- und reproduktionsfähiger ist als gerade in den Jahren der Kindheit.[³⁹](#freud-05-03-0362)
 
 <!-- id: freud-05-03-0362 -->
-
-<a id="freud-05-03-0362"></a>
 
 <!-- gw-pages: 75 -->
 <!-- gw-status: collated -->
@@ -2383,8 +1985,6 @@ Den Grund für diese merkwürdige Vernachlässigung suche ich zum Teil in den ko
 
 <!-- id: freud-05-03-0149 -->
 
-<a id="freud-05-03-0149"></a>
-
 <!-- gw-pages: 75,76 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 207 -->
@@ -2393,8 +1993,6 @@ Den Grund für diese merkwürdige Vernachlässigung suche ich zum Teil in den ko
 Auf der anderen Seite müssen wir annehmen oder können uns durch psychologische Untersuchung an anderen davon überzeugen, daß die nämlichen Eindrücke, die wir vergessen haben, nichtsdestoweniger die tiefsten Spuren in unserem Seelenleben hinterlassen haben und bestimmend für unsere ganze spätere Entwicklung geworden sind. Es kann sich also um gar keinen wirklichen Untergang der Kindheitseindrücke handeln, sondern um eine Amnesie ähnlich jener, die wir bei den Neurotikern für spätere Erlebnisse beobachten, und deren Wesen in einer bloßen Abhaltung vom Bewußtsein (Verdrängung) besteht. Aber welche Kräfte bringen diese Verdrängung der Kindheitseindrücke zustande? Wer dieses Rätsel löste, hätte wohl auch die hysterische Amnesie aufgeklärt.
 
 <!-- id: freud-05-03-0150 -->
-
-<a id="freud-05-03-0150"></a>
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
@@ -2405,8 +2003,6 @@ Immerhin wollen wir nicht versäumen hervorzuheben, daß die Existenz der infant
 
 <!-- id: freud-05-03-0151 -->
 
-<a id="freud-05-03-0151"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 209 -->
@@ -2415,8 +2011,6 @@ Immerhin wollen wir nicht versäumen hervorzuheben, daß die Existenz der infant
 Es ist übrigens mehr als ein bloßes Spiel des Witzes, die infantile Amnesie mit der hysterischen zu verknüpfen. Die hysterische Amnesie, die der Verdrängung dient, wird nur durch den Umstand erklärlich, daß das Individuum bereits einen Schatz von Erinnerungsspuren besitzt, welche der bewußten Verfügung entzogen sind und die nun mit assoziativer Bindung das an sich reißen, worauf vom Bewußten her die abstoßenden Kräfte der Verdrängung wirken.[⁴⁰](#freud-05-03-0363) Ohne infantile Amnesie, kann man sagen, gäbe es keine hysterische Amnesie.
 
 <!-- id: freud-05-03-0363 -->
-
-<a id="freud-05-03-0363"></a>
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
@@ -2430,8 +2024,6 @@ Es ist übrigens mehr als ein bloßes Spiel des Witzes, die infantile Amnesie mi
 
 <!-- id: freud-05-03-0152 -->
 
-<a id="freud-05-03-0152"></a>
-
 <!-- gw-pages: 76,77 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 211 -->
@@ -2440,8 +2032,6 @@ Es ist übrigens mehr als ein bloßes Spiel des Witzes, die infantile Amnesie mi
 Ich meine nun, daß die infantile Amnesie, die für jeden einzelnen seine Kindheit zu einer gleichsam prähistorischen Vorzeit macht und ihm die Anfänge seines eigenen Geschlechtslebens verdeckt, die Schuld daran trägt, wenn man der kindlichen Lebensperiode einen Wert für die Entwicklung des Sexuallebens im allgemeinen nicht zutraut. Ein einzelner Beobachter kann die so entstandene Lücke in unserem Wissen nicht ausfüllen. Ich habe bereits 1896 die Bedeutung der Kinderjahre für die Entstehung gewisser wichtiger, vom Geschlechtsleben abhängiger Phänomene betont und seither nicht aufgehört, das infantile Moment für die Sexualität in den Vordergrund zu rücken.
 
 <!-- id: freud-05-03-0153 -->
-
-<a id="freud-05-03-0153"></a>
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
@@ -2452,8 +2042,6 @@ Ich meine nun, daß die infantile Amnesie, die für jeden einzelnen seine Kindhe
 
 <!-- id: freud-05-03-0154 -->
 
-<a id="freud-05-03-0154"></a>
-
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 213 -->
@@ -2462,8 +2050,6 @@ Ich meine nun, daß die infantile Amnesie, die für jeden einzelnen seine Kindhe
 Die außerordentlich häufigen Befunde von angeblich regelwidrigen und ausnahmsartigen sexuellen Regungen in der Kindheit sowie die Aufdeckung der bis dahin unbewußten Kindheitserinnerungen der Neurotiker gestatten etwa folgendes Bild von dem sexuellen Verhalten der Kinderzeit zu entwerfen:[⁴¹](#freud-05-03-0364)
 
 <!-- id: freud-05-03-0364 -->
-
-<a id="freud-05-03-0364"></a>
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
@@ -2477,8 +2063,6 @@ Die außerordentlich häufigen Befunde von angeblich regelwidrigen und ausnahmsa
 
 <!-- id: freud-05-03-0155 -->
 
-<a id="freud-05-03-0155"></a>
-
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 215 -->
@@ -2487,8 +2071,6 @@ Die außerordentlich häufigen Befunde von angeblich regelwidrigen und ausnahmsa
 Es scheint gewiß, daß das Neugeborene Keime von sexuellen Regungen mitbringt, die sich eine Zeitlang weiter entwickeln, dann aber einer fortschreitenden Unterdrückung unterliegen, welche selbst wieder durch regelrechte Vorstöße der Sexualentwicklung durchbrochen und durch individuelle Eigenheiten aufgehalten werden kann. Über die Gesetzmäßigkeit und die Periodizität dieses oszillierenden Entwicklungsganges ist nichts Gesichertes bekannt. Es scheint aber, daß das Sexualleben der Kinder sich zumeist um das dritte oder vierte Lebensjahr in einer der Beobachtung zugänglichen Form zum Ausdruck bringt.[⁴²](#freud-05-03-0365)
 
 <!-- id: freud-05-03-0365 -->
-
-<a id="freud-05-03-0365"></a>
 
 <!-- gw-pages: 77,78 -->
 <!-- gw-status: collated -->
@@ -2502,8 +2084,6 @@ Es scheint gewiß, daß das Neugeborene Keime von sexuellen Regungen mitbringt, 
 
 <!-- id: freud-05-03-0366 -->
 
-<a id="freud-05-03-0366"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 217 -->
@@ -2512,8 +2092,6 @@ Es scheint gewiß, daß das Neugeborene Keime von sexuellen Regungen mitbringt, 
 ## Die Sexualhemmungen
 
 <!-- id: freud-05-03-0156 -->
-
-<a id="freud-05-03-0156"></a>
 
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
@@ -2524,8 +2102,6 @@ Während dieser Periode totaler oder bloß partieller Latenz werden die seelisch
 
 <!-- id: freud-05-03-0367 -->
 
-<a id="freud-05-03-0367"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 219 -->
@@ -2535,8 +2111,6 @@ Während dieser Periode totaler oder bloß partieller Latenz werden die seelisch
 
 <!-- id: freud-05-03-0157 -->
 
-<a id="freud-05-03-0157"></a>
-
 <!-- gw-pages: 78,79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 220 -->
@@ -2545,8 +2119,6 @@ Während dieser Periode totaler oder bloß partieller Latenz werden die seelisch
 Mit welchen Mitteln werden diese, für die spätere persönliche Kultur und Normalität so bedeutsamen Konstruktionen aufgeführt? Wahrscheinlich auf Kosten der infantilen Sexualregungen selbst, deren Zufluß also auch in dieser Latenzperiode nicht aufgehört hat, deren Energie aber — ganz oder zum größten Teil — von der sexuellen Verwendung abgeleitet und anderen Zwecken zugeführt wird. Die Kulturhistoriker scheinen einig in der Annahme, daß durch solche Ablenkung sexueller Triebkräfte von sexuellen Zielen und Hinlenkung auf neue Ziele, ein Prozeß, der den Namen Sublimierung verdient, mächtige Komponenten für alle kulturellen Leistungen gewonnen werden. Wir würden also hinzufügen, daß der nämliche Prozeß in der Entwicklung des einzelnen Individuums spielt und seinen Beginn in die sexuelle Latenzperiode der Kindheit verlegen.[⁴³](#freud-05-03-0369)
 
 <!-- id: freud-05-03-0369 -->
-
-<a id="freud-05-03-0369"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -2560,8 +2132,6 @@ Mit welchen Mitteln werden diese, für die spätere persönliche Kultur und Norm
 
 <!-- id: freud-05-03-0158 -->
 
-<a id="freud-05-03-0158"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 222 -->
@@ -2570,8 +2140,6 @@ Mit welchen Mitteln werden diese, für die spätere persönliche Kultur und Norm
 Auch über den Mechanismus einer solchen Sublimierung kann man eine Vermutung wagen. Die sexuellen Regungen dieser Kinderjahre wären einerseits unverwendbar, da die Fortpflanzungsfunktionen aufgeschoben sind, was den Hauptcharakter der Latenzperiode ausmacht, andererseits wären sie an sich pervers, das heißt von erogenen Zonen ausgehend und von Trieben getragen, welche bei der Entwicklungsrichtung des Individuums nur Unlustempfindungen hervorrufen könnten. Sie rufen daher seelische Gegenkräfte (Reaktionsregungen) wach, die zur wirksamen Unterdrückung solcher Unlust die erwähnten psychischen Dämme: Ekel, Scham und Moral, aufbauen.[⁴⁴](#freud-05-03-0370)
 
 <!-- id: freud-05-03-0370 -->
-
-<a id="freud-05-03-0370"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -2585,8 +2153,6 @@ Auch über den Mechanismus einer solchen Sublimierung kann man eine Vermutung wa
 
 <!-- id: freud-05-03-0368 -->
 
-<a id="freud-05-03-0368"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 224 -->
@@ -2595,8 +2161,6 @@ Auch über den Mechanismus einer solchen Sublimierung kann man eine Vermutung wa
 ## Durchbrüche der Latenzzeit
 
 <!-- id: freud-05-03-0159 -->
-
-<a id="freud-05-03-0159"></a>
 
 <!-- gw-pages: 79,80 -->
 <!-- gw-status: collated -->
@@ -2607,8 +2171,6 @@ Ohne uns über die hypothetische Natur und die mangelhafte Klarheit unserer Eins
 
 <!-- id: freud-05-03-0160 -->
 
-<a id="freud-05-03-0160"></a>
-
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 226 -->
@@ -2617,8 +2179,6 @@ Ohne uns über die hypothetische Natur und die mangelhafte Klarheit unserer Eins
 ## Die Äußerungen der infantilen Sexualität
 
 <!-- id: freud-05-03-0371 -->
-
-<a id="freud-05-03-0371"></a>
 
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
@@ -2629,8 +2189,6 @@ Ohne uns über die hypothetische Natur und die mangelhafte Klarheit unserer Eins
 
 <!-- id: freud-05-03-0161 -->
 
-<a id="freud-05-03-0161"></a>
-
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 228 -->
@@ -2639,8 +2197,6 @@ Ohne uns über die hypothetische Natur und die mangelhafte Klarheit unserer Eins
 Aus später zu ersehenden Motiven wollen wir unter den infantilen Sexualäußerungen das Ludeln (Wonnesaugen) zum Muster nehmen, dem der ungarische Kinderarzt Lindner eine ausgezeichnete Studie gewidmet hat.[⁴⁵](#freud-05-03-0372)
 
 <!-- id: freud-05-03-0372 -->
-
-<a id="freud-05-03-0372"></a>
 
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
@@ -2654,8 +2210,6 @@ Aus später zu ersehenden Motiven wollen wir unter den infantilen Sexualäußeru
 
 <!-- id: freud-05-03-0162 -->
 
-<a id="freud-05-03-0162"></a>
-
 <!-- gw-pages: 80,81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 230 -->
@@ -2664,8 +2218,6 @@ Aus später zu ersehenden Motiven wollen wir unter den infantilen Sexualäußeru
 Das Ludeln oder Lutschen, das schon beim Säugling auftritt und bis in die Jahre der Reife fortgesetzt werden oder sich durchs ganze Leben erhalten kann, besteht in einer rhythmisch wiederholten saugenden Berührung mit dem Munde (den Lippen), wobei der Zweck der Nahrungsaufnahme ausgeschlossen ist. Ein Teil der Lippe selbst, die Zunge, eine beliebige andere erreichbare Hautstelle, — selbst die große Zehe, — werden zum Objekt genommen, an dem das Saugen ausgeführt wird. Ein dabei auftretender Greiftrieb äußert sich etwa durch gleichzeitiges rhythmisches Zupfen am Ohrläppchen und kann sich eines Teiles einer anderen Person (meist ihres Ohres) zu gleichem Zwecke bemächtigen. Das Wonnesaugen ist mit voller Aufzehrung der Aufmerksamkeit verbunden, führt entweder zum Einschlafen oder selbst zu einer motorischen Reaktion in einer Art von Orgasmus.[⁴⁶](#freud-05-03-0374) Nicht selten kombiniert sich mit dem Wonnesaugen die reibende Berührung gewisser empfindlicher Körperstellen, der Brust, der äußeren Genitalien. Auf diesem Wege gelangen viele Kinder vom Ludeln zur Masturbation.
 
 <!-- id: freud-05-03-0374 -->
-
-<a id="freud-05-03-0374"></a>
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
@@ -2679,8 +2231,6 @@ Das Ludeln oder Lutschen, das schon beim Säugling auftritt und bis in die Jahre
 
 <!-- id: freud-05-03-0163 -->
 
-<a id="freud-05-03-0163"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 232 -->
@@ -2689,8 +2239,6 @@ Das Ludeln oder Lutschen, das schon beim Säugling auftritt und bis in die Jahre
 Lindner selbst hat die sexuelle Natur dieses Tuns klar erkannt und rückhaltlos betont. In der Kinderstube wird das Ludeln häufig den anderen sexuellen „Unarten“ des Kindes gleichgestellt. Von seiten zahlreicher Kinder- und Nervenärzte ist ein sehr energischer Einspruch gegen diese Auffassung erhoben worden, der zum Teil gewiß auf der Verwechslung von „sexuell“ und „genital“ beruht. Dieser Widerspruch wirft die schwierige und nicht abzuweisende Frage auf, an welchem allgemeinen Charakter wir die sexuellen Äußerungen des Kindes erkennen wollen. Ich meine, daß der Zusammenhang der Erscheinungen, in welchen wir durch die psychoanalytische Untersuchung Einsicht gewonnen haben, uns berechtigt, das Ludeln als eine sexuelle Äußerung in Anspruch zu nehmen und gerade an ihm die wesentlichen Züge der infantilen Sexualbetätigung zu studieren.[⁴⁷](#freud-05-03-0375)
 
 <!-- id: freud-05-03-0375 -->
-
-<a id="freud-05-03-0375"></a>
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
@@ -2704,8 +2252,6 @@ Lindner selbst hat die sexuelle Natur dieses Tuns klar erkannt und rückhaltlos 
 
 <!-- id: freud-05-03-0373 -->
 
-<a id="freud-05-03-0373"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 234 -->
@@ -2715,8 +2261,6 @@ Lindner selbst hat die sexuelle Natur dieses Tuns klar erkannt und rückhaltlos 
 
 <!-- id: freud-05-03-0164 -->
 
-<a id="freud-05-03-0164"></a>
-
 <!-- gw-pages: 81,82 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 235 -->
@@ -2725,8 +2269,6 @@ Lindner selbst hat die sexuelle Natur dieses Tuns klar erkannt und rückhaltlos 
 Wir haben die Verpflichtung, dieses Beispiel eingehend zu würdigen. Heben wir als den auffälligsten Charakter dieser Sexualbetätigung hervor, daß der Trieb nicht auf andere Personen gerichtet ist; er befriedigt sich am eigenen Körper, er ist autoerotisch, um es mit einem glücklichen, von Havelock Ellis eingeführten Namen zu sagen.[⁴⁸](#freud-05-03-0376)
 
 <!-- id: freud-05-03-0376 -->
-
-<a id="freud-05-03-0376"></a>
 
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
@@ -2740,8 +2282,6 @@ Wir haben die Verpflichtung, dieses Beispiel eingehend zu würdigen. Heben wir a
 
 <!-- id: freud-05-03-0165 -->
 
-<a id="freud-05-03-0165"></a>
-
 <!-- gw-pages: 82,83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 237 -->
@@ -2750,8 +2290,6 @@ Wir haben die Verpflichtung, dieses Beispiel eingehend zu würdigen. Heben wir a
 Es ist ferner deutlich, daß die Handlung des lutschenden Kindes durch das Suchen nach einer — bereits erlebten und nun erinnerten — Lust bestimmt wird. Durch das rhythmische Saugen an einer Haut- oder Schleimhautstelle findet es dann im einfachsten Falle die Befriedigung. Es ist auch leicht zu erraten, bei welchen Anlässen das Kind die ersten Erfahrungen dieser Lust gemacht hat, die es nun zu erneuern strebt. Die erste und lebenswichtigste Tätigkeit des Kindes, das Saugen an der Mutterbrust (oder an ihren Surrogaten), muß es bereits mit dieser Lust vertraut gemacht haben. Wir würden sagen, die Lippen des Kindes haben sich benommen wie eine erogene Zone, und die Reizung durch den warmen Milchstrom war wohl die Ursache der Lustempfindung. Anfangs war wohl die Befriedigung der erogenen Zone mit der Befriedigung des Nahrungsbedürfnisses vergesellschaftet. Die Sexualbetätigung lehnt sich zunächst an eine der zur Lebenserhaltung dienenden Funktionen an und macht sich erst später von ihr selbständig. Wer ein Kind gesättigt von der Brust zurücksinken sieht, mit geröteten Wangen und seligem Lächeln in Schlaf verfallen, der wird sich sagen müssen, daß dieses Bild auch für den Ausdruck der sexuellen Befriedigung im späteren Leben maßgebend bleibt. Nun wird das Bedürfnis nach Wiederholung der sexuellen Befriedigung von dem Bedürfnis nach Nahrungsaufnahme getrennt, eine Trennung, die unvermeidlich ist, wenn die Zähne erscheinen und die Nahrung nicht mehr ausschließlich eingesogen, sondern gekaut wird. Eines fremden Objektes bedient sich das Kind zum Saugen nicht, sondern lieber einer eigenen Hautstelle, weil diese ihm bequemer ist, weil es sich so von der Außenwelt unabhängig macht, die es zu beherrschen noch nicht vermag, und weil es sich solcherart gleichsam eine zweite, wenngleich minderwertige, erogene Zone schafft. Die Minderwertigkeit dieser zweiten Stelle wird es später mit dazu veranlassen, die gleichartigen Teile, die Lippen, einer anderen Person zu suchen. („Schade, daß ich mich nicht küssen kann,“ möchte man ihm unterlegen.)
 
 <!-- id: freud-05-03-0166 -->
-
-<a id="freud-05-03-0166"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
@@ -2762,8 +2300,6 @@ Nicht alle Kinder lutschen. Es ist anzunehmen, daß jene Kinder dazu gelangen, b
 
 <!-- id: freud-05-03-0167 -->
 
-<a id="freud-05-03-0167"></a>
-
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 239 -->
@@ -2772,8 +2308,6 @@ Nicht alle Kinder lutschen. Es ist anzunehmen, daß jene Kinder dazu gelangen, b
 Am Lutschen oder Wonnesaugen haben wir bereits die drei wesentlichen Charaktere einer infantilen Sexualäußerung bemerken können. Dieselbe entsteht in Anlehnung an eine der lebenswichtigen Körperfunktionen, sie kennt noch kein Sexualobjekt, ist autoerotisch, und ihr Sexualziel steht unter der Herrschaft einer erogenen Zone. Nehmen wir vorweg, daß diese Charaktere auch für die meisten anderen Betätigungen der infantilen Sexualtriebe gelten.
 
 <!-- id: freud-05-03-0168 -->
-
-<a id="freud-05-03-0168"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
@@ -2784,8 +2318,6 @@ Am Lutschen oder Wonnesaugen haben wir bereits die drei wesentlichen Charaktere 
 
 <!-- id: freud-05-03-0377 -->
 
-<a id="freud-05-03-0377"></a>
-
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 241 -->
@@ -2794,8 +2326,6 @@ Am Lutschen oder Wonnesaugen haben wir bereits die drei wesentlichen Charaktere 
 ## Charaktere erogener Zonen
 
 <!-- id: freud-05-03-0169 -->
-
-<a id="freud-05-03-0169"></a>
 
 <!-- gw-pages: 83,84 -->
 <!-- gw-status: collated -->
@@ -2806,8 +2336,6 @@ Aus dem Beispiel des Ludelns ist zur Kennzeichnung einer erogenen Zone noch manc
 
 <!-- id: freud-05-03-0170 -->
 
-<a id="freud-05-03-0170"></a>
-
 <!-- gw-pages: 84,85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 243 -->
@@ -2816,8 +2344,6 @@ Aus dem Beispiel des Ludelns ist zur Kennzeichnung einer erogenen Zone noch manc
 Die erogene Eigenschaft kann einzelnen Körperstellen in ausgezeichneter Weise anhaften. Es gibt prädestinierte erogene Zonen, wie das Beispiel des Ludelns zeigt. Dasselbe Beispiel lehrt aber auch, daß jede beliebige andere Haut- und Schleimhautstelle die Dienste einer erogenen Zone auf sich nehmen kann, also eine gewisse Eignung dazu mitbringen muß. Die Qualität des Reizes hat also mit der Erzeugung der Lustempfindung mehr zu tun als die Beschaffenheit der Körperstelle. Das ludelnde Kind sucht an seinem Körper herum und wählt sich irgendeine Stelle zum Wonnesaugen aus, die ihm dann durch Gewöhnung die bevorzugte wird; wenn es zufällig dabei auf eine der prädestinierten Stellen stößt (Brustwarze, Genitalien), so verbleibt freilich dieser der Vorzug. Die ganz analoge Verschiebbarkeit kehrt dann in der Symptomatologie der Hysterie wieder. Bei dieser Neurose betrifft die Verdrängung die eigentlichen Genitalzonen am allermeisten, und diese geben ihre Reizbarkeit an die übrigen, sonst im reifen Leben zurückgesetzten, erogenen Zonen ab, die sich dann ganz wie Genitalien gebärden. Aber außerdem kann ganz wie beim Ludeln jede beliebige andere Körperstelle mit der Erregbarkeit der Genitalien ausgestattet und zur erogenen Zone erhoben werden. Erogene und hysterogene Zonen zeigen die nämlichen Charaktere.[⁴⁹](#freud-05-03-0379)
 
 <!-- id: freud-05-03-0379 -->
-
-<a id="freud-05-03-0379"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
@@ -2831,8 +2357,6 @@ Die erogene Eigenschaft kann einzelnen Körperstellen in ausgezeichneter Weise a
 
 <!-- id: freud-05-03-0378 -->
 
-<a id="freud-05-03-0378"></a>
-
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 245 -->
@@ -2842,8 +2366,6 @@ Die erogene Eigenschaft kann einzelnen Körperstellen in ausgezeichneter Weise a
 
 <!-- id: freud-05-03-0171 -->
 
-<a id="freud-05-03-0171"></a>
-
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 246 -->
@@ -2852,8 +2374,6 @@ Die erogene Eigenschaft kann einzelnen Körperstellen in ausgezeichneter Weise a
 Das Sexualziel des infantilen Triebes besteht darin, die Befriedigung durch die geeignete Reizung der so oder so gewählten erogenen Zone hervorzurufen. Diese Befriedigung muß vorher erlebt worden sein, um ein Bedürfnis nach ihrer Wiederholung zurückzulassen, und wir dürfen darauf vorbereitet sein, daß die Natur sichere Vorrichtungen getroffen hat, um dieses Erleben der Befriedigung nicht dem Zufalle zu überlassen.[⁵⁰](#freud-05-03-0380) Die Veranstaltung, welche diesen Zweck für die Lippenzone erfüllt, haben wir bereits kennen gelernt, es ist die gleichzeitige Verknüpfung dieser Körperstelle mit der Nahrungsaufnahme. Andere ähnliche Vorrichtungen werden uns noch als Quellen der Sexualität begegnen. Der Zustand des Bedürfnisses nach Wiederholung der Befriedigung verrät sich durch zweierlei: durch ein eigentümliches Spannungsgefühl, welches an sich mehr den Charakter der Unlust hat, und durch eine zentral bedingte, in die peripherische erogene Zone projizierte Juck- oder Reizempfindung. Man kann das Sexualziel darum auch so formulieren, es käme darauf an, die projizierte Reizempfindung an der erogenen Zone durch denjenigen äußeren Reiz zu ersetzen, welcher die Reizempfindung aufhebt, indem er die Empfindung der Befriedigung hervorruft. Dieser äußere Reiz wird zumeist in einer Manipulation bestehen, die analog dem Saugen ist.
 
 <!-- id: freud-05-03-0380 -->
-
-<a id="freud-05-03-0380"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
@@ -2867,8 +2387,6 @@ Das Sexualziel des infantilen Triebes besteht darin, die Befriedigung durch die 
 
 <!-- id: freud-05-03-0172 -->
 
-<a id="freud-05-03-0172"></a>
-
 <!-- gw-pages: 85,86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 248 -->
@@ -2878,8 +2396,6 @@ Es ist nur im vollen Einklang mit unserem physiologischen Wissen, wenn es vorkom
 
 <!-- id: freud-05-03-0381 -->
 
-<a id="freud-05-03-0381"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 249 -->
@@ -2888,8 +2404,6 @@ Es ist nur im vollen Einklang mit unserem physiologischen Wissen, wenn es vorkom
 ## Die masturbatorischen Sexualäußerungen[⁵¹](#freud-05-03-0383)
 
 <!-- id: freud-05-03-0383 -->
-
-<a id="freud-05-03-0383"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
@@ -2903,8 +2417,6 @@ Es ist nur im vollen Einklang mit unserem physiologischen Wissen, wenn es vorkom
 
 <!-- id: freud-05-03-0175 -->
 
-<a id="freud-05-03-0175"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 251 -->
@@ -2913,8 +2425,6 @@ Es ist nur im vollen Einklang mit unserem physiologischen Wissen, wenn es vorkom
 Es kann uns nur höchst erfreulich sein zu finden, daß wir von der Sexualbetätigung des Kindes nicht mehr viel Wichtiges zu lernen haben, nachdem uns der Trieb von einer einzigen erogenen Zone her verständlich geworden ist. Die deutlichsten Unterschiede beziehen sich auf die zur Befriedigung notwendige Vornahme, die für die Lippenzone im Saugen bestand und die je nach Lage und Beschaffenheit der anderen Zonen durch andere Muskelaktionen ersetzt werden muß.
 
 <!-- id: freud-05-03-0382 -->
-
-<a id="freud-05-03-0382"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
@@ -2925,8 +2435,6 @@ Es kann uns nur höchst erfreulich sein zu finden, daß wir von der Sexualbetät
 
 <!-- id: freud-05-03-0176 -->
 
-<a id="freud-05-03-0176"></a>
-
 <!-- gw-pages: 86,87 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 253 -->
@@ -2935,8 +2443,6 @@ Es kann uns nur höchst erfreulich sein zu finden, daß wir von der Sexualbetät
 Die Afterzone ist ähnlich wie die Lippenzone durch ihre Lage geeignet, eine Anlehnung der Sexualität an andere Körperfunktionen zu vermitteln. Man muß sich die erogene Bedeutung dieser Körperstelle als ursprünglich sehr groß vorstellen. Durch die Psychoanalyse erfährt man dann nicht ohne Verwunderung, welche Umwandlungen mit den von hier ausgehenden sexuellen Erregungen normalerweise vorgenommen werden, und wie häufig der Zone noch ein beträchtliches Stück genitaler Reizbarkeit fürs Leben verbleibt.[⁵²](#freud-05-03-0384) Die so häufigen Darmstörungen der Kinderjahre sorgen dafür, daß es der Zone an intensiven Erregungen nicht fehle. Darmkatarrhe im zartesten Alter machen „nervös“, wie man sich ausdrückt; bei späterer neurotischer Erkrankung nehmen sie einen bestimmenden Einfluß auf den symptomatischen Ausdruck der Neurose, welcher sie die ganze Summe von Darmstörungen zur Verfügung stellen. Mit Hinblick auf die wenigstens in Umwandlung erhalten gebliebene erogene Bedeutung der Darmausgangszone darf man auch die hämorrhoidalen Einflüsse nicht verlachen, denen die ältere Medizin für die Erklärung neurotischer Zustände soviel Gewicht beigelegt hat.
 
 <!-- id: freud-05-03-0384 -->
-
-<a id="freud-05-03-0384"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
@@ -2950,8 +2456,6 @@ Die Afterzone ist ähnlich wie die Lippenzone durch ihre Lage geeignet, eine Anl
 
 <!-- id: freud-05-03-0177 -->
 
-<a id="freud-05-03-0177"></a>
-
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 255 -->
@@ -2960,8 +2464,6 @@ Die Afterzone ist ähnlich wie die Lippenzone durch ihre Lage geeignet, eine Anl
 Kinder, welche die erogene Reizbarkeit der Afterzone ausnützen, verraten sich dadurch, daß sie die Stuhlmassen zurückhalten, bis dieselben durch ihre Anhäufung heftige Muskelkontraktionen anregen und beim Durchgang durch den After einen starken Reiz auf die Schleimhaut ausüben können. Dabei muß wohl neben der schmerzhaften die Wollustempfindung zustande kommen. Es ist eines der besten Vorzeichen späterer Absonderlichkeit oder Nervosität, wenn ein Säugling sich hartnäckig weigert, den Darm zu entleeren, wenn er auf den Topf gesetzt wird, also wenn es dem Pfleger beliebt, sondern diese Funktion seinem eigenen Belieben vorbehält. Es kommt ihm natürlich nicht darauf an, sein Lager schmutzig zu machen; er sorgt nur, daß ihm der Lustnebengewinn bei der Defäkation nicht entgehe. Die Erzieher ahnen wiederum das Richtige, wenn sie solche Kinder, die sich diese Verrichtungen „aufheben“, schlimm nennen.
 
 <!-- id: freud-05-03-0178 -->
-
-<a id="freud-05-03-0178"></a>
 
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
@@ -2972,8 +2474,6 @@ Der Darminhalt, der als Reizkörper für eine sexuell empfindliche Schleimhautfl
 
 <!-- id: freud-05-03-0179 -->
 
-<a id="freud-05-03-0179"></a>
-
 <!-- gw-pages: 87,88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 257 -->
@@ -2982,8 +2482,6 @@ Der Darminhalt, der als Reizkörper für eine sexuell empfindliche Schleimhautfl
 Die Zurückhaltung der Fäkalmassen, die also anfangs eine absichtliche ist, um sie zur gleichsam masturbatorischen Reizung der Afterzone zu benützen, oder in der Relation zu den Pflegepersonen zu verwenden, ist übrigens eine der Wurzeln der bei den Neuropathen so häufigen Obstipation. Die ganze Bedeutung der Afterzone spiegelt sich dann in der Tatsache, daß man nur wenige Neurotiker findet, die nicht ihre besonderen skatologischen Gebräuche, Zeremonien und dergleichen hätten, die von ihnen sorgfältig geheim gehalten werden.[⁵³](#freud-05-03-0386)
 
 <!-- id: freud-05-03-0386 -->
-
-<a id="freud-05-03-0386"></a>
 
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
@@ -2997,8 +2495,6 @@ Die Zurückhaltung der Fäkalmassen, die also anfangs eine absichtliche ist, um 
 
 <!-- id: freud-05-03-0180 -->
 
-<a id="freud-05-03-0180"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 259 -->
@@ -3007,8 +2503,6 @@ Die Zurückhaltung der Fäkalmassen, die also anfangs eine absichtliche ist, um 
 Echte masturbatorische Reizung der Afterzone mit Hilfe des Fingers, durch zentral bedingtes oder peripherisch unterhaltenes Jucken hervorgerufen, ist bei älteren Kindern keineswegs selten.
 
 <!-- id: freud-05-03-0385 -->
-
-<a id="freud-05-03-0385"></a>
 
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
@@ -3019,8 +2513,6 @@ Echte masturbatorische Reizung der Afterzone mit Hilfe des Fingers, durch zentra
 
 <!-- id: freud-05-03-0181 -->
 
-<a id="freud-05-03-0181"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 261 -->
@@ -3030,8 +2522,6 @@ Unter den erogenen Zonen des kindlichen Körpers befindet sich eine, die gewiß 
 
 <!-- id: freud-05-03-0182 -->
 
-<a id="freud-05-03-0182"></a>
-
 <!-- gw-pages: 88,89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 262 -->
@@ -3040,8 +2530,6 @@ Unter den erogenen Zonen des kindlichen Körpers befindet sich eine, die gewiß 
 Durch die anatomische Lage, die Überströmung mit Sekreten, durch die Waschungen und Reibungen der Körperpflege und durch gewisse akzidentelle Erregungen (wie die Wanderungen von Eingeweidewürmern bei Mädchen) wird es unvermeidlich, daß die Lustempfindung, welche diese Körperstelle zu ergeben fähig ist, sich dem Kinde schon im Säuglingsalter bemerkbar mache und ein Bedürfnis nach ihrer Wiederholung erwecke. Überblickt man die Summe der vorliegenden Einrichtungen und bedenkt, daß die Maßregeln zur Reinhaltung kaum anders wirken können als die Verunreinigung, so wird man sich kaum der Auffassung entziehen können, daß durch die Säuglingsonanie, der kaum ein Individuum entgeht, das künftige Primat dieser erogenen Zone für die Geschlechtstätigkeit festgelegt wird. Die den Reiz beseitigende und die Befriedigung auslösende Aktion besteht in einer reibenden Berührung mit der Hand oder in einem gewiß reflektorisch vorgebildeten Druck durch die Hand oder die zusammenschließenden Oberschenkel. Letztere Vornahme ist die beim Mädchen weitaus häufigere. Beim Knaben weist die Bevorzugung der Hand bereits darauf hin, welchen wichtigen Beitrag zur männlichen Sexualtätigkeit der Bemächtigungstrieb einst leisten wird.[⁵⁴](#freud-05-03-0388)
 
 <!-- id: freud-05-03-0388 -->
-
-<a id="freud-05-03-0388"></a>
 
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
@@ -3055,8 +2543,6 @@ Durch die anatomische Lage, die Überströmung mit Sekreten, durch die Waschunge
 
 <!-- id: freud-05-03-0183 -->
 
-<a id="freud-05-03-0183"></a>
-
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 264 -->
@@ -3065,8 +2551,6 @@ Durch die anatomische Lage, die Überströmung mit Sekreten, durch die Waschunge
 Es wird der Klarheit nur förderlich sein, wenn ich angebe, daß man drei Phasen der infantilen Masturbation zu unterscheiden hat. Die erste von ihnen gehört der Säuglingszeit an, die zweite der kurzen Blütezeit der Sexualbetätigung um das vierte Lebensjahr, erst die dritte entspricht der oft ausschließlich gewürdigten Pubertätsonanie.
 
 <!-- id: freud-05-03-0387 -->
-
-<a id="freud-05-03-0387"></a>
 
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
@@ -3077,8 +2561,6 @@ Es wird der Klarheit nur förderlich sein, wenn ich angebe, daß man drei Phasen
 
 <!-- id: freud-05-03-0184 -->
 
-<a id="freud-05-03-0184"></a>
-
 <!-- gw-pages: 89,90 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 266 -->
@@ -3087,8 +2569,6 @@ Es wird der Klarheit nur förderlich sein, wenn ich angebe, daß man drei Phasen
 Die Säuglingsonanie scheint nach kurzer Zeit zu schwinden, doch kann mit der ununterbrochenen Fortsetzung derselben bis zur Pubertät bereits die erste große Abweichung von der für den Kulturmenschen anzustrebenden Entwicklung gegeben sein. Irgend einmal in den Kinderjahren nach der Säuglingszeit, gewöhnlich vor dem vierten Jahr, pflegt der Sexualtrieb dieser Genitalzone wieder zu erwachen und dann wiederum eine Zeitlang bis zu einer neuen Unterdrückung anzuhalten oder sich ohne Unterbrechung fortzusetzen. Die möglichen Verhältnisse sind sehr mannigfaltig und können nur durch genauere Zergliederung einzelner Fälle erörtert werden. Aber alle Einzelheiten dieser zweiten infantilen Sexualbetätigung hinterlassen die tiefsten (unbewußten) Eindrucksspuren im Gedächtnis der Person, bestimmen die Entwicklung ihres Charakters, wenn sie gesund bleibt, und die Symptomatik ihrer Neurose, wenn sie nach der Pubertät erkrankt.[⁵⁵](#freud-05-03-0390) Im letzteren Falle findet man diese Sexualperiode vergessen, die für sie zeugenden bewußten Erinnerungen verschoben; — ich habe schon erwähnt, daß ich auch die normale infantile Amnesie mit dieser infantilen Sexualbetätigung in Zusammenhang bringen möchte. Durch psychoanalytische Erforschung gelingt es, das Vergessene bewußt zu machen und damit einen Zwang zu beseitigen, der vom unbewußten psychischen Material ausgeht.
 
 <!-- id: freud-05-03-0390 -->
-
-<a id="freud-05-03-0390"></a>
 
 <!-- gw-pages: 90 -->
 <!-- gw-status: collated -->
@@ -3102,8 +2582,6 @@ Die Säuglingsonanie scheint nach kurzer Zeit zu schwinden, doch kann mit der un
 
 <!-- id: freud-05-03-0389 -->
 
-<a id="freud-05-03-0389"></a>
-
 <!-- gw-pages: 90 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 268 -->
@@ -3112,8 +2590,6 @@ Die Säuglingsonanie scheint nach kurzer Zeit zu schwinden, doch kann mit der un
 ## Wiederkehr der Säuglingsmasturbation
 
 <!-- id: freud-05-03-0185 -->
-
-<a id="freud-05-03-0185"></a>
 
 <!-- gw-pages: 90 -->
 <!-- gw-status: collated -->
@@ -3124,8 +2600,6 @@ Die Sexualerregung der Säuglingszeit kehrt in den bezeichneten Kinderjahren ent
 
 <!-- id: freud-05-03-0186 -->
 
-<a id="freud-05-03-0186"></a>
-
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 270 -->
@@ -3134,8 +2608,6 @@ Die Sexualerregung der Säuglingszeit kehrt in den bezeichneten Kinderjahren ent
 Für das Wiederauftreten der sexuellen Tätigkeit sind innere Ursachen und äußere Anlässe maßgebend, die beide in neurotischen Erkrankungsfällen aus der Gestaltung der Symptome zu erraten und durch die psychoanalytische Forschung mit Sicherheit aufzudecken sind. Von den inneren Ursachen wird später die Rede sein; die zufälligen äußeren Anlässe gewinnen um diese Zeit eine große und nachhaltige Bedeutung. Voran steht der Einfluß der Verführung, die das Kind vorzeitig als Sexualobjekt behandelt und es unter eindrucksvollen Umständen die Befriedigung von den Genitalzonen kennen lehrt, welche sich onanistisch zu erneuern es dann meist gezwungen bleibt. Solche Beeinflussung kann von Erwachsenen oder anderen Kindern ausgehen; ich kann nicht zugestehen, daß ich in meiner Abhandlung 1896 „Über die Ätiologie der Hysterie“ die Häufigkeit oder die Bedeutung derselben überschätzt habe, wenngleich ich damals noch nicht wußte, daß normal gebliebene Individuen in ihren Kinderjahren die nämlichen Erlebnisse gehabt haben können, und darum die Verführung höher wertete als die in der sexuellen Konstitution und Entwicklung gegebenen Faktoren.[⁵⁶](#freud-05-03-0392) Es ist selbstverständlich, daß es der Verführung nicht bedarf, um das Sexualleben des Kindes zu wecken, daß solche Erweckung auch spontan aus inneren Ursachen vor sich gehen kann.
 
 <!-- id: freud-05-03-0392 -->
-
-<a id="freud-05-03-0392"></a>
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
@@ -3149,8 +2621,6 @@ Für das Wiederauftreten der sexuellen Tätigkeit sind innere Ursachen und äuß
 
 <!-- id: freud-05-03-0391 -->
 
-<a id="freud-05-03-0391"></a>
-
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 272 -->
@@ -3159,8 +2629,6 @@ Für das Wiederauftreten der sexuellen Tätigkeit sind innere Ursachen und äuß
 ## Polymorph perverse Anlage
 
 <!-- id: freud-05-03-0187 -->
-
-<a id="freud-05-03-0187"></a>
 
 <!-- gw-pages: 91,92 -->
 <!-- gw-status: collated -->
@@ -3171,8 +2639,6 @@ Es ist lehrreich, daß das Kind unter dem Einfluß der Verführung polymorph per
 
 <!-- id: freud-05-03-0393 -->
 
-<a id="freud-05-03-0393"></a>
-
 <!-- gw-pages: 92 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 274 -->
@@ -3181,8 +2647,6 @@ Es ist lehrreich, daß das Kind unter dem Einfluß der Verführung polymorph per
 ## Partialtriebe
 
 <!-- id: freud-05-03-0188 -->
-
-<a id="freud-05-03-0188"></a>
 
 <!-- gw-pages: 92,93 -->
 <!-- gw-status: collated -->
@@ -3193,8 +2657,6 @@ Im übrigen hilft der Einfluß der Verführung nicht dazu, die anfänglichen Ver
 
 <!-- id: freud-05-03-0189 -->
 
-<a id="freud-05-03-0189"></a>
-
 <!-- gw-pages: 93,94 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 276 -->
@@ -3204,8 +2666,6 @@ In noch größerer Unabhängigkeit von der sonstigen, an erogene Zonen gebundene
 
 <!-- id: freud-05-03-0190 -->
 
-<a id="freud-05-03-0190"></a>
-
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 277 -->
@@ -3214,8 +2674,6 @@ In noch größerer Unabhängigkeit von der sonstigen, an erogene Zonen gebundene
 Als eine erogene Wurzel des passiven Triebes zur Grausamkeit (des Masochismus) ist die schmerzhafte Reizung der Gesäßhaut allen Erziehern seit dem Selbstbekenntnis Jean Jacques Rousseaus bekannt. Sie haben hieraus mit Recht die Forderung abgeleitet, daß die körperliche Züchtigung, die zumeist diese Körperpartie trifft, bei all den Kindern zu unterbleiben habe, bei denen durch die späteren Anforderungen der Kulturerziehung die Libido auf die kollateralen Wege gedrängt werden mag.[⁵⁷](#freud-05-03-0394)
 
 <!-- id: freud-05-03-0394 -->
-
-<a id="freud-05-03-0394"></a>
 
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
@@ -3229,8 +2687,6 @@ Als eine erogene Wurzel des passiven Triebes zur Grausamkeit (des Masochismus) i
 
 <!-- id: freud-05-03-0395 -->
 
-<a id="freud-05-03-0395"></a>
-
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 279 -->
@@ -3239,8 +2695,6 @@ Als eine erogene Wurzel des passiven Triebes zur Grausamkeit (des Masochismus) i
 ## Die infantile Sexualforschung
 
 <!-- id: freud-05-03-0396 -->
-
-<a id="freud-05-03-0396"></a>
 
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
@@ -3251,8 +2705,6 @@ Als eine erogene Wurzel des passiven Triebes zur Grausamkeit (des Masochismus) i
 
 <!-- id: freud-05-03-0192 -->
 
-<a id="freud-05-03-0192"></a>
-
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 281 -->
@@ -3261,8 +2713,6 @@ Als eine erogene Wurzel des passiven Triebes zur Grausamkeit (des Masochismus) i
 Um dieselbe Zeit, da das Sexualleben des Kindes seine erste Blüte erreicht, vom dritten bis zum fünften Jahr, stellen sich bei ihm auch die Anfänge jener Tätigkeit ein, die man dem Wiß- oder Forschertrieb zuschreibt. Der Wißtrieb kann weder zu den elementaren Triebkomponenten gerechnet noch ausschließlich der Sexualität untergeordnet werden. Sein Tun entspricht einerseits einer sublimierten Weise der Bemächtigung, anderseits arbeitet er mit der Energie der Schaulust. Seine Beziehungen zum Sexualleben sind aber besonders bedeutsame, denn wir haben aus der Psychoanalyse erfahren, daß der Wißtrieb der Kinder unvermutet früh und in unerwartet intensiver Weise von den sexuellen Problemen angezogen, ja vielleicht erst durch sie geweckt wird.
 
 <!-- id: freud-05-03-0397 -->
-
-<a id="freud-05-03-0397"></a>
 
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
@@ -3273,8 +2723,6 @@ Um dieselbe Zeit, da das Sexualleben des Kindes seine erste Blüte erreicht, vom
 
 <!-- id: freud-05-03-0193 -->
 
-<a id="freud-05-03-0193"></a>
-
 <!-- gw-pages: 95,96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 283 -->
@@ -3283,8 +2731,6 @@ Um dieselbe Zeit, da das Sexualleben des Kindes seine erste Blüte erreicht, vom
 Nicht theoretische, sondern praktische Interessen sind es, die das Werk der Forschertätigkeit beim Kinde in Gang bringen. Die Bedrohung seiner Existenzbedingungen durch die erfahrene oder vermutete Ankunft eines neuen Kindes, die Furcht vor dem mit diesem Ereignis verbundenen Verlust an Fürsorge und Liebe machen das Kind nachdenklich und scharfsinnig. Das erste Problem, mit dem es sich beschäftigt, ist entsprechend dieser Erweckungsgeschichte auch nicht die Frage des Geschlechtsunterschiedes, sondern das Rätsel: Woher kommen die Kinder? In einer Entstellung, die man leicht rückgängig machen kann, ist dies auch das Rätsel, welches die thebaische Sphinx aufzugeben hat. Die Tatsache der beiden Geschlechter nimmt das Kind vielmehr zunächst ohne Sträuben und Bedenken hin. Es ist dem männlichen Kinde selbstverständlich, ein Genitale wie das seinige bei allen Personen, die es kennt, vorauszusetzen, und unmöglich, den Mangel eines solchen mit seiner Vorstellung dieser anderen zu vereinen. Diese Überzeugung wird vom Knaben energisch festgehalten, gegen die sich bald ergebenden Widersprüche der Beobachtung hartnäckig verteidigt und erst nach schweren inneren Kämpfen (Kastrationskomplex) aufgegeben. Die Ersatzbildungen dieses verloren gegangenen Penis des Weibes spielen in der Gestaltung mannigfacher Perversionen eine große Rolle.[⁵⁸](#freud-05-03-0400)
 
 <!-- id: freud-05-03-0400 -->
-
-<a id="freud-05-03-0400"></a>
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
@@ -3298,8 +2744,6 @@ Nicht theoretische, sondern praktische Interessen sind es, die das Werk der Fors
 
 <!-- id: freud-05-03-0398 -->
 
-<a id="freud-05-03-0398"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 285 -->
@@ -3308,8 +2752,6 @@ Nicht theoretische, sondern praktische Interessen sind es, die das Werk der Fors
 ## Kastrationskomplex und Penisneid
 
 <!-- id: freud-05-03-0195 -->
-
-<a id="freud-05-03-0195"></a>
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
@@ -3320,8 +2762,6 @@ Die Annahme des nämlichen (männlichen) Genitales bei allen Menschen ist die er
 
 <!-- id: freud-05-03-0399 -->
 
-<a id="freud-05-03-0399"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 287 -->
@@ -3331,8 +2771,6 @@ Die Annahme des nämlichen (männlichen) Genitales bei allen Menschen ist die er
 
 <!-- id: freud-05-03-0196 -->
 
-<a id="freud-05-03-0196"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 288 -->
@@ -3341,8 +2779,6 @@ Die Annahme des nämlichen (männlichen) Genitales bei allen Menschen ist die er
 Viele Menschen wissen deutlich zu erinnern, wie intensiv sie sich in der Vorpubertätszeit für die Frage interessiert haben, woher die Kinder kommen. Die anatomischen Lösungen lauteten damals ganz verschiedenartig; sie kommen aus der Brust oder werden aus dem Leib geschnitten oder der Nabel öffnet sich, um sie durchzulassen.[⁵⁹](#freud-05-03-0401) An die entsprechende Forschung der frühen Kinderjahre erinnert man sich nur selten außerhalb der Analyse; sie ist längst der Verdrängung verfallen, aber ihre Ergebnisse waren durchaus einheitliche. Man bekommt die Kinder, indem man etwas Bestimmtes ißt (wie im Märchen), und sie werden durch den Darm wie ein Stuhlabgang geboren. Diese kindlichen Theorien mahnen an Einrichtungen im Tierreiche, speziell an die Kloake der Typen, die niedriger stehen als die Säugetiere.
 
 <!-- id: freud-05-03-0401 -->
-
-<a id="freud-05-03-0401"></a>
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
@@ -3356,8 +2792,6 @@ Viele Menschen wissen deutlich zu erinnern, wie intensiv sie sich in der Vorpube
 
 <!-- id: freud-05-03-0402 -->
 
-<a id="freud-05-03-0402"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 290 -->
@@ -3366,8 +2800,6 @@ Viele Menschen wissen deutlich zu erinnern, wie intensiv sie sich in der Vorpube
 ## Sadistische Auffassung des Sexualverkehrs
 
 <!-- id: freud-05-03-0197 -->
-
-<a id="freud-05-03-0197"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -3378,8 +2810,6 @@ Werden Kinder in so zartem Alter Zuschauer des sexuellen Verkehres zwischen Erwa
 
 <!-- id: freud-05-03-0403 -->
 
-<a id="freud-05-03-0403"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 292 -->
@@ -3388,8 +2818,6 @@ Werden Kinder in so zartem Alter Zuschauer des sexuellen Verkehres zwischen Erwa
 ## Das typische Mißlingen der kindlichen Sexualforschung
 
 <!-- id: freud-05-03-0198 -->
-
-<a id="freud-05-03-0198"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -3400,8 +2828,6 @@ Im allgemeinen kann man von den kindlichen Sexualtheorien aussagen, daß sie Abb
 
 <!-- id: freud-05-03-0404 -->
 
-<a id="freud-05-03-0404"></a>
-
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 294 -->
@@ -3410,8 +2836,6 @@ Im allgemeinen kann man von den kindlichen Sexualtheorien aussagen, daß sie Abb
 ## Entwicklungsphasen der sexuellen Organisation
 
 <!-- id: freud-05-03-0200 -->
-
-<a id="freud-05-03-0200"></a>
 
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
@@ -3422,8 +2846,6 @@ Wir haben bisher als Charaktere des infantilen Sexuallebens hervorgehoben, daß 
 
 <!-- id: freud-05-03-0405 -->
 
-<a id="freud-05-03-0405"></a>
-
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 296 -->
@@ -3432,8 +2854,6 @@ Wir haben bisher als Charaktere des infantilen Sexuallebens hervorgehoben, daß 
 ## Prägenitale Organisationen
 
 <!-- id: freud-05-03-0201 -->
-
-<a id="freud-05-03-0201"></a>
 
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
@@ -3444,8 +2864,6 @@ Das Studium der Hemmungen und Störungen in diesem Entwicklungsgange mit Hilfe d
 
 <!-- id: freud-05-03-0202 -->
 
-<a id="freud-05-03-0202"></a>
-
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 298 -->
@@ -3455,8 +2873,6 @@ Organisationen des Sexuallebens, in denen die Genitalzonen noch nicht in ihre vo
 
 <!-- id: freud-05-03-0203 -->
 
-<a id="freud-05-03-0203"></a>
-
 <!-- gw-pages: 98,99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 299 -->
@@ -3465,8 +2881,6 @@ Organisationen des Sexuallebens, in denen die Genitalzonen noch nicht in ihre vo
 Eine erste solche prägenitale Sexualorganisation ist die orale oder, wenn wir wollen, kannibalische. Die Sexualtätigkeit ist hier von der Nahrungsaufnahme noch nicht gesondert, Gegensätze innerhalb derselben nicht differenziert. Das Objekt der einen Tätigkeit ist auch das der anderen, das Sexualziel besteht in der Einverleibung des Objektes, dem Vorbild dessen, was späterhin als Identifizierung eine so bedeutsame psychische Rolle spielen wird. Als Rest dieser fiktiven, uns durch die Pathologie aufgenötigten Organisationsphase kann das Lutschen angesehen werden, in dem die Sexualtätigkeit, von der Ernährungstätigkeit abgelöst, das fremde Objekt gegen eines am eigenen Körper aufgegeben hat.[⁶⁰](#freud-05-03-0407)
 
 <!-- id: freud-05-03-0407 -->
-
-<a id="freud-05-03-0407"></a>
 
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
@@ -3480,8 +2894,6 @@ Eine erste solche prägenitale Sexualorganisation ist die orale oder, wenn wir w
 
 <!-- id: freud-05-03-0204 -->
 
-<a id="freud-05-03-0204"></a>
-
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 301 -->
@@ -3490,8 +2902,6 @@ Eine erste solche prägenitale Sexualorganisation ist die orale oder, wenn wir w
 Eine zweite prägenitale Phase ist die der sadistisch-analen Organisation. Hier ist die Gegensätzlichkeit, welche das Sexualleben durchzieht, bereits ausgebildet; sie kann aber noch nicht männlich und weiblich, sondern muß aktiv und passiv benannt werden. Die Aktivität wird durch den Bemächtigungstrieb von seiten der Körpermuskulatur hergestellt, als Organ mit passivem Sexualziel macht sich vor allem die erogene Darmschleimhaut geltend; für beide Strebungen sind Objekte vorhanden, die aber nicht zusammenfallen. Daneben betätigen sich andere Partialtriebe in autoerotischer Weise. In dieser Phase sind also die sexuelle Polarität und das fremde Objekt bereits nachweisbar. Die Organisation und die Unterordnung unter die Fortpflanzungsfunktion stehen noch aus.[⁶¹](#freud-05-03-0408)
 
 <!-- id: freud-05-03-0408 -->
-
-<a id="freud-05-03-0408"></a>
 
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
@@ -3505,8 +2915,6 @@ Eine zweite prägenitale Phase ist die der sadistisch-analen Organisation. Hier 
 
 <!-- id: freud-05-03-0406 -->
 
-<a id="freud-05-03-0406"></a>
-
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 303 -->
@@ -3515,8 +2923,6 @@ Eine zweite prägenitale Phase ist die der sadistisch-analen Organisation. Hier 
 ## Ambivalenz
 
 <!-- id: freud-05-03-0205 -->
-
-<a id="freud-05-03-0205"></a>
 
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
@@ -3527,8 +2933,6 @@ Diese Form der Sexualorganisation kann sich bereits durchs Leben erhalten und ei
 
 <!-- id: freud-05-03-0206 -->
 
-<a id="freud-05-03-0206"></a>
-
 <!-- gw-pages: 99,100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 305 -->
@@ -3538,8 +2942,6 @@ Die Annahme der prägenitalen Organisationen des Sexuallebens ruht auf der Analy
 
 <!-- id: freud-05-03-0207 -->
 
-<a id="freud-05-03-0207"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 306 -->
@@ -3548,8 +2950,6 @@ Die Annahme der prägenitalen Organisationen des Sexuallebens ruht auf der Analy
 Um das Bild des infantilen Sexuallebens zu vervollständigen, muß man hinzunehmen, daß häufig oder regelmäßig bereits in den Kinderjahren eine Objektwahl vollzogen wird, wie wir sie als charakteristisch für die Entwicklungsphase der Pubertät hingestellt haben, in der Weise, daß sämtliche Sexualbestrebungen die Richtung auf eine einzige Person nehmen, an der sie ihre Ziele erreichen wollen. Dies ist dann die größte Annäherung an die definitive Gestaltung des Sexuallebens nach der Pubertät, die in den Kinderjahren möglich ist. Der Unterschied von letzterer liegt nur noch darin, daß die Zusammenfassung der Partialtriebe und deren Unterordnung unter das Primat der Genitalien in der Kindheit nicht oder nur sehr unvollkommen durchgesetzt wird. Die Herstellung dieses Primats im Dienste der Fortpflanzung ist also die letzte Phase, welche die Sexualorganisation durchläuft.[⁶²](#freud-05-03-0410)
 
 <!-- id: freud-05-03-0410 -->
-
-<a id="freud-05-03-0410"></a>
 
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
@@ -3563,8 +2963,6 @@ Um das Bild des infantilen Sexuallebens zu vervollständigen, muß man hinzunehm
 
 <!-- id: freud-05-03-0409 -->
 
-<a id="freud-05-03-0409"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 308 -->
@@ -3573,8 +2971,6 @@ Um das Bild des infantilen Sexuallebens zu vervollständigen, muß man hinzunehm
 ## Zweizeitige Objektwahl
 
 <!-- id: freud-05-03-0208 -->
-
-<a id="freud-05-03-0208"></a>
 
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
@@ -3585,8 +2981,6 @@ Man kann es als ein typisches Vorkommnis ansprechen, daß die Objektwahl zweizei
 
 <!-- id: freud-05-03-0209 -->
 
-<a id="freud-05-03-0209"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 310 -->
@@ -3595,8 +2989,6 @@ Man kann es als ein typisches Vorkommnis ansprechen, daß die Objektwahl zweizei
 Die Tatsache der zweizeitigen Objektwahl, die sich im wesentlichen auf die Wirkung der Latenzzeit reduziert, wird aber höchst bedeutungsvoll für die Störung dieses Endzustandes. Die Ergebnisse der infantilen Objektwahl ragen in die spätere Zeit hinein; sie sind entweder als solche erhalten geblieben oder sie erfahren zur Zeit der Pubertät selbst eine Auffrischung. Infolge der Verdrängungsentwicklung, welche zwischen beiden Phasen liegt, erweisen sie sich aber als unverwendbar. Ihre Sexualziele haben eine Milderung erfahren, und sie stellen nun das dar, was wir als die zärtliche Strömung des Sexuallebens bezeichnen können. Erst die psychoanalytische Untersuchung kann nachweisen, daß sich hinter dieser Zärtlichkeit, Verehrung und Hochachtung die alten, jetzt unbrauchbar gewordenen Sexualstrebungen der infantilen Partialtriebe verbergen. Die Objektwahl der Pubertätszeit muß auf die infantilen Objekte verzichten und als sinnliche Strömung von neuem beginnen. Das Nichtzusammentreffen der beiden Strömungen hat oft genug die Folge, daß eines der Ideale des Sexuallebens, die Vereinigung aller Begehrungen in einem Objekt, nicht erreicht werden kann.
 
 <!-- id: freud-05-03-0411 -->
-
-<a id="freud-05-03-0411"></a>
 
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
@@ -3607,8 +2999,6 @@ Die Tatsache der zweizeitigen Objektwahl, die sich im wesentlichen auf die Wirku
 
 <!-- id: freud-05-03-0211 -->
 
-<a id="freud-05-03-0211"></a>
-
 <!-- gw-pages: 101,102 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 312 -->
@@ -3617,8 +3007,6 @@ Die Tatsache der zweizeitigen Objektwahl, die sich im wesentlichen auf die Wirku
 In dem Bemühen, die Ursprünge des Sexualtriebes zu verfolgen, haben wir bisher gefunden, daß die sexuelle Erregung entsteht a) als Nachbildung einer im Anschluß an andere organische Vorgänge erlebten Befriedigung, b) durch geeignete peripherische Reizung erogener Zonen, c) als Ausdruck einiger uns in ihrer Herkunft noch nicht voll verständlicher „Triebe“ wie der Schautrieb und der Trieb zur Grausamkeit. Die aus späterer Zeit auf die Kindheit zurückgreifende psychoanalytische Forschung und die gleichzeitige Beobachtung des Kindes wirken nun zusammen, um uns noch andere regelmäßig fließende Quellen für die sexuelle Erregung aufzuzeigen. Die Kindheitsbeobachtung hat den Nachteil, daß sie leicht mißzuverstehende Objekte bearbeitet, die Psychoanalyse wird dadurch erschwert, daß sie zu ihren Objekten wie zu ihren Schlüssen nur auf großen Umwegen gelangen kann; in ihrem Zusammenwirken erzielen aber beide Methoden einen genügenden Grad von Sicherheit der Erkenntnis.
 
 <!-- id: freud-05-03-0212 -->
-
-<a id="freud-05-03-0212"></a>
 
 <!-- gw-pages: 102 -->
 <!-- gw-status: collated -->
@@ -3629,8 +3017,6 @@ Bei der Untersuchung der erogenen Zonen haben wir bereits gefunden, daß diese H
 
 <!-- id: freud-05-03-0412 -->
 
-<a id="freud-05-03-0412"></a>
-
 <!-- gw-pages: 102 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 314 -->
@@ -3640,8 +3026,6 @@ Bei der Untersuchung der erogenen Zonen haben wir bereits gefunden, daß diese H
 
 <!-- id: freud-05-03-0213 -->
 
-<a id="freud-05-03-0213"></a>
-
 <!-- gw-pages: 102,103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 315 -->
@@ -3650,8 +3034,6 @@ Bei der Untersuchung der erogenen Zonen haben wir bereits gefunden, daß diese H
 Ferner müssen wir hier die Erzeugung sexueller Erregung durch rhythmische mechanische Erschütterungen des Körpers anreihen, an denen wir dreierlei Reizeinwirkungen zu sondern haben, die auf den Sinnesapparat der Vestibularnerven, die auf die Haut und auf die tiefen Teile (Muskeln, Gelenkapparate). Wegen der dabei entstehenden Lustempfindungen — es ist der Hervorhebung wert, daß wir hier eine ganze Strecke weit „sexuelle Erregung“ und „Befriedigung“ unterschiedslos gebrauchen dürfen, und legt uns die Pflicht auf, später nach einer Erklärung zu suchen; — es ist also ein Beweis für die durch gewisse mechanische Körpererschütterungen erzeugte Lust, daß Kinder passive Bewegungsspiele, wie Schaukeln und Fliegenlassen, so sehr lieben und unaufhörlich nach Wiederholung davon verlangen.[⁶³](#freud-05-03-0413) Das Wiegen wird bekanntlich zur Einschläferung unruhiger Kinder regelmäßig angewendet. Die Erschütterungen der Wagenfahrt und später der Eisenbahnfahrt üben eine so faszinierende Wirkung auf ältere Kinder aus, daß wenigstens alle Knaben irgend einmal im Leben Kondukteure und Kutscher werden wollen. Den Vorgängen auf der Eisenbahn pflegen sie ein rätselhaftes Interesse von außerordentlicher Höhe zuzuwenden und dieselben im Alter der Phantasietätigkeit (kurz vor der Pubertät) zum Kern einer exquisit sexuellen Symbolik zu machen. Der Zwang zu solcher Verknüpfung des Eisenbahnfahrens mit der Sexualität geht offenbar von dem Lustcharakter der Bewegungsempfindungen aus. Kommt dann die Verdrängung hinzu, die so vieles von den kindlichen Bevorzugungen ins Gegenteil umschlagen läßt, so werden dieselben Personen als Heranwachsende oder Erwachsene auf Wiegen und Schaukeln mit Übelkeit reagieren, durch eine Eisenbahnfahrt furchtbar erschöpft werden oder zu Angstanfällen auf der Fahrt neigen und sich durch Eisenbahnangst vor der Wiederholung der peinlichen Erfahrung schützen.
 
 <!-- id: freud-05-03-0413 -->
-
-<a id="freud-05-03-0413"></a>
 
 <!-- gw-pages: 102 -->
 <!-- gw-status: collated -->
@@ -3665,8 +3047,6 @@ Ferner müssen wir hier die Erzeugung sexueller Erregung durch rhythmische mecha
 
 <!-- id: freud-05-03-0214 -->
 
-<a id="freud-05-03-0214"></a>
-
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 317 -->
@@ -3675,8 +3055,6 @@ Ferner müssen wir hier die Erzeugung sexueller Erregung durch rhythmische mecha
 Hier reiht sich dann — noch unverstanden — die Tatsache an, daß durch Zusammentreffen von Schreck und mechanischer Erschütterung die schwere hysteriforme traumatische Neurose erzeugt wird. Man darf wenigstens annehmen, daß diese Einflüsse, die in geringen Intensitäten zu Quellen sexueller Erregung werden, in übergroßem Maße einwirkend eine tiefe Zerrüttung des sexuellen Mechanismus oder Chemismus hervorrufen.
 
 <!-- id: freud-05-03-0414 -->
-
-<a id="freud-05-03-0414"></a>
 
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
@@ -3687,8 +3065,6 @@ Hier reiht sich dann — noch unverstanden — die Tatsache an, daß durch Zusam
 
 <!-- id: freud-05-03-0215 -->
 
-<a id="freud-05-03-0215"></a>
-
 <!-- gw-pages: 103,104 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 319 -->
@@ -3697,8 +3073,6 @@ Hier reiht sich dann — noch unverstanden — die Tatsache an, daß durch Zusam
 Daß ausgiebige aktive Muskelbetätigung für das Kind ein Bedürfnis ist, aus dessen Befriedigung es außerordentliche Lust schöpft, ist bekannt. Ob diese Lust etwas mit der Sexualität zu tun hat, ob sie selbst sexuelle Befriedigung einschließt oder Anlaß zu sexueller Erregung werden kann, das mag kritischen Erwägungen unterliegen, die sich ja auch wohl gegen die im vorigen enthaltene Aufstellung richten werden, daß die Lust durch die Empfindungen passiver Bewegung sexueller Art ist oder sexuell erregend wirkt. Tatsache ist aber, daß eine Reihe von Personen berichten, sie hätten die ersten Zeichen der Erregtheit an ihren Genitalien während des Raufens oder Ringens mit ihren Gespielen erlebt, in welcher Situation außer der allgemeinen Muskelanstrengung noch die ausgiebige Hautberührung mit dem Gegner wirksam wird. Die Neigung zum Muskelstreit mit einer bestimmten Person, wie in späteren Jahren zum Wortstreit („Was sich liebt, das neckt sich“), gehört zu den guten Vorzeichen der auf diese Person gerichteten Objektwahl. In der Beförderung der sexuellen Erregung durch Muskeltätigkeit wäre eine der Wurzeln des sadistischen Triebes zu erkennen. Für viele Individuen wird die infantile Verknüpfung zwischen Raufen und sexueller Erregung mitbestimmend für die später bevorzugte Richtung ihres Geschlechtstriebes.[⁶⁴](#freud-05-03-0416)
 
 <!-- id: freud-05-03-0416 -->
-
-<a id="freud-05-03-0416"></a>
 
 <!-- gw-pages: 104 -->
 <!-- gw-status: collated -->
@@ -3712,8 +3086,6 @@ Daß ausgiebige aktive Muskelbetätigung für das Kind ein Bedürfnis ist, aus d
 
 <!-- id: freud-05-03-0415 -->
 
-<a id="freud-05-03-0415"></a>
-
 <!-- gw-pages: 104 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 321 -->
@@ -3722,8 +3094,6 @@ Daß ausgiebige aktive Muskelbetätigung für das Kind ein Bedürfnis ist, aus d
 ## Affektvorgänge
 
 <!-- id: freud-05-03-0216 -->
-
-<a id="freud-05-03-0216"></a>
 
 <!-- gw-pages: 104,105 -->
 <!-- gw-status: collated -->
@@ -3734,8 +3104,6 @@ Minderem Zweifel unterliegen die weiteren Quellen sexueller Erregung beim Kinde.
 
 <!-- id: freud-05-03-0217 -->
 
-<a id="freud-05-03-0217"></a>
-
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 323 -->
@@ -3744,8 +3112,6 @@ Minderem Zweifel unterliegen die weiteren Quellen sexueller Erregung beim Kinde.
 Ließe sich annehmen, daß auch intensiven schmerzhaften Empfindungen die gleiche erogene Wirkung zukommt, zumal wenn der Schmerz durch eine Nebenbedingung abgetönt oder ferner gehalten wird, so läge in diesem Verhältnis eine der Hauptwurzeln für den masochistisch-sadistischen Trieb, in dessen vielfältige Zusammengesetztheit wir so allmählich Einblick gewinnen.[⁶⁵](#freud-05-03-0418)
 
 <!-- id: freud-05-03-0418 -->
-
-<a id="freud-05-03-0418"></a>
 
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
@@ -3759,8 +3125,6 @@ Ließe sich annehmen, daß auch intensiven schmerzhaften Empfindungen die gleich
 
 <!-- id: freud-05-03-0417 -->
 
-<a id="freud-05-03-0417"></a>
-
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 325 -->
@@ -3769,8 +3133,6 @@ Ließe sich annehmen, daß auch intensiven schmerzhaften Empfindungen die gleich
 ## Intellektuelle Arbeit
 
 <!-- id: freud-05-03-0218 -->
-
-<a id="freud-05-03-0218"></a>
 
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
@@ -3781,8 +3143,6 @@ Endlich ist es unverkennbar, daß die Konzentration der Aufmerksamkeit auf eine 
 
 <!-- id: freud-05-03-0219 -->
 
-<a id="freud-05-03-0219"></a>
-
 <!-- gw-pages: 105,106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 327 -->
@@ -3791,8 +3151,6 @@ Endlich ist es unverkennbar, daß die Konzentration der Aufmerksamkeit auf eine 
 Überblicken wir nun nach diesen weder vollständig noch vollzählig mitgeteilten Proben und Andeutungen die Quellen der kindlichen Sexualerregung, so lassen sich folgende Allgemeinheiten ahnen oder erkennen: Es scheint auf die ausgiebigste Weise dafür gesorgt, daß der Prozeß der Sexualerregung — dessen Wesen uns nun freilich recht rätselhaft geworden ist — in Gang gebracht werde. Es sorgen dafür vor allem in mehr oder minder direkter Weise die Erregungen der sensiblen Oberflächen — Haut und Sinnesorgane —, am unmittelbarsten die Reizeinwirkungen auf gewisse als erogene Zonen zu bezeichnende Stellen. Bei diesen Quellen der Sexualerregung ist wohl die Qualität der Reize das Maßgebende, wenngleich das Moment der Intensität (beim Schmerz) nicht völlig gleichgültig ist. Aber überdies sind Veranstaltungen im Organismus vorhanden, welche zur Folge haben, daß die Sexualerregung als Nebenwirkung bei einer großen Reihe innerer Vorgänge entsteht, sobald die Intensität dieser Vorgänge nur gewisse quantitative Grenzen überstiegen hat. Was wir die Partialtriebe der Sexualität genannt haben, leitet sich entweder direkt aus diesen inneren Quellen der Sexualerregung ab oder setzt sich aus Beiträgen von solchen Quellen und von erogenen Zonen zusammen. Es ist möglich, daß nichts Bedeutsameres im Organismus vorfällt, was nicht seine Komponente zur Erregung des Sexualtriebes abzugeben hätte.
 
 <!-- id: freud-05-03-0220 -->
-
-<a id="freud-05-03-0220"></a>
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
@@ -3803,8 +3161,6 @@ Es scheint mir derzeit nicht möglich, diese allgemeinen Sätze zu größerer Kl
 
 <!-- id: freud-05-03-0419 -->
 
-<a id="freud-05-03-0419"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 329 -->
@@ -3814,8 +3170,6 @@ Es scheint mir derzeit nicht möglich, diese allgemeinen Sätze zu größerer Kl
 
 <!-- id: freud-05-03-0221 -->
 
-<a id="freud-05-03-0221"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 330 -->
@@ -3824,8 +3178,6 @@ Es scheint mir derzeit nicht möglich, diese allgemeinen Sätze zu größerer Kl
 a) So wie wir vorhin einmal die Möglichkeit sahen, eine Mannigfaltigkeit der angeborenen sexuellen Konstitutionen durch die verschiedenartige Ausbildung der erogenen Zonen zu begründen, so können wir nun das gleiche mit Einbeziehung der indirekten Quellen der Sexualerregung versuchen. Wir dürfen annehmen, daß diese Quellen zwar bei allen Individuen Zuflüsse liefern, aber nicht alle bei allen Personen gleich starke, und daß in der bevorzugten Ausbildung der einzelnen Quellen zur Sexualerregung ein weiterer Beitrag zur Differenzierung der verschiedenen Sexualkonstitutionen gelegen sein wird.[⁶⁶](#freud-05-03-0421)
 
 <!-- id: freud-05-03-0421 -->
-
-<a id="freud-05-03-0421"></a>
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
@@ -3839,8 +3191,6 @@ a) So wie wir vorhin einmal die Möglichkeit sahen, eine Mannigfaltigkeit der an
 
 <!-- id: freud-05-03-0420 -->
 
-<a id="freud-05-03-0420"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 332 -->
@@ -3849,8 +3199,6 @@ a) So wie wir vorhin einmal die Möglichkeit sahen, eine Mannigfaltigkeit der an
 ## Wege wechselseitiger Beeinflussung
 
 <!-- id: freud-05-03-0222 -->
-
-<a id="freud-05-03-0222"></a>
 
 <!-- gw-pages: 106,107 -->
 <!-- gw-status: collated -->
@@ -3861,8 +3209,6 @@ b) Indem wir die solange festgehaltene figürliche Ausdrucksweise fallen lassen,
 
 <!-- id: freud-05-03-0223 -->
 
-<a id="freud-05-03-0223"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 334 -->
@@ -3871,8 +3217,6 @@ b) Indem wir die solange festgehaltene figürliche Ausdrucksweise fallen lassen,
 Die nämlichen Wege aber, auf denen Sexualstörungen auf die übrigen Körperfunktionen übergreifen, müßten auch in der Gesundheit einer anderen wichtigen Leistung dienen. Auf ihnen müßte sich die Heranziehung der sexuellen Triebkräfte zu anderen als sexuellen Zielen, also die Sublimierung der Sexualität vollziehen. Wir müssen mit dem Eingeständnis schließen, daß über diese gewiß vorhandenen, wahrscheinlich nach beiden Richtungen gangbaren Wege noch sehr wenig Sicheres bekannt ist.
 
 <!-- id: freud-05-03-0422 -->
-
-<a id="freud-05-03-0422"></a>
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
@@ -3883,8 +3227,6 @@ Die nämlichen Wege aber, auf denen Sexualstörungen auf die übrigen Körperfun
 
 <!-- id: freud-05-03-0423 -->
 
-<a id="freud-05-03-0423"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 336 -->
@@ -3894,8 +3236,6 @@ Die nämlichen Wege aber, auf denen Sexualstörungen auf die übrigen Körperfun
 
 <!-- id: freud-05-03-0225 -->
 
-<a id="freud-05-03-0225"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 337 -->
@@ -3904,8 +3244,6 @@ Die nämlichen Wege aber, auf denen Sexualstörungen auf die übrigen Körperfun
 Mit dem Eintritt der Pubertät setzen die Wandlungen ein, welche das infantile Sexualleben in seine endgültige normale Gestaltung überführen sollen. Der Sexualtrieb war bisher vorwiegend autoerotisch, er findet nun das Sexualobjekt. Er betätigte sich bisher von einzelnen Trieben und erogenen Zonen aus, die unabhängig voneinander eine gewisse Lust als einziges Sexualziel suchten. Nun wird ein neues Sexualziel gegeben, zu dessen Erreichung alle Partialtriebe zusammenwirken, während die erogenen Zonen sich dem Primat der Genitalzone unterordnen.[⁶⁷](#freud-05-03-0424) Da das neue Sexualziel den beiden Geschlechtern sehr verschiedene Funktionen anweist, geht deren Sexualentwicklung nun weit auseinander. Die des Mannes ist die konsequentere, auch unserem Verständnis leichter zugängliche, während beim Weibe sogar eine Art Rückbildung auftritt. Die Normalität des Geschlechtslebens wird nur durch das exakte Zusammentreffen der beiden auf Sexualobjekt und Sexualziel gerichteten Strömungen, der zärtlichen und der sinnlichen, gewährleistet, von denen die erstere in sich faßt, was von der infantilen Frühblüte der Sexualität erübrigt. Es ist wie der Durchschlag eines Tunnels von beiden Seiten her.
 
 <!-- id: freud-05-03-0424 -->
-
-<a id="freud-05-03-0424"></a>
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
@@ -3919,8 +3257,6 @@ Mit dem Eintritt der Pubertät setzen die Wandlungen ein, welche das infantile S
 
 <!-- id: freud-05-03-0226 -->
 
-<a id="freud-05-03-0226"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 339 -->
@@ -3929,8 +3265,6 @@ Mit dem Eintritt der Pubertät setzen die Wandlungen ein, welche das infantile S
 Das neue Sexualziel besteht beim Manne in der Entladung der Geschlechtsprodukte; es ist dem früheren, der Erreichung von Lust keineswegs fremd, vielmehr ist der höchste Betrag von Lust an diesen Endakt des Sexualvorganges geknüpft. Der Sexualtrieb stellt sich jetzt in den Dienst der Fortpflanzungsfunktion; er wird sozusagen altruistisch. Soll diese Umwandlung gelingen, so muß beim Vorgang derselben mit den ursprünglichen Anlagen und allen Eigentümlichkeiten der Triebe gerechnet werden.
 
 <!-- id: freud-05-03-0227 -->
-
-<a id="freud-05-03-0227"></a>
 
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
@@ -3941,8 +3275,6 @@ Wie bei jeder anderen Gelegenheit, wo im Organismus neue Verknüpfungen und Zusa
 
 <!-- id: freud-05-03-0228 -->
 
-<a id="freud-05-03-0228"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 341 -->
@@ -3951,8 +3283,6 @@ Wie bei jeder anderen Gelegenheit, wo im Organismus neue Verknüpfungen und Zusa
 ## Das Primat der Genitalzonen und die Vorlust
 
 <!-- id: freud-05-03-0229 -->
-
-<a id="freud-05-03-0229"></a>
 
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
@@ -3963,8 +3293,6 @@ Von dem beschriebenen Entwicklungsgang liegen Ausgang und Endziel klar vor unser
 
 <!-- id: freud-05-03-0230 -->
 
-<a id="freud-05-03-0230"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 343 -->
@@ -3973,8 +3301,6 @@ Von dem beschriebenen Entwicklungsgang liegen Ausgang und Endziel klar vor unser
 Man hat das Auffälligste an den Pubertätsvorgängen zum Wesentlichen derselben gewählt, das manifeste Wachstum der äußeren Genitalien, an denen sich die Latenzperiode der Kindheit durch relative Wachstumshemmung geäußert hatte. Gleichzeitig ist die Entwicklung der inneren Genitalien so weit vorgeschritten, daß sie Geschlechtsprodukte zu liefern, respektive zur Gestaltung eines neuen Lebewesens aufzunehmen vermögen. Ein höchst komplizierter Apparat ist so fertig geworden, der seiner Inanspruchnahme harrt.
 
 <!-- id: freud-05-03-0231 -->
-
-<a id="freud-05-03-0231"></a>
 
 <!-- gw-pages: 109,110 -->
 <!-- gw-status: collated -->
@@ -3985,8 +3311,6 @@ Dieser Apparat soll durch Reize in Gang gebracht werden und nun läßt uns die B
 
 <!-- id: freud-05-03-0232 -->
 
-<a id="freud-05-03-0232"></a>
-
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 345 -->
@@ -3996,8 +3320,6 @@ An den Spannungscharakter der sexuellen Erregtheit knüpft ein Problem an, desse
 
 <!-- id: freud-05-03-0233 -->
 
-<a id="freud-05-03-0233"></a>
-
 <!-- gw-pages: 110,111 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 346 -->
@@ -4006,8 +3328,6 @@ An den Spannungscharakter der sexuellen Erregtheit knüpft ein Problem an, desse
 Alles, was mit dem Lust- und Unlustproblem zusammenhängt, rührt an eine der wundesten Stellen der heutigen Psychologie. Wir wollen versuchen, möglichst aus den Bedingungen des uns vorliegenden Falles zu lernen und es vermeiden, dem Problem in seiner Gänze näher zu treten.[⁶⁸](#freud-05-03-0426) Werfen wir zunächst einen Blick auf die Art, wie die erogenen Zonen sich der neuen Ordnung einfügen. Ihnen fällt eine wichtige Rolle bei der Einleitung der sexuellen Erregung zu. Die dem Sexualobjekt vielleicht entlegenste, das Auge, kommt unter den Verhältnissen der Objektwerbung am häufigsten in die Lage, durch jene besondere Qualität der Erregung, deren Anlaß wir am Sexualobjekt als Schönheit bezeichnen, gereizt zu werden. Die Vorzüge des Sexualobjektes werden darum auch „Reize“ geheißen. Mit dieser Reizung ist einerseits bereits Lust verbunden, andererseits ist eine Steigerung der sexuellen Erregtheit oder ein Hervorrufen derselben, wo sie noch fehlt, ihre Folge. Kommt die Erregung einer anderen erogenen Zone, zum Beispiel der tastenden Hand, hinzu, so ist der Effekt der gleiche, Lustempfindung einerseits, die sich bald durch die Lust aus den Bereitschaftsveränderungen verstärkt, weitere Steigerung der Sexualspannung andererseits, die bald in deutlichste Unlust übergeht, wenn ihr nicht gestattet wird, weitere Lust herbeizuführen. Durchsichtiger ist vielleicht noch ein anderer Fall, wenn zum Beispiel bei einer sexuell nicht erregten Person eine erogene Zone, etwa die Brusthaut eines Weibes, durch Berührung gereizt wird. Diese Berührung ruft bereits ein Lustgefühl hervor, ist aber gleichzeitig wie nichts anderes geeignet, die sexuelle Erregung zu wecken, die nach einem Mehr von Lust verlangt. Wie es zugeht, daß die empfundene Lust das Bedürfnis nach größerer Lust hervorruft, das ist eben das Problem.
 
 <!-- id: freud-05-03-0426 -->
-
-<a id="freud-05-03-0426"></a>
 
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
@@ -4021,8 +3341,6 @@ Alles, was mit dem Lust- und Unlustproblem zusammenhängt, rührt an eine der wu
 
 <!-- id: freud-05-03-0425 -->
 
-<a id="freud-05-03-0425"></a>
-
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 348 -->
@@ -4031,8 +3349,6 @@ Alles, was mit dem Lust- und Unlustproblem zusammenhängt, rührt an eine der wu
 ## Vorlustmechanismus
 
 <!-- id: freud-05-03-0234 -->
-
-<a id="freud-05-03-0234"></a>
 
 <!-- gw-pages: 111,112 -->
 <!-- gw-status: collated -->
@@ -4043,8 +3359,6 @@ Die Rolle aber, die dabei den erogenen Zonen zufällt, ist klar. Was für eine g
 
 <!-- id: freud-05-03-0235 -->
 
-<a id="freud-05-03-0235"></a>
-
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 350 -->
@@ -4054,8 +3368,6 @@ Es scheint mir nicht unberechtigt, diesen Unterschied in dem Wesen der Lust durc
 
 <!-- id: freud-05-03-0236 -->
 
-<a id="freud-05-03-0236"></a>
-
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 351 -->
@@ -4064,8 +3376,6 @@ Es scheint mir nicht unberechtigt, diesen Unterschied in dem Wesen der Lust durc
 Ich habe vor kurzem ein anderes Beispiel, aus einem ganz verschiedenen Gebiet des seelischen Geschehens erläutern können, in welchem gleichfalls ein größerer Lusteffekt vermöge einer geringfügigeren Lustempfindung, die dabei wie eine Verlockungsprämie wirkt, erzielt wird. Dort ergab sich auch die Gelegenheit, auf das Wesen der Lust näher einzugehen.[⁶⁹](#freud-05-03-0427)
 
 <!-- id: freud-05-03-0427 -->
-
-<a id="freud-05-03-0427"></a>
 
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
@@ -4079,8 +3389,6 @@ Ich habe vor kurzem ein anderes Beispiel, aus einem ganz verschiedenen Gebiet de
 
 <!-- id: freud-05-03-0428 -->
 
-<a id="freud-05-03-0428"></a>
-
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 353 -->
@@ -4089,8 +3397,6 @@ Ich habe vor kurzem ein anderes Beispiel, aus einem ganz verschiedenen Gebiet de
 ## Gefahren der Vorlust
 
 <!-- id: freud-05-03-0237 -->
-
-<a id="freud-05-03-0237"></a>
 
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
@@ -4101,8 +3407,6 @@ Der Zusammenhang der Vorlust aber mit dem infantilen Sexualleben wird durch die 
 
 <!-- id: freud-05-03-0238 -->
 
-<a id="freud-05-03-0238"></a>
-
 <!-- gw-pages: 113,114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 355 -->
@@ -4111,8 +3415,6 @@ Der Zusammenhang der Vorlust aber mit dem infantilen Sexualleben wird durch die 
 Das Fehlschlagen der Funktion des Sexualmechanismus durch die Schuld der Vorlust wird am ehesten vermieden, wenn das Primat der Genitalzonen gleichfalls bereits im infantilen Leben vorgezeichnet ist. Dazu scheinen die Anstalten wirklich in der zweiten Hälfte der Kinderzeit (von acht Jahren bis zur Pubertät) getroffen zu sein. Die Genitalzonen benehmen sich in diesen Jahren bereits in ähnlicher Weise wie zur Zeit der Reife, sie werden der Sitz von Erregungssensationen und Bereitschaftsveränderungen, wenn irgendwelche Lust durch Befriedigung anderer erogener Zonen empfunden wird, obwohl dieser Effekt noch zwecklos bleibt, das heißt nichts dazu beiträgt, den Sexualvorgang fortzusetzen. Es entsteht also bereits in den Kinderjahren neben der Befriedigungslust ein gewisser Betrag von Sexualspannung, obwohl minder konstant und weniger ausgiebig, und nun können wir verstehen, warum wir bei der Erörterung der Quellen der Sexualität mit ebenso gutem Recht sagen konnten, der betreffende Vorgang wirke sexuell befriedigend, wie er wirke sexuell erregend. Wir merken, daß wir auf dem Wege zur Erkenntnis uns die Unterschiede des infantilen und des reifen Sexuallebens zunächst übertrieben groß vorgestellt haben, und tragen nun die Korrektur nach. Nicht nur die Abweichungen vom normalen Sexualleben, sondern auch die normale Gestaltung desselben wird durch die infantilen Äußerungen der Sexualität bestimmt.
 
 <!-- id: freud-05-03-0429 -->
-
-<a id="freud-05-03-0429"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
@@ -4123,8 +3425,6 @@ Das Fehlschlagen der Funktion des Sexualmechanismus durch die Schuld der Vorlust
 
 <!-- id: freud-05-03-0240 -->
 
-<a id="freud-05-03-0240"></a>
-
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 357 -->
@@ -4133,8 +3433,6 @@ Das Fehlschlagen der Funktion des Sexualmechanismus durch die Schuld der Vorlust
 Es ist uns durchaus unaufgeklärt geblieben, woher die Sexualspannung rührt, die bei der Befriedigung erogener Zonen gleichzeitig mit der Lust entsteht, und welches das Wesen derselben ist.[⁷⁰](#freud-05-03-0431) Die nächste Vermutung, diese Spannung ergebe sich irgendwie aus der Lust selbst, ist nicht nur an sich sehr unwahrscheinlich, sie wird auch hinfällig, da bei der größten Lust, die an die Entleerung der Geschlechtsprodukte geknüpft ist, keine Spannung erzeugt, sondern alle Spannung aufgehoben wird. Lust und Sexualspannung können also nur in indirekter Weise zusammenhängen.
 
 <!-- id: freud-05-03-0431 -->
-
-<a id="freud-05-03-0431"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
@@ -4148,8 +3446,6 @@ Es ist uns durchaus unaufgeklärt geblieben, woher die Sexualspannung rührt, di
 
 <!-- id: freud-05-03-0430 -->
 
-<a id="freud-05-03-0430"></a>
-
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 359 -->
@@ -4158,8 +3454,6 @@ Es ist uns durchaus unaufgeklärt geblieben, woher die Sexualspannung rührt, di
 ## Rolle der Sexualstoffe
 
 <!-- id: freud-05-03-0241 -->
-
-<a id="freud-05-03-0241"></a>
 
 <!-- gw-pages: 114,115 -->
 <!-- gw-status: collated -->
@@ -4170,8 +3464,6 @@ Außer der Tatsache, daß normalerweise allein die Entlastung von den Sexualstof
 
 <!-- id: freud-05-03-0242 -->
 
-<a id="freud-05-03-0242"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 361 -->
@@ -4180,8 +3472,6 @@ Außer der Tatsache, daß normalerweise allein die Entlastung von den Sexualstof
 Man würde so zur Annahme gedrängt, die, wenn ich nicht irre, ziemlich allgemein verbreitet ist, daß die Anhäufung der Sexualstoffe die Sexualspannung schafft und unterhält, etwa indem der Druck dieser Produkte auf die Wandung ihrer Behälter als Reiz auf ein spinales Zentrum wirkt, dessen Zustand von höheren Zentren wahrgenommen wird und dann für das Bewußtsein die bekannte Spannungsempfindung ergibt. Wenn die Erregung erogener Zonen die Sexualspannung steigert, so könnte dies nur so zugehen, daß die erogenen Zonen in vorgebildeter anatomischer Verbindung mit diesen Zentren stehen, den Tonus der Erregung daselbst erhöhen, bei genügender Sexualspannung den sexuellen Akt in Gang bringen und bei ungenügender die Produktion der Geschlechtsstoffe anregen.
 
 <!-- id: freud-05-03-0243 -->
-
-<a id="freud-05-03-0243"></a>
 
 <!-- gw-pages: 115,116 -->
 <!-- gw-status: collated -->
@@ -4192,8 +3482,6 @@ Die Schwäche dieser Lehre, die man B. in v. Krafft-Ebings Darstellung der Sexua
 
 <!-- id: freud-05-03-0432 -->
 
-<a id="freud-05-03-0432"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 363 -->
@@ -4202,8 +3490,6 @@ Die Schwäche dieser Lehre, die man B. in v. Krafft-Ebings Darstellung der Sexua
 ## Einschätzung der inneren Geschlechtsteile
 
 <!-- id: freud-05-03-0244 -->
-
-<a id="freud-05-03-0244"></a>
 
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
@@ -4214,8 +3500,6 @@ Daß die Sexualerregung in beachtenswertem Grade unabhängig von der Produktion 
 
 <!-- id: freud-05-03-0433 -->
 
-<a id="freud-05-03-0433"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 365 -->
@@ -4224,8 +3508,6 @@ Daß die Sexualerregung in beachtenswertem Grade unabhängig von der Produktion 
 ## Chemische Theorie
 
 <!-- id: freud-05-03-0245 -->
-
-<a id="freud-05-03-0245"></a>
 
 <!-- gw-pages: 116,117 -->
 <!-- gw-status: collated -->
@@ -4236,8 +3518,6 @@ Tierversuche mit Entfernung der Keimdrüsen (Hoden und Ovarien) und entsprechend
 
 <!-- id: freud-05-03-0434 -->
 
-<a id="freud-05-03-0434"></a>
-
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 367 -->
@@ -4246,8 +3526,6 @@ Tierversuche mit Entfernung der Keimdrüsen (Hoden und Ovarien) und entsprechend
 ## Die Libidotheorie
 
 <!-- id: freud-05-03-0247 -->
-
-<a id="freud-05-03-0247"></a>
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
@@ -4258,8 +3536,6 @@ Mit diesen Vermutungen über die chemische Grundlage der Sexualerregung stehen i
 
 <!-- id: freud-05-03-0248 -->
 
-<a id="freud-05-03-0248"></a>
-
 <!-- gw-pages: 118,119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 369 -->
@@ -4269,8 +3545,6 @@ Dem analytischen Studium bequem zugänglich wird diese Ichlibido aber nur, wenn 
 
 <!-- id: freud-05-03-0249 -->
 
-<a id="freud-05-03-0249"></a>
-
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 370 -->
@@ -4279,8 +3553,6 @@ Dem analytischen Studium bequem zugänglich wird diese Ichlibido aber nur, wenn 
 Von den Schicksalen der Objektlibido können wir noch erkennen, daß sie von den Objekten abgezogen, in besonderen Spannungszuständen schwebend erhalten und endlich ins Ich zurückgeholt wird, so daß sie wieder zur Ichlibido geworden ist. Die Ichlibido heißen wir im Gegensatz zur Objektlibido auch narzißtische Libido. Von der Psychoanalyse aus schauen wir wie über eine Grenze, deren Überschreitung uns nicht gestattet ist, in das Getriebe der narzißtischen Libido hinein und bilden uns eine Vorstellung von dem Verhältnis der beiden.[⁷¹](#freud-05-03-0435) Die narzißtische oder Ichlibido erscheint uns als das große Reservoir, aus welchem die Objektbesetzungen ausgeschickt und in welches sie wieder einbezogen werden, die narzißtische Libidobesetzung des Ichs als der in der ersten Kindheit realisierte Urzustand, welcher durch die späteren Aussendungen der Libido nur verdeckt wird, im Grunde hinter denselben erhalten geblieben ist.
 
 <!-- id: freud-05-03-0435 -->
-
-<a id="freud-05-03-0435"></a>
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
@@ -4294,8 +3566,6 @@ Von den Schicksalen der Objektlibido können wir noch erkennen, daß sie von den
 
 <!-- id: freud-05-03-0250 -->
 
-<a id="freud-05-03-0250"></a>
-
 <!-- gw-pages: 119,120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 372 -->
@@ -4304,8 +3574,6 @@ Von den Schicksalen der Objektlibido können wir noch erkennen, daß sie von den
 Die Aufgabe einer Libidotheorie der neurotischen und psychotischen Störungen müßte sein, alle beobachteten Phänomene und erschlossenen Vorgänge in den Terminis der Libidoökonomie auszudrücken. Es ist leicht zu erraten, daß den Schicksalen der Ichlibido dabei die größere Bedeutung zufallen wird, besonders wo es sich um die Erklärung der tieferen psychotischen Störungen handelt. Die Schwierigkeit liegt dann darin, daß das Mittel unserer Untersuchung, die Psychoanalyse, uns vorläufig nur über die Wandlungen an der Objektlibido sichere Auskunft bringt,[⁷²](#freud-05-03-0436) die Ichlibido aber von den anderen im Ich wirkenden Energien nicht ohneweiters zu scheiden vermag.[⁷³](#freud-05-03-0437) Eine Fortführung der Libidotheorie ist deshalb vorläufig nur auf dem Wege der Spekulation möglich. Man verzichtet aber auf allen Gewinn aus der bisherigen psychoanalytischen Beobachtung, wenn man nach dem Vorgang von C. G. Jung den Begriff der Libido selbst verflüchtigt, indem man sie mit der psychischen Triebkraft überhaupt zusammenfallen läßt.
 
 <!-- id: freud-05-03-0436 -->
-
-<a id="freud-05-03-0436"></a>
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
@@ -4319,8 +3587,6 @@ Die Aufgabe einer Libidotheorie der neurotischen und psychotischen Störungen m�
 
 <!-- id: freud-05-03-0437 -->
 
-<a id="freud-05-03-0437"></a>
-
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 374 -->
@@ -4333,8 +3599,6 @@ Die Aufgabe einer Libidotheorie der neurotischen und psychotischen Störungen m�
 
 <!-- id: freud-05-03-0251 -->
 
-<a id="freud-05-03-0251"></a>
-
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 375 -->
@@ -4343,8 +3607,6 @@ Die Aufgabe einer Libidotheorie der neurotischen und psychotischen Störungen m�
 Die Sonderung der sexuellen Triebregungen von den anderen und somit die Einschränkung des Begriffes Libido auf diese ersteren findet eine starke Unterstützung in der vorhin erörterten Annahme eines besonderen Chemismus der Sexualfunktion.
 
 <!-- id: freud-05-03-0252 -->
-
-<a id="freud-05-03-0252"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -4355,8 +3617,6 @@ Die Sonderung der sexuellen Triebregungen von den anderen und somit die Einschr�
 
 <!-- id: freud-05-03-0253 -->
 
-<a id="freud-05-03-0253"></a>
-
 <!-- gw-pages: 120,121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 377 -->
@@ -4365,8 +3625,6 @@ Die Sonderung der sexuellen Triebregungen von den anderen und somit die Einschr�
 Es ist bekannt, daß erst mit der Pubertät sich die scharfe Sonderung des männlichen und weiblichen Charakters herstellt, ein Gegensatz, der dann wie kein anderer die Lebensgestaltung der Menschen entscheidend beeinflußt. Männliche und weibliche Anlage sind allerdings schon im Kindesalter gut kenntlich; die Entwicklung der Sexualitätshemmungen (Scham, Ekel, Mitleid usw.) erfolgt beim kleinen Mädchen frühzeitiger und gegen geringeren Widerstand als beim Knaben; die Neigung zur Sexualverdrängung erscheint überhaupt größer; wo sich Partialtriebe der Sexualität bemerkbar machen, bevorzugen sie die passive Form. Die autoerotische Betätigung der erogenen Zonen ist aber bei beiden Geschlechtern die nämliche und durch diese Übereinstimmung ist die Möglichkeit eines Geschlechtsunterschiedes, wie er sich nach der Pubertät herstellt, für die Kindheit aufgehoben. Mit Rücksicht auf die autoerotischen und masturbatorischen Sexualäußerungen könnte man den Satz aufstellen, die Sexualität der kleinen Mädchen habe durchaus männlichen Charakter. Ja, wüßte man den Begriffen „männlich und weiblich“ einen bestimmteren Inhalt zu geben, so ließe sich auch die Behauptung vertreten, die Libido sei regelmäßig und gesetzmäßig männlicher Natur, ob sie nun beim Manne oder beim Weibe vorkomme und abgesehen von ihrem Objekt, mag dies der Mann oder das Weib sein.[⁷⁴](#freud-05-03-0439)
 
 <!-- id: freud-05-03-0439 -->
-
-<a id="freud-05-03-0439"></a>
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
@@ -4380,8 +3638,6 @@ Es ist bekannt, daß erst mit der Pubertät sich die scharfe Sonderung des männ
 
 <!-- id: freud-05-03-0254 -->
 
-<a id="freud-05-03-0254"></a>
-
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 379 -->
@@ -4390,8 +3646,6 @@ Es ist bekannt, daß erst mit der Pubertät sich die scharfe Sonderung des männ
 Seitdem ich mit dem Gesichtspunkte der Bisexualität bekannt geworden bin, halte ich dieses Moment für das hier maßgebende und meine, ohne der Bisexualität Rechnung zu tragen, wird man kaum zum Verständnis der tatsächlich zu beobachtenden Sexualäußerungen von Mann und Weib gelangen können.
 
 <!-- id: freud-05-03-0438 -->
-
-<a id="freud-05-03-0438"></a>
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
@@ -4402,8 +3656,6 @@ Seitdem ich mit dem Gesichtspunkte der Bisexualität bekannt geworden bin, halte
 
 <!-- id: freud-05-03-0255 -->
 
-<a id="freud-05-03-0255"></a>
-
 <!-- gw-pages: 121,122 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 381 -->
@@ -4412,8 +3664,6 @@ Seitdem ich mit dem Gesichtspunkte der Bisexualität bekannt geworden bin, halte
 Von diesem abgesehen, kann ich nur noch folgendes hinzufügen: Die leitende erogene Zone ist auch beim weiblichen Kinde an der Klitoris gelegen, der männlichen Genitalzone an der Eichel also homolog. Alles, was ich über Masturbation bei kleinen Mädchen in Erfahrung bringen konnte, betraf die Klitoris und nicht die für die späteren Geschlechtsfunktionen bedeutsamen Partien des äußeren Genitales. Ich zweifle selbst daran, daß das weibliche Kind unter dem Einflusse der Verführung zu etwas anderem als zur Klitorismasturbation gelangen kann, es sei denn ganz ausnahmsweise. Die gerade bei kleinen Mädchen so häufigen Spontanentladungen der sexuellen Erregtheit äußern sich in Zuckungen der Klitoris, und die häufigen Erektionen derselben ermöglichen es den Mädchen, die Sexualäußerungen des anderen Geschlechts auch ohne Unterweisung richtig zu beurteilen, indem sie einfach die Empfindungen der eigenen Sexualvorgänge auf die Knaben übertragen.
 
 <!-- id: freud-05-03-0256 -->
-
-<a id="freud-05-03-0256"></a>
 
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
@@ -4424,8 +3674,6 @@ Will man das Weibwerden des kleinen Mädchens verstehen, so muß man die weitere
 
 <!-- id: freud-05-03-0257 -->
 
-<a id="freud-05-03-0257"></a>
-
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 383 -->
@@ -4434,8 +3682,6 @@ Will man das Weibwerden des kleinen Mädchens verstehen, so muß man die weitere
 Ist die Übertragung der erogenen Reizbarkeit von der Klitoris auf den Scheideneingang gelungen, so hat damit das Weib seine für die spätere Sexualbetätigung leitende Zone gewechselt, während der Mann die seinige von der Kindheit an beibehalten hat. In diesem Wechsel der leitenden erogenen Zone sowie in dem Verdrängungsschub der Pubertät, der gleichsam die infantile Männlichkeit beiseite schafft, liegen die Hauptbedingungen für die Bevorzugung des Weibes zur Neurose, insbesondere zur Hysterie. Diese Bedingungen hängen also mit dem Wesen der Weiblichkeit innigst zusammen.
 
 <!-- id: freud-05-03-0440 -->
-
-<a id="freud-05-03-0440"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
@@ -4446,8 +3692,6 @@ Ist die Übertragung der erogenen Reizbarkeit von der Klitoris auf den Scheidene
 
 <!-- id: freud-05-03-0259 -->
 
-<a id="freud-05-03-0259"></a>
-
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 385 -->
@@ -4456,8 +3700,6 @@ Ist die Übertragung der erogenen Reizbarkeit von der Klitoris auf den Scheidene
 Während durch die Pubertätsvorgänge das Primat der Genitalzonen festgelegt wird und das Vordrängen des erigiert gewordenen Gliedes beim Manne gebieterisch auf das neue Sexualziel hinweist, auf das Eindringen in eine die Genitalzone erregende Körperhöhle, vollzieht sich von psychischer Seite her die Objektfindung, für welche von der frühesten Kindheit an vorgearbeitet worden ist. Als die anfänglichste Sexualbefriedigung noch mit der Nahrungsaufnahme verbunden war, hatte der Sexualtrieb ein Sexualobjekt außerhalb des eigenen Körpers in der Mutterbrust. Er verlor es nur später, vielleicht gerade zur Zeit, als es dem Kinde möglich wurde, die Gesamtvorstellung der Person, welcher das ihm Befriedigung spendende Organ angehörte, zu bilden. Der Geschlechtstrieb wird dann in der Regel autoerotisch und erst nach Überwindung der Latenzzeit stellt sich das ursprüngliche Verhältnis wieder her. Nicht ohne guten Grund ist das Saugen des Kindes an der Brust der Mutter vorbildlich für jede Liebesbeziehung geworden. Die Objektfindung ist eigentlich eine Wiederfindung.[⁷⁵](#freud-05-03-0441)
 
 <!-- id: freud-05-03-0441 -->
-
-<a id="freud-05-03-0441"></a>
 
 <!-- gw-pages: 123,124 -->
 <!-- gw-status: collated -->
@@ -4471,8 +3713,6 @@ Während durch die Pubertätsvorgänge das Primat der Genitalzonen festgelegt wi
 
 <!-- id: freud-05-03-0260 -->
 
-<a id="freud-05-03-0260"></a>
-
 <!-- gw-pages: 124,125 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 387 -->
@@ -4481,8 +3721,6 @@ Während durch die Pubertätsvorgänge das Primat der Genitalzonen festgelegt wi
 Aber von dieser ersten und wichtigsten aller sexuellen Beziehungen bleibt auch nach der Abtrennung der Sexualtätigkeit von der Nahrungsaufnahme ein wichtiges Stück übrig, welches die Objektwahl vorbereiten, das verlorene Glück also wiederherstellen hilft. Die ganze Latenzzeit über lernt das Kind andere Personen, die seiner Hilflosigkeit abhelfen und seine Bedürfnisse befriedigen, lieben, durchaus nach dem Muster und in Fortsetzung seines Säuglingsverhältnisses zur Amme. Man wird sich vielleicht sträuben wollen, die zärtlichen Gefühle und die Wertschätzung des Kindes für seine Pflegepersonen mit der geschlechtlichen Liebe zu identifizieren, allein ich meine, eine genauere psychologische Untersuchung wird diese Identität über jeden Zweifel hinaus feststellen können. Der Verkehr des Kindes mit seiner Pflegeperson ist für dasselbe eine unaufhörlich fließende Quelle sexueller Erregung und Befriedigung von erogenen Zonen aus, zumal da letztere — in der Regel doch die Mutter — das Kind selbst mit Gefühlen bedenkt, die aus ihrem Sexualleben stammen, es streichelt, küßt und wiegt und ganz deutlich zum Ersatz für ein vollgültiges Sexualobjekt nimmt.[⁷⁶](#freud-05-03-0442) Die Mutter würde wahrscheinlich erschrecken, wenn man ihr die Aufklärung gäbe, daß sie mit all ihren Zärtlichkeiten den Sexualtrieb ihres Kindes weckt und dessen spätere Intensität vorbereitet. Sie hält ihr Tun für asexuelle „reine“ Liebe, da sie es doch sorgsam vermeidet, den Genitalien des Kindes mehr Erregungen zuzuführen, als bei der Körperpflege unumgänglich ist. Aber der Geschlechtstrieb wird nicht nur durch Erregung der Genitalzone geweckt, wie wir ja wissen; was wir Zärtlichkeit heißen, wird unfehlbar eines Tages seine Wirkung auch auf die Genitalzonen äußern. Verstünde die Mutter mehr von der hohen Bedeutung der Triebe für das gesamte Seelenleben, für alle ethischen und psychischen Leistungen, so würde sie sich übrigens auch nach der Aufklärung alle Selbstvorwürfe ersparen. Sie erfüllt nur ihre Aufgabe, wenn sie das Kind lieben lehrt; es soll ja ein tüchtiger Mensch mit energischem Sexualbedürfnis werden und in seinem Leben all das vollbringen, wozu der Trieb den Menschen drängt. Ein Zuviel von elterlicher Zärtlichkeit wird freilich schädlich werden, indem es die sexuelle Reifung beschleunigt, auch dadurch, daß es das Kind „verwöhnt“, es unfähig macht, im späteren Leben auf Liebe zeitweilig zu verzichten oder sich mit einem geringeren Maß davon zu begnügen. Es ist eines der besten Vorzeichen späterer Nervosität, wenn das Kind sich unersättlich in seinem Verlangen nach Zärtlichkeit der Eltern erweist, und anderseits werden gerade neuropathische Eltern, die ja meist zur maßlosen Zärtlichkeit neigen, durch ihre Liebkosungen die Disposition des Kindes zur neurotischen Erkrankung am ehesten erwecken. Man ersieht übrigens aus diesem Beispiel, daß es für neurotische Eltern direktere Wege als den der Vererbung gibt, ihre Störung auf die Kinder zu übertragen.
 
 <!-- id: freud-05-03-0442 -->
-
-<a id="freud-05-03-0442"></a>
 
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
@@ -4496,8 +3734,6 @@ Aber von dieser ersten und wichtigsten aller sexuellen Beziehungen bleibt auch n
 
 <!-- id: freud-05-03-0443 -->
 
-<a id="freud-05-03-0443"></a>
-
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 389 -->
@@ -4507,8 +3743,6 @@ Aber von dieser ersten und wichtigsten aller sexuellen Beziehungen bleibt auch n
 
 <!-- id: freud-05-03-0261 -->
 
-<a id="freud-05-03-0261"></a>
-
 <!-- gw-pages: 125,126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 390 -->
@@ -4517,8 +3751,6 @@ Aber von dieser ersten und wichtigsten aller sexuellen Beziehungen bleibt auch n
 Die Kinder selbst benehmen sich von frühen Jahren an, als sei ihre Anhänglichkeit an ihre Pflegepersonen von der Natur der sexuellen Liebe. Die Angst der Kinder ist ursprünglich nichts anderes als der Ausdruck dafür, daß sie die geliebte Person vermissen; sie kommen darum jedem Fremden mit Angst entgegen; sie fürchten sich in der Dunkelheit, weil man in dieser die geliebte Person nicht sieht, und lassen sich beruhigen, wenn sie dieselbe in der Dunkelheit bei der Hand fassen können. Man überschätzt die Wirkung aller Kinderschrecken und gruseligen Erzählungen der Kinderfrauen, wenn man diesen Schuld gibt, daß sie die Ängstlichkeit der Kinder erzeugen. Kinder, die zur Ängstlichkeit neigen, nehmen nur solche Erzählungen auf, die an anderen durchaus nicht haften wollen; und zur Ängstlichkeit neigen nur Kinder mit übergroßem oder vorzeitig entwickeltem oder durch Verzärtelung anspruchsvoll gewordenem Sexualtrieb. Das Kind benimmt sich hiebei wie der Erwachsene, indem es seine Libido in Angst verwandelt, sowie es sie nicht zur Befriedigung zu bringen vermag, und der Erwachsene wird sich dafür, wenn er durch unbefriedigte Libido neurotisch geworden ist, in seiner Angst wie ein Kind benehmen, sich zu fürchten beginnen, sowie er allein, das heißt ohne eine Person ist, deren Liebe er sicher zu sein glaubt, und diese seine Angst durch die kindischesten Maßregeln beschwichtigen wollen.[⁷⁷](#freud-05-03-0444)
 
 <!-- id: freud-05-03-0444 -->
-
-<a id="freud-05-03-0444"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
@@ -4532,8 +3764,6 @@ Die Kinder selbst benehmen sich von frühen Jahren an, als sei ihre Anhänglichk
 
 <!-- id: freud-05-03-0262 -->
 
-<a id="freud-05-03-0262"></a>
-
 <!-- gw-pages: 126,127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 392 -->
@@ -4542,8 +3772,6 @@ Die Kinder selbst benehmen sich von frühen Jahren an, als sei ihre Anhänglichk
 Wenn die Zärtlichkeit der Eltern zum Kinde es glücklich vermieden hat, den Sexualtrieb desselben vorzeitig, das heißt ehe die körperlichen Bedingungen der Pubertät gegeben sind, in solcher Stärke zu wecken, daß die seelische Erregung in unverkennbarer Weise zum Genitalsystem durchbricht, so kann sie ihre Aufgabe erfüllen, dieses Kind im Alter der Reife bei der Wahl des Sexualobjekts zu leiten. Gewiß läge es dem Kinde am nächsten, diejenigen Personen selbst zu Sexualobjekten zu wählen, die es mit einer sozusagen abgedämpften Libido seit seiner Kindheit liebt.[⁷⁸](#freud-05-03-0445) Aber durch den Aufschub der sexuellen Reifung ist die Zeit gewonnen worden, neben anderen Sexualhemmnissen die Inzestschranke aufzurichten, jene moralischen Vorschriften in sich aufzunehmen, welche die geliebten Personen der Kindheit als Blutsverwandte ausdrücklich von der Objektwahl ausschließen. Die Beachtung dieser Schranke ist vor allem eine Kulturforderung der Gesellschaft, welche sich gegen die Aufzehrung von Interessen durch die Familie wehren muß, die sie für die Herstellung höherer sozialer Einheiten braucht, und darum mit allen Mitteln dahin wirkt, bei jedem einzelnen, speziell beim Jüngling, den in der Kindheit allein maßgebenden Zusammenhang mit seiner Familie zu lockern.[⁷⁹](#freud-05-03-0446)
 
 <!-- id: freud-05-03-0445 -->
-
-<a id="freud-05-03-0445"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
@@ -4557,8 +3785,6 @@ Wenn die Zärtlichkeit der Eltern zum Kinde es glücklich vermieden hat, den Sex
 
 <!-- id: freud-05-03-0446 -->
 
-<a id="freud-05-03-0446"></a>
-
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 394 -->
@@ -4571,8 +3797,6 @@ Wenn die Zärtlichkeit der Eltern zum Kinde es glücklich vermieden hat, den Sex
 
 <!-- id: freud-05-03-0264 -->
 
-<a id="freud-05-03-0264"></a>
-
 <!-- gw-pages: 127,128 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 395 -->
@@ -4581,8 +3805,6 @@ Wenn die Zärtlichkeit der Eltern zum Kinde es glücklich vermieden hat, den Sex
 Die Objektwahl wird aber zunächst in der Vorstellung vollzogen und das Geschlechtsleben der eben reifenden Jugend hat kaum einen anderen Spielraum, als sich in Phantasien, das heißt in nicht zur Ausführung bestimmten Vorstellungen zu ergehen.[⁸⁰](#freud-05-03-0447) In diesen Phantasien treten bei allen Menschen die infantilen Neigungen, nun durch den somatischen Nachdruck verstärkt, wieder auf, und unter ihnen in gesetzmäßiger Häufigkeit und an erster Stelle die meist bereits durch die Geschlechtsanziehung differenzierte Sexualregung des Kindes für die Eltern, des Sohnes für die Mutter und der Tochter für den Vater.[⁸¹](#freud-05-03-0450) Gleichzeitig mit der Überwindung und Verwerfung dieser deutlich inzestuösen Phantasien wird eine der bedeutsamsten, aber auch schmerzhaftesten, psychischen Leistungen der Pubertätszeit vollzogen, die Ablösung von der Autorität der Eltern, durch welche erst der für den Kulturfortschritt so wichtige Gegensatz der neuen Generation zur alten geschaffen wird. Auf jeder der Stationen des Entwicklungsganges, den die Individuen durchmachen sollen, wird eine Anzahl derselben zurückgehalten, und so gibt es auch Personen, welche die Autorität der Eltern nie überwunden und ihre Zärtlichkeit von denselben nicht oder nur sehr unvollständig zurückgezogen haben. Es sind zumeist Mädchen, die so zur Freude der Eltern weit über die Pubertät hinaus bei der vollen Kinderliebe verbleiben, und da wird es dann sehr lehrreich zu finden, daß es diesen Mädchen in ihrer späteren Ehe an dem Vermögen gebricht, ihren Männern das Gebührende zu schenken. Sie werden kühle Ehefrauen und bleiben sexuell anästhetisch. Man lernt daraus, daß die anscheinend nicht sexuelle Liebe zu den Eltern und die geschlechtliche Liebe aus denselben Quellen gespeist werden, das heißt, daß die erstere nur einer infantilen Fixierung der Libido entspricht.
 
 <!-- id: freud-05-03-0447 -->
-
-<a id="freud-05-03-0447"></a>
 
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
@@ -4601,7 +3823,7 @@ Die Objektwahl wird aber zunächst in der Vorstellung vollzogen und das Geschlec
 > <!-- gw-note-anchor: freud-05-03-0264 -->
 > <!-- gw-note-head: freud-05-03-0447 -->
 > <!-- gw-type: note -->
-> <a id="freud-05-03-0448"></a>Man sagt mit Recht, daß der Ödipuskomplex der Kernkomplex der Neurosen ist, das wesentliche Stück im Inhalt der Neurose darstellt. In ihm gipfelt die infantile Sexualität, welche durch ihre Nachwirkungen die Sexualität des Erwachsenen entscheidend beeinflußt. Jedem menschlichen Neuankömmling ist die Aufgabe gestellt, den Ödipuskomplex zu bewältigen; wer es nicht zustande bringt, ist der Neurose verfallen. Der Fortschritt der psychoanalytischen Arbeit hat diese Bedeutung des Ödipuskomplexes immer schärfer gezeichnet; seine Anerkennung ist das Schiboleth geworden, welches die Anhänger der Psychoanalyse von ihren Gegnern scheidet.
+> Man sagt mit Recht, daß der Ödipuskomplex der Kernkomplex der Neurosen ist, das wesentliche Stück im Inhalt der Neurose darstellt. In ihm gipfelt die infantile Sexualität, welche durch ihre Nachwirkungen die Sexualität des Erwachsenen entscheidend beeinflußt. Jedem menschlichen Neuankömmling ist die Aufgabe gestellt, den Ödipuskomplex zu bewältigen; wer es nicht zustande bringt, ist der Neurose verfallen. Der Fortschritt der psychoanalytischen Arbeit hat diese Bedeutung des Ödipuskomplexes immer schärfer gezeichnet; seine Anerkennung ist das Schiboleth geworden, welches die Anhänger der Psychoanalyse von ihren Gegnern scheidet.
 >
 > <!-- id: freud-05-03-0449 -->
 > <!-- gw-pages: 128 -->
@@ -4610,11 +3832,9 @@ Die Objektwahl wird aber zunächst in der Vorstellung vollzogen und das Geschlec
 > <!-- gw-note-anchor: freud-05-03-0264 -->
 > <!-- gw-note-head: freud-05-03-0447 -->
 > <!-- gw-type: note -->
-> <a id="freud-05-03-0449"></a>In einer anderen Schrift (Das Trauma der Geburt, 1924) hat Rank die Mutterbindung auf die embryonale Vorzeit zurückgeführt und so die biologische Grundlage des Ödipuskomplexes aufgezeigt. Die Inzestschranke leitet er abweichend vom Vorstehenden von dem traumatischen Eindruck der Geburtsangst ab.
+> In einer anderen Schrift (Das Trauma der Geburt, 1924) hat Rank die Mutterbindung auf die embryonale Vorzeit zurückgeführt und so die biologische Grundlage des Ödipuskomplexes aufgezeigt. Die Inzestschranke leitet er abweichend vom Vorstehenden von dem traumatischen Eindruck der Geburtsangst ab.
 
 <!-- id: freud-05-03-0450 -->
-
-<a id="freud-05-03-0450"></a>
 
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
@@ -4628,8 +3848,6 @@ Die Objektwahl wird aber zunächst in der Vorstellung vollzogen und das Geschlec
 
 <!-- id: freud-05-03-0265 -->
 
-<a id="freud-05-03-0265"></a>
-
 <!-- gw-pages: 128,129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 400 -->
@@ -4638,8 +3856,6 @@ Die Objektwahl wird aber zunächst in der Vorstellung vollzogen und das Geschlec
 Je mehr man sich den tieferen Störungen der psychosexuellen Entwicklung nähert, desto unverkennbarer tritt die Bedeutung der inzestuösen Objektwahl hervor. Bei den Psychoneurotikern verbleibt infolge von Sexualablehnung ein großes Stück oder das Ganze der psychosexuellen Tätigkeit zur Objektfindung im Unbewußten. Für die Mädchen mit übergroßem Zärtlichkeitsbedürfnis und ebensolchem Grausen vor den realen Anforderungen des Sexuallebens wird es zu einer unwiderstehlichen Versuchung, sich einerseits das Ideal der asexuellen Liebe im Leben zu verwirklichen und andererseits ihre Libido hinter einer Zärtlichkeit, die sie ohne Selbstvorwurf äußern dürfen, zu verbergen, indem sie die infantile, in der Pubertät aufgefrischte Neigung zu Eltern oder Geschwistern fürs Leben festhalten. Die Psychoanalyse kann solchen Personen mühelos nachweisen, daß sie in diese ihre Blutsverwandten im gemeinverständlichen Sinne des Wortes verliebt sind, indem sie mit Hilfe der Symptome und anderen Krankheitsäußerungen ihre unbewußten Gedanken aufspürt und in bewußte übersetzt. Auch wo ein vorerst Gesunder nach einer unglücklichen Liebeserfahrung erkrankt ist, kann man als den Mechanismus solcher Erkrankung die Rückwendung seiner Libido auf die infantil bevorzugten Personen mit Sicherheit aufdecken.
 
 <!-- id: freud-05-03-0451 -->
-
-<a id="freud-05-03-0451"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -4650,8 +3866,6 @@ Je mehr man sich den tieferen Störungen der psychosexuellen Entwicklung nähert
 
 <!-- id: freud-05-03-0266 -->
 
-<a id="freud-05-03-0266"></a>
-
 <!-- gw-pages: 129,130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 402 -->
@@ -4660,8 +3874,6 @@ Je mehr man sich den tieferen Störungen der psychosexuellen Entwicklung nähert
 Auch wer die inzestuöse Fixierung seiner Libido glücklich vermieden hat, ist dem Einfluß derselben nicht völlig entzogen. Es ist ein deutlicher Nachklang dieser Entwicklungsphase, wenn die erste ernsthafte Verliebtheit des jungen Mannes, wie so häufig, einem reifen Weibe, die des Mädchens einem älteren, mit Autorität ausgestatteten Manne gilt, die ihnen das Bild der Mutter und des Vaters beleben können.[⁸²](#freud-05-03-0452) In freierer Anlehnung an diese Vorbilder geht wohl die Objektwahl überhaupt vor sich. Vor allem sucht der Mann nach dem Erinnerungsbild der Mutter, wie es ihn seit den Anfängen der Kindheit beherrscht; im vollen Einklang steht es damit, wenn sich die noch lebende Mutter gegen diese ihre Erneuerung sträubt und ihr mit Feindseligkeit begegnet. Bei solcher Bedeutung der kindlichen Beziehungen zu den Eltern für die spätere Wahl des Sexualobjekts ist es leicht zu verstehen, daß jede Störung dieser Kindheitsbeziehungen die schwersten Folgen für das Sexualleben nach der Reife zeitigt; auch die Eifersucht des Liebenden ermangelt nie der infantilen Wurzel oder wenigstens der infantilen Verstärkung. Zwistigkeiten zwischen den Eltern selbst, unglückliche Ehe derselben, bedingen die schwerste Prädisposition für gestörte Sexualentwicklung oder neurotische Erkrankung der Kinder.
 
 <!-- id: freud-05-03-0452 -->
-
-<a id="freud-05-03-0452"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -4675,8 +3887,6 @@ Auch wer die inzestuöse Fixierung seiner Libido glücklich vermieden hat, ist d
 
 <!-- id: freud-05-03-0453 -->
 
-<a id="freud-05-03-0453"></a>
-
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 404 -->
@@ -4685,8 +3895,6 @@ Auch wer die inzestuöse Fixierung seiner Libido glücklich vermieden hat, ist d
 Die infantile Neigung zu den Eltern ist wohl die wichtigste, aber nicht die einzige der Spuren, die, in der Pubertät aufgefrischt, dann der Objektwahl den Weg weisen. Andere Ansätze derselben Herkunft gestatten dem Manne noch immer in Anlehnung an seine Kindheit mehr als eine einzige Sexualreihe zu entwickeln, ganz verschiedene Bedingungen für die Objektwahl auszubilden.[⁸³](#freud-05-03-0455)
 
 <!-- id: freud-05-03-0455 -->
-
-<a id="freud-05-03-0455"></a>
 
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
@@ -4700,8 +3908,6 @@ Die infantile Neigung zu den Eltern ist wohl die wichtigste, aber nicht die einz
 
 <!-- id: freud-05-03-0454 -->
 
-<a id="freud-05-03-0454"></a>
-
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 406 -->
@@ -4711,8 +3917,6 @@ Die infantile Neigung zu den Eltern ist wohl die wichtigste, aber nicht die einz
 
 <!-- id: freud-05-03-0267 -->
 
-<a id="freud-05-03-0267"></a>
-
 <!-- gw-pages: 130,131 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 407 -->
@@ -4721,8 +3925,6 @@ Die infantile Neigung zu den Eltern ist wohl die wichtigste, aber nicht die einz
 Eine bei der Objektwahl sich ergebende Aufgabe liegt darin, das entgegengesetzte Geschlecht nicht zu verfehlen. Sie wird, wie bekannt, nicht ohne einiges Tasten gelöst. Die ersten Regungen nach der Pubertät gehen häufig genug — ohne dauernden Schaden — irre. Dessoir hat mit Recht darauf aufmerksam gemacht, welche Gesetzmäßigkeit sich in den schwärmerischen Freundschaften von Jünglingen und Mädchen für ihresgleichen verrät. Die größte Macht, welche eine dauernde Inversion des Sexualobjektes abwehrt, ist gewiß die Anziehung, welche die entgegengesetzten Geschlechtscharaktere für einander äußern; zur Erklärung derselben kann im Zusammenhange dieser Erörterungen nichts gegeben werden.[⁸⁴](#freud-05-03-0456) Aber dieser Faktor reicht für sich allein nicht hin, die Inversion auszuschließen; es kommen wohl allerlei unterstützende Momente hinzu. Vor allem die Autoritätshemmung der Gesellschaft; wo die Inversion nicht als Verbrechen betrachtet wird, da kann man die Erfahrung machen, daß sie den sexuellen Neigungen nicht weniger Individuen voll entspricht. Ferner darf man für den Mann annehmen, daß die Kindererinnerung an die Zärtlichkeit der Mutter und anderer weiblicher Personen, denen er als Kind überantwortet war, energisch mithilft, seine Wahl auf das Weib zu lenken, während die von seiten des Vaters erfahrene frühzeitige Sexualeinschüchterung und die Konkurrenzeinstellung zu ihm vom gleichen Geschlechte ablenkt. Beide Momente gelten aber auch für das Mädchen, dessen Sexualbetätigung unter der besonderen Obhut der Mutter steht. Es ergibt sich so eine feindliche Beziehung zum eigenen Geschlecht, welche die Objektwahl entscheidend in dem für normal geltenden Sinn beeinflußt. Die Erziehung der Knaben durch männliche Personen (Sklaven in der antiken Welt) scheint die Homosexualität zu begünstigen; beim heutigen Adel wird die Häufigkeit der Inversion wohl durch die Verwendung männlicher Dienerschaft wie durch die geringere persönliche Fürsorge der Mütter für ihre Kinder um etwas verständlicher. Bei manchen Hysterischen ergibt sich, daß der frühzeitige Wegfall einer Person des Elternpaares (durch Tod, Ehescheidung, Entfremdung), worauf dann die übrigbleibende die ganze Liebe des Kindes an sich gezogen hatte, die Bedingung für das Geschlecht der später zum Sexualobjekt gewählten Person festgestellt und damit auch die dauernde Inversion ermöglicht hat.
 
 <!-- id: freud-05-03-0456 -->
-
-<a id="freud-05-03-0456"></a>
 
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
@@ -4736,8 +3938,6 @@ Eine bei der Objektwahl sich ergebende Aufgabe liegt darin, das entgegengesetzte
 
 <!-- id: freud-05-03-0268 -->
 
-<a id="freud-05-03-0268"></a>
-
 <!-- gw-pages: 132 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 409 -->
@@ -4746,8 +3946,6 @@ Eine bei der Objektwahl sich ergebende Aufgabe liegt darin, das entgegengesetzte
 ## ZUSAMMENFASSUNG
 
 <!-- id: freud-05-03-0269 -->
-
-<a id="freud-05-03-0269"></a>
 
 <!-- gw-pages: 132,133 -->
 <!-- gw-status: collated -->
@@ -4758,8 +3956,6 @@ Es ist an der Zeit, eine Zusammenfassung zu versuchen. Wir sind von den Abirrung
 
 <!-- id: freud-05-03-0270 -->
 
-<a id="freud-05-03-0270"></a>
-
 <!-- gw-pages: 133,134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 411 -->
@@ -4768,8 +3964,6 @@ Es ist an der Zeit, eine Zusammenfassung zu versuchen. Wir sind von den Abirrung
 Wir fügten noch die Aufklärung für das Überwiegen der perversen Neigungen bei den Psychoneurotikern bei, indem wir dieses als kollaterale Füllung von Nebenbahnen bei Verlegung des Hauptstrombettes durch die „Verdrängung“ erkannten, und wandten uns dann der Betrachtung des Sexuallebens im Kindesalter zu.[⁸⁵](#freud-05-03-0457) Wir fanden es bedauerlich, daß man dem Kindesalter den Sexualtrieb abgesprochen und die nicht selten zu beobachtenden Sexualäußerungen des Kindes als regelwidrige Vorkommnisse beschrieben hat. Es schien uns vielmehr, daß das Kind Keime von Sexualtätigkeit mit zur Welt bringt und schon bei der Nahrungsaufnahme sexuelle Befriedigung mitgenießt, die es sich dann in der gut gekannten Tätigkeit des „Ludelns“ immer wieder zu verschaffen sucht. Die Sexualbetätigung des Kindes entwickle sich aber nicht im gleichen Schritt wie seine sonstigen Funktionen, sondern trete nach einer kurzen Blüteperiode vom zweiten bis zum fünften Jahre in die sogenannte Latenzperiode ein. In derselben würde die Produktion sexueller Erregung keineswegs eingestellt, sondern halte an und liefere einen Vorrat von Energie, der großenteils zu anderen als sexuellen Zwecken verwendet werde, nämlich einerseits zur Abgabe der sexuellen Komponenten für soziale Gefühle, anderseits (vermittels Verdrängung und Reaktionsbildung) zum Aufbau der späteren Sexualschranken. Demnach würden die Mächte, die dazu bestimmt sind, den Sexualtrieb in gewissen Bahnen zu erhalten, im Kindesalter auf Kosten der großenteils perversen Sexualregungen und unter Mithilfe der Erziehung aufgebaut. Ein anderer Teil der infantilen Sexualregungen entgehe diesen Verwendungen und könne sich als Sexualbetätigung äußern. Man könne dann erfahren, daß die Sexualerregung des Kindes aus vielerlei Quellen fließe. Vor allem entstehe Befriedigung durch die geeignete sensible Erregung sogenannter erogener Zonen, als welche wahrscheinlich jede Hautstelle und jedes Sinnesorgan, wahrscheinlich jedes Organ, fungieren könne, während gewisse ausgezeichnete erogene Zonen existieren, deren Erregung durch gewisse organische Vorrichtungen von Anfang an gesichert sei. Ferner entstehe sexuelle Erregung gleichsam als Nebenprodukt bei einer großen Reihe von Vorgängen im Organismus, sobald dieselben nur eine gewisse Intensität erreichen, ganz besonders bei allen stärkeren Gemütsbewegungen, seien sie auch peinlicher Natur. Die Erregungen aus all diesen Quellen setzten sich noch nicht zusammen, sondern verfolgten jede vereinzelt ihr Ziel, welches bloß der Gewinn einer gewissen Lust ist. Der Geschlechtstrieb sei also im Kindesalter nicht zentriert und zunächst objektlos, autoerotisch.
 
 <!-- id: freud-05-03-0457 -->
-
-<a id="freud-05-03-0457"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
@@ -4783,8 +3977,6 @@ Wir fügten noch die Aufklärung für das Überwiegen der perversen Neigungen be
 
 <!-- id: freud-05-03-0271 -->
 
-<a id="freud-05-03-0271"></a>
-
 <!-- gw-pages: 134,135 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 413 -->
@@ -4793,8 +3985,6 @@ Wir fügten noch die Aufklärung für das Überwiegen der perversen Neigungen be
 Noch während der Kinderjahre beginne die erogene Zone der Genitalien sich bemerkbar zu machen, entweder in der Art, daß sie wie jede andere erogene Zone auf geeignete sensible Reizung Befriedigung ergebe, oder indem auf nicht ganz verständliche Weise mit der Befriedigung von anderen Quellen her gleichzeitig eine Sexualerregung erzeugt werde, die zu der Genitalzone eine besondere Beziehung erhalte. Wir haben es bedauern müssen, daß eine genügende Aufklärung des Verhältnisses zwischen Sexualbefriedigung und Sexualerregung sowie zwischen der Tätigkeit der Genitalzone und der übrigen Quellen der Sexualität nicht zu erreichen war.
 
 <!-- id: freud-05-03-0272 -->
-
-<a id="freud-05-03-0272"></a>
 
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
@@ -4805,8 +3995,6 @@ Durch das Studium der neurotischen Störungen haben wir gemerkt, daß sich im ki
 
 <!-- id: freud-05-03-0273 -->
 
-<a id="freud-05-03-0273"></a>
-
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 415 -->
@@ -4815,8 +4003,6 @@ Durch das Studium der neurotischen Störungen haben wir gemerkt, daß sich im ki
 Wir haben dann als eine der überraschendsten Ermittlungen feststellen müssen, daß diese Frühblüte des infantilen Sexuallebens (zwei bis fünf Jahre) auch eine Objektwahl mit all den reichen, seelischen Leistungen zeitigt, so daß die daran geknüpfte, ihr entsprechende Phase trotz der mangelnden Zusammenfassung der einzelnen Triebkomponenten und der Unsicherheit des Sexualzieles als bedeutsamer Vorläufer der späteren endgültigen Sexualorganisation einzuschätzen ist.
 
 <!-- id: freud-05-03-0274 -->
-
-<a id="freud-05-03-0274"></a>
 
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
@@ -4827,8 +4013,6 @@ Die Tatsache des zweizeitigen Ansatzes der Sexualentwicklung beim Menschen, also
 
 <!-- id: freud-05-03-0275 -->
 
-<a id="freud-05-03-0275"></a>
-
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 417 -->
@@ -4837,8 +4021,6 @@ Die Tatsache des zweizeitigen Ansatzes der Sexualentwicklung beim Menschen, also
 Welches Maß von sexuellen Betätigungen im Kindesalter noch als normal, der weiteren Entwicklung nicht abträglich, bezeichnet werden darf, konnten wir nicht sagen. Der Charakter der Sexualäußerungen erwies sich als vorwiegend masturbatorisch. Wir stellten ferner durch Erfahrungen fest, daß die äußeren Einflüsse der Verführung vorzeitige Durchbrüche der Latenzzeit bis zur Aufhebung derselben hervorrufen können, und daß sich dabei der Geschlechtstrieb des Kindes in der Tat als polymorph pervers bewährt; ferner, daß jede solche frühzeitige Sexualtätigkeit die Erziehbarkeit des Kindes beeinträchtigt.
 
 <!-- id: freud-05-03-0276 -->
-
-<a id="freud-05-03-0276"></a>
 
 <!-- gw-pages: 136,137 -->
 <!-- gw-status: collated -->
@@ -4849,8 +4031,6 @@ Trotz der Lückenhaftigkeit unserer Einsichten in das infantile Sexualleben muß
 
 <!-- id: freud-05-03-0458 -->
 
-<a id="freud-05-03-0458"></a>
-
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 419 -->
@@ -4859,8 +4039,6 @@ Trotz der Lückenhaftigkeit unserer Einsichten in das infantile Sexualleben muß
 ## Entwicklungsstörende Momente
 
 <!-- id: freud-05-03-0277 -->
-
-<a id="freud-05-03-0277"></a>
 
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
@@ -4871,8 +4049,6 @@ Jeder Schritt auf diesem langen Entwicklungswege kann zur Fixierungsstelle, jede
 
 <!-- id: freud-05-03-0459 -->
 
-<a id="freud-05-03-0459"></a>
-
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 421 -->
@@ -4881,8 +4057,6 @@ Jeder Schritt auf diesem langen Entwicklungswege kann zur Fixierungsstelle, jede
 ## Konstitution und Heredität
 
 <!-- id: freud-05-03-0278 -->
-
-<a id="freud-05-03-0278"></a>
 
 <!-- gw-pages: 137,138 -->
 <!-- gw-status: collated -->
@@ -4893,8 +4067,6 @@ An erster Stelle ist hier die angeborene Verschiedenheit der sexuellen Konstitut
 
 <!-- id: freud-05-03-0279 -->
 
-<a id="freud-05-03-0279"></a>
-
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 423 -->
@@ -4904,8 +4076,6 @@ Die hereditären Verhältnisse der positiv Perversen sind minder gut bekannt, we
 
 <!-- id: freud-05-03-0280 -->
 
-<a id="freud-05-03-0280"></a>
-
 <!-- gw-pages: 138,139 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 424 -->
@@ -4914,8 +4084,6 @@ Die hereditären Verhältnisse der positiv Perversen sind minder gut bekannt, we
 Man kann indes den Standpunkt nicht vertreten, als ob mit dem Ansatz der verschiedenen Komponenten in der sexuellen Konstitution die Entscheidung über die Gestaltung des Sexuallebens eindeutig bestimmt wäre. Die Bedingtheit setzt sich vielmehr fort und weitere Möglichkeiten ergeben sich je nach dem Schicksal, welches die aus den einzelnen Quellen stammenden Sexualitätszuflüsse erfahren. Diese weitere Verarbeitung ist offenbar das endgültig Entscheidende, während die der Beschreibung nach gleiche Konstitution zu drei verschiedenen Endausgängen führen kann. Wenn sich alle die Anlagen in ihrem, als abnorm angenommenen, relativen Verhältnis erhalten und mit der Reifung verstärken, so kann nur ein perverses Sexualleben das Endergebnis sein. Die Analyse solcher abnormer konstitutioneller Anlagen ist noch nicht ordentlich in Angriff genommen worden, doch kennen wir bereits Fälle, die in solchen Annahmen mit Leichtigkeit ihre Erklärung finden. Die Autoren meinen zum Beispiel von einer ganzen Reihe von Fixationsperversionen, dieselben hätten eine angeborene Schwäche des Sexualtriebes zur notwendigen Voraussetzung. In dieser Form scheint mir die Aufstellung unhaltbar; sie wird aber sinnreich, wenn eine konstitutionelle Schwäche des einen Faktors des Sexualtriebes, der genitalen Zone, gemeint ist, welche Zone späterhin die Zusammenfassung der einzelnen Sexualbetätigungen zum Ziel der Fortpflanzung als Funktion übernimmt. Diese in der Pubertät geforderte Zusammenfassung muß dann mißlingen und die stärkste der anderen Sexualitätskomponenten wird ihre Betätigung als Perversion durchsetzen.[⁸⁶](#freud-05-03-0460)
 
 <!-- id: freud-05-03-0460 -->
-
-<a id="freud-05-03-0460"></a>
 
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
@@ -4929,8 +4097,6 @@ Man kann indes den Standpunkt nicht vertreten, als ob mit dem Ansatz der verschi
 
 <!-- id: freud-05-03-0281 -->
 
-<a id="freud-05-03-0281"></a>
-
 <!-- gw-pages: 139,140 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 426 -->
@@ -4940,8 +4106,6 @@ Ein anderer Ausgang ergibt sich, wenn im Laufe der Entwicklung einzelne der übe
 
 <!-- id: freud-05-03-0282 -->
 
-<a id="freud-05-03-0282"></a>
-
 <!-- gw-pages: 140,141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 427 -->
@@ -4950,8 +4114,6 @@ Ein anderer Ausgang ergibt sich, wenn im Laufe der Entwicklung einzelne der übe
 Der dritte Ausgang bei abnormer konstitutioneller Anlage wird durch den Prozeß der „Sublimierung“ ermöglicht, bei welchem den überstarken Erregungen aus einzelnen Sexualitätsquellen Abfluß und Verwendung auf andere Gebiete eröffnet wird, so daß eine nicht unerhebliche Steigerung der psychischen Leistungsfähigkeit aus der an sich gefährlichen Veranlagung resultiert. Eine der Quellen der Kunstbetätigung ist hier zu finden und, je nachdem solche Sublimierung eine vollständige oder unvollständige ist, wird die Charakteranalyse hochbegabter, insbesondere künstlerisch veranlagter Personen jedes Mengungsverhältnis zwischen Leistungsfähigkeit, Perversion und Neurose ergeben. Eine Unterart der Sublimierung ist wohl die Unterdrückung durch Reaktionsbildung, die, wie wir gefunden haben, bereits in der Latenzzeit des Kindes beginnt, um sich im günstigen Falle durchs ganze Leben fortzusetzen. Was wir den „Charakter“ eines Menschen heißen, ist zum guten Teil mit dem Material sexueller Erregungen aufgebaut und setzt sich aus seit der Kindheit fixierten Trieben, aus durch Sublimierung gewonnenen und aus solchen Konstruktionen zusammen, die zur wirksamen Niederhaltung perverser, als unverwendbar erkannter Regungen bestimmt sind.[⁸⁷](#freud-05-03-0461) Somit kann die allgemein perverse Sexualanlage der Kindheit als die Quelle einer Reihe unserer Tugenden geschätzt werden, insofern sie durch Reaktionsbildung zur Schaffung derselben Anstoß gibt.[⁸⁸](#freud-05-03-0462)
 
 <!-- id: freud-05-03-0461 -->
-
-<a id="freud-05-03-0461"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
@@ -4965,8 +4127,6 @@ Der dritte Ausgang bei abnormer konstitutioneller Anlage wird durch den Prozeß 
 
 <!-- id: freud-05-03-0462 -->
 
-<a id="freud-05-03-0462"></a>
-
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 429 -->
@@ -4979,8 +4139,6 @@ Der dritte Ausgang bei abnormer konstitutioneller Anlage wird durch den Prozeß 
 
 <!-- id: freud-05-03-0283 -->
 
-<a id="freud-05-03-0283"></a>
-
 <!-- gw-pages: 141,142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 430 -->
@@ -4989,8 +4147,6 @@ Der dritte Ausgang bei abnormer konstitutioneller Anlage wird durch den Prozeß 
 Gegenüber den Sexualentbindungen, Verdrängungsschüben und Sublimierungen, letztere beide Vorgänge, deren innere Bedingungen uns völlig unbekannt sind, treten alle anderen Einflüsse weit an Bedeutung zurück. Wer Verdrängungen und Sublimierungen mit zur konstitutionellen Anlage rechnet, als die Lebensäußerungen derselben betrachtet, der hat allerdings das Recht zu behaupten, daß die Endgestaltung des Sexuallebens vor allem das Ergebnis der angeborenen Konstitution ist. Indes wird kein Einsichtiger bestreiten, daß in solchem Zusammenwirken von Faktoren auch Raum für die modifizierenden Einflüsse des akzidentell in der Kindheit und späterhin Erlebten bleibt. Es ist nicht leicht, die Wirksamkeit der konstitutionellen und der akzidentellen Faktoren in ihrem Verhältnis zueinander abzuschätzen. In der Theorie neigt man immer zur Überschätzung der ersteren; die therapeutische Praxis hebt die Bedeutsamkeit der letzteren hervor. Man sollte auf keinen Fall vergessen, daß zwischen den beiden ein Verhältnis von Kooperation und nicht von Ausschließung besteht. Das konstitutionelle Moment muß auf Erlebnisse warten, die es zur Geltung bringen, das akzidentelle bedarf einer Anlehnung an die Konstitution, um zur Wirkung zu kommen. Man kann sich für die Mehrzahl der Fälle eine sogenannte „Ergänzungsreihe“ vorstellen, in welcher die fallenden Intensitäten des einen Faktors durch die steigenden des anderen ausgeglichen werden, hat aber keinen Grund, die Existenz extremer Fälle an den Enden der Reihe zu leugnen.
 
 <!-- id: freud-05-03-0284 -->
-
-<a id="freud-05-03-0284"></a>
 
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
@@ -5001,8 +4157,6 @@ Der psychoanalytischen Forschung entspricht es noch besser, wenn man den Erlebni
 
 <!-- id: freud-05-03-0285 -->
 
-<a id="freud-05-03-0285"></a>
-
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 432 -->
@@ -5011,8 +4165,6 @@ Der psychoanalytischen Forschung entspricht es noch besser, wenn man den Erlebni
 Wir setzen hier unsere Aufgabe fort, die uns als einflußreich für die Sexualentwicklung bekannt gewordenen Momente aufzuzählen, sei es, daß diese wirksame Mächte oder bloß Äußerungen solcher darstellen.
 
 <!-- id: freud-05-03-0463 -->
-
-<a id="freud-05-03-0463"></a>
 
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
@@ -5023,8 +4175,6 @@ Wir setzen hier unsere Aufgabe fort, die uns als einflußreich für die Sexualen
 
 <!-- id: freud-05-03-0286 -->
 
-<a id="freud-05-03-0286"></a>
-
 <!-- gw-pages: 142,143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 434 -->
@@ -5033,8 +4183,6 @@ Wir setzen hier unsere Aufgabe fort, die uns als einflußreich für die Sexualen
 Ein solches Moment ist die spontane sexuelle Frühreife, die wenigstens in der Ätiologie der Neurosen mit Sicherheit nachweisbar ist, wenngleich sie so wenig wie andere Momente für sich allein zur Verursachung hinreicht. Sie äußert sich in Durchbrechung, Verkürzung oder Aufhebung der infantilen Latenzzeit und wird zur Ursache von Störungen, indem sie Sexualäußerungen veranlaßt, die einerseits wegen des unfertigen Zustandes der Sexualhemmungen, andererseits infolge des unentwickelten Genitalsystems nur den Charakter von Perversionen an sich tragen können. Diese Perversionsneigungen mögen sich nun als solche erhalten oder nach eingetretenen Verdrängungen zu Triebkräften neurotischer Symptome werden; auf alle Fälle erschwert die sexuelle Frühreife die wünschenswerte spätere Beherrschung des Sexualtriebes durch die höheren seelischen Instanzen und steigert den zwangartigen Charakter, den die psychischen Vertretungen des Triebes ohnedies in Anspruch nehmen. Die sexuelle Frühreife geht häufig vorzeitiger intellektueller Entwicklung parallel; als solche findet sie sich in der Kindheitsgeschichte der bedeutendsten und leistungsfähigsten Individuen; sie scheint dann nicht ebenso pathogen zu wirken, wie wenn sie isoliert auftritt.
 
 <!-- id: freud-05-03-0464 -->
-
-<a id="freud-05-03-0464"></a>
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
@@ -5045,8 +4193,6 @@ Ein solches Moment ist die spontane sexuelle Frühreife, die wenigstens in der �
 
 <!-- id: freud-05-03-0287 -->
 
-<a id="freud-05-03-0287"></a>
-
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 436 -->
@@ -5055,8 +4201,6 @@ Ein solches Moment ist die spontane sexuelle Frühreife, die wenigstens in der �
 Ebenso wie die Frühreife fordern andere Momente Berücksichtigung, die man als „zeitliche“ mit der Frühreife zusammenfassen kann. Es scheint phylogenetisch festgelegt, in welcher Reihenfolge die einzelnen Triebregungen aktiviert werden, und wie lange sie sich äußern können, bis sie dem Einfluß einer neu auftretenden Triebregung oder einer typischen Verdrängung unterliegen. Allein sowohl in dieser zeitlichen Aufeinanderfolge wie in der Zeitdauer derselben scheinen Variationen vorzukommen, die auf das Endergebnis einen bestimmenden Einfluß üben müssen. Es kann nicht gleichgültig sein, ob eine gewisse Strömung früher oder später auftritt als ihre Gegenströmung, denn die Wirkung einer Verdrängung ist nicht rückgängig zu machen: eine zeitliche Abweichung in der Zusammensetzung der Komponenten ergibt regelmäßig eine Änderung des Resultats. Andererseits nehmen besonders intensiv auftretende Triebregungen oft einen überraschend schnellen Ablauf, z. B. die heterosexuelle Bindung der später manifest Homosexuellen. Die am heftigsten einsetzenden Strebungen der Kinderjahre rechtfertigen nicht die Befürchtung, daß sie den Charakter des Erwachsenen dauernd beherrschen werden; man darf ebensowohl erwarten, daß sie verschwinden werden, um ihrem Gegenteil Platz zu machen. (Gestrenge Herren regieren nicht lange.) Worauf solche zeitliche Verwirrungen der Entwicklungsvorgänge rückführbar sind, vermögen wir auch nicht in Andeutungen anzugeben. Es eröffnet sich hier ein Ausblick auf eine tiefere Phalanx von biologischen, vielleicht auch historischen Problemen, denen wir uns noch nicht auf Kampfesweite angenähert haben.
 
 <!-- id: freud-05-03-0465 -->
-
-<a id="freud-05-03-0465"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -5067,8 +4211,6 @@ Ebenso wie die Frühreife fordern andere Momente Berücksichtigung, die man als 
 
 <!-- id: freud-05-03-0288 -->
 
-<a id="freud-05-03-0288"></a>
-
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 438 -->
@@ -5077,8 +4219,6 @@ Ebenso wie die Frühreife fordern andere Momente Berücksichtigung, die man als 
 Die Bedeutung aller frühzeitigen Sexualäußerungen wird durch einen psychischen Faktor unbekannter Herkunft gesteigert, den man derzeit freilich nur als eine psychologische Vorläufigkeit hinstellen kann. Ich meine die erhöhte Haftbarkeit oder Fixierbarkeit dieser Eindrücke des Sexuallebens, die man bei späteren Neurotikern wie bei Perversen zur Ergänzung des Tatbestandes hinzunehmen muß, da die gleichen vorzeitigen Sexualäußerungen bei anderen Personen sich nicht so tief einprägen können, daß sie zwangartig auf Wiederholung hinwirken und dem Sexualtrieb für alle Lebenszeit seine Wege vorzuschreiben vermögen. Vielleicht liegt ein Stück der Aufklärung für diese Haftbarkeit in einem anderen psychischen Moment, welches wir in der Verursachung der Neurosen nicht missen können, nämlich in dem Übergewicht, welches im Seelenleben den Erinnerungsspuren im Vergleich mit den rezenten Eindrücken zufällt. Dieses Moment ist offenbar von der intellektuellen Ausbildung abhängig und wächst mit der Höhe der persönlichen Kultur. Im Gegensatz hiezu ist der Wilde als das „unglückselige Kind des Augenblickes“ charakterisiert worden.[⁸⁹](#freud-05-03-0467) Wegen der gegensätzlichen Beziehung zwischen Kultur und freier Sexualitätsentwicklung, deren Folgen weit in die Gestaltung unseres Lebens verfolgt werden können, ist es auf niedriger Kultur- oder Gesellschaftsstufe so wenig, auf höherer so sehr fürs spätere Leben bedeutsam, wie das sexuelle Leben des Kindes verlaufen ist.
 
 <!-- id: freud-05-03-0467 -->
-
-<a id="freud-05-03-0467"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -5092,8 +4232,6 @@ Die Bedeutung aller frühzeitigen Sexualäußerungen wird durch einen psychische
 
 <!-- id: freud-05-03-0466 -->
 
-<a id="freud-05-03-0466"></a>
-
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 440 -->
@@ -5103,8 +4241,6 @@ Die Bedeutung aller frühzeitigen Sexualäußerungen wird durch einen psychische
 
 <!-- id: freud-05-03-0289 -->
 
-<a id="freud-05-03-0289"></a>
-
 <!-- gw-pages: 144,145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 441 -->
@@ -5113,8 +4249,6 @@ Die Bedeutung aller frühzeitigen Sexualäußerungen wird durch einen psychische
 Die Begünstigung durch die eben erwähnten psychischen Momente kommt nun den akzidentell erlebten Anregungen der kindlichen Sexualität zugute. Die letzteren (Verführung durch andere Kinder oder Erwachsene in erster Linie) bringen das Material bei, welches mit Hilfe der ersteren zur dauernden Störung fixiert werden kann. Ein guter Teil der später beobachteten Abweichungen vom normalen Sexualleben ist so bei Neurotikern wie bei Perversen durch die Eindrücke der angeblich sexualfreien Kindheitsperiode von Anfang an festgelegt. In die Verursachung teilen sich das Entgegenkommen der Konstitution, die Frühreife, die Eigenschaft der erhöhten Haftbarkeit und die zufällige Anregung des Sexualtriebes durch fremden Einfluß.
 
 <!-- id: freud-05-03-0290 -->
-
-<a id="freud-05-03-0290"></a>
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->

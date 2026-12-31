@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-11-0001 -->
 
-<a id="freud-nb-11-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=1)
 
 <!-- id: freud-nb-11-0002 -->
-
-<a id="freud-nb-11-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -37,8 +33,6 @@
 
 <!-- id: freud-nb-11-0003 -->
 
-<a id="freud-nb-11-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -49,8 +43,6 @@
 [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=1)
 
 <!-- id: freud-nb-11-0004 -->
-
-<a id="freud-nb-11-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -63,8 +55,6 @@
 
 <!-- id: freud-nb-11-0005 -->
 
-<a id="freud-nb-11-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -75,8 +65,6 @@
 [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=2)
 
 <!-- id: freud-nb-11-0006 -->
-
-<a id="freud-nb-11-0006"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
@@ -89,8 +77,6 @@
 
 <!-- id: freud-nb-11-0007 -->
 
-<a id="freud-nb-11-0007"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
@@ -101,8 +87,6 @@
 [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=3)
 
 <!-- id: freud-nb-11-0008 -->
-
-<a id="freud-nb-11-0008"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
@@ -115,8 +99,6 @@
 
 <!-- id: freud-nb-11-0009 -->
 
-<a id="freud-nb-11-0009"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
@@ -127,8 +109,6 @@
 [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=4)
 
 <!-- id: freud-nb-11-0010 -->
-
-<a id="freud-nb-11-0010"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
@@ -141,8 +121,6 @@
 
 <!-- id: freud-nb-11-0011 -->
 
-<a id="freud-nb-11-0011"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
@@ -153,8 +131,6 @@
 [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=4) [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=5)
 
 <!-- id: freud-nb-11-0012 -->
-
-<a id="freud-nb-11-0012"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->
@@ -167,8 +143,6 @@
 
 <!-- id: freud-nb-11-0013 -->
 
-<a id="freud-nb-11-0013"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 13 -->
 <!-- gw-type: body -->
@@ -179,8 +153,6 @@
 [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=6) [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=7)
 
 <!-- id: freud-nb-11-0015 -->
-
-<a id="freud-nb-11-0015"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 14 -->
@@ -196,8 +168,6 @@
 
 <!-- id: freud-nb-11-0014 -->
 
-<a id="freud-nb-11-0014"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 15 -->
 <!-- gw-type: body -->
@@ -209,8 +179,6 @@
 
 <!-- id: freud-nb-11-0017 -->
 
-<a id="freud-nb-11-0017"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 16 -->
 <!-- gw-type: body -->
@@ -221,8 +189,6 @@
 [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=8)
 
 <!-- id: freud-nb-11-0016 -->
-
-<a id="freud-nb-11-0016"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 17 -->
@@ -238,8 +204,6 @@
 
 <!-- id: freud-nb-11-0018 -->
 
-<a id="freud-nb-11-0018"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
@@ -251,8 +215,6 @@
 
 <!-- id: freud-nb-11-0019 -->
 
-<a id="freud-nb-11-0019"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 19 -->
 <!-- gw-type: body -->
@@ -263,8 +225,6 @@
 [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=9)
 
 <!-- id: freud-nb-11-0020 -->
-
-<a id="freud-nb-11-0020"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 20 -->
@@ -279,8 +239,6 @@
 
 <!-- id: freud-nb-11-0021 -->
 
-<a id="freud-nb-11-0021"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 21 -->
 <!-- gw-type: body -->
@@ -291,8 +249,6 @@
 [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=9) [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=10)
 
 <!-- id: freud-nb-11-0022 -->
-
-<a id="freud-nb-11-0022"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 22 -->
@@ -305,8 +261,6 @@
 
 <!-- id: freud-nb-11-0023 -->
 
-<a id="freud-nb-11-0023"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 23 -->
 <!-- gw-type: body -->
@@ -317,8 +271,6 @@
 [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=10)
 
 <!-- id: freud-nb-11-0024 -->
-
-<a id="freud-nb-11-0024"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 24 -->

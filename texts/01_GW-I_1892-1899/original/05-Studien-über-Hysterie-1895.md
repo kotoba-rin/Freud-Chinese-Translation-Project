@@ -14,8 +14,6 @@ GW I, 75–312 · [Imago · GW I, 76](https://archive.org/details/freud-1952-gw-
 
 <!-- id: freud-01-05-0881 -->
 
-<a id="freud-01-05-0881"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW I, 75–312 · [Imago · GW I, 76](https://archive.org/details/freud-1952-gw-
 Auch in dieser Gesamtausgabe sind die nur von Breuer herrührenden Arbeiten (d.h. die Krankengeschichte Frl. Anna O...und die Arbeit „Theoretisches‘‘) weggelassen worden; für die Aufnahme des von beiden Verfassern gemeinsam geschriebenen, einleitenden Teils wurde seinerzeit die Genehmigung des Herrn Dr. Josef Breuer eingeholt.
 
 <!-- id: freud-01-05-0882 -->
-
-<a id="freud-01-05-0882"></a>
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Auch in dieser Gesamtausgabe sind die nur von Breuer herrührenden Arbeiten (d.h
 
 <!-- id: freud-01-05-0002 -->
 
-<a id="freud-01-05-0002"></a>
-
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Auch in dieser Gesamtausgabe sind die nur von Breuer herrührenden Arbeiten (d.h
 Wir haben unsere Erfahrungen über eine neue Methode der Erforschung und Behandlung hysterischer Phänomene 1893 in einer „Vorläufigen Mitteilung“[¹](#freud-01-05-0883) veröffentlicht und daran in möglichster Knappheit die theoretischen Anschauungen geknüpft, zu denen wir gekommen waren. Diese „Vorläufige Mitteilung“ wird hier, als die zu illustrierende und zu erweisende These, nochmals abgedruckt.
 
 <!-- id: freud-01-05-0883 -->
-
-<a id="freud-01-05-0883"></a>
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
@@ -61,8 +53,6 @@ Wir haben unsere Erfahrungen über eine neue Methode der Erforschung und Behandl
 
 <!-- id: freud-01-05-0003 -->
 
-<a id="freud-01-05-0003"></a>
-
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -71,8 +61,6 @@ Wir haben unsere Erfahrungen über eine neue Methode der Erforschung und Behandl
 Wir schließen nun hieran eine Reihe von Krankenbeobachtungen, bei deren Auswahl wir uns leider nicht bloß von wissenschaftlichen Rücksichten bestimmen lassen durften. Unsere Erfahrungen entstammen der Privatpraxis in einer gebildeten und lesenden Gesellschaftsklasse und ihr Inhalt berührt vielfach das intimste Leben und Geschick unserer Kranken. Es wäre ein schwerer Vertrauensmißbrauch, solche Mitteilungen zu veröffentlichen, auf die Gefahr hin, daß die Kranken erkannt und Tatsachen in ihrem Kreise verbreitet werden, welche nur dem Arzte anvertraut wurden. Wir haben darum auf instruktivste und beweiskräftigste Beobachtungen verzichten müssen. Dieses betrifft naturgemäß vor allem jene Fälle, in denen die sexualen und ehelichen Verhältnisse ätiologische Bedeutung haben. Daher kommt es, daß wir nur sehr unvollständig den Beweis für unsere Anschauung erbringen können: die Sexualität spiele als Quelle psychischer Traumen und als Motiv der „Abwehr“, der Verdrängung von Vorstellungen aus dem Bewußtsein, eine Hauptrolle in der Pathogenese der Hysterie. Wir mußten eben die stark sexualen Beobachtungen von der Veröffentlichung ausschließen.
 
 <!-- id: freud-01-05-0004 -->
-
-<a id="freud-01-05-0004"></a>
 
 <!-- gw-pages: 77,78 -->
 <!-- gw-status: collated -->
@@ -83,8 +71,6 @@ Den Krankengeschichten folgt eine Reihe theoretischer Erörterungen und in einem
 
 <!-- id: freud-01-05-0005 -->
 
-<a id="freud-01-05-0005"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ Den Krankengeschichten folgt eine Reihe theoretischer Erörterungen und in einem
 Wenn an manchen Stellen verschiedene, ja sich widersprechende Meinungen vertreten werden, so möge das nicht als ein Schwanken der Auffassung betrachtet werden. Es entspringt den natürlichen und berechtigten Meinungsverschiedenheiten zweier Beobachter, die bezüglich der Tatsachen und der Grundanschauungen übereinstimmen, deren Deutungen und Vermutungen aber nicht immer zusammenfallen.
 
 <!-- id: freud-01-05-0006 -->
-
-<a id="freud-01-05-0006"></a>
 
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
@@ -105,8 +89,6 @@ April 1895,
 
 <!-- id: freud-01-05-0007 -->
 
-<a id="freud-01-05-0007"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -115,8 +97,6 @@ April 1895,
 J. Breuer, S. Freud.
 
 <!-- id: freud-01-05-0884 -->
-
-<a id="freud-01-05-0884"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -127,8 +107,6 @@ J. Breuer, S. Freud.
 
 <!-- id: freud-01-05-0885 -->
 
-<a id="freud-01-05-0885"></a>
-
 <!-- gw-pages: 79,80 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -137,8 +115,6 @@ J. Breuer, S. Freud.
 Die unveränderte Wiedergabe des Textes der ersten Auflage war auch für meinen Anteil[²](#freud-01-05-0886) an diesem Buche das einzig Mögliche. Die Entwicklung und Veränderungen, welche meine Anschauungen im Laufe von 13 Arbeitsjahren erfahren haben, sind doch zu weitgehend, als daß es gelingen könnte, sie an meiner Darstellung von damals zur Geltung zu bringen, ohne deren Charakter völlig zu zerstören. Es fehlt mir aber auch das Motiv, das mich veranlassen könnte, dieses Zeugnis meiner anfänglichen Meinungen zu beseitigen. Ich. betrachte dieselben auch heute nicht als Irrtümer, sondern als schätzenswerte erste Annäherungen an Einsichten, die sich erst nach länger fortgesetzter Bemühung vollständiger gewinnen ließen. Ein aufmerksamer Leser wird von allen späteren Zutaten zur Lehre von der Katharsis (wie: die Rolle der psychosexuellen Momente, des Infantilismus, die Bedeutung der Träume und der Symbolik des Unbewußten) die Keime schon in dem vorliegenden Buche auffinden können. Auch weiß ich für jeden, der sich für die Entwicklung der Katharsis zur Psychoanalyse interessiert, keinen besseren Rat als den, mit den „Studien über Hysterie” zu beginnen und so den Weg zu gehen, den ich selbst zurückgelegt habe.
 
 <!-- id: freud-01-05-0886 -->
-
-<a id="freud-01-05-0886"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -152,8 +128,6 @@ Die unveränderte Wiedergabe des Textes der ersten Auflage war auch für meinen 
 
 <!-- id: freud-01-05-0887 -->
 
-<a id="freud-01-05-0887"></a>
-
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -162,8 +136,6 @@ Die unveränderte Wiedergabe des Textes der ersten Auflage war auch für meinen 
 Wien, im Juli 1908.
 
 <!-- id: freud-01-05-0888 -->
-
-<a id="freud-01-05-0888"></a>
 
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
@@ -174,8 +146,6 @@ Freud.
 
 <!-- id: freud-01-05-0889 -->
 
-<a id="freud-01-05-0889"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -185,8 +155,6 @@ Freud.
 
 <!-- id: freud-01-05-0891 -->
 
-<a id="freud-01-05-0891"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -195,8 +163,6 @@ Freud.
 ## Vorläufige Mitteilung[³](#freud-01-05-0893)
 
 <!-- id: freud-01-05-0893 -->
-
-<a id="freud-01-05-0893"></a>
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
@@ -210,8 +176,6 @@ Freud.
 
 <!-- id: freud-01-05-0892 -->
 
-<a id="freud-01-05-0892"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -220,8 +184,6 @@ Freud.
 ## 1
 
 <!-- id: freud-01-05-0012 -->
-
-<a id="freud-01-05-0012"></a>
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
@@ -232,8 +194,6 @@ Angeregt durch eine zufällige Beobachtung forschen wir seit einer Reihe von Jah
 
 <!-- id: freud-01-05-0013 -->
 
-<a id="freud-01-05-0013"></a>
-
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -242,8 +202,6 @@ Angeregt durch eine zufällige Beobachtung forschen wir seit einer Reihe von Jah
 Diese Methode der Untersuchung hat uns in einer großen Zahl von Fällen Resultate ergeben, die in theoretischer wie in praktischer Hinsicht wertvoll erscheinen.
 
 <!-- id: freud-01-05-0014 -->
-
-<a id="freud-01-05-0014"></a>
 
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
@@ -254,8 +212,6 @@ In theoretischer Hinsicht, weil sie uns bewiesen haben, daß das akzidentelle Mo
 
 <!-- id: freud-01-05-0015 -->
 
-<a id="freud-01-05-0015"></a>
-
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -264,8 +220,6 @@ In theoretischer Hinsicht, weil sie uns bewiesen haben, daß das akzidentelle Mo
 Unsere Erfahrungen haben uns aber gezeigt, daß die verschiedensten Symptome, welche für spontane, sozusagen idiopathische Leistungen der Hysterie gelten, in ebenso stringentem Zusammenhange mit dem veranlassenden Trauma stehen, wie die oben genannten, in dieser Beziehung durchsichtigen Phänomene. Wir haben Neuralgien wie Anästhesien der verschiedensten Art und von oft jahrelanger Dauer, Kontrakturen und Lähmungen, hysterische Anfälle und epileptoide Konvulsionen, die alle Beobachter für echte Epilepsie gehalten hatten, petit mal und ticartige Affektionen, dauerndes Erbrechen und Anorexie bis zur Nahrungsverweigerung, die verschiedensten Sehstörungen, immer wiederkehrende Gesichtshalluzinationen u. dgl. m. auf solche veranlassende Momente zurückführen können. Das Mißverhältnis zwischen dem jahrelang dauernden hysterischen Symptom und der einmaligen Veranlassung ist dasselbe, wie wir es bei der traumatischen Neurose regelmäßig zu sehen gewohnt sind; ganz häufig sind es Ereignisse aus der Kinderzeit, die für alle folgenden Jahre ein mehr minder schweres Krankheitsphänomen hergestellt haben.
 
 <!-- id: freud-01-05-0016 -->
-
-<a id="freud-01-05-0016"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
@@ -276,8 +230,6 @@ Oft ist der Zusammenhang so klar, daß es vollständig ersichtlich ist, wieso de
 
 <!-- id: freud-01-05-0017 -->
 
-<a id="freud-01-05-0017"></a>
-
 <!-- gw-pages: 83,84 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -286,8 +238,6 @@ Oft ist der Zusammenhang so klar, daß es vollständig ersichtlich ist, wieso de
 In anderen Fällen ist der Zusammenhang nicht so einfach; es besteht nur eine sozusagen symbolische Beziehung zwischen der Veranlassung und dem pathologischen Phänomen, wie der Gesunde sie wohl auch im Traume bildet, wenn etwa zu seelischem Schmerze sich eine Neuralgie gesellt oder Erbrechen zu dem Affekte moralischen Ekels. Wir haben Kranke studiert, welche von einer solchen Symbolisierung den ausgiebigsten Gebrauch zu machen pflegten. — In noch anderen Fällen ist eine derartige Determination zunächst nicht dem Verständnis offen; hieher gehören gerade die typischen hysterischen Symptome, wie Hemianästhesie und Gesichtsfeldeinengung, epileptiforme Konvulsionen u. dgl. m. Die Darlegung unserer Anschauungen über diese Gruppe müssen wir der ausführlicheren Besprechung des Gegenstandes vorbehalten.
 
 <!-- id: freud-01-05-0018 -->
-
-<a id="freud-01-05-0018"></a>
 
 <!-- gw-pages: 84,85 -->
 <!-- gw-status: collated -->
@@ -298,8 +248,6 @@ Solche Beobachtungen scheinen uns die pathogene Analogie der gewöhnlichen Hyste
 
 <!-- id: freud-01-05-0019 -->
 
-<a id="freud-01-05-0019"></a>
-
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -309,8 +257,6 @@ Aber der kausale Zusammenhang des veranlassenden psychischen Traumas mit dem hys
 
 <!-- id: freud-01-05-0020 -->
 
-<a id="freud-01-05-0020"></a>
-
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -319,8 +265,6 @@ Aber der kausale Zusammenhang des veranlassenden psychischen Traumas mit dem hys
 Wir fanden nämlich, anfangs zu unserer größten Überraschung, daß die einzelnen hysterischen Symptome sogleich und ohne Wiederkehr verschwanden, wenn es gelungen war, die Erinnerung an den veranlassenden Vorgang zu voller Helligkeit zu erwecken, damit auch den begleitenden Affekt wachzurufen, und wenn dann der Kranke den Vorgang in möglichst ausführlicher Weise schilderte und dem Affekt Worte gab. Affektloses Erinnern ist fast immer völlig wirkungslos; der psychische Prozeß, der ursprünglich abgelaufen war, muß so lebhaft als möglich wiederholt, in statum nascendi gebracht und dann „ausgesprochen“ werden. Dabei treten, wenn es sich um Reizerscheinungen handelt, diese: Krämpfe, Neuralgien, Halluzinationen — noch einmal in voller Intensität auf und schwinden dann für immer. Funktionsausfälle, Lähmungen und Anästhesien schwinden ebenso, natürlich ohne daß ihre momentane Steigerung deutlich wäre.[⁴](#freud-01-05-0894)
 
 <!-- id: freud-01-05-0894 -->
-
-<a id="freud-01-05-0894"></a>
 
 <!-- gw-pages: 85,86 -->
 <!-- gw-status: collated -->
@@ -334,8 +278,6 @@ Wir fanden nämlich, anfangs zu unserer größten Überraschung, daß die einzel
 
 <!-- id: freud-01-05-0021 -->
 
-<a id="freud-01-05-0021"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -345,8 +287,6 @@ Der Verdacht liegt nahe, es handle sich dabei um eine unbeabsichtigte Suggestion
 
 <!-- id: freud-01-05-0022 -->
 
-<a id="freud-01-05-0022"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -355,8 +295,6 @@ Der Verdacht liegt nahe, es handle sich dabei um eine unbeabsichtigte Suggestion
 In Umkehrung des Satzes: cessante causa cessat effectus dürfen wir wohl aus diesen Beobachtungen schließen, der veranlassende Vorgang wirke in irgend einer Weise noch nach Jahren fort, nicht indirekt durch Vermittlung einer Kette von kausalen Zwischengliedern, sondern unmittelbar als auslösende Ursache, wie etwa ein im wachen Bewußtsein erinnerter psychischer Schmerz noch in später Zeit die Tränensekretion hervorruft: der Hysterische leide größtenteils an Reminiszenzen:[⁵](#freud-01-05-0897)
 
 <!-- id: freud-01-05-0897 -->
-
-<a id="freud-01-05-0897"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
@@ -370,8 +308,6 @@ In Umkehrung des Satzes: cessante causa cessat effectus dürfen wir wohl aus die
 
 <!-- id: freud-01-05-0895 -->
 
-<a id="freud-01-05-0895"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -380,8 +316,6 @@ In Umkehrung des Satzes: cessante causa cessat effectus dürfen wir wohl aus die
 ## 2
 
 <!-- id: freud-01-05-0024 -->
-
-<a id="freud-01-05-0024"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
@@ -392,8 +326,6 @@ Es erscheint zunächst wunderlich, daß längst vergangene Erlebnisse so intensi
 
 <!-- id: freud-01-05-0025 -->
 
-<a id="freud-01-05-0025"></a>
-
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -402,8 +334,6 @@ Es erscheint zunächst wunderlich, daß längst vergangene Erlebnisse so intensi
 Das Verblassen oder Affektloswerden einer Erinnerung hängt von mehreren Faktoren ab. Vor allem ist dafür von Wichtigkeit, ob auf das affizierende Ereignis energisch reagiert wurde oder nicht. Wir verstehen hier unter Reaktion die ganze Reihe willkürlicher und unwillkürlicher Reflexe, in denen sich erfahrungsgemäß die Affekte entladen: vom Weinen bis zum Racheakt. Erfolgt diese Reaktion in genügendem Ausmaße, so schwindet dadurch ein großer Teil des Affektes; unsere Sprache bezeugt diese Tatsache der täglichen Beobachtung durch die Ausdrücke „sich austoben, ausweinen“ u. dgl. Wird die Reaktion unterdrückt, so bleibt der Affekt mit der Erinnerung verbunden. Eine Beleidigung, die vergolten ist, wenn auch nur durch Worte, wird anders erinnert, als eine, die hingenommen werden mußte. Die Sprache anerkennt auch diesen Unterschied in den psychischen und körperlichen Folgen und bezeichnet höchst charakteristischerweise eben das schweigend erduldete Leiden als „Kränkung“. — Die Reaktion des Geschädigten auf das Trauma hat eigentlich nur dann eine völlig „kathartische“ Wirkung, wenn sie eine adäquate Reaktion ist, wie die Rache. Aber in der Sprache findet der Mensch ein Surrogat für die Tat, mit dessen Hilfe der Affekt nahezu ebenso „abreagiert“ werden kann. In anderen Fällen ist das Reden eben selbst der adäquate Reflex, als Klage und als Aussprache für die Pein eines Geheimnisses (Beichte!). Wenn solche Reaktion durch Tat, Worte, in leichtesten Fällen durch Weinen nicht erfolgt, so behält die Erinnerung an den Vorfall zunächst die affektive Betonung.
 
 <!-- id: freud-01-05-0026 -->
-
-<a id="freud-01-05-0026"></a>
 
 <!-- gw-pages: 87,88 -->
 <!-- gw-status: collated -->
@@ -414,8 +344,6 @@ Das „Abreagieren“ ist indes nicht die einzige Art der Erledigung, welche dem
 
 <!-- id: freud-01-05-0027 -->
 
-<a id="freud-01-05-0027"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -424,8 +352,6 @@ Das „Abreagieren“ ist indes nicht die einzige Art der Erledigung, welche dem
 Dazu tritt dann jenes allgemeine Verwischen der Eindrücke, jenes Abblassen der Erinnerungen, welches wir „vergessen“ nennen, und das vor allem die affektiv nicht mehr wirksamen Vorstellungen usuriert.
 
 <!-- id: freud-01-05-0028 -->
-
-<a id="freud-01-05-0028"></a>
 
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
@@ -436,8 +362,6 @@ Aus unseren Beobachtungen geht nun hervor, daß jene Erinnerungen, welche zu Ver
 
 <!-- id: freud-01-05-0029 -->
 
-<a id="freud-01-05-0029"></a>
-
 <!-- gw-pages: 88,89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -446,8 +370,6 @@ Aus unseren Beobachtungen geht nun hervor, daß jene Erinnerungen, welche zu Ver
 So reproduzierte eine unserer Kranken in der Hypnose ein halbes Jahr hindurch mit halluzinatorischer Lebhaftigkeit alles, was sie an denselben Tagen des vorhergegangenen Jahres (während einer akuten Hysterie) erregt hatte; ein ihr unbekanntes Tagebuch der Mutter bezeugte die tadellose Richtigkeit der Reproduktion. Eine andere Kranke durchlebte teils in der Hypnose, teils in spontanen Anfällen mit halluzinatorischer Deutlichkeit alle Ereignisse einer vor zehn Jahren durchgemachten hysterischen Psychose, für welche sie bis zum Momente des Wiederauftauchens größtenteils amnestisch gewesen war. Auch einzelne ätiologisch wichtige Erinnerungen von fünfzehn- bis fünfundzwanzigjährigem Bestand erwiesen sich bei ihr von erstaunlicher Intaktheit und sinnlicher Stärke und wirkten bei ihrer Wiederkehr mit der vollen Affektkraft neuer Erlebnisse.
 
 <!-- id: freud-01-05-0030 -->
-
-<a id="freud-01-05-0030"></a>
 
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
@@ -458,8 +380,6 @@ Den Grund hiefür können wir nur darin suchen, daß diese Erinnerungen in allen
 
 <!-- id: freud-01-05-0031 -->
 
-<a id="freud-01-05-0031"></a>
-
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -468,8 +388,6 @@ Den Grund hiefür können wir nur darin suchen, daß diese Erinnerungen in allen
 Zur ersten Gruppe rechnen wir jene Fälle, in denen die Kranken auf psychische Traumen nicht reagiert haben, weil die Natur des Traumas eine Reaktion ausschloß, wie beim unersetzlich erscheinenden Verlust einer geliebten Person, oder weil die sozialen Verhältnisse eine Reaktion unmöglich machten, oder weil es sich um Dinge handelte, die der Kranke vergessen wollte, die er darum absichtlich aus seinem bewußten Denken verdrängte, hemmte und unterdrückte. Gerade solche peinliche Dinge findet man dann in der Hypnose als Grundlage hysterischer Phänomene (hysterische Delirien der Heiligen und Nonnen, der enthaltsamen Frauen, der wohlerzogenen Kinder).
 
 <!-- id: freud-01-05-0032 -->
-
-<a id="freud-01-05-0032"></a>
 
 <!-- gw-pages: 89,90 -->
 <!-- gw-status: collated -->
@@ -480,8 +398,6 @@ Die zweite Reihe von Bedingungen wird nicht durch den Inhalt der Erinnerungen, s
 
 <!-- id: freud-01-05-0033 -->
 
-<a id="freud-01-05-0033"></a>
-
 <!-- gw-pages: 90 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
@@ -490,8 +406,6 @@ Die zweite Reihe von Bedingungen wird nicht durch den Inhalt der Erinnerungen, s
 Beiderlei Bedingungen können natürlich auch zusammentreffen und treffen in der Tat oftmals zusammen. Dies ist der Fall, wenn ein an sich wirksames Trauma in einen Zustand von schwerem, lähmendem Affekt oder von verändertem Bewußtsein fällt; es scheint aber auch so zuzugehen, daß durch das psychische Trauma bei vielen Personen einer jener abnormen Zustände hervorgerufen wird, welcher dann seinerseits die Reaktion unmöglich macht.
 
 <!-- id: freud-01-05-0034 -->
-
-<a id="freud-01-05-0034"></a>
 
 <!-- gw-pages: 90 -->
 <!-- gw-status: collated -->
@@ -502,8 +416,6 @@ Beiden Gruppen von Bedingungen ist aber gemeinsam, daß die nicht durch Reaktion
 
 <!-- id: freud-01-05-0035 -->
 
-<a id="freud-01-05-0035"></a>
-
 <!-- gw-pages: 90 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -512,8 +424,6 @@ Beiden Gruppen von Bedingungen ist aber gemeinsam, daß die nicht durch Reaktion
 Man darf also sagen, daß die pathogen gewordenen Vorstellungen sich darum so frisch und affektkräftig erhalten, weil ihnen die normale Usur durch Abreagieren und durch Reproduktion in Zuständen ungehemmter Assoziation versagt ist.
 
 <!-- id: freud-01-05-0898 -->
-
-<a id="freud-01-05-0898"></a>
 
 <!-- gw-pages: 90 -->
 <!-- gw-status: collated -->
@@ -524,8 +434,6 @@ Man darf also sagen, daß die pathogen gewordenen Vorstellungen sich darum so fr
 
 <!-- id: freud-01-05-0037 -->
 
-<a id="freud-01-05-0037"></a>
-
 <!-- gw-pages: 90,91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 46 -->
@@ -534,8 +442,6 @@ Man darf also sagen, daß die pathogen gewordenen Vorstellungen sich darum so fr
 Als wir die Bedingungen mitteilten, welche nach unseren Erfahrungen dafür maßgebend sind, daß sich aus psychischen Traumen hysterische Phänomene entwickeln, mußten wir bereits von abnormen Zuständen des Bewußtseins sprechen, in denen solche pathogene Vorstellungen entstehen, und mußten die Tatsache hervorheben, daß die Erinnerung an das wirksame psychische Trauma nicht im normalen Gedächtnisse des Kranken, sondern im Gedächtnisse des Hypnotisierten zu finden ist. Je mehr wir uns nun mit diesen Phänomenen beschäftigten, desto sicherer wurde unsere Überzeugung, jene Spaltung des Bewußtseins, die bei den bekannten klassischen Fällen als double conscience so auffällig ist, bestehe in rudimentärer Weise bei jeder Hysterie, die Neigung zu dieser Dissoziation und damit zum Auftreten abnormer Bewußtseinszustände, die wir als „hypnoide“ zusammenfassen wollen, sei das Grundphänomen dieser Neurose. Wir treffen in dieser Anschauung mit Binet und den beiden Janet zusammen, über deren höchst merkwürdige Befunde bei Anästhetischen uns übrigens die Erfahrung mangelt.
 
 <!-- id: freud-01-05-0038 -->
-
-<a id="freud-01-05-0038"></a>
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
@@ -546,8 +452,6 @@ Wir möchten also dem oft ausgesprochenen Satze: „Die Hypnose ist artefizielle
 
 <!-- id: freud-01-05-0039 -->
 
-<a id="freud-01-05-0039"></a>
-
 <!-- gw-pages: 91,92 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 48 -->
@@ -556,8 +460,6 @@ Wir möchten also dem oft ausgesprochenen Satze: „Die Hypnose ist artefizielle
 Bestehen solche hypnoide Zustände schon vor der manifesten Erkrankung, so geben sie den Boden ab, auf welchem der Affekt die pathogene Erinnerung mit ihren somatischen Folgeerscheinungen ansiedelt. Dies Verhalten entspricht der disponierten Hysterie. Es ergibt sich aber aus unseren Beobachtungen, daß ein schweres Trauma (wie das der traumatischen Neurose), eine mühevolle Unterdrückung (etwa des Sexualaffektes) auch bei dem sonst freien Menschen eine Abspaltung von Vorstellungsgruppen bewerkstelligen kann, und dies wäre der Mechanismus der psychisch akquirierten Hysterie. Zwischen den Extremen dieser beiden Formen muß man eine Reihe gelten lassen, innerhalb welcher die Leichtigkeit der Dissoziation bei dem betreffenden Individuum und die Affektgröße des Traumas in entgegengesetztem Sinne variieren.
 
 <!-- id: freud-01-05-0040 -->
-
-<a id="freud-01-05-0040"></a>
 
 <!-- gw-pages: 92 -->
 <!-- gw-status: collated -->
@@ -568,8 +470,6 @@ Wir wissen nichts Neues darüber zu sagen, worin die disponierenden hypnoiden Zu
 
 <!-- id: freud-01-05-0899 -->
 
-<a id="freud-01-05-0899"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 50 -->
@@ -578,8 +478,6 @@ Wir wissen nichts Neues darüber zu sagen, worin die disponierenden hypnoiden Zu
 ## 4
 
 <!-- id: freud-01-05-0042 -->
-
-<a id="freud-01-05-0042"></a>
 
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
@@ -590,8 +488,6 @@ Fast die nämlichen Behauptungen, die wir für die hysterischen Dauersymptome au
 
 <!-- id: freud-01-05-0043 -->
 
-<a id="freud-01-05-0043"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 52 -->
@@ -600,8 +496,6 @@ Fast die nämlichen Behauptungen, die wir für die hysterischen Dauersymptome au
 Unser Erklärungsversuch knüpft an die dritte Phase, die der attitudes passionnelles an. Wo dieselbe ausgeprägt ist, liegt in ihr die halluzinatorische Reproduktion einer Erinnerung bloß, welche für den Ausbruch der Hysterie bedeutsam war, die Erinnerung an das eine große Trauma der xar’ dog» sogenannten traumatischen Hysterie oder an eine Reihe von zusammengehörigen Partialtraumen, wie sie der gemeinen Hysterie zugrunde liegen. Oder endlich der Anfall bringt jene Geschehnisse wieder, welche durch ihr Zusammentreffen mit einem Momente besonderer Disposition zu Traumen erhoben worden sind.
 
 <!-- id: freud-01-05-0044 -->
-
-<a id="freud-01-05-0044"></a>
 
 <!-- gw-pages: 93,94 -->
 <!-- gw-status: collated -->
@@ -612,8 +506,6 @@ Es gibt aber auch Anfälle, die anscheinend nur aus motorischen Phänomenen best
 
 <!-- id: freud-01-05-0045 -->
 
-<a id="freud-01-05-0045"></a>
-
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 54 -->
@@ -622,8 +514,6 @@ Es gibt aber auch Anfälle, die anscheinend nur aus motorischen Phänomenen best
 Ein Angestellter, der infolge einer Mißhandlung von seiten seines Chefs hysterisch geworden ist, leidet an Anfällen, in denen er zusammenstürzt, tobt und wütet, ohne ein Wort zu sprechen oder eine Halluzination zu verraten. Der Anfall läßt sich in der Hypnose provozieren und der Kranke gibt nun an, daß er die Szene wieder durchlebt, wie der Herr ihn auf der Straße beschimpft und mit einem Stocke schlägt. Wenige Tage später kommt er mit der Klage wieder, er habe denselben Anfall von neuem gehabt, und diesmal ergibt sich in der Hypnose, daß er die Szene durchlebt hat, an die sich eigentlich der Ausbruch der Krankheit knüpfte; die Szene im Gerichtssaale, als es ihm nicht gelang, Satisfaktion für die Mißhandlung zu erreichen usw.
 
 <!-- id: freud-01-05-0046 -->
-
-<a id="freud-01-05-0046"></a>
 
 <!-- gw-pages: 94,95 -->
 <!-- gw-status: collated -->
@@ -634,8 +524,6 @@ Die Erinnerungen, welche in den hysterischen Anfällen hervortreten oder in ihne
 
 <!-- id: freud-01-05-0047 -->
 
-<a id="freud-01-05-0047"></a>
-
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
@@ -644,8 +532,6 @@ Die Erinnerungen, welche in den hysterischen Anfällen hervortreten oder in ihne
 Die motorischen Phänomene des hysterischen Anfalles lassen sich zum Teil als allgemeine Reaktionsformen des die Erinnerung begleitenden Affektes (wie das Zappeln mit allen Gliedern, dessen sich bereits der Säugling bedient), zum Teil als direkte Ausdrucksbewegungen dieser Erinnerung deuten, zum andern Teil entziehen sie sich ebenso wie die hysterischen Stigmata bei den Dauersymptomen dieser Erklärung.
 
 <!-- id: freud-01-05-0048 -->
-
-<a id="freud-01-05-0048"></a>
 
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
@@ -656,8 +542,6 @@ Eine besondere Würdigung des hysterischen Anfalles ergibt sich noch, wenn man a
 
 <!-- id: freud-01-05-0049 -->
 
-<a id="freud-01-05-0049"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
@@ -666,8 +550,6 @@ Eine besondere Würdigung des hysterischen Anfalles ergibt sich noch, wenn man a
 Der typische Verlauf einer schweren Hysterie ist bekanntlich der, daß zunächst in hypnoiden Zuständen ein Vorstellungsinhalt gebildet wird, der dann, genügend angewachsen, sich während einer Zeit von „akuter Hysterie“ der Körperinnervation und der Existenz des Kranken bemächtigt, Dauersymptome und Anfälle schafft und dann bis auf Reste abheilt. Kann die normale Person die Herrschaft wieder übernehmen, so kehrt das, was von jenem hypnoiden Vorstellungsinhalt überlebt hat, in hysterischen Anfällen wieder und bringt die Person zeitweise wieder in ähnliche Zustände, die selbst wieder beeinflußbar und für Traumen aufnahmsfähig sind. Es stellt sich dann häufig eine Art von Gleichgewicht zwischen den psychischen Gruppen her, die in derselben Person vereinigt sind; Anfall und normales Leben gehen nebeneinander her, ohne einander zu beeinflussen. Der Anfall kommt dann spontan, wie auch bei uns die Erinnerungen zu kommen pflegen, er kann aber auch provoziert werden, wie jede Erinnerung nach den Gesetzen der Assoziation zu erwecken ist. Die Provokation des Anfalles erfolgt entweder durch die Reizung einer hysterogenen Zone oder durch ein neues Erlebnis, welches durch Ähnlichkeit an das pathogene Erlebnis anklingt. Wir hoffen, zeigen zu können, daß zwischen beiden anscheinend so verschiedenen Bedingungen ein wesentlicher Unterschied nicht besteht, daß in beiden Fällen an eine hyperästhetische Erinnerung gerührt wird. In anderen Fällen ist dieses Gleichgewicht ein sehr labiles, der Anfall erscheint als Äußerung des hypnoiden Bewußtseinsrestes, so oft die normale Person erschöpft und leistungsunfähig wird. Es ist nicht von der Hand zu weisen, daß in solchen Fällen auch der Anfall, seiner ursprünglichen Bedeutung entkleidet, als inhaltslose motorische Reaktion wiederkehren mag.
 
 <!-- id: freud-01-05-0050 -->
-
-<a id="freud-01-05-0050"></a>
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
@@ -678,8 +560,6 @@ Es bleibt eine Aufgabe weiterer Untersuchung, welche Bedingungen dafür maßgebe
 
 <!-- id: freud-01-05-0900 -->
 
-<a id="freud-01-05-0900"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
@@ -688,8 +568,6 @@ Es bleibt eine Aufgabe weiterer Untersuchung, welche Bedingungen dafür maßgebe
 ## 5
 
 <!-- id: freud-01-05-0052 -->
-
-<a id="freud-01-05-0052"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -700,8 +578,6 @@ Es ist nun verständlich, wieso die hier von uns dargelegte Methode der Psychoth
 
 <!-- id: freud-01-05-0053 -->
 
-<a id="freud-01-05-0053"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
@@ -710,8 +586,6 @@ Es ist nun verständlich, wieso die hier von uns dargelegte Methode der Psychoth
 Wir halten den therapeutischen Gewinn bei Anwendung dieses Verfahrens für einen bedeutenden. Natürlich heilen wir nicht die Hysterie, soweit sie Disposition ist, wir leisten ja nichts gegen die Wiederkehr hypnoider Zustände. Auch während des produktiven Stadiums einer akuten Hysterie kann unser Verfahren nicht verhüten, daß die mühsam beseitigten Phänomene alsbald durch neue ersetzt werden. Ist aber dieses akute Stadium abgelaufen und erübrigen noch die Reste desselben als hysterische Dauersymptome und Anfälle, so beseitigt unsere Methode dieselben häufig und für immer, weil radikal, und scheint uns hierin die Wirksamkeit der direkten suggestiven Aufhebung, wie sie jetzt von den Psychotherapeuten geübt wird, weit zu übertreffen.
 
 <!-- id: freud-01-05-0054 -->
-
-<a id="freud-01-05-0054"></a>
 
 <!-- gw-pages: 97,98 -->
 <!-- gw-status: collated -->
@@ -722,8 +596,6 @@ Wenn wir in der Aufdeckung des psychischen Mechanismus hysterischer Phänomene e
 
 <!-- id: freud-01-05-0901 -->
 
-<a id="freud-01-05-0901"></a>
-
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 64 -->
@@ -732,8 +604,6 @@ Wenn wir in der Aufdeckung des psychischen Mechanismus hysterischer Phänomene e
 Wien, Dezember 1892.
 
 <!-- id: freud-01-05-0902 -->
-
-<a id="freud-01-05-0902"></a>
 
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
@@ -744,8 +614,6 @@ Wien, Dezember 1892.
 
 <!-- id: freud-01-05-0903 -->
 
-<a id="freud-01-05-0903"></a>
-
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 66 -->
@@ -754,8 +622,6 @@ Wien, Dezember 1892.
 ## A
 
 <!-- id: freud-01-05-0171 -->
-
-<a id="freud-01-05-0171"></a>
 
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
@@ -766,8 +632,6 @@ Wien, Dezember 1892.
 
 <!-- id: freud-01-05-0172 -->
 
-<a id="freud-01-05-0172"></a>
-
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 68 -->
@@ -777,8 +641,6 @@ Am 1. Mai 1889 wurde ich der Arzt einer etwa vierzigjährigen Dame, deren Leiden
 
 <!-- id: freud-01-05-0173 -->
 
-<a id="freud-01-05-0173"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 69 -->
@@ -787,8 +649,6 @@ Am 1. Mai 1889 wurde ich der Arzt einer etwa vierzigjährigen Dame, deren Leiden
 1&#46; Mai 1889. Ich finde eine noch jugendlich aussehende Frau mit feinen, charakteristisch geschnittenen Gesichtszügen auf dem Diwan liegend, eine Lederrolle unter dem Nacken. Ihr Gesicht hat einen gespannten, schmerzhaften Ausdruck, die Augen sind zusammengekniffen, der Blick gesenkt, die Stirne stark gerunzelt, die Nasolabialfalten vertieft. Sie spricht wie mühselig, mit leiser Stimme, gelegentlich durch spastische Sprachstockung bis zum Stottern unterbrochen. Dabei hält sie die Finger ineinander verschränkt, die eine unaufhörliche athetoseartige Unruhe zeigen. Häufige ticartige Zuckungen im Gesichte und an den Halsmuskeln, wobei einzelne, besonders der rechte Sternokleidomastoideus plastisch vorspringen. Ferner unterbricht sie sich häufig in der Rede, um ein eigentümliches Schnalzen hervorzubringen, das ich nicht nachahmen kann:[⁶](#freud-01-05-0904)
 
 <!-- id: freud-01-05-0904 -->
-
-<a id="freud-01-05-0904"></a>
 
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
@@ -802,8 +662,6 @@ Am 1. Mai 1889 wurde ich der Arzt einer etwa vierzigjährigen Dame, deren Leiden
 
 <!-- id: freud-01-05-0174 -->
 
-<a id="freud-01-05-0174"></a>
-
 <!-- gw-pages: 100,101 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
@@ -812,8 +670,6 @@ Am 1. Mai 1889 wurde ich der Arzt einer etwa vierzigjährigen Dame, deren Leiden
 Was sie spricht, ist durchaus zusammenhängend und bezeugt offenbar eine nicht gewöhnliche Bildung und Intelligenz. Um so befremdender ist es, daß sie alle paar Minuten plötzlich abbricht, das Gesicht zum Ausdrucke des Grausens und Ekels verzieht, die Hand mit gespreizten und gekrümmten Fingern gegen mich ausstreckt und dabei mit veränderter angsterfüllter Stimme die Worte ruft: „Seien Sie still — reden Sie nichts — rühren Sie mich nicht an!“ Sie steht wahrscheinlich unter dem Eindrucke einer wiederkehrenden grauenvollen Halluzination und wehrt die Einmengung des Fremden mit dieser Formel ab.[⁷](#freud-01-05-0905) Diese Einschaltung schließt dann ebenso plötzlich ab, und die Kranke setzt ihre Rede fort, ohne die eben vorhandene Erregung weiterzuspinnen, ohne ihr Benehmen zu erklären oder zu entschuldigen, also wahrscheinlich ohne die Unterbrechung selbst bemerkt zu haben.[⁸](#freud-01-05-0906)
 
 <!-- id: freud-01-05-0905 -->
-
-<a id="freud-01-05-0905"></a>
 
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
@@ -827,8 +683,6 @@ Was sie spricht, ist durchaus zusammenhängend und bezeugt offenbar eine nicht g
 
 <!-- id: freud-01-05-0906 -->
 
-<a id="freud-01-05-0906"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 73 -->
@@ -841,8 +695,6 @@ Was sie spricht, ist durchaus zusammenhängend und bezeugt offenbar eine nicht g
 
 <!-- id: freud-01-05-0175 -->
 
-<a id="freud-01-05-0175"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 74 -->
@@ -851,8 +703,6 @@ Was sie spricht, ist durchaus zusammenhängend und bezeugt offenbar eine nicht g
 Von ihren Verhältnissen erfahre ich folgendes: Ihre Familie stammt aus Mitteldeutschland, ist seit zwei Generationen in den russischen Ostseeprovinzen ansässig und dort reich begütert. Sie waren vierzehn Kinder, sie selbst das dreizehnte davon, es sind nur noch vier am Leben. Sie wurde von einer übertatkräftigen, strengen Mutter sorgfältig, aber mit viel Zwang erzogen. Mit dreiundzwanzig Jahren heiratete sie einen hochbegabten und tüchtigen Mann, der sich als Großindustrieller eine hervorragende Stellung erworben hatte, aber viel älter war als sie. Er starb nach kurzer Ehe plötzlich am Herzschlage. Dieses Ereignis sowie die Erziehung ihrer beiden jetzt sechzehn und vierzehn Jahre alten Mädchen, die vielfach kränklich waren und an nervösen Störungen litten, bezeichnet sie als die Ursachen ihrer Krankheit. Seit dem Tode ihres Mannes vor vierzehn Jahren ist sie in schwankender Intensität immer krank gewesen. Vor vier Jahren hat eine Massagekur in Verbindung mit elektrischen Bädern ihr vorübergehend Erleichterung gebracht, sonst blieben alle ihre Bemühungen, ihre Gesundheit wieder zu gewinnen, erfolglos. Sie ist viel gereist und hat zahlreiche und lebhafte Interessen. Gegenwärtig bewohnt sie einen Herrensitz an der Ostsee in der Nähe einer großen Stadt. Seit Monaten wieder schwer leidend, verstimmt und schlaflos, von Schmerzen gequält, hat sie in Abbazia vergebens Besserung gesucht, ist seit sechs Wochen in Wien, bisher in Behandlung eines hervorragenden Arztes.
 
 <!-- id: freud-01-05-0176 -->
-
-<a id="freud-01-05-0176"></a>
 
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
@@ -863,8 +713,6 @@ Meinen Vorschlag, sich von den beiden Mädchen, die ihre Gouvernante haben, zu t
 
 <!-- id: freud-01-05-0177 -->
 
-<a id="freud-01-05-0177"></a>
-
 <!-- gw-pages: 102 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 76 -->
@@ -873,8 +721,6 @@ Meinen Vorschlag, sich von den beiden Mädchen, die ihre Gouvernante haben, zu t
 Am 2. Mai abends besuche ich sie im Sanatorium. Es fällt mir auf, daß sie jedesmal so heftig zusammenschrickt, sobald die Türe unerwartet aufgeht. Ich veranlasse daher, daß die besuchenden Hausärzte und das Wartepersonal kräftig anklopfen und nicht eher eintreten, als bis sie „Herein“ gerufen hat. Trotzdem grinst und zuckt sie noch jedesmal, wenn jemand eintritt.
 
 <!-- id: freud-01-05-0178 -->
-
-<a id="freud-01-05-0178"></a>
 
 <!-- gw-pages: 102 -->
 <!-- gw-status: collated -->
@@ -885,8 +731,6 @@ Ihre Hauptklage bezieht sich heute auf Kälteempfindung und Schmerzen im rechten
 
 <!-- id: freud-01-05-0179 -->
 
-<a id="freud-01-05-0179"></a>
-
 <!-- gw-pages: 102 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 78 -->
@@ -895,8 +739,6 @@ Ihre Hauptklage bezieht sich heute auf Kälteempfindung und Schmerzen im rechten
 Sie ist ausgezeichnet zur Hypnose geeignet. Ich halte ihr einen Finger vor, rufe ihr zu: Schlafen Sie! und sie sinkt mit dem Ausdrucke von Betäubung und Verworrenheit zurück. Ich suggeriere Schlaf, Besserung aller Symptome u. dgl, was sie mit geschlossenen Augen, aber unverkennbar gespannter Aufmerksamkeit anhört, und wobei ihre Miene sich allmählich glättet und einen friedlichen Ausdruck annimmt. Nach dieser ersten Hypnose bleibt eine dunkle Erinnerung an meine Worte; schon nach der zweiten tritt vollkommener Somnambulismus (Amnesie) ein. Ich hatte ihr angekündigt, daß ich sie hypnotisieren würde, worauf sie ohne Widerstand einging. Sie ist noch nie hypnotisiert worden, ich darf aber annehmen, daß sie über Hypnose gelesen hat, wiewohl ich nicht weiß, welche Vorstellung über den hypnotischen Zustand sie mitbrachte.[⁹](#freud-01-05-0907)
 
 <!-- id: freud-01-05-0907 -->
-
-<a id="freud-01-05-0907"></a>
 
 <!-- gw-pages: 102 -->
 <!-- gw-status: collated -->
@@ -910,8 +752,6 @@ Sie ist ausgezeichnet zur Hypnose geeignet. Ich halte ihr einen Finger vor, rufe
 
 <!-- id: freud-01-05-0180 -->
 
-<a id="freud-01-05-0180"></a>
-
 <!-- gw-pages: 102,103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 80 -->
@@ -920,8 +760,6 @@ Sie ist ausgezeichnet zur Hypnose geeignet. Ich halte ihr einen Finger vor, rufe
 Die Behandlung mit warmen Bädern, zweimaliger Massage und hypnotischer Suggestion wurde in den nächsten Tagen fortgesetzt. Sie schlief gut, erholte sich zusehends, brachte den größeren Teil des Tages in ruhiger Krankenlage zu. Es war ihr nicht unter sagt, ihre Kinder zu sehen, zu lesen und ihre Korrespondenz zu besorgen.
 
 <!-- id: freud-01-05-0181 -->
-
-<a id="freud-01-05-0181"></a>
 
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
@@ -932,8 +770,6 @@ Am 8. Mai morgens unterhält sie mich, anscheinend ganz normal, von gräulichen 
 
 <!-- id: freud-01-05-0182 -->
 
-<a id="freud-01-05-0182"></a>
-
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 82 -->
@@ -943,8 +779,6 @@ In der Hypnose bemühe ich mich, diese Tierhalluzinationen zu verscheuchen. Wäh
 
 <!-- id: freud-01-05-0183 -->
 
-<a id="freud-01-05-0183"></a>
-
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -953,8 +787,6 @@ In der Hypnose bemühe ich mich, diese Tierhalluzinationen zu verscheuchen. Wäh
 Am Abend erzählte ich ihr von unserer Unterhaltung über die weißen Mäuse. Sie weiß nichts davon, ist sehr erstaunt und lacht herzlich.[¹⁰](#freud-01-05-0908)
 
 <!-- id: freud-01-05-0908 -->
-
-<a id="freud-01-05-0908"></a>
 
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
@@ -968,8 +800,6 @@ Am Abend erzählte ich ihr von unserer Unterhaltung über die weißen Mäuse. Si
 
 <!-- id: freud-01-05-0184 -->
 
-<a id="freud-01-05-0184"></a>
-
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
@@ -978,8 +808,6 @@ Am Abend erzählte ich ihr von unserer Unterhaltung über die weißen Mäuse. Si
 Am Nachmittage war ein sogenannter „Genickkrampf“[¹¹](#freud-01-05-0909) gewesen, aber „nur kurz, von zweistündiger Dauer“.
 
 <!-- id: freud-01-05-0909 -->
-
-<a id="freud-01-05-0909"></a>
 
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
@@ -993,8 +821,6 @@ Am Nachmittage war ein sogenannter „Genickkrampf“[¹¹](#freud-01-05-0909) g
 
 <!-- id: freud-01-05-0185 -->
 
-<a id="freud-01-05-0185"></a>
-
 <!-- gw-pages: 104 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
@@ -1003,8 +829,6 @@ Am Nachmittage war ein sogenannter „Genickkrampf“[¹¹](#freud-01-05-0909) g
 Am 8. Mai abends fordere ich sie in der Hypnose zum Reden auf, was ihr nach einiger Anstrengung gelingt. Sie spricht leise, besinnt sich jedesmal einen Moment, ehe sie Antwort gibt. Ihre Miene verändert sich entsprechend dem Inhalte ihrer Erzählung und wird ruhig, sobald meine Suggestion dem Eindrucke der Erzählung ein Ende gemacht hat. Ich stelle die Frage, warum sie so leicht erschrickt. Sie antwortet: Das sind Erinnerungen aus frühester Jugend. — Wann? Zuerst mit fünf Jahren, als meine Geschwister so oft tote Tiere nach mir warfen, da bekam ich den ersten Ohnmachtsanfall mit Zuckungen, aber meine Tante sagte, das sei abscheulich, solche Anfälle darf man nicht haben, und da haben sie aufgehört. Dann mit sieben Jahren, als ich unvermutet meine Schwester im Sarge gesehen, dann mit acht Jahren, als mich mein Bruder so häufig durch weiße Tücher als Gespenst erschreckte, dann mit neun Jahren, als ich die Tante im Sarge sah und ihr — plötzlich — der Unterkiefer herunterfiel.
 
 <!-- id: freud-01-05-0186 -->
-
-<a id="freud-01-05-0186"></a>
 
 <!-- gw-pages: 104 -->
 <!-- gw-status: collated -->
@@ -1015,8 +839,6 @@ Die Reihe von traumatischen Anlässen, die mir als Antwort auf meine Frage mitge
 
 <!-- id: freud-01-05-0187 -->
 
-<a id="freud-01-05-0187"></a>
-
 <!-- gw-pages: 104,105 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 89 -->
@@ -1025,8 +847,6 @@ Die Reihe von traumatischen Anlässen, die mir als Antwort auf meine Frage mitge
 Auf meine Frage bestätigt sie, daß sie während der Erzählung die betreffenden Szenen plastisch und in natürlichen Farben vor sich sehe. Sie denke an diese Erlebnisse überhaupt sehr häufig und habe auch in den letzten Tagen wieder daran gedacht. Sowie sie daran denke, sehe sie die Szene jedesmal vor sich mit aller Lebhaftigkeit der Realität.[¹²](#freud-01-05-0910) Ich verstehe jetzt, warum sie mich so häufig von Tierszenen und Leichenbildern unterhält. Meine Therapie besteht darin, diese Bilder wegzuwischen, so daß sie dieselben nicht wieder vor Augen bekommen kann. Zur Unterstützung der Suggestion streiche ich ihr mehrmals über die Augen.
 
 <!-- id: freud-01-05-0910 -->
-
-<a id="freud-01-05-0910"></a>
 
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
@@ -1040,8 +860,6 @@ Auf meine Frage bestätigt sie, daß sie während der Erzählung die betreffende
 
 <!-- id: freud-01-05-0188 -->
 
-<a id="freud-01-05-0188"></a>
-
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 91 -->
@@ -1051,8 +869,6 @@ Auf meine Frage bestätigt sie, daß sie während der Erzählung die betreffende
 
 <!-- id: freud-01-05-0189 -->
 
-<a id="freud-01-05-0189"></a>
-
 <!-- gw-pages: 105,106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 92 -->
@@ -1061,8 +877,6 @@ Auf meine Frage bestätigt sie, daß sie während der Erzählung die betreffende
 In der Hypnose frage ich, warum sie sich vor diesen Bildern so geschreckt, da sie sich doch vor Tieren nicht mehr fürchte? Sie hätten sie an Visionen erinnert, die sie beim Tode ihres Bruders gehabt. (Mit neunzehn Jahren.) Ich spare diese Erinnerung für später auf. Ferner frage ich, ob sie immer mit diesem Stottern gesprochen und seit wann sie den Tic (das eigentümliche Schnalzen) habe.[¹³](#freud-01-05-0911) Das Stottern sei eine Krankheitserscheinung, und den Tic habe sie seit fünf Jahren, seitdem sie einmal benn Bette der sehr kranken jüngeren Tochter saß und sich ganz ruhig verhalten wollte. — Ich versuche die Bedeutung dieser Erinnerung abzuschwächen, der Tochter sei ja nichts geschehen usw. Sie: Es komme jedesmal wieder, wenn sie sich ängstige oder erschrecke. — Ich trage ihr auf, sich vor den Indianerbildern nicht zu fürchten, vielmehr herzlich darüber zu lachen und mich selbst darauf aufmerksam zu machen. So geschieht es auch nach dem Erwachen; sie sucht das Buch, fragt, ob ich es eigentlich schon gesehen habe, schlägt mir das Blatt auf und lacht aus vollem Halse über die grotesken Figuren, ohne jede Angst, mit ganz glatten Zügen. Dr. Breuer kommt plötzlich zu Besuch in Begleitung des Hausarztes. Sie erschrickt und schnalzt, so daß die beiden uns sehr bald verlassen. Sie erklärt ihre Erregung dadurch, daß sie das jedesmalige Miterscheinen des Hausarztes unangenehm berühre.
 
 <!-- id: freud-01-05-0911 -->
-
-<a id="freud-01-05-0911"></a>
 
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
@@ -1076,8 +890,6 @@ In der Hypnose frage ich, warum sie sich vor diesen Bildern so geschreckt, da si
 
 <!-- id: freud-01-05-0190 -->
 
-<a id="freud-01-05-0190"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 94 -->
@@ -1086,8 +898,6 @@ In der Hypnose frage ich, warum sie sich vor diesen Bildern so geschreckt, da si
 Ich hatte in der Hypnose ferner den Magenschmerz durch Streichen weggenommen und gesagt, sie werde nach dem Essen die Wiederkehr des Schmerzes zwar erwarten, er werde aber doch ausbleiben.
 
 <!-- id: freud-01-05-0191 -->
-
-<a id="freud-01-05-0191"></a>
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
@@ -1098,8 +908,6 @@ Abends. Sie ist zum ersten Male heiter und gesprächig, entwickelt einen Humor, 
 
 <!-- id: freud-01-05-0192 -->
 
-<a id="freud-01-05-0192"></a>
-
 <!-- gw-pages: 106,107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 96 -->
@@ -1109,8 +917,6 @@ In der Hypnose frage ich nach weiteren Erlebnissen, bei denen sie nachhaltig ers
 
 <!-- id: freud-01-05-0193 -->
 
-<a id="freud-01-05-0193"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
@@ -1119,8 +925,6 @@ In der Hypnose frage ich nach weiteren Erlebnissen, bei denen sie nachhaltig ers
 Sie fährt in der Aufzählung ihrer Schreckerinnerungen fort: Wie sie ihre Mutter, vom Schlage gerührt, auf dem Boden liegend fand (mit fünfzehn Jahren), die dann noch vier Jahre lebte, und wie sie mit neunzehn Jahren einmal nach Hause kam und die Mutter tot fand, mit verzerrtem Gesichte. Diese Erinnerungen abzuschwächen, bereitet mir natürlich größere Schwierigkeiten, ich versichere nach längerer Auseinandersetzung, daß sie auch dieses Bild nur verschwommen und kraftlos wiedersehen wird. — Ferner wie sie mit neunzehn Jahren unter einem Steine, den sie aufgehoben, eine Kröte gefunden und darüber die Sprache für Stunden verloren.[¹⁴](#freud-01-05-0912)
 
 <!-- id: freud-01-05-0912 -->
-
-<a id="freud-01-05-0912"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -1134,8 +938,6 @@ Sie fährt in der Aufzählung ihrer Schreckerinnerungen fort: Wie sie ihre Mutte
 
 <!-- id: freud-01-05-0194 -->
 
-<a id="freud-01-05-0194"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1144,8 +946,6 @@ Sie fährt in der Aufzählung ihrer Schreckerinnerungen fort: Wie sie ihre Mutte
 Ich überzeuge mich in dieser Hypnose, daß sie alles weiß, was in der vorigen Hypnose vorgekommen, während sie im Wachen nichts davon weiß.
 
 <!-- id: freud-01-05-0195 -->
-
-<a id="freud-01-05-0195"></a>
 
 <!-- gw-pages: 107,108 -->
 <!-- gw-status: collated -->
@@ -1156,8 +956,6 @@ Am 10. Mai morgens: Sie hat heute zum ersten Male anstatt eines warmen Bades ein
 
 <!-- id: freud-01-05-0196 -->
 
-<a id="freud-01-05-0196"></a>
-
 <!-- gw-pages: 108,109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1167,8 +965,6 @@ In der Hypnose wiederhole ich die Frage, was sie verstimmt hat und erhalte diese
 
 <!-- id: freud-01-05-0197 -->
 
-<a id="freud-01-05-0197"></a>
-
 <!-- gw-pages: 109,110 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 102 -->
@@ -1177,8 +973,6 @@ In der Hypnose wiederhole ich die Frage, was sie verstimmt hat und erhalte diese
 Abends finde ich sie sehr heiter. Sie erzählt lachend, daß sie im Garten über einen kleinen Hund, der sie angebellt, erschrocken ist. Doch ist das Gesicht ein wenig verzogen und eine innere Erregung vorhanden, die erst schwindet, nachdem sie mich befragt, ob ich eine Bemerkung von ihr übel genommen, die sie während der Frühmassage gemacht hatte, und ich dies verneint. Die Periode ist heute nach kaum vierzehntägiger Pause eingetreten. Ich verspreche ihr Regelung durch hypnotische Suggestion und bestimme in der Hypnose ein Intervall von achtundzwanzig Tagen.[¹⁵](#freud-01-05-0913)
 
 <!-- id: freud-01-05-0913 -->
-
-<a id="freud-01-05-0913"></a>
 
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
@@ -1192,8 +986,6 @@ Abends finde ich sie sehr heiter. Sie erzählt lachend, daß sie im Garten über
 
 <!-- id: freud-01-05-0198 -->
 
-<a id="freud-01-05-0198"></a>
-
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 104 -->
@@ -1202,8 +994,6 @@ Abends finde ich sie sehr heiter. Sie erzählt lachend, daß sie im Garten über
 In der Hypnose frage ich ferner, ob sie sich erinnere, was sie mir zuletzt erzählt hat, und habe dabei eine Aufgabe im Sinne, die uns von gestern abends übrig geblieben ist. Sie beginnt aber korrekterweise mit dem „Rühren Sie mich nicht an‘ ‘ der Vormittagshypnose. Ich führe sie also auf das gestrige Thema zurück. Ich hatte gefragt, woher das Stottern gekommen sei und die Antwort bekommen: Ich weiß es nicht.[¹⁶](#freud-01-05-0914) Darum hatte ich ihr aufgetragen, sich bis zur heutigen Hypnose daran zu erinnern. Heute antwortet sie also ohne weiteres Nachdenken, aber in großer Erregung und mit spastisch erschwerter Sprache: Wie einmal die Pferde mit dem Wagen, in dem die Kinder saßen, durchgegangen sind und wie ein andermal ich mit den Kindern während eines Gewitters durch den Wald fuhr und der Blitz gerade in einen Baum vor den Pferden einschlug und die Pferde scheuten und ich mir dachte: Jetzt mußt du ganz stille bleiben, sonst erschreckst du die Pferde noch mehr durch dein Schreien und der Kutscher kann sie gar nicht zurückhalten: von da an ist es aufgetreten. Diese Erzählung hat sie ungemein erregt; ich erfahre noch von ihr, daß das Stottern gleich nach dem ersten der beiden Anlässe aufgetreten, aber nach kurzer Zeit verschwunden sei, um vom zweiten ähnlichen Anlaß an stetig zu bleiben. Ich lösche die plastische Erinnerung an diese Szenen aus, fordere sie aber auf, sich dieselben nochmals vorzustellen. Sie scheint es zu versuchen und bleibt dabei ruhig, auch spricht sie von da an in der Hypnose ohne jedes spastische Stocken.[¹⁷](#freud-01-05-0915)
 
 <!-- id: freud-01-05-0914 -->
-
-<a id="freud-01-05-0914"></a>
 
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
@@ -1217,8 +1007,6 @@ In der Hypnose frage ich ferner, ob sie sich erinnere, was sie mir zuletzt erzä
 
 <!-- id: freud-01-05-0915 -->
 
-<a id="freud-01-05-0915"></a>
-
 <!-- gw-pages: 110,111 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 106 -->
@@ -1231,8 +1019,6 @@ In der Hypnose frage ich ferner, ob sie sich erinnere, was sie mir zuletzt erzä
 
 <!-- id: freud-01-05-0199 -->
 
-<a id="freud-01-05-0199"></a>
-
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1241,8 +1027,6 @@ In der Hypnose frage ich ferner, ob sie sich erinnere, was sie mir zuletzt erzä
 Da ich sie disponiert finde, mir Aufschlüsse zu geben, stelle ich die weitere Frage, welche Ereignisse ihres Lebens sie noch ferner derart erschreckt haben, daß sie die plastische Erinnerung an sie bewahrt hat. Sie antwortet mit einer Sammlung solcher Erlebnisse: Wie sie ein Jahr nach dem Tode ihrer Mutter bei einer ihr befreundeten Französin war und dort mit einem andern Mädchen ins nächste Zimmer geschickt wurde, um ein Lexikon zu holen und dann aus dem Bette eine Person sich erheben sah, die genau so aussah wie jene, die sie eben verlassen hatte. Sie blieb steif wie angewurzelt stehen. Später hörte sie, es sei eine hergerichtete Puppe gewesen. Ich erkläre diese Erscheinung für eine Halluzination, appelliere an ihre Aufklärung und ihr Gesicht glättet sich.
 
 <!-- id: freud-01-05-0200 -->
-
-<a id="freud-01-05-0200"></a>
 
 <!-- gw-pages: 111,112 -->
 <!-- gw-status: collated -->
@@ -1253,8 +1037,6 @@ Wie sie ihren kranken Bruder gepflegt und er infolge des Morphins so gräßliche
 
 <!-- id: freud-01-05-0201 -->
 
-<a id="freud-01-05-0201"></a>
-
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1264,8 +1046,6 @@ Ich verwische alle diese Erinnerungen, wecke sie auf und versichere ihr, daß si
 
 <!-- id: freud-01-05-0202 -->
 
-<a id="freud-01-05-0202"></a>
-
 <!-- gw-pages: 112,113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 110 -->
@@ -1274,8 +1054,6 @@ Ich verwische alle diese Erinnerungen, wecke sie auf und versichere ihr, daß si
 11&#46; Mai früh. Auf heute ist das Zusammentreffen mit dem Gynäkologen Dr. N.. angesagt, der ihre älteste Tochter wegen ihrer menstrualen Beschwerden untersuchen soll. Ich finde Frau Emmy in ziemlicher Unruhe, die sich aber jetzt durch geringfügigere körperliche Zeichen äußert als früher; auch ruft sie von Zeit zu Zeit: Ich habe Angst, solche Angst, ich glaube, ich muß sterben. Wovor sie denn Angst habe, ob vor Dr. N..? Sie wisse es nicht, sie habe nur Angst. In der Hypnose, die ich noch vor dem Eintreffen des Kollegen vornehme, gesteht sie, sie fürchte, mich durch eine Äußerung gestern während der Massage, die ihr unhöflich erschien, beleidigt zu haben. Auch fürchte sie sich vor allem Neuen, also auch vor dem neuen Doktor. Sie läßt sich beschwichtigen, fährt vor Dr. N.. zwar manchmal zusammen, benimmt sich aber sonst gut und zeigt weder Schnalzen noch Sprechhemmung. Nach seinem Fortgehen versetze ich sie neuerdings in Hypnose, um die etwaigen Reste der Erregung von seinem Besuche her wegzunehmen. Sie ist mit ihrem Benehmen selbst sehr zufrieden, setzt auf seine Behandlung große Hoffnungen, und ich suche ihr an diesem Beispiele zu zeigen, daß man sich vor dem Neuen nicht zu fürchten brauche, da es auch das Gute in sich schließe.[¹⁸](#freud-01-05-0916)
 
 <!-- id: freud-01-05-0916 -->
-
-<a id="freud-01-05-0916"></a>
 
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
@@ -1289,8 +1067,6 @@ Ich verwische alle diese Erinnerungen, wecke sie auf und versichere ihr, daß si
 
 <!-- id: freud-01-05-0203 -->
 
-<a id="freud-01-05-0203"></a>
-
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 112 -->
@@ -1300,8 +1076,6 @@ Abends ist sie sehr heiter und entledigt sich vieler Bedenklichkeiten in dem Ges
 
 <!-- id: freud-01-05-0204 -->
 
-<a id="freud-01-05-0204"></a>
-
 <!-- gw-pages: 113,114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 113 -->
@@ -1310,8 +1084,6 @@ Abends ist sie sehr heiter und entledigt sich vieler Bedenklichkeiten in dem Ges
 Wie sie in einem Orte an der Riviera, den sie beide sehr liebten, einst über eine Brücke gegangen und er von einem Herzkrampf ergriffen, plötzlich umsank, einige Minuten wie leblos dalag, dann aber wohlbehalten aufstand. Wie dann kurze Zeit darauf, als sie im Wochenbette mit der Kleinen lag, der Mann, der an einem kleinen Tische vor ihrem Bette frühstückte und die Zeitung las, plötzlich aufstand, sie so eigentümlich ansah, einige Schritte machte und dann tot zu Boden fiel. Sie sei aus dem Bette; die herbeigeholten Ärzte hätten Belebungsversuche gemacht, die sie aus dem andern Zimmer mit angehört; aber es sei vergebens gewesen. Sie fährt dann fort: Und wie das Kind, das damals einige Wochen alt war, so krank geworden und durch sechs Monate krank geblieben sei, während welcher Zeit sie selbst mit heftigem Fieber bettlägerig war; — und nun folgen chronologisch geordnet ihre Beschwerden gegen dieses Kind, die mit ärgerlichem Gesichtsausdrucke rasch hervorgestoßen werden, wie wenn man von jemandem spricht, dessen man überdrüssig geworden ist. Es sei lange Zeit sehr eigentümlich gewesen, hätte immer geschrien und nicht geschlafen, eine Lähmung des linken Beines bekommen, an deren Heilung man fast verzweifelte; mit vier Jahren habe es Visionen gehabt, sei erst spät gegangen und habe spät gesprochen, so daß man es lange für idiotisch hielt; es habe nach der Aussage der Ärzte Gehirn- und Rückenmarksentzündung gehabt, und was nicht alles sonst. Ich unterbreche sie hier, weise darauf hin, daß dieses selbe Kind heute normal und blühend sei, und nehme ihr die Möglichkeit, alle diese traurigen Dinge wieder zu sehen, indem ich nicht nur die plastische Erinnerung verlösche, sondern die ganze Reminiszenz aus ihrem Gedächtnisse löse, als ob sie nie darin gewesen wäre. Ich verspreche ihr davon das Aufhören der Unglückserwartung, die sie beständig quält, und der Schmerzen im ganzen Körper, über die sie gerade während der Erzählung geklagt hatte, nachdem mehrere Tage von ihnen nicht die Rede gewesen war.[¹⁹](#freud-01-05-0917)
 
 <!-- id: freud-01-05-0917 -->
-
-<a id="freud-01-05-0917"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
@@ -1325,8 +1097,6 @@ Wie sie in einem Orte an der Riviera, den sie beide sehr liebten, einst über ei
 
 <!-- id: freud-01-05-0205 -->
 
-<a id="freud-01-05-0205"></a>
-
 <!-- gw-pages: 114,115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 115 -->
@@ -1335,8 +1105,6 @@ Wie sie in einem Orte an der Riviera, den sie beide sehr liebten, einst über ei
 Zu meiner Überraschung beginnt sie unmittelbar nach dieser meiner Suggestion von dem Fürsten L... zu reden, dessen Entweichung aus einem Irrenhause damals von sich reden machte, kramt neue Angstvorstellungen über Irrenhäuser aus, daß dort die Leute mit eiskalten Duschen auf den Kopf behandelt, in einen Apparat gesetzt und so lange gedreht würden, bis sie ruhig sind. Ich hatte sie vor drei Tagen, als sie über die Irrenhausfurcht zuerst klagte, nach der ersten Erzählung, daß die Kranken dort auf Sessel gebunden würden, unterbrochen. Ich merke, daß ich dadurch nichts erreiche, daß ich mir’s doch nicht ersparen kann, sie in jedem Punkte bis zu Ende anzuhören. Nachdem dies nachgeholt ist, nehme ich ihr auch die neuen Schreckbilder weg, appelliere an ihre Aufklärung, und daß sie mir doch mehr glauben darf als dem dummen Mädchen, von dem sie die Schauergeschichten über die Einrichtung der Irrenhäuser hat. Da ich bei diesen Nachträgen doch gelegentlich etwas Stottern bemerke, frage ich sie von neuem, woher das Stottern rührt. — Keine Antwort. — Wissen Sie es nicht? — Nein. — Ja, warum nicht? — Warum? Weil ich nicht darf (was heftig und ärgerlich hervorgestoßen wird). Ich glaube in dieser Äußerung einen Erfolg meiner Suggestion zu sehen, sie äußert aber das Verlangen, aus der Hypnose geweckt zu werden, dem ich willfahre.[²⁰](#freud-01-05-0918)
 
 <!-- id: freud-01-05-0918 -->
-
-<a id="freud-01-05-0918"></a>
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
@@ -1350,8 +1118,6 @@ Zu meiner Überraschung beginnt sie unmittelbar nach dieser meiner Suggestion vo
 
 <!-- id: freud-01-05-0206 -->
 
-<a id="freud-01-05-0206"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 117 -->
@@ -1361,8 +1127,6 @@ Zu meiner Überraschung beginnt sie unmittelbar nach dieser meiner Suggestion vo
 
 <!-- id: freud-01-05-0207 -->
 
-<a id="freud-01-05-0207"></a>
-
 <!-- gw-pages: 115,116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 118 -->
@@ -1371,8 +1135,6 @@ Zu meiner Überraschung beginnt sie unmittelbar nach dieser meiner Suggestion vo
 Hypnose. Sie hat schrecklich geträumt, die Stuhlbeine und Sessellehnen waren alle Schlangen, ein Ungeheuer mit einem Geierschnabel hat auf sie losgehackt und sie am ganzen Körper angefressen, andere wilde Tiere sind auf sie losgesprungen u. dgl. Dann übergeht sie sofort auf andere Tierdelirien, die sie aber durch den Zusatz auszeichnet: Das war wirklich (kein Traum). Wie sie (früher einmal) nach einem Knäuel Wolle greifen wollte, und der war eine Maus und lief weg, wie auf einem Spaziergange eine große Kröte plötzlich auf sie losgesprungen usw. Ich merke, daß mein generelles Verbot nichts gefruchtet hat, und daß ich ihr solche Angsteindrücke einzeln abnehmen muß.[²¹](#freud-01-05-0919) Auf irgend einem Wege kam ich dann dazu, sie zu fragen, warum sie auch Magenschmerzen bekommen habe und woher diese stammen. Ich glaube, Magenschmerzen begleiteten bei ihr jeden Anfall von Zoopsie. Ihre ziemlich unwillige Antwort war, das wisse sie nicht. Ich gab ihr auf, sich bis morgen daran zu erinnern. Nun sagte sie recht mürrisch, ich solle nicht immer fragen, woher das und jenes komme, sondern sie erzählen lassen, was sie mir zu sagen habe. Ich gehe darauf ein, und sie setzt ohne Einleitung fort: Wie sie ihn herausgetragen haben, habe ich nicht glauben können, daß er tot ist. (Sie spricht also wieder von ihrem Manne, und ich erkenne jetzt als Grund ihrer Verstimmung, daß sie unter dem zurückgehaltenen Reste dieser Geschichte gelitten hat.) Und dann habe sie durch drei Jahre das Kind gehaßt, weil sie sich immer gesagt, sie hätte den Mann gesund pflegen können, wenn sie nicht des Kindes wegen zu Bette gelegen wäre. Und dann habe sie nach dem Tode ihres Mannes nur Kränkungen und Aufregungen gehabt. Seine Verwandten, die stets gegen die Heirat waren und sich dann darüber ärgerten, daß sie so glücklich lebten, hätten ausgesprengt, daß sie selbst ihn vergiftet, so daß sie eine Untersuchung verlangen wollte. Durch einen abscheulichen Winkelschreiber hätten die Verwandten ihr alle möglichen Prozesse angehängt. Der Schurke schickte Agenten herum, die gegen sie hetzten, ließ schmähende Artikel gegen sie in die Lokalzeitungen aufnehmen und schickte ihr dann die Ausschnitte zu. Von daher stamme ihre Leutescheu und ihr Haß gegen alle fremden Menschen. Nach den beschwichtigenden Worten, die ich an ihre Erzählung knüpfe, erklärt sie sich für erleichtert.
 
 <!-- id: freud-01-05-0919 -->
-
-<a id="freud-01-05-0919"></a>
 
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
@@ -1386,8 +1148,6 @@ Hypnose. Sie hat schrecklich geträumt, die Stuhlbeine und Sessellehnen waren al
 
 <!-- id: freud-01-05-0208 -->
 
-<a id="freud-01-05-0208"></a>
-
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 120 -->
@@ -1397,8 +1157,6 @@ Hypnose. Sie hat schrecklich geträumt, die Stuhlbeine und Sessellehnen waren al
 
 <!-- id: freud-01-05-0209 -->
 
-<a id="freud-01-05-0209"></a>
-
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 121 -->
@@ -1407,8 +1165,6 @@ Hypnose. Sie hat schrecklich geträumt, die Stuhlbeine und Sessellehnen waren al
 Hypnose: Gestern abends ist ihr plötzlich der Grund eingefallen, weshalb kleine Tiere, die sie sehe, so ins Riesige wachsen Das sei ihr das erstemal in einer Theatervorstellung in D... geschehen, wo eine riesig große Eidechse auf der Bühne war. Diese Erinnerung habe sie gestern auch so sehr gepeinigt.[²²](#freud-01-05-0920)
 
 <!-- id: freud-01-05-0920 -->
-
-<a id="freud-01-05-0920"></a>
 
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
@@ -1422,8 +1178,6 @@ Hypnose: Gestern abends ist ihr plötzlich der Grund eingefallen, weshalb kleine
 
 <!-- id: freud-01-05-0210 -->
 
-<a id="freud-01-05-0210"></a>
-
 <!-- gw-pages: 117,118 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 123 -->
@@ -1432,8 +1186,6 @@ Hypnose: Gestern abends ist ihr plötzlich der Grund eingefallen, weshalb kleine
 Daß das Schnalzen wiedergekehrt, rühre daher, daß sie gestern Unterleibsschmerzen gehabt und sich bemüht, dieselben nicht durch Seufzer zu verraten. Von dem eigentlichen Anlasse des Schnalzens (vgl. S.110) weiß sie nichts. Sie erinnert sich auch, daß ich ihr die Aufgabe gestellt, herauszufinden, woher die Magenschmerzen stammen. Sie wisse es aber nicht, bittet mich, ihr zu helfen. Ich meine, ob sie sich nicht einmal nach großen Aufregungen zum Essen genötigt. Das trifft zu. Nach dem Tode ihres Mannes entbehrte sie eine lange Zeit hindurch jeder Eßlust, aß nur aus Pflichtgefühl, und damals begannen wirklich die Magenschmerzen. — Ich nehme jetzt die Magenschmerzen durch einige Striche über das Epigastrium weg. Sie beginnt dann spontan von dem zu sprechen, was sie am meisten affiziert hat: „Ich habe gesagt, daß ich die Kleine nicht geliebt habe. Ich muß aber hinzufügen, daß man es an meinem Benehmen nicht merken konnte. Ich habe alles getan, was notwendig war. Ich mache mir jetzt noch Vorwürfe, daß ich die Ältere lieber habe.“
 
 <!-- id: freud-01-05-0211 -->
-
-<a id="freud-01-05-0211"></a>
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
@@ -1444,8 +1196,6 @@ Daß das Schnalzen wiedergekehrt, rühre daher, daß sie gestern Unterleibsschme
 
 <!-- id: freud-01-05-0212 -->
 
-<a id="freud-01-05-0212"></a>
-
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 125 -->
@@ -1455,8 +1205,6 @@ In der Hypnose frage ich, ob es ihr jetzt schon möglich sein werde, sich unter 
 
 <!-- id: freud-01-05-0213 -->
 
-<a id="freud-01-05-0213"></a>
-
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 126 -->
@@ -1465,8 +1213,6 @@ In der Hypnose frage ich, ob es ihr jetzt schon möglich sein werde, sich unter 
 Es ist aber leicht zu merken, daß diese Furcht vor Menschen wesentlich auf die Verfolgungen zurückgeht, denen sie nach dem Tode ihres Mannes ausgesetzt war.[²³](#freud-01-05-0921)
 
 <!-- id: freud-01-05-0921 -->
-
-<a id="freud-01-05-0921"></a>
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
@@ -1480,8 +1226,6 @@ Es ist aber leicht zu merken, daß diese Furcht vor Menschen wesentlich auf die 
 
 <!-- id: freud-01-05-0214 -->
 
-<a id="freud-01-05-0214"></a>
-
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 128 -->
@@ -1490,8 +1234,6 @@ Es ist aber leicht zu merken, daß diese Furcht vor Menschen wesentlich auf die 
 Abends. Anscheinend sehr heiter, empfängt sie mich doch mit dem Ausrufe: „Ich sterbe vor Angst, oh, ich kann es Ihnen fast nicht sagen, ich hasse mich.“ Ich erfahre endlich, daß Dr. Breuer sie besucht hat, und daß sie bei seinem Erscheinen zusammengefahren ist. Als er es bemerkte, versicherte sie ihm: Nur dieses Mal, und es tat ihr in meinem Interesse so sehr leid, daß sie diesen Rest von früherer Schreckhaftigkeit noch verraten mußte! Ich hatte überhaupt in diesen Tagen Gelegenheit gehabt, zu bemerken, wie herbe sie gegen sich ist, wie leicht bereit, sich aus den kleinsten Nachlässigkeiten — wenn die Tücher für die Massage nicht am selben Platze liegen, wenn die Zeitung nicht in die Augen springend vorbereitet ist, die ich lesen soll, während sie schläft — einen schweren Vorwurf zu machen. Nachdem die erste, oberflächlichste Schichte von quälenden Reminiszenzen abgetragen ist, kommt ihre sittlich überempfindliche, mit der Neigung zur Selbstverkleinerung behaftete Persönlichkeit zum Vorschein, der ich im Wachen wie in der Hypnose vorsage, was eine Umschreibung des alten Satzes „minima non curat praetor“ ist, daß es zwischen dem Guten und dem Schlechten eine ganze große Gruppe von indifferenten, kleinen Dingen gibt, aus denen sich niemand einen Vorwurf machen soll. Ich glaube, sie nimmt diese Lehren nicht viel besser auf als irgend ein asketischer Mönch des Mittelalters, der den Finger Gottes und die Versuchung des Teufels in jedem kleinsten Erlebnisse sieht, das ihn betrifft, und der nicht imstande ist, sich die Welt nur für eine kleine Weile und in irgend einer kleinen Ecke ohne Beziehung auf seine Person vorzustellen.
 
 <!-- id: freud-01-05-0215 -->
-
-<a id="freud-01-05-0215"></a>
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
@@ -1502,8 +1244,6 @@ In der Hypnose bringt sie einzelne Nachträge an schreckhaften Bildern (so in Ab
 
 <!-- id: freud-01-05-0216 -->
 
-<a id="freud-01-05-0216"></a>
-
 <!-- gw-pages: 119,120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 130 -->
@@ -1513,8 +1253,6 @@ In der Hypnose bringt sie einzelne Nachträge an schreckhaften Bildern (so in Ab
 
 <!-- id: freud-01-05-0217 -->
 
-<a id="freud-01-05-0217"></a>
-
 <!-- gw-pages: 120,121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 131 -->
@@ -1523,8 +1261,6 @@ In der Hypnose bringt sie einzelne Nachträge an schreckhaften Bildern (so in Ab
 In der Hypnose frage ich also: warum sie heute morgen so unruhig war, und erhalte anstatt des Bedenkens über den Lift die Auskunft, sie habe gefürchtet, die Periode werde wiederkehren und sie wiederum an der Massage stören.[²⁴](#freud-01-05-0922)
 
 <!-- id: freud-01-05-0922 -->
-
-<a id="freud-01-05-0922"></a>
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
@@ -1543,7 +1279,7 @@ In der Hypnose frage ich also: warum sie heute morgen so unruhig war, und erhalt
 > <!-- gw-note-anchor: freud-01-05-0217 -->
 > <!-- gw-note-head: freud-01-05-0922 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0923"></a>Ich will bei dem oben erwähnten Beispiel einer falschen Verknüpfung etwas länger verweilen, weil es in mehr als einer Hinsicht als vorbildlich bezeichnet werden darf. Vorbildlich zunächst für das Verhalten dieser Patientin, die mir im Verlaufe der Behandlung noch wiederholt Gelegenheit gab, mittels der hypnotischen Aufklärung solche falsche Verknüpfungen zu lösen und die von ihnen ausgehenden Wirkungen aufzuheben. Einen Fall dieser Art will ich ausführlich erzählen, weil er die in Rede stehende psychologische Tatsache grell genug beleuchtet. Ich hatte Frau Emmy vorgeschlagen, anstatt der gewohnten lauen Bäder ein kühles Halbbad zu versuchen, von dem ich ihr mehr Erfrischung versprach. Sie leistete ärztlichen Anordnungen unbedingten Gehorsam, verfolgte dieselben aber jedesmal mit dem ärgsten Mißtrauen. Ich habe schon berichtet, daß ihr ärztliche Behandlung fast niemals eine Erleichterung gebracht hatte. Mein Vorschlag, kühle Bäder zu nehmen, geschah nicht so autoritativ, daß sie nicht den Mut gefunden hätte, mir ihre Bedenken auszusprechen: „Jedesmal, so oft ich kühle Bäder genommen habe, bin ich den ganzen Tag über melancholisch gewesen. Aber ich versuche es wieder, wenn Sie wollen; glauben Sie nicht, daß ich etwas nicht tue, was Sie sagen.“ Ich verzichtete zum Schein auf meinen Vorschlag, gab ihr aber in der nächsten Hypnose ein, sie möge nur die kühlen Bäder jetzt selbst vorschlagen, sie habe es sich überlegt, wolle doch noch den Versuch wagen usw. So geschah es nun, sie nahm die Idee, kühle Halbbäder zu gebrauchen, selbst am nächsten Tage auf, suchte mich mit all den Argumenten dafür zu gewinnen, die ich ihr vorgetragen hatte, und ich gab ohne viel Eifer nach. Am Tage nach dem Halbbad fand ich sie aber wirklich in tiefer Verstimmung. „Warum sind Sie heute so? — Ich habe es ja vorher gewußt. Von dem kalten Bade, das ist immer so. — Sie haben es selbst verlangt. Jetzt wissen wir, daß Sie es nicht vertragen. Wir kehren zu den lauen Bädern zurück.“ — In der Hypnose fragte ich dann: „War es wirklich das kühle Bad, das Sie so verstimmt hat?“ — „Ach, das kühle Bad hat nichts damit zu tun,“ war die Antwort, „sondern ich habe heute früh in der Zeitung gelesen, daß eine Revolution in S. Domingo ausgebrochen ist. Wenn es dort Unruhen gibt, geht es immer über die Weißen her, und ich habe einen Bruder in S. Domingo, der uns schon so viel Sorge gemacht hat, und ich bin jetzt besorgt, daß ihm nicht etwas geschieht.“ Damit war die Angelegenheit zwischen uns erledigt, sie nahm am nächsten Morgen ihr kühles Halbbad, als ob es sich von selbst verstünde, und nahm es noch durch mehrere Wochen, ohne je eine Verstimmung auf dasselbe zurückzuführen.
+> Ich will bei dem oben erwähnten Beispiel einer falschen Verknüpfung etwas länger verweilen, weil es in mehr als einer Hinsicht als vorbildlich bezeichnet werden darf. Vorbildlich zunächst für das Verhalten dieser Patientin, die mir im Verlaufe der Behandlung noch wiederholt Gelegenheit gab, mittels der hypnotischen Aufklärung solche falsche Verknüpfungen zu lösen und die von ihnen ausgehenden Wirkungen aufzuheben. Einen Fall dieser Art will ich ausführlich erzählen, weil er die in Rede stehende psychologische Tatsache grell genug beleuchtet. Ich hatte Frau Emmy vorgeschlagen, anstatt der gewohnten lauen Bäder ein kühles Halbbad zu versuchen, von dem ich ihr mehr Erfrischung versprach. Sie leistete ärztlichen Anordnungen unbedingten Gehorsam, verfolgte dieselben aber jedesmal mit dem ärgsten Mißtrauen. Ich habe schon berichtet, daß ihr ärztliche Behandlung fast niemals eine Erleichterung gebracht hatte. Mein Vorschlag, kühle Bäder zu nehmen, geschah nicht so autoritativ, daß sie nicht den Mut gefunden hätte, mir ihre Bedenken auszusprechen: „Jedesmal, so oft ich kühle Bäder genommen habe, bin ich den ganzen Tag über melancholisch gewesen. Aber ich versuche es wieder, wenn Sie wollen; glauben Sie nicht, daß ich etwas nicht tue, was Sie sagen.“ Ich verzichtete zum Schein auf meinen Vorschlag, gab ihr aber in der nächsten Hypnose ein, sie möge nur die kühlen Bäder jetzt selbst vorschlagen, sie habe es sich überlegt, wolle doch noch den Versuch wagen usw. So geschah es nun, sie nahm die Idee, kühle Halbbäder zu gebrauchen, selbst am nächsten Tage auf, suchte mich mit all den Argumenten dafür zu gewinnen, die ich ihr vorgetragen hatte, und ich gab ohne viel Eifer nach. Am Tage nach dem Halbbad fand ich sie aber wirklich in tiefer Verstimmung. „Warum sind Sie heute so? — Ich habe es ja vorher gewußt. Von dem kalten Bade, das ist immer so. — Sie haben es selbst verlangt. Jetzt wissen wir, daß Sie es nicht vertragen. Wir kehren zu den lauen Bädern zurück.“ — In der Hypnose fragte ich dann: „War es wirklich das kühle Bad, das Sie so verstimmt hat?“ — „Ach, das kühle Bad hat nichts damit zu tun,“ war die Antwort, „sondern ich habe heute früh in der Zeitung gelesen, daß eine Revolution in S. Domingo ausgebrochen ist. Wenn es dort Unruhen gibt, geht es immer über die Weißen her, und ich habe einen Bruder in S. Domingo, der uns schon so viel Sorge gemacht hat, und ich bin jetzt besorgt, daß ihm nicht etwas geschieht.“ Damit war die Angelegenheit zwischen uns erledigt, sie nahm am nächsten Morgen ihr kühles Halbbad, als ob es sich von selbst verstünde, und nahm es noch durch mehrere Wochen, ohne je eine Verstimmung auf dasselbe zurückzuführen.
 >
 > <!-- id: freud-01-05-0925 -->
 > <!-- gw-pages: 122 -->
@@ -1552,7 +1288,7 @@ In der Hypnose frage ich also: warum sie heute morgen so unruhig war, und erhalt
 > <!-- gw-note-anchor: freud-01-05-0217 -->
 > <!-- gw-note-head: freud-01-05-0922 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0925"></a>Man wird mir gerne zugeben, daß dieses Beispiel auch typisch ist für das Verhalten so vieler anderer Neuropathen gegen die vom Arzt empfohlene Therapie. Ob es nun Unruhen in S. Domingo oder anderwärts sind, die an einem bestimmten Tage ein gewisses Symptom hervorrufen; der Kranke ist stets geneigt, dies Symptom von der letzten ärztlichen Beeinflussung herzuleiten. Von den beiden Bedingungen, welche fürs Zustandekommen einer solchen falschen Verknüpfung erfordert werden, scheint die eine, das Mißtrauen, jederzeit vorhanden zu sein; die andere, die Bewußtseinsspaltung, wird dadurch ersetzt, daß die meisten Neuropathen von den wirklichen Ursachen (oder wenigstens Gelegenheitsursachen) ihres Leidens teils keine Kenntnis haben, teils absichtlich keine Kenntnis nehmen wollen, weil sie ungerne an den Anteil erinnert sind, den eigenes Verschulden daran trägt.
+> Man wird mir gerne zugeben, daß dieses Beispiel auch typisch ist für das Verhalten so vieler anderer Neuropathen gegen die vom Arzt empfohlene Therapie. Ob es nun Unruhen in S. Domingo oder anderwärts sind, die an einem bestimmten Tage ein gewisses Symptom hervorrufen; der Kranke ist stets geneigt, dies Symptom von der letzten ärztlichen Beeinflussung herzuleiten. Von den beiden Bedingungen, welche fürs Zustandekommen einer solchen falschen Verknüpfung erfordert werden, scheint die eine, das Mißtrauen, jederzeit vorhanden zu sein; die andere, die Bewußtseinsspaltung, wird dadurch ersetzt, daß die meisten Neuropathen von den wirklichen Ursachen (oder wenigstens Gelegenheitsursachen) ihres Leidens teils keine Kenntnis haben, teils absichtlich keine Kenntnis nehmen wollen, weil sie ungerne an den Anteil erinnert sind, den eigenes Verschulden daran trägt.
 >
 > <!-- id: freud-01-05-0926 -->
 > <!-- gw-pages: 122 -->
@@ -1561,7 +1297,7 @@ In der Hypnose frage ich also: warum sie heute morgen so unruhig war, und erhalt
 > <!-- gw-note-anchor: freud-01-05-0217 -->
 > <!-- gw-note-head: freud-01-05-0922 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0926"></a>Man könnte meinen, daß die bei den Neuropathen außerhalb der Hysterie hervorgehobenen psychischen Bedingungen der Unwissenheit oder absichtlichen Vernachlässigung günstiger für die Entstehung einer falschen Verknüpfung sein müssen, als das Vorhandensein einer Bewußtseinsspaltung, die doch dem Bewußtsein Material für kausale Beziehung entzieht. Allein diese Spaltung ist selten eine reinliche, meist ragen Stücke des unterbewußten Vorstellungskomplexes ins gewöhnliche Bewußtsein hinein, und gerade diese geben den Anlaß zu solchen Störungen. Gewöhnlich ist es die mit dem Komplex verbundene Allgemeinempfindung, die Stimmung der Angst, der Trauer, die, wie im obigen Beispiele, bewußt empfunden wird und für die durch eine Art von „Zwang zur Assoziation“ eine Verknüpfung mit einem im Bewußtsein vorhandenen Vorstellungskomplex hergestellt werden muß. (Vgl. übrigens den Mechanismus der Zwangsvorstellung, den ich in einer Mitteilung im Neurolog. Zentralblatt, Nr. 10 und 11, 1894, angegeben habe. Auch: Obsessions et phobies, Revue neurologique, Nr. 2, 1895.) &#91;Beide Arbeiten enthalten in diesem Band der Ges. Werke&#93;.
+> Man könnte meinen, daß die bei den Neuropathen außerhalb der Hysterie hervorgehobenen psychischen Bedingungen der Unwissenheit oder absichtlichen Vernachlässigung günstiger für die Entstehung einer falschen Verknüpfung sein müssen, als das Vorhandensein einer Bewußtseinsspaltung, die doch dem Bewußtsein Material für kausale Beziehung entzieht. Allein diese Spaltung ist selten eine reinliche, meist ragen Stücke des unterbewußten Vorstellungskomplexes ins gewöhnliche Bewußtsein hinein, und gerade diese geben den Anlaß zu solchen Störungen. Gewöhnlich ist es die mit dem Komplex verbundene Allgemeinempfindung, die Stimmung der Angst, der Trauer, die, wie im obigen Beispiele, bewußt empfunden wird und für die durch eine Art von „Zwang zur Assoziation“ eine Verknüpfung mit einem im Bewußtsein vorhandenen Vorstellungskomplex hergestellt werden muß. (Vgl. übrigens den Mechanismus der Zwangsvorstellung, den ich in einer Mitteilung im Neurolog. Zentralblatt, Nr. 10 und 11, 1894, angegeben habe. Auch: Obsessions et phobies, Revue neurologique, Nr. 2, 1895.) &#91;Beide Arbeiten enthalten in diesem Band der Ges. Werke&#93;.
 >
 > <!-- id: freud-01-05-0927 -->
 > <!-- gw-pages: 122,123 -->
@@ -1570,7 +1306,7 @@ In der Hypnose frage ich also: warum sie heute morgen so unruhig war, und erhalt
 > <!-- gw-note-anchor: freud-01-05-0217 -->
 > <!-- gw-note-head: freud-01-05-0922 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0927"></a>Von der Macht eines solchen Zwanges zur Assoziation habe ich mich unlängst durch Beobachtungen auf anderem Gebiete überzeugen können. Ich mußte durch mehrere Wochen mein gewohntes Bett mit einem härteren Lager vertauschen, auf dem ich wahrscheinlich mehr oder lebhafter träumte, vielleicht nur die normale Schlaftiefe nicht erreichen konnte. Ich wußte in der ersten Viertelstunde nach dem Erwachen alle Träume der Nacht und gab mir die Mühe, sie niederzuschreiben und mich an ihrer Lösung zu versuchen. Es gelang mir, diese Träume sämtlich auf zwei Momente zurückzuführen: 1. auf die Nötigung zur Ausarbeitung solcher Vorstellungen, bei denen ich tagsüber nur flüchtig verweilt hatte, die nur gestreift und nicht erledigt worden waren, und 2. auf den Zwang, die im selben Bewußtseinszustande vorhandenen Dinge miteinander zu verknüpfen. Auf das freie Walten des letzteren Momentes war das Sinnlose und Widerspruchsvolle der Träume zurückzuführen.
+> Von der Macht eines solchen Zwanges zur Assoziation habe ich mich unlängst durch Beobachtungen auf anderem Gebiete überzeugen können. Ich mußte durch mehrere Wochen mein gewohntes Bett mit einem härteren Lager vertauschen, auf dem ich wahrscheinlich mehr oder lebhafter träumte, vielleicht nur die normale Schlaftiefe nicht erreichen konnte. Ich wußte in der ersten Viertelstunde nach dem Erwachen alle Träume der Nacht und gab mir die Mühe, sie niederzuschreiben und mich an ihrer Lösung zu versuchen. Es gelang mir, diese Träume sämtlich auf zwei Momente zurückzuführen: 1. auf die Nötigung zur Ausarbeitung solcher Vorstellungen, bei denen ich tagsüber nur flüchtig verweilt hatte, die nur gestreift und nicht erledigt worden waren, und 2. auf den Zwang, die im selben Bewußtseinszustande vorhandenen Dinge miteinander zu verknüpfen. Auf das freie Walten des letzteren Momentes war das Sinnlose und Widerspruchsvolle der Träume zurückzuführen.
 >
 > <!-- id: freud-01-05-0299 -->
 > <!-- gw-pages: 123 -->
@@ -1579,11 +1315,9 @@ In der Hypnose frage ich also: warum sie heute morgen so unruhig war, und erhalt
 > <!-- gw-note-anchor: freud-01-05-0217 -->
 > <!-- gw-note-head: freud-01-05-0922 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0299"></a>Daß die zu einem Erlebnisse gehörige Stimmung und der Inhalt desselben ganz regelmäßig in abweichende Beziehung zum primären Bewußtsein treten können, habe ich an einer anderen Patientin, Frau Cäcilie M. . ., gesehen, die ich weitaus gründlicher als jede andere hier erwähnte Kranke kennen lernte. Ich habe bei dieser Dame die zahlreichsten und überzeugendsten Beweise für einen solchen psychischen Mechanismus hysterischer Phänomene gesammelt, wie wir ihn in dieser Arbeit vertreten, bin aber leider durch persönliche Umstände verhindert, diese Krankengeschichte, auf die ich mich gelegentlich zu beziehen gedenke, ausführlich mitzuteilen. Frau Cäcilie M... war zuletzt in einem eigentümlichen hysterischen Zustande, der gewiß nicht vereinzelt dasteht, wenngleich ich nicht weiß, ob er je erkannt worden ist. Man könnte ihn als „hysterische Tilgungspsychose“ bezeichnen. — Die Patientin hatte zahlreiche psychische Traumen erlebt und lange Jahre in einer chronischen Hysterie mit sehr mannigfaltigen Erscheinungen zugebracht. Die Gründe aller dieser Zustände waren ihr und anderen unbekannt, ihr glänzend ausgestattetes Gedächtnis wies die auffälligsten Lücken auf; ihr Leben sei ihr wie zerstückelt, klagte sie selbst. Eines Tages brach plötzlich eine alte Reminiszenz in plastischer Anschaulichkeit mit aller Frische der neuen Empfindung über sie herein, und von da an lebte sie durch fast drei Jahre alle Traumen ihres Lebens — längst vergessen geglaubte und manche eigentlich nie erinnerte — von neuem durch mit dem entsetzlichsten Aufwande von Leiden und der Wiederkehr aller Symptome, die sie je gehabt. Diese „Tilgung alter Schulden“ umfaßte einen Zeitraum von dreiunddreißig Jahren und gestattete, von jedem ihrer Zustände die oft sehr komplizierte Determinierung zu erkennen. Man konnte ihr Erleichterung nur dadurch bringen, daß man ihr Gelegenheit gab, sich die Reminiszenz, die sie gerade quälte, mit allem dazugehörigen Aufwande an Stimmung und deren körperlichen Äußerungen in der Hypnose abzusprechen, und wenn ich verhindert war, dabei zu sein, so daß sie vor einer Person sprechen mußte, gegen welche sie sich geniert fühlte, so geschah es einige Male, daß sie dieser ganz ruhig die Geschichte erzählte und mir nachträglich in der Hypnose all das Weinen, all die Äußerungen der Verzweiflung brachte, mit welchen sie die Erzählung eigentlich hätte begleiten wollen. Nach einer solchen Reinigung in der Hypnose war sie einige Stunden ganz wohl und gegenwärtig. Nach kurzer Zeit brach die der Reihe nach nächste Reminiszenz herein. Diese schickte aber die dazu gehörige Stimmung um Stunden voraus. Sie wurde reizbar oder ängstlich oder verzweifelt, ohne je zu ahnen, daß diese Stimmung nicht der Gegenwart, sondern dem Zustande angehöre, der sie zunächst befallen werde. In dieser Zeit des Überganges machte sie dann regelmäßig eine falsche Verknüpfung, an der sie bis zur Hypnose hartnäckig festhielt. So z. B. empfing sie mich einmal mit der Frage: „Bin ich nicht eine verworfene Person, ist das nicht ein Zeichen der Verworfenheit, daß ich Ihnen gestern dies gesagt habe?“ Was sie tags vorher gesagt hatte, war mir wirklich nicht geeignet, diese Verdammung irgendwie zu rechtfertigen; sie sah es nach kurzer Erörterung auch sehr wohl ein, aber die nächste Hypnose brachte eine Reminiszenz zum Vorschein, bei deren Anlaß sie sich vor zwölf Jahren einen schweren Vorwurf gemacht hatte, an dem sie in der Gegenwart übrigens gar nicht mehr festhielt.
+> Daß die zu einem Erlebnisse gehörige Stimmung und der Inhalt desselben ganz regelmäßig in abweichende Beziehung zum primären Bewußtsein treten können, habe ich an einer anderen Patientin, Frau Cäcilie M. . ., gesehen, die ich weitaus gründlicher als jede andere hier erwähnte Kranke kennen lernte. Ich habe bei dieser Dame die zahlreichsten und überzeugendsten Beweise für einen solchen psychischen Mechanismus hysterischer Phänomene gesammelt, wie wir ihn in dieser Arbeit vertreten, bin aber leider durch persönliche Umstände verhindert, diese Krankengeschichte, auf die ich mich gelegentlich zu beziehen gedenke, ausführlich mitzuteilen. Frau Cäcilie M... war zuletzt in einem eigentümlichen hysterischen Zustande, der gewiß nicht vereinzelt dasteht, wenngleich ich nicht weiß, ob er je erkannt worden ist. Man könnte ihn als „hysterische Tilgungspsychose“ bezeichnen. — Die Patientin hatte zahlreiche psychische Traumen erlebt und lange Jahre in einer chronischen Hysterie mit sehr mannigfaltigen Erscheinungen zugebracht. Die Gründe aller dieser Zustände waren ihr und anderen unbekannt, ihr glänzend ausgestattetes Gedächtnis wies die auffälligsten Lücken auf; ihr Leben sei ihr wie zerstückelt, klagte sie selbst. Eines Tages brach plötzlich eine alte Reminiszenz in plastischer Anschaulichkeit mit aller Frische der neuen Empfindung über sie herein, und von da an lebte sie durch fast drei Jahre alle Traumen ihres Lebens — längst vergessen geglaubte und manche eigentlich nie erinnerte — von neuem durch mit dem entsetzlichsten Aufwande von Leiden und der Wiederkehr aller Symptome, die sie je gehabt. Diese „Tilgung alter Schulden“ umfaßte einen Zeitraum von dreiunddreißig Jahren und gestattete, von jedem ihrer Zustände die oft sehr komplizierte Determinierung zu erkennen. Man konnte ihr Erleichterung nur dadurch bringen, daß man ihr Gelegenheit gab, sich die Reminiszenz, die sie gerade quälte, mit allem dazugehörigen Aufwande an Stimmung und deren körperlichen Äußerungen in der Hypnose abzusprechen, und wenn ich verhindert war, dabei zu sein, so daß sie vor einer Person sprechen mußte, gegen welche sie sich geniert fühlte, so geschah es einige Male, daß sie dieser ganz ruhig die Geschichte erzählte und mir nachträglich in der Hypnose all das Weinen, all die Äußerungen der Verzweiflung brachte, mit welchen sie die Erzählung eigentlich hätte begleiten wollen. Nach einer solchen Reinigung in der Hypnose war sie einige Stunden ganz wohl und gegenwärtig. Nach kurzer Zeit brach die der Reihe nach nächste Reminiszenz herein. Diese schickte aber die dazu gehörige Stimmung um Stunden voraus. Sie wurde reizbar oder ängstlich oder verzweifelt, ohne je zu ahnen, daß diese Stimmung nicht der Gegenwart, sondern dem Zustande angehöre, der sie zunächst befallen werde. In dieser Zeit des Überganges machte sie dann regelmäßig eine falsche Verknüpfung, an der sie bis zur Hypnose hartnäckig festhielt. So z. B. empfing sie mich einmal mit der Frage: „Bin ich nicht eine verworfene Person, ist das nicht ein Zeichen der Verworfenheit, daß ich Ihnen gestern dies gesagt habe?“ Was sie tags vorher gesagt hatte, war mir wirklich nicht geeignet, diese Verdammung irgendwie zu rechtfertigen; sie sah es nach kurzer Erörterung auch sehr wohl ein, aber die nächste Hypnose brachte eine Reminiszenz zum Vorschein, bei deren Anlaß sie sich vor zwölf Jahren einen schweren Vorwurf gemacht hatte, an dem sie in der Gegenwart übrigens gar nicht mehr festhielt.
 
 <!-- id: freud-01-05-0929 -->
-
-<a id="freud-01-05-0929"></a>
 
 <!-- gw-pages: 122,123,124 -->
 <!-- gw-status: collated -->
@@ -1593,8 +1327,6 @@ In der Hypnose frage ich also: warum sie heute morgen so unruhig war, und erhalt
 Ich lasse mir ferner die Geschichte ihrer Beinschmerzen erzählen. Der Beginn ist derselbe wie gestern, dann folgt eine lange Reihe von Wechselfällen peinlicher und aufreibender Erlebnisse, zu deren Zeit sie diese Beinschmerzen hatte, und durch deren Einwirkung dieselben sich jedesmal verstärkten, selbst bis zu einer doppelseitigen Beinlähmung mit Gefühlsverlust. Ähnlich ist es mit den Armschmerzen, die gleichfalls während einer Krankenpflege gleichzeitig mit den Genickkrämpfen begannen. Über die „Genickkrämpfe“ erfahre ich nur folgendes: Sie haben eigentümliche Zustände von Unruhe mit Verstimmung abgelöst, die früher da waren, und bestehen in einem „eisigen Packen“ im Genicke, mit Steifwerden und schmerzhafter Kälte aller Extremitäten, Unfähigkeit zu sprechen und voller Prostration. Sie dauern sechs bis zwölf Stunden. Meine Versuche, diesen Symptomkomplex als Reminiszenz zu entlarven, schlagen fehl. Die dahin zielenden Fragen, ob sie der Bruder, den sie im Delirium pflegte, einmal am Genicke gepackt, werden verneint; sie weiß nicht, woher diese Anfälle rühren.[²⁵](#freud-01-05-0930)
 
 <!-- id: freud-01-05-0930 -->
-
-<a id="freud-01-05-0930"></a>
 
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
@@ -1613,11 +1345,9 @@ Ich lasse mir ferner die Geschichte ihrer Beinschmerzen erzählen. Der Beginn is
 > <!-- gw-note-anchor: freud-01-05-0929 -->
 > <!-- gw-note-head: freud-01-05-0930 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0931"></a>Was die Arm- und Beinschmerzen angeht, so denke ich, daß hier ein Fall der nicht sehr interessanten, aber um so häufigeren Art der Determinierung durch zufällige Koinzidenz vorlag. Sie hatte solche Schmerzen während jener Zeit der Aufregung und Krankenpflege gehabt, infolge der Erschöpfung stärker als sonst empfunden, und diese, ursprünglich mit jenen Erlebnissen nur zufällig assoziierten Schmerzen wurden dann in ihrer Erinnerung als das körperliche Symbol des Assoziationskomplexes wiederholt. Ich werde von beweisenden Beispielen für diesen Vorgang in der Folge noch mehrere anführen können. Wahrscheinlich waren die Schmerzen ursprünglich rheumatische, d. h., um dem viel mißbrauchten Worte einen bestimmten Sinn zu geben, solche Schmerzen, die hauptsächlich in den Muskeln sitzen, bei denen bedeutende Druckempfindlichkeit und Konsistenzveränderung der Muskeln nachzuweisen ist, die sich am heftigsten nach längerer Ruhe oder Fixierung der Extremität äußern, also am Morgen, die auf Einübung der schmerzhaften Bewegung sich bessern und durch Massage zum Verschwinden zu bringen sind. Diese myogenen Schmerzen, bei allen Menschen sehr häufig, gelangen bei den Neuropathen zu großer Bedeutung; sie werden von ihnen mit Unterstützung der Ärzte, die nicht die Gewohnheit haben, die Muskeln mit dem Fingerdrucke zu prüfen, für nervöse gehalten und geben das Material für unbestimmt viele hysterische Neuralgien, sogenannte Ischias u. dgl. ab. Auf die Beziehungen dieses Leidens zur gichtischen Disposition will ich hier nur kurz hinweisen. Mutter und zwei Schwestern meiner Patientin hatten an Gicht (oder chronischem Rheumatismus) in hohem Grade gelitten. Ein Teil der Schmerzen, über welche sie damals klagte, mochte auch gegenwärtiger Natur sein. Ich weiß es nicht; ich hatte damals noch keine Übung in der Beurteilung dieses Zustandes der Muskeln.
+> Was die Arm- und Beinschmerzen angeht, so denke ich, daß hier ein Fall der nicht sehr interessanten, aber um so häufigeren Art der Determinierung durch zufällige Koinzidenz vorlag. Sie hatte solche Schmerzen während jener Zeit der Aufregung und Krankenpflege gehabt, infolge der Erschöpfung stärker als sonst empfunden, und diese, ursprünglich mit jenen Erlebnissen nur zufällig assoziierten Schmerzen wurden dann in ihrer Erinnerung als das körperliche Symbol des Assoziationskomplexes wiederholt. Ich werde von beweisenden Beispielen für diesen Vorgang in der Folge noch mehrere anführen können. Wahrscheinlich waren die Schmerzen ursprünglich rheumatische, d. h., um dem viel mißbrauchten Worte einen bestimmten Sinn zu geben, solche Schmerzen, die hauptsächlich in den Muskeln sitzen, bei denen bedeutende Druckempfindlichkeit und Konsistenzveränderung der Muskeln nachzuweisen ist, die sich am heftigsten nach längerer Ruhe oder Fixierung der Extremität äußern, also am Morgen, die auf Einübung der schmerzhaften Bewegung sich bessern und durch Massage zum Verschwinden zu bringen sind. Diese myogenen Schmerzen, bei allen Menschen sehr häufig, gelangen bei den Neuropathen zu großer Bedeutung; sie werden von ihnen mit Unterstützung der Ärzte, die nicht die Gewohnheit haben, die Muskeln mit dem Fingerdrucke zu prüfen, für nervöse gehalten und geben das Material für unbestimmt viele hysterische Neuralgien, sogenannte Ischias u. dgl. ab. Auf die Beziehungen dieses Leidens zur gichtischen Disposition will ich hier nur kurz hinweisen. Mutter und zwei Schwestern meiner Patientin hatten an Gicht (oder chronischem Rheumatismus) in hohem Grade gelitten. Ein Teil der Schmerzen, über welche sie damals klagte, mochte auch gegenwärtiger Natur sein. Ich weiß es nicht; ich hatte damals noch keine Übung in der Beurteilung dieses Zustandes der Muskeln.
 
 <!-- id: freud-01-05-0218 -->
-
-<a id="freud-01-05-0218"></a>
 
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
@@ -1628,8 +1358,6 @@ Abends. Sie ist sehr heiter, entwickelt überhaupt prächtigen Humor. Mit dem Li
 
 <!-- id: freud-01-05-0219 -->
 
-<a id="freud-01-05-0219"></a>
-
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 142 -->
@@ -1638,8 +1366,6 @@ Abends. Sie ist sehr heiter, entwickelt überhaupt prächtigen Humor. Mit dem Li
 In der Hypnose gibt sie an, sie habe noch gelegentliche Angstvorstellungen, wie, es könnte ihren Kindern etwas geschehen, sie könnten krank werden oder nicht am Leben bleiben, ihr Bruder, der jetzt auf der Hochzeitsreise sei, könnte einen Unfall erleiden, seine Frau sterben, weil alle Geschwister so kurz verheiratet waren. Andere Befürchtungen sind ihr nicht zu entlocken. Ich verweise ihr das Bedürfnis, sich zu ängstigen, wo kein Grund vorliegt. Sie verspricht es zu unterlassen, „weil Sie es verlangen“. Weitere Suggestionen für die Schmerzen, das Bein usw.
 
 <!-- id: freud-01-05-0220 -->
-
-<a id="freud-01-05-0220"></a>
 
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
@@ -1650,8 +1376,6 @@ In der Hypnose gibt sie an, sie habe noch gelegentliche Angstvorstellungen, wie,
 
 <!-- id: freud-01-05-0221 -->
 
-<a id="freud-01-05-0221"></a>
-
 <!-- gw-pages: 125,126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 144 -->
@@ -1660,8 +1384,6 @@ In der Hypnose gibt sie an, sie habe noch gelegentliche Angstvorstellungen, wie,
 Abends. Sie erschrickt gleich bei meinem Eintreten. — „Gut, daß Sie kommen. Ich bin so erschrocken.“ — Dabei alle Zeichen des Grausens, Stottern, Tic. Ich lasse mir zuerst im Wachen erzählen, was es gegeben hat, wobei sie das Entsetzen mit gekrümmten Fingern und vorgestreckten Händen vortrefflich darstellt. — Im Garten ist eine ungeheure Maus plötzlich über ihre Hand gehuscht und dann plötzlich verschwunden, es huschte überhaupt beständig hin und her. (Illusion spielender Schatten?) Auf den Bäumen saßen lauter Mäuse. — Hören Sie nicht die Pferde im Zirkus stampfen? — Daneben stöhnt ein Herr, ich glaube, er hat Schmerzen nach der Operation. — Bin ich denn auf Rügen, habe ich dort so einen Ofen gehabt? — Sie ist auch verworren unter der Fülle von Gedanken, die sich in ihr kreuzen, und in dem Bemühen, die Gegenwart herauszufinden. Auf Fragen nach gegenwärtigen Dingen, z. B. ob die Töchter da waren, weiß sie nicht zu antworten.
 
 <!-- id: freud-01-05-0983 -->
-
-<a id="freud-01-05-0983"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
@@ -1672,8 +1394,6 @@ Ich versuche die Entwirrung dieses Zustandes in der Hypnose.
 
 <!-- id: freud-01-05-0223 -->
 
-<a id="freud-01-05-0223"></a>
-
 <!-- gw-pages: 126,127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 146 -->
@@ -1682,8 +1402,6 @@ Ich versuche die Entwirrung dieses Zustandes in der Hypnose.
 Hypnose. Wovor haben Sie sich denn geängstigt? — Sie wiederholt die Mäusegeschichte mit allen Zeichen des Entsetzens; auch sei, als sie über die Treppe ging, ein scheußliches Tier da gelegen und gleich verschwunden. Ich erkläre das für Halluzinationen, verweise ihr die Furcht vor Mäusen, die kommen nur bei Trinkern vor (die sie sehr verabscheut). Ich erzähle ihr die Geschichte vom Bischof Hatto, die sie auch kennt und mit ärgstem Grausen anhört. — „Wie kommen Sie auf den Zirkus?“ — Sie hört deutlich aus der Nähe, wie die Pferde in den Ställen stampfen und sich dabei im Halfter verwickeln, wodurch sie sich beschädigen können. Der Johann pflege dann immer hinaus zu gehen und sie loszubinden. — Ich bestreite ihr die Nähe des Stalles und das Stöhnen des Nachbars. Ob sie wisse, wo sie ist? — Sie weiß es, aber sie glaubte früher, auf Rügen zu sein. — Wie sie zu dieser Erinnerung kommt? — Sie sprachen im Garten davon, daß es an einer Stelle so heiß sei, und da sei ihr die schattenlose Terrasse auf Rügen eingefallen. — Was für traurige Erinnerungen sie denn an den Aufenthalt in Rügen habe? — Sie bringt die Reihe derselben vor. Sie habe dort die furchtbarsten Arm- und Beinschmerzen bekommen, sei mehrmals bei Ausflügen in den Nebel geraten, so daß sie den Weg verfehlt, zweimal auf Spaziergängen von einem Stiere verfolgt worden usw. — Wieso sie heute zu diesem Anfalle gekommen? — Ja, wieso? Sie habe sehr viele Briefe geschrieben, drei Stunden lang und dabei einen eingenommenen Kopf bekommen. — Ich kann also annehmen, daß die Ermüdung diesen Anfall von Delirium herbeigeführt hat, dessen Inhalt durch solche Anklänge wie die schattenlose Stelle im Garten usw. bestimmt wurde. — Ich wiederhole alle die Lehren, die ich ihr zu geben pflege, und verlasse sie eingeschläfert.
 
 <!-- id: freud-01-05-0224 -->
-
-<a id="freud-01-05-0224"></a>
 
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
@@ -1694,8 +1412,6 @@ Hypnose. Wovor haben Sie sich denn geängstigt? — Sie wiederholt die Mäuseges
 
 <!-- id: freud-01-05-0225 -->
 
-<a id="freud-01-05-0225"></a>
-
 <!-- gw-pages: 127,128,129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 148 -->
@@ -1704,8 +1420,6 @@ Hypnose. Wovor haben Sie sich denn geängstigt? — Sie wiederholt die Mäuseges
 In der Hypnose: Ihre Angst vor Würmern rühre daher, daß sie einmal ein schönes Nadelkissen geschenkt bekommen, aus welchem am nächsten Morgen, als sie es gebrauchen wollte, lauter kleine Würmer hervorkrochen, weil die zur Füllung verwendete Kleie nicht ganz trocken war. (Halluzination? Vielleicht tatsächlich.) Ich frage nach weiteren Tiergeschichten. Als sie einmal mit ihrem Manne in einem Petersburger Parke spazieren ging, sei der ganze Weg bis zum Teiche mit Kröten besetzt gewesen, so daß sie umkehren mußten. Sie habe Zeiten gehabt, in denen sie niemand die Hand reichen konnte aus Furcht, diese verwandle sich in ein scheußliches Tier, wie es so oft der Fall gewesen war. Ich versuche sie von der Tierangst zu befreien, indem ich die Tiere einzeln durchgehe und frage, ob sie sich vor ihnen fürchte. Sie antwortet bei dem einen: „Nein“, bei den anderen: „Ich. darf mich nicht fürchten.“[²⁶](#freud-01-05-0932) Ich frage, warum sie heute und gestern so gezuckt und gestottert. Das tue sie immer, wenn sie so schreckhaft sei.[²⁷](#freud-01-05-0933) — Warum sie aber gestern so schreckhaft gewesen? — Im Garten sei ihr allerlei eingefallen, was sie drückte. Vor allem, wie sie verhindern könne, daß sich wieder etwas bei ihr anhäufe, nachdem sie aus der Behandlung entlassen sei. — Ich wiederhole ihr die drei Trostgründe, die ich ihr schon im Wachen gegeben: 1. Sie sei überhaupt gesünder und widerstandsfähiger geworden. 2. Sie werde sich gewöhnen, sich gegen irgend eine ihr nahestehende Person auszusprechen. 3. Sie werde eine ganze Menge von Dingen, die sie bisher gedrückt, fortan zu den indifferenten zählen. — Es habe sie ferner gedrückt, daß sie mir nicht für mein spätes Kommen gedankt, daß sie gefürchtet, ich werde wegen ihres letzten Rückfalles die Geduld mit ihr verlieren. Es habe sie sehr ergriffen und geängstigt, daß der Hausarzt im Garten einen Herrn gefragt habe, ob er schon Mut zur Operation habe. Die Frau saß dabei, sie selbst mußte denken, wenn dies nun der letzte Abend des armen Mannes wäre. Mit dieser letzten Mitteilung scheint die Verstimmung gelöst zu sein&#33;[²⁸](#freud-01-05-0934)
 
 <!-- id: freud-01-05-0932 -->
-
-<a id="freud-01-05-0932"></a>
 
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
@@ -1719,8 +1433,6 @@ In der Hypnose: Ihre Angst vor Würmern rühre daher, daß sie einmal ein schön
 
 <!-- id: freud-01-05-0933 -->
 
-<a id="freud-01-05-0933"></a>
-
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 150 -->
@@ -1732,8 +1444,6 @@ In der Hypnose: Ihre Angst vor Würmern rühre daher, daß sie einmal ein schön
 > [27)](#freud-01-05-0225) Mit der Zurückführung auf die beiden initialen Traumen sind Stottern und Schnalzen nicht völlig beseitigt worden, obwohl von da’ ab eine auffällige Verminderung der beiden Symptome eintrat. Die Erklärung für diese Unvollständigkeit des Erfolges gab die Kranke selbst (vgl. p. 105). Sie hatte sich angewöhnt, jedesmal zu schnalzen und zu stottern, so oft sie erschrak, und so hingen diese Symptome schließlich nicht an den initialen Traumen allein, sondern an einer langen Kette von ihnen assoziierten Erinnerungen, die wegzuwischen ich unterlassen hatte. Es ist dies ein Fall, der häufig genug vorkommt und jedesmal die Eleganz und Vollständigkeit der therapeutischen Leistung durch die kathartische Methode beeinträchtigt.
 
 <!-- id: freud-01-05-0934 -->
-
-<a id="freud-01-05-0934"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -1747,8 +1457,6 @@ In der Hypnose: Ihre Angst vor Würmern rühre daher, daß sie einmal ein schön
 
 <!-- id: freud-01-05-0226 -->
 
-<a id="freud-01-05-0226"></a>
-
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 152 -->
@@ -1758,8 +1466,6 @@ Abends ist sie sehr heiter und zufrieden. Die Hypnose liefert gar kein Ergebnis.
 
 <!-- id: freud-01-05-0227 -->
 
-<a id="freud-01-05-0227"></a>
-
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 153 -->
@@ -1768,8 +1474,6 @@ Abends ist sie sehr heiter und zufrieden. Die Hypnose liefert gar kein Ergebnis.
 18&#46; Mai. Sie hat heute Nacht geschlafen, wie es seit Jahren nicht mehr vorgekommen, klagt aber seit dem Bade über Kälte im Genicke, Zusammenziehen und Schmerzen im Gesichte, in den Händen und Füßen, ihre Züge sind gespannt, ihre Hände in Krampfstellungen. Die Hypnose weist keinerlei psychischen Inhalt dieses Zustandes von „Genickkrampf“ nach, den ich dann durch Massage im Wachen bessere.[²⁹](#freud-01-05-0935)
 
 <!-- id: freud-01-05-0935 -->
-
-<a id="freud-01-05-0935"></a>
 
 <!-- gw-pages: 129,130 -->
 <!-- gw-status: collated -->
@@ -1783,8 +1487,6 @@ Abends ist sie sehr heiter und zufrieden. Die Hypnose liefert gar kein Ergebnis.
 
 <!-- id: freud-01-05-0228 -->
 
-<a id="freud-01-05-0228"></a>
-
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 155 -->
@@ -1793,8 +1495,6 @@ Abends ist sie sehr heiter und zufrieden. Die Hypnose liefert gar kein Ergebnis.
 Ich hoffe, der vorstehende Auszug aus der Chronik der ersten drei Wochen wird hinreichen, ein anschauliches Bild von dem Zustande der Kranken, von der Art meiner therapeutischen Bemühung und von deren Erfolg zu geben. Ich gehe daran, die Krankengeschichte zu vervollständigen.
 
 <!-- id: freud-01-05-0229 -->
-
-<a id="freud-01-05-0229"></a>
 
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
@@ -1805,8 +1505,6 @@ Das zuletzt beschriebene hysterische Delirium war auch die letzte erhebliche St�
 
 <!-- id: freud-01-05-0230 -->
 
-<a id="freud-01-05-0230"></a>
-
 <!-- gw-pages: 130,131 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 157 -->
@@ -1815,8 +1513,6 @@ Das zuletzt beschriebene hysterische Delirium war auch die letzte erhebliche St�
 Nicht ich, sondern Dr. Breuer erhielt nach etwa sieben Monaten Nachricht von ihr. Ihr Wohlbefinden hatte mehrere Monate angehalten und war dann einer neuerlichen psychischen Erschütterung erlegen. Ihre älteste Tochter, die bereits während des ersten Aufenthaltes in Wien es der Mutter an Genickkrämpfen und leichten hysterischen Zuständen gleichgetan hatte, die vor allem an Schmerzen beim Gehen infolge einer Retroflexio uteri litt, war auf meinen Rat von Dr. N..., einem unserer angesehensten Gynäkologen, behandelt worden, der ihr den Uterus durch Massage aufrichtete, so daß sie mehrere Monate frei von Beschwerden blieb. Als sich diese zu Hause wieder einstellten, wandte sich die Mutter an den Gynäkologen der nächsten Universitätsstadt, welcher dem Mädchen eine kombinierte lokale und allgemeine Therapie angedeihen ließ, die aber zu einer schweren nervösen Erkrankung des Kindes führte. Wahrscheinlich zeigte sich hierin bereits die pathologische Veranlagung des damals siebzehnjährigen Mädchens, die ein Jahr später in einer Charakterveränderung manifest wurde. Die Mutter, die das Kind mit ihrem gewohnten Gemische von Ergebung und Mißtrauen den Ärzten überlassen hatte, machte sich nach dem unglücklichen Ausgange dieser Kur die allerheftigsten Vorwürfe, gelangte auf einem Gedankenwege, dem ich nicht nachgespürt habe, zum Schlusse, daß wir beide, Dr. N... und ich, Schuld an der Erkrankung des Kindes trügen, weil wir ihr das schwere Leiden der Kleinen als leicht dargestellt, hob gewissermaßen durch einen Willensakt die Wirkung meiner Behandlung auf und verfiel alsbald wieder in dieselben Zustände, von denen ich sie befreit hatte. Ein hervorragender Arzt in ihrer Nähe, an den sie sich wandte, und Dr. Breuer, der brieflich mit ihr verkehrte, vermochten es zwar, sie zur Einsicht von der Unschuld der beiden Angeklagten zu bringen, allein die zu dieser Zeit gefaßte Abneigung gegen mich blieb ihr als hysterischer Rest auch nach dieser Aufklärung übrig und sie erklärte, es sei ihr unmöglich, sich wieder in meine Behandlung zu begeben. Nach dem Rate jener ärztlichen Autorität suchte sie Hilfe in einem Sanatorium Norddeutschlands, und ich teilte auf Breuers Wunsch dem leitenden Arzte der Anstalt mit, welche Modifikation der hypnotischen Therapie sich bei ihr wirksam erwiesen hatte.
 
 <!-- id: freud-01-05-0231 -->
-
-<a id="freud-01-05-0231"></a>
 
 <!-- gw-pages: 131,132 -->
 <!-- gw-status: collated -->
@@ -1827,8 +1523,6 @@ Dieser Versuch einer Übertragung mißlang ganz gründlich. Sie scheint sich von
 
 <!-- id: freud-01-05-0232 -->
 
-<a id="freud-01-05-0232"></a>
-
 <!-- gw-pages: 132 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 159 -->
@@ -1837,8 +1531,6 @@ Dieser Versuch einer Übertragung mißlang ganz gründlich. Sie scheint sich von
 Ich fand sie weit besser, als ich sie mir nach den brieflichen Berichten vorgestellt hatte. Sie war beweglich, angstfrei, es hatte doch vieles gehalten, was ich im Vorjahre aufgerichtet hatte. Ihre Hauptklage war die über häufige Verworrenheit, „Sturm im Kopfe“, wie sie es nannte, außerdem war sie schlaflos, mußte oft durch Stunden weinen und wurde zu einer bestimmten Zeit des Tages (5 Uhr) traurig. Es war dies die Zeit, um welche sie im Winter die im Sanatorium befindliche Tochter besuchen durfte. Sie stotterte und schnalzte sehr viel, rieb häufig wie wütend die Hände aneinander, und als ich sie fragte, ob sie viele Tiere sehe, antwortete sie nur: „O, seien Sie still!“
 
 <!-- id: freud-01-05-0233 -->
-
-<a id="freud-01-05-0233"></a>
 
 <!-- gw-pages: 132 -->
 <!-- gw-status: collated -->
@@ -1849,8 +1541,6 @@ Beim ersten Versuche, sie in Hypnose zu versetzen, ballte sie die Fäuste, schri
 
 <!-- id: freud-01-05-0234 -->
 
-<a id="freud-01-05-0234"></a>
-
 <!-- gw-pages: 132,133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 161 -->
@@ -1859,8 +1549,6 @@ Beim ersten Versuche, sie in Hypnose zu versetzen, ballte sie die Fäuste, schri
 Gleich zu Beginn der Behandlung machte ich eine lehrreiche Erfahrung. Ich hatte gefragt, seit wann das Stottern wiedergekommen sei, und sie hatte (in der Hypnose) zögernd geantwortet: seit dem Schreck, den sie im Winter in D... gehabt. Ein Kellner des Gasthofes, in dem sie wohnte, hatte sich in ihrem Zimmer versteckt; sie habe das Ding in der Dunkelheit für einen Paletot gehalten, hingegriffen und da sei der Mann plötzlich „in die Höhe geschossen“. Ich nehme ihr dieses Erinnerungsbild ab, und wirklich stottert sie von da an in der Hypnose wie im Wachen kaum merklich. Ich weiß nicht mehr, was mich bewog, hier die Probe auf den Erfolg zu versuchen. Als ich am Abend wiederkam, fragte ich sie anscheinend ganz harmlos, wie ich es denn machen solle, um bei meinem Weggehen, wenn sie im Schlafe liege, die Türe so zu verschließen, daß sich niemand hereinschleichen könne. Zu meinem Erstaunen erschrak sie heftig, begann mit Zähneknirschen und Händereiben, deutete an, sie habe einen heftigen Schreck in dieser Art in D... gehabt, war aber nicht zu bewegen, die Geschichte zu erzählen. Ich merkte, daß sie dieselbe Geschichte meine, die sie vormittags in der Hypnose erzählt, und die ich doch verwischt zu haben meinte. In der nächsten Hypnose erzählte sie nun ausführlicher und wahrheitsgetreuer. Sie war in ihrer Erregung am Abend auf dem Gange hin und her gegangen, fand die Türe zum Zimmer ihrer Kammerfrau offen und wollte eintreten, um sich dort niederzusetzen. Die Kammerfrau vertrat ihr den Weg, sie ließ sich aber nicht abhalten, trat dennoch ein und bemerkte dann jenes dunkle Ding an der Wand, das sich als ein Mann erwies. Offenbar war es das erotische Moment dieses kleinen Abenteuers gewesen, was sie zu einer ungetreuen Darstellung veranlaßt hatte. Ich hatte aber erfahren, daß eine unvollständige Erzählung in der Hypnose keinen Heileffekt hat, gewöhnte mich, eine Erzählung für unvollständig zu halten, wenn sie keinen Nutzen brachte, und lernte es allmählich den Kranken an der Miene abzusehen, ob sie mir nicht ein wesentliches Stück der Beichte verschwiegen hätten.
 
 <!-- id: freud-01-05-0235 -->
-
-<a id="freud-01-05-0235"></a>
 
 <!-- gw-pages: 133,134 -->
 <!-- gw-status: collated -->
@@ -1871,8 +1559,6 @@ Die Arbeit, die ich diesmal mit ihr vorzunehmen hatte, bestand in der hypnotisch
 
 <!-- id: freud-01-05-0236 -->
 
-<a id="freud-01-05-0236"></a>
-
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 163 -->
@@ -1881,8 +1567,6 @@ Die Arbeit, die ich diesmal mit ihr vorzunehmen hatte, bestand in der hypnotisch
 Länger als mit den Resten dieser Erlebnisse hatte ich mit den Zuständen zu kämpfen, die sie „Sturm im Kopfe“ benannte. Als ich sie zum ersten Male in solch einem Zustande sah, lag sie mit verzerrten Zügen auf dem Diwan in unaufhörlicher Unruhe des ganzen Körpers, die Hände immer wieder gegen die Stirne gepreßt, und rief dabei wie sehnsüchtig und ratlos den Namen „Emmy“, der ihr eigener wie der ihrer älteren Tochter war. In der Hypnose gab sie die Auskünfte, der Zustand sei die Wiederholung so vieler Anfälle von Verzweiflung, die sie während der Kur ihrer Tochter zu ergreifen pflegten, nachdem sie stundenlang darüber nachgedacht, wie man den schlechten Erfolg der Behandlung korrigieren könne, ohne einen Ausweg zu finden. Als sie dann fühlte, daß sich ihre Gedanken verwirrten, gewöhnte sie sich daran, den Namen der Tochter laut zu rufen, um sich an ihm wieder zur Klarheit herauszuarbeiten. Denn zu jener Zeit, als der Zustand der Tochter ihr neue Pflichten auferlegte und sie fühlte, daß die Nervosität wieder Macht über sie gewinne, habe sie bei sich festgesetzt, daß alles, was dieses Kind beträfe, der Verwirrung entzogen bleiben müsse, sollte auch alles andere in ihrem Kopfe drunter und drüber gehen.
 
 <!-- id: freud-01-05-0237 -->
-
-<a id="freud-01-05-0237"></a>
 
 <!-- gw-pages: 134,135 -->
 <!-- gw-status: collated -->
@@ -1893,8 +1577,6 @@ Nach einigen Wochen waren auch diese Reminiszenzen überwunden und Frau Emmy ver
 
 <!-- id: freud-01-05-0238 -->
 
-<a id="freud-01-05-0238"></a>
-
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 165 -->
@@ -1903,8 +1585,6 @@ Nach einigen Wochen waren auch diese Reminiszenzen überwunden und Frau Emmy ver
 Ich besuchte sie einmal zur Zeit ihres Mittagessens und überraschte sie dabei, wie sie etwas in Papier gehüllt in den Garten warf, wo es die Kinder des Hausdieners auffingen. Auf mein Befragen bekannte sie, es sei ihre (trockene) Mehlspeise, die alle Tage denselben Weg zu gehen pflege. Dies gab mir Anlaß, mich nach den Resten der anderen Gänge umzusehen, und ich fand auf den Tellern mehr übrig gelassen, als sie verzehrt haben konnte. Zur Rede gestellt, warum sie so wenig esse, antwortete sie, sie sei nicht gewöhnt, mehr zu essen, auch würde es ihr schaden; sie habe dieselbe Natur wie ihr seliger Vater, der gleichfalls ein schwacher Esser gewesen sei. Als ich mich erkundigte, was sie trinke, kam die Antwort, sie vertrage überhaupt nur dicke Flüssigkeiten, Milch, Kaffee, Kakao u. dgl.; so oft sie Quellwasser oder Mineralwasser trinke, verderbe sie sich den Magen. Dies trug nun unverkennbar den Stempel einer nervösen Elektion. Ich nahm eine Harnprobe mit und fand den Harn sehr konzentriert und mit harnsauren Salzen überladen.
 
 <!-- id: freud-01-05-0239 -->
-
-<a id="freud-01-05-0239"></a>
 
 <!-- gw-pages: 135,136 -->
 <!-- gw-status: collated -->
@@ -1915,8 +1595,6 @@ Ich erachtete es demnach für zweckmäßig, ihr reichlicheres Trinken anzuraten,
 
 <!-- id: freud-01-05-0240 -->
 
-<a id="freud-01-05-0240"></a>
-
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 167 -->
@@ -1925,8 +1603,6 @@ Ich erachtete es demnach für zweckmäßig, ihr reichlicheres Trinken anzuraten,
 Ich traf sie vierundzwanzig Stunden später demütig und mürbe. Auf die Frage, wie sie über die Herkunft ihrer Magenschmerzen denke, antwortete sie, einer Verstellung unfähig: „Ich glaube, daß sie von meiner Angst kommen, aber nur, weil Sie es sagen.“ Jetzt versetzte ich sie in Hypnose und fragte neuerdings: „Warum können Sie nicht mehr essen?“
 
 <!-- id: freud-01-05-0241 -->
-
-<a id="freud-01-05-0241"></a>
 
 <!-- gw-pages: 136,137 -->
 <!-- gw-status: collated -->
@@ -1937,8 +1613,6 @@ Die Antwort erfolgte prompt und bestand wieder in der Angabe einer chronologisch
 
 <!-- id: freud-01-05-0242 -->
 
-<a id="freud-01-05-0242"></a>
-
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 169 -->
@@ -1947,8 +1621,6 @@ Die Antwort erfolgte prompt und bestand wieder in der Angabe einer chronologisch
 Die therapeutische Wirkung dieser hypnotischen Erforschung war eine sofortige und nachhaltige. Sie hungerte sich nicht acht Tage lang aus, sondern aß und trank schon am nächsten Tage ohne alle Beschwerden. Zwei Monate später schrieb sie in einem Briefe: „Ich esse sehr gut und habe um vieles zugenommen. Von dem Wasser habe ich schon vierzig Flaschen getrunken. Glauben Sie, soll ich damit fortfahren?“
 
 <!-- id: freud-01-05-0243 -->
-
-<a id="freud-01-05-0243"></a>
 
 <!-- gw-pages: 138,139 -->
 <!-- gw-status: collated -->
@@ -1959,8 +1631,6 @@ Ich sah Frau v. N... im Frühjahre des nächsten Jahres auf ihrem Gute bei D... 
 
 <!-- id: freud-01-05-0244 -->
 
-<a id="freud-01-05-0244"></a>
-
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 171 -->
@@ -1969,8 +1639,6 @@ Ich sah Frau v. N... im Frühjahre des nächsten Jahres auf ihrem Gute bei D... 
 Die Frau war um so vieles gesünder und leistungsfähiger geworden, aber an den Grundzügen ihres Charakters hatte sich trotz aller lehrhaften Suggestionen wenig verändert. Die Kategorie der „indifferenten Dinge“ schien sie mir nicht anerkannt zu haben, ihre Neigung zur Selbstquälerei war kaum geringer als zur Zeit der Behandlung. Die hysterische Disposition hatte auch während dieser guten Zeit nicht geruht, sie klagte z. B. über eine Unfähigkeit, längere Eisenbahnreisen zu machen, die sie sich in den letzten Monaten zugezogen hatte, und ein notgedrungen eiliger Versuch, ihr dieses Hindernis aufzulösen, ergab nur verschiedene kleine unangenehme Eindrücke, die sie sich auf den letzten Fahrten nach D... und in die Umgebung geholt hatte. Sie schien sich in der Hypnose aber nicht gerne mitzuteilen, und ich kam schon damals auf die Vermutung, daß sie im Begriffe sei, sich meinem Einflusse wiederum zu entziehen, und daß die geheime Absicht der Eisenbahnhemmung darin liege, eine neuerliche Reise nach Wien zu verhindern.
 
 <!-- id: freud-01-05-0245 -->
-
-<a id="freud-01-05-0245"></a>
 
 <!-- gw-pages: 139,140 -->
 <!-- gw-status: collated -->
@@ -1981,8 +1649,6 @@ Während dieser Tage äußerte sie auch jene Klage über Lücken in ihrer Erinne
 
 <!-- id: freud-01-05-0246 -->
 
-<a id="freud-01-05-0246"></a>
-
 <!-- gw-pages: 140 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 173 -->
@@ -1991,8 +1657,6 @@ Während dieser Tage äußerte sie auch jene Klage über Lücken in ihrer Erinne
 Seit diesem Besuche im Mai 1890 wurden meine Nachrichten über Frau v. N... allmählich spärlicher. Ich erfuhr auf Umwegen, daß der unerquickliche Zustand ihrer Tochter, der die mannigfaltigsten peinlichen Erregungen für sie mit sich brachte, ihr Wohlbefinden endlich doch untergraben habe. Zuletzt erhielt ich von ihr (Sommer 1893) ein kurzes Schreiben, in dem sie mich bat zu gestatten, daß sie ein anderer Arzt hypnotisiere, da sie wieder leidend sei und nicht nach Wien kommen könne. Ich verstand anfangs nicht, weshalb es dazu meiner Erlaubnis bedürfe, bis mir die Erinnerung auftauchte, daß ich sie im Jahre 1890 auf ihren eigenen Wunsch vor fremder Hypnose geschützt hatte, damit sie nicht wieder in Gefahr komme, wie damals in &#42;&#42;&#42;berg (...tal, ...wald) unter dem peinlichen Zwange eines ihr unsympathischen Arztes zu leiden. Ich verzichtete jetzt also schriftlich auf mein ausschließliches Vorrecht.
 
 <!-- id: freud-01-05-0247 -->
-
-<a id="freud-01-05-0247"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
@@ -2003,8 +1667,6 @@ Seit diesem Besuche im Mai 1890 wurden meine Nachrichten über Frau v. N... allm
 
 <!-- id: freud-01-05-0248 -->
 
-<a id="freud-01-05-0248"></a>
-
 <!-- gw-pages: 141,142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 175 -->
@@ -2013,8 +1675,6 @@ Seit diesem Besuche im Mai 1890 wurden meine Nachrichten über Frau v. N... allm
 Es ist ja ohne vorherige eingehende Verständigung über den Wert und die Bedeutung der Namen nicht leicht zu entscheiden, ob ein Krankheitsfall zur Hysterie oder zu den anderen (nicht rein neurasthenischen) Neurosen gezählt werden soll, und auf dem Gebiete der gemeinhin vorkommenden gemischten Neurosen wartet man noch auf die ordnende Hand, welche die Grenzsteine setzen und die für die Charakteristik wesentlichen Merkmale hervorheben soll. Wenn man bis jetzt also Hysterie im engeren Sinne nach der Ähnlichkeit mit den bekannten typischen Fällen zu diagnostizieren gewohnt ist, so wird man dem Falle der Frau Emmy v. N... die Bezeichnung einer Hysterie kaum streitig machen können. Die Leichtigkeit der Delirien und Halluzinationen bei im übrigen intakter geistiger Tätigkeit, die Veränderung der Persönlichkeit und des Gedächtnisses im künstlichen Somnambulismus, die Anästhesie an der schmerzhaften Extremität, gewisse Daten der Anamnese, die Ovarie u. dgl. lassen keinen Zweifel über die hysterische Natur der Erkrankung oder wenigstens der Kranken zu. Daß die Frage überhaupt aufgeworfen werden kann, rührt von einem bestimmten Charakter dieses Falles her, welcher auch Anlaß zu einer allgemein gültigen Bemerkung bieten darf. Wie aus unserer eingangs abgedruckten „Vorläufigen Mitteilung“ ersichtlich, betrachten wir die hysterischen Symptome als Affekte und Reste von Erregungen, welche das Nervensystem als Traumen beeinflußt haben. Solche Reste bleiben nicht übrig, wenn: die ursprüngliche Erregung durch Abreagieren oder Denkarbeit abgeführt worden ist. Man kann es hier nicht länger abweisen, Quantitäten (wenn auch nicht meßbare) in Betracht zu ziehen, den Vorgang so aufzufassen, als ob eine an das Nervensystem herantretende Summe von Erregung in Dauersymptome umgesetzt würde, insoweit sie nicht ihrem Betrage entsprechend zur Aktion nach außen verwendet worden ist. Wir sind nun gewohnt, bei der Hysterie zu finden, daß ein erheblicher Teil der „Erregungssumme“ des Traumas sich in rein körperliche Symptome umwandelt. Es ist dies jener Zug der Hysterie, der durch so lange Zeit ihrer Auffassung als psychischer Affektion im Wege gestanden ist.
 
 <!-- id: freud-01-05-0249 -->
-
-<a id="freud-01-05-0249"></a>
 
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
@@ -2025,8 +1685,6 @@ Wenn wir der Kürze halber die Bezeichnung „Konversion“ für die Umsetzung p
 
 <!-- id: freud-01-05-0250 -->
 
-<a id="freud-01-05-0250"></a>
-
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 177 -->
@@ -2035,8 +1693,6 @@ Wenn wir der Kürze halber die Bezeichnung „Konversion“ für die Umsetzung p
 Die psychischen Symptome unseres Falles von wenig konvertierter Hysterie lassen sich gruppieren als Stimmungsveränderung (Angst, melancholische Depression), Phobien und Abulien (Willenshemmungen). Die beiden letzteren Arten von psychischer Störung, die von der Schule französischer Psychiater als Stigmata der nervösen Degeneration aufgefaßt werden, erweisen sich aber in unserem Falle als ausreichend determiniert durch traumatische Erlebnisse, es sind zumeist traumatische Phobien und Abulien, wie ich im einzelnen ausführen werde.
 
 <!-- id: freud-01-05-0251 -->
-
-<a id="freud-01-05-0251"></a>
 
 <!-- gw-pages: 142,143 -->
 <!-- gw-status: collated -->
@@ -2047,8 +1703,6 @@ Von den Phobien entsprechen einzelne allerdings den primären Phobien des Mensch
 
 <!-- id: freud-01-05-0252 -->
 
-<a id="freud-01-05-0252"></a>
-
 <!-- gw-pages: 143,144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 179 -->
@@ -2057,8 +1711,6 @@ Von den Phobien entsprechen einzelne allerdings den primären Phobien des Mensch
 Die anderen und spezielleren Phobien sind auch durch besondere Erlebnisse gerechtfertigt. Die Furcht vor einem unerwarteten, plötzlichen Schrecknisse ist das Ergebnis jenes schrecklichen Eindruckes in ihrem Leben, als sie ihren Mann mitten aus bester Gesundheit an einem Herzschlage verscheiden sah. Die Furcht vor fremden Menschen, die Menschenfurcht überhaupt, erweist sich als Rest aus jener Zeit, in der sie den Verfolgungen ihrer Familie ausgesetzt und geneigt war, in jedem Fremden einen Agenten der Verwandtschaft zu sehen, oder in der ihr der Gedanke nahe lag, die Fremden wüßten um die Dinge, die mündlich und schriftlich über sie verbreitet wurden. Die Angst vor dem Irrenhause und dessen Einwohnern geht auf eine ganze Reihe von traurigen Erlebnissen in ihrer Familie und auf Schilderungen zurück, die dem horchenden Kinde eine dumme Dienstmagd machte, außerdem stützt sich diese Phobie einerseits auf das primäre, instinktive Grauen des Gesunden vor dem. Wahnsinne, anderseits auf die wie bei jedem Nervösen so auch bei ihr vorhandene Sorge, selbst dem Wahnsinn zu verfallen. Eine so spezialisierte Angst wie die, daß jemand hinter ihr stünde, wird durch mehrere schreckhafte Eindrücke aus ihrer Jugend und aus späterer Zeit motiviert. Seit einem ihr besonders peinlichen Erlebnisse im Hotel, peinlich, weil es mit Erotik verknüpft ist, wird die Angst vor dem Einschleichen einer fremden Person besonders hervorgehoben, endlich eine den Neuropathen so häufig eigene Phobie, die vor dem Lebendigbegrabenwerden, findet ihre volle Aufklärung in dem Glauben, daß ihr Mann nicht tot war, als man seine Leiche forttrug, einem Glauben, in dem sich die Unfähigkeit so rührend äußert, sich in das plötzliche Aufhören der Gemeinschaft mit dem geliebten Wesen zu finden. Ich meine übrigens, daß alle diese psychischen Momente nur die Auswahl, aber nicht die Fortdauer der Phobien erklären können. Für letztere muß ich ein neurotisches Moment heranziehen, den Umstand nämlich, daß die Patientin sich seit Jahren in sexueller Abstinenz befand, womit einer der häufigsten Anlässe zur Angstneigung gegeben ist.
 
 <!-- id: freud-01-05-0253 -->
-
-<a id="freud-01-05-0253"></a>
 
 <!-- gw-pages: 144,145 -->
 <!-- gw-status: collated -->
@@ -2069,8 +1721,6 @@ Die bei unserer Kranken vorhandenen Abulien (Willenshemmungen, Unfähigkeiten) g
 
 <!-- id: freud-01-05-0254 -->
 
-<a id="freud-01-05-0254"></a>
-
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 181 -->
@@ -2079,8 +1729,6 @@ Die bei unserer Kranken vorhandenen Abulien (Willenshemmungen, Unfähigkeiten) g
 Ich darf hier vielleicht an eine kleine Arbeit erinnern, in der ich versucht habe, eine psychologische Erklärung der hysterischen Lähmungen zu geben. Ich gelangte dort zur Annahme, die Ursache dieser Lähmungen liege in der Unzugänglichkeit des Vorstellungskreises etwa einer Extremität für neue Assoziationen; diese assoziative Unzugänglichkeit selbst rühre aber davon her, daß die Vorstellung des gelähmten Gliedes in die mit unerledigtem Affekt behaftete Erinnerung des Traumas einbezogen sei. Ich führte aus den Beispielen des gewöhnlichen Lebens an, daß eine solche Besetzung einer Vorstellung mit unerledigtem Affekte jedesmal ein gewisses Maß von assoziativer Unzugänglichkeit, von Unverträglichkeit mit neuen Besetzungen mit sich bringt.[³⁰](#freud-01-05-0937)
 
 <!-- id: freud-01-05-0937 -->
-
-<a id="freud-01-05-0937"></a>
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
@@ -2094,8 +1742,6 @@ Ich darf hier vielleicht an eine kleine Arbeit erinnern, in der ich versucht hab
 
 <!-- id: freud-01-05-0256 -->
 
-<a id="freud-01-05-0256"></a>
-
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 183 -->
@@ -2104,8 +1750,6 @@ Ich darf hier vielleicht an eine kleine Arbeit erinnern, in der ich versucht hab
 Es ist mir nun bis heute nicht gelungen, meine damaligen Voraussetzungen für einen Fall von motorischer Lähmung durch hypnotische Analyse zu erweisen, aber ich kann mich auf die Anorexie der Frau v. N... als Beweis dafür berufen, daß dieser Mechanismus für gewisse Abulien der zutreffende ist, und Abulien sind ja nichts anderes als sehr spezialisierte — „systematisierte“ nach französischem Ausdrucke — psychische Lähmungen.
 
 <!-- id: freud-01-05-0257 -->
-
-<a id="freud-01-05-0257"></a>
 
 <!-- gw-pages: 145,146 -->
 <!-- gw-status: collated -->
@@ -2116,8 +1760,6 @@ Man kann den psychischen Sachverhalt bei Frau v. N... im wesentlichen charakteri
 
 <!-- id: freud-01-05-0258 -->
 
-<a id="freud-01-05-0258"></a>
-
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 185 -->
@@ -2127,8 +1769,6 @@ An diese beiden psychischen Charaktere, die ich für allgemeine Befunde bei hyst
 
 <!-- id: freud-01-05-0259 -->
 
-<a id="freud-01-05-0259"></a>
-
 <!-- gw-pages: 146,147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 186 -->
@@ -2137,8 +1777,6 @@ An diese beiden psychischen Charaktere, die ich für allgemeine Befunde bei hyst
 Man kann nicht die gleiche Ableitung für alle körperlichen Symptome der Kranken geben, vielmehr erfährt man selbst aus diesem hieran nicht reichen Falle, daß die körperlichen Symptome einer Hysterie auf verschiedene Weisen zustande kommen. Ich gestatte mir zunächst, die Schmerzen zu den körperlichen Symptomen zu stellen. Soviel ich sehen kann, war ein Teil der Schmerzen gewiß organisch bedingt durch jene leichten (rheumatischen) Veränderungen in Muskeln, Sehnen und Faszien, die dem Nervösen soviel mehr Schmerz bereiten als dem Gesunden; ein anderer Teil der Schmerzen war höchstwahrscheinlich Schmerzerinnerung, Erinnerungssymbol der Zeiten von Aufregung und Krankenpflege, die im Leben der Kranken so viel Platz eingenommen hatten. Auch diese Schmerzen mochten ursprünglich einmal organisch berechtigt gewesen sein, waren aber seither für die Zwecke der Neurose verarbeitet worden. Ich stütze diese Aussagen über die Schmerzen bei Frau v. N... auf anderswo gemachte Erfahrungen, welche ich an einer späteren Stelle dieser Arbeit mitteilen werde; an der Kranken selbst war gerade über diesen Punkt wenig Aufklärung zu gewinnen.
 
 <!-- id: freud-01-05-0260 -->
-
-<a id="freud-01-05-0260"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -2150,8 +1788,6 @@ Ein Teil der auffälligen Bewegungserscheinungen, welche Frau v. N... zeigte, wa
 
 <!-- id: freud-01-05-0261 -->
 
-<a id="freud-01-05-0261"></a>
-
 <!-- gw-pages: 147,148 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 188 -->
@@ -2160,8 +1796,6 @@ Ein Teil der auffälligen Bewegungserscheinungen, welche Frau v. N... zeigte, wa
 Eine kompliziertere Weise der Konversion lassen die ticähnlichen Bewegungen bei Frau v. N... erkennen, das Zungenschnalzen und Stottern, das Rufen ihres Namens „Emmy“ im Anfalle von Verworrenheit, die zusammengesetzte Schutzformel — „seien Sie still — Reden Sie nichts — Rühren Sie mich nicht an!“ (1888.) Von diesen motorischen Äußerungen lassen Stottern und Schnalzen eine Erklärung nach einem Mechanismus zu, den ich in einer kleinen Mitteilung in der Zeitschrift für Hypnotismus, Band I (1893)[³¹](#freud-01-05-0938) als „Objektivierung der Kontrastvorstellung“ bezeichnet habe. Der Vorgang hiebei wäre, an unserem Beispiele selbst erläutert, folgender: Die durch Sorgen und Wachen erschöpfte Hysterika sitzt beim Bette ihres kranken Kindes, das endlich! eingeschlafen ist. Sie sagt sich: Jetzt mußt du aber ganz stille sein, damit du die Kleine nicht aufweckst. Dieser Vorsatz erweckt wahrscheinlich eine Kontrastvorstellung, die Befürchtung, sie werde doch ein Geräusch machen, das die Kleine aus dem lang ersehnten Schlafe weckt. Solehe Kontrastvorstellungen gegen den Vorsatz entstehen auch in uns inerklicherweise dann, wenn wir uns in der Durchführung eines wichtigen Vorsatzes nicht sicher fühlen.
 
 <!-- id: freud-01-05-0938 -->
-
-<a id="freud-01-05-0938"></a>
 
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
@@ -2175,8 +1809,6 @@ Eine kompliziertere Weise der Konversion lassen die ticähnlichen Bewegungen bei
 
 <!-- id: freud-01-05-0262 -->
 
-<a id="freud-01-05-0262"></a>
-
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 190 -->
@@ -2185,8 +1817,6 @@ Eine kompliziertere Weise der Konversion lassen die ticähnlichen Bewegungen bei
 Der Neurotische, in dessen Selbstbewußtsein ein Zug von Depression, von ängstlicher Erwartung selten vermißt wird, bildet solcher Kontrastvorstellungen eine größere Anzahl, oder er nimmt sie leichter wahr, sie erscheinen ihm auch bedeutsamer. Im Zustand der Erschöpfung, in dem sich unsere Kranke befindet, erweist sich nun die Kontrastvorstellung, die sonst abgewiesen wurde, als die stärkere; sie ist es, die sich objektiviert, und die nun zum Entsetzen der Kranken das gefürchtete Geräusch wirklich erzeugt. Zur Erklärung des ganzen Vorganges nehme ich noch an, daß die Erschöpfung eine partielle ist, sie betrifft, wie man in den Terminis Janets und seiner Nachfolger sagen würde, nur das primäre Ich der Kranken, sie hat nicht zur Folge, daß auch die Kontrastvorstellung geschwächt wird.
 
 <!-- id: freud-01-05-0263 -->
-
-<a id="freud-01-05-0263"></a>
 
 <!-- gw-pages: 148,149 -->
 <!-- gw-status: collated -->
@@ -2197,8 +1827,6 @@ Ich nehme ferner an, daß es das Entsetzen über das wider Willen produzierte Ge
 
 <!-- id: freud-01-05-0264 -->
 
-<a id="freud-01-05-0264"></a>
-
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 192 -->
@@ -2207,8 +1835,6 @@ Ich nehme ferner an, daß es das Entsetzen über das wider Willen produzierte Ge
 Von einem im Wesen ähnlichen Anlasse blieb die spastische Sprachhemmung, das eigentümliche Stottern übrig, nur daß diesmal nicht der Erfolg der schließlichen Innervation, der Schrei, sondern der Innervationsvorgang selbst, der Versuch einer krampfhaften Hemmung der Sprachwerkzeuge zum Symbol des Ereignisses für die Erinnerung erhoben wurde.
 
 <!-- id: freud-01-05-0265 -->
-
-<a id="freud-01-05-0265"></a>
 
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
@@ -2219,8 +1845,6 @@ Beide, durch ihre Entstehungsgeschichte nahe verwandten Symptome, Schnalzen und 
 
 <!-- id: freud-01-05-0266 -->
 
-<a id="freud-01-05-0266"></a>
-
 <!-- gw-pages: 149,150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 194 -->
@@ -2229,8 +1853,6 @@ Beide, durch ihre Entstehungsgeschichte nahe verwandten Symptome, Schnalzen und 
 Sie waren endlich mit so vielen Traumen verknüpft, hatten soviel Recht, sich in der Erinnerung zu reproduzieren, daß sie ohne weiteren Anlaß nach Art eines sinnlosen Tic beständig die Rede unterbrachen. Die hypnotische Analyse konnte dann aber zeigen, wieviel Bedeutung sich hinter diesem scheinbaren Tic verberge, und wenn es der Breuerschen Methode hier nicht gelang, beide Symptome mit einem Schlage vollständig zum Verschwinden zu bringen, so kam dies daher, daß die Katharsis nur auf die drei Haupttraumen und nicht auf die sekundär assoziierten ausgedehnt wurde.[³²](#freud-01-05-0939)
 
 <!-- id: freud-01-05-0939 -->
-
-<a id="freud-01-05-0939"></a>
 
 <!-- gw-pages: 150,151 -->
 <!-- gw-status: collated -->
@@ -2249,7 +1871,7 @@ Sie waren endlich mit so vielen Traumen verknüpft, hatten soviel Recht, sich in
 > <!-- gw-note-anchor: freud-01-05-0266 -->
 > <!-- gw-note-head: freud-01-05-0939 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0940"></a>Ich bemerke, daß es sich hier um Anfalls- und nicht um Dauersymptome handelt; ferner füge ich hinzu, daß nach dieser Beichte die Anfälle der ersten Art aufhörten, die der zweiten mit Zehenunruhe sich fortsetzten. Es mußte also wohl noch ein Stück dabei sein, das nicht gebeichtet wurde.
+> Ich bemerke, daß es sich hier um Anfalls- und nicht um Dauersymptome handelt; ferner füge ich hinzu, daß nach dieser Beichte die Anfälle der ersten Art aufhörten, die der zweiten mit Zehenunruhe sich fortsetzten. Es mußte also wohl noch ein Stück dabei sein, das nicht gebeichtet wurde.
 >
 > <!-- id: freud-01-05-0941 -->
 > <!-- gw-pages: 151 -->
@@ -2258,11 +1880,9 @@ Sie waren endlich mit so vielen Traumen verknüpft, hatten soviel Recht, sich in
 > <!-- gw-note-anchor: freud-01-05-0266 -->
 > <!-- gw-note-head: freud-01-05-0939 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0941"></a>Nachschrift: Ich habe später auch dies erfahren. Das törichte Mädchen arbeitete darum so übereifrig an seiner Verschönerung, weil es — einem jungen Vetter gefallen wollte. (Eine Reihe von Jahren später wandelte sich ihre Neurose in eine Dementia praecox.)
+> Nachschrift: Ich habe später auch dies erfahren. Das törichte Mädchen arbeitete darum so übereifrig an seiner Verschönerung, weil es — einem jungen Vetter gefallen wollte. (Eine Reihe von Jahren später wandelte sich ihre Neurose in eine Dementia praecox.)
 
 <!-- id: freud-01-05-0267 -->
-
-<a id="freud-01-05-0267"></a>
 
 <!-- gw-pages: 150,151 -->
 <!-- gw-status: collated -->
@@ -2273,8 +1893,6 @@ Das Rufen des Namens „Emmy“ in Anfällen von Verwirrung, welche nach den Reg
 
 <!-- id: freud-01-05-0268 -->
 
-<a id="freud-01-05-0268"></a>
-
 <!-- gw-pages: 151,152 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 199 -->
@@ -2283,8 +1901,6 @@ Das Rufen des Namens „Emmy“ in Anfällen von Verwirrung, welche nach den Reg
 Ob nun diese motorischen Symptome wie das Schnalzen durch Objektivierung einer Kontrastvorstellung, wie das Stottern durch bloße Konversion der psychischen Erregung ins Motorische, wie der Ruf „Emmy“ und die längere Formel als Schutzvorrichtungen durch gewollte Aktion der Kranken im hysterischen Paroxysmus entstanden sein mögen, ihnen allen ist das Eine gemeinsam, daß sie ursprünglich oder fortdauernd in einer aufzeigbaren Verbindung mit Traumen stehen, für welche sie in der Erinnerungstätigkeit als Symbole eintreten.
 
 <!-- id: freud-01-05-0269 -->
-
-<a id="freud-01-05-0269"></a>
 
 <!-- gw-pages: 152 -->
 <!-- gw-status: collated -->
@@ -2295,8 +1911,6 @@ Andere körperliche Symptome der Kranken sind überhaupt nicht hysterischer Natu
 
 <!-- id: freud-01-05-0270 -->
 
-<a id="freud-01-05-0270"></a>
-
 <!-- gw-pages: 152,153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 201 -->
@@ -2305,8 +1919,6 @@ Andere körperliche Symptome der Kranken sind überhaupt nicht hysterischer Natu
 Ich will die Charakteristik des psychischen Zustandes der Frau v. N... vervollständigen, indem ich mich den bei ihr nachweisbaren krankhaften Veränderungen des Bewußtseins zuwende. Wie durch die Genickkrämpfe, so wird sie auch durch peinliche Eindrücke der Gegenwart (vgl. das letzte Delirium im Garten) oder durch mächtige Anklänge an eines ihrer Traumen in einen Zustand von Delirien versetzt, in welchem — nach den wenigen Beobachtungen, die ich darüber anstellte, kann ich nichts anderes aussagen — eine ähnliche Einschränkung des Bewußtseins, ein ähnlicher Assoziationszwang wie im Traume obwaltet, Halluzinationen und Illusionen äußerst erleichtert sind und schwachsinnige oder geradezu widersinnige Schlüsse gezogen werden. Dieser Zustand, mit einer geistigen Alienation vergleichbar, vertritt wahrscheinlich ihren Anfall, etwa eine akute Psychose als Anfallsäquivalent, die man als „halluzinatorische Verworrenheit“ klassifizieren würde. Eine weitere Ähnlichkeit mit dem typischen hysterischen Anfalle liegt noch darin, daß zumeist ein Stück der alten traumatischen Erinnerungen als Grundlage des Deliriums nachweisbar ist. Der Übergang aus dem Normalzustande in dieses Delirium vollzieht sich häufig ganz unmerklich; eben hat sie noch ganz korrekt von wenig affektiven Dingen gesprochen und bei der Fortsetzung des Gespräches, das sie auf peinliche Vorstellungen führt, merke ich an ihren gesteigerten Gesten, an dem Auftreten ihrer Spruchformeln u. dgl, daß sie deliriert. Zu Beginn der Behandlung zog sich das Delirium durch den ganzen Tag hindurch, so daß es schwer fiel, von den einzelnen Symptomen mit Sicherheit auszusagen, ob sie — wie die Gesten — nur dem psychischen Zustande als Anfallssymptome angehörten oder wie Schnalzen und Stottern zu wirklichen Dauersymptomen geworden waren. Oft gelang es erst nachträglich zu unterscheiden, was im Delirium, was im Normalzustande vorgefallen war. Die beiden Zustände waren nämlich durch das Gedächtnis getrennt, und sie war dann aufs äußerste erstaunt zu hören, welche Dinge das Delirium an eine im Normalen geführte Konversation angestückelt hatte. Meine erste Unterhaltung mit ihr war das merkwürdigste Beispiel dafür, wie die beiden Zustände durcheinander durchgingen, ohne voneinander Notiz zu nehmen. Nur einmal ereignete sich während dieses psychischen Wippens eine Beeinflussung des die Gegenwart verfolgenden Normalbewußtseins, als sie mir die aus dem Delirium stammende Antwort gab, sie sei eine Frau aus dem vorigen Jahrhundert.
 
 <!-- id: freud-01-05-0271 -->
-
-<a id="freud-01-05-0271"></a>
 
 <!-- gw-pages: 153,154 -->
 <!-- gw-status: collated -->
@@ -2317,8 +1929,6 @@ Die Analyse dieses Deliriums bei Frau v. N... ist wenig erschöpfend geworden, h
 
 <!-- id: freud-01-05-0272 -->
 
-<a id="freud-01-05-0272"></a>
-
 <!-- gw-pages: 154,155 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 203 -->
@@ -2327,8 +1937,6 @@ Die Analyse dieses Deliriums bei Frau v. N... ist wenig erschöpfend geworden, h
 Am nächsten Abend platzt sie während einer den Katakomben. ganz entfremdeten Unterhaltung plötzlich heraus: Krypte, Herr Doktor, und Kolumbarium. — Ah, das sind ja die Worte, auf die Sie gestern nicht kommen konnten. Wann sind sie Ihnen denn eingefallen? — Heute nachmittag im Garten, kurz ehe ich hinaufgegangen bin. — Ich merkte, daß sie mir auf diese Weise zeigen wollte, sie habe genau die angegebene Zeit eingehalten, denn sie war gewohnt, den Garten gegen sechs Uhr zu verlassen. So verfügte sie also auch im Somnambulismus nicht über den ganzen Umfang ihres Wissens, es gab auch für ihn noch ein aktuelles und ein potentielles Bewußtsein. Oft genug kam es auch vor, daß sie im Somnambulismus auf meine Frage: Woher rührt diese oder jene Erscheinung? die Stirne in Falten zog und nach einer Pause kleinlaut die Antwort gab: Das weiß ich nicht. Dann hatte ich die Gewohnheit angenommen zu sagen: Besinnen Sie sich, Sie werden es gleich erfahren, und sie konnte mir nach ein wenig Nachdenken die verlangte Auskunft geben. Es traf sich aber auch, daß ihr nichts einfiel und daß ich ihr die Aufgabe hinterlassen mußte, sich bis morgen daran zu erinnern, was auch jedesmal zutraf. Die Frau, die im gewöhnlichen Leben peinlichst jeder Unwahrheit aus dem Wege ging, log auch in der Hypnose niemals, es kam aber vor, daß sie unvollständige Angaben machte, mit einem Stück des Berichtes zurückhielt, bis ich ein zweites Mal die Vervollständigung erzwang. Wie in dem auf S.132/155 gegebenen Beispiele, war es meist die Abneigung, die ihr das Thema einflößte, welche ihr auch im Somnambulismus den Mund verschloß. Trotz dieser Züge von Einschränkung war aber doch der Eindruck, den ihr psychisches Verhalten im Somnambulismus machte, im ganzen der einer ungehemmten Entfaltung ihrer geistigen Kraft und der vollen Verfügung über ihren Erinnerungsschatz.
 
 <!-- id: freud-01-05-0273 -->
-
-<a id="freud-01-05-0273"></a>
 
 <!-- gw-pages: 155,156 -->
 <!-- gw-status: collated -->
@@ -2339,8 +1947,6 @@ Ihre unleugbar große Suggerierbarkeit im Somnambulismus war indes von einer kra
 
 <!-- id: freud-01-05-0274 -->
 
-<a id="freud-01-05-0274"></a>
-
 <!-- gw-pages: 156 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 205 -->
@@ -2349,8 +1955,6 @@ Ihre unleugbar große Suggerierbarkeit im Somnambulismus war indes von einer kra
 Dieselbe Person, die ihre Krankheitssymptome gegen die Suggestion so hartnäckig festhielt und sie nur gegen psychische Analyse oder Überzeugung fallen ließ, war anderseits gefügig wie das beste Spitalsmedium, wo es sich um belanglose Suggestionen handelte, Dinge, die nicht in Beziehung zu ihrer Krankheit standen. Ich habe Beispiele von solchem posthypnotischen Gehorsam in der Krankengeschichte mitgeteilt. Ich finde keinen Widerspruch in diesem Verhalten. Das Recht der stärkeren Vorstellung mußte sich auch hier geltend machen. Wenn man auf den Mechanismus der pathologischen „fixen Idee“ eingeht, findet man dieselbe begründet und gestützt durch so viele und intensiv wirkende Erlebnisse, daß man sich nicht wundern kann, wenn sie imstande ist, der suggerierten, wiederum nur mit einer gewissen Kraft ausgestatteten Gegenvorstellung erfolgreich Widerstand zu leisten. Es wäre nur ein wahrhaft pathologisches Gehirn, in dem es möglich wäre, so berechtigte Ergebnisse intensiver psychischer Vorgänge durch die Suggestion wegzublasen.[³³](#freud-01-05-0942)
 
 <!-- id: freud-01-05-0942 -->
-
-<a id="freud-01-05-0942"></a>
 
 <!-- gw-pages: 156,157 -->
 <!-- gw-status: collated -->
@@ -2364,8 +1968,6 @@ Dieselbe Person, die ihre Krankheitssymptome gegen die Suggestion so hartnäckig
 
 <!-- id: freud-01-05-0275 -->
 
-<a id="freud-01-05-0275"></a>
-
 <!-- gw-pages: 157,158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 207 -->
@@ -2374,8 +1976,6 @@ Dieselbe Person, die ihre Krankheitssymptome gegen die Suggestion so hartnäckig
 Als ich den somnambulen Zustand der Frau v. N... studierte, stiegen mir zum ersten Male gewichtige Zweifel an der Richtigkeit des Satzes Bernheims, tout est dans la suggestion, und an dem Gedankengange seines scharfsinnigen Freundes Delboeuf, comme quoi il n’y a pas d’hypnotisme, auf. Ich kann es auch heute nicht verstehen, daß mein vorgehaltener Finger und das einmalige „Schlafen Sie“ den besonderen psychischen Zustand der Kranken geschaffen haben soll, in dem ihr Gedächtnis alle ihre psychischen Erlebnisse umfaßte. Ich konnte den Zustand hervorgerufen haben, geschaffen habe ich ihn nicht durch meine Suggestion, da seine Charaktere, die übrigens allgemein gültige sind, mich so sehr überraschten.
 
 <!-- id: freud-01-05-0276 -->
-
-<a id="freud-01-05-0276"></a>
 
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
@@ -2386,8 +1986,6 @@ Auf welche Weise hier im Somnambulismus Therapie geübt wurde, ist aus der Krank
 
 <!-- id: freud-01-05-0277 -->
 
-<a id="freud-01-05-0277"></a>
-
 <!-- gw-pages: 158,159 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 209 -->
@@ -2396,8 +1994,6 @@ Auf welche Weise hier im Somnambulismus Therapie geübt wurde, ist aus der Krank
 Der therapeutische Erfolg war im ganzen ein recht beträchtlicher, aber kein dauernder; die Eignung der Kranken, unter neuerlichen Traumen, die sie trafen, in ähnlicher Weise zu erkranken, wurde nicht beseitigt. Wer die endgültige Heilung einer solchen Hysterie unternehmen wollte, müßte sich eingehendere Rechenschaft über den Zusammenhang der Phänomene geben, als ich damals versuchte. Frau v. N... war sicherlich eine neuropathisch hereditär belastete Person. Ohne solche Disposition bringt man wahrscheinlich überhaupt keine Hysterie zustande. Aber die Disposition allein macht auch noch keine Hysterie, es gehören Gründe dazu, und zwar, wie ich behaupte, adäquate Gründe, eine Ätiologie bestimmter Natur. Ich habe vorhin erwähnt, daß bei Frau v. N... die Affekte so vieler traumatischer Erlebnisse erhalten schienen und daß eine lebhafte Erinnerungstätigkeit bald dies, bald jenes Trauma an die psychische Oberfläche brachte. Ich möchte mich nun getrauen, den Grund für diese Erhaltung der Affekte bei Frau v. N... anzugeben. Er hängt allerdings mit ihrer hereditären Anlage zusammen. Ihre Empfindungen waren nämlich einerseits sehr intensiv, sie war eine heftige Natur, der größten Entbindung von Leidenschaftlichkeit fähig, anderseits lebte sie seit dem Tode ihres Mannes in völliger seelischer Vereinsamung, durch die Verfolgungen der Verwandtschaft gegen Freunde mißtrauisch gemacht, eifersüchtig darüber wachend, daß niemand zu viel Einfluß auf ihr Handeln gewinne. Der Kreis ihrer Pflichten war ein großer und die ganze psychische Arbeit, die ihr aufgenötigt war, besorgte sie allein ohne Freund oder Vertraute, fast isoliert von ihrer Familie und unter der Erschwerung, die ihre Gewissenhaftigkeit, ihre Neigung zur Selbstquälerei, oft auch ihre natürliche Ratlosigkeit als Frau ihr auferlegten. Kurz, der Mechanismus der Retention großer Erregungssummen an und für sich ist hier nicht zu verkennen. Er stützt sich teils auf die Umstände ihres Lebens, teils auf ihre natürliche Anlage; ihre Scheu z. B. etwas über sich mitzuteilen, war so groß, daß keiner von den täglichen Besuchern ihres Hauses, wie ich 1891 mit Erstaunen merkte, sie als krank oder mich als ihren Arzt kannte.
 
 <!-- id: freud-01-05-0278 -->
-
-<a id="freud-01-05-0278"></a>
 
 <!-- gw-pages: 159,160 -->
 <!-- gw-status: collated -->
@@ -2408,8 +2004,6 @@ Ob ich damit die Ätiologie dieses Falles von Hysterie erschöpft habe? Ich glau
 
 <!-- id: freud-01-05-0279 -->
 
-<a id="freud-01-05-0279"></a>
-
 <!-- gw-pages: 160,161 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 211 -->
@@ -2419,8 +2013,6 @@ Noch eine Bemerkung muß ich anfügen, ehe ich die Krankengeschichte der Frau v.
 
 <!-- id: freud-01-05-0280 -->
 
-<a id="freud-01-05-0280"></a>
-
 <!-- gw-pages: 161,162 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 212 -->
@@ -2429,8 +2021,6 @@ Noch eine Bemerkung muß ich anfügen, ehe ich die Krankengeschichte der Frau v.
 Ich gestehe auch, ich kann in der Geschichte der Frau v.N... nichts von der „psychischen Minderleistung“ finden, auf welche P. Janet die Entstehung der Hysterie zurückführt. Die hysterische Disposition bestünde nach ihm in einer abnormen Enge des Bewußtseinsfeldes (infolge hereditärer Degeneration), welche zur Vernachlässigung ganzer Reihen von Wahrnehmungen, in weiterer Folge zum Zerfall des Ich und zur Organisierung sekundärer Persönlichkeiten Anlaß gibt. Demnach müßte auch der Rest des Ich, nach Abzug der hysterisch organisierten psychischen Gruppen, minder leistungsfähig sein als das normale Ich, und in der Tat ist nach Janet dieses Ich bei den Hysterischen mit psychischen Stigmaten belastet, zum Monoideismus verurteilt und der gewöhnlichen Willensleistungen des Lebens unfähig. Ich meine, Janet hat hier Folgezustände der hysterischen Bewußtseinsveränderung mit Unrecht zu dem Range von primären Bedingungen der Hysterie erhoben. Das Thema ist einer eingehenderen Behandlung an anderer Stelle wert; bei Frau v. N... aber war von solcher Minderleistung nichts zu bemerken. Während der Periode ihrer schwersten Zustände war und blieb sie fähig, ihren Anteil an der Leitung eines großen industriellen Unternehmens zu besorgen, die Erziehung ihrer Kinder niemals aus den Augen zu verlieren, ihren Briefverkehr mit geistig hervorragenden Personen fortzusetzen, kurz allen ihren Pflichten soweit nachzukommen, daß ihr Kranksein verborgen bleiben konnte. Ich sollte doch meinen, das ergäbe ein ansehnliches Maß von psychischer Überleistung, das vielleicht auf die Dauer nicht haltbar war, das zu einer Erschöpfung, zur sekundären misère psychologique führen mußte. Wahrscheinlich begannen zur Zeit, da ich sie zuerst sah, bereits solche Störungen ihrer Leistungsfähigkeit sich fühlbar zu machen, aber jedenfalls hatte schwere Hysterie lange Jahre vor diesen Symptomen der Erschöpfung bestanden.[³⁴](#freud-01-05-0943)
 
 <!-- id: freud-01-05-0943 -->
-
-<a id="freud-01-05-0943"></a>
 
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
@@ -2449,7 +2039,7 @@ Ich gestehe auch, ich kann in der Geschichte der Frau v.N... nichts von der „p
 > <!-- gw-note-anchor: freud-01-05-0280 -->
 > <!-- gw-note-head: freud-01-05-0943 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0944"></a>Als ich, wie erwähnt, einige Tage als Gast in ihrem Landhaus zubrachte, war bei einer Mahlzeit ein Fremder anwesend, der sich offenbar bemühte, angenehm zu sein. Nach seinem Weggehen fragte sie mich, wie er mir gefallen habe, und setzte so beiläufig hinzu: Denken Sie sich, der Mann will mich heiraten. Im Zusammenhalt mit anderen Äußerungen, die ich einzuschätzen versäumt hatte, mußte ich die Aufklärung gewinnen, daß sie sich damals nach einer neuen Ehe sehnte, aber in der Existenz der beiden Töchter, der Erbinnen des väterlichen Vermögens, das Hindernis gegen die Verwirklichung ihrer Absicht fand.
+> Als ich, wie erwähnt, einige Tage als Gast in ihrem Landhaus zubrachte, war bei einer Mahlzeit ein Fremder anwesend, der sich offenbar bemühte, angenehm zu sein. Nach seinem Weggehen fragte sie mich, wie er mir gefallen habe, und setzte so beiläufig hinzu: Denken Sie sich, der Mann will mich heiraten. Im Zusammenhalt mit anderen Äußerungen, die ich einzuschätzen versäumt hatte, mußte ich die Aufklärung gewinnen, daß sie sich damals nach einer neuen Ehe sehnte, aber in der Existenz der beiden Töchter, der Erbinnen des väterlichen Vermögens, das Hindernis gegen die Verwirklichung ihrer Absicht fand.
 >
 > <!-- id: freud-01-05-0945 -->
 > <!-- gw-pages: 162 -->
@@ -2458,7 +2048,7 @@ Ich gestehe auch, ich kann in der Geschichte der Frau v.N... nichts von der „p
 > <!-- gw-note-anchor: freud-01-05-0280 -->
 > <!-- gw-note-head: freud-01-05-0943 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0945"></a>Einige Jahre später traf ich auf einer Naturforscherversammlung einen hervorragenden Arzt aus der Heimat der Frau Emmy, den ich befragte, ob er die Dame kenne und etwas von ihrem Befinden wisse. Ja, er kannte sie und hatte sie selbst hypnotisch behandelt, sie hatte mit ihm — und noch vielen anderen Ärzten — dasselbe Stück aufgeführt wie mit mir. Sie war in elenden Zuständen gekommen, hatte die hypnotische Behandlung mit außerordentlichem Erfolg gelohnt, um sich dann plötzlich mit dem Arzt zu verfeinden, ihn zu verlassen und das ganze Ausmaß ihres Krankseins wieder zu aktivieren. Es war der richtige „Wiederholungszwang“.
+> Einige Jahre später traf ich auf einer Naturforscherversammlung einen hervorragenden Arzt aus der Heimat der Frau Emmy, den ich befragte, ob er die Dame kenne und etwas von ihrem Befinden wisse. Ja, er kannte sie und hatte sie selbst hypnotisch behandelt, sie hatte mit ihm — und noch vielen anderen Ärzten — dasselbe Stück aufgeführt wie mit mir. Sie war in elenden Zuständen gekommen, hatte die hypnotische Behandlung mit außerordentlichem Erfolg gelohnt, um sich dann plötzlich mit dem Arzt zu verfeinden, ihn zu verlassen und das ganze Ausmaß ihres Krankseins wieder zu aktivieren. Es war der richtige „Wiederholungszwang“.
 >
 > <!-- id: freud-01-05-0946 -->
 > <!-- gw-pages: 162 -->
@@ -2467,11 +2057,9 @@ Ich gestehe auch, ich kann in der Geschichte der Frau v.N... nichts von der „p
 > <!-- gw-note-anchor: freud-01-05-0280 -->
 > <!-- gw-note-head: freud-01-05-0943 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0946"></a>Erst nach einem Vierteljahrhundert erhielt ich wieder Kunde von Frau Emmy. Ihre ältere Tochter, dieselbe, der ich ehemals eine so ungünstige Prognose gestellt hatte, wandte sich an mich mit dem Ersuchen um ein Gutachten über den Geisteszustand ihrer Mutter auf Grund meiner seinerzeitigen Behandlung. Sie beabsichtigte gerichtliche Schritte gegen die Mutter zu unternehmen, die sie als grausame und rücksichtslose Tyrannin schilderte. Sie hatte beide Kinder verstoßen und weigerte sich, ihnen in ihrer materiellen Not beizustehen. Die Schreiberin selbst hatte einen Doktortitel erworben und war verheiratet.
+> Erst nach einem Vierteljahrhundert erhielt ich wieder Kunde von Frau Emmy. Ihre ältere Tochter, dieselbe, der ich ehemals eine so ungünstige Prognose gestellt hatte, wandte sich an mich mit dem Ersuchen um ein Gutachten über den Geisteszustand ihrer Mutter auf Grund meiner seinerzeitigen Behandlung. Sie beabsichtigte gerichtliche Schritte gegen die Mutter zu unternehmen, die sie als grausame und rücksichtslose Tyrannin schilderte. Sie hatte beide Kinder verstoßen und weigerte sich, ihnen in ihrer materiellen Not beizustehen. Die Schreiberin selbst hatte einen Doktortitel erworben und war verheiratet.
 
 <!-- id: freud-01-05-0947 -->
-
-<a id="freud-01-05-0947"></a>
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
@@ -2482,8 +2070,6 @@ Ich gestehe auch, ich kann in der Geschichte der Frau v.N... nichts von der „p
 
 <!-- id: freud-01-05-0948 -->
 
-<a id="freud-01-05-0948"></a>
-
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 218 -->
@@ -2492,8 +2078,6 @@ Ich gestehe auch, ich kann in der Geschichte der Frau v.N... nichts von der „p
 ## Miß Lucy R., dreißig Jahre
 
 <!-- id: freud-01-05-0309 -->
-
-<a id="freud-01-05-0309"></a>
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
@@ -2504,8 +2088,6 @@ Ende 1892 wies ein befreundeter Kollege eine junge Dame an mich, die wegen chron
 
 <!-- id: freud-01-05-0310 -->
 
-<a id="freud-01-05-0310"></a>
-
 <!-- gw-pages: 163,164 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 220 -->
@@ -2514,8 +2096,6 @@ Ende 1892 wies ein befreundeter Kollege eine junge Dame an mich, die wegen chron
 Die junge Dame, die als Gouvernante im Hause eines Fabrikdirektors im erweiterten Wien lebte, besuchte mich von Zeit zu Zeit in meiner Ordinationsstunde. Sie war Engländerin, von zarter Konstitution, pigmentarm, bis auf die Affektion der Nase gesund. Ihre ersten Mitteilungen bestätigten die Angaben des Arztes. Sie litt an Verstimmung und Müdigkeit, wurde von subjektiven Geruchsempfindungen gequält, zeigte von hysterischen Symptomen eine ziemlich deutliche allgemeine Analgesie bei intakter Tastempfindlichkeit, die Gesichtsfelder ergaben bei grober Prüfung (mit der Hand) keine Einschränkung. Das Innere der Nase war vollkommen analgisch und reflexlos. Berührungen wurden verspürt, die Wahrnehmung dieses Sinnesorganes war sowohl für spezifische wie für andere Reize (Ammoniak, Essigsäure) aufgehoben. Der eitrige Nasenkatarrh befand sich eben in einer Periode der Besserung.
 
 <!-- id: freud-01-05-0311 -->
-
-<a id="freud-01-05-0311"></a>
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
@@ -2526,8 +2106,6 @@ Bei dem ersten Bemühen, den Krankheitsfall verständlich zu machen, mußten sic
 
 <!-- id: freud-01-05-0312 -->
 
-<a id="freud-01-05-0312"></a>
-
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 222 -->
@@ -2536,8 +2114,6 @@ Bei dem ersten Bemühen, den Krankheitsfall verständlich zu machen, mußten sic
 Diese Erwartung erfüllte sich alsbald. Auf meine Frage, was für ein Geruch sie zumeist verfolge, erhielt ich die Antwort: wie von verbrannter Mehlspeise. Ich brauchte also nur anzunehmen, es sei wirklich der Geruch verbrannter Mehlspeise, der in dem traumatisch wirksamen Erlebnisse vorgekommen sei. Daß Geruchsempfindungen zu Erinnerungssymbolen von Traumen gewählt werden, ist zwar recht ungewöhnlich, allein es lag nahe, einen Grund für diese Auswahl anzugeben. Die Kranke war mit eitriger Rhinitis behaftet, darum die Nase und deren Wahrnehmungen im Vordergrunde ihrer Aufmerksamkeit. Von den Lebensverhältnissen der Kranken wußte ich nur, daß in dem Hause, dessen zwei Kinder sie behütete, die Mutter fehlte, die vor einigen Jahren an akuter schwerer Erkrankung gestorben war.
 
 <!-- id: freud-01-05-0313 -->
-
-<a id="freud-01-05-0313"></a>
 
 <!-- gw-pages: 165 -->
 <!-- gw-status: collated -->
@@ -2548,8 +2124,6 @@ Ich beschloß also, den Geruch nach „verbrannter Mehlspeise“ zum Ausgangspun
 
 <!-- id: freud-01-05-0314 -->
 
-<a id="freud-01-05-0314"></a>
-
 <!-- gw-pages: 165 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 224 -->
@@ -2558,8 +2132,6 @@ Ich beschloß also, den Geruch nach „verbrannter Mehlspeise“ zum Ausgangspun
 Miß Lucy R. wurde nicht somnambul, als ich sie in Hypnose zu versetzen versuchte. Ich verzichtete also auf den Somnambulismus und machte die ganze Analyse mit ihr in einem Zustande durch, der sich vom normalen vielleicht überhaupt wenig unterschied.
 
 <!-- id: freud-01-05-0315 -->
-
-<a id="freud-01-05-0315"></a>
 
 <!-- gw-pages: 165 -->
 <!-- gw-status: collated -->
@@ -2570,8 +2142,6 @@ Ich muß mich über diesen Punkt in der Technik meines Verfahrens eingehender ä
 
 <!-- id: freud-01-05-0316 -->
 
-<a id="freud-01-05-0316"></a>
-
 <!-- gw-pages: 165,166,167 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 226 -->
@@ -2580,8 +2150,6 @@ Ich muß mich über diesen Punkt in der Technik meines Verfahrens eingehender ä
 So stand ich vor der Wahl, entweder die kathartische Methode in den meisten Fällen, die sich dazu eignen mochten, zu unterlassen oder den Versuch zu wagen, sie außerhalb des Somnambulismus in leichten und selbst in zweifelhaften Fällen von hypnotischer Beeinflussung auszuüben. Welchem Grade von Hypnose — nach einer der hiefür aufgestellten Skalen — der nicht somnambule Zustand entsprach, schien mir gleichgültig, da ja jede Richtung der Suggerierbarkeit von der anderen ohnedies unabhängig ist, und die Hervorrufung von Katalepsie, automatischen Bewegungen u. dgl. für eine Erleichterung in der Erweckung von vergessenen Erinnerungen, wie ich sie brauchte, nichts präjudiziert. Ich gewöhnte mir auch bald die Vornahme jener Versuche ab, welche den Grad der Hypnose bestimmen sollen, da diese in einer ganzen Reihe von Fällen den Widerstand der Kranken rege machten und mir das Zutrauen trübten, das ich für die wichtigere psychische Arbeit brauchte. Überdies war ich bald müde geworden, auf die Versicherung und den Befehl: „Sie werden schlafen, schlafen Sie!“ immer wieder bei leichteren Graden von Hypnose den Einspruch zu hören: „Aber, Herr Doktor, ich schlafe ja nicht“, um dann die allzu heikle Unterscheidung vorbringen zu müssen: „Ich meine ja nicht den gewöhnlichen Schlaf, ich meine die Hypnose. Sehen Sie, Sie sind hypnotisiert, Sie können ja die Augen nicht öffnen u. dgl. Übrigens brauche ich den Schlaf gar nicht“ u. dgl. Ich bin selbst überzeugt, daß viele meiner Kollegen in der Psychotherapie sich aus diesen Schwierigkeiten geschickter zu ziehen wissen als ich; die mögen dann auch anders verfahren. Ich finde aber, wenn man in solcher Häufigkeit darauf rechnen darf, sich durch den Gebrauch eines Wortes Verlegenheit zu bereiten, tut man besser daran, dem Worte und der Verlegenheit aus dem Wege zu gehen. Wo also der erste Versuch nicht Somnambulismus oder einen Grad von Hypnose mit ausgesprochenen körperlichen Veränderungen ergab, da ließ ich die Hypnose scheinbar fallen, verlangte nur „Konzentration“ und ordnete die Rückenlage und willkürlichen Verschluß der Augen als Mittel zur Erreichung dieser „Konzentration“ an. Ich mag dabei mit leichter Mühe zu so tiefen Graden der Hypnose gelangt sein, als es überhaupt erreichbar war.
 
 <!-- id: freud-01-05-0317 -->
-
-<a id="freud-01-05-0317"></a>
 
 <!-- gw-pages: 167 -->
 <!-- gw-status: collated -->
@@ -2592,8 +2160,6 @@ Indem ich aber auf den Somnambulismus verzichtete, beraubte ich mich vielleicht 
 
 <!-- id: freud-01-05-0318 -->
 
-<a id="freud-01-05-0318"></a>
-
 <!-- gw-pages: 167 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 228 -->
@@ -2602,8 +2168,6 @@ Indem ich aber auf den Somnambulismus verzichtete, beraubte ich mich vielleicht 
 Aus dieser neuen Verlegenheit half mir die Erinnerung, daß ich Bernheim selbst den Beweis hatte erbringen sehen, die Erinnerungen des Somnambulismus seien im Wachzustande nur scheinbar vergessen und ließen sich durch leichtes Mahnen, verknüpft mit einem Handgriffe, der einen anderen Bewußtseinszustand markieren sollte, wieder hervorrufen. Er hatte z. B. einer Somnambulen die negative Halluzination erteili, er sei nicht mehr anwesend, hatte sich dann auf die mannigfaltigsten Weisen und durch schonungslose Angriffe ihr bemerkbar zu machen versucht. Es war nicht gelungen. Nachdem die Kranke erweckt war, verlangte er zu wissen, was er mit ihr vorgenommen, während sie geglaubt habe, er sei nicht da. Sie gab erstaunt zur Antwort, sie wisse von nichts, aber er gab nicht nach, behauptete, sie würde sich an alles erinnern, legte ihr die Hand auf die Stirne, damit sie sich besänne, und siehe da, sie erzählte endlich alles, was sie im somnambulen Zustande angeblich nicht wahrgenommen und wovon sie im Wachzustande angeblich nichts gewußt hatte.
 
 <!-- id: freud-01-05-0319 -->
-
-<a id="freud-01-05-0319"></a>
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: collated -->
@@ -2614,8 +2178,6 @@ Dieser erstaunliche und lehrreiche Versuch war mein Vorbild. Ich beschloß, von 
 
 <!-- id: freud-01-05-0320 -->
 
-<a id="freud-01-05-0320"></a>
-
 <!-- gw-pages: 168,169 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 230 -->
@@ -2624,8 +2186,6 @@ Dieser erstaunliche und lehrreiche Versuch war mein Vorbild. Ich beschloß, von 
 Als ich dieses Verfahren die ersten Male anwendete (es war nicht bei Miß Lucy R.), war ich selbst erstaunt, daß es mir gerade das lieferte, was ich brauchte, und ich darf sagen, es hat mich seither kaum jemals im Stiche gelassen, hat mir immer den Weg gezeigt, den meine Ausforschung zu gehen hatte, und hat mir ermöglicht, jede derartige Analyse ohne Somnambulismus zu Ende zu führen. Ich wurde allmählich so kühn, daß ich den Patienten, die zur Antwort gaben: „Ich sehe nichts“ oder: „Mir ist nichts eingefallen“, erklärte: das sei nicht möglich. Sie hätten gewiß das Richtige erfahren, nur glaubten sie nicht daran, daß es das sei, und hätten es verworfen. Ich würde die Prozedur wiederholen, so oft sie wollten, sie würden jedesmal dasselbe sehen. Ich behielt in der Tat jedesmal recht, die Kranken hatten noch nicht gelernt, ihre Kritik ruhen zu lassen, hatten die auftauchende Erinnerung oder den Einfall verworfen, weil sie ihn für unbrauchbar, für eine dazwischenkommende Störung hielten, und nachdem sie ihn mitgeteilt hatten, ergab es sich jedesmal, daß es der richtige war. Gelegentlich bekam ich auch die Antwort, wenn ich die Mitteilung nach dem dritten oder vierten Druck erzwungen hatte: „Ja, das habe ich schon beim ersten Male gewußt, aber gerade das habe ich nicht sagen wollen“, oder „Ich habe gehofft, das wird es nicht sein.“
 
 <!-- id: freud-01-05-0321 -->
-
-<a id="freud-01-05-0321"></a>
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
@@ -2636,8 +2196,6 @@ Mühevoller war diese Art, das angeblich verengte Bewußtsein zu erweitern, imme
 
 <!-- id: freud-01-05-0322 -->
 
-<a id="freud-01-05-0322"></a>
-
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 232 -->
@@ -2646,8 +2204,6 @@ Mühevoller war diese Art, das angeblich verengte Bewußtsein zu erweitern, imme
 Vielleicht noch merkwürdiger ist mir erschienen, daß man angeblich längst vergessene Zahlen und Daten durch ein ähnliches Verfahren wiederbringen und so eine unvermutete Treue des Gedächtnisses erweisen kann.
 
 <!-- id: freud-01-05-0323 -->
-
-<a id="freud-01-05-0323"></a>
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
@@ -2658,8 +2214,6 @@ Die geringe Auswahl, die man bei der Suche nach Zahlen und Daten hat, gestattet 
 
 <!-- id: freud-01-05-0324 -->
 
-<a id="freud-01-05-0324"></a>
-
 <!-- gw-pages: 169,170 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 234 -->
@@ -2669,8 +2223,6 @@ Man sagt also dem Patienten, der sich nicht erinnern kann, in welchem Jahre, Mon
 
 <!-- id: freud-01-05-0325 -->
 
-<a id="freud-01-05-0325"></a>
-
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 235 -->
@@ -2679,8 +2231,6 @@ Man sagt also dem Patienten, der sich nicht erinnern kann, in welchem Jahre, Mon
 Ich kann dieses Thema hier nur streifen. Der Schluß, den ich aus all diesen Erfahrungen zog, war der, daß die als pathogen wichtigen Erlebnisse mit all ihren Nebenumständen treulich vom Gedächtnisse festgehalten werden, auch wo sie vergessen scheinen, wo dem Kranken die Fähigkeit fehlt, sich auf sie zu besinnen.[³⁵](#freud-01-05-0949)
 
 <!-- id: freud-01-05-0949 -->
-
-<a id="freud-01-05-0949"></a>
 
 <!-- gw-pages: 170,171 -->
 <!-- gw-status: collated -->
@@ -2699,7 +2249,7 @@ Ich kann dieses Thema hier nur streifen. Der Schluß, den ich aus all diesen Erf
 > <!-- gw-note-anchor: freud-01-05-0325 -->
 > <!-- gw-note-head: freud-01-05-0949 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0952"></a>Der Anfall ist jetzt einigermaßen aufgeklärt, ich bedarf aber noch eines okkasionellen Momentes, welches die Erinnerung gerade damals provoziert, und bilde mir darüber eine zufällig glückliche Vermutung. — Sie erinnern sich genau, durch welche Straße Sie damals gegangen sind? — Freilich, die Hauptstraße mit ihren alten Häusern, ich sehe sie vor mir. — Nun, und wo hatte die Freundin gewohnt? — In derselben Straße, ich war eben vorbeigegangen, zwei Häuser weiter ist mir der Anfall gekommen. — Dann hat Sie also das Haus, während Sie vorbeigingen, an die tote Freundin erinnert und der Kontrast, von dem Sie damals nichts wissen wollten, Sie neuerdings gepackt.
+> Der Anfall ist jetzt einigermaßen aufgeklärt, ich bedarf aber noch eines okkasionellen Momentes, welches die Erinnerung gerade damals provoziert, und bilde mir darüber eine zufällig glückliche Vermutung. — Sie erinnern sich genau, durch welche Straße Sie damals gegangen sind? — Freilich, die Hauptstraße mit ihren alten Häusern, ich sehe sie vor mir. — Nun, und wo hatte die Freundin gewohnt? — In derselben Straße, ich war eben vorbeigegangen, zwei Häuser weiter ist mir der Anfall gekommen. — Dann hat Sie also das Haus, während Sie vorbeigingen, an die tote Freundin erinnert und der Kontrast, von dem Sie damals nichts wissen wollten, Sie neuerdings gepackt.
 >
 > <!-- id: freud-01-05-0354 -->
 > <!-- gw-pages: 171 -->
@@ -2708,7 +2258,7 @@ Ich kann dieses Thema hier nur streifen. Der Schluß, den ich aus all diesen Erf
 > <!-- gw-note-anchor: freud-01-05-0325 -->
 > <!-- gw-note-head: freud-01-05-0949 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0354"></a>Ich gebe mich noch immer nicht zufrieden. Vielleicht war doch noch etwas anderes im Spiele, was bei dem bis dahin normalen Mädchen die hysterische Disposition wachgerufen oder verstärkt hat. Meine Vermutungen lenken sich auf das periodische Unwohlsein als ein dazu geeignetes Moment, und ich frage: Wissen Sie, wann in dem Monate die Periode kam? — Sie wird unwillig: Das soll ich auch noch wissen? Ich weiß nur, sie war um diese Zeit sehr selten und sehr unregelmäßig. Wie ich siebzehn Jahre alt war, hatte ich sie nur einmal. — Also, wir werden auszählen, wann dieses eine Mal war. — Sie entscheidet sich beim Auszählen mit Sicherheit für einen Monat und schwankt zwischen zwei Tagen unmittelbar vor einem Datum, das einem fixen Festtag angehört. — Stimmt das irgendwie mit der Zeit des Balles? Sie antwortet kleinlaut: Der Ball war — an dem Feiertag. Und jetzt erinnere ich mich auch, es hat mir einen Eindruck gemacht, daß die einzige Periode, die ich in diesem Jahre hatte, gerade vor dem Balle kommen mußte. Es war der erste, zu dem ich geladen war.
+> Ich gebe mich noch immer nicht zufrieden. Vielleicht war doch noch etwas anderes im Spiele, was bei dem bis dahin normalen Mädchen die hysterische Disposition wachgerufen oder verstärkt hat. Meine Vermutungen lenken sich auf das periodische Unwohlsein als ein dazu geeignetes Moment, und ich frage: Wissen Sie, wann in dem Monate die Periode kam? — Sie wird unwillig: Das soll ich auch noch wissen? Ich weiß nur, sie war um diese Zeit sehr selten und sehr unregelmäßig. Wie ich siebzehn Jahre alt war, hatte ich sie nur einmal. — Also, wir werden auszählen, wann dieses eine Mal war. — Sie entscheidet sich beim Auszählen mit Sicherheit für einen Monat und schwankt zwischen zwei Tagen unmittelbar vor einem Datum, das einem fixen Festtag angehört. — Stimmt das irgendwie mit der Zeit des Balles? Sie antwortet kleinlaut: Der Ball war — an dem Feiertag. Und jetzt erinnere ich mich auch, es hat mir einen Eindruck gemacht, daß die einzige Periode, die ich in diesem Jahre hatte, gerade vor dem Balle kommen mußte. Es war der erste, zu dem ich geladen war.
 >
 > <!-- id: freud-01-05-0984 -->
 > <!-- gw-pages: 171 -->
@@ -2717,11 +2267,9 @@ Ich kann dieses Thema hier nur streifen. Der Schluß, den ich aus all diesen Erf
 > <!-- gw-note-anchor: freud-01-05-0325 -->
 > <!-- gw-note-head: freud-01-05-0949 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-05-0984"></a>Man kann sich jetzt den Zusammenhang der Begebenheiten unschwer rekonstruieren und sieht in den Mechanismus dieses hysterischen Anfalles hinein. Dieses Ergebnis war freilich mühselig genug gewonnen und bedurfte des vollen Zutrauens in die Technik von meiner Seite und einzelner leitender Einfälle, um solche Einzelheiten eines vergessenen Erlebnisses nach einundzwanzig Jahren bei einer ungläubigen, eigentlich wachen Patientin wiederzuerwecken. Dann aber stimmte alles zusammen.
+> Man kann sich jetzt den Zusammenhang der Begebenheiten unschwer rekonstruieren und sieht in den Mechanismus dieses hysterischen Anfalles hinein. Dieses Ergebnis war freilich mühselig genug gewonnen und bedurfte des vollen Zutrauens in die Technik von meiner Seite und einzelner leitender Einfälle, um solche Einzelheiten eines vergessenen Erlebnisses nach einundzwanzig Jahren bei einer ungläubigen, eigentlich wachen Patientin wiederzuerwecken. Dann aber stimmte alles zusammen.
 
 <!-- id: freud-01-05-0326 -->
-
-<a id="freud-01-05-0326"></a>
 
 <!-- gw-pages: 171,172 -->
 <!-- gw-status: collated -->
@@ -2732,8 +2280,6 @@ Ich kehre nach dieser langen, aber unabweisbaren Abschweifung zur Geschichte von
 
 <!-- id: freud-01-05-0327 -->
 
-<a id="freud-01-05-0327"></a>
-
 <!-- gw-pages: 172,173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 241 -->
@@ -2742,8 +2288,6 @@ Ich kehre nach dieser langen, aber unabweisbaren Abschweifung zur Geschichte von
 Sie sehen diese Szene deutlich vor sich? — Greifbar, wie ich sie erlebt habe. — Was konnte Sie denn daran so aufregen? — Es rührte mich, daß die Kinder so zärtlich gegen mich waren. — Waren sie das nicht immer? — Ja, aber gerade als ich den Brief der Mutter bekam. — Ich verstehe nicht, inwiefern die Zärtlichkeit der Kleinen und der Brief der Mutter einen Kontrast ergeben haben sollen, den Sie doch anzudeuten scheinen. — Ich hatte nämlich die Absicht, zu meiner Mutter zu reisen, und da fiel es mir so schwer aufs Herz, diese lieben Kinder zu verlassen. — Was ist's mit Ihrer Mutter? Lebt sie wohl so einsam und hat Sie zu sich beschieden? Oder war sie krank um diese Zeit und Sie erwarteten Nachricht von ihr? — Nein, sie ist kränklich, aber nicht gerade krank und hat eine Gesellschafterin bei sich. — Warum mußten Sie also die Kinder verlassen? — Es war im Hause nicht mehr auszuhalten. Die Haushälterin, die Köchin und die Französin scheinen geglaubt zu haben, daß ich mich in meiner Stellung überhebe, haben sich zu einer kleinen Intrige gegen mich vereinigt, dem Großpapa (der Kinder) alles mögliche über mich hinterbracht, und ich fand an den beiden Herren nicht die Stütze, die ich erwartet hatte, als ich bei ihnen Klage führte. Darauf habe ich dem Herrn Direktor (dem Vater der Kinder) meine Demission angeboten, er antwortete sehr freundlich, ich sollte es mir doch zwei Wochen überlegen, ehe ich ihm meinen definitiven Entschluß mitteilte. In dieser Zeit der Schwebe war ich damals; ich glaubte, ich würde das Haus verlassen. Ich bin seither geblieben. — Und fesselte Sie etwas Besonderes an die Kinder außer deren Zärtlichkeit gegen Sie? — Ja, ich hatte der Mutter, die eine entfernte Verwandte meiner Mutter war, auf ihrem Totenbette versprochen, daß ich mich der Kleinen mit allen Kräften annehmen, daß ich sie nicht verlassen und ihnen die Mutter ersetzen werde. Dieses Versprechen hatte ich gebrochen, als ich gekündigt hatte.
 
 <!-- id: freud-01-05-0328 -->
-
-<a id="freud-01-05-0328"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
@@ -2754,8 +2298,6 @@ So schien denn die Analyse der subjektiven Geruchsempfindung vollendet; dieselbe
 
 <!-- id: freud-01-05-0329 -->
 
-<a id="freud-01-05-0329"></a>
-
 <!-- gw-pages: 174 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 243 -->
@@ -2764,8 +2306,6 @@ So schien denn die Analyse der subjektiven Geruchsempfindung vollendet; dieselbe
 Ich gab mich mit der so erreichten Aufklärung nicht zufrieden. Es klang ja alles recht plausibel, aber es fehlte mir etwas, ein annehmbarer Grund, weshalb diese Reihe von Erregungen und dieser Widerstreit der Affekte gerade zur Hysterie geführt haben mußte. Warum blieb das Ganze nicht auf dem Boden des normalen psychischen Lebens? Mit anderen Worten, woher die Berechtigung zu der hier vorliegenden Konversion? Warum erinnerte sie sich nicht beständig an die Szene selbst, anstatt an die mit ihr verknüpfte Sensation, die sie als Symbol für die Erinnerung bevorzugte? Solche Fragen mochten vorwitzig und überflüssig sein, wo es sich um eine alte Hysterika handelte, welcher jener Mechanismus der Konversion habituell war. Dieses Mädchen hatte aber erst bei diesem Trauma oder wenigstens bei dieser kleinen Leidensgeschichte Hysterie akquiriert.
 
 <!-- id: freud-01-05-0330 -->
-
-<a id="freud-01-05-0330"></a>
 
 <!-- gw-pages: 174 -->
 <!-- gw-status: collated -->
@@ -2776,8 +2316,6 @@ Nun wußte ich bereits aus der Analyse ähnlicher Fälle, daß, wo Hysterie neu 
 
 <!-- id: freud-01-05-0331 -->
 
-<a id="freud-01-05-0331"></a>
-
 <!-- gw-pages: 174 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 245 -->
@@ -2786,8 +2324,6 @@ Nun wußte ich bereits aus der Analyse ähnlicher Fälle, daß, wo Hysterie neu 
 In dieser absichtlichen Verdrängung erblicke ich auch den Grund für die Konversion der Erregungssumme, sei sie eine totale oder partielle. Die Erregungssumme; die nicht in psychische ‚Assoziation treten soll, findet um so eher den falschen Weg zu einer körperlichen Innervation. Grund der Verdrängung selbst konnte nur eine Unlustempfindung sein, die Unverträglichkeit der einen zu verdrängenden Idee mit der herrschenden Vorstellungsmasse des Ich. Die verdrängte Vorstellung rächt sich aber dadurch, daß sie pathogen wird.
 
 <!-- id: freud-01-05-0332 -->
-
-<a id="freud-01-05-0332"></a>
 
 <!-- gw-pages: 174,175 -->
 <!-- gw-status: collated -->
@@ -2798,8 +2334,6 @@ Ich zog also daraus, daß Miß Lucy R. in jenem Momente der hysterischen Konvers
 
 <!-- id: freud-01-05-0333 -->
 
-<a id="freud-01-05-0333"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 247 -->
@@ -2808,8 +2342,6 @@ Ich zog also daraus, daß Miß Lucy R. in jenem Momente der hysterischen Konvers
 Ihre Antwort war in ihrer wortkargen Weise: Ja, ich glaube, es ist so. — Wenn Sie aber wußten, daß Sie den Direktor lieben, warum haben Sie es mir nicht gesagt? — Ich wußte es ja nicht oder besser, ich wollte es nicht wissen, wollte es mir aus dem Kopfe schlagen, nie mehr daran denken, ich glaube, es ist mir auch in der letzten Zeit gelungen.[³⁶](#freud-01-05-0953)
 
 <!-- id: freud-01-05-0953 -->
-
-<a id="freud-01-05-0953"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
@@ -2823,8 +2355,6 @@ Ihre Antwort war in ihrer wortkargen Weise: Ja, ich glaube, es ist so. — Wenn 
 
 <!-- id: freud-01-05-0334 -->
 
-<a id="freud-01-05-0334"></a>
-
 <!-- gw-pages: 175,176 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 249 -->
@@ -2833,8 +2363,6 @@ Ihre Antwort war in ihrer wortkargen Weise: Ja, ich glaube, es ist so. — Wenn 
 Warum wollten Sie sich diese Neigung nicht eingestehen? Schämten Sie sich dessen, daß Sie einen Mann lieben sollten? — O nein, ich bin nicht unverständig prüde, für Empfindungen ist man ja überhaupt nicht verantwortlich. Es war mir nur darum peinlich, weil es der Herr ist, in dessen Dienst ich stehe, in dessen Haus ich lebe, gegen den ich nicht wie gegen einen andern die volle Unabhängigkeit in mir fühle. Und weil ich ein armes Mädchen und er ein reicher Mann aus vornehmer Familie ist; man würde mich ja auslachen, wenn man etwas davon ahnte.
 
 <!-- id: freud-01-05-0335 -->
-
-<a id="freud-01-05-0335"></a>
 
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
@@ -2845,8 +2373,6 @@ Ich finde nun keinen Widerstand, die Entstehung dieser Neigung zu beleuchten. Si
 
 <!-- id: freud-01-05-0336 -->
 
-<a id="freud-01-05-0336"></a>
-
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 251 -->
@@ -2855,8 +2381,6 @@ Ich finde nun keinen Widerstand, die Entstehung dieser Neigung zu beleuchten. Si
 Ich erwarte von diesem Gespräche eine gründliche Änderung ihres Zustandes, diese blieb aber einstweilen aus. Sie war weiterhin gedrückt und verstimmt; eine hydropathische Kur, die ich sie gleichzeitig nehmen ließ, frischte sie des Morgens ein wenig auf, der Geruch der verbrannten Mehlspeise war nicht völlig geschwunden, wohl aber seltener und schwächer geworden; er kam, wie sie sagte, nur, wenn sie sehr aufgeregt war.
 
 <!-- id: freud-01-05-0337 -->
-
-<a id="freud-01-05-0337"></a>
 
 <!-- gw-pages: 176,177 -->
 <!-- gw-status: collated -->
@@ -2867,8 +2391,6 @@ Das Fortbestehen dieses Erinnerungssymbols ließ mich vermuten, daß dasselbe au
 
 <!-- id: freud-01-05-0338 -->
 
-<a id="freud-01-05-0338"></a>
-
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 253 -->
@@ -2877,8 +2399,6 @@ Das Fortbestehen dieses Erinnerungssymbols ließ mich vermuten, daß dasselbe au
 Als sie wiederkam, berichtete sie auch, daß Weihnachten ihr so zahlreiche Geschenke von seiten der beiden Herren und selbst von den Dienstleuten des Hauses gebracht habe, als ob alle bestrebt seien, sie zu versöhnen und die Erinnerung an die Konflikte der letzten Monate bei ihr zu verwischen. Dies offenkundige Entgegenkommen habe ihr aber keinen Eindruck gemacht.
 
 <!-- id: freud-01-05-0339 -->
-
-<a id="freud-01-05-0339"></a>
 
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
@@ -2889,8 +2409,6 @@ Als ich wieder ein anderes Mal nach dem Geruche der verbrannten Mehlspeise fragt
 
 <!-- id: freud-01-05-0340 -->
 
-<a id="freud-01-05-0340"></a>
-
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 255 -->
@@ -2899,8 +2417,6 @@ Als ich wieder ein anderes Mal nach dem Geruche der verbrannten Mehlspeise fragt
 Ich war nicht sehr befriedigt von dem Erfolge meiner Therapie. Da war also eingetroffen, was man einer bloß symptomatischen Therapie immer zur Last legt, man hatte ein Symptom weggenommen, bloß damit ein neues an die freie Stelle rücken könne. Indes machte ich mich bereitwillig an die analytische Beseitigung dieses neuen Erinnerungssymbols.
 
 <!-- id: freud-01-05-0341 -->
-
-<a id="freud-01-05-0341"></a>
 
 <!-- gw-pages: 177,178 -->
 <!-- gw-status: collated -->
@@ -2911,8 +2427,6 @@ Diesmal wußte sie aber nicht, woher die subjektive Geruchsempfindung stamme, be
 
 <!-- id: freud-01-05-0342 -->
 
-<a id="freud-01-05-0342"></a>
-
 <!-- gw-pages: 178,179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 257 -->
@@ -2921,8 +2435,6 @@ Diesmal wußte sie aber nicht, woher die subjektive Geruchsempfindung stamme, be
 Dies war also die zweite, tieferliegende Szene, die als Trauma gewirkt und ein Erinnerungssymbol hinterlassen hatte. Woher rührte aber die Wirksamkeit dieser Szene? — Ich fragte: Was ist der Zeit nach früher, diese Szene oder die mit der verbrannten Mehlspeise? — Die letzte Szene ist die frühere, und zwar um fast zwei Monate. — Warum hat es Ihnen denn einen Stich bei dieser Abwehr des Vaters gegeben? Der Verweis richtete sich doch nicht gegen Sie? — Es war doch nicht recht, einen alten Herrn so anzufahren, der ein lieber Freund und noch dazu Gast ist. Man kann das ja auch ruhig sagen. — Also hat Sie nur die heftige Form Ihres Herrn verletzt? Haben Sie sich vielleicht für ihn geniert oder haben Sie gedacht, wenn er wegen einer solchen Kleinigkeit so heftig sein kann mit einem alten Freunde und Gaste, wie wäre er es erst mit mir, wenn ich seine Frau wäre? — Nein, das ist es nicht. — Es war aber doch wegen der Heftigkeit? — Ja, wegen des Küssens der Kinder, das hat er nie gemocht. — Und nun taucht wieder unter dem Drucke meiner Hand die Erinnerung an eine noch ältere Szene auf, die das eigentlich wirksame Trauma war und die auch der Szene mit dem Oberbuchhalter die traumatische Wirksamkeit verliehen hatte.
 
 <!-- id: freud-01-05-0343 -->
-
-<a id="freud-01-05-0343"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
@@ -2933,8 +2445,6 @@ Es hatte sich wieder einige Monate vorher zugetragen, daß eine befreundete Dame
 
 <!-- id: freud-01-05-0344 -->
 
-<a id="freud-01-05-0344"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 259 -->
@@ -2943,8 +2453,6 @@ Es hatte sich wieder einige Monate vorher zugetragen, daß eine befreundete Dame
 Als Miß Lucy mich zwei Tage nach dieser letzten Analyse wieder besuchte, mußte ich sie fragen, was mit ihr Erfreuliches vorgegangen sei.
 
 <!-- id: freud-01-05-0345 -->
-
-<a id="freud-01-05-0345"></a>
 
 <!-- gw-pages: 179,180 -->
 <!-- gw-status: collated -->
@@ -2955,8 +2463,6 @@ Sie war wie verwandelt, lächelte und trug den Kopf hoch. Einen Augenblick dacht
 
 <!-- id: freud-01-05-0346 -->
 
-<a id="freud-01-05-0346"></a>
-
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 261 -->
@@ -2965,8 +2471,6 @@ Sie war wie verwandelt, lächelte und trug den Kopf hoch. Einen Augenblick dacht
 Ich untersuchte jetzt ihre Nase und fand die Schmerz- und Reflexempfindlichkeit fast völlig wiedergekehrt, sie unterschied auch Gerüche, aber unsicher und nur, wenn sie intensiver waren. Ich muß aber dahingestellt lassen, inwieweit an dieser Anosmie die Erkrankung der Nase beteiligt war.
 
 <!-- id: freud-01-05-0347 -->
-
-<a id="freud-01-05-0347"></a>
 
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
@@ -2977,8 +2481,6 @@ Die ganze Behandlung hatte sich über neun Wochen erstreckt. Vier Monate später
 
 <!-- id: freud-01-05-0348 -->
 
-<a id="freud-01-05-0348"></a>
-
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 263 -->
@@ -2987,8 +2489,6 @@ Die ganze Behandlung hatte sich über neun Wochen erstreckt. Vier Monate später
 ## Epikrise
 
 <!-- id: freud-01-05-0349 -->
-
-<a id="freud-01-05-0349"></a>
 
 <!-- gw-pages: 180,181,182 -->
 <!-- gw-status: collated -->
@@ -2999,8 +2499,6 @@ Ich möchte den hier erzählten Krankheitsfall nicht gering schätzen, wenngleic
 
 <!-- id: freud-01-05-0350 -->
 
-<a id="freud-01-05-0350"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 265 -->
@@ -3009,8 +2507,6 @@ Ich möchte den hier erzählten Krankheitsfall nicht gering schätzen, wenngleic
 Der eigentlich traumatische Moment ist demnach jener, in dem der Widerspruch sich dem Ich aufdrängt und dieses die Verweisung der widersprechenden Vorstellung beschließt. Durch solche Verweisung wird letztere nicht zunichte gemacht, sondern bloß ins Unbewußte gedrängt; findet dieser Vorgang zum ersten Male statt, so ist hiemit ein Kern- und Kristallisationsmittelpunkt für die Bildung einer vom Ich getrennten psychischen Gruppe gegeben, um den sich in weiterer Folge alles sammelt, was die Annahme der widerstreitenden Vorstellung zur Voraussetzung hätte. Die Spaltung des Bewußtseins in diesen Fällen akquirierter Hysterie ist somit eine gewollte, absichtliche, oft wenigstens durch einen Willkürakt eingeleitete. Eigentlich geschieht etwas anderes, als das Individuum beabsichtigt; es möchte eine Vorstellung aufheben, als ob sie gar nie angelangt wäre, es gelingt ihm aber nur, sie psychisch zu isolieren.
 
 <!-- id: freud-01-05-0351 -->
-
-<a id="freud-01-05-0351"></a>
 
 <!-- gw-pages: 182,183 -->
 <!-- gw-status: collated -->
@@ -3021,8 +2517,6 @@ In der Geschichte unserer Patientin entspricht der traumatische Moment jener Sze
 
 <!-- id: freud-01-05-0352 -->
 
-<a id="freud-01-05-0352"></a>
-
 <!-- gw-pages: 183 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 267 -->
@@ -3031,8 +2525,6 @@ In der Geschichte unserer Patientin entspricht der traumatische Moment jener Sze
 Der zweite auxiliäre Moment wiederholt ziemlich genau den Mechanismus des ersten. Ein starker Eindruck stellt vorübergehend die Einheit des Bewußtseins wieder her, und die Konversion geht den nämlichen Weg, der sich ihr das erstemal eröffnet hatte. Interessant ist es, daß das zuzweit entstandene Symptom das erste deckt, so daß letzteres nicht eher klar empfunden wird, als bis das erstere weggeschafft ist. Bemerkenswert erscheint mir auch die Umkehrung der Reihenfolge, der sich auch die Analyse fügen muß. In einer ganzen Reihe von Fällen ist es mir ähnlich ergangen, die später entstandenen Symptome deckten die ersten, und erst das letzte, zu dem die Analyse vordrang, enthielt den Schlüssel zum Ganzen.
 
 <!-- id: freud-01-05-0353 -->
-
-<a id="freud-01-05-0353"></a>
 
 <!-- gw-pages: 183 -->
 <!-- gw-status: collated -->
@@ -3043,8 +2535,6 @@ Die Therapie bestand hier in dem Zwange, der die Vereinigung der abgespaltenen p
 
 <!-- id: freud-01-05-0954 -->
 
-<a id="freud-01-05-0954"></a>
-
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 269 -->
@@ -3053,8 +2543,6 @@ Die Therapie bestand hier in dem Zwange, der die Vereinigung der abgespaltenen p
 ## C
 
 <!-- id: freud-01-05-0955 -->
-
-<a id="freud-01-05-0955"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
@@ -3065,8 +2553,6 @@ Die Therapie bestand hier in dem Zwange, der die Vereinigung der abgespaltenen p
 
 <!-- id: freud-01-05-0357 -->
 
-<a id="freud-01-05-0357"></a>
-
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 271 -->
@@ -3075,8 +2561,6 @@ Die Therapie bestand hier in dem Zwange, der die Vereinigung der abgespaltenen p
 In den Ferien des Jahres 189&#42; machte ich einen Ausflug in die Hohen Tauern, um für eine Weile die Medizin und besonders die Neurosen zu vergessen. Es war mir fast gelungen, als ich eines Tages von der Hauptstraße abwich, um einen abseits gelegenen Berg zu besteigen, der als Aussichtspunkt und wegen seines gut gehaltenen Schutzhauses gerühmt wurde. Nach anstrengender Wanderung oben angelangt, gestärkt und ausgeruht, saß ich dann, in die Betrachtung einer entzückenden Fernsicht versunken, so selbstvergessen da, daß ich es erst nicht auf mich beziehen wollte, als ich die Frage hörte: „Ist der Herr ein Doktor?“ Die Frage galt aber mir und kam von dem etwa achtzehnjährigen Mädchen, das mich mit ziemlich mürrischer Miene zur Mahlzeit bedient hatte und von der Wirtin „Katharina“ gerufen worden war. Nach ihrer Kleidung und ihrem Betragen konnte sie keine Magd, sondern mußte wohl eine Tochter oder Verwandte der Wirtin sein.
 
 <!-- id: freud-01-05-0358 -->
-
-<a id="freud-01-05-0358"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
@@ -3087,8 +2571,6 @@ Ich antwortete, zur Selbstbesinnung gelangt: ‚Ja, ich bin ein Doktor. Woher wi
 
 <!-- id: freud-01-05-0359 -->
 
-<a id="freud-01-05-0359"></a>
-
 <!-- gw-pages: 184,185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 273 -->
@@ -3097,8 +2579,6 @@ Ich antwortete, zur Selbstbesinnung gelangt: ‚Ja, ich bin ein Doktor. Woher wi
 „Der Herr hat sich ins Fremdenbuch eingeschrieben, und da hab ich mir gedacht, wenn der Herr Doktor jetzt ein bißchen Zeit hätte, — ich bin nämlich nervenkrank und war schon einmal bei einem Doktor in L..., der hat mir auch etwas gegeben, aber gut ist mir noch nicht geworden.“
 
 <!-- id: freud-01-05-0360 -->
-
-<a id="freud-01-05-0360"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -3109,8 +2589,6 @@ Da war ich also wieder in den Neurosen, denn um etwas anderes konnte es sich bei
 
 <!-- id: freud-01-05-0361 -->
 
-<a id="freud-01-05-0361"></a>
-
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 275 -->
@@ -3119,8 +2597,6 @@ Da war ich also wieder in den Neurosen, denn um etwas anderes konnte es sich bei
 Die Unterredung, die jetzt zwischen uns vorfiel, gebe ich so wieder, wie sie sich meinem Gedächtnisse eingeprägt hat, und lasse der Patientin ihren Dialekt.
 
 <!-- id: freud-01-05-0362 -->
-
-<a id="freud-01-05-0362"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -3131,8 +2607,6 @@ Die Unterredung, die jetzt zwischen uns vorfiel, gebe ich so wieder, wie sie sic
 
 <!-- id: freud-01-05-0363 -->
 
-<a id="freud-01-05-0363"></a>
-
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 277 -->
@@ -3141,8 +2615,6 @@ Die Unterredung, die jetzt zwischen uns vorfiel, gebe ich so wieder, wie sie sic
 „Ich hab’ so Atemnot, nicht immer, aber manchmal packt’s mich so, daß ich glaube, ich erstick’.“
 
 <!-- id: freud-01-05-0364 -->
-
-<a id="freud-01-05-0364"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -3153,8 +2625,6 @@ Das klang nun zunächst nicht nervös, aber es wurde mir gleich wahrscheinlich, 
 
 <!-- id: freud-01-05-0365 -->
 
-<a id="freud-01-05-0365"></a>
-
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 279 -->
@@ -3163,8 +2633,6 @@ Das klang nun zunächst nicht nervös, aber es wurde mir gleich wahrscheinlich, 
 „Setzen Sie sich her. Beschreiben Sie mir’s, wie ist denn so ein Zustand von ‚Atemnot‘?“
 
 <!-- id: freud-01-05-0366 -->
-
-<a id="freud-01-05-0366"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -3175,8 +2643,6 @@ Das klang nun zunächst nicht nervös, aber es wurde mir gleich wahrscheinlich, 
 
 <!-- id: freud-01-05-0956 -->
 
-<a id="freud-01-05-0956"></a>
-
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 281 -->
@@ -3185,8 +2651,6 @@ Das klang nun zunächst nicht nervös, aber es wurde mir gleich wahrscheinlich, 
 „Und im Halse spüren Sie nichts?“
 
 <!-- id: freud-01-05-0368 -->
-
-<a id="freud-01-05-0368"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -3197,8 +2661,6 @@ Das klang nun zunächst nicht nervös, aber es wurde mir gleich wahrscheinlich, 
 
 <!-- id: freud-01-05-0985 -->
 
-<a id="freud-01-05-0985"></a>
-
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 283 -->
@@ -3207,8 +2669,6 @@ Das klang nun zunächst nicht nervös, aber es wurde mir gleich wahrscheinlich, 
 „Und tut es sonst noch was im Kopfe?“
 
 <!-- id: freud-01-05-0370 -->
-
-<a id="freud-01-05-0370"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -3219,8 +2679,6 @@ Das klang nun zunächst nicht nervös, aber es wurde mir gleich wahrscheinlich, 
 
 <!-- id: freud-01-05-0371 -->
 
-<a id="freud-01-05-0371"></a>
-
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 285 -->
@@ -3229,8 +2687,6 @@ Das klang nun zunächst nicht nervös, aber es wurde mir gleich wahrscheinlich, 
 „Ja, und fürchten Sie sich gar nicht dabei?“
 
 <!-- id: freud-01-05-0372 -->
-
-<a id="freud-01-05-0372"></a>
 
 <!-- gw-pages: 185,186 -->
 <!-- gw-status: collated -->
@@ -3241,8 +2697,6 @@ Das klang nun zunächst nicht nervös, aber es wurde mir gleich wahrscheinlich, 
 
 <!-- id: freud-01-05-0373 -->
 
-<a id="freud-01-05-0373"></a>
-
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 287 -->
@@ -3251,8 +2705,6 @@ Das klang nun zunächst nicht nervös, aber es wurde mir gleich wahrscheinlich, 
 Es war wirklich ein Angstanfall, und zwar eingeleitet von den Zeichen der hysterischen Aura oder, besser gesagt, ein hysterischer Anfall, dessen Inhalt Angst war. Sollte kein anderer Inhalt dabei sein?
 
 <!-- id: freud-01-05-0374 -->
-
-<a id="freud-01-05-0374"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
@@ -3263,8 +2715,6 @@ Es war wirklich ein Angstanfall, und zwar eingeleitet von den Zeichen der hyster
 
 <!-- id: freud-01-05-0375 -->
 
-<a id="freud-01-05-0375"></a>
-
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 289 -->
@@ -3273,8 +2723,6 @@ Es war wirklich ein Angstanfall, und zwar eingeleitet von den Zeichen der hyster
 „Ja, so ein grausliches Gesicht seh ich immer dabei, das mich so schrecklich anschaut, vor dem fürcht’ ich mich dann.“
 
 <!-- id: freud-01-05-0376 -->
-
-<a id="freud-01-05-0376"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
@@ -3285,8 +2733,6 @@ Da bot sich vielleicht ein Weg, rasch zum Kerne der Sache vorzudringen.
 
 <!-- id: freud-01-05-0377 -->
 
-<a id="freud-01-05-0377"></a>
-
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 291 -->
@@ -3295,8 +2741,6 @@ Da bot sich vielleicht ein Weg, rasch zum Kerne der Sache vorzudringen.
 „Erkennen Sie das Gesicht, ich mein’, ist das ein Gesicht, was Sie einmal wirklich gesehen haben?“ — „Nein.“
 
 <!-- id: freud-01-05-0378 -->
-
-<a id="freud-01-05-0378"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
@@ -3307,8 +2751,6 @@ Da bot sich vielleicht ein Weg, rasch zum Kerne der Sache vorzudringen.
 
 <!-- id: freud-01-05-0379 -->
 
-<a id="freud-01-05-0379"></a>
-
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 293 -->
@@ -3317,8 +2759,6 @@ Da bot sich vielleicht ein Weg, rasch zum Kerne der Sache vorzudringen.
 Sollte ich hier einen Versuch der Analyse machen? Die Hypnose zwar wagte ich nicht in diese Höhen zu verpflanzen, aber vielleicht gelingt es im einfachen Gespräche. Ich mußte glücklich raten. Angst bei jungen Mädchen hatte ich so oft als Folge des Grausens erkannt, das ein virginales Gemüt befällt, wenn sich zuerst die Welt der Sexualität vor ihm auftut.[³⁷](#freud-01-05-0957)
 
 <!-- id: freud-01-05-0957 -->
-
-<a id="freud-01-05-0957"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
@@ -3332,8 +2772,6 @@ Sollte ich hier einen Versuch der Analyse machen? Die Hypnose zwar wagte ich nic
 
 <!-- id: freud-01-05-0380 -->
 
-<a id="freud-01-05-0380"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 295 -->
@@ -3342,8 +2780,6 @@ Sollte ich hier einen Versuch der Analyse machen? Die Hypnose zwar wagte ich nic
 Ich sagte also: „Wenn Sie’s nicht wissen, will ich Ihnen sagen, wovon ich denke, daß Sie Ihre Anfälle bekommen haben. Sie haben einmal, damals vor zwei Jahren, etwas gesehen oder gehört, was Sie sehr geniert hat, was Sie lieber nicht möchten gesehen haben.“
 
 <!-- id: freud-01-05-0381 -->
-
-<a id="freud-01-05-0381"></a>
 
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
@@ -3354,8 +2790,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 
 <!-- id: freud-01-05-0382 -->
 
-<a id="freud-01-05-0382"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 297 -->
@@ -3364,8 +2798,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 „Was ist das für eine Geschichte mit dem Mädel? Wollen Sie mir die nicht erzählen?“
 
 <!-- id: freud-01-05-0383 -->
-
-<a id="freud-01-05-0383"></a>
 
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
@@ -3376,8 +2808,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 
 <!-- id: freud-01-05-0384 -->
 
-<a id="freud-01-05-0384"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 299 -->
@@ -3386,8 +2816,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 „Ja, wie sind Sie zu der Entdeckung gekommen?“
 
 <!-- id: freud-01-05-0385 -->
-
-<a id="freud-01-05-0385"></a>
 
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
@@ -3398,8 +2826,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 
 <!-- id: freud-01-05-0386 -->
 
-<a id="freud-01-05-0386"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 301 -->
@@ -3408,8 +2834,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 „Nun?“
 
 <!-- id: freud-01-05-0387 -->
-
-<a id="freud-01-05-0387"></a>
 
 <!-- gw-pages: 187,188 -->
 <!-- gw-status: collated -->
@@ -3420,8 +2844,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 
 <!-- id: freud-01-05-0388 -->
 
-<a id="freud-01-05-0388"></a>
-
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 303 -->
@@ -3430,8 +2852,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 „Haben Sie's gleich am selben Tage der Tante gesagt?“
 
 <!-- id: freud-01-05-0389 -->
-
-<a id="freud-01-05-0389"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -3442,8 +2862,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 
 <!-- id: freud-01-05-0390 -->
 
-<a id="freud-01-05-0390"></a>
-
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 305 -->
@@ -3452,8 +2870,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 „Warum sind Sie denn so erschrocken, wie Sie die beiden beisammen gefunden haben? Haben Sie denn etwas verstanden? Haben Sie sich etwas gedacht, was da geschieht?“
 
 <!-- id: freud-01-05-0391 -->
-
-<a id="freud-01-05-0391"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -3464,8 +2880,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 
 <!-- id: freud-01-05-0392 -->
 
-<a id="freud-01-05-0392"></a>
-
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 307 -->
@@ -3474,8 +2888,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 „Fräulein Katharin’, wenn Sie sich jetzt erinnern könnten, was damals in Ihnen vorgegangen ist, wie Sie den ersten Anfall bekommen haben, was Sie sich dabei gedacht haben, dann wäre Ihnen geholfen.“
 
 <!-- id: freud-01-05-0393 -->
-
-<a id="freud-01-05-0393"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -3486,8 +2898,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 
 <!-- id: freud-01-05-0394 -->
 
-<a id="freud-01-05-0394"></a>
-
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 309 -->
@@ -3496,8 +2906,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 (In die Sprache unserer „vorläufigen Mitteilung“ übersetzt, heißt das: Der Affekt schafft selbst den hypnoiden Zustand, dessen Produkte dann außer assoziativem Verkehre mit dem Ich-Bewußtsein stehen.)
 
 <!-- id: freud-01-05-0395 -->
-
-<a id="freud-01-05-0395"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -3508,8 +2916,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 
 <!-- id: freud-01-05-0396 -->
 
-<a id="freud-01-05-0396"></a>
-
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 311 -->
@@ -3518,8 +2924,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 „O nein, der war doch nicht so grauslich, und dann ist es ja ein Männerkopf.“
 
 <!-- id: freud-01-05-0397 -->
-
-<a id="freud-01-05-0397"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -3530,8 +2934,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 
 <!-- id: freud-01-05-0398 -->
 
-<a id="freud-01-05-0398"></a>
-
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 313 -->
@@ -3540,8 +2942,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 „Ich hab’ sein Gesicht gar nicht so deutlich gesehen, es war zu finster im Zimmer und warum sollt’ er denn damals ein so schreckliches Gesicht gemacht haben?“
 
 <!-- id: freud-01-05-0399 -->
-
-<a id="freud-01-05-0399"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -3552,8 +2952,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 
 <!-- id: freud-01-05-0400 -->
 
-<a id="freud-01-05-0400"></a>
-
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 315 -->
@@ -3562,8 +2960,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 „Und was ist dann weiter geschehen?“
 
 <!-- id: freud-01-05-0401 -->
-
-<a id="freud-01-05-0401"></a>
 
 <!-- gw-pages: 188,189 -->
 <!-- gw-status: collated -->
@@ -3574,8 +2970,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 
 <!-- id: freud-01-05-0402 -->
 
-<a id="freud-01-05-0402"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 317 -->
@@ -3584,8 +2978,6 @@ Sie darauf: „Jesses ja, ich hab’ ja den Onkel bei dem Mädel erwischt, bei d
 Wir hatten oft die hysterische Symptomatologie mit einer Bilderschrift verglichen, die wir nach Entdeckung einiger bilinguer Fälle zu lesen verstünden. In diesem Alphabet bedeutet Erbrechen Ekel. Ich sagte ihr also: „Wenn Sie drei Tage später erbrochen haben, so glaub ich, Sie haben sich damals, wie Sie ins Zimmer hineingeschaut haben, geekelt.“
 
 <!-- id: freud-01-05-0403 -->
-
-<a id="freud-01-05-0403"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -3596,8 +2988,6 @@ Wir hatten oft die hysterische Symptomatologie mit einer Bilderschrift vergliche
 
 <!-- id: freud-01-05-0404 -->
 
-<a id="freud-01-05-0404"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 319 -->
@@ -3606,8 +2996,6 @@ Wir hatten oft die hysterische Symptomatologie mit einer Bilderschrift vergliche
 „Sie haben vielleicht etwas Nacktes gesehen? Wie waren denn die beiden Personen im Zimmer?“
 
 <!-- id: freud-01-05-0405 -->
-
-<a id="freud-01-05-0405"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -3618,8 +3006,6 @@ Wir hatten oft die hysterische Symptomatologie mit einer Bilderschrift vergliche
 
 <!-- id: freud-01-05-0406 -->
 
-<a id="freud-01-05-0406"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 321 -->
@@ -3628,8 +3014,6 @@ Wir hatten oft die hysterische Symptomatologie mit einer Bilderschrift vergliche
 Das wußte ich nun auch nicht. Aber ich forderte sie auf, weiter zu erzählen, was ihr einfiele, in der sicheren Erwartung, es werde ihr gerade das einfallen, was ich zur Aufklärung des Falles brauchte.
 
 <!-- id: freud-01-05-0407 -->
-
-<a id="freud-01-05-0407"></a>
 
 <!-- gw-pages: 189,190 -->
 <!-- gw-status: collated -->
@@ -3640,8 +3024,6 @@ Sie berichtet nun, daß sie endlich der Tante, die sie verändert fand und dahin
 
 <!-- id: freud-01-05-0408 -->
 
-<a id="freud-01-05-0408"></a>
-
 <!-- gw-pages: 190 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 323 -->
@@ -3651,18 +3033,14 @@ Ich mußte diese Begebenheit ausführlich berichten, weil sie für das Verständ
 
 <!-- id: freud-01-05-0409 -->
 
-<a id="freud-01-05-0409"></a>
-
 <!-- gw-pages: 190,191 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 324 -->
 <!-- gw-type: body -->
 
-Unmittelbar nach Abschluß dieser Reihe von Erinnerungen beginnt sie eine zweite zu erzählen, in welcher es sich um Gelegenheiten handelt, wo sie auf etwas zwischen dem Onkel und der Franziska aufmerksam wurde. Wie sie einmal, die ganze Familie, die Nacht auf einem Heuboden in Kleidern verbracht und sie infolge eines Geräusches plötzlich aufwachte; sie glaubte zu bemerken, daß der Onkel, der zwischen ihr und der Franziska gelegen war, wegrückte und die Franziska sich gerade legte. Wie sie ein anderes Mal in einem Wirtshause des Dorfes N... übernachteten, sie und der Onkel in dem einen Zimmer, die Franziska in einem andern nebenan. In der Nacht erwachte sie plötzlich und sah eine lange weiße Gestalt bei der Türe, im Begriffe, die Klinke niederzudrücken: „Jesses, Onkel, sein Sie's? Was wollen’s bei der Türe?“ — „Sei still, ich hab’ nur was gesucht.“ — <a id="freud-01-05-0958"></a>„Da geht man ja bei der andern Tür heraus.“ — „Ich hab’ mich halt verirrt“ usw.
+Unmittelbar nach Abschluß dieser Reihe von Erinnerungen beginnt sie eine zweite zu erzählen, in welcher es sich um Gelegenheiten handelt, wo sie auf etwas zwischen dem Onkel und der Franziska aufmerksam wurde. Wie sie einmal, die ganze Familie, die Nacht auf einem Heuboden in Kleidern verbracht und sie infolge eines Geräusches plötzlich aufwachte; sie glaubte zu bemerken, daß der Onkel, der zwischen ihr und der Franziska gelegen war, wegrückte und die Franziska sich gerade legte. Wie sie ein anderes Mal in einem Wirtshause des Dorfes N... übernachteten, sie und der Onkel in dem einen Zimmer, die Franziska in einem andern nebenan. In der Nacht erwachte sie plötzlich und sah eine lange weiße Gestalt bei der Türe, im Begriffe, die Klinke niederzudrücken: „Jesses, Onkel, sein Sie's? Was wollen’s bei der Türe?“ — „Sei still, ich hab’ nur was gesucht.“ — <!-- gw-alias: freud-01-05-0958 -->„Da geht man ja bei der andern Tür heraus.“ — „Ich hab’ mich halt verirrt“ usw.
 
 <!-- id: freud-01-05-0410 -->
-
-<a id="freud-01-05-0410"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
@@ -3673,8 +3051,6 @@ Ich frage sie, ob sie damals einen Argwohn gehabt. „Nein, gedacht hab’ ich m
 
 <!-- id: freud-01-05-0411 -->
 
-<a id="freud-01-05-0411"></a>
-
 <!-- gw-pages: 191,192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 326 -->
@@ -3683,8 +3059,6 @@ Ich frage sie, ob sie damals einen Argwohn gehabt. „Nein, gedacht hab’ ich m
 Nachdem sie diese beiden Reihen von Erzählungen beendigt, hält sie inne. Sie ist wie verwandelt, das mürrische, leidende Gesicht hat sich belebt, die Augen sehen frisch drein, sie ist erleichtert und gehoben. Mir aber ist unterdes das Verständnis ihres Falles aufgegangen; was sie mir zuletzt anscheinend planlos erzählt hat, erklärt vortrefflich ihr Benehmen bei der Szene der Entdeckung. Sie trug damals zwei Reihen von Erlebnissen mit sich, die sie erinnerte, aber nicht verstand, zu keinem Schlusse verwertete; beim Anblicke des koitierenden Paares stellte sie sofort die Verbindung des neuen Eindruckes mit diesen beiden Reihen von Reminiszenzen her, begann zu verstehen und gleichzeitig abzuwehren. Dann folgte eine kurze Periode der Ausarbeitung, „der Inkubation“, und darauf stellten sich die Symptome der Konversion, das Erbrechen als Ersatz für den moralischen und physischen Ekel ein. Das Rätsel war damit gelöst, sie hatte sich nicht vor dem Anblick der beiden geekelt, sondern vor einer Erinnerung, die ihr jener Anblick geweckt hatte, und alles erwogen, konnte dies nur die Erinnerung an den nächtlichen Überfall sein, als sie „den Körper des Onkels spürte“.
 
 <!-- id: freud-01-05-0412 -->
-
-<a id="freud-01-05-0412"></a>
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
@@ -3695,8 +3069,6 @@ Ich sagte ihr also, nachdem sie ihre Beichte beendigt hatte: „Jetzt weiß ich 
 
 <!-- id: freud-01-05-0413 -->
 
-<a id="freud-01-05-0413"></a>
-
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 328 -->
@@ -3705,8 +3077,6 @@ Ich sagte ihr also, nachdem sie ihre Beichte beendigt hatte: „Jetzt weiß ich 
 Sie antwortet: „Das kann schon sein, daß ich mich davor geekelt und daß ich damals das gedacht hab’.“
 
 <!-- id: freud-01-05-0414 -->
-
-<a id="freud-01-05-0414"></a>
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
@@ -3717,8 +3087,6 @@ Sie antwortet: „Das kann schon sein, daß ich mich davor geekelt und daß ich 
 
 <!-- id: freud-01-05-0415 -->
 
-<a id="freud-01-05-0415"></a>
-
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 330 -->
@@ -3727,8 +3095,6 @@ Sie antwortet: „Das kann schon sein, daß ich mich davor geekelt und daß ich 
 „Ja, jetzt freilich.“
 
 <!-- id: freud-01-05-0416 -->
-
-<a id="freud-01-05-0416"></a>
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
@@ -3739,8 +3105,6 @@ Sie antwortet: „Das kann schon sein, daß ich mich davor geekelt und daß ich 
 
 <!-- id: freud-01-05-0417 -->
 
-<a id="freud-01-05-0417"></a>
-
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 332 -->
@@ -3749,8 +3113,6 @@ Sie antwortet: „Das kann schon sein, daß ich mich davor geekelt und daß ich 
 Sie gibt aber keine bestimmtere Antwort, sie lächelt verlegen und wie überführt, wie einer, der zugeben muß, daß man jetzt auf den Grund der Dinge gekommen ist, über den sich nicht mehr viel sagen läßt. Ich kann mir denken, welches die Tastempfindung war, die sie später deuten gelernt hat; ihre Miene scheint mir auch zu sagen, daß sie von mir voraussetzt, ich denke mir das Richtige, aber ich kann nicht weiter in sie dringen; ich bin ihr ohnehin Dank dafür schuldig, daß sie soviel leichter mit sich reden läßt als die prüden Damen in meiner Stadtpraxis, für die alle naturalia turpia sind.
 
 <!-- id: freud-01-05-0418 -->
-
-<a id="freud-01-05-0418"></a>
 
 <!-- gw-pages: 192,193 -->
 <!-- gw-status: collated -->
@@ -3761,8 +3123,6 @@ Somit wäre der Fall geklärt; aber halt, die im Anfalle wiederkehrende Halluzin
 
 <!-- id: freud-01-05-0419 -->
 
-<a id="freud-01-05-0419"></a>
-
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 334 -->
@@ -3771,8 +3131,6 @@ Somit wäre der Fall geklärt; aber halt, die im Anfalle wiederkehrende Halluzin
 Diese Auskunft erinnert mich daran, daß ja das erste Symptom der Hysterie, das Erbrechen, vergangen ist, der Angstanfall ist geblieben und hat sich mit neuem Inhalte gefüllt. Demnach handelt es sich um eine zum guten Teil abreagierte Hysterie. Sie hat ja auch wirklich ihre Entdeckung bald hernach der Tante mitgeteilt.
 
 <!-- id: freud-01-05-0420 -->
-
-<a id="freud-01-05-0420"></a>
 
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
@@ -3783,8 +3141,6 @@ Diese Auskunft erinnert mich daran, daß ja das erste Symptom der Hysterie, das 
 
 <!-- id: freud-01-05-0421 -->
 
-<a id="freud-01-05-0421"></a>
-
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 336 -->
@@ -3793,8 +3149,6 @@ Diese Auskunft erinnert mich daran, daß ja das erste Symptom der Hysterie, das 
 „Ja, nicht gleich, aber später, wie schon von der Scheidung die Rede war. Da hat die Tant’ gesagt: Das heben wir uns auf, wenn er Schwierigkeiten vor Gericht macht, dann sagen wir auch das.“
 
 <!-- id: freud-01-05-0422 -->
-
-<a id="freud-01-05-0422"></a>
 
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
@@ -3805,8 +3159,6 @@ Ich kann verstehen, daß gerade aus der letzten Zeit, als die aufregenden Szenen
 
 <!-- id: freud-01-05-0423 -->
 
-<a id="freud-01-05-0423"></a>
-
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 338 -->
@@ -3815,8 +3167,6 @@ Ich kann verstehen, daß gerade aus der letzten Zeit, als die aufregenden Szenen
 Ich hoffe, die Aussprache mit mir hat dem in seinem sexuellen Empfinden so frühzeitig verletzten Mädchen in etwas wohlgetan; ich habe sie nicht wiedergesehen.
 
 <!-- id: freud-01-05-0424 -->
-
-<a id="freud-01-05-0424"></a>
 
 <!-- gw-pages: 194 -->
 <!-- gw-status: collated -->
@@ -3827,8 +3177,6 @@ Ich hoffe, die Aussprache mit mir hat dem in seinem sexuellen Empfinden so früh
 
 <!-- id: freud-01-05-0425 -->
 
-<a id="freud-01-05-0425"></a>
-
 <!-- gw-pages: 194,195 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 340 -->
@@ -3837,8 +3185,6 @@ Ich hoffe, die Aussprache mit mir hat dem in seinem sexuellen Empfinden so früh
 Ich kann nichts dagegen einwenden, wenn jemand in dieser Krankengeschichte weniger einen analysierten als einen durch Erraten aufgelösten Fall von Hysterie erblicken will. Die Kranke gab zwar alles, was ich in ihren Bericht interpolierte als wahrscheinlich zu; sie war aber doch nicht imstande, es als Erlebtes wiederzuerkennen. Ich meine, dazu hätte es der Hypnose bedurft. Wenn ich annehme, ich hätte richtig geraten, und nun versuche, diesen Fall auf das Schema einer akquirierten Hysterie zu reduzieren, wie es sich uns aus Fall B ergeben hat, so liegt es nahe, die zwei Reihen von erotischen Erlebnissen mit traumatischen Momenten, die Szene bei der Entdeckung des Paares mit einem auxiliären Momente zu vergleichen. Die Ähnlichkeit liegt darin, daß in den ersteren ein Bewußtseinsinhalt geschaffen wurde, welcher, von der Denktätigkeit des Ich ausgeschlossen, aufbewahrt blieb, während in der letzteren Szene ein neuer Eindruck die assoziative Vereinigung dieser abseits befindlichen Gruppe mit dem Ich erzwang. Anderseits finden sich auch Abweichungen, die nicht vernachlässigt werden können. Die Ursache der Isolierung ist nicht wie bei Fall B der Wille des Ich, sondern die Ignoranz des Ich, das mit sexuellen Erfahrungen noch nichts anzufangen weiß. In dieser Hinsicht ist der Fall Katharina ein typischer; man findet bei der Analyse jeder auf sexuelle Traumen begründeten Hysterie, daß Eindrücke aus der vorsexuellen Zeit, die auf das Kind wirkungslos geblieben sind, später als Erinnerung traumatische Gewalt erhalten, wenn sich der Jungfrau oder Frau das Verständnis des sexuellen Lebens erschlossen hat. Die Abspaltung psychischer Gruppen ist sozusagen ein normaler Vorgang in der Entwicklung der Adoleszenten, und es wird begreiflich, daß deren spätere Aufnahme in das Ich einen häufig genug ausgenützten Anlaß zu psychischen Störungen gibt. Ferner möchte ich an dieser Stelle noch dem Zweifel Ausdruck geben, ob die Bewußtseinsspaltung durch Ignoranz wirklich von der durch bewußte Ablehnung verschieden ist, ob nicht auch die Adoleszenten viel häufiger sexuelle: Kenntnis besitzen, als man von ihnen vermeint und als sie sich selbst zutrauen.
 
 <!-- id: freud-01-05-0426 -->
-
-<a id="freud-01-05-0426"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
@@ -3849,8 +3195,6 @@ Eine weitere Abweichung im psychischen Mechanismus dieses Falles liegt darin, da
 
 <!-- id: freud-01-05-0427 -->
 
-<a id="freud-01-05-0427"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 342 -->
@@ -3859,8 +3203,6 @@ Eine weitere Abweichung im psychischen Mechanismus dieses Falles liegt darin, da
 Die Angst, an der Katharina in ihren Anfällen leidet, ist eine hysterische, d. h. eine Reproduktion jener Angst, die bei jedem der sexuellen Traumen auftrat. Ich unterlasse es hier, den Vorgang auch zu erläutern, den ich in einer ungemein großen Anzahl von Fällen als regelmäßig zutreffend erkannt habe, daß die Ahnung sexueller Beziehungen bei virginalen Personen einen Angstaffekt hervorruft.[³⁸](#freud-01-05-0959)
 
 <!-- id: freud-01-05-0959 -->
-
-<a id="freud-01-05-0959"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
@@ -3874,8 +3216,6 @@ Die Angst, an der Katharina in ihren Anfällen leidet, ist eine hysterische, d. 
 
 <!-- id: freud-01-05-0960 -->
 
-<a id="freud-01-05-0960"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 344 -->
@@ -3884,8 +3224,6 @@ Die Angst, an der Katharina in ihren Anfällen leidet, ist eine hysterische, d. 
 ## D
 
 <!-- id: freud-01-05-0961 -->
-
-<a id="freud-01-05-0961"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
@@ -3896,8 +3234,6 @@ Die Angst, an der Katharina in ihren Anfällen leidet, ist eine hysterische, d. 
 
 <!-- id: freud-01-05-0430 -->
 
-<a id="freud-01-05-0430"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 346 -->
@@ -3906,8 +3242,6 @@ Die Angst, an der Katharina in ihren Anfällen leidet, ist eine hysterische, d. 
 Im Herbst 1892 forderte ein befreundeter Kollege mich auf, eine junge Dame zu untersuchen, die seit länger als zwei Jahren an Schmerzen in den Beinen leide und schlecht gehe. Er fügte der Einladung bei, daß er den Fall für eine Hysterie halte, wenngleich von den gewöhnlichen Zeichen der Neurose nichts zu finden sei. Er kenne die Familie ein wenig und wisse, daß die letzten Jahre derselben viel Unglück und wenig Erfreuliches gebracht hätten. Zuerst sei der Vater der Patientin gestorben, dann habe die Mutter sich einer ernsten Operation an den Augen unterziehen müssen und bald darauf sei eine verheiratete Schwester der Kranken nach einer Entbindung einem alten Herzleiden erlegen. An allem Kummer und aller Krankenpflege habe unsere Patientin den größten Anteil gehabt.
 
 <!-- id: freud-01-05-0431 -->
-
-<a id="freud-01-05-0431"></a>
 
 <!-- gw-pages: 196,197 -->
 <!-- gw-status: collated -->
@@ -3918,8 +3252,6 @@ Ich gelangte nicht viel weiter im Verständnisse des Falles, nachdem ich das vie
 
 <!-- id: freud-01-05-0432 -->
 
-<a id="freud-01-05-0432"></a>
-
 <!-- gw-pages: 197,198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 348 -->
@@ -3928,8 +3260,6 @@ Ich gelangte nicht viel weiter im Verständnisse des Falles, nachdem ich das vie
 Ich hatte es nicht leicht, zu einer Diagnose zu gelangen, entschloß mich aber aus zwei Gründen, der meines Kollegen beizupflichten. Fürs erste war es auffällig, wie unbestimmt alle Angaben der doch hochintelligenten Kranken über die Charaktere ihrer Schmerzen lauteten. Ein Kranker, der an organischen Schmerzen leidet, wird, wenn er nicht etwa nebenbei nervös ist, diese bestimmt und ruhig beschreiben, sie seien etwa lanzinierend, kämen in gewissen Intervallen, erstreckten sich von dieser bis zu dieser Stelle und würden nach seiner Meinung durch diese und jene Einflüsse hervorgerufen. Der Neurastheniker,[³⁹](#freud-01-05-0525) der seine Schmerzen beschreibt, macht dabei den Eindruck, als sei er mit einer schwierigen geistigen Arbeit beschäftigt, die weit über seine Kräfte geht. Seine Gesichtszüge sind gespannt und wie unter der Herrschaft eines peinlichen Affektes verzerrt, seine Stimme wird schriller, er ringt nach Ausdruck, weist jede Bezeichnung, die ihm der Arzt für seine Schmerzen vorschlägt, zurück, auch wenn sie sich später als unzweifelhaft passend herausstellt; er ist offenbar der Meinung, die Sprache sei zu arm, um seinen Empfindungen Worte zu leihen, diese Empfindungen selbst seien etwas Einziges, noch nicht Dagewesenes, das man gar nicht erschöpfend beschreiben könne, und darum wird er auch nicht müde, immer neue Details hinzuzufügen, und wenn er abbrechen muß, beherrscht ihn sicherlich der Eindruck, es sei ihm nicht gelungen, sich dem Arzte verständlich zu machen. Das kommt daher, daß seine Schmerzen seine ganze Aufmerksamkeit auf sich gezogen haben. Bei Frl. v. R. war das entgegengesetzte Verhalten, und man mußte daraus schließen, da sie doch den Schmerzen Bedeutung genug beilegte, daß ihre Aufmerksamkeit bei etwas anderem verweilte, wovon die Schmerzen nur ein Begleitphänomen seien, wahrscheinlich also bei Gedanken und Empfindungen, die mit den Schmerzen zusammenhingen.
 
 <!-- id: freud-01-05-0525 -->
-
-<a id="freud-01-05-0525"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
@@ -3943,8 +3273,6 @@ Ich hatte es nicht leicht, zu einer Diagnose zu gelangen, entschloß mich aber a
 
 <!-- id: freud-01-05-0433 -->
 
-<a id="freud-01-05-0433"></a>
-
 <!-- gw-pages: 198,199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 350 -->
@@ -3953,8 +3281,6 @@ Ich hatte es nicht leicht, zu einer Diagnose zu gelangen, entschloß mich aber a
 Noch mehr bestimmend für die Auffassung der Schmerzen mußte aber ein zweites Moment sein. Wenn man eine schmerzhafte Stelle bei einem organisch Kranken oder einem Neurastheniker reizt, so zeigt dessen Physiognomie den unvermischten Ausdruck des Unbehagens oder des physischen Schmerzes; der Kranke zuckt ferner zusammen, entzieht sich der Untersuchung, wehrt ab. Wenn man aber bei Frl. v. R. die hyperalgische Haut und Muskulatur der Beine kneipte oder drückte, so nahm ihr Gesicht einen eigentümlichen Ausdruck an, eher den der Lust als des Schmerzes, sie schrie auf — ich mußte denken, etwa wie bei einem wollüstigen Kitzel, — ihr Gesicht rötete sich, sie warf den Kopf zurück, schloß die Augen, der Rumpf bog sich nach rückwärts, das alles war nicht sehr grob, aber doch deutlich ausgeprägt und ließ sich nur mit der Auffassung vereinigen, das Leiden sei eine Hysterie, und die Reizung habe eine hysterische Zone betroffen.
 
 <!-- id: freud-01-05-0434 -->
-
-<a id="freud-01-05-0434"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
@@ -3965,8 +3291,6 @@ Die Miene paßte nicht zum Schmerze, den das Kneipen der Muskeln und Haut angebl
 
 <!-- id: freud-01-05-0435 -->
 
-<a id="freud-01-05-0435"></a>
-
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 352 -->
@@ -3975,8 +3299,6 @@ Die Miene paßte nicht zum Schmerze, den das Kneipen der Muskeln und Haut angebl
 Für die ungewöhnliche Lokalisation der hysterogenen Zone ergab sich zunächst keine Aufklärung. Daß die Hyperalgesie hauptsächlich die Muskulatur betraf, gab auch zu denken. Das häufigste Leiden, welches die diffuse und lokale Druckempfindlichkeit der Muskeln verschuldet, ist die rheumatische Infiltration derselben, der gemeine chronische Muskelrheumatismus, von dessen Eignung, nervöse Affektionen vorzutäuschen, ich bereits gesprochen habe. Die Konsistenz der schmerzhaften Muskeln bei Frl. v. R. widersprach dieser Annahme nicht, es fanden sich vielfältig harte Stränge in den Muskelmassen, die auch besonders empfindlich schienen. Wahrscheinlich lag also eine im angegebenen Sinne organische Veränderung der Muskeln vor, an welche sich die Neurose anlehnte, und deren Bedeutung die Neurose übertrieben groß erscheinen ließ.
 
 <!-- id: freud-01-05-0436 -->
-
-<a id="freud-01-05-0436"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
@@ -3987,8 +3309,6 @@ Die Therapie ging auch von einer derartigen Voraussetzung eines gemischten Leide
 
 <!-- id: freud-01-05-0437 -->
 
-<a id="freud-01-05-0437"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 354 -->
@@ -3997,8 +3317,6 @@ Die Therapie ging auch von einer derartigen Voraussetzung eines gemischten Leide
 Wir erzielten so eine leichte Besserung. Ganz besonders schien sie sich für die schmerzhaften Schläge der Influenzmaschine zu erwärmen, und je stärker diese waren, desto mehr schienen sie die eigenen Schmerzen der Kranken zurückzudrängen. Mein Kollege bereitete unterdes den Boden für eine psychische Behandlung vor, und als ich nach vierwöchentlicher Scheinbehandlung eine solche vorschlug und der Kranken einige Aufschlüsse über das Verfahren und seine Wirkungsweise gab, fand ich rasches Verständnis und nur geringen Widerstand.
 
 <!-- id: freud-01-05-0438 -->
-
-<a id="freud-01-05-0438"></a>
 
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
@@ -4009,8 +3327,6 @@ Die Arbeit, die ich aber von da an begann, stellte sich als eine der schwersten 
 
 <!-- id: freud-01-05-0439 -->
 
-<a id="freud-01-05-0439"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 356 -->
@@ -4019,8 +3335,6 @@ Die Arbeit, die ich aber von da an begann, stellte sich als eine der schwersten 
 Wenn man eine derartige kathartische Behandlung unternimmt, wird man sich zuerst die Frage vorlegen: Ist der Kranken Herkunft und Anlaß ihres Leidens bekannt? Dann bedarf es wohl keiner besonderen Technik, sie zur Reproduktion ihrer Leidensgeschichte zu vermögen; das Interesse, das man ihr bezeugt, das Verständnis, das man sie ahnen läßt, die Hoffnung auf Genesung, die man ihr macht, werden die Kranke bestimmen, ihr Geheimnis aufzugeben. Bei Fräulein Elisabeth war mir von Anfang an wahrscheinlich, daß sie sich der Gründe ihres Leidens bewußt sei, daß sie also nur ein Geheimnis, keinen Fremdkörper im Bewußtsein habe. Man mußte, wenn man sie ansah, an die Worte des Dichters denken: „Das Mäskchen da weissagt verborgnen Sinn.“[⁴⁰](#freud-01-05-0963)
 
 <!-- id: freud-01-05-0963 -->
-
-<a id="freud-01-05-0963"></a>
 
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
@@ -4034,8 +3348,6 @@ Wenn man eine derartige kathartische Behandlung unternimmt, wird man sich zuerst
 
 <!-- id: freud-01-05-0440 -->
 
-<a id="freud-01-05-0440"></a>
-
 <!-- gw-pages: 200,201 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 358 -->
@@ -4044,8 +3356,6 @@ Wenn man eine derartige kathartische Behandlung unternimmt, wird man sich zuerst
 Ich konnte also zunächst auf die Hypnose verzichten, mit dem Vorbehalte allerdings, mich später der Hypnose zu bedienen, wenn sich im Verlaufe der Beichte Zusammenhänge ergeben sollten, zu deren Klärung ihre Erinnerung etwa nicht ausreichte. So gelangte ich bei dieser ersten vollständigen Analyse einer Hysterie, die ich unternahm, zu einem Verfahren, das ich später zu einer Methode erhob und zielbewußt einleitete, zu einem Verfahren der schichtweisen Ausräumung des pathogenen psychischen Materials, welches wir gerne mit der Technik der Ausgrabung einer verschütteten Stadt zu vergleichen pflegten. Ich ließ mir zunächst erzählen, was der Kranken bekannt war, achtete sorgfältig darauf, wo ein Zusammenhang rätselhaft blieb, wo ein Glied in der Kette der Verursachungen zu fehlen schien, und drang dann später in tiefere Schichten der Erinnerung ein, indem ich an jenen Stellen die hypnotische Erforschung oder eine ihr ähnliche Technik wirken ließ. Die Voraussetzung der ganzen Arbeit war natürlich die Erwartung, daß eine vollkommen zureichende Determinierung zu erweisen sei; von den Mitteln zur Tieferforschung wird bald die Rede sein.
 
 <!-- id: freud-01-05-0441 -->
-
-<a id="freud-01-05-0441"></a>
 
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
@@ -4056,8 +3366,6 @@ Die Leidensgeschichte, welche Fräulein Elisabeth erzählte, war eine langwierig
 
 <!-- id: freud-01-05-0442 -->
 
-<a id="freud-01-05-0442"></a>
-
 <!-- gw-pages: 201,202 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 360 -->
@@ -4066,8 +3374,6 @@ Die Leidensgeschichte, welche Fräulein Elisabeth erzählte, war eine langwierig
 Ich gehe daran, wiederzugeben, was sich als oberflächlichste Schichte ihrer Erinnerungen ergab. Als jüngste von drei Töchtern hatte sie, zärtlich an den Eltern hängend, ihre Jugend auf einem Gute in Ungarn verbracht. Die Gesundheit der Mutter war vielfach getrübt durch ein Augenleiden und auch durch nervöse Zustände. So kam es, daß sie sich besonders innig an den heiteren und lebenskundigen Vater anschloß, der zu sagen pflegte, diese Tochter ersetze ihm einen Sohn und einen Freund, mit dem er seine Gedanken austauschen könne. Soviel das Mädchen an intellektueller Anregung bei diesem Verkehre gewann, so entging es doch dem Vater nicht, daß sich dabei ihre geistige Konstitution von dem Ideal entfernte, welches man gerne in einem Mädchen verwirklicht sieht. Er nannte sie scherzweise „keck und rechthaberisch“, warnte sie vor allzu großer Bestimmtheit in ihren Urteilen, vor ihrer Neigung, den Menschen schonungslos die Wahrheit zu sagen, und meinte oft, sie werde es schwer haben, einen Mann zu finden. Tatsächlich. war sie mit ihrem Mädchentum recht unzufrieden, sie war von ehrgeizigen Plänen erfüllt, wollte studieren oder sich in Musik ausbilden, empörte sich bei dem Gedanken, in einer Ehe ihre Neigungen und die Freiheit ihres Urteiles opfern zu müssen. Unterdes lebte sie im Stolze auf ihren Vater, auf das Ansehen und die soziale Stellung ihrer Familie und hütete eifersüchtig alles, was mit diesen Gütern zusammenhing. Die Selbstlosigkeit, mit welcher sie sich vorkommendenfalls gegen ihre Mutter und ihre älteren Schwestern zurücksetzte, söhnte die Eltern aber voll mit den schrofferen Seiten ihres Charakters aus.
 
 <!-- id: freud-01-05-0443 -->
-
-<a id="freud-01-05-0443"></a>
 
 <!-- gw-pages: 202,203 -->
 <!-- gw-status: collated -->
@@ -4078,8 +3384,6 @@ Das. Alter der Mädchen bewog die Familie zur Übersiedlung in die Hauptstadt, w
 
 <!-- id: freud-01-05-0444 -->
 
-<a id="freud-01-05-0444"></a>
-
 <!-- gw-pages: 203 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 362 -->
@@ -4088,8 +3392,6 @@ Das. Alter der Mädchen bewog die Familie zur Übersiedlung in die Hauptstadt, w
 Die Lücke, die der Tod des Vaters in dem Leben dieser aus vier Frauen bestehenden Familie hinterließ, die gesellschaftliche Vereinsamung, das Aufhören so vieler Beziehungen, die Anregung und Genuß versprochen hatten, die jetzt gesteigerte Kränklichkeit der Mutter, dies alles trübte die Stimmung unserer Patientin, machte aber gleichzeitig in ihr den heißen Wunsch rege, daß die Ihrigen bald einen Ersatz für das verlorene Glück finden möchten, und hieß sie ihre ganze Neigung und Sorgfalt auf die überlebende Mutter konzentrieren.
 
 <!-- id: freud-01-05-0445 -->
-
-<a id="freud-01-05-0445"></a>
 
 <!-- gw-pages: 203,204 -->
 <!-- gw-status: collated -->
@@ -4100,8 +3402,6 @@ Nach Ablauf des Trauerjahres heiratete die älteste Schwester einen begabten und
 
 <!-- id: freud-01-05-0446 -->
 
-<a id="freud-01-05-0446"></a>
-
 <!-- gw-pages: 204 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 364 -->
@@ -4110,8 +3410,6 @@ Nach Ablauf des Trauerjahres heiratete die älteste Schwester einen begabten und
 Die Heirat der zweiten Schwester schien Erfreulicheres für die Zukunft der Familie zu versprechen, denn dieser zweite Schwager war, obwohl geistig minder hochstehend, ein Mann nach dem Herzen der feinsinnigen, in der Pflege aller Rücksichten erzogenen Frauen, und sein Benehmen söhnte Elisabeth mit der Institution der Ehe und mit dem Gedanken an die mit ihr verknüpften Opfer aus. Auch blieb das zweite junge Paar in der Nähe der Mutter, und das Kind dieses Schwagers und der zweiten Schwester wurde der Liebling Elisabeths. Leider war das Jahr, in dem dies Kind geboren wurde, durch ein anderes Ereignis getrübt. Das Augenleiden der Mutter erforderte eine mehrwöchentliche Dunkelkur, welche Elisabeth mitmachte. Dann wurde eine Operation für notwendig erklärt; die Aufregung vor derselben fiel mit den Vorbereitungen zur Übersiedlung des ersten Schwagers zusammen. Endlich war die von Meisterhand ausgeführte Operation überstanden, die drei Familien trafen in einem Sommeraufenthalte zusammen, und die durch die Sorgen der letzten Monate erschöpfte Elisabeth hätte nun in der ersten, von Leiden und Befürchtungen freien Zeit, die dieser Familie seit dem Tode des Vaters gegönnt war, sich voll erholen sollen.
 
 <!-- id: freud-01-05-0447 -->
-
-<a id="freud-01-05-0447"></a>
 
 <!-- gw-pages: 204,205 -->
 <!-- gw-status: collated -->
@@ -4122,8 +3420,6 @@ Gerade in die Zeit dieses Sommeraufenthaltes fällt aber der Ausbruch von Elisab
 
 <!-- id: freud-01-05-0448 -->
 
-<a id="freud-01-05-0448"></a>
-
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 366 -->
@@ -4132,8 +3428,6 @@ Gerade in die Zeit dieses Sommeraufenthaltes fällt aber der Ausbruch von Elisab
 Von jetzt ab war Elisabeth die Kranke der Familie. Ärztlicher Rat veranlaßte sie, noch den Rest dieses Sommers zu einer Badekur in Gastein zu verwenden, wohin sie mit ihrer Mutter reiste, aber nicht, ohne daß eine neue Sorge aufgetaucht wäre. Die zweite Schwester war neuerdings gravid, und Nachrichten schilderten ihr Befinden recht ungünstig, so daß sich Elisabeth kaum zur Reise nach Gastein entschließen wollte. Nach kaum zwei Wochen des Gasteiner Aufenthalts wurden Mutter und Schwester zurückgerufen, es ginge der jetzt bettlägerigen Kranken nicht gut.
 
 <!-- id: freud-01-05-0449 -->
-
-<a id="freud-01-05-0449"></a>
 
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->
@@ -4144,8 +3438,6 @@ Eine qualvolle Reise, auf welcher sich bei Elisabeth Schmerzen und schreckhafte 
 
 <!-- id: freud-01-05-0450 -->
 
-<a id="freud-01-05-0450"></a>
-
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 368 -->
@@ -4154,8 +3446,6 @@ Eine qualvolle Reise, auf welcher sich bei Elisabeth Schmerzen und schreckhafte 
 Elisabeth litt nicht nur unter dem Verluste dieser Schwester, die sie zärtlich geliebt hatte, sondern fast ebensosehr unter den Gedanken, die dieser Todesfall anregte, und unter den Veränderungen, die er mit sich brachte. Die Schwester war einem Herzleiden erlegen, das durch die Gravidität zur Verschlimmerung gebracht worden war.
 
 <!-- id: freud-01-05-0451 -->
-
-<a id="freud-01-05-0451"></a>
 
 <!-- gw-pages: 205,206 -->
 <!-- gw-status: collated -->
@@ -4166,8 +3456,6 @@ Nun tauchte der Gedanke auf, Herzkrankheit sei das väterliche Erbteil der Famil
 
 <!-- id: freud-01-05-0452 -->
 
-<a id="freud-01-05-0452"></a>
-
 <!-- gw-pages: 206,207 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 370 -->
@@ -4176,8 +3464,6 @@ Nun tauchte der Gedanke auf, Herzkrankheit sei das väterliche Erbteil der Famil
 Wenn man an größeres Leid vergessen und sich in das Seelenleben eines Mädchens versetzen wollte, konnte man Fräulein Elisabeth eine herzliche menschliche Teilnahme nicht versagen. Wie stand es aber mit dem ärztlichen Interesse für diese Leidensgeschichte, mit den Beziehungen derselben zu ihrer schmerzhaften Gehschwäche, mit den Aussichten auf Klärung und Heilung dieses Falles, die sich etwa aus der Kenntnis dieser psychischen Traumen ergaben?
 
 <!-- id: freud-01-05-0453 -->
-
-<a id="freud-01-05-0453"></a>
 
 <!-- gw-pages: 207 -->
 <!-- gw-status: collated -->
@@ -4188,8 +3474,6 @@ Für den Arzt bedeutete die Beichte der Patientin zunächst eine große Enttäus
 
 <!-- id: freud-01-05-0454 -->
 
-<a id="freud-01-05-0454"></a>
-
 <!-- gw-pages: 207,208 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 372 -->
@@ -4198,8 +3482,6 @@ Für den Arzt bedeutete die Beichte der Patientin zunächst eine große Enttäus
 Noch weniger als für die Aufklärung schien durch diese Beichte für die Heilung des Falles geleistet zu sein. Es war nicht einzusehen, welchen wohltätigen Einfluß es für Fräulein Elisabeth haben könnte, die all ihren Familienmitgliedern wohlbekannte Leidensgeschichte der letzten Jahre auch einmal einem Fremden zu erzählen, der ihr dafür eine mäßige Teilnahme bezeigte. Es war auch kein solcher Heilerfolg der Beichte zu bemerken. Die Kranke versäumte während dieser ersten Periode der Behandlung niemals, dem Arzte zu wiederholen: Es geht mir aber noch immer schlecht, ich habe dieselben Schmerzen wie früher, und wenn sie mich dabei listig-schadenfroh anblickte, konnte ich etwa des Urteiles gedenken, das der alte Herr v. R. über seine Lieblingstochter gefällt: Sie sei häufig „keck“ und „schlimm“; ich mußte aber doch zugestehen, daß sie im Rechte war.
 
 <!-- id: freud-01-05-0455 -->
-
-<a id="freud-01-05-0455"></a>
 
 <!-- gw-pages: 208 -->
 <!-- gw-status: collated -->
@@ -4210,8 +3492,6 @@ Hätte ich in diesem Stadium die psychische Behandlung der Kranken aufgegeben, s
 
 <!-- id: freud-01-05-0456 -->
 
-<a id="freud-01-05-0456"></a>
-
 <!-- gw-pages: 208 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 374 -->
@@ -4220,8 +3500,6 @@ Hätte ich in diesem Stadium die psychische Behandlung der Kranken aufgegeben, s
 Ich beschloß also, an das erweiterte Bewußtsein der Kranken die direkte Frage zu richten, an welchen psychischen Eindruck die erste Entstehung der Schmerzen in den Beinen geknüpft sei.
 
 <!-- id: freud-01-05-0457 -->
-
-<a id="freud-01-05-0457"></a>
 
 <!-- gw-pages: 208 -->
 <!-- gw-status: collated -->
@@ -4232,8 +3510,6 @@ Zu diesem Zwecke sollte die Kranke in tiefe Hypnose versetzt werden. Aber leider
 
 <!-- id: freud-01-05-0458 -->
 
-<a id="freud-01-05-0458"></a>
-
 <!-- gw-pages: 209 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 376 -->
@@ -4242,8 +3518,6 @@ Zu diesem Zwecke sollte die Kranke in tiefe Hypnose versetzt werden. Aber leider
 Mit dieser ersten Erwähnung des jungen Mannes war ein neuer Schacht eröffnet, dessen Inhalt ich nun allmählich herausbeförderte. Hier handelte es sich eher um ein Geheimnis, denn außer einer gemeinsamen Freundin hatte sie niemanden in ihre Beziehungen und die daran geknüpften Hoffnungen eingeweiht. Es handelte sich um den Sohn einer seit langem befreundeten Familie, deren Wohnsitz ihrem früheren nahe lag. Der junge Mann, selbst verwaist, hatte sich mit großer Ergebenheit an ihren Vater angeschlossen, ließ sich von dessen Ratschlägen in seiner Karriere leiten und hatte seine Verehrung vom Vater auf die Damen der Familie ausgedehnt. Zahlreiche Erinnerungen an gemeinsame Lektüre, Gedankenaustausch, Äußerungen von seiner Seite, die ihr wiedererzählt worden waren, bezeichneten das allmähliche Anwachsen ihrer Überzeugung, daß er sie liebe und verstehe, und daß eine Ehe mit ihm ihr nicht die Opfer auferlegen würde, die sie von der Ehe fürchtete. Er war leider nur wenig älter als sie und von Selbständigkeit damals noch weit entfernt, sie war aber fest entschlossen gewesen, auf ihn zu warten.
 
 <!-- id: freud-01-05-0459 -->
-
-<a id="freud-01-05-0459"></a>
 
 <!-- gw-pages: 209,210 -->
 <!-- gw-status: collated -->
@@ -4254,8 +3528,6 @@ Mit der schweren Erkrankung des Vaters und ihrer Inanspruchnahme als Pflegerin w
 
 <!-- id: freud-01-05-0460 -->
 
-<a id="freud-01-05-0460"></a>
-
 <!-- gw-pages: 210 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 378 -->
@@ -4264,8 +3536,6 @@ Mit der schweren Erkrankung des Vaters und ihrer Inanspruchnahme als Pflegerin w
 In diesem Verhältnisse und in der obigen Szene, zu welcher es führte, durfte ich also die Verursachung der ersten hysterischen Schmerzen suchen. Durch den Kontrast zwischen der Seligkeit, die sie sich damals gegönnt hatte, und dem Elende des Vaters, das sie zu Hause antraf, war ein Konflikt, ein Fall von Unverträglichkeit gegeben. Das Ergebnis des Konfliktes war, daß die erotische Vorstellung aus der Assoziation verdrängt wurde, und der dieser anhaftende Affekt wurde zur Erhöhung oder Wiederbelebung eines gleichzeitig (oder kurz vorher) vorhandenen körperlichen Schmerzes verwendet. Es war also der Mechanismus einer Konversion zum Zwecke der Abwehr, wie ich ihn an anderer Stelle eingehend behandelt habe.[⁴¹](#freud-01-05-0964)
 
 <!-- id: freud-01-05-0964 -->
-
-<a id="freud-01-05-0964"></a>
 
 <!-- gw-pages: 210 -->
 <!-- gw-status: collated -->
@@ -4279,8 +3549,6 @@ In diesem Verhältnisse und in der obigen Szene, zu welcher es führte, durfte i
 
 <!-- id: freud-01-05-0461 -->
 
-<a id="freud-01-05-0461"></a>
-
 <!-- gw-pages: 210,211 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 380 -->
@@ -4289,8 +3557,6 @@ In diesem Verhältnisse und in der obigen Szene, zu welcher es führte, durfte i
 Es bleibt hier freilich Raum für allerlei Bemerkungen. Ich muß hervorheben, daß es mir nicht gelang, aus ihrer Erinnerung nachzuweisen, daß sich in jenem Momente des Nachhausekommens die Konversion vollzogen hatte. Ich forschte daher nach ähnlichen Erlebnissen aus der Zeit der Krankenpflege und rief eine Reihe von Szenen hervor, unter denen das Aufspringen aus dem Bette mit nackten Füßen im kalten Zimmer, auf einen Ruf des Vaters, sich durch seine öftere Wiederholung hervorhob. Ich war geneigt, diesen Momenten eine gewisse Bedeutung zuzusprechen, weil neben der Klage über den Schmerz in den Beinen die Klage über quälende Kälteempfindung stand. Indes konnte ich auch hier nicht eine Szene erhaschen, die sich mit Sicherheit als die Szene der Konversion hätte bezeichnen lassen. Ich war darum geneigt, hier eine Lücke in der Aufklärung zuzugestehen, bis ich mich der Tatsache besann, daß die hysterischen Beinschmerzen ja überhaupt nicht zur Zeit der Krankenpflege vorhanden waren. Ihre Erinnerung berichtete nur von einem einzigen, über wenige Tage erstreckten Schmerzanfalle, der damals keine Aufmerksamkeit auf sich zog. Meine Forschung wandte sich nun diesem ersten Auftreten der Schmerzen zu. Es gelang, die Erinnerung daran sicher zu beleben, es war gerade damals ein Verwandter zu Besuch gekommen, den sie nicht empfangen konnte, weil sie zu Bette lag, und der auch bei einem späteren Besuche zwei Jahre nachher das Mißgeschick hatte, sie im Bette zu treffen. Aber die Suche nach einem psychischen Anlasse für diese ersten Schmerzen mißlang, so oft sie auch wiederholt wurde. Ich glaubte annehmen zu dürfen, daß jene ersten Schmerzen wirklich ohne psychischen Anlaß als leichte rheumatische Erkrankung gekommen seien, und konnte noch erfahren, daß dies organische Leiden, das Vorbild der späteren hysterischen Nachahmung, jedenfalls in eine Zeit vor die Szene der Begleitung zu setzen sei. Daß sich diese Schmerzen als organisch begründete in gemildertem Maße und unter geringer Aufmerksamkeit eine Zeitlang fortgesetzt hätten, blieb nach der Natur der Sache immerhin möglich. Die Unklarheit, die sich daraus ergibt, daß die Analyse auf eine Konversion psychischer Erregung in Körperschmerz zu einer Zeit hinweist, da solcher Schmerz gewiß nicht verspürt und nicht erinnert wurde — dieses Problem hoffe ich durch spätere Erwägungen und andere Beispiele lösen zu können.[⁴²](#freud-01-05-0965)
 
 <!-- id: freud-01-05-0965 -->
-
-<a id="freud-01-05-0965"></a>
 
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
@@ -4304,8 +3570,6 @@ Es bleibt hier freilich Raum für allerlei Bemerkungen. Ich muß hervorheben, da
 
 <!-- id: freud-01-05-0462 -->
 
-<a id="freud-01-05-0462"></a>
-
 <!-- gw-pages: 211,212 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 382 -->
@@ -4314,8 +3578,6 @@ Es bleibt hier freilich Raum für allerlei Bemerkungen. Ich muß hervorheben, da
 Mit der Aufdeckung des Motivs für die erste Konversion begann eine zweite, fruchtbare Periode der Behandlung. Zunächst überraschte mich die Kranke bald nachher mit der Mitteilung, sie wisse nun, warum die Schmerzen gerade immer von jener bestimmten Stelle des rechten Oberschenkels ausgingen und dort am heftigsten seien. Es sei dies nämlich die Stelle, wo jeden Morgen das Bein des Vaters geruht, während sie die Binden erneuerte, mit denen das arg geschwollene Bein gewickelt wurde. Das sei wohl hundertmal so geschehen, und sie habe merkwürdigerweise an diesen Zusammenhang bis heute nicht gedacht. Sie lieferte mir so die erwünschte Erklärung für die Entstehung einer atypischen hysterogenen Zone. Ferner fingen die schmerzhaften Beine an bei unseren Analysen immer „mitzusprechen“. Ich meine folgenden merkwürdigen Sachverhalt: Die Kranke war meist schmerzfrei, wenn wir an unsere Arbeit gingen; rief ich jetzt durch eine Frage oder einen Druck auf den Kopf eine Erinnerung wach, so meldete sich zuerst eine Schmerzempfindung, meist so lebhaft, daß die Kranke zusammenzuckte und mit der Hand nach der schmerzenden Stelle fuhr. Dieser geweckte Schmerz blieb bestehen, solange die Kranke von der Erinnerung beherrscht war, erreichte seine Höhe, wenn sie im Begriffe stand, das Wesentliche und Entscheidende an ihrer Mitteilung auszusprechen, und war mit den letzten Worten dieser Mitteilung verschwunden. Allmählich lernte ich diesen geweckten Schmerz als Kompaß gebrauchen; wenn sie verstummte, aber noch Schmerzen zugab, so wußte ich, daß sie nicht alles gesagt hatte, und drang auf Fortsetzung der Beichte, bis der Schmerz weggesprochen war. Erst dann weckte ich eine neue Erinnerung.
 
 <!-- id: freud-01-05-0463 -->
-
-<a id="freud-01-05-0463"></a>
 
 <!-- gw-pages: 212,213 -->
 <!-- gw-status: collated -->
@@ -4326,8 +3588,6 @@ In dieser Periode des „Abreagierens“ besserte sich der Zustand der Kranken i
 
 <!-- id: freud-01-05-0464 -->
 
-<a id="freud-01-05-0464"></a>
-
 <!-- gw-pages: 213 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 384 -->
@@ -4336,8 +3596,6 @@ In dieser Periode des „Abreagierens“ besserte sich der Zustand der Kranken i
 Zunächst, was die spontanen Schwankungen anbelangt, daß eigentlich keine vorfiel, die nicht durch ein Ereignis des Tages assoziativ provoziert worden wäre. Das einemal hatte sie von einer Erkrankung im Kreise ihrer Bekannten gehört, die sie an ein Detail in der Krankheit ihres Vaters erinnerte, ein andermal war das Kind der verstorbenen Schwester zum Besuche da gewesen und hatte durch seine Ähnlichkeit den Schmerz um die Verlorene geweckt, ein andermal wieder war es ein Brief der entfernt lebenden Schwester, der deutlich den Einfluß des rücksichtslosen Schwagers bewies und einen Schmerz weckte, welcher die Mitteilung einer noch nicht erzählten Familienszene verlangte.
 
 <!-- id: freud-01-05-0465 -->
-
-<a id="freud-01-05-0465"></a>
 
 <!-- gw-pages: 213 -->
 <!-- gw-status: collated -->
@@ -4348,8 +3606,6 @@ Da sie niemals denselben Schmerzanlaß zweimal vorbrachte, schien unsere Erwartu
 
 <!-- id: freud-01-05-0466 -->
 
-<a id="freud-01-05-0466"></a>
-
 <!-- gw-pages: 213,214 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 386 -->
@@ -4358,8 +3614,6 @@ Da sie niemals denselben Schmerzanlaß zweimal vorbrachte, schien unsere Erwartu
 Sodann erhielt ich einen Einblick in die Art der Entstehung einer als monosymptomatisch zu bezeichnenden Hysterie. Ich fand nämlich, daß das rechte Bein während unserer Hypnosen schmerzhaft wurde, wenn es sich um Erinnerungen aus der Krankenpflege des Vaters, aus dem Verkehre mit dem Jugendgespielen und um anderes handelte, was in die erste Periode der pathogenen Zeit fiel, während der Schmerz sich am anderen, linken Bein meldete, sobald ich eine Erinnerung an die verlorene Schwester, an die beiden Schwäger, kurz einen Eindruck aus der zweiten Hälfte der Leidensgeschichte erweckt hatte. Durch dieses konstante Verhalten aufmerksam gemacht, forschte ich weiter nach und gewann den Eindruck, als ob die Detaillierung hier noch weiter ginge und jeder neue psychische Anlaß zu schmerzlichen Empfindungen sich mit einer anderen Stelle der schmerzhaften Area der Beine verknüpft hätte. Die ursprünglich schmerzhafte Stelle am rechten Oberschenkel hatte sich auf die Pflege des Vaters bezogen, von da an war das Schmerzgebiet durch Apposition aus Anlaß neuer Traumen gewachsen, so daß hier streng genommen nicht ein einziges körperliches Symptom vorlag, welches mit vielfachen psychischen Erinnerungskomplexen verknüpft war, sondern eine Mehrheit von ähnlichen Symptomen, die bei oberflächlicher Betrachtung zu einem Symptome verschmolzen schienen. Einer Abgrenzung der den einzelnen psychischen Anlässen entsprechenden Schmerzzonen bin ich allerdings nicht nachgegangen, da ich die Aufmerksamkeit der Kranken von diesen Beziehungen abgewendet erfand.
 
 <!-- id: freud-01-05-0467 -->
-
-<a id="freud-01-05-0467"></a>
 
 <!-- gw-pages: 214,215 -->
 <!-- gw-status: collated -->
@@ -4370,8 +3624,6 @@ Ich schenkte aber ein weiteres Interesse der Art, wie der ganze Symptomkomplex d
 
 <!-- id: freud-01-05-0468 -->
 
-<a id="freud-01-05-0468"></a>
-
 <!-- gw-pages: 215,216 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 388 -->
@@ -4380,8 +3632,6 @@ Ich schenkte aber ein weiteres Interesse der Art, wie der ganze Symptomkomplex d
 Unter den Szenen, welche zufolge dieser Revue das Gehen schmerzhaft gemacht hätten, drängte sich eine hervor, ein Spaziergang, den sie in jenem Kurorte in großer Gesellschaft gemacht und angeblich zu lange ausgedehnt hatte. Die näheren Umstände dieser Begebenheit enthüllten sich nur zögernd und ließen manches Rätsel ungelöst. Sie war in besonders weicher Stimmung, schloß sich dem Kreise von befreundeten Personen gerne an, es war ein schöner, nicht zu heißer Tag, ihre Mama blieb zu Hause, ihre ältere Schwester war bereits abgereist, die jüngere fühlte sich leidend, wollte ihr aber das Vergnügen nicht stören, der Mann dieser zweiten Schwester erklärte anfangs, er bleibe bei seiner Frau, und ging dann ihr (Elisabeth) zuliebe mit. Diese Szene schien mit dem ersten Hervortreten der Schmerzen viel zu tun zu haben, denn sie erinnerte sich, daß sie sehr müde und mit heftigen Schmerzen von dem Spaziergange zurückgekommen, äußerte sich aber nicht sicher darüber, ob sie schon vorher Schmerzen verspürt habe. Ich machte geltend, daß sie sich mit irgend erheblichen Schmerzen kaum zu diesem weiten Wege entschlossen hätte. Auf die Frage, woher auf diesem Spaziergange die Schmerzen gekommen sein mögen, erhielt ich die nicht ganz durchsichtige Antwort, der Kontrast zwischen ihrer Vereinsamung und dem Eheglücke der kranken Schwester, welches ihr das Benehmen ihres Schwagers unausgesetzt vor Augen führte, sei ihr schmerzlich gewesen.
 
 <!-- id: freud-01-05-0469 -->
-
-<a id="freud-01-05-0469"></a>
 
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
@@ -4392,8 +3642,6 @@ Eine andere Szene, der vorigen der Zeit nach sehr benachbart, spielte eine Rolle
 
 <!-- id: freud-01-05-0470 -->
 
-<a id="freud-01-05-0470"></a>
-
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 390 -->
@@ -4402,8 +3650,6 @@ Eine andere Szene, der vorigen der Zeit nach sehr benachbart, spielte eine Rolle
 Mit aller Bestimmtheit ergab sich ferner, daß die Schmerzen im Gehen und Stehen sich anfänglich im Liegen zu beruhigen pflegten. Erst als sie auf die Nachricht von der Erkrankung der Schwester abends von Gastein abreiste und während der Nacht, gleichzeitig von der Sorge um die Schwester und von tobenden Schmerzen gequält, schlaflos im Eisenbahnwagen ausgestreckt lag, stellte sich auch die Verbindung des Liegens mit den Schmerzen her, und eine ganze Zeit hindurch war ihr sogar das Liegen schmerzhafter als das Gehen und Stehen.
 
 <!-- id: freud-01-05-0471 -->
-
-<a id="freud-01-05-0471"></a>
 
 <!-- gw-pages: 216,217 -->
 <!-- gw-status: collated -->
@@ -4414,8 +3660,6 @@ In solcher Art war erstens das schmerzliche Gebiet durch Apposition gewachsen, i
 
 <!-- id: freud-01-05-0472 -->
 
-<a id="freud-01-05-0472"></a>
-
 <!-- gw-pages: 217,218,219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 392 -->
@@ -4424,8 +3668,6 @@ In solcher Art war erstens das schmerzliche Gebiet durch Apposition gewachsen, i
 Ich will, ehe ich die Geschichte meiner Kranken fortsetze, noch ein Wort über ihr Benehmen während dieser zweiten Periode der Behandlung anfügen. Ich bediente mich während dieser ganzen Analyse der Methode, durch Drücken auf den Kopf Bilder und Einfälie hervorzurufen, einer Methode also, die ohne volles Mitarbeiten und willige Aufmerksamkeit der Kranken unanwendbar bleibt. Sie verhielt sich auch zeitweilig so, wie ich es nur wünschen konnte, und in solchen Perioden war es wirklich überraschend, wie prompt und wie unfehlbar chronologisch geordnet die einzelnen Szenen, die zu einem Thema gehörten, sich einstellten. Es war, als läse sie in einem langen Bilderbuche, dessen Seiten vor ihren Augen vorübergezogen würden. Andere Male schien es Hemmnisse zu geben, deren Art ich damals noch nicht ahnte. Wenn ich meinen Druck ausübte, behauptete sie, es sei ihr nichts eingefallen; ich wiederholte den Druck, ich hieß sie warten, es wollte noch immer nichts kommen. Die ersten Male, als sich diese Widerspenstigkeit zeigte, ließ ich mich bestimmen, die Arbeit abzubrechen, der Tag sei nicht günstig; ein andermal. Zwei Wahrnehmungen bestimmten mich aber, mein Verhalten zu ändern. Erstens, daß sich solches Versagen der Methode nur ereignete, wenn ich Elisabeth heiter und schmerzfrei gefunden hatte, niemals, wenn ich an einem schlechten Tag kam, zweitens, daß sie eine solche Angabe, sie sehe nichts vor sich, häufig machte, nachdem sie eine lange Pause hatte vergehen lassen, während welcher ihre gespannte und beschäftigte Miene mir doch einen seelischen Vorgang in ihr verriet. Ich entschloß mich also zur Annahme, die Methode versage niemals, Elisabeth habe unter dem Drucke meiner Hand jedesmal einen Einfall im Sinne oder ein Bild vor Augen, sei aber nicht jedesmal bereit, mir davon Mitteilung zu machen, sondern versuche das Heraufbeschworene wieder zu unterdrücken. Von den Motiven für solches Verschweigen konnte ich mir zwei vorstellen, entweder Elisabeth übte an ihrem Einfall eine Kritik, zu der sie nicht berechtigt war, sie fand ihn nicht wertvoll genug, nicht passend als Antwort auf die gestellte Frage, oder sie scheute sich ihn anzugeben, weil — ihr solche Mitteilung zu unangenehm war. Ich ging also so vor, als wäre ich von der Verläßlichkeit meiner Technik vollkommen überzeugt. Ich ließ es nicht mehr gelten, wenn sie behauptete, es sei ihr nichts eingefallen, versicherte ihr, es müsse ihr etwas eingefallen sein, sie sei vielleicht nicht aufmerksam genug, dann wolle ich den Druck gerne wiederholen, oder sie meine, ihr Einfall sei nicht der richtige. Das gehe sie aber gar nichts an, sie sei verpflichtet, vollkommen objektiv zu bleiben und zu sagen, was ihr in den Sinn gekommen sei, es möge passen oder nicht, endlich, ich wisse genau, es sei ihr etwas eingefallen, sie verheimliche es mir, sie werde aber ihre Schmerzen nie los werden, solange sie etwas verheimliche. Durch solches Drängen erreichte ich, daß wirklich kein Druck mehr erfolglos blieb. Ich mußte annehmen, daß ich den Sachverhalt richtig erkannt hatte, und gewann bei dieser Analyse ein in der Tat unbedingtes Zutrauen zu meiner Technik. Es kam oft vor, daß sie mir erst nach dem dritten Drücken eine Mitteilung machte, dann aber selbst hinzufügte: Ich hätte es Ihnen gleich das erstemal sagen können. — Ja, warum haben Sie es nicht gleich gesagt? — Ich habe gemeint, es ist nicht das Richtige, oder: ich habe gemeint, ich kann es umgehen, es ist aber jedesmal wiedergekommen. Ich fing während dieser schweren Arbeit an, dem Widerstande, den die Kranke bei der Reproduktion ihrer Erinnerungen zeigte, eine tiefere Bedeutung beizulegen und die Anlässe sorgfältig zusammenzustellen, bei denen er sich besonders auffällig verriet.
 
 <!-- id: freud-01-05-0473 -->
-
-<a id="freud-01-05-0473"></a>
 
 <!-- gw-pages: 219,220 -->
 <!-- gw-status: collated -->
@@ -4436,8 +3678,6 @@ Ich komme nun zur Darstellung der dritten Periode unserer Behandlung. Der Kranke
 
 <!-- id: freud-01-05-0474 -->
 
-<a id="freud-01-05-0474"></a>
-
 <!-- gw-pages: 220,221 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 394 -->
@@ -4446,8 +3686,6 @@ Ich komme nun zur Darstellung der dritten Periode unserer Behandlung. Der Kranke
 Ich stellte also die Frage nach den Umständen und Ursachen des ersten Auftretens der Schmerzen. Als Antwort lenkten sich ihre Gedanken auf den Sommeraufenthalt in jenem Kurorte vor der Gasteiner Reise und es zeigten sich wieder einige Szenen, die schon vorher minder erschöpfend behandelt worden waren. Ihre Gemütsverfassung zu jener Zeit, die Erschöpfung nach der Sorge um das Augenlicht der Mutter und nach deren Krankenpflege während der Zeit der Augenoperation, ihr endliches Verzagen als einsames Mädchen etwas vom Leben genießen oder im Leben leisten zu können. Sie war sich bis dahin stark genug vorgekommen, um den Beistand eines Mannes entbehren zu können, jetzt bemächtigte sich ihrer ein Gefühl ihrer Schwäche als Weib, eine Sehnsucht nach Liebe, in welcher nach ihren eigenen Worten ihr starres Wesen zu schmelzen begann. In solcher Stimmung machte die glückliche Ehe ihrer jüngeren Schwester den tiefsten Eindruck auf sie, wie rührend er für sie sorgte, wie sie sich mit einem Blicke verstanden, wie sicher sie einer des andern zu sein schienen. Es war ja gewiß bedauerlich, daß die zweite Schwangerschaft so rasch auf die erste folgte, und die Schwester wußte, daß dies die Ursache ihres Leidens sei, aber wie willig ertrug sie dieses Leiden, weil er die Ursache davon war. An dem Spaziergange, der mit Elisabeths Schmerzen so innig verknüpft war, wollte der Schwager anfangs nicht teilnehmen, er zog es vor, bei der kranken Frau zu bleiben. Diese bewog ihn aber durch einen Blick mitzugehen, weil sie meinte, daß es Elisabeth Freude machen würde. Elisabeth blieb die ganze Zeit über in seiner Begleitung, sie sprachen miteinander über die verschiedensten, intimsten Dinge, sie fand sich so sehr im Einklange mit allem, was er sagte, und der Wunsch, einen Mann zu besitzen, der ihm gleiche, wurde übermächtig in ihr. Dann folgte die Szene wenige Tage später, als sie am Morgen nach der Abreise den Aussichtsort aufsuchte, welcher ein Lieblingsspaziergang der Abwesenden gewesen war. Sie setzte sich dort auf einen Stein und träumte wiederum von einem Lebensglücke, wie es der Schwester zugefallen war, und von einem Manne, der ihr Herz so zu fesseln verstünde wie dieser Schwager. Sie stand mit Schmerzen auf, die aber nochmals vergingen, erst am Nachmittage nach dem warmen Bade, das sie im Orte nahm, brachen die Schmerzen über sie herein, die sie seither nicht verlassen hatten. Ich versuchte zu erforschen, mit was für Gedanken sie sich damals im Bade beschäftigte; es ergab sich aber nur, daß das Badhaus sie an ihre abgereisten Geschwister erinnerte, weil diese in demselben Hause gewohnt hatten.
 
 <!-- id: freud-01-05-0475 -->
-
-<a id="freud-01-05-0475"></a>
 
 <!-- gw-pages: 221,222 -->
 <!-- gw-status: collated -->
@@ -4458,8 +3696,6 @@ Mir mußte längst klar geworden sein, um was es sich handle, die Kranke schien,
 
 <!-- id: freud-01-05-0476 -->
 
-<a id="freud-01-05-0476"></a>
-
 <!-- gw-pages: 222,223 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 396 -->
@@ -4468,8 +3704,6 @@ Mir mußte längst klar geworden sein, um was es sich handle, die Kranke schien,
 Nun war freilich alles klar. Die Mühe des Analytikers war reichlich gelohnt worden: Die Ideen der „Abwehr“ einer unverträglichen Vorstellung, der Entstehung hysterischer Symptome durch Konversion psychischer Erregung ins Körperliche, die Bildung einer separaten psychischen Gruppe durch den Willensakt, der zur Abwehr führt, dies alles wurde mir in jenem Momente greifbar vor Augen gerückt. So und nicht anders war es hier zugegangen. Dieses Mädchen hatte ihrem Schwager eine zärtliche Neigung geschenkt, gegen deren Aufnahme in ihr Bewußtsein sich ihr ganzes moralisches Wesen sträubte. Es war ihr gelungen, sich die schmerzliche Gewißheit, daß sie den Mann ihrer Schwester liebe, zu ersparen, indem sie sich dafür körperliche Schmerzen schuf, und in Momenten, wo sich ihr diese Gewißheit aufdrängen wollte (auf dem Spaziergange mit ihm, während jener Morgenträumerei, im Bade, vor dem Bette der Schwester), waren durch gelungene Konversion ins Somatische jene Schmerzen entstanden. Zur Zeit, da ich sie in Behandlung nahm, war die Absonderung der auf diese Liebe bezüglichen Vorstellungsgruppe von ihrem Wissen bereits vollzogen; ich meine, sie hätte sonst niemals einer solchen Behandlung zugestimmt; der Widerstand, den sie zu wiederholtenmalen der Reproduktion von traumatisch wirksamen Szenen entgegengesetzt hatte, entsprach wirklich der Energie, mit welcher die unverträgliche Vorstellung aus der Assoziation gedrängt worden war.
 
 <!-- id: freud-01-05-0477 -->
-
-<a id="freud-01-05-0477"></a>
 
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
@@ -4480,8 +3714,6 @@ Für den Therapeuten kam aber zunächst eine böse Zeit. Der Effekt der Wiederau
 
 <!-- id: freud-01-05-0478 -->
 
-<a id="freud-01-05-0478"></a>
-
 <!-- gw-pages: 223,224 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 398 -->
@@ -4490,8 +3722,6 @@ Für den Therapeuten kam aber zunächst eine böse Zeit. Der Effekt der Wiederau
 Ich mußte jetzt mehr als einen Weg einschlagen, um der Kranken Linderung zu verschaffen. Zunächst wollte ich ihr Gelegenheit geben, sich der seit langer Zeit aufgespeicherten Erregung durch „Abreagieren“ zu entledigen. Wir forschten den ersten Eindrücken aus dem Verkehre mit ihrem Schwager, dem Beginne jener unbewußt gehaltenen Neigung nach. Es fanden sich hier alle jene kleinen Vorzeichen und Ahnungen, aus denen eine voll entwickelte Leidenschaft in der Rückschau soviel zu machen versteht. Er hatte bei seinem ersten Besuche im Hause sie für die ihm bestimmte Braut gehalten und sie vor der älteren, aber unscheinbaren Schwester begrüßt. Eines Abends unterhielten sie sich so lebhaft miteinander und schienen sich so wohl zu verstehen, daß die Braut sie mit der halb ernst gemeinten Bemerkung unterbrach: „Eigentlich hättet Ihr zwei sehr gut zueinander gepaßt.“ Ein anderes Mal war in einer Gesellschaft, welche von der Verlobung noch nichts wußte, die Rede von dem jungen Manne, und eine Dame beanständete einen Fehler seiner Gestalt, der auf eine juvenile Knochenerkrankung hindeutete. Die Braut selbst blieb ruhig dabei, Elisabeth aber fuhr auf und trat mit einem Eifer, der ihr dann selbst unverständlich war, für den geraden Wuchs ihres zukünftigen Schwagers ein. Indem wir uns durch diese Reminiszenzen hindurcharbeiteten, wurde es Elisabeth klar, daß die zärtliche Empfindung für ihren Schwager seit langer Zeit, vielleicht seit Beginn ihrer Beziehungen in ihr geschlummert und sich so lange hinter der Maske einer bloß verwandtschaftlichen Zuneigung versteckt hatte, wie sie ihr hoch entwickeltes Familiengefühl begreiflich machen konnte.
 
 <!-- id: freud-01-05-0479 -->
-
-<a id="freud-01-05-0479"></a>
 
 <!-- gw-pages: 224 -->
 <!-- gw-status: collated -->
@@ -4502,8 +3732,6 @@ Dieses Abreagieren tat ihr entschieden sehr wohl; noch mehr Erleichterung konnte
 
 <!-- id: freud-01-05-0480 -->
 
-<a id="freud-01-05-0480"></a>
-
 <!-- gw-pages: 225 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 400 -->
@@ -4512,8 +3740,6 @@ Dieses Abreagieren tat ihr entschieden sehr wohl; noch mehr Erleichterung konnte
 Es lag mir natürlich auch daran zu erfahren, welche Aussicht der jetzt bewußt gewordene Wunsch des Mädchens habe, zur Wirklichkeit zu werden. Hier lagen die Dinge minder günstig! Die Mutter sagte, sie habe die Neigung Elisabeths für ihren Schwager längst geahnt, allerdings nicht gewußt, daß sich eine solche noch bei Lebzeiten der Schwester geltend gemacht habe. Wer sie beide im — allerdings selten gewordenen — Verkehre sehe, dem könne über die Absicht des Mädchens, ihm zu gefallen, kein Zweifel bleiben. Allein weder sie, die Mutter, noch die Ratgeber in der Familie, seien einer ehelichen Verbindung der beiden sonderlich geneigt. Die Gesundheit des jungen Mannes sei keine feste und habe durch den Tod der geliebten Frau einen neuen Stoß erlitten; es sei auch gar nicht sicher, daß er seelisch soweit erholt sei, um eine neue Ehe einzugehen. Er halte sich wahrscheinlich darum so reserviert, vielleicht auch, weil er, seiner Annahme nicht sicher, naheliegendes Gerede vermeiden’ wolle. Bei dieser Zurückhaltung von beiden Seiten dürfte wohl die Lösung, die sich Elisabeth ersehnte, mißglücken.
 
 <!-- id: freud-01-05-0481 -->
-
-<a id="freud-01-05-0481"></a>
 
 <!-- gw-pages: 225,226 -->
 <!-- gw-status: collated -->
@@ -4524,8 +3750,6 @@ Ich teilte dem Mädchen alles mit, was ich von der Mutter erfahren hatte, hatte 
 
 <!-- id: freud-01-05-0482 -->
 
-<a id="freud-01-05-0482"></a>
-
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 402 -->
@@ -4534,8 +3758,6 @@ Ich teilte dem Mädchen alles mit, was ich von der Mutter erfahren hatte, hatte 
 Ich habe noch kurz über den weiteren Verlauf der Krankheit bei Fräulein Elisabeth v. R... zu berichten. Einige Wochen nach unserem Abschiede erhielt ich einen verzweifelten Brief der Mutter, der mir mitteilte, Elisabeth habe sich beim ersten Versuche, mit ihr von ihren Herzensangelegenheiten zu sprechen, in voller Empörung aufgelehnt und seither wieder heftige Schmerzen bekommen, sie sei aufgebracht gegen mich, weil ich ihr Geheimnis verletzt habe, zeige sich vollkommen unzugänglich, die Kur sei gründlich mißlungen. Was nun zu tun wäre? Von mir wolle sie nichts wissen. Ich gab keine Antwort; es stand zu erwarten, daß sie noch einmal den Versuch machen würde, die Einmengung der Mutter abzuweisen und in ihre Verschlossenheit zurückzukehren, nachdem sie aus meiner Zucht entlassen war. Ich hatte aber eine Art von Sicherheit, es werde sich alles zurechtschütteln, meine Mühe sei nicht vergebens angewandt gewesen. Zwei Monate später waren sie nach Wien zurückgekehrt, und der Kollege, dem ich die Einführung bei der Kranken dankte, brachte mir die Nachricht, Elisabeth befinde sich vollkommen wohl, benehme sich wie gesund, habe allerdings noch zeitweise etwas Schmerzen. Sie hat mir seither noch zu wiederholten Malen ähnliche Botschaften geschickt, jedesmal dabei zugesagt, mich aufzusuchen, es ist aber charakteristisch für das persönliche Verhältnis, das sich bei solchen Behandlungen herausbildet, daß sie es nie getan hat. Wie mir mein Kollege versichert, ist sie als geheilt zu betrachten, das Verhältnis des Schwagers zur Familie hat sich nicht geändert.
 
 <!-- id: freud-01-05-0483 -->
-
-<a id="freud-01-05-0483"></a>
 
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
@@ -4546,8 +3768,6 @@ Im Frühjahr 1894 hörte ich, daß sie einen Hausball besuchen werde, zu welchem
 
 <!-- id: freud-01-05-0484 -->
 
-<a id="freud-01-05-0484"></a>
-
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 404 -->
@@ -4556,8 +3776,6 @@ Im Frühjahr 1894 hörte ich, daß sie einen Hausball besuchen werde, zu welchem
 ## Epikrise
 
 <!-- id: freud-01-05-0485 -->
-
-<a id="freud-01-05-0485"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
@@ -4568,8 +3786,6 @@ Ich bin nicht immer Psychotherapeut gewesen, sondern bin bei Lokaldiagnosen und 
 
 <!-- id: freud-01-05-0486 -->
 
-<a id="freud-01-05-0486"></a>
-
 <!-- gw-pages: 227,228 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 406 -->
@@ -4578,8 +3794,6 @@ Ich bin nicht immer Psychotherapeut gewesen, sondern bin bei Lokaldiagnosen und 
 Ich habe mich bemüht, die Aufklärungen, die ich über den Fall des Fräuleins Elisabeth v. R... geben kann, in die Darstellung ihrer Heilungsgeschichte zu verflechten; vielleicht ist es nicht überflüssig, das Wesentliche hier im Zusammenhange zu wiederholen. Ich habe den Charakter der Kranken geschildert, die Züge, die bei so vielen Hysterischen wiederkehren und die man wahrhaftig nicht auf Rechnung einer Degeneration setzen darf: die Begabung, den Ehrgeiz, die moralische Feinfühligkeit, das übergroße Liebesbedürfnis, das zunächst in der Familie seine Befriedigung findet, die über das weibliche Ideal hinausgehende Selbständigkeit ihrer Natur, die sich in einem guten Stücke Eigensinn, Kampfbereitschaft und Verschlossenheit äußert. Eine irgend erhebliche hereditäre Belastung war nach den Mitteilungen meines Kollegen in den beiden Familien nicht nachweisbar; ihre Mutter zwar litt durch lange Jahre an nicht näher erforschter neurotischer Verstimmung; deren Geschwister aber, der Vater und dessen Familie durften zu den ausgeglichenen, nicht nervösen Menschen gezählt werden. Ein schwerer Fall von Neuropsychose war bei den nächsten Angehörigen nicht vorgefallen.
 
 <!-- id: freud-01-05-0487 -->
-
-<a id="freud-01-05-0487"></a>
 
 <!-- gw-pages: 228 -->
 <!-- gw-status: collated -->
@@ -4590,8 +3804,6 @@ Auf diese Natur wirkten nun schmerzliche Gemütsbewegungen ein, zunächst der de
 
 <!-- id: freud-01-05-0488 -->
 
-<a id="freud-01-05-0488"></a>
-
 <!-- gw-pages: 228 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 408 -->
@@ -4600,8 +3812,6 @@ Auf diese Natur wirkten nun schmerzliche Gemütsbewegungen ein, zunächst der de
 Es hat seine guten Gründe, wenn die Krankenpflege in der Vorgeschichte der Hysterien eine so bedeutende Rolle spielt. Eine Reihe der hierbei wirksamen Momente liegt ja klar zutage, die Störung des körperlichen Befindens durch unterbrochenen Schlaf, vernachlässigte Körperpflege, die Rückwirkung einer beständig nagenden Sorge auf die vegetativen Funktionen; das Wichtigste aber liegt nach meiner Schätzung anderwärts. Wessen Sinn durch die hunderterlei Aufgaben der Krankenpflege beschäftigt ist, die sich in unabsehbarer Folge wochen- und monatelang aneinander reihen, der gewöhnt sich einerseits daran, alle Zeichen der eigenen Ergriffenheit zu unterdrücken, anderseits lenkt er sich bald von der Aufmerksamkeit für seine eigenen Eindrücke ab, weil ihm Zeit wie Kraft fehlt, ihnen gerecht zu werden. So speichert der Krankenpfleger eine Fülle von affektfähigen Eindrücken in sich auf, die kaum klar genug perzipiert, jedenfalls nicht durch Abreagieren geschwächt worden sind. Er schafft sich das Material für eine Retentionshysterie. Genest der Kranke, so werden all diese Eindrücke freilich entwertet; stirbt er aber, bricht die Zeit der Trauer herein, in welcher nur wertvoll erscheint, was sich auf den Verlorenen bezieht, so kommen auch jene der Erledigung harrenden Eindrücke an die Reihe, und nach einer kurzen Pause der Erschöpfung bricht die Hysterie los, zu der der Keim während der Krankenpflege gelegt wurde.
 
 <!-- id: freud-01-05-0489 -->
-
-<a id="freud-01-05-0489"></a>
 
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
@@ -4612,8 +3822,6 @@ Man kann dieselbe Tatsache der nachträglichen Erledigung der während der Krank
 
 <!-- id: freud-01-05-0490 -->
 
-<a id="freud-01-05-0490"></a>
-
 <!-- gw-pages: 229,230 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 410 -->
@@ -4622,8 +3830,6 @@ Man kann dieselbe Tatsache der nachträglichen Erledigung der während der Krank
 Außer dieser „nachholenden Träne“, die sich an den Todesfall mit kurzem Intervall anschließt, hält diese Frau periodische Erinnerungsfeier alljährlich um die Zeit der einzelnen Katastrophen, und hier folgt ihre lebhafte visuelle Reproduktion und ihre Affektäußerung getreulich dem Datum. Ich treffe sie beispielsweise in Tränen und erkundige mich teilnehmend, was es heute gegeben hat. Sie wehrt die Nachfrage halb ärgerlich ab: „Ach nein, es war nur heute der Hofrat N... wieder da und hat uns zu verstehen gegeben, daß nichts zu erwarten ist. Ich hab’ damals keine Zeit gehabt, darüber zu weinen.“ Sie bezieht sich auf die letzte Krankheit ihres Mannes, der vor drei Jahren gestorben ist. Es wäre mir sehr interessant zu wissen, ob sie bei diesen jährlich wiederkehrenden Erinnerungsfeiern stets dieselben Szenen wiederholt oder ob sich ihr jedesmal andere Einzelheiten zum Abreagieren darbieten, wie ich im Interesse meiner Theorie vermute.[⁴³](#freud-01-05-0966) Ich kann aber nichts Sicheres darüber erfahren, die ebenso kluge als starke Frau schämt sich der Heftigkeit, mit welcher jene Reminiszenzen auf sie wirken.
 
 <!-- id: freud-01-05-0966 -->
-
-<a id="freud-01-05-0966"></a>
 
 <!-- gw-pages: 230 -->
 <!-- gw-status: collated -->
@@ -4637,8 +3843,6 @@ Außer dieser „nachholenden Träne“, die sich an den Todesfall mit kurzem In
 
 <!-- id: freud-01-05-0491 -->
 
-<a id="freud-01-05-0491"></a>
-
 <!-- gw-pages: 230,231 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 412 -->
@@ -4647,8 +3851,6 @@ Außer dieser „nachholenden Träne“, die sich an den Todesfall mit kurzem In
 Ich hebe nochmals hervor: Diese Frau ist nicht krank, das nachfolgende Abreagieren ist bei aller Ähnlichkeit doch kein hysterischer Vorgang, man darf sich die Frage stellen, woran es liegen mag, daß nach der einen Krankenpflege sich eine Hysterie ergibt, nach der anderen nicht. An der persönlichen Disposition kann es nicht liegen, eine solche war bei der Dame, die ich hier im Sinne habe, im reichsten Ausmaße vorhanden.
 
 <!-- id: freud-01-05-0492 -->
-
-<a id="freud-01-05-0492"></a>
 
 <!-- gw-pages: 231,232 -->
 <!-- gw-status: collated -->
@@ -4659,8 +3861,6 @@ Ich kehre zu Fräulein Elisabeth v. R... zurück. Während der Pflege ihres Vate
 
 <!-- id: freud-01-05-0493 -->
 
-<a id="freud-01-05-0493"></a>
-
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 414 -->
@@ -4669,8 +3869,6 @@ Ich kehre zu Fräulein Elisabeth v. R... zurück. Während der Pflege ihres Vate
 Ich muß mich nämlich der Behauptung getrauen, daß die Kranke zu jener Zeit sich der Neigung zu ihrem Schwager, so intensiv selbe auch war, nicht klar bewußt wurde, außer bei einzelnen seltenen Veranlassungen und dann nur für Momente. Wäre es anders gewesen, so hätte sie sich auch des Widerspruches. zwischen dieser Neigung und ihren moralischen Vorstellungen bewußt werden und ähnliche Seelenqualen bestehen müssen, wie ich sie nach unserer Analyse leiden sah. Ihre Erinnerung hatte von dergleichen Leiden nichts zu berichten, sie hatte sich dieselben erspart, folglich war ihr auch die Neigung selbst nicht klar geworden; damals wie noch zur Zeit der Analyse war die Liebe zu ihrem Schwager nach Art eines Fremdkörpers in ihrem Bewußtsein vorhanden, ohne in Beziehungen zu ihrem sonstigen Vorstellungsleben getreten zu sein. Es war der eigentümliche Zustand des Wissens und gleichzeitigen Nichtwissens in bezug auf diese Neigung vorhanden, der Zustand der abgetrennten psychischen Gruppe. Etwas anderes ist aber nicht gemeint, wenn man behauptet, diese Neigung sei ihr nicht „klar bewußt“ gewesen, es ist nicht gemeint eine niedrigere Qualität oder ein geringerer Grad von Bewußtsein, sondern eine Abtrennung vom freien assoziativen Denkverkehre mit dem übrigen Vorstellungsinhalte.
 
 <!-- id: freud-01-05-0494 -->
-
-<a id="freud-01-05-0494"></a>
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
@@ -4681,8 +3879,6 @@ Wie konnte es nur dazu kommen, daß eine so intensiv betonte. Vorstellungsgruppe
 
 <!-- id: freud-01-05-0495 -->
 
-<a id="freud-01-05-0495"></a>
-
 <!-- gw-pages: 233 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 416 -->
@@ -4691,8 +3887,6 @@ Wie konnte es nur dazu kommen, daß eine so intensiv betonte. Vorstellungsgruppe
 Man kann diese Frage beantworten, wenn man auf zwei Tatsachen Rücksicht nimmt, deren man sich als sichergestellt bedienen darf, 1) daß gleichzeitig mit der Bildung jener separaten psychischen Gruppe die hysterischen Schmerzen entstanden, 2) daß die Kranke dem Versuche der Herstellung der Assoziation zwischen der separaten psychischen Gruppe und dem übrigen Bewußtseinsinhalt einen großen Widerstand entgegensetzte und, als diese Vereinigung doch vollzogen war, einen großen psychischen Schmerz empfand. Unsere Auffassung der Hysterie bringt diese beiden Momente mit der Tatsache der Bewußtseinsspaltung zusammen, indem sie behauptet: in 2) sei der Hinweis auf das Motiv der Bewußtseinsspaltung enthalten, in 1) auf den Mechanismus derselben. Das Motiv war das der Abwehr, das Sträuben des ganzen Ich, sich mit dieser Vorstellungsgruppe zu vertragen; der Mechanismus war der der Konversion, d. h. anstatt der seelischen Schmerzen, die sie sich erspart hatte, traten körperliche auf, es wurde so eine Umwandlung eingeleitet, bei der sich als Gewinn herausstellte, daß die Kranke sich einem unerträglichen psychischen Zustand entzogen hatte, allerdings auf Kosten einer psychischen Anomalie, der zugelassenen Bewußtseinsspaltung, und eines körperlichen Leidens, der Schmerzen, über welche sich eine Astasie-Abasie aufbaute.
 
 <!-- id: freud-01-05-0496 -->
-
-<a id="freud-01-05-0496"></a>
 
 <!-- gw-pages: 233 -->
 <!-- gw-status: collated -->
@@ -4703,8 +3897,6 @@ Allerdings eine Anleitung dazu, wie man bei sich eine solche Konversion herstell
 
 <!-- id: freud-01-05-0497 -->
 
-<a id="freud-01-05-0497"></a>
-
 <!-- gw-pages: 233,234 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 418 -->
@@ -4714,8 +3906,6 @@ Man hat ein Recht, der Theorie näher auf den Leib zu rücken und zu fragen: Was
 
 <!-- id: freud-01-05-0498 -->
 
-<a id="freud-01-05-0498"></a>
-
 <!-- gw-pages: 234,235 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 419 -->
@@ -4724,8 +3914,6 @@ Man hat ein Recht, der Theorie näher auf den Leib zu rücken und zu fragen: Was
 Ich habe oben behauptet, daß die Kranke bei gewissen Gelegenheiten, wenngleich nur flüchtig, die Liebe zu ihrem Schwager auch bewußt erkannte. Ein solcher Moment war z. B., als ihr am Bette der Schwester der Gedanke durch den Kopf fuhr: „Jetzt ist er frei und du kannst seine Frau werden.“ Ich muß die Bedeutung dieser Momente für die Auffassung der ganzen Neurose erörtern. Nun, ich meine, in der Annahme einer „Abwehrhysterie“ ist bereits die Forderung enthalten, daß wenigstens ein solcher Moment vorgekommen ist. Das Bewußtsein weiß ja nicht vorher, wann sich eine unverträgliche Vorstellung einstellen wird; die unverträgliche Vorstellung, die später mit ihrem Anhange zur Bildung einer separaten psychischen Gruppe ausgeschlossen wird, muß ja anfänglich im Denkverkehre gestanden sein, sonst hätte sich der Konflikt nicht ergeben, der ihre Ausschließung herbeigeführt hat.[⁴⁴](#freud-01-05-0967) Gerade diese Momente sind also als die „traumatischen“ zu bezeichnen; in ihnen hat die Konversion stattgefunden, deren Ergebnisse die Bewußtseinsspaltung und das hysterische Symptom sind. Bei Fräulein Elisabeth v. R... deutet alles auf eine Mehrheit von solchen Momenten (die Szenen vom Spaziergange, Morgenmeditation, Bad, am Bette der Schwester); vielleicht kamen sogar neue Momente dieser Art während der Behandlung vor. Die Mehrheit solcher traumatischer Momente wird nämlich dadurch ermöglicht, daß ein ähnliches Erlebnis wie jenes, das die unverträgliche Vorstellung zuerst einführte, der abgetrennten psychischen Gruppe neue Erregung zuführt und so den Erfolg der Konversion vorübergehend aufhebt. Das Ich muß sich mit dieser plötzlich verstärkt aufleuchtenden Vorstellung beschäftigen und muß dann durch neuerliche Konversion den früheren Zustand wieder herstellen. Fräulein Elisabeth, die beständig mit ihrem Schwager verkehrte, mußte dem Auftauchen neuer Traumen besonders ausgesetzt sein. Ein Fall, dessen traumatische Geschichte in der Vergangenheit abgeschlossen lag, wäre mir für diese Darstellung erwünschter gewesen. "
 
 <!-- id: freud-01-05-0967 -->
-
-<a id="freud-01-05-0967"></a>
 
 <!-- gw-pages: 235 -->
 <!-- gw-status: collated -->
@@ -4739,8 +3927,6 @@ Ich habe oben behauptet, daß die Kranke bei gewissen Gelegenheiten, wenngleich 
 
 <!-- id: freud-01-05-0499 -->
 
-<a id="freud-01-05-0499"></a>
-
 <!-- gw-pages: 235,236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 421 -->
@@ -4749,8 +3935,6 @@ Ich habe oben behauptet, daß die Kranke bei gewissen Gelegenheiten, wenngleich 
 Ich muß mich nun mit einem Punkte beschäftigen, den ich als eine Schwierigkeit für das Verständnis der vorstehenden Kranken geschichte bezeichnet habe. Auf Grund der Analyse nahm ich an, daß eine erste Konversion bei der Kranken während der Pflege ihres Vaters stattgefunden, und zwar damals, als ihre Pflichten als Pflegerin in Widerstreit mit ihrem erotischen Sehnen gerieten, und daß dieser Vorgang das Vorbild jenes späteren war, der im Alpenkurorte zum Ausbruch der Krankheit führte. Nun ergibt sich aber aus den Mitteilungen der Kranken, daß sie zur Zeit der Krankenpflege und in dem darauffolgenden Zeitabschnitte, den ich als „erste Periode“ bezeichnet habe, überhaupt nicht an Schmerzen und Gehschwäche gelitten hat. Sie war zwar während der Krankheit des Vaters einmal durch wenige Tage mit Schmerzen in den Füßen bettlägerig, aber es ist zweifelhaft geblieben, ob dieser Anfall bereits der Hysterie zugeschrieben werden muß. Eine kausale Beziehung zwischen diesen ersten Schmerzen und irgendwelchem psychischen Eindrucke ließ sich bei der Analyse nicht erweisen; es ist möglich, ja sogar wahrscheinlich, daß es sich damals um gemeine, rheumatische Muskelschmerzen gehandelt hat. Wollte man selbst annehmen, daß dieser erste Schmerzanfall das Ergebnis einer hysterischen Konversion infolge der Ablehnung ihrer damaligen erotischen Gedanken war, so bleibt doch die Tatsache übrig, daß die Schmerzen nach wenigen Tagen verschwanden, so daß die Kranke sich also in der Wirklichkeit anders verhalten hatte, als sie während der Analyse zu zeigen schien. Während der Reproduktion der sogenannten ersten Periode begleitete sie alle Erzählungen von der Krankheit und dem Tode des Vaters, von den Eindrücken aus dem Verkehre mit dem ersten Schwager u. dgl. mit Schmerzensäußerungen, während sie zur Zeit, da sie diese Eindrücke erlebte, keine Schmerzen verspürte. Ist das nicht ein Widerspruch, der geeignet ist, das Vertrauen in den aufklärenden Wert einer solchen Analyse recht herabzusetzen?
 
 <!-- id: freud-01-05-0500 -->
-
-<a id="freud-01-05-0500"></a>
 
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
@@ -4761,8 +3945,6 @@ Ich glaube, den Widerspruch lösen zu können, indem ich annehme, die Schmerzen 
 
 <!-- id: freud-01-05-0501 -->
 
-<a id="freud-01-05-0501"></a>
-
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 423 -->
@@ -4771,8 +3953,6 @@ Ich glaube, den Widerspruch lösen zu können, indem ich annehme, die Schmerzen 
 Es geschah mir einmal, daß sich während einer derartigen analytischen Behandlung bei einer Kranken ein neues hysterisches Symptom ausbildete, so daß ich dessen Wegräumung am Tage nach seinem Entstehen in Angriff nehmen konnte.
 
 <!-- id: freud-01-05-0502 -->
-
-<a id="freud-01-05-0502"></a>
 
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
@@ -4783,8 +3963,6 @@ Ich will die Geschichte dieser Kranken in ihren wesentlichen Zügen hier einschi
 
 <!-- id: freud-01-05-0503 -->
 
-<a id="freud-01-05-0503"></a>
-
 <!-- gw-pages: 237,238,239 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 425 -->
@@ -4793,8 +3971,6 @@ Ich will die Geschichte dieser Kranken in ihren wesentlichen Zügen hier einschi
 Fräulein Rosalia H..., dreiundzwanzig Jahre alt, seit einigen Jahren bemüht, sich zur Sängerin auszubilden, klagt darüber, daß ihre schöne Stimme ihr in gewissen Lagen nicht gehorcht. Es tritt ein Gefühl von Würgen und Schnüren in der Kehle ein, so daß der Ton wie gepreßt klingt; ihr Lehrer hat ihr darum noch nicht gestatten können, sich vor dem Publikum als Sängerin zu zeigen; obwohl diese Unvollkommenheit nur die Mittellage betrifft, so kann sie doch nicht durch einen Fehler ihres Organs erklärt werden; zuzeiten bleibt die Störung ganz aus, so daß sich der Lehrer für sehr befriedigt erklärt, andere Male, auf die leiseste Erregung hin, auch scheinbar ohne jeden Grund, tritt die schnürende Empfindung wieder ein, und die freie Stimmentfaltung ist behindert. Es war nicht schwer, in dieser belästigenden Empfindung die hysterische Konversion zu erkennen; ob tatsächlich eine Kontraktur in gewissen Muskeln der Stimmbänder eintrat, habe ich nicht feststellen lassen.[⁴⁵](#freud-01-05-0968) In der hypnotischen Analyse, die ich mit dem Mädchen unternahm, erfuhr ich folgendes von ihren Schicksalen und damit von der Verursachung ihrer Beschwerden; sie war, früh verwaist, von einer selbst kinderreichen Tante ins Haus genommen worden und wurde dadurch Teilnehmerin an einem höchst unglücklichen Familienleben. Der Mann dieser Tante, eine offenbar pathologische Persönlichkeit, mißhandelte Frau und Kinder in rohester Weise und kränkte sie besonders durch die unverhohlene sexuelle Bevorzugung der im Hause befindlichen Dienst- und Kindermädchen, was um so anstößiger wurde, je mehr die Kinder heranwuchsen. Als die Tante starb, wurde Rosalia die Schützerin der verwaisten und vom Vater bedrängten Kinderschar. Sie nahm ihre Pflichten ernst, focht alle Konflikte durch, zu denen sie diese Stellung führte, hatte aber dabei die größte Mühe aufzuwenden, um die Äußerungen ihres Hasses und ihrer Verachtung gegen den Onkel zu unterdrücken.[⁴⁶](#freud-01-05-0969) Damals entstand in ihr die Empfindung des Schnürens im Halse; jedesmal, wenn sie eine Antwort schuldig bleiben mußte, wenn sie sich gezwungen hatte, auf eine empörende Beschuldigung ruhig zu bleiben, fühlte sie das Kratzen in der Kehle, das Zusammenschnüren, das Versagen der Stimme, kurz alle die im Kehlkopfe und Schlunde lokalisierten Empfindungen, die sie jetzt im Singen störten. Es war begreiflich, daß sie nach der Möglichkeit suchte, sich selbständig zu machen, um den Aufregungen und peinlichen Eindrücken zu entgehen, die jeder Tag im Hause des Onkels brachte. Ein tüchtiger Gesanglehrer nahm sich ihrer uneigennützig an und versicherte ihr, daß ihre Stimme sie berechtige, den Beruf einer Sängerin zu wählen. Sie begann nun heimlich Unterricht bei ihm zu nehmen, aber dadurch, daß sie oft mit dem Schnüren im Halse, wie es nach heftigen häuslichen Szenen übrig blieb, zum Sangunterrichte wegeilte, festigte sich eine Beziehung zwischen dem Singen und der hysterischen Parästhesie, die schon durch die Organempfindung beim Singen angebahnt war. Der Apparat, über den sie beim Singen frei hätte verfügen sollen, zeigte sich besetzt mit Innervationsresten nach jenen zahlzeichen Szenen unterdrückter Erregung. Sie hatte seither das Haus ihres Onkels verlassen, war in eine fremde Stadt gezogen, um der Familie fern zu bleiben, aber das Hindernis war damit nicht überwunden. Andere hysterische Symptome zeigte das schöne, ungewöhnlich verständige Mädchen nicht.
 
 <!-- id: freud-01-05-0968 -->
-
-<a id="freud-01-05-0968"></a>
 
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
@@ -4808,8 +3984,6 @@ Fräulein Rosalia H..., dreiundzwanzig Jahre alt, seit einigen Jahren bemüht, s
 
 <!-- id: freud-01-05-0969 -->
 
-<a id="freud-01-05-0969"></a>
-
 <!-- gw-pages: 238 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 427 -->
@@ -4822,8 +3996,6 @@ Fräulein Rosalia H..., dreiundzwanzig Jahre alt, seit einigen Jahren bemüht, s
 
 <!-- id: freud-01-05-0504 -->
 
-<a id="freud-01-05-0504"></a>
-
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 428 -->
@@ -4832,8 +4004,6 @@ Fräulein Rosalia H..., dreiundzwanzig Jahre alt, seit einigen Jahren bemüht, s
 Ich bemühte mich, diese „Retentionshysterie“ durch Reproduzieren aller erregenden Eindrücke und nachträgliches Abreagieren zu erledigen. Ich ließ sie schimpfen, Reden halten, dem Onkel tüchtig die Wahrheit ins Gesicht sagen u. dgl. Diese Behandlung tat ihr auch sehr wohl; leider lebte sie unterdes hier in recht ungünstigen Verhältnissen. Sie hatte kein Glück mit ihren Verwandten. Sie war Gast bei einem anderen Onkel, der sie auch freundlich aufnahm; aber gerade dadurch erregte sie das Mißfallen der Tante. Diese Frau vermutete bei ihrem Manne ein tiefergehendes Interesse an seiner Nichte und ließ es sich angelegen sein, dem Mädchen den Aufenthalt in Wien gründlich zu verleiden. Sie hatte selbst in ihrer Jugend einer Neigung zur Künstlerschaft entsagen müssen und neidete es jetzt der Nichte, daß sie ihr Talent ausbilden konnte, obwohl hier nicht Neigung, sondern Drang zur Selbständigkeit die Entschließung herbeigeführt hatte. Rosalie fühlte sich so beengt im Hause, daß sie z. B. nicht zu singen oder Klavier zu spielen wagte, wenn die Tante in Hörweite war, und daß sie es sorgfältig vermied, dem übrigens betagten Onkel — Bruder ihrer Mutter — etwas vorzuspielen oder vorzusingen, wenn die Tante hinzukommen konnte. Während ich mich bemühte, die Spuren alter Erregungen zu tilgen, entstanden aus diesem Verhältnisse zu ihren Gastgebern neue, die endlich auch den Erfolg meiner Behandlung störten und vorzeitig die Kur unterbrachen.
 
 <!-- id: freud-01-05-0505 -->
-
-<a id="freud-01-05-0505"></a>
 
 <!-- gw-pages: 239,240,241 -->
 <!-- gw-status: collated -->
@@ -4844,8 +4014,6 @@ Eines Tages erschien die Patientin bei mir mit einem neuen, kaum vierundzwanzig 
 
 <!-- id: freud-01-05-0506 -->
 
-<a id="freud-01-05-0506"></a>
-
 <!-- gw-pages: 241 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 430 -->
@@ -4854,8 +4022,6 @@ Eines Tages erschien die Patientin bei mir mit einem neuen, kaum vierundzwanzig 
 Sie war ganz bestimmt in ihrer Versicherung, daß sie dieses Symptom nicht vorher — nicht aus Anlaß der zuerst erzählten Szenen — verspürt hatte. Was blieb also übrig anzunehmen, als daß das gestrige Erlebnis zunächst die Erinnerung an frühere ähnlichen Inhaltes geweckt, und daß dann die Bildung eines Erinnerungssymbols der ganzen Gruppe von Erinnerungen gegolten hatte? Die Konversion war einerseits von frischerlebtem, anderseits von erinnertem Affekt bestritten worden.
 
 <!-- id: freud-01-05-0507 -->
-
-<a id="freud-01-05-0507"></a>
 
 <!-- gw-pages: 241,242 -->
 <!-- gw-status: collated -->
@@ -4866,8 +4032,6 @@ Wenn man sich die Sachlage näher überlegt, muß man zugestehen, daß ein solch
 
 <!-- id: freud-01-05-0508 -->
 
-<a id="freud-01-05-0508"></a>
-
 <!-- gw-pages: 242 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 432 -->
@@ -4877,8 +4041,6 @@ Es ist ja keine Frage, daß die Gesunden die Fortdauer von Vorstellungen mit une
 
 <!-- id: freud-01-05-0509 -->
 
-<a id="freud-01-05-0509"></a>
-
 <!-- gw-pages: 242,243,244 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 433 -->
@@ -4887,8 +4049,6 @@ Es ist ja keine Frage, daß die Gesunden die Fortdauer von Vorstellungen mit une
 Ich habe mich nun mit dem Motive und mit dem Mechanismus dieses Falles von Hysterie beschäftigt; es erübrigt noch, die Determinierung des hysterischen Symptoms zu erörtern. Warum mußten gerade die Schmerzen in den Beinen die Vertretung des seelischen Schmerzes übernehmen? Die Umstände des Falles weisen darauf hin, daß dieser somatische Schmerz nicht von der Neurose geschaffen, sondern bloß von ihr benützt, gesteigert und erhalten wurde. Ich will gleich hinzusetzen, in den allermeisten Fällen von hysterischen Algien, in welche ich Einsicht bekommen konnte, war es ähnlich; es war immer zu Anfang ein wirklicher, organisch begründeter Schmerz vorhanden gewesen. Es sind die gemeinsten, verbreitetsten Schmerzen der Menschheit, die am häufigsten dazu berufen erscheinen, eine Rolle in der Hysterie zu spielen, vor allem die periostalen und neuralgischen Schmerzen bei Erkrankung der Zähne, die aus so verschiedenen Quellen stammenden Kopfschmerzen, und nicht minder die so häufig verkannten rheumatischen Schmerzen der Muskeln. Den ersten Anfall von Schmerzen, den Fräulein Elisabeth v. R... noch während der Pflege ihres Vaters gehabt, halte ich auch für einen organisch begründeten. Ich erhielt nämlich keine Auskunft, als ich nach einem psychischen Anlasse dafür forschte, und ich bin, ich gestehe es, geneigt, meiner Methode des Hervorrufens versteckter Erinnerungen differential diagnostische Bedeutung beizulegen, wenn sie sorgfältig gehandhabt wird. Dieser ursprünglich rheumatische[⁴⁷](#freud-01-05-0970) Schmerz wurde nun bei der Kranken zum Erinnerungssymbol für ihre schmerzlichen psychischen Erregungen, und zwar, soviel ich sehen kann, aus mehr als einem Grunde. Zunächst und hauptsächlich wohl darum, weil er ungefähr gleichzeitig mit jenen Erregungen im Bewußt sein vorhanden war; zweitens weil er mit dem Vorstellungsinhalte jener Zeit in mehrfacher Weise verknüpft war oder verknüpft sein konnte. Er war vielleicht überhaupt nur eine entfernte Folge der Krankenpflege, der verringerten Bewegung und der schlechteren Ernährung, welche das Amt der Pflegerin mit sich brachte. Aber das war der Kranken kaum klar geworden; mehr in Betracht kommt wohl, daß sie ihn in bedeutsamen Momenten der Pflege spüren mußte, z. B. wenn sie in der Winterkälte aus dem Bette sprang, um dem Rufe des Vaters zu folgen. Geradezu entscheidend für die Richtung, welche die Konversion nahm, mußte aber die andere Weise der assoziativen Verknüpfung sein, der Umstand, daß durch eine lange Reihe von Tagen eines ihrer schmerzhaften Beine mit dem geschwollenen Beine des Vaters beim Wechsel der Binden in Berührung kam. Die durch diese Berührung ausgezeichnete Stelle des rechten Beines blieb von da an der Herd und Ausgangspunkt der Schmerzen, eine künstliche hysterogene Zone, deren Entstehung sich in diesem Falle klar durchschauen läßt.
 
 <!-- id: freud-01-05-0970 -->
-
-<a id="freud-01-05-0970"></a>
 
 <!-- gw-pages: 243 -->
 <!-- gw-status: collated -->
@@ -4902,8 +4062,6 @@ Ich habe mich nun mit dem Motive und mit dem Mechanismus dieses Falles von Hyste
 
 <!-- id: freud-01-05-0510 -->
 
-<a id="freud-01-05-0510"></a>
-
 <!-- gw-pages: 244 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 435 -->
@@ -4912,8 +4070,6 @@ Ich habe mich nun mit dem Motive und mit dem Mechanismus dieses Falles von Hyste
 Sollte sich jemand über diese assoziative Verknüpfung zwischen physischem Schmerz und psychischem Affekt als eine zu vielfältige und künstliche verwundern, so würde ich antworten, solche Verwunderung sei ebenso unbillig wie jene andere darüber, „daß gerade die Reichsten in der Welt das meiste Geld besitzen“. Wo nicht so reichliche Verknüpfung vorliegt, da bildet sich eben kein hysterisches Symptom, da findet die Konversion keinen Weg; und ich kann versichern, daß das Beispiel des Fräuleins Elisabeth v.R... in Hinsicht der Determinierung zu den einfacheren gehörte. Ich habe, besonders bei Frau Cäcilie M ...., die verschlungensten Knoten dieser Art zu lösen gehabt.
 
 <!-- id: freud-01-05-0511 -->
-
-<a id="freud-01-05-0511"></a>
 
 <!-- gw-pages: 244 -->
 <!-- gw-status: collated -->
@@ -4924,8 +4080,6 @@ Wie sich über diese Schmerzen die Astasie-Abasie unserer Kranken aufbaute, nach
 
 <!-- id: freud-01-05-0512 -->
 
-<a id="freud-01-05-0512"></a>
-
 <!-- gw-pages: 244,245 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 437 -->
@@ -4934,8 +4088,6 @@ Wie sich über diese Schmerzen die Astasie-Abasie unserer Kranken aufbaute, nach
 Die Konversion auf Grund von Gleichzeitigkeit bei sonst vorhandener assoziativer Verknüpfung scheint an die hysterische Disposition die geringsten Ansprüche zu stellen; die Konversion durch Symbolisierung hingegen eines höheren Grades von hysterischer Modifikation zu bedürfen, wie sie auch bei Fräulein Elisabeth erst im späteren Stadium ihrer Hysterie nachweisbar ist. Die schönsten Beispiele von Symbolisierung habe ich bei Frau Cäcilie M... beobachtet, die ich meinen schwersten und lehrreichsten Fall von Hysterie nennen darf. Ich habe bereits angedeutet, daß sich diese Krankengeschichte leider einer ausführlichen Wiedergabe entzieht.
 
 <!-- id: freud-01-05-0513 -->
-
-<a id="freud-01-05-0513"></a>
 
 <!-- gw-pages: 245,246 -->
 <!-- gw-status: collated -->
@@ -4946,8 +4098,6 @@ Frau Cäcilie litt unter anderen Dingen an einer überaus heftigen Gesichtsneura
 
 <!-- id: freud-01-05-0514 -->
 
-<a id="freud-01-05-0514"></a>
-
 <!-- gw-pages: 246,247 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 439 -->
@@ -4956,8 +4106,6 @@ Frau Cäcilie litt unter anderen Dingen an einer überaus heftigen Gesichtsneura
 Etwa ein Jahr nach diesem hypnotischen Heilerfolge nahm der Krankheitszustand der Frau Cäcilie eine neue und überraschende Wendung. Es kamen plötzlich andere Zustände, als sie den letzten Jahren eigen gewesen waren, aber die Kranke erklärte nach einigem Besinnen, daß alle diese Zustände bei ihr früher einmal dagewesen wären, und zwar über den langen Zeitraum ihrer Krankheit (dreißig Jahre) verstreut. Es wickelte sich nun wirklich eine überraschende Fülle von hysterischen Zufällen ab, welche die Kranke an ihre richtige Stelle in der Vergangenheit zu lokalisieren vermochte, und bald wurden auch die oft sehr verschlungenen Gedankenverbindungen. kenntlich, welche die Reihenfolge dieser Zufälle bestimmten. Es war wie eine Reihe von Bildern mit erläuterndem Texte. Pitres muß mit der Aufstellung seines délire ecmnésique etwas Derartiges im Auge gehabt haben. Die Art, wie ein solcher der Vergangenheit angehöriger hysterischer Zustand reproduziert wurde, war höchst merkwürdig. Es tauchte zuerst im besten Befinden der Kranken eine pathologische Stimmung besonderer Färbung auf, welche von der Kranken regelmäßig verkannt und auf ein banales Ereignis der letzten Stunden bezogen wurde; dann folgten unter zunehmender Trübung des Bewußtseins hysterische Symptome: Halluzinationen, Schmerzen, Krämpfe, lange Deklamationen, und endlich schloß sich an diese das halluzinatorische Auftauchen eines Erlebnisses aus der Vergangenheit, welches die initiale Stimmung erklären und die jeweiligen Symptome determinieren konnte. Mit diesem letzten Stücke des Anfalles war die Klarheit wieder da, die Beschwerden verschwanden wie durch Zauber, und es herrschte wieder Wohlbefinden — bis zum nächsten Anfalle, einen halben Tag später. Gewöhnlich wurde ich auf der Höhe des Zustandes geholt, leitete die Hypnose ein, rief die Reproduktion des traumatischen Erlebnisses hervor und bereitete dem Anfalle durch Kunsthilfe ein früheres Ende. Indem ich mehrere hunderte solcher Zyklen mit der Kranken durchmachte, erhielt ich die lehrreichsten Aufschlüsse über Determinierung hysterischer Symptome. Auch war die Beobachtung dieses merkwürdigen Falles in Gemeinschaft mit Breuer der nächste Anlaß zur Veröffentlichung unserer „vorläufigen Mitteilung“.
 
 <!-- id: freud-01-05-0515 -->
-
-<a id="freud-01-05-0515"></a>
 
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
@@ -4968,8 +4116,6 @@ In diesem Zusammenhange kam es endlich auch zur Reproduktion der Gesichtsneuralg
 
 <!-- id: freud-01-05-0516 -->
 
-<a id="freud-01-05-0516"></a>
-
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 441 -->
@@ -4978,8 +4124,6 @@ In diesem Zusammenhange kam es endlich auch zur Reproduktion der Gesichtsneuralg
 Kein Zweifel, daß es sich hier um eine Symbolisierung gehandelt hatte; sie hatte gefühlt, als ob sie den Schlag ins Gesicht wirklich bekommen hätte. Nun wird jedermann die Frage aufwerfen, wieso wohl die Empfindung eines „Schlages ins Gesicht“ zu den Äußerlichkeiten einer Trigeminusneuralgie, zur Beschränkung auf den zweiten und dritten Ast, zur Steigerung beim Mundöffnen und Kauen (nicht beim Reden!) gelangt sein mag.
 
 <!-- id: freud-01-05-0517 -->
-
-<a id="freud-01-05-0517"></a>
 
 <!-- gw-pages: 247,248 -->
 <!-- gw-status: collated -->
@@ -4990,8 +4134,6 @@ Am nächsten Tage war die Neuralgie wieder da, nur ließ sie sich diesmal durch 
 
 <!-- id: freud-01-05-0518 -->
 
-<a id="freud-01-05-0518"></a>
-
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 443 -->
@@ -5000,8 +4142,6 @@ Am nächsten Tage war die Neuralgie wieder da, nur ließ sie sich diesmal durch 
 Endlich gelang es aber, auch zum ersten Anfalle von Neuralgie (vor mehr als fünfzehn Jahren) vorzudringen. Hier fand sich keine Symbolisierung, sondern eine Konversion durch Gleichzeitigkeit; es war ein schmerzlicher Anblick, bei dem ihr ein Vorwurf auftauchte, welcher sie veranlaßte, eine andere Gedankenreihe zurückzudrängen. Es war also ein Fall von Konflikt und Abwehr; die Entstehung der Neuralgie in diesem Momente nicht weiter erklärlich, wenn man nicht annehmen wollte, daß sie damals an leichten Zahn- oder Gesichtsschmerzen gelitten, und dies war nicht unwahrscheinlich, denn sie hatte sich gerade in den ersten Monaten der ersten Gravidität befunden.
 
 <!-- id: freud-01-05-0519 -->
-
-<a id="freud-01-05-0519"></a>
 
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
@@ -5012,8 +4152,6 @@ So ergab sich also als Aufklärung, daß diese Neuralgie auf dem gewöhnlichen W
 
 <!-- id: freud-01-05-0520 -->
 
-<a id="freud-01-05-0520"></a>
-
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 445 -->
@@ -5022,8 +4160,6 @@ So ergab sich also als Aufklärung, daß diese Neuralgie auf dem gewöhnlichen W
 Ich will ein zweites Beispiel anführen, welches die Wirksamkeit der Symbolisierung unter anderen Bedingungen anschaulich machen kann: Zu einer gewissen Zeit plagte Frau Cäcilie ein heftiger Schmerz in der rechten Ferse, Stiche bei jedem Schritte, die das Gehen unmöglich machten. Die Analyse führte uns dabei auf eine Zeit, in welcher sich die Patientin in einer ausländischen Heilanstalt befunden hatte. Sie war acht Tage lang in ihrem Zimmer gelegen, sollte dann vom Hausarzte das erstemal zur gemeinsamen Tafel abgeholt werden. Der Schmerz war in dem Momente entstanden, als die Kranke seinen Arm nahm, um das Zimmer zu verlassen; er schwand während der Reproduktion dieser Szene, als die Kranke den Satz aussprach: Damals habe sie die Furcht beherrscht, ob sie auch das „rechte Auftreten“ in der fremden Gesellschaft treffen werde!
 
 <!-- id: freud-01-05-0521 -->
-
-<a id="freud-01-05-0521"></a>
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
@@ -5034,8 +4170,6 @@ Dies scheint nun ein schlagendes, beinahe komisches Beispiel von Entstehung hyst
 
 <!-- id: freud-01-05-0522 -->
 
-<a id="freud-01-05-0522"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 447 -->
@@ -5044,8 +4178,6 @@ Dies scheint nun ein schlagendes, beinahe komisches Beispiel von Entstehung hyst
 Erscheint in diesen Beispielen der Mechanismus der Symbolisierung in den zweiten Rang gedrängt, was sicherlich der Regel entspricht, so verfüge ich doch auch über Beispiele, welche die Entstehung hysterischer Symptome durch bloße Symbolisierung zu beweisen scheinen. Eines der schönsten ist folgendes, es bezieht sich wiederum auf Frau Cäcilie. Sie lag als fünfzehnjähriges Mädchen im Bette, bewacht von ihrer gestrengen Großmama. Plötzlich schrie das Kind auf, sie hatte einen bohrenden Schmerz in der Stirne zwischen den Augen bekommen, der dann wochenlang anhielt. Bei der Analyse dieses Schmerzes, der sich nach fast dreißig Jahren reproduzierte, gab sie an, die Großmama habe sie so „durchdringend“ angeschaut, daß ihr der Blick tief ins Gehirn gedrungen wäre. Sie fürchtete nämlich, von der alten Frau mißtrauisch betrachtet worden zu sein. Bei der Mitteilung dieses Gedankens brach sie in ein lautes Lachen aus, und der Schmerz war wieder zu Ende. Hier finde ich nichts anderes als den Mechanismus der Symbolisierung, der zwischen dem Mechanismus der Autosuggestion und dem der Konversion gewissermaßen die Mitte hält.
 
 <!-- id: freud-01-05-0523 -->
-
-<a id="freud-01-05-0523"></a>
 
 <!-- gw-pages: 249,250 -->
 <!-- gw-status: collated -->
@@ -5056,8 +4188,6 @@ Die Beobachtung der Frau Cäcilie M... hat mir Gelegenheit gegeben, geradezu ein
 
 <!-- id: freud-01-05-0524 -->
 
-<a id="freud-01-05-0524"></a>
-
 <!-- gw-pages: 250,251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 449 -->
@@ -5066,8 +4196,6 @@ Die Beobachtung der Frau Cäcilie M... hat mir Gelegenheit gegeben, geradezu ein
 Ich habe bei keiner anderen Patientin mehr eine so ausgiebige Verwendung der Symbolisierung auffinden können. Freilich war Frau Cäcilie M... eine Person von ganz ungewöhnlicher, insbesondere künstlerischer Begabung, deren hochentwickelter Sinn für Form sich in vollendet schönen Gedichten kundgab. Ich behaupte aber, es liegt weniger Individuelles und Willkürliches als man meinen sollte, darin, wenn die Hysterika der affektbetonten Vorstellung durch Symbolisierung einen somatischen Ausdruck schafft. Indem sie den sprachlichen Ausdruck wörtlich nimmt, den „Stich ins Herz“ oder den „Schlag ins Gesicht“ bei einer verletzenden Anrede wie eine reale Begebenheit empfindet, übt sie keinen witzigen Mißbrauch, sondern belebt nur die Empfindungen von neuem, denen der sprachliche Ausdruck seine Berechtigung verdankt. Wie kämen wir denn dazu, von dem Gekränkten zu sagen: „es hat ihm einen Stich ins Herz gegeben“, wenn nicht tatsächlich die Kränkung von einer derartig zu deutenden Präkordialempfindung begleitet und an ihr kenntlich wäre? Wie wahrscheinlich ist es nicht, daß die Redensart „etwas herunterschlucken“, die man auf unerwiderte Beleidigung anwendet, tatsächlich von den Innervationsempfindungen herrührt, die im Schlunde auftreten, wenn man sich die Rede versagt, sich an der Reaktion auf Beleidigung hindert? All diese Sensationen und Innervationen gehören dem „Ausdruck der Gemütsbewegungen“ an, der, wie uns Darwin gelehrt hat, aus ursprünglich sinnvollen und zweckmäßigen Leistungen besteht; sie mögen gegenwärtig zumeist so abgeschwächt sein, daß ihr sprachlicher Ausdruck uns als bildliche Übertragung erscheint, allein sehr wahrscheinlich war das alles einmal wörtlich gemeint, und die Hysterie tut recht daran, wenn sie für ihre stärkeren Innervationen den ursprünglichen Wortsinn wieder herstellt. Ja, vielleicht ist es unrecht zu sagen, sie schaffe sich solche Sensationen durch Symbolisierung; sie hat vielleicht den Sprachgebrauch gar nicht zum Vorbilde genommen, sondern schöpft mit ihm aus gemeinsamer Quelle.[⁴⁸](#freud-01-05-0971)
 
 <!-- id: freud-01-05-0971 -->
-
-<a id="freud-01-05-0971"></a>
 
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
@@ -5081,8 +4209,6 @@ Ich habe bei keiner anderen Patientin mehr eine so ausgiebige Verwendung der Sym
 
 <!-- id: freud-01-05-0972 -->
 
-<a id="freud-01-05-0972"></a>
-
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 451 -->
@@ -5091,8 +4217,6 @@ Ich habe bei keiner anderen Patientin mehr eine so ausgiebige Verwendung der Sym
 ## ZUR PSYCHOTHERAPIE DER HYSTERIE
 
 <!-- id: freud-01-05-0774 -->
-
-<a id="freud-01-05-0774"></a>
 
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
@@ -5103,8 +4227,6 @@ Wir haben in der „Vorläufigen Mitteilung“ berichtet, daß sich uns während
 
 <!-- id: freud-01-05-0775 -->
 
-<a id="freud-01-05-0775"></a>
-
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 453 -->
@@ -5113,8 +4235,6 @@ Wir haben in der „Vorläufigen Mitteilung“ berichtet, daß sich uns während
 Wir suchten uns ferner verständlich zu machen, auf welche Weise unsere psychotherapeutische Methode wirke: „Sie hebt die Wirksamkeit der ursprünglich nicht abreagierten Vorstellung dadurch auf, daß sie dem eingeklemmten Affekt derselben den Ablauf durch die Rede gestattet, und bringt sie zur assoziativen Korrektur, indem sie dieselbe ins normale Bewußtsein zieht (in leichterer Hypnose) oder durch ärztliche Suggestion aufhebt, wie es im Somnambulismus mit Amnesie geschieht“ (S.97).
 
 <!-- id: freud-01-05-0776 -->
-
-<a id="freud-01-05-0776"></a>
 
 <!-- gw-pages: 252,253 -->
 <!-- gw-status: collated -->
@@ -5125,8 +4245,6 @@ Ich will nun versuchen, im Zusammenhange darzutun, wie weit diese Methode trägt
 
 <!-- id: freud-01-05-0973 -->
 
-<a id="freud-01-05-0973"></a>
-
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 455 -->
@@ -5135,8 +4253,6 @@ Ich will nun versuchen, im Zusammenhange darzutun, wie weit diese Methode trägt
 ## 1
 
 <!-- id: freud-01-05-0778 -->
-
-<a id="freud-01-05-0778"></a>
 
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
@@ -5147,8 +4263,6 @@ Ich darf auch für meinen Teil sagen, daß ich am Inhalte der „Vorläufigen Mi
 
 <!-- id: freud-01-05-0779 -->
 
-<a id="freud-01-05-0779"></a>
-
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 457 -->
@@ -5157,8 +4271,6 @@ Ich darf auch für meinen Teil sagen, daß ich am Inhalte der „Vorläufigen Mi
 Als ich versuchte, die Breuersche Methode der Heilung hysterischer Symptome durch Ausforschung und Abreagieren in der Hypnose an einer größeren Reihe von Kranken zu verwenden, stießen mir zwei Schwierigkeiten auf, in deren Verfolgung ich zu einer Abänderung der Technik wie der Auffassung gelangte. 1) Es waren nicht alle Personen hypnotisierbar, die unzweifelhaft hysterische Symptome zeigten und bei denen höchstwahrscheinlich derselbe psychische Mechanismus obwaltete; 2) ich mußte Stellung zu der Frage nehmen, was denn wesentlich die Hysterie charakterisiert und wodurch sich dieselbe gegen andere Neurosen abgrenzt.
 
 <!-- id: freud-01-05-0780 -->
-
-<a id="freud-01-05-0780"></a>
 
 <!-- gw-pages: 253,254 -->
 <!-- gw-status: collated -->
@@ -5169,8 +4281,6 @@ Ich verschiebe es auf später mitzuteilen, wie ich die erstere Schwierigkeit bew
 
 <!-- id: freud-01-05-0781 -->
 
-<a id="freud-01-05-0781"></a>
-
 <!-- gw-pages: 254,255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 459 -->
@@ -5180,8 +4290,6 @@ So gelangte ich, von der Breuerschen Methode ausgehend, dazu, mich mit der Ätio
 
 <!-- id: freud-01-05-0782 -->
 
-<a id="freud-01-05-0782"></a>
-
 <!-- gw-pages: 255,256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 460 -->
@@ -5190,8 +4298,6 @@ So gelangte ich, von der Breuerschen Methode ausgehend, dazu, mich mit der Ätio
 Auf diese Weise ergab sich mir, daß der Neurasthenie eigentlich ein monotones Krankheitsbild entspreche, in welchem, wie Analysen zeigten, ein „psychischer Mechanismus“ keine Rolle spiele. Von der Neurasthenie trennte sich scharf ab die Zwangsneurose, die Neurose der echten Zwangsvorstellungen, für die sich ein komplizierter psychischer Mechanismus, eine der hysterischen ähnliche Ätiologie und eine weitreichende Möglichkeit der Rückbildung durch Psychotherapie erkennen ließen. Anderseits schien es mir unbedenklich geboten, von der Neurasthenie einen neurotischen Symptomkomplex abzusondern, der von einer ganz abweichenden, ja, im Grunde genommen, gegensätzlichen Ätiologie abhängt, während die Teilsymptome dieses Komplexes durch einen schon von E. Hecker[⁴⁹](#freud-01-05-0974) erkannten Charakter zusammengehalten werden. Sie sind nämlich entweder Symptome oder Äquivalente und Rudimente von Angstäußerungen und ich habe darum diesen von der Neurasthenie abzutrennenden Komplex Angstneurose geheißen. Ich habe von ihm behauptet, er käme durch die Anhäufung physischer Spannung zustande, die selbst wieder sexualer Herkunft ist; diese Neurose hat auch noch keinen psychischen Mechanismus, beeinflußt aber ganz regelmäßig das psychische Leben, so daß „ängstliche Erwartung“, Phobien, Hyperästhesie gegen Schmerzen u. a. zu ihren regelmäßigen Äußerungen gehören. Diese Angstneurose in meinem Sinne deckt sich gewiß teilweise mit der Neurose, die unter dem Namen „Hypochondrie“ in so manchen Darstellungen neben Hysterie und Neurasthenie anerkannt wird; nur daß ich in keiner der vorliegenden Bearbeitungen die Abgrenzung dieser Neurose für die richtige halten kann, und daß ich die Brauchbarkeit des Namens Hypochondrie durch dessen feste Beziehung auf das Symptom der „Krankheitsfurcht“ beeinträchtigt finde.
 
 <!-- id: freud-01-05-0974 -->
-
-<a id="freud-01-05-0974"></a>
 
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
@@ -5205,8 +4311,6 @@ Auf diese Weise ergab sich mir, daß der Neurasthenie eigentlich ein monotones K
 
 <!-- id: freud-01-05-0783 -->
 
-<a id="freud-01-05-0783"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 462 -->
@@ -5215,8 +4319,6 @@ Auf diese Weise ergab sich mir, daß der Neurasthenie eigentlich ein monotones K
 Nachdem ich mir so die einfachen Bilder der Neurasthenie, der Angstneurose und der Zwangsvorstellungen fixiert hatte, ging ich an die Auffassung der gemeinhin vorkommenden Fälle von Neurosen heran, die bei der Diagnose Hysterie in Betracht kommen. Ich mußte mir jetzt sagen, daß es nicht angeht, eine Neurose im ganzen zur hysterischen zu stempeln, weil aus ihrem Symptomenkomplex einige hysterische Zeichen hervorleuchten. Ich konnte mir diese Übung sehr wohl erklären, da doch die Hysterie die älteste, die bestbekannte und die auffälligste der in Betracht kommenden Neurosen ist; aber es war doch ein Mißbrauch, derselbe, der auf die Rechnung der Hysterie so viele Züge von Perversion und Degeneration hatte setzen lassen. So oft in einem komplizierten Falle von psychischer Entartung ein hysterisches Anzeichen, eine Anästhesie, eine charakteristische Attacke zu entdecken war, hatte man das Ganze „Hysterie“ genannt und konnte dann freilich das Ärgste und das Widersprechendste unter dieser Etikette vereinigt finden. So gewiß diese Diagnostik unrecht war, so gewiß durfte man auch nach der neurotischen Seite hin sondern, und da man Neurasthenie, Angstneurose u. dgl. im reinen Zustande kannte, brauchte man sie in der Kombination nicht mehr zu übersehen.
 
 <!-- id: freud-01-05-0784 -->
-
-<a id="freud-01-05-0784"></a>
 
 <!-- gw-pages: 256,257 -->
 <!-- gw-status: collated -->
@@ -5227,8 +4329,6 @@ Es schien also folgende Auffassung die berechtigtere: Die gewöhnlich vorkommend
 
 <!-- id: freud-01-05-0785 -->
 
-<a id="freud-01-05-0785"></a>
-
 <!-- gw-pages: 257,258 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 464 -->
@@ -5237,8 +4337,6 @@ Es schien also folgende Auffassung die berechtigtere: Die gewöhnlich vorkommend
 Ich will die hier mitgeteilten Krankengeschichten daraufhin prüfen, ob sie meiner Auffassung von der klinischen Unselbständigkeit der Hysterie das Wort reden. Anna O., die Kranke Breuers, scheint dem zu widersprechen und eine rein hysterische Erkrankung zu erläutern. Allein dieser Fall, der so fruchtbar für die Erkenntnis der Hysterie geworden ist, wurde von seinem Beobachter gar nicht unter den Gesichtspunkt der Sexualneurose gebracht und ist heute einfach für diesen nicht zu verwerten. Als ich die zweite Kranke, Frau Emmy v. N.,[⁵⁰](#freud-01-05-0975) zu analysieren begann, lag mir die Erwartung einer Sexualneurose als Boden für die Hysterie ziemlich ferne; ich war frisch aus der Schule Charcots gekommen und betrachtete die Verknüpfung einer Hysterie mit dem Thema der Sexualität als eine Art von Schimpf — ähnlich wie die Patientinnen selbst es pflegen. Wenn ich heute meine Notizen über diesen Fall überblicke, ist es mir ganz unzweifelhaft, daß ich einen Fall einer schweren Angstneurose mit ängstlicher Erwartung und Phobien anerkennen muß, die aus der sexuellen Abstinenz stammte und sich mit Hysterie kombiniert hatte.
 
 <!-- id: freud-01-05-0975 -->
-
-<a id="freud-01-05-0975"></a>
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
@@ -5252,8 +4350,6 @@ Ich will die hier mitgeteilten Krankengeschichten daraufhin prüfen, ob sie mein
 
 <!-- id: freud-01-05-0786 -->
 
-<a id="freud-01-05-0786"></a>
-
 <!-- gw-pages: 258,259 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 466 -->
@@ -5262,8 +4358,6 @@ Ich will die hier mitgeteilten Krankengeschichten daraufhin prüfen, ob sie mein
 Fall B, der Fall der Miß Lucy R., ist vielleicht am ehesten ein Grenzfall von reiner Hysterie zu nennen, es ist eine kurze, episodisch verlaufende Hysterie bei unverkennbar sexueller Ätiologie, wie sie einer Angstneurose entsprechen würde; ein überreifes, liebebedürftiges Mädchen, dessen Neigung zu rasch durch ein Mißverständnis erweckt wird. Allein die Angstneurose war nicht nachzuweisen oder ist mir entgangen. Fall C, Katharina, ist geradezu ein Vorbild dessen, was ich virginale Angst genannt habe; es ist eine Kombination von Angstneurose und Hysterie; die erstere schafft die Symptome, die letztere wiederholt sie und arbeitet mit ihnen. Übrigens ein typischer Fall für so viele, „Hysterie“ genannte, jugendliche Neurosen. Fall D, der des Fräuleins Elisabeth v. R., ist wiederum nicht als Sexualneurose erforscht; einen Verdacht, daß eine Spinalneurasthenie die Grundlage gebildet habe, konnte ich nur äußern und nicht bestätigen. Ich muß aber hinzufügen, seither sind die reinen Hysterien in meiner Erfahrung noch seltener geworden; wenn ich diese vier Fälle als Hysterie zusammenstellen und bei ihrer Erörterung von den für Sexualneurosen maßgebenden Gesichtspunkten absehen konnte, so liegt der Grund darin, daß es ältere Fälle sind, bei denen ich die absichtliche und dringende Forschung nach der neurotischen sexualen Unterlage noch nicht durchgeführt hatte. Und wenn ich anstatt dieser vier Fälle nicht zwölf mitgeteilt habe, aus deren Analyse eine Bestätigung des von uns behaupteten psychischen Mechanismus hysterischer Phänomene zu gewinnen ist, so nötigte mich zur Enthaltung nur der Umstand, daß die Analyse diese Krankheitsfälle gleichzeitig als Sexualneurosen enthüllte, obwohl ihnen den „Namen“ Hysterie gewiß kein Diagnostiker verweigert hätte. Die Aufklärung solcher Sexualneurosen überschreitet aber den Rahmen dieser unserer gemeinsamen Veröffentlichung.
 
 <!-- id: freud-01-05-0787 -->
-
-<a id="freud-01-05-0787"></a>
 
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
@@ -5274,8 +4368,6 @@ Ich möchte nicht dahin mißverstanden werden, als ob ich die Hysterie nicht als
 
 <!-- id: freud-01-05-0788 -->
 
-<a id="freud-01-05-0788"></a>
-
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 468 -->
@@ -5284,8 +4376,6 @@ Ich möchte nicht dahin mißverstanden werden, als ob ich die Hysterie nicht als
 Es ist mir darum so wichtig, den Anteil der Hysterie an den Bildern der gemischten Neurosen von dem der Neurasthenie, Angstneurose usw. zu sondern, weil ich nach dieser Trennung einen knappen Ausdruck für den therapeutischen Wert der kathartischen Methode geben kann. Ich möchte mich nämlich der Behauptung getrauen, daß sie — prinzipiell — sehr wohl imstande ist, jedes beliebige hysterische Symptom zu beseitigen, während sie, wie leicht ersichtlich, völlig machtlos ist gegen Phänomene der Neurasthenie und nur selten und auf Umwegen die psychischen Folgen der Angstneurose beeinflußt. Ihre therapeutische Wirksamkeit wird also im einzelnen Falle davon abhängen, ob die hysterische Komponente des Krankheitsbildes eine praktisch bedeutsame Stelle im Vergleich zu den anderen neurotischen Komponenten beanspruchen darf oder nicht.
 
 <!-- id: freud-01-05-0789 -->
-
-<a id="freud-01-05-0789"></a>
 
 <!-- gw-pages: 259,260 -->
 <!-- gw-status: collated -->
@@ -5296,8 +4386,6 @@ Auch eine zweite Schranke ist der Wirksamkeit der kathartischen Methode gesetzt,
 
 <!-- id: freud-01-05-0790 -->
 
-<a id="freud-01-05-0790"></a>
-
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 470 -->
@@ -5306,8 +4394,6 @@ Auch eine zweite Schranke ist der Wirksamkeit der kathartischen Methode gesetzt,
 1&#41; Ich behaupte nicht, daß ich sämtliche hysterische Symptome, die ich mit der kathartischen Methode zu beeinflussen übernahm, auch wirklich beseitigt habe. Aber ich meine, die Hindernisse lagen an persönlichen Umständen der Fälle und waren nicht prinzipieller Natur. Ich darf diese Fälle von Mißglücken bei einer Urteilsfällung außer Betracht lassen, wie der Chirurg Fälle von Tod in der Narkose, durch Nachblutung, zufällige Sepsis u. dgl. bei der Entscheidung über eine neue Technik beiseite schiebt. Wenn ich später von den Schwierigkeiten und Übelständen des Verfahrens handeln werde, sollen die Mißerfolge solcher Herkunft nochmals gewürdigt werden.
 
 <!-- id: freud-01-05-0791 -->
-
-<a id="freud-01-05-0791"></a>
 
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
@@ -5318,8 +4404,6 @@ Auch eine zweite Schranke ist der Wirksamkeit der kathartischen Methode gesetzt,
 
 <!-- id: freud-01-05-0792 -->
 
-<a id="freud-01-05-0792"></a>
-
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 472 -->
@@ -5328,8 +4412,6 @@ Auch eine zweite Schranke ist der Wirksamkeit der kathartischen Methode gesetzt,
 3&#41; Wo eine Periode hysterischer Produktion, ein akuter hysterischer Paroxysmus, überwunden ist und nur noch die hysterischen Symptome als Resterscheinungen erübrigen, da genügt die kathartische Methode allen Indikationen und erzielt volle und dauernde Erfolge. Eine solche günstige Konstellation für die Therapie ergibt sich nicht selten gerade auf dem Gebiete des Geschlechtslebens, infolge der großen Schwankungen in der Intensität des sexuellen Bedürfnisses und der Komplikation der für ein sexuelles Trauma erforderten Bedingungen. Hier leistet die kathartische Methode alles, was man ihr zur Aufgabe stellen kann, denn der Arzt kann sich nicht vorsetzen wollen, eine Konstitution wie die hysterische zu ändern; er muß sich damit bescheiden, wenn er das Leiden beseitigt, zu dem eine solche Konstitution geneigt ist und das unter Mithilfe äußerer Bedingungen aus ihr entspringen kann. Er wird zufrieden sein, wenn die Kranke wieder leistungsfähig geworden ist. Übrigens entbehrt er auch eines Trostes für die Zukunft nicht, wenn er die Möglichkeit der Rezidive in Betracht zieht. Er kennt den Hauptcharakter in der Ätiologie der Neurosen, daß deren Entstehung zumeist überdeterminiert ist, daß mehrere Momente zu dieser Wirkung zusammentreten müssen; er darf hoffen, daß dieses Zusammentreffen nicht sobald wieder statthaben wird, wenn auch einzelne der ätiologischen Momente in Wirksamkeit geblieben sind.
 
 <!-- id: freud-01-05-0793 -->
-
-<a id="freud-01-05-0793"></a>
 
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
@@ -5340,8 +4422,6 @@ Man könnte einwenden, daß in solchen abgelaufenen Fällen von Hysterie die res
 
 <!-- id: freud-01-05-0794 -->
 
-<a id="freud-01-05-0794"></a>
-
 <!-- gw-pages: 261,262 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 474 -->
@@ -5350,8 +4430,6 @@ Man könnte einwenden, daß in solchen abgelaufenen Fällen von Hysterie die res
 4&#41; Wo man auf eine akute Hysterie gestoßen ist, einen Fall in der Periode lebhaftester Produktion von hysterischen Symptomen und konsekutiver Überwältigung des Ich durch die Krankheitsprodukte (hysterische Psychose), da wird auch die kathartische Methode am Eindrucke und Verlaufe des Krankheitsfalles wenig ändern. Man befindet sich dann wohl in derselben Stellung gegen die Neurose, welche der Arzt gegen eine akute Infektionskrankheit einnimmt. Die ätiologischen Momente haben zu einer verflossenen, jetzt der Beeinflussung entzogenen Zeit ihre Wirkung in genügendem Ausmaße geübt, nun werden dieselben nach Überwindung des Inkubationsintervalls manifest; die Affektion läßt sich nicht abbrechen; man muß ihren Ablauf abwarten und unterdes die günstigsten Bedingungen für den Kranken herstellen. Beseitigt man nun während einer solchen akuten Periode die Krankheitsprodukte, die neu entstandenen hysterischen Symptome, so darf man sich darauf gefaßt machen, daß die beseitigten alsbald durch neue ersetzt werden. Der verstimmende Eindruck einer Danaidenarbeit, einer „Mohrenwäsche“ wird dem Arzte nicht erspart bleiben, der riesige Aufwand von Mühe, die Unbefriedigung der Angehörigen, denen die Vorstellung der notwendigen Zeitdauer einer akuten Neurose kaum so vertraut sein wird wie im analogen Falle einer akuten Infektionskrankheit, dies und anderes wird wahrscheinlich die konsequente Anwendung der kathartischen Methode im angenommenen Falle meist unmöglich machen. Doch bleibt es sehr in Erwägung zu ziehen, ob nicht auch bei einer akuten Hysterie die jedesmalige Beseitigung der Krankheitsprodukte einen heilenden Einfluß übt, indem sie das mit der Abwehr beschäftigte normale Ich des Kranken unterstützt und es vor der Überwältigung, vor dem Verfalle in Psychose, vielleicht in endgültige Verworrenheit bewahrt.
 
 <!-- id: freud-01-05-0795 -->
-
-<a id="freud-01-05-0795"></a>
 
 <!-- gw-pages: 262,263 -->
 <!-- gw-status: collated -->
@@ -5362,8 +4440,6 @@ Was die kathartische Methode auch bei akuter Hysterie zu leisten vermag, und da�
 
 <!-- id: freud-01-05-0796 -->
 
-<a id="freud-01-05-0796"></a>
-
 <!-- gw-pages: 263 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 476 -->
@@ -5372,8 +4448,6 @@ Was die kathartische Methode auch bei akuter Hysterie zu leisten vermag, und da�
 5&#41; Wo es sich um chronisch verlaufende Hysterien mit mäßiger, aber unausgesetzter Produktion von hysterischen Symptomen handelt, da lernt man wohl den Mangel einer kausal wirksamen Therapie am stärksten bedauern, aber auch die Bedeutung des kathartischen Verfahrens als symptomatische Therapie am meisten schätzen. Dann hat man es mit der Schädigung durch eine chronisch fortwirkende Ätiologie zu tun; es kommt alles darauf an, das Nervensystem des Kranken in seiner Resistenzfähigkeit zu kräftigen, und man muß sich sagen, die Existenz eines hysterischen Symptoms bedeute für dieses Nervensystem eine Schwächung seiner Resistenz und stelle ein zur Hysterie disponierendes Moment dar. Wie aus dem Mechanismus der monosymptomatischen Hysterie hervorgeht, bildet sich ein neues hysterisches Symptom am leichtesten im Anschlusse und nach Analogie eines bereits vorhandenen; die Stelle, wo es bereits einmal „durchgeschlagen“ hat,[⁵¹](#freud-01-05-0976) stellt einen schwachen Punkt dar, an welchem es auch das nächste Mal durchschlagen wird; die einmal abgespaltene psychische Gruppe spielt die Rolle des provozierenden Kristalls, von dem mit großer Leichtigkeit eine sonst unterbliebene Kristallisation ausgeht. Die bereits vorhandenen Symptome beseitigen, die ihnen zugrunde liegenden psychischen Veränderungen aufheben, heißt den Kranken das volle Maß ihrer Resistenzfähigkeit wiedergeben, mit dem sie erfolgreich der Einwirkung der Schädlichkeit widerstehen können. Man kann solchen Kranken durch länger fortgesetzte Überwachung und zeitweiliges „chimney sweeping“[⁵²](#freud-01-05-0977) sehr viel leisten.
 
 <!-- id: freud-01-05-0976 -->
-
-<a id="freud-01-05-0976"></a>
 
 <!-- gw-pages: 263 -->
 <!-- gw-status: collated -->
@@ -5387,8 +4461,6 @@ Was die kathartische Methode auch bei akuter Hysterie zu leisten vermag, und da�
 
 <!-- id: freud-01-05-0977 -->
 
-<a id="freud-01-05-0977"></a>
-
 <!-- gw-pages: 263 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 478 -->
@@ -5401,8 +4473,6 @@ Was die kathartische Methode auch bei akuter Hysterie zu leisten vermag, und da�
 
 <!-- id: freud-01-05-0797 -->
 
-<a id="freud-01-05-0797"></a>
-
 <!-- gw-pages: 263,264 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 479 -->
@@ -5411,8 +4481,6 @@ Was die kathartische Methode auch bei akuter Hysterie zu leisten vermag, und da�
 6&#41; Ich hätte noch des scheinbaren Widerspruches zu gedenken, der sich zwischen dem Zugeständnisse, daß nicht alle hysterischen Symptome psychogen seien, und der Behauptung, daß man sie alle durch ein psychotherapeutisches Verfahren beseitigen könne, erhebt. Die Lösung liegt darin, daß ein Teil dieser nicht psychogenen Symptome zwar Krankheitszeichen darstellt, aber nicht als Leiden bezeichnet werden darf, so die Stigmata; es macht sich also praktisch nicht bemerkbar, wenn sie die therapeutische Erledigung des Krankheitsfalles überdauern. Für andere solche Symptome scheint zu gelten, daß sie auf irgend einem Umwege von den psychogenen Symptomen mitgerissen werden, wie sie ja wohl auch auf irgend einem Umwege doch von psychischer Verursachung abhängen.
 
 <!-- id: freud-01-05-0798 -->
-
-<a id="freud-01-05-0798"></a>
 
 <!-- gw-pages: 264,265 -->
 <!-- gw-status: collated -->
@@ -5423,8 +4491,6 @@ Ich habe nun der Schwierigkeiten und Übelstände unseres therapeutischen Verfah
 
 <!-- id: freud-01-05-0799 -->
 
-<a id="freud-01-05-0799"></a>
-
 <!-- gw-pages: 266 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 481 -->
@@ -5433,8 +4499,6 @@ Ich habe nun der Schwierigkeiten und Übelstände unseres therapeutischen Verfah
 Noch einen Gewinn bei Anwendung dieses Verfahrens muß ich hervorheben. Ich weiß mir einen schweren Fall von komplizierter Neurose mit viel oder wenig Beimengung von Hysterie nicht besser zurechtzulegen, als indem ich ihn einer Analyse mit der Breuerschen Methode unterziehe. Dabei geht zunächst weg, was den hysterischen Mechanismus zeigt; den Rest von Erscheinungen habe ich unterdes bei dieser Analyse deuten und auf seine Ätiologie zurückführen gelernt und habe so die Anhaltspunkte dafür gewonnen, was von dem Rüstzeuge der Neurosentherapie im betreffenden Falle angezeigt ist. Wenn ich an die gewöhnliche Verschiedenheit zwischen meinem Urteile über einen Fall von Neurose vor und nach einer solchen Analyse denke, gerate ich fast in Versuchung, diese Analyse für unentbehrlich zur Kenntnis einer neurotischen Erkrankung zu halten. Ich habe mich ferner daran gewöhnt, die Anwendung der kathartischen Psychotherapie mit einer Liegekur zu verbinden, die nach Bedürfnis zur vollen Weir-Mitchellschen Mastkur ausgestaltet wird. Ich habe dabei den Vorteil, daß ich so einerseits die während einer Psychotherapie sehr störende Einmengung neuer psychischer Eindrücke vermeide, anderseits die Langweile der Mastkur, in der die Kranken nicht selten in ein schädliches Träumen verfallen, ausschließe. Man sollte erwarten, daß die oft sehr erhebliche psychische Arbeit, die man während einer kathartischen Kur den Kranken aufbürdet, die Erregungen infolge der Reproduktion traumatischer Erlebnisse, dem Sinne der Weir-Mitchellschen Ruhekur zuwiderliefe und die Erfolge verhinderte, die man von ihr zu sehen gewohnt ist. Allein das Gegenteil trifft zu; man erreicht durch solche Kombinationen der Breuerschen mit der Weir-Mitchellschen Therapie alle körperliche Aufbesserung, die man von letzterer erwartet, und so weitgehende psychische Beeinflussung, wie sie ohne Psychotherapie bei der Ruhekur niemals zustande kommt.
 
 <!-- id: freud-01-05-0978 -->
-
-<a id="freud-01-05-0978"></a>
 
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
@@ -5445,8 +4509,6 @@ Noch einen Gewinn bei Anwendung dieses Verfahrens muß ich hervorheben. Ich wei�
 
 <!-- id: freud-01-05-0801 -->
 
-<a id="freud-01-05-0801"></a>
-
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 483 -->
@@ -5455,8 +4517,6 @@ Noch einen Gewinn bei Anwendung dieses Verfahrens muß ich hervorheben. Ich wei�
 Ich knüpfe nun an meine früheren Bemerkungen an, bei meinen Versuchen, die Breuersche Methode im größeren Umfange anzuwenden, sei ich an die Schwierigkeit geraten, daß eine Anzahl von Kranken nicht in Hypnose zu versetzen war, obwohl die Diagnose auf Hysterie lautete und die Wahrscheinlichkeit für die Geltung des von uns beschriebenen psychischen Mechanismus sprach. Ich bedurfte ja der Hypnose zur Erweiterung des Gedächtnisses, um die im gewöhnlichen Bewußtsein nicht vorhandenen pathogenen Erinnerungen zu finden, mußte also entweder auf solche Kranke verzichten oder diese Erweiterung auf andere Weise zu erreichen suchen.
 
 <!-- id: freud-01-05-0802 -->
-
-<a id="freud-01-05-0802"></a>
 
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
@@ -5467,8 +4527,6 @@ Woran es liegt, daß der eine hypnotisierbar ist, der andere nicht, das wußte i
 
 <!-- id: freud-01-05-0803 -->
 
-<a id="freud-01-05-0803"></a>
-
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 485 -->
@@ -5477,8 +4535,6 @@ Woran es liegt, daß der eine hypnotisierbar ist, der andere nicht, das wußte i
 Es galt aber, die Hypnose zu umgehen und doch die pathogenen Erinnerungen zu gewinnen. Dazu gelangte ich auf folgende Weise:
 
 <!-- id: freud-01-05-0804 -->
-
-<a id="freud-01-05-0804"></a>
 
 <!-- gw-pages: 267,268,269 -->
 <!-- gw-status: collated -->
@@ -5489,8 +4545,6 @@ Wenn ich bei der ersten Zusammenkunft meine Patienten fragte, ob sie sich an den
 
 <!-- id: freud-01-05-0805 -->
 
-<a id="freud-01-05-0805"></a>
-
 <!-- gw-pages: 269,270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 487 -->
@@ -5499,8 +4553,6 @@ Wenn ich bei der ersten Zusammenkunft meine Patienten fragte, ob sie sich an den
 Also eine psychische Kraft, die Abneigung des Ich, hatte ursprünglich die pathogene Vorstellung aus der Assoziation gedrängt und widersetzte sich ihrer Wiederkehr in der Erinnerung. Das Nichtwissen der Hysterischen war also eigentlich ein — mehr oder minder bewußtes-Nichtwissenwollen, und die Aufgabe des Therapeuten bestand darin, diesen Assoziationswiderstand durch psychische Arbeit zu überwinden. Solche Leistung erfolgt zuerst durch „Drängen“, Anwendung eines psychischen Zwanges, um die Aufmerksamkeit der Kranken auf die gesuchten Vorstellungsspuren zu lenken. Sie ist aber damit nicht erschöpft, sondern nimmt, wie ich zeigen werde, im Verlaufe einer Analyse andere Formen an und ruft weitere psychische Kräfte zur Hilfe.
 
 <!-- id: freud-01-05-0806 -->
-
-<a id="freud-01-05-0806"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
@@ -5511,8 +4563,6 @@ Ich verweile zunächst noch beim Drängen. Mit dem einfachen Versichern: Sie wis
 
 <!-- id: freud-01-05-0807 -->
 
-<a id="freud-01-05-0807"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 489 -->
@@ -5521,8 +4571,6 @@ Ich verweile zunächst noch beim Drängen. Mit dem einfachen Versichern: Sie wis
 Da bediene ich mich denn zunächst eines kleinen technischen Kunstgriffes. Ich teile dem Kranken mit, daß ich im nächsten Momente einen Druck auf seine Stirne ausüben werde, versichere ihm, daß er während dieses ganzen Druckes eine Erinnerung als Bild vor sich sehen oder als Einfall in Gedanken haben werde, und verpflichte ihn dazu, dieses Bild oder diesen Einfall mir mitzuteilen, was immer das sein möge. Er dürfe es nicht für sich behalten, weil er etwa meine, es sei nicht das Gesuchte, das Richtige, oder weil es ihm zu unangenehm sei, es zu sagen. Keine Kritik, keine Zurückhaltung, weder aus Affekt noch aus Geringschätzung! Nur so könnten wir das Gesuchte finden, so fänden wir es aber unfehlbar. Dann drücke ich für ein paar Sekunden auf die Stirn des vor mir liegenden Kranken, lasse sie frei und frage ruhigen Tones, als ob eine Enttäuschung ausgeschlossen wäre: Was haben Sie gesehen? oder: Was ist Ihnen eingefallen?
 
 <!-- id: freud-01-05-0808 -->
-
-<a id="freud-01-05-0808"></a>
 
 <!-- gw-pages: 270,271 -->
 <!-- gw-status: collated -->
@@ -5533,8 +4581,6 @@ Dieses Verfahren hat mich viel gelehrt und auch jedesmal zum Ziele geführt; ich
 
 <!-- id: freud-01-05-0809 -->
 
-<a id="freud-01-05-0809"></a>
-
 <!-- gw-pages: 271,272 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 491 -->
@@ -5543,8 +4589,6 @@ Dieses Verfahren hat mich viel gelehrt und auch jedesmal zum Ziele geführt; ich
 Es ist nicht immer eine „vergessene“ Erinnerung, die unter dem Drucke der Hand auftaucht; in den seltensten Fällen liegen die eigentlich pathogenen Erinnerungen so oberflächlich auffindbar. Weit häufiger taucht eine Vorstellung auf, die ein Mittelglied zwischen der Ausgangsvorstellung und der gesuchten pathogenen in der Assoziationskette ist, oder eine Vorstellung, die den Ausgangspunkt einer neuen Reihe von Gedanken und Erinnerungen bildet, an deren Ende die pathogene Vorstellung steht. Der Druck hat dann zwar nicht die pathogene Vorstellung enthüllt — die übrigens ohne Vorbereitung, aus dem Zusammenhange gerissen, unverständlich wäre —, aber er hat den Weg zu ihr gezeigt, die Richtung angegeben, nach welcher die Forschung fortzuschreiten hat. Die durch den Druck zunächst geweckte Vorstellung kann dabei einer wohlbekannten, niemals verdrängten Erinnerung entsprechen. Wo auf dem Wege zur pathogenen Vorstellung der Zusammenhang wieder abreißt, da bedarf es nur einer Wiederholung der Prozedur, des Druckes, um neue Orientierung und Anknüpfung zu schaffen.
 
 <!-- id: freud-01-05-0810 -->
-
-<a id="freud-01-05-0810"></a>
 
 <!-- gw-pages: 272 -->
 <!-- gw-status: collated -->
@@ -5555,8 +4599,6 @@ In noch anderen Fällen weckt man durch den Druck der Hand eine Erinnerung, die,
 
 <!-- id: freud-01-05-0811 -->
 
-<a id="freud-01-05-0811"></a>
-
 <!-- gw-pages: 272,273 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 493 -->
@@ -5565,8 +4607,6 @@ In noch anderen Fällen weckt man durch den Druck der Hand eine Erinnerung, die,
 In jeder komplizierteren Analyse arbeitet man wiederholt, ja eigentlich fortwährend, mit Hilfe dieser Prozedur (des Druckes auf die Stirne), welche bald von dort aus, wo die wachen Zurückführungen des Patienten abbrechen, den weiteren Weg über bekannt gebliebene Erinnerungen anzeigt, bald auf Zusammenhänge aufmerksam macht, die in Vergessenheit geraten sind, dann Erinnerungen hervorruft und anreiht, welche seit vielen Jahren der Assoziation entzogen waren, aber noch als Erinnerungen erkannt werden können, und endlich als höchste Leistung der Reproduktion Gedanken auftauchen läßt, die der Kranke niemals als die seinigen anerkennen will, die er nicht erinnert, obwohl er zugesteht, daß sie von dem Zusammenhange unerbittlich gefordert werden, und während er sich überzeugt, daß gerade diese Vorstellungen den Abschluß der Analyse und das Aufhören der Symptome herbeiführen.
 
 <!-- id: freud-01-05-0812 -->
-
-<a id="freud-01-05-0812"></a>
 
 <!-- gw-pages: 273,274 -->
 <!-- gw-status: collated -->
@@ -5577,8 +4617,6 @@ Ich will versuchen, einige Beispiele von den ausgezeichneten Leistungen dieses t
 
 <!-- id: freud-01-05-0813 -->
 
-<a id="freud-01-05-0813"></a>
-
 <!-- gw-pages: 274,275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 495 -->
@@ -5587,8 +4625,6 @@ Ich will versuchen, einige Beispiele von den ausgezeichneten Leistungen dieses t
 Vor einiger Zeit sollte ich eine ältere Dame von ihren Angstanfällen befreien, die nach ihren Charaktereigenschaften kaum für derartige Beeinflussung geeignet war. Sie war seit der Menopause übermäßig fromm geworden und empfing mich jedesmal wie den Gottseibeiuns, mit einem kleinen elfenbeinernen Kruzifix bewaffnet, das sie in der Hand verbarg. Ihre Angstanfälle, die hysterischen Charakter trugen, reichten in frühe Mädchenjahre zurück und rührten angeblich von dem Gebrauch eines Jodpräparates her, mit welchem eine mäßige Schwellung der Thyreoidea rückgängig gemacht werden sollte. Ich verwarf natürlich diese Herleitung und suchte sie durch eine andere zu ersetzen, die mit meinen Anschauungen über die Ätiologie neurotischer Symptome besser in Einklang stand. Auf die erste Frage nach einem Eindrucke aus der Jugend, der mit den Angstanfällen in kausalem Zusammenhange stünde, tauchte unter dem Drucke meiner Hand die Erinnerung an die Lektüre eines sogenannten Erbauungsbuches auf, in dem eine pietistisch genug gehaltene Erwähnung der Sexualvorgänge zu finden war. Die betreffende Stelle machte auf das Mädchen einen der Intention des Autors entgegengesetzten Eindruck; sie brach in Tränen aus und schleuderte das Buch von sich. Dies war vor dem ersten Angstanfalle. Ein zweiter Druck auf die Stirn der Kranken beschwor eine nächste Reminiszenz herauf, die Erinnerung an einen Erzieher der Brüder, der ihr große Ehrfurcht bezeugt und für den sie selbst eine wärmere Empfindung verspürt hatte. Diese Erinnerung gipfelte in der Reproduktion eines Abends im elterlichen Hause, an dem sie alle mit dem jungen Manne um den Tisch herum saßen und sich im anregenden Gespräche so köstlich unterhielten. In der Nacht, die auf diesen Abend folgte, weckte sie der erste Angstanfall, der wohl mehr mit der Auflehnung gegen eine sinnliche Regung als mit dem etwa gleichzeitig gebrauchten Jod zu tun hatte. — Auf welche andere Weise hätte ich wohl Aussicht gehabt, bei dieser widerspenstigen, gegen mich und jede weltliche Therapie eingenommenen Patientin einen solchen Zusammenhang gegen ihre eigene Meinung und Behauptung aufzudecken?
 
 <!-- id: freud-01-05-0814 -->
-
-<a id="freud-01-05-0814"></a>
 
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
@@ -5599,8 +4635,6 @@ Ein anderes Mal handelte es sich um eine junge, glücklich verheiratete Frau, di
 
 <!-- id: freud-01-05-0815 -->
 
-<a id="freud-01-05-0815"></a>
-
 <!-- gw-pages: 275,276 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 497 -->
@@ -5609,8 +4643,6 @@ Ein anderes Mal handelte es sich um eine junge, glücklich verheiratete Frau, di
 Noch ehe ich aber die Analyse fortsetzen konnte, hatte ich Gelegenheit, mit einem Kollegen zu sprechen, der in früheren Jahren Arzt des elterlichen Hauses meiner Patientin gewesen war. Von ihm erhielt ich folgende Aufklärung: Zur Zeit, da er das reifende, körperlich sehr gut entwickelte Mädchen an jenen ersten Anfällen behandelte, fiel ihm die übergroße Zärtlichkeit im Verkehre zwischen ihr und der im Hause befindlichen Gouvernante auf. Er schöpfte Verdacht und veranlaßte die Großmutter, die Überwachung dieses Verkehrs zu übernehmen. Nach kurzer Zeit konnte die alte Dame ihm berichten, daß die Gouvernante dem Kinde nächtliche Besuche im Bette abzustatten pflege, und daß ganz regelmäßig nach solchen Nächten das Kind am Morgen im Anfalle gefunden werde. Sie zögerten nun nicht, die geräuschlose Entfernung dieser Jugendverderberin durchzusetzen. Die Kinder und selbst die Mutter wurden in der Meinung erhalten, daß die Gouvernante das Haus verlasse, um zu heiraten.
 
 <!-- id: freud-01-05-0816 -->
-
-<a id="freud-01-05-0816"></a>
 
 <!-- gw-pages: 276 -->
 <!-- gw-status: collated -->
@@ -5621,8 +4653,6 @@ Die zunächst erfolgreiche Therapie bestand nun darin, daß ich der jungen Frau 
 
 <!-- id: freud-01-05-0817 -->
 
-<a id="freud-01-05-0817"></a>
-
 <!-- gw-pages: 276 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 499 -->
@@ -5631,8 +4661,6 @@ Die zunächst erfolgreiche Therapie bestand nun darin, daß ich der jungen Frau 
 Gelegentlich erfolgen die Aufschlüsse, die man durch die Prozedur des Drückens erhält, in sehr merkwürdiger Form und unter Umständen, welche die Annahme einer unbewußten Intelligenz noch verlockender erscheinen lassen. So erinnere ich mich einer an Zwangsvorstellungen und Phobien seit vielen Jahren leidenden Dame, die mich in betreff der Entstehung ihres Leidens auf ihre Kinderjahre verwies, aber auch gar nichts zu nennen wußte, was dafür zu beschuldigen gewesen wäre. Sie war aufrichtig und intelligent und leistete nur einen bemerkenswert geringen bewußten Widerstand. (Ich schalte: hier ein, daß der psychische Mechanismus der Zwangsvorstellungen mit dem der hysterischen Symptome sehr viel innere Verwandtschaft hat, und daß die Technik der Analyse für beide die nämliche ist.)
 
 <!-- id: freud-01-05-0818 -->
-
-<a id="freud-01-05-0818"></a>
 
 <!-- gw-pages: 276,277,278 -->
 <!-- gw-status: collated -->
@@ -5643,8 +4671,6 @@ Als ich diese Dame fragte, ob sie unter dem Drucke meiner Hand etwas gesehen ode
 
 <!-- id: freud-01-05-0819 -->
 
-<a id="freud-01-05-0819"></a>
-
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 501 -->
@@ -5653,8 +4679,6 @@ Als ich diese Dame fragte, ob sie unter dem Drucke meiner Hand etwas gesehen ode
 Gerne erinnere ich mich daher an einen Fall von Analyse, in welchem mein Zutrauen in die Ergebnisse des Drückens zuerst auf eine harte Probe gestellt, dann aber glänzend gerechtfertigt wurde: Eine sehr intelligente und anscheinend sehr glückliche junge Frau hatte mich wegen eines hartnäckigen Schmerzes im Unterleibe konsultiert, welcher der Therapie nicht weichen wollte. Ich erkannte, daß der Schmerz in den Bauchdecken sitze, auf greifbare Muskelschwielen zu. beziehen sei und ordnete lokale Behandlung an.
 
 <!-- id: freud-01-05-0820 -->
-
-<a id="freud-01-05-0820"></a>
 
 <!-- gw-pages: 278,279 -->
 <!-- gw-status: collated -->
@@ -5665,8 +4689,6 @@ Nach Monaten sah ich die Kranke wieder, die mir sagte: Der Schmerz von damals is
 
 <!-- id: freud-01-05-0821 -->
 
-<a id="freud-01-05-0821"></a>
-
 <!-- gw-pages: 279,280 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 503 -->
@@ -5675,8 +4697,6 @@ Nach Monaten sah ich die Kranke wieder, die mir sagte: Der Schmerz von damals is
 Ich weiß längst, daß ich es mit Allegorien zu tun habe, und frage sofort nach der Bedeutung des letzten Bildes. Sie antwortet, ohne sich zu besinnen: Die Sonne ist die Vollkommenheit, das Ideal, und das Gitter sind meine Schwächen und Fehler, die zwischen mir und dem Ideal stehen. — Ja, machen Sie sich denn Vorwürfe, sind Sie mit sich unzufrieden? — Freilich. — Seit wann denn? — Seitdem ich Mitglied der theosophischen Gesellschaft bin und die von ihr herausgegebenen Schriften lese. Eine geringe Meinung von mir hatte ich immer. — Was hat denn zuletzt den stärksten Eindruck auf Sie gemacht? — Eine Übersetzung aus dem Sanskrit, die jetzt in Lieferungen erscheint. — Eine Minute später bin ich in ihre Seelenkämpfe, in die Vorwürfe, die sie sich macht, eingeweiht und höre von einem kleinen Erlebnis, das zu einem Vorwurfe Anlaß gab, und bei dem der früher organische Schmerz als Erfolg einer Erregungskonversion zuerst auftrat. — Die Bilder, die ich anfangs für Phosphene gehalten hatte, waren Symbole okkultistischer Gedankengänge, vielleicht geradezu Embleme von den Titelblättern okkultistischer Bücher.
 
 <!-- id: freud-01-05-0822 -->
-
-<a id="freud-01-05-0822"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-status: collated -->
@@ -5687,8 +4707,6 @@ Ich habe jetzt die Leistungen der Hilfsprozedur des Drückens so warm gepriesen 
 
 <!-- id: freud-01-05-0823 -->
 
-<a id="freud-01-05-0823"></a>
-
 <!-- gw-pages: 280,281 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 505 -->
@@ -5697,8 +4715,6 @@ Ich habe jetzt die Leistungen der Hilfsprozedur des Drückens so warm gepriesen 
 Ich habe der verschiedenen Formen zu gedenken, in welchen dieser Widerstand auftritt. Zunächst das erste oder zweite Mal mißlingt der Druckversuch gewöhnlich. Der Kranke äußert dann sehr enttäuscht: „Ich habe geglaubt, es wird mir etwas einfallen, aber ich habe nur gedacht, wie gespannt ich darauf bin; gekommen ist nichts.‘ ‘ Solches Sich-in-Positursetzen des Patienten ist noch nicht zu den Hindernissen zu zählen; man sagt darauf: „Sie waren eben zu neugierig; das zweitemal wird es dafür gehen.“ Und es geht dann wirklich. Es ist merkwürdig, wie vollständig oft die Kranken — und die gefügigsten und intelligentesten mit — an die Verabredung vergessen können, zu der sie sich doch vorher verstanden haben. Sie haben versprochen, alles zu sagen, was ihnen unter dem Drucke der Hand einfällt, gleichgültig, ob es ihnen beziehungsvoll erscheint oder nicht, und ob es ihnen angenehm zu sagen ist oder nicht, also ohne Auswahl, ohne Beeinflussung durch Kritik oder Affekt. Sie halten sich aber nicht an dieses Versprechen, es geht offenbar über ihre Kräfte. Allemal stockt die Arbeit, immer wieder behaupten sie, diesmal sei ihnen nichts eingefallen. Man darf ihnen dies nicht glauben, man muß dann immer annehmen und auch äußern, sie hielten etwas zurück, weil sie es für unwichtig halten oder peinlich empfinden. Man besteht darauf, man wiederholt den Druck, man stellt sich unfehlbar, bis man wirklich etwas zu hören bekommt. Dann fügt der Kranke hinzu: „Das hätte ich Ihnen schon das erstemal sagen können.“ — Warum haben Sie es nicht gesagt? — „Ich hab’ mir nicht denken können, daß es das sein sollte. Erst als es jedesmal wiedergekommen ist, habe ich mich entschlossen, es zu sagen.“ — Oder: „Ich habe gehofft, gerade das wird es nicht sein; das kann ich mir ersparen zu sagen; erst als es sich nicht verdrängen ließ, habe ich gemerkt, es wird mir nichts geschenkt.“ — So verrät der Kranke nachträglich die Motive eines Widerstandes, den er anfänglich gar nicht einbekennen wollte. Er kann offenbar gar nicht anders als Widerstand leisten.
 
 <!-- id: freud-01-05-0824 -->
-
-<a id="freud-01-05-0824"></a>
 
 <!-- gw-pages: 281,282 -->
 <!-- gw-status: collated -->
@@ -5709,8 +4725,6 @@ Es ist merkwürdig, hinter welchen Ausflüchten sich dieser Widerstand häufig v
 
 <!-- id: freud-01-05-0825 -->
 
-<a id="freud-01-05-0825"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 507 -->
@@ -5719,8 +4733,6 @@ Es ist merkwürdig, hinter welchen Ausflüchten sich dieser Widerstand häufig v
 Die pathogene Erinnerung erkennt man also unter anderen Merkmalen daran, daß sie vom Kranken als unwesentlich bezeichnet und doch nur mit Widerstand ausgesprochen wird. Es gibt auch Fälle, wo sie der Kranke noch bei ihrer Wiederkehr zu verleugnen sucht: „Jetzt ist mir etwas eingefallen, aber das haben Sie mir offenbar eingeredet“, oder: „Ich weiß, was Sie sich bei dieser Frage erwarten. Sie meinen gewiß, ich habe dies und jenes gedacht.“ Eine besonders kluge Weise der Verleugnung liegt darin, zu sagen: „Jetzt ist mir allerdings etwas eingefallen; aber das kommt mir vor, als hätte ich es willkürlich hinzugefügt; es scheint mir kein reproduzierter Gedanke zu sein.“ — Ich bleibe in all diesen Fällen unerschütterlich fest, ich gehe auf keine dieser Distinktionen ein, sondern erkläre dem Kranken, das seien nur Formen und Vorwände des Widerstandes gegen die Reproduktion der einen Erinnerung, die wir trotzdem anerkennen müßten.
 
 <!-- id: freud-01-05-0826 -->
-
-<a id="freud-01-05-0826"></a>
 
 <!-- gw-pages: 282,283 -->
 <!-- gw-status: collated -->
@@ -5731,8 +4743,6 @@ Bei der Wiederkehr von Bildern hat man im allgemeinen leichteres Spiel als bei d
 
 <!-- id: freud-01-05-0827 -->
 
-<a id="freud-01-05-0827"></a>
-
 <!-- gw-pages: 283,284 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 509 -->
@@ -5741,8 +4751,6 @@ Bei der Wiederkehr von Bildern hat man im allgemeinen leichteres Spiel als bei d
 Es ist. natürlich von hohem Werte für den Fortgang der Analyse, daß man dem Kranken gegenüber jedesmal recht behalte, sonst hängt man ja davon ab, was er mitzuteilen für gut findet. Es ist darum tröstlich zu hören, daß die Prozedur des Drückens eigentlich niemals fehlschlägt, von einem einzigen Falle abgesehen, den ich später zu würdigen habe, den ich aber sogleich durch die Bemerkung kennzeichnen kann, er entspreche einem besonderen Motiv zum Widerstande. Es kann freilich vorkommen, daß man die Prozedur unter Verhältnissen anwendet, in denen sie nichts zutage fördern darf; man fragt z. B. nach der weiteren Ätiologie eines Symptoms, wenn dieselbe bereits abgeschlossen vorliegt, oder man forscht nach der psychischen Genealogie eines Symptoms, etwa eines Schmerzes, der in Wahrheit ein somatischer Schmerz war; in diesen Fällen behauptet der Kranke gleichfalls, es sei ihm nichts eingefallen, und befindet sich im Rechte. Man wird sich davor behüten, ihm Unrecht zu tun, wenn man es sich ganz allgemein zur Regel macht, während der Analyse die Miene des ruhig Daliegenden nicht aus dem Auge zu lassen. Man lernt dann ohne jede Schwierigkeit die seelische Ruhe bei wirklichem Ausbleiben einer Reminiszenz von der Spannung und den Affektanzeichen zu unterscheiden, unter welchen der Kranke im Dienste der Abwehr die auftauchende Reminiszenz zu verleugnen sucht. Auf solchen Erfahrungen ruht übrigens auch die differentialdiagnostische Anwendung der Druckprozedur.
 
 <!-- id: freud-01-05-0828 -->
-
-<a id="freud-01-05-0828"></a>
 
 <!-- gw-pages: 284,285 -->
 <!-- gw-status: collated -->
@@ -5753,8 +4761,6 @@ Es ist also die Arbeit auch mit Hilfe der Druckprozedur keine mühelose. Man hat
 
 <!-- id: freud-01-05-0829 -->
 
-<a id="freud-01-05-0829"></a>
-
 <!-- gw-pages: 285,286 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 511 -->
@@ -5763,8 +4769,6 @@ Es ist also die Arbeit auch mit Hilfe der Druckprozedur keine mühelose. Man hat
 Wenige, aber doch fast alle die, durch die sonst ein Mensch eine psychische Einwirkung auf einen anderen übt. Man muß sich zunächst sagen, daß psychischer Widerstand, besonders ein seit langem konstituierter, nur langsam und schrittweise aufgelöst werden kann, und muß in Geduld warten. Sodann darf man auf das intellektuelle Interesse rechnen, das sich nach kurzer Arbeit beim Kranken zu regen beginnt. Indem man ihn aufklärt, ihm von der wundersamen Welt der psychischen Vorgänge Mitteilungen macht, in die man selbst erst durch solche Analysen Einblick gewonnen hat, gewinnt man ihn selbst zum Mitarbeiter, bringt ihn dazu, sich selbst mit dem objektiven Interesse des Forschers zu betrachten, und drängt so den auf affektiver Basis beruhenden Widerstand zurück.. Endlich aber — und dies bleibt der stärkste Hebel — muß man versuchen, nachdem man diese Motive seiner Abwehr erraten, die Motive zu entwerten, oder selbst sie durch stärkere zu ersetzen. Hier hört wohl die Möglichkeit auf, die psychotherapeutische Tätigkeit in Formeln zu fassen. Man wirkt, so gut man kann, als Aufklärer, wo die Ignoranz eine Scheu erzeugt hat, als Lehrer, als Vertreter einer freieren oder überlegenen Weltauffassung, als Beichthörer, der durch die Fortdauer seiner Teilnahme und seiner Achtung nach abgelegtem Geständnisse gleichsam Absolution erteilt; man sucht dem Kranken menschlich etwas zu leisten, soweit der Umfang der eigenen Persönlichkeit und das Maß von Sympathie, das man für den betreffenden Fall aufbringen kann, dies gestatten. Für solche psychische Betätigung ist als unerläßliche Voraussetzung erforderlich, daß man die Natur des Falles und die Motive der hier wirksamen Abwehr ungefähr erraten habe, und zum Glück trägt die Technik des Drängens und der Druckprozedur gerade so weit. Je mehr man dergleichen Rätsel bereits gelöst hat, desto leichter wird man vielleicht ein neues erraten und desto früher wird man die eigentlich heilende psychische Arbeit in Angriff nehmen können. Denn es ist gut, sich dies völlig klar zu machen: Wenn auch der Kranke sich von dem hysterischen Symptome erst befreit, indem er die es verursachenden pathogenen Eindrücke reproduziert und unter Affektäußerung ausspricht, so liegt doch die therapeutische Aufgabe nur darin, ihn dazu zu bewegen, und wenn diese Aufgabe einmal gelöst ist, so bleibt für den Arzt nichts mehr zu korrigieren oder aufzuheben übrig. Alles, was es an Gegensuggestionen dafür braucht, ist bereits während der Bekämpfung des Widerstandes aufgewendet worden. Der Fall ist etwa mit dem Aufschließen einer versperrten Türe zu vergleichen, wonach das Niederdrücken der Klinke, um sie zu öffnen, keine Schwierigkeit mehr hat.
 
 <!-- id: freud-01-05-0830 -->
-
-<a id="freud-01-05-0830"></a>
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
@@ -5775,8 +4779,6 @@ Neben den intellektuellen Motiven, die man zur Überwindung des Widerstandes her
 
 <!-- id: freud-01-05-0979 -->
 
-<a id="freud-01-05-0979"></a>
-
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 513 -->
@@ -5785,8 +4787,6 @@ Neben den intellektuellen Motiven, die man zur Überwindung des Widerstandes her
 ## 3
 
 <!-- id: freud-01-05-0833 -->
-
-<a id="freud-01-05-0833"></a>
 
 <!-- gw-pages: 286,287,288 -->
 <!-- gw-status: collated -->
@@ -5797,8 +4797,6 @@ Angesichts der Ausführungen des vorstehenden Abschnittes, der Schwierigkeiten m
 
 <!-- id: freud-01-05-0834 -->
 
-<a id="freud-01-05-0834"></a>
-
 <!-- gw-pages: 288,289 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 515 -->
@@ -5807,8 +4805,6 @@ Angesichts der Ausführungen des vorstehenden Abschnittes, der Schwierigkeiten m
 In der bisherigen Darstellung hat sich uns die Idee des Widerstandes in den Vordergrund gedrängt; ich habe gezeigt, wie man bei der therapeutischen Arbeit zu der Auffassung geleitet wird, die Hysterie entstehe durch die Verdrängung einer unverträglichen Vorstellung aus dem Motive der Abwehr, die verdrängte Vorstellung bleibe als eine schwache (wenig intensive) Erinnerungsspur bestehen, der ihr entrissene Affekt werde für eine somatische Innervation verwendet: Konversion der Erregung. Die Vorstellung werde also gerade durch ihre Verdrängung Ursache krankhafter Symptome, also pathogen. Einer Hysterie, die diesen psychischen Mechanismus aufweist, darf man den Namen „Abwehrhysterie“ beilegen. Nun haben wir beide, Breuer und ich, zu wiederholten Malen von zwei anderen Arten der Hysterie gesprochen, für welche wir die Namen „Hypnoid- und Retentionshysterie“ in Gebrauch zogen. Die Hypnoidhysterie ist diejenige, die überhaupt zuerst in unseren Gesichtskreis getreten ist; ich wüßte ja kein besseres Beispiel für eine solche anzuführen als den ersten Fall Breuers.[⁵³](#freud-01-05-0980) Für eine solche Hypnoidhysterie hat Breuer einen von dem der Konversionsabwehr wesentlich verschiedenen psychischen Mechanismus angegeben. Hier soll also eine Vorstellung dadurch pathogen werden, daß sie, in einem besonderen psychischen Zustand empfangen, von vornherein außerhalb des Ich verblieben ist. Es hat also keiner psychischen Kraft bedurft, sie von dem Ich abzuhalten, und es darf keinen Widerstand erwecken, wenn man sie mit Hilfe der somnambulen Geistestätigkeit in das Ich einführt. Die Krankengeschichte der Anna O. zeigt auch wirklich nichts von einem solchen Widerstand.
 
 <!-- id: freud-01-05-0980 -->
-
-<a id="freud-01-05-0980"></a>
 
 <!-- gw-pages: 289 -->
 <!-- gw-status: collated -->
@@ -5822,8 +4818,6 @@ In der bisherigen Darstellung hat sich uns die Idee des Widerstandes in den Vord
 
 <!-- id: freud-01-05-0835 -->
 
-<a id="freud-01-05-0835"></a>
-
 <!-- gw-pages: 289 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 517 -->
@@ -5832,8 +4826,6 @@ In der bisherigen Darstellung hat sich uns die Idee des Widerstandes in den Vord
 Ich halte diesen Unterschied für so wesentlich, daß ich mich durch ihn gerne bestimmen lasse, an der Aufstellung der Hypnoidhysterie festzuhalten. Meiner eigenen Erfahrung ist merkwürdigerweise keine echte Hypnoidhysterie begegnet; was ich in Angriff nahm, verwandelte sich in Abwehrhysterie. Nicht etwa, daß ich es niemals mit Symptomen zu tun gehabt hätte, die nachweisbar in abgesonderten Bewußtseinszuständen entstanden waren und darum von der Aufnahme ins Ich ausgeschlossen bleiben mußten Dies traf auch in meinen Fällen mitunter zu, aber dann konnte ich doch nachweisen, daß der sogenannte hypnoide Zustand seine Absonderung dem Umstande verdankte, daß in ihm eine vorher durch Abwehr abgespaltene psychische Gruppe zur Geltung kam. Kurz, ich kann den Verdacht nicht unterdrücken, daß Hypnoid- und Abwehrhysterie irgendwo an ihrer Wurzel zusammentreffen, und daß dabei die Abwehr das Primäre ist. Ich weiß aber nichts darüber.
 
 <!-- id: freud-01-05-0836 -->
-
-<a id="freud-01-05-0836"></a>
 
 <!-- gw-pages: 289,290 -->
 <!-- gw-status: collated -->
@@ -5844,8 +4836,6 @@ Gleich unsicher ist derzeit mein Urteil über die „Retentionshysterie“, bei 
 
 <!-- id: freud-01-05-0837 -->
 
-<a id="freud-01-05-0837"></a>
-
 <!-- gw-pages: 290 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 519 -->
@@ -5854,8 +4844,6 @@ Gleich unsicher ist derzeit mein Urteil über die „Retentionshysterie“, bei 
 Ich habe bisher von den Schwierigkeiten und der Technik der kathartischen Methode gehandelt und möchte noch einige Andeutungen hinzufügen, wie sich mit dieser Technik eine Analyse gestaltet. Es ist dies ein für mich sehr interessantes Thema, von dem ich aber nicht erwarten kann, es werde ähnliches Interesse bei anderen erregen, die noch keine solche Analyse ausgeführt haben. Es wird eigentlich wiederum von Technik die. Rede sein, aber diesmal von den inhaltlichen Schwierigkeiten, für die man den Kranken nicht verantwortlich machen kann, die zum Teil bei einer Hypnoid- und Retentionshysterie dieselben sein müßten wie bei den mir als Muster vorschwebenden Abwehrhysterien. Ich gehe an dieses letzte Stück der Darstellung mit der Erwartung, die hier aufzudeckenden psychischen Eigentümlichkeiten könnten einmal für eine Vorstellungsdynamik einen gewissen Wert als Rohmaterial erlangen.
 
 <!-- id: freud-01-05-0838 -->
-
-<a id="freud-01-05-0838"></a>
 
 <!-- gw-pages: 290,291 -->
 <!-- gw-status: collated -->
@@ -5866,8 +4854,6 @@ Der erste und mächtigste Eindruck, den man sich bei einer solchen Analyse holt,
 
 <!-- id: freud-01-05-0839 -->
 
-<a id="freud-01-05-0839"></a>
-
 <!-- gw-pages: 291 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 521 -->
@@ -5876,8 +4862,6 @@ Der erste und mächtigste Eindruck, den man sich bei einer solchen Analyse holt,
 Ob dieser Eindruck berechtigt ist, ob man dabei nicht die Anordnung des psychischen Materials, die nach der Erledigung resultiert, in die Zeit der Krankheit zurückverlegt, dies sind Fragen, die ich noch nicht und nicht an dieser Stelle in Erwägung ziehen möchte. Man kann die bei solchen Analysen gemachten Erfahrungen jedenfalls nicht bequemer und anschaulicher beschreiben, als wenn man sich auf den Standpunkt stellt, den man nach der Erledigung zur Überschau des Ganzen einnehmen darf.
 
 <!-- id: freud-01-05-0840 -->
-
-<a id="freud-01-05-0840"></a>
 
 <!-- gw-pages: 291 -->
 <!-- gw-status: collated -->
@@ -5888,8 +4872,6 @@ Die Sachlage ist ja meist keine so einfache, wie man sie für besondere Fälle, 
 
 <!-- id: freud-01-05-0841 -->
 
-<a id="freud-01-05-0841"></a>
-
 <!-- gw-pages: 291,292 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 523 -->
@@ -5898,8 +4880,6 @@ Die Sachlage ist ja meist keine so einfache, wie man sie für besondere Fälle, 
 Das psychische Material einer solchen Hysterie stellt sich nun dar als ein mehrdimensionales Gebilde von mindestens dreifacher Schichtung. Ich hoffe, ich werde diese bildliche Ausdrucksweise bald rechtfertigen können. Es ist zunächst ein Kern vorhanden von solchen Erinnerungen (an Erlebnisse oder Gedankengänge), in denen das traumatische Moment gegipfelt oder die pathogene Idee ihre reinste Ausbildung gefunden hat. Um diesen Kern herum findet man eine oft unglaublich reichliche Menge von anderem Erinnerungsmaterial, das man bei der Analyse durcharbeiten muß, in, wie erwähnt, dreifacher Anordnung. Erstens ist eine lineare chronologische Anordnung unverkennbar, die innerhalb jedes einzelnen Themas statthat. Als Beispiel für diese zitiere ich bloß die Anordnungen in Breuers Analyse der Anna O.[⁵⁴](#freud-01-05-0981) Das Thema sei das des Taubwerdens, des Nichthörens; das differenzierte sich dann nach sieben Bedingungen, und unter jeder Überschrift waren zehn bis über hundert Einzelerinnerungen in chronologischer Reihenfolge gesammelt. Es war, als ob man ein wohl in Ordnung gehaltenes Archiv ausnehmen würde. In der Analyse meiner Patientin Emmy v. N... sind ähnliche, wenn auch nicht so vollzählig dargestellte Erinnerungsfaszikel enthalten: sie bilden aber ein ganz allgemeines Vorkommnis in jeder Analyse, treten jedesmal in einer chronologischen Ordnung auf, die so unfehlbar verläßlich ist wie die Reihenfolge der Wochentage oder Monatsnamen beim geistig normalen Menschen, und erschweren die Arbeit der Analyse durch die Eigentümlichkeit, daß sie die Reihenfolge ihrer Entstehung bei der Reproduktion umkehren; das frischeste, jüngste Erlebnis des Faszikels kommt als „Deckblatt“ zuerst und den Schluß macht jener Eindruck, mit dem in Wirklichkeit die Reihe anfing.
 
 <!-- id: freud-01-05-0981 -->
-
-<a id="freud-01-05-0981"></a>
 
 <!-- gw-pages: 292 -->
 <!-- gw-status: collated -->
@@ -5913,8 +4893,6 @@ Das psychische Material einer solchen Hysterie stellt sich nun dar als ein mehrd
 
 <!-- id: freud-01-05-0842 -->
 
-<a id="freud-01-05-0842"></a>
-
 <!-- gw-pages: 292,293 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 525 -->
@@ -5923,8 +4901,6 @@ Das psychische Material einer solchen Hysterie stellt sich nun dar als ein mehrd
 Ich habe die Gruppierung gleichartiger Erinnerungen zu einer linear geschichteten Mehrheit, wie es ein Aktenbündel, ein Paket u. dgl. darstellt, als Bildung eines Themas bezeichnet. Diese Themen nun zeigen eine zweite Art von Anordnung; sie sind, ich kann es nicht anders ausdrücken, konzentrisch um den pathogenen Kern geschichtet. Es ist nicht schwer zu sagen, was diese Schichtung ausmacht, nach welcher ab- oder zunehmenden Größe diese Anordnung erfolgt. Es sind Schichten gleichen, gegen den Kern hin wachsenden Widerstandes und damit Zonen gleicher Bewußtseinsveränderung, in denen sich die einzelnen Themen erstrecken. Die periphersten Schichten enthalten von verschiedenen Themen jene Erinnerungen (oder Faszikel), die leicht erinnert werden und immer klar bewußt waren; je tiefer man geht, desto schwieriger werden die auftauchenden Erinnerungen erkannt, bis man nahe am Kerne auf solche stößt, die der Patient noch bei der Reproduktion verleugnet.
 
 <!-- id: freud-01-05-0843 -->
-
-<a id="freud-01-05-0843"></a>
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
@@ -5935,8 +4911,6 @@ Diese Eigentümlichkeit der konzentrischen Schichtung des pathogenen psychischen
 
 <!-- id: freud-01-05-0844 -->
 
-<a id="freud-01-05-0844"></a>
-
 <!-- gw-pages: 293,294 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 527 -->
@@ -5945,8 +4919,6 @@ Diese Eigentümlichkeit der konzentrischen Schichtung des pathogenen psychischen
 Ich halte letzteren Vergleich noch für einen Moment fest, um einen Punkt hervorzuheben, in dem er den Eigenschaften des Verglichenen nicht gerecht wird. Der logische Zusammenhang entspricht nicht nur einer zickzackförmig geknickten Linie, sondern vielmehr einer verzweigten, und ganz besonders einem konvergierenden Liniensysteme. Er hat. Knotenpunkte, in denen zwei oder mehrere Fäden zusammentreffen, um von da an vereinigt weiterzuziehen, und in den Kern münden in der Regel mehrere unabhängig voneinander verlaufende oder durch Seitenwege stellenweise verbundene Fäden ein. Es ist sehr bemerkenswert, um es mit anderen Worten zu sagen, wie häufig ein Symptom mehrfach determiniert, überbestimmt ist.
 
 <!-- id: freud-01-05-0845 -->
-
-<a id="freud-01-05-0845"></a>
 
 <!-- gw-pages: 294 -->
 <!-- gw-status: collated -->
@@ -5957,8 +4929,6 @@ Mein Versuch, die Organisation des pathogenen psychischen Materials zu veranscha
 
 <!-- id: freud-01-05-0846 -->
 
-<a id="freud-01-05-0846"></a>
-
 <!-- gw-pages: 294,295 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 529 -->
@@ -5967,8 +4937,6 @@ Mein Versuch, die Organisation des pathogenen psychischen Materials zu veranscha
 Ich will an das so gewonnene Bild von der Organisation des pathogenen Materials noch die eine oder die andere Bemerkung anknüpfen. Wir haben von diesem Material ausgesagt, es benehme sich wie ein Fremdkörper; die Therapie wirke auch wie die Entfernung eines Fremdkörpers aus dem lebenden Gewebe. Wir sind jetzt in der Lage einzusehen, worin dieser Vergleich fehlt. Ein Fremdkörper geht keinerlei Verbindung mit den ihn umlagernden Gewebsschichten ein, obwohl er dieselben verändert, zur reaktiven Entzündung nötigt. Unsere pathogene psychische Gruppe dagegen läßt sich nicht sauber aus dem Ich herausschälen, ihre äußeren Schichten gehen allseitig in Anteile des normalen Ich über, gehören letzterem eigentlich ebensosehr an wie der pathogenen Organisation. Die Grenze zwischen beiden wird bei der Analyse rein konventionell, bald hier, bald dort gesteckt, ist an einzelnen Stellen wohl gar nicht anzugeben. Die inneren Schichten entfremden sich dem Ich immer mehr und mehr, ohne daß wiederum die Grenze des Pathogenen irgendwo sichtbar begänne. Die pathogene Organisation verhält sich nicht eigentlich wie ein Fremdkörper, sondern weit eher wie ein Infiltrat. Als das Infiltrierende muß in diesem Gleichnisse der Widerstand genommen werden. Die Therapie besteht ja auch nicht darin, etwas zu exstirpieren — das vermag die Psychotherapie heute nicht, — sondern den Widerstand zum Schmelzen zu bringen und so der Zirkulation den Weg in ein bisher abgesperrtes Gebiet zu bahnen.
 
 <!-- id: freud-01-05-0847 -->
-
-<a id="freud-01-05-0847"></a>
 
 <!-- gw-pages: 295 -->
 <!-- gw-status: collated -->
@@ -5979,8 +4947,6 @@ Ich will an das so gewonnene Bild von der Organisation des pathogenen Materials 
 
 <!-- id: freud-01-05-0848 -->
 
-<a id="freud-01-05-0848"></a>
-
 <!-- gw-pages: 295,296 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 531 -->
@@ -5989,8 +4955,6 @@ Ich will an das so gewonnene Bild von der Organisation des pathogenen Materials 
 Wenn man nach vollendeter Erledigung das pathogene Material in seiner nun erkannten, komplizierten, mehrdimensionalen Organisation einem Dritten zeigen könnte, würde dieser mit Recht die Frage aufwerfen: Wie kam ein solches Kamel durch das Nadelöhr? Man spricht nämlich nicht mit Unrecht von einer „Enge des Bewußtseins“. Der Terminus gewinnt Sinn und Lebensfrische für den Arzt, der eine solche Analyse durchführt. Es kann immer nur eine einzelne Erinnerung ins Ich-Bewußtsein eintreten; der Kranke, der mit der Durcharbeitung dieser einen beschäftigt ist, sieht nichts von dem, was nachdrängt, und vergißt an das, was bereits durchgedrungen ist. Stößt die Bewältigung dieser einen pathogenen Erinnerung auf Schwierigkeiten, wie z. B. wenn der Kranke mit dem Widerstande gegen sie nicht nachläßt, wenn er sie verdrängen oder verstümmeln will, so ist der Engpaß gleichsam verlegt; die Arbeit stockt, es kann nichts anderes kommen, und die eine im Durchbruche befindliche Erinnerung bleibt vor dem Kranken stehen, bis er sie in die Weite des Ichs aufgenommen hat. Die ganze räumlich ausgedehnte Masse des pathogenen Materials wird so durch eine enge Spalte durchgezogen, langt also, wie in Stücke oder Bänder zerlegt, im Bewußtsein an. Es ist Aufgabe des Psychotherapeuten, daraus die vermutete Organisation wieder zusammenzusetzen. Wen noch nach Vergleichen gelüstet, der mag sich hier an ein Geduldspiel erinnern.
 
 <!-- id: freud-01-05-0849 -->
-
-<a id="freud-01-05-0849"></a>
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
@@ -6001,8 +4965,6 @@ Steht man davor, eine solche Analyse zu beginnen, wo man eine derartige Organisa
 
 <!-- id: freud-01-05-0850 -->
 
-<a id="freud-01-05-0850"></a>
-
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 533 -->
@@ -6011,8 +4973,6 @@ Steht man davor, eine solche Analyse zu beginnen, wo man eine derartige Organisa
 Es bleibt nichts übrig, als sich zunächst an die Peripherie des pathogenen psychischen Gebildes zu halten. Man beginnt damit, den Kranken erzählen zu lassen, was er weiß und erinnert, wobei man bereits seine Aufmerksamkeit dirigiert und durch Anwendung der Druckprozedur leichtere Widerstände überwindet. Jedesmal, wenn man durch Drücken einen neuen Weg eröffnet hat, darf man erwarten, daß der Kranke ihn ein Stück weit ohne neuen Widerstand fortsetzen wird.
 
 <!-- id: freud-01-05-0851 -->
-
-<a id="freud-01-05-0851"></a>
 
 <!-- gw-pages: 296,297 -->
 <!-- gw-status: collated -->
@@ -6023,8 +4983,6 @@ Hat man eine Weile auf solche Weise gearbeitet, so regt sich gewöhnlich eine mi
 
 <!-- id: freud-01-05-0852 -->
 
-<a id="freud-01-05-0852"></a>
-
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 535 -->
@@ -6033,8 +4991,6 @@ Hat man eine Weile auf solche Weise gearbeitet, so regt sich gewöhnlich eine mi
 Man hat sich hier im allgemeinen vor zweierlei zu bewahren. Wenn man den Kranken in der Reproduktion der ihm zuströmenden Einfälle hemmt, so kann man sich manches „verschütten“, was späterhin mit großer Mühe doch freigemacht werden muß. Anderseits darf man seine unbewußte „Intelligenz“ nicht überschätzen und ihr nicht die Leitung der ganzen Arbeit überlassen. Wollte ich den Arbeitsmodus schematisieren, so könnte ich etwa sagen, man übernimmt selbst die Eröffnung innerer Schichten, das Vordringen in radialer Richtung, während der Kranke die peripherische Erweiterung besorgt.
 
 <!-- id: freud-01-05-0853 -->
-
-<a id="freud-01-05-0853"></a>
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
@@ -6045,8 +5001,6 @@ Das Vordringen geschieht ja dadurch, daß man in der vorhin angedeuteten Weise W
 
 <!-- id: freud-01-05-0854 -->
 
-<a id="freud-01-05-0854"></a>
-
 <!-- gw-pages: 297,298 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 537 -->
@@ -6055,8 +5009,6 @@ Das Vordringen geschieht ja dadurch, daß man in der vorhin angedeuteten Weise W
 Wenn man aber die Darstellung, die man vom Kranken ohne viel Mühe und Widerstand erhalten hat, mit kritischem Auge mustert, wird man ganz unfehlbar Lücken und Schäden in ihr entdecken. Hier ist der Zusammenhang sichtlich unterbrochen und wird vom Kranken durch eine Redensart, eine ungenügende Auskunft notdürftig ergänzt; dort stößt man auf ein Motiv, das bei einem normalen Menschen als ein ohnmächtiges zu bezeichnen wäre. Der Kranke will diese Lücken nicht anerkennen, wenn er auf sie aufmerksam gemacht wird. Der Arzt aber tut recht daran, wenn er hinter diesen schwachen Stellen den Zugang zu dem Material der tieferen Schichten sucht, wenn er gerade hier die Fäden des Zusammenhanges aufzufinden hofft, denen er mit der Druckprozedur nachspürt. Man sagt dem Kranken also: Sie irren sich; das, was Sie angeben, kann mit dem betreffenden nichts zu tun haben. Hier müssen wir auf etwas anderes stoßen, was Ihnen unter dem Drucke meiner Hand einfallen wird.
 
 <!-- id: freud-01-05-0855 -->
-
-<a id="freud-01-05-0855"></a>
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
@@ -6067,8 +5019,6 @@ Man darf nämlich an einen Gedankengang bei einem Hysterischen, und reichte er a
 
 <!-- id: freud-01-05-0856 -->
 
-<a id="freud-01-05-0856"></a>
-
 <!-- gw-pages: 298,299 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 539 -->
@@ -6077,8 +5027,6 @@ Man darf nämlich an einen Gedankengang bei einem Hysterischen, und reichte er a
 Natürlich muß man sich bei solcher Arbeit von dem theoretischen Vorurteile frei halten, man habe es mit abnormen Gehirnen von dégénerés und déséquilibrés zu tun, denen die Freiheit, die gemeinen psychologischen Gesetze der Vorstellungsverbindung über den Haufen zu werfen, als Stigma eigen wäre, bei denen eine beliebige Vorstellung ohne Motiv übermäßig intensiv wachsen, eine andere ohne psychologischen Grund unverwüstlich bleiben kann. Die Erfahrung zeigt für die Hysterie das Gegenteil; hat man die verborgenen — oft unbewußt gebliebenen — Motive herausgefunden und bringt sie in Rechnung, so bleibt auch an der hysterischen Gedankenverknüpfung nichts rätselhaft und regelwidrig.
 
 <!-- id: freud-01-05-0857 -->
-
-<a id="freud-01-05-0857"></a>
 
 <!-- gw-pages: 299 -->
 <!-- gw-status: collated -->
@@ -6089,8 +5037,6 @@ Auf solche Art also, durch Aufspüren von Lücken in der ersten Darstellung des 
 
 <!-- id: freud-01-05-0858 -->
 
-<a id="freud-01-05-0858"></a>
-
 <!-- gw-pages: 299 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 541 -->
@@ -6099,8 +5045,6 @@ Auf solche Art also, durch Aufspüren von Lücken in der ersten Darstellung des 
 Sehr selten gelingt es dabei, sich an demselben Faden bis ins Innere durchzuarbeiten; meist reißt er unterwegs ab, indem der Druck versagt, gar kein Ergebnis liefert oder eines, das mit aller Mühe nicht zu klären und nicht fortzusetzen ist. Man lernt es bald, sich in diesem Falle vor den naheliegenden Verwechslungen zu schützen. Die Miene des Kranken muß es entscheiden, ob man wirklich an ein Ende gekommen ist, oder einen Fall getroffen hat, welcher eine psychische Aufklärung nicht braucht, oder ob es übergroßer Widerstand ist, der der Arbeit Halt gebietet. Kann man letzteren nicht alsbald besiegen, so darf man annehmen, daß man den Faden bis in eine Schichte hinein verfolgt hat, die für jetzt noch undurchlässig ist. Man läßt ihn fallen, um einen anderen Faden aufzugreifen, den man vielleicht ebensoweit verfolgt. Ist man mit allen Fäden in diese Schichte nachgekommen, hat dort die Verknotungen aufgefunden, wegen welcher der einzelne Faden isoliert nicht mehr zu verfolgen war, so kann man daran denken, den bevorstehenden Widerstand von neuem anzugreifen.
 
 <!-- id: freud-01-05-0859 -->
-
-<a id="freud-01-05-0859"></a>
 
 <!-- gw-pages: 299,300 -->
 <!-- gw-status: collated -->
@@ -6111,8 +5055,6 @@ Man kann sich leicht vorstellen, wie kompliziert eine solche Arbeit werden kann.
 
 <!-- id: freud-01-05-0860 -->
 
-<a id="freud-01-05-0860"></a>
-
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 543 -->
@@ -6121,8 +5063,6 @@ Man kann sich leicht vorstellen, wie kompliziert eine solche Arbeit werden kann.
 Es ist in diesen späteren Stadien der Arbeit von Nutzen, wenn man den Zusammenhang errät und ihn dem Kranken mitteilt, ehe man ihn aufgedeckt hat. Hat man richtig erraten, so beschleunigt man den Verlauf der Analyse, aber auch mit einer unrichtigen Hypothese hilft man sich weiter, indem man den Kranken nötigt, Partei zu nehmen, und ihm energische Ablehnungen entlockt, die ja ein sicheres Besserwissen verraten.
 
 <!-- id: freud-01-05-0861 -->
-
-<a id="freud-01-05-0861"></a>
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
@@ -6133,8 +5073,6 @@ Man überzeugt sich dabei mit Erstaunen, daß man nicht imstande ist, dem Kranke
 
 <!-- id: freud-01-05-0862 -->
 
-<a id="freud-01-05-0862"></a>
-
 <!-- gw-pages: 300,301 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 545 -->
@@ -6143,8 +5081,6 @@ Man überzeugt sich dabei mit Erstaunen, daß man nicht imstande ist, dem Kranke
 Eine andere Beobachtung, die man jedesmal zu wiederholen Gelegenheit hat, bezieht sich auf die selbständigen Reproduktionen des Kranken. Man kann behaupten, daß keine einzige Reminiszenz während einer solchen Analyse auftaucht, die nicht ihre Bedeutung hätte. Ein Dareinmengen beziehungsloser Erinnerungsbilder, die mit den wichtigen irgendwie assoziiert sind, kommt eigentlich gar nicht vor. Man darf eine nicht regelwidrige Ausnahme für solche Erinnerungen postulieren, die an sich unwichtig, doch als Schaltstücke unentbehrlich sind, indem die Assoziation zwischen zwei beziehungsvollen Erinnerungen nur über sie geht. — Die Zeitdauer, während welcher eine Erinnerung im Engpasse vor dem Bewußtsein des Patienten verweilt, steht, wie schon angeführt, in direkter Beziehung zu deren Bedeutung. Ein Bild, das nicht verlöschen will, verlangt noch seine Würdigung, ein Gedanke, der sich nicht abtun läßt, will noch weiter verfolgt werden. Es kehrt auch nie eine Reminiszenz zum zweiten Male wieder, wenn sie erledigt worden ist; ein Bild, das abgesprochen wurde, ist nicht wieder zu sehen. Geschieht dies doch, so darf man mit Bestimmtheit erwarten, daß das zweitemal ein neuer Gedankeninhalt sich an das Bild, eine neue Folgerung an den Einfall knüpfen wird, d. h., daß doch keine vollständige Erledigung stattgefunden hat. Eine Wiederkehr in ‘verschiedener Intensität, zuerst als Andeutung, dann in voller Helligkeit kommt hingegen häufig vor, widerspricht aber nicht der eben aufgestellten Behauptung. —
 
 <!-- id: freud-01-05-0863 -->
-
-<a id="freud-01-05-0863"></a>
 
 <!-- gw-pages: 301,302 -->
 <!-- gw-status: collated -->
@@ -6155,8 +5091,6 @@ Wenn sich unter den Aufgaben der Analyse die Beseitigung eines Symptoms befindet
 
 <!-- id: freud-01-05-0864 -->
 
-<a id="freud-01-05-0864"></a>
-
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 547 -->
@@ -6165,8 +5099,6 @@ Wenn sich unter den Aufgaben der Analyse die Beseitigung eines Symptoms befindet
 Diese Intensitätsschwankung von seiten des hysterischen Symptoms wiederholt sich nun jedesmal, so oft man eine neue, hiefür pathogene Erinnerung in Angriff nimmt; das Symptom steht sozusagen die ganze Zeit über auf der Tagesordnung. Ist man genötigt, den Faden, an dem dies Symptom hängt, für eine Weile fallen zu lassen, so tritt auch das Symptom in die Dunkelheit zurück, um in einer späteren Periode der Analyse wieder aufzutauchen. Dieses Spiel währt so lange, bis durch das Aufarbeiten des pathogenen Materials für dieses Symptom endgültige Erledigung geschaffen ist.
 
 <!-- id: freud-01-05-0865 -->
-
-<a id="freud-01-05-0865"></a>
 
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
@@ -6177,8 +5109,6 @@ Streng genommen verhält sich hiebei das hysterische Symptom gar nicht anders al
 
 <!-- id: freud-01-05-0866 -->
 
-<a id="freud-01-05-0866"></a>
-
 <!-- gw-pages: 303 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 549 -->
@@ -6187,8 +5117,6 @@ Streng genommen verhält sich hiebei das hysterische Symptom gar nicht anders al
 Das Phänomen des Mitsprechens des hysterischen Symptoms während der Analyse bringt einen praktischen Übelstand mit sich, mit welchem man den Kranken sollte aussöhnen können. Es ist ja ganz unmöglich, eine Analyse eines Symptoms in einem Zuge vorzunehmen oder die Pausen in der Arbeit so zu verteilen, daß sie gerade mit Ruhepunkten in der Erledigung zusammentreffen. Vielmehr fällt die Unterbrechung, die durch die Nebenumstände der Behandlung, die vorgerückte Stunde u. dgl. gebieterisch vorgeschrieben wird, oft an die ungeschicktesten Stellen, gerade wo man sich einer Entscheidung nähern könnte, gerade wo ein neues Thema auftaucht. Es sind dieselben Übelstände, die jedem Zeitungsleser die Lektüre des täglichen Fragments seines Zeitungsromans verleiden, wenn unmittelbar nach der entscheidenden Rede der Heldin, nach dem Knallen des Schusses u. dgl. zu lesen steht: (Fortsetzung folgt). In unserem Falle bleibt das aufgerührte, aber nicht abgetane Thema, das zunächst verstärkte und noch nicht erklärte Symptom, im Seelenleben des Kranken bestehen und belästigt ihn vielleicht ärger, als es sonst der Fall war. Damit muß man sich eben abfinden können; es läßt sich nicht anders einrichten. Es gibt überhaupt Kranke, die während einer solchen Analyse das einmal berührte Thema nicht wieder loslassen können, die von ihm auch in der Zwischenzeit zwischen zwei Behandlungen obsediert sind, und da sie doch allein mit der Erledigung nicht weiter kommen, zunächst mehr leiden als vor der Behandlung. Auch solche Patienten lernen es schließlich, auf den Arzt zu warten, alles Interesse, das sie an der Erledigung des pathogenen Materials haben, in die Stunden der Behandlung zu verlegen, und sie beginnen dann, sich in den Zwischenzeiten freier zu fühlen.
 
 <!-- id: freud-01-05-0867 -->
-
-<a id="freud-01-05-0867"></a>
 
 <!-- gw-pages: 303,304 -->
 <!-- gw-status: collated -->
@@ -6199,8 +5127,6 @@ Auch das Allgemeinbefinden der Kranken während einer solchen Analyse erscheint 
 
 <!-- id: freud-01-05-0868 -->
 
-<a id="freud-01-05-0868"></a>
-
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 551 -->
@@ -6209,8 +5135,6 @@ Auch das Allgemeinbefinden der Kranken während einer solchen Analyse erscheint 
 Gewöhnlich wird die Arbeit zunächst um so dunkler und schwieriger, je tiefer man in das vorhin beschriebene, geschichtete psychische Gebilde eindringt. Hat man sich aber einmal bis zum Kerne durchgearbeitet, so wird es Licht, und das Allgemeinbefinden des Kranken hat keine starke Verdüsterung mehr zu befürchten. Den Lohn der Arbeit aber, das Aufhören der Krankheitssymptome darf man erst erwarten, wenn man für jedes einzelne Symptom die volle Analyse geleistet hat; ja, wo die einzelnen Symptome durch mehrfache Knotungen aneinander geknüpft sind, wird man nicht einmal durch Partialerfolge während der Arbeit ermutigt. Kraft der reichlich vorhandenen kausalen Verbindungen wirkt jede noch unerledigte pathogene Vorstellung als Motiv für sämtliche Schöpfungen der Neurose, und erst mit dem letzten Worte der Analyse schwindet das ganze Krankheitsbild, ganz ähnlich, wie sich die einzelne reproduzierte Erinnerung benahm. —
 
 <!-- id: freud-01-05-0869 -->
-
-<a id="freud-01-05-0869"></a>
 
 <!-- gw-pages: 305,306 -->
 <!-- gw-status: collated -->
@@ -6221,8 +5145,6 @@ Ist eine pathogene Erinnerung oder ein pathogener Zusammenhang, der dem Ich-Bewu
 
 <!-- id: freud-01-05-0870 -->
 
-<a id="freud-01-05-0870"></a>
-
 <!-- gw-pages: 306,307 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 553 -->
@@ -6231,8 +5153,6 @@ Ist eine pathogene Erinnerung oder ein pathogener Zusammenhang, der dem Ich-Bewu
 Die aus der größten Tiefe stammenden Vorstellungen, die den Kern der pathogenen Organisation bilden, werden von den Kranken auch am schwierigsten als Erinnerungen anerkannt. Selbst wenn alles vorüber ist, wenn die Kranken, durch den logischen Zwang überwältigt und von der Heilwirkung überzeugt, die das Auftauchen gerade dieser Vorstellungen begleitet — wenn die Kranken, sage ich, selbst angenommen haben, sie hätten so und so gedacht, fügen sie oft hinzu: Aber erinnern, daß ich es gedacht habe, kann ich mich nicht. Man verständigt sich dann leicht mit ihnen: Es waren unbewußte Gedanken. Wie soll man aber selbst diesen Sachverhalt in seine psychologischen Anschauungen eintragen? Soll man sich über dies verweigerte Erkennen von seiten der Kranken, das nach getaner Arbeit motivlos ist, hinwegsetzen; soll man annehmen, daß es sich wirklich um Gedanken handelt, die nicht zustande gekommen sind, für welche bloß die Existenzmöglichkeit vorlag, so daß die Therapie in der Vollziehung eines damals unterbliebenen psychischen Aktes bestünde? Es ist offenbar unmöglich, hierüber, d. h. also über den Zustand des pathogenen Materials vor der Analyse etwas auszusagen, ehe man seine psychologischen Grundansichten, zumal über das Wesen des Bewußtseins, gründlich geklärt hat. Es bleibt wohl eine des Nachdenkens würdige Tatsache, daß man bei solchen Analysen einen Gedankengang aus dem Bewußten ins Unbewußte (d. i. absolut nicht als Erinnerung Erkannte) verfolgen, ihn von dort aus wieder eine Strecke weit durchs Bewußte ziehen und wieder im Unbewußten enden sehen kann, ohne daß dieser Wechsel der „psychischen Beleuchtung“ an ihm selbst, an seiner Folgerichtigkeit, dem Zusammenhang seiner einzelnen Teile, etwas ändern würde. Habe ich dann einmal diesen Gedankengang ganz vor mir, so könnte ich nicht erraten, welches Stück vom Kranken als Erinnerung erkannt wurde, welches nicht. Ich sehe nur gewissermaßen die Spitzen des Gedankenganges ins Unbewußte eintauchen, umgekehrt wie man es von unseren normalen psychischen Vorgängen behauptet hat.
 
 <!-- id: freud-01-05-0871 -->
-
-<a id="freud-01-05-0871"></a>
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
@@ -6243,8 +5163,6 @@ Ich habe endlich noch ein Thema zu behandeln, welches bei der Durchführung eine
 
 <!-- id: freud-01-05-0872 -->
 
-<a id="freud-01-05-0872"></a>
-
 <!-- gw-pages: 307,308 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 555 -->
@@ -6253,8 +5171,6 @@ Ich habe endlich noch ein Thema zu behandeln, welches bei der Durchführung eine
 Ich habe bereits angedeutet, welche wichtige Rolle der Person des Arztes bei der Schöpfung von Motiven zufällt, welche die psychische Kraft des Widerstandes besiegen sollen. In nicht wenigen Fällen, besonders bei Frauen und wo es sich um Klärung erotischer Gedankengänge handelt, wird die Mitarbeiterschaft der Patienten zu einem persönlichen Opfer, das durch irgendwelches Surrogat von Liebe vergolten werden muß. Die Mühewaltung und geduldige Freundlichkeit des Arztes haben als solches Surrogat zu genügen.
 
 <!-- id: freud-01-05-0982 -->
-
-<a id="freud-01-05-0982"></a>
 
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
@@ -6265,8 +5181,6 @@ Wird nun dieses Verhältnis der Kranken zum Arzte gestört, so versagt auch die 
 
 <!-- id: freud-01-05-0873 -->
 
-<a id="freud-01-05-0873"></a>
-
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 557 -->
@@ -6275,8 +5189,6 @@ Wird nun dieses Verhältnis der Kranken zum Arzte gestört, so versagt auch die 
 1&#41; Bei persönlicher Entfremdung, wenn die Kranke sich zurückgesetzt, geringgeschätzt, beleidigt glaubt oder Ungünstiges über den Arzt und die Behandlungsmethode gehört hat. Dies ist der am wenigsten ernste Fall; das Hindernis ist durch Aussprechen und Aufklären leicht zu überwinden, wenngleich die Empfindlichkeit und der Argwohn Hysterischer sich gelegentlich in ungeahnten Dimensionen äußern können.
 
 <!-- id: freud-01-05-0874 -->
-
-<a id="freud-01-05-0874"></a>
 
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
@@ -6287,8 +5199,6 @@ Wird nun dieses Verhältnis der Kranken zum Arzte gestört, so versagt auch die 
 
 <!-- id: freud-01-05-0875 -->
 
-<a id="freud-01-05-0875"></a>
-
 <!-- gw-pages: 308,309 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 559 -->
@@ -6297,8 +5207,6 @@ Wird nun dieses Verhältnis der Kranken zum Arzte gestört, so versagt auch die 
 3&#41; Wenn die Kranke sich davor erschreckt, daß sie aus dem Inhalte der Analyse auftauchende peinliche Vorstellungen auf die Person des Arztes überträgt. Dies ist häufig, ja in manchen Analysen ein regelmäßiges Vorkommnis. Die Übertragung auf den Arzt geschieht durch falsche Verknüpfung (vgl. S.121). Ich muß hier wohl ein Beispiel anführen: Ursprung eines gewissen hysterischen Symptoms war bei einer meiner Patientinnen der vor vielen Jahren gehegte und sofort ins Unbewußte verwiesene Wunsch, der Mann, mit dem sie damals ein Gespräch geführt, möchte doch herzhaft zugreifen und ihr einen Kuß aufdrängen. Nun taucht einmal nach Beendigung einer Sitzung ein solcher Wunsch in der Kranken in bezug auf meine Person auf; sie ist entsetzt darüber, verbringt eine schlaflose Nacht und ist das nächste Mal, obwohl sie die Behandlung nicht verweigert, doch ganz unbrauchbar zur Arbeit. Nachdem ich das Hindernis erfahren und behoben habe, geht die Arbeit wieder weiter und siehe da, der Wunsch, der die Kranke so erschreckt, erscheint als die nächste, als die jetzt vom logischen Zusammenhange geforderte der pathogenen Erinnerungen. Es war also so zugegangen: Es war zuerst der Inhalt des Wunsches im Bewußtsein der Kranken aufgetreten, ohne die Erinnerungen an die Nebenumstände, die diesen Wunsch in die Vergangenheit verlegen konnten; der nun vorhandene Wunsch wurde durch den im Bewußtsein herrschenden Assoziationszwang mit meiner Person verknüpft, welche ja die Kranke beschäftigen darf, und bei dieser Mesalliance — die ich falsche Verknüpfung heiße — wacht derselbe Affekt auf, der seinerzeit die Kranke zur Verweisung dieses unerlaubten Wunsches gedrängt hat. Nun ich das einmal erfahren habe, kann ich von jeder ähnlichen Inanspruchnahme meiner Person voraussetzen, es sei wieder eine Übertragung und falsche Verknüpfung vorgefallen. Die Kranke fällt merkwürdigerweise der Täuschung jedes neue Mal zum Opfer.
 
 <!-- id: freud-01-05-0876 -->
-
-<a id="freud-01-05-0876"></a>
 
 <!-- gw-pages: 309,310 -->
 <!-- gw-status: collated -->
@@ -6309,8 +5217,6 @@ Man kann keine Analyse zu Ende führen, wenn man dem Widerstande, der sich aus d
 
 <!-- id: freud-01-05-0877 -->
 
-<a id="freud-01-05-0877"></a>
-
 <!-- gw-pages: 310,311 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 561 -->
@@ -6320,8 +5226,6 @@ Bei einer andern pflegte sich das „Hindernis“ nicht direkt auf Druck zu zeig
 
 <!-- id: freud-01-05-0878 -->
 
-<a id="freud-01-05-0878"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 562 -->
@@ -6330,8 +5234,6 @@ Bei einer andern pflegte sich das „Hindernis“ nicht direkt auf Druck zu zeig
 Nun, meine ich, ist es genug der Andeutungen über die Ausführung solcher Analysen und die dabei gemachten Erfahrungen. Sie lassen vielleicht manches komplizierter erscheinen, als es ist; vieles ergibt sich ja von selbst, wenn man sich in solch einer Arbeit befindet. Ich habe die Schwierigkeiten der Arbeit nicht aufgezählt, um den Eindruck zu erwecken, es lohne sich bei derartigen Anforderungen an Arzt und Kranke nur in den seltensten Fällen, eine kathartische Analyse zu unternehmen. Ich lasse mein ärztliches Handeln von der gegenteiligen Voraussetzung beeinflussen. — Die bestimmtesten Indikationen für die Anwendung der hier geschilderten therapeutischen Methode kann ich freilich nicht aufstellen, ohne in die Würdigung des bedeutsameren und umfassenderen Themas der Therapie der Neurosen überhaupt einzugehen. Ich habe bei mir häufig die karthartische Psychotherapie mit chirurgischen Eingriffen verglichen, meine Kuren als psychotherapeutische Operationen bezeichnet, die Analogien mit Eröffnung einer eitergefüllten Höhle, der Auskratzung einer kariös erkrankten Stelle u. dgl. verfolgt. Eine solche Analogie findet ihre Berechtigung nicht so sehr in der Entfernung des Krankhaften als in der Herstellung besserer Heilungsbedingungen für den Ablauf des Prozesses.
 
 <!-- id: freud-01-05-0879 -->
-
-<a id="freud-01-05-0879"></a>
 
 <!-- gw-pages: 311,312 -->
 <!-- gw-status: collated -->

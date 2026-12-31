@@ -14,8 +14,6 @@ GW VII, 141–167 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n1
 
 <!-- id: freud-07-05-0001 -->
 
-<a id="freud-07-05-0001"></a>
-
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VII, 141–167 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n1
 In seiner kürzlich veröffentlichten Sexualethik[¹](#freud-07-05-0037) verweilt v. Ehrenfels bei der Unterscheidung der „natürlichen“ und der „kulturellen“ Sexualmoral. Als natürliche Sexualmoral sei diejenige zu verstehen, unter deren Herrschaft ein Menschenstamm sich andauernd bei Gesundheit und Lebenstüchtigkeit zu erhalten vermag, als kulturelle diejenige, deren Befolgung die Menschen vielmehr zu intensiver und produktiver Kulturarbeit anspornt. Dieser Gegensatz werde am besten durch die Gegenüberstellung von konstitutivem und kulturellem Besitz eines Volkes erläutert. Indem ich für die weitere Würdigung dieses bedeutsamen Gedankenganges auf die Schrift von v. Ehrenfels selbst verweise, will ich aus ihr nur soviel herausheben, als es für die Anknüpfung meines eigenen Beitrages bedarf.
 
 <!-- id: freud-07-05-0037 -->
-
-<a id="freud-07-05-0037"></a>
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
@@ -39,8 +35,6 @@ In seiner kürzlich veröffentlichten Sexualethik[¹](#freud-07-05-0037) verweil
 
 <!-- id: freud-07-05-0002 -->
 
-<a id="freud-07-05-0002"></a>
-
 <!-- gw-pages: 143,144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -49,8 +43,6 @@ In seiner kürzlich veröffentlichten Sexualethik[¹](#freud-07-05-0037) verweil
 Die Vermutung liegt nahe, daß unter der Herrschaft einer kulturellen Sexualmoral Gesundheit und Lebenstüchtigkeit der einzelnen Menschen Beeinträchtigungen ausgesetzt sein können, und daß endlich diese Schädigung der Individuen durch die ihnen auferlegten Opfer einen so hohen Grad erreiche, daß auf diesem Umwege auch das kulturelle Endziel in Gefahr geriete. v. Ehrenfels weist auch wirklich der unsere gegenwärtige abendländische Gesellschaft beherrschenden Sexualmoral eine Reihe von Schäden nach, für die er sie verantwortlich machen muß, und obwohl er ihre hohe Eignung zur Förderung der Kultur voll anerkennt, gelangt er dazu, sie als reformbedürftig zu verurteilen. Für die uns beherrschende kulturelle Sexualmoral sei charakteristisch die Übertragung femininer Anforderungen auf das Geschlechtsleben des Mannes und die Verpönung eines jeden Sexualverkehres mit Ausnahme des ehelich-monogamen. Die Rücksicht auf die natürliche Verschiedenheit der Geschlechter nötige dann allerdings dazu, Vergehungen des Mannes minder rigoros zu ahnden und somit tatsächlich eine doppelte Moral für den Mann zuzulassen. Eine Gesellschaft aber, die sich auf diese doppelte Moral einläßt, kann es in „Wahrheitsliebe, Ehrlichkeit und Humanität“[²](#freud-07-05-0038) nicht über ein bestimmtes, eng begrenztes Maß hinausbringen, muß ihre Mitglieder zur Verhüllung der Wahrheit, zur Schönfärberei, zum Selbstbetruge wie zum Betrügen anderer anleiten. Noch schädlicher wirkt die kulturelle Sexualmoral, indem sie durch die Verherrlichung der Monogamie den Faktor der virilen Auslese lahmlegt, durch dessen Einfluß allein eine Verbesserung der Konstitution zu gewinnen sei, da die vitale Auslese bei den Kulturvölkern durch Humanität und Hygiene auf ein Minimum herabgedrückt werde.[³](#freud-07-05-0039)
 
 <!-- id: freud-07-05-0038 -->
-
-<a id="freud-07-05-0038"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -64,8 +56,6 @@ Die Vermutung liegt nahe, daß unter der Herrschaft einer kulturellen Sexualmora
 
 <!-- id: freud-07-05-0039 -->
 
-<a id="freud-07-05-0039"></a>
-
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -78,8 +68,6 @@ Die Vermutung liegt nahe, daß unter der Herrschaft einer kulturellen Sexualmora
 
 <!-- id: freud-07-05-0003 -->
 
-<a id="freud-07-05-0003"></a>
-
 <!-- gw-pages: 144,145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -89,8 +77,6 @@ Unter den der kulturellen Sexualmoral zur Last gelegten Schädigungen vermißt n
 
 <!-- id: freud-07-05-0004 -->
 
-<a id="freud-07-05-0004"></a>
-
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -99,8 +85,6 @@ Unter den der kulturellen Sexualmoral zur Last gelegten Schädigungen vermißt n
 W. Erb:[⁴](#freud-07-05-0040) „Die ursprünglich gestellte Frage lautet nun dahin, ob die Ihnen vorgeführten Ursachen der Nervosität in unserem modernen Dasein in so gesteigertem Maße gegeben sind, daß sie eine erhebliche Zunahme derselben erklärlich machen — und diese Frage darf wohl unbedenklich bejaht werden, wie ein flüchtiger Blick auf unser modernes Leben und seine Gestaltung zeigen wird.“
 
 <!-- id: freud-07-05-0040 -->
-
-<a id="freud-07-05-0040"></a>
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
@@ -114,8 +98,6 @@ W. Erb:[⁴](#freud-07-05-0040) „Die ursprünglich gestellte Frage lautet nun 
 
 <!-- id: freud-07-05-0005 -->
 
-<a id="freud-07-05-0005"></a>
-
 <!-- gw-pages: 145,146,147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -124,8 +106,6 @@ W. Erb:[⁴](#freud-07-05-0040) „Die ursprünglich gestellte Frage lautet nun 
 „Schon aus einer Reihe allgemeiner Tatsachen geht dies deutlich hervor: die außerordentlichen Errungenschaften der Neuzeit, die Entdeckungen und Erfindungen auf allen Gebieten, die Erhaltung des Fortschrittes gegenüber der wachsenden Konkurrenz sind nur erworben worden durch große geistige Arbeit und können nur mit solcher erhalten werden. Die Ansprüche an die Leistungsfähigkeit des einzelnen im Kampfe ums Dasein sind erheblich gestiegen, und nur mit Aufbietung all seiner geistigen Kräfte kann er sie befriedigen; zugleich sind die Bedürfnisse des einzelnen, die Ansprüche an Lebensgenuß in allen Kreisen gewachsen, ein unerhörter Luxus hat sich auf Bevölkerungsschichten ausgebreitet, die früher davon ganz unberührt waren; die Religionslosigkeit, die Unzufriedenheit und Begehrlichkeit haben in weiten Volkskreisen zugenommen; durch den ins Ungemessene gesteigerten Verkehr, durch die weltumspannenden Drahtnetze des Telegraphen und Telephons haben sich die Verhältnisse in Handel und Wandel total verändert: alles geht in Hast und Aufregung vor sich, die Nacht wird zum Reisen, der Tag für die Geschäfte benützt, selbst die „Erholungsreisen“ werden zu Strapazen für das Nervensystem; große politische, industrielle, finanzielle Krisen tragen ihre Aufregung in viel weitere Bevölkerungskreise als früher; ganz allgemein ist die Anteilnahme am politischen Leben geworden: politische, religiöse, soziale Kämpfe, das Parteitreiben, die Wahlagitationen, das ins Maßlose gesteigerte Vereinswesen erhitzen die Köpfe und zwingen die Geister zu immer neuen Anstrengungen und rauben die Zeit zur Erholung, Schlaf und Ruhe; das Leben in den großen Städten ist immer raffinierter und unruhiger geworden. Die erschlafften Nerven suchen ihre Erholung in gesteigerten Reizen, in stark gewürzten Genüssen, um dadurch noch mehr zu ermüden; die moderne Literatur beschäftigt sich vorwiegend mit den bedenklichsten Problemen, die alle Leidenschaften aufwühlen, die Sinnlichkeit und Genußsucht, die Verachtung aller ethischen Grundsätze und aller Ideale fördern; sie bringt pathologische Gestalten, psychopathisch-sexuelle, revolutionäre und andere Probleme vor den Geist des Lesers; unser Ohr wird von einer in großen Dosen verabreichten, aufdringlichen und lärmenden Musik erregt und überreizt, die Theater nehmen alle Sinne mit ihren aufregenden Darstellungen gefangen; auch die bildenden Künste wenden sich mit Vorliebe dem Abstoßenden, Häßlichen und Aufregenden zu und scheuen sich nicht, auch das Gräßlichste, was die Wirklichkeit bietet, in abstoßender Realität vor unser Auge zu stellen.“
 
 <!-- id: freud-07-05-0006 -->
-
-<a id="freud-07-05-0006"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -136,8 +116,6 @@ W. Erb:[⁴](#freud-07-05-0040) „Die ursprünglich gestellte Frage lautet nun 
 
 <!-- id: freud-07-05-0007 -->
 
-<a id="freud-07-05-0007"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -146,8 +124,6 @@ W. Erb:[⁴](#freud-07-05-0040) „Die ursprünglich gestellte Frage lautet nun 
 Binswanger:[⁵](#freud-07-05-0041) „Man hat speziell die Neurasthenie als eine durchaus moderne Krankheit bezeichnet, und Beard, dem wir zuerst eine übersichtliche Darstellung derselben verdanken, glaubte daß er eine neue, speziell auf amerikanischem Boden erwachsene Nervenkrankheit entdeckt habe. Diese Annahme war natürlich eine irrige; wohl aber kennzeichnet die Tatsache, daß zuerst ein amerikanischer Arzt die eigenartigen Züge dieser Krankheit auf Grund einer reichen Erfahrung erfassen und festhalten konnte, die nahen Beziehungen, welche das moderne Leben, das ungezügelte Hasten und Jagen nach Geld und Besitz, die ungeheuren Fortschritte auf technischem Gebiete, welche alle zeitlichen und räumlichen Hindernisse des Verkehrslebens illusorisch gemacht haben, zu dieser Krankheit aufweisen.“
 
 <!-- id: freud-07-05-0041 -->
-
-<a id="freud-07-05-0041"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -161,8 +137,6 @@ Binswanger:[⁵](#freud-07-05-0041) „Man hat speziell die Neurasthenie als ein
 
 <!-- id: freud-07-05-0008 -->
 
-<a id="freud-07-05-0008"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -171,8 +145,6 @@ Binswanger:[⁵](#freud-07-05-0041) „Man hat speziell die Neurasthenie als ein
 v. Krafft-Ebing:[⁶](#freud-07-05-0042) „Die Lebensweise unzähliger Kulturmenschen weist heutzutage eine Fülle von antihygienischen Momenten auf, die es ohne weiteres begreifen lassen, daß die Nervosität in fataler Weise um sich greift, denn diese schädlichen Momente wirken zunächst und zumeist aufs Gehirn. In den politischen und sozialen, speziell den merkantilen, industriellen, agrarischen Verhältnissen der Kulturnationen haben sich eben im Laufe der letzten Jahrzehnte Änderungen vollzogen, die Beruf, bürgerliche Stellung, Besitz gewaltig umgeändert haben, und zwar auf Kosten des Nervensystems, das gesteigerten sozialen und wirtschaftlichen Anforderungen durch vermehrte Verausgabung an Spannkraft bei vielfach ungenügender Erholung gerecht werden muß.“
 
 <!-- id: freud-07-05-0042 -->
-
-<a id="freud-07-05-0042"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -186,8 +158,6 @@ v. Krafft-Ebing:[⁶](#freud-07-05-0042) „Die Lebensweise unzähliger Kulturme
 
 <!-- id: freud-07-05-0009 -->
 
-<a id="freud-07-05-0009"></a>
-
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -197,8 +167,6 @@ Ich habe an diesen — und vielen anderen ähnlich klingenden — Lehren auszuse
 
 <!-- id: freud-07-05-0010 -->
 
-<a id="freud-07-05-0010"></a>
-
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -207,8 +175,6 @@ Ich habe an diesen — und vielen anderen ähnlich klingenden — Lehren auszuse
 Den Beweis für diese Behauptung habe ich in einer Reihe fachmännischer Arbeiten zu erbringen gesucht[⁷](#freud-07-05-0043); er kann hier nicht wiederholt werden, doch will ich die wichtigsten Argumente aus meinen Untersuchungen auch an dieser Stelle anführen.
 
 <!-- id: freud-07-05-0043 -->
-
-<a id="freud-07-05-0043"></a>
 
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
@@ -222,8 +188,6 @@ Den Beweis für diese Behauptung habe ich in einer Reihe fachmännischer Arbeite
 
 <!-- id: freud-07-05-0011 -->
 
-<a id="freud-07-05-0011"></a>
-
 <!-- gw-pages: 148,149 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -232,8 +196,6 @@ Den Beweis für diese Behauptung habe ich in einer Reihe fachmännischer Arbeite
 Geschärfte klinische Beobachtung gibt uns das Recht, von den nervösen Krankheitszuständen zwei Gruppen zu unterscheiden, die eigentlichen Neurosen und die Psychoneurosen. Bei den ersteren scheinen die Störungen (Symptome), mögen sie sich in den körperlichen oder in den seelischen Leistungen äußern, toxischer Natur zu sein: sie verhalten sich ganz ähnlich wie die Erscheinungen bei übergroßer Zufuhr oder bei Entbehrung gewisser. Nervengifte. Diese Neurosen — meist als Neurasthenie zusammengefaßt — können nun, ohne daß die Mithilfe einer erblichen Belastung erforderlich wäre, durch gewisse schädliche Einflüsse des Sexuallebens erzeugt werden, und zwar korrespondiert die Form der Erkrankung mit der Art dieser Schädlichkeiten, so daß man oft genug das klinische Bild ohne weiteres zum Rückschluß auf die besondere sexuelle Ätiologie verwenden kann. Eine solche regelmäßige Entsprechung wird aber zwischen der Form der nervösen Erkrankung und den anderen schädigenden Kultureinflüssen, welche die Autoren als krankmachend anklagen, durchaus vermißt. Man darf also den sexuellen Faktor für den wesentlichen in der Verursachung der eigentlichen Neurosen erklären.
 
 <!-- id: freud-07-05-0012 -->
-
-<a id="freud-07-05-0012"></a>
 
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
@@ -244,8 +206,6 @@ Bei den Psychoneurosen ist der hereditäre Einfluß bedeutsamer, die Verursachun
 
 <!-- id: freud-07-05-0013 -->
 
-<a id="freud-07-05-0013"></a>
-
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -254,8 +214,6 @@ Bei den Psychoneurosen ist der hereditäre Einfluß bedeutsamer, die Verursachun
 Der Wert der theoretischen Unterscheidung zwischen den toxischen und den psychogenen Neurosen wird natürlich durch die Tatsache nicht beeinträchtigt, daß an den meisten nervösen Personen Störungen von beiderlei Herkunft zu beobachten sind.
 
 <!-- id: freud-07-05-0014 -->
-
-<a id="freud-07-05-0014"></a>
 
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
@@ -266,8 +224,6 @@ Wer nun mit mir bereit ist, die Ätiologie der Nervosität vor allem in schädig
 
 <!-- id: freud-07-05-0015 -->
 
-<a id="freud-07-05-0015"></a>
-
 <!-- gw-pages: 149,150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -276,8 +232,6 @@ Wer nun mit mir bereit ist, die Ätiologie der Nervosität vor allem in schädig
 Unsere Kultur ist ganz allgemein auf der Unterdrückung von Trieben aufgebaut. Jeder einzelne hat ein Stück seines Besitzes, seiner Machtvollkommenheit, der aggressiven und vindikativen Neigungen seiner Persönlichkeit abgetreten; aus diesen Beiträgen ist der gemeinsame Kulturbesitz an materiellen und ideellen Gütern entstanden. Außer der Lebensnot sind es wohl die aus der Erotik abgeleiteten Familiengefühle, welche die einzelnen Individuen zu diesem Verzichte bewogen haben. Der Verzicht ist ein im Laufe der Kulturentwicklung progressiver gewesen; die einzelnen Fortschritte desselben wurden von der Religion sanktioniert; das Stück Triebbefriedigung, auf das man verzichtet hatte, wurde der Gottheit zum Opfer gebracht; das so erworbene Gemeingut für „heilig“ erklärt. Wer kraft seiner unbeugsamen Konstitution diese Triebunterdrückung nicht mitmachen kann, steht der Gesellschaft als „Verbrecher“, als „outlaw“ gegenüber, insofern nicht seine soziale Position und seine hervorragenden Fähigkeiten ihm gestatten, sich in ihr als großer Mann, als „Held“ durchzusetzen.
 
 <!-- id: freud-07-05-0016 -->
-
-<a id="freud-07-05-0016"></a>
 
 <!-- gw-pages: 150,151 -->
 <!-- gw-status: collated -->
@@ -288,8 +242,6 @@ Der Sexualtrieb — oder richtiger gesagt: die Sexualtriebe, denn eine analytisc
 
 <!-- id: freud-07-05-0017 -->
 
-<a id="freud-07-05-0017"></a>
-
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -298,8 +250,6 @@ Der Sexualtrieb — oder richtiger gesagt: die Sexualtriebe, denn eine analytisc
 Weitere Ausblicke eröffnen sich, wenn wir die Tatsache in Betracht ziehen, daß der Sexualtrieb des Menschen ursprünglich gar nicht den Zwecken der Fortpflanzung dient, sondern bestimmte Arten der Lustgewinnung zum Ziele hat.[⁸](#freud-07-05-0045) Er äußert sich so in der Kindheit des Menschen, wo er sein Ziel der Lustgewinnung nicht nur an den Genitalien, sondern auch an anderen Körperstellen (erogenen Zonen) erreicht und darum von anderen als diesen bequemen Objekten absehen darf. Wir heißen dieses Stadium das des Autoerotismus und weisen der Erziehung die Aufgabe, es einzuschränken, zu, weil das Verweilen bei demselben den Sexualtrieb für später unbeherrschbar und unverwertbar machen würde. Die Entwicklung des Sexualtriebes geht dann vom Autoerotismus zur Objektliebe und von der Autonomie der erogenen Zonen zur Unterordnung derselben unter das Primat der in den Dienst der Fortpflanzung gestellten Genitalien. Während dieser Entwicklung wird ein Anteil der vom eigenen Körper gelieferten Sexualerregung als unbrauchbar für die Fortpflanzungsfunktion gehemmt und im günstigen Falle der Sublimierung zugeführt. Die für die Kulturarbeit verwertbaren Kräfte werden so zum großen Teile durch die Unterdrückung der sogenannt perversen Anteile der Sexualerregung gewonnen.
 
 <!-- id: freud-07-05-0045 -->
-
-<a id="freud-07-05-0045"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
@@ -313,8 +263,6 @@ Weitere Ausblicke eröffnen sich, wenn wir die Tatsache in Betracht ziehen, daß
 
 <!-- id: freud-07-05-0018 -->
 
-<a id="freud-07-05-0018"></a>
-
 <!-- gw-pages: 152 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -323,8 +271,6 @@ Weitere Ausblicke eröffnen sich, wenn wir die Tatsache in Betracht ziehen, daß
 Mit Bezug auf diese Entwicklungsgeschichte des Sexualtriebes könnte man also drei Kulturstufen unterscheiden: Eine erste, auf welcher die Betätigung des Sexualtriebes auch über die Ziele der Fortpflanzung hinaus frei ist; eine zweite, auf welcher alles am Sexualtrieb unterdrückt ist bis auf das, was der Fortpflanzung dient, und eine dritte, auf welcher nur die legitime Fortpflanzung als Sexualziel zugelassen wird. Dieser dritten Stufe entspricht unsere gegenwärtige „kulturelle“ Sexualmoral.
 
 <!-- id: freud-07-05-0019 -->
-
-<a id="freud-07-05-0019"></a>
 
 <!-- gw-pages: 152,153 -->
 <!-- gw-status: collated -->
@@ -335,8 +281,6 @@ Nimmt man die zweite dieser Stufen zum Niveau, so muß man zunächst konstatiere
 
 <!-- id: freud-07-05-0020 -->
 
-<a id="freud-07-05-0020"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -345,8 +289,6 @@ Nimmt man die zweite dieser Stufen zum Niveau, so muß man zunächst konstatiere
 Stärkere und zumal exklusive Ausbildungen der Perversionen und der Homosexualität machen allerdings deren Träger sozial unbrauchbar und unglücklich, so daß selbst die Kulturanforderungen der zweiten Stufe als eine Quelle des Leidens für einen gewissen Anteil der Menschheit anerkannt werden müssen. Das Schicksal dieser konstitutiv von den anderen abweichenden Personen ist ein mehrfaches, je nachdem sie einen absolut starken oder schwächeren Geschlechtstrieb mitbekommen haben. Im letzteren Falle, bei allgemein schwachem Sexualtrieb, gelingt den Perversen die völlige Unterdrückung jener Neigungen, welche sie in Konflikt mit der Moralforderung ihrer Kulturstufe bringen. Aber dies bleibt auch, ideell betrachtet, die einzige Leistung, die ihnen gelingt, denn für diese Unterdrückung ihrer sexuellen Triebe verbrauchen sie die Kräfte, die sie sonst an die Kulturarbeit wenden würden. Sie sind gleichsam in sich gehemmt und nach außen gelähmt. Es trifft für sie zu, was wir später von der Abstinenz der Männer und Frauen, die auf der dritten Kulturstufe gefordert wird, wiederholen werden.
 
 <!-- id: freud-07-05-0021 -->
-
-<a id="freud-07-05-0021"></a>
 
 <!-- gw-pages: 153,154 -->
 <!-- gw-status: collated -->
@@ -357,8 +299,6 @@ Bei intensiverem, aber perversem Sexualtrieb sind zwei Fälle des Ausganges mög
 
 <!-- id: freud-07-05-0022 -->
 
-<a id="freud-07-05-0022"></a>
-
 <!-- gw-pages: 154 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -367,8 +307,6 @@ Bei intensiverem, aber perversem Sexualtrieb sind zwei Fälle des Ausganges mög
 Die Erfahrung lehrt, daß es für die meisten Menschen eine Grenze gibt, über die hinaus ihre Konstitution der Kulturanforderung nicht folgen kann. Alle, die edler sein wollen, als ihre Konstitution es ihnen gestattet, verfallen der Neurose; sie hätten sich wohler befunden, wenn es ihnen möglich geblieben wäre, schlechter zu sein. Die Einsicht, daß Perversion und Neurose sich wie positiv und negativ zueinander verhalten, findet oft eine unzweideutige Bekräftigung durch Beobachtung innerhalb der nämlichen Generation. Recht häufig ist von Geschwistern der Bruder ein sexuell Perverser, die Schwester, die mit dem schwächeren Sexualtrieb als Weib ausgestattet ist, eine Neurotika, deren Symptome aber dieselben Neigungen ausdrücken wie die Perversionen des sexuell aktiveren Bruders, und dementsprechend sind überhaupt in vielen Familien die Männer gesund, aber in sozial unerwünschtem Maße unmoralisch, die Frauen edel und überverfeinert, aber — schwer nervös.
 
 <!-- id: freud-07-05-0046 -->
-
-<a id="freud-07-05-0046"></a>
 
 <!-- gw-pages: 155 -->
 <!-- gw-status: collated -->
@@ -379,8 +317,6 @@ Es ist eine der offenkundigen sozialen Ungerechtigkeiten, wenn der kulturelle St
 
 <!-- id: freud-07-05-0023 -->
 
-<a id="freud-07-05-0023"></a>
-
 <!-- gw-pages: 155 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -389,8 +325,6 @@ Es ist eine der offenkundigen sozialen Ungerechtigkeiten, wenn der kulturelle St
 Wir haben unseren Betrachtungen bisher die Forderung der zweiten, von uns supponierten, Kulturstufe zugrunde gelegt, derzufolge jede sogenannte perverse Sexualbetätigung verpönt, der normal genannte Sexualverkehr hingegen frei gelassen wird. Wir haben gefunden, daß auch bei dieser Verteilung von sexueller Freiheit und Einschränkung eine Anzahl von Individuen als pervers beiseite geschoben, eine andere, die sich bemühen, nicht pervers zu sein, während sie es konstitutiv sein sollten, in die Nervosität gedrängt wird. Es ist nun leicht, den Erfolg vorherzusagen, der sich einstellen wird, wenn man die Sexualfreiheit weiter einschränkt und die Kulturforderung auf das Niveau der dritten Stufe erhöht, also jede andere Sexualbetätigung als die in legitimer Ehe verpönt. Die Zahl der Starken, die sich in offenen Gegensatz zur Kulturforderung stellen, wird in außerordentlichem Maße vermehrt werden, und ebenso die Zahl der Schwächeren, die sich in ihrem Konflikte zwischen dem Drängen der kulturellen Einflüsse und dem Widerstande ihrer Konstitution in neurotisches Kranksein — flüchten.
 
 <!-- id: freud-07-05-0024 -->
-
-<a id="freud-07-05-0024"></a>
 
 <!-- gw-pages: 155 -->
 <!-- gw-status: collated -->
@@ -401,8 +335,6 @@ Setzen wir uns vor, drei hier entspringende Fragen zu beantworten: 1.) welche Au
 
 <!-- id: freud-07-05-0025 -->
 
-<a id="freud-07-05-0025"></a>
-
 <!-- gw-pages: 155,156,157 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -411,8 +343,6 @@ Setzen wir uns vor, drei hier entspringende Fragen zu beantworten: 1.) welche Au
 Die Beantwortung der ersten Frage rührt an ein oftmals behandeltes, hier nicht zu erschöpfendes Problem, das der sexuellen Abstinenz. Was unsere dritte Kulturstufe von dem einzelnen fordert, ist die Abstinenz bis zur Ehe für beide Geschlechter, die lebenslange Abstinenz für alle solche, die keine legitime Ehe eingehen. Die allen Autoritäten genehme Behauptung, die sexuelle Abstinenz sei nicht schädlich und nicht gar schwer durchzuführen, ist vielfach auch von Ärzten vertreten worden. Man darf sagen, die Aufgabe der Bewältigung einer so mächtigen Regung wie des Sexualtriebes, anders als auf dem Wege der Befriedigung, ist eine, die alle Kräfte eines Menschen in Anspruch nehmen kann. Die Bewältigung durch Sublimierung, durch Ablenkung der sexuellen Triebkräfte vom sexuellen Ziele weg auf höhere kulturelle Ziele gelingt einer Minderzahl, und wohl auch dieser nur zeitweilig, am wenigsten leicht in der Lebenszeit feuriger Jugendkraft. Die meisten anderen werden neurotisch oder kommen sonst zu Schaden. Die Erfahrung zeigt, daß die Mehrzahl der unsere Gesellschaft zusammensetzenden Personen der Aufgabe der Abstinenz konstitutionell nicht gewachsen ist. Wer auch bei milderer Sexualeinschränkung erkrankt wäre, erkrankt unter den Anforderungen unserer heutigen kulturellen Sexualmoral um so eher und um so intensiver, denn gegen die Bedrohung des normalen Sexualstrebens durch fehlerhafte Anlagen und Entwicklungsstörungen kennen wir keine bessere Sicherung als die Sexualbefriedigung selbst. Je mehr jemand zur Neurose disponiert ist, desto schlechter verträgt er die Abstinenz; die Partialtriebe, die sich der normalen Entwicklung im oben niedergelegten Sinne entzogen haben, sind nämlich auch gleichzeitig um soviel unhemmbarer geworden. Aber auch diejenigen, welche bei den Anforderungen der zweiten Kulturstufe gesund geblieben wären, werden nun in großer Anzahl der Neurose zugeführt. Denn der psychische Wert der Sexualbefriedigung erhöht sich mit ihrer Versagung; die gestaute Libido wird nun in den Stand gesetzt, irgendeine der selten fehlenden schwächeren Stellen im Aufbau der Vita sexualis auszuspüren, um dort zur neurotischen Ersatzbefriedigung in Form krankhafter Symptome durchzubrechen. Wer in die Bedingtheit nervöser Erkrankung einzudringen versteht, verschafft sich bald die Überzeugung, daß die Zunahme der nervösen Erkrankungen in unserer Gesellschaft von der Steigerung der sexuellen Einschränkung herrührt.
 
 <!-- id: freud-07-05-0026 -->
-
-<a id="freud-07-05-0026"></a>
 
 <!-- gw-pages: 157,158 -->
 <!-- gw-status: collated -->
@@ -423,8 +353,6 @@ Wir rücken dann der Frage näher, ob nicht der Sexualverkehr in legitimer Ehe e
 
 <!-- id: freud-07-05-0027 -->
 
-<a id="freud-07-05-0027"></a>
-
 <!-- gw-pages: 158,159 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -433,8 +361,6 @@ Wir rücken dann der Frage näher, ob nicht der Sexualverkehr in legitimer Ehe e
 Auch wer diese Schädigungen durch die kulturelle Sexualmoral zugibt, kann zur Beantwortung unserer dritten Frage geltend machen, daß der kulturelle Gewinn aus der soweit getriebenen Sexualeinschränkung diese Leiden, die in schwerer Ausprägung doch nur eine Minderheit betreffen, wahrscheinlich mehr als bloß aufwiegt. Ich erkläre mich für unfähig, Gewinn und Verlust hier richtig gegeneinander abzuwägen, aber zur Einschätzung der Verlustseite könnte ich noch allerlei anführen. Auf das vorhin gestreifte Thema der Abstinenz zurückgreifend, muß ich behaupten, daß die Abstinenz noch andere Schädigungen bringt als die der Neurosen, und daß diese Neurosen meist nicht nach ihrer vollen Bedeutung veranschlagt werden.
 
 <!-- id: freud-07-05-0028 -->
-
-<a id="freud-07-05-0028"></a>
 
 <!-- gw-pages: 159,160 -->
 <!-- gw-status: collated -->
@@ -445,8 +371,6 @@ Die Verzögerung der Sexualentwicklung und Sexualbetätigung, welche unsere Erzi
 
 <!-- id: freud-07-05-0029 -->
 
-<a id="freud-07-05-0029"></a>
-
 <!-- gw-pages: 160,161 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -455,8 +379,6 @@ Die Verzögerung der Sexualentwicklung und Sexualbetätigung, welche unsere Erzi
 Daß der Sexualtrieb im ganzen sich eigenwillig und ungefügig benimmt, kommt auch in den Ergebnissen der Abstinenzbemühung zum Ausdruck. Die Kulturerziehung strebe etwa nur seine zeitweilige Unterdrückung bis zur Eheschließung an und beabsichtige ihn dann frei zu lassen, um sich seiner zu bedienen. Aber gegen den Trieb gelingen die extremen Beeinflussungen leichter noch als die Mäßigungen; die Unterdrückung ist sehr oft zu weit gegangen und hat das unerwünschte Resultat ergeben, daß der Sexualtrieb nach seiner Freilassung dauernd geschädigt erscheint. Darum ist oft volle Abstinenz während der Jugendzeit nicht die beste Vorbereitung für die Ehe beim jungen Manne. Die Frauen ahnen dies und ziehen unter ihren Bewerbern diejenigen vor, die sich schon bei anderen Frauen als Männer bewährt haben. Ganz besonders greifbar sind die Schädigungen, welche durch die strenge Forderung der Abstinenz bis zur Ehe am Wesen der Frau hervorgerufen werden. Die Erziehung nimmt die Aufgabe, die Sinnlichkeit des Mädchens bis zu seiner Verehelichung zu unterdrücken, offenbar nicht leicht, denn sie arbeitet mit den schärfsten Mitteln. Sie untersagt nicht nur den sexuellen Verkehr, setzt hohe Prämien auf die Erhaltung der weiblichen Unschuld, sondern sie entzieht das reifende weibliche Individuum auch der Versuchung, indem sie es in Unwissenheit über alles Tatsächliche der ihm bestimmten Rolle erhält und keine Liebesregung, die nicht zur Ehe führen kann, bei ihm duldet. Der Erfolg ist, daß die Mädchen, wenn ihnen das Verlieben plötzlich von den elterlichen Autoritäten gestattet wird, die psychische Leistung nicht zustande bringen und ihrer eigenen Gefühle unsicher in die Ehe gehen. Infolge der künstlichen Verzögerung der Liebesfunktion bereiten sie dem Manne, der all sein Begehren für sie aufgespart hat, nur Enttäuschungen; mit ihren seelischen Gefühlen hängen sie noch den Eltern an, deren Autorität die Sexualunterdrückung bei ihnen geschaffen hat, und im körperlichen Verhalten zeigen sie sich frigid, was jeden höherwertigen Sexualgenuß beim Manne verhindert. Ich weiß nicht, ob der Typus der anästhetischen Frau auch außerhalb der Kulturerziehung vorkommt, halte es aber für wahrscheinlich. Jedenfalls wird er durch die Erziehung geradezu gezüchtet, und diese Frauen, die ohne Lust empfangen, zeigen dann wenig Bereitwilligkeit, des öfteren mit Schmerzen zu gebären. So werden durch die Vorbereitung zur Ehe die Zwecke der Ehe selbst vereitelt; wenn dann die Entwicklungsverzögerung bei der Frau überwunden ist und auf der Höhe ihrer weiblichen Existenz die volle Liebesfähigkeit bei ihr erwacht, ist ihr Verhältnis zum Ehemanne längst verdorben; es bleibt ihr als Lohn für ihre bisherige Gefügigkeit die Wahl zwischen ungestilltem Sehnen, Untreue oder Neurose.
 
 <!-- id: freud-07-05-0030 -->
-
-<a id="freud-07-05-0030"></a>
 
 <!-- gw-pages: 161,162 -->
 <!-- gw-status: collated -->
@@ -467,8 +389,6 @@ Das sexuelle Verhalten eines Menschen ist oft vorbildlich für seine ganze sonst
 
 <!-- id: freud-07-05-0031 -->
 
-<a id="freud-07-05-0031"></a>
-
 <!-- gw-pages: 162,163 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -477,8 +397,6 @@ Das sexuelle Verhalten eines Menschen ist oft vorbildlich für seine ganze sonst
 Man unterscheidet viel zu wenig strenge, wenn man die Frage der Abstinenz behandelt, zwei Formen derselben, die Enthaltung von jeder Sexualbetätigung überhaupt und die Enthaltung vom sexuellen Verkehre mit dem anderen Geschlechte. Vielen Personen, die sich der gelungenen Abstinenz rühmen, ist dieselbe nur mit Hilfe der Masturbation und ähnlicher Befriedigungen möglich geworden, die an die autoerotischen Sexualtätigkeiten der frühen Kindheit anknüpfen. Aber gerade dieser Beziehung wegen sind diese Ersatzmittel zur sexuellen Befriedigung keineswegs harmlos; sie disponieren zu den zahlreichen Formen von Neurosen und Psychosen, für welche die Rückbildung des Sexuallebens zu seinen infantilen Formen die Bedingung ist. Die Masturbation entspricht auch keineswegs den idealen Anforderungen der kulturellen Sexualmoral und treibt darum die jungen Menschen in die nämlichen Konflikte mit dem Erziehungsideale, denen sie durch die Abstinenz entgehen wollten. Sie verdirbt ferner den Charakter durch Verwöhnung auf mehr als eine Weise, erstens, indem sie bedeutsame Ziele mühelos, auf bequemen Wegen, anstatt durch energische Kraftanspannung erreichen lehrt, also nach dem Prinzipe der sexuellen Vorbildlichkeit, und zweitens, indem sie in den die Befriedigung begleitenden Phantasien das Sexualobjekt zu einer Vorzüglichkeit erhebt, die in der Realität nicht leicht wiedergefunden wird. Konnte doch ein geistreicher Schriftsteller (Karl Kraus in der Wiener „Fackel“), den Spieß umdrehend, die Wahrheit in dem Zynismus aussprechen: Der Koitus ist nur ein ungenügendes Surrogat für die Onanie!
 
 <!-- id: freud-07-05-0032 -->
-
-<a id="freud-07-05-0032"></a>
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
@@ -489,8 +407,6 @@ Die Strenge der Kulturforderung und die Schwierigkeit der Abstinenzaufgabe haben
 
 <!-- id: freud-07-05-0033 -->
 
-<a id="freud-07-05-0033"></a>
-
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
@@ -499,8 +415,6 @@ Die Strenge der Kulturforderung und die Schwierigkeit der Abstinenzaufgabe haben
 Alle diese unvermeidlichen und unbeabsichtigten Konsequenzen der Abstinenzforderung treffen in dem einen Gemeinsamen zusammen, daß sie die Vorbereitung für die Ehe gründlich verderben, die doch nach der Absicht der kulturellen Sexualmoral die alleinige Erbin der sexuellen Strebungen werden sollte. Alle die Männer, die infolge masturbatorischer oder perverser Sexualübung ihre Libido auf andere als die normalen Situationen und Bedingungen der Befriedigung eingestellt haben, entwickeln in der Ehe eine verminderte Potenz. Auch die Frauen, denen es nur durch ähnliche Hilfen möglich blieb, ihre Jungfräulichkeit zu bewahren, zeigen sich in der Ehe für den normalen Verkehr anästhetisch. Die mit herabgesetzter Liebesfähigkeit beider Teile begonnene Ehe verfällt dem Auflösungsprozesse nur noch rascher als eine andere. Infolge der geringen Potenz des Mannes wird die Frau nicht befriedigt, bleibt auch dann anästhetisch, wenn ihre aus der Erziehung mitgebrachte Disposition zur Frigidität durch mächtiges sexuelles Erleben überwindbar gewesen wäre. Ein solches Paar findet auch die Kinderverhütung schwieriger als ein gesundes, da die geschwächte Potenz des Mannes die Anwendung der Verhütungsmittel schlecht verträgt. In solcher Ratlosigkeit wird der sexuelle Verkehr als die Quelle aller Verlegenheiten bald aufgegeben und damit die Grundlage des Ehelebens verlassen.
 
 <!-- id: freud-07-05-0034 -->
-
-<a id="freud-07-05-0034"></a>
 
 <!-- gw-pages: 164,165 -->
 <!-- gw-status: collated -->
@@ -511,8 +425,6 @@ Ich fordere alle Kundigen auf zu bestätigen, daß ich nicht übertreibe, sonder
 
 <!-- id: freud-07-05-0035 -->
 
-<a id="freud-07-05-0035"></a>
-
 <!-- gw-pages: 165,166 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -521,8 +433,6 @@ Ich fordere alle Kundigen auf zu bestätigen, daß ich nicht übertreibe, sonder
 Ich komme nun auf meine frühere Behauptung zurück, daß man bei der Beurteilung der Neurosen zumeist nicht deren volle Bedeutung in Betracht zieht. Ich meine damit nicht die Unterschätzung dieser Zustände, die sich in leichtsinnigem Beiseiteschieben von seiten der Angehörigen und in großtuerischen Versicherungen von seiten der Ärzte äußert, einige Wochen Kaltwasserkur oder einige Monate Ruhe und Erholung könnten den Zustand beseitigen. Das sind nur mehr Meinungen von ganz unwissenden Ärzten und Laien, zumeist nur Reden, dazu bestimmt, den Leidenden einen kurzlebigen Trost zu bieten. Es ist vielmehr bekannt, daß eine chronische Neurose, auch wenn sie die Existenzfähigkeit nicht völlig aufhebt, eine schwere Lebensbelastung des Individuums vorstellt, etwa im Range einer Tuberkulose oder eines Herzfehlers. Auch könnte man sich damit abfinden, wenn die neurotischen Erkrankungen etwa nur eine Anzahl von immerhin schwächeren Individuen von der Kulturarbeit ausschließen und den anderen die Teilnahme daran um den Preis von bloß subjektiven Beschwerden gestatten würden. Ich möchte vielmehr auf den Gesichtspunkt aufmerksam machen, daß die Neurose, soweit sie reicht und bei wem immer sie sich findet, die Kulturabsicht zu vereiteln weiß und somit eigentlich die Arbeit der unterdrückten kulturfeindlichen Seelenkräfte besorgt, so daß die Gesellschaft nicht einen mit Opfern erkauften Gewinn, sondern gar keinen Gewinn verzeichnen darf, wenn sie die Gefügigkeit gegen ihre weitgehenden Vorschriften mit der Zunahme der Nervosität bezahlt. Gehen wir z. B. auf den so häufigen Fall einer Frau ein, die ihren Mann nicht liebt, weil sie nach den Bedingungen ihrer Eheschließung und den Erfahrungen ihres Ehelebens ihn zu lieben keinen Grund hat, die ihren Mann aber durchaus lieben möchte, weil dies allein dem Ideal der Ehe, zu dem sie erzogen wurde, entspricht. Sie wird dann alle Regungen in sich unterdrücken, die der Wahrheit Ausdruck geben wollen und ihrem Idealbestreben widersprechen, und wird besondere Mühe aufwenden, eine liebevolle, zärtliche und sorgsame Gattin zu spielen. Neurotische Erkrankung wird die Folge dieser Selbstunterdrückung sein, und diese Neurose wird binnen kurzer Zeit an dem ungeliebten Manne Rache genommen haben und bei ihm genau soviel Unbefriedigung und Sorge hervorrufen, als sich nur aus dem Eingeständnisse des wahren Sachverhaltes ergeben hätte. Dieses Beispiel ist für die Leistungen der Neurose geradezu typisch. Ein ähnliches Mißlingen der Kompensation beobachtet man auch nach der Unterdrückung anderer nicht direkt sexueller, kulturfeindlicher Regungen. Wer z. B. in der gewaltsamen Unterdrückung einer konstitutionellen Neigung zur Härte und Grausamkeit ein Überguter geworden ist, dem wird häufig dabei soviel an Energie entzogen, daß er nicht alles ausführt, was seinen Kompensationsregungen entspricht, und im ganzen doch eher weniger an Gutem leistet, als er ohne Unterdrückung zustande gebracht hätte.
 
 <!-- id: freud-07-05-0036 -->
-
-<a id="freud-07-05-0036"></a>
 
 <!-- gw-pages: 167 -->
 <!-- gw-status: collated -->

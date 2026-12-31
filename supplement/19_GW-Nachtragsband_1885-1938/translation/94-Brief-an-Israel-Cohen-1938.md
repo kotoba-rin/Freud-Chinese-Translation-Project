@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-94-0001 -->
 
-<a id="freud-nb-94-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/94-Brief-an-Israel-Cohen-1938.pdf#page=1)
 
 <!-- id: freud-nb-94-0002 -->
-
-<a id="freud-nb-94-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -37,8 +33,6 @@
 
 <!-- id: freud-nb-94-0003 -->
 
-<a id="freud-nb-94-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -50,8 +44,6 @@
 
 <!-- id: freud-nb-94-0004 -->
 
-<a id="freud-nb-94-0004"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
@@ -62,8 +54,6 @@
 [↗](../../../sources/nb/94-Brief-an-Israel-Cohen-1938.pdf#page=2)
 
 <!-- id: freud-nb-94-0005 -->
-
-<a id="freud-nb-94-0005"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->

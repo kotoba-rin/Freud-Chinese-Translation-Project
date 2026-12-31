@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-12-0001 -->
 
-<a id="gw-bib-12-0001"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -22,8 +20,6 @@
 ## Eine Schwierigkeit der Psychoanalyse
 
 <!-- id: gw-bib-12-0002 -->
-
-<a id="gw-bib-12-0002"></a>
 
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -35,8 +31,6 @@
 
 <!-- id: gw-bib-12-0003 -->
 
-<a id="gw-bib-12-0003"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -46,8 +40,6 @@
 1917 In „Imago“, Band V.
 
 <!-- id: gw-bib-12-0004 -->
-
-<a id="gw-bib-12-0004"></a>
 
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -59,8 +51,6 @@
 
 <!-- id: gw-bib-12-0005 -->
 
-<a id="gw-bib-12-0005"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -70,8 +60,6 @@
 1922 Zweite Auflage, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-12-0006 -->
-
-<a id="gw-bib-12-0006"></a>
 
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -83,8 +71,6 @@
 
 <!-- id: gw-bib-12-0007 -->
 
-<a id="gw-bib-12-0007"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-12-0008 -->
-
-<a id="gw-bib-12-0008"></a>
 
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -107,8 +91,6 @@
 
 <!-- id: gw-bib-12-0009 -->
 
-<a id="gw-bib-12-0009"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -118,8 +100,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-12-0010 -->
-
-<a id="gw-bib-12-0010"></a>
 
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -131,8 +111,6 @@
 
 <!-- id: gw-bib-12-0011 -->
 
-<a id="gw-bib-12-0011"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -142,8 +120,6 @@
 *In russischer Sprache:*
 
 <!-- id: gw-bib-12-0012 -->
-
-<a id="gw-bib-12-0012"></a>
 
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -155,8 +131,6 @@
 
 <!-- id: gw-bib-12-0013 -->
 
-<a id="gw-bib-12-0013"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -166,8 +140,6 @@
 *In ungarischer Sprache:*
 
 <!-- id: gw-bib-12-0014 -->
-
-<a id="gw-bib-12-0014"></a>
 
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -179,8 +151,6 @@
 
 <!-- id: gw-bib-12-0015 -->
 
-<a id="gw-bib-12-0015"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -190,8 +160,6 @@
 ## Eine Kindheitserinnerung aus „Dichtung und Wahrheit“
 
 <!-- id: gw-bib-12-0016 -->
-
-<a id="gw-bib-12-0016"></a>
 
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -203,8 +171,6 @@
 
 <!-- id: gw-bib-12-0017 -->
 
-<a id="gw-bib-12-0017"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -214,8 +180,6 @@
 1917 In „Imago“, Band V.
 
 <!-- id: gw-bib-12-0018 -->
-
-<a id="gw-bib-12-0018"></a>
 
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -227,8 +191,6 @@
 
 <!-- id: gw-bib-12-0019 -->
 
-<a id="gw-bib-12-0019"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -238,8 +200,6 @@
 1922 Zweite Auflage, Int. Psychoanalytischer Verlag, Leipzig, Wien. Zürich.
 
 <!-- id: gw-bib-12-0020 -->
-
-<a id="gw-bib-12-0020"></a>
 
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -251,8 +211,6 @@
 
 <!-- id: gw-bib-12-0021 -->
 
-<a id="gw-bib-12-0021"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -262,8 +220,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-12-0022 -->
-
-<a id="gw-bib-12-0022"></a>
 
 <!-- gw-pages: 338,339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -277,8 +233,6 @@
 
 <!-- id: gw-bib-12-0023 -->
 
-<a id="gw-bib-12-0023"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -288,8 +242,6 @@
 *In franzosischer Sprache:*
 
 <!-- id: gw-bib-12-0024 -->
-
-<a id="gw-bib-12-0024"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -301,8 +253,6 @@
 
 <!-- id: gw-bib-12-0025 -->
 
-<a id="gw-bib-12-0025"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -312,8 +262,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-12-0026 -->
-
-<a id="gw-bib-12-0026"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -325,8 +273,6 @@
 
 <!-- id: gw-bib-12-0027 -->
 
-<a id="gw-bib-12-0027"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -336,8 +282,6 @@
 1937 Zweite Auflage.
 
 <!-- id: gw-bib-12-0028 -->
-
-<a id="gw-bib-12-0028"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -349,8 +293,6 @@
 
 <!-- id: gw-bib-12-0029 -->
 
-<a id="gw-bib-12-0029"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -360,8 +302,6 @@
 ## Aus der Geschichte einer infantilen Neurose
 
 <!-- id: gw-bib-12-0030 -->
-
-<a id="gw-bib-12-0030"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -373,8 +313,6 @@
 
 <!-- id: gw-bib-12-0031 -->
 
-<a id="gw-bib-12-0031"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -384,8 +322,6 @@
 1918 In „Sammlung kleiner Schriften zur Neurosenlehre“, IV. Folge, Verlag Hugo Heller, Leipzig, Wien.
 
 <!-- id: gw-bib-12-0032 -->
-
-<a id="gw-bib-12-0032"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -397,8 +333,6 @@
 
 <!-- id: gw-bib-12-0033 -->
 
-<a id="gw-bib-12-0033"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -408,8 +342,6 @@
 1924 In „Gesammelte Schriften“, Band VIII, im gleichen Verlag,
 
 <!-- id: gw-bib-12-0034 -->
-
-<a id="gw-bib-12-0034"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -421,8 +353,6 @@
 
 <!-- id: gw-bib-12-0035 -->
 
-<a id="gw-bib-12-0035"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -432,8 +362,6 @@
 1925 Übersetzt von Alix und James Strachey, in “Collected Papers”, Vol. III, The International Psycho-Analytical Library, No. 9, The Hogarth Press, London.
 
 <!-- id: gw-bib-12-0036 -->
-
-<a id="gw-bib-12-0036"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -445,8 +373,6 @@
 
 <!-- id: gw-bib-12-0037 -->
 
-<a id="gw-bib-12-0037"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -456,8 +382,6 @@
 1930 Übersetzt von Yasuda Tokutaro, Ars-Ausgabe, Tokio.
 
 <!-- id: gw-bib-12-0038 -->
-
-<a id="gw-bib-12-0038"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -469,8 +393,6 @@
 
 <!-- id: gw-bib-12-0039 -->
 
-<a id="gw-bib-12-0039"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -480,8 +402,6 @@
 1935 Übersetzt von Marie Bonaparte und R. Loewenstein, La Bibliothèque Psychanalytique, Les editions Denoel et Steele, Paris.
 
 <!-- id: gw-bib-12-0040 -->
-
-<a id="gw-bib-12-0040"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -493,8 +413,6 @@
 
 <!-- id: gw-bib-12-0041 -->
 
-<a id="gw-bib-12-0041"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -504,8 +422,6 @@
 1932 Übersetzt von Luis Lopez Ballesteros y de Torres, in „Obras Completas“, Band XVI, Biblioteca Nueva, Madrid.
 
 <!-- id: gw-bib-12-0042 -->
-
-<a id="gw-bib-12-0042"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -517,8 +433,6 @@
 
 <!-- id: gw-bib-12-0043 -->
 
-<a id="gw-bib-12-0043"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -528,8 +442,6 @@
 1937 Übersetzt von Dr. Otto Friedmann, Verlag Julius Albert, Prag.
 
 <!-- id: gw-bib-12-0044 -->
-
-<a id="gw-bib-12-0044"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -541,8 +453,6 @@
 
 <!-- id: gw-bib-12-0045 -->
 
-<a id="gw-bib-12-0045"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -553,8 +463,6 @@
 
 <!-- id: gw-bib-12-0046 -->
 
-<a id="gw-bib-12-0046"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -564,8 +472,6 @@
 1918 In „Sammlung kleiner Schriften zur Neurosenlehre“, IV. Folge. Verlag Hugo Heller, Leipzig, Wien, gemeinsam mit den Arbeiten „Über einen besonderen Typus der Objektwahl beim Manne“ (1910) und „Über die allgemeinste Erniedrigung des Liebeslebens“ (1912) unter dem Obertitel „Beiträge zur Psychologie des Liebeslebens“ (siehe auch Band VIII).
 
 <!-- id: gw-bib-12-0047 -->
-
-<a id="gw-bib-12-0047"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -579,8 +485,6 @@
 
 <!-- id: gw-bib-12-0048 -->
 
-<a id="gw-bib-12-0048"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -590,8 +494,6 @@
 1924 In „Gesammelte Schriften“ Band V, im gleichen Verlag.
 
 <!-- id: gw-bib-12-0049 -->
-
-<a id="gw-bib-12-0049"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -603,8 +505,6 @@
 
 <!-- id: gw-bib-12-0050 -->
 
-<a id="gw-bib-12-0050"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -614,8 +514,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-12-0051 -->
-
-<a id="gw-bib-12-0051"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -627,8 +525,6 @@
 
 <!-- id: gw-bib-12-0052 -->
 
-<a id="gw-bib-12-0052"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -638,8 +534,6 @@
 *In franzosischer Sprache:*
 
 <!-- id: gw-bib-12-0053 -->
-
-<a id="gw-bib-12-0053"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -651,8 +545,6 @@
 
 <!-- id: gw-bib-12-0054 -->
 
-<a id="gw-bib-12-0054"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -662,8 +554,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-12-0055 -->
-
-<a id="gw-bib-12-0055"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -675,8 +565,6 @@
 
 <!-- id: gw-bib-12-0056 -->
 
-<a id="gw-bib-12-0056"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -686,8 +574,6 @@
 1939 Dritte Auflage, im gleichen Verlag.
 
 <!-- id: gw-bib-12-0057 -->
-
-<a id="gw-bib-12-0057"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -699,8 +585,6 @@
 
 <!-- id: gw-bib-12-0058 -->
 
-<a id="gw-bib-12-0058"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -710,8 +594,6 @@
 1938 Vierte Auflage, im gleichen Verlag.
 
 <!-- id: gw-bib-12-0059 -->
-
-<a id="gw-bib-12-0059"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -723,8 +605,6 @@
 
 <!-- id: gw-bib-12-0060 -->
 
-<a id="gw-bib-12-0060"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -734,8 +614,6 @@
 1929 Übersetzt von Luis Lopez Ballesteros y de Torres, in „Obras Completas,“ Band XIII, Biblioteca Nueva, Madrid.
 
 <!-- id: gw-bib-12-0061 -->
-
-<a id="gw-bib-12-0061"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -747,8 +625,6 @@
 
 <!-- id: gw-bib-12-0062 -->
 
-<a id="gw-bib-12-0062"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -758,8 +634,6 @@
 *Beitrag zur Kenntnis der Entstehung sexueller Perversionen*
 
 <!-- id: gw-bib-12-0063 -->
-
-<a id="gw-bib-12-0063"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -771,8 +645,6 @@
 
 <!-- id: gw-bib-12-0064 -->
 
-<a id="gw-bib-12-0064"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -782,8 +654,6 @@
 1919 In „Int. Zeitschrift für ärztliche Psychoanalyse“, Band V.
 
 <!-- id: gw-bib-12-0065 -->
-
-<a id="gw-bib-12-0065"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -795,8 +665,6 @@
 
 <!-- id: gw-bib-12-0066 -->
 
-<a id="gw-bib-12-0066"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -806,8 +674,6 @@
 1924 In „Gesammelte Schriften“, Band V, im gleichen Verlag.
 
 <!-- id: gw-bib-12-0067 -->
-
-<a id="gw-bib-12-0067"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -819,8 +685,6 @@
 
 <!-- id: gw-bib-12-0068 -->
 
-<a id="gw-bib-12-0068"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -830,8 +694,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-12-0069 -->
-
-<a id="gw-bib-12-0069"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -843,8 +705,6 @@
 
 <!-- id: gw-bib-12-0070 -->
 
-<a id="gw-bib-12-0070"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -854,8 +714,6 @@
 *In franzosischer Sprache:*
 
 <!-- id: gw-bib-12-0071 -->
-
-<a id="gw-bib-12-0071"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -867,8 +725,6 @@
 
 <!-- id: gw-bib-12-0072 -->
 
-<a id="gw-bib-12-0072"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -878,8 +734,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-12-0073 -->
-
-<a id="gw-bib-12-0073"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -891,8 +745,6 @@
 
 <!-- id: gw-bib-12-0074 -->
 
-<a id="gw-bib-12-0074"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -902,8 +754,6 @@
 *In spanischer Sprache:*
 
 <!-- id: gw-bib-12-0075 -->
-
-<a id="gw-bib-12-0075"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -917,8 +767,6 @@
 
 <!-- id: gw-bib-12-0076 -->
 
-<a id="gw-bib-12-0076"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -928,8 +776,6 @@
 ## Das Unheimliche
 
 <!-- id: gw-bib-12-0077 -->
-
-<a id="gw-bib-12-0077"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -941,8 +787,6 @@
 
 <!-- id: gw-bib-12-0078 -->
 
-<a id="gw-bib-12-0078"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -952,8 +796,6 @@
 1919 In „Imago“, Band V.
 
 <!-- id: gw-bib-12-0079 -->
-
-<a id="gw-bib-12-0079"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -965,8 +807,6 @@
 
 <!-- id: gw-bib-12-0080 -->
 
-<a id="gw-bib-12-0080"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -976,8 +816,6 @@
 1924 In „Gesammelte Schriften“, Band X, im gleichen Verlag.
 
 <!-- id: gw-bib-12-0081 -->
-
-<a id="gw-bib-12-0081"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -989,8 +827,6 @@
 
 <!-- id: gw-bib-12-0082 -->
 
-<a id="gw-bib-12-0082"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1000,8 +836,6 @@
 1925 Übersetzt von Alix Strachey, in „Collected Papers“, Vol. IV, The International Psycho-Analytical Library No. 10, The Hogarth Press, London.
 
 <!-- id: gw-bib-12-0083 -->
-
-<a id="gw-bib-12-0083"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1013,8 +847,6 @@
 
 <!-- id: gw-bib-12-0084 -->
 
-<a id="gw-bib-12-0084"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1024,8 +856,6 @@
 1933 Übersetzt von Edouard Marty und Marie Bonaparte, in Essais de Psychanalyse Appliquée, Les Documents bleus, No. 54, Librairie Gallimard, Paris.
 
 <!-- id: gw-bib-12-0085 -->
-
-<a id="gw-bib-12-0085"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1037,8 +867,6 @@
 
 <!-- id: gw-bib-12-0086 -->
 
-<a id="gw-bib-12-0086"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1048,8 +876,6 @@
 1931 Übersetzt von K. Ohtski, Shunyodo Ausgabe, Tokio.
 
 <!-- id: gw-bib-12-0087 -->
-
-<a id="gw-bib-12-0087"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1061,8 +887,6 @@
 
 <!-- id: gw-bib-12-0088 -->
 
-<a id="gw-bib-12-0088"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1072,8 +896,6 @@
 1933 Übersetzt von Sinoda Hideo und Hamano Osamu, Ars-Ausgabe, Tokio.
 
 <!-- id: gw-bib-12-0089 -->
-
-<a id="gw-bib-12-0089"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1085,8 +907,6 @@
 
 <!-- id: gw-bib-12-0090 -->
 
-<a id="gw-bib-12-0090"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1096,8 +916,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-12-0091 -->
-
-<a id="gw-bib-12-0091"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1109,8 +927,6 @@
 
 <!-- id: gw-bib-12-0092 -->
 
-<a id="gw-bib-12-0092"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1120,8 +936,6 @@
 1922 In „Sammlung kleiner Schriften zur Neurosenlehre“, V. Folge, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-12-0093 -->
-
-<a id="gw-bib-12-0093"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1133,8 +947,6 @@
 
 <!-- id: gw-bib-12-0094 -->
 
-<a id="gw-bib-12-0094"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1144,8 +956,6 @@
 1931 In „Kleine Schriften zur Sexualtheorie und Neurosenlehre“, Kleinoktavausgabe, im gleichen Verlag.
 
 <!-- id: gw-bib-12-0095 -->
-
-<a id="gw-bib-12-0095"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1157,8 +967,6 @@
 
 <!-- id: gw-bib-12-0096 -->
 
-<a id="gw-bib-12-0096"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1168,8 +976,6 @@
 1924 Übersetzt von Barbara Low und R. Gabler, in „Collected Papers“, Vol. II, The International Psycho-Analytical Library No. 8, The Hogarth Press, London.
 
 <!-- id: gw-bib-12-0097 -->
-
-<a id="gw-bib-12-0097"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1181,8 +987,6 @@
 
 <!-- id: gw-bib-12-0098 -->
 
-<a id="gw-bib-12-0098"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1192,8 +996,6 @@
 1933 Übersetzt von H. Hoesli, in Revue Française de Psychanalyse, Tome VI.
 
 <!-- id: gw-bib-12-0099 -->
-
-<a id="gw-bib-12-0099"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1205,8 +1007,6 @@
 
 <!-- id: gw-bib-12-0100 -->
 
-<a id="gw-bib-12-0100"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1216,8 +1016,6 @@
 1932 Übersetzt von K. Ohtski, Shunyoda Ausgabe, Tokio.
 
 <!-- id: gw-bib-12-0101 -->
-
-<a id="gw-bib-12-0101"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1229,8 +1027,6 @@
 
 <!-- id: gw-bib-12-0102 -->
 
-<a id="gw-bib-12-0102"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1241,8 +1037,6 @@
 
 <!-- id: gw-bib-12-0103 -->
 
-<a id="gw-bib-12-0103"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1252,8 +1046,6 @@
 *In spanischer Sprache:*
 
 <!-- id: gw-bib-12-0104 -->
-
-<a id="gw-bib-12-0104"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1267,8 +1059,6 @@
 
 <!-- id: gw-bib-12-0105 -->
 
-<a id="gw-bib-12-0105"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1278,8 +1068,6 @@
 ## Gedankenassoziation eines vierjahrigen Kindes
 
 <!-- id: gw-bib-12-0106 -->
-
-<a id="gw-bib-12-0106"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1291,8 +1079,6 @@
 
 <!-- id: gw-bib-12-0107 -->
 
-<a id="gw-bib-12-0107"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1302,8 +1088,6 @@
 1920 In „Int. Zeitschrift für Psychoanalyse“, Band VI.
 
 <!-- id: gw-bib-12-0108 -->
-
-<a id="gw-bib-12-0108"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1315,8 +1099,6 @@
 
 <!-- id: gw-bib-12-0109 -->
 
-<a id="gw-bib-12-0109"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1326,8 +1108,6 @@
 1931 In „Schriften zur Neurosenlehre und zur Psychoanalytischen Technik“, Kleinoktavausgabe, im gleichen Verlag.
 
 <!-- id: gw-bib-12-0110 -->
-
-<a id="gw-bib-12-0110"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1339,8 +1119,6 @@
 
 <!-- id: gw-bib-12-0111 -->
 
-<a id="gw-bib-12-0111"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1350,8 +1128,6 @@
 1929 Übersetzt von Luiz Lopez Ballesteros y de Torres, in „Obras Completas“, Band XIV, Biblioteca Nueva, Madrid.
 
 <!-- id: gw-bib-12-0112 -->
-
-<a id="gw-bib-12-0112"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1363,8 +1139,6 @@
 
 <!-- id: gw-bib-12-0113 -->
 
-<a id="gw-bib-12-0113"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1374,8 +1148,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-12-0114 -->
-
-<a id="gw-bib-12-0114"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1387,8 +1159,6 @@
 
 <!-- id: gw-bib-12-0115 -->
 
-<a id="gw-bib-12-0115"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1398,8 +1168,6 @@
 1922 In „Sammlung kleiner Schriften zur Neurosenlehre“, V. Folge, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-12-0116 -->
-
-<a id="gw-bib-12-0116"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1411,8 +1179,6 @@
 
 <!-- id: gw-bib-12-0117 -->
 
-<a id="gw-bib-12-0117"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1422,8 +1188,6 @@
 1931 In „Schriften zur Neurosenlehre und zur psychoanalytischen Technik“, Kleinoktavausgabe, im gleichen Verlag.
 
 <!-- id: gw-bib-12-0118 -->
-
-<a id="gw-bib-12-0118"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1435,8 +1199,6 @@
 
 <!-- id: gw-bib-12-0119 -->
 
-<a id="gw-bib-12-0119"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1446,8 +1208,6 @@
 1930 Übersetzt von Luis Lopez Ballesteros y de Torres, in „Obras Completas“, Band XIV, Biblioteca Nueva, Madrid.
 
 <!-- id: gw-bib-12-0120 -->
-
-<a id="gw-bib-12-0120"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1459,8 +1219,6 @@
 
 <!-- id: gw-bib-12-0121 -->
 
-<a id="gw-bib-12-0121"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1470,8 +1228,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-12-0122 -->
-
-<a id="gw-bib-12-0122"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1483,8 +1239,6 @@
 
 <!-- id: gw-bib-12-0123 -->
 
-<a id="gw-bib-12-0123"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1494,8 +1248,6 @@
 1928 In „Gesammelte Schriften“, Band XI, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-12-0124 -->
-
-<a id="gw-bib-12-0124"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1507,8 +1259,6 @@
 
 <!-- id: gw-bib-12-0125 -->
 
-<a id="gw-bib-12-0125"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1518,8 +1268,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-12-0126 -->
-
-<a id="gw-bib-12-0126"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1531,8 +1279,6 @@
 
 <!-- id: gw-bib-12-0127 -->
 
-<a id="gw-bib-12-0127"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1542,8 +1288,6 @@
 1928 In „Gesammelte Schriften“, Band XI, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-12-0128 -->
-
-<a id="gw-bib-12-0128"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1555,8 +1299,6 @@
 
 <!-- id: gw-bib-12-0129 -->
 
-<a id="gw-bib-12-0129"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1567,8 +1309,6 @@
 
 <!-- id: gw-bib-12-0130 -->
 
-<a id="gw-bib-12-0130"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1578,8 +1318,6 @@
 1919 Internationale Psychoanalytische Bibliothek Nr. 1. Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-12-0131 -->
-
-<a id="gw-bib-12-0131"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1593,8 +1331,6 @@
 
 <!-- id: gw-bib-12-0132 -->
 
-<a id="gw-bib-12-0132"></a>
-
 <!-- gw-pages: 343 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1604,8 +1340,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-12-0133 -->
-
-<a id="gw-bib-12-0133"></a>
 
 <!-- gw-pages: 343 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1617,8 +1351,6 @@
 
 <!-- id: gw-bib-12-0134 -->
 
-<a id="gw-bib-12-0134"></a>
-
 <!-- gw-pages: 343 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1628,8 +1360,6 @@
 ## Vorrede zu Probleme der Religionspsychologie von Dr. Theodor Reik
 
 <!-- id: gw-bib-12-0135 -->
-
-<a id="gw-bib-12-0135"></a>
 
 <!-- gw-pages: 343 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1641,8 +1371,6 @@
 
 <!-- id: gw-bib-12-0136 -->
 
-<a id="gw-bib-12-0136"></a>
-
 <!-- gw-pages: 343 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1652,8 +1380,6 @@
 1919 Internationale Psychoanalytische Bibliothek Nr. 5, Int. Psychoanalytischer Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-12-0137 -->
-
-<a id="gw-bib-12-0137"></a>
 
 <!-- gw-pages: 343 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1665,8 +1391,6 @@
 
 <!-- id: gw-bib-12-0138 -->
 
-<a id="gw-bib-12-0138"></a>
-
 <!-- gw-pages: 343 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1676,8 +1400,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-12-0139 -->
-
-<a id="gw-bib-12-0139"></a>
 
 <!-- gw-pages: 343 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
@@ -1689,8 +1411,6 @@
 
 <!-- id: gw-bib-12-0140 -->
 
-<a id="gw-bib-12-0140"></a>
-
 <!-- gw-pages: 343 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1701,8 +1421,6 @@
 
 <!-- id: gw-bib-12-0141 -->
 
-<a id="gw-bib-12-0141"></a>
-
 <!-- gw-pages: 343 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -1712,8 +1430,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-12-0142 -->
-
-<a id="gw-bib-12-0142"></a>
 
 <!-- gw-pages: 343 -->
 <!-- gw-scan: GW-12-Bibliographie.pdf -->

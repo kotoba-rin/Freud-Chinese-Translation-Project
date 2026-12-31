@@ -16,8 +16,6 @@ GW XVII, 15–18 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n3
 
 <!-- id: freud-17-03-0001 -->
 
-<a id="freud-17-03-0001"></a>
-
 <!-- gw-pages: 16 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XVII, 15–18 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n3
 
 <!-- id: freud-17-03-0002 -->
 
-<a id="freud-17-03-0002"></a>
-
 <!-- gw-pages: 17 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -39,8 +35,6 @@ Wir haben im Vorstehenden als eine Tatsache der Beobachtung anführen müssen, d
 
 <!-- id: freud-17-03-0003 -->
 
-<a id="freud-17-03-0003"></a>
-
 <!-- gw-pages: 17,18 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -49,8 +43,6 @@ Wir haben im Vorstehenden als eine Tatsache der Beobachtung anführen müssen, d
 Wir heissen diese Zustände hypnoide und heben als wesentlich für sie hervor, dass ihr Inhalt mehr minder vom übrigen Bewusstseinsinhalt abgesperrt, also der assoziativen Erledigung beraubt ist, wie wir im Traum und Wachen, Vorbild verschiedener Zustände, nicht zu assoziieren sondern nur unter einander···[¹](#freud-17-03-0005) geneigt sind. Bei disponierten Personen könnte jeder Affekt zu einer solchen Abspaltung Anlass geben, und der im Affekt empfangene Eindruck würde so zum Trauma, auch wenn er dazu an sich nicht geeignet ist. Der Eindruck könnte auch selbst diesen Affekt machen. In ihrer voll entwickelten Form bildeten diese hypnoiden Zustände, die miteinander assoziierbar sind, die condition seconde etc. der bekannten Fälle. Rudimente dieser Anlage wären überall anzuerkennen und sind durch geeignete Traumen auch bei nicht disponierten Personen zu entwickeln. Insbesondere eignet sich das Sexualleben dazu, Inhalt (solcher Traumen[²](#freud-17-03-0006)) zu bilden, mit dem mächtigen Gegensatz, den es zur sonstigen Person bildet und der Unreagierbarkeit seiner Vorstellungen.
 
 <!-- id: freud-17-03-0005 -->
-
-<a id="freud-17-03-0005"></a>
 
 <!-- gw-pages: 18 -->
 <!-- gw-status: read -->
@@ -64,8 +56,6 @@ Wir heissen diese Zustände hypnoide und heben als wesentlich für sie hervor, d
 
 <!-- id: freud-17-03-0006 -->
 
-<a id="freud-17-03-0006"></a>
-
 <!-- gw-pages: 18 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -77,8 +67,6 @@ Wir heissen diese Zustände hypnoide und heben als wesentlich für sie hervor, d
 > [2)](#freud-17-03-0003) Ergänzung der Herausgeber.
 
 <!-- id: freud-17-03-0004 -->
-
-<a id="freud-17-03-0004"></a>
 
 <!-- gw-pages: 18 -->
 <!-- gw-status: read -->

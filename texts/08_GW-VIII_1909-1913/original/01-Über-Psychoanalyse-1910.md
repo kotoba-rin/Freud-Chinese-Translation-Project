@@ -14,8 +14,6 @@ GW VIII, 1–60 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n10/
 
 <!-- id: freud-08-01-0092 -->
 
-<a id="freud-08-01-0092"></a>
-
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VIII, 1–60 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n10/
 Herrn G. Stanley Hall, Ph.D., L.L.D. Präsidenten der Clark University Professor der Psychologie und Pädagogik in Dankbarkeit zugeeignet
 
 <!-- id: freud-08-01-0119 -->
-
-<a id="freud-08-01-0119"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Herrn G. Stanley Hall, Ph.D., L.L.D. Präsidenten der Clark University Professor
 
 <!-- id: freud-08-01-0002 -->
 
-<a id="freud-08-01-0002"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ Meine Damen und Herren! Es ist mir ein neuartiges und verwirrendes Gefühl, als 
 
 <!-- id: freud-08-01-0003 -->
 
-<a id="freud-08-01-0003"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -57,8 +49,6 @@ Meine Damen und Herren! Es ist mir ein neuartiges und verwirrendes Gefühl, als 
 Wenn es ein Verdienst ist, die Psychoanalyse ins Leben gerufen zu haben, so ist es nicht mein Verdienst.[¹](#freud-08-01-0096) Ich bin an den ersten Anfängen derselben nicht beteiligt gewesen. Ich war Student und mit der Ablegung meiner letzten Prüfungen beschäftigt, als ein anderer Wiener Arzt, Dr. Josef Breuer,[²](#freud-08-01-0097) dieses Verfahren zuerst an einem hysterisch erkrankten Mädchen anwendete (1880 bis 1882). Mit dieser Kranken- und Behandlungsgeschichte wollen wir uns nun zunächst beschäftigen. Sie finden dieselbe ausführlich dargestellt in den später von Breuer und mir veröffentlichten „Studien über Hysterie“.[³](#freud-08-01-0098)
 
 <!-- id: freud-08-01-0096 -->
-
-<a id="freud-08-01-0096"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
@@ -72,8 +62,6 @@ Wenn es ein Verdienst ist, die Psychoanalyse ins Leben gerufen zu haben, so ist 
 
 <!-- id: freud-08-01-0097 -->
 
-<a id="freud-08-01-0097"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -85,8 +73,6 @@ Wenn es ein Verdienst ist, die Psychoanalyse ins Leben gerufen zu haben, so ist 
 > [2)](#freud-08-01-0003) Dr. Josef Breuer, geb. 1842; korrespondierendes Mitglied der k. Akademie der Wissenschaften, bekannt durch Arbeiten über die Atmung und zur Physiologie des Gleichgewichtssinnes.
 
 <!-- id: freud-08-01-0098 -->
-
-<a id="freud-08-01-0098"></a>
 
 <!-- gw-pages: 3,4 -->
 <!-- gw-status: collated -->
@@ -100,8 +86,6 @@ Wenn es ein Verdienst ist, die Psychoanalyse ins Leben gerufen zu haben, so ist 
 
 <!-- id: freud-08-01-0004 -->
 
-<a id="freud-08-01-0004"></a>
-
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -110,8 +94,6 @@ Wenn es ein Verdienst ist, die Psychoanalyse ins Leben gerufen zu haben, so ist 
 Vorher nur noch eine Bemerkung. Ich habe nicht ohne Befriedigung erfahren, daß die Mehrzahl meiner Zuhörer nicht dem ärztlichen Stande angehört. Besorgen Sie nun nicht, daß es besonderer ärztlicher Vorbildung bedarf, um meinen Mitteilungen zu folgen. Wir werden allerdings ein Stück weit mit den Ärzten gehen, aber bald werden wir uns absondern und Dr. Breuer auf einen ganz eigenartigen Weg begleiten.
 
 <!-- id: freud-08-01-0005 -->
-
-<a id="freud-08-01-0005"></a>
 
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
@@ -122,8 +104,6 @@ Dr. Breuers Patientin, ein einundzwanzigjähriges, geistig hochbegabtes Mädchen
 
 <!-- id: freud-08-01-0006 -->
 
-<a id="freud-08-01-0006"></a>
-
 <!-- gw-pages: 4,5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -133,8 +113,6 @@ Wenn Sie von einem solchen Krankheitsbilde hören, so werden Sie, auch ohne Ärz
 
 <!-- id: freud-08-01-0007 -->
 
-<a id="freud-08-01-0007"></a>
-
 <!-- gw-pages: 5,6 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -143,8 +121,6 @@ Wenn Sie von einem solchen Krankheitsbilde hören, so werden Sie, auch ohne Ärz
 Soweit hat es uns Vorteil gebracht, mit den Ärzten zu gehen, und nun werden wir uns bald von ihnen trennen. Sie dürfen nämlich nicht erwarten, daß die Aussicht eines Kranken auf ärztliche Hilfeleistung dadurch wesentlich gesteigert wird, daß die Diagnose der Hysterie an die Stelle des Urteils auf ernste organische Hirnaffektion tritt. Gegen die schweren Erkrankungen des Gehirns ist die ärztliche Kunst in den meisten Fällen ohnmächtig, aber auch gegen die hysterische Affektion weiß der Arzt nichts zu tun. Er muß es der gütigen Natur überlassen, wann und wie sie seine hoffnungsvolle Prognose verwirklichen will.[⁴](#freud-08-01-0099)
 
 <!-- id: freud-08-01-0099 -->
-
-<a id="freud-08-01-0099"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
@@ -158,8 +134,6 @@ Soweit hat es uns Vorteil gebracht, mit den Ärzten zu gehen, und nun werden wir
 
 <!-- id: freud-08-01-0008 -->
 
-<a id="freud-08-01-0008"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -168,8 +142,6 @@ Soweit hat es uns Vorteil gebracht, mit den Ärzten zu gehen, und nun werden wir
 Mit der Erkennung der Hysterie wird also für den Kranken wenig geändert; desto mehr ändert sich für den Arzt. Wir können beobachten, daß er sich gegen den hysterischen ganz anders einstellt als gegen den organisch Kranken. Er will dem ersteren nicht dieselbe Teilnahme entgegenbringen wie dem letzteren, da sein Leiden weit weniger ernsthaft ist und doch den Anspruch zu erheben scheint, für ebenso ernsthaft zu gelten. Aber es wirkt noch anderes mit. Der Arzt, der durch sein Studium so vieles kennen gelernt hat, was dem Laien verschlossen ist, hat sich von den Krankheitsursachen und Krankheitsveränderungen, z. B. im Gehirn eines an Apoplexie oder Neubildung Leidenden, Vorstellungen bilden können, die bis zu einem gewissen Grade zutreffend sein müssen, da sie ihm das Verständnis der Einzelheiten des Krankheitsbildes gestatten. Vor den Details der hysterischen Phänomene läßt ihn aber all sein Wissen, seine anatomisch-physiologische und pathologische Vorbildung im Stiche. Er kann die Hysterie nicht verstehen, er steht ihr selbst wie ein Laie gegenüber. Und das ist nun niemandem recht, der sonst auf sein Wissen so große Stücke hält. Die Hysterischen gehen also seiner Sympathie verlustig; er betrachet sie wie Personen, welche die Gesetze seiner Wissenschaft übertreten, wie die Rechtgläubigen die Ketzer ansehen; er traut ihnen alles mögliche Böse zu, beschuldigt sie der Übertreibung und der absichtlichen Täuschung, Simulation; und er bestraft sie durch die Entziehung seines Interesses.
 
 <!-- id: freud-08-01-0009 -->
-
-<a id="freud-08-01-0009"></a>
 
 <!-- gw-pages: 6,7 -->
 <!-- gw-status: collated -->
@@ -180,8 +152,6 @@ Diesen Vorwurf hat nun Dr. Breuer bei seiner Patientin nicht verdient; er schenk
 
 <!-- id: freud-08-01-0010 -->
 
-<a id="freud-08-01-0010"></a>
-
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -191,8 +161,6 @@ Es war bemerkt worden, daß die Kranke in ihren Zuständen von Absenz, psychisch
 
 <!-- id: freud-08-01-0011 -->
 
-<a id="freud-08-01-0011"></a>
-
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -201,8 +169,6 @@ Es war bemerkt worden, daß die Kranke in ihren Zuständen von Absenz, psychisch
 Es ergab sich bald wie zufällig, daß man durch solches Reinfegen der Seele noch mehr erreichen könne als vorübergehende Beseitigung der immer wiederkehrenden seelischen Trübungen. Es ließen sich auch Leidenssymptome zum Verschwinden bringen, wenn in der Hypnose unter Affektäußerung erinnert wurde, bei welchem Anlaß und kraft welches Zusammenhanges diese Symptome zuerst aufgetreten waren. „Es war im Sommer eine Zeit intensiver Hitze gewesen und Patientin hatte sehr arg durch Durst gelitten; denn, ohne einen Grund angeben zu können, war es ihr plötzlich unmöglich geworden, zu trinken. Sie nahm das ersehnte Glas Wasser in die Hand, aber sowie es die Lippen berührte, stieß sie es weg wie ein Hydrophobischer. Dabei war sie offenbar für diese paar Sekunden in einer Absenz. Sie lebte nur von Obst, Melonen u. dgl., um den qualvollen Durst zu mildern. Als das etwa sechs Wochen gedauert hatte, räsonierte sie einmal in der Hypnose über ihre englische Gesellschafterin, die sie nicht liebte, und erzählte dann mit allen Zeichen des Abscheus, wie sie auf deren Zimmer gekommen sei, und da deren kleiner Hund, das ekelhafte Tier, aus einem Glas getrunken habe. Sie habe nichts gesagt, denn sie wollte höflich sein. Nachdem sie ihrem steckengebliebenen Ärger noch energisch Ausdruck gegeben, verlangte sie zu trinken, trank ohne Hemmung eine große Menge Wasser und erwachte aus der Hypnose mit dem Glas an den Lippen. Die Störung war damit für immer verschwunden.“[⁵](#freud-08-01-0100)
 
 <!-- id: freud-08-01-0100 -->
-
-<a id="freud-08-01-0100"></a>
 
 <!-- gw-pages: 8 -->
 <!-- gw-status: collated -->
@@ -216,8 +182,6 @@ Es ergab sich bald wie zufällig, daß man durch solches Reinfegen der Seele noc
 
 <!-- id: freud-08-01-0012 -->
 
-<a id="freud-08-01-0012"></a>
-
 <!-- gw-pages: 8,9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -227,8 +191,6 @@ Gestatten Sie, daß ich Sie bei dieser Erfahrung einen Moment aufhalte! Niemand 
 
 <!-- id: freud-08-01-0013 -->
 
-<a id="freud-08-01-0013"></a>
-
 <!-- gw-pages: 9,10 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -237,8 +199,6 @@ Gestatten Sie, daß ich Sie bei dieser Erfahrung einen Moment aufhalte! Niemand 
 Sie werden gewiß noch andere Beispiele von Verursachung hysterischer Symptome als das der Wasserscheu durch den Ekel vor dem aus dem Glas trinkenden Hund von mir hören wollen. Ich muß mich aber, wenn ich mein Programm einhalten will, auf sehr wenige Proben beschränken. So erzählt Breuer, daß ihre Sehstörungen sich auf Anlässe zurückführten „in der Art, daß Patientin mit Tränen im Auge, am Krankenbett sitzend, plötzlich vom Vater gefragt wurde, wieviel Uhr es sei, undeutlich sah, sich anstrengte, die Uhr nahe ans Auge brachte, und nun das Zifferblatt sehr groß erschien (Makropsie und Strabismus conv.); oder Anstrengungen machte, die Tränen zu unterdrücken, damit sie der Kranke nicht sehe“.[⁶](#freud-08-01-0101) Alle pathogenen Eindrücke stammten übrigens aus der Zeit, da sie sich an der Pflege des erkrankten Vaters beteiligte. „Einmal wachte sie nachts in großer Angst um den hochfiebernden Kranken und in Spannung, weil von Wien ein Chirurg zur Operation erwartet wurde. Die Mutter hatte sich für einige Zeit entfernt, und Anna saß am Krankenbette, den rechten Arm über die Stuhllehne gelegt. Sie geriet in einen Zustand von Wachträumen und sah, wie von der Wand her eine schwarze Schlange sich dem Kranken näherte, um ihn zu beißen. (Es ist sehr wahrscheinlich, daß auf der Wiese hinter dem Hause wirklich einige Schlangen vorkamen, über die das Mädchen schon früher erschrocken war, und die nun das Material der Halluzination abgaben.) Sie wollte das Tier abwehren, war aber wie gelähmt; der rechte Arm, über die Stuhllehne hängend, war ‚eingeschlafen‘, anästhetisch und paretisch geworden, und als sie ihn betrachtete, verwandelten sich die Finger in kleine Schlangen mit Totenköpfen (Nägel). Wahrscheinlich machte sie Versuche, die Schlange mit der gelähmten rechten Hand zu verjagen, und dadurch trat die Anästhesie und Lähmung derselben in Assoziation mit der Schlangenhalluzination. Als diese verschwunden war, wollte sie in ihrer Angst beten, aber jede Sprache versagte, sie konnte in keiner sprechen, bis sie endlich einen englischen Kindervers fand und nun auch in dieser Sprache fortdenken und beten konnte.“[⁷](#freud-08-01-0102) Mit der Erinnerung dieser Szene in der Hypnose war auch die seit Beginn der Krankheit bestehende steife Lähmung des rechten Armes beseitigt und die Behandlung beendigt.
 
 <!-- id: freud-08-01-0101 -->
-
-<a id="freud-08-01-0101"></a>
 
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
@@ -252,8 +212,6 @@ Sie werden gewiß noch andere Beispiele von Verursachung hysterischer Symptome a
 
 <!-- id: freud-08-01-0102 -->
 
-<a id="freud-08-01-0102"></a>
-
 <!-- gw-pages: 10 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -266,8 +224,6 @@ Sie werden gewiß noch andere Beispiele von Verursachung hysterischer Symptome a
 
 <!-- id: freud-08-01-0014 -->
 
-<a id="freud-08-01-0014"></a>
-
 <!-- gw-pages: 10,11 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -276,8 +232,6 @@ Sie werden gewiß noch andere Beispiele von Verursachung hysterischer Symptome a
 Als ich eine Anzahl von Jahren später die Breuersche Untersuchungs- und Behandlungsmethode an meinen eigenen Kranken zu üben begann, machte ich Erfahrungen, die sich mit den seinigen vollkommen deckten. Bei einer etwa vierzigjährigen Dame bestand ein Tic, ein eigentümlich schnalzendes Geräusch, das sie bei jeder Aufregung und auch ohne ersichtlichen Anlaß hervorbrachte. Es hatte seinen Ursprung in zwei Erlebnissen, denen gemeinsam war, daß sie sich vornahm, jetzt ja keinen Lärm zu machen, und bei denen wie durch eine Art von Gegenwillen gerade dieses Geräusch die Stille durchbrach; das eine Mal, als sie ihr krankes Kind endlich mühselig eingeschläfert hatte und sich sagte, sie müsse jetzt ganz still sein, um es nicht zu wecken, und das andere Mal, als während einer Wagenfahrt mit ihren beiden Kindern im Gewitter die Pferde scheu wurden, und sie sorgfältig jeden Lärm vermeiden wollte, um die Tiere nicht noch mehr zu schrecken.[⁸](#freud-08-01-0103) Ich gebe dieses Beispiel anstatt vieler anderer, die in den „Studien über Hysterie“ niedergelegt sind.[⁹](#freud-08-01-0104)
 
 <!-- id: freud-08-01-0103 -->
-
-<a id="freud-08-01-0103"></a>
 
 <!-- gw-pages: 11 -->
 <!-- gw-status: collated -->
@@ -291,8 +245,6 @@ Als ich eine Anzahl von Jahren später die Breuersche Untersuchungs- und Behandl
 
 <!-- id: freud-08-01-0104 -->
 
-<a id="freud-08-01-0104"></a>
-
 <!-- gw-pages: 11 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -305,8 +257,6 @@ Als ich eine Anzahl von Jahren später die Breuersche Untersuchungs- und Behandl
 
 <!-- id: freud-08-01-0015 -->
 
-<a id="freud-08-01-0015"></a>
-
 <!-- gw-pages: 11,12 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -315,8 +265,6 @@ Als ich eine Anzahl von Jahren später die Breuersche Untersuchungs- und Behandl
 Meine Damen und Herren, wenn Sie mir die Verallgemeinerung gestatten, die ja bei so abgekürzter Darstellung unvermeidlich ist, so können wir unsere bisherige Erkenntnis in die Formel fassen: Unsere hysterisch Kranken leiden an Reminiszenzen. Ihre Symptome sind Reste und Erinnerungssymbole für gewisse (traumatische) Erlebnisse. Ein Vergleich mit anderen Erinnerungssymbolen auf anderen Gebieten wird uns vielleicht tiefer in das Verständnis dieser Symbolik führen. Auch die Denkmäler und Monumente, mit denen wir unsere großen Städte zieren, sind solche Erinnerungssymbole. Wenn Sie einen Spaziergang durch London machen, so finden Sie vor einem der größten Bahnhöfe der Stadt eine reich verzierte gotische Säule, das Charing Cross. Einer der alten Plantagenetkönige im XIII. Jahrhundert, der den Leichnam seiner geliebten Königin Eleanor nach Westminster überführen ließ, errichtete gotische Kreuze an jeder der Stationen, wo der Sarg niedergestellt wurde, und Charing Cross ist das letzte der Denkmäler, welche die Erinnerung an diesen Trauerzug erhalten sollten.[¹⁰](#freud-08-01-0105) An einer anderen Stelle der Stadt, nicht weit von London Bridge, erblicken Sie eine modernere, hochragende Säule, die kurzweg The Monument genannt wird. Sie soll zur Erinnerung an das große Feuer mahnen, welches im Jahre 1666 dort in der Nähe ausbrach und einen großen Teil der Stadt zerstörte. Diese Monumente sind also Erinnerungssymbole wie die hysterischen Symptome; soweit scheint die Vergleichung berechtigt. Aber was würden Sie zu einem Londoner sagen, der heute noch vor dem Denkmal des Leichenzuges der Königin Eleanor in Wehmut stehen bliebe, anstatt mit der von den modernen Arbeitsverhältnissen geforderten Eile seinen Geschäften nachzugehen oder sich der eigenen jugendfrischen Königin seines Herzens zu erfreuen? Oder zu einem anderen, der vor dem „Monument“ die Einäscherung seiner geliebten Vaterstadt beweinte, die doch seither längst soviel glänzender wiedererstanden ist? So wie diese beiden unpraktischen Londoner benehmen sich aber die Hysterischen und Neurotiker alle; nicht nur, daß sie die längst vergangenen schmerzlichen Erlebnisse erinnern, sie hängen noch affektvoll an ihnen, sie kommen von der Vergangenheit nicht los und vernachlässigen für sie die Wirklichkeit und die Gegenwart. Diese Fixierung des Seelenlebens an die pathogenen Traumen ist einer der wichtigsten und praktisch bedeutsamsten Charaktere der Neurose.
 
 <!-- id: freud-08-01-0105 -->
-
-<a id="freud-08-01-0105"></a>
 
 <!-- gw-pages: 11 -->
 <!-- gw-status: collated -->
@@ -330,8 +278,6 @@ Meine Damen und Herren, wenn Sie mir die Verallgemeinerung gestatten, die ja bei
 
 <!-- id: freud-08-01-0016 -->
 
-<a id="freud-08-01-0016"></a>
-
 <!-- gw-pages: 12,13 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -340,8 +286,6 @@ Meine Damen und Herren, wenn Sie mir die Verallgemeinerung gestatten, die ja bei
 Ich gebe Ihnen gern den Einwand zu, den Sie jetzt wahrscheinlich bilden, indem Sie an die Krankengeschichte der Breuerschen Patientin denken. Alle ihre Traumen entstammten ja der Zeit, da sie den kranken Vater pflegte, und ihre Symptome können nur als Erinnerungszeichen für seine Krankheit und seinen Tod aufgefaßt werden. Sie entsprechen also einer Trauer, und eine Fixierung an das Andenken des Verstorbenen ist so kurze Zeit nach dem Ableben desselben gewiß nichts Pathologisches, entspricht vielmehr einem normalen Gefühlsvorgang. Ich gestehe Ihnen dieses zu; die Fixierung an die Traumen ist bei der Patientin Breuers nichts Auffälliges. Aber in anderen Fällen, wie in dem von mir behandelten Tic, dessen Veranlassungen um mehr als fünfzehn und zehn Jahre zurücklagen, ist der Charakter des abnormen Haftens am Vergangenen sehr deutlich und die Patientin Breuers hätte ihn wahrscheinlich gleichfalls entwickelt, wenn sie nicht so kurze Zeit nach dem Erleben der Traumen und der Entstehung der Symptome zur kathartischen Behandlung gekommen wäre.
 
 <!-- id: freud-08-01-0017 -->
-
-<a id="freud-08-01-0017"></a>
 
 <!-- gw-pages: 13,14 -->
 <!-- gw-status: collated -->
@@ -352,8 +296,6 @@ Wir haben bisher nur die Beziehung der hysterischen Symptome zur Lebensgeschicht
 
 <!-- id: freud-08-01-0018 -->
 
-<a id="freud-08-01-0018"></a>
-
 <!-- gw-pages: 14,15 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -362,8 +304,6 @@ Wir haben bisher nur die Beziehung der hysterischen Symptome zur Lebensgeschicht
 Sie sehen, wir sind im Begriffe, zu einer rein psychologischen Theorie der Hysterie zu gelangen, in welcher wir den Affektvorgängen den ersten Rang anweisen. Eine zweite Beobachtung Breuers nötigt uns nun, in der Charakteristik des krankhaften Geschehens den Bewußtseinszuständen eine große Bedeutung einzuräumen. Die Kranke Breuers zeigte mannigfaltige seelische Verfassungen, Zustände von Abwesenheit, Verworrenheit und Charakterveränderung neben ihrem Normalzustand. Im Normalzustand wußte sie nun nichts von jenen pathogenen Szenen und von deren Zusammenhang mit ihren Symptomen; sie hatte diese Szenen vergessen oder jedenfalls den pathogenen Zusammenhang zerrissen. Wenn man sie in die Hypnose versetzte, gelang es nach Aufwendung beträchtlicher Arbeit, ihr diese Szenen ins Gedächtnis zurückzurufen, und durch diese Arbeit des Wiedererinnerns wurden die Symptome aufgehoben. Man wäre in großer Verlegenheit, wie man diese Tatsache deuten sollte, wenn nicht die Erfahrungen und Experimente des Hypnotismus den Weg dazu gewiesen hätten. Durch das Studium der hypnotischen Phänomene hat man sich an die anfangs befremdliche Auffassung gewöhnt, daß in einem und demselben Individuum mehrere seelische Gruppierungen möglich sind, die ziemlich unabhängig voneinander bleiben können, voneinander „nichts wissen“, und die das Bewußtsein alternierend an sich reißen. Fälle solcher Art, die man als double conscience bezeichnet, kommen gelegentlich auch spontan zur Beobachtung. Wenn bei solcher Spaltung der Persönlichkeit das Bewußtsein konstant an den einen der beiden Zustände gebunden bleibt, so heißt man diesen den bewußten Seelenzustand, den von ihm abgetrennten den unbewußten. In den bekannten Phänomenen der sogenannten posthypnotischen Suggestion, wobei ein in der Hypnose gegebener Auftrag sich später im Normalzustand gebieterisch durchsetzt, hat man ein vorzügliches Vorbild für die Beeinflussungen, die der bewußte Zustand durch den für ihn unbewußten erfahren kann, und nach diesem Muster gelingt es allerdings, sich die Erfahrungen bei der Hysterie zurechtzulegen. Breuer entschloß sich zur Annahme, daß die hysterischen Symptome in solchen besonderen seelischen Zuständen, die er hypnoide nannte, entstanden seien. Erregungen, die in solche hypnoide Zustände hineingeraten, werden leicht pathogen, weil diese Zustände nicht die Bedingungen für einen normalen Ablauf der Erregungsvorgänge bieten. Es entsteht also aus dem Erregungsvorgang ein ungewöhnliches Produkt, eben das Symptom, und dieses ragt wie ein Fremdkörper in den Normalzustand hinein, dem dafür die Kenntnis der hypnoiden pathogenen Situation abgeht. Wo ein Symptom besteht, da findet sich auch eine Amnesie, eine Erinnerungslücke, und die Ausfüllung dieser Lücke schließt die Aufhebung der Entstehungsbedingungen des Symptoms in sich ein.
 
 <!-- id: freud-08-01-0019 -->
-
-<a id="freud-08-01-0019"></a>
 
 <!-- gw-pages: 15,16 -->
 <!-- gw-status: collated -->
@@ -374,8 +314,6 @@ Ich fürchte, daß Ihnen dieses Stück meiner Darstellung nicht sehr durchsichti
 
 <!-- id: freud-08-01-0106 -->
 
-<a id="freud-08-01-0106"></a>
-
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -384,8 +322,6 @@ Ich fürchte, daß Ihnen dieses Stück meiner Darstellung nicht sehr durchsichti
 ## II
 
 <!-- id: freud-08-01-0021 -->
-
-<a id="freud-08-01-0021"></a>
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
@@ -396,8 +332,6 @@ Meine Damen und Herren! Etwa gleichzeitig, während Breuer mit seiner Patientin 
 
 <!-- id: freud-08-01-0022 -->
 
-<a id="freud-08-01-0022"></a>
-
 <!-- gw-pages: 17,18 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -406,8 +340,6 @@ Meine Damen und Herren! Etwa gleichzeitig, während Breuer mit seiner Patientin 
 Der große französische Beobachter, dessen Schüler ich 1885/86 wurde, war selbst psychologischen Auffassungen nicht geneigt; erst sein Schüler P. Janet versuchte ein tieferes Eindringen in die besonderen psychischen Vorgänge bei der Hysterie, und wir folgten seinem Beispiele, als wir die seelische Spaltung und den Zerfall der Persönlichkeit in das Zentrum unserer Auffassung rückten. Sie finden bei Janet eine Theorie der Hysterie, welche den in Frankreich herrschenden Lehren über die Rolle der Erblichkeit und der Degeneration Rechnung trägt. Die Hysterie ist nach ihm eine Form der degenerativen Veränderung des Nervensystems, welche sich durch eine angeborene Schwäche der psychischen Synthese kundgibt. Die hysterisch Kranken seien von Anfang an unfähig, die Mannigfaltigkeit der seelischen Vorgänge zu einer Einheit zusammenzuhalten, und daher komme die Neigung zur seelischen Dissoziation. Wenn Sie mir ein banales, aber deutliches Gleichnis gestatten, Janets Hysterische erinnert an eine schwache Frau, die ausgegangen ist, um Einkäufe zu machen, und nun mit einer Menge von Schachteln und Paketen beladen zurückkommt. Sie kann den ganzen Haufen mit ihren zwei Armen und zehn Fingern nicht bewältigen, und so entfällt ihr zuerst ein Stück. Bückt sie sich, um dieses aufzuheben, so macht sich dafür ein anderes los usw. Es stimmt nicht gut zu dieser angenommenen seelischen Schwäche der Hysterischen, daß man bei ihnen außer den Erscheinungen verminderter Leistung auch Beispiele von teilweiser Steigerung der Leistungsfähigkeit, wie zur Entschädigung, beobachten kann. Zur Zeit, als Breuers Patientin ihre Muttersprache und alle anderen Sprachen bis auf Englisch, vergessen hatte, erreichte ihre Beherrschung des Englischen eine solche Höhe, daß sie imstande war, wenn man ihr ein deutsches Buch vorlegte, eine tadellose und fließende englische Übersetzung desselben vom Blatt herunterzulesen.
 
 <!-- id: freud-08-01-0023 -->
-
-<a id="freud-08-01-0023"></a>
 
 <!-- gw-pages: 18 -->
 <!-- gw-status: collated -->
@@ -418,8 +350,6 @@ Als ich es später unternahm, die von Breuer begonnenen Untersuchungen auf eigen
 
 <!-- id: freud-08-01-0024 -->
 
-<a id="freud-08-01-0024"></a>
-
 <!-- gw-pages: 18,19 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -428,8 +358,6 @@ Als ich es später unternahm, die von Breuer begonnenen Untersuchungen auf eigen
 Mich trieb vor allem das praktische Bedürfnis. Die kathartische Behandlung, wie sie Breuer geübt hatte, setzte voraus, daß man den Kranken in tiefe Hypnose bringe, denn nur im hypnotischen Zustand fand er die Kenntnis jener pathogenen Zusammenhänge, die ihm in seinem Normalzustand abging,. Nun war mir die Hypnose als ein launenhaftes und sozusagen mystisches Hilfsmittel bald unliebsam geworden; als ich aber die Erfahrung machte, daß es mir trotz aller Bemühungen nicht gelingen wollte, mehr als einen Bruchteil meiner Kranken in den hypnotischen Zustand zu versetzen, beschloß ich, die Hypnose aufzugeben und die kathartische Behandlung von ihr unabhängig zu machen. Weil ich den psychischen Zustand meiner meisten Patienten nicht nach meinem Belieben verändern konnte, richtete ich mich darauf ein, mit ihrem Normalzustand zu arbeiten. Das schien allerdings vorerst ein sinn- und aussichtsloses Unternehmen zu sein. Es war die Aufgabe gestellt, etwas vom Kranken zu erfahren, was man nicht wußte und was er selbst nicht wußte; wie konnte man hoffen, dies doch in Erfahrung zu bringen? Da kam mir die Erinnerung an einen sehr merkwürdigen und lehrreichen Versuch zu Hilfe, den ich bei Bernheim in Nancy mitangesehen hatte. Bernheim zeigte uns damals, daß die Personen, welche er in hypnotischen Somnambulismus versetzt und in diesem Zustand allerlei hatte erleben lassen, die Erinnerung an das somnambul Erlebte doch nur zum Schein verloren hatten, und daß es möglich war, bei ihnen diese Erinnerungen auch im Normalzustand zu erwecken. Wenn er sie nach den somnambulen Erlebnissen befragte, so behaupteten sie anfangs zwar, nichts zu wissen, aber wenn er nicht nachgab, drängte, ihnen versicherte, sie wüßten es doch, so kamen die vergessenen Erinnerungen jedesmal wieder.
 
 <!-- id: freud-08-01-0025 -->
-
-<a id="freud-08-01-0025"></a>
 
 <!-- gw-pages: 19,20 -->
 <!-- gw-status: collated -->
@@ -440,8 +368,6 @@ So machte ich es also auch mit meinen Patienten. Wenn ich mit ihnen bis zu einem
 
 <!-- id: freud-08-01-0026 -->
 
-<a id="freud-08-01-0026"></a>
-
 <!-- gw-pages: 20 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -450,8 +376,6 @@ So machte ich es also auch mit meinen Patienten. Wenn ich mit ihnen bis zu einem
 Ich gab es jedoch nicht auf, ohne aus den dabei gemachten Wahrnehmungen die entscheidenden Schlüsse zu ziehen. Ich hatte es also bestätigt gefunden, daß die vergessenen Erinnerungen nicht verloren waren. Sie waren im Besitze des Kranken und bereit, in Assoziation an das von ihm noch Gewußte aufzutauchen, aber irgendeine Kraft hinderte sie daran, bewußt zu werden, und nötigte sie, unbewußt zu bleiben. Die Existenz dieser Kraft konnte man mit Sicherheit annehmen, denn man verspürte eine ihr entsprechende Anstrengung, wenn man sich bemühte, im Gegensatz zu ihr die unbewußten Erinnerungen ins Bewußtsein des Kranken einzuführen. Man bekam die Kraft, welche den krankhaften Zustand aufrecht erhielt, als Widerstand des Kranken zu spüren.
 
 <!-- id: freud-08-01-0027 -->
-
-<a id="freud-08-01-0027"></a>
 
 <!-- gw-pages: 20 -->
 <!-- gw-status: collated -->
@@ -462,8 +386,6 @@ Auf diese Idee des Widerstandes habe ich nun meine Auffassung der psychischen Vo
 
 <!-- id: freud-08-01-0028 -->
 
-<a id="freud-08-01-0028"></a>
-
 <!-- gw-pages: 20,21 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -472,8 +394,6 @@ Auf diese Idee des Widerstandes habe ich nun meine Auffassung der psychischen Vo
 Man konnte sich aber auch die Frage vorlegen, welches diese Kräfte und welche die Bedingungen der Verdrängung seien, in der wir nun den pathogenen Mechanismus der Hysterie erkennen. Eine vergleichende Untersuchung der pathogenen Situationen, die man durch die kathartische Behandlung kennen gelernt hatte, gestattete hierauf Antwort zu geben. Bei all diesen Erlebnissen hatte es sich darum gehandelt, daß eine Wunschregung aufgetaucht war, welche in scharfem Gegensatze zu den sonstigen Wünschen des Individuums stand, sich als unverträglich mit den ethischen und ästhetischen Ansprüchen der Persönlichkeit erwies. Es hatte einen kurzen Konflikt gegeben, und das Ende dieses inneren Kampfes war, daß die Vorstellung, welche als der Träger jenes unvereinbaren Wunsches vor dem Bewußtsein auftrat, der Verdrängung anheimfiel und mit den zu ihr gehörigen Erinnerungen aus dem Bewußtsein gedrängt und vergessen wurde. Die Unverträglichkeit der betreffenden Vorstellung mit dem Ich des Kranken war also das Motiv der Verdrängung; die ethischen und anderen Anforderungen des Individuums waren die verdrängenden Kräfte. Die Annahme der unverträglichen Wunschregung oder die Fortdauer des Konflikts hätten hohe Grade von Unlust hervorgerufen; diese Unlust wurde durch die Verdrängung erspart, die sich in solcher Art als eine der Schutzvorrichtungen der seelischen Persönlichkeit erwies.
 
 <!-- id: freud-08-01-0029 -->
-
-<a id="freud-08-01-0029"></a>
 
 <!-- gw-pages: 21,22 -->
 <!-- gw-status: collated -->
@@ -484,8 +404,6 @@ Ich will Ihnen anstatt vieler einen einzigen meiner Fälle erzählen, in welchem
 
 <!-- id: freud-08-01-0030 -->
 
-<a id="freud-08-01-0030"></a>
-
 <!-- gw-pages: 22,23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -494,8 +412,6 @@ Ich will Ihnen anstatt vieler einen einzigen meiner Fälle erzählen, in welchem
 Vielleicht darf ich Ihnen den Vorgang der Verdrängung und deren notwendige Beziehung zum Widerstand durch ein grobes Gleichnis veranschaulichen, das ich gerade aus unserer gegenwärtigen Situation herausgreifen will. Nehmen Sie an, hier in diesem Saale und in diesem Auditorium, dessen musterhafte Ruhe und Aufmerksamkeit ich nicht genug zu preisen weiß, befände sich doch ein Individuum, welches sich störend benimmt und durch sein ungezogenes Lachen, Schwätzen, Scharren mit den Füßen meine Aufmerksamkeit von meiner Aufgabe abzieht. Ich erkläre, daß ich so nicht weiter vortragen kann, und daraufhin erheben sich einige kräftige Männer unter Ihnen und setzen den Störenfried nach kurzem Kampfe vor die Tür. Er ist also jetzt „verdrängt“ und ich kann meinen Vortrag fortsetzen. Damit aber die Störung sich nicht wiederhole, wenn der Herausgeworfene versucht, wieder in den Saal einzudringen, rücken die Herren, welche meinen Willen zur Ausführung gebracht haben, ihre Stühle an die Türe an und etablieren sich so als „Widerstand“ nach vollzogener Verdrängung. Wenn Sie nun noch die beiden Lokalitäten hier als das „Bewußte“ und das „Unbewußte“ aufs Psychische übertragen, so haben Sie eine ziemlich gute Nachbildung des Vorganges der Verdrängung vor sich.
 
 <!-- id: freud-08-01-0031 -->
-
-<a id="freud-08-01-0031"></a>
 
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
@@ -506,8 +422,6 @@ Sie sehen nun, worin der Unterschied unserer Auffassung von der Janetschen geleg
 
 <!-- id: freud-08-01-0032 -->
 
-<a id="freud-08-01-0032"></a>
-
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -516,8 +430,6 @@ Sie sehen nun, worin der Unterschied unserer Auffassung von der Janetschen geleg
 Unterlassen Sie auch den Versuch, den Fall der Patientin Breuers unter die Gesichtspunkte der Verdrängung zu bringen. Diese Krankengeschichte eignet sich hiezu nicht, weil sie mit Hilfe der hypnotischen Beeinflussung gewonnen worden ist. Erst wenn Sie die Hypnose ausschalten, können Sie die Widerstände und Verdrängungen bemerken und sich von dem wirklichen pathogenen Vorgang eine zutreffende Vorstellung bilden. Die Hypnose verdeckt den Widerstand und macht ein gewisses seelisches Gebiet frei zugänglich, dafür häuft sie den Widerstand an den Grenzen dieses Gebietes zu einem Walle auf, der alles Weitere unzugänglich macht.
 
 <!-- id: freud-08-01-0033 -->
-
-<a id="freud-08-01-0033"></a>
 
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
@@ -528,8 +440,6 @@ Das Wertvollste, was wir aus der Breuerschen Beobachtung gelernt haben, waren di
 
 <!-- id: freud-08-01-0034 -->
 
-<a id="freud-08-01-0034"></a>
-
 <!-- gw-pages: 24,25,26 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -538,8 +448,6 @@ Das Wertvollste, was wir aus der Breuerschen Beobachtung gelernt haben, waren di
 Um es jetzt direkter zu sagen: Wir kommen durch die Untersuchung der hysterisch Kranken und anderer Neurotiker zur Überzeugung, daß ihnen die Verdrängung der Idee, an welcher der unerträgliche Wunsch hängt, mißlungen ist. Sie haben sie zwar aus dem Bewußtsein und aus der Erinnerung getrieben und sich anscheinend eine große Summe Unlust erspart, aber im Unbewußten besteht die verdrängte Wunschregung weiter, lauert auf eine Gelegenheit, aktiviert zu werden, und versteht es dann, eine entstellte und unkenntlich gemachte Ersatzbildung für das Verdrängte ins Bewußtsein zu schicken, an welche sich bald dieselben Unlustempfindungen knüpfen, die man durch die Verdrängung erspart glaubte. Diese Ersatzbildung für die verdrängte Idee — das Symptom — ist gegen weitere Angriffe von seiten des abwehrenden Ichs gefeit, und an Stelle des kurzen Konflikts tritt jetzt ein in der Zeit nicht endendes Leiden. An dem Symptom ist neben den Anzeichen der Entstellung ein Rest von irgendwie vermittelter Ähnlichkeit mit der ursprünglich verdrängten Idee zu konstatieren; die Wege, auf denen sich die Ersatzbildung vollzog, lassen sich während der psychoanalytischen Behandlung des Kranken aufdecken, und zu seiner Heilung ist es notwendig, daß das Symptom auf diesen nämlichen Wegen wieder in die verdrängte Idee übergeführt werde. Ist das Verdrängte wieder der bewußten Seelentätigkeit zugeführt, was die Überwindung beträchtlicher Widerstände voraussetzt, so kann der so entstandene psychische Konflikt, den der Kranke vermeiden wollte, unter der Leitung des Arztes einen besseren Ausgang finden, als ihn die Verdrängung bot. Es gibt mehrere solcher zweckmäßigen Erledigungen, welche Konflikt und Neurose zum glücklichen Ende führen, und die im einzelnen Falle auch miteinander kombiniert erzielt werden können. Entweder wird die Persönlichkeit des Kranken überzeugt, daß sie den pathogenen Wunsch mit Unrecht abgewiesen hat und veranlaßt, ihn ganz oder teilweise zu akzeptieren, oder dieser Wunsch wird selbst auf ein höheres und darum einwandfreies Ziel geleitet (was man seine Sublimierung heißt), oder man erkennt seine Verwerfung als zu Recht bestehend an, ersetzt aber den automatischen und darum unzureichenden Mechanismus der Verdrängung durch eine Verurteilung mit Hilfe der höchsten geistigen Leistungen des Menschen; man erreicht seine bewußte Beherrschung.
 
 <!-- id: freud-08-01-0035 -->
-
-<a id="freud-08-01-0035"></a>
 
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
@@ -550,8 +458,6 @@ Verzeihen Sie mir, wenn es mir nicht gelungen ist, Ihnen diese Hauptgesichtspunk
 
 <!-- id: freud-08-01-0107 -->
 
-<a id="freud-08-01-0107"></a>
-
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -560,8 +466,6 @@ Verzeihen Sie mir, wenn es mir nicht gelungen ist, Ihnen diese Hauptgesichtspunk
 ## III
 
 <!-- id: freud-08-01-0037 -->
-
-<a id="freud-08-01-0037"></a>
 
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
@@ -572,8 +476,6 @@ Meine Damen und Herren! Es ist nicht immer leicht die Wahrheit zu sagen, besonde
 
 <!-- id: freud-08-01-0038 -->
 
-<a id="freud-08-01-0038"></a>
-
 <!-- gw-pages: 27,28 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -582,8 +484,6 @@ Meine Damen und Herren! Es ist nicht immer leicht die Wahrheit zu sagen, besonde
 In diesem Stadium der Ratlosigkeit klammerte ich mich an ein Vorurteil, dessen wissenschaftliche Berechtigung Jahre später durch C. G. Jung in Zürich und seine Schüler erwiesen wurde. Ich muß behaupten, es ist manchmal recht nützlich, Vorurteile zu haben. Ich brachte eine hohe Meinung von der Strenge der Determinierung seelischer Vorgänge mit und konnte nicht daran glauben, daß ein Einfall des Kranken, den er bei gespannter Aufmerksamkeit produzierte, ganz willkürlich und außer Beziehung zu der von uns gesuchten vergessenen Vorstellung sei; daß er mit dieser nicht identisch war, ließ sich aus der vorausgesetzten psychologischen Situation befriedigend erklären. In dem behandelten Kranken wirkten zwei Kräfte gegeneinander, einerseits sein bewußtes Bestreben, das in seinem Unbewußten vorhandene Vergessene ins Bewußtsein zu ziehen, andererseits der uns bekannte Widerstand, der sich gegen solches Bewußtwerden des Verdrängten oder seiner Abkömmlinge sträubte. War dieser Widerstand gleich Null oder sehr gering, so wurde das Vergessene ohne Entstellung bewußt; es lag also nahe, anzunehmen, daß die Entstellung des Gesuchten um so größer ausfallen werde, je größer der Widerstand gegen das Bewußtwerden des Gesuchten sei. Der Einfall des Kranken, der anstatt des Gesuchten kam, war also selbst entstanden wie ein Symptom; er war eine neue, künstliche und ephemere Ersatzbildung für das Verdrängte, und demselben um so unähnlicher, eine je größere Entstellung er unter dem Einfluß des Widerstandes erfahren hatte. Er mußte aber doch eine gewisse Ähnlichkeit mit dem Gesuchten aufweisen, kraft seiner Natur als Symptom, und bei nicht zu intensivem Widerstand mußte es möglich sein, aus dem Einfall das verborgene Gesuchte zu erraten. Der Einfall mußte sich zum verdrängten Element verhalten wie eine Anspielung, wie eine Darstellung desselben in indirekter Rede.
 
 <!-- id: freud-08-01-0039 -->
-
-<a id="freud-08-01-0039"></a>
 
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
@@ -594,8 +494,6 @@ Wir kennen auf dem Gebiete des normalen Seelenlebens Fälle, in denen analoge Si
 
 <!-- id: freud-08-01-0040 -->
 
-<a id="freud-08-01-0040"></a>
-
 <!-- gw-pages: 29,30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 51 -->
@@ -604,8 +502,6 @@ Wir kennen auf dem Gebiete des normalen Seelenlebens Fälle, in denen analoge Si
 Die Anekdote erzählt:[¹¹](#freud-08-01-0108) Zwei wenig skrupulösen Geschäftsleuten war es gelungen, sich durch eine Reihe recht gewagter Unternehmungen ein großes Vermögen zu erwerben, und nun ging ihr Bemühen dahin, sich der guten Gesellschaft aufzudrängen. Unter anderem erschien es ihnen als ein zweckmäßiges Mittel, sich von dem vornehmsten und teuersten Maler der Stadt, dessen Bilder als Ereignisse betrachtet wurden, malen zu lassen. Auf einer großen Soiree wurden die kostbaren Bilder zuerst gezeigt, und die beiden Hausherren führten selbst den einflußreichsten Kunstkenner und Kritiker zur Wand des Salons, an welcher die beiden Porträts nebeneinander aufgehängt waren, um ihm sein bewunderndes Urteil zu entlocken. Der sah die Bilder lange Zeit an, schüttelte dann den Kopf, als ob er etwas vermissen würde, und fragte bloß, auf den freien Raum zwischen den beiden Bildern deutend: „And where is the Saviour?“ Ich sehe, Sie lachen alle über diesen guten Witz, in dessen Verständnis wir nun eindringen wollen. Wir verstehen, daß der Kunstkenner sagen will: Ihr seid ein Paar Spitzbuben, wie die, zwischen denen man den Heiland ans Kreuz hängte. Aber er sagt es nicht; anstatt dessen äußert er etwas, was zunächst sonderbar unpassend und nicht dazugehörig scheint, was wir aber im nächsten Moment als eine Anspielung auf die von ihm beabsichtigte Beschimpfung und als einen vollgültigen Ersatz für dieselbe erkennen. Wir können nicht erwarten, daß sich beim Witz alle die Verhältnisse wiederfinden lassen, die wir bei der Entstehung des Einfalles bei unseren Patienten vermuten, aber auf die Identität in der Motivierung von Witz und Einfall wollen wir Gewicht legen. Warum sagt unser Kritiker den beiden Spitzbuben nicht direkt, was er ihnen sagen möchte? Weil neben seinem Gelüste, es ihnen unverhüllt ins Gesicht zu sagen, sehr gute Gegenmotive in ihm wirksam sind. Es ist nicht ungefährlich, Leute zu beleidigen, bei denen man zu Gaste ist, und die über die kräftigen Fäuste einer zahlreichen Dienerschaft verfügen. Man kann leicht jenem Schicksal verfallen, das ich im vorigen Vortrag in eine Analogie mit der „Verdrängung“ brachte. Aus diesem Grunde bringt der Kritiker die beabsichtigte Beschimpfung nicht direkt, sondern in entstellter Form als eine „Anspielung mit Auslassung“ zum Ausdruck, und dieselbe Konstellation verschuldet es nach unserer Meinung, daß unser Patient, anstatt des gesuchten Vergessenen, einen mehr oder minder entstellten Ersatzeinfall produziert.
 
 <!-- id: freud-08-01-0108 -->
-
-<a id="freud-08-01-0108"></a>
 
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
@@ -619,8 +515,6 @@ Die Anekdote erzählt:[¹¹](#freud-08-01-0108) Zwei wenig skrupulösen Geschäf
 
 <!-- id: freud-08-01-0041 -->
 
-<a id="freud-08-01-0041"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -629,8 +523,6 @@ Die Anekdote erzählt:[¹¹](#freud-08-01-0108) Zwei wenig skrupulösen Geschäf
 Meine Damen und Herren! Es ist recht zweckmäßig, eine Gruppe von zusammengehörigen, mit Affekt besetzten Vorstellungselementen nach dem Vorgange der Züricher Schule (Bleuler, Jung u. a.) als einen „Komplex“ zu bezeichnen. Wir sehen also, wenn wir bei einem Kranken von dem letzten, was er noch erinnert, ausgehen, um einen verdrängten Komplex zu suchen, so haben wir alle Aussicht, diesen zu erraten, wenn uns der Kranke eine genügende Anzahl seiner freien Einfälle zur Verfügung stellt. Wir lassen also den Kranken reden, was er will, und halten an der Voraussetzung fest, daß ihm nichts anderes einfallen kann, als was in indirekter Weise von dem gesuchten Komplex abhängt. Erscheint Ihnen dieser Weg, das Verdrängte aufzufinden, allzu umständlich, so kann ich Ihnen wenigstens die Versicherung geben, daß er der einzig gangbare ist.
 
 <!-- id: freud-08-01-0042 -->
-
-<a id="freud-08-01-0042"></a>
 
 <!-- gw-pages: 30,31 -->
 <!-- gw-status: collated -->
@@ -641,8 +533,6 @@ Wenn wir diese Technik ausüben, so werden wir noch durch die Tatsache gestört,
 
 <!-- id: freud-08-01-0043 -->
 
-<a id="freud-08-01-0043"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
@@ -651,8 +541,6 @@ Wenn wir diese Technik ausüben, so werden wir noch durch die Tatsache gestört,
 Dieses Material von Einfällen, welche der Kranke geringschätzend von sich weist, wenn er unter dem Einflusse des Widerstandes anstatt unter dem des Arztes steht, stellt für den Psychoanalytiker gleichsam das Erz dar, dem er mit Hilfe von einfachen Deutungskünsten seinen Gehalt an wertvollem Metall entzieht. Wollen Sie sich bei einem Kranken eine rasche und vorläufige Kenntnis der verdrängten Komplexe schaffen, ohne noch auf deren Anordnung und Verknüpfung einzugehen, so bedienen Sie sich dazu der Prüfung mit dem Assoziationsexperiment, wie sie Jung[¹²](#freud-08-01-0109) und seine Schüler ausgebildet haben. Dies Verfahren leistet dem Psychoanalytiker so viel wie die qualitative Analyse dem Chemiker; es ist in der Therapie der neurotisch Kranken entbehrlich, unentbehrlich aber zur objektiven Demonstration der Komplexe und bei der Untersuchung der Psychosen, die von der Züricher Schule so erfolgreich in Angriff genommen worden ist.
 
 <!-- id: freud-08-01-0109 -->
-
-<a id="freud-08-01-0109"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -666,8 +554,6 @@ Dieses Material von Einfällen, welche der Kranke geringschätzend von sich weis
 
 <!-- id: freud-08-01-0044 -->
 
-<a id="freud-08-01-0044"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
@@ -677,8 +563,6 @@ Die Bearbeitung der Einfälle, welche sich dem Patienten ergeben, wenn er sich d
 
 <!-- id: freud-08-01-0045 -->
 
-<a id="freud-08-01-0045"></a>
-
 <!-- gw-pages: 31,32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
@@ -687,8 +571,6 @@ Die Bearbeitung der Einfälle, welche sich dem Patienten ergeben, wenn er sich d
 Ich gestehe Ihnen, meine geehrten Zuhörer, daß ich lange geschwankt habe, ob ich Ihnen anstatt dieser gedrängten Übersicht über das ganze Gebiet der Psychoanalyse nicht lieber eine ausführliche Darstellung der Traumdeutung bieten soll.[¹³](#freud-08-01-0110) Ein rein subjektives und anscheinend sekundäres Motiv hat mich davon zurückgehalten. Es erschien mir fast anstößig, in diesem praktischen Zielen zugewendeten Lande als „Traumdeuter“ aufzutreten, ehe Sie noch wissen konnten, auf welche Bedeutung diese veraltete und verspottete Kunst Anspruch erheben kann. Die Traumdeutung ist in Wirklichkeit die Via Regia zur Kenntnis des Unbewußten, die sicherste Grundlage der Psychoanalyse und jenes Gebiet, auf welchem jeder Arbeiter seine Überzeugung zu gewinnen und seine Ausbildung anzustreben hat. Wenn ich gefragt werde, wie man Psychoanalytiker werden kann, so antworte ich, durch das Studium seiner eigenen Träume. Mit richtigem Takt sind alle Gegner der Psychoanalyse bisher einer Würdigung der „Traumdeutung“ ausgewichen oder haben mit den seichtesten Einwendungen über sie hinwegzukommen getrachtet. Wenn Sie im Gegenteile die Lösungen der Probleme des Traumlebens anzunehmen vermögen, werden Ihnen die Neuheiten, welche die Psychoanalyse Ihrem Denken zumutet, keine Schwierigkeiten mehr bieten.
 
 <!-- id: freud-08-01-0110 -->
-
-<a id="freud-08-01-0110"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -702,8 +584,6 @@ Ich gestehe Ihnen, meine geehrten Zuhörer, daß ich lange geschwankt habe, ob i
 
 <!-- id: freud-08-01-0046 -->
 
-<a id="freud-08-01-0046"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
@@ -712,8 +592,6 @@ Ich gestehe Ihnen, meine geehrten Zuhörer, daß ich lange geschwankt habe, ob i
 Vergessen Sie nicht, daß unsere nächtlichen Traumproduktionen einerseits die größte äußere Ähnlichkeit und innere Verwandtschaft mit den Schöpfungen der Geisteskrankheit zeigen, andererseits aber mit der vollen Gesundheit des Wachlebens verträglich sind. Es ist keine paradoxe Behauptung, daß, wer jenen „normalen“ Sinnestäuschungen, Wahnideen und Charakteränderungen Verwunderung anstatt Verständnis entgegenbringt, auch nicht die leiseste Aussicht hat, die abnormen Bildungen krankhafter Seelenzustände anders als im laienhaften Sinne zu begreifen. Zu diesen Laien dürfen Sie heute getrost fast alle Psychiater zählen. Folgen Sie mir nun auf einen flüchtigen Streifzug durch das Gebiet der Traumprobleme.
 
 <!-- id: freud-08-01-0047 -->
-
-<a id="freud-08-01-0047"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
@@ -724,8 +602,6 @@ Wir pflegen, wenn wir erwacht sind, die Träume so verächtlich zu behandeln, wi
 
 <!-- id: freud-08-01-0048 -->
 
-<a id="freud-08-01-0048"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
@@ -734,8 +610,6 @@ Wir pflegen, wenn wir erwacht sind, die Träume so verächtlich zu behandeln, wi
 Ich bekenne, daß ich kein Bedürfnis nach mystischen Annahmen zur Ausfüllung der Lücken unserer gegenwärtigen Erkenntnis habe, und darum habe ich auch nie etwas finden können, was eine prophetische Natur der Träume bestätigte. Es läßt sich viel andersartiges, was auch wunderbar genug ist, über die Träume sagen.
 
 <!-- id: freud-08-01-0049 -->
-
-<a id="freud-08-01-0049"></a>
 
 <!-- gw-pages: 33,34 -->
 <!-- gw-status: collated -->
@@ -746,8 +620,6 @@ Zunächst, nicht alle Träume sind dem Träumer wesensfremd, unverständlich und
 
 <!-- id: freud-08-01-0050 -->
 
-<a id="freud-08-01-0050"></a>
-
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 64 -->
@@ -756,8 +628,6 @@ Zunächst, nicht alle Träume sind dem Träumer wesensfremd, unverständlich und
 Da ist vor allem die erste und gewichtigste Einwendung, daß die Träume Erwachsener gewöhnlich einen unverständlichen Inhalt haben, der am wenigsten etwas von Wunscherfüllung erkennen läßt. Die Antwort lautet hier: Diese Träume haben eine Entstellung erfahren; der psychische Vorgang, der ihnen zugrunde liegt, hätte ursprünglich ganz anderen Ausdruck in Worten finden sollen. Sie müssen den manifesten Trauminhalt, wie Sie ihn am Morgen verschwommen erinnern und mühselig, anscheinend willkürlich, in Worte kleiden, unterscheiden von den latenten Traumgedanken, die Sie im Unbewußten als vorhanden anzunehmen haben. Diese Traumentstellung ist derselbe Vorgang, den Sie bei der Untersuchung der Bildung hysterischer Symptome kennen gelernt haben; sie weist auch darauf hin, daß das gleiche Gegenspiel der seelischen Kräfte bei der Traumbildung wie bei der Symptombildung beteiligt ist. Der manifeste Trauminhalt ist der entstellte Ersatz für die unbewußten Traumgedanken, und diese Entstellung ist das Werk von abwehrenden Kräften des Ichs, Widerständen, welche den verdrängten Wünschen des Unbewußten den Zugang zum Bewußtsein im Wachleben überhaupt verwehren, in der Herabsetzung des Schlafzustandes aber wenigstens noch so stark sind, daß sie ihnen eine verhüllende Vermummung aufnötigen. Der Träumer erkennt dann den Sinn seiner Träume ebensowenig, wie der Hysterische die Beziehung und Bedeutung seiner Symptome.
 
 <!-- id: freud-08-01-0051 -->
-
-<a id="freud-08-01-0051"></a>
 
 <!-- gw-pages: 34,35 -->
 <!-- gw-status: collated -->
@@ -768,8 +638,6 @@ Daß es latente Traumgedanken gibt, und daß zwischen ihnen und dem manifesten T
 
 <!-- id: freud-08-01-0052 -->
 
-<a id="freud-08-01-0052"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 66 -->
@@ -778,8 +646,6 @@ Daß es latente Traumgedanken gibt, und daß zwischen ihnen und dem manifesten T
 Sie können durch eine Art von synthetischer Arbeit jetzt auch Einsicht nehmen in den Prozeß, der die Entstellung der unbewußten Traumgedanken zum manifesten Trauminhalt herbeigeführt hat. Wir heißen diesen Prozeß die „Traumarbeit“. Derselbe verdient unser vollstes theoretisches Interesse, weil wir an ihm wie sonst nirgends studieren können, welche ungeahnten psychischen Vorgänge im Unbewußten, oder genau ausgedrückt, zwischen zwei gesonderten psychischen Systemen wie dem Bewußten und dem Unbewußten, möglich sind. Unter diesen neu erkannten psychischen Vorgängen heben sich die der Verdichtung und der Verschiebung auffällig heraus. Die Traumarbeit ist ein Spezialfall der Einwirkungen verschiedener seelischer Gruppierungen aufeinander, also der Erfolge der seelischen Spaltung, und sie scheint in allem Wesentlichen identisch mit jener Entstellungsarbeit, welche die verdrängten Komplexe bei mißglückender Verdrängung in Symptome verwandelt.
 
 <!-- id: freud-08-01-0053 -->
-
-<a id="freud-08-01-0053"></a>
 
 <!-- gw-pages: 35,36 -->
 <!-- gw-status: collated -->
@@ -790,8 +656,6 @@ Sie werden ferner bei der Analyse der Träume, am überzeugendsten Ihrer eigenen
 
 <!-- id: freud-08-01-0054 -->
 
-<a id="freud-08-01-0054"></a>
-
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 68 -->
@@ -800,8 +664,6 @@ Sie werden ferner bei der Analyse der Träume, am überzeugendsten Ihrer eigenen
 Auch darauf will ich Sie aufmerksam machen, daß wir bei der Analyse der Träume gefunden haben, das Unbewußte bediene sich, insbesondere für die Darstellung sexueller Komplexe, einer gewissen Symbolik, die zum Teil individuell variabel, zum anderen Teil aber typisch festgelegt ist, und die sich mit der Symbolik zu decken scheint, die wir hinter unseren Mythen und Märchen vermuten. Es wäre nicht unmöglich, daß die letzteren Schöpfungen der Völker ihre Aufklärung vom Traume her empfangen könnten.
 
 <!-- id: freud-08-01-0055 -->
-
-<a id="freud-08-01-0055"></a>
 
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
@@ -812,8 +674,6 @@ Endlich muß ich Sie mahnen, daß Sie sich nicht durch den Einwand irre machen l
 
 <!-- id: freud-08-01-0056 -->
 
-<a id="freud-08-01-0056"></a>
-
 <!-- gw-pages: 36,37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 70 -->
@@ -823,8 +683,6 @@ Sie sehen, die Traumerforschung wäre an sich durch die Aufschlüsse gerechtfert
 
 <!-- id: freud-08-01-0057 -->
 
-<a id="freud-08-01-0057"></a>
-
 <!-- gw-pages: 37,38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
@@ -833,8 +691,6 @@ Sie sehen, die Traumerforschung wäre an sich durch die Aufschlüsse gerechtfert
 Es sind dies die kleinen Fehlleistungen normaler wie nervöser Menschen, denen man sonst keine Bedeutung beizulegen pflegt, das Vergessen von Dingen, die sie wissen könnten und andere Male auch wirklich wissen (z. B. das zeitweilige Entfallen von Eigennamen), das Versprechen in der Rede, das sich uns selbst so häufig ereignet, das analoge Verschreiben und Verlesen, das Vergreifen bei Verrichtungen und das Verlieren oder Zerbrechen von Gegenständen u. dgl, lauter Dinge, für die man eine psychische Determinierung sonst nicht sucht, und die man als zufällige Ergebnisse, als Erfolge der Zerstreutheit, Unaufmerksamkeit und ähnlicher Bedingungen unbeanständet passieren läßt. Dazu kommen noch die Handlungen und Gesten, welche die Menschen ausführen, ohne sie überhaupt zu bemerken, geschweige denn, daß sie ihnen seelisches Gewicht beilegten, wie das Spielen, Tändeln mit Gegenständen, das Summen von Melodien, das Hantieren am eigenen Körper und an dessen Bekleidung und ähnliches.[¹⁴](#freud-08-01-0111) Diese kleinen Dinge, die Fehlleistungen wie die Symptom- und Zufallshandlungen sind nicht so bedeutungslos, wie man durch eine Art von stillschweigendem Übereinkommen anzunehmen bereit ist. Sie sind durchaus sinnvoll, aus der Situation, in der sie vorfallen, meist leicht und sicher zu deuten, und es stellt sich heraus, daß sie wiederum Impulsen und Absichten Ausdruck geben, die zurückgestellt, dem eigenen Bewußtsein verborgen werden sollen, oder daß sie geradezu den nämlichen verdrängten Wunschregungen und Komplexen entstammen, die wir bereits als die Schöpfer der Symptome und die Bildner der Träume kennen gelernt haben. Sie verdienen also die Würdigung von Symptomen, und ihre Beachtung kann wie die der Träume zur Aufdeckung des Verborgenen im Seelenleben führen. Mit ihrer Hilfe verrät der Mensch in der Regel die intimsten seiner Geheimnisse. Wenn sie besonders leicht und häufig zustandekommen, selbst beim Gesunden, dem die Verdrängung seiner unbewußten Regungen im ganzen gut gelungen ist, so haben sie es ihrer Geringfügigkeit und Unscheinbarkeit zu danken. Aber sie dürfen hohen theoretischen Wert beanspruchen, da sie uns die Existenz der Verdrängung und Ersatzbildung auch unter den Bedingungen der Gesundheit erweisen.
 
 <!-- id: freud-08-01-0111 -->
-
-<a id="freud-08-01-0111"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
@@ -848,8 +704,6 @@ Es sind dies die kleinen Fehlleistungen normaler wie nervöser Menschen, denen m
 
 <!-- id: freud-08-01-0058 -->
 
-<a id="freud-08-01-0058"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 73 -->
@@ -858,8 +712,6 @@ Es sind dies die kleinen Fehlleistungen normaler wie nervöser Menschen, denen m
 Sie merken es bereits, daß sich der Psychoanalytiker durch einen besonders strengen Glauben an die Determinierung des Seelenlebens auszeichnet. Für ihn gibt es in den psychischen Äußerungen nichts Kleines, nichts Willkürliches und Zufälliges; er erwartet überall dort eine ausreichende Motivierung, wo man gewöhnlich eine solche Forderung nicht erhebt; ja er ist auf eine mehrfache Motivierung desselben seelischen Effekts vorbereitet, während unser angeblich eingeborenes Kausalbedürfnis sich mit einer einzigen psychischen Ursache für befriedigt erklärt.
 
 <!-- id: freud-08-01-0059 -->
-
-<a id="freud-08-01-0059"></a>
 
 <!-- gw-pages: 38,39 -->
 <!-- gw-status: collated -->
@@ -870,8 +722,6 @@ Halten Sie nun zusammen, was wir an Mitteln zur Aufdeckung des Verborgenen, Verg
 
 <!-- id: freud-08-01-0060 -->
 
-<a id="freud-08-01-0060"></a>
-
 <!-- gw-pages: 39,40 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 75 -->
@@ -880,8 +730,6 @@ Halten Sie nun zusammen, was wir an Mitteln zur Aufdeckung des Verborgenen, Verg
 Ich weiß nicht, ob Sie den Eindruck gewonnen haben, daß die Technik, durch deren Arsenal ich Sie eben geführt habe, eine besonders schwierige ist. Ich meine, sie ist dem Gegenstande, den sie bewältigen soll, durchaus angemessen. Aber so viel ist sicher, daß sie nicht selbstverständlich ist, daß sie erlernt werden muß wie die histologische oder die chirurgische. Es wird Sie vielleicht verwundern zu erfahren, daß wir in Europa eine Menge von Urteilen über die Psychoanalyse von Personen gehört haben, die von dieser Technik nichts wissen und sie nicht anwenden, und dann von uns wie im Hohne verlangen, wir sollten ihnen die Richtigkeit unserer Resultate beweisen. Es sind unter diesen Widersachern gewiß auch Personen, denen wissenschaftliche Denkweise sonst nicht fremd ist, die z. B. ein Ergebnis mikroskopischer Untersuchung nicht darum verwerfen würden, weil es am anatomischen Präparat nicht mit freiem Auge zu bestätigen ist, und nicht eher, als bis sie den Sachverhalt selbst mit Hilfe des Mikroskops beurteilt haben. Aber in Sachen der Psychoanalyse liegen die Verhältnisse wirklich ungünstiger für die Anerkennung. Die Psychoanalyse will das im Seelenleben Verdrängte zur bewußten Anerkennung bringen, und jeder, der sie beurteilt, ist selbst ein Mensch, der solche Verdrängungen besitzt, vielleicht sie nur mühsam aufrecht erhält. Sie muß also bei ihm denselben Widerstand hervorrufen, den sie bei den Kranken weckt, und dieser Widerstand hat es leicht, sich in intellektuelle Ablehnung zu verkleiden und Argumente herbeizuziehen, ähnlich wie die, welche wir bei unseren Kranken mit der psychoanalytischen Grundregel abwehren. Wie bei unseren Kranken, so können wir auch bei unseren Gegnern häufig eine sehr auffällige affektive Beeinflussung des Urteilsvermögens im Sinne einer Herabsetzung konstatieren. Der Dünkel des Bewußtseins, der zum Beispiel den Traum so geringschätzig verwirft, gehört zu den stärksten Schutzeinrichtungen, die in uns ganz allgemein gegen das Durchdringen der unbewußten Komplexe vorgesehen sind, und darum ist es so schwierig, die Menschen zur Überzeugung von der Realität des Unbewußten zu bringen und sie Neues kennen zu lehren, was ihrer bewußten Kenntnis widerspricht.
 
 <!-- id: freud-08-01-0061 -->
-
-<a id="freud-08-01-0061"></a>
 
 <!-- gw-pages: 41 -->
 <!-- gw-status: collated -->
@@ -892,8 +740,6 @@ Ich weiß nicht, ob Sie den Eindruck gewonnen haben, daß die Technik, durch der
 
 <!-- id: freud-08-01-0062 -->
 
-<a id="freud-08-01-0062"></a>
-
 <!-- gw-pages: 41 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 77 -->
@@ -902,8 +748,6 @@ Ich weiß nicht, ob Sie den Eindruck gewonnen haben, daß die Technik, durch der
 Meine Damen und Herren! Sie werden nun zu wissen verlangen, was wir mit Hilfe der beschriebenen technischen Mittel über die pathogenen Komplexe und verdrängten Wunschregungen der Neurotiker in Erfahrung gebracht haben.
 
 <!-- id: freud-08-01-0063 -->
-
-<a id="freud-08-01-0063"></a>
 
 <!-- gw-pages: 41 -->
 <!-- gw-status: collated -->
@@ -914,8 +758,6 @@ Nun, vor allem eines: Die psychoanalytische Forschung führt mit wirklich überr
 
 <!-- id: freud-08-01-0064 -->
 
-<a id="freud-08-01-0064"></a>
-
 <!-- gw-pages: 41,42 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
@@ -924,8 +766,6 @@ Nun, vor allem eines: Die psychoanalytische Forschung führt mit wirklich überr
 Ich weiß, diese Behauptung wird mir nicht gern geglaubt. Selbst solche Forscher, die meinen psychologischen Arbeiten bereitwillig folgen, sind geneigt zu meinen, daß ich den ätiologischen Anteil der sexuellen Momente überschätze, und wenden sich an mich mit der Frage, warum denn nicht auch andere seelische Erregungen zu den beschriebenen Phänomenen der Verdrängung und Ersatzbildung Anlaß geben sollen. Nun, ich kann antworten: Ich weiß nicht, warum sie es nicht sollten, habe auch nichts dagegen, aber die Erfahrung zeigt, daß sie solche Bedeutung nicht haben, daß sie höchstens die Wirkung der sexuellen Momente unterstützen, nie aber die letzteren ersetzen können. Dieser Sachverhalt wurde von mir nicht etwa theoretisch postuliert; noch in den 1895 mit Dr. J. Breuer publizierten Studien über Hysterie stand ich nicht auf diesem Standpunkte; ich mußte mich zu ihm bekehren, als meine Erfahrungen zahlreicher wurden und tiefer in den Gegenstand eindrangen. Meine Herren! Es befinden sich hier unter Ihnen einige meiner nächsten Freunde und Anhänger, die die Reise nach Worcester mit mir gemacht haben. Fragen Sie bei ihnen an und Sie werden hören, daß sie alle der Behauptung von der maßgebenden Bedeutung der sexuellen Ätiologie zuerst vollen Unglauben entgegenbrachten, bis sie durch ihre eigenen analytischen Bemühungen genötigt wurden, sie zu der ihrigen zu machen.
 
 <!-- id: freud-08-01-0065 -->
-
-<a id="freud-08-01-0065"></a>
 
 <!-- gw-pages: 42 -->
 <!-- gw-status: collated -->
@@ -936,8 +776,6 @@ Die Überzeugung von der Richtigkeit des in Rede stehenden Satzes wird durch das
 
 <!-- id: freud-08-01-0066 -->
 
-<a id="freud-08-01-0066"></a>
-
 <!-- gw-pages: 42,43 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 81 -->
@@ -946,8 +784,6 @@ Die Überzeugung von der Richtigkeit des in Rede stehenden Satzes wird durch das
 Lassen Sie uns nun in der Mitteilung unserer Ergebnisse fortfahren. In einer anderen Reihe von Fällen führt die psychoanalytische Erforschung die Symptome allerdings nicht auf sexuelle, sondern auf banale traumatische Erlebnisse zurück. Aber diese Unterscheidung wird durch einen anderen Umstand bedeutungslos. Die zur gründlichen Aufklärung und endgültigen Herstellung eines Krankheitsfalles erforderliche Analysenarbeit macht nämlich in keinem Falle bei den Erlebnissen der Erkrankungszeit halt, sondern sie geht in allen Fällen bis in die Pubertät und in die frühe Kindheit des Erkrankten zurück, um erst dort auf die für die spätere Erkrankung bestimmenden Eindrücke und Vorfälle zu stoßen. Erst die Erlebnisse der Kindheit geben die Erklärung für die Empfindlichkeit gegen spätere Traumen, und nur durch die Aufdeckung und Bewußtmachung dieser fast regelmäßig vergessenen Erinnerungsspuren erwerben wir die Macht zur Beseitigung der Symptome. Wir gelangen hier zu dem gleichen Ergebnis wie bei der Erforschung der Träume, daß es die unvergänglichen, verdrängten Wunschregungen der Kindheit sind, die ihre Macht zur Symptombildung geliehen haben, ohne welche die Reaktion auf spätere Traumen normal verlaufen wäre. Diese mächtigen Wunschregungen der Kindheit dürfen wir aber ganz allgemein als sexuelle bezeichnen.
 
 <!-- id: freud-08-01-0067 -->
-
-<a id="freud-08-01-0067"></a>
 
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
@@ -958,8 +794,6 @@ Jetzt bin ich aber erst recht Ihrer Verwunderung sicher. Gibt es denn eine infan
 
 <!-- id: freud-08-01-0068 -->
 
-<a id="freud-08-01-0068"></a>
-
 <!-- gw-pages: 44 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -969,8 +803,6 @@ Durch die Gunst des Schicksals bin ich in die Lage versetzt, einen Zeugen für m
 
 <!-- id: freud-08-01-0069 -->
 
-<a id="freud-08-01-0069"></a>
-
 <!-- gw-pages: 44,45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 84 -->
@@ -979,8 +811,6 @@ Durch die Gunst des Schicksals bin ich in die Lage versetzt, einen Zeugen für m
 Ich würde mich nicht wundern, wenn Sie diesen Beobachtungen eines engsten Landsmannes eher Glauben schenken würden als den meinigen. Mir selbst ist es vor kurzem geglückt, aus der Analyse eines fünfjährigen, an Angst leidenden Knaben, die dessen eigener Vater kunstgerecht mit ihm vorgenommen,[¹⁵](#freud-08-01-0112) ein ziemlich vollständiges Bild der somatischen Triebäußerungen und der seelischen Produktionen auf einer frühen Stufe des kindlichen Liebeslebens zu gewinnen. Und ich darf Sie daran erinnern, daß mein Freund Dr. C. G. Jung Ihnen in diesem Saale vor wenigen Stunden die Beobachtung eines noch jüngeren Mädchens vorlas, welches aus dem gleichen Anlaß wie mein Patient — bei der Geburt eines Geschwisterchens — fast die nämlichen sinnlichen Regungen, Wunsch- und Komplexbildungen, mit Sicherheit erraten ließ. Ich verzweifle also nicht daran, daß Sie sich mit der anfänglich befremdlichen Idee der infantilen Sexualität befreunden werden, und möchte Ihnen noch das rühmliche Beispiel des Züricher Psychiaters E. Bleuler vorhalten, der noch vor wenigen Jahren öffentlich äußerte, „er stehe meinen sexuellen Theorien ohne Verständnis gegenüber“, und seither die infantile Sexualität in ihrem vollen Umfang durch eigene Beobachtungen bestätigt hat.[¹⁶](#freud-08-01-0113)
 
 <!-- id: freud-08-01-0112 -->
-
-<a id="freud-08-01-0112"></a>
 
 <!-- gw-pages: 44 -->
 <!-- gw-status: collated -->
@@ -994,8 +824,6 @@ Ich würde mich nicht wundern, wenn Sie diesen Beobachtungen eines engsten Lands
 
 <!-- id: freud-08-01-0113 -->
 
-<a id="freud-08-01-0113"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 86 -->
@@ -1008,8 +836,6 @@ Ich würde mich nicht wundern, wenn Sie diesen Beobachtungen eines engsten Lands
 
 <!-- id: freud-08-01-0070 -->
 
-<a id="freud-08-01-0070"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
@@ -1019,8 +845,6 @@ Wenn die meisten Menschen, ärztliche Beobachter oder andere, vom Sexualleben de
 
 <!-- id: freud-08-01-0071 -->
 
-<a id="freud-08-01-0071"></a>
-
 <!-- gw-pages: 45,46,47 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 88 -->
@@ -1029,8 +853,6 @@ Wenn die meisten Menschen, ärztliche Beobachter oder andere, vom Sexualleben de
 Lassen Sie die Zweifel fallen und gehen Sie mit mir an eine Würdigung der infantilen Sexualität von den frühesten Jahren an.[¹⁷](#freud-08-01-0114) Der Sexualtrieb des Kindes erweist sich als hoch zusammengesetzt, er läßt eine Zerlegung in viele Komponenten zu, die aus verschiedenen Quellen stammen. Er ist vor allem noch unabhängig von der Funktion der Fortpflanzung, in deren Dienst er sich später stellen wird. Er dient der Gewinnung verschiedener Arten von Lustempfindung, die wir nach Analogien und Zusammenhängen als Sexuallust zusammenfassen. Die Hauptquelle der infantilen Sexuallust ist die geeignete Erregung bestimmter, besonders reizbarer Körperstellen, außer den Genitalien der Mund-, After- und Harnröhrenöffnung, aber auch der Haut und anderer Sinnesoberflächen. Da in dieser ersten Phase des kindlichen Sexuallebens die Befriedigung am eigenen Körper gefunden und von einem fremden Objekt abgesehen wird, heißen wir die Phase nach einem von Havelock Ellis geprägten Wort die des Autoerotismus. Jene für die Gewinnung von sexueller Lust bedeutsamen Stellen nennen wir erogene Zonen. Das Ludeln oder Wonnesaugen der kleinsten Kinder ist ein gutes Beispiel einer solchen autoerotischen Befriedigung von einer erogenen Zone aus; der erste wissenschaftliche Beobachter dieses Phänomens, ein Kinderarzt namens Lindner in Budapest, hat es bereits richtig als Sexualbefriedigung gedeutet und dessen Übergang in andere und höhere Formen der Sexualbetätigung erschöpfend beschrieben.[¹⁸](#freud-08-01-0115) Eine andere Sexualbefriedigung dieser Lebenszeit ist die masturbatorische Erregung der Genitalien, die eine so große Bedeutung für das spätere Leben behält und von vielen Individuen überhaupt nie völlig überwunden wird. Neben diesen und anderen autoerotischen Betätigungen äußern sich sehr frühzeitig beim Kinde jene Triebkomponenten der Sexuallust oder, wie wir gern sagen, der Libido, die eine fremde Person als Objekt zur Voraussetzung nehmen. Diese Triebe treten in Gegensatzpaaren auf, als aktive und passive; ich nenne Ihnen als die wichtigsten Vertreter dieser Gruppe die Lust, Schmerzen zu bereiten (Sadismus), mit ihrem passiven Gegenspiel (Masochismus), und die aktive und passive Schaulust, von welch ersterer später die Wißbegierde abzweigt, wie von letzterer der Drang zur künstlerischen und schauspielerischen Schaustellung. Andere Sexualbetätigungen des Kindes fallen bereits unter den Gesichtspunkt der Objektwahl, bei welcher eine fremde Person zur Hauptsache wird, die ihre Bedeutung ursprünglich Rücksichten des Selbsterhaltungstriebes verdankt. Der Geschlechtsunterschied spielt aber in dieser kindlichen Periode noch keine ausschlaggebende Rolle; Sie können so jedem Kinde, ohne ihm unrecht zu tun, ein Stück homosexueller Begabung zusprechen.
 
 <!-- id: freud-08-01-0114 -->
-
-<a id="freud-08-01-0114"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
@@ -1044,8 +866,6 @@ Lassen Sie die Zweifel fallen und gehen Sie mit mir an eine Würdigung der infan
 
 <!-- id: freud-08-01-0115 -->
 
-<a id="freud-08-01-0115"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 90 -->
@@ -1058,8 +878,6 @@ Lassen Sie die Zweifel fallen und gehen Sie mit mir an eine Würdigung der infan
 
 <!-- id: freud-08-01-0072 -->
 
-<a id="freud-08-01-0072"></a>
-
 <!-- gw-pages: 47,48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 91 -->
@@ -1068,8 +886,6 @@ Lassen Sie die Zweifel fallen und gehen Sie mit mir an eine Würdigung der infan
 Dieses zerfahrene, reichhaltige, aber dissoziierte Sexualleben des Kindes, in welchem der einzelne Trieb unabhängig von jedem anderen dem Lusterwerbe nachgeht, erfährt nun eine Zusammenfassung und Organisation nach zwei Hauptrichtungen, so daß mit Abschluß der Pubertätszeit der definitive Sexualcharakter des Individuums meist fertig ausgebildet ist. Einerseits unterordnen sich die einzelnen Triebe der Oberherrschaft der Genitalzone, wodurch das ganze Sexualleben in den Dienst der Fortpflanzung tritt und die Befriedigung ersterer nur noch als Vorbereitung und Begünstigung des eigentlichen Sexualaktes von Bedeutung bleibt. Anderseits drängt die Objektwahl den Autoerotismus zurück, so daß nun im Liebesleben alle Komponenten des Sexualtriebes an der geliebten Person befriedigt werden wollen. Aber nicht alle ursprünglichen Triebkomponenten werden zu einem Anteil an dieser endgültigen Feststellung des Sexuallebens zugelassen. Noch vor der Pubertätszeit sind unter dem Einfluß der Erziehung äußerst energische Verdrängungen gewisser Triebe durchgesetzt und seelische Mächte, wie Scham, Ekel, Moral, hergestellt worden, welche diese Verdrängungen wie Wächter unterhalten. Kommt dann im Pubertätsalter die Hochflut der sexuellen Bedürftigkeit, so findet sie an den genannten seelischen Reaktions- oder Widerstandsbildungen Dämme, welche ihr den Ablauf in die sogenannten normalen Wege vorschreiben und es ihr unmöglich machen, die der Verdrängung unterlegenen Triebe neu zu beleben. Es sind besonders die koprophilen, das heißt die mit den Exkrementen zusammenhängenden Lustregungen der Kindheit, welche von der Verdrängung am gründlichsten betroffen werden, und ferner die Fixierung an die Personen der primitiven Objektwahl.
 
 <!-- id: freud-08-01-0073 -->
-
-<a id="freud-08-01-0073"></a>
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
@@ -1080,8 +896,6 @@ Meine Herren! Ein Satz der allgemeinen Pathologie sagt aus, daß jeder Entwicklu
 
 <!-- id: freud-08-01-0074 -->
 
-<a id="freud-08-01-0074"></a>
-
 <!-- gw-pages: 48,49 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 93 -->
@@ -1090,8 +904,6 @@ Meine Herren! Ein Satz der allgemeinen Pathologie sagt aus, daß jeder Entwicklu
 Die Disposition zu den Neurosen ist auf andere Weise von einer Schädigung der Sexualentwicklung abzuleiten. Die Neurosen verhalten sich zu den Perversionen wie das Negativ zum Positiv; in ihnen sind dieselben Triebkomponenten als Träger der Komplexe und Symptombildner nachweisbar wie bei den Perversionen, aber sie wirken hier vom Unbewußten her; sie haben also eine Verdrängung erfahren, konnten sich aber derselben zum Trotze im Unbewußten behaupten. Die Psychoanalyse läßt uns erkennen, daß überstarke Äußerung dieser Triebe in sehr frühen Zeiten zu einer Art von partieller Fixierung führt, die nun einen schwachen Punkt im Gefüge der Sexualfunktion darstellt. Stößt die Ausübung der normalen Sexualfunktion im reifen Leben auf Hindernisse, so wird die Verdrängung der Entwicklungszeit gerade an jenen Stellen durchbrochen, wo die infantilen Fixierungen stattgefunden haben.
 
 <!-- id: freud-08-01-0075 -->
-
-<a id="freud-08-01-0075"></a>
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
@@ -1102,8 +914,6 @@ Sie werden jetzt vielleicht den Einwand machen: Aber das ist ja alles nicht Sexu
 
 <!-- id: freud-08-01-0076 -->
 
-<a id="freud-08-01-0076"></a>
-
 <!-- gw-pages: 49,50 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
@@ -1112,8 +922,6 @@ Sie werden jetzt vielleicht den Einwand machen: Aber das ist ja alles nicht Sexu
 Kehren wir nun nochmals zur Sexualentwicklung des Kindes zurück. Wir haben hier manches nachzuholen, weil wir unsere Aufmerksamkeit mehr den somatischen als den seelischen Äußerungen des Sexuallebens geschenkt haben. Die primitive Objektwahl des Kindes, die sich von seiner Hilfsbedürftigkeit ableitet, fordert unser weiteres Interesse heraus. Sie wendet sich zunächst allen Pflegepersonen zu, die aber bald hinter den Eltern zurücktreten. Die Beziehung der Kinder zu ihren Eltern ist, wie direkte Beobachtung des Kindes und spätere analytische Erforschung des Erwachsenen übereinstimmend dartun, keineswegs frei von Elementen sexueller Miterregung. Das Kind nimmt beide Elternteile und einen Teil besonders zum Objekt seiner erotischen Wünsche. Gewöhnlich folgt es dabei selbst einer Anregung der Eltern, deren Zärtlichkeit die deutlichsten Charaktere einer, wenn auch in ihren Zielen gehemmten, Sexualbetätigung hat. Der Vater bevorzugt in der Regel die Tochter, die Mutter den Sohn; das Kind reagiert hierauf, indem es sich als Sohn an die Stelle des Vaters, als Tochter an die Stelle der Mutter wünscht. Die Gefühle, die in diesen Beziehungen zwischen Eltern und Kindern und in den daran angelehnten zwischen den Geschwistern untereinander geweckt werden, sind nicht nur positiver, zärtlicher, sondern auch negativer, feindseliger Art. Der so gebildete Komplex ist zur baldigen Verdrängung bestimmt, aber er übt noch vom Unbewußten her eine großartige und nachhaltige Wirkung aus. Wir dürfen die Vermutung aussprechen, daß er mit seinen Ausläufern den Kernkomplex einer jeden Neurose darstellt, und wir sind darauf gefaßt, ihn auf anderen Gebieten des Seelenlebens nicht minder wirksam anzutreffen. Der Mythus vom König Ödipus, der seinen Vater tötet und seine Mutter zum Weib gewinnt, ist eine noch wenig abgeänderte Offenbarung des infantilen Wunsches, dem sich späterhin die Inzestschranke abweisend entgegenstellt. Die Hamlet-Dichtung Shakespeares ruht auf demselben Boden des besser verhüllten Inzestkomplexes.
 
 <!-- id: freud-08-01-0077 -->
-
-<a id="freud-08-01-0077"></a>
 
 <!-- gw-pages: 50,51 -->
 <!-- gw-status: collated -->
@@ -1124,8 +932,6 @@ Um die Zeit, da das Kind von dem noch unverdrängten Kernkomplex beherrscht wird
 
 <!-- id: freud-08-01-0078 -->
 
-<a id="freud-08-01-0078"></a>
-
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
@@ -1134,8 +940,6 @@ Um die Zeit, da das Kind von dem noch unverdrängten Kernkomplex beherrscht wird
 Es ist unvermeidlich und durchaus normal, daß das Kind die Eltern zu Objekten seiner ersten Liebeswahl mache. Aber seine Libido soll nicht an diese ersten Objekte fixiert bleiben, sondern sie späterhin bloß zum Vorbild nehmen und von ihnen zur Zeit der definitiven Objektwahl auf fremde Personen hinübergleiten. Die Ablösung des Kindes von den Eltern wird so zu einer unentrinnbaren Aufgabe, wenn die soziale Tüchtigkeit des jungen Individuums nicht gefährdet werden soll. Während der Zeit, da die Verdrängung die Auslese unter den Partialtrieben der Sexualität trifft, und später, wenn der Einfluß der Eltern gelockert werden soll, der den Aufwand für diese Verdrängungen im wesentlichen bestritten hat, fallen der Erziehungsarbeit große Aufgaben zu, die gegenwärtig gewiß nicht immer in verständnisvoller und einwandfreier Weise erledigt werden.
 
 <!-- id: freud-08-01-0079 -->
-
-<a id="freud-08-01-0079"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
@@ -1146,8 +950,6 @@ Meine Damen und Herren! Urteilen Sie nicht etwa, daß wir uns mit diesen Erörte
 
 <!-- id: freud-08-01-0080 -->
 
-<a id="freud-08-01-0080"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1156,8 +958,6 @@ Meine Damen und Herren! Urteilen Sie nicht etwa, daß wir uns mit diesen Erörte
 ## V
 
 <!-- id: freud-08-01-0081 -->
-
-<a id="freud-08-01-0081"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
@@ -1168,8 +968,6 @@ Meine Damen und Herren! Mit der Aufdeckung der infantilen Sexualität und der Zu
 
 <!-- id: freud-08-01-0082 -->
 
-<a id="freud-08-01-0082"></a>
-
 <!-- gw-pages: 52,53 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1179,8 +977,6 @@ Die Flucht aus der unbefriedigenden Wirklichkeit in das, was wir wegen seiner bi
 
 <!-- id: freud-08-01-0083 -->
 
-<a id="freud-08-01-0083"></a>
-
 <!-- gw-pages: 53,54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 102 -->
@@ -1189,8 +985,6 @@ Die Flucht aus der unbefriedigenden Wirklichkeit in das, was wir wegen seiner bi
 Je tiefer Sie in die Pathogenese der nervösen Erkrankung eindringen, desto mehr wird sich Ihnen der Zusammenhang der Neurosen mit anderen Produktionen des menschlichen Seelenlebens, auch mit den wertvollsten derselben, enthüllen. Sie werden daran gemahnt, daß wir Menschen mit den hohen Ansprüchen unserer Kultur und unter dem Drucke unserer inneren Verdrängungen die Wirklichkeit ganz allgemein unbefriedigend finden und darum ein Phantasieleben unterhalten, in welchem wir durch Produktionen von Wunscherfüllungen die Mängel der Realität auszugleichen lieben. In diesen Phantasien ist sehr vieles von dem eigentlichen konstitutionellen Wesen der Persönlichkeit und auch von ihren für die Wirklichkeit verdrängten Regungen enthalten. Der energische und erfolgreiche Mensch ist der, dem es gelingt, durch Arbeit seine Wunschphantasien in Realität umzusetzen. Wo dies nicht gelingt infolge der Widerstände der Außenwelt und der Schwäche des Individuums, da tritt die Abwendung von der Realität ein, das Individuum zieht sich in seine befriedigendere Phantasiewelt zurück, deren Inhalt es im Falle der Erkrankung in Symptome umsetzt. Unter gewissen günstigen Bedingungen bleibt es ihm noch möglich, von diesen Phantasien aus einen anderen Weg in die Realität zu finden, anstatt sich ihr durch Regression ins Infantile dauernd zu entfremden. Wenn die mit der Realität verfeindete Person im Besitze der uns psychologisch noch rätselhaften künstlerischen Begabung ist, kann sie ihre Phantasien anstatt in Symptome in künstlerische Schöpfungen umsetzen, so dem Schicksal der Neurose entgehen und die Beziehung zur Realität auf diesem Umwege wiedergewinnen.[¹⁹](#freud-08-01-0117) Wo bei bestehender Auflehnung gegen die reale Welt diese kostbare Begabung fehlt oder unzulänglich ist, da wird es wohl unvermeidlich, daß die Libido, der Herkunft der Phantasien folgend, auf dem Wege der Regression zur Wiederbelebung der infantilen Wünsche und somit zur Neurose gelangt. Die Neurose vertritt in unserer Zeit das Kloster, in welches sich alle die Personen zurückzuziehen pflegten, die das Leben enttäuscht hatte, oder die sich für das Leben zu schwach fühlten.
 
 <!-- id: freud-08-01-0117 -->
-
-<a id="freud-08-01-0117"></a>
 
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
@@ -1204,8 +998,6 @@ Je tiefer Sie in die Pathogenese der nervösen Erkrankung eindringen, desto mehr
 
 <!-- id: freud-08-01-0084 -->
 
-<a id="freud-08-01-0084"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 104 -->
@@ -1215,8 +1007,6 @@ Lassen Sie mich an dieser Stelle das Hauptergebnis einfügen, zu welchem wir dur
 
 <!-- id: freud-08-01-0085 -->
 
-<a id="freud-08-01-0085"></a>
-
 <!-- gw-pages: 54,55,56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 105 -->
@@ -1225,8 +1015,6 @@ Lassen Sie mich an dieser Stelle das Hauptergebnis einfügen, zu welchem wir dur
 Meine Damen und Herren! Ich habe Ihnen die wichtigste Erfahrung noch vorenthalten, welche unsere Annahme von den sexuellen Triebkräften der Neurose bestätigt. Jedesmal wenn wir einen Nervösen psychoanalytisch behandeln, tritt bei ihm das befremdende Phänomen der sogenannten Übertragung auf, das heißt er wendet dem Arzte ein Ausmaß von zärtlichen, oft genug mit Feindseligkeit vermengten Regungen zu, welches in keiner realen Beziehung begründet ist und nach allen Einzelheiten seines Auftretens von den alten und unbewußt gewordenen Phantasiewünschen des Kranken abgeleitet werden muß. Jenes Stück seines Gefühlslebens, das er sich nicht mehr in die Erinnerung zurückrufen kann, erlebt der Kranke also in seinem Verhältnisse zum Arzt wieder, und erst durch solches Wiedererleben in der „Übertragung“ wird er von der Existenz wie von der Macht dieser unbewußten sexuellen Regungen überzeugt. Die Symptome, welche, um ein Gleichnis aus der Chemie zu gebrauchen, die Niederschläge von früheren Liebeserlebnissen (im weitesten Sinne) sind, können auch nur in der erhöhten Temperatur des Übertragungserlebnisses gelöst und in andere psychische Produkte übergeführt werden. Der Arzt spielt bei dieser Reaktion nach einem vortrefflichen Worte von S. Ferenczi[²⁰](#freud-08-01-0118) die Rolle eines katalytischen Ferments, das die bei dem Prozesse frei werdenden Affekte zeitweilig an sich reißt. Das Studium der Übertragung kann Ihnen auch den Schlüssel zum Verständnis der hypnotischen Suggestion geben, deren wir uns anfänglich als technisches Mittel zur Erforschung des Unbewußten bei unseren Kranken bedient hatten. Die Hypnose erwies sich damals als eine therapeutische Hilfe, aber als ein Hindernis der wissenschaftlichen Erkenntnis des Sachverhaltes, indem sie die psychischen Widerstände aus einem gewissen Gebiete wegräumte, um sie an den Grenzen desselben zu einem unübersteigbaren Wall aufzutürmen. Glauben Sie übrigens nicht, daß das Phänomen der Übertragung, über das ich Ihnen leider hier nur zu wenig sagen kann, durch die psychoanalytische Beeinflussung geschaffen wird. Die Übertragung stellt sich in allen menschlichen Beziehungen ebenso wie im Verhältnis des Kranken zum Arzte spontan her, sie ist überall der eigentliche Träger der therapeutischen Beeinflussung, und sie wirkt um so stärker, je weniger man ihr Vorhandensein ahnt. Die Psychoanalyse schafft sie also nicht, sie deckt sie bloß dem Bewußtsein auf, und bemächtigt sich ihrer, um die psychischen Vorgänge nach dem erwünschten Ziele zu lenken. Ich kann aber das Thema der Übertragung nicht verlassen ohne hervorzuheben, daß dieses Phänomen nicht nur für die Überzeugung des Kranken, sondern auch für die des Arztes entscheidend in Betracht kommt. Ich weiß, daß alle meine Anhänger erst durch ihre Erfahrungen mit der Übertragung von der Richtigkeit meiner Behauptungen über die Pathogenese der Neurosen überzeugt worden sind, und kann sehr wohl begreifen, daß man eine solche Sicherheit des Urteils nicht gewinnt, solange man selbst keine Psychoanalysen gemacht, also nicht selbst die Wirkungen der Übertragung beobachtet hat.
 
 <!-- id: freud-08-01-0118 -->
-
-<a id="freud-08-01-0118"></a>
 
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
@@ -1240,8 +1028,6 @@ Meine Damen und Herren! Ich habe Ihnen die wichtigste Erfahrung noch vorenthalte
 
 <!-- id: freud-08-01-0086 -->
 
-<a id="freud-08-01-0086"></a>
-
 <!-- gw-pages: 56,57 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1250,8 +1036,6 @@ Meine Damen und Herren! Ich habe Ihnen die wichtigste Erfahrung noch vorenthalte
 Meine Damen und Herren! Ich meine, es sind von der Seite des Intellekts besonders zwei Hindernisse gegen die Anerkennung der psychoanalytischen Gedankengänge zu würdigen: erstens die Ungewohntheit, mit der strengen und ausnahmslos geltenden Determinierung des seelischen Lebens zu rechnen, und zweitens die Unkenntnis der Eigentümlichkeiten, durch welche sich unbewußte seelische Vorgänge von den uns vertrauten bewußten unterscheiden. Einer der verbreitetsten Widerstände gegen die psychoanalytische Arbeit — bei Kranken wie bei Gesunden — führt sich auf das letztere der beiden Momente zurück. Man fürchtet, durch die Psychoanalyse zu schaden, man hat Angst davor, die verdrängten sexuellen Triebe ins Bewußtsein des Kranken zu rufen, als ob damit die Gefahr verbunden wäre, daß sie dann die höheren ethischen Strebungen bei ihm überwältigen könnten. Man merkt, daß der Kranke wunde Stellen in seinem Seelenleben hat, aber man scheut sich „dieselben zu berühren, damit sein Leiden nicht noch gesteigert werde. Wir können diese Analogie annehmen. Es ist freilich schonender, kranke Stellen nicht zu berühren, wenn man dadurch nichts anderes als Schmerz zu bereiten weiß. Aber der Chirurg läßt sich bekanntlich von der Untersuchung und Hantierung am Krankheitsherd nicht abhalten, wenn er einen Eingriff beabsichtigt, welcher dauernde Heilung bringen soll. Niemand denkt mehr daran, ihm die unvermeidlichen Beschwerden der Untersuchung oder die Reaktionserscheinungen der Operation zur Last zu legen, wenn diese nur ihre Absicht erreicht, und der Kranke durch die zeitweilige Verschlimmerung seines Zustandes eine endgültige Hebung desselben erwirbt. Ähnlich liegen die Verhältnisse für die Psychoanalyse; sie darf dieselben Ansprüche erheben wie die Chirurgie; der Zuwachs an Beschwerden, den sie dem Kranken während der Behandlung zumutet, ist bei guter Technik ungleich geringer, als was der Chirurg ihm auferlegt, und überhaupt gegen die Schwere des Grundleidens zu vernachlässigen. Der gefürchtete Endausgang aber einer Zerstörung des kulturellen Charakters durch die von der Verdrängung befreiten Triebe ist ganz unmöglich, denn diese Ängstlichkeit zieht nicht in Betracht, was uns unsere Erfahrungen mit Sicherheit gelehrt haben, daß die seelische und somatische Macht einer Wunschregung, wenn deren Verdrängung einmal mißlungen ist, ungleich stärker ausfällt, wenn sie unbewußt, als wenn sie bewußt ist, so daß sie durch das Bewußtmachen nur geschwächt werden kann. Der unbewußte Wunsch ist nicht zu beeinflussen, von allen Gegenstrebungen unabhängig, während der bewußte durch alles gleichfalls Bewußte und ihm Widerstrebende gehemmt wird. Die psychoanalytische Arbeit stellt sich also als ein besserer Ersatz für die erfolglose Verdrängung geradezu in den Dienst der höchsten und wertvollsten kulturellen Strebungen.
 
 <!-- id: freud-08-01-0087 -->
-
-<a id="freud-08-01-0087"></a>
 
 <!-- gw-pages: 57,58 -->
 <!-- gw-status: collated -->
@@ -1262,8 +1046,6 @@ Welche sind überhaupt die Schicksale der durch die Psychoanalyse freigelegten u
 
 <!-- id: freud-08-01-0088 -->
 
-<a id="freud-08-01-0088"></a>
-
 <!-- gw-pages: 58,59 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1272,8 +1054,6 @@ Welche sind überhaupt die Schicksale der durch die Psychoanalyse freigelegten u
 Wir dürfen es nicht versäumen, auch den dritten der möglichen Ausgänge der psychoanalytischen Arbeit ins Auge zu fassen. Ein gewisser Anteil der verdrängten libidinösen Regungen hat ein Anrecht auf direkte Befriedigung und soll sie im Leben finden. Unsere Kulturansprüche machen für die meisten der menschlichen Organisationen das Leben zu schwer, fördern dadurch die Abwendung von der Realität und die Entstehung der Neurosen, ohne einen Überschuß von kulturellem Gewinn durch dies Übermaß von Sexualverdrängung zu erzielen. Wir sollten uns nicht so weit überheben, daß wir das ursprünglich Animalische unserer Natur völlig vernachlässigen, dürfen auch nicht daran vergessen, daß die Glücksbefriedigung des einzelnen nicht aus den Zielen unserer Kultur gestrichen werden kann. Die Plastizität der Sexualkomponenten, die sich in ihrer Fähigkeit zur Sublimierung kundgibt, mag ja eine große Versuchung herstellen, durch deren immer weiter gehende Sublimierung größere Kultureffekte zu erzielen. Aber so wenig wir darauf rechnen, bei unseren Maschinen mehr als einen gewissen Bruchteil der aufgewendeten Wärme in nutzbare mechanische Arbeit zu verwandeln, so wenig sollten wir es anstreben, den Sexualtrieb in seinem ganzen Energieausmaß seinen eigentlichen Zwecken zu entfremden. Es kann nicht gelingen, und wenn die Einschränkung der Sexualität zu weit getrieben werden soll, muß es alle Schädigungen eines Raubbaues mit sich bringen.
 
 <!-- id: freud-08-01-0089 -->
-
-<a id="freud-08-01-0089"></a>
 
 <!-- gw-pages: 59,60 -->
 <!-- gw-status: collated -->
@@ -1284,8 +1064,6 @@ Ich weiß nicht, ob Sie nicht Ihrerseits die Mahnung, mit welcher ich schließe,
 
 <!-- id: freud-08-01-0090 -->
 
-<a id="freud-08-01-0090"></a>
-
 <!-- gw-pages: 60 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1294,8 +1072,6 @@ Ich weiß nicht, ob Sie nicht Ihrerseits die Mahnung, mit welcher ich schließe,
 Wir werden geneigt sein zu glauben, das Pferd sei verhungert, und ohne eine gewisse Ration Hafer sei von einem Tier überhaupt keine Arbeitsleistung zu erwarten.
 
 <!-- id: freud-08-01-0091 -->
-
-<a id="freud-08-01-0091"></a>
 
 <!-- gw-pages: 60 -->
 <!-- gw-status: collated -->

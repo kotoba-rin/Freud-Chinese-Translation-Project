@@ -14,8 +14,6 @@ GW XVI, 249 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n258/mo
 
 <!-- id: freud-16-08-0001 -->
 
-<a id="freud-16-08-0001"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XVI, 249 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n258/mo
 Lieber Thomas Mann!
 
 <!-- id: freud-16-08-0002 -->
-
-<a id="freud-16-08-0002"></a>
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Nehmen Sie einen herzlichen Liebesgruß zu Ihrem 60. Geburtstag freundlich auf! 
 
 <!-- id: freud-16-08-0003 -->
 
-<a id="freud-16-08-0003"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Nehmen Sie einen herzlichen Liebesgruß zu Ihrem 60. Geburtstag freundlich auf! 
 Ferner halte ich es für nicht nachahmenswert, daß sich bei solch festlicher Gelegenheit die Zärtlichkeit über den Respekt hinaussetzt, daß man den Gefeierten nötigt anzuhören, wie er als Mensch mit Lob überhäuft und als Künstler analysiert und kritisiert wird. Ich will mich dieser Überhebung nicht schuldig machen. Etwas anderes kann ich mir aber gestatten: Im Namen von Ungezählten Ihrer Zeitgenossen darf ich unserer Zuversicht Ausdruck geben, Sie würden nie etwas tun oder sagen — die Worte des Dichters sind ja Taten —, was feig und niedrig ist, Sie werden auch in Zeiten und Lagen, die das Urteil verwirren, den rechten Weg gehen und ihn anderen weisen.
 
 <!-- id: freud-16-08-0004 -->
-
-<a id="freud-16-08-0004"></a>
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Ihr herzlich ergebener
 
 <!-- id: freud-16-08-0005 -->
 
-<a id="freud-16-08-0005"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Ihr herzlich ergebener
 Freud
 
 <!-- id: freud-16-08-0006 -->
-
-<a id="freud-16-08-0006"></a>
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: read -->

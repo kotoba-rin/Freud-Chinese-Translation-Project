@@ -14,6 +14,8 @@ START = re.compile(r"^<!-- id: (\S+) -->[ \t]*$", re.M)
 FIELD = re.compile(r"^<!-- ([a-z0-9-]+): (.+?) -->[ \t]*$", re.M)
 # Bibliographical notes put the reference and return IDs on links.
 ANCHOR = re.compile(r'<a id="([^"]+)"(?:></a>| href="#[^"]+">)')
+ALIAS = re.compile(rf"<!-- gw-alias: ({SEGMENT.pattern}) -->")
+OLD_TARGET = re.compile(rf'(?m)<a id="{SEGMENT.pattern}"></a>|\^{SEGMENT.pattern}[ \t]*$')
 PENDING = "<!-- untranslated -->"
 FIELDS = ("gw-pages", "gw-order", "gw-note-anchor", "gw-note-head",
           "gw-note-number", "gw-note-print", "source-language", "gw-type")
@@ -55,6 +57,8 @@ def translation_path(path):
 
 
 def split_md(text):
+    if OLD_TARGET.search(text):
+        raise ValueError("段号只用 id 注释，旧段号只用 gw-alias 注释，勿另加 HTML 锚点或块号")
     # Recover the citing paragraph before splitting a long note into its IDs.
     text = arrange_translator_notes(text, logical=True)
     parts = START.split(logical_notes(text))
@@ -70,10 +74,10 @@ class Block:
 
     def __post_init__(self):
         self.meta = fields(self.raw)
-        self.anchors = ANCHOR.findall(self.raw)
-        # Only remove the primary anchor. Old inline anchors belong to the text.
-        stripped = self.raw.strip()
-        self.body = FIELD.sub("", stripped.removeprefix(f'<a id="{self.id}"></a>')).strip()
+        # The marker is the primary destination. Merged paragraphs keep their
+        # old IDs inline, and bibliographical links retain special HTML IDs.
+        self.anchors = [self.id, *ANCHOR.findall(self.raw), *ALIAS.findall(self.raw)]
+        self.body = FIELD.sub("", self.raw).strip()
         if self.body == "> " + PENDING:
             self.body = PENDING
 
@@ -111,7 +115,6 @@ class Work:
         for order, block in enumerate(self.blocks, 1):
             if (not SEGMENT.fullmatch(block.id) or not block.id.startswith(self.prefix + "-")
                     or block.meta.get("gw-order") != str(order)
-                    or not block.raw.strip().startswith(f'<a id="{block.id}"></a>')
                     or not block.meta.get("gw-pages") or not block.meta.get("gw-type")):
                 raise ValueError(f"{self.source} 第 {order} 段 {block.id} 的标记或顺序异常")
             self.by_id[block.id] = block

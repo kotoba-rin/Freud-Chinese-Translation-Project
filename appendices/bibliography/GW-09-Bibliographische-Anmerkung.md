@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-09-0001 -->
 
-<a id="gw-bib-09-0001"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -22,8 +20,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-09-0002 -->
-
-<a id="gw-bib-09-0002"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -35,8 +31,6 @@
 
 <!-- id: gw-bib-09-0003 -->
 
-<a id="gw-bib-09-0003"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -46,8 +40,6 @@
 1913 In Buchform: unter dem Titel “Totem und Tabu”, Verlag Hugo Heller & Cie., Wien.
 
 <!-- id: gw-bib-09-0004 -->
-
-<a id="gw-bib-09-0004"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -59,8 +51,6 @@
 
 <!-- id: gw-bib-09-0005 -->
 
-<a id="gw-bib-09-0005"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -70,8 +60,6 @@
 1922 3. Auflage, im gleichen Verlag.
 
 <!-- id: gw-bib-09-0006 -->
-
-<a id="gw-bib-09-0006"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -83,8 +71,6 @@
 
 <!-- id: gw-bib-09-0007 -->
 
-<a id="gw-bib-09-0007"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@
 1934 5. Durchgesehene Auflage (12. Tausend) in gleicher Ausstattung wie die “Gesammelten Schriften”; im gleichen Verlag.
 
 <!-- id: gw-bib-09-0008 -->
-
-<a id="gw-bib-09-0008"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -107,8 +91,6 @@
 
 <!-- id: gw-bib-09-0009 -->
 
-<a id="gw-bib-09-0009"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -118,8 +100,6 @@
 1918 Übersetzt v. A. A. Brill. Moffat, Yard & Co., New York.
 
 <!-- id: gw-bib-09-0010 -->
-
-<a id="gw-bib-09-0010"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -131,8 +111,6 @@
 
 <!-- id: gw-bib-09-0011 -->
 
-<a id="gw-bib-09-0011"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -142,8 +120,6 @@
 1938 Als “Pelican Book”. Penguin Books Ltd., London.
 
 <!-- id: gw-bib-09-0012 -->
-
-<a id="gw-bib-09-0012"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -155,8 +131,6 @@
 
 <!-- id: gw-bib-09-0013 -->
 
-<a id="gw-bib-09-0013"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -166,8 +140,6 @@
 *In französischer Sprache:*
 
 <!-- id: gw-bib-09-0014 -->
-
-<a id="gw-bib-09-0014"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -179,8 +151,6 @@
 
 <!-- id: gw-bib-09-0015 -->
 
-<a id="gw-bib-09-0015"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -190,8 +160,6 @@
 *In hebraischer Sprache:*
 
 <!-- id: gw-bib-09-0016 -->
-
-<a id="gw-bib-09-0016"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -203,8 +171,6 @@
 
 <!-- id: gw-bib-09-0017 -->
 
-<a id="gw-bib-09-0017"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -214,8 +180,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-09-0018 -->
-
-<a id="gw-bib-09-0018"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -227,8 +191,6 @@
 
 <!-- id: gw-bib-09-0019 -->
 
-<a id="gw-bib-09-0019"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -238,8 +200,6 @@
 1934 Als Band VII der Gesamtausgabe, übersetzt v. K. Tsusima. Shunyodo Verlag, Tokio. 1. Auflage.
 
 <!-- id: gw-bib-09-0020 -->
-
-<a id="gw-bib-09-0020"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -251,8 +211,6 @@
 
 <!-- id: gw-bib-09-0021 -->
 
-<a id="gw-bib-09-0021"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -262,8 +220,6 @@
 *In portugiesischer Sprache:*
 
 <!-- id: gw-bib-09-0022 -->
-
-<a id="gw-bib-09-0022"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -277,8 +233,6 @@ o.J. Übersetzt unter Aufsicht von J. P. Porto-Carrero. Verlag Guanabara, Waissm
 
 <!-- id: gw-bib-09-0023 -->
 
-<a id="gw-bib-09-0023"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -288,8 +242,6 @@ o.J. Übersetzt unter Aufsicht von J. P. Porto-Carrero. Verlag Guanabara, Waissm
 *In spanischer Sprache:*
 
 <!-- id: gw-bib-09-0024 -->
-
-<a id="gw-bib-09-0024"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
@@ -301,8 +253,6 @@ o.J. Übersetzt unter Aufsicht von J. P. Porto-Carrero. Verlag Guanabara, Waissm
 
 <!-- id: gw-bib-09-0025 -->
 
-<a id="gw-bib-09-0025"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -312,8 +262,6 @@ o.J. Übersetzt unter Aufsicht von J. P. Porto-Carrero. Verlag Guanabara, Waissm
 *In ungarischer Sprache:*
 
 <!-- id: gw-bib-09-0026 -->
-
-<a id="gw-bib-09-0026"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-scan: GW-09-Bibliographie.pdf -->

@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-16-0001 -->
 
-<a id="gw-bib-16-0001"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -20,8 +18,6 @@
 ## 论火的获得
 
 <!-- id: gw-bib-16-0002 -->
-
-<a id="gw-bib-16-0002"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-order: 2 -->
@@ -31,8 +27,6 @@
 
 <!-- id: gw-bib-16-0003 -->
 
-<a id="gw-bib-16-0003"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-order: 3 -->
 <!-- gw-type: entry -->
@@ -40,8 +34,6 @@
 1932 年　载《意象》第 18 卷，国际精神分析出版社，莱比锡、维也纳、苏黎世。
 
 <!-- id: gw-bib-16-0004 -->
-
-<a id="gw-bib-16-0004"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-order: 4 -->
@@ -51,8 +43,6 @@
 
 <!-- id: gw-bib-16-0005 -->
 
-<a id="gw-bib-16-0005"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-order: 5 -->
 <!-- gw-type: language -->
@@ -60,8 +50,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-16-0006 -->
-
-<a id="gw-bib-16-0006"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-order: 6 -->
@@ -71,8 +59,6 @@
 
 <!-- id: gw-bib-16-0007 -->
 
-<a id="gw-bib-16-0007"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-order: 7 -->
 <!-- gw-type: entry -->
@@ -80,8 +66,6 @@
 1932 年　载《精神分析季刊》第 I 卷。
 
 <!-- id: gw-bib-16-0008 -->
-
-<a id="gw-bib-16-0008"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-order: 8 -->
@@ -91,8 +75,6 @@
 
 <!-- id: gw-bib-16-0009 -->
 
-<a id="gw-bib-16-0009"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-order: 9 -->
 <!-- gw-type: heading -->
@@ -100,8 +82,6 @@
 ## 为什么有战争？
 
 <!-- id: gw-bib-16-0010 -->
-
-<a id="gw-bib-16-0010"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-order: 10 -->
@@ -111,8 +91,6 @@
 
 <!-- id: gw-bib-16-0011 -->
 
-<a id="gw-bib-16-0011"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-order: 11 -->
 <!-- gw-type: entry -->
@@ -120,8 +98,6 @@
 1933 年　初刊的书目资料见本卷第 12 页。
 
 <!-- id: gw-bib-16-0012 -->
-
-<a id="gw-bib-16-0012"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-order: 12 -->
@@ -131,8 +107,6 @@
 
 <!-- id: gw-bib-16-0013 -->
 
-<a id="gw-bib-16-0013"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-order: 13 -->
 <!-- gw-type: language -->
@@ -140,8 +114,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-16-0014 -->
-
-<a id="gw-bib-16-0014"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-order: 14 -->
@@ -151,8 +123,6 @@
 
 <!-- id: gw-bib-16-0015 -->
 
-<a id="gw-bib-16-0015"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-order: 15 -->
 <!-- gw-type: entry -->
@@ -160,8 +130,6 @@
 1939 年　和平誓约联盟，伦敦。
 
 <!-- id: gw-bib-16-0016 -->
-
-<a id="gw-bib-16-0016"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-order: 16 -->
@@ -171,8 +139,6 @@
 
 <!-- id: gw-bib-16-0017 -->
 
-<a id="gw-bib-16-0017"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-order: 17 -->
 <!-- gw-type: language -->
@@ -180,8 +146,6 @@
 <em>法文</em>
 
 <!-- id: gw-bib-16-0018 -->
-
-<a id="gw-bib-16-0018"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-order: 18 -->
@@ -191,8 +155,6 @@
 
 <!-- id: gw-bib-16-0019 -->
 
-<a id="gw-bib-16-0019"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-order: 19 -->
 <!-- gw-type: heading -->
@@ -200,8 +162,6 @@
 ## “自述”1935 年补记
 
 <!-- id: gw-bib-16-0020 -->
-
-<a id="gw-bib-16-0020"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-order: 20 -->
@@ -211,8 +171,6 @@
 
 <!-- id: gw-bib-16-0021 -->
 
-<a id="gw-bib-16-0021"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-order: 21 -->
 <!-- gw-type: entry -->
@@ -220,8 +178,6 @@
 1936 年　载《精神分析年历》，国际精神分析出版社，莱比锡、维也纳、苏黎世。
 
 <!-- id: gw-bib-16-0022 -->
-
-<a id="gw-bib-16-0022"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-order: 22 -->
@@ -233,8 +189,6 @@
 
 <!-- id: gw-bib-16-0023 -->
 
-<a id="gw-bib-16-0023"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 23 -->
 <!-- gw-type: language -->
@@ -242,8 +196,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-16-0024 -->
-
-<a id="gw-bib-16-0024"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 24 -->
@@ -253,8 +205,6 @@
 
 <!-- id: gw-bib-16-0025 -->
 
-<a id="gw-bib-16-0025"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 25 -->
 <!-- gw-type: language -->
@@ -262,8 +212,6 @@
 <em>意大利文</em>
 
 <!-- id: gw-bib-16-0026 -->
-
-<a id="gw-bib-16-0026"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 26 -->
@@ -273,8 +221,6 @@
 
 <!-- id: gw-bib-16-0027 -->
 
-<a id="gw-bib-16-0027"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 27 -->
 <!-- gw-type: heading -->
@@ -282,8 +228,6 @@
 ## 一次失误动作的微妙之处
 
 <!-- id: gw-bib-16-0028 -->
-
-<a id="gw-bib-16-0028"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 28 -->
@@ -293,8 +237,6 @@
 
 <!-- id: gw-bib-16-0029 -->
 
-<a id="gw-bib-16-0029"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 29 -->
 <!-- gw-type: entry -->
@@ -302,8 +244,6 @@
 1936 年　载《精神分析年历》，国际精神分析出版社，莱比锡、维也纳、苏黎世。
 
 <!-- id: gw-bib-16-0030 -->
-
-<a id="gw-bib-16-0030"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 30 -->
@@ -313,8 +253,6 @@
 
 <!-- id: gw-bib-16-0031 -->
 
-<a id="gw-bib-16-0031"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 31 -->
 <!-- gw-type: entry -->
@@ -322,8 +260,6 @@
 1949 年　James Strachey 译，《论文集》（Collected Papers）第 V 卷，《国际精神分析丛书》，霍加斯出版社，伦敦。
 
 <!-- id: gw-bib-16-0032 -->
-
-<a id="gw-bib-16-0032"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 32 -->
@@ -333,8 +269,6 @@
 
 <!-- id: gw-bib-16-0033 -->
 
-<a id="gw-bib-16-0033"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 33 -->
 <!-- gw-type: language -->
@@ -342,8 +276,6 @@
 <em>德文</em>
 
 <!-- id: gw-bib-16-0034 -->
-
-<a id="gw-bib-16-0034"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 34 -->
@@ -353,8 +285,6 @@
 
 <!-- id: gw-bib-16-0035 -->
 
-<a id="gw-bib-16-0035"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 35 -->
 <!-- gw-type: language -->
@@ -362,8 +292,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-16-0036 -->
-
-<a id="gw-bib-16-0036"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 36 -->
@@ -373,8 +301,6 @@
 
 <!-- id: gw-bib-16-0037 -->
 
-<a id="gw-bib-16-0037"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 37 -->
 <!-- gw-type: entry -->
@@ -382,8 +308,6 @@
 1949 年　收入《论文集》（Collected Papers）第 V 卷，《国际精神分析丛书》，霍加斯出版社，伦敦。
 
 <!-- id: gw-bib-16-0038 -->
-
-<a id="gw-bib-16-0038"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 38 -->
@@ -393,8 +317,6 @@
 
 <!-- id: gw-bib-16-0039 -->
 
-<a id="gw-bib-16-0039"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 39 -->
 <!-- gw-type: language -->
@@ -402,8 +324,6 @@
 <em>德文</em>
 
 <!-- id: gw-bib-16-0040 -->
-
-<a id="gw-bib-16-0040"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 40 -->
@@ -413,8 +333,6 @@
 
 <!-- id: gw-bib-16-0041 -->
 
-<a id="gw-bib-16-0041"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 41 -->
 <!-- gw-type: language -->
@@ -422,8 +340,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-16-0042 -->
-
-<a id="gw-bib-16-0042"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 42 -->
@@ -433,8 +349,6 @@
 
 <!-- id: gw-bib-16-0043 -->
 
-<a id="gw-bib-16-0043"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 43 -->
 <!-- gw-type: entry -->
@@ -442,8 +356,6 @@
 1949 年　收入《论文集》（Collected Papers）第 V 卷，《国际精神分析丛书》，霍加斯出版社，伦敦。
 
 <!-- id: gw-bib-16-0044 -->
-
-<a id="gw-bib-16-0044"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 44 -->
@@ -453,8 +365,6 @@
 
 <!-- id: gw-bib-16-0045 -->
 
-<a id="gw-bib-16-0045"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 45 -->
 <!-- gw-type: language -->
@@ -462,8 +372,6 @@
 <em>德文</em>
 
 <!-- id: gw-bib-16-0046 -->
-
-<a id="gw-bib-16-0046"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 46 -->
@@ -473,8 +381,6 @@
 
 <!-- id: gw-bib-16-0047 -->
 
-<a id="gw-bib-16-0047"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-order: 47 -->
 <!-- gw-type: entry -->
@@ -482,8 +388,6 @@
 1937 年　三篇论文中的第二篇，以《假如摩西是个埃及人》为题，载《意象》第 23 卷第 4 期。
 
 <!-- id: gw-bib-16-0048 -->
-
-<a id="gw-bib-16-0048"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-order: 48 -->
@@ -495,8 +399,6 @@
 
 <!-- id: gw-bib-16-0049 -->
 
-<a id="gw-bib-16-0049"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 49 -->
 <!-- gw-type: language -->
@@ -504,8 +406,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-16-0050 -->
-
-<a id="gw-bib-16-0050"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 50 -->
@@ -515,8 +415,6 @@
 
 <!-- id: gw-bib-16-0051 -->
 
-<a id="gw-bib-16-0051"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 51 -->
 <!-- gw-type: language -->
@@ -524,8 +422,6 @@
 <em>法文</em>
 
 <!-- id: gw-bib-16-0052 -->
-
-<a id="gw-bib-16-0052"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 52 -->
@@ -535,8 +431,6 @@
 
 <!-- id: gw-bib-16-0053 -->
 
-<a id="gw-bib-16-0053"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 53 -->
 <!-- gw-type: language -->
@@ -544,8 +438,6 @@
 <em>荷兰文</em>
 
 <!-- id: gw-bib-16-0054 -->
-
-<a id="gw-bib-16-0054"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 54 -->
@@ -555,8 +447,6 @@
 
 <!-- id: gw-bib-16-0055 -->
 
-<a id="gw-bib-16-0055"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 55 -->
 <!-- gw-type: language -->
@@ -564,8 +454,6 @@
 <em>匈牙利文</em>
 
 <!-- id: gw-bib-16-0056 -->
-
-<a id="gw-bib-16-0056"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 56 -->
@@ -575,8 +463,6 @@
 
 <!-- id: gw-bib-16-0057 -->
 
-<a id="gw-bib-16-0057"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 57 -->
 <!-- gw-type: heading -->
@@ -584,8 +470,6 @@
 ## 贺托马斯·曼六十寿辰
 
 <!-- id: gw-bib-16-0058 -->
-
-<a id="gw-bib-16-0058"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 58 -->
@@ -595,8 +479,6 @@
 
 <!-- id: gw-bib-16-0059 -->
 
-<a id="gw-bib-16-0059"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 59 -->
 <!-- gw-type: entry -->
@@ -604,8 +486,6 @@
 1936 年　载《精神分析年历》，国际精神分析出版社，莱比锡、维也纳、苏黎世。
 
 <!-- id: gw-bib-16-0060 -->
-
-<a id="gw-bib-16-0060"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 60 -->
@@ -615,8 +495,6 @@
 
 <!-- id: gw-bib-16-0061 -->
 
-<a id="gw-bib-16-0061"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 61 -->
 <!-- gw-type: subtitle -->
@@ -624,8 +502,6 @@
 <em>（雅典卫城上的一次记忆障碍）</em>
 
 <!-- id: gw-bib-16-0062 -->
-
-<a id="gw-bib-16-0062"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 62 -->
@@ -635,8 +511,6 @@
 
 <!-- id: gw-bib-16-0063 -->
 
-<a id="gw-bib-16-0063"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 63 -->
 <!-- gw-type: entry -->
@@ -644,8 +518,6 @@
 1937 年　为罗曼·罗兰七十寿辰纪念文集而作，刊于《精神分析年历》，国际精神分析出版社，莱比锡、维也纳、苏黎世。
 
 <!-- id: gw-bib-16-0064 -->
-
-<a id="gw-bib-16-0064"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 64 -->
@@ -655,8 +527,6 @@
 
 <!-- id: gw-bib-16-0065 -->
 
-<a id="gw-bib-16-0065"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 65 -->
 <!-- gw-type: entry -->
@@ -664,8 +534,6 @@
 1941 年　James Strachey 译，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XXII 卷。
 
 <!-- id: gw-bib-16-0066 -->
-
-<a id="gw-bib-16-0066"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 66 -->
@@ -675,8 +543,6 @@
 
 <!-- id: gw-bib-16-0067 -->
 
-<a id="gw-bib-16-0067"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 67 -->
 <!-- gw-type: heading -->
@@ -684,8 +550,6 @@
 ## 我同约瑟夫·波普尔-林叩斯的接触
 
 <!-- id: gw-bib-16-0068 -->
-
-<a id="gw-bib-16-0068"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 68 -->
@@ -695,8 +559,6 @@
 
 <!-- id: gw-bib-16-0069 -->
 
-<a id="gw-bib-16-0069"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 69 -->
 <!-- gw-type: entry -->
@@ -704,8 +566,6 @@
 1932 年　载《普遍供养义务》第 XV 卷约瑟夫·波普尔-林叩斯逝世十周年纪念专号，维也纳。
 
 <!-- id: gw-bib-16-0070 -->
-
-<a id="gw-bib-16-0070"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 70 -->
@@ -715,8 +575,6 @@
 
 <!-- id: gw-bib-16-0071 -->
 
-<a id="gw-bib-16-0071"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 71 -->
 <!-- gw-type: language -->
@@ -725,8 +583,6 @@
 
 <!-- id: gw-bib-16-0072 -->
 
-<a id="gw-bib-16-0072"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-order: 72 -->
 <!-- gw-type: entry -->
@@ -734,8 +590,6 @@
 1942 年　James Strachey 译，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XXIII 卷。
 
 <!-- id: gw-bib-16-0073 -->
-
-<a id="gw-bib-16-0073"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-order: 73 -->
@@ -747,8 +601,6 @@
 
 <!-- id: gw-bib-16-0074 -->
 
-<a id="gw-bib-16-0074"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-order: 74 -->
 <!-- gw-type: heading -->
@@ -756,8 +608,6 @@
 ## 山多尔·费伦齐
 
 <!-- id: gw-bib-16-0075 -->
-
-<a id="gw-bib-16-0075"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-order: 75 -->
@@ -767,8 +617,6 @@
 
 <!-- id: gw-bib-16-0076 -->
 
-<a id="gw-bib-16-0076"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-order: 76 -->
 <!-- gw-type: entry -->
@@ -776,8 +624,6 @@
 1933 年　载《国际精神分析杂志》第 19 卷。
 
 <!-- id: gw-bib-16-0077 -->
-
-<a id="gw-bib-16-0077"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-order: 77 -->
@@ -787,8 +633,6 @@
 
 <!-- id: gw-bib-16-0078 -->
 
-<a id="gw-bib-16-0078"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-order: 78 -->
 <!-- gw-type: entry -->
@@ -796,8 +640,6 @@
 1933 年　载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XIV 卷。
 
 <!-- id: gw-bib-16-0079 -->
-
-<a id="gw-bib-16-0079"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-order: 79 -->
@@ -807,8 +649,6 @@
 
 <!-- id: gw-bib-16-0080 -->
 
-<a id="gw-bib-16-0080"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-order: 80 -->
 <!-- gw-type: entry -->
@@ -816,8 +656,6 @@
 1937 年　载《国际精神分析杂志》第 23 卷。
 
 <!-- id: gw-bib-16-0081 -->
-
-<a id="gw-bib-16-0081"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-order: 81 -->
@@ -827,8 +665,6 @@
 
 <!-- id: gw-bib-16-0082 -->
 
-<a id="gw-bib-16-0082"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-order: 82 -->
 <!-- gw-type: entry -->
@@ -836,8 +672,6 @@
 1932 年　Hans Huber 出版社，伯尔尼。
 
 <!-- id: gw-bib-16-0083 -->
-
-<a id="gw-bib-16-0083"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-order: 83 -->
@@ -847,8 +681,6 @@
 
 <!-- id: gw-bib-16-0084 -->
 
-<a id="gw-bib-16-0084"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-order: 84 -->
 <!-- gw-type: language -->
@@ -856,8 +688,6 @@
 <em>德文</em>
 
 <!-- id: gw-bib-16-0085 -->
-
-<a id="gw-bib-16-0085"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-order: 85 -->
@@ -867,8 +697,6 @@
 
 <!-- id: gw-bib-16-0086 -->
 
-<a id="gw-bib-16-0086"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-order: 86 -->
 <!-- gw-type: language -->
@@ -876,8 +704,6 @@
 <em>法文</em>
 
 <!-- id: gw-bib-16-0087 -->
-
-<a id="gw-bib-16-0087"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-order: 87 -->
@@ -887,8 +713,6 @@
 
 <!-- id: gw-bib-16-0088 -->
 
-<a id="gw-bib-16-0088"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-order: 88 -->
 <!-- gw-type: language -->
@@ -896,8 +720,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-16-0089 -->
-
-<a id="gw-bib-16-0089"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-order: 89 -->

@@ -12,8 +12,6 @@
 
 <!-- id: freud-16-03-0002 -->
 
-<a id="freud-16-03-0002"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-order: 1 -->
 <!-- gw-note-anchor: freud-16-03-title -->
@@ -25,8 +23,6 @@
 
 <!-- id: freud-16-03-0001 -->
 
-<a id="freud-16-03-0001"></a>
-
 <!-- gw-pages: 31,32,33 -->
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
@@ -36,8 +32,6 @@
 > [注] 据詹姆斯·斯特雷奇的[英译本译者说明](https://wellcomecollection.org/works/rqg5ygby)，1927 年美国合刊本的封面和扉页都只印了《外行分析问题》的题名。《一项自传性的研究》收在卷内。
 
 <!-- id: freud-16-03-0003 -->
-
-<a id="freud-16-03-0003"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-order: 3 -->
@@ -49,8 +43,6 @@
 
 <!-- id: freud-16-03-0004 -->
 
-<a id="freud-16-03-0004"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
@@ -60,8 +52,6 @@
 > [注] 德文用简称 Alltagsleben，指《日常生活的精神病理学》（GW IV）。
 
 <!-- id: freud-16-03-0005 -->
-
-<a id="freud-16-03-0005"></a>
 
 <!-- gw-pages: 33,34 -->
 <!-- gw-order: 5 -->

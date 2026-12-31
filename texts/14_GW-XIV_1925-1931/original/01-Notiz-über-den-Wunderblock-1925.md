@@ -14,8 +14,6 @@ GW XIV, 1–8 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n10/m
 
 <!-- id: freud-14-01-0001 -->
 
-<a id="freud-14-01-0001"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 1–8 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n10/m
 Wenn ich meinem Gedächtnis mißtraue, --- der Neurotiker tut dies bekanntlich in auffälligem Ausmaße, aber auch der Normale hat allen Grund dazu — so kann ich dessen Funktion ergänzen und versichern, indem ich mir eine schriftliche Aufzeichnung mache. Die Fläche, welche diese Aufzeichnung bewahrt, die Schreibtafel oder das Blatt Papier, ist dann gleichsam ein materialisiertes Stück des Erinnerungsapparates, den ich sonst unsichtbar in mir trage. Wenn ich mir nur den Ort merke, an dem die so fixierte „Erinnerung“ untergebracht ist, so kann ich sie jederzeit nach Belieben „reproduzieren“ und bin sicher, daß sie unverändert geblieben, also den Entstellungen entgangen ist, die sie vielleicht in meinem Gedächtnis erfahren hätte.
 
 <!-- id: freud-14-01-0002 -->
-
-<a id="freud-14-01-0002"></a>
 
 <!-- gw-pages: 3,4 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Wenn ich mich dieser Technik zur Verbesserung meiner Gedächtnisfunktion in ausg
 
 <!-- id: freud-14-01-0003 -->
 
-<a id="freud-14-01-0003"></a>
-
 <!-- gw-pages: 4,5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Wenn ich mich dieser Technik zur Verbesserung meiner Gedächtnisfunktion in ausg
 Die Hilfsapparate, welche wir zur Verbesserung oder Verstärkung unserer Sinnesfunktionen erfunden haben, sind alle so gebaut wie das Sinnesorgan selbst oder Teile desselben (Brille, photographische Kamera, Höhrrohr usw.). An diesem Maß gemessen, scheinen die Hilfsvorrichtungen für unser Gedächtnis besonders mangelhaft zu sein, denn unser seelischer Apparat leistet gerade das, was diese nicht können; er ist in unbegrenzter Weise aufnahmsfähig für immer neue Wahrnehmungen und schafft doch dauerhafte — wenn auch nicht unveränderliche — Erinnerungsspuren von ihnen. Ich habe schon in der „Traumdeutung“ 1900 die Vermutung ausgesprochen, daß diese ungewöhnliche Fähigkeit auf die Leistung zweier verschiedener Systeme (Organe des seelischen Apparates) aufzuteilen sei. Wir besäßen ein System W-Bw, welches die Wahrnehmungen aufnimmt, aber keine Dauerspur von ihnen bewahrt, so daß es sich gegen jede neue Wahrnehmung wie ein unbeschriebenes Blatt verhalten kann. Die Dauerspuren der aufgenommenen Erregungen kämen in dahinter gelegenen „Erinnerungssystemen“ zustande. Später („Jenseits des Lustprinzips“) habe ich die Bemerkung hinzugefügt, das unerklärliche Phänomen des Bewußtseins entstehe im Wahrnehmungssystem an Stelle der Dauerspuren.
 
 <!-- id: freud-14-01-0004 -->
-
-<a id="freud-14-01-0004"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Vor einiger Zeit ist nun unter dem Namen Wunderblock ein kleines Gerät in den H
 
 <!-- id: freud-14-01-0005 -->
 
-<a id="freud-14-01-0005"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Vor einiger Zeit ist nun unter dem Namen Wunderblock ein kleines Gerät in den H
 Der Wunderblock ist eine in einen Papierrand gefaßte Tafel aus dunkelbräunlicher Harz- oder Wachsmasse, über welche ein dünnes, durchscheinendes Blatt gelegt ist, am oberen Ende an der Wachstafel fest haftend, am unteren ihr frei anliegend. Dieses Blatt ist der interessantere Anteil des kleinen Apparats. Es besteht selbst aus zwei Schichten, die außer an den beiden queren Rändern von einander abgehoben werden können. Die obere Schicht ist eine durchsichtige Zelluloidplatte, die untere ein dünnes, also durchscheinendes Wachspapier. Wenn der Apparat nicht gebraucht wird, klebt die untere Fläche des Wachspapiers der oberen Fläche der Wachstafel leicht an.
 
 <!-- id: freud-14-01-0006 -->
-
-<a id="freud-14-01-0006"></a>
 
 <!-- gw-pages: 5,6 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Man gebraucht diesen Wunderblock, indem man die Aufschreibung auf der Zelluloidp
 
 <!-- id: freud-14-01-0007 -->
 
-<a id="freud-14-01-0007"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Man gebraucht diesen Wunderblock, indem man die Aufschreibung auf der Zelluloidp
 Die kleinen Unvollkommenheiten des Geräts haben für uns natürlich kein Interesse, da wir nur dessen Annäherung an die Struktur des seelischen Wahrnehmungsapparats verfolgen wollen.
 
 <!-- id: freud-14-01-0008 -->
-
-<a id="freud-14-01-0008"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Wenn man, während der Wunderblock beschrieben ist, die Zelluloidplatte vorsicht
 
 <!-- id: freud-14-01-0009 -->
 
-<a id="freud-14-01-0009"></a>
-
 <!-- gw-pages: 6,7 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Wenn man, während der Wunderblock beschrieben ist, die Zelluloidplatte vorsicht
 Die Analogie hätte nicht viel Wert, wenn sie sich nicht weiter verfolgen ließe. Hebt man das ganze Deckblatt — Zelluloid und Wachspapier — von der Wachstafel ab, so verschwindet die Schrift und stellt sich, wie erwähnt, auch später nicht wieder her. Die Oberfläche des Wunderblocks ist schriftfrei und von neuem aufnahmsfähig. Es ist aber leicht festzustellen, daß die Dauerspur des Geschriebenen auf der Wachstafel selbst erhalten bleibt und bei geeigneter Belichtung lesbar ist. Der Block liefert also nicht nur eine immer von neuem verwendbare Aufnahmsfläche wie die Schiefertafel, sondern auch Dauerspuren der Aufschreibung wie der gewöhnliche Papierblock; er löst das Problem, die beiden Leistungen zu vereinigen, indem er sie auf zwei gesonderte, mit einander verbundene Bestandteile — Systeme — verteilt. Das ist aber ganz die gleiche Art, wie nach meiner oben erwähnten Annahme unser seelischer Apparat die Wahrnehmungsfunktion erledigt. Die reizaufnehmende Schicht — das System W-Bw — bildet keine Dauerspuren, die Grundlagen der Erinnerung kommen in anderen, anstoßenden Systemen zustande.
 
 <!-- id: freud-14-01-0010 -->
-
-<a id="freud-14-01-0010"></a>
 
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Es braucht uns dabei nicht zu stören, daß die Dauerspuren der empfangenen Aufz
 
 <!-- id: freud-14-01-0011 -->
 
-<a id="freud-14-01-0011"></a>
-
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Es braucht uns dabei nicht zu stören, daß die Dauerspuren der empfangenen Aufz
 Beim Wunderblock verschwindet die Schrift jedesmal, wenn der innige Kontakt zwischen dem den Reiz empfangenden Papier und der den Eindruck bewahrenden Wachstafel aufgehoben wird. Das trifft mit einer Vorstellung zusammen, die ich mir längst über die Funktionsweise des seelischen Wahrnehmungsapparats gemacht, aber bisher für mich behalten habe. Ich habe angenommen, daß Besetzungsinnervationen in raschen periodischen Stößen aus dem Inneren in das völlig durchlässige System W-Bw geschickt und wieder zurückgezogen werden. Solange das System in solcher Weise besetzt ist, empfängt es die von Bewußtsein begleiteten Wahrnehmungen und leitet die Erregung weiter in die unbewußten Erinnerungssysteme; sobald die Besetzung zurückgezogen wird, erlischt das Bewußtsein und die Leistung des Systems ist sistiert. Es wäre so, als ob das Unbewußte mittels des Systems W-Bw der Außenwelt Fühler entgegenstrecken würde, die rasch zurückgezogen werden, nachdem sie deren Erregungen verkostet haben. Ich ließ also die Unterbrechungen, die beim Wunderblock von außen her geschehen, durch die Diskontinuität der Innervationsströmung zustande kommen, und an Stelle einer wirklichen Kontaktaufhebung stand in meiner Annahme die periodisch eintretende Unerregbarkeit des Wahrnehmungssystems. Ich vermutete ferner, daß diese diskontinuierliche Arbeitsweise des Systems W-Bw der Entstehung der Zeitvorstellung zugrunde liegt.
 
 <!-- id: freud-14-01-0012 -->
-
-<a id="freud-14-01-0012"></a>
 
 <!-- gw-pages: 8 -->
 <!-- gw-status: collated -->

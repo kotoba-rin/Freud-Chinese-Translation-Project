@@ -14,8 +14,6 @@ GW XVI, 267–269 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n
 
 <!-- id: freud-16-11-0001 -->
 
-<a id="freud-16-11-0001"></a>
-
 <!-- gw-pages: 267 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XVI, 267–269 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n
 Wir haben die Erfahrung gemacht, daß Wünschen wohlfeil ist, und darum beschenken wir einander freigebig mit den besten und wärmsten Wünschen, unter denen der eines langen Lebens voransteht. Die Zwiewertigkeit gerade dieses Wunsches wird in einer bekannten orientalischen Anekdote aufgedeckt. Der Sultan hat sich von zwei Weisen das Horoskop stellen lassen. Ich preise dich glücklich, Herr, sagt der eine, in den Sternen steht geschrieben, daß du alle deine Verwandten vor dir sterben sehen wirst. Dieser Seher wird hingerichtet. Ich preise dich glücklich, sagt auch der andere, denn ich lese in den Sternen, daß du alle deine Verwandten überleben wirst. Dieser wird reich belohnt; beide hatten der gleichen Wunscherfüllung Ausdruck gegeben.
 
 <!-- id: freud-16-11-0002 -->
-
-<a id="freud-16-11-0002"></a>
 
 <!-- gw-pages: 267 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Im Jänner 1926 mußte ich unserem unvergeßlichen Freund Karl Abraham den Nachr
 
 <!-- id: freud-16-11-0003 -->
 
-<a id="freud-16-11-0003"></a>
-
 <!-- gw-pages: 267,268 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Im Jänner 1926 mußte ich unserem unvergeßlichen Freund Karl Abraham den Nachr
 Seitdem das Interesse für die junge Psychoanalyse ihn zu mir geführt hatte, haben wir viel miteinander geteilt. Ich lud ihn ein, mich zu begleiten, als ich 1909 nach Worcester, Mass., gerufen wurde, um dort während einer Festwoche Vorlesungen zu halten. Des Morgens, ehe meine Vorlesungsstunde schlug, spazierten wir miteinander vor dem Universitätsgebäude, ich forderte ihn auf, mir vorzuschlagen, worüber ich an diesem Tage reden sollte, und er machte für mich den Entwurf, den ich dann eine halbe Stunde später in einer Improvisation ausführte. In solcher Art war er an der Entstehung der „Fünf Vorlesungen“ beteiligt. Bald darauf, auf dem Kongreß zu Nürnberg 1910, veranlaßte ich ihn, die Organisation der Analytiker zu einer internationalen Vereinigung, wie wir sie miteinander ausgedacht hatten, zu beantragen. Sie wurde mit geringen Abänderungen angenommen und ist noch heute in Geltung. In den Herbstferien mehrerer aufeinanderfolgender Jahre verweilten wir zusammen in Italien und mancher Aufsatz, der später unter seinem oder meinem Namen in die Literatur einging, erhielt dort in unseren Gesprächen seine erste Gestalt. Als der Weltkrieg ausbrach, unserer Bewegungsfreiheit ein Ende machte, aber auch unsere analytische Tätigkeit lähmte, nutzte er die Pause, um seine Analyse bei mir zu beginnen, die dann durch seine Einberufung zum Kriegsdienst unterbrochen wurde, aber später fortgesetzt werden konnte. Das Gefühl der sicheren Zusammengehörigkeit, das sich unter soviel gemeinsamen Erlebnissen zwischen uns herausbildete, erfuhr auch keine Störung, als er sich, leider erst spät im Leben, an die ausgezeichnete Frau band, die ihn heute als Witwe betrauert.
 
 <!-- id: freud-16-11-0004 -->
-
-<a id="freud-16-11-0004"></a>
 
 <!-- gw-pages: 268,269 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Vor einem Jahrzehnt, als die „Internationale Zeitschrift“ Ferenczi ein Sonde
 
 <!-- id: freud-16-11-0005 -->
 
-<a id="freud-16-11-0005"></a>
-
 <!-- gw-pages: 269 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Vor einem Jahrzehnt, als die „Internationale Zeitschrift“ Ferenczi ein Sonde
 Nach dieser Höhenleistung ereignete es sich, daß der Freund uns langsam entglitt. Von einer Arbeitssaison in Amerika zurückgekehrt, schien er sich immer mehr in einsame Arbeit zurückzuziehen, der doch vorher an allem, was in analytischen Kreisen vorfiel, den lebhaftesten Anteil genommen hatte. Man erfuhr, daß ein einziges Problem sein Interesse mit Beschlag belegt hatte. Das Bedürfnis zu heilen und zu helfen war in ihm übermächtig geworden. Wahrscheinlich hatte er sich Ziele gesteckt, die mit unseren therapeutischen Mitteln heute überhaupt nicht zu erreichen sind. Aus unversiegten affektiven Quellen floß ihm die Überzeugung, daß man bei den Kranken weit mehr ausrichten könnte, wenn man ihnen genug von der Liebe gäbe, nach der sie sich als Kinder gesehnt hatten. Wie das im Rahmen der psychoanalytischen Situation durchführbar sei, wollte er herausfinden, und solange er damit nicht zum Erfolg gekommen war, hielt er sich abseits, wohl auch der Übereinstimmung mit den Freunden nicht mehr sicher. Wohin immer der von ihm eingeschlagene Weg geführt hätte, er konnte ihn nicht zu Ende gehen. Langsam enthüllten sich bei ihm die Zeichen des schweren organischen Destruktionsprozesses, der sein Leben wahrscheinlich schon jahrelang beschattet hatte. Es war eine perniziöse Anämie, der er kurz vor Vollendung des 60. Jahres erlag. Es ist nicht glaublich, daß die Geschichte unserer Wissenschaft seiner vergessen wird.
 
 <!-- id: freud-16-11-0006 -->
-
-<a id="freud-16-11-0006"></a>
 
 <!-- gw-pages: 269 -->
 <!-- gw-status: read -->

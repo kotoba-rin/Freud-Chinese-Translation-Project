@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-34-0001 -->
 
-<a id="freud-nb-34-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=1)
 
 <!-- id: freud-nb-34-0002 -->
-
-<a id="freud-nb-34-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-34-0003 -->
 
-<a id="freud-nb-34-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -48,8 +42,6 @@
 
 <!-- id: freud-nb-34-0004 -->
 
-<a id="freud-nb-34-0004"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
@@ -60,8 +52,6 @@
 [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=1)
 
 <!-- id: freud-nb-34-0021 -->
-
-<a id="freud-nb-34-0021"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
@@ -77,8 +67,6 @@
 
 <!-- id: freud-nb-34-0005 -->
 
-<a id="freud-nb-34-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
@@ -91,8 +79,6 @@
 [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=2)
 
 <!-- id: freud-nb-34-0022 -->
-
-<a id="freud-nb-34-0022"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
@@ -108,8 +94,6 @@
 
 <!-- id: freud-nb-34-0006 -->
 
-<a id="freud-nb-34-0006"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
@@ -120,8 +104,6 @@
 [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=2)
 
 <!-- id: freud-nb-34-0023 -->
-
-<a id="freud-nb-34-0023"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
@@ -137,8 +119,6 @@
 
 <!-- id: freud-nb-34-0024 -->
 
-<a id="freud-nb-34-0024"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
 <!-- gw-note-anchor: freud-nb-34-0006 -->
@@ -153,8 +133,6 @@
 
 <!-- id: freud-nb-34-0007 -->
 
-<a id="freud-nb-34-0007"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
@@ -168,8 +146,6 @@
 
 <!-- id: freud-nb-34-0008 -->
 
-<a id="freud-nb-34-0008"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
@@ -180,8 +156,6 @@
 [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=3) [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=4)
 
 <!-- id: freud-nb-34-0009 -->
-
-<a id="freud-nb-34-0009"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 13 -->
@@ -194,8 +168,6 @@
 
 <!-- id: freud-nb-34-0010 -->
 
-<a id="freud-nb-34-0010"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 14 -->
 <!-- gw-type: body -->
@@ -206,8 +178,6 @@
 [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=4)
 
 <!-- id: freud-nb-34-0011 -->
-
-<a id="freud-nb-34-0011"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 15 -->
@@ -220,8 +190,6 @@
 
 <!-- id: freud-nb-34-0012 -->
 
-<a id="freud-nb-34-0012"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 16 -->
 <!-- gw-type: body -->
@@ -232,8 +200,6 @@
 [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=5)
 
 <!-- id: freud-nb-34-0025 -->
-
-<a id="freud-nb-34-0025"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 17 -->
@@ -249,8 +215,6 @@
 
 <!-- id: freud-nb-34-0013 -->
 
-<a id="freud-nb-34-0013"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
@@ -261,8 +225,6 @@
 [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=5)
 
 <!-- id: freud-nb-34-0014 -->
-
-<a id="freud-nb-34-0014"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 19 -->
@@ -275,8 +237,6 @@
 
 <!-- id: freud-nb-34-0015 -->
 
-<a id="freud-nb-34-0015"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 20 -->
 <!-- gw-type: body -->
@@ -287,8 +247,6 @@
 [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=6)
 
 <!-- id: freud-nb-34-0026 -->
-
-<a id="freud-nb-34-0026"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 21 -->
@@ -304,8 +262,6 @@
 
 <!-- id: freud-nb-34-0016 -->
 
-<a id="freud-nb-34-0016"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 22 -->
 <!-- gw-type: body -->
@@ -317,8 +273,6 @@
 
 <!-- id: freud-nb-34-0017 -->
 
-<a id="freud-nb-34-0017"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 23 -->
 <!-- gw-type: body -->
@@ -329,8 +283,6 @@
 [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=6)
 
 <!-- id: freud-nb-34-0027 -->
-
-<a id="freud-nb-34-0027"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 24 -->
@@ -346,8 +298,6 @@
 
 <!-- id: freud-nb-34-0018 -->
 
-<a id="freud-nb-34-0018"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 25 -->
 <!-- gw-type: body -->
@@ -359,8 +309,6 @@
 
 <!-- id: freud-nb-34-0019 -->
 
-<a id="freud-nb-34-0019"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 26 -->
 <!-- gw-type: body -->
@@ -371,8 +319,6 @@
 [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=6)
 
 <!-- id: freud-nb-34-0020 -->
-
-<a id="freud-nb-34-0020"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 27 -->

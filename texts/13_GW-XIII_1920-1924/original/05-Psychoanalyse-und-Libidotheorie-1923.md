@@ -14,8 +14,6 @@ GW XIII, 209–233 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-05-0001 -->
 
-<a id="freud-13-05-0001"></a>
-
 <!-- gw-pages: 211 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 209–233 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 ## I
 
 <!-- id: freud-13-05-0002 -->
-
-<a id="freud-13-05-0002"></a>
 
 <!-- gw-pages: 211 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ GW XIII, 209–233 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-05-0003 -->
 
-<a id="freud-13-05-0003"></a>
-
 <!-- gw-pages: 211 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ GW XIII, 209–233 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 PSYCHOANALYSE ist der Name 1) eines Verfahrens zur Untersuchung seelischer Vorgänge, welche sonst kaum zugänglich sind; 2) einer Behandlungsmethode neurotischer Störungen, die sich auf diese Untersuchung gründet; 3) einer Reihe von psychologischen, auf solchem Wege gewonnenen Einsichten, die allmählich zu einer neuen wissenschaftlichen Disziplin zusammenwachsen.
 
 <!-- id: freud-13-05-0004 -->
-
-<a id="freud-13-05-0004"></a>
 
 <!-- gw-pages: 211,212 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ GESCHICHTE. Man versteht die Psychoanalyse immer noch am besten, wenn man ihre E
 
 <!-- id: freud-13-05-0005 -->
 
-<a id="freud-13-05-0005"></a>
-
 <!-- gw-pages: 212 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ GESCHICHTE. Man versteht die Psychoanalyse immer noch am besten, wenn man ihre E
 DIE KATHARSIS. Aus den Untersuchungen, die den Studien von Breuer und Freud zugrunde lagen, ergaben sich vor allem zwei Resultate, die auch durch die spätere Erfahrung nicht erschüttert wurden, erstens: daß die hysterischen Symptome Sinn und Bedeutung haben, indem sie Ersatz sind für normale seelische Akte; und zweitens: daß die Aufdeckung dieses unbekannten Sinnes mit der Aufhebung der Symptome zusammenfällt, daß also hiebei wissenschaftliche Forschung und therapeutische Bemühung sich decken. Die Beobachtungen waren an einer Reihe von Kranken gemacht, die so behandelt wurden wie Breuers erste Patientin, also in tiefe Hypnose versetzt, und die Erfolge schienen glänzend, bis sich später deren schwache Seite herausstellte. Die theoretischen Vorstellungen, welche Breuer und Freud sich damals machten, waren von Charcots Lehren über die traumatische Hysterie beeinflußt und konnten sich an die Ermittlungen seines Schülers P. Janet anlehnen, die zwar früher veröffentlicht worden waren als die „Studien“, aber doch zeitlich hinter Breuers erstem Fall zurückstanden. Von allem Anfang an war in ihnen das affektive Moment in den Vordergrund gerückt; die hysterischen Symptome sollten dadurch entstehen, daß ein mit starkem Affekt beladener seelischer Vorgang irgendwie verhindert wurde, sich auf dem normalen bis zum Bewußtsein und zur Motilität führenden Wege abzugleichen (Abreagieren), worauf dann der gewissermaßen „eingeklemmte“ Affekt auf falsche Wege geriet und einen Abfluß in die Körperinnervation fand (Konversion). Die Gelegenheiten, bei denen solche pathogene „Vorstellungen“ entstanden, wurden von Breuer und Freud als „psychische Traumen“ bezeichnet, und da sie oftmals längst vergangenen Zeiten angehörten, konnten die Autoren sagen, die Hysterischen litten großenteils an (unerledigten) Reminiszenzen.
 
 <!-- id: freud-13-05-0006 -->
-
-<a id="freud-13-05-0006"></a>
 
 <!-- gw-pages: 213 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Die „Katharsis“ erfolgte dann unter der Behandlung durch Eröffnung des Wege
 
 <!-- id: freud-13-05-0007 -->
 
-<a id="freud-13-05-0007"></a>
-
 <!-- gw-pages: 213 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Die „Katharsis“ erfolgte dann unter der Behandlung durch Eröffnung des Wege
 In einem theoretischen Abschnitt der Studien teilte Breuer einige spekulative Gedanken über die Erregungsvorgänge im Seelischen mit, welche richtunggebend für die Zukunft geblieben sind und noch heute nicht ihre volle Würdigung gefunden haben. Damit hatten seine Beiträge zu diesem Wissensgebiet ein Ende, er zog sich bald nachher von der gemeinsamen Arbeit zurück.
 
 <!-- id: freud-13-05-0008 -->
-
-<a id="freud-13-05-0008"></a>
 
 <!-- gw-pages: 213 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ DER ÜBERGANG ZUR PSYCHOANALYSE. Schon in den „Studien“ hatten sich Gegensä
 
 <!-- id: freud-13-05-0009 -->
 
-<a id="freud-13-05-0009"></a>
-
 <!-- gw-pages: 213,214 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ DER ÜBERGANG ZUR PSYCHOANALYSE. Schon in den „Studien“ hatten sich Gegensä
 VERZICHT AUF DIE HYPNOSE. Die eine dieser Neuerungen fußte auf einer praktischen Erfahrung und führte zu einer Änderung der Technik, die andere bestand in einem Fortschritt in der klinischen Erkenntnis der Neurose. Es zeigte sich bald, daß die therapeutischen Hoffnungen, die man auf die kathartische Behandlung in der Hypnose gesetzt hatte, in gewissem Sinne unerfüllt blieben. Das Verschwinden der Symptome ging zwar der Katharsis parallel, aber der Gesamterfolg zeigte sich doch durchaus abhängig von der Beziehung des Patienten zum Arzt, benahm sich also wie ein Erfolg der „Suggestion“, und wenn diese Beziehung zerstört wurde, traten alle Symptome wieder auf, als ob sie niemals eine Lösung gefunden hätten. Dazu kam noch, daß die geringe Anzahl der Personen, welche sich in tiefe Hypnose versetzen ließen, eine ärztlich sehr bedeutsame Einschränkung in der Anwendung des kathartischen Verfahrens mit sich brachte. Aus diesen Gründen entschloß sich Referent, die Hypnose aufzugeben. Gleichzeitig aber entnahm er seinen Eindrücken von der Hypnose die Mittel, sie zu ersetzen.
 
 <!-- id: freud-13-05-0010 -->
-
-<a id="freud-13-05-0010"></a>
 
 <!-- gw-pages: 214 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ DIE FREIE ASSOZIATION. Der hypnotische Zustand hatte beim Patienten eine solche 
 
 <!-- id: freud-13-05-0011 -->
 
-<a id="freud-13-05-0011"></a>
-
 <!-- gw-pages: 214,215 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ DIE FREIE ASSOZIATION. Der hypnotische Zustand hatte beim Patienten eine solche 
 DIE „TECHNISCHE GRUNDREGEL“, dies Verfahren der „freien Assoziation“, ist seither in der psychoanalytischen Arbeit festgehalten worden. Man leitet die Behandlung ein, indem man den Patienten auffordert, sich in die Lage eines aufmerksamen und leidenschaftslosen Selbstbeobachters zu versetzen, immer nur die Oberfläche seines Bewußtseins abzulesen und einerseits sich die vollste Aufrichtigkeit zur Pflicht zu machen, anderseits keinen Einfall von der Mitteilung auszuschließen, auch wenn man 1) ihn allzu unangenehm empfinden sollte, oder wenn man 2) urteilen müßte, er sei unsinnig, 3) allzu unwichtig, 4) gehöre nicht zu dem, was man suche. Es zeigt sich regelmäßig, daß gerade Einfälle, welche die letzterwähnten Ausstellungen hervorrufen, für die Auffindung des Vergessenen von besonderem Wert sind.
 
 <!-- id: freud-13-05-0012 -->
-
-<a id="freud-13-05-0012"></a>
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: read -->
@@ -146,8 +122,6 @@ DIE PSYCHOANALYSE ALS DEUTUNGSKUNST. Die neue Technik änderte den Eindruck der 
 
 <!-- id: freud-13-05-0013 -->
 
-<a id="freud-13-05-0013"></a>
-
 <!-- gw-pages: 216 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ DIE PSYCHOANALYSE ALS DEUTUNGSKUNST. Die neue Technik änderte den Eindruck der 
 DIE DEUTUNG DER FEHLLEISTUNGEN UND ZUFALLSHANDLUNGEN. Es war ein Triumph für die Deutungskunst der Psychoanalyse, als ihr der Nachweis gelang, daß gewisse häufige seelische Akte der normalen Menschen, für die man bisher eine psychologische Erklärung überhaupt nicht in Anspruch genommen hatte, so zu verstehen seien wie die Symptome der Neurotiker, d. h. daß sie einen Sinn haben, welcher der Person nicht bekannt ist und durch analytische Bemühung leicht gefunden werden kann. Die betreffenden Phänomene, das zeitweilige Vergessen von sonst wohlbekannten Worten und Namen, das Vergessen von Vorsätzen, das so häufige Versprechen, Verlesen, Verschreiben, Verlieren, Verlegen von Gegenständen, manche Irrtümer, Akte von anscheinend zufälliger Selbstbeschädigung, endlich Bewegungen, die man gewohnheitsmäßig, wie unabsichtlich und spielend ausführt, Melodien, die man „gedankenlos“ summt u. dgl. m. — all dies wurde der physiologischen Erklärung, wo eine solche überhaupt versucht worden war, entzogen, als streng determiniert aufgezeigt und als Äußerung von unterdrückten Absichten der Person oder als Folge von Interferenz zweier Absichten, von denen die eine dauernd oder derzeit unbewußt war, erkannt. Der Wert dieses Beitrages zur Psychologie war ein mehrfacher. Der Umfang der seelischen Determinierung wurde dadurch in ungeahnter Weise erweitert; die angenommene Kluft zwischen normalem und krankhaftem seelischen Geschehen verringert; in vielen Fällen ergab sich ein bequemer Einblick in das Spiel seelischer Kräfte, das man hinter den Phänomenen vermuten mußte. Endlich gewann man so ein Material, welches wie kein anderes geeignet ist, den Glauben an die Existenz unbewußter seelischer Akte auch bei solchen zu erwecken, denen die Annahme eines unbewußten Psychischen fremdartig, ja sogar absurd erscheint. Das Studium der eigenen Fehlleistungen und Zufallshandlungen, wozu sich den meisten reichlich Gelegenheit bietet, ist noch heute die beste Vorbereitung für ein Eindringen in die Psychoanalyse. In der analytischen Behandlung behauptet die Deutung der Fehlleistungen einen Platz als Mittel zur Aufdeckung des Unbewußten neben der ungleich wichtigeren Deutung der Einfälle.
 
 <!-- id: freud-13-05-0014 -->
-
-<a id="freud-13-05-0014"></a>
 
 <!-- gw-pages: 216,217 -->
 <!-- gw-status: read -->
@@ -168,8 +140,6 @@ DIE DEUTUNG DER TRÄUME. Ein neuer Zugang zu den Tiefen des Seelenlebens eröffn
 
 <!-- id: freud-13-05-0015 -->
 
-<a id="freud-13-05-0015"></a>
-
 <!-- gw-pages: 217 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ DIE DEUTUNG DER TRÄUME. Ein neuer Zugang zu den Tiefen des Seelenlebens eröffn
 Die latenten Traumgedanken heißen wir wegen ihrer Beziehung zum Wachleben auch Tagesreste. Sie werden durch die Traumarbeit, der man durchaus mit Unrecht „schöpferischen“ Charakter zuschreiben würde, in merkwürdiger Weise verdichtet, durch die Verschiebung psychischer Intensitäten entstellt, zur Darstellung in visuellen Bildern hergerichtet, und unterliegen überdies, ehe es zur Gestaltung des manifesten Traumes kommt, einer sekundären Bearbeitung, welche dem neuen Gebilde etwas wie Sinn und Zusammenhang geben möchte. Dieser letzte Vorgang gehört eigentlich nicht mehr der Traumarbeit an.
 
 <!-- id: freud-13-05-0016 -->
-
-<a id="freud-13-05-0016"></a>
 
 <!-- gw-pages: 217,218 -->
 <!-- gw-status: read -->
@@ -190,8 +158,6 @@ DYNAMISCHE THEORIE DER TRAUMBILDUNG. Es hat nicht zuviel Schwierigkeiten gemacht
 
 <!-- id: freud-13-05-0017 -->
 
-<a id="freud-13-05-0017"></a>
-
 <!-- gw-pages: 218 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ DYNAMISCHE THEORIE DER TRAUMBILDUNG. Es hat nicht zuviel Schwierigkeiten gemacht
 Es verlohnte sich, auf die Aufklärung der Träume näher einzugehen. denn die analytische Arbeit hat gezeigt, daß die Dynamik der Traumbildung dieselbe ist wie die der Symptombildung. Hier wie dort erkennen wir einen Widerstreit zweier Tendenzen, einer unbewußten, sonst verdrängten, die nach Befriedigung — Wunscherfüllung — strebt, und einer wahrscheinlich dem bewußten Ich angehörenden, ablehnenden und verdrängenden, und als Ergebnis dieses Konflikts eine Kompromißbildung, — den Traum, das Symptom, — in welcher beide Tendenzen einen unvollkommenen Ausdruck gefunden haben. Die theoretische Bedeutung dieser Übereinstimmung ist einleuchtend. Da der Traum kein pathologisches Phänomen ist, wird durch sie der Nachweis erbracht, daß die seelischen Mechanismen, welche die Krankheitssymptome erzeugen, auch schon im normalen Seelenleben vorhanden sind, daß die nämliche Gesetzmäßigkeit Normales und Abnormes umfaßt, und daß die Ergebnisse der Forschung an Neurotikern oder Geisteskranken nicht bedeutungslos für das Verständnis der gesunden Psyche sein können,
 
 <!-- id: freud-13-05-0018 -->
-
-<a id="freud-13-05-0018"></a>
 
 <!-- gw-pages: 218 -->
 <!-- gw-status: read -->
@@ -212,8 +176,6 @@ DIE SYMBOLIK. Beim Studium der durch die Traumarbeit geschaffenen Ausdrucksweise
 
 <!-- id: freud-13-05-0019 -->
 
-<a id="freud-13-05-0019"></a>
-
 <!-- gw-pages: 219 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ DIE SYMBOLIK. Beim Studium der durch die Traumarbeit geschaffenen Ausdrucksweise
 DIE ÄTIOLOGISCHE BEDEUTUNG DES SEXUALLEBENS. Die zweite Neuheit, welche sich ergab, nachdem man die hypnotische Technik durch die freie Assoziation ersetzt hatte, war klinischer Natur und wurde bei der fortgesetzten Suche nach den traumatischen Erlebnissen gefunden, von denen sich die hysterischen Symptome abzuleiten schienen. Je sorgfältiger man diese Verfolgung betrieb, desto reichhaltiger enthüllte sich die Verkettung solcher ätiologisch bedeutsamer Eindrücke, aber desto weiter griffen sie auch in die Pubertät oder Kindheit des Neurotikers zurück. Gleichzeitig nahmen sie einen einheitlichen Charakter an und endlich mußte man sich vor der Evidenz beugen und anerkennen, daß an der Wurzel aller Symptombildung traumatische Eindrücke aus dem Sexualleben der Frühzeit zu finden seien. Das sexuelle Trauma trat so an die Stelle des banalen Traumas und das letztere verdankte seine ätiologische Bedeutung der assoziativen oder symbolischen Beziehung zum ersteren, das vorangegangen war. Da die gleichzeitig vorgenommene Untersuchung von Fällen gemeiner, als Neurasthenie und Angstneurose klassifizierter Nervosität den Aufschluß erbrachte, daß sich diese Störungen auf aktuelle Mißbräuche im Sexualleben zurückführen und durch Abstellung derselben beseitigen lassen, lag die Folgerung nahe, die Neurosen seien überhaupt der Ausdruck von Störungen im Sexualleben, die sogenannten Aktualneurosen der (chemisch vermittelte) Ausdruck von gegenwärtigen, die Psychoneurosen der (psychisch verarbeitete) Ausdruck von längstvergangenen Schädigungen dieser biologisch so wichtigen, von der Wissenschaft bislang arg vernachlässigten Funktion. Keine der Aufstellungen der Psychoanalyse hat so hartnäckigen Unglauben und so erbitterten Widerstand gefunden, wie diese von der überragenden ätiologischen Bedeutung des Sexuallebens für die Neurosen. Es sei aber ausdrücklich bemerkt, daß auch die Psychoanalyse in ihrer Entwicklung bis auf den heutigen Tag keinen Anlaß gefunden hat, von dieser Behauptung zurückzutreten.
 
 <!-- id: freud-13-05-0020 -->
-
-<a id="freud-13-05-0020"></a>
 
 <!-- gw-pages: 219,220 -->
 <!-- gw-status: read -->
@@ -234,8 +194,6 @@ DIE INFANTILE SEXUALITÄT. Durch ihre ätiologische Forschung geriet die Psychoa
 
 <!-- id: freud-13-05-0021 -->
 
-<a id="freud-13-05-0021"></a>
-
 <!-- gw-pages: 220 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ DIE INFANTILE SEXUALITÄT. Durch ihre ätiologische Forschung geriet die Psychoa
 Die kindliche Sexualität zeigte in manchen Stücken ein anderes Bild als die der Erwachsenen und überraschte durch zahlreiche Züge von dem, was bei Erwachsenen als „Perversion“ verurteilt wurde. Man mußte den Begriff des Sexuellen erweitern, bis er mehr umfaßte als das Streben nach der Vereinigung der beiden Geschlechter im Sexualakt oder nach der Hervorrufung bestimmter Lustempfindungen an den Genitalien. Aber diese Erweiterung belohnte sich dadurch, daß es möglich wurde, kindliches, normales und perverses Sexualleben aus einem Zusammenhange zu begreifen.
 
 <!-- id: freud-13-05-0022 -->
-
-<a id="freud-13-05-0022"></a>
 
 <!-- gw-pages: 220 -->
 <!-- gw-status: read -->
@@ -256,8 +212,6 @@ Die analytische Forschung des Referenten verfiel zunächst in den Irrtum, die Ve
 
 <!-- id: freud-13-05-0023 -->
 
-<a id="freud-13-05-0023"></a>
-
 <!-- gw-pages: 220,221 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Die analytische Forschung des Referenten verfiel zunächst in den Irrtum, die Ve
 DIE ENTWICKLUNG DER LIBIDO. Der Sexualtrieb, dessen dynamische Äußerung im Seelenleben „Libido“ genannt sei, ist aus Partialtrieben zusammengesetzt, in die er auch wieder zerfallen kann, und die sich erst allmählich zu bestimmten Organisationen vereinigen. Quelle dieser Partialtriebe sind die Körperorgane, besonders gewisse ausgezeichnete erogene Zonen, aber Beiträge zur Libido werden auch von allen wichtigen funktionellen Vorgängen im Körper geliefert. Die einzelnen Partialtriebe streben zunächst unabhängig voneinander nach Befriedigung, werden aber im Lauf der Entwicklung immer mehr zusammengefaßt, zentriert. Als erste (prägenitale) Organisationsstufe läßt sich die orale erkennen, in welcher entsprechend dem Hauptinteresse des Säuglings die Mundzone die Hauptrolle spielt. Ihr folgt die sadistisch-anale Organisation, in welcher der Partialtrieb des Sadismus und die Afterzone sich besonders hervortun; der Geschlechtsunterschied wird hier durch den Gegensatz von aktiv und passiv vertreten. Die dritte und endgiltige Organisationsstufe ist die Zusammenfassung der meisten Partialtriebe unter dem Primat der Genitalzonen. Diese Entwicklung wird in der Regel rasch und unauffällig durchlaufen, doch bleiben einzelne Anteile der Triebe auf den Vorstufen des Endausganges stehen und ergeben so die Fixierungen der Libido, welche als Dispositionen für spätere Durchbrüche verdrängter Strebungen wichtig sind und zur Entwicklung von späteren Neurosen und Perversionen in bestimmter Beziehung stehen. (Siehe Libidotheorie.)
 
 <!-- id: freud-13-05-0024 -->
-
-<a id="freud-13-05-0024"></a>
 
 <!-- gw-pages: 221 -->
 <!-- gw-status: read -->
@@ -278,8 +230,6 @@ DIE OBJEKTFINDUNG UND DER ÖDIPUS-KOMPLEX. Der orale Partialtrieb findet zuerst 
 
 <!-- id: freud-13-05-0025 -->
 
-<a id="freud-13-05-0025"></a>
-
 <!-- gw-pages: 221 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ DIE OBJEKTFINDUNG UND DER ÖDIPUS-KOMPLEX. Der orale Partialtrieb findet zuerst 
 Schon in den ersten Kinderjahren (etwa von 2 bis 5 Jahren) stellt sich eine Zusammenfassung der Sexualstrebungen her, deren Objekt beim Knaben die Mutter ist. Diese Objektwahl nebst der dazugehörigen Einstellung von Rivalität und Feindseligkeit gegen den Vater ist der Inhalt des sogenannten Ödipus-Komplexes, dem bei allen Menschen die größte Bedeutung für die Endgestaltung des Liebeslebens zukommt. Man hat es als charakteristisch für den Normalen hingestellt, daß er den Ödipus-Komplex bewältigen lernt, während der Neurotiker an ihm haften bleibt.
 
 <!-- id: freud-13-05-0026 -->
-
-<a id="freud-13-05-0026"></a>
 
 <!-- gw-pages: 221,222 -->
 <!-- gw-status: read -->
@@ -300,8 +248,6 @@ DER ZWEIZEITIGE ANSATZ DER SEXUALENTWICKLUNG. Diese Frühperiode des Sexualleben
 
 <!-- id: freud-13-05-0027 -->
 
-<a id="freud-13-05-0027"></a>
-
 <!-- gw-pages: 222 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ DER ZWEIZEITIGE ANSATZ DER SEXUALENTWICKLUNG. Diese Frühperiode des Sexualleben
 DIE VERDRÄNGUNGSLEHRE. Der Zusammenhalt dieser theoretischen Erkenntnisse mit den unmittelbaren Eindrücken der analytischen Arbeit führt zu einer Auffassung der Neurosen, die in ihren rohesten Umrissen etwa so lautet: Die Neurosen sind der Ausdruck von Konflikten zwischen dem Ich und solchen Sexualstrebungen, die dem Ich als unverträglich mit seiner Integrität oder seinen ethischen Ansprüchen erscheinen. Das Ich hat diese nicht ichgerechten Strebungen verdrängt, d. h. ihnen sein Interesse entzogen und sie vom Bewußtwerden wie von der motorischen Abfuhr zur Befriedigung abgesperrt. Wenn man in der analytischen Arbeit versucht, diese verdrängten Regungen bewußt zu machen, bekommt man die verdrängenden Kräfte als Widerstand zu spüren. Aber die Leistung der Verdrängung versagt an den Sexualtrieben besonders leicht. Deren aufgestaute Libido schafft sich vom Unbewußten her andere Auswege, indem sie auf frühere Entwicklungsphasen und Objekteinstellungen regrediert und dort, wo sich infantile Fixierungen vorfinden, an den schwachen Stellen der Libidoentwicklung zum Bewußtsein und zur Abfuhr durchbricht. Was so entsteht, ist ein Symptom und demnach im Grunde eine sexuelle Ersatzbefriedigung, aber auch das Symptom kann sich dem Einfluß der verdrängenden Kräfte des Ichs noch nicht ganz entziehen, so daß es sich Abänderungen und Verschiebungen gefallen lassen muß, — ganz ähnlich wie der Traum — durch welche sein Charakter als Sexualbefriedigung unkenntlich wird. Das Symptom erhält so den Charakter einer Kompromißbildung zwischen den verdrängten Sexualtrieben und den verdrängenden Ichtrieben, einer gleichzeitigen aber beiderseits unvollkommenen Wunscherfüllung für beide Partner des Konflikts. Dies gilt in voller Strenge für die Symptome der Hysterie, während an den Symptomen der Zwangsneurose häufig der Anteil der verdrängenden Instanz durch Herstellung von Reaktionsbildungen (Sicherungen gegen die Sexualbefriedigung) zu stärkerem Ausdruck kommt.
 
 <!-- id: freud-13-05-0028 -->
-
-<a id="freud-13-05-0028"></a>
 
 <!-- gw-pages: 222,223 -->
 <!-- gw-status: read -->
@@ -322,8 +266,6 @@ DIE ÜBERTRAGUNG. Wenn es noch eines weiteren Beweises für den Satz bedürfte, 
 
 <!-- id: freud-13-05-0029 -->
 
-<a id="freud-13-05-0029"></a>
-
 <!-- gw-pages: 223 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ DIE ÜBERTRAGUNG. Wenn es noch eines weiteren Beweises für den Satz bedürfte, 
 DIE GRUNDPFEILER DER PSYCHOANALYTISCHEN THEORIE. Die Annahme unbewußter seelischer Vorgänge, die Anerkennung der Lehre vom Widerstand und der Verdrängung, die Einschätzung der Sexualität und des Ödipus-Komplexes sind die Hauptinhalte der Psychoanalyse und die Grundlagen ihrer Theorie, und wer sie nicht alle gutzuheißen vermag, sollte sich nicht zu den Psychoanalytikern zählen.
 
 <!-- id: freud-13-05-0030 -->
-
-<a id="freud-13-05-0030"></a>
 
 <!-- gw-pages: 223,224 -->
 <!-- gw-status: read -->
@@ -344,8 +284,6 @@ WEITERE SCHICKSALE DER PSYCHOANALYSE. Etwa so weit als im Vorstehenden angedeute
 
 <!-- id: freud-13-05-0031 -->
 
-<a id="freud-13-05-0031"></a>
-
 <!-- gw-pages: 224 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ WEITERE SCHICKSALE DER PSYCHOANALYSE. Etwa so weit als im Vorstehenden angedeute
 NEUERE FORTSCHRITTE DER PSYCHOANALYSE. Seitdem die Psychoanalyse Arbeitsgebiet einer so großen Zahl von Beobachtern geworden ist, hat sie Bereicherungen und Vertiefungen gewonnen, denen in diesem Aufsatz leider nur die knappste Erwähnung zuteil werden kann.
 
 <!-- id: freud-13-05-0032 -->
-
-<a id="freud-13-05-0032"></a>
 
 <!-- gw-pages: 224,225 -->
 <!-- gw-status: read -->
@@ -366,8 +302,6 @@ DER NARZISSMUS. Ihr wichtigster theoretischer Fortschritt war wohl die Anwendung
 
 <!-- id: freud-13-05-0033 -->
 
-<a id="freud-13-05-0033"></a>
-
 <!-- gw-pages: 225 -->
 <!-- gw-status: read -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ DER NARZISSMUS. Ihr wichtigster theoretischer Fortschritt war wohl die Anwendung
 WENDUNG DER TECHNIK. Nachdem die Ausbildung der Deutungstechnik sozusagen die Wißbegierde des Analytikers befriedigt hatte, mußte sich das Interesse dem Problem zuwenden, auf welchen Wegen die zweckdienlichste Beeinflussung des Patienten zu erreichen sei. Es ergab sich bald als die nächste Aufgabe des Arztes, dem Patienten zur Kenntnis und später zur Überwindung der Widerstände zu verhelfen, die während der Behandlung bei ihm auftreten und die ihm anfänglich selbst nicht bewußt sind. Auch erkannte man gleichzeitig, daß das wesentliche Stück der Heilungsarbeit in der Überwindung dieser Widerstände besteht, und daß ohne diese Leistung eine dauerhafte seelische Veränderung des Patienten nicht erzielt werden kann. Seitdem sich die Arbeit des Analytikers so auf den Widerstand des Kranken einstellt, hat die analytische Technik eine Bestimmtheit und Feinheit gewonnen, die mit der chirurgischen Technik wetteifert. Es ist also dringend davon abzuraten, daß man ohne strenge Schulung psychoanalytische Behandlungen unternimmt, und der Arzt, der solches im Vertrauen auf sein staatlich anerkanntes Diplom wagt, ist um nichts besser als ein Laie.
 
 <!-- id: freud-13-05-0034 -->
-
-<a id="freud-13-05-0034"></a>
 
 <!-- gw-pages: 225,226 -->
 <!-- gw-status: read -->
@@ -388,8 +320,6 @@ DIE PSYCHOANALYSE ALS THERAPEUTISCHE METHODE. Die Psychoanalyse hat sich nie fü
 
 <!-- id: freud-13-05-0035 -->
 
-<a id="freud-13-05-0035"></a>
-
 <!-- gw-pages: 226,227 -->
 <!-- gw-status: read -->
 <!-- gw-order: 35 -->
@@ -398,8 +328,6 @@ DIE PSYCHOANALYSE ALS THERAPEUTISCHE METHODE. Die Psychoanalyse hat sich nie fü
 IHR VERGLEICH MIT HYPNOTISCHEN UND SUGGESTIVEN METHODEN. Das psychoanalytische Verfahren unterscheidet sich von allen suggestiven, persuasiven u. dgl. darin, daß es kein seelisches Phänomen beim Patienten durch Autorität unterdrücken will. Es sucht die Verursachung des Phänomens zu ergründen und es durch dauernde Veränderung seiner Entstehungsbedingungen aufzuheben. Den unvermeidlichen suggestiven Einfluß des Arztes lenkt man in der Psychoanalyse auf die dem Kranken zugeteilte Aufgabe, seine Widerstände zu überwinden, d. h. die Heilungsarbeit zu leisten. Gegen die Gefahr, die Erinnerungsangaben des Kranken suggestiv zu verfälschen, schützt man sich durch vorsichtige Handhabung der Technik. Im allgemeinen ist man aber gerade durch die Erweckung der Widerstände gegen irreführende Wirkungen des suggestiven Einflusses geschützt. Als das Ziel der Behandlung kann hingestellt werden, durch die Aufhebung der Widerstände und Nachprüfung der Verdrängungen des Kranken die weitgehendste Vereinheitlichung und Stärkung seines Ichs herbeizuführen, ihm den psychischen Aufwand für innere Konflikte zu ersparen, das beste aus ihm zu gestalten, was er nach Anlagen und Fähigkeiten werden kann, und ihn so nach Möglichkeit leistungs- und genußfähig zu machen. Die Beseitigung der Leidenssymptome wird nicht als besonderes Ziel angestrebt, sondern ergibt sich bei regelrechter Ausführung der Analyse gleichsam als Nebengewinn. Der Analytiker respektiert die Eigenart des Patienten, sucht ihn nicht nach seinen — des Arztes — persönlichen Idealen umzumodeln und freut sich, wenn er sich Ratschläge ersparen und dafür die Initiative des Analysierten wecken kann.
 
 <!-- id: freud-13-05-0036 -->
-
-<a id="freud-13-05-0036"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: read -->
@@ -410,8 +338,6 @@ IHR VERHÄLTNIS ZUR PSYCHIATRIE. Die Psychiatrie ist gegenwärtig eine wesentlic
 
 <!-- id: freud-13-05-0037 -->
 
-<a id="freud-13-05-0037"></a>
-
 <!-- gw-pages: 227,228 -->
 <!-- gw-status: read -->
 <!-- gw-order: 37 -->
@@ -420,8 +346,6 @@ IHR VERHÄLTNIS ZUR PSYCHIATRIE. Die Psychiatrie ist gegenwärtig eine wesentlic
 KRITIKEN UND MISSVERSTÄNDNISSE DER PSYCHOANALYSE. Das meiste, was auch in wissenschaftlichen Werken gegen die Psychoanalyse vorgebracht wird, beruht auf ungenügender Information, die ihrerseits durch affektive Widerstände begründet scheint. So ist es irrig, der Psychoanalyse „Pansexualismus“ vorzuwerfen und ihr nachzusagen, daß sie alles seelische Geschehen von der Sexualität ableite und auf sie zurückführe. Die Psychoanalyse hat vielmehr von allem Anfang an die Sexualtriebe von anderen unterschieden, die sie vorläufig „Ichtriebe“ genannt hat. Es ist ihr nie eingefallen, „Alles“ erklären zu wollen, und selbst die Neurosen hat sie nicht aus der Sexualität allein, sondern aus dem Konflikt zwischen den sexuellen Strebungen und dem Ich abgeleitet. Der Name Libido bedeutet in der Psychoanalyse (außer bei C. G. Jung) nicht psychische Energie schlechtweg, sondern die Triebkraft der Sexualtriebe. Gewisse Behauptungen, wie daß jeder Traum eine sexuelle Wunscherfüllung sei, sind überhaupt niemals aufgestellt worden. Der Vorwurf der Einseitigkeit ist gegen die Psychoanalyse, die als Wissenschaft vom seelisch Unbewußten ihr bestimmtes und beschränktes Arbeitsgebiet hat, ebenso unangebracht, wie wenn man ihn gegen die Chemie erheben würde. Ein böses und nur durch Unkenntnis gerechtfertigtes Mißverständnis ist es, wenn man meint, die Psychoanalyse erwarte die Heilung neurotischer Beschwerden vom „freien Ausleben“ der Sexualität. Das Bewußtmachen der verdrängten Sexualgelüste in der Analyse ermöglicht vielmehr eine Beherrschung derselben, die durch die vorgängige Verdrängung nicht zu erreichen war. Man kann mit mehr Recht sagen, daß die Analyse den Neurotiker von den Fesseln seiner Sexualität befreit. Es ist ferner durchaus unwissenschaftlich, die Psychoanalyse danach zu beurteilen, ob sie geeignet ist, Religion, Autorität und Sittlichkeit zu untergraben, da sie wie alle Wissenschaft durchaus tendenzfrei ist und nur die eine Absicht kennt, ein Stück der Realität widerspruchsfrei zu erfassen. Endlich darf man es geradezu als einfaltig bezeichnen, wenn man auf die Befürchtung stößt, die sogenannten höchsten Güter der Menschheit, Forschung, Kunst, Liebe, sittliches und soziales Empfinden, würden ihren Wert oder ihre Würde einbüßen, weil die Psychoanalyse in der Lage ist, deren Abkunft von elementaren, animalischen Triebregungen aufzuzeigen.
 
 <!-- id: freud-13-05-0038 -->
-
-<a id="freud-13-05-0038"></a>
 
 <!-- gw-pages: 228,229 -->
 <!-- gw-status: read -->
@@ -432,8 +356,6 @@ DIE NICHT MEDIZINISCHEN ANWENDUNGEN UND BEZIEHUNGEN DER PSYCHOANALYSE. Die Würd
 
 <!-- id: freud-13-05-0039 -->
 
-<a id="freud-13-05-0039"></a>
-
 <!-- gw-pages: 229 -->
 <!-- gw-status: read -->
 <!-- gw-order: 39 -->
@@ -442,8 +364,6 @@ DIE NICHT MEDIZINISCHEN ANWENDUNGEN UND BEZIEHUNGEN DER PSYCHOANALYSE. Die Würd
 CHARAKTER DER PSYCHOANALYSE ALS EMPIRISCHE WISSENSCHAFT. Die Psychoanalyse ist kein System wie die philosophischen, das von einigen scharf definierten Grundbegriffen ausgeht, mit diesen das Weltganze zu erfassen sucht, und dann, einmal fertig gemacht, keinen Raum mehr hat für neue Funde und bessere Einsichten. Sie haftet vielmehr an den Tatsachen ihres Arbeitsgebietes, sucht die nächsten Probleme der Beobachtung zu lösen, tastet sich an der Erfahrung weiter, ist immer unfertig, immer bereit, ihre Lehren zurechtzurücken oder abzuändern. Sie verträgt es so gut wie die Physik oder die Chemie, daß ihre obersten Begriffe unklar, ihre Voraussetzungen vorläufige sind, und erwartet eine schärfere Bestimmung derselben von zukünftiger Arbeit.
 
 <!-- id: freud-13-05-0040 -->
-
-<a id="freud-13-05-0040"></a>
 
 <!-- gw-pages: 229 -->
 <!-- gw-status: read -->
@@ -454,8 +374,6 @@ CHARAKTER DER PSYCHOANALYSE ALS EMPIRISCHE WISSENSCHAFT. Die Psychoanalyse ist k
 
 <!-- id: freud-13-05-0041 -->
 
-<a id="freud-13-05-0041"></a>
-
 <!-- gw-pages: 229 -->
 <!-- gw-status: read -->
 <!-- gw-order: 41 -->
@@ -464,8 +382,6 @@ CHARAKTER DER PSYCHOANALYSE ALS EMPIRISCHE WISSENSCHAFT. Die Psychoanalyse ist k
 ## Libidotheorie
 
 <!-- id: freud-13-05-0042 -->
-
-<a id="freud-13-05-0042"></a>
 
 <!-- gw-pages: 229 -->
 <!-- gw-status: read -->
@@ -476,8 +392,6 @@ LIBIDO ist ein Terminus aus der Trieblehre, zur Bezeichnung des dynamischen Ausd
 
 <!-- id: freud-13-05-0043 -->
 
-<a id="freud-13-05-0043"></a>
-
 <!-- gw-pages: 229,230 -->
 <!-- gw-status: read -->
 <!-- gw-order: 43 -->
@@ -486,8 +400,6 @@ LIBIDO ist ein Terminus aus der Trieblehre, zur Bezeichnung des dynamischen Ausd
 GEGENSATZ VON SEXUALTRIEBEN UND ICHTRIEBEN. Die Psychoanalyse, die bald erkannte, daß sie alles seelische Geschehen über dem Kräftespiel der elementaren Triebe aufbauen müsse, sah sich in der übelsten Lage, da es in der Psychologie eine Trieblehre nicht gab und ihr niemand sagen konnte, was ein Trieb eigentlich ist. Es herrschte vollste Willkür, jeder Psychologe pflegte solche und so viele Triebe anzunehmen, als ihm beliebte. Das erste Erscheinungsgebiet, welches die Psychoanalyse studierte, waren die sogenannten Übertragungsneurosen (Hysterie und Zwangsneurose). Die Symptome derselben entstanden dadurch, daß sexuelle Triebregungen von der Persönlichkeit (dem Ich) abgewiesen (verdrängt) worden waren und sich auf Umwegen durch das Unbewußte einen Ausdruck verschafft hatten. Somit konnte man zurechtkommen, wenn man den Sexualtrieben Ichtriebe (Selbsterhaltungstriebe) entgegenstellte, und befand sich dann in Übereinstimmung mit der populär gewordenen Aussage des Dichters, der das Weltgetriebe „durch Hunger und durch Liebe“ erhalten werden läßt. Die Libido war in gleichem Sinne die Kraftäußerung der Liebe, wie der Hunger des Selbsterhaltungstriebes. Die Natur der Ichtriebe blieb dabei zunächst unbestimmt und der Analyse unzugänglich wie alle anderen Charaktere des Ichs. Ob und welche qualitativen Unterschiede zwischen beiden Triebarten anzunehmen sind, war nicht anzugeben.
 
 <!-- id: freud-13-05-0044 -->
-
-<a id="freud-13-05-0044"></a>
 
 <!-- gw-pages: 230 -->
 <!-- gw-status: read -->
@@ -498,8 +410,6 @@ DIE URLIBIDO. Diese Dunkelheit versuchte C. G. Jung auf spekulativem Wege zu üb
 
 <!-- id: freud-13-05-0045 -->
 
-<a id="freud-13-05-0045"></a>
-
 <!-- gw-pages: 230,231 -->
 <!-- gw-status: read -->
 <!-- gw-order: 45 -->
@@ -508,8 +418,6 @@ DIE URLIBIDO. Diese Dunkelheit versuchte C. G. Jung auf spekulativem Wege zu üb
 DIE SUBLIMIERUNG. Das bedächtige Studium der allein analytisch zugänglichen Sexualstrebungen hatte unterdes bemerkenswerte Einzeleinsichten ergeben. Was man den Sexualtrieb nannte, war hoch zusammengesetzt und konnte wieder in seine Partialtriebe zerfallen. Jeder Partialtrieb war unabänderlich charakterisiert durch seine Quelle, nämlich die Körperregion oder Zone, aus welcher er seine Erregung bezog. Außerdem war an ihm ein Objekt und ein Ziel zu unterscheiden. Das Ziel war immer die Befriedigungsabfuhr, es konnte aber eine Wandlung von der Aktivität zur Passivität erfahren. Das Objekt hing dem Trieb minder fest an als man zunächst gemeint hatte, es wurde leicht gegen ein anderes eingetauscht, auch konnte der Trieb, der ein äußeres Objekt gehabt hatte, gegen die eigene Person gewendet werden. Die einzelnen Triebe konnten unabhängig voneinander bleiben oder — in noch unvorstellbarer Weise — sich kombinieren, zur gemeinsamen Arbeit verschmelzen. Sie konnten auch füreinander eintreten, einander ihre Libidobesetzung übertragen, so daß die Befriedigung des einen an Stelle der Befriedigung der anderen trat. Am bedeutsamsten erschien das Triebschicksal der Sublimierung, bei dem Objekt und Ziel gewechselt werden, so daß der ursprünglich sexuelle Trieb nun in einer nicht mehr sexuellen, sozial oder ethisch höher gewerteten Leistung Befriedigung findet. Alles dies sind Züge, welche sich noch zu keinem Gesamtbild zusammensetzen.
 
 <!-- id: freud-13-05-0046 -->
-
-<a id="freud-13-05-0046"></a>
 
 <!-- gw-pages: 231 -->
 <!-- gw-status: read -->
@@ -520,8 +428,6 @@ DER NARZISSMUS. Ein entscheidender Fortschritt erfolgte, als man sich an die Ana
 
 <!-- id: freud-13-05-0047 -->
 
-<a id="freud-13-05-0047"></a>
-
 <!-- gw-pages: 231,232 -->
 <!-- gw-status: read -->
 <!-- gw-order: 47 -->
@@ -530,8 +436,6 @@ DER NARZISSMUS. Ein entscheidender Fortschritt erfolgte, als man sich an die Ana
 SCHEINBARE ANNÄHERUNG AN DIE JUNGSCHE AUFFASSUNG. Auf solche Art gewann es den Anschein, als ob auch die langsame psychoanalytische Forschung der Jungschen Spekulation von der Urlibido nachgekommen wäre, besonders da mit der Umwandlung der Objektlibido in Narzißmus eine gewisse Desexualisierung, ein Aufgeben der speziellen Sexualziele, unvermeidlich verbunden ist. Indes drängt sich die Erwägung auf, daß, wenn die Selbsterhaltungstriebe des Ichs als libidinös anerkannt sind, damit noch nicht bewiesen ist, daß im Ich keine anderen Triebe wirken.
 
 <!-- id: freud-13-05-0048 -->
-
-<a id="freud-13-05-0048"></a>
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: read -->
@@ -542,8 +446,6 @@ DER HERDENTRIEB. Von vielen Seiten wird behauptet, daß es einen besonderen, ang
 
 <!-- id: freud-13-05-0049 -->
 
-<a id="freud-13-05-0049"></a>
-
 <!-- gw-pages: 232 -->
 <!-- gw-status: read -->
 <!-- gw-order: 49 -->
@@ -553,8 +455,6 @@ ZIELGEHEMMTE SEXUALSTREBUNGEN. Die sozialen Triebe gehören zu einer Klasse von 
 
 <!-- id: freud-13-05-0050 -->
 
-<a id="freud-13-05-0050"></a>
-
 <!-- gw-pages: 232,233 -->
 <!-- gw-status: read -->
 <!-- gw-order: 50 -->
@@ -563,8 +463,6 @@ ZIELGEHEMMTE SEXUALSTREBUNGEN. Die sozialen Triebe gehören zu einer Klasse von 
 ANERKENNUNG ZWEIER TRIEBARTEN IM SEELENLEBEN. Während die psychoanalytische Arbeit sonst bestrebt ist, ihre Lehren möglichst unabhängig von denen anderer Wissenschaften zu entwickeln, sieht sie sich doch genötigt, für die Trieblehre Anlehnung bei der Biologie zu suchen. Auf Grund weitläufiger Erwägungen über die Vorgänge, die das Leben ausmachen und die zum Tode führen, wird es wahrscheinlich, daß man zwei Triebarten anzuerkennen hat, entsprechend den entgegengesetzten Prozessen von Aufbau und Abbau im Organismus. Die einen Triebe, die im Grunde geräuschlos arbeiten, verfolgten das Ziel, das lebende Wesen zum Tode zu führen, verdienten darum den Namen der „Todestriebe“ und würden, durch das Zusammenwirken der vielen zelligen Elementarorganismen nach außen gewendet, als Destruktions- oder Aggressionstendenzen zum Vorschein kommen. Die anderen wären die uns analytisch besser bekannten libidinösen Sexual- oder Lebenstriebe, am besten als Eros zusammengefaßt, deren Absicht es wäre, aus der lebenden Substanz immer größere Einheiten zu gestalten, somit die Fortdauer des Lebens zu erhalten und es zu höheren Entwicklungen zu führen. In den Lebewesen wären die erotischen und die Todestriebe regelmäßige Vermischungen, Legierungen, eingegangen; es wären aber auch Entmischungen derselben möglich; das Leben bestünde in den Äußerungen des Konflikts oder der Interferenz beider Triebarten und brächte dem Individuum den Sieg der Destruktionstriebe durch den Tod, aber auch den Sieg des Eros durch die Fortpflanzung.
 
 <!-- id: freud-13-05-0051 -->
-
-<a id="freud-13-05-0051"></a>
 
 <!-- gw-pages: 233 -->
 <!-- gw-status: read -->

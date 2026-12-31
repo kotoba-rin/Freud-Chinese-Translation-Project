@@ -14,8 +14,6 @@ GW X, 453–455 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n46
 
 <!-- id: freud-10-26-0001 -->
 
-<a id="freud-10-26-0001"></a>
-
 <!-- gw-pages: 453 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 453–455 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n46
 ## zu DER UNRAT IN SITTE, BRAUCH, GLAUBEN UND GEWOHNHEITSRECHT DER VÖLKER von JOHN GREGORY BOURKE, verdeutscht und neubearbeitet von Friedrich S. Krauß und H. Ihm (Beiwerke zum Studium der Anthropophyteia, VI. Band). Ethnologischer Verlag, Leipzig 1913.
 
 <!-- id: freud-10-26-0002 -->
-
-<a id="freud-10-26-0002"></a>
 
 <!-- gw-pages: 453 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Als ich im Jahre 1885 als Schüler Charcots in Paris weilte, zogen mich neben de
 
 <!-- id: freud-10-26-0003 -->
 
-<a id="freud-10-26-0003"></a>
-
 <!-- gw-pages: 453 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Als ich im Jahre 1885 als Schüler Charcots in Paris weilte, zogen mich neben de
 Die Mitteilung, daß körperliche Reinlichkeit sich weit eher mit der Sünde als mit der Tugend vergesellschafte, beschäftigte mich oftmals später, als ich durch psychoanalytische Arbeit Einsicht in die Art gewann, wie sich die Kulturmenschen heute mit dem Problem ihrer Leiblichkeit auseinandersetzen. Sie werden offenbar durch alles geniert, was allzu deutlich an die tierische Natur des Menschen mahnt. Sie wollen es den „vollendeteren Engeln“ gleichtun, die in der letzten Szene des Faust klagen:
 
 <!-- id: freud-10-26-0004 -->
-
-<a id="freud-10-26-0004"></a>
 
 <!-- gw-pages: 453 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Die Mitteilung, daß körperliche Reinlichkeit sich weit eher mit der Sünde als
 
 <!-- id: freud-10-26-0005 -->
 
-<a id="freud-10-26-0005"></a>
-
 <!-- gw-pages: 454 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Die Mitteilung, daß körperliche Reinlichkeit sich weit eher mit der Sünde als
 Da sie aber von solcher Vollendung weit entfernt bleiben müssen, haben sie den Ausweg gewählt, diesen unbequemen Erdenrest möglichst zu verleugnen, ihn vor einander zu verbergen, obwohl ihn jeder vom anderen kennt, und ihm die Aufmerksamkeit und Pflege zu entziehen, auf welche er als integrierender Bestandteil ihres Wesens ein Anrecht hätte. Es wäre gewiß vorteilhafter gewesen, sich zu ihm zu bekennen und ihm so viel Veredlung angedeihen zu lassen, als seine Natur gestattet.
 
 <!-- id: freud-10-26-0006 -->
-
-<a id="freud-10-26-0006"></a>
 
 <!-- gw-pages: 454 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Es ist gar nicht einfach zu übersehen oder darzustellen, welche Folgen für die
 
 <!-- id: freud-10-26-0007 -->
 
-<a id="freud-10-26-0007"></a>
-
 <!-- gw-pages: 454,455 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Es ist gar nicht einfach zu übersehen oder darzustellen, welche Folgen für die
 Immerhin, Psychoanalyse und Folkloristik haben sich nicht abhalten lassen, auch diese Verbote zu übertreten, und haben uns dann allerlei lehren können, was für die Kenntnis des Menschen unentbehrlich ist. Beschränken wir uns hier auf die Ermittlungen über das Exkrementelle, so können wir als Hauptergebnis der psychoanalytischen Untersuchungen mitteilen, daß das Menschenkind genötigt ist, während seiner ersten Entwicklung jene Wandlungen im Verhältnis des Menschen zum Exkrementellen zu wiederholen, welche wahrscheinlich mit der Abhebung des Homo sapiens von der Mutter Erde ihren Anfang genommen haben. In frühesten Kindheitjahren ist von einem Schämen wegen der exkrementellen Funktionen, von einem Ekel vor den Exkrementen noch keine Spur. Das kleine Kind bringt diesen wie anderen Sekretionen seines Körpers ein großes Interesse entgegen, beschäftigt sich gerne mit ihnen und weiß aus diesen Beschäftigungen mannigfaltige Lust zu ziehen. Als Teile seines Körpers und als Leistungen seines Organismus haben die Exkremente Anteil an der — von uns narzißtisch genannten — Hochschätzung, mit der das Kind alles zu seiner Person gehörige bedenkt. Das Kind ist etwa stolz auf seine Ausscheidungen, verwendet sie im Dienste seiner Selbstbehauptung gegen die Erwachsenen. Unter dem Einfluß der Erziehung verfallen die koprophilen Triebe und Neigungen des Kindes allmählich der Verdrängung; das Kind lernt sie geheimhalten, sich ihrer schämen und vor den Objekten derselben Ekel empfinden. Der Ekel geht aber, streng genommen, nie so weit, daß er die eigenen Ausscheidungen träfe, er begnügt sich mit der Verwerfung dieser Produkte, wenn sie von anderen stammen. Das Interesse, das bisher den Exkrementen galt, wird auf andere Objekte übergeleitet, z. B. vom Kot aufs Geld, welches dem Kind ja erst spät bedeutungsvoll wird. Aus der Verdrängung der koprophilen Neigungen entwickeln sich — oder verstärken sich — wichtige Beiträge zur Charakterbildung.
 
 <!-- id: freud-10-26-0008 -->
-
-<a id="freud-10-26-0008"></a>
 
 <!-- gw-pages: 455 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Die Psychoanalyse fügt noch hinzu, daß das exkrementelle Interesse beim Kinde 
 
 <!-- id: freud-10-26-0009 -->
 
-<a id="freud-10-26-0009"></a>
-
 <!-- gw-pages: 455 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Die Psychoanalyse fügt noch hinzu, daß das exkrementelle Interesse beim Kinde 
 Die Folkloristik hat ganz andere Wege der Forschung eingeschlagen und doch dieselben Resultate wie die psychoanalytische Arbeit erreicht. Sie zeigt uns, wie unvollkommen die Verdrängung der koprophilen Neigungen bei verschiedenen Völkern und zu verschiedenen Zeiten ausgefallen ist, wie sehr sich die Behandlung der exkrementellen Stoffe auf anderen Kulturstufen der infantilen Weise annähert. Sie beweist uns aber auch die Fortdauer der primitiven, wahrhaft unausrottbaren, koprophilen Interessen, indem sie zu unserem Erstaunen vor uns ausbreitet, in welcher Fülle von Verwendungen in Zauberbrauch, Volkssitte, Kulthandlung und Heilkunst die einstige Hochschätzung der menschlichen Ausscheidungen sich neuen Ausdruck geschaffen hat. Auch die Beziehung dieses Gebietes zum Sexualleben scheint durchweg erhalten zu sein. Mit dieser Förderung unserer Einsichten ist eine Gefährdung unserer Sittlichkeit offenbar nicht verbunden.
 
 <!-- id: freud-10-26-0010 -->
-
-<a id="freud-10-26-0010"></a>
 
 <!-- gw-pages: 455 -->
 <!-- gw-status: read -->

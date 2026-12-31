@@ -27,7 +27,7 @@ class EvidenceTests(unittest.TestCase):
         self.dst = volume / "translation/01-Test.md"
         for path, example in [(self.src, "Das Ich"), (self.dst, "自我")]:
             path.parent.mkdir(parents=True)
-            path.write_text(self.start + self.anchor + example, encoding="utf-8")
+            path.write_text(self.start + example, encoding="utf-8")
         (volume / "glossary.md").write_text(
             "| 外文 | 统一中文译名 | 备注 |\n| --- | --- | --- |\n"
             f"| Ich | 自我 | 名词用法。<br>[{key}](translation/01-Test.md#{key}) |\n",
@@ -35,16 +35,18 @@ class EvidenceTests(unittest.TestCase):
 
     def test_example_must_resolve_uniquely(self):
         self.assertEqual(collect(self.root, True)[1]["Ich"][0][0], "自我")
-        block = self.start + self.anchor + "自我"
-        for broken in [self.start + "自我", block + self.anchor, block + "\n" + block]:
+        block = self.start + "自我"
+        for broken in ["自我", block + self.anchor, block + "\n" + block,
+                       block + " ^freud-nb-01-0001", block + "\n^freud-nb-01-0001",
+                       block + "<!-- gw-alias: freud-nb-01-0001 -->"]:
             with self.subTest(broken=broken):
                 self.dst.write_text(broken, encoding="utf-8")
-                with self.assertRaisesRegex(ValueError, "主锚点"):
+                with self.assertRaisesRegex(ValueError, "段号"):
                     collect(self.root)
 
     def test_only_evidence_in_the_segment_counts(self):
         for source in ["Ichideal", "Ideal-Ich", "Ich-Bewußtsein", "![图](../Ich.png)"]:
-            self.src.write_text(self.start + self.anchor + source, encoding="utf-8")
+            self.src.write_text(self.start + source, encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "原段未见"):
                 collect(self.root)
         self.src.unlink()
@@ -52,7 +54,7 @@ class EvidenceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             collect(self.root, require_original=True)
         for note in ["> [注] 自我", "> <!-- 笔记 -->\n> 自我"]:
-            self.dst.write_text(self.start + self.anchor + "别的词。\n\n" + note, encoding="utf-8")
+            self.dst.write_text(self.start + "别的词。\n\n" + note, encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "译段未见"):
                 collect(self.root)
 

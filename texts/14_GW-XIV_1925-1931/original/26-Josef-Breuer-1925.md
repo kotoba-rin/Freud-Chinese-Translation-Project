@@ -14,8 +14,6 @@ GW XIV, 562–563 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-26-0001 -->
 
-<a id="freud-14-26-0001"></a>
-
 <!-- gw-pages: 562 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 562–563 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 Am 20. Juni 1925 starb in Wien im vierundachtzigsten Lebensjahre Dr. Josef Breuer, der Schöpfer der kathartischen Methode, dessen Name darum unauslöschlich mit den Anfängen der Psychoanalyse verknüpft ist.
 
 <!-- id: freud-14-26-0002 -->
-
-<a id="freud-14-26-0002"></a>
 
 <!-- gw-pages: 562 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Breuer war Internist, ein Schüler des Klinikers Oppolzer; in jüngeren Jahren h
 
 <!-- id: freud-14-26-0003 -->
 
-<a id="freud-14-26-0003"></a>
-
 <!-- gw-pages: 562 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Breuer war Internist, ein Schüler des Klinikers Oppolzer; in jüngeren Jahren h
 Es war im Jahre 1880, daß ihm der Zufall eine besondere Patientin zuführte, ein ungewöhnlich intelligentes Mädchen, das während der Pflege seines kranken Vaters in schwere Hysterie verfallen war. Was er an diesem berühmten „ersten Fall“ getan, mit welch unsäglicher Mühe und Geduld er die einmal gefundene Technik durchgeführt, bis die Kranke von all ihren unbegreiflichen Leidenssymptomen befreit war, was für Verständnis für die seelischen Mechanismen der Neurose er dabei gewonnen, das erfuhr die Welt erst etwa vierzehn Jahre später aus unserer gemeinsamen Publikation „Studien über Hysterie“ (1895), leider auch dann nur in stark verkürzter und durch die Rücksicht auf ärztliche Diskretion zensurierter Form.
 
 <!-- id: freud-14-26-0004 -->
-
-<a id="freud-14-26-0004"></a>
 
 <!-- gw-pages: 563 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Wir Psychoanalytiker, die längst damit vertraut sind, einem einzelnen Kranken H
 
 <!-- id: freud-14-26-0005 -->
 
-<a id="freud-14-26-0005"></a>
-
 <!-- gw-pages: 563 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Wir Psychoanalytiker, die längst damit vertraut sind, einem einzelnen Kranken H
 Ich habe wiederholt — zuletzt in meiner „Selbstdarstellung“ (1925) in Grotes Sammlung „Die Medizin der Gegenwart“ — meinen Anteil an den gemeinsam veröffentlichen „Studien“ abzugrenzen versucht. Mein Verdienst bestand im wesentlichen darin, bei Breuer ein Interesse, das erloschen schien, wieder belebt und ihn dann zur Publikation gedrängt zu haben. Eine gewisse Scheu, die ihm eigen war, eine innere Bescheidenheit, die an der glänzenden Persönlichkeit des Mannes überraschen mußte, hatten ihn bewogen, seinen erstaunlichen Fund durch so lange Zeit geheimzuhalten, bis dann nicht mehr alles an ihm neu war. Ich bekam später Grund zur Annahme, daß auch ein rein affektives Moment ihm die weitere Arbeit an der Aufhellung der Neurose verleidet hatte. Er war mit der nie fehlenden Übertragung der Patientin auf den Arzt zusammengestoßen und hatte die unpersönliche Natur dieses Vorganges nicht erfaßt. Zur Zeit, als er meinem Einfluß nachgab und die Publikation der „Studien“ vorbereitete, schien sein Urteil über deren Bedeutung gefestigt. Er äußerte damals: Ich glaube, das ist das Wichtigste, was wir beide der Welt mitzuteilen haben werden.
 
 <!-- id: freud-14-26-0006 -->
-
-<a id="freud-14-26-0006"></a>
 
 <!-- gw-pages: 563 -->
 <!-- gw-status: read -->

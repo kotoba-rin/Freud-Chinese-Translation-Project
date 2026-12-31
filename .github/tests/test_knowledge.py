@@ -30,12 +30,16 @@ class KnowledgeTests(unittest.TestCase):
             kb.target(href, key, {})
         with self.assertRaisesRegex(ValueError, "Missing paragraph"):
             kb.target(href, key, {path: "chapter"})
+        with self.assertRaisesRegex(ValueError, "Missing paragraph"):
+            kb.target(href, key, {path: f'<a id="{key}"></a>'})
+        for marker in (f"<!-- id: {key} -->", f"> <!-- id: {key} -->", f"<!-- gw-alias: {key} -->"):
+            self.assertEqual(kb.target(href, key, {path: marker}), href)
 
     def test_supplement_has_an_excerpt_and_a_public_translation(self):
         key = "freud-nb-33-0026"
         zh = Path("supplement/19/translation/33.md")
         path = kb.KB / "记忆与 Bahnung.md"
-        pages = {zh: f'<a id="{key}"></a>'}
+        pages = {zh: f'<!-- id: {key} -->'}
         data = {
             "cards": [{"title": path.stem, "group": "记忆", "status": "已核实", "date": "2026-12-29",
                        "tags": ["GW/Nachtragsband"], "aliases": [], "body": "正文", "peers": [],

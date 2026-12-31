@@ -14,8 +14,6 @@ GW XIII, 369–383 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-12-0001 -->
 
-<a id="freud-13-12-0001"></a>
-
 <!-- gw-pages: 371 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 369–383 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 Man hat ein Recht dazu, die Existenz der masochistischen Strebung im menschlichen Triebleben als ökonomisch rätselhaft zu bezeichnen. Denn, wenn das Lustprinzip die seelischen Vorgänge in solcher Weise beherrscht, daß Vermeidung von Unlust und Gewinnung von Lust deren nächstes Ziel wird, so ist der Masochismus unverständlich. Wenn Schmerz und Unlust nicht mehr Warnungen, sondern selbst Ziele sein können, ist das Lustprinzip lahmgelegt, der Wächter unseres Seelenlebens gleichsam narkotisiert.
 
 <!-- id: freud-13-12-0002 -->
-
-<a id="freud-13-12-0002"></a>
 
 <!-- gw-pages: 371 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Der Masochismus erscheint uns so im Lichte einer großen Gefahr, was für seinen
 
 <!-- id: freud-13-12-0003 -->
 
-<a id="freud-13-12-0003"></a>
-
 <!-- gw-pages: 371,372 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Der Masochismus erscheint uns so im Lichte einer großen Gefahr, was für seinen
 Wir haben, wie erinnerlich,[¹](#freud-13-12-0026) das Prinzip, welches alle seelischen Vorgänge beherrscht, als Spezialfall der Fechner’schen Tendenz zur Stabilität aufgefaßt und somit dem seelischen Apparat die Absicht zugeschrieben, die ihm zuströmende Erregungssumme zu nichts zu machen oder wenigstens nach Möglichkeit niedrig zu halten. Barbara Low hat für dies supponierte Bestreben den Namen Nirwanaprinzip vorgeschlagen, den wir akzeptieren. Aber wir haben das Lust-Unlustprinzip unbedenklich mit diesem Nirwanaprinzip identifiziert. Jede Unlust müßte also mit einer Erhöhung, jede Lust mit einer Erniedrigung der im Seelischen vorhandenen Reizspannung zusammenfallen, das Nirwana- (und das mit ihm angeblich identische Lust-)prinzip würde ganz im Dienst der Todestriebe stehen, deren Ziel die Überführung des unsteten Lebens in die Stabilität des anorganischen Zustandes ist, und würde die Funktion haben, vor den Ansprüchen der Lebenstriebe, der Libido, zu warnen, welche den angestrebten Ablauf des Lebens zu stören versuchen. Allein diese Auffassung kann nicht richtig sein. Es scheint, daß wir Zunahme und Abnahme der Reizgrößen direkt in der Reihe der Spannungsgefühle empfinden, und es ist nicht zu bezweifeln, daß es lustvolle Spannungen und unlustige Entspannungen gibt. Der Zustand der Sexualerregung ist das aufdringlichste Beispiel einer solchen lustvollen Reizvergrößerung, aber gewiß nicht das einzige. Lust und Unlust können also nicht auf Zunahme oder Abnahme einer Quantität, die wir Reizspannung heißen, bezogen werden, wenngleich sie offenbar mit diesem Moment viel zu tun haben. Es scheint, daß sie nicht an diesem quantitativen Faktor hängen, sondern an einem Charakter desselben, den wir nur als qualitativ bezeichnen können. Wir wären viel weiter in der Psychologie, wenn wir anzugeben wüßten, welches dieser qualitative Charakter ist. Vielleicht ist es der Rhythmus, der zeitliche Ablauf in den Veränderungen, Steigerungen und Senkungen der Reizquantität; wir wissen es nicht.
 
 <!-- id: freud-13-12-0026 -->
-
-<a id="freud-13-12-0026"></a>
 
 <!-- gw-pages: 371 -->
 <!-- gw-status: collated -->
@@ -61,8 +53,6 @@ Wir haben, wie erinnerlich,[¹](#freud-13-12-0026) das Prinzip, welches alle see
 
 <!-- id: freud-13-12-0004 -->
 
-<a id="freud-13-12-0004"></a>
-
 <!-- gw-pages: 372,373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -71,8 +61,6 @@ Wir haben, wie erinnerlich,[¹](#freud-13-12-0026) das Prinzip, welches alle see
 Auf jeden Fall müssen wir inne werden, daß das dem Todestrieb zugehörige Nirwanaprinzip im Lebewesen eine Modifikation erfahren hat, durch die es zum Lustprinzip wurde, und werden es von nun an vermeiden, die beiden Prinzipien für eines zu halten. Von welcher Macht diese Modifikation ausging, ist, wenn man dieser Überlegung überhaupt folgen will, nicht schwer zu erraten. Es kann nur der Lebenstrieb, die Libido, sein, der sich in solcher Weise seinen Anteil an der Regulierung der Lebensvorgänge neben dem Todestrieb erzwungen hat. Wir erhalten so eine kleine, aber interessante Beziehungsreihe: das Nirwanaprinzip drückt die Tendenz des Todestriebes aus, das Lustprinzip vertritt den Anspruch der Libido und dessen Modifikation, das Realitätsprinzip, den Einfluß der Außenwelt.
 
 <!-- id: freud-13-12-0005 -->
-
-<a id="freud-13-12-0005"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
@@ -83,8 +71,6 @@ Keines dieser drei Prinzipien wird eigentlich vom anderen außer Kraft gesetzt. 
 
 <!-- id: freud-13-12-0006 -->
 
-<a id="freud-13-12-0006"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ Keines dieser drei Prinzipien wird eigentlich vom anderen außer Kraft gesetzt. 
 Der Schluß aus diesen Erörterungen ist, daß die Bezeichnung des Lustprinzips als Wächter des Lebens nicht abgelehnt werden kann.
 
 <!-- id: freud-13-12-0007 -->
-
-<a id="freud-13-12-0007"></a>
 
 <!-- gw-pages: 373,374 -->
 <!-- gw-status: collated -->
@@ -105,8 +89,6 @@ Kehren wir zum Masochismus zurück. Er tritt unserer Beobachtung in drei Gestalt
 
 <!-- id: freud-13-12-0008 -->
 
-<a id="freud-13-12-0008"></a>
-
 <!-- gw-pages: 374,375 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -115,8 +97,6 @@ Kehren wir zum Masochismus zurück. Er tritt unserer Beobachtung in drei Gestalt
 Wir kennen diese Art des Masochismus beim Manne (auf den ich mich aus Gründen des Materials hier beschränke) in zureichender Weise aus den Phantasien masochistischer (häufig darum impotenter) Personen, die entweder in den onanistischen Akt auslaufen oder für sich allein die Sexualbefriedigung darstellen. Mit den Phantasien stimmen vollkommen überein die realen Veranstaltungen masochistischer Perverser, sei es, daß sie als Selbstzweck durchgeführt werden oder zur Herstellung der Potenz und Einleitung des Geschlechtsakts dienen. In beiden Fällen — die Veranstaltungen sind ja nur die spielerische Ausführung der Phantasien — ist der manifeste Inhalt: geknebelt, gebunden, in schmerzhafter Weise geschlagen, gepeitscht, irgendwie mißhandelt, zum unbedingten Gehorsam gezwungen, beschmutzt, erniedrigt zu werden. Weit seltener und nur mit großen Einschränkungen werden auch Verstümmelungen in diesen Inhalt aufgenommen. Die nächste, bequem zu erreichende Deutung ist, daß der Masochist wie ein kleines, hilfloses und abhängiges Kind behandelt werden will, besonders aber wie ein schlimmes Kind. Es ist überflüssig, Kasuistik anzuführen, das Material ist sehr gleichartig, jedem Beobachter, auch dem Nichtanalytiker, zugänglich. Hat man aber Gelegenheit Fälle zu studieren, in denen die masochistischen Phantasien eine besonders reiche Verarbeitung erfahren haben, so macht man leicht die Entdeckung, daß sie die Person in eine für die Weiblichkeit charakteristische Situation versetzen, also Kastriertwerden, Koitiertwerden oder Gebären bedeuten. Ich habe darum diese Erscheinungsform des Masochismus den femininen, gleichsam a potiori, genannt, obwohl so viele seiner Elemente auf das Infantilleben hinweisen. Diese Übereinanderschichtung des Infantilen und des Femininen wird später ihre einfache Aufklärung finden. Die Kastration oder die sie vertretende Blendung hat oft in den Phantasien ihre negative Spur in der Bedingung hinterlassen, daß gerade den Genitalien oder den Augen kein Schaden geschehen darf. (Die masochistischen Quälereien machen übrigens selten einen so ernsthaften Eindruck wie die — phantasierten oder inszenierten — Grausamkeiten des Sadismus.) Im manifesten Inhalt der masochistischen Phantasien kommt auch ein Schuldgefühl zum Ausdruck, indem angenommen wird, daß die betreffende Person etwas verbrochen habe (was unbestimmt gelassen wird), was durch alle die schmerzhaften und quälerischen Prozeduren gesühnt werden soll. Das sieht wie eine oberflächliche Rationalisierung der masochistischen Inhalte aus, es steckt aber die Beziehung zur infantilen Masturbation dahinter. Anderseits leitet dieses Schuldmoment zur dritten, moralischen, Form des Masochismus über.
 
 <!-- id: freud-13-12-0009 -->
-
-<a id="freud-13-12-0009"></a>
 
 <!-- gw-pages: 375 -->
 <!-- gw-status: collated -->
@@ -127,8 +107,6 @@ Der beschriebene feminine Masochismus ruht ganz auf dem primären, erogenen, der
 
 <!-- id: freud-13-12-0010 -->
 
-<a id="freud-13-12-0010"></a>
-
 <!-- gw-pages: 375 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -137,8 +115,6 @@ Der beschriebene feminine Masochismus ruht ganz auf dem primären, erogenen, der
 Ich habe in den „Drei Abhandlungen zur Sexualtheorie“ im Abschnitt über die Quellen der infantilen Sexualität die Behauptung aufgestellt, daß die Sexualerregung als Nebenwirkung bei einer großen Reihe innerer Vorgänge entsteht, sobald die Intensität dieser Vorgänge nur gewisse quantitative Grenzen überstiegen hat. Ja, daß vielleicht nichts Bedeutsameres im Organismus vorfällt, was nicht seine Komponente zur Erregung des Sexualtriebs abzugeben hätte. Demnach müßte auch die Schmerz- und Unlusterregung diese Folge haben. Diese libidinöse Miterregung bei Schmerz- und Unlustspannung wäre ein infantiler physiologischer Mechanismus, der späterhin versiegt. Sie würde in den verschiedenen Sexualkonstitutionen eine verschieden große Ausbildung erfahren, jedenfalls die physiologische Grundlage abgeben, die dann als erogener Masochismus psychisch überbaut wird.
 
 <!-- id: freud-13-12-0011 -->
-
-<a id="freud-13-12-0011"></a>
 
 <!-- gw-pages: 376 -->
 <!-- gw-status: collated -->
@@ -149,8 +125,6 @@ Die Unzulänglichkeit dieser Erklärung zeigt sich aber darin, daß in ihr kein 
 
 <!-- id: freud-13-12-0012 -->
 
-<a id="freud-13-12-0012"></a>
-
 <!-- gw-pages: 376,377 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -159,8 +133,6 @@ Die Unzulänglichkeit dieser Erklärung zeigt sich aber darin, daß in ihr kein 
 Es fehlt uns jedes physiologische Verständnis dafür, auf welchen Wegen und mit welchen Mitteln sich diese Bändigung des Todestriebes durch die Libido vollziehen mag. Im psychoanalytischen Gedankenkreis können wir nur annehmen, daß eine sehr ausgiebige, in ihren Verhältnissen variable Vermischung und Verquickung der beiden Triebarten zustande kommt, so daß wir überhaupt nicht mit reinen Todes- und Lebenstrieben, sondern nur mit verschiedenwertigen Vermengungen derselben rechnen sollten. Der Triebvermischung mag unter gewissen Einwirkungen eine Entmischung derselben entsprechen. Wie groß die Anteile der Todestriebe sind, welche sich solcher Bändigung durch die Bindung an libidinöse Zusätze entziehen, läßt sich derzeit nicht erraten.
 
 <!-- id: freud-13-12-0013 -->
-
-<a id="freud-13-12-0013"></a>
 
 <!-- gw-pages: 377 -->
 <!-- gw-status: collated -->
@@ -171,8 +143,6 @@ Wenn man sich über einige Ungenauigkeit hinaussetzen will, kann man sagen, der 
 
 <!-- id: freud-13-12-0014 -->
 
-<a id="freud-13-12-0014"></a>
-
 <!-- gw-pages: 377 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -181,8 +151,6 @@ Wenn man sich über einige Ungenauigkeit hinaussetzen will, kann man sagen, der 
 Der erogene Masochismus macht alle Entwicklungsphasen der Libido mit und entnimmt ihnen seine wechselnden psychischen Umkleidungen. Die Angst, vom Totemtier (Vater) gefressen zu werden, stammt aus der primitiven oralen Organisation, der Wunsch, vom Vater geschlagen zu werden, aus der darauffolgenden sadistisch-analen Phase; als Niederschlag der phallischen Organisationsstufe[²](#freud-13-12-0031) tritt die Kastration, obwohl später verleugnet, in den Inhalt der masochistischen Phantasien ein, von der endgültigen Genitalorganisation leiten sich natürlich die für die Weiblichkeit charakteristischen Situationen des Koitiertwerdens und des Gebärens ab. Auch die Rolle der Nates im Masochismus ist, abgesehen von der offenkundigen Realbegründung, leicht zu verstehen. Die Nates sind die erogen bevorzugte Körperpartie der sadistisch-analen Phase wie die Mamma der oralen, der Penis der genitalen.
 
 <!-- id: freud-13-12-0031 -->
-
-<a id="freud-13-12-0031"></a>
 
 <!-- gw-pages: 377 -->
 <!-- gw-status: collated -->
@@ -196,8 +164,6 @@ Der erogene Masochismus macht alle Entwicklungsphasen der Libido mit und entnimm
 
 <!-- id: freud-13-12-0015 -->
 
-<a id="freud-13-12-0015"></a>
-
 <!-- gw-pages: 378 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -207,8 +173,6 @@ Die dritte Form des Masochismus, der moralische Masochismus, ist vor allem dadur
 
 <!-- id: freud-13-12-0016 -->
 
-<a id="freud-13-12-0016"></a>
-
 <!-- gw-pages: 378,379 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -217,8 +181,6 @@ Die dritte Form des Masochismus, der moralische Masochismus, ist vor allem dadur
 Einer technischen Gewöhnung getreu wollen wir uns zuerst mit der extremen, unzweifelhaft pathologischen Form dieses Masochismus beschäftigen. Ich habe an anderer Stelle[³](#freud-13-12-0032) ausgeführt, daß wir in der analytischen Behandlung auf Patienten stoßen, deren Benehmen gegen die Einflüsse der Kur uns nötigt, ihnen ein „unbewußtes“ Schuldgefühl zuzuschreiben. Ich habe dort angegeben, woran man diese Personen erkennt („die negative therapeutische Reaktion“), und auch nicht verhehlt, daß die Stärke einer solchen Regung einen der schwersten Widerstände und die größte Gefahr für den Erfolg unserer ärztlichen oder erzieherischen Absichten bedeutet. Die Befriedigung dieses unbewußten Schuldgefühls ist der vielleicht mächtigste Posten des in der Regel zusammengesetzten Krankheitsgewinnes, der Kräftesumme, welche sich gegen die Genesung sträubt und das Kranksein nicht aufgeben will; das Leiden, das die Neurose mit sich bringt, ist gerade das Moment, durch das sie der masochistischen Tendenz wertvoll wird. Es ist auch lehrreich zu erfahren, daß gegen alle Theorie und Erwartung eine Neurose, die allen therapeutischen Bemühungen getrotzt hat, verschwinden kann, wenn die Person in das Elend einer unglücklichen Ehe geraten ist, ihr Vermögen verloren oder eine bedrohliche organische Erkrankung erworben hat. Eine Form des Leidens ist dann durch eine andere abgelöst worden und wir sehen, es kam nur darauf an, ein gewisses Maß von Leiden festhalten zu können.
 
 <!-- id: freud-13-12-0032 -->
-
-<a id="freud-13-12-0032"></a>
 
 <!-- gw-pages: 378 -->
 <!-- gw-status: collated -->
@@ -232,8 +194,6 @@ Einer technischen Gewöhnung getreu wollen wir uns zuerst mit der extremen, unzw
 
 <!-- id: freud-13-12-0017 -->
 
-<a id="freud-13-12-0017"></a>
-
 <!-- gw-pages: 379 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -242,8 +202,6 @@ Einer technischen Gewöhnung getreu wollen wir uns zuerst mit der extremen, unzw
 Das unbewußte Schuldgefühl wird uns von den Patienten nicht leicht geglaubt. Sie wissen zu gut, in welchen Qualen (Gewissensbissen) sich ein bewußtes Schuldgefühl, Schuldbewußtsein, äußert, und können darum nicht zugeben, daß sie ganz analoge Regungen in sich beherbergen sollten, von denen sie so gar nichts verspüren. Ich meine, wir tragen ihrem Einspruch in gewissem Maße Rechnung, wenn wir auf die ohnehin psychologisch inkorrekte Benennung „unbewußtes Schuldgefühl“ verzichten und dafür „Strafbedürfnis“ sagen, womit wir den beobachteten Sachverhalt ebenso treffend decken. Wir können uns aber nicht abhalten lassen, dies unbewußte Schuldgefühl nach dem Muster des bewußten zu beurteilen und zu lokalisieren.
 
 <!-- id: freud-13-12-0018 -->
-
-<a id="freud-13-12-0018"></a>
 
 <!-- gw-pages: 379 -->
 <!-- gw-status: collated -->
@@ -254,8 +212,6 @@ Wir haben dem Über-Ich die Funktion des Gewissens zugeschrieben und im Schuldbe
 
 <!-- id: freud-13-12-0019 -->
 
-<a id="freud-13-12-0019"></a>
-
 <!-- gw-pages: 379,380 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -264,8 +220,6 @@ Wir haben dem Über-Ich die Funktion des Gewissens zugeschrieben und im Schuldbe
 Wenn wir gesagt haben, das Ich finde seine Funktion darin, die Ansprüche der drei Instanzen, denen es dient, miteinander zu vereinbaren, sie zu versöhnen, so können wir hinzufügen, es hat auch dabei sein Vorbild, dem es nachstreben kann, im Über-Ich. Dies Über-Ich ist nämlich ebensosehr der Vertreter des Es wie der Außenwelt. Es ist dadurch entstanden, daß die ersten Objekte der libidinösen Regungen des Es, das Elternpaar, ins Ich introjiziert wurden, wobei die Beziehung zu ihnen desexualisiert wurde, eine Ablenkung von den direkten Sexualzielen erfuhr. Auf diese Art wurde erst die Überwindung des Ödipuskomplexes ermöglicht. Das Über-Ich behielt nun wesentliche Charaktere der introjizierten Personen bei, ihre Macht, Strenge, Neigung zur Beaufsichtigung und Bestrafung. Wie an anderer Stelle ausgeführt,[⁴](#freud-13-12-0033) ist es leicht denkbar, daß durch die Triebentmischung, welche mit einer solchen Einführung ins Ich einhergeht, die Strenge eine Steigerung erfuhr. Das Über-Ich, das in ihm wirksame Gewissen, kann nun hart, grausam, unerbittlich gegen das von ihm behütete Ich werden. Der kategorische Imperativ Kants ist so der direkte Erbe des Ödipuskomplexes.
 
 <!-- id: freud-13-12-0033 -->
-
-<a id="freud-13-12-0033"></a>
 
 <!-- gw-pages: 380 -->
 <!-- gw-status: collated -->
@@ -279,8 +233,6 @@ Wenn wir gesagt haben, das Ich finde seine Funktion darin, die Ansprüche der dr
 
 <!-- id: freud-13-12-0020 -->
 
-<a id="freud-13-12-0020"></a>
-
 <!-- gw-pages: 380 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -290,8 +242,6 @@ Die nämlichen Personen aber, welche im Über-Ich als Gewissensinstanz weiterwir
 
 <!-- id: freud-13-12-0021 -->
 
-<a id="freud-13-12-0021"></a>
-
 <!-- gw-pages: 380,381 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -300,8 +250,6 @@ Die nämlichen Personen aber, welche im Über-Ich als Gewissensinstanz weiterwir
 Der Ödipuskomplex erweist sich so, wie bereits historisch gemutmaßt wurde,[⁵](#freud-13-12-0034) als die Quelle unserer individuellen Sittlichkeit (Moral). Im Laufe der Kindheitsentwicklung, welche zur fortschreitenden Loslösung von den Eltern führt, tritt deren persönliche Bedeutung für das Über-Ich zurück. An die von ihnen erübrigten Imagines schließen dann die Einflüsse von Lehrern, Autoritäten, selbstgewählten Vorbildern und sozial anerkannten Helden an, deren Personen von dem resistenter gewordenen Ich nicht mehr introjiziert zu werden brauchen. Die letzte Gestalt dieser mit den Eltern beginnenden Reihe ist die dunkle Macht des Schicksals, welches erst die wenigsten von uns unpersönlich zu erfassen vermögen. Wenn der holländische Dichter Multatuli[⁶](#freud-13-12-0035) die Μοῖρα der Griechen durch das Götterpaar Λόγος καὶ Ἀνάγκη ersetzt, so ist dagegen wenig einzuwenden; aber alle, die die Leitung des Weltgeschehens der Vorsehung, Gott oder Gott und der Natur übertragen, erwecken den Verdacht, daß sie diese äußersten und fernsten Gewalten immer noch wie ein Elternpaar — mythologisch — empfinden und sich mit ihnen durch libidinöse Bindungen verknüpft glauben. Ich habe im „Ich und Es“ den Versuch gemacht, auch die reale Todesangst der Menschen von einer solchen elterlichen Auffassung des Schicksals abzuleiten. Es scheint sehr schwer, sich von ihr frei zu machen.
 
 <!-- id: freud-13-12-0034 -->
-
-<a id="freud-13-12-0034"></a>
 
 <!-- gw-pages: 380 -->
 <!-- gw-status: collated -->
@@ -315,8 +263,6 @@ Der Ödipuskomplex erweist sich so, wie bereits historisch gemutmaßt wurde,[⁵
 
 <!-- id: freud-13-12-0035 -->
 
-<a id="freud-13-12-0035"></a>
-
 <!-- gw-pages: 381 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -329,8 +275,6 @@ Der Ödipuskomplex erweist sich so, wie bereits historisch gemutmaßt wurde,[⁵
 
 <!-- id: freud-13-12-0022 -->
 
-<a id="freud-13-12-0022"></a>
-
 <!-- gw-pages: 381,382 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -339,8 +283,6 @@ Der Ödipuskomplex erweist sich so, wie bereits historisch gemutmaßt wurde,[⁵
 Nach diesen Vorbereitungen können wir zur Würdigung des moralischen Masochismus zurückkehren. Wir sagten, die betreffenden Personen erwecken durch ihr Benehmen — in der Kur und im Leben — den Eindruck, als seien sie übermäßig moralisch gehemmt, ständen unter der Herrschaft eines besonders empfindlichen Gewissens, obwohl ihnen von solcher Übermoral nichts bewußt ist. Bei näherem Eingehen bemerken wir wohl den Unterschied, der eine solche unbewußte Fortsetzung der Moral vom moralischen Masochismus trennt. Bei der ersteren fällt der Akzent auf den gesteigerten Sadismus des Über-Ichs, dem das Ich sich unterwirft, beim letzteren hingegen auf den eigenen Masochismus des Ichs, der nach Strafe, sei es vom Über-Ich, sei es von den Elternmächten draußen, verlangt. Unsere anfängliche Verwechslung darf entschuldigt werden, denn beide Male handelt es sich um eine Relation zwischen dem Ich und dem Über-Ich oder ihm gleichstehenden Mächten; in beiden Fällen kommt es auf ein Bedürfnis hinaus, das durch Strafe und Leiden befriedigt wird. Es ist dann ein kaum gleichgültiger Nebenumstand, daß der Sadismus des Über-Ichs meist grell bewußt wird, während das masochistische Streben des Ichs in der Regel der Person verborgen bleibt und aus ihrem Verhalten erschlossen werden muß.
 
 <!-- id: freud-13-12-0023 -->
-
-<a id="freud-13-12-0023"></a>
 
 <!-- gw-pages: 382 -->
 <!-- gw-status: collated -->
@@ -351,8 +293,6 @@ Die Unbewußtheit des moralischen Masochismus leitet uns auf eine naheliegende S
 
 <!-- id: freud-13-12-0024 -->
 
-<a id="freud-13-12-0024"></a>
-
 <!-- gw-pages: 383 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -361,8 +301,6 @@ Die Unbewußtheit des moralischen Masochismus leitet uns auf eine naheliegende S
 Die Rückwendung des Sadismus gegen die eigene Person ereignet sich regelmäßig bei der kulturellen Triebunterdrückung, welche einen großen Teil der destruktiven Triebkomponenten der Person von der Verwendung im Leben abhält. Man kann sich vorstellen, daß dieser zurückgetretene Anteil des Destruktionstriebes als eine Steigerung des Masochismus im Ich zum Vorschein kommt. Die Phänomene des Gewissens lassen aber erraten, daß die von der Außenwelt wiederkehrende Destruktion auch ohne solche Verwandlung vom Über-Ich aufgenommen wird und dessen Sadismus gegen das Ich erhöht. Der Sadismus des Über-Ichs und der Masochismus des Ichs ergänzen einander und vereinigen sich zur Hervorrufung derselben Folgen. Ich meine, nur so kann man verstehen, daß aus der Triebunterdrückung — häufig oder ganz allgemein — ein Schuldgefühl resultiert, und daß das Gewissen um so strenger und empfindlicher wird, je mehr sich die Person der Aggression gegen andere enthält. Man könnte erwarten, daß ein Individuum, welches von sich weiß, daß es kulturell unerwünschte Aggressionen zu vermeiden pflegt, darum ein gutes Gewissen hat und sein Ich minder mißtrauisch überwacht. Man stellt es gewöhnlich so dar, als sei die sittliche Anforderung das Primäre und der Triebverzicht ihre Folge. Dabei bleibt die Herkunft der Sittlichkeit unerklärt. In Wirklichkeit scheint es umgekehrt zuzugehen; der erste Triebverzicht ist ein durch äußere Mächte erzwungener und er schafft erst die Sittlichkeit, die sich im Gewissen ausdrückt und weiteren Triebverzicht fordert.
 
 <!-- id: freud-13-12-0025 -->
-
-<a id="freud-13-12-0025"></a>
 
 <!-- gw-pages: 383 -->
 <!-- gw-status: collated -->

@@ -14,8 +14,6 @@ GW I, 559–573 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n572
 
 <!-- id: freud-01-17-0001 -->
 
-<a id="freud-01-17-0001"></a>
-
 <!-- gw-pages: 561 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW I, 559–573 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n572
 ## a) Die Grenzen der Deutbarkeit
 
 <!-- id: freud-01-17-0002 -->
-
-<a id="freud-01-17-0002"></a>
 
 <!-- gw-pages: 561 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Die Frage, ob man von jedem Produkt des Traumlebens eine vollständige und gesic
 
 <!-- id: freud-01-17-0003 -->
 
-<a id="freud-01-17-0003"></a>
-
 <!-- gw-pages: 561,562 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Die Frage, ob man von jedem Produkt des Traumlebens eine vollständige und gesic
 Unsere geistigen Tätigkeiten streben entweder ein nützliches Ziel an oder unmittelbaren Lustgewinn. Im ersteren Falle sind es intellektuelle Entscheidungen, Vorbereitungen zu Handlungen oder Mitteilungen an andere; im anderen Falle nennen wir sie Spielen und Phantasieren. Bekanntlich ist auch das Nützliche nur ein Umweg zur lustvollen Befriedigung. Das Träumen ist nun eine Tätigkeit der zweiten Art, die ja entwicklungsgeschichtlich die ursprünglichere ist. Es ist irreführend, zu sagen, das Träumen bemühe sich um die bevorstehenden Aufgaben des Lebens oder suche Probleme der Tagesarbeit zu Ende zu führen. Darum kümmert sich das vorbewußte Denken. Dem Träumen liegt solche nützliche Absicht ebenso ferne wie die der Vorbereitung einer Mitteilung an einen anderen. Wenn sich der Traum mit einer Aufgabe des Lebens beschäftigt, löst er sie so, wie es einem irrationellen Wunsch, und nicht so, wie es einer verständigen Überlegung entspricht. Nur eine nützliche Absicht, eine Funktion, muß man dem Traum zusprechen, er soll die Störung des Schlafes verhüten. Der Traum kann beschrieben werden als ein Stück Phantasieren im Dienste der Erhaltung des Schlafes.
 
 <!-- id: freud-01-17-0004 -->
-
-<a id="freud-01-17-0004"></a>
 
 <!-- gw-pages: 562 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Es folgt daraus, daß es dem schlafenden Ich im ganzen gleichgültig ist, was w�
 
 <!-- id: freud-01-17-0005 -->
 
-<a id="freud-01-17-0005"></a>
-
 <!-- gw-pages: 562,563 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Es folgt daraus, daß es dem schlafenden Ich im ganzen gleichgültig ist, was w�
 Niemand kann die Traumdeutung als isolierte Tätigkeit üben; sie bleibt ein Stück der analytischen Arbeit. In dieser wenden wir je nach Bedarf unser Interesse bald dem vorbewußten Trauminhalt, bald dem unbewußten Beitrag zur Traumbildung zu, vernachlässigen auch oft das eine Element zugunsten des anderen. Es nützte auch nichts, wenn jemand sich vornehmen wollte, Träume außerhalb der Analyse zu deuten. Er würde den Bedingungen der analytischen Situation doch nicht entgehen, und wenn er seine eigenen Träume bearbeitet, unternimmt er seine Selbstanalyse. Diese Bemerkung gilt nicht für den, der auf die Mitarbeit des Träumers verzichtet und die Deutung von Träumen durch intuitives Erfassen erfahren will. Aber solche Traumdeutung ohne Rücksicht auf die Assoziationen des Träumers bleibt auch im günstigsten Falle ein unwissenschaftliches Virtuosenstück von sehr zweifelhaftem Wert.
 
 <!-- id: freud-01-17-0006 -->
-
-<a id="freud-01-17-0006"></a>
 
 <!-- gw-pages: 563 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Niemand kann die Traumdeutung als isolierte Tätigkeit üben; sie bleibt ein St�
 
 <!-- id: freud-01-17-0007 -->
 
-<a id="freud-01-17-0007"></a>
-
 <!-- gw-pages: 563,564 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Niemand kann die Traumdeutung als isolierte Tätigkeit üben; sie bleibt ein St�
 Kritische Einwendungen werden nun sagen: Wenn man nicht alle Träume, die man bearbeitet, zur Deutung bringt, soll man auch nicht mehr behaupten, als man vertreten kann, und sich mit der Aussage begnügen, einzelne Träume seien durch Deutung als sinnreich zu erkennen, von anderen wisse man es nicht. Allein gerade die Abhängigkeit des Deutungserfolges vom Widerstand enthebt den Analytiker einer solchen Bescheidenheit. Er kann die Erfahrung machen, daß ein anfangs unverständlicher Traum noch in derselben Stunde durchsichtig wird, nachdem es gelungen ist, einen Widerstand des Träumers durch eine glückliche Aussprache zu beseitigen. Plötzlich fällt ihm dann ein bisher vergessenes Traumstück ein, das den Schlüssel zur Deutung bringt, oder es stellt sich eine neue Assoziation ein, mit deren Hilfe das Dunkel sich lichtet. Es kommt auch vor, daß man nach Monaten und Jahren analytischer Bemühung auf einen Traum zurückgreift, der zu Anfang der Behandlung unsinnig und unverständlich erschien, und der nun durch die seither gewonnenen Einsichten eine völlige Klärung erfährt. Nimmt man aus der Theorie des Traumes das Argument hinzu, daß die vorbildlichen Traumleistungen der Kinder durchwegs sinnvoll und leicht deutbar sind, so wird man sich zur Behauptung berechtigt finden, der Traum sei ganz allgemein ein deutbares psychisches Gebilde, wenngleich die Situation nicht immer die Deutung zu geben gestattet.
 
 <!-- id: freud-01-17-0008 -->
-
-<a id="freud-01-17-0008"></a>
 
 <!-- gw-pages: 564 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Wenn man die Deutung eines Traumes gefunden hat, ist es nicht immer leicht zu en
 
 <!-- id: freud-01-17-0009 -->
 
-<a id="freud-01-17-0009"></a>
-
 <!-- gw-pages: 564 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Wenn man die Deutung eines Traumes gefunden hat, ist es nicht immer leicht zu en
 Zu wenig untersucht sind die interessanten Vorkommnisse, daß derselbe manifeste Trauminhalt gleichzeitig einer konkreten Vorstellungsreihe und einer abstrakten Gedankenfolge, die an erstere angelehnt ist, Ausdruck gibt. Der Traumarbeit macht es natürlich Schwierigkeiten, die Vorstellungsmittel für abstrakte Gedanken zu finden.
 
 <!-- id: freud-01-17-0010 -->
-
-<a id="freud-01-17-0010"></a>
 
 <!-- gw-pages: 565 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Zu wenig untersucht sind die interessanten Vorkommnisse, daß derselbe manifeste
 
 <!-- id: freud-01-17-0011 -->
 
-<a id="freud-01-17-0011"></a>
-
 <!-- gw-pages: 565 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Zu wenig untersucht sind die interessanten Vorkommnisse, daß derselbe manifeste
 Im einleitenden Abschnitt dieses Buches („Die wissenschaftliche Literatur der Traumprobleme“) habe ich dargestellt, in welcher Weise die Autoren auf die peinlich empfundene Tatsache reagieren, daß der zügellose Inhalt der Träume so oft dem sittlichen Empfinden des Träumers widerspricht. (Ich vermeide absichtlich, von „kriminellen“ Träumen zu reden, denn ich halte diese über das psychologische Interesse hinausgreifende Bezeichnung für völlig entbehrlich.) Aus der unsittlichen Natur der Träume hat sich begreiflicherweise ein neues Motiv ergeben, die psychische Wertung des Traumes zu verleugnen. Wenn der Traum ein sinnloses Produkt gestörter Seelentätigkeit ist, dann entfällt ja jeder Anlaß, für den anscheinenden Inhalt des Traumes eine Verantwortlichkeit zu übernehmen.
 
 <!-- id: freud-01-17-0012 -->
-
-<a id="freud-01-17-0012"></a>
 
 <!-- gw-pages: 565 -->
 <!-- gw-status: read -->
@@ -146,8 +122,6 @@ Dies Problem der Verantwortlichkeit für den manifesten Trauminhalt ist durch di
 
 <!-- id: freud-01-17-0013 -->
 
-<a id="freud-01-17-0013"></a>
-
 <!-- gw-pages: 565 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Dies Problem der Verantwortlichkeit für den manifesten Trauminhalt ist durch di
 Wir wissen jetzt, der manifeste Inhalt ist ein Blendwerk, eine Fassade. Es lohnt sich nicht, ihn einer ethischen Prüfung zu unterziehen, seine Verstöße gegen die Moral ernster zu nehmen als die gegen Logik und Mathematik. Wenn vom „Inhalt“ des Traumes die Rede ist, kann man nur den Inhalt der vorbewußten Gedanken und den der verdrängten Wunschregung meinen, die durch die Deutungsarbeit hinter der Traumfassade aufgedeckt werden. Immerhin hat auch diese unsittliche Fassade eine Frage an uns zu stellen. Wir haben doch gehört, daß die latenten Traumgedanken eine strenge Zensur zu bestehen haben, ehe ihnen die Aufnahme in den manifesten Inhalt gestattet wird. Wie kann es also geschehen, daß diese Zensur, die sonst Geringfügigeres beanständet, gegen die manifest unmoralischen Träume so vollkommen versagt?
 
 <!-- id: freud-01-17-0014 -->
-
-<a id="freud-01-17-0014"></a>
 
 <!-- gw-pages: 566 -->
 <!-- gw-status: read -->
@@ -168,8 +140,6 @@ Die Antwort ist nicht nahe bei der Hand, wird vielleicht nicht ganz befriedigend
 
 <!-- id: freud-01-17-0015 -->
 
-<a id="freud-01-17-0015"></a>
-
 <!-- gw-pages: 566 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Die Antwort ist nicht nahe bei der Hand, wird vielleicht nicht ganz befriedigend
 Unser Interesse für die Genese dieser manifest unsittlichen Träume erleidet aber eine große Herabsetzung, wenn wir aus der Analyse erfahren, daß die Mehrzahl der Träume, — harmlose, affektlose und Angstträume, — wenn man die Entstellungen der Zensur rückgängig gemacht hat, sich als Erfüllungen unmoralischer — egoistischer, sadistischer, perverser, inzestuöser — Wunschregungen enthüllen. Diese verkappten Verbrecher sind wie in der Welt des Wachlebens unvergleichlich häufiger als die mit offenem Visier. Der aufrichtige Traum vom sexuellen Verkehr mit der Mutter, dessen Jokaste im „König Ödipus“ gedenkt, ist eine Seltenheit gegen all die mannigfaltigen Träume, welche die Psychoanalyse in gleichem Sinne deuten muß.
 
 <!-- id: freud-01-17-0016 -->
-
-<a id="freud-01-17-0016"></a>
 
 <!-- gw-pages: 567 -->
 <!-- gw-status: read -->
@@ -190,8 +158,6 @@ Ich habe über diesen Charakter der Träume, der ja das Motiv für die Trauments
 
 <!-- id: freud-01-17-0017 -->
 
-<a id="freud-01-17-0017"></a>
-
 <!-- gw-pages: 567,568 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Ich habe über diesen Charakter der Träume, der ja das Motiv für die Trauments
 Im metapsychologischen Sinne gehört dies böse Verdrängte allerdings nicht zu meinem „Ich“, — wenn ich nämlich ein moralisch untadeliger Mensch sein sollte, — sondern zu einem „Es“, dem mein Ich aufsitzt. Aber dies Ich hat sich ans dem Es entwickelt, es bildet eine biologische Einheit mit ihm, ist nur ein besonders modifizierter, peripherischer Anteil von ihm, unterliegt dessen Einflüssen, gehorcht den Anregungen, die von dem Es ausgehen. Es wäre ein aussichtsloses Beginnen für irgendeinen vitalen Zweck, das Ich vom Es zu trennen.
 
 <!-- id: freud-01-17-0018 -->
-
-<a id="freud-01-17-0018"></a>
 
 <!-- gw-pages: 568 -->
 <!-- gw-status: read -->
@@ -212,8 +176,6 @@ Im metapsychologischen Sinne gehört dies böse Verdrängte allerdings nicht zu 
 
 <!-- id: freud-01-17-0019 -->
 
-<a id="freud-01-17-0019"></a>
-
 <!-- gw-pages: 568 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Im metapsychologischen Sinne gehört dies böse Verdrängte allerdings nicht zu 
 Dem ethischen Narzißmus des Menschen sollte es genügen, daß er in der Tatsache der Traumentstellung, in den Angst- und Strafträumen ebenso deutliche Beweise seines sittlichen Wesens erhält wie durch die Traumdeutung Belege für Existenz und Stärke seines bösen Wesens. Wer, damit nicht zufrieden, „besser“ sein will, als er geschaffen ist, möge versuchen, ob er es im Leben weiter bringt als zur Heuchelei oder zur Hemmung.
 
 <!-- id: freud-01-17-0020 -->
-
-<a id="freud-01-17-0020"></a>
 
 <!-- gw-pages: 568,569 -->
 <!-- gw-status: read -->
@@ -234,8 +194,6 @@ Der Arzt wird es dem Juristen überlassen, für soziale Zwecke eine künstlich a
 
 <!-- id: freud-01-17-0021 -->
 
-<a id="freud-01-17-0021"></a>
-
 <!-- gw-pages: 569 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Der Arzt wird es dem Juristen überlassen, für soziale Zwecke eine künstlich a
 ## c) Die okkulte Bedeutung des Traumes
 
 <!-- id: freud-01-17-0022 -->
-
-<a id="freud-01-17-0022"></a>
 
 <!-- gw-pages: 569 -->
 <!-- gw-status: read -->
@@ -256,8 +212,6 @@ Wenn der Probleme des Traumlebens kein Ende abzusehen ist, so kann sich nur der 
 
 <!-- id: freud-01-17-0023 -->
 
-<a id="freud-01-17-0023"></a>
-
 <!-- gw-pages: 569 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Wenn der Probleme des Traumlebens kein Ende abzusehen ist, so kann sich nur der 
 Ich meine, es ist mit dem Verhältnis des Traumes zu den angeblichen Tatsachen der okkulten Welt auch nicht anders. Aber da der Traum selbst immer etwas Geheimnisvolles war, hat man ihn mit jenen anderen unerkannten Geheimnissen in intime Beziehung gesetzt. Er hatte wohl auch ein historisches Anrecht darauf, denn in den Urzeiten, als unsere Mythologie sich bildete, mögen die Traumbilder an der Entstehung der Seelenvorstellungen beteiligt gewesen sein.
 
 <!-- id: freud-01-17-0024 -->
-
-<a id="freud-01-17-0024"></a>
 
 <!-- gw-pages: 569,570 -->
 <!-- gw-status: read -->
@@ -278,8 +230,6 @@ Es soll zwei Kategorien von Träumen geben, die den okkulten Phänomenen zuzurec
 
 <!-- id: freud-01-17-0025 -->
 
-<a id="freud-01-17-0025"></a>
-
 <!-- gw-pages: 570 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Es soll zwei Kategorien von Träumen geben, die den okkulten Phänomenen zuzurec
 Daß es prophetische Träume in dem Sinne gibt, daß ihr Inhalt irgendeine Gestaltung der Zukunft darstellt, leidet allerdings keinen Zweifel, fraglich bleibt nur, ob diese Vorhersagen in irgend bemerkenswerter Weise mit dem übereinstimmen, was später wirklich geschieht. Ich gestehe, daß mich für diesen Fall der Vorsatz der Unparteilichkeit im Stiche läßt. Daß es irgendeiner psychischen Leistung außer einer scharfsinnigen Berechnung möglich sein sollte, das zukünftige Geschehen im Einzelnen vorauszusehen, widerspricht einerseits zu sehr allen Erwartungen und Einstellungen der Wissenschaft und entspricht anderseits allzu getreu uralten, wohlbekannten Menschheitswünschen, welche die Kritik als unberechtigte Anmaßung verwerfen muß. Ich meine also, wenn man die Unzuverlässigkeit, Leichtgläubigkeit und Unglaubwürdigkeit der meisten Berichte zusammenhält mit der Möglichkeit affektiv erleichterter Erinnerungstäuschungen und der Notwendigkeit einzelner Zufallstreffer, darf man erwarten, daß sich der Spuk der prophetischen Wahrträume in ein Nichts auflösen wird. Persönlich habe ich nie etwas erlebt oder erfahren, was ein günstigeres Vorurteil erwecken könnte.
 
 <!-- id: freud-01-17-0026 -->
-
-<a id="freud-01-17-0026"></a>
 
 <!-- gw-pages: 570 -->
 <!-- gw-status: read -->
@@ -300,8 +248,6 @@ Anders steht es mit den telepathischen Träumen. Hier sei aber vor allem bemerkt
 
 <!-- id: freud-01-17-0027 -->
 
-<a id="freud-01-17-0027"></a>
-
 <!-- gw-pages: 570,571 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Anders steht es mit den telepathischen Träumen. Hier sei aber vor allem bemerkt
 Unterwirft man die Berichte über telepathische Vorkommnisse (ungenau: Gedankenübertragung) derselben Kritik, mit der man andere okkulte Behauptungen abgewehrt hat, so behält man doch ein ansehnliches Material übrig, das man nicht so leicht vernachlässigen kann. Auch gelingt es auf diesem Gebiete weit eher, eigene Beobachtungen und Erfahrungen zu sammeln, die eine freundliche Einstellung zum Problem der Telepathie berechtigen, wenngleich sie für die Herstellung einer gesicherten Überzeugung noch nicht ausreichen mögen. Man bildet sich vorläufig die Meinung, es könnte wohl sein, daß die Telepathie wirklich existiert und daß sie den Wahrheitskern von vielen anderen, sonst unglaublichen Aufstellungen bildet.
 
 <!-- id: freud-01-17-0028 -->
-
-<a id="freud-01-17-0028"></a>
 
 <!-- gw-pages: 571 -->
 <!-- gw-status: read -->
@@ -322,8 +266,6 @@ Man tut gewiß recht daran, wenn man auch in Sachen der Telepathie jede Position
 
 <!-- id: freud-01-17-0029 -->
 
-<a id="freud-01-17-0029"></a>
-
 <!-- gw-pages: 571,572 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -333,8 +275,6 @@ Den betreffenden Personen war also — am fremden Ort und von seiten eines fremd
 
 <!-- id: freud-01-17-0030 -->
 
-<a id="freud-01-17-0030"></a>
-
 <!-- gw-pages: 572 -->
 <!-- gw-status: read -->
 <!-- gw-order: 30 -->
@@ -343,8 +283,6 @@ Den betreffenden Personen war also — am fremden Ort und von seiten eines fremd
 Ich habe auch bei Versuchen im intimen Kreise wiederholt den Eindruck gewonnen, daß die Übertragung von stark affektiv betonten Erinnerungen unschwer gelingt. Getraut man sich, die Einfälle der Person, auf welche übertragen werden soll, einer analytischen Bearbeitung zu unterziehen, so kommen oft Übereinstimmungen zum Vorschein, die sonst unkenntlich geblieben wären. Aus manchen Erfahrungen bin ich geneigt, den Schluß zu ziehen, daß solche Übertragungen besonders gut in dem Moment zustande kommen, da eine Vorstellung aus dem Unbewußten auftaucht, theoretisch ausgedrückt, sobald sie aus dem „Primärvorgang“ in den „Sekundärvorgang“ übergeht.
 
 <!-- id: freud-01-17-0031 -->
-
-<a id="freud-01-17-0031"></a>
 
 <!-- gw-pages: 572,573 -->
 <!-- gw-status: read -->

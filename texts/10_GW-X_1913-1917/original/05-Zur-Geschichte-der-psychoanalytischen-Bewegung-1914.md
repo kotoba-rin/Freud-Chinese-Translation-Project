@@ -14,8 +14,6 @@ GW X, 43–113 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n52/
 
 <!-- id: freud-10-05-0001 -->
 
-<a id="freud-10-05-0001"></a>
-
 <!-- gw-pages: 44 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 43–113 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n52/
 Fluctuat nec mergitur
 
 <!-- id: freud-10-05-0002 -->
-
-<a id="freud-10-05-0002"></a>
 
 <!-- gw-pages: 44 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Im Wappen der Stadt Paris
 
 <!-- id: freud-10-05-0003 -->
 
-<a id="freud-10-05-0003"></a>
-
 <!-- gw-pages: 44 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Im Wappen der Stadt Paris
 ## I
 
 <!-- id: freud-10-05-0004 -->
-
-<a id="freud-10-05-0004"></a>
 
 <!-- gw-pages: 44 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Wenn ich im Nachstehenden Beiträge zur Geschichte der psychoanalytischen Bewegu
 
 <!-- id: freud-10-05-0005 -->
 
-<a id="freud-10-05-0005"></a>
-
 <!-- gw-pages: 44,45 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Wenn ich im Nachstehenden Beiträge zur Geschichte der psychoanalytischen Bewegu
 Als ich im Jahre 1909 auf dem Katheder einer amerikanischen Universität zuerst öffentlich von der Psychoanalyse reden durfte, habe ich, von der Bedeutung des Moments für meine Bestrebungen ergriffen, erklärt, ich sei es nicht gewesen, der die Psychoanalyse ins Leben gerufen. Dies Verdienst habe ein anderer, Josef Breuer, erworben zu einer Zeit, da ich Student und mit der Ablegung meiner Prüfungen beschäftigt gewesen sei (1880 bis 1882).[¹](#freud-10-05-0007) Aber wohlmeinende Freunde haben mir seither die Erwägung nahegelegt, ob ich meiner Dankbarkeit damals nicht einen unangemessenen Ausdruck gegeben. Ich hätte, wie bei früheren Veranlassungen, das „kathartische Verfahren“ von Breuer als ein Vorstadium der Psychoanalyse würdigen und diese selbst erst mit meiner Verwerfung der hypnotischen Technik und Einführung der freien Assoziationen beginnen lassen sollen. Nun ist es ziemlich gleichgültig, ob man die Geschichte der Psychoanalyse vom kathartischen Verfahren an oder erst von meiner Modifikation desselben rechnen will. Ich gehe auf dieses uninteressante Problem nur ein, weil manche Gegner der Psychoanalyse sich gelegentlich darauf zu besinnen pflegen, daß ja diese Kunst gar nicht von mir, sondern von Breuer herrührt. Dies ereignet sich natürlich nur in dem Falle, daß ihnen ihre Stellung gestattet, einiges an der Psychoanalyse beachtenswert zu finden; wenn sie sich in der Ablehnung keine solche Schranke auferlegen, dann ist die Psychoanalyse immer unbestritten mein Werk. Ich habe noch nie erfahren, daß Breuers großer Anteil an der Psychoanalyse ihm das entsprechende Maß von Schimpf und Tadel eingetragen hätte. Da ich nun längst erkannt habe, daß es das unvermeidliche Schicksal der Psychoanalyse ist, die Menschen zum Widerspruch zu reizen und zu erbittern, so habe ich für mich den Schluß gezogen, ich müßte doch von allem, was sie auszeichnet, der richtige Urheber sein. Mit Befriedigung füge ich hinzu, daß keine der Bemühungen, meinen Anteil an der vielgeschmähten Analyse zu schmälern, je von Breuer selbst ausgegangen ist oder sich seiner Unterstützung rühmen konnte.
 
 <!-- id: freud-10-05-0007 -->
-
-<a id="freud-10-05-0007"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: read -->
@@ -83,8 +71,6 @@ Als ich im Jahre 1909 auf dem Katheder einer amerikanischen Universität zuerst 
 
 <!-- id: freud-10-05-0006 -->
 
-<a id="freud-10-05-0006"></a>
-
 <!-- gw-pages: 45,46 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ Als ich im Jahre 1909 auf dem Katheder einer amerikanischen Universität zuerst 
 Der Inhalt der Breuerschen Entdeckung ist so häufig dargestellt worden, daß deren ausführliche Diskussion hier entfallen darf: die Grundtatsache, daß die Symptome der Hysterischen von eindrucksvollen, aber vergessenen Szenen ihres Lebens (Traumen) abhängen, die darauf gegründete Therapie, sie diese Erlebnisse in der Hypnose erinnern und reproduzieren zu lassen (Katharsis), und das daraus folgende Stückchen Theorie, daß diese Symptome einer abnormen Verwendung von nicht erledigten Erregungsgrößen entsprechen (Konversion). Breuer hat jedesmal, wo er in seinem theoretischen Beitrag zu den „Studien über Hysterie“ der Konversion gedenken muß, meinen Namen in Klammern hinzugesetzt, als ob dieser erste Versuch einer theoretischen Rechenschaft mein geistiges Eigentum wäre. Ich glaube, daß sich diese Zuteilung nur auf die Namengebung bezieht, während sich die Auffassung uns gleichzeitig und gemeinsam ergeben hat.
 
 <!-- id: freud-10-05-0008 -->
-
-<a id="freud-10-05-0008"></a>
 
 <!-- gw-pages: 46,47 -->
 <!-- gw-status: read -->
@@ -105,8 +89,6 @@ Es ist auch bekannt, daß Breuer die kathartische Behandlung nach seiner ersten 
 
 <!-- id: freud-10-05-0009 -->
 
-<a id="freud-10-05-0009"></a>
-
 <!-- gw-pages: 47,48 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -115,8 +97,6 @@ Es ist auch bekannt, daß Breuer die kathartische Behandlung nach seiner ersten 
 Wir haben kürzlich als eine der jüngsten Erwerbungen der Psychoanalyse die Mahnung vernommen, den aktuellen Konflikt und die Krankheitsveranlassung in den Vordergrund der Analyse zu rücken. Nun das ist genau das, was Breuer und ich zu Beginn unserer Arbeiten mit der kathartischen Methode getan haben. Wir lenkten die Aufmerksamkeit des Kranken direkt auf die traumatische Szene, in welcher das Symptom entstanden war, suchten in dieser den psychischen Konflikt zu erraten und den unterdrückten Affekt frei zu machen. Dabei entdeckten wir den für die psychischen Prozesse bei den Neurosen charakteristischen Vorgang, den ich später Regression genannt habe. Die Assoziation des Kranken ging von der Szene, die man aufklären wollte, auf frühere Erlebnisse zurück und nötigte die Analyse, welche die Gegenwart korrigieren sollte, sich mit der Vergangenheit zu beschäftigen. Diese Regression führte immer weiter nach rückwärts, zuerst schien es, regelmäßig bis in die Zeit der Pubertät, dann lockten Mißerfolge wie Lücken des Verständnisses die analytische Arbeit in die dahinterliegenden Jahre der Kindheit, die bisher für jede Art von Erforschung unzugänglich gewesen waren. Diese regrediente Richtung wurde zu einem wichtigen Charakter der Analyse. Es zeigte sich, daß die Psychoanalyse nichts Aktuelles aufklären könne außer durch Zurückführung auf etwas Vergangenes, ja daß jedes pathogene Erlebnis ein früheres voraussetzt, welches, selbst nicht pathogen, doch dem späteren Ereignis seine pathogene Eigenschaft verleiht. Die Versuchung, bei dem bekannten aktuellen Anlaß zu verbleiben, war aber so groß, daß ich ihr noch bei späten Analysen nachgegeben habe. In der 1899 durchgeführten Behandlung der „Dora“ genannten Patientin war mir die Szene bekannt, welche den Ausbruch der aktuellen Erkrankung veranlaßt hatte. Ich bemühte mich ungezählte Male, dieses Erlebnis zur Analyse zu bringen, ohne auf meine direkte Aufforderung jemals etwas anderes zu erhalten, als die nämliche kärgliche und lückenhafte Beschreibung. Erst nach einem langen Umweg, der über die früheste Kindheit der Patientin führte, stellte sich ein Traum ein, zu dessen Analyse die bis dahin vergessenen Einzelheiten der Szene erinnert wurden, womit das Verständnis und die Lösung des aktuellen Konfliktes ermöglicht waren.
 
 <!-- id: freud-10-05-0010 -->
-
-<a id="freud-10-05-0010"></a>
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: read -->
@@ -127,8 +107,6 @@ Man kann aus diesem einen Beispiel ersehen, wie irreführend die vorhin erwähnt
 
 <!-- id: freud-10-05-0011 -->
 
-<a id="freud-10-05-0011"></a>
-
 <!-- gw-pages: 48 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -137,8 +115,6 @@ Man kann aus diesem einen Beispiel ersehen, wie irreführend die vorhin erwähnt
 Die erste Differenz zwischen Breuer und mir trat in einer Frage des intimeren psychischen Mechanismus der Hysterie zutage. Er bevorzugte eine sozusagen noch physiologische Theorie, wollte die seelische Spaltung der Hysterischen durch das Nichtkommunizieren verschiedener seelischer Zustände (oder wie wir damals sagten: Bewußtseinszustände) erklären und schuf so die Theorie der „hypnoiden Zustände“, deren Ergebnisse wie unassimilierte Fremdkörper in das „Wachbewußtsein“ hineinragen sollten. Ich hatte mir die Sache weniger wissenschaftlich zurechtgelegt, witterte überall Tendenzen und Neigungen analog denen des täglichen Lebens und faßte die psychische Spaltung selbst als Ergebnis eines Abstoßungsvorgangs auf, den ich damals „Abwehr“, später „Verdrängung“ benannte. Ich machte einen kurzlebigen Versuch, die beiden Mechanismen nebeneinander bestehen zu lassen, aber da mir die Erfahrung stets das nämliche und nur eines zeigte, stand bald seiner Hypnoidtheorie meine Abwehrlehre gegenüber.
 
 <!-- id: freud-10-05-0012 -->
-
-<a id="freud-10-05-0012"></a>
 
 <!-- gw-pages: 49,50 -->
 <!-- gw-status: read -->
@@ -149,8 +125,6 @@ Ich bin indes ganz sicher, daß dieser Gegensatz nichts mit unserer bald darauf 
 
 <!-- id: freud-10-05-0013 -->
 
-<a id="freud-10-05-0013"></a>
-
 <!-- gw-pages: 50 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -159,8 +133,6 @@ Ich bin indes ganz sicher, daß dieser Gegensatz nichts mit unserer bald darauf 
 Die Tatsache der grob sexuell betonten, zärtlichen oder feindseligen Übertragung, die sich bei jeder Neurosenbehandlung einstellt, obwohl sie von keinem Teil gewünscht oder herbeigeführt wird, ist mir immer als der unerschütterlichste Beweis für die Herkunft der Triebkräfte der Neurose aus dem Sexualleben erschienen. Dies Argument ist noch lange nicht ernsthaft genug gewürdigt worden, denn geschähe dies, so bliebe der Forschung eigentlich keine Wahl. Für meine Überzeugung ist es entscheidend geblieben, neben und über den speziellen Ergebnissen der Analysenarbeit.
 
 <!-- id: freud-10-05-0014 -->
-
-<a id="freud-10-05-0014"></a>
 
 <!-- gw-pages: 50 -->
 <!-- gw-status: read -->
@@ -171,8 +143,6 @@ Ein Trost für die schlechte Aufnahme, welche meine. Aufstellung der sexuellen �
 
 <!-- id: freud-10-05-0015 -->
 
-<a id="freud-10-05-0015"></a>
-
 <!-- gw-pages: 51 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -181,8 +151,6 @@ Ein Trost für die schlechte Aufnahme, welche meine. Aufstellung der sexuellen �
 Als ich eines Tages als junger Spitalsarzt Breuer auf einem Spaziergange durch die Stadt begleitete, trat ein Mann an ihn heran, der ihn dringend sprechen wollte. Ich blieb zurück, und als Breuer frei geworden war, teilte er mir in seiner freundlich belehrenden Weise mit, es sei der Mann einer Patientin gewesen, der eine Nachricht über sie gebracht hätte. Die Frau, fügte er hinzu, benehme sich in Gesellschaften in so auffälliger Art, daß man sie ihm als Nervöse zur Behandlung übergeben habe. Das sind immer Geheimnisse des Alkovens, schloß er dann. Ich fragte erstaunt, was er meine, und er erklärte mir das Wort („des Ehebettes“), weil er nicht verstand, daß mir die Sache so unerhört erschienen war.
 
 <!-- id: freud-10-05-0016 -->
-
-<a id="freud-10-05-0016"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: read -->
@@ -193,8 +161,6 @@ Einige Jahre später befand ich mich an einem der Empfangsabende Charcots in der
 
 <!-- id: freud-10-05-0017 -->
 
-<a id="freud-10-05-0017"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -203,8 +169,6 @@ Einige Jahre später befand ich mich an einem der Empfangsabende Charcots in der
 Ein Jahr später hatte ich als Privatdozent für Nervenkrankheiten meine ärztliche Tätigkeit in Wien begonnen und war in allem, was Ätiologie der Neurosen betraf, so unschuldig und so unwissend geblieben, wie man es nur von einem hoffnungsvollen Akademiker fordern darf. Da traf mich eines Tages ein freundlicher Ruf Chrobaks, eine Patientin von ihm zu übernehmen, welcher er in seiner neuen Stellung als Universitätslehrer nicht genug Zeit widmen könne. Ich kam früher als er zur Kranken und erfuhr, daß sie an sinnlosen Angstanfällen leide, die nur durch die sorgfältigste Information, wo sich zu jeder Zeit des Tages ihr Arzt befinde, beschwichtigt werden könnten. Als Chrobak erschien, nahm er mich beiseite und eröffnete mir, die Angst der Patientin rühre daher, daß sie trotz achtzehnjähriger Ehe Virgo intacta sei. Der Mann sei absolut impotent. Dem Arzt bleibe in solchen Fällen nichts übrig, als das häusliche Mißgeschick mit seiner Reputation zu decken und es sich gefallen zu lassen, wenn man achselzuckend über ihn sage: Der kann auch nichts, wenn er sie in soviel Jahren nicht hergestellt hat. Das einzige Rezept für solche Leiden, fügte er hinzu, ist uns wohl bekannt, aber wir können es nicht verordnen. Es lautet:
 
 <!-- id: freud-10-05-0018 -->
-
-<a id="freud-10-05-0018"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
@@ -215,8 +179,6 @@ Rp. Penis normalis
 
 <!-- id: freud-10-05-0019 -->
 
-<a id="freud-10-05-0019"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -225,8 +187,6 @@ Rp. Penis normalis
 dosim
 
 <!-- id: freud-10-05-0020 -->
-
-<a id="freud-10-05-0020"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
@@ -237,8 +197,6 @@ Repetatur!
 
 <!-- id: freud-10-05-0021 -->
 
-<a id="freud-10-05-0021"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -247,8 +205,6 @@ Repetatur!
 Ich hatte von solchem Rezept nichts gehört und hätte gern den Kopf geschüttelt über den Zynismus meines Gönners.
 
 <!-- id: freud-10-05-0022 -->
-
-<a id="freud-10-05-0022"></a>
 
 <!-- gw-pages: 52,53 -->
 <!-- gw-status: read -->
@@ -259,8 +215,6 @@ Ich habe die erlauchte Abkunft der verruchten Idee gewiß nicht darum aufgedeckt
 
 <!-- id: freud-10-05-0023 -->
 
-<a id="freud-10-05-0023"></a>
-
 <!-- gw-pages: 53 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -270,8 +224,6 @@ Von den anderen Momenten, die durch meine Arbeit zum kathartischen Verfahren hin
 
 <!-- id: freud-10-05-0024 -->
 
-<a id="freud-10-05-0024"></a>
-
 <!-- gw-pages: 53 -->
 <!-- gw-status: read -->
 <!-- gw-order: 24 -->
@@ -280,8 +232,6 @@ Von den anderen Momenten, die durch meine Arbeit zum kathartischen Verfahren hin
 In der Lehre von der Verdrängung war ich sicherlich selbständig, ich weiß von keiner Beeinflussung, die mich in ihre Nähe gebracht hätte, und ich hielt diese Idee auch lange Zeit für eine originelle, bis uns O. Rank die Stelle in Schopenhauers „Welt als Wille und Vorstellung“ zeigte, in welcher sich der Philosoph um eine Erklärung des Wahnsinnes bemüht.[²](#freud-10-05-0025) Was dort über das Sträuben gegen die Annahme eines peinlichen Stückes der Wirklichkeit gesagt ist, deckt sich so vollkommen mit dem Inhalt meines Verdrängungsbegriffes, daß ich wieder einmal meiner Unbelesenheit für die Ermöglichung einer Entdeckung verpflichtet sein durfte. Indes haben andere diese Stelle gelesen und über sie hinweggelesen, ohne diese Entdeckung zu machen, und vielleicht wäre es mir ähnlich ergangen, wenn ich in früheren Jahren mehr Geschmack an der Lektüre philosophischer Autoren gefunden hätte. Den hohen Genuß der Werke Nietzsches habe ich mir dann in späterer Zeit mit der bewußten Motivierung versagt, daß ich in der Verarbeitung der psychoanalytischen Eindrücke durch keinerlei Erwartungsvorstellung behindert sein wolle. Dafür mußte ich bereit sein — und ich bin es gerne —, auf alle Prioritätsansprüche in jenen häufigen Fällen zu verzichten, in denen die mühselige psychoanalytische Forschung die intuitiv gewonnenen Einsichten des Philosophen nur bestätigen kann.
 
 <!-- id: freud-10-05-0025 -->
-
-<a id="freud-10-05-0025"></a>
 
 <!-- gw-pages: 53 -->
 <!-- gw-status: read -->
@@ -295,8 +245,6 @@ In der Lehre von der Verdrängung war ich sicherlich selbständig, ich weiß von
 
 <!-- id: freud-10-05-0026 -->
 
-<a id="freud-10-05-0026"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: read -->
 <!-- gw-order: 26 -->
@@ -305,8 +253,6 @@ In der Lehre von der Verdrängung war ich sicherlich selbständig, ich weiß von
 Die Verdrängungslehre ist nun der Grundpfeiler, auf dem das Gebäude der Psychoanalyse ruht, so recht das wesentlichste Stück derselben und selbst nichts anderes als der theoretische Ausdruck einer Erfahrung, die sich beliebig oft wiederholen läßt, wenn man ohne Zuhilfenahme der Hypnose an die Analyse eines Neurotikers geht. Man bekommt dann einen Widerstand zu spüren, welcher sich der analytischen Arbeit widersetzt und einen Erinnerungsausfall vorschiebt, um sie zu vereiteln. Diesen Widerstand muß die Anwendung der Hypnose verdecken; darum setzt die Geschichte der eigentlichen Psychoanalyse erst mit der technischen Neuerung des Verzichts auf die Hypnose ein. Die theoretische Würdigung des Umstandes, daß dieser Widerstand mit einer Amnesie zusammentrifft, führt dann unvermeidlich zu jener Auffassung der unbewußten Seelentätigkeit, welche der Psychoanalyse eigentümlich ist und sich von den philosophischen Spekulationen über das Unbewußte immerhin merklich unterscheidet. Man darf daher sagen, die psychoanalytische Theorie ist ein Versuch, zwei Erfahrungen verständlich zu machen, die sich in auffälliger und unerwarteter Weise bei dem Versuche ergeben, die Leidenssymptome eines Neurotikers auf ihre Quellen in seiner Lebensgeschichte zurückzuführen: die Tatsache der Übertragung und die des Widerstandes. Jede Forschungsrichtung, welche diese beiden Tatsachen anerkennt und sie zum Ausgangspunkt ihrer Arbeit nimmt, darf sich Psychoanalyse heißen, auch wenn sie zu anderen Ergebnissen als den meinigen gelangt. Wer aber andere Seiten des Problems in Angriff nimmt und von diesen beiden Voraussetzungen abweicht, der wird dem Vorwurf der Besitzstörung durch versuchte Mimikry kaum entgehen, wenn er darauf beharrt, sich einen Psychoanalytiker zu nennen.
 
 <!-- id: freud-10-05-0027 -->
-
-<a id="freud-10-05-0027"></a>
 
 <!-- gw-pages: 54,55,56 -->
 <!-- gw-status: read -->
@@ -317,8 +263,6 @@ Ich würde mich sehr energisch dagegen sträuben, wenn jemand die Lehre von der 
 
 <!-- id: freud-10-05-0028 -->
 
-<a id="freud-10-05-0028"></a>
-
 <!-- gw-pages: 56 -->
 <!-- gw-status: read -->
 <!-- gw-order: 28 -->
@@ -327,8 +271,6 @@ Ich würde mich sehr energisch dagegen sträuben, wenn jemand die Lehre von der 
 In dieser Sexualtätigkeit der ersten Kinderjahre konnte endlich auch die mitgebrachte Konstitution zu ihrem Rechte kommen. Anlage und Erleben verknüpften sich hier zu einer unlösbaren ätiologischen Einheit, indem die Anlage Eindrücke zu anregenden und fixierenden Traumen erhob, welche sonst, durchaus banal, wirkungslos geblieben wären, und indem die Erlebnisse Faktoren aus der Disposition wachriefen, welche ohne sie lange geschlummert hätten und vielleicht unentwickelt geblieben wären. Das letzte Wort in der Frage der traumatischen Ätiologie sprach dann später Abraham (1907) aus, als er darauf hinwies, wie gerade die Eigenart der sexuellen Konstitution des Kindes sexuelle Erlebnisse von besonderer Art, also Traumen, zu provozieren versteht.[³](#freud-10-05-0030)
 
 <!-- id: freud-10-05-0030 -->
-
-<a id="freud-10-05-0030"></a>
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: read -->
@@ -342,8 +284,6 @@ In dieser Sexualtätigkeit der ersten Kinderjahre konnte endlich auch die mitgeb
 
 <!-- id: freud-10-05-0029 -->
 
-<a id="freud-10-05-0029"></a>
-
 <!-- gw-pages: 56,57 -->
 <!-- gw-status: read -->
 <!-- gw-order: 30 -->
@@ -352,8 +292,6 @@ In dieser Sexualtätigkeit der ersten Kinderjahre konnte endlich auch die mitgeb
 Meine Aufstellungen über die Sexualität des Kindes waren anfangs fast ausschließlich auf die Ergebnisse der in die Vergangenheit rückschreitenden Analyse von Erwachsenen begründet. Zu direkten Beobachtungen am Kinde fehlte mir die Gelegenheit. Es war also ein außerordentlicher Triumph, als es Jahre später gelang, den größten Teil des Erschlossenen durch direkte Beobachtung und Analyse von Kindern in sehr frühen Jahren zu bestätigen, ein Triumph, der allmählich durch die Überlegung verringert wurde, die Entdeckung sei von solcher Art, daß man sich eigentlich schämen müsse, sie gemacht zu haben. Je weiter man sich in die Beobachtung des Kindes einließ, desto selbstverständlicher wurde die Tatsache, desto sonderbarer aber auch der Umstand, daß man sich solche Mühe gegeben hatte, sie zu übersehen.
 
 <!-- id: freud-10-05-0031 -->
-
-<a id="freud-10-05-0031"></a>
 
 <!-- gw-pages: 57 -->
 <!-- gw-status: read -->
@@ -364,8 +302,6 @@ Eine so sichere Überzeugung von der Existenz und Bedeutung der Kindersexualitä
 
 <!-- id: freud-10-05-0032 -->
 
-<a id="freud-10-05-0032"></a>
-
 <!-- gw-pages: 57,58 -->
 <!-- gw-status: read -->
 <!-- gw-order: 32 -->
@@ -374,8 +310,6 @@ Eine so sichere Überzeugung von der Existenz und Bedeutung der Kindersexualitä
 Über die Traumdeutung kann ich mich kurz fassen. Sie fiel mir zu als Erstlingsfrucht der technischen Neuerung, nachdem ich mich, einer dunklen Ahnung folgend, entschlossen hatte, die Hypnose mit der freien Assoziation zu vertauschen. Meine Wißbegierde war nicht von vornherein auf das Verständnis der Träume gerichtet gewesen. Einflüsse, die mein Interesse gelenkt oder mir eine hilfreiche Erwartung geschenkt hätten, sind mir nicht bekannt. Ich hatte vor dem Aufhören meines Verkehrs mit Breuer kaum noch Zeit, ihm einmal in einem Satze mitzuteilen, daß ich jetzt Träume zu übersetzen verstünde. Infolge dieser Entdeckungsgeschichte war die Symbolik der Traumsprache so ziemlich das letzte, was mir am Traum zugänglich wurde, denn für die Kenntnis der Symbole leisten die Assoziationen des Träumers nur wenig. Da ich die Gewohnheit festgehalten habe, immer zuerst an den Dingen zu studieren, ehe ich in den Büchern nachsah, konnte ich mir die Symbolik des Traumes sicherstellen, ehe ich durch die Schrift von Scherner auf sie hingewiesen wurde. Im vollen Umfange habe ich dieses Ausdrucksmittel des Traumes erst später gewürdigt, zum Teil unter dem Einflusse der Arbeiten des zu Anfang so sehr verdienstvollen, später völlig verwahrlosten W. Stekel. Der enge Anschluß der psychoanalytischen Traumdeutung an die einst so hochgehaltene Traumdeutekunst der Antike wurde mir erst viele Jahre nachher klar. Das eigenartigste und bedeutsamste Stück meiner Traumtheorie, die Zurückführung der Traumentstellung auf einen inneren Konflikt, eine Art von innerer Unaufrichtigkeit, fand ich dann bei einem Autor wieder, dem zwar die Medizin, aber nicht die Philosophie fremd geblieben war, dem berühmten Ingenieur J. Popper, der unter dem Namen Lynkeus 1899 die „Phantasien eines Realisten“ veröffentlicht hatte.
 
 <!-- id: freud-10-05-0033 -->
-
-<a id="freud-10-05-0033"></a>
 
 <!-- gw-pages: 58 -->
 <!-- gw-status: read -->
@@ -386,8 +320,6 @@ Die Traumdeutung wurde mir zum Trost und Anhalt in jenen schweren ersten Jahren 
 
 <!-- id: freud-10-05-0034 -->
 
-<a id="freud-10-05-0034"></a>
-
 <!-- gw-pages: 59 -->
 <!-- gw-status: read -->
 <!-- gw-order: 34 -->
@@ -396,8 +328,6 @@ Die Traumdeutung wurde mir zum Trost und Anhalt in jenen schweren ersten Jahren 
 Nur durch diese Erfolge wurde ich in den Stand gesetzt, auszuharren. Ich habe mich darum gewöhnt, das Verständnis eines psychologischen Arbeiters an seiner Stellung zu den Problemen der Traumdeutung zu messen und mit Genugtuung beobachtet, daß die meisten Gegner der Psychoanalyse es überhaupt vermieden, diesen Boden zu betreten oder sich höchst ungeschickt benahmen, wenn sie es doch versuchten. Meine Selbstanalyse, deren Notwendigkeit mir bald einleuchtete, habe ich mit Hilfe einer Serie von eigenen Träumen durchgeführt, die mich durch alle Begebenheiten meiner Kinderjahre führten, und ich bin noch heute der Meinung, daß bei einem guten Träumer und nicht allzu abnormen Menschen diese Art der Analyse genügen kann.
 
 <!-- id: freud-10-05-0035 -->
-
-<a id="freud-10-05-0035"></a>
 
 <!-- gw-pages: 59,60 -->
 <!-- gw-status: read -->
@@ -408,8 +338,6 @@ Durch die Aufrollung dieser Entstehungsgeschichte glaube ich besser als durch ei
 
 <!-- id: freud-10-05-0036 -->
 
-<a id="freud-10-05-0036"></a>
-
 <!-- gw-pages: 60,61 -->
 <!-- gw-status: read -->
 <!-- gw-order: 36 -->
@@ -418,8 +346,6 @@ Durch die Aufrollung dieser Entstehungsgeschichte glaube ich besser als durch ei
 Dies Schicksal stellte ich mir in folgender Weise vor: Es würde mir wahrscheinlich gelingen, mich durch die therapeutischen Erfolge des neuen Verfahrens zu erhalten, die Wissenschaft aber würde zu meinen Lebzeiten keine Notiz von mir nehmen. Einige Dezennien später würde ein anderer unfehlbar auf dieselben, jetzt nicht zeitgemäßen Dinge stoßen, ihre Anerkennung durchsetzen und mich so als notwendigerweise verunglückten Vorläufer zu Ehren bringen. Unterdes richtete ich’s mir als Robinson auf meiner einsamen Insel möglichst behaglich ein. Wenn ich aus den Verwirrungen und Bedrängnissen der Gegenwart auf jene einsamen Jahre zurückblicke, will es mir scheinen, es war eine schöne heroische Zeit; die splendid isolation entbehrte nicht ihrer Vorzüge und Reize. Ich hatte keine Literatur zu lesen, keinen schlecht unterrichteten Gegner anzuhören, ich war keinem Einfluß unterworfen, durch nichts gedrängt. Ich erlernte es, spekulative Neigungen zu bändigen und nach dem unvergessenen Rat meines Meisters Charcot, dieselben Dinge so oft von neuem anzuschauen, bis sie von selbst begannen, etwas auszusagen. Meine Veröffentlichungen, für die ich mit einiger Mühe auch Unterkunft fand, konnten immer weit hinter meinem Wissen zurückbleiben, durften beliebig aufgeschoben werden, da keine zweifelhafte „Priorität“ zu verteidigen war. Die „Traumdeutung“ zum Beispiel war in allem Wesentlichen anfangs 1896 fertig, sie wurde aber erst im Sommer 1899 niedergeschrieben. Die Behandlung der „Dora“ schloß zu Ende 1899 ab, ihre Krankengeschichte war in den nächsten zwei Wochen fixiert, wurde aber erst 1905 veröffentlicht. Unterdes wurden meine Schriften in der Fachliteratur nicht referiert oder, wenn dies ausnahmsweise geschah, mit höhnischer oder mitleidiger Überlegenheit zurückgewiesen. Gelegentlich wandte mir auch ein Fachgenosse in einer seiner Publikationen eine Bemerkung zu, die sehr kurz und nicht sehr schmeichelhaft war, etwa: verbohrt, extrem, sehr sonderbar. Einmal traf es sich, daß em Assistent der Klinik in Wien, an der ich meine Semestralvorlesung abhielt, sich von mir die Erlaubnis nahm, diesen Vorlesungen anzuwohnen. Er hörte sehr andächtig zu, sagte nichts, bot sich aber nach der letzten Vorlesung zu einer Begleitung an. Während dieses Spazierganges eröffnete er mir, er habe mit Wissen seines Chefs ein Buch gegen meine Lehre geschrieben, bedauere aber sehr, dieselbe erst durch meine Vorlesungen besser kennen gelernt zu haben. Er hätte sonst vieles anders geschrieben. Allerdings habe er sich auf der Klinik erkundigt, ob er nicht vorher die „Traumdeutung“ lesen solle, aber man habe ihm abgeraten, es sei nicht der Mühe wert. Er verglich dann selbst mein Lehrgebäude, wie er es jetzt verstanden habe, nach der Festigkeit seines inneren Gefüges mit der katholischen Kirche. Im Interesse seines Seelenheils will ich annehmen, daß in dieser Äußerung ein Stück Anerkennung enthalten war. Er schloß dann aber, es sei zu spät, an seinem Buche etwas abzuändern, es sei bereits gedruckt. Der betreffende Kollege hatte es auch nicht für nötig erachtet, der Mitwelt späterhin etwas von der Änderung seiner Meinungen über meine Psychoanalyse bekanntzugeben, sondern es vorgezogen, die Entwicklung derselben als ständiger Referent einer medizinischen Zeitschrift mit spaßhaften Glossen zu begleiten.
 
 <!-- id: freud-10-05-0037 -->
-
-<a id="freud-10-05-0037"></a>
 
 <!-- gw-pages: 61,62 -->
 <!-- gw-status: read -->
@@ -430,8 +356,6 @@ Was ich an persönlicher Empfindlichkeit besaß, wurde in jenen Jahren zu meinem
 
 <!-- id: freud-10-05-0038 -->
 
-<a id="freud-10-05-0038"></a>
-
 <!-- gw-pages: 62 -->
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
@@ -440,8 +364,6 @@ Was ich an persönlicher Empfindlichkeit besaß, wurde in jenen Jahren zu meinem
 Daß sich aber in diesen Jahren, als ich allein die Psychoanalyse vertrat, ein besonderer Respekt vor dem Urteil der Welt oder ein Hang zur intellektuellen Nachgiebigkeit bei mir entwickelt habe, wird wohl niemand erwarten dürfen.
 
 <!-- id: freud-10-05-0039 -->
-
-<a id="freud-10-05-0039"></a>
 
 <!-- gw-pages: 63 -->
 <!-- gw-status: read -->
@@ -452,8 +374,6 @@ Daß sich aber in diesen Jahren, als ich allein die Psychoanalyse vertrat, ein b
 
 <!-- id: freud-10-05-0040 -->
 
-<a id="freud-10-05-0040"></a>
-
 <!-- gw-pages: 63 -->
 <!-- gw-status: read -->
 <!-- gw-order: 40 -->
@@ -462,8 +382,6 @@ Daß sich aber in diesen Jahren, als ich allein die Psychoanalyse vertrat, ein b
 Vom Jahre 1902 an scharte sich eine Anzahl jüngerer Ärzte um mich in der ausgesprochenen Absicht, die Psychoanalyse zu erlernen, auszuüben und zu verbreiten. Ein Kollege, welcher die gute Wirkung der analytischen Therapie an sich selbst erfahren hatte, gab die Anregung dazu. Man kam an bestimmten Abenden in meiner Wohnung zusammen, diskutierte nach gewissen Regeln, suchte sich in dem befremdlich neuen Forschungsgebiete zu orientieren und das Interesse anderer dafür zu gewinnen. Eines Tages führte sich ein absolvierter Gewerbeschüler durch ein Manuskript bei uns ein, welches außerordentliches Verständnis verriet. Wir bewogen ihn die Gymnasialstudien nachzuholen, die Universität zu besuchen und sich den nichtärztlichen Anwendungen der Psychoanalyse zu widmen. Der kleine Verein erwarb so einen eifrigen und verläßlichen Sekretär, ich gewann an Otto Rank[⁴](#freud-10-05-0042) den treuesten Helfer und Mitarbeiter.
 
 <!-- id: freud-10-05-0042 -->
-
-<a id="freud-10-05-0042"></a>
 
 <!-- gw-pages: 63 -->
 <!-- gw-status: read -->
@@ -477,8 +395,6 @@ Vom Jahre 1902 an scharte sich eine Anzahl jüngerer Ärzte um mich in der ausge
 
 <!-- id: freud-10-05-0041 -->
 
-<a id="freud-10-05-0041"></a>
-
 <!-- gw-pages: 63,64,65 -->
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
@@ -488,8 +404,6 @@ Der kleine Kreis dehnte sich bald aus, wechselte im Laufe der nächsten Jahre vi
 
 <!-- id: freud-10-05-0043 -->
 
-<a id="freud-10-05-0043"></a>
-
 <!-- gw-pages: 65 -->
 <!-- gw-status: read -->
 <!-- gw-order: 43 -->
@@ -498,8 +412,6 @@ Der kleine Kreis dehnte sich bald aus, wechselte im Laufe der nächsten Jahre vi
 Von 1907 an änderte sich die Situation gegen alle Erwartungen und wie mit einem Schlage. Man erfuhr, daß die Psychoanalyse in aller Stille Interesse erweckt und Freunde gefunden habe, ja, daß es wissenschaftliche Arbeiter gebe, welche bereit seien, sich zu ihr zu bekennen. Eine Zuschrift von Bleuler hatte mich schon früher wissen lassen, daß meine Arbeiten im Burghölzli studiert und verwertet würden. Im Jänner 1907 kam der erste Angehörige der Züricher Klinik, Dr. Eitingon,[⁵](#freud-10-05-0045) nach Wien, es folgten bald andere Besuche, die einen lebhaften Gedankenaustausch anbahnten; endlich kam es über Einladung von C. G. Jung, damals noch Adjunkt am Burghölzli, zu einer ersten Zusammenkunft in Salzburg im Frühjahre 1908, welche die Freunde der Psychoanalyse von Wien, Zürich und anderen Orten her vereinigte. Eine Frucht dieses ersten psychoanalytischen Kongresses war die Gründung einer Zeitschrift, welche als „Jahrbuch für psychoanalytische und psychopathologische Forschungen“, herausgegeben von Bleuler und Freud, redigiert von Jung, im Jahre 1909 zu erscheinen begann. Eine innige Arbeitsgemeinschaft zwischen Wien und Zürich fand in dieser Publikation ihren Ausdruck.
 
 <!-- id: freud-10-05-0045 -->
-
-<a id="freud-10-05-0045"></a>
 
 <!-- gw-pages: 65 -->
 <!-- gw-status: read -->
@@ -513,8 +425,6 @@ Von 1907 an änderte sich die Situation gegen alle Erwartungen und wie mit einem
 
 <!-- id: freud-10-05-0044 -->
 
-<a id="freud-10-05-0044"></a>
-
 <!-- gw-pages: 65,66 -->
 <!-- gw-status: read -->
 <!-- gw-order: 45 -->
@@ -523,8 +433,6 @@ Von 1907 an änderte sich die Situation gegen alle Erwartungen und wie mit einem
 Ich habe die großen Verdienste der Züricher psychiatrischen Schule um die Ausbreitung der Psychoanalyse, des besonderen die von Bleuler und Jung, wiederholt dankend anerkannt und stehe nicht an, dies heute, unter so veränderten Verhältnissen, von neuem zu tun. Gewiß war es nicht erst die Parteinahme der Züricher Schule, welche damals die Aufmerksamkeit der wissenschaftlichen Welt auf die Psychoanalyse richtete. Die Latenzzeit war eben abgelaufen und an allen Orten wurde die Psychoanalyse Gegenstand eines sich steigernden Interesses. Aber an allen anderen Orten ergab diese Zuwendung von Interesse zunächst nichts anderes, als eine meist leidenschaftlich akzentuierte Ablehnung, in Zürich hingegen wurde die prinzipielle Übereinstimmung der Grundton des Verhältnisses. An keiner anderen Stelle fand sich auch ein so kompaktes Häuflein von Anhängern beisammen, konnte eine öffentliche Klinik in den Dienst der psychoanalytischen Forschung gestellt werden, oder war ein klinischer Lehrer zu sehen, der die psychoanalytische Lehre als integrierenden Bestandteil in den psychiatrischen Unterricht aufnahm. Die Züricher wurden so die Kerntruppe der kleinen, für die Würdigung der Analyse kämpfenden Schar. Bei ihnen allein war Gelegenheit, die neue Kunst zu erlernen und Arbeiten in ihr auszuführen. Die meisten meiner heutigen Anhänger und Mitarbeiter sind über Zürich zu mir gekommen, selbst solche, die es geographisch weit näher nach Wien hatten als nach der Schweiz. Wien liegt exzentrisch für den Westen Europas, der die großen Zentren unserer Kultur beherbergt; sein Ansehen wird seit vielen Jahren durch schwerwiegende Vorurteile beeinträchtigt. In der geistig so rührigen Schweiz strömen Vertreter der bedeutsamsten Nationen zusammen; ein Infektionsherd an dieser Stelle mußte für die Ausbreitung der psychischen Epidemie, wie Hoche in Freiburg sie genannt hatte, besonders wichtig werden.
 
 <!-- id: freud-10-05-0046 -->
-
-<a id="freud-10-05-0046"></a>
 
 <!-- gw-pages: 66,67 -->
 <!-- gw-status: read -->
@@ -535,8 +443,6 @@ Nach dem Zeugnis eines Kollegen, der die Entwicklung im Burghölzli mitgemacht, 
 
 <!-- id: freud-10-05-0047 -->
 
-<a id="freud-10-05-0047"></a>
-
 <!-- gw-pages: 67 -->
 <!-- gw-status: read -->
 <!-- gw-order: 47 -->
@@ -545,8 +451,6 @@ Nach dem Zeugnis eines Kollegen, der die Entwicklung im Burghölzli mitgemacht, 
 Das Assoziationsexperiment ermöglicht in der psychoanalytischen Behandlung eine vorläufige qualitative Analyse des Falles, leistet aber keinen wesentlichen Beitrag zur Technik und ist bei der Ausführung von Analysen eigentlich entbehrlich. Bedeutsamer noch war eine andere Leistung der Züricher Schule oder ihrer beiden Führer Bleuler und Jung. Der erstere wies nach, daß bei einer ganzen Anzahl von rein psychiatrischen Fällen die Erklärung durch solche Vorgänge in Betracht käme, wie sie mit Hilfe der Psychoanalyse für den Traum und die Neurosen erkannt worden waren („Freudsche Mechanismen“). Jung wendete das analytische Deutungsverfahren mit Erfolg auf die sonderbarsten und dunkelsten Phänomene der Dementia praecox an, deren Herkunft aus der Lebensgeschichte und den Lebensinteressen der Kranken dann klar zutage trat. Von da an war es den Psychiatern unmöglich gemacht, die Psychoanalyse noch länger zu ignorieren. Das große Werk von Bleuler über die Schizophrenie (1911), in welchem die psychoanalytische Betrachtungsweise gleichberechtigt neben die klinisch-systematische hingestellt wurde, brachte diesen Erfolg zur Vollendung.
 
 <!-- id: freud-10-05-0048 -->
-
-<a id="freud-10-05-0048"></a>
 
 <!-- gw-pages: 67,68 -->
 <!-- gw-status: read -->
@@ -557,8 +461,6 @@ Ich will es nicht unterlassen, auf einen Unterschied hinzuweisen, der schon dama
 
 <!-- id: freud-10-05-0049 -->
 
-<a id="freud-10-05-0049"></a>
-
 <!-- gw-pages: 68,69 -->
 <!-- gw-status: read -->
 <!-- gw-order: 49 -->
@@ -568,8 +470,6 @@ Einen dritten Beitrag der Schweizer Schule, der vielleicht ganz auf die Rechnung
 
 <!-- id: freud-10-05-0050 -->
 
-<a id="freud-10-05-0050"></a>
-
 <!-- gw-pages: 69,70 -->
 <!-- gw-status: read -->
 <!-- gw-order: 50 -->
@@ -578,8 +478,6 @@ Einen dritten Beitrag der Schweizer Schule, der vielleicht ganz auf die Rechnung
 In den Jahren von 1907 an, die auf den Zusammenschluß der Schulen von Wien und Zürich folgten, nahm die Psychoanalyse jenen außerordentlichen Aufschwung, in dessen Zeichen sie sich heute noch befindet, und der ebenso sicher bezeugt ist durch die Verbreitung der ihr dienenden Schriften und die Zunahme der Ärzte, welche sie ausüben oder erlernen wollen, wie durch die Häufung der Angriffe gegen sie auf Kongressen und in gelehrten Gesellschaften. Sie wanderte in die fernsten Länder, schreckte überall nicht nur die Psychiater auf, sondern machte auch die gebildeten Laien und die Arbeiter auf anderen Wissensgebieten aufhorchen. Havelock Ellis, der ihrer Entwicklung mit Sympathie gefolgt war, ohne sich jemals ihren Anhänger zu nennen, schrieb 1911 in einem Bericht an den Australasiatischen medizinischen Kongreß: „Freud’s psychoanalysis is now championed and carried out not only in Austria and in Switzerland, but in the United States, in England, in India, in Canada, and, I doubt not, in Australasia.“[⁶](#freud-10-05-0051) Ein (wahrscheinlich deutscher) Arzt aus Chile trat auf dem internationalen Kongreß in Buenos Aires 1910 für die Existenz der infantilen Sexualität ein und lobte die Erfolge der psychoanalytischen Therapie bei Zwangssymptomen;[⁷](#freud-10-05-0052) ein englischer Nervenarzt in Zentralindien (Berkeley-Hill) ließ mir durch einen distinguierten Kollegen, der nach Europa reiste, mitteilen, daß die mohammedanischen Hindus, an denen er die Analyse ausübe, keine andere Ätiologie ihrer Neurosen erkennen ließen als unsere europäischen Patienten.
 
 <!-- id: freud-10-05-0051 -->
-
-<a id="freud-10-05-0051"></a>
 
 <!-- gw-pages: 69 -->
 <!-- gw-status: read -->
@@ -593,8 +491,6 @@ In den Jahren von 1907 an, die auf den Zusammenschluß der Schulen von Wien und 
 
 <!-- id: freud-10-05-0052 -->
 
-<a id="freud-10-05-0052"></a>
-
 <!-- gw-pages: 69 -->
 <!-- gw-status: read -->
 <!-- gw-order: 52 -->
@@ -607,8 +503,6 @@ In den Jahren von 1907 an, die auf den Zusammenschluß der Schulen von Wien und 
 
 <!-- id: freud-10-05-0053 -->
 
-<a id="freud-10-05-0053"></a>
-
 <!-- gw-pages: 70 -->
 <!-- gw-status: read -->
 <!-- gw-order: 53 -->
@@ -618,8 +512,6 @@ Die Einführung der Psychoanalyse in Nordamerika ging unter besonders ehrenvolle
 
 <!-- id: freud-10-05-0054 -->
 
-<a id="freud-10-05-0054"></a>
-
 <!-- gw-pages: 70,71 -->
 <!-- gw-status: read -->
 <!-- gw-order: 54 -->
@@ -628,8 +520,6 @@ Die Einführung der Psychoanalyse in Nordamerika ging unter besonders ehrenvolle
 Die bedeutsamste persönliche Beziehung, die sich in Worcester noch ergab, war die zu James J. Putnam, dem Lehrer der Neuropathologie an der Harvard University, der vor Jahren ein abfälliges Urteil über die Psychoanalyse ausgesprochen hatte, sich jetzt aber rasch mit ihr befreundete und sie in zahlreichen inhaltreichen wie formschönen Vorträgen seinen Landsleuten und Fachgenossen empfahl. Der Respekt, den sein Charakter ob seiner hohen Sittlichkeit und kühnen Wahrheitsliebe in Amerika genoß, kam der Psychoanalyse zugute und deckte sie gegen die Denunziationen, denen sie sonst wahrscheinlich zeitig erlegen wäre. Putnam hat dann später dem großen ethischen und philosophischen Bedürfnis seiner Natur allzusehr nachgegeben und an die Psychoanalyse die, wie ich meine, unerfüllbare Forderung gestellt, daß sie sich in den Dienst einer bestimmten sittlich-philosophischen Weltanschauung finden solle; er ist aber die Hauptstütze der psychoanalytischen Bewegung in seinem Heimatlande geblieben.[⁸](#freud-10-05-0057)
 
 <!-- id: freud-10-05-0057 -->
-
-<a id="freud-10-05-0057"></a>
 
 <!-- gw-pages: 71 -->
 <!-- gw-status: read -->
@@ -643,8 +533,6 @@ Die bedeutsamste persönliche Beziehung, die sich in Worcester noch ergab, war d
 
 <!-- id: freud-10-05-0055 -->
 
-<a id="freud-10-05-0055"></a>
-
 <!-- gw-pages: 71 -->
 <!-- gw-status: read -->
 <!-- gw-order: 56 -->
@@ -653,8 +541,6 @@ Die bedeutsamste persönliche Beziehung, die sich in Worcester noch ergab, war d
 Um die Ausbreitung dieser Bewegung erwarben sich dann Brill und Jones die größten Verdienste, indem sie in ihren Arbeiten in selbstverleugnender Emsigkeit die leicht zu beobachtenden Grundtatsachen des Alltagslebens, des Traumes und der Neurose immer wieder von neuem ihren Landsleuten vor Augen führten. Brill hat diese Einwirkung durch seine ärztliche Tätigkeit und durch die Übersetzung meiner Schriften, Jones durch lehrreiche Vorträge und schlagfertige Diskussionen auf den amerikanischen Kongressen verstärkt.[⁹](#freud-10-05-0058)
 
 <!-- id: freud-10-05-0058 -->
-
-<a id="freud-10-05-0058"></a>
 
 <!-- gw-pages: 71 -->
 <!-- gw-status: read -->
@@ -668,8 +554,6 @@ Um die Ausbreitung dieser Bewegung erwarben sich dann Brill und Jones die größ
 
 <!-- id: freud-10-05-0056 -->
 
-<a id="freud-10-05-0056"></a>
-
 <!-- gw-pages: 71 -->
 <!-- gw-status: read -->
 <!-- gw-order: 58 -->
@@ -678,8 +562,6 @@ Um die Ausbreitung dieser Bewegung erwarben sich dann Brill und Jones die größ
 Der Mangel einer eingewurzelten wissenschaftlichen Tradition und die geringere Strammheit der offiziellen Autorität sind der von Stanley Hall für Amerika gegebenen Anregung entschieden vorteilhaft gewesen. Es war dort auch von allem Anfang an charakteristisch, daß sich Professoren und Leiter von Irrenanstalten in gleichem Maße wie selbständige Praktiker an der Analyse beteiligt zeigten. Aber gerade darum ist es klar, daß der Kampf um die Analyse dort seine Entscheidung finden muß, wo sich die größere Resistenz ergeben hat, auf dem Boden der alten Kulturzentren.
 
 <!-- id: freud-10-05-0059 -->
-
-<a id="freud-10-05-0059"></a>
 
 <!-- gw-pages: 72 -->
 <!-- gw-status: read -->
@@ -690,8 +572,6 @@ Von den europäischen Ländern hat bisher Frankreich sich am unempfänglichsten 
 
 <!-- id: freud-10-05-0060 -->
 
-<a id="freud-10-05-0060"></a>
-
 <!-- gw-pages: 72 -->
 <!-- gw-status: read -->
 <!-- gw-order: 60 -->
@@ -700,8 +580,6 @@ Von den europäischen Ländern hat bisher Frankreich sich am unempfänglichsten 
 In Italien blieb nach einigen vielversprechenden Anfängen die weitere Beteiligung aus. In Holland fand die Analyse durch persönliche Beziehungen frühzeitig Eingang; van Emden, van Ophuijsen, van Renterghem („Freud en zijn School“) und die beiden Stärcke sind dort theoretisch und praktisch mit Erfolg tätig.[¹⁰](#freud-10-05-0061) Das Interesse der wissenschaftlichen Kreise Englands für die Analyse hat sich sehr langsam entwickelt, aber alle Anzeichen sprechen dafür, daß ihr gerade dort, begünstigt von dem Sinn der Engländer für Tatsächliches und ihrer leidenschaftlichen Parteinahme für Gerechtigkeit, eine hohe Blüte bevorsteht.
 
 <!-- id: freud-10-05-0061 -->
-
-<a id="freud-10-05-0061"></a>
 
 <!-- gw-pages: 72 -->
 <!-- gw-status: read -->
@@ -715,8 +593,6 @@ In Italien blieb nach einigen vielversprechenden Anfängen die weitere Beteiligu
 
 <!-- id: freud-10-05-0062 -->
 
-<a id="freud-10-05-0062"></a>
-
 <!-- gw-pages: 73 -->
 <!-- gw-status: read -->
 <!-- gw-order: 62 -->
@@ -725,8 +601,6 @@ In Italien blieb nach einigen vielversprechenden Anfängen die weitere Beteiligu
 In Schweden hat P. Bjerre, der Nachfolger in der ärztlichen Tätigkeit Wetterstrands, die hypnotische Suggestion für die analytische Behandlung, wenigstens zeitweilig, aufgegeben. R. Vogt (Kristiania) hat bereits 1907 die Psychoanalyse in seinem „Psykiatriens grundtraek“ gewürdigt, so daß das erste Lehrbuch der Psychiatrie, welches von der Psychoanalyse Kenntnis nahm, ein in norwegischer Sprache geschriebenes war. In Rußland ist die Psychoanalyse sehr allgemein bekannt und verbreitet worden; fast alle meine Schriften sowie die anderer Anhänger der Analyse sind ins Russische übersetzt. Ein tieferes Verständnis der analytischen Lehren hat sich aber in Rußland noch nicht ergeben. Die Beiträge russischer Ärzte sind derzeit unbeträchtlich zu nennen. Nur Odessa besitzt in der Person von M. Wulff einen geschulten Analytiker. Die Einführung der Psychoanalyse in die polnische Wissenschaft und Literatur ist hauptsächlich das Verdienst von L. Jekels. Das Österreich geographisch so nahe verbundene, ihm wissenschaftlich so entfremdete Ungarn hat der Psychoanalyse bisher nur einen Mitarbeiter geschenkt, S. Ferenczi, aber einen solchen, der wohl einen Verein aufwiegt.[¹¹](#freud-10-05-0063)
 
 <!-- id: freud-10-05-0063 -->
-
-<a id="freud-10-05-0063"></a>
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: read -->
@@ -740,8 +614,6 @@ In Schweden hat P. Bjerre, der Nachfolger in der ärztlichen Tätigkeit Wetterst
 
 <!-- id: freud-10-05-0064 -->
 
-<a id="freud-10-05-0064"></a>
-
 <!-- gw-pages: 74,75 -->
 <!-- gw-status: read -->
 <!-- gw-order: 64 -->
@@ -750,8 +622,6 @@ In Schweden hat P. Bjerre, der Nachfolger in der ärztlichen Tätigkeit Wetterst
 Den Stand der Psychoanalyse in Deutschland kann man nicht anders beschreiben, als indem man konstatiert, sie stehe im Mittelpunkte der wissenschaftlichen Diskussion und rufe bei Ärzten wie bei Laien Äußerungen entschiedenster Ablehnung hervor, welche aber bisher kein Ende gefunden haben, sondern sich immer wieder von neuem erheben und zeitweise verstärken. Keine offizielle Lehranstalt hat bisher die Psychoanalyse zugelassen, erfolgreiche Praktiker, die sie ausüben, sind nur in geringer Anzahl vorhanden; nur wenige Anstalten, wie die von Binswanger in Kreuzlingen (auf Schweizer Boden), Marcinowski in Holstein, haben sich ihr eröffnet. Auf dem kritischen Boden von Berlin behauptet sich einer der hervorragendsten Vertreter der Analyse, K. Abraham, ein früherer Assistent von Bleuler. Man könnte sich verwundern, daß dieser Stand der Dinge sich nun schon seit einer Reihe von Jahren unverändert erhalten hat, wenn man nicht wüßte, daß die obige Schilderung nur den äußeren Anschein wiedergibt. Man darf die Ablehnung der offiziellen Vertreter der Wissenschaft und der Anstaltsleiter sowie des von ihnen abhängigen Nachwuchses in ihrer Bedeutung nicht überschätzen. Es ist begreiflich, daß die Gegner laut die Stimme erheben, während die Anhänger eingeschüchtert Ruhe halten. Manche der letzteren, deren erste Beiträge zur Analyse gute Erwartungen erwecken mußten, haben sich denn auch unter dem Drucke der Verhältnisse von der Bewegung zurückgezogen. Aber diese selbst schreitet im stillen unaufhaltsam fort, wirbt immer neue Anhänger unter den Psychiatern wie den Laien, führt der psychoanalytischen Literatur eine stetig sich steigernde Anzahl von Lesern zu und nötigt eben darum die Gegner zu immer heftigeren Abwehrversuchen. Ich habe etwa ein Dutzend Male im Laufe dieser Jahre, in Berichten über die Verhandlungen bestimmter Kongresse und wissenschaftlicher Vereinssitzungen oder in Referaten nach gewissen Publikationen zu lesen bekommen: nun sei die Psychoanalyse tot, endgültig überwunden und erledigt! Die Antwort hätte ähnlich lauten müssen wie das Telegramm Mark Twains an die Zeitung, welche fälschlich seinen Tod gemeldet hatte: Nachricht von meinem Ableben stark übertrieben. Nach jeder dieser Totsagungen hat die Psychoanalyse neue Anhänger und Mitarbeiter gewonnen oder sich neue Organe geschaffen. Totgesagt war doch ein Fortschritt gegen Totgeschwiegen!
 
 <!-- id: freud-10-05-0065 -->
-
-<a id="freud-10-05-0065"></a>
 
 <!-- gw-pages: 75 -->
 <!-- gw-status: read -->
@@ -762,8 +632,6 @@ Gleichzeitig mit der geschilderten räumlichen Expansion der Psychoanalyse vollz
 
 <!-- id: freud-10-05-0066 -->
 
-<a id="freud-10-05-0066"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: read -->
 <!-- gw-order: 66 -->
@@ -772,8 +640,6 @@ Gleichzeitig mit der geschilderten räumlichen Expansion der Psychoanalyse vollz
 Die meisten dieser Anwendungen gehen, wie begreiflich, auf eine Anregung aus meinen ersten analytischen Arbeiten zurück. Die analytische Untersuchung der Nervösen und der neurotischen Symptome Normaler nötigte zur Annahme psychologischer Verhältnisse, welche unmöglich nur für das Gebiet gelten konnten, auf dem sie kenntlich geworden waren. So schenkte uns die Analyse nicht nur die Aufklärung pathologischer Vorkommnisse, sondern zeigte auch deren Zusammenhang mit dem normalen Seelenleben auf und enthüllte ungeahnte Beziehungen zwischen der Psychiatrie und den verschiedensten anderen Wissenschaften, deren Inhalt eine Seelentätigkeit war. Von gewissen typischen Träumen aus ergab sich z. B. das Verständnis mancher Mythen und Märchen. Riklin und Abraham folgten diesem Winke und leiteten jene Forschungen über die Mythen ein, die dann in den allen fachmännischen Ansprüchen gerechten Arbeiten Ranks zur Mythologie ihre Vollendung fanden. Die Verfolgung der Traumsymbolik führte mitten in die Probleme der Mythologie, des Folklore (Jones, Storfer) und der religiösen Abstraktionen. Auf einem der psychoanalytischen Kongresse machte es allen Zuhörern einen tiefen Eindruck, als ein Schüler Jungs die Übereinstimmung der schizophrenen Phantasiebildungen mit den Kosmogonien primitiver Zeiten und Völker nachwies. Eine nicht mehr einwandfreie, doch sehr interessante Verarbeitung fand später das Material, der Mythologien in den Arbeiten Jungs, welche zwischen der Neurotik, den religiösen und den mythologischen Phantasien vermitteln wollten.
 
 <!-- id: freud-10-05-0067 -->
-
-<a id="freud-10-05-0067"></a>
 
 <!-- gw-pages: 76,77 -->
 <!-- gw-status: read -->
@@ -784,8 +650,6 @@ Ein anderer Weg leitete von der Traumforschung zur Analyse der dichterischen Sch
 
 <!-- id: freud-10-05-0068 -->
 
-<a id="freud-10-05-0068"></a>
-
 <!-- gw-pages: 77,78 -->
 <!-- gw-status: read -->
 <!-- gw-order: 68 -->
@@ -794,8 +658,6 @@ Ein anderer Weg leitete von der Traumforschung zur Analyse der dichterischen Sch
 In den vier Aufsätzen über „Totem und Tabu“ habe ich den Versuch gemacht, Probleme der Völkerpsychologie mittels der Analyse zu behandeln, welche unmittelbar zu den Ursprüngen unserer wichtigsten Kulturinstitutionen führen, der staatlichen Ordnungen, der Sittlichkeit, der Religion, aber auch des Inzestverbotes und des Gewissens. Inwieweit die Zusammenhänge, die sich dabei ergeben haben, der Kritik standhalten werden, läßt sich heute wohl nicht angeben.
 
 <!-- id: freud-10-05-0069 -->
-
-<a id="freud-10-05-0069"></a>
 
 <!-- gw-pages: 78 -->
 <!-- gw-status: read -->
@@ -806,8 +668,6 @@ Von der Anwendung analytischen Denkens auf ästhetische Themata hat mein Buch ü
 
 <!-- id: freud-10-05-0070 -->
 
-<a id="freud-10-05-0070"></a>
-
 <!-- gw-pages: 78,79 -->
 <!-- gw-status: read -->
 <!-- gw-order: 70 -->
@@ -817,8 +677,6 @@ Die revolutionär wirkenden Ermittlungen der Psychoanalyse über das Seelenleben
 
 <!-- id: freud-10-05-0071 -->
 
-<a id="freud-10-05-0071"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: read -->
 <!-- gw-order: 71 -->
@@ -827,8 +685,6 @@ Die revolutionär wirkenden Ermittlungen der Psychoanalyse über das Seelenleben
 In diesen unvollständigen Andeutungen habe ich versucht, auf die noch nicht übersehbare Fülle von Beziehungen hinzuweisen, welche sich zwischen der ärztlichen Psychoanalyse und anderen Gebieten der Wissenschaft ergeben haben. Es ist da Stoff für die Arbeit einer Generation von Forschern gegeben, und ich zweifle nicht, daß diese Arbeit geleistet werden wird, wenn erst die Widerstände gegen die Analyse auf ihrem Mutterboden überwunden sind.[¹²](#freud-10-05-0073)
 
 <!-- id: freud-10-05-0073 -->
-
-<a id="freud-10-05-0073"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: read -->
@@ -842,8 +698,6 @@ In diesen unvollständigen Andeutungen habe ich versucht, auf die noch nicht üb
 
 <!-- id: freud-10-05-0072 -->
 
-<a id="freud-10-05-0072"></a>
-
 <!-- gw-pages: 79,80 -->
 <!-- gw-status: read -->
 <!-- gw-order: 73 -->
@@ -852,8 +706,6 @@ In diesen unvollständigen Andeutungen habe ich versucht, auf die noch nicht üb
 Die Geschichte dieser Widerstände zu schreiben, halte ich gegenwärtig für unfruchtbar und unzeitgemäß. Sie ist nicht sehr ruhmvoll für die Männer der Wissenschaft unserer Tage. Ich will aber gleich hinzusetzen, es ist mir nie eingefallen, die Gegner der Psychoanalyse bloß darum, weil sie Gegner waren, in Bausch und Bogen verächtlich zu schimpfen; :von wenigen unwürdigen Individuen abgesehen, Glücksrittern und Beutehaschern, wie sie sich in Zeiten des Kampfes auf beiden Seiten einzufinden pflegen. Ich wußte mir ja das Benehmen dieser Gegner zu erklären und hatte überdies erfahren, daß die Psychoanalyse das Schlechteste eines jeden Menschen zum Vorschein bringt. Aber ich beschloß, nicht zu antworten und, soweit mein Einfluß reichte, auch andere von der Polemik zurückzuhalten. Der Nutzen öffentlicher oder literarischer Diskussion erschien mir unter den besonderen Bedingungen des Streites um die Psychoanalyse sehr zweifelhaft, die Majorisierung auf Kongressen und in Vereinssitzungen sicher, und mein Zutrauen auf die Billigkeit oder Vornehmheit der Herren Gegner war immer gering. Die Beobachtung zeigt, daß es den wenigsten Menschen möglich ist, im wissenschaftlichen Streit manierlich, geschweige denn sachlich zu bleiben, und der Eindruck eines wissenschaftlichen Gezänkes war mir von jeher eine Abschreckung. Vielleicht hat man dieses mein Benehmen mißverstanden, mich für so gutmütig oder so eingeschüchtert gehalten, daß man auf mich weiter keine Rücksicht zu nehmen brauchte. Mit Unrecht; ich kann so gut schimpfen und wüten wie ein anderer, aber ich verstehe es nicht, die Äußerungen der zugrunde liegenden Affekte literaturfähig zu machen, und darum ziehe ich die völlige Enthaltung vor.
 
 <!-- id: freud-10-05-0074 -->
-
-<a id="freud-10-05-0074"></a>
 
 <!-- gw-pages: 80,81 -->
 <!-- gw-status: read -->
@@ -864,8 +716,6 @@ Vielleicht wäre es nach manchen Richtungen besser gewesen, wenn ich den Leidens
 
 <!-- id: freud-10-05-0075 -->
 
-<a id="freud-10-05-0075"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: read -->
 <!-- gw-order: 75 -->
@@ -874,8 +724,6 @@ Vielleicht wäre es nach manchen Richtungen besser gewesen, wenn ich den Leidens
 Die Stadt Wien hat aber auch alles dazugetan, um ihren Anteil an der Entstehung der Psychoanalyse zu verleugnen. An keinem anderen Orte ist die feindselige Indifferenz der gelehrten und gebildeten Kreise dem Analytiker so deutlich verspürbar wie gerade in Wien.
 
 <!-- id: freud-10-05-0076 -->
-
-<a id="freud-10-05-0076"></a>
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: read -->
@@ -886,8 +734,6 @@ Vielleicht bin ich mitschuldig daran durch meine, die breite Öffentlichkeit ver
 
 <!-- id: freud-10-05-0077 -->
 
-<a id="freud-10-05-0077"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: read -->
 <!-- gw-order: 77 -->
@@ -896,8 +742,6 @@ Vielleicht bin ich mitschuldig daran durch meine, die breite Öffentlichkeit ver
 Doch das vergeben mir die Wiener nicht,
 
 <!-- id: freud-10-05-0078 -->
-
-<a id="freud-10-05-0078"></a>
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: read -->
@@ -908,8 +752,6 @@ daß ich um ein Spektakel sie betrog.
 
 <!-- id: freud-10-05-0079 -->
 
-<a id="freud-10-05-0079"></a>
-
 <!-- gw-pages: 81,82,83 -->
 <!-- gw-status: read -->
 <!-- gw-order: 79 -->
@@ -918,8 +760,6 @@ daß ich um ein Spektakel sie betrog.
 Die Aufgabe, der ich nicht gewachsen war, den Gegnern der Psychoanalyse suaviter in modo ihr Unrecht und ihre Willkürlichkeiten vorzuhalten, hat dann Bleuler 1911 in seiner Schrift „Die Psychoanalyse Freuds, Verteidigung und kritische Bemerkungen“ aufgenommen und in ehrenvollster Weise gelöst. Eine Anpreisung dieser nach zwei Seiten hin kritischen Arbeit durch meine Person wäre so selbstverständlich, daß ich mich beeilen will, zu sagen, was ich an ihr auszusetzen habe. Sie scheint mir noch immer parteiisch zu sein, allzu nachsichtig gegen die Fehler der Gegner, allzu scharf gegen die Verfehlungen der Anhänger. Dieser Charakterzug mag dann auch erklären, warum das Urteil eines Psychiaters von so hohem Ansehen, von so unzweifelhafter Kompetenz und Unabhängkeit nicht mehr Einfluß auf seine Fachgenossen geübt hat. Der Autor der „Affektivität“ (1906) darf sich nicht darüber verwundern, wenn die Wirkung einer Arbeit sich nicht von ihrem Argumentwert, sondern von ihrem Affektton bestimmt zeigt. Einen anderen Teil dieser Wirkung — die auf die Anhänger der Psychoanalyse — hat Bleuler später selbst zerstört, indem er in seiner „Kritik der Freudschen Theorie“ (1913) die Kehrseite seiner Einstellung zur Psychoanalyse zum Vorschein brachte. Er trägt darin so viel von dem Gebäude der psychoanalytischen Lehre ab, daß die Gegner mit der Hilfeleistung dieses Verteidigers wohl zufrieden sein könnten. Als Richtschnur dieser Verurteilungen Bleulers dienen aber nicht neue Argumente oder bessere Beobachtungen, sondern einzig die Berufung auf den Stand der eigenen Erkenntnis, deren Unzulänglichkeit der Autor nicht mehr wie in früheren Arbeiten selbst bekennt. Hier schien der Psychoanalyse also ein schwer zu verschmerzender Verlust zu drohen. Allein in seiner letzten Äußerung (Die Kritiken der Schizophrenie 1914) rafft sich Bleuler, angesichts der Angriffe, welche ihm die Einführung der Psychoanalyse in sein Buch über die Schizophrenie eingetragen hat, zu dem auf, was er selbst eine „Überhebung“ heißt. „Jetzt aber will ich die Überhebung begehen: Ich meine, daß die verschiedenen bisherigen Psychologien zur Erklärung der Zusammenhänge psychogenetischer Symptome und Krankheiten arg wenig geleistet haben, daß aber die Tiefenpsychologie ein Stück derjenigen erst noch zu schaffenden Psychologie gibt, welcher der Arzt bedarf, um seine Kranken zu verstehen und rationell zu heilen, und ich meine sogar, daß ich in meiner Schizophrenie einen ganz kleinen Schritt zu diesem Verständnis getan habe. Die ersten beiden Behauptungen sind sicher richtig, die letztere mag ein Irrtum sein.“
 
 <!-- id: freud-10-05-0080 -->
-
-<a id="freud-10-05-0080"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: read -->
@@ -930,8 +770,6 @@ Da mit der „Tiefenpsychologie“ nichts anderes gemeint ist als die Psychoanal
 
 <!-- id: freud-10-05-0081 -->
 
-<a id="freud-10-05-0081"></a>
-
 <!-- gw-pages: 84 -->
 <!-- gw-status: read -->
 <!-- gw-order: 81 -->
@@ -940,8 +778,6 @@ Da mit der „Tiefenpsychologie“ nichts anderes gemeint ist als die Psychoanal
 ## III
 
 <!-- id: freud-10-05-0082 -->
-
-<a id="freud-10-05-0082"></a>
 
 <!-- gw-pages: 84 -->
 <!-- gw-status: read -->
@@ -952,8 +788,6 @@ Mach es kurz!
 
 <!-- id: freud-10-05-0083 -->
 
-<a id="freud-10-05-0083"></a>
-
 <!-- gw-pages: 84 -->
 <!-- gw-status: read -->
 <!-- gw-order: 83 -->
@@ -962,8 +796,6 @@ Mach es kurz!
 Am Jüngsten Tag ist’s nur ein Furz.
 
 <!-- id: freud-10-05-0084 -->
-
-<a id="freud-10-05-0084"></a>
 
 <!-- gw-pages: 84 -->
 <!-- gw-status: read -->
@@ -974,8 +806,6 @@ Goethe.
 
 <!-- id: freud-10-05-0085 -->
 
-<a id="freud-10-05-0085"></a>
-
 <!-- gw-pages: 84 -->
 <!-- gw-status: read -->
 <!-- gw-order: 85 -->
@@ -984,8 +814,6 @@ Goethe.
 Zwei Jahre nach dem ersten fand der zweite Privatkongreß der Psychoanalytiker, diesmal in Nürnberg, statt (März 1910). In der Zwischenzeit hatte sich bei mir, unter dem Eindruck der Aufnahme in Amerika, der steigenden Anfeindung in den deutschen Ländern und der ungeahnten Verstärkung durch den Zuzug der Züricher, eine Absicht gebildet, die ich mit Beihilfe meines Freundes S. Ferenczi auf jenem zweiten Kongreß zur Ausführung brachte. Ich gedachte, die psychoanalytische Bewegung zu organisieren, ihren Mittelpunkt nach Zürich zu verlegen und ihr ein Oberhaupt zu geben, welches ihre Zukunft in acht nehmen sollte. Da diese meine Gründung viel Widerspruch unter den Anhängern der Analyse gefunden hat, will ich meine Motive ausführlicher darlegen. Ich hoffe dann gerechtfertigt zu sein, auch wenn sich herausstellen sollte, daß ich wirklich nichts Kluges getan habe.
 
 <!-- id: freud-10-05-0086 -->
-
-<a id="freud-10-05-0086"></a>
 
 <!-- gw-pages: 84,85 -->
 <!-- gw-status: read -->
@@ -996,8 +824,6 @@ Ich urteilte, daß der Zusammenhang mit Wien keine Empfehlung, sondern ein Hemmn
 
 <!-- id: freud-10-05-0087 -->
 
-<a id="freud-10-05-0087"></a>
-
 <!-- gw-pages: 85,86 -->
 <!-- gw-status: read -->
 <!-- gw-order: 87 -->
@@ -1006,8 +832,6 @@ Ich urteilte, daß der Zusammenhang mit Wien keine Empfehlung, sondern ein Hemmn
 Die Form einer offiziellen Vereinigung hielt ich für notwendig, weil ich den Mißbrauch fürchtete, welcher sich der Psychoanalyse bemächtigen würde, sobald sie einmal in die Popularität geriete. Es sollte dann eine Stelle geben, welcher die Erklärung zustände: Mit all dem Unsinn hat die Analyse nichts zu tun, das ist nicht die Psychoanalyse. In den Sitzungen der Ortsgruppen, aus denen sich die internationale Vereinigung zusammensetzte, sollte gelehrt werden, wie die Psychoanalyse zu betreiben sei, und sollten Ärzte ihre Ausbildung finden, für deren Tätigkeit eine Art von Garantie geleistet werden konnte. Auch schien es mir wünschenswert, daß sich die Anhänger der Psychoanalyse zum freundschaftlichen Verkehr und zur gegenseitigen Unterstützung zusammenfänden, nachdem die offizielle Wissenschaft den großen Bann über sie ausgesprochen und den Boykott über die Ärzte und Anstalten verhängt hatte, die sie übten.
 
 <!-- id: freud-10-05-0088 -->
-
-<a id="freud-10-05-0088"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: read -->
@@ -1018,8 +842,6 @@ Dies alles und nichts anderes wollte ich durch die Gründung der „Internationa
 
 <!-- id: freud-10-05-0089 -->
 
-<a id="freud-10-05-0089"></a>
-
 <!-- gw-pages: 87 -->
 <!-- gw-status: read -->
 <!-- gw-order: 89 -->
@@ -1028,8 +850,6 @@ Dies alles und nichts anderes wollte ich durch die Gründung der „Internationa
 Auf dem Kongreß selbst konstituierten sich drei Ortsgruppen, die in Berlin unter dem Vorsitz von Abraham, die in Zürich, die ihren Obmann an die Zentralleitung der Vereinigung abgegeben hatte, und die Wiener Gruppe, deren Leitung ich Adler überließ. Eine vierte Gruppe, die in Budapest, konnte sich erst später herstellen. Bleuler war, durch Krankheit verhindert, vom Kongreß ferngeblieben, er zeigte dann später prinzipielle Bedenken gegen den Eintritt in den Verein, ließ sich zwar durch mich nach einer persönlichen Aussprache dazu bestimmen, war aber kurze Zeit nachher infolge von Mißhelligkeiten in Zürich wieder außerhalb. Die Verbindung zwischen der Züricher Ortsgruppe und der Anstalt Burghölzli war damit aufgehoben.
 
 <!-- id: freud-10-05-0090 -->
-
-<a id="freud-10-05-0090"></a>
 
 <!-- gw-pages: 87 -->
 <!-- gw-status: read -->
@@ -1040,8 +860,6 @@ Eine Folge des Nürnberger Kongresses war auch die Gründung des „Zentralblatt
 
 <!-- id: freud-10-05-0091 -->
 
-<a id="freud-10-05-0091"></a>
-
 <!-- gw-pages: 87,88 -->
 <!-- gw-status: read -->
 <!-- gw-order: 91 -->
@@ -1050,8 +868,6 @@ Eine Folge des Nürnberger Kongresses war auch die Gründung des „Zentralblatt
 Ich setze die Geschichte der psychoanalytischen Kongresse fort. Der dritte Kongreß fand im September 1911 zu Weimar statt und übertraf noch seine Vorgänger an Stimmung und wissenschaftlichem Interesse. J. Putnam, der dieser Versammlung beigewohnt hatte, äußerte dann in Amerika sein Wohlgefallen und seinen Respekt vor the mental attitude der Teilnehmer und zitierte ein Wort von mir, das ich in Bezug auf diese letzteren gebraucht haben soll: „Sie haben gelernt, ein Stück Wahrheit zu ertragen.“[¹³](#freud-10-05-0092) In der Tat mußte jedem, der wissenschaftliche Kongresse besucht hatte, ein Eindruck zugunsten der Psychoanalytischen Vereinigung verbleiben. Ich hatte die beiden früheren Kongresse selbst geleitet, jedem Vortragenden Zeit für seine Mitteilung gelassen und die Diskussion darüber auf den privaten Gedankenaustausch gewiesen. Jung, der in Weimar als Präsident die Leitung übernahm, setzte die Diskussion nach jedem Vortrage wieder ein, was sich aber damals noch nicht störend erwies.
 
 <!-- id: freud-10-05-0092 -->
-
-<a id="freud-10-05-0092"></a>
 
 <!-- gw-pages: 87 -->
 <!-- gw-status: read -->
@@ -1065,8 +881,6 @@ Ich setze die Geschichte der psychoanalytischen Kongresse fort. Der dritte Kongr
 
 <!-- id: freud-10-05-0093 -->
 
-<a id="freud-10-05-0093"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: read -->
 <!-- gw-order: 93 -->
@@ -1075,8 +889,6 @@ Ich setze die Geschichte der psychoanalytischen Kongresse fort. Der dritte Kongr
 Ein ganz anderes Bild bot der vierte Kongreß zu München zwei Jahre später, im September 1913, der allen Teilnehmern noch in frischer Erinnerung ist. Er wurde von Jung in unliebenswürdiger und inkorrekter Weise geleitet, die Vortragenden waren in der Zeit beschränkt, die Diskussionen überwucherten die Vorträge. Der böse Geist Hoche hatte infolge einer boshaften Laune des Zufalls seinen Wohnsitz in demselben Hause aufgeschlagen, in welchem die Analytiker ihre Sitzungen abhielten. Hoche hätte sich ohne Mühe überzeugen können, wie sie seine Charakteristik einer fanatischen Sekte, welche ihrem Oberhaupte blind ergeben folgt, ad absurdum führten. Die ermüdenden und unerquicklichen Verhandlungen brachten auch die Wiederwahl Jungs zum Präsidenten der Internationalen Psychoanalytischen Vereinigung, welche Jung annahm, wiewohl zwei Fünftel der Anwesenden ihm ihr Vertrauen verweigerten. Man schied voneinander ohne das Bedürfnis, sich wiederzusehen.
 
 <!-- id: freud-10-05-0094 -->
-
-<a id="freud-10-05-0094"></a>
 
 <!-- gw-pages: 88,89 -->
 <!-- gw-status: read -->
@@ -1087,8 +899,6 @@ Der Besitzstand der Internationalen Psychoanalytischen Vereinigung war um die Ze
 
 <!-- id: freud-10-05-0095 -->
 
-<a id="freud-10-05-0095"></a>
-
 <!-- gw-pages: 89,90 -->
 <!-- gw-status: read -->
 <!-- gw-order: 95 -->
@@ -1097,8 +907,6 @@ Der Besitzstand der Internationalen Psychoanalytischen Vereinigung war um die Ze
 Auch die Entwicklung der periodischen Literatur der Psychoanalyse verdient eine kurze Erwähnung. Die erste periodische Publikation, welche der Analyse diente, waren die „Schriften zur angewandten Seelenkunde“, die in zwangloser Folge seit 1907 erscheinen und gegenwärtig beim fünfzehnten Heft angelangt sind. (Verleger zuerst H. Heller in Wien, dann F. Deuticke.) Sie haben Arbeiten gebracht von Freud (1 und 7), Riklin, Jung, Abraham (4 und 11), Rank (5 und 13), Sadger, Pfister, M. Graf, Jones (10 und 14), Storfer und v. Hug-Hellmuth.[¹⁴](#freud-10-05-0096) Die später zu erwähnende Gründung der „Imago“ hat den Wert dieser Publikationsform einigermaßen herabgesetzt. Nach der Zusammenkunft in Salzburg 1908 wurde das „Jahrbuch für psychoanalytische und psychopathologische Forschungen“ ins Leben gerufen, welches unter der Redaktion von Jung fünf Jahrgänge erlebt hat und nun unter neuer Leitung und etwas verändertem Titel als „Jahrbuch der Psychoanalyse“ von neuem an die Öffentlichkeit herantritt. Es will auch nicht mehr wie in den letzten Jahren ein Archiv sein, welches einschlägige Arbeiten sammelt, sondern seiner Aufgabe durch redaktionelle Tätigkeit gerecht werden, welche alle Vorgänge und alle Erwerbungen auf dem Gebiete der Psychoanalyse zu würdigen versucht.[¹⁵](#freud-10-05-0098) Das „Zentralblatt für Psychoanalyse“, wie erwähnt, von Adler und Stekel nach der Gründung des Internationalen Vereines (Nürnberg 1910) entworfen, hat in kurzer Zeit bewegte Schicksale durchgemacht. Schon die zehnte Nummer des ersten Bandes bringt an ihrer Spitze die Nachricht, daß sich Dr. Alfred Adler wegen wissenschaftlicher Differenzen mit dem Herausgeber entschlossen hat, freiwillig aus der Redaktion auszuscheiden. Dr. Stekel blieb von da an alleiniger Redakteur. (Sommer 1911.) Auf dem Kongreß zu Weimar wurde das Zentralblatt zum offiziellen Organ des Internationalen Vereines erhoben und allen Mitgliedern gegen Erhöhung ihrer Jahresbeiträge zugänglich gemacht. Von der dritten Nummer des zweiten Jahrganges an (Winter 1912) ist Stekel für den Inhalt des Blattes allein verantwortlich geworden. Sein in der Öffentlichkeit schwer darstellbares Verhalten hatte mich genötigt, die Herausgeberschaft niederzulegen und der Psychoanalyse in aller Eile ein neues Organ in der „Internationalen Zeitschrift für ärztliche Psychoanalyse“ zu schaffen. Unter Mithilfe fast aller Mitarbeiter und des neuen Verlegers H. Heller konnte das erste Heft dieser Zeitschrift im Jänner 1913 erscheinen und sich als offizielles Organ der Internationalen Psychoanalytischen Vereinigung an die Stelle des Zentralblattes setzen.
 
 <!-- id: freud-10-05-0096 -->
-
-<a id="freud-10-05-0096"></a>
 
 <!-- gw-pages: 89 -->
 <!-- gw-status: read -->
@@ -1112,8 +920,6 @@ Auch die Entwicklung der periodischen Literatur der Psychoanalyse verdient eine 
 
 <!-- id: freud-10-05-0098 -->
 
-<a id="freud-10-05-0098"></a>
-
 <!-- gw-pages: 90 -->
 <!-- gw-status: read -->
 <!-- gw-order: 97 -->
@@ -1126,8 +932,6 @@ Auch die Entwicklung der periodischen Literatur der Psychoanalyse verdient eine 
 
 <!-- id: freud-10-05-0097 -->
 
-<a id="freud-10-05-0097"></a>
-
 <!-- gw-pages: 90 -->
 <!-- gw-status: read -->
 <!-- gw-order: 98 -->
@@ -1136,8 +940,6 @@ Auch die Entwicklung der periodischen Literatur der Psychoanalyse verdient eine 
 Inzwischen war mit Anfang 1912 von Dr. Hanns Sachs und Dr. Otto Rank eine neue Zeitschrift „Imago“ (Verlag von Heller) geschaffen worden, welche ausschließlich für die Anwendungen der Psychoanalyse auf die Geisteswissenschaften bestimmt wurde. „Imago“ befindet sich gegenwärtig in der Mitte ihres dritten Jahrganges und erfreut sich des steigenden Interesses auch solcher Leser, welche der ärztlichen Analyse fernstehen.[¹⁶](#freud-10-05-0099)
 
 <!-- id: freud-10-05-0099 -->
-
-<a id="freud-10-05-0099"></a>
 
 <!-- gw-pages: 90,91 -->
 <!-- gw-status: read -->
@@ -1151,8 +953,6 @@ Inzwischen war mit Anfang 1912 von Dr. Hanns Sachs und Dr. Otto Rank eine neue Z
 
 <!-- id: freud-10-05-0100 -->
 
-<a id="freud-10-05-0100"></a>
-
 <!-- gw-pages: 91 -->
 <!-- gw-status: read -->
 <!-- gw-order: 100 -->
@@ -1161,8 +961,6 @@ Inzwischen war mit Anfang 1912 von Dr. Hanns Sachs und Dr. Otto Rank eine neue Z
 Von diesen vier periodischen Publikationen („Schriften zur angewandten Seelenkunde“, „Jahrbuch“, „Internationale Zeitschrift“ und „Imago“) abgesehen, bringen auch andere deutsche und fremdsprachige Journale Arbeiten, welche in der Literatur der Psychoanalyse eine Stelle beanspruchen können. Das von Morton Prince herausgegebene „Journal of abnormal psychology“ enthält in der Regel so viele gute analytische Beiträge, daß es als Hauptvertretung der analytischen Literatur in Amerika eingeschätzt werden muß. Im Winter 1913 haben White und Jelliffe in New York eine neue, ausschließlich der Psychoanalyse gewidmete Zeitschrift („The Psychoanalytic Review“) ins Leben gerufen, welche wohl mit der Tatsache rechnet, daß den meisten der an der Analyse interessierten Ärzte Amerikas die deutsche Sprache eine Erschwerung ist.[¹⁷](#freud-10-05-0102)
 
 <!-- id: freud-10-05-0102 -->
-
-<a id="freud-10-05-0102"></a>
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: read -->
@@ -1176,8 +974,6 @@ Von diesen vier periodischen Publikationen („Schriften zur angewandten Seelenk
 
 <!-- id: freud-10-05-0101 -->
 
-<a id="freud-10-05-0101"></a>
-
 <!-- gw-pages: 91,92 -->
 <!-- gw-status: read -->
 <!-- gw-order: 102 -->
@@ -1186,8 +982,6 @@ Von diesen vier periodischen Publikationen („Schriften zur angewandten Seelenk
 Ich habe nun zweier Abfallsbewegungen zu gedenken, welche sich innerhalb der Anhängerschaft der Psychoanalyse vollzogen haben, die erste von ihnen zwischen der Vereinsgründung 1910 und dem Weimarer Kongreß 1911, die zweite nach diesem, so daß sie in München 1913 zutage trat. Die Enttäuschung, welche sie mir bereiteten, wäre zu vermeiden gewesen, wenn man besser auf die Vorgänge bei den in analytischer Behandlung Stehenden geachtet hätte. Ich verstand es nämlich sehr wohl, daß jemand bei der ersten Annäherung an die unliebsamen analytischen Wahrheiten die Flucht ergreifen kann, hatte auch selbst immer behauptet, daß eines jeden Verständnis durch seine eigenen Verdrängungen aufgehalten wird (respektive durch die sie erhaltenden Widerstände), so daß er in seinem Verhältnis zur Analyse nicht über einen bestimmten Punkt hinauskommt. Aber ich hatte es nicht erwartet, daß jemand, der die Analyse bis zu einer gewissen Tiefe verstanden hat, auf sein Verständnis wieder verzichten, es verlieren könne. Und doch hatte die tägliche Erfahrung an den Kranken gezeigt, daß die totale Reflexion der analytischen Erkenntnisse von jeder tieferen Schicht her erfolgen kann, an welcher sich ein besonders starker Widerstand vorfindet; hat man bei einem solchen Kranken durch mühevolle Arbeit erreicht, daß er Stücke des analytischen Wissens begriffen hat und wie seinen eigenen Besitz handhabt, so kann man an ihm doch erfahren, daß er unter der Herrschaft des nächsten Widerstandes alles Erlernte in den Wind schlägt und sich wehrt, wie in seinen schönsten Neulingstagen. Ich hatte zu lernen, daß es bei Psychoanalytikern ebenso gehen kann wie bei den Kranken in der Analyse.
 
 <!-- id: freud-10-05-0103 -->
-
-<a id="freud-10-05-0103"></a>
 
 <!-- gw-pages: 92 -->
 <!-- gw-status: read -->
@@ -1198,8 +992,6 @@ Es ist keine leichte oder beneidenswerte Aufgabe, die Geschichte dieser beiden A
 
 <!-- id: freud-10-05-0104 -->
 
-<a id="freud-10-05-0104"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: read -->
 <!-- gw-order: 104 -->
@@ -1208,8 +1000,6 @@ Es ist keine leichte oder beneidenswerte Aufgabe, die Geschichte dieser beiden A
 Ein anderer, schwer fühlbarer Übelstand liegt darin, daß ich eine analytische Beleuchtung der beiden Gegnerschaften nicht gänzlich vermeiden kann. Die Analyse eignet sich aber nicht zum polemischen Gebrauche; sie setzt durchaus die Einwilligung des Analysierten und die Situation eines Überlegenen und eines Untergeordneten voraus. Wer also eine Analyse in polemischer Absicht unternimmt, muß sich darauf gefaßt machen, daß der Analysierte seinerseits die Analyse gegen ihn wendet, und daß die Diskussion in einen Zustand gerät, in welchem die Erweckung von Überzeugung bei einem unparteiischen Dritten ausgeschlossen ist. Ich werde also die Verwendung der Analyse, damit die Indiskretion und die Aggression gegen meine Gegner, auf ein Mindestmaß beschränken und überdies anführen, daß ich keine wissenschaftliche Kritik auf dieses Mittel gründe. Ich habe es nicht mit dem etwaigen Wahrheitsgehalt der zurückzuweisenden Lehren zu tun, versuche keine Widerlegung derselben. Das bleibe anderen berufenen Arbeitern auf dem Gebiete der Psychoanalyse vorbehalten, ist auch zum Teil bereits geschehen. Ich will bloß zeigen, daß — und in welchen Punkten — diese Lehren die Grundsätze der Analyse verleugnen und darum nicht unter diesem Namen behandelt werden sollen. Ich brauche also die Analyse nur dazu, um verständlich zu machen, wie diese Abweichungen von der Analyse bei Analytikern entstehen konnten. An den Ablösungsstellen muß ich allerdings auch mit rein kritischen Bemerkungen das gute Recht der Psychoanalyse verteidigen.
 
 <!-- id: freud-10-05-0105 -->
-
-<a id="freud-10-05-0105"></a>
 
 <!-- gw-pages: 93,94,95 -->
 <!-- gw-status: read -->
@@ -1220,8 +1010,6 @@ Die Psychoanalyse hat die Erklärung der Neurosen als nächste Aufgabe vorgefund
 
 <!-- id: freud-10-05-0106 -->
 
-<a id="freud-10-05-0106"></a>
-
 <!-- gw-pages: 95,96 -->
 <!-- gw-status: read -->
 <!-- gw-order: 106 -->
@@ -1230,8 +1018,6 @@ Die Psychoanalyse hat die Erklärung der Neurosen als nächste Aufgabe vorgefund
 Dies Streben Adlers nach einem Platz an der Sonne hat indes auch eine Folge gehabt, welche die Psychoanalyse als wohltätig empfinden muß. Als ich nach dem Hervortreten der unvereinbaren wissenschaftlichen Gegensätze Adler zum Ausscheiden aus der Redaktion des Zentralblattes veranlaßte, verließ er auch die Vereinigung und gründete einen neuen Verein, der sich zuerst den geschmackvollen Namen „Verein für freie Psychoanalyse“ beilegte. Allein die Menschen draußen, die der Analyse ferne stehen, sind offenbar so wenig geschickt, die Differenzen in den Anschauungen zweier Psychoanalytiker zu würdigen, wie wir Europäer, die Nuancen zu erkennen, welche zwei Chinesengesichter voneinander unterscheiden. Die „freie“ Psychoanalyse blieb im Schatten der „offiziellen“, „orthodoxen“ und wurde nur als Anhang an dieselbe abgehandelt. Da tat Adler den dankenswerten Schritt, die Verbindung mit der Psychoanalyse völlig zu lösen und seine Lehre als „Individualpsychologie“ von ihr abzusondern. Es ist soviel Platz auf Gottes Erde und es ist gewiß berechtigt, daß sich jeder, der es vermag, ungehemmt auf ihr herumtummle, aber es ist nicht wünschenswert, daß man unter einem Dach zusammenwohnen bleibe, wenn man sich nicht mehr versteht und nicht mehr verträgt. Die „Individualpsychologie“ Adlers ist jetzt eine der vielen psychologischen Richtungen, welche der Psychoanalyse gegnerisch sind, und deren weitere Entwicklung außerhalb ihres Interesses fällt.
 
 <!-- id: freud-10-05-0107 -->
-
-<a id="freud-10-05-0107"></a>
 
 <!-- gw-pages: 96,97 -->
 <!-- gw-status: read -->
@@ -1242,8 +1028,6 @@ Die Adlersche Theorie war von allem Anfang ein „System“, was die Psychoanaly
 
 <!-- id: freud-10-05-0108 -->
 
-<a id="freud-10-05-0108"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: read -->
 <!-- gw-order: 108 -->
@@ -1252,8 +1036,6 @@ Die Adlersche Theorie war von allem Anfang ein „System“, was die Psychoanaly
 Die Psychoanalyse hatte frühzeitig erkannt, daß jedes neurotische Symptom seine Existenzmöglichkeit einem Kompromiß verdankt. Es muß darum auch den Anforderungen des die Verdrängung handhabenden Ichs irgendwie gerecht werden, einen Vorteil bieten, eine nützliche Verwendung zulassen, sonst würde es eben demselben Schicksal unterliegen wie die ursprüngliche, abgewehrte Triebregung selbst. Der Terminus des „Krankheitsgewinnes“ hat diesem Sachverhalt Rechnung getragen; man wäre noch berechtigt, den primären Gewinn für das Ich, der schon bei der Entstehung wirksam sein muß, von einem „sekundären“ Anteil zu unterscheiden, welcher in Anlehnung an andere Absichten des Ichs hinzutritt, wenn sich das Symptom behaupten soll. Auch daß die Entziehung dieses Krankheitsgewinnes oder das Aufhören desselben infolge einer realen Veränderung einen der Mechanismen der Heilung vom Symptom ergibt, ist der Analyse längst bekannt gewesen. Auf diese unschwer festzustellenden und mühelos einzusehenden Beziehungen fällt in der Adlerschen Lehre der Hauptakzent, wobei gänzlich übersehen wird, daß das Ich ungezählte Male bloß aus der Not eine Tugend macht, indem es sich das unerwünschteste, ihm aufgezwungene Symptom wegen des daran gehängten Nutzens gefallen läßt, z. B. wenn es die Angst als Sicherungsmittel akzeptiert. Das Ich spielt dabei die lächerliche Rolle des dummen August im Zirkus, der, den Zuschauern durch seine Gesten die Überzeugung beibringen will, daß sich alle Veränderungen in der Manege nur infolge seines Kommandos vollziehen. Aber nur die Jüngsten unter den Zuschauern schenken ihm Glauben.
 
 <!-- id: freud-10-05-0109 -->
-
-<a id="freud-10-05-0109"></a>
 
 <!-- gw-pages: 98 -->
 <!-- gw-status: read -->
@@ -1264,8 +1046,6 @@ Für den zweiten Bestandteil der Adlerschen Lehre muß die Psychoanalyse einsteh
 
 <!-- id: freud-10-05-0110 -->
 
-<a id="freud-10-05-0110"></a>
-
 <!-- gw-pages: 98,99 -->
 <!-- gw-status: read -->
 <!-- gw-order: 110 -->
@@ -1275,8 +1055,6 @@ Der dritte Anteil der Adlerschen Lehre, die Umdeutungen und Entstellungen der un
 
 <!-- id: freud-10-05-0111 -->
 
-<a id="freud-10-05-0111"></a>
-
 <!-- gw-pages: 99,100 -->
 <!-- gw-status: read -->
 <!-- gw-order: 111 -->
@@ -1285,8 +1063,6 @@ Der dritte Anteil der Adlerschen Lehre, die Umdeutungen und Entstellungen der un
 Bei dem durch die Psychoanalyse unabweisbar gewordenen Versuch, das Grundprinzip der Lehre an das Seelenleben des Kindes anzuknüpfen, haben sich für Adler die schwersten Abweichungen von der Realität der Beobachtung und die tiefgehendsten Begriffsverwirrungen ergeben. Der biologische, soziale und psychologische Sinn von „männlich“ und „weiblich“ sind dabei zu hoffnungsloser Mischbildung vermengt. Es ist unmöglich und durch die Beobachtung zurückzuweisen, daß das — männliche oder weibliche — Kind seinen Lebensplan auf eine ursprüngliche Geringschätzung des weiblichen Geschlechts begründen und sich zur Leitlinie den Wunsch machen könne: ich will ein rechter Mann werden. Das Kind ahnt die Bedeutung des Geschlechtsunterschiedes anfänglich nicht, geht vielmehr von der Voraussetzung aus, daß beiden Geschlechtern das nämliche (männliche) Genitale zukomme, beginnt seine Sexualforschung nicht mit dem Problem der Geschlechtsdifferenz und steht der sozialen Minderschätzung des Weibes völlig ferne. Es gibt Frauen, in deren Neurose der Wunsch, ein Mann zu sein, keine Rolle gespielt hat. Was vom männlichen Protest zu konstatieren ist, führt sich leicht auf die Störung des uranfänglichen Narzißmus durch die Kastrationsdrohung, respektive auf die ersten Behinderungen der Sexualbetätigung zurück. Aller Streit um die Psychogenese der Neurosen muß schließlich auf dem Gebiete der Kinderneurosen zum Austrage kommen. Die sorgfältige Zergliederung einer Neurose im frühkindlichen Alter macht allen Irrtümern in betreff der Ätiologie der Neurosen und Zweifeln an der Rolle der Sexualtriebe ein Ende. Darum mußte auch Adler in seiner Kritik der Jungschen Arbeit „Konflikte der kindlichen Seele“ zu der Unterstellung greifen, das Material des Falles sei „wohl vom Vater“ einheitlich gerichtet worden.[¹⁸](#freud-10-05-0113)
 
 <!-- id: freud-10-05-0113 -->
-
-<a id="freud-10-05-0113"></a>
 
 <!-- gw-pages: 100 -->
 <!-- gw-status: read -->
@@ -1300,8 +1076,6 @@ Bei dem durch die Psychoanalyse unabweisbar gewordenen Versuch, das Grundprinzip
 
 <!-- id: freud-10-05-0112 -->
 
-<a id="freud-10-05-0112"></a>
-
 <!-- gw-pages: 100,101 -->
 <!-- gw-status: read -->
 <!-- gw-order: 113 -->
@@ -1310,8 +1084,6 @@ Bei dem durch die Psychoanalyse unabweisbar gewordenen Versuch, das Grundprinzip
 Ich werde nicht weiter bei der biologischen Seite der Adlerschen Theorie verweilen und nicht untersuchen, ob die greifbare Organminderwertigkeit oder das subjektive Gefühl derselben — man weiß nicht, welches von beiden — wirklich imstande ist, als Grundlage das Adlersche System zu tragen. Nur der Bemerkung sei Raum gegönnt, daß die Neurose dann ein Nebenerfolg der allgemeinen Verkümmerung würde, während die Beobachtung lehrt, daß eine erdrückend große Mehrheit von Häßlichen, Mißgestalteten, Verkrüppelten, Verelendeten es unterläßt, auf ihre Mängel mit der Entwicklung von Neurose zu reagieren. Auch die interessante Auskunft, die Minderwertigkeit ins Kindheitsgefühl zu verlegen, lasse ich beiseite. Sie zeigt uns, in welcher Verkleidung das in der Analyse so sehr betonte Moment des Infantilismus in der Individualpsychologie wiederkehrt. Dagegen obliegt es mir, hervorzuheben, wie alle psychologischen Erwerbungen der Psychoanalyse bei Adler in den Wind geschlagen worden sind. Das Unbewußte tritt noch im „nervösen Charakter“ als eine psychologische Besonderheit auf, aber ohne alle Beziehung zum System. Später hat er folgerichtig erklärt, es sei ihm gleichgültig, ob eine Vorstellung bewußt oder unbewußt sei. Für die Verdrängung fand sich bei Adler von vornherein kein Verständnis. In dem Referat über einen Vortrag im Wiener Verein (Februar 1911) heißt es: „An der Hand eines Falles wird darauf hingewiesen, daß der Patient weder seine Libido verdrängt hatte, vor der er sich ja fortwährend zu sichern suchte . . .“[¹⁹](#freud-10-05-0115) In einer Wiener Diskussion äußerte er bald darauf: „Wenn Sie fragen, woher kommt die Verdrängung, so bekommen Sie die Antwort: Von der Kultur. Wenn Sie aber dann fragen: Woher kommt die Kultur?, so antwortet man Ihnen: Von der Verdrängung. Sie sehen also, es handelt sich nur um ein Spiel mit Worten.“ Ein kleiner Bruchteil des Scharfsinnes, mit dem Adler die Verteidigungskünste seines „nervösen Charakters“ entlarvt hat, hätte hingereicht, ihm den Ausweg aus diesem rabulistischen Argument zu zeigen. Es ist nichts anderes dahinter, als daß die Kultur auf den Verdrängungsleistungen früherer Generationen ruht, und daß jede neue Generation aufgefordert wird, diese Kultur durch Vollziehung derselben Verdrängungen zu erhalten. Ich habe von einem Kinde gehört, welches sich für gefoppt hielt und zu schreien begann, weil es auf die Frage: Woher kommen die Eier? zur Antwort erhalten hatte: Von den Hühnern, auf die weitere Frage: Woher kommen die Hühner? aber die Auskunft bekam: Aus den Eiern. Und doch hatte man da nicht mit Worten gespielt, sondern dem Kinde etwas Wahres gesagt.
 
 <!-- id: freud-10-05-0115 -->
-
-<a id="freud-10-05-0115"></a>
 
 <!-- gw-pages: 101 -->
 <!-- gw-status: read -->
@@ -1325,8 +1097,6 @@ Ich werde nicht weiter bei der biologischen Seite der Adlerschen Theorie verweil
 
 <!-- id: freud-10-05-0114 -->
 
-<a id="freud-10-05-0114"></a>
-
 <!-- gw-pages: 101,102 -->
 <!-- gw-status: read -->
 <!-- gw-order: 115 -->
@@ -1335,8 +1105,6 @@ Ich werde nicht weiter bei der biologischen Seite der Adlerschen Theorie verweil
 Ebenso kläglich und inhaltsleer ist alles, was Adler über den Traum; dieses Schiboleth der Psychoanalyse, geäußert hat. Der Traum war ihm zuerst eine Wendung von der weiblichen auf die männliche Linie, was nichts anderes besagt, als die Übersetzung der Lehre von der Wunscherfüllung im Traume in die Sprache des „männlichen Protestes“. Später findet er das Wesen des Traumes darin, daß der Mensch sich durch ihn unbewußt ermögliche, was bewußt versagt sei. Auch die Priorität für die Verwechslung des Traumes mit den latenten Traumgedanken, auf der die Erkenntnis seiner „prospektiven Tendenz“ ruht, ist Adler zuzusprechen. Maeder ist ihm hierin später nachgekommen. Dabei übersieht man bereitwillig, daß jede Deutung eines Traumes, der in seiner manifesten Erscheinung überhaupt nichts Verständliches sagt, auf der Anwendung der nämlichen Traumdeutung beruht, deren Voraussetzungen und Folgerungen man bestreitet. Vom Widerstand weiß Adler anzugeben, daß er der Durchsetzung des Kranken gegen den Arzt dient. Dies ist gewiß richtig; es heißt soviel als: er dient dem Widerstande. Woher er aber kommt, und wie es zugeht, daß seine Phänomene der Absicht des Kranken zu Gebote stehen, das wird, als für das Ich uninteressant, nicht weiter erörtert. Die Detailmechanismen der Symptome und Phänomene, die Begründung der Mannigfaltigkeit von Krankheiten und Krankheitsäußerungen finden überhaupt keine Berücksichtigung, da doch alles in gleicher Weise dem männlichen Protest, der Selbstbehauptung, der Erhöhung der Persönlichkeit dienstbar ist. Das System ist fertig, es hat eine außerordentliche Umdeutungsarbeit gekostet, dafür auch nicht eine einzige neue Beobachtung geliefert. Ich glaube gezeigt zu haben, daß es mit Psychoanalyse nichts zu schaffen hat.
 
 <!-- id: freud-10-05-0116 -->
-
-<a id="freud-10-05-0116"></a>
 
 <!-- gw-pages: 102 -->
 <!-- gw-status: read -->
@@ -1347,8 +1115,6 @@ Das Lebensbild, welches aus dem Adlerschen System hervorgeht, ist ganz auf den A
 
 <!-- id: freud-10-05-0117 -->
 
-<a id="freud-10-05-0117"></a>
-
 <!-- gw-pages: 102,103 -->
 <!-- gw-status: read -->
 <!-- gw-order: 117 -->
@@ -1357,8 +1123,6 @@ Das Lebensbild, welches aus dem Adlerschen System hervorgeht, ist ganz auf den A
 Die Adlersche Abfallsbewegung vollzog sich vor dem Kongreß in Weimar 1911; nach diesem Datum setzte die der Schweizer ein. Ihre ersten Anzeichen waren sonderbarerweise einige Äußerungen Riklins in populären Aufsätzen der schweizerischen Literatur, aus denen die Umwelt also früher als die nächsten Fachgenossen erfuhr, daß die Psychoanalyse einige bedauerliche, sie diskreditierende Irrtümer überwunden habe. 1912 rühmte sich Jung in einem Briefe aus Amerika, daß seine Modifikationen der Psychoanalyse die Widerstände bei vielen Personen überwunden hätten, die bis dahin nichts von ihr hatten wissen wollen. Ich antwortete, das sei kein Ruhmestitel, und je mehr er von den mühselig erworbenen Wahrheiten der Psychoanalyse opfere, desto mehr werde er den Widerstand schwinden sehen. Die Modifikation, auf deren Einführung die Schweizer sich so stolz zeigten, war wiederum keine andere als die theoretische Zurückdrängung des sexuellen Moments. Ich gestehe, daß ich von allem Anfang an diesen „Fortschritt“ als eine zuweitgehende Anpassung an die Anforderungen der Aktualität auffaßte.
 
 <!-- id: freud-10-05-0118 -->
-
-<a id="freud-10-05-0118"></a>
 
 <!-- gw-pages: 103,104 -->
 <!-- gw-status: read -->
@@ -1369,8 +1133,6 @@ Die beiden rückläufigen, von der Psychoanalyse wegstrebenden Bewegungen, die i
 
 <!-- id: freud-10-05-0119 -->
 
-<a id="freud-10-05-0119"></a>
-
 <!-- gw-pages: 104,105 -->
 <!-- gw-status: read -->
 <!-- gw-order: 119 -->
@@ -1379,8 +1141,6 @@ Die beiden rückläufigen, von der Psychoanalyse wegstrebenden Bewegungen, die i
 Das Jungsche Argument ad captandam benevolentiam ruht auf der allzu optimistischen Voraussetzung, als hätte sich der Fortschritt der Menschheit, der Kultur, des Wissens, stets in ungebrochener Linie vollzogen. Als hätte es niemals Epigonen gegeben, Reaktionen und Restaurationen nach jeder Revolution, Geschlechter, die durch einen Rückschritt auf den Erwerb einer früheren Generation verzichtet hätten. Die Annäherung an den Standpunkt der Menge, das Aufgeben einer als unliebsam empfundenen Neuerung, machen es von vornherein unwahrscheinlich, daß die Jungsche Korrektur der Psychoanalyse den Anspruch auf eine befreiende Jugendtat sollte erheben können. Endlich sind es nicht die Jahre des Täters, welche hierüber entscheiden, sondern der Charakter der Tat.
 
 <!-- id: freud-10-05-0120 -->
-
-<a id="freud-10-05-0120"></a>
 
 <!-- gw-pages: 105 -->
 <!-- gw-status: read -->
@@ -1391,8 +1151,6 @@ Von den beiden hier behandelten Bewegungen ist die Adlersche unzweifelhaft die b
 
 <!-- id: freud-10-05-0121 -->
 
-<a id="freud-10-05-0121"></a>
-
 <!-- gw-pages: 105,106 -->
 <!-- gw-status: read -->
 <!-- gw-order: 121 -->
@@ -1401,8 +1159,6 @@ Von den beiden hier behandelten Bewegungen ist die Adlersche unzweifelhaft die b
 Unter dem Eindruck der Unstimmigkeiten zwischen den einzelnen privaten und öffentlichen Äußerungen der Jungschen Richtung wird man sich fragen müssen, wie groß daran der Anteil der eigenen Unklarheit und der der Unaufrichtigkeit sei. Man wird aber zugestehen, daß sich die Vertreter der neuen Lehre in einer schwierigen Situation befinden. Sie bekämpfen nun Dinge, welche sie früher selbst verteidigt haben, und zwar nicht auf Grund neuer Beobachtungen, von denen sie sich belehren lassen konnten, sondern infolge von Umdeutungen, welche ihnen jetzt die Dinge anders erscheinen lassen, als sie sie vorher sahen. Darum wollen sie den Zusammenhang mit der Psychoanalyse, als deren Vertreter sie der Welt bekannt wurden, nicht aufgeben und ziehen es vor zu verkünden, daß die Psychoanalyse sich geändert hat. Auf dem Münchner Kongreß sah ich mich genötigt, dieses Halbdunkel aufzuhellen, und tat es durch die Erklärung, daß ich die Neuerungen der Schweizer nicht als legitime Fortsetzung und Weiterentwicklung der von mir ausgehenden Psychoanalyse anerkenne. Außenstehende Kritiker (wie Furtmüller) hatten diesen Sachverhalt schon vorher erkannt, und Abraham spricht mit Recht davon, daß sich Jung auf dem vollen Rückzuge von der Psychoanalyse befinde. Ich bin natürlich gern bereit zuzugestehen, daß ein jeder das Recht hat, zu denken und zu schreiben, was er will, aber er hat nicht das Recht, es für etwas anderes auszugeben, als es wirklich ist.
 
 <!-- id: freud-10-05-0122 -->
-
-<a id="freud-10-05-0122"></a>
 
 <!-- gw-pages: 106,107 -->
 <!-- gw-status: read -->
@@ -1413,8 +1169,6 @@ Wie die Adlersche Forschung der Psychoanalyse etwas Neues brachte, ein Stück de
 
 <!-- id: freud-10-05-0123 -->
 
-<a id="freud-10-05-0123"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: read -->
 <!-- gw-order: 123 -->
@@ -1423,8 +1177,6 @@ Wie die Adlersche Forschung der Psychoanalyse etwas Neues brachte, ein Stück de
 Ich will den Weg des Gleichnisses betreten und annehmen, in einer Gesellschaft lebe ein Emporkömmling, der sich der Abstammung von uradeliger, aber ortsfremder Familie rühme. Nun werde ihm nachgewiesen, daß seine Eltern irgendwo in der Nähe leben und sehr bescheidene Leute seien. Jetzt steht ihm noch ein Auskunftsmittel zu Gebote und zu diesem greift er auch. Er kann die Eltern nicht mehr verleugnen, aber er behauptet, die seien selbst hochadelig, nur herabgekommen, und verschafft ihnen bei einem gefälligen Amt ein Abkunftsdokument. Ich meine, so ähnlich haben sich die Schweizer benehmen müssen. Wenn Ethik und Religion nicht sexualisiert werden durften, sondern von Anfang an etwas „Höheres“ waren, die Herleitung ihrer Vorstellungen aus dem Familien- und Ödipuskomplex aber unabweisbar erschien, so ergab sich nur eine Auskunft: diese Komplexe selbst durften von Anfang an nicht bedeuten, was sie auszusagen schienen, sondern jenen höheren, „anagogischen“ Sinn (nach Silberers Namengebung) haben, mit dem sie sich in ihre Verwendung in den abstrakten Gedankengängen der Ethik und der religiösen Mystik einfügten.
 
 <!-- id: freud-10-05-0124 -->
-
-<a id="freud-10-05-0124"></a>
 
 <!-- gw-pages: 107,108 -->
 <!-- gw-status: read -->
@@ -1435,8 +1187,6 @@ Ich bin nun gefaßt darauf, wiederum zu hören, daß ich Inhalt und Absicht der 
 
 <!-- id: freud-10-05-0125 -->
 
-<a id="freud-10-05-0125"></a>
-
 <!-- gw-pages: 108,109 -->
 <!-- gw-status: read -->
 <!-- gw-order: 125 -->
@@ -1446,8 +1196,6 @@ Um dieses System zu halten, war eine volle Abwendung von der Beobachtung und von
 
 <!-- id: freud-10-05-0126 -->
 
-<a id="freud-10-05-0126"></a>
-
 <!-- gw-pages: 109,110 -->
 <!-- gw-status: read -->
 <!-- gw-order: 126 -->
@@ -1456,8 +1204,6 @@ Um dieses System zu halten, war eine volle Abwendung von der Beobachtung und von
 Wie sich die Neu-Züricher Therapie unter solchen Tendenzen gestaltet hat, kann ich nach den Angaben eines Patienten mitteilen, der sie an sich selbst erfahren mußte. „Diesmal keine Spur von Rücksicht auf Vergangenheit und Übertragung. Wo ich letztere zu greifen glaubte, wurde sie für reines Libidosymbol ausgegeben. Die moralischen Belehrungen waren sehr schön und ich lebte ihnen getreulich nach, aber ich kam keinen Schritt vorwärts. Es war mir noch unangenehmer als ihm, aber was konnte ich dafür? . . . Statt analytisch zu befreien, brachte jede Stunde neue ungeheure Forderungen, an deren Erfüllung die Überwindung der Neurose geknüpft wurde, z. B. innerliche Konzentration durch Introversion, religiöse Vertiefung, neues Gemeinschaftsleben mit meiner Frau in liebevoller Hingabe usw. Es ging fast über die Kraft, lief es doch auf eine radikale Umgestaltung des ganzen inneren Menschen hinaus. Man verließ die Analyse als armer Sünder mit den stärksten Zerknirschungsgefühlen und den besten Vorsätzen, aber gleichzeitig in tiefster Entmutigung. Was er mir empfahl, hätte jeder Pfarrer mir auch geraten, aber woher die Kraft?“ Der Patient teilt zwar mit, er habe gehört, daß die Vergangenheits- und Übertragungsanalyse vorangehen müsse. Ihm wurde gesagt, daß er davon genug gehabt habe. Da sie nicht mehr geholfen hat, scheint mir der Schluß gerechtfertigt, daß der Patient von der ersteren Art der Analyse nicht genug bekommen hat. Keinesfalls hat das daraufgesetzte Stück Behandlung mehr geholfen, welches auf den Namen einer Psychoanalyse keinen Anspruch mehr hat. Es ist zu verwundern, daß die Züricher den langen Umweg über Wien gebraucht haben, um endlich nach dem so nahen Bern zu kommen, in dem Dubois Neurosen durch ethische Aufmunterung in schonungsvollerer Weise heilt.[²⁰](#freud-10-05-0128)
 
 <!-- id: freud-10-05-0128 -->
-
-<a id="freud-10-05-0128"></a>
 
 <!-- gw-pages: 110 -->
 <!-- gw-status: read -->
@@ -1471,8 +1217,6 @@ Wie sich die Neu-Züricher Therapie unter solchen Tendenzen gestaltet hat, kann 
 
 <!-- id: freud-10-05-0127 -->
 
-<a id="freud-10-05-0127"></a>
-
 <!-- gw-pages: 110,111 -->
 <!-- gw-status: read -->
 <!-- gw-order: 128 -->
@@ -1481,8 +1225,6 @@ Wie sich die Neu-Züricher Therapie unter solchen Tendenzen gestaltet hat, kann 
 Der völlige Zerfall dieser neuen Richtung mit der Psychoanalyse erweist sich natürlich auch in der Behandlung der Verdrängung, welche in den Schriften Jungs kaum mehr erwähnt wird, in der Verkennung des Traumes, den sie wie Adler unter Verzicht auf die Traumpsychologie mit den latenten Traumgedanken verwechselt, in dem Verlust des Verständnisses für das Unbewußte, kurz in all den Punkten, in welche ich die Wesenheit der Psychoanalyse verlegen konnte. Wenn man von Jung hört, der Inzestkomplex sei nur symbolisch, er habe doch keine reale Existenz, der Wilde verspüre doch kein Gelüste nach der alten Vettel, sondern ziehe ein junges und schönes Weib vor, so ist man versucht anzunehmen, daß ‚symbolisch‘ und ‚keine reale Existenz‘ eben das bedeuten, was man in der Psychoanalyse mit Rücksicht auf seine Äußerungen und pathogenen Wirkungen als „unbewußt existent“ bezeichnet, um auf solche Weise den scheinbaren Widerspruch zu erledigen.
 
 <!-- id: freud-10-05-0129 -->
-
-<a id="freud-10-05-0129"></a>
 
 <!-- gw-pages: 111 -->
 <!-- gw-status: read -->
@@ -1493,8 +1235,6 @@ Wenn man sich vorhält, daß der Traum noch etwas anderes ist als die latenten T
 
 <!-- id: freud-10-05-0130 -->
 
-<a id="freud-10-05-0130"></a>
-
 <!-- gw-pages: 111,112 -->
 <!-- gw-status: read -->
 <!-- gw-order: 130 -->
@@ -1503,8 +1243,6 @@ Wenn man sich vorhält, daß der Traum noch etwas anderes ist als die latenten T
 Die faktische Widerlegung der Jungschen Mißverständnisse und Abweichungen von der Psychoanalyse ist nicht schwierig. Jede regelrecht ausgeführte Analyse, ganz besonders aber jede Analyse am Kinde, bestärkt die Überzeugungen, auf denen die Theorie der Psychoanalyse ruht, und weist die Umdeutungen des Adlerschen wie des Jungschen Systems zurück. Jung selbst hat in der Zeit vor seiner Erleuchtung eine solche Kinderanalyse durchgeführt und publiziert; es ist abzuwarten, ob er eine neue Deutung derselben mit Hilfe einer anderen „einheitlichen Richtung der Tatsachen“ (nach dem hierauf bezüglichen Ausdruck Adlers) vornehmen wird.
 
 <!-- id: freud-10-05-0131 -->
-
-<a id="freud-10-05-0131"></a>
 
 <!-- gw-pages: 112 -->
 <!-- gw-status: read -->
@@ -1515,8 +1253,6 @@ Die Ansicht, daß die sexuelle Darstellung „höherer“ Gedanken in Traum und 
 
 <!-- id: freud-10-05-0132 -->
 
-<a id="freud-10-05-0132"></a>
-
 <!-- gw-pages: 112 -->
 <!-- gw-status: read -->
 <!-- gw-order: 132 -->
@@ -1526,8 +1262,6 @@ Ich möchte abschließend sagen, Jung hat mit seiner „Modifikation“ der Psyc
 
 <!-- id: freud-10-05-0133 -->
 
-<a id="freud-10-05-0133"></a>
-
 <!-- gw-pages: 112,113 -->
 <!-- gw-status: read -->
 <!-- gw-order: 133 -->
@@ -1536,8 +1270,6 @@ Ich möchte abschließend sagen, Jung hat mit seiner „Modifikation“ der Psyc
 Ich glaube im Gegenteile gezeigt zu haben, daß die neue Lehre, welche die Psychoanalyse substituieren möchte, ein Aufgeben der Analyse und einen Abfall von ihr bedeutet. Man wird vielleicht der Befürchtung zuneigen, daß dieser Abfall für ihr Schicksal verhängnisvoller werden müsse als ein anderer, weil er von Personen ausgeht, welche eine so große Rolle in der Bewegung gespielt und sie um ein so großes Stück gefördert haben. Ich teile diese Befürchtung nicht.
 
 <!-- id: freud-10-05-0134 -->
-
-<a id="freud-10-05-0134"></a>
 
 <!-- gw-pages: 113 -->
 <!-- gw-status: read -->

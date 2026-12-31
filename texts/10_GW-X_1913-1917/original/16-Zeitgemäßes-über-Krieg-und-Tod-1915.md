@@ -14,8 +14,6 @@ GW X, 323–355 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n33
 
 <!-- id: freud-10-16-0063 -->
 
-<a id="freud-10-16-0063"></a>
-
 <!-- gw-pages: 324 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 323–355 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n33
 ## I
 
 <!-- id: freud-10-16-0064 -->
-
-<a id="freud-10-16-0064"></a>
 
 <!-- gw-pages: 324 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ GW X, 323–355 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n33
 
 <!-- id: freud-10-16-0002 -->
 
-<a id="freud-10-16-0002"></a>
-
 <!-- gw-pages: 324,325 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ GW X, 323–355 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n33
 Von dem Wirbel dieser Kriegszeit gepackt, einseitig unterrichtet, ohne Distanz von den großen Veränderungen, die sich bereits vollzogen haben oder zu vollziehen beginnen, und ohne Witterung der sich gestaltenden Zukunft, werden wir selbst irre an der Bedeutung der Eindrücke, die sich uns aufdrängen, und an dem Werte der Urteile, die wir bilden. Es will uns scheinen, als hätte noch niemals ein Ereignis so viel kostbares Gemeingut der Menschheit zerstört, so viele der klarsten Intelligenzen verwirrt, so gründlich das Hohe erniedrigt. Selbst die Wissenschaft hat ihre leidenschaftslose Unparteilichkeit verloren; ihre aufs tiefste erbitterten Diener suchen ihr Waffen zu entnehmen, um einen Beitrag zur Bekämpfung des Feindes zu leisten. Der Anthropologe muß den Gegner für minderwertig und degeneriert erklären, der Psychiater die Diagnose seiner Geistes- oder Seelenstörung verkünden. Aber wahrscheinlich empfinden wir das Böse dieser Zeit unmäßig stark und haben kein ‚Recht, es mit dem Bösen anderer Zeiten zu vergleichen, die wir nicht erlebt haben.
 
 <!-- id: freud-10-16-0065 -->
-
-<a id="freud-10-16-0065"></a>
 
 <!-- gw-pages: 325 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Der Einzelne, der nicht selbst ein Kämpfer und somit ein Partikelchen der riesi
 
 <!-- id: freud-10-16-0003 -->
 
-<a id="freud-10-16-0003"></a>
-
 <!-- gw-pages: 325,326 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Der Einzelne, der nicht selbst ein Kämpfer und somit ein Partikelchen der riesi
 Wenn ich von Enttäuschung rede, weiß jedermann sofort, was damit gemeint ist. Man braucht kein Mitleidsschwärmer zu sein, man kann die biologische und psychologische Notwendigkeit des Leidens für die Ökonomie des Menschenlebens einsehen und darf doch den Krieg in seinen Mitteln und Zielen verurteilen und das Aufhören der Kriege herbeisehnen. Man sagte sich zwar, die Kriege könnten nicht aufhören, solange die Völker unter so verschiedenartigen Existenzbedingungen leben, solange die Wertungen des Einzellebens bei ihnen weit auseinandergehen, und solange die Gehässigkeiten, welche sie trennen, so starke seelische Triebkräfte repräsentieren. Man war also darauf vorbereitet, daß Kriege zwischen den primitiven und den zivilisierten Völkern, zwischen den Menschenrassen, die durch die Hautfarbe voneinander geschieden werden, ja Kriege mit und unter den wenig entwickelten oder verwilderten Völkerindividuen Europas die Menschheit noch durch geraume Zeit in Anspruch nehmen werden. Aber man getraute sich etwas anderes zu hoffen. Von den großen weltbeherrschenden Nationen weißer Rasse, denen die Führung des Menschengeschlechtes zugefallen ist, die man mit der Pflege weltumspannender Interessen beschäftigt wußte, deren Schöpfungen die technischen Fortschritte in der Beherrschung der Natur wie die künstlerischen und wissenschaftlichen Kulturwerte sind, von diesen Völkern hatte man erwartet, daß sie es verstehen würden, Mißhelligkeiten und Interessenkonflikte auf anderem Wege zum Austrage zu bringen. Innerhalb jeder dieser Nationen waren hohe sittliche Normen für den einzelnen aufgestellt worden, nach denen er seine Lebensführung einzurichten hatte, wenn er an der Kulturgemeinschaft teilnehmen wollte. Diese oft überstrengen Vorschriften forderten viel von ihm, eine ausgiebige Selbstbeschränkung, einen weitgehenden Verzicht auf Triebbefriedigung. Es war ihm vor allem versagt, sich der außerordentlichen Vorteile zu bedienen, die der Gebrauch von Lüge und Betrug im Wettkampfe mit den Nebenmenschen schafft. Der Kulturstaat hielt diese sittlichen Normen für die Grundlage seines Bestandes, er schritt ernsthaft ein, wenn man sie anzutasten wagte, erklärte es oft für untunlich, sie auch nur einer Prüfung durch den kritischen Verstand zu unterziehen. Es war also anzunehmen, daß er sie selbst respektieren wolle und nichts gegen sie zu unternehmen gedenke, wodurch er der Begründung seiner eigenen Existenz widersprochen hätte. Endlich konnte man zwar die Wahrnehmung machen, daß es innerhalb dieser Kulturnationen gewisse eingesprengte Völkerreste gäbe, die ganz allgemein unliebsam wären und darum nur widerwillig, auch nicht im vollen Umfange, zur Teilnahme an der gemeinsamen Kulturarbeit zugelassen würden, für die sie sich als genug geeignet erwiesen hatten. Aber die großen Völker selbst, konnte man meinen, hätten so viel Verständnis für ihre Gemeinsamkeiten und so viel Toleranz für ihre Verschiedenheiten erworben, daß „fremd“ und „feindlich" “ nicht mehr wie noch im klassischen Altertume für sie zu einem Begriffe verschmelzen durften.
 
 <!-- id: freud-10-16-0004 -->
-
-<a id="freud-10-16-0004"></a>
 
 <!-- gw-pages: 326,327 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Vertrauend auf diese Einigung der Kulturvölker haben ungezählte Menschen ihren
 
 <!-- id: freud-10-16-0005 -->
 
-<a id="freud-10-16-0005"></a>
-
 <!-- gw-pages: 327,328 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Vertrauend auf diese Einigung der Kulturvölker haben ungezählte Menschen ihren
 Vergessen wir auch nicht, daß jeder Kulturweltbürger sich einen besonderen „Parnaß“ und eine „Schule von Athen“ geschaffen hatte. Unter den großen Denkern, Dichtern, Künstlern aller Nationen, hatte er die ausgewählt, denen er das Beste zu schulden vermeinte, was ihm an Lebensgenuß und Lebensverständnis zugänglich geworden war, und sie den unsterblichen Alten in seiner Verehrung zugesellt wie den vertrauten Meistern seiner eigenen Zunge. Keiner von diesen Großen war ihm darum fremd erschienen, weil er in anderer Sprache geredet hatte, weder der unvergleichliche Ergründer der menschlichen Leidenschaften, noch der schönheitstrunkene Schwärmer oder der gewaltig drohende Prophet, der feinsinnige Spötter, und niemals warf er sich dabei vor, abtrünnig geworden zu sein der eigenen Nation und der geliebten Muttersprache.
 
 <!-- id: freud-10-16-0006 -->
-
-<a id="freud-10-16-0006"></a>
 
 <!-- gw-pages: 328 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Der Genuß der Kulturgemeinschaft wurde gelegentlich durch Stimmen gestört, wel
 
 <!-- id: freud-10-16-0007 -->
 
-<a id="freud-10-16-0007"></a>
-
 <!-- gw-pages: 328 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Der Genuß der Kulturgemeinschaft wurde gelegentlich durch Stimmen gestört, wel
 Ein solcher Krieg hätte immer noch genug des Schrecklichen und schwer zu Ertragenden enthalten, aber er hätte die Entwicklung ethischer Beziehungen zwischen den Großindividuen der Menschheit, den Völkern und Staaten, nicht unterbrochen.
 
 <!-- id: freud-10-16-0008 -->
-
-<a id="freud-10-16-0008"></a>
 
 <!-- gw-pages: 328,329 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Der Krieg, an den wir nicht glauben wollten, brach nun aus und er brachte die �
 
 <!-- id: freud-10-16-0009 -->
 
-<a id="freud-10-16-0009"></a>
-
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Der Krieg, an den wir nicht glauben wollten, brach nun aus und er brachte die �
 Er brachte auch das kaum begreifliche Phänomen zum Vorscheine, daß die Kulturvölker einander so wenig kennen und verstehen, daß sich das eine mit Haß und Abscheu gegen das andere wenden kann. Ja, daß eine der großen Kulturnationen so allgemein mißliebig ist, daß der Versuch gewagt werden kann, sie als „barbarisch“ von der Kulturgemeinschaft auszuschließen, obwohl sie ihre Eignung durch die großartigsten Beitragsleistungen längst erwiesen hat. Wir leben der Hoffnung, eine unparteiische Geschichtsschreibung werde den Nachweis erbringen, daß gerade diese Nation, die, in deren Sprache wir schreiben, für deren Sieg unsere Lieben kämpfen, sich am wenigsten gegen die Gesetze der menschlichen Gesittung vergangen habe, aber wer darf in solcher Zeit als Richter auftreten in eigener Sache?
 
 <!-- id: freud-10-16-0010 -->
-
-<a id="freud-10-16-0010"></a>
 
 <!-- gw-pages: 329,330 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Völker werden ungefähr durch die Staaten, die sie bilden, repräsentiert; dies
 
 <!-- id: freud-10-16-0011 -->
 
-<a id="freud-10-16-0011"></a>
-
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Völker werden ungefähr durch die Staaten, die sie bilden, repräsentiert; dies
 Man wende nicht ein, daß der Staat auf den Gebrauch des Unrechts nicht verzichten kann, weil er sich dadurch in Nachteil setzte. Auch für den Einzelnen ist die Befolgung der sittlichen Normen, der Verzicht auf brutale Machtbetätigung in der Regel sehr unvorteilhaft, und der Staat zeigt sich nur selten dazu fähig, den Einzelnen für das Opfer zu entschädigen, das er von ihm gefordert hat. Man darf sich auch nicht darüber verwundern, daß die Lockerung aller sittlichen Beziehungen zwischen den Großindividuen der Menschheit eine Rückwirkung auf die Sittlichkeit der Einzelnen geäußert hat, denn unser Gewissen ist nicht der unbeugsame Richter, für den die Ethiker es ausgeben, es ist in seinem Ursprunge „soziale Angst“ und nichts anderes. Wo die Gemeinschaft den Vorwurf aufhebt, hört auch die Unterdrückung der bösen Gelüste auf, und die Menschen begehen Taten von Grausamkeit, Tücke, Verrat und Roheit, deren Möglichkeit man mit ihrem kulturellen Niveau für unvereinbar gehalten hätte.
 
 <!-- id: freud-10-16-0012 -->
-
-<a id="freud-10-16-0012"></a>
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ So mag der Kulturweltbürger, den ich vorhin eingeführt habe, ratlos dastehen i
 
 <!-- id: freud-10-16-0013 -->
 
-<a id="freud-10-16-0013"></a>
-
 <!-- gw-pages: 331 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ So mag der Kulturweltbürger, den ich vorhin eingeführt habe, ratlos dastehen i
 Zur Kritik seiner Enttäuschung wäre einiges zu bemerken. Sie ist, strenge genommen, nicht berechtigt, denn sie besteht in der Zerstörung einer Illusion. Illusionen empfehlen sich uns dadurch, daß sie Unlustgefühle ersparen und uns an ihrer Statt Befriedigungen genießen lassen. Wir müssen es dann ohne Klage hinnehmen, daß sie irgend einmal mit einem Stücke der Wirklichkeit zusammenstoßen, an dem sie zerschellen.
 
 <!-- id: freud-10-16-0014 -->
-
-<a id="freud-10-16-0014"></a>
 
 <!-- gw-pages: 331 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Zweierlei in diesem Kriege hat unsere Enttäuschung rege gemacht: die geringe Si
 
 <!-- id: freud-10-16-0015 -->
 
-<a id="freud-10-16-0015"></a>
-
 <!-- gw-pages: 331 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Zweierlei in diesem Kriege hat unsere Enttäuschung rege gemacht: die geringe Si
 Beginnen wir mit dem zweiten Punkte und versuchen wir es, die Anschauung, die wir kritisieren wollen, in einen einzigen knappen Satz zu fassen. Wie stellt man sich denn eigentlich den Vorgang vor, durch welchen ein einzelner Mensch zu einer höheren Stufe von Sittlichkeit gelangt? Die erste Antwort wird wohl lauten: Er ist eben von Geburt und von Anfang an gut und edel. Sie soll hier weiter nicht berücksichtigt werden. Eine zweite Antwort wird auf die Anregung eingehen, daß hier ein Entwicklungsvorgang vorliegen müsse, und wird wohl annehmen, diese Entwicklung bestehe darin, daß die bösen Neigungen des Menschen in ihm ausgerottet und unter dem Einflusse von Erziehung und Kulturumgebung durch Neigungen zum Guten ersetzt werden. Dann darf man sich allerdings verwundern, daß bei dem so Erzogenen das Böse wieder so tatkräftig zum Vorschein kommt.
 
 <!-- id: freud-10-16-0016 -->
-
-<a id="freud-10-16-0016"></a>
 
 <!-- gw-pages: 331,332 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ Aber diese Antwort enthält auch den Satz, dem wir widersprechen wollen. In Wirk
 
 <!-- id: freud-10-16-0017 -->
 
-<a id="freud-10-16-0017"></a>
-
 <!-- gw-pages: 332 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Aber diese Antwort enthält auch den Satz, dem wir widersprechen wollen. In Wirk
 Diese primitiven Regungen legen einen langen Entwicklungsweg zurück, bis sie zur Betätigung beim Erwachsenen zugelassen werden. Sie werden gehemmt, auf andere Ziele und Gebiete gelenkt, gehen Verschmelzungen miteinander ein, wechseln ihre Objekte, wenden sich zum Teil gegen die eigene Person. Reaktionsbildungen gegen gewisse Triebe täuschen die inhaltliche Verwandlung derselben vor, als ob aus Egoismus — Altruismus, aus Grausamkeit — Mitleid geworden wäre. Diesen Reaktionsbildungen kommt zugute, daß manche Triebregungen fast von Anfang an in Gegensatzpaaren auftreten, ein sehr merkwürdiges und der populären Kenntnis fremdes Verhältnis, das man die „Gefühlsambivalenz“ benannt hat. Am leichtesten zu beobachten und vom Verständnis zu bewältigen ist die Tatsache, daß starkes Lieben und starkes Hassen so häufig miteinander bei derselben Person vereint vorkommen. Die Psychoanalyse fügt dem zu, daß die beiden entgegengesetzten Gefühlsregungen nicht selten auch die nämliche Person zum Objekte nehmen.
 
 <!-- id: freud-10-16-0018 -->
-
-<a id="freud-10-16-0018"></a>
 
 <!-- gw-pages: 332,333 -->
 <!-- gw-status: collated -->
@@ -234,8 +194,6 @@ Erst nach Überwindung all solcher „Triebschicksale“ stellt sich das heraus,
 
 <!-- id: freud-10-16-0019 -->
 
-<a id="freud-10-16-0019"></a>
-
 <!-- gw-pages: 333,334 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Erst nach Überwindung all solcher „Triebschicksale“ stellt sich das heraus,
 Die Umbildung der „bösen“ Triebe ist das Werk zweier im gleichen Sinne wirkenden Faktoren, eines inneren und eines äußeren. Der innere Faktor besteht in der Beeinflussung der bösen — sagen wir: eigensüchtigen — Triebe durch die Erotik, das Liebesbedürfnis des Menschen im weitesten Sinne genommen. Durch die Zumischung der erotischen Komponenten werden die eigensüchtigen Triebe in soziale umgewandelt. Man lernt das Geliebtwerden als einen Vorteil schätzen, wegen dessen man auf andere Vorteile verzichten darf. Der äußere Faktor ist der Zwang der Erziehung, welche die Ansprüche der kulturellen Umgebung vertritt, und die dann durch die direkte Einwirkung des Kulturmilieus fortgesetzt wird. Kultur ist durch Verzicht auf Triebbefriedigung gewonnen worden und fordert von jedem neu Ankommenden, daß er denselben Triebverzicht leiste. Während des individuellen Lebens findet eine beständige Umsetzung von äußerem Zwange in inneren Zwang statt. Die Kultureinflüsse leiten dazu an, daß immer mehr von den eigensüchtigen Strebungen durch erotische Zusätze in altruistische, soziale verwandelt werden. Man darf endlich annehmen, daß aller innere Zwang, der sich in der Entwicklung des Menschen geltend macht, ursprünglich, d. h. in der Menschheitsgeschichte nur äußerer Zwang war. Die Menschen, die heute geboren werden, bringen ein Stück Neigung (Disposition) zur Umwandlung der egoistischen in soziale Triebe als ererbte Organisation mit, die auf leichte Anstöße hin diese Umwandlung durchführt. Ein anderes Stück dieser Triebumwandlung muß im Leben selbst geleistet werden. In solcher Art steht der einzelne Mensch nicht nur unter der Einwirkung seines gegenwärtigen Kulturmilieus, sondern unterliegt auch dem Einflusse der Kulturgeschichte seiner Vorfahren.
 
 <!-- id: freud-10-16-0020 -->
-
-<a id="freud-10-16-0020"></a>
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
@@ -256,8 +212,6 @@ Heißen wir die einem Menschen zukommende Fähigkeit zur Umbildung der egoistisc
 
 <!-- id: freud-10-16-0021 -->
 
-<a id="freud-10-16-0021"></a>
-
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Heißen wir die einem Menschen zukommende Fähigkeit zur Umbildung der egoistisc
 Im allgemeinen sind wir geneigt, den angeborenen Anteil zu hoch zu veranschlagen, und überdies laufen wir Gefahr, die gesamte Kultureignung in ihrem Verhältnisse zum primitiv gebliebenen Triebleben zu überschätzen, d. h. wir werden dazu verleitet, die Menschen „besser“ zu beurteilen, als sie in Wirklichkeit sind. Es besteht nämlich noch ein anderes Moment, welches unser Urteil trübt und das Ergebnis im günstigen Sinne verfälscht.
 
 <!-- id: freud-10-16-0022 -->
-
-<a id="freud-10-16-0022"></a>
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
@@ -278,8 +230,6 @@ Die Triebregungen eines anderen Menschen sind unserer Wahrnehmung natürlich ent
 
 <!-- id: freud-10-16-0023 -->
 
-<a id="freud-10-16-0023"></a>
-
 <!-- gw-pages: 334,335 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Die Triebregungen eines anderen Menschen sind unserer Wahrnehmung natürlich ent
 Wir haben gehört, daß der äußere Zwang, den Erziehung und Umgebung auf den Menschen üben, eine weitere Umbildung seines Trieblebens zum Guten, eine Wendung vom Egoismus zum Altruismus herbeiführt. Aber dies ist nicht die notwendige oder regelmäßige Wirkung des äußeren Zwanges. Erziehung und Umgebung haben nicht nur Liebesprämien anzubieten, sondern arbeiten auch mit Vorteilsprämien anderer Art, mit Lohn und Strafen. Sie können also die Wirkung äußern, daß der ihrem Einflusse Unterliegende sich zum guten Handeln im kulturellen Sinne entschließt, ohne daß sich eine Triebveredlung, eine Umsetzung egoistischer in soziale Neigungen, in ihm vollzogen hat. Der Erfolg wird im groben derselbe sein; erst unter besonderen Verhältnissen wird es sich zeigen, daß der eine immer gut handelt, weil ihn seine Triebneigungen dazu nötigen, der andere nur gut ist, weil, insolange und insoweit dies kulturelle Verhalten seinen eigensüchtigen Absichten Vorteile bringt. Wir aber werden bei oberflächlicher Bekanntschaft mit den Einzelnen kein Mittel haben, die beiden Fälle zu unterscheiden, und gewiß durch unseren Optimismus verführt werden, die Anzahl der kulturell veränderten Menschen arg zu überschätzen.
 
 <!-- id: freud-10-16-0024 -->
-
-<a id="freud-10-16-0024"></a>
 
 <!-- gw-pages: 335,336 -->
 <!-- gw-status: collated -->
@@ -300,8 +248,6 @@ Die Kulturgesellschaft, die die gute Handlung fordert und sich um die Triebbegr�
 
 <!-- id: freud-10-16-0025 -->
 
-<a id="freud-10-16-0025"></a>
-
 <!-- gw-pages: 336 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Die Kulturgesellschaft, die die gute Handlung fordert und sich um die Triebbegr�
 Den bisherigen Erörterungen entnehmen wir bereits den einen Trost, daß unsere Kränkung und schmerzliche Enttäuschung wegen des unkulturellen Benehmens unserer Weltmitbürger in diesem Kriege unberechtigt waren. Sie beruhten auf einer Illusion, der wir uns gefangen gaben. In Wirklichkeit sind sie nicht so tief gesunken, wie wir fürchten, weil sie gar nicht so hoch gestiegen waren, wie wirs von ihnen glaubten. Daß die menschlichen Großindividuen, die Völker und Staaten, die sittlichen Beschränkungen gegeneinander fallen ließen, wurde ihnen zur begreiflichen Anregung, sich für eine Weile dem bestehenden Drucke der Kultur zu entziehen und ihren zurückgehaltenen Trieben vorübergehend Befriedigung zu gönnen. Dabei geschah ihrer relativen Sittlichkeit innerhalb ihres Volkstumes wahrscheinlich kein Abbruch.
 
 <!-- id: freud-10-16-0026 -->
-
-<a id="freud-10-16-0026"></a>
 
 <!-- gw-pages: 337 -->
 <!-- gw-status: collated -->
@@ -322,8 +266,6 @@ Wir können uns aber das Verständnis der Veränderung, die der Krieg an unseren
 
 <!-- id: freud-10-16-0027 -->
 
-<a id="freud-10-16-0027"></a>
-
 <!-- gw-pages: 337,338 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Wir können uns aber das Verständnis der Veränderung, die der Krieg an unseren
 Die sogenannten Geisteskrankheiten müssen beim Laien den Eindruck hervorrufen, daß das Geistes- und Seelenleben der Zerstörung anheimgefallen sei. In Wirklichkeit betrifft die Zerstörung nur spätere Erwerbungen und Entwicklungen. Das Wesen der Geisteskrankheit besteht in der Rückkehr zu früheren Zuständen des Affektlebens und der Funktion. Ein ausgezeichnetes Beispiel für die Plastizität des Seelenlebens gibt der Schlafzustand, den wir allnächtlich anstreben. Seitdem wir auch tolle und verworrene Träume zu übersetzen verstehen, wissen wir, daß wir mit jedem Einschlafen unsere mühsam erworbene Sittlichkeit wie ein Gewand von uns werfen — um es am Morgen wieder anzutun. Diese Entblößung ist natürlich ungefährlich, weil wir durch den Schlafzustand gelähmt, zur Inaktivität verurteilt sind. Nur der Traum kann von der Regression unseres Gefühllebens auf eine der frühesten Entwicklungsstufen Kunde geben. So ist es z. B. bemerkenswert, daß alle unsere Träume von. rein egoistischen Motiven beherrscht werden. Einer meiner englischen Freunde vertrat diesen Satz vor einer wissenschaftlichen Versammlung in Amerika, worauf ihm eine anwesende Dame die Bemerkung machte, das möge vielleicht für Österreich richtig sein, aber sie dürfe von sich und ihren Freunden behaupten, daß sie auch noch im Traume altruistisch fühlen. Mein Freund, obwohl selbst ein Angehöriger der englischen Rasse, mußte auf Grund seiner eigenen Erfahrungen in der Traumanalyse der Dame energisch widersprechen: Im Traume sei auch die edle Amerikanerin ebenso egoistisch wie der Österreicher.
 
 <!-- id: freud-10-16-0028 -->
-
-<a id="freud-10-16-0028"></a>
 
 <!-- gw-pages: 338 -->
 <!-- gw-status: collated -->
@@ -344,8 +284,6 @@ Es kann also auch die Triebumbildung, auf welcher unsere Kultureignung beruht, d
 
 <!-- id: freud-10-16-0029 -->
 
-<a id="freud-10-16-0029"></a>
-
 <!-- gw-pages: 338,339 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Es kann also auch die Triebumbildung, auf welcher unsere Kultureignung beruht, d
 Vielleicht hat uns aber ein anderes Symptom bei unseren Weltmitbürgern nicht weniger überrascht und geschreckt als das so schmerzlich empfundene Herabsinken von ihrer ethischen Höhe. Ich meine die Einsichtslosigkeit, die sich bei den besten Köpfen zeigt, ihre Verstocktheit, Unzugänglichkeit gegen die eindringlichsten Argumente, ihre kritiklose Leichtgläubigkeit für die anfechtbarsten Behauptungen. Dies ergibt freilich ein trauriges Bild, und ich will ausdrücklich betonen, daß ich keineswegs als verblendeter Parteigänger alle intellektuellen Verfehlungen nur auf einer der beiden Seiten finde. Allein diese Erscheinung ist noch leichter zu erklären und weit weniger bedenklich als die vorhin gewürdigte. Menschenkenner und Philosophen haben uns längst belehrt, daß wir Unrecht daran tun, unsere Intelligenz als selbständige Macht zu schätzen und ihre Abhängigkeit vom Gefühlsleben zu übersehen. Unser Intellekt könne nur verläßlich arbeiten, wenn er den Einwirkungen starker Gefühlsregungen entrückt sei; im gegenteiligen Falle benehme er sich einfach wie ein Instrument zu Handen eines Willens und liefere das Resultat, das ihm von diesem aufgetragen sei. Logische Argumente seien also ohnmächtig gegen affektive Interessen, und darum sei das Streiten mit Gründen, die nach Falstaffs Wort so gemein sind wie Brombeeren, in der Welt der Interessen so unfruchtbar. Die psychoanalytische Erfahrung hat diese Behauptung womöglich noch unterstrichen. Sie kann alle Tage zeigen, daß sich die scharfsinnigsten Menschen plötzlich einsichtslos wie Schwachsinnige benehmen, sobald die verlangte Einsicht einem Gefühlswiderstand bei ihnen begegnet, aber auch alles Verständnis wieder erlangen, wenn dieser Widerstand überwunden ist. Die logische Verblendung, die dieser Krieg oft gerade bei den besten unserer Mitbürger hervorgezaubert hat, ist also ein sekundäres Phänomen, eine Folge der Gefühlserregung, und hoffentlich dazu bestimmt, mit ihr zu verschwinden.
 
 <!-- id: freud-10-16-0030 -->
-
-<a id="freud-10-16-0030"></a>
 
 <!-- gw-pages: 339,340 -->
 <!-- gw-status: collated -->
@@ -366,8 +302,6 @@ Wenn wir solcher Art unsere uns entfremdeten Mitbürger wieder verstehen, werden
 
 <!-- id: freud-10-16-0068 -->
 
-<a id="freud-10-16-0068"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ Wenn wir solcher Art unsere uns entfremdeten Mitbürger wieder verstehen, werden
 ## II
 
 <!-- id: freud-10-16-0069 -->
-
-<a id="freud-10-16-0069"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-status: collated -->
@@ -388,8 +320,6 @@ Wenn wir solcher Art unsere uns entfremdeten Mitbürger wieder verstehen, werden
 
 <!-- id: freud-10-16-0070 -->
 
-<a id="freud-10-16-0070"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -398,8 +328,6 @@ Wenn wir solcher Art unsere uns entfremdeten Mitbürger wieder verstehen, werden
 Das zweite Moment, von dem ich es ableite, daß wir uns so befremdet fühlen in dieser einst so schönen und trauten Welt, ist die Störung des bisher von uns festgehaltenen Verhältnisses zum Tode.
 
 <!-- id: freud-10-16-0071 -->
-
-<a id="freud-10-16-0071"></a>
 
 <!-- gw-pages: 341 -->
 <!-- gw-status: collated -->
@@ -410,8 +338,6 @@ Dies Verhältnis war kein aufrichtiges. Wenn man uns anhörte, so waren wir nat�
 
 <!-- id: freud-10-16-0032 -->
 
-<a id="freud-10-16-0032"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -420,8 +346,6 @@ Dies Verhältnis war kein aufrichtiges. Wenn man uns anhörte, so waren wir nat�
 Was den Tod eines anderen betrifft, so wird der Kulturmensch es sorgfältig vermeiden, von dieser Möglichkeit zu sprechen, wenn der zum Tode Bestimmte es hören kann. Nur Kinder setzen sich über diese Beschränkung hinweg; sie drohen einander ungescheut mit den Chancen des Sterbens und bringen es auch zustande, einer geliebten Person dergleichen ins Gesicht zu sagen, wie z. B.: Liebe Mama, wenn du leider gestorben sein wirst, werde ich dies oder jenes. Der erwachsene Kultivierte wird den Tod eines anderen auch nicht gern in seine Gedanken einsetzen, ohne sich hart oder böse zu erscheinen; es sei denn, daß er berufsmäßig als Arzt, Advokat u. dgl. mit dem Tode zu tun habe. Am wenigsten wird er sich gestatten, an den Tod des anderen zu denken, wenn mit diesem Ereignis ein Gewinn an Freiheit, Besitz, Stellung verbunden ist. Natürlich lassen sich Todesfälle durch dies unser Zartgefühl nicht zurückhalten; wenn sie sich ereignet haben, sind wir jedesmal tief ergriffen und wie in unseren Erwartungen erschüttert. Wir betonen regelmäßig die zufällige Veranlassung des Todes, den Unfall, die Erkrankung, die Infektion, das hohe Alter, und verraten so unser Bestreben, den Tod von einer Notwendigkeit zu einer Zufälligkeit herabzudrücken. Eine Häufung von Todesfällen erscheint uns als etwas überaus Schreckliches. Dem Verstorbenen selbst bringen wir ein besonderes Verhalten entgegen, fast wie eine Bewunderung für einen, der etwas sehr Schwieriges zustande gebracht hat. Wir stellen die Kritik gegen ihn ein, sehen ihm sein etwaiges Unrecht nach, geben den Befehl aus: de mortuis nil nisi bene, und finden es gerechtfertigt, daß man ihm in der Leichenrede und auf dem Grabsteine das Vorteilhafteste nachrühmt. Die Rücksicht auf den Toten, deren er doch nicht mehr bedarf, steht uns über der Wahrheit, den meisten von uns gewiß auch über der Rücksicht für den Lebenden.
 
 <!-- id: freud-10-16-0033 -->
-
-<a id="freud-10-16-0033"></a>
 
 <!-- gw-pages: 342,343 -->
 <!-- gw-status: collated -->
@@ -432,8 +356,6 @@ Diese kulturell-konventionelle Einstellung gegen den Tod ergänzt sich nun durch
 
 <!-- id: freud-10-16-0034 -->
 
-<a id="freud-10-16-0034"></a>
-
 <!-- gw-pages: 343 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -442,8 +364,6 @@ Diese kulturell-konventionelle Einstellung gegen den Tod ergänzt sich nun durch
 Dies unser Verhältnis zum Tode hat aber eine starke Wirkung auf unser Leben. Das Leben verarmt, es verliert an Interesse, wenn der höchste Einsatz in den Lebensspielen, eben das Leben selbst, nicht gewagt werden darf. Es wird so schal, gehaltlos wie etwa ein amerikanischer Flirt, bei dem es von vornherein feststeht, daß nichts vorfallen darf, zum Unterschied von einer kontinentalen Liebesbeziehung, bei welcher beide Partner stets der ernsten Konsequenzen eingedenk bleiben müssen. Unsere Gefühlsbindungen, die unerträgliche Intensität unserer Trauer, machen uns abgeneigt, für uns und die unserigen Gefahren aufzusuchen. Wir getrauen uns nicht, eine Anzahl von Unternehmungen in Betracht zu ziehen, die gefährlich, aber eigentlich unerläßlich sind wie Flugversuche, Expeditionen in ferne Länder, Experimente mit explodierbaren Substanzen. Uns lähmt dabei das Bedenken, wer der Mutter den Sohn, der Gattin den Mann, den Kindern den Vater ersetzen soll, wenn ein Unglück geschieht. Die Neigung, den Tod aus der Lebensrechnung auszuschließen, hat so viele andere Verzichte und Ausschließungen im Gefolge. Und doch hat der Wahlspruch der Hansa gelautet: Navigare necesse est, vivere non necesse! Seefahren muß man, leben muß man nicht.
 
 <!-- id: freud-10-16-0035 -->
-
-<a id="freud-10-16-0035"></a>
 
 <!-- gw-pages: 343,344 -->
 <!-- gw-status: collated -->
@@ -454,8 +374,6 @@ Es kann dann nicht anders kommen, als daß wir in der Welt der Fiktion, in der L
 
 <!-- id: freud-10-16-0036 -->
 
-<a id="freud-10-16-0036"></a>
-
 <!-- gw-pages: 344 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -464,8 +382,6 @@ Es kann dann nicht anders kommen, als daß wir in der Welt der Fiktion, in der L
 Es ist evident, daß der Krieg diese konventionelle Behandlung des Todes hinwegfegen muß. Der Tod läßt sich jetzt nicht mehr verleugnen; man muß an ihn glauben. Die Menschen sterben wirklich, auch nicht mehr einzeln, sondern viele, oft Zehntausende an einem Tage. Es ist auch kein Zufall mehr. Es scheint freilich noch zufällig, ob diese Kugel den einen trifft oder den anderen; aber diesen anderen mag leicht eine zweite Kugel treffen, die Häufung macht dem Eindruck des Zufälligen ein Ende. Das Leben ist freilich wieder interessant geworden, es hat seinen vollen Inhalt wieder bekommen.
 
 <!-- id: freud-10-16-0037 -->
-
-<a id="freud-10-16-0037"></a>
 
 <!-- gw-pages: 344,345 -->
 <!-- gw-status: collated -->
@@ -476,8 +392,6 @@ Man müßte hier eine Scheidung in zwei Gruppen vornehmen, diejenigen, die selbs
 
 <!-- id: freud-10-16-0038 -->
 
-<a id="freud-10-16-0038"></a>
-
 <!-- gw-pages: 345 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -486,8 +400,6 @@ Man müßte hier eine Scheidung in zwei Gruppen vornehmen, diejenigen, die selbs
 Wie sich der Mensch der Vorzeit gegen den Tod verhalten, wissen wir natürlich nur durch Rückschlüsse und Konstruktionen, aber ich meine, daß diese Mittel uns ziemlich vertrauenswürdige Auskünfte ergeben haben.
 
 <!-- id: freud-10-16-0039 -->
-
-<a id="freud-10-16-0039"></a>
 
 <!-- gw-pages: 345 -->
 <!-- gw-status: collated -->
@@ -498,8 +410,6 @@ Der Urmensch hat sich in sehr merkwürdiger Weise zum Tode eingestellt. Gar nich
 
 <!-- id: freud-10-16-0040 -->
 
-<a id="freud-10-16-0040"></a>
-
 <!-- gw-pages: 345,346 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -508,8 +418,6 @@ Der Urmensch hat sich in sehr merkwürdiger Weise zum Tode eingestellt. Gar nich
 Die Urgeschichte der Menschheit ist denn auch vom Morde erfüllt. Noch heute ist das, was unsere Kinder in der Schule als Weltgeschichte lernen, im wesentlichen eine Reihenfolge von Völkermorden. Das dunkle Schuldgefühl, unter dem die Menschheit seit Urzeiten steht, das sich in manchen Religionen zur Annahme einer Urschuld, einer Erbsünde, verdichtet hat, ist wahrscheinlich der Ausdruck einer Blutschuld, mit welcher sich die urzeitliche Menschheit beladen hat. Ich habe in meinem Buche „Totem und Tabu“ (1913), den Winken von W. Robertson Smith, Atkinson und Ch. Darwin folgend, die Natur dieser alten Schuld erraten wollen, und meine, daß noch die heutige christliche Lehre uns den Rückschluß auf sie ermöglicht. Wenn Gottes Sohn sein Leben opfern mußte, um die Menschheit von der Erbsünde zu erlösen, so muß nach der Regel der Talion, der Vergeltung durch Gleiches, diese Sünde eine Tötung, ein Mord gewesen sein. Nur dies konnte zu seiner Sühne das Opfer eines Lebens erfordern. Und wenn die Erbsünde ein Verschulden gegen Gott-Vater war, so muß das älteste Verbrechen der Menschheit ein Vatermord gewesen sein, die Tötung des Urvaters der primitiven Menschenhorde, dessen Erinnerungsbild später zur Gottheit verklärt wurde.[¹](#freud-10-16-0072)
 
 <!-- id: freud-10-16-0072 -->
-
-<a id="freud-10-16-0072"></a>
 
 <!-- gw-pages: 346 -->
 <!-- gw-status: collated -->
@@ -523,8 +431,6 @@ Die Urgeschichte der Menschheit ist denn auch vom Morde erfüllt. Noch heute ist
 
 <!-- id: freud-10-16-0041 -->
 
-<a id="freud-10-16-0041"></a>
-
 <!-- gw-pages: 346,347 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -533,8 +439,6 @@ Die Urgeschichte der Menschheit ist denn auch vom Morde erfüllt. Noch heute ist
 Der eigene Tod war dem Urmenschen gewiß ebenso unvorstellbar und unwirklich, wie heute noch jedem von uns. Es ergab sich aber für ihn ein Fall, in dem die beiden gegensätzlichen Einstellungen zum Tode zusammenstießen und in Konflikt miteinander gerieten, und dieser Fall wurde sehr bedeutsam und reich an fernwirkenden Folgen. Er ereignete sich, wenn der Urmensch einen seiner Angehörigen sterben sah, sein Weib, sein Kind, seinen Freund, die er sicherlich ähnlich liebte wie wir die unseren, denn die Liebe kann nicht um vieles jünger sein als die Mordlust. Da mußte er in seinem Schmerz die Erfahrung machen, daß man auch selbst sterben könne, und sein ganzes Wesen empörte sich gegen dieses Zugeständnis; jeder dieser Lieben war ja doch ein Stück seines eigenen geliebten Ichs. Anderseits war ihm ein solcher Tod doch auch recht, denn in jeder der geliebten Personen stak auch ein Stück Fremdheit. Das Gesetz der Gefühlsambivalenz, das heute noch unsere Gefühlsbeziehungen zu den von uns geliebtesten Personen beherrscht, galt in Urzeiten gewiß noch uneingeschränkter. Somit waren diese geliebten Verstorbenen doch auch Fremde und Feinde gewesen, die einen Anteil von feindseligen Gefühlen bei ihm hervorgerufen hatten.[²](#freud-10-16-0073)
 
 <!-- id: freud-10-16-0073 -->
-
-<a id="freud-10-16-0073"></a>
 
 <!-- gw-pages: 347 -->
 <!-- gw-status: collated -->
@@ -548,8 +452,6 @@ Der eigene Tod war dem Urmenschen gewiß ebenso unvorstellbar und unwirklich, wi
 
 <!-- id: freud-10-16-0042 -->
 
-<a id="freud-10-16-0042"></a>
-
 <!-- gw-pages: 347,348 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -558,8 +460,6 @@ Der eigene Tod war dem Urmenschen gewiß ebenso unvorstellbar und unwirklich, wi
 Die Philosophen haben behauptet, das intellektuelle Rätsel, welches das Bild des Todes dem Urmenschen aufgab, habe sein Nachdenken erzwungen und sei der Ausgang jeder Spekulation geworden. Ich glaube, die Philosophen denken da zu — philosophisch, nehmen zu wenig Rücksicht auf die primär wirksamen Motive. Ich möchte darum die obige Behauptung einschränken und korrigieren: an der Leiche des erschlagenen Feindes wird der Urmensch triumphiert haben, ohne einen Anlaß zu finden, sich den Kopf über die Rätsel des Lebens und Todes zu zerbrechen. Nicht das intellektuelle Rätsel und nicht jeder Todesfall, sondern der Gefühlskonflikt beim Tode geliebter und dabei doch auch fremder und gehaßter Personen hat die Forschung der Menschen entbunden. Aus diesem Gefühlskonflikt wurde zunächst die Psychologie geboren. Der Mensch konnte den Tod nicht mehr von sich ferne halten, da er ihn in dem Schmerz um den Verstorbenen verkostet hatte, aber er wollte ihn doch nicht zugestehen, da er sich selbst nicht tot vorstellen konnte. So ließ er sich auf Kompromisse ein, gab den Tod auch für sich zu, bestritt ihm aber die Bedeutung der Lebensvernichtung, wofür ihm beim Tode des Feindes jedes Motiv gefehlt hatte. An der Leiche der geliebten Person ersann er die Geister, und sein Schuldbewußtsein ob der Befriedigung, die der Trauer beigemengt war, bewirkte, daß diese erstgeschaffenen Geister böse Dämonen wurden, vor denen man sich ängstigen mußte. Die Veränderungen des Todes legten ihm die Zerlegung des Individuums in einen Leib und in eine — ursprünglich mehrere — Seelen nahe; in solcher Weise ging sein Gedankengang dem Zersetzungsprozeß, den der Tod einleitet, parallel. Die fortdauernde Erinnerung an den Verstorbenen wurde die Grundlage der Annahme anderer Existenzformen, gab ihm die Idee eines Fortlebens nach dem anscheinenden Tode.
 
 <!-- id: freud-10-16-0043 -->
-
-<a id="freud-10-16-0043"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
@@ -570,8 +470,6 @@ Diese späteren Existenzen waren anfänglich nur Anhängsel an die durch den Tod
 
 <!-- id: freud-10-16-0074 -->
 
-<a id="freud-10-16-0074"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 51 -->
@@ -580,8 +478,6 @@ Diese späteren Existenzen waren anfänglich nur Anhängsel an die durch den Tod
 Denn dich Lebenden einst verehrten wir, gleich den Göttern,
 
 <!-- id: freud-10-16-0075 -->
-
-<a id="freud-10-16-0075"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
@@ -592,8 +488,6 @@ Argos Söhn’; und jetzo gebietest du mächtig den Geistern,
 
 <!-- id: freud-10-16-0088 -->
 
-<a id="freud-10-16-0088"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -602,8 +496,6 @@ Argos Söhn’; und jetzo gebietest du mächtig den Geistern,
 Wohnend allhier. Drum laß dich den Tod nicht reuen, Achilleus.
 
 <!-- id: freud-10-16-0044 -->
-
-<a id="freud-10-16-0044"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
@@ -614,8 +506,6 @@ Also ich selbst; und sogleich antwortet’ er, solches erwidernd:
 
 <!-- id: freud-10-16-0076 -->
 
-<a id="freud-10-16-0076"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
@@ -624,8 +514,6 @@ Also ich selbst; und sogleich antwortet’ er, solches erwidernd:
 Nicht mir rede vom Tod ein Trostwort, edler Odysseus!
 
 <!-- id: freud-10-16-0077 -->
-
-<a id="freud-10-16-0077"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
@@ -636,8 +524,6 @@ Lieber ja wollt’ ich das Feld als Tagelöhner bestellen
 
 <!-- id: freud-10-16-0078 -->
 
-<a id="freud-10-16-0078"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
@@ -646,8 +532,6 @@ Lieber ja wollt’ ich das Feld als Tagelöhner bestellen
 Einem dürftigen Mann, ohn’ Erb’ und eigenen Wohlstand,
 
 <!-- id: freud-10-16-0079 -->
-
-<a id="freud-10-16-0079"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
@@ -658,8 +542,6 @@ Als die sämtliche Schar der geschwundenen Toten beherrschen.
 
 <!-- id: freud-10-16-0080 -->
 
-<a id="freud-10-16-0080"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 59 -->
@@ -668,8 +550,6 @@ Als die sämtliche Schar der geschwundenen Toten beherrschen.
 (Odyssee XI v. 484— 491.)
 
 <!-- id: freud-10-16-0045 -->
-
-<a id="freud-10-16-0045"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
@@ -680,8 +560,6 @@ Oder in der kraftvollen, bitter-parodistischen Fassung von H. Heine:
 
 <!-- id: freud-10-16-0081 -->
 
-<a id="freud-10-16-0081"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
@@ -690,8 +568,6 @@ Oder in der kraftvollen, bitter-parodistischen Fassung von H. Heine:
 Der kleinste lebendige Philister
 
 <!-- id: freud-10-16-0082 -->
-
-<a id="freud-10-16-0082"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
@@ -702,8 +578,6 @@ Zu Stuckert am Neckar
 
 <!-- id: freud-10-16-0083 -->
 
-<a id="freud-10-16-0083"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 63 -->
@@ -712,8 +586,6 @@ Zu Stuckert am Neckar
 Viel glücklicher ist er
 
 <!-- id: freud-10-16-0084 -->
-
-<a id="freud-10-16-0084"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
@@ -724,8 +596,6 @@ Als ich, der Pelide, der tote Held,
 
 <!-- id: freud-10-16-0046 -->
 
-<a id="freud-10-16-0046"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
@@ -734,8 +604,6 @@ Als ich, der Pelide, der tote Held,
 Der Schattenfürst in der Unterwelt.
 
 <!-- id: freud-10-16-0047 -->
-
-<a id="freud-10-16-0047"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
@@ -746,8 +614,6 @@ Erst später brachten es die Religionen zustande, diese Nachexistenz für die we
 
 <!-- id: freud-10-16-0048 -->
 
-<a id="freud-10-16-0048"></a>
-
 <!-- gw-pages: 348,349 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
@@ -757,8 +623,6 @@ An der Leiche der geliebten Person entstanden nicht nur die Seelenlehre, der Uns
 
 <!-- id: freud-10-16-0049 -->
 
-<a id="freud-10-16-0049"></a>
-
 <!-- gw-pages: 349 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 68 -->
@@ -767,8 +631,6 @@ An der Leiche der geliebten Person entstanden nicht nur die Seelenlehre, der Uns
 An letzterer Stelle wird es vom Kulturmenschen nicht mehr verspürt. Wenn das wilde Ringen dieses Krieges seine Entscheidung gefunden hat, wird jeder der siegreichen Kämpfer froh in sein Heim zurückkehren, zu seinem Weibe und Kindern, unverweilt und ungestört durch Gedanken an die Feinde, die er im Nahkampfe oder durch die fernwirkende Waffe getötet hat. Es ist bemerkenswert, daß sich die primitiven Völker, die noch auf der Erde leben und dem Urmenschen gewiß näher stehen als wir, in diesem Punkte anders verhalten — oder verhalten haben, solange sie noch nicht den Einfluß unserer Kultur erfahren hatten. Der Wilde — Australier, Buschmann, Feuerländer — ist keineswegs ein reueloser Mörder; wenn er als Sieger vom Kriegspfade heimkehrt, darf. er sein Dorf nicht betreten und sein Weib nicht berühren, ehe er seine kriegerischen Mordtaten durch oft langwierige und mühselige Bußen gesühnt hat. Natürlich liegt die Erklärung aus seinem Aberglauben nahe; der Wilde fürchtet noch die Geisterrache der Erschlagenen. Aber die Geister der erschlagenen Feinde sind nichts anderes als der Ausdruck seines bösen Gewissens ob seiner Blutschuld; hinter diesem Aberglauben verbirgt sich ein Stück ethischer Feinfühligkeit, welches uns Kulturmenschen verloren gegangen ist.[³](#freud-10-16-0085)
 
 <!-- id: freud-10-16-0085 -->
-
-<a id="freud-10-16-0085"></a>
 
 <!-- gw-pages: 349 -->
 <!-- gw-status: collated -->
@@ -782,8 +644,6 @@ An letzterer Stelle wird es vom Kulturmenschen nicht mehr verspürt. Wenn das wi
 
 <!-- id: freud-10-16-0050 -->
 
-<a id="freud-10-16-0050"></a>
-
 <!-- gw-pages: 349,350 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 70 -->
@@ -792,8 +652,6 @@ An letzterer Stelle wird es vom Kulturmenschen nicht mehr verspürt. Wenn das wi
 Fromme Seelen, welche unser Wesen gerne von der Berührung mit Bösem und Gemeinem ferne wissen möchten, werden gewiß nicht versäumen, aus der Frühzeitigkeit und Eindringlichkeit des Mordverbotes befriedigende Schlüsse zu ziehen auf die Stärke ethischer Regungen, welche uns eingepflanzt sein müssen. Leider beweist dieses Argument noch mehr für das Gegenteil. Ein so starkes Verbot kann sich nur gegen einen ebenso starken Impuls richten. Was keines Menschen Seele begehrt, braucht man nicht zu verbieten,[⁴](#freud-10-16-0086) es schließt sich von selbst aus. Gerade die Betonung des Gebotes: Du sollst nicht töten, macht uns sicher, daß wir von einer unendlich langen Generationsreihe von Mördern abstammen, denen die Mordlust, wie vielleicht noch uns selbst, im Blute lag. Die ethischen Strebungen der Menschheit, an deren Stärke und Bedeutsamkeit man nicht zu nörgeln braucht, sind ein Erwerb der Menschengeschichte; in leider sehr wechselndem Ausmaße sind sie dann zum ererbten Besitze der heute lebenden Menschheit geworden.
 
 <!-- id: freud-10-16-0086 -->
-
-<a id="freud-10-16-0086"></a>
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: collated -->
@@ -807,8 +665,6 @@ Fromme Seelen, welche unser Wesen gerne von der Berührung mit Bösem und Gemein
 
 <!-- id: freud-10-16-0051 -->
 
-<a id="freud-10-16-0051"></a>
-
 <!-- gw-pages: 350,351 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 72 -->
@@ -817,8 +673,6 @@ Fromme Seelen, welche unser Wesen gerne von der Berührung mit Bösem und Gemein
 Verlassen wir nun den Urmenschen und wenden wir uns dem Unbewußten im eigenen Seelenleben zu. Wir fußen hier ganz auf der Untersuchungsmethode der Psychoanalyse, der einzigen, die in solche Tiefen reicht. Wir fragen: wie verhält sich unser Unbewußtes zum Problem des Todes? Die Antwort muß lauten: fast genau so wie der Urmensch. In dieser wie in vielen anderen Hinsichten lebt der Mensch der Vorzeit ungeändert in unserem Unbewußten fort. Also unser Unbewußtes glaubt nicht an den eigenen Tod, es gebärdet sich wie unsterblich. Was wir unser „Unbewußtes“ heißen, die tiefsten, aus Triebregungen bestehenden Schichten unserer Seele, kennt überhaupt nichts Negatives, keine Verneinung — Gegensätze fallen in ihm zusammen — und kennt darum auch nicht den eigenen Tod, dem wir nur einen negativen Inhalt geben können. Dem Todesglauben kommt also nichts Triebhaftes in uns entgegen. Vielleicht ist dies sogar das Geheimnis des Heldentums. Die rationelle Begründung des Heldentums ruht auf dem Urteile, daß das eigene Leben nicht so wertvoll sein kann wie gewisse abstrakte und allgemeine Güter. Aber ich meine, häufiger dürfte das instinktive und impulsive Heldentum sein, welches von solcher Motivierung absieht und einfach nach der Zusicherung des Anzengruberschen Steinklopferhanns: Es kann dir nix g’scheh’n, den Gefahren trotzt. Oder jene Motivierung dient nur dazu, die Bedenken wegzuräumen, welche die dem Unbewußten entsprechende heldenhafte Reaktion hintanhalten können. Die Todesangst, unter deren Herrschaft wir häufiger stehen, als wir selbst wissen, ist dagegen etwas Sekundäres, und meist aus Schuldbewußtsein hervorgegangen.
 
 <!-- id: freud-10-16-0052 -->
-
-<a id="freud-10-16-0052"></a>
 
 <!-- gw-pages: 351 -->
 <!-- gw-status: collated -->
@@ -829,8 +683,6 @@ Anderseits anerkennen wir den Tod für Fremde und Feinde und verhängen ihn übe
 
 <!-- id: freud-10-16-0053 -->
 
-<a id="freud-10-16-0053"></a>
-
 <!-- gw-pages: 351,352 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 74 -->
@@ -839,8 +691,6 @@ Anderseits anerkennen wir den Tod für Fremde und Feinde und verhängen ihn übe
 So sind wir auch selbst, wenn man uns nach unseren unbewußten Wunschregungen beurteilt, wie die Urmenschen eine Rotte von Mördern. Es ist ein Glück, daß alle diese Wünsche nicht die Kraft besitzen, die ihnen die Menschen in Urzeiten noch zutrauten;[⁵](#freud-10-16-0087) in dem Kreuzfeuer der gegenseitigen Verwünschungen wäre die Menschheit längst zugrunde gegangen, die besten und weisesten der Männer darunter wie die schönsten und holdesten der Frauen.
 
 <!-- id: freud-10-16-0087 -->
-
-<a id="freud-10-16-0087"></a>
 
 <!-- gw-pages: 352 -->
 <!-- gw-status: collated -->
@@ -854,8 +704,6 @@ So sind wir auch selbst, wenn man uns nach unseren unbewußten Wunschregungen be
 
 <!-- id: freud-10-16-0054 -->
 
-<a id="freud-10-16-0054"></a>
-
 <!-- gw-pages: 352 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 76 -->
@@ -864,8 +712,6 @@ So sind wir auch selbst, wenn man uns nach unseren unbewußten Wunschregungen be
 Mit Aufstellungen wie diesen findet die Psychoanalyse bei den Laien meist keinen Glauben. Man weist sie als Verleumdungen zurück, welche gegen die Versicherungen des Bewußtseins nicht in Betracht kommen, und übersieht geschickt die geringen Anzeichen, durch welche sich auch das Unbewußte dem Bewußtsein zu verraten pflegt. Es ist darum am Platze darauf hinzuweisen, daß viele Denker, die nicht von der Psychoanalyse beeinflußt sein konnten, die Bereitschaft unserer stillen Gedanken, mit Hinwegsetzung über das Mordverbot zu beseitigen, was uns im Wege steht, deutlich genug angeklagt haben. Ich wähle hiefür ein einziges berühmt gewordenes Beispiel an Stelle vieler anderer:
 
 <!-- id: freud-10-16-0055 -->
-
-<a id="freud-10-16-0055"></a>
 
 <!-- gw-pages: 352 -->
 <!-- gw-status: collated -->
@@ -876,8 +722,6 @@ Im „Père Goriot“ spielt Balzac auf eine Stelle in den Werken J. J. Rousseau
 
 <!-- id: freud-10-16-0056 -->
 
-<a id="freud-10-16-0056"></a>
-
 <!-- gw-pages: 352,353 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 78 -->
@@ -886,8 +730,6 @@ Im „Père Goriot“ spielt Balzac auf eine Stelle in den Werken J. J. Rousseau
 Es gibt auch eine ganze Anzahl von zynischen Witzen und Anekdoten, welche nach derselben Richtung Zeugnis ablegen, wie z. B. die dem Ehemanne zugeschriebene Äußerung: Wenn einer von uns beiden stirbt, übersiedle ich nach Paris. Solche zynische Witze wären nicht möglich, wenn sie nicht eine verleugnete Wahrheit mitzuteilen hätten, zu der man sich nicht bekennen darf, wenn sie ernsthaft und unverhüllt ausgesprochen wird. Im Scherz darf man bekanntlich sogar die Wahrheit sagen.
 
 <!-- id: freud-10-16-0057 -->
-
-<a id="freud-10-16-0057"></a>
 
 <!-- gw-pages: 353 -->
 <!-- gw-status: collated -->
@@ -898,8 +740,6 @@ Wie für den Urmenschen, so ergibt sich auch für unser Unbewußtes ein Fall, in
 
 <!-- id: freud-10-16-0058 -->
 
-<a id="freud-10-16-0058"></a>
-
 <!-- gw-pages: 353,354 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 80 -->
@@ -908,8 +748,6 @@ Wie für den Urmenschen, so ergibt sich auch für unser Unbewußtes ein Fall, in
 Der Laie empfindet ein außerordentliches Grauen vor dieser Gefühlsmöglichkeit und nimmt diese Abneigung als legitimen Grund zum Unglauben gegen die Behauptungen der Psychoanalyse. Ich meine mit Unrecht. Es wird keine Herabsetzung unseres Liebeslebens beabsichtigt, und es liegt auch keine solche vor. Unserem Verständnis wie unserer Empfindung liegt es freilich ferne, Liebe und Haß in solcher Weise miteinander zu verkoppeln, aber indem die Natur mit diesem Gegensatzpaar arbeitet, bringt sie es zustande, die Liebe immer wach und frisch zu erhalten, um sie gegen den hinter ihr lauernden Haß zu versichern. Man darf sagen, die schönsten Entfaltungen unseres Liebeslebens danken wir der Reaktion gegen den feindseligen Impuls, den wir in unserer Brust verspüren.
 
 <!-- id: freud-10-16-0059 -->
-
-<a id="freud-10-16-0059"></a>
 
 <!-- gw-pages: 354 -->
 <!-- gw-status: collated -->
@@ -920,8 +758,6 @@ Resümieren wir nun: unser Unbewußtes ist gegen die Vorstellung des eigenen Tod
 
 <!-- id: freud-10-16-0060 -->
 
-<a id="freud-10-16-0060"></a>
-
 <!-- gw-pages: 354,355 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 82 -->
@@ -931,8 +767,6 @@ Es ist leicht zu sagen, wie der Krieg in diese Entzweiung eingreift. Er streift 
 
 <!-- id: freud-10-16-0061 -->
 
-<a id="freud-10-16-0061"></a>
-
 <!-- gw-pages: 355 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -941,8 +775,6 @@ Es ist leicht zu sagen, wie der Krieg in diese Entzweiung eingreift. Er streift 
 Wir erinnern uns des alten Spruches: Si vis pacem, para bellum. Wenn du den Frieden erhalten willst, so rüste zum Kriege.
 
 <!-- id: freud-10-16-0062 -->
-
-<a id="freud-10-16-0062"></a>
 
 <!-- gw-pages: 355 -->
 <!-- gw-status: collated -->

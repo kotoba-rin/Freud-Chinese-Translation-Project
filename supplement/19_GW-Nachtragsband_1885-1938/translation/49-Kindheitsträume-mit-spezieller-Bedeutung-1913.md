@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-49-0001 -->
 
-<a id="freud-nb-49-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/49-Kindheitstr%C3%A4ume-mit-spezieller-Bedeutung-1913.pdf#page=1)
 
 <!-- id: freud-nb-49-0002 -->
-
-<a id="freud-nb-49-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->

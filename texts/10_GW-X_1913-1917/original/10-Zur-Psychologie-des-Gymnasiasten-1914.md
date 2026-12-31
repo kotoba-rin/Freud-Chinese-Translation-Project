@@ -14,8 +14,6 @@ GW X, 203–207 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n21
 
 <!-- id: freud-10-10-0001 -->
 
-<a id="freud-10-10-0001"></a>
-
 <!-- gw-pages: 204 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 203–207 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n21
 Man hat ein sonderbares Gefühl, wenn man in so vorgerückten Jahren noch einmal den Auftrag erhält, einen „deutschen Aufsatz“ für das Gymnasium zu schreiben. Man gehorcht aber automatisch wie jener ausgediente Soldat, der auf das Kommando „Habt Acht!“ die Hände an die Hosennaht anlegen und seine Päckchen zu Boden fallen lassen muß. Es ist merkwürdig, wie bereitwillig man zugesagt hat, als ob sich in dem letzten Halbjahrhundert nichts Besonderes geändert hätte. Man ist doch alt geworden seither, steht knapp vor dem sechzigsten Lebensjahr, und Körpergefühl wie Spiegel zeigen unzweideutig an, wieviel man von seinem Lebenslicht bereits heruntergebrannt hat.
 
 <!-- id: freud-10-10-0002 -->
-
-<a id="freud-10-10-0002"></a>
 
 <!-- gw-pages: 204,205 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Noch vor zehn Jahren etwa konnte man Momente haben, in denen man sich plötzlich
 
 <!-- id: freud-10-10-0003 -->
 
-<a id="freud-10-10-0003"></a>
-
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Noch vor zehn Jahren etwa konnte man Momente haben, in denen man sich plötzlich
 Die Gegenwart war dann wie verdunkelt und die Lebensjahre von zehn bis achtzehn stiegen aus den Winkeln des Gedächtnisses empor mit ihren Ahnungen und Irrungen, ihren schmerzhaften Umbildungen und beseligenden Erfolgen, die ersten Einblicke in eine untergegangene Kulturwelt, die wenigstens mir später ein unübertroffener Trost in den Kämpfen des Lebens werden sollte, die ersten Berührungen mit den Wissenschaften, unter denen man glaubte wählen zu können, welcher man seine — sicherlich unschätzbaren — Dienste weihen würde. Und ich glaubte mich zu erinnern, daß die ganze Zeit von der Ahnung einer Aufgabe durchzogen war, die sich zuerst nur leise andeutete, bis ich sie in dem Maturitätsaufsatze in die lauten Worte kleiden konnte, ich wollte in meinem Leben zu unserem menschlichen Wissen einen Beitrag leisten.,
 
 <!-- id: freud-10-10-0004 -->
-
-<a id="freud-10-10-0004"></a>
 
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Ich bin dann Arzt geworden, aber eigentlich doch eher Psychologe, und konnte ein
 
 <!-- id: freud-10-10-0005 -->
 
-<a id="freud-10-10-0005"></a>
-
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Ich bin dann Arzt geworden, aber eigentlich doch eher Psychologe, und konnte ein
 Als Psychoanalytiker muß ich mich mehr für affektive als für intellektuelle Vorgänge, mehr für das unbewußte als für das bewußte Seelenleben interessieren. Meine Ergriffenheit bei der Begegnung mit meinem früheren Gymnasialprofessor mahnt mich, ein erstes Bekenntnis abzulegen: Ich weiß nicht, was uns stärker in Anspruch nahm und bedeutsamer für uns wurde, die Beschäftigung mit den uns vorgetragenen Wissenschaften oder die mit den Persönlichkeiten unserer Lehrer. Jedenfalls galt den letzteren bei uns allen eine niemals aussetzende Unterströmung, und bei vielen führte der Weg zu den Wissenschaften nur über die Personen der Lehrer; manche blieben auf diesem Weg stecken und einigen ward er auf solche Weise — warum sollen wir es nicht eingestehen? — dauernd verlegt.
 
 <!-- id: freud-10-10-0006 -->
-
-<a id="freud-10-10-0006"></a>
 
 <!-- gw-pages: 205,206 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Wir warben um sie oder wandten uns von ihnen ab, imaginierten bei ihnen Sympathi
 
 <!-- id: freud-10-10-0007 -->
 
-<a id="freud-10-10-0007"></a>
-
 <!-- gw-pages: 206 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Wir warben um sie oder wandten uns von ihnen ab, imaginierten bei ihnen Sympathi
 Sie hat uns nämlich gelehrt, daß die für das spätere Verhalten des Individuums so überaus wichtigen Affekteinstellungen gegen andere Personen in ungeahnt früher Zeit fertig gemacht werden. Schon in den ersten sechs Jahren der Kindheit hat der kleine Mensch die Art und den Affektton seiner Beziehungen zu Personen des nämlichen und des anderen Geschlechts festgelegt, er kann sie von da an entwickeln und nach bestimmten Richtungen umwandeln, aber nicht mehr aufheben. Die Personen, an welche er sich in solcher Weise fixiert, sind seine Eltern und Geschwister. Alle Menschen, die er später kennen lernt, werden ihm zu Ersatzpersonen dieser ersten Gefühlsobjekte (etwa noch der Pflegepersonen neben den Eltern) und ordnen sich für ihn in Reihen an, die von den „Imagines“, wie wir sagen, des Vaters, der Mutter, der Geschwister usw. ausgehen. Diese späteren Bekanntschaften haben also eine Art von Gefühlserbschaft zu übernehmen, sie stoßen auf Sympathien und Antipathien, zu deren Erwerbung sie selbst nur wenig beigetragen haben; alle spätere Freundschafts- und Liebeswahl erfolgt auf Grund von Erinnerungsspuren, welche jene ersten Vorbilder hinterlassen haben.
 
 <!-- id: freud-10-10-0008 -->
-
-<a id="freud-10-10-0008"></a>
 
 <!-- gw-pages: 206,207 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Von den Imagines einer gewöhnlich nicht mehr im Gedächtnis bewahrten Kindheit 
 
 <!-- id: freud-10-10-0009 -->
 
-<a id="freud-10-10-0009"></a>
-
 <!-- gw-pages: 207 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -113,8 +95,6 @@ In der zweiten Hälfte der Kindheit bereitet sich eine Veränderung dieses Verh�
 
 <!-- id: freud-10-10-0010 -->
 
-<a id="freud-10-10-0010"></a>
-
 <!-- gw-pages: 207 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -123,8 +103,6 @@ In der zweiten Hälfte der Kindheit bereitet sich eine Veränderung dieses Verh�
 In diese Phase der Entwicklung des jungen Menschen fällt sein Zusammentreffen mit den Lehrern. Wir verstehen jetzt unser Verhältnis zu unseren Gymnasialprofessoren. Diese Männer, die nicht einmal alle selbst Väter waren, wurden uns zum Vaterersatz. Darum kamen sie uns, auch wenn sie noch sehr jung waren, so gereift, so unerreichbar erwachsen vor. Wir übertrugen auf sie den Respekt und die Erwartungen von dem allwissenden Vater unserer Kindheitsjahre und dann begannen wir, sie zu behandeln wie unsere Väter zu Hause. Wir brachten ihnen die Ambivalenz entgegen, die wir in der Familie erworben hatten, und mit Hilfe dieser Einstellung rangen wir mit ihnen, wie wir mit unseren leiblichen Vätern zu ringen gewohnt waren. Ohne Rücksicht auf die Kinderstube und das Familienhaus wäre unser Benehmen gegen unsere Lehrer nicht zu verstehen, aber auch nicht zu entschuldigen.
 
 <!-- id: freud-10-10-0011 -->
-
-<a id="freud-10-10-0011"></a>
 
 <!-- gw-pages: 207 -->
 <!-- gw-status: collated -->

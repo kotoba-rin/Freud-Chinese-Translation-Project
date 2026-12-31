@@ -14,8 +14,6 @@ GW IV, 1–310 · [Imago](https://archive.org/details/freud-1941-gw-4/page/n8/mo
 
 <!-- id: freud-04-01-0241 -->
 
-<a id="freud-04-01-0241"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW IV, 1–310 · [Imago](https://archive.org/details/freud-1941-gw-4/page/n8/mo
 Nun ist die Luft von solchem Spuk so voll,
 
 <!-- id: freud-04-01-0001 -->
-
-<a id="freud-04-01-0001"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Daß niemand weiß, wie er ihn meiden soll.
 
 <!-- id: freud-04-01-0242 -->
 
-<a id="freud-04-01-0242"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Daß niemand weiß, wie er ihn meiden soll.
 Faust, II. Teil, V. Akt.
 
 <!-- id: freud-04-01-0003 -->
-
-<a id="freud-04-01-0003"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Faust, II. Teil, V. Akt.
 
 <!-- id: freud-04-01-0004 -->
 
-<a id="freud-04-01-0004"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Faust, II. Teil, V. Akt.
 ## VERGESSEN VON EIGENNAMEN
 
 <!-- id: freud-04-01-0005 -->
-
-<a id="freud-04-01-0005"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Im Jahrgang 1898 der „Monatsschrift für Psychiatrie und Neurologie“ habe ic
 
 <!-- id: freud-04-01-0006 -->
 
-<a id="freud-04-01-0006"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Im Jahrgang 1898 der „Monatsschrift für Psychiatrie und Neurologie“ habe ic
 Wenn ich nicht sehr irre, würde ein Psycholog, von dem man die Erklärung forderte, wie es zugehe, daß einem so oft ein Name nicht einfällt, den man doch zu kennen glaubt, sich begnügen zu antworten, daß Eigennamen dem Vergessen leichter unterliegen als andersartiger Gedächtnisinhalt. Er würde die plausiblen Gründe für solche Bevorzugung der Eigennamen anführen, eine anderweitige Bedingtheit des Vorganges aber nicht vermuten.
 
 <!-- id: freud-04-01-0007 -->
-
-<a id="freud-04-01-0007"></a>
 
 <!-- gw-pages: 5,6 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Für mich wurde zum Anlaß einer eingehenden Beschäftigung mit dem Phänomen de
 
 <!-- id: freud-04-01-0008 -->
 
-<a id="freud-04-01-0008"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Für mich wurde zum Anlaß einer eingehenden Beschäftigung mit dem Phänomen de
 In dem 1898 von mir zur Analyse gewählten Beispiel war es der Name des Meisters, welcher im Dom von Orvieto die großartigen Fresken von den „letzten Dingen“ geschaffen, den zu erinnern ich mich vergebens bemühte. Anstatt des gesuchten Namens — Signorelli — drängten sich mir zwei andere Namen von Malern auf — Botticelli und Boltraffio —, die mein Urteil sofort und entschieden als unrichtig abwies. Als mir der richtige Name von fremder Seite mitgeteilt wurde, erkannte ich ihn sogleich und ohne Schwanken. Die Untersuchung, durch welche Einflüsse und auf welchen Assoziationswegen sich die Reproduktion in solcher Weise — von Signorelli auf Botticelli und Boltraffio — verschoben hatte, führte zu folgenden Ergebnissen:
 
 <!-- id: freud-04-01-0009 -->
-
-<a id="freud-04-01-0009"></a>
 
 <!-- gw-pages: 6,7 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ a) Der Grund für das Entfallen des Namens Signorelli ist weder in einer Besonde
 
 <!-- id: freud-04-01-0010 -->
 
-<a id="freud-04-01-0010"></a>
-
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ a) Der Grund für das Entfallen des Namens Signorelli ist weder in einer Besonde
 b) Das Namenvergessen erklärt sich erst, wenn ich mich an das in jener Unterhaltung unmittelbar vorhergehende Thema erinnere, und gibt sich als eine Störung des neu auftauchenden Themas durch das vorhergehende zu erkennen. Kurz ehe ich an meinen Reisegefährten die Frage stellte, ob er schon in Orvieto gewesen, hatten wir uns über die Sitten der in Bosnien und in der Herzegowina lebenden Türken unterhalten. Ich hatte erzählt, was ich von einem unter diesen Leuten praktizierenden Kollegen gehört hatte, daß sie sich voll Vertrauen in den Arzt und voll Ergebung in das Schicksal zu zeigen pflegen. Wenn man ihnen ankündigen muß, daß es für den Kranken keine Hilfe gibt, so antworten sie: „Herr, was ist da zu sagen? Ich weiß, wenn er zu retten wäre, hättest du. ihn gerettet!“ — Erst in diesen Sätzen finden sich die Worte und Namen: Bosnien, Herzegowina, Herr vor, welche sich in eine Assoziationsreihe zwischen Signorelli und Botticelli — Boltraffio einschalten lassen.
 
 <!-- id: freud-04-01-0011 -->
-
-<a id="freud-04-01-0011"></a>
 
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ c) Ich nehme an, daß der Gedankenreihe von den Sitten der Türken in Bosnien us
 
 <!-- id: freud-04-01-0012 -->
 
-<a id="freud-04-01-0012"></a>
-
 <!-- gw-pages: 8,9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ c) Ich nehme an, daß der Gedankenreihe von den Sitten der Türken in Bosnien us
 d) Ich kann das Vergessen des Namens Signorelli nicht mehr als ein zufälliges Ereignis auffassen. Ich muß den Einfluß eines Motivs bei diesem Vorgang anerkennen. Es waren Motive, die mich veranlaßten, mich in der Mitteilung meiner Gedanken (über die Sitten der Türken usw.) zu unterbrechen, und die mich ferner beeinflußten, die daran sich knüpfenden Gedanken, die bis zur Nachricht in Trafoi geführt hätten, in mir vom Bewußtwerden auszuschließen. Ich wollte also etwas vergessen, ich hatte etwas verdrängt. Ich wollte allerdings etwas anderes vergessen als den Namen des Meisters von Orvieto; aber dieses andere brachte es zustande, sich mit dessen Namen in assoziative Verbindung zu setzen, so daß mein Willensakt das Ziel verfehlte und ich das eine wider Willen vergaß, während ich das andere mit Absicht vergessen wollte. Die Abneigung, zu erinnern, richtete sich gegen den einen Inhalt; die Unfähigkeit, zu erinnern, trat an einem anderen hervor. Es wäre offenbar ein einfacherer Fall, wenn Abneigung und Unfähigkeit, zu erinnern, denselben Inhalt beträfen. — Die Ersatznamen erscheinen mir auch nicht mehr so völlig unberechtigt wie vor der Aufklärung; sie mahnen mich (nach Art eines Kompromisses) ebensosehr an das, was ich vergessen, wie an das, was ich erinnern wollte, und zeigen mir, daß meine Absicht, etwas zu vergessen, weder ganz gelungen, noch ganz mißglückt ist.
 
 <!-- id: freud-04-01-0013 -->
-
-<a id="freud-04-01-0013"></a>
 
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
@@ -173,8 +145,6 @@ Signorelli · GW IV, 9
 
 <!-- id: freud-04-01-0015 -->
 
-<a id="freud-04-01-0015"></a>
-
 <!-- gw-pages: 10 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -183,8 +153,6 @@ Signorelli · GW IV, 9
 Der Name Signorelli ist dabei in zwei Stücke zerlegt worden. Das eine Silbenpaar ist in einem der Ersatznamen unverändert wiedergekehrt (elli), das andere hat durch die Übersetzung Signor— Herr mehrfache und verschiedenartige Beziehungen zu den im verdrängten Thema enthaltenen Namen gewonnen, ist aber dadurch für die Reproduktion verloren gegangen. Sein Ersatz hat so stattgefunden, als ob eine Verschiebung längs der Namenverbindung „Herzegowina und Bosnien“ vorgenommen worden wäre, ohne Rücksicht auf den Sinn und auf die akustische Abgrenzung der Silben zu nehmen. Die Namen sind also bei diesem Vorgang ähnlich behandelt worden wie die Schriftbilder eines Satzes, der in ein Bilderrätsel (Rebus) umgewandelt werden soll. Von dem ganzen Hergang, der anstatt des Namens Signorelli auf solchen Wegen die Ersatznamen geschaffen hat, ist dem Bewußtsein keine Kunde gegeben worden. Eine Beziehung zwischen dem Thema, in dem der Name Signorelli vorkam, und dem zeitlich ihm vorangehenden verdrängten Thema, welche über diese Wiederkehr gleicher Silben (oder vielmehr Buchstabenfolgen) hinausginge, scheint zunächst nicht auffindbar zu sein.
 
 <!-- id: freud-04-01-0016 -->
-
-<a id="freud-04-01-0016"></a>
 
 <!-- gw-pages: 10,11 -->
 <!-- gw-status: collated -->
@@ -195,8 +163,6 @@ Es ist vielleicht nicht überflüssig zu bemerken, daß die von den Psychologen 
 
 <!-- id: freud-04-01-0017 -->
 
-<a id="freud-04-01-0017"></a>
-
 <!-- gw-pages: 11 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -205,8 +171,6 @@ Es ist vielleicht nicht überflüssig zu bemerken, daß die von den Psychologen 
 Die Zusammenfassung der Bedingungen für das Vergessen eines Namens mit Fehlerinnern ergibt also: 1.) eine gewisse Disposition zum Vergessen desselben, 2.) einen kurz vorher abgelaufenen Unterdrückungsvorgang, 3.) die Möglichkeit, eine äußerliche Assoziation zwischen dem betreffenden Namen und dem vorher unterdrückten Element herzustellen. Letztere Bedingung wird man wahrscheinlich nicht sehr hoch veranschlagen müssen, da bei den geringen Ansprüchen an die Assoziation eine solche in den allermeisten Fällen durchzusetzen sein dürfte. Eine andere und tiefer reichende Frage ist es, ob eine solche äußerliche Assoziation wirklich die genügende Bedingung dafür sein kann, daß das verdrängte Element die Reproduktion des gesuchten Namens störe, ob nicht doch notwendig ein intimerer Zusammenhang der beiden Themata erforderlich wird. Bei oberflächlicher Betrachtung würde man letztere Forderung abweisen wollen und das zeitliche Aneinanderstoßen bei völlig disparatem Inhalt für genügend halten. Bei eingehender Untersuchung findet man aber immer häufiger, daß die beiden durch eine äußerliche Assoziation verknüpften Elemente (das verdrängte und das neue) außerdem einen inhaltlichen Zusammenhang besitzen, und auch in dem Beispiel Signorelli läßt sich ein solcher erweisen.
 
 <!-- id: freud-04-01-0018 -->
-
-<a id="freud-04-01-0018"></a>
 
 <!-- gw-pages: 11,12 -->
 <!-- gw-status: collated -->
@@ -217,8 +181,6 @@ Die Zusammenfassung der Bedingungen für das Vergessen eines Namens mit Fehlerin
 
 <!-- id: freud-04-01-0243 -->
 
-<a id="freud-04-01-0243"></a>
-
 <!-- gw-pages: 13 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -227,8 +189,6 @@ Die Zusammenfassung der Bedingungen für das Vergessen eines Namens mit Fehlerin
 ## II
 
 <!-- id: freud-04-01-0244 -->
-
-<a id="freud-04-01-0244"></a>
 
 <!-- gw-pages: 13 -->
 <!-- gw-status: collated -->
@@ -239,8 +199,6 @@ Die Zusammenfassung der Bedingungen für das Vergessen eines Namens mit Fehlerin
 
 <!-- id: freud-04-01-0020 -->
 
-<a id="freud-04-01-0020"></a>
-
 <!-- gw-pages: 13 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -249,8 +207,6 @@ Die Zusammenfassung der Bedingungen für das Vergessen eines Namens mit Fehlerin
 Der gebräuchliche Sprachschatz unserer eigenen Sprache scheint innerhalb der Breite normaler Funktion gegen das Vergessen geschützt. Anders steht es bekanntlich mit den Vokabeln einer fremden Sprache. Die Disposition zum Vergessen derselben ist für alle Redeteile vorhanden, und ein erster Grad von Funktionsstörung zeigt sich in der Ungleichmäßigkeit unserer Verfügung über den fremden Sprachschatz, je nach unserem Allgemeinbefinden und dem Grade unserer Ermüdung. Dieses Vergessen geht in einer Reihe von Fällen nach demselben Mechanismus vor sich, den uns das Beispiel „Signorelli“ enthüllt hat. Ich werde zum Beweise hiefür eine einzige, aber durch wertvolle Eigentümlichkeiten ausgezeichnete Analyse mitteilen, die den Fall des Vergessens eines nicht substantivischen Wortes aus einem lateinischen Zitat betrifft. Man gestatte mir, den kleinen Vorfall breit und anschaulich vorzutragen.
 
 <!-- id: freud-04-01-0021 -->
-
-<a id="freud-04-01-0021"></a>
 
 <!-- gw-pages: 13,14 -->
 <!-- gw-status: collated -->
@@ -261,8 +217,6 @@ Im letzten Sommer erneuerte ich — wiederum auf der Ferienreise — die Bekannt
 
 <!-- id: freud-04-01-0022 -->
 
-<a id="freud-04-01-0022"></a>
-
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -271,8 +225,6 @@ Im letzten Sommer erneuerte ich — wiederum auf der Ferienreise — die Bekannt
 Gerne, erwiderte ich und zitierte, wie es richtig lautet:
 
 <!-- id: freud-04-01-0023 -->
-
-<a id="freud-04-01-0023"></a>
 
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
@@ -283,8 +235,6 @@ Exoriar(e) aliquis nostris ex ossibus ultor!
 
 <!-- id: freud-04-01-0024 -->
 
-<a id="freud-04-01-0024"></a>
-
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -294,8 +244,6 @@ Exoriar(e) aliquis nostris ex ossibus ultor!
 
 <!-- id: freud-04-01-0025 -->
 
-<a id="freud-04-01-0025"></a>
-
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -304,8 +252,6 @@ Exoriar(e) aliquis nostris ex ossibus ultor!
 Ich nahm diese Herausforderung bereitwilligst an, da ich einen Beitrag zu meiner Sammlung erhoffte. Ich sagte also: Das können wir gleich haben. Ich muß Sie nur bitten, mir aufrichtig und kritiklos alles mitzuteilen, was Ihnen einfällt, wenn Sie ohne bestimmte Absicht Ihre Aufmerksamkeit auf das vergessene Wort richten[¹](#freud-04-01-0245).
 
 <!-- id: freud-04-01-0245 -->
-
-<a id="freud-04-01-0245"></a>
 
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
@@ -319,8 +265,6 @@ Ich nahm diese Herausforderung bereitwilligst an, da ich einen Beitrag zu meiner
 
 <!-- id: freud-04-01-0026 -->
 
-<a id="freud-04-01-0026"></a>
-
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -329,8 +273,6 @@ Ich nahm diese Herausforderung bereitwilligst an, da ich einen Beitrag zu meiner
 „Gut, da komme ich also auf den lächerlichen Einfall, mir das Wort in folgender Art zu zerteilen: a und liquis.“
 
 <!-- id: freud-04-01-0027 -->
-
-<a id="freud-04-01-0027"></a>
 
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
@@ -341,8 +283,6 @@ Was soll das? — „Weiß ich nicht.“ — Was fällt Ihnen weiter dazu ein? �
 
 <!-- id: freud-04-01-0028 -->
 
-<a id="freud-04-01-0028"></a>
-
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -351,8 +291,6 @@ Was soll das? — „Weiß ich nicht.“ — Was fällt Ihnen weiter dazu ein? �
 Nein, noch lange nicht. Aber fahren Sie fort.
 
 <!-- id: freud-04-01-0029 -->
-
-<a id="freud-04-01-0029"></a>
 
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
@@ -363,8 +301,6 @@ Nein, noch lange nicht. Aber fahren Sie fort.
 
 <!-- id: freud-04-01-0030 -->
 
-<a id="freud-04-01-0030"></a>
-
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -373,8 +309,6 @@ Nein, noch lange nicht. Aber fahren Sie fort.
 Der Einfall ist nicht ganz ohne Zusammenhang mit dem Thema, über das wir uns unterhielten, ehe Ihnen das lateinische Wort entfiel.
 
 <!-- id: freud-04-01-0031 -->
-
-<a id="freud-04-01-0031"></a>
 
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
@@ -385,8 +319,6 @@ Der Einfall ist nicht ganz ohne Zusammenhang mit dem Thema, über das wir uns un
 
 <!-- id: freud-04-01-0032 -->
 
-<a id="freud-04-01-0032"></a>
-
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -395,8 +327,6 @@ Der Einfall ist nicht ganz ohne Zusammenhang mit dem Thema, über das wir uns un
 Ich warte.
 
 <!-- id: freud-04-01-0033 -->
-
-<a id="freud-04-01-0033"></a>
 
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
@@ -407,8 +337,6 @@ Ich warte.
 
 <!-- id: freud-04-01-0034 -->
 
-<a id="freud-04-01-0034"></a>
-
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -417,8 +345,6 @@ Ich warte.
 Enthalten Sie sich gefälligst jeder Kritik und —
 
 <!-- id: freud-04-01-0035 -->
-
-<a id="freud-04-01-0035"></a>
 
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
@@ -429,8 +355,6 @@ Enthalten Sie sich gefälligst jeder Kritik und —
 
 <!-- id: freud-04-01-0036 -->
 
-<a id="freud-04-01-0036"></a>
-
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -439,8 +363,6 @@ Enthalten Sie sich gefälligst jeder Kritik und —
 Doch wenigstens eine Aneinanderreihung von Heiligen und Kirchenvätern: Der heilige Simon, St. Augustinus, St. Benediktus. Ein Kirchenvater hieß, glaube ich, Origines. Drei dieser Namen sind übrigens auch Vornamen wie Paul im Namen Kleinpaul.
 
 <!-- id: freud-04-01-0037 -->
-
-<a id="freud-04-01-0037"></a>
 
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
@@ -451,8 +373,6 @@ Doch wenigstens eine Aneinanderreihung von Heiligen und Kirchenvätern: Der heil
 
 <!-- id: freud-04-01-0038 -->
 
-<a id="freud-04-01-0038"></a>
-
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -461,8 +381,6 @@ Doch wenigstens eine Aneinanderreihung von Heiligen und Kirchenvätern: Der heil
 Lassen Sie das; der heilige Januarius und der heilige Augustinus haben beide mit dem Kalender zu tun. Wollen Sie mich nicht an das Blutwunder erinnern?
 
 <!-- id: freud-04-01-0039 -->
-
-<a id="freud-04-01-0039"></a>
 
 <!-- gw-pages: 15,16 -->
 <!-- gw-status: collated -->
@@ -473,8 +391,6 @@ Lassen Sie das; der heilige Januarius und der heilige Augustinus haben beide mit
 
 <!-- id: freud-04-01-0040 -->
 
-<a id="freud-04-01-0040"></a>
-
 <!-- gw-pages: 16 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
@@ -483,8 +399,6 @@ Lassen Sie das; der heilige Januarius und der heilige Augustinus haben beide mit
 Nun und weiter? Warum stocken Sie?
 
 <!-- id: freud-04-01-0041 -->
-
-<a id="freud-04-01-0041"></a>
 
 <!-- gw-pages: 16 -->
 <!-- gw-status: collated -->
@@ -495,8 +409,6 @@ Nun und weiter? Warum stocken Sie?
 
 <!-- id: freud-04-01-0042 -->
 
-<a id="freud-04-01-0042"></a>
-
 <!-- gw-pages: 16 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -505,8 +417,6 @@ Nun und weiter? Warum stocken Sie?
 Für den Zusammenhang würde ich sorgen. Ich kann Sie ja nicht zwingen zu erzählen, was Ihnen unangenehm ist; dann verlangen Sie aber auch nicht von mir zu wissen, auf welchem Wege Sie jenes Wort aliquis vergessen haben.
 
 <!-- id: freud-04-01-0043 -->
-
-<a id="freud-04-01-0043"></a>
 
 <!-- gw-pages: 16 -->
 <!-- gw-status: collated -->
@@ -517,8 +427,6 @@ Für den Zusammenhang würde ich sorgen. Ich kann Sie ja nicht zwingen zu erzäh
 
 <!-- id: freud-04-01-0044 -->
 
-<a id="freud-04-01-0044"></a>
-
 <!-- gw-pages: 16 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 46 -->
@@ -527,8 +435,6 @@ Für den Zusammenhang würde ich sorgen. Ich kann Sie ja nicht zwingen zu erzäh
 Daß ihr die Periode ausgeblieben ist?
 
 <!-- id: freud-04-01-0045 -->
-
-<a id="freud-04-01-0045"></a>
 
 <!-- gw-pages: 16 -->
 <!-- gw-status: collated -->
@@ -539,8 +445,6 @@ Daß ihr die Periode ausgeblieben ist?
 
 <!-- id: freud-04-01-0046 -->
 
-<a id="freud-04-01-0046"></a>
-
 <!-- gw-pages: 16 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 48 -->
@@ -549,8 +453,6 @@ Daß ihr die Periode ausgeblieben ist?
 Das ist nicht mehr schwierig. Sie haben mich genügend darauf vorbereitet. Denken Sie an die Kalenderheiligen, an das Flüssigwerden des Blutes zu einem bestimmten Tage, den Aufruhr, wenn das Ereignis nicht eintritt, die deutliche Drohung, daß das Wunder vor sich gehen muß, sonst... Sie haben ja das Wunder des heiligen Januarius zu einer prächtigen Anspielung auf die Periode der Frau verarbeitet.
 
 <!-- id: freud-04-01-0047 -->
-
-<a id="freud-04-01-0047"></a>
 
 <!-- gw-pages: 16 -->
 <!-- gw-status: collated -->
@@ -561,8 +463,6 @@ Das ist nicht mehr schwierig. Sie haben mich genügend darauf vorbereitet. Denke
 
 <!-- id: freud-04-01-0048 -->
 
-<a id="freud-04-01-0048"></a>
-
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 50 -->
@@ -571,8 +471,6 @@ Das ist nicht mehr schwierig. Sie haben mich genügend darauf vorbereitet. Denke
 Das scheint mir unzweifelhaft. Erinnern Sie sich doch an Ihre Zerlegung in a—liquis und an die Assoziationen: Reliquien, Liquidation, Flüssigkeit. Soll ich noch den als Kind hingeopferten heiligen Simon, auf den Sie von den Reliquien her kamen, in den Zusammenhang einflechten?
 
 <!-- id: freud-04-01-0049 -->
-
-<a id="freud-04-01-0049"></a>
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
@@ -583,8 +481,6 @@ Das scheint mir unzweifelhaft. Erinnern Sie sich doch an Ihre Zerlegung in a—l
 
 <!-- id: freud-04-01-0050 -->
 
-<a id="freud-04-01-0050"></a>
-
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 52 -->
@@ -593,8 +489,6 @@ Das scheint mir unzweifelhaft. Erinnern Sie sich doch an Ihre Zerlegung in a—l
 Ich muß es Ihrer eigenen Beurteilung überlassen, ob Sie sich alle diese Zusammenhänge durch die Annahme eines Zufalls aufklären können. Ich sage Ihnen aber, jeder ähnliche Fall, den Sie analysieren wollen, wird Sie auf ebenso merkwürdige „Zufälle“ führen[²](#freud-04-01-0246).
 
 <!-- id: freud-04-01-0246 -->
-
-<a id="freud-04-01-0246"></a>
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
@@ -608,8 +502,6 @@ Ich muß es Ihrer eigenen Beurteilung überlassen, ob Sie sich alle diese Zusamm
 
 <!-- id: freud-04-01-0051 -->
 
-<a id="freud-04-01-0051"></a>
-
 <!-- gw-pages: 17,18 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 54 -->
@@ -618,8 +510,6 @@ Ich muß es Ihrer eigenen Beurteilung überlassen, ob Sie sich alle diese Zusamm
 Ich habe mehrere Gründe, diese kleine Analyse, für deren Überlassung ich meinem damaligen Reisegenossen Dank schulde, zu schätzen. Erstens, weil mir in diesem Falle gestattet war, aus einer Quelle zu schöpfen, die mir sonst versagt ist. Ich bin zumeist genötigt, die Beispiele von psychischer Funktionsstörung im täglichen Leben, die ich hier zusammenstelle, meiner Selbstbeobachtung zu entnehmen. Das weit reichere Material, das mir meine neurotischen Patienten liefern, suche ich zu vermeiden, weil ich den Einwand fürchten muß, die betreffenden Phänomene seien eben Erfolge und Äußerungen der Neurose. Es hat also besonderen Wert für meine Zwecke, wenn sich eine nervengesunde fremde Person zum Objekt einer solchen Untersuchung erbietet. In anderer Hinsicht wird mir diese Analyse bedeutungsvoll, indem sie einen Fall von Wortvergessen ohne Ersatzerinnern beleuchtet und meinen vorhin aufgestellten Satz bestätigt, daß das Auftauchen oder Ausbleiben von unrichtigen Ersatzerinnerungen eine wesentliche Unterscheidung nicht begründen kann.[³](#freud-04-01-0248)
 
 <!-- id: freud-04-01-0248 -->
-
-<a id="freud-04-01-0248"></a>
 
 <!-- gw-pages: 18 -->
 <!-- gw-status: collated -->
@@ -633,8 +523,6 @@ Ich habe mehrere Gründe, diese kleine Analyse, für deren Überlassung ich mein
 
 <!-- id: freud-04-01-0052 -->
 
-<a id="freud-04-01-0052"></a>
-
 <!-- gw-pages: 18,19,20 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
@@ -643,8 +531,6 @@ Ich habe mehrere Gründe, diese kleine Analyse, für deren Überlassung ich mein
 Der Hauptwert des Beispiels aliquis ist aber in einem anderen seiner Unterschiede von dem Falle „Signorelli“ gelegen. Im letzteren Beispiel wird die Reproduktion des Namens gestört durch die Nachwirkung eines Gedankenganges, der kurz vorher begonnen und abgebrochen wurde, dessen Inhalt aber in keinem deutlichen Zusammenhang mit dem neuen Thema stand, in dem der Name Signorelli enthalten war. Zwischen dem verdrängten und dem Thema des vergessenen Namens bestand bloß die Beziehung der zeitlichen Kontiguität; dieselbe reichte hin, damit sich die beiden durch eine äußerliche Assoziation in Verbindung setzen kannten[⁴](#freud-04-01-0249). Im Beispiel aliquis hingegen ist von einem solchen unabhängigen verdrängten Thema, welches unmittelbar vorher das bewußte Denken beschäftigt hätte und nun als Störung nachklänge, nichts zu merken. Die Störung der Reproduktion erfolgt hier aus dem Innern des angeschlagenen Themas heraus, indem sich unbewußt ein Widerspruch gegen die im Zitat dargestellte Wunschidee erhebt. Man muß sich den Hergang in folgender Art konstruieren: Der Redner hat bedauert, daß die gegenwärtige Generation seines Volkes in ihren Rechten verkürzt wird; eine neue Generation, weissagt er wie Dido, wird die Rache an den Bedrängern übernehmen. Er hat also den Wunsch nach Nachkommenschaft ausgesprochen. In diesem Moment fährt ihm ein widersprechender Gedanke dazwischen, „Wünschest du dir Nachkommenschaft wirklich so lebhaft? Das ist nicht wahr. In welche Verlegenheit kämest du, wenn du jetzt die Nachricht erhieltest, daß du von der einen Seite, die du kennst, Nachkommen zu erwarten hast? Nein, keine Nachkommenschaft, — wiewohl wir sie für die Rache brauchen.“ Dieser Widerspruch bringt sich nun zur Geltung, indem er genau wie im Beispiel Signorelli eine äußerliche Assoziation zwischen einem seiner Vorstellungselemente und einem, Element des beanstandeten Wunsches herstellt, und zwar diesmal auf eine höchst gewaltsame Weise durch einen gekünstelt erscheinenden Assoziationsumweg. Eine zweite wesentliche Übereinstimmung mit dem Beispiel Signorelli ergibt sich daraus, daß der Widerspruch aus verdrängten Quellen stammt und von Gedanken ausgeht, welche eine Abwendung der Aufmerksamkeit hervorrufen würden. — Soviel über die Verschiedenheit und über die innere Verwandtschaft der beiden Paradigmata des Namenvergessens. Wir haben einen zweiten Mechanismus des Vergessens kennen gelernt, die Störung eines Gedankens durch einen aus dem Verdrängten kommenden inneren Widerspruch. Wir werden diesem Vorgang, der uns als der leichter verständliche erscheint, im Laufe dieser Erörterungen noch wiederholt begegnen.
 
 <!-- id: freud-04-01-0249 -->
-
-<a id="freud-04-01-0249"></a>
 
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
@@ -658,8 +544,6 @@ Der Hauptwert des Beispiels aliquis ist aber in einem anderen seiner Unterschied
 
 <!-- id: freud-04-01-0250 -->
 
-<a id="freud-04-01-0250"></a>
-
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
@@ -668,8 +552,6 @@ Der Hauptwert des Beispiels aliquis ist aber in einem anderen seiner Unterschied
 ## III
 
 <!-- id: freud-04-01-0251 -->
-
-<a id="freud-04-01-0251"></a>
 
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
@@ -680,8 +562,6 @@ Der Hauptwert des Beispiels aliquis ist aber in einem anderen seiner Unterschied
 
 <!-- id: freud-04-01-0252 -->
 
-<a id="freud-04-01-0252"></a>
-
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
@@ -690,8 +570,6 @@ Der Hauptwert des Beispiels aliquis ist aber in einem anderen seiner Unterschied
 Erfahrungen, wie die eben erwähnte, über den Hergang des Vergessens eines Stückes aus einer fremdsprachigen Wortfolge können die Wißbegierde rege machen, ob denn das Vergessen von Wortfolgen in der Muttersprache eine wesentlich andere Aufklärung erfordere. Man pflegt zwar nicht verwundert zu sein, wenn man eine auswendig gelernte Formel oder ein Gedicht nach einiger Zeit nur ungetreu, mit Abänderungen und Lücken reproduzieren kann. Da aber dieses Vergessen das im Zusammenhang Erlernte nicht gleichmäßig betrifft, sondern wiederum einzelne Stücke daraus loszubröckeln scheint, könnte es sich der Mühe verlohnen, einzelne Beispiele von solcher fehlerhaft gewordenen Reproduktion analytisch zu untersuchen.
 
 <!-- id: freud-04-01-0253 -->
-
-<a id="freud-04-01-0253"></a>
 
 <!-- gw-pages: 21,22 -->
 <!-- gw-status: collated -->
@@ -702,8 +580,6 @@ Ein jüngerer Kollege, der im Gespräche mit mir die Vermutung äußerte, das Ve
 
 <!-- id: freud-04-01-0254 -->
 
-<a id="freud-04-01-0254"></a>
-
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
@@ -712,8 +588,6 @@ Ein jüngerer Kollege, der im Gespräche mit mir die Vermutung äußerte, das Ve
 Aber wird er auch willkommen scheinen,
 
 <!-- id: freud-04-01-0255 -->
-
-<a id="freud-04-01-0255"></a>
 
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
@@ -724,8 +598,6 @@ Jetzt, wo jeder Tag was Neues bringt?
 
 <!-- id: freud-04-01-0256 -->
 
-<a id="freud-04-01-0256"></a>
-
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 64 -->
@@ -734,8 +606,6 @@ Jetzt, wo jeder Tag was Neues bringt?
 Denn er ist noch Heide mit den Seinen
 
 <!-- id: freud-04-01-0257 -->
-
-<a id="freud-04-01-0257"></a>
 
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
@@ -746,8 +616,6 @@ Und sie sind Christen und — getauft.
 
 <!-- id: freud-04-01-0258 -->
 
-<a id="freud-04-01-0258"></a>
-
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 66 -->
@@ -756,8 +624,6 @@ Und sie sind Christen und — getauft.
 Ich hatte schon vorher wie befremdet aufgehorcht; nach dem Schlusse der letzten Zeile waren wir beide einig, daß hier eine Entstellung stattgefunden habe. Da es uns aber nicht gelang, dieselbe zu korrigieren, eilten wir zur Bibliothek, um Goethes Gedichte zur Hand zu nehmen, und fanden zu unserer Überraschung, daß die zweite Zeile dieser Strophe einen völlig anderen Wortlaut habe, der vom Gedächtnis des Kollegen gleichsam herausgeworfen und durch etwas anscheinend Fremdes ersetzt worden war. Es hieß richtig:
 
 <!-- id: freud-04-01-0259 -->
-
-<a id="freud-04-01-0259"></a>
 
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
@@ -768,8 +634,6 @@ Aber wird er auch willkommen scheinen,
 
 <!-- id: freud-04-01-0260 -->
 
-<a id="freud-04-01-0260"></a>
-
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 68 -->
@@ -778,8 +642,6 @@ Aber wird er auch willkommen scheinen,
 Wenn er teuer nicht die Gunst erkauft.
 
 <!-- id: freud-04-01-0261 -->
-
-<a id="freud-04-01-0261"></a>
 
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
@@ -790,8 +652,6 @@ Auf „erkauft“ reimte „getauft“ und es schien mir sonderbar, daß die Kon
 
 <!-- id: freud-04-01-0262 -->
 
-<a id="freud-04-01-0262"></a>
-
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 70 -->
@@ -800,8 +660,6 @@ Auf „erkauft“ reimte „getauft“ und es schien mir sonderbar, daß die Kon
 Können Sie sich erklären, fragte ich den Kollegen, daß Sie in dem Ihnen angeblich so wohl vertrauten Gedichte die Zeile so vollständig gestrichen haben, und haben Sie eine Ahnung, aus welchem Zusammenhang Sie den Ersatz holen konnten?
 
 <!-- id: freud-04-01-0263 -->
-
-<a id="freud-04-01-0263"></a>
 
 <!-- gw-pages: 22,23 -->
 <!-- gw-status: collated -->
@@ -812,8 +670,6 @@ Er war imstande, Aufklärung zu geben, obwohl er es offenbar nicht sehr gern tat
 
 <!-- id: freud-04-01-0264 -->
 
-<a id="freud-04-01-0264"></a>
-
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 72 -->
@@ -822,8 +678,6 @@ Er war imstande, Aufklärung zu geben, obwohl er es offenbar nicht sehr gern tat
 Das erschien mir einleuchtend, auch ohne daß ich die näheren Umstände zu wissen brauchte. Aber ich fragte weiter: Wie kommen Sie überhaupt dazu, sich und Ihre privaten Verhältnisse in den Text der „Braut von Korinth“ zu mengen? Bestehen vielleicht in Ihrem Falle solche Unterschiede der Religionsbekenntnisse, wie sie im Gedichte zur Bedeutung kommen?
 
 <!-- id: freud-04-01-0265 -->
-
-<a id="freud-04-01-0265"></a>
 
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
@@ -834,8 +688,6 @@ Das erschien mir einleuchtend, auch ohne daß ich die näheren Umstände zu wiss
 
 <!-- id: freud-04-01-0266 -->
 
-<a id="freud-04-01-0266"></a>
-
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 74 -->
@@ -844,8 +696,6 @@ Das erschien mir einleuchtend, auch ohne daß ich die näheren Umstände zu wiss
 wird oft Lieb’ und Treu
 
 <!-- id: freud-04-01-0267 -->
-
-<a id="freud-04-01-0267"></a>
 
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
@@ -856,8 +706,6 @@ wie ein böses Unkraut ausgerauft.)
 
 <!-- id: freud-04-01-0268 -->
 
-<a id="freud-04-01-0268"></a>
-
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 76 -->
@@ -867,8 +715,6 @@ Ich hatte nicht richtig geraten, aber es war merkwürdig zu erfahren, wie die ei
 
 <!-- id: freud-04-01-0269 -->
 
-<a id="freud-04-01-0269"></a>
-
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 77 -->
@@ -877,8 +723,6 @@ Ich hatte nicht richtig geraten, aber es war merkwürdig zu erfahren, wie die ei
 Sieh sie an genau[⁵](#freud-04-01-0271)!
 
 <!-- id: freud-04-01-0271 -->
-
-<a id="freud-04-01-0271"></a>
 
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
@@ -897,11 +741,9 @@ Sieh sie an genau[⁵](#freud-04-01-0271)!
 > <!-- gw-note-anchor: freud-04-01-0269 -->
 > <!-- gw-note-head: freud-04-01-0271 -->
 > <!-- gw-type: note -->
-> <a id="freud-04-01-0276"></a>Meine Kette hab’ ich dir gegeben;<br>Deine Locke nehm’ ich mit mir fort.<br>Sieh sie an genau!<br>Morgen bist du grau,<br>Und nur braun erscheinst du wieder dort.
+> Meine Kette hab’ ich dir gegeben;<br>Deine Locke nehm’ ich mit mir fort.<br>Sieh sie an genau!<br>Morgen bist du grau,<br>Und nur braun erscheinst du wieder dort.
 
 <!-- id: freud-04-01-0270 -->
-
-<a id="freud-04-01-0270"></a>
 
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
@@ -912,8 +754,6 @@ Morgen ist sie grau.
 
 <!-- id: freud-04-01-0277 -->
 
-<a id="freud-04-01-0277"></a>
-
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 81 -->
@@ -923,8 +763,6 @@ und fügte kurz hinzu: Sie ist etwas älter als ich. Um ihm nicht noch mehr Pein
 
 <!-- id: freud-04-01-0278 -->
 
-<a id="freud-04-01-0278"></a>
-
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 82 -->
@@ -933,8 +771,6 @@ und fügte kurz hinzu: Sie ist etwas älter als ich. Um ihm nicht noch mehr Pein
 Ein anderes Beispiel von Vergessen in der Wortfolge eines bekannten Gedichtes will ich nach C. G. Jung[⁶](#freud-04-01-0281) und mit den Worten des Autors anführen.
 
 <!-- id: freud-04-01-0281 -->
-
-<a id="freud-04-01-0281"></a>
 
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
@@ -948,8 +784,6 @@ Ein anderes Beispiel von Vergessen in der Wortfolge eines bekannten Gedichtes wi
 
 <!-- id: freud-04-01-0279 -->
 
-<a id="freud-04-01-0279"></a>
-
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 84 -->
@@ -958,8 +792,6 @@ Ein anderes Beispiel von Vergessen in der Wortfolge eines bekannten Gedichtes wi
 „Ein Herr will das bekannte Gedicht rezitieren: ‚Ein Fichtenbaum steht einsam usw.‘ In der Zeile: ‚Ihn schläfert‘ bleibt er rettungslos stecken, er hat ‚mit weißer Decke‘ total vergessen. Dieses Vergessen in einem so bekannten Vers schien mir auffallend, und ich ließ ihn nun reproduzieren, was ihm zu ‚mit weißer Decke‘ einfiel. Es entstand folgende Reihe: ‚Man denkt bei weißer Decke an ein Totentuch — ein Leintuch, mit dem man einen Toten zudeckt — (Pause) — jetzt fällt mir ein naher Freund ein — sein Bruder ist jüngst ganz plötzlich gestorben — er soll an einem Herzschlag gestorben sein — er war eben auch sehr korpulent — mein Freund ist auch korpulent und ich habe schon gedacht, es könnte ihm auch so gehen — er gibt sich wahrscheinlich zu wenig Bewegung — als ich von dem Todesfall hörte, ist mir plötzlich angst geworden, es könnte mir auch so gehen, da wir in unserer Familie sowieso Neigung zur Fettsucht haben, und auch mein Großvater an einem Herzschlag gestorben ist; ich finde mich auch zu korpulent und habe deshalb in diesen Tagen mit einer Entfettungskur begonnen“ “
 
 <!-- id: freud-04-01-0280 -->
-
-<a id="freud-04-01-0280"></a>
 
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
@@ -970,8 +802,6 @@ Ein anderes Beispiel von Vergessen in der Wortfolge eines bekannten Gedichtes wi
 
 <!-- id: freud-04-01-0282 -->
 
-<a id="freud-04-01-0282"></a>
-
 <!-- gw-pages: 25 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 86 -->
@@ -980,8 +810,6 @@ Ein anderes Beispiel von Vergessen in der Wortfolge eines bekannten Gedichtes wi
 Das nachstehende Beispiel von Vergessen einer Wortfolge, das ich meinem Freunde S. Ferenozi in Budapest verdanke, bezieht sich, anders als die vorigen, auf eine selbstgeprägte Rede, nicht auf einen vom Dichter übernommenen Satz. Es mag uns auch den nicht ganz gewöhnlichen Fall vorführen, daß sich das Vergessen in den Dienst unserer Besonnenheit stellt, wenn ihr die Gefahr droht, einem augenblicklichen Gelüste zu erliegen. Die Fehlleistung gelangt so zu einer nützlichen Funktion. Wenn wir wieder ernüchtert sind, geben wir dann jener inneren Strömung recht, welche sich vorhin nur durch ein Versagen — ein Vergessen, eine psychische Impotenz — äußern konnte.
 
 <!-- id: freud-04-01-0283 -->
-
-<a id="freud-04-01-0283"></a>
 
 <!-- gw-pages: 25,26 -->
 <!-- gw-status: collated -->
@@ -992,8 +820,6 @@ Das nachstehende Beispiel von Vergessen einer Wortfolge, das ich meinem Freunde 
 
 <!-- id: freud-04-01-0284 -->
 
-<a id="freud-04-01-0284"></a>
-
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 88 -->
@@ -1002,8 +828,6 @@ Das nachstehende Beispiel von Vergessen einer Wortfolge, das ich meinem Freunde 
 „Nachdem ich aber endlich die Erinnerung an das Gesuchte hatte, konnte ich es in der Gesellschaft, in der ich mich gerade befand, erst recht nicht erzählen. Die junge Gattin des Freundes, den ich an die Animalität des Unbewußten erinnert hatte, war auch unter den Anwesenden, und ich mußte wissen, daß sie zur Kenntnisnahme solcher unerfreulicher Einsichten gar nicht vorbereitet war. Durch das Vergessen ist mir eine Reihe unangenehmer Fragen ihrerseits und eine aussichtslose Diskussion erspart worden, und gerade das muß das Motiv der ‚temporären Amnesie‘ gewesen sein.“
 
 <!-- id: freud-04-01-0285 -->
-
-<a id="freud-04-01-0285"></a>
 
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
@@ -1014,8 +838,6 @@ Das nachstehende Beispiel von Vergessen einer Wortfolge, das ich meinem Freunde 
 
 <!-- id: freud-04-01-0286 -->
 
-<a id="freud-04-01-0286"></a>
-
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 90 -->
@@ -1024,8 +846,6 @@ Das nachstehende Beispiel von Vergessen einer Wortfolge, das ich meinem Freunde 
 „Daß sich in diesem Falle das Gesuchte so rasch einstellte, verdanke ich vielleicht auch dem Umstand, daß ich mich aus der Gesellschaft, in der es zensuriert war, sofort in ein menschenleeres Zimmer zurückzog.“
 
 <!-- id: freud-04-01-0287 -->
-
-<a id="freud-04-01-0287"></a>
 
 <!-- gw-pages: 26,27 -->
 <!-- gw-status: collated -->
@@ -1036,8 +856,6 @@ Ich habe seither zahlreiche andere Analysen in Fällen von Vergessen oder fehler
 
 <!-- id: freud-04-01-0288 -->
 
-<a id="freud-04-01-0288"></a>
-
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 92 -->
@@ -1046,8 +864,6 @@ Ich habe seither zahlreiche andere Analysen in Fällen von Vergessen oder fehler
 Ich wende mich nun wiederum zu dem Vergessen von Namen, wovon wir bisher weder die Kasuistik noch die Motive erschöpfend betrachtet haben. Da ich gerade diese Art von Fehlleistung bei mir zuzeiten reichlich beobachten kann, bin ich um Beispiele hiefür nicht verlegen. Die leisen Migränen, an denen ich noch immer leide, pflegen sich Stunden vorher durch Namenvergessen anzukündigen, und auf der Höhe des Zustandes, während dessen ich die Arbeit aufzugeben nicht genötigt bin, bleiben mir häufig alle Eigennamen aus. Nun könnten gerade Fälle wie der meinige zu einer prinzipiellen Einwendung gegen unsere analytischen Bemühungen Anlaß geben. Soll man aus solchen Beobachtungen nicht folgern müssen, daß die Verursachung der Vergeßlichkeit und speziell des Namenvergessens in Zirkulations- und allgemeinen Funktionsstörungen des Großhirns gelegen ist, und sich darum psychologische Erklärungsversuche für diese Phänomene ersparen? Ich meine keineswegs; das hieße den in allen Fällen gleichartigen Mechanismus eines Vorgangs mit dessen variabeln und nicht notwendig erforderlichen Begünstigungen verwechseln. An Stelle einer Auseinandersetzung will ich aber ein Gleichnis. zur Erledigung des Einwandes bringen.
 
 <!-- id: freud-04-01-0289 -->
-
-<a id="freud-04-01-0289"></a>
 
 <!-- gw-pages: 27,28 -->
 <!-- gw-status: collated -->
@@ -1058,8 +874,6 @@ Nehmen wir an, ich sei so unvorsichtig gewesen, zur Nachtzeit in einer menschenl
 
 <!-- id: freud-04-01-0290 -->
 
-<a id="freud-04-01-0290"></a>
-
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 94 -->
@@ -1068,8 +882,6 @@ Nehmen wir an, ich sei so unvorsichtig gewesen, zur Nachtzeit in einer menschenl
 Wenn ich die an mir selbst beobachteten Fälle von Namenvergessen analysiere, so finde ich fast regelmäßig, daß der vorenthaltene Name eine Beziehung zu einem Thema hat, welches meine Person nahe angeht, und starke, oft peinliche Affekte in mir hervorzurufen vermag. Nach der bequemen und empfehlenswerten Übung der Züricher Schule (Bleuler, Jung, Riklin) kann ich dasselbe auch in der Form ausdrücken: Der entzogene Name habe einen „persönlichen Komplex“ in mir gestreift. Die Beziehung des Namens zu meiner Person ist eine unerwartete, meist durch oberflächliche Assoziation (Wortzweideutigkeit, Gleichklang) vermittelte; sie kann allgemein als eine Seitenbeziehung gekennzeichnet werden. Einige einfache Beispiele werden die Natur derselben am besten erläutern:
 
 <!-- id: freud-04-01-0291 -->
-
-<a id="freud-04-01-0291"></a>
 
 <!-- gw-pages: 28,29 -->
 <!-- gw-status: collated -->
@@ -1080,8 +892,6 @@ Wenn ich die an mir selbst beobachteten Fälle von Namenvergessen analysiere, so
 
 <!-- id: freud-04-01-0292 -->
 
-<a id="freud-04-01-0292"></a>
-
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 96 -->
@@ -1090,8 +900,6 @@ Wenn ich die an mir selbst beobachteten Fälle von Namenvergessen analysiere, so
 2&#41; Ein anderer spricht von einer nahen Sommerfrische und behauptet, es gebe dort außer den zwei bekannten ein drittes Wirtshaus, an welches sich für ihn eine gewisse Erinnerung knüpfe; den Namen werde er mir sogleich sagen. Ich bestreite die Existenz dieses dritten Wirtshauses und berufe mich darauf, daß ich sieben Sommer hindurch in jenem Orte gewohnt habe, ihn also besser kennen muß als er. Durch den Widerspruch gereizt, hat er sich aber schon des Namens bemächtigt. Das Gasthaus heißt: der Hochwartner. Da muß ich freilich nachgeben, ja ich muß bekennen, daß ich sieben Sommer lang in der nächsten Nähe dieses von mir verleugneten Wirtshauses gewohnt habe. Warum sollte ich hier Namen ‚und Sache vergessen haben? Ich meine, weil der Name gar zu deutlich an den eines Wiener Fachkollegen anklingt, wiederum den „professionellen“ Komplex in mir anrührt.
 
 <!-- id: freud-04-01-0293 -->
-
-<a id="freud-04-01-0293"></a>
 
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
@@ -1102,8 +910,6 @@ Wenn ich die an mir selbst beobachteten Fälle von Namenvergessen analysiere, so
 
 <!-- id: freud-04-01-0294 -->
 
-<a id="freud-04-01-0294"></a>
-
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 98 -->
@@ -1112,8 +918,6 @@ Wenn ich die an mir selbst beobachteten Fälle von Namenvergessen analysiere, so
 4&#41; Das geradezu räuberische Wirken des „Familienkomplexes“ kann ich dann in einer ganzen Anzahl von Beispielen verfolgen.
 
 <!-- id: freud-04-01-0295 -->
-
-<a id="freud-04-01-0295"></a>
 
 <!-- gw-pages: 29,30 -->
 <!-- gw-status: collated -->
@@ -1124,8 +928,6 @@ Eines Tages kam ein junger Mann in meine Ordination, jüngerer Bruder einer Pati
 
 <!-- id: freud-04-01-0296 -->
 
-<a id="freud-04-01-0296"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 100 -->
@@ -1134,8 +936,6 @@ Eines Tages kam ein junger Mann in meine Ordination, jüngerer Bruder einer Pati
 5&#41; Ein andermal kann ich den Namen eines Patienten nicht finden, der zu meinen Jugendbeziehungen gehört. Die Analyse führt über einen langen Umweg, ehe sie mir den gesuchten Namen liefert. Der Patient hatte die Angst geäußert, das Augenlicht zu verlieren; dies rief die Erinnerung an einen jungen Mann wach, der durch einen Schuß blind geworden war; daran knüpfte sich wieder das Bild eines anderen Jünglings, der sich angeschossen hatte, und dieser letztere trug denselben Namen wie der erste Patient, obwohl er nicht mit ihm verwandt war. Den Namen fand ich aber erst, nachdem mir die Übertragung einer ängstlichen Erwartung von diesen beiden juvenilen Fällen auf eine Person meiner eigenen Familie bewußt geworden war.
 
 <!-- id: freud-04-01-0297 -->
-
-<a id="freud-04-01-0297"></a>
 
 <!-- gw-pages: 30,31 -->
 <!-- gw-status: collated -->
@@ -1146,8 +946,6 @@ Ein beständiger Strom von „Eigenbeziehung“ geht so durch mein Denken, von d
 
 <!-- id: freud-04-01-0298 -->
 
-<a id="freud-04-01-0298"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 102 -->
@@ -1157,8 +955,6 @@ Das Schönste dieser Art hat mir als eigenes Erlebnis ein Herr Lederer berichtet
 
 <!-- id: freud-04-01-0299 -->
 
-<a id="freud-04-01-0299"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 103 -->
@@ -1167,8 +963,6 @@ Das Schönste dieser Art hat mir als eigenes Erlebnis ein Herr Lederer berichtet
 6&#41; Die Wirksamkeit der Eigenbeziehung erkennt man auch in folgendem von Jung[⁷](#freud-04-01-0301) mitgeteilten Beispiel:
 
 <!-- id: freud-04-01-0301 -->
-
-<a id="freud-04-01-0301"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -1182,8 +976,6 @@ Das Schönste dieser Art hat mir als eigenes Erlebnis ein Herr Lederer berichtet
 
 <!-- id: freud-04-01-0300 -->
 
-<a id="freud-04-01-0300"></a>
-
 <!-- gw-pages: 31,32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 105 -->
@@ -1192,8 +984,6 @@ Das Schönste dieser Art hat mir als eigenes Erlebnis ein Herr Lederer berichtet
 „Ein Herr Y. verliebte sich erfolglos in eine Dame, welche bald darauf einen Herrn X. heiratete. Trotzdem nun Herr Y, den Herrn X. schon seit geraumer Zeit kennt und sogar in geschäftlichen Verbindungen mit ihm steht, vergißt er immer und immer wieder dessen Namen, so daß er sich mehreremal bei anderen Leuten danach erkundigen mußte, als er mit Herrn X. korrespondieren wollte.“
 
 <!-- id: freud-04-01-0302 -->
-
-<a id="freud-04-01-0302"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -1204,8 +994,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 
 <!-- id: freud-04-01-0303 -->
 
-<a id="freud-04-01-0303"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1214,8 +1002,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 7&#41; Das Motiv zum Vergessen eines Namens kann auch ein feineres sein, in einem sozusagen „sublimierten“ Groll gegen dessen Träger bestehen. So schreibt ein Fräulein I. v. K. aus Budapest:
 
 <!-- id: freud-04-01-0304 -->
-
-<a id="freud-04-01-0304"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -1226,8 +1012,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 
 <!-- id: freud-04-01-0305 -->
 
-<a id="freud-04-01-0305"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1236,8 +1020,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 8&#41; Auf etwas anderem Wege führte die Eigenbeziehung zum Vergessen eines Namens in dem folgenden von Ferenczi mitgeteilten Falle, dessen Analyse besonders durch die Aufklärung der Ersatzeinfälle (wie Botticelli—Boltraffio zu Signorelli) lehrreich wird.
 
 <!-- id: freud-04-01-0306 -->
-
-<a id="freud-04-01-0306"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -1248,8 +1030,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 
 <!-- id: freud-04-01-0307 -->
 
-<a id="freud-04-01-0307"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1258,8 +1038,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 „Dafür stellen sich folgende Einfälle ein: Kl. (ein Name) — Wilde — Nietzsche — Hauptmann.“
 
 <!-- id: freud-04-01-0308 -->
-
-<a id="freud-04-01-0308"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
@@ -1270,8 +1048,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 
 <!-- id: freud-04-01-0309 -->
 
-<a id="freud-04-01-0309"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 113 -->
@@ -1280,8 +1056,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 „Bei Kl. denkt sie sofort an Frau Kl, und daß sie eine gezierte, affektierte Person sei, die aber für ihr Alter sehr gut aussehe. ‚Sie wird nicht alt.‘ Als gemeinsamen Oberbegriff von Wilde und Nietzsche nennt sie ‚Geisteskrankheit‘. Dann sagt sie spöttisch: ‚Sie Freudianer werden so lange die Ursachen der Geisteskrankheiten suchen, bis Sie selbst geisteskrank werden‘ Dann: ‚Ich kann Wilde und Nietzsche nicht ausstehen. Ich verstehe sie nicht. Ich höre, sie waren beide homosexuell; Wilde hat sich mit jungen Leuten abgegeben“ (Trotzdem sie in diesem Satze den richtigen Namen — allerdings ungarisch — schon ausgesprochen hat, kann sie sich seiner immer noch nicht erinnern.)“
 
 <!-- id: freud-04-01-0310 -->
-
-<a id="freud-04-01-0310"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
@@ -1292,8 +1066,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 
 <!-- id: freud-04-01-0311 -->
 
-<a id="freud-04-01-0311"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 115 -->
@@ -1302,8 +1074,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 „Allerdings hat diese Dame, die im Alter von 39 Jahren den Gatten verlor und keine Aussicht hat, sich wieder zu verheiraten, Grund genug, der Erinnerung an alles, was an Jugend oder Alter gemahnt, auszuweichen. Auffallend ist die rein inhaltliche Assoziierung der Deckeinfälle zu dem gesuchten Namen und das Fehlen von Klangassoziationen.“
 
 <!-- id: freud-04-01-0312 -->
-
-<a id="freud-04-01-0312"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
@@ -1314,8 +1084,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 
 <!-- id: freud-04-01-0313 -->
 
-<a id="freud-04-01-0313"></a>
-
 <!-- gw-pages: 33,34 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 117 -->
@@ -1324,8 +1092,6 @@ Indes ist die Motivierung des Vergessens in diesem Falle durchsichtiger als in d
 „Als ich Prüfung aus Philosophie als Nebengegenstand machte, wurde ich vom Examinator nach der Lehre Epikurs gefragt, und dann weiter, ob ich wisse, wer dessen Lehre in späteren Jahrhunderten wieder aufgenommen habe. Ich antwortete mit dem Namen Pierre Gassendi, den ich gerade zwei Tage vorher im Café als Schüler Epikurs hatte nennen hören. Auf die erstaunte Frage, woher ich das wisse, gab ich kühn die Antwort, daß ich mich seit langem für Gassendi interessiert habe. Daraus ergab sich ein magna cum laude fürs Zeugnis, aber leider auch für später eine hartnäckige Neigung, den Namen Gassendi zu vergessen. Ich glaube, mein schlechtes Gewissen ist schuld daran, wenn ich diesen Namen allen Bemühungen zum Trotz jetzt nicht behalten kann. Ich hätte ihn ja auch damals nicht wissen sollen.“
 
 <!-- id: freud-04-01-0314 -->
-
-<a id="freud-04-01-0314"></a>
 
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
@@ -1336,8 +1102,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 
 <!-- id: freud-04-01-0315 -->
 
-<a id="freud-04-01-0315"></a>
-
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 119 -->
@@ -1346,8 +1110,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 10&#41; Ich schalte hier noch ein Beispiel von Vergessen eines Städtenamens ein, welches vielleicht nicht so einfach ist wie die vorher angeführten, aber jedem mit solchen Untersuchungen Vertrauteren glaubwürdig und wertvoll erscheinen wird. Der Name einer italienischen Stadt entzieht sich der Erinnerung infolge seiner weitgehenden Klangähnlichkeit mit einem weiblichen Vornamen, an den sich vielerlei affektvolle, in der Mitteilung wohl nicht erschöpfend ausgeführte Erinnerungen knüpfen. S. Ferenczi (Budapest), der diesen Fall von Vergessen an sich selbst beobachtete, hat ihn behandelt, wie man einen Traum oder eine neurotische Idee analysiert, und dies gewiß mit Recht.
 
 <!-- id: freud-04-01-0316 -->
-
-<a id="freud-04-01-0316"></a>
 
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
@@ -1358,8 +1120,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 
 <!-- id: freud-04-01-0317 -->
 
-<a id="freud-04-01-0317"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 121 -->
@@ -1368,8 +1128,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 „Diesen ‚Löwen‘ sehe ich in Gestalt einer Marmorstatue wie gegenständlich vor mir stehen, merke aber sofort, daß er weniger dem Löwen auf dem Freiheitsdenkmal zu Brescia (das ich nur im Bilde gesehen habe), als jenem anderen marmornen Löwen ähnelt, den ich am Grabdenkmal der in den Tuilerien gefallenen Schweizer Gardisten in Luzern gesehen habe, und dessen Reproduktion en miniature auf meinem Bücherschrank steht. Endlich fällt mir der gesuchte Name doch ein: es ist Verona.“
 
 <!-- id: freud-04-01-0318 -->
-
-<a id="freud-04-01-0318"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
@@ -1380,8 +1138,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 
 <!-- id: freud-04-01-0319 -->
 
-<a id="freud-04-01-0319"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 123 -->
@@ -1390,8 +1146,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 „An Capua assoziiere ich sofort caput mortuum. Ich verglich Veronikas Kopf sehr oft mit einem Totenschädel. — Das ungarische Wort kapzsi (geldgierig) gab sicher auch eine Determinierung für die Verschiebung her. Natürlich finde ich auch jene viel direkteren Assoziationswege, die Capua und Verona als geographische Begriffe und als italienische Worte mit gleichem Rhythmus miteinander verbinden.“
 
 <!-- id: freud-04-01-0320 -->
-
-<a id="freud-04-01-0320"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
@@ -1402,8 +1156,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 
 <!-- id: freud-04-01-0321 -->
 
-<a id="freud-04-01-0321"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 125 -->
@@ -1412,8 +1164,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 „Meine Antipathie war seinerzeit so heftig, daß ich Veronika förmlich ekelhaft fand und mehreremal mein Erstaunen darüber äußerte, daß sie doch ein Liebesleben haben und geliebt werden konnte; ‚sie zu küssen‘ — sagte ich — ‚muß ja einen Brechreiz hervorrufen.‘ Und doch war sie sicher längst in Beziehung zu bringen zur Idee der gefallenen Schweizer Gardisten.“
 
 <!-- id: freud-04-01-0322 -->
-
-<a id="freud-04-01-0322"></a>
 
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
@@ -1424,8 +1174,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 
 <!-- id: freud-04-01-0323 -->
 
-<a id="freud-04-01-0323"></a>
-
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 127 -->
@@ -1434,8 +1182,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 „An Luzern knüpft sich der Gedanke an den Sommer, den Veronika mit ihrer Dienstherrschaft am Vierwaldstätter See in der Nähe von Luzern verbrachte; an die ‚Schweizer Garde‘ wiederum die Erinnerung, daß sie nicht nur die Kinder, sondern auch die erwachsenen Mitglieder der Familie zu tyrannisieren verstand und sich in der Rolle der Garde-Dame gefiel.“
 
 <!-- id: freud-04-01-0324 -->
-
-<a id="freud-04-01-0324"></a>
 
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
@@ -1446,8 +1192,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 
 <!-- id: freud-04-01-0325 -->
 
-<a id="freud-04-01-0325"></a>
-
 <!-- gw-pages: 36,37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 129 -->
@@ -1457,8 +1201,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 
 <!-- id: freud-04-01-0326 -->
 
-<a id="freud-04-01-0326"></a>
-
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 130 -->
@@ -1467,8 +1209,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 11&#41; Auch das nachstehende Beispiel[⁸](#freud-04-01-0328) kann zeigen, wie ein zurzeit die Person beherrschender Eigenkomplex ein Namenvergessen an weit abliegender Stelle hervorruft:
 
 <!-- id: freud-04-01-0328 -->
-
-<a id="freud-04-01-0328"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
@@ -1482,8 +1222,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 
 <!-- id: freud-04-01-0327 -->
 
-<a id="freud-04-01-0327"></a>
-
 <!-- gw-pages: 37,38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 132 -->
@@ -1492,8 +1230,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 „Zwei Männer, ein älterer und ein jüngerer, die vor sechs Monaten gemeinsam in Sizilien gereist sind, tauschen Erinnerungen an jene schönen und inhaltreichen Tage aus. ‚Wie hat nur der Ort geheißen,‘ fragt der Jüngere, ‚an dem wir übernachtet haben, um die Partie nach Selinunt zu machen? Calatafimi, nicht wahr?‘ — Der Ältere weist dies zurück: ‚Gewiß nicht, aber ich habe den Namen ebenfalls vergessen, obwohl ich mich an alle Einzelheiten des Aufenthaltes dort sehr gut erinnere. Es reicht bei mir hin, daß ich merke, ein anderer habe einen Namen vergessen; sogleich wird auch bei mir das Vergessen induziert. Wollen wir den Namen nicht suchen? Mir fällt aber kein anderer ein als Caltanisetta, der doch gewiß nicht der richtige ist.“ — ‚Nein,‘ sagt der Jüngere, ‚der Name fängt mit w an oder es kommt ein w darin vor.‘ — ‚Ein w gibt es doch im Italienischen nicht,‘ mahnt der Ältere. — ‚Ich meinte ja auch nur ein v und habe nur w gesagt, weil ich’s von meiner Muttersprache her so gewohnt bin.‘ — Der Ältere sträubt sich gegen das v. Er meint: ‚Ich glaube, ich habe überhaupt schon viele sizilianische Namen vergessen; es wäre an der Zeit, Versuche zu machen. Wie heißt z. B. der hochgelegene Ort, der im Altertum Enna geheißen hat? — Ah, ich weiß schon: Castrogiovanni.‘ — Im nächsten Moment hat der Jüngere auch den verlorenen Namen wiedergefunden. Er ruft: Castelvetrano und freut sich, das behauptete v» nachweisen zu können. Der Ältere vermißt noch eine Weile das Bekanntheitsgefühl; nachdem er aber den Namen akzeptiert hat, soll er Auskunft darüber geben, weshalb er ihm entfallen war. Er meint: ‚Offenbar weil die zweite Hälfte vetrano an — Veteran anklingt. Ich weiß schon, daß ich nicht gern ans Altern denke und in sonderbarer Weise reagiere, wenn ich daran gemahnt werde. So z. B. habe ich unlängst einem hochgeschätzten Freund in der merkwürdigsten Einkleidung vorgehalten, daß er ‚längst über die Jahre der Jugend hinaus sei‘, weil dieser früher einmal mitten unter den schmeichelhaftesten Äußerungen über mich auch behauptete: ‚Ich sei kein junger Mann mehr.‘ Daß sich der Widerstand bei mir gegen die zweite Hälfte des Namens Castelvetrano gerichtet hat, geht ja auch daraus hervor, daß der Anlaut desselben in dem Ersatznamen Caltanisetta wiedergekehrt war“ — ‚Und der Name Caltanisetta selbst?‘ fragt der Jüngere. — ‚Der ist mir immer wie ein Kosenamen für ein junges Weib erschienen,‘ gesteht der Ältere ein.“
 
 <!-- id: freud-04-01-0329 -->
-
-<a id="freud-04-01-0329"></a>
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
@@ -1504,8 +1240,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 
 <!-- id: freud-04-01-0330 -->
 
-<a id="freud-04-01-0330"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 134 -->
@@ -1514,8 +1248,6 @@ Will man die Intensität der Abneigung gegen die Erinnerung an diese Prüfungsep
 „Der Ältere glaubt so für sein Namenvergessen Rechenschaft gegeben zu haben. Aus welchem Motiv der Jüngere zum gleichen Ausfallsphänomen gekommen war, wurde nicht untersucht.“
 
 <!-- id: freud-04-01-0331 -->
-
-<a id="freud-04-01-0331"></a>
 
 <!-- gw-pages: 38,39 -->
 <!-- gw-status: collated -->
@@ -1526,8 +1258,6 @@ Neben den Motiven des Namenvergessens verdient auch der Mechanismus desselben un
 
 <!-- id: freud-04-01-0332 -->
 
-<a id="freud-04-01-0332"></a>
-
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 136 -->
@@ -1536,8 +1266,6 @@ Neben den Motiven des Namenvergessens verdient auch der Mechanismus desselben un
 12&#41; Dr. Ed. Hitschmann: „Herr N. will die Buchhandlungsfirma Gilhofer &amp; Ranschburg jemandem angeben. Es fällt ihm aber trotz allen Nachdenkens nur der Name Ranschburg ein, trotzdem ihm die Firma sonst sehr geläufig ist. Mit einer leichten Unbefriedigung darüber nach Hause kommend, ist ihm die Sache wichtig genug, um den anscheinend bereits schlafenden Bruder nach der ersten Hälfte des Firmanamens zu fragen. Derselbe nennt ihn anstandslos. Darauf fällt Herrn N. sofort zu ‚Gilhofer‘ das Wort ‚Gallhof‘ ein. Zum ‚Gallhof‘ hatte er einige Monate vorher in Gesellschaft eines anziehenden Mädchens einen erinnerungsreichen Spaziergang gemacht. Das Mädchen hatte ihm als Andenken einen Gegenstand geschenkt, auf dem. geschrieben steht: ‚Zur Erinnerung an die schönen Gallhofer Stunden.‘ In den letzten Tagen vor dem Namenvergessen wurde dieser Gegenstand, scheinbar zufällig, beim raschen Zuschieben der Lade durch N. stark beschädigt, was er — mit dem Sinne von Symptomhandlungen vertraut — nicht ohne Schuldgefühl konstatierte. Er war in diesen Tagen in etwas ambivalenter Stimmung zu der Dame, die er zwar liebte, deren Ehewunsch er aber zaudernd gegenüberstand.“ (Internat. Zeitschr. f. Psychoanalyse I, 1913.)
 
 <!-- id: freud-04-01-0333 -->
-
-<a id="freud-04-01-0333"></a>
 
 <!-- gw-pages: 39,40 -->
 <!-- gw-status: collated -->
@@ -1548,8 +1276,6 @@ Neben den Motiven des Namenvergessens verdient auch der Mechanismus desselben un
 
 <!-- id: freud-04-01-0334 -->
 
-<a id="freud-04-01-0334"></a>
-
 <!-- gw-pages: 40 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 138 -->
@@ -1558,8 +1284,6 @@ Neben den Motiven des Namenvergessens verdient auch der Mechanismus desselben un
 Erinnert man sich bei diesem Beispiel an das ihm sozusagen benachbarte, in welchem der Ortsnamen Nervi nicht erinnert werden kann (Beispiel 1), so sieht man, wie sich der Doppelsinn eines Wortes durch die Klangähnlichkeit zweier Worte ersetzen läßt.
 
 <!-- id: freud-04-01-0335 -->
-
-<a id="freud-04-01-0335"></a>
 
 <!-- gw-pages: 40,41 -->
 <!-- gw-status: collated -->
@@ -1570,8 +1294,6 @@ Erinnert man sich bei diesem Beispiel an das ihm sozusagen benachbarte, in welch
 
 <!-- id: freud-04-01-0336 -->
 
-<a id="freud-04-01-0336"></a>
-
 <!-- gw-pages: 41 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 140 -->
@@ -1580,8 +1302,6 @@ Erinnert man sich bei diesem Beispiel an das ihm sozusagen benachbarte, in welch
 Es ist auch zweckmäßig, daß wir uns durch einige Beispiele daran mahnen lassen, in den Dienst wie verschiedener Absichten sich die Fehlleistung des Namenvergessens stellen kann.
 
 <!-- id: freud-04-01-0337 -->
-
-<a id="freud-04-01-0337"></a>
 
 <!-- gw-pages: 41,42 -->
 <!-- gw-status: collated -->
@@ -1592,8 +1312,6 @@ Es ist auch zweckmäßig, daß wir uns durch einige Beispiele daran mahnen lasse
 
 <!-- id: freud-04-01-0338 -->
 
-<a id="freud-04-01-0338"></a>
-
 <!-- gw-pages: 42,43 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 142 -->
@@ -1602,8 +1320,6 @@ Es ist auch zweckmäßig, daß wir uns durch einige Beispiele daran mahnen lasse
 Wir sind vielleicht noch nicht vorbereitet, dieses schöne Beispiel nach all seinen Beziehungen zu würdigen. Einfacher ist das nachfolgende, in dem zwar nicht ein Name, aber ein fremdsprachliches Wort aus einem in der Situation liegenden Motiv vergessen wird. (Wir bemerken schon, daß wir dieselben Vorgänge behandeln, ob sie sich nun auf Eigennamen, Vornamen, fremdsprachliche Worte oder Wortfolgen beziehen.) Hier vergißt ein junger Mann das englische Wort für Gold, das mit dem deutschen identisch ist, um Anlaß zu einer ihm erwünschten Handlung zu finden.
 
 <!-- id: freud-04-01-0339 -->
-
-<a id="freud-04-01-0339"></a>
 
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
@@ -1614,8 +1330,6 @@ Wir sind vielleicht noch nicht vorbereitet, dieses schöne Beispiel nach all sei
 
 <!-- id: freud-04-01-0340 -->
 
-<a id="freud-04-01-0340"></a>
-
 <!-- gw-pages: 43,44 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 144 -->
@@ -1624,8 +1338,6 @@ Wir sind vielleicht noch nicht vorbereitet, dieses schöne Beispiel nach all sei
 17&#41; teile noch nach J. Stärcke eine interessante Beobachtung von Vergessen und Wiederauffinden eines Eigennamens mit, die sich dadurch auszeichnet, daß mit dem Namenvergessen die Fälschung der Wortfolge eines Gedichtes wie im Beispiel der „Braut von Korinth“ verbunden ist.
 
 <!-- id: freud-04-01-0341 -->
-
-<a id="freud-04-01-0341"></a>
 
 <!-- gw-pages: 44 -->
 <!-- gw-status: collated -->
@@ -1636,8 +1348,6 @@ Wir sind vielleicht noch nicht vorbereitet, dieses schöne Beispiel nach all sei
 
 <!-- id: freud-04-01-0342 -->
 
-<a id="freud-04-01-0342"></a>
-
 <!-- gw-pages: 44,45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 146 -->
@@ -1646,8 +1356,6 @@ Wir sind vielleicht noch nicht vorbereitet, dieses schöne Beispiel nach all sei
 Jetzt fällt ihm plötzlich der Name des dummen Studenten ein: Lindeman! Weil er sich schon früher erinnert hatte, daß der Name auf... man ausgeht, war also Linde noch länger verdrängt geblieben. Auf die Frage, was ihm bei Linde einfällt, sagt er zuerst: ‚Dabei fällt mir gar nichts ein.‘ Auf mein Drängen, daß ihm bei diesem Worte doch wohl etwas einfallen wird, sagt er, indem er aufwärts blickt und mit der Hand eine Gebärde in der Luft macht: ‚Nun ja, eine Linde, das ist ein schöner. Baum.‘ Weiter will ihm dabei nichts einfallen. Alle schweigen und jedermann verfolgt seine Lektüre und andere Beschäftigung, bis Z. einige Augenblicke später in träumerischem Tone folgendes zitiert:
 
 <!-- id: freud-04-01-0343 -->
-
-<a id="freud-04-01-0343"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
@@ -1658,8 +1366,6 @@ Steht er mit festen
 
 <!-- id: freud-04-01-0344 -->
 
-<a id="freud-04-01-0344"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 148 -->
@@ -1668,8 +1374,6 @@ Steht er mit festen
 Gefügigen Knochen
 
 <!-- id: freud-04-01-0345 -->
-
-<a id="freud-04-01-0345"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
@@ -1680,8 +1384,6 @@ Auf der Erde,
 
 <!-- id: freud-04-01-0346 -->
 
-<a id="freud-04-01-0346"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 150 -->
@@ -1690,8 +1392,6 @@ Auf der Erde,
 So reicht er nicht auf,
 
 <!-- id: freud-04-01-0347 -->
-
-<a id="freud-04-01-0347"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
@@ -1702,8 +1402,6 @@ Nur mit der Linde
 
 <!-- id: freud-04-01-0348 -->
 
-<a id="freud-04-01-0348"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 152 -->
@@ -1712,8 +1410,6 @@ Nur mit der Linde
 Oder der Rebe
 
 <!-- id: freud-04-01-0349 -->
-
-<a id="freud-04-01-0349"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
@@ -1724,8 +1420,6 @@ Sich zu vergleichen.
 
 <!-- id: freud-04-01-0350 -->
 
-<a id="freud-04-01-0350"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 154 -->
@@ -1734,8 +1428,6 @@ Sich zu vergleichen.
 Ich stieß einen Triumphschrei aus: ‚Da haben wir den Erdmann,‘ sagte ich. ‚Jener Mann, der ‚auf der Erde steht‘, das ist also der Erde-Mann oder Erdmann, kann nicht aufreichen, sich mit der Linde (Lindeman) oder der Rebe (Weinhändler) zu vergleichen. Mit anderen Worten: jener Lindeman, der dumme Student, der später Weinhändler geworden ist, war schon ein Esel, aber der Erdmann ist ein noch viel größerer Esel, kann sich mit diesem Lindeman noch nicht vergleichen.‘ — Eine solche im Unbewußten gehaltene Hohn- oder Schmährede ist etwas sehr Gewöhnliches, darum kam es mir vor, daß die Hauptursache des Namenvergessens jetzt wohl gefunden war.
 
 <!-- id: freud-04-01-0351 -->
-
-<a id="freud-04-01-0351"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
@@ -1746,8 +1438,6 @@ Ich fragte jetzt, aus welchem Gedichte die zitierten Zeilen stammten. Z. sagte, 
 
 <!-- id: freud-04-01-0352 -->
 
-<a id="freud-04-01-0352"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 156 -->
@@ -1756,8 +1446,6 @@ Ich fragte jetzt, aus welchem Gedichte die zitierten Zeilen stammten. Z. sagte, 
 Edel sei der Mensch
 
 <!-- id: freud-04-01-0353 -->
-
-<a id="freud-04-01-0353"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
@@ -1768,8 +1456,6 @@ Hilfreich und gut!
 
 <!-- id: freud-04-01-0354 -->
 
-<a id="freud-04-01-0354"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 158 -->
@@ -1778,8 +1464,6 @@ Hilfreich und gut!
 und daß weiter auch darin vorkommt:
 
 <!-- id: freud-04-01-0355 -->
-
-<a id="freud-04-01-0355"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
@@ -1790,8 +1474,6 @@ Und hebt er sich aufwärts,
 
 <!-- id: freud-04-01-0356 -->
 
-<a id="freud-04-01-0356"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 160 -->
@@ -1800,8 +1482,6 @@ Und hebt er sich aufwärts,
 So spielen mit ihm die Winde.
 
 <!-- id: freud-04-01-0357 -->
-
-<a id="freud-04-01-0357"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1812,8 +1492,6 @@ Am nächsten Tag suchte ich dieses Gedicht von Goethe auf, und es zeigte sich, d
 
 <!-- id: freud-04-01-0358 -->
 
-<a id="freud-04-01-0358"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 162 -->
@@ -1822,8 +1500,6 @@ Am nächsten Tag suchte ich dieses Gedicht von Goethe auf, und es zeigte sich, d
 a) Die ersten zitierten Zeilen lauten (vgl. oben):
 
 <!-- id: freud-04-01-0359 -->
-
-<a id="freud-04-01-0359"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1834,8 +1510,6 @@ Steht er mit festen
 
 <!-- id: freud-04-01-0360 -->
 
-<a id="freud-04-01-0360"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 164 -->
@@ -1844,8 +1518,6 @@ Steht er mit festen
 Markigen Knochen.
 
 <!-- id: freud-04-01-0361 -->
-
-<a id="freud-04-01-0361"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1856,8 +1528,6 @@ Gefügige Knochen wäre eine ziemlich fremdartige Kombination. Darauf will ich a
 
 <!-- id: freud-04-01-0362 -->
 
-<a id="freud-04-01-0362"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 166 -->
@@ -1866,8 +1536,6 @@ Gefügige Knochen wäre eine ziemlich fremdartige Kombination. Darauf will ich a
 b) Die folgenden Zeilen dieser Strophe lauten (vgl. oben):
 
 <!-- id: freud-04-01-0363 -->
-
-<a id="freud-04-01-0363"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1878,8 +1546,6 @@ Auf der wohlbegründeten
 
 <!-- id: freud-04-01-0364 -->
 
-<a id="freud-04-01-0364"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 168 -->
@@ -1888,8 +1554,6 @@ Auf der wohlbegründeten
 Dauernden Erde,
 
 <!-- id: freud-04-01-0365 -->
-
-<a id="freud-04-01-0365"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1900,8 +1564,6 @@ Reicht er nicht auf,
 
 <!-- id: freud-04-01-0366 -->
 
-<a id="freud-04-01-0366"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 170 -->
@@ -1910,8 +1572,6 @@ Reicht er nicht auf,
 Nur mit der Eiche
 
 <!-- id: freud-04-01-0367 -->
-
-<a id="freud-04-01-0367"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1922,8 +1582,6 @@ Oder der Rebe
 
 <!-- id: freud-04-01-0368 -->
 
-<a id="freud-04-01-0368"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 172 -->
@@ -1932,8 +1590,6 @@ Oder der Rebe
 Sich zu vergleichen.
 
 <!-- id: freud-04-01-0369 -->
-
-<a id="freud-04-01-0369"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1944,8 +1600,6 @@ Es kommt also im ganzen Gedicht keine Linde vor! Der Wechsel von Linde statt Eic
 
 <!-- id: freud-04-01-0370 -->
 
-<a id="freud-04-01-0370"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 174 -->
@@ -1954,8 +1608,6 @@ Es kommt also im ganzen Gedicht keine Linde vor! Der Wechsel von Linde statt Eic
 c) Dieses Gedicht heißt: ‚Grenzen der Menschheit‘ und enthält eine Vergleichung zwischen der Allmacht der Götter und der geringen Macht des’ Menschen. Das Gedicht, dessen Anfang lautet:
 
 <!-- id: freud-04-01-0371 -->
-
-<a id="freud-04-01-0371"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1966,8 +1618,6 @@ Edel sei der Mensch,
 
 <!-- id: freud-04-01-0372 -->
 
-<a id="freud-04-01-0372"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 176 -->
@@ -1977,8 +1627,6 @@ Hilfreich und gut!
 
 <!-- id: freud-04-01-0373 -->
 
-<a id="freud-04-01-0373"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 177 -->
@@ -1987,8 +1635,6 @@ Hilfreich und gut!
 ist aber ein anderes Gedicht, das einige Seiten weiter steht. Es heißt: ‚Das Göttliche‘, und enthält ebenso Gedanken über Götter und Menschen. Weil hierauf nicht näher eingegangen worden ist, kann ich höchstens vermuten, daß auch Gedanken über Leben und Tod, über das Zeitliche und das Ewige und über das eigene schwache Leben und den künftigen Tod beim Entstehen dieses Falles eine Rolle gespielt haben.[⁹](#freud-04-01-0375)“
 
 <!-- id: freud-04-01-0375 -->
-
-<a id="freud-04-01-0375"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -2002,8 +1648,6 @@ ist aber ein anderes Gedicht, das einige Seiten weiter steht. Es heißt: ‚Das 
 
 <!-- id: freud-04-01-0376 -->
 
-<a id="freud-04-01-0376"></a>
-
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 179 -->
@@ -2012,8 +1656,6 @@ ist aber ein anderes Gedicht, das einige Seiten weiter steht. Es heißt: ‚Das 
 In manchen dieser Beispiele werden alle Feinheiten der psychoanalytischen Technik in Anspruch genommen, um ein Namenvergessen aufzuklären. Wer mehr von solcher Arbeit kennen lernen will, den verweise ich auf eine Mitteilung von E. Jones (London), die aus dem Englischen übersetzt ist[¹⁰](#freud-04-01-0381).
 
 <!-- id: freud-04-01-0381 -->
-
-<a id="freud-04-01-0381"></a>
 
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
@@ -2027,8 +1669,6 @@ In manchen dieser Beispiele werden alle Feinheiten der psychoanalytischen Techni
 
 <!-- id: freud-04-01-0377 -->
 
-<a id="freud-04-01-0377"></a>
-
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 181 -->
@@ -2037,8 +1677,6 @@ In manchen dieser Beispiele werden alle Feinheiten der psychoanalytischen Techni
 18&#41; Ferenczi hat bemerkt, daß das Namenvergessen auch als hysterisches Symptom auftreten kann. Es zeigt dann einen Mechanismus, der sich von dem der Fehlleistung weit entfernt. Wie diese Unterscheidung gemeint ist, soll aus seiner Mitteilung ersichtlich werden:
 
 <!-- id: freud-04-01-0378 -->
-
-<a id="freud-04-01-0378"></a>
 
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
@@ -2049,8 +1687,6 @@ In manchen dieser Beispiele werden alle Feinheiten der psychoanalytischen Techni
 
 <!-- id: freud-04-01-0379 -->
 
-<a id="freud-04-01-0379"></a>
-
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 183 -->
@@ -2059,8 +1695,6 @@ In manchen dieser Beispiele werden alle Feinheiten der psychoanalytischen Techni
 Ich könnte die Beispiele von Namenvergessen vermehren und die Diskussion derselben sehr viel weiter führen, wenn ich nicht vermeiden wollte, fast alle Gesichtspunkte, die für spätere Themata in Betracht kommen, schon hier beim ersten zu erörtern. Doch darf ich mir gestatten, die Ergebnisse der hier mitgeteilten Analysen in einigen Sätzen zusammenzufassen:
 
 <!-- id: freud-04-01-0380 -->
-
-<a id="freud-04-01-0380"></a>
 
 <!-- gw-pages: 47,48 -->
 <!-- gw-status: collated -->
@@ -2071,8 +1705,6 @@ Der Mechanismus des Namenvergessens (richtiger: des Entfallens, zeitweiligen Ver
 
 <!-- id: freud-04-01-0382 -->
 
-<a id="freud-04-01-0382"></a>
-
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 185 -->
@@ -2081,8 +1713,6 @@ Der Mechanismus des Namenvergessens (richtiger: des Entfallens, zeitweiligen Ver
 Unter den störenden Komplexen erweisen sich die der Eigenbeziehung (die persönlichen, familiären, beruflichen) als die wirksamsten.
 
 <!-- id: freud-04-01-0383 -->
-
-<a id="freud-04-01-0383"></a>
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
@@ -2093,8 +1723,6 @@ Ein Name, der infolge von Mehrdeutigkeit mehreren Gedankenkreisen (Komplexen) an
 
 <!-- id: freud-04-01-0384 -->
 
-<a id="freud-04-01-0384"></a>
-
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 187 -->
@@ -2103,8 +1731,6 @@ Ein Name, der infolge von Mehrdeutigkeit mehreren Gedankenkreisen (Komplexen) an
 Unter den Motiven dieser Störungen leuchtet die Absicht hervor, die Erweckung von Unlust durch Erinnern zu vermeiden.
 
 <!-- id: freud-04-01-0385 -->
-
-<a id="freud-04-01-0385"></a>
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
@@ -2115,8 +1741,6 @@ Man kann im allgemeinen zwei Hauptfälle des Namenvergessens unterscheiden, wenn
 
 <!-- id: freud-04-01-0386 -->
 
-<a id="freud-04-01-0386"></a>
-
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 189 -->
@@ -2126,8 +1750,6 @@ Ein Überblick dieser allgemeinen Sätze läßt uns verstehen, daß das zeitweil
 
 <!-- id: freud-04-01-0387 -->
 
-<a id="freud-04-01-0387"></a>
-
 <!-- gw-pages: 48,49 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 190 -->
@@ -2136,8 +1758,6 @@ Ein Überblick dieser allgemeinen Sätze läßt uns verstehen, daß das zeitweil
 19&#41; Wir sind indes weit davon entfernt, alle Eigentümlichkeiten dieses Phänomens verzeichnet zu haben. Ich will noch darauf hinweisen, daß das Namenvergessen in hohem Grade ansteckend ist. In einem Gespräche zweier Personen reicht es oft hin, daß die eine äußere, sie habe diesen oder jenen Namen vergessen, um ihn auch bei der zweiten Person entfallen zu lassen. Doch stellt sich dort, wo das Vergessen induziert ist, der vergessene Name leichter wieder ein. Dieses „kollektive“ Vergessen, streng genommen ein Phänomen der Massenpsychologie, ist noch nicht Gegenstand der analytischen Untersuchung geworden. In einem einzigen, aber besonders schönen Fall hat Th. Reik eine gute Erklärung dieses merkwürdigen Vorkommens geben können[¹¹](#freud-04-01-0390).
 
 <!-- id: freud-04-01-0390 -->
-
-<a id="freud-04-01-0390"></a>
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
@@ -2151,8 +1771,6 @@ Ein Überblick dieser allgemeinen Sätze läßt uns verstehen, daß das zeitweil
 
 <!-- id: freud-04-01-0388 -->
 
-<a id="freud-04-01-0388"></a>
-
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 192 -->
@@ -2161,8 +1779,6 @@ Ein Überblick dieser allgemeinen Sätze läßt uns verstehen, daß das zeitweil
 „In einer kleinen Gesellschaft von Akademikern, in der sich auch zwei Studentinnen der Philosophie befanden, sprach man von den zahlreichen Fragen, welche der Ursprung des Christentums der Kulturgeschichte und Religionswissenschaft aufgibt. Die eine der jungen Damen, welche sich am Gespräch beteiligte, erinnerte sich, in einem englischen Roman, den sie kürzlich gelesen hatte, ein anziehendes Bild der vielen religiösen Strömungen, welche jene Zeit bewegten, gefunden zu haben. Sie fügte hinzu, in dem Roman werde das ganze Leben Christi von der Geburt bis zu seinem Tode geschildert, doch wollte ihr der Name der Dichtung nicht einfallen (die visuelle Erinnerung an den Umschlag des Buches und an das typographische Bild des Titels war überdeutlich, Auch drei von den anwesenden Herren behaupteten, den Roman zu kennen, und bemerkten, daß auch ihnen sonderbarerweise der Name nicht zur Verfügung stehe... .“
 
 <!-- id: freud-04-01-0389 -->
-
-<a id="freud-04-01-0389"></a>
 
 <!-- gw-pages: 49,50 -->
 <!-- gw-status: collated -->
@@ -2173,8 +1789,6 @@ Nur die junge Dame unterzog sich der Analyse zur Aufklärung dieses Namenvergess
 
 <!-- id: freud-04-01-0391 -->
 
-<a id="freud-04-01-0391"></a>
-
 <!-- gw-pages: 50 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 194 -->
@@ -2183,8 +1797,6 @@ Nur die junge Dame unterzog sich der Analyse zur Aufklärung dieses Namenvergess
 Es kommt auch ein fortgesetztes Namenvergessen vor, bei dem ganze Ketten von Namen dem Gedächtnis entzogen werden. Hascht man, um einen entfallenen Namen wiederzufinden, nach anderen, mit denen jener in fester Verbindung steht, so entfliehen nicht selten auch diese neuen als Anhalt aufgesuchten Namen. Das Vergessen springt so von einem zum anderen über, wie um die Existenz eines nicht leicht zu beseitigenden Hindernisses zu beweisen.
 
 <!-- id: freud-04-01-0392 -->
-
-<a id="freud-04-01-0392"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
@@ -2195,8 +1807,6 @@ Es kommt auch ein fortgesetztes Namenvergessen vor, bei dem ganze Ketten von Nam
 
 <!-- id: freud-04-01-0393 -->
 
-<a id="freud-04-01-0393"></a>
-
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 196 -->
@@ -2205,8 +1815,6 @@ Es kommt auch ein fortgesetztes Namenvergessen vor, bei dem ganze Ketten von Nam
 ## ÜBER KINDHEITS- UND DECKERINNERUNGEN
 
 <!-- id: freud-04-01-0055 -->
-
-<a id="freud-04-01-0055"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
@@ -2217,8 +1825,6 @@ In einer zweiten Abhandlung (1899 in der Monatsschrift für Psychiatrie und Neur
 
 <!-- id: freud-04-01-0056 -->
 
-<a id="freud-04-01-0056"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 198 -->
@@ -2227,8 +1833,6 @@ In einer zweiten Abhandlung (1899 in der Monatsschrift für Psychiatrie und Neur
 Die Mannigfaltigkeiten in den Beziehungen und Bedeutungen der Deckerinnerungen habe ich in dem erwähnten Aufsatz nur gestreift, keineswegs erschöpft. An dem dort ausführlich analysierten Beispiel habe ich eine Besonderheit der zeitlichen Relation zwischen der Deckerinnerung und dem durch sie gedeckten Inhalt besonders hervorgehoben. Der Inhalt der Deckerinnerung gehörte dort nämlich einem der ersten Kinderjahre an, während die durch sie im Gedächtnis vertretenen Gedankenerlebnisse, die fast unbewußt geblieben waren, in späte Jahre des Betreffenden fielen. Ich nannte diese Art der Verschiebung eine rückgreifende oder rückläufige. Vielleicht noch häufiger begegnet man dem entgegengesetzten Verhältnis, daß ein indifferenter Eindruck der jüngsten Zeit sich als Deckerinnerung im Gedächtnis festsetzt, der diese Auszeichnung nur der Verknüpfung mit einem früheren Erlebnis verdankt, gegen dessen direkte Reproduktion sich Widerstände ergeben. Dies wären vorgreifende oder vorgeschobene Deckerinnerungen. Das Wesentliche, was das Gedächtnis bekümmert, liegt hier der Zeit nach hinter der Deckerinnerung. Endlich wird der dritte noch mögliche Fall nicht vermißt, daß die Deckerinnerung nicht nur durch ihren Inhalt, sondern auch durch Kontiguität in der Zeit mit dem von ihr gedeckten Eindruck verknüpft ist, also die gleichzeitige oder anstoßende Deckerinnerung.
 
 <!-- id: freud-04-01-0057 -->
-
-<a id="freud-04-01-0057"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
@@ -2239,8 +1843,6 @@ Ein wie großer Teil unseres Gedächtnisschatzes in die Kategorie der Deckerinne
 
 <!-- id: freud-04-01-0058 -->
 
-<a id="freud-04-01-0058"></a>
-
 <!-- gw-pages: 52,53,54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 200 -->
@@ -2249,8 +1851,6 @@ Ein wie großer Teil unseres Gedächtnisschatzes in die Kategorie der Deckerinne
 Auf den ersten Anblick sind die Verschiedenheiten der beiden Phänomene weit auffälliger als ihre etwaigen Analogien. Dort handelt es sich um Eigennamen, hier um komplette Eindrücke, um entweder in der Realität oder in Gedanken Erlebtes; dort um ein manifestes Versagen der Erinnerungsfunktion, hier um eine Erinnerungsleistung, die uns befremdend erscheint; dort um eine momentane Störung — denn der eben vergessene Name kann vorher hundertmal richtig reproduziert worden sein und es von morgen an wieder werden —, hier um dauernden Besitz ohne Ausfall, denn die indifferenten Kindheitserinnerungen scheinen uns durch ein langes Stück unseres Lebens begleiten zu können. Das Rätsel scheint in diesen beiden Fällen ganz anders orientiert zu sein. Dort ist es das Vergessen, hier das Erhaltensein, was unsere wissenschaftliche Neugierde rege macht. Nach einiger Vertiefung merkt man, daß trotz der Verschiedenheit im psychischen Material und in der Zeitdauer der beiden Phänomene die Übereinstimmungen weit überwiegen. Es handelt sich hier wie dort um das Fehlgehen des Erinnerns; es wird nicht das vom Gedächtnis reproduziert, was korrekterweise reproduziert werden sollte, sondern etwas anderes zum Ersatz. Dem Falle des Namenvergessens fehlt nicht die Gedächtnisleistung in der Form der Ersatznamen. Der Fall der Deckerinnerungsbildung beruht auf dem Vergessen von anderen, wichtigeren Eindrücken. In beiden Fällen gibt uns eine intellektuelle Empfindung Kunde von der Einmengung einer Störung, nur jedesmal in anderer Form. Beim Namenvergessen wissen wir, daß die Ersatznamen falsch sind; bei den Deckerinnerungen verwundern wir uns, daß wir sie überhaupt besitzen. Wenn dann die psychologische Analyse nachweist, daß die Ersatzbildung in beiden Fällen auf die nämliche Weise durch Verschiebung längs einer oberflächlichen Assoziation zustande gekommen ist, so tragen gerade die Verschiedenheiten im Material, in der Zeitdauer und in der Zentrierung der beiden Phänomene dazu bei, unsere Erwartung zu steigern, daß wir etwas Wichtiges und Allgemeingültiges aufgefunden haben. Dieses Allgemeine würde lauten, daß das Versagen und Irregehen der reproduzierenden Funktion weit häufiger, als wir vermuten, auf die Einmengung eines parteiischen Faktors, einer Tendenz hinweist, welche die eine Erinnerung begünstigt, während sie einer anderen entgegenzuarbeiten bemüht ist.
 
 <!-- id: freud-04-01-0394 -->
-
-<a id="freud-04-01-0394"></a>
 
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
@@ -2261,8 +1861,6 @@ Das Thema der Kindheitserinnerungen erscheint mir so bedeutsam und interessant, 
 
 <!-- id: freud-04-01-0395 -->
 
-<a id="freud-04-01-0395"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 202 -->
@@ -2271,8 +1869,6 @@ Das Thema der Kindheitserinnerungen erscheint mir so bedeutsam und interessant, 
 Wie weit zurück in die Kindheit reichen die Erinnerungen? Es sind mir einige Untersuchungen über diese Frage bekannt, so von V. et C. Henri[¹²](#freud-04-01-0397) und Potwin[¹³](#freud-04-01-0398); dieselben ergeben, daß große individuelle Verschiedenheiten bei den Untersuchten bestehen, indem einzelne ihre erste Erinnerung in den sechsten Lebensmonat verlegen, andere von ihrem Leben bis zum vollendeten sechsten, ja achten Lebensjahr nichts wissen. Aber womit hängen diese Verschiedenheiten im Verhalten der Kindheitserinnerungen zusammen, und welche Bedeutung kommt ihnen zu? Es ist offenbar nicht ausreichend, das Material für diese Fragen durch Sammelerkundigung herbeizuschaffen; es bedarf dann noch einer Bearbeitung desselben, an der die auskunftgebende Person beteiligt sein muß.
 
 <!-- id: freud-04-01-0397 -->
-
-<a id="freud-04-01-0397"></a>
 
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
@@ -2286,8 +1882,6 @@ Wie weit zurück in die Kindheit reichen die Erinnerungen? Es sind mir einige Un
 
 <!-- id: freud-04-01-0398 -->
 
-<a id="freud-04-01-0398"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 204 -->
@@ -2300,8 +1894,6 @@ Wie weit zurück in die Kindheit reichen die Erinnerungen? Es sind mir einige Un
 
 <!-- id: freud-04-01-0396 -->
 
-<a id="freud-04-01-0396"></a>
-
 <!-- gw-pages: 54,55 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 205 -->
@@ -2310,8 +1902,6 @@ Wie weit zurück in die Kindheit reichen die Erinnerungen? Es sind mir einige Un
 Ich meine, wir nehmen die Tatsache der infantilen Amnesie, des Ausfalls der Erinnerungen für die ersten Jahre unseres Lebens viel zu gleichmütig hin und versäumen es, ein seltsames Rätsel in ihr zu finden. Wir vergessen, welch hoher intellektueller Leistungen und wie komplizierter Gefühlsregungen ein Kind von etwa vier Jahren fähig ist, und sollten uns geradezu verwundern, daß das Gedächtnis späterer Jahre von diesen seelischen Vorgängen in der Regel so wenig bewahrt hat, zumal da wir allen Grund zur Annahme haben, daß diese selben vergessenen Kindheitsleistungen nicht etwa spurlos an der Entwicklung der Person abgeglitten sind, sondern einen für alle späteren Zeiten bestimmenden Einfluß ausgeübt haben. Und trotz dieser unvergleichlichen Wirksamkeit sind sie vergessen worden! Es weist dies auf ganz speziell geartete Bedingungen des Erinnerns (im Sinne der bewußten Reproduktion) hin, die sich unserer Erkenntnis bisher entzogen haben. Es ist sehr wohl möglich, daß das Kindheitsvergessen uns den Schlüssel zum Verständnis jener Amnesien liefern kann, die nach unseren neueren Erkenntnissen der Bildung aller neurotischen Symptome zugrunde liegen.
 
 <!-- id: freud-04-01-0399 -->
-
-<a id="freud-04-01-0399"></a>
 
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
@@ -2322,8 +1912,6 @@ Von den erhaltenen Kindheitserinnerungen erscheinen uns einige gut begreiflich, 
 
 <!-- id: freud-04-01-0400 -->
 
-<a id="freud-04-01-0400"></a>
-
 <!-- gw-pages: 55,56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 207 -->
@@ -2332,8 +1920,6 @@ Von den erhaltenen Kindheitserinnerungen erscheinen uns einige gut begreiflich, 
 Das Erinnern der Erwachsenen geht bekanntlich an verschiedenem psychischen Material vor sich. Die einen erinnern in Gesichtsbildern, ihre Erinnerungen haben visuellen Charakter; andere Individuen können kaum die dürftigsten Umrisse des Erlebten in der Erinnerung reproduzieren; man nennt solche Personen Auditifs und Moteurs im Gegensatz zu den Visuels nach Charcots Vorschlag. Im Träumen verschwinden diese Unterschiede, wir träumen alle vorwiegend in Gesichtsbildern. Aber ebenso bildet sich diese Entwicklung für die Kindheitserinnerungen zurück; diese sind plastisch visuell auch bei jenen Personen, deren späteres Erinnern des visuellen Elements entbehren muß. Das visuelle Erinnern bewahrt somit den Typus des infantilen Erinnerns. Bei mir sind die frühesten Kindheitserinnerungen die einzigen von visuellem Charakter; es sind geradezu plastisch herausgearbeitete Szenen, nur den Darstellungen auf der Bühne vergleichbar. In diesen Szenen aus der Kindheit, ob sie sich nun als wahr oder als verfälscht erweisen, sieht man regelmäßig auch die eigene kindliche Person in ihren Umrissen und mit ihrer Kleidung. Dieser Umstand muß Befremden erregen; erwachsene Visuelle sehen nicht mehr ihre Person in ihren Erinnerungen an spätere Erlebnisse.[¹⁴](#freud-04-01-0402) Es widerspricht auch allen unseren Erfahrungen anzunehmen, daß die Aufmerksamkeit des Kindes bei seinen Erlebnissen auf sich selbst anstatt ausschließlich auf die äußeren Eindrücke gerichtet wäre. Man wird so von verschiedenen Seiten her zur Vermutung gedrängt, daß wir in den sogenannten frühesten Kindheitserinnerungen nicht die wirkliche Erinnerungsspur, sondern eine spätere Bearbeitung derselben besitzen, eine Bearbeitung, welche die Einflüsse mannigfacher späterer psychischer Mächte erfahren haben mag. Die: „Kindheitserinnerungen“ der Individuen rücken so ganz allgemein zur Bedeutung von „Deckerinnerungen“ vor und gewinnen dabei eine bemerkenswerte Analogie mit den in Sagen und Mythen niedergelegten Kindheitserinnerungen der Völker.
 
 <!-- id: freud-04-01-0402 -->
-
-<a id="freud-04-01-0402"></a>
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
@@ -2347,8 +1933,6 @@ Das Erinnern der Erwachsenen geht bekanntlich an verschiedenem psychischen Mater
 
 <!-- id: freud-04-01-0401 -->
 
-<a id="freud-04-01-0401"></a>
-
 <!-- gw-pages: 56,57 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 209 -->
@@ -2357,8 +1941,6 @@ Das Erinnern der Erwachsenen geht bekanntlich an verschiedenem psychischen Mater
 Wer eine Anzahl von Personen mit der Methode der Psychoanalyse seelisch untersucht hat, hat bei dieser Arbeit reichlich Beispiele von Deckerinnerungen jeder Art gesammelt. Die Mitteilung dieser Beispiele wird aber gerade durch die vorhin erörterte Natur der Beziehungen der Kindheitserinnerungen zum späteren Leben außerordentlich erschwert; um eine Kindheitserinnerung als Deckerinnerung würdigen zu lassen, müßte man oft die ganze Lebensgeschichte der betreffenden Person zur Darstellung bringen. Es ist nur selten, wie im nachstehenden hübschen Beispiel, möglich, eine einzelne Kindheitserinnerung aus ihrem Zusammenhang für die Mitteilung herauszuheben.
 
 <!-- id: freud-04-01-0403 -->
-
-<a id="freud-04-01-0403"></a>
 
 <!-- gw-pages: 57 -->
 <!-- gw-status: collated -->
@@ -2369,8 +1951,6 @@ Ein vierundzwanzigjähriger Mann hat folgendes Bild aus seinem fünften Lebensja
 
 <!-- id: freud-04-01-0404 -->
 
-<a id="freud-04-01-0404"></a>
-
 <!-- gw-pages: 57,58 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 211 -->
@@ -2380,8 +1960,6 @@ Ein anderes Beispiel aus späteren Kindheitsjahren: Ein in seinem Liebesleben ar
 
 <!-- id: freud-04-01-0407 -->
 
-<a id="freud-04-01-0407"></a>
-
 <!-- gw-pages: 58,59,60 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 212 -->
@@ -2390,8 +1968,6 @@ Ein anderes Beispiel aus späteren Kindheitsjahren: Ein in seinem Liebesleben ar
 An einem einzigen Beispiel möchte ich noch zeigen, welchen Sinn eine Kindheitserinnerung durch analytische Bearbeitung gewinnen kann, die vorher keinen Sinn zu enthalten schien. Als ich in meinem dreiundvierzigsten Jahr begann, mein Interesse den Resten der Erinnerung an die eigene Kindheit zuzuwenden, fiel mir eine Szene auf, die mir seit langem — wie ich meinte, seit jeher — von Zeit zu Zeit zum Bewußtsein gekommen war, und die nach guten Merkzeichen vor das vollendete dritte Lebensjahr verlegt werden durfte. Ich sah mich fordernd und heulend vor einem Kasten stehen, dessen Tür mein um zwanzig Jahre älterer Halbbruder geöffnet hielt, und dann trat plötzlich meine Mutter, schön und schlank, wie von der Straße zurückkehrend, ins Zimmer. In diese Worte hatte ich die plastisch gesehene Szene gefaßt, mit der ich sonst nichts anzufangen wußte. Ob mein Bruder den Kasten — in der ersten Übersetzung des Bildes hieß es „Schrank“ — öffnen oder schließen wollte, warum ich dabei weinte, und was die Ankunft der Mutter damit zu tun habe, das alles war mir dunkel; ich war versucht, mir die Erklärung zu geben, daß es sich um die Erinnerung an eine Hänselei des älteren Bruders handle, die durch die Mutter unterbrochen wurde. Solche Mißverständnisse einer im Gedächtnis bewahrten Kindheitsszene sind nichts Seltenes; man erinnert sich einer Situation, aber dieselbe ist nicht zentriert, man weiß nicht, auf welches Element derselben der psychische Akzent zu setzen ist. Analytische Bemühung führte mich zu einer ganz unerwarteten Auffassung des Bildes. Ich hatte die Mutter vermißt, war auf den Verdacht gekommen, daß sie in diesem Schrank oder Kasten eingesperrt sei, und forderte darum den Bruder auf, den Kasten aufzusperren. Als er mir willfahrte und ich mich überzeugte, die Mutter sei nicht im Kasten, fing ich zu schreien an; dies ist der von der Erinnerung festgehaltene Moment, auf den alsbald das meine Sorge oder Sehnsucht beschwichtigende Erscheinen der Mutter folgte. Wie kam aber das Kind zu der Idee, die abwesende Mutter im Kasten zu suchen? Gleichzeitige Träume wiesen dunkel auf eine Kinderfrau hin, von welcher noch andere Reminiszenzen erhalten waren, wie B. daß sie mich gewissenhaft anzuhalten pflegte, ihr die kleinen Münzen abzuliefern, die ich als Geschenke erhalten hatte, ein Detail, das selbst wieder auf den Wert einer Deckerinnerung für Späteres Anspruch machen kann. So beschloß ich denn, mir diesmal die Deutungsaufgabe zu erleichtern, und meine jetzt alte Mutter nach jener Kinderfrau zu befragen. Ich erfuhr allerlei, darunter, daß die kluge, aber unredliche Person während des Wochenbettes der Mutter große Hausdiebstähle verübt hatte und auf Betreiben meines Halbbruders dem Gerichte übergeben worden war. Diese Auskunft gab mir das Verständnis der Kinderszene wie durch eine Art von Erleuchtung. Das plötzliche Verschwinden der Kinderfrau war mir nicht gleichgültig gewesen; ich hatte mich gerade an diesen Bruder mit der Frage gewendet, wo sie sei, wahrscheinlich, weil ich gemerkt hatte, daß ihm eine Rolle bei ihrem Verschwinden zukomme, und er hatte ausweichend und wortspielerisch, wie seine Art immer war, geantwortet: sie ist „eingekastelt“. Diese Antwort verstand ich nun nach kindlicher Weise, ließ aber zu fragen ab, weil nichts mehr zu erfahren war. Als mir nun kurze Zeit darauf die Mutter abging, argwöhnte ich, der schlimme Bruder habe mit ihr dasselbe angestellt wie mit der Kinderfrau, und nötigte ihn, mir den Kasten zu öffnen. Ich verstehe nun auch, warum in der Übersetzung der visuellen Kinderszene die Schlankheit der Mutter betont ist, die mir als neu wiederhergestellt aufgefallen sein muß. Ich bin zweieinhalb Jahre älter als die damals geborene Schwester, und als ich drei Jahre alt wurde, fand das Zusammenleben mit dem Halbbruder ein Ende[¹⁵](#freud-04-01-0408).
 
 <!-- id: freud-04-01-0408 -->
-
-<a id="freud-04-01-0408"></a>
 
 <!-- gw-pages: 60 -->
 <!-- gw-status: collated -->
@@ -2405,8 +1981,6 @@ An einem einzigen Beispiel möchte ich noch zeigen, welchen Sinn eine Kindheitse
 
 <!-- id: freud-04-01-0409 -->
 
-<a id="freud-04-01-0409"></a>
-
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 214 -->
@@ -2415,8 +1989,6 @@ An einem einzigen Beispiel möchte ich noch zeigen, welchen Sinn eine Kindheitse
 ## V
 
 <!-- id: freud-04-01-0410 -->
-
-<a id="freud-04-01-0410"></a>
 
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
@@ -2427,8 +1999,6 @@ An einem einzigen Beispiel möchte ich noch zeigen, welchen Sinn eine Kindheitse
 
 <!-- id: freud-04-01-0060 -->
 
-<a id="freud-04-01-0060"></a>
-
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 216 -->
@@ -2437,8 +2007,6 @@ An einem einzigen Beispiel möchte ich noch zeigen, welchen Sinn eine Kindheitse
 Wenn das gebräuchliche Material unserer Rede in der Muttersprache gegen das Vergessen geschützt erscheint, so unterliegt dessen Anwendung um so häufiger einer anderen Störung, die als „Versprechen“ bekannt ist. Das beim normalen Menschen beobachtete Versprechen macht den Eindruck der Vorstufe für die unter pathologischen Bedingungen auftretenden sogenannten „Paraphasien“.
 
 <!-- id: freud-04-01-0061 -->
-
-<a id="freud-04-01-0061"></a>
 
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
@@ -2449,8 +2017,6 @@ Ich befinde mich hier ausnahmsweise in der Lage, eine Vorarbeit würdigen zu kö
 
 <!-- id: freud-04-01-0062 -->
 
-<a id="freud-04-01-0062"></a>
-
 <!-- gw-pages: 61,62 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 218 -->
@@ -2459,8 +2025,6 @@ Ich befinde mich hier ausnahmsweise in der Lage, eine Vorarbeit würdigen zu kö
 Die Autoren gruppieren die von ihnen gesammelten Beispiele des „Versprechens“ zunächst nach rein deskriptiven Gesichtspunkten als Vertauschungen (z. B. die Milo von Venus anstatt Venus von Milo), Vorklänge oder Antizipationen (z. B. es war mir auf der Schwest.... auf der Brust so schwer), Nachklänge, Postpositionen (z. B. „Ich fordere Sie auf, auf das Wohl unseres Chefs aufzustoßen“ für anzustoßen), Kontaminationen (z. B. „Er setzt sich auf den Hinterkopf“ aus: „Er setzt sich einen Kopf auf" und: „Er stellt sich auf die Hinterbeine“), Substitutionen (z. B. „Ich gebe die Präparate in den Briefkasten“ statt Brütkasten), zu welchen Hauptkategorien noch einige minder wichtige (oder für unsere Zwecke minder bedeutsame) hinzugefügt werden. Es macht bei dieser Gruppierung keinen Unterschied, ob die Umstellung, Entstellung, Verschmelzung usw. einzelne Laute des Wortes, Silben oder ganze Worte des intendierten Satzes betrifft.
 
 <!-- id: freud-04-01-0063 -->
-
-<a id="freud-04-01-0063"></a>
 
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
@@ -2471,8 +2035,6 @@ Zur Erklärung der beobachteten Arten des Versprechens stellt Meringer eine vers
 
 <!-- id: freud-04-01-0064 -->
 
-<a id="freud-04-01-0064"></a>
-
 <!-- gw-pages: 62,63 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 220 -->
@@ -2481,8 +2043,6 @@ Zur Erklärung der beobachteten Arten des Versprechens stellt Meringer eine vers
 Ich kann nicht umhin, hier einen Widerspruch zu erheben. Ob der Anlaut des Namens zu den höchstwertigen Elementen des Wortes gehöre oder nicht, es ist gewiß nicht richtig, daß 'er im Falle des Wortvergessens zuerst wieder ins Bewußtsein tritt; die obige Regel ist also unbrauchbar. Wenn man sich bei der Suche nach einem vergessenen Namen beobachtet, so wird man verhältnismäßig häufig die Überzeugung äußern müssen, er fange mit einem bestimmten Buchstaben an. Diese Überzeugung erweist sich nun ebenso oft als unbegründet wie als begründet. Ja, ich möchte behaupten, man proklamiert in der Mehrzahl der Fälle einen falschen Anlaut. Auch in unserem Beispiel „Signorelli“ ist bei dem Ersatznamen der Anlaut und sind die wesentlichen Silben verloren gegangen; gerade das minderwertige Silbenpaar elli ist im Ersatznamen Botticelli der Erinnerung wiedergekehrt. Wie wenig die Ersatznamen den Anlaut des entfallenen Namens respektieren, mag z. B. folgender Fall lehren:
 
 <!-- id: freud-04-01-0411 -->
-
-<a id="freud-04-01-0411"></a>
 
 <!-- gw-pages: 63 -->
 <!-- gw-status: collated -->
@@ -2493,8 +2053,6 @@ Eines Tages ist es mir unmöglich, den Namen des. kleinen Landes zu erinnern, de
 
 <!-- id: freud-04-01-0412 -->
 
-<a id="freud-04-01-0412"></a>
-
 <!-- gw-pages: 63 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 222 -->
@@ -2503,8 +2061,6 @@ Eines Tages ist es mir unmöglich, den Namen des. kleinen Landes zu erinnern, de
 Piemont, Albanien, Montevideo, Colico.
 
 <!-- id: freud-04-01-0413 -->
-
-<a id="freud-04-01-0413"></a>
 
 <!-- gw-pages: 63 -->
 <!-- gw-status: collated -->
@@ -2515,8 +2071,6 @@ Für Albanien tritt bald Monteuegro ein, und dann fällt mir auf, daß die Silbe
 
 <!-- id: freud-04-01-0065 -->
 
-<a id="freud-04-01-0065"></a>
-
 <!-- gw-pages: 63,64 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 224 -->
@@ -2525,8 +2079,6 @@ Für Albanien tritt bald Monteuegro ein, und dann fällt mir auf, daß die Silbe
 Wenn man der Vermutung Raum gibt, daß ein ähnlicher Mechanismus wie der fürs Namenvergessen nachgewiesene auch an den Erscheinungen des Versprechens Anteil haben könne, so wird man zu einer tiefer begründeten Beurteilung der Fälle von Versprechen geführt. Die Störung in der Rede, welche sich als Versprechen kundgibt, kann erstens verursacht sein durch den Einfluß eines anderen Bestandteils derselben Rede, also durch das Vorklingen oder Nachhallen, oder durch eine zweite Fassung innerhalb des Satzes oder des Zusammenhanges, den auszusprechen man intendiert — hieher gehören alle oben Meringer und Mayer entlehnten Beispiele —; zweitens aber könnte die Störung analog dem Vorgang im Falle Signorelli zustande kommen durch Einflüsse außerhalb dieses Wortes, Satzes oder Zusammenhanges, von Elementen her, die auszusprechen man nicht intendiert und von deren Erregung man erst durch eben die Störung Kenntnis erhält. In der Gleichzeitigkeit der Erregung läge das Gemeinsame, in der Stellung innerhalb oder außerhalb desselben Satzes oder Zusammenhanges das Unterscheidende für die beiden Entstehungsarten des Versprechens. Der Unterschied erscheint zunächst nicht so groß, als er für gewisse Folgerungen aus der Symptomatologie des Versprechens in Betracht kommt. Es ist aber klar, daß man nur im ersteren Falle Aussicht hat, aus den Erscheinungen des Versprechens Schlüsse auf einen Mechanismus zu ziehen, der Laute und Worte zur gegenseitigen Beeinflussung ihrer Artikulation miteinander verknüpft, also Schlüsse, wie sie der Sprachforscher aus dem Studium des Versprechens zu gewinnen hoffte. Im Falle der Störung durch Einflüsse außerhalb des nämlichen Satzes oder Redezusammenhanges würde es sich vor allem darum handeln, die störenden Elemente kennen zu lernen, und dann entstünde die Frage, ob auch der Mechanismus dieser Störung die zu vermutenden Gesetze der Sprachbildung verraten kann.
 
 <!-- id: freud-04-01-0066 -->
-
-<a id="freud-04-01-0066"></a>
 
 <!-- gw-pages: 64,65 -->
 <!-- gw-status: collated -->
@@ -2537,8 +2089,6 @@ Man darf nicht behaupten, daß Meringer und Mayer die Möglichkeit der Sprechst�
 
 <!-- id: freud-04-01-0067 -->
 
-<a id="freud-04-01-0067"></a>
-
 <!-- gw-pages: 65 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 226 -->
@@ -2547,8 +2097,6 @@ Man darf nicht behaupten, daß Meringer und Mayer die Möglichkeit der Sprechst�
 (S. 62.) „Ru. erzählt von Vorgängen, die er in seinem Innern für ‚Schweinereien‘ erklärt. Er sucht aber nach einer milden Form und beginnt: ‚Dann aber sind Tatsachen zum Vorschwein gekommen...‘ Mayer und ich waren anwesend und Ru. bestätigte, daß er ‚Schweinereien‘ gedacht hatte. Daß sich dieses gedachte Wort bei ‚Vorschein‘ verriet und plötzlich wirksam wurde, findet in der Ähnlichkeit der Wörter seine genügende Erklärung.“
 
 <!-- id: freud-04-01-0068 -->
-
-<a id="freud-04-01-0068"></a>
 
 <!-- gw-pages: 65 -->
 <!-- gw-status: collated -->
@@ -2559,8 +2107,6 @@ Man darf nicht behaupten, daß Meringer und Mayer die Möglichkeit der Sprechst�
 
 <!-- id: freud-04-01-0069 -->
 
-<a id="freud-04-01-0069"></a>
-
 <!-- gw-pages: 65,66 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 228 -->
@@ -2569,8 +2115,6 @@ Man darf nicht behaupten, daß Meringer und Mayer die Möglichkeit der Sprechst�
 (S. 97.) „Eine Entgleisung ist auch durch Ähnlichkeit möglich, wenn ein anderes ähnliches Wort nahe unter der Bewußtseinsschwelle liegt, ohne daß es gesprochen zu werden bestimmt wäre. Das ist der Fall bei den Substitutionen. — So hoffe ich, daß man beim Nachprüfen meine Regeln wird bestätigen müssen. Aber dazu ist notwendig, daß man (wenn ein anderer spricht) sich Klarheit darüber verschafft, an was alles der Sprecher gedacht hat[¹⁶](#freud-04-01-0414). Hier ein lehrreicher Fall. Klassendirektor Li. sagte in unserer Gesellschaft: ‚Die Frau würde mir Furcht einlagen‘. Ich wurde stutzig, denn das 2 schien mir unerklärlich. Ich erlaube mir, den Sprecher auf seinen Fehler ‚einlagen‘ für ‚einjagen‘ aufmerksam zu machen, worauf er sofort antwortete: „Ja, das kommt daher, weil ich dachte: ich wäre nicht in der Lage‘ usw.“
 
 <!-- id: freud-04-01-0414 -->
-
-<a id="freud-04-01-0414"></a>
 
 <!-- gw-pages: 65 -->
 <!-- gw-status: collated -->
@@ -2584,8 +2128,6 @@ Man darf nicht behaupten, daß Meringer und Mayer die Möglichkeit der Sprechst�
 
 <!-- id: freud-04-01-0070 -->
 
-<a id="freud-04-01-0070"></a>
-
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 230 -->
@@ -2594,8 +2136,6 @@ Man darf nicht behaupten, daß Meringer und Mayer die Möglichkeit der Sprechst�
 „Ein anderer Fall. Ich frage R. v. Schid., wie es seinem kranken Pferd gehe. Er antwortete: ‚Ja, das draut... dauert vielleicht noch einen Monat.‘ Das ‚draut‘ mit einem r war mir unverständlich, denn das r von ‚dauert‘ konnte unmöglich so gewirkt haben. Ich machte also R. v. S. aufmerksam, worauf er erklärte, er habe gedacht, ‚das ist eine traurige Geschichte‘. Der Sprecher hatte also zwei Antworten im Sinne und diese vermengten sich.“
 
 <!-- id: freud-04-01-0071 -->
-
-<a id="freud-04-01-0071"></a>
 
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
@@ -2606,8 +2146,6 @@ Es ist wohl unverkennbar, wie nahe die Rücksichtnahme auf die „vagierenden“
 
 <!-- id: freud-04-01-0072 -->
 
-<a id="freud-04-01-0072"></a>
-
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 232 -->
@@ -2616,8 +2154,6 @@ Es ist wohl unverkennbar, wie nahe die Rücksichtnahme auf die „vagierenden“
 Ich verweile noch bei einem anderen interessanten Verhalten, für das die Beispiele Meringers Zeugnis ablegen. Nach der Einsicht des Autors selbst ist es irgend eine Ähnlichkeit eines Wortes im intendierten Satze mit einem anderen nicht intendierten, welche dem letzteren gestattet, sich durch die Verursachung einer Entstellung, Mischbildung, Kompromißbildung (Kontamination) im Bewußtsein zur Geltung zu bringen:
 
 <!-- id: freud-04-01-0416 -->
-
-<a id="freud-04-01-0416"></a>
 
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
@@ -2628,8 +2164,6 @@ jagen, dauert, Vorschein,
 
 <!-- id: freud-04-01-0417 -->
 
-<a id="freud-04-01-0417"></a>
-
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 234 -->
@@ -2639,8 +2173,6 @@ lagen, traurig, ...schwein.
 
 <!-- id: freud-04-01-0074 -->
 
-<a id="freud-04-01-0074"></a>
-
 <!-- gw-pages: 66,67 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 235 -->
@@ -2649,8 +2181,6 @@ lagen, traurig, ...schwein.
 Nun habe ich in meiner Schrift über die „Traumdeutung[¹⁷](#freud-04-01-0418) dargetan, welchen Anteil die Verdichtungsarbeit an der Entstehung des sogenannten manifesten Trauminhalts aus den latenten Traumgedanken hat. Irgend eine Ähnlichkeit der Dinge oder der Wortvorstellungen zwischen zwei Elementen des unbewußten Materials wird da zum Anlaß genommen, um ein Drittes, eine Misch- oder Kompromißvorstellung zu schaffen, welche im Trauminhalt ihre beiden Komponenten vertritt, und die infolge dieses Ursprungs so häufig mit widersprechenden Einzelbestimmungen ausgestattet ist. Die Bildung von Substitutionen und Kontaminationen beim Versprechen ist somit ein Beginn jener Verdichtungsarbeit, die wir in eifrigster Tätigkeit am Aufbau des Traumes beteiligt finden.
 
 <!-- id: freud-04-01-0418 -->
-
-<a id="freud-04-01-0418"></a>
 
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
@@ -2664,8 +2194,6 @@ Nun habe ich in meiner Schrift über die „Traumdeutung[¹⁷](#freud-04-01-041
 
 <!-- id: freud-04-01-0075 -->
 
-<a id="freud-04-01-0075"></a>
-
 <!-- gw-pages: 67 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 237 -->
@@ -2674,8 +2202,6 @@ Nun habe ich in meiner Schrift über die „Traumdeutung[¹⁷](#freud-04-01-041
 In einem kleinen, für weitere Kreise bestimmten Aufsatz („Neue Freie Presse“ vom 23. August 1900: „Wie man sich versprechen kann“) hat Meringer eine besondere praktische Bedeutung für gewisse Fälle von Wortvertauschungen in Anspruch genommen, für solche nämlich, in denen man ein Wort durch sein Gegenteil dem Sinne nach ersetzt. „Man erinnert sich wohl noch der Art, wie vor einiger Zeit der Präsident des österreichischen Abgeordnetenhauses die Sitzung eröffnete: ‚Hohes Haus! Ich konstatiere die Anwesenheit von soundsoviel Herren und erkläre somit die Sitzung für geschlossen!‘ Die allgemeine Heiterkeit machte ihn erst aufmerksam und er verbesserte den Fehler. Im vorliegenden Falle wird die Erklärung wohl diese sein, daß der Präsident sich wünschte, er wäre schon in der Lage, die Sitzung, von der wenig Gutes zu erwarten stand, zu schließen, aber — eine häufige Erscheinung — der Nebengedanke setzte sich wenigstens teilweise durch und das Resultat war ‚geschlossen‘ für ‚eröffnet‘, also das Gegenteil dessen, was zu sprechen beabsichtigt war. Aber vielfältige Beobachtung hat mich belehrt, daß man gegensätzliche Worte überhaupt sehr häufig miteinander vertauscht; sie sind eben schon in unserem Sprachbewußtsein assoziiert, liegen hart nebeneinander und werden leicht irrtümlich aufgerufen.“
 
 <!-- id: freud-04-01-0076 -->
-
-<a id="freud-04-01-0076"></a>
 
 <!-- gw-pages: 67,68 -->
 <!-- gw-status: collated -->
@@ -2686,8 +2212,6 @@ Nicht in allen Fällen von Gegensatzvertauschung wird es so leicht, wie hier im 
 
 <!-- id: freud-04-01-0077 -->
 
-<a id="freud-04-01-0077"></a>
-
 <!-- gw-pages: 68,69 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 239 -->
@@ -2696,8 +2220,6 @@ Nicht in allen Fällen von Gegensatzvertauschung wird es so leicht, wie hier im 
 Zeigen uns die letzten Beispiele von Meringer und Mayer, daß die Sprechstörung ebensowohl durch einen Einfluß vor- und nachklingender Laute und Worte desselben Satzes entstehen kann, die zum Ausgesprochenwerden bestimmt sind, wie durch die Einwirkung von Worten außerhalb des intendierten Satzes, deren Erregung sich sonst nicht verraten hätte, so werden wir zunächst erfahren wollen, ob man die beiden Klassen von Versprechen scharf sondern und wie man ein Beispiel der einen von einem Falle der anderen Klasse unterscheiden kann. An dieser Stelle der Erörterung muß man aber der Äußerungen Wundts gedenken, der in seiner umfassenden Bearbeitung der Entwicklungsgesetze der Sprache (Völkerpsychologie, 1. Band, 1. Teil, S. 371 u. ff., 1900) auch die Erscheinungen des Versprechens behandelt. Was bei diesen Erscheinungen und anderen, ihnen verwandten niemals fehlt, das sind nach Wundt gewisse psychische Einflüsse: „Dahin gehört zunächst als positive Bedingung der ungehemmte Fluß der von den gesprochenen Lauten angeregten Laut- und Wortassoziationen. Ihm tritt der Wegfall oder der Nachlaß der diesen Lauf hemmenden Wirkungen des Willens und der auch hier als Willensfunktion sich betätigenden Aufmerksamkeit als negatives Moment zur Seite. Ob jenes Spiel der Assoziation darin sich äußert, daß ein kommender Laut antizipiert oder die vorausgegangenen reproduziert, oder ein gewohnheitsmäßig eingeübter zwischen andere eingeschaltet wird, oder endlich darin, daß ganz andere Worte, die mit den gesprochenen Lauten in assoziativer Beziehung stehen, auf diese herüberwirken — alles dies bezeichnet nur Unterschiede in der Richtung und allenfalls in dem Spielraum. der stattfindenden Assoziationen, nicht in der allgemeinen Natur derselben. Auch kann es in manchen Fällen zweifelhaft sein, welcher Form man eine bestimmte Störung zuzurechnen, oder ob man sie nicht mit größerem Rechte nach dem Prinzip der Komplikation der Ursachen[¹⁸](#freud-04-01-0419) auf ein Zusammentreffen mehrerer Motive zurückzuführen habe.“ (S. 380 und 381.)
 
 <!-- id: freud-04-01-0419 -->
-
-<a id="freud-04-01-0419"></a>
 
 <!-- gw-pages: 69 -->
 <!-- gw-status: collated -->
@@ -2711,8 +2233,6 @@ Zeigen uns die letzten Beispiele von Meringer und Mayer, daß die Sprechstörung
 
 <!-- id: freud-04-01-0078 -->
 
-<a id="freud-04-01-0078"></a>
-
 <!-- gw-pages: 69 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 241 -->
@@ -2721,8 +2241,6 @@ Zeigen uns die letzten Beispiele von Meringer und Mayer, daß die Sprechstörung
 Ich halte diese Bemerkungen Wundts für vollberechtigt und sehr instruktiv. Vielleicht könnte man mit größerer Entschiedenheit als Wundt betonen, daß das positiv begünstigende Moment der Sprechfehler — der ungehemmte Fluß der Assoziationen — und das negative — der Nachlaß der hemmenden Aufmerksamkeit — regelmäßig miteinander zur Wirkung gelangen, so daß beide Momente nur zu verschiedenen Bestimmungen des nämlichen Vorganges werden. Mit dem Nachlaß der hemmenden Aufmerksamkeit tritt eben der ungehemmte Fluß der Assoziationen in Tätigkeit; noch unzweifelhafter ausgedrückt: durch diesen Nachlaß.
 
 <!-- id: freud-04-01-0079 -->
-
-<a id="freud-04-01-0079"></a>
 
 <!-- gw-pages: 69 -->
 <!-- gw-status: collated -->
@@ -2733,8 +2251,6 @@ Unter den Beispielen von Versprechen, die ich selbst gesammelt, finde ich kaum e
 
 <!-- id: freud-04-01-0080 -->
 
-<a id="freud-04-01-0080"></a>
-
 <!-- gw-pages: 70 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 243 -->
@@ -2743,8 +2259,6 @@ Unter den Beispielen von Versprechen, die ich selbst gesammelt, finde ich kaum e
 1&#41; Ich will gegen meine Tochter, die beim Einbeißen in einen Apfel ein garstiges Gesicht geschnitten hat, zitieren:
 
 <!-- id: freud-04-01-0420 -->
-
-<a id="freud-04-01-0420"></a>
 
 <!-- gw-pages: 70 -->
 <!-- gw-status: collated -->
@@ -2755,8 +2269,6 @@ Der Affe gar possierlich ist,
 
 <!-- id: freud-04-01-0081 -->
 
-<a id="freud-04-01-0081"></a>
-
 <!-- gw-pages: 70 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 245 -->
@@ -2765,8 +2277,6 @@ Der Affe gar possierlich ist,
 Zumal wenn er vom Apfel frißt.
 
 <!-- id: freud-04-01-0082 -->
-
-<a id="freud-04-01-0082"></a>
 
 <!-- gw-pages: 70 -->
 <!-- gw-status: collated -->
@@ -2777,8 +2287,6 @@ Ich beginne aber: Der Apfe... Dies scheint eine Kontamination von „Affe“ und
 
 <!-- id: freud-04-01-0083 -->
 
-<a id="freud-04-01-0083"></a>
-
 <!-- gw-pages: 70 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 247 -->
@@ -2788,8 +2296,6 @@ Ich beginne aber: Der Apfe... Dies scheint eine Kontamination von „Affe“ und
 
 <!-- id: freud-04-01-0084 -->
 
-<a id="freud-04-01-0084"></a>
-
 <!-- gw-pages: 70,71 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 248 -->
@@ -2798,8 +2304,6 @@ Ich beginne aber: Der Apfe... Dies scheint eine Kontamination von „Affe“ und
 3&#41; „Ich klappe zusammen wie ein Tassenmescher — Taschenmesser“, sagt eine Patientin zu Beginn der Behandlungsstunde, die Laute vertauschend, wobei ihr wieder die Artikulationsschwierigkeit („Wiener Weiber Wäscherinnen waschen weiße Wäsche“ — „Fischflosse“ und ähnliche Prüfworte) zur Entschuldigung dienen kann. Auf den Sprechfehler aufmerksam gemacht, erwidert sie prompt: „Ja, das ist nur, weil Sie heute ‚Ernscht‘ gesagt haben.“ Ich hatte sie wirklich mit der Rede empfangen: „Heute wird es also Ernst“ (weil es die letzte Stunde vor dem Urlaub werden sollte) und hatte das „Ernst" scherzhaft zu „Ernscht“ verbreitert. Im Laufe der Stunde verspricht sie sich immer wieder von neuem, und ich merke endlich, daß sie mich nicht bloß imitiert, sondern daß sie einen besonderen Grund hat, im Unbewußten bei dem Worte Ernst als Namen zu verweilen[¹⁹](#freud-04-01-0421),
 
 <!-- id: freud-04-01-0421 -->
-
-<a id="freud-04-01-0421"></a>
 
 <!-- gw-pages: 71 -->
 <!-- gw-status: collated -->
@@ -2813,8 +2317,6 @@ Ich beginne aber: Der Apfe... Dies scheint eine Kontamination von „Affe“ und
 
 <!-- id: freud-04-01-0085 -->
 
-<a id="freud-04-01-0085"></a>
-
 <!-- gw-pages: 71 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 250 -->
@@ -2823,8 +2325,6 @@ Ich beginne aber: Der Apfe... Dies scheint eine Kontamination von „Affe“ und
 4&#41; „Ich bin so verschnupft, ich kann nicht durch die Ase natmen — Nase atmen“ — passiert derselben Patientin ein andermal. Sie weiß sofort, wie sie zu diesem Sprechfehler kommt. „Ich steige jeden Tag in der Hasenauerstraße in die Tramway, und heute früh ist mir während des Wartens auf den Wagen eingefallen, wenn ich eine Französin wäre, würde ich Asenauer aussprechen, denn die Franzosen lassen das H im Anlaut immer weg.“ Sie bringt dann eine Reihe von Reminiszenzen an Franzosen, die sie kennen gelernt hat, und langt nach weitläufigen Umwegen bei der Erinnerung an, daß sie als vierzehnjähriges Mädchen in dem kleinen Stück „Kurmärker und Picarde“ die Picarde gespielt und damals gebrochen Deutsch gesprochen hat. Die Zufälligkeit, daß in ihrem Logierhaus ein Gast aus Paris angekommen ist, hat die ganze Reihe von Erinnerungen wachgerufen. Die Lautvertauschung ist also Folge der Störung durch einen unbewußten Gedanken aus einem ganz fremden Zusammenhang.
 
 <!-- id: freud-04-01-0086 -->
-
-<a id="freud-04-01-0086"></a>
 
 <!-- gw-pages: 71,72 -->
 <!-- gw-status: collated -->
@@ -2835,8 +2335,6 @@ Ich beginne aber: Der Apfe... Dies scheint eine Kontamination von „Affe“ und
 
 <!-- id: freud-04-01-0087 -->
 
-<a id="freud-04-01-0087"></a>
-
 <!-- gw-pages: 72 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 252 -->
@@ -2845,8 +2343,6 @@ Ich beginne aber: Der Apfe... Dies scheint eine Kontamination von „Affe“ und
 6&#41; Eine andere Patientin, die ich nach Abbruch der Stunde frage, wie es ihrem Onkel geht, antwortet: „Ich weiß nicht, ich sehe ihn jetzt nur in flagranti.“ Am nächsten Tage beginnt sie: „Ich habe mich recht geschämt, Ihnen eine so dumme Antwort gegeben zu haben. Sie müssen mich natürlich für eine ganz ungebildete Person halten, die beständig Fremdwörter verwechselt. Ich wollte sagen: en passant. Wir wußten damals noch nicht, woher sie die unrichtig angewendeten Fremdwörter genommen hatte. In derselben Sitzung aber brachte sie als Fortsetzung des vortägigen Themas eine Reminiszenz, in welcher das Ertapptwerden in flagranti die Hauptrolle spielte. Der Sprechfehler am Tage vorher hatte also die damals noch nicht bewußt gewordene Erinnerung antizipiert.
 
 <!-- id: freud-04-01-0088 -->
-
-<a id="freud-04-01-0088"></a>
 
 <!-- gw-pages: 72,73 -->
 <!-- gw-status: collated -->
@@ -2857,8 +2353,6 @@ Ich beginne aber: Der Apfe... Dies scheint eine Kontamination von „Affe“ und
 
 <!-- id: freud-04-01-0422 -->
 
-<a id="freud-04-01-0422"></a>
-
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 254 -->
@@ -2867,8 +2361,6 @@ Ich beginne aber: Der Apfe... Dies scheint eine Kontamination von „Affe“ und
 8&#41; Auf absichtliche Zurückhaltung geht auch das nachstehende Beispiel von Versprechen zurück. Ich treffe einmal in den Dolomiten mit zwei Damen zusammen, die als Touristinnen verkleidet sind. Ich begleite sie ein Stück weit, und wir besprechen die Genüsse, aber auch die Beschwerden der touristischen Lebensweise. Die eine der Damen gibt zu, daß diese Art, den Tag zu verbringen, manches Unbequeme hat. „Es ist wahr,“ sagt sie, „daß es gar nicht angenehm ist, wenn man so in der Sonne den ganzen Tag marschiert hat und Bluse und Hemd ganz durchgeschwitzt sind.“ In diesem Satze hat sie einmal eine kleine Stockung zu überwinden. Dann setzt sie fort: „Wenn man aber dann nach Hose kommt und sich umkleiden kann...“ Ich meine, es bedurfte keines Examens, um dieses Versprechen aufzuklären. Die Dame hatte offenbar die Absicht gehabt, die Aufzählung vollständiger zu halten und zu sagen: Bluse, Hemd und Hose. Dies dritte Wäschestück zu nennen, unterdrückte sie dann aus Gründen der Wohlanständigkeit. Aber im nächsten, inhaltlich unabhängigen Satz setzte sich das unterdrückte Wort als Verunstaltung des ähnlichen Wortes „nach Hause“ wider ihren Willen durch.
 
 <!-- id: freud-04-01-0089 -->
-
-<a id="freud-04-01-0089"></a>
 
 <!-- gw-pages: 73,74 -->
 <!-- gw-status: collated -->
@@ -2879,8 +2371,6 @@ Ich beginne aber: Der Apfe... Dies scheint eine Kontamination von „Affe“ und
 
 <!-- id: freud-04-01-0090 -->
 
-<a id="freud-04-01-0090"></a>
-
 <!-- gw-pages: 74,75 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 256 -->
@@ -2889,8 +2379,6 @@ Ich beginne aber: Der Apfe... Dies scheint eine Kontamination von „Affe“ und
 10&#41; Folgenden Fall könnte ich ebensogut bei den später zu besprechenden „Irrtümern“ unterbringen, führe ihn aber hier an, weil die Lautbeziehungen, auf Grund deren die Wortersetzung erfolgt, ganz besonders deutlich sind. Eine Patientin erzählt mir ihren Traum: Ein Kind hat beschlossen, sich durch einen Schlangenbiß zu töten. Es führt den Beschluß aus. Sie sieht zu, wie es sich in Krämpfen windet usw. Sie soll nun die Tagesanknüpfung für diesen Traum finden. Sie erinnert sofort, daß sie gestern abends eine populäre Vorlesung über erste Hilfe bei Schlangenbissen mitangehört hat. Wenn ein Erwachsener und ein Kind gleichzeitig gebissen worden sind, so soll man zuerst die Wunde des Kindes behandeln. Sie erinnert auch, welche Vorschriften für die Behandlung der Vortragende gegeben hat. Es käme sehr viel darauf an, hatte er auch geäußert, von welcher Art man gebissen worden ist. Hier unterbreche ich sie und frage: Hat er denn nicht gesagt, daß wir nur sehr wenige giftige Arten in unserer Gegend haben, und welche die gefürchteten sind? „Ja, er hat die Klapperschlange hervorgehoben.“ Mein Lachen macht sie dann aufmerksam, daß sie etwas Unrichtiges gesagt hat. Sie korrigiert jetzt aber nicht etwa den Namen, sondern sie nimmt ihre Aussage zurück. „Ja so, die kommt ja bei uns nicht vor, er hat von der Viper gesprochen. Wie gerate ich nur auf die Klapperschlange ?“ Ich vermutete, durch die Einmengung der Gedanken, die sich hinter ihrem Traum verborgen hatten. Der Selbstmord durch Schlangenbiß kann kaum etwas anderes sein, als eine Anspielung auf die schöne Kleopatra. Die weitgehende Lautähnlichkeit der beiden Worte, die Übereinstimmung in den Buchstaben Kl..p..r in der nämlichen Reihenfolge und in dem betonten a sind nicht zu verkennen. Die gute Beziehung zwischen den Namen Klapperschlange und Kleopatra erzeugt bei ihr eine momentane Einschränkung des Urteils, derzufolge sie in der Behauptung, der Vortragende habe sein Publikum in Wien an der Behandlung von Klapperschlangenbissen unterwiesen, keinen Anstoß nimmt. Sie weiß sonst so gut wie ich, daß diese Schlange nicht zur Fauna unserer Heimat gehört. Wir wollen es ihr nicht verübeln, daß sie an die Versetzung der Klapperschlange nach Ägypten ebensowenig Bedenken knüpfte, denn wir sind gewohnt, alles Außereuropäische, Exotische zusammenzuwerfen, und ich selbst mußte mich einen Moment besinnen, ehe ich die Behauptung aufstellte, daß die Klapperschlange nur: der neuen Welt angehört.
 
 <!-- id: freud-04-01-0091 -->
-
-<a id="freud-04-01-0091"></a>
 
 <!-- gw-pages: 75,76 -->
 <!-- gw-status: collated -->
@@ -2901,8 +2389,6 @@ Weitere Bestätigungen ergeben sich bei Fortsetzung der Analyse. Die Träumerin 
 
 <!-- id: freud-04-01-0423 -->
 
-<a id="freud-04-01-0423"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 258 -->
@@ -2911,8 +2397,6 @@ Weitere Bestätigungen ergeben sich bei Fortsetzung der Analyse. Die Träumerin 
 11&#41; Ein völlig harmloses oder vielleicht uns nicht genügend in seinen Motiven aufgeklärtes Beispiel will ich hier wiedergeben, weil es einen durchsichtigen Mechanismus erkennen läßt:
 
 <!-- id: freud-04-01-0424 -->
-
-<a id="freud-04-01-0424"></a>
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
@@ -2923,8 +2407,6 @@ Ein im Italien reisender Deutscher bedarf eines Riemens, um seinen schadhaft gew
 
 <!-- id: freud-04-01-0425 -->
 
-<a id="freud-04-01-0425"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 260 -->
@@ -2933,8 +2415,6 @@ Ein im Italien reisender Deutscher bedarf eines Riemens, um seinen schadhaft gew
 Es war ihm anscheinend nicht gelungen, das deutsche Wort in seinem Gedächtnis durch das italienische zu ersetzen, aber seine Bemühung war doch nicht gänzlich ohne Erfolg geblieben. Er wußte, daß er sich an den Namen eines Malers halten müsse, und so geriet er nicht auf jenen Malernamen, der an das italienische Wort anklingt, sondern an einen anderen, der sich dem deutschen Worte Riemen annähert. Ich hätte dieses Beispiel natürlich ebensowohl beim Namenvergessen wie hier beim Versprechen unterbringen können.
 
 <!-- id: freud-04-01-0426 -->
-
-<a id="freud-04-01-0426"></a>
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
@@ -2945,8 +2425,6 @@ Als ich Erfahrungen von Versprechen für die erste Auflage dieser Schrift sammel
 
 <!-- id: freud-04-01-0427 -->
 
-<a id="freud-04-01-0427"></a>
-
 <!-- gw-pages: 76,77 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 262 -->
@@ -2955,8 +2433,6 @@ Als ich Erfahrungen von Versprechen für die erste Auflage dieser Schrift sammel
 12&#41; Ein junger Mann sagt zu seiner Schwester: Mit den D. bin ich jetzt ganz zerfallen, ich grüße sie nicht mehr. Sie antwortet: Überhaupt eine saubere Lippschaft. Sie wollte sagen: Sippschaft, aber sie drängte noch zweierlei in dem Sprechirrtum zusammen, daß ihr Bruder einst selbst mit der Tochter dieser Familie einen Flirt begonnen hatte, und daß es von dieser hieß, sie habe sich in letzter Zeit in eine ernsthafte unerlaubte Liebschaft eingelassen.
 
 <!-- id: freud-04-01-0428 -->
-
-<a id="freud-04-01-0428"></a>
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
@@ -2967,8 +2443,6 @@ Als ich Erfahrungen von Versprechen für die erste Auflage dieser Schrift sammel
 
 <!-- id: freud-04-01-0429 -->
 
-<a id="freud-04-01-0429"></a>
-
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 264 -->
@@ -2977,8 +2451,6 @@ Als ich Erfahrungen von Versprechen für die erste Auflage dieser Schrift sammel
 Eine Anzahl von Beispielen entnehme ich einem Aufsatz von W. Stekel aus dem „Berliner Tageblatt“ vom 4. Jänner 1904, betitelt. „Unbewußte Geständnisse“.
 
 <!-- id: freud-04-01-0430 -->
-
-<a id="freud-04-01-0430"></a>
 
 <!-- gw-pages: 77,78 -->
 <!-- gw-status: collated -->
@@ -2989,8 +2461,6 @@ Eine Anzahl von Beispielen entnehme ich einem Aufsatz von W. Stekel aus dem „B
 
 <!-- id: freud-04-01-0431 -->
 
-<a id="freud-04-01-0431"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 266 -->
@@ -2999,8 +2469,6 @@ Eine Anzahl von Beispielen entnehme ich einem Aufsatz von W. Stekel aus dem „B
 15&#41; Ein anderes Beispiel (W. Stekel). „Meine Frau nimmt eine Französin für die Nachmittage auf und will, nachdem man sich über die Bedingungen geeinigt hatte, ihre Zeugnisse zurückbehalten. Die Französin bittet, sie behalten zu dürfen, mit der Motivierung: Je cherche encore pour les après-midis, pardon, pour les avant-midis. Offenbar hatte sie die Absicht, sich noch anderweitig umzusehen und vielleicht bessere Bedingungen zu erhalten — eine Absicht, die sie auch ausgeführt hat.“
 
 <!-- id: freud-04-01-0432 -->
-
-<a id="freud-04-01-0432"></a>
 
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
@@ -3011,8 +2479,6 @@ Eine Anzahl von Beispielen entnehme ich einem Aufsatz von W. Stekel aus dem „B
 
 <!-- id: freud-04-01-0433 -->
 
-<a id="freud-04-01-0433"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 268 -->
@@ -3021,8 +2487,6 @@ Eine Anzahl von Beispielen entnehme ich einem Aufsatz von W. Stekel aus dem „B
 17&#41; Dr. Stekel berichtet von sich selbst, daß er zu einer Zeit zwei Patienten aus Triest in Behandlung gehabt habe, die er immer verkehrt zu begrüßen pflegte. „Guten Morgen, Herr Peloni,“ sagte ich zu Askoli, — „Guten Morgen, Herr Askoli,“ zu Peloni. Er war anfangs geneigt, dieser Verwechslung keine tiefere Motivierung zuzuschreiben, sondern sie durch die mehrfachen Gemeinsamkeiten der beiden Herren zu erklären. Er ließ sich aber leicht überzeugen, daß die Namenvertauschung hier einer Art Prahlerei entsprach, indem er durch sie jeden seiner italienischen Patienten wissen lassen konnte, er sei nicht der einzige Triestiner, der nach Wien gekommen sei, um seinen ärztlichen Rat zu suchen.
 
 <!-- id: freud-04-01-0434 -->
-
-<a id="freud-04-01-0434"></a>
 
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
@@ -3033,8 +2497,6 @@ Eine Anzahl von Beispielen entnehme ich einem Aufsatz von W. Stekel aus dem „B
 
 <!-- id: freud-04-01-0435 -->
 
-<a id="freud-04-01-0435"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 270 -->
@@ -3043,8 +2505,6 @@ Eine Anzahl von Beispielen entnehme ich einem Aufsatz von W. Stekel aus dem „B
 19&#41; Ein Professor in seiner Antrittsvorlesung: „Ich bin nicht geneigt (geeignet), die Verdienste meines sehr geschätzten Vorgängers zu schildern.“
 
 <!-- id: freud-04-01-0436 -->
-
-<a id="freud-04-01-0436"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -3055,8 +2515,6 @@ Eine Anzahl von Beispielen entnehme ich einem Aufsatz von W. Stekel aus dem „B
 
 <!-- id: freud-04-01-0437 -->
 
-<a id="freud-04-01-0437"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 272 -->
@@ -3065,8 +2523,6 @@ Eine Anzahl von Beispielen entnehme ich einem Aufsatz von W. Stekel aus dem „B
 21&#41; Dr. Stekel berichtet: Jemand will das Verhältnis zweier Freunde schildern, von denen einer als Jude charakterisiert werden soll. Er sagt: Sie lebten zusammen wie Kastor und Pollak. Das war durchaus kein Witz, der Redner hatte das Versprechen selbst nicht bemerkt und wurde erst von mir darauf aufmerksam gemacht.
 
 <!-- id: freud-04-01-0438 -->
-
-<a id="freud-04-01-0438"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -3077,8 +2533,6 @@ Eine Anzahl von Beispielen entnehme ich einem Aufsatz von W. Stekel aus dem „B
 
 <!-- id: freud-04-01-0439 -->
 
-<a id="freud-04-01-0439"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 274 -->
@@ -3087,8 +2541,6 @@ Eine Anzahl von Beispielen entnehme ich einem Aufsatz von W. Stekel aus dem „B
 Die folgenden zwei Beispiele von Th. Reik (Intern. Zeitschr. f. Psychoanalyse, III, 1915) stammen aus Situationen, in denen sich Versprechen besonders leicht ereignen, weil in ihnen mehr zurückgehalten werden muß, als gesagt werden kann.
 
 <!-- id: freud-04-01-0440 -->
-
-<a id="freud-04-01-0440"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -3099,8 +2551,6 @@ Die folgenden zwei Beispiele von Th. Reik (Intern. Zeitschr. f. Psychoanalyse, I
 
 <!-- id: freud-04-01-0441 -->
 
-<a id="freud-04-01-0441"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 276 -->
@@ -3109,8 +2559,6 @@ Die folgenden zwei Beispiele von Th. Reik (Intern. Zeitschr. f. Psychoanalyse, I
 24&#41; Derselbe Herr unterhält sich mit derselben Dame in einer Abendgesellschaft über die großen Vorbereitungen, welche in Berlin zum Osterfeste getroffen werden, und fragt: „Haben Sie heute die Auslage bei Wertheim gesehen? Sie ist ganz dekolletiert.“ Er hatte seiner Bewunderung über die Dekolletage der schönen Frau nicht laut Ausdruck geben dürfen, und nun setzte sich der verpönte Gedanke durch, indem er die Dekoration einer Warenauslage in eine Dekolletage verwandelte, wobei das Wort Auslage unbewußt doppelsinnig verwendet wurde.
 
 <!-- id: freud-04-01-0442 -->
-
-<a id="freud-04-01-0442"></a>
 
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
@@ -3121,8 +2569,6 @@ Dieselbe Bedingung trifft auch für eine Beobachtung zu, über welche Dr. Hanns 
 
 <!-- id: freud-04-01-0443 -->
 
-<a id="freud-04-01-0443"></a>
-
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 278 -->
@@ -3131,8 +2577,6 @@ Dieselbe Bedingung trifft auch für eine Beobachtung zu, über welche Dr. Hanns 
 25&#41; „Eine Dame erzählt mir von einem gemeinsamen Bekannten, er sei, als sie ihn das letztemal sah, so elegant angezogen gewesen wie immer, besonders habe er hervorragend schöne, braune Halbschuhe getragen. Auf meine Frage, wo sie ihn denn getroffen habe, berichtete sie: ‚Er hat an meiner Haustür geläutet und ich hab’ ihn durch die heruntergelassenen Rouleaux gesehen. Ich habe aber weder geöffnet noch sonst ein Lebenszeichen gegeben, denn ich wollte nicht, daß er es erfährt, daß ich schon in der Stadt bin.‘ Ich denke mir beim Zuhören, daß sie mir dabei etwas verschweigt, am wahrscheinlichsten wohl, daß sie deswegen nicht geöffnet habe, weil sie nicht allein und nicht in der Toilette war, um Besuche zu empfangen, und frage ein wenig ironisch: ‚Also durch die geschlossenen Jalousien hindurch haben Sie seine Hausschuhe — seine Halbschuhe bewundern können?‘ In ‚Hausschuhe‘ kommt der von der Äußerung abgehaltene Gedanke an ihr Hauskleid zum Ausdruck. Das Wort ‚Halb‘ wurde anderseits wieder deswegen zu beseitigen versucht, weil gerade in diesem Worte der Kern der verpönten Antwort: ‚Sie sagen mir nur die halbe Wahrheit und verschweigen, daß Sie halb angezogen waren‘ enthalten ist. Befördert wurde das Versprechen auch dadurch, daß wir unmittelbar vorher von dem Eheleben des betreffenden Herrn, von seinem ‚häuslichen Glück‘ gesprochen hatten, was wohl die Verschiebung auf seine Person mitdeterminierte. Schließlich muß ich gestehen, daß vielleicht mein Neid mitgewirkt hat, wenn ich diesen eleganten Herrn in Hausschuhen auf der Straße stehen ließ; ich selbst habe mir erst vor kurzem braune Halbschuhe gekauft, die keineswegs mehr ‚hervorragend schön’ sind.“
 
 <!-- id: freud-04-01-0444 -->
-
-<a id="freud-04-01-0444"></a>
 
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
@@ -3143,8 +2587,6 @@ Kriegszeiten wie die gegenwärtigen bringen eine Reihe von Versprechen hervor, d
 
 <!-- id: freud-04-01-0445 -->
 
-<a id="freud-04-01-0445"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 280 -->
@@ -3153,8 +2595,6 @@ Kriegszeiten wie die gegenwärtigen bringen eine Reihe von Versprechen hervor, d
 26&#41; „Bei welcher Waffe befindet sich Ihr Herr Sohn?“ wird eine Dame gefragt. Sie antwortet: „Bei den 42er Mördern.“
 
 <!-- id: freud-04-01-0446 -->
-
-<a id="freud-04-01-0446"></a>
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
@@ -3165,8 +2605,6 @@ Kriegszeiten wie die gegenwärtigen bringen eine Reihe von Versprechen hervor, d
 
 <!-- id: freud-04-01-0447 -->
 
-<a id="freud-04-01-0447"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 282 -->
@@ -3175,8 +2613,6 @@ Kriegszeiten wie die gegenwärtigen bringen eine Reihe von Versprechen hervor, d
 28&#41; Ein Feldwebel instruiert die Mannschaft, ihre Adressen genau nach Hause anzugeben, damit die Gespeckstücke nicht verloren gehen.
 
 <!-- id: freud-04-01-0448 -->
-
-<a id="freud-04-01-0448"></a>
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
@@ -3187,8 +2623,6 @@ Kriegszeiten wie die gegenwärtigen bringen eine Reihe von Versprechen hervor, d
 
 <!-- id: freud-04-01-0449 -->
 
-<a id="freud-04-01-0449"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 284 -->
@@ -3197,8 +2631,6 @@ Kriegszeiten wie die gegenwärtigen bringen eine Reihe von Versprechen hervor, d
 „Ich gestatte mir, einen Fall von ‚Versprechen‘ mitzuteilen, der Herrn Professor M. N. in O. bei einem seiner im eben verflossenen Sommersemester abgehaltenen Vorträge über die Psychologie der Empfindungen unterlief. Ich muß voraussenden, daß diese Vorlesungen in der Aula der Universität unter großem Zudrang der französischen internierten Kriegsgefangenen und im übrigen der meist aus entschieden ententefreundlich gesinnten Französisch-Schweizern bestehenden Studentenschaft gehalten. wurden. In O. wird, wie in Frankreich selbst, das Wort boche jetzt allgemein und ausschließlich zur Bezeichnung der Deutschen gebraucht. Bei öffentlichen Kundgebungen aber, sowie bei Vorlesungen u. dgl. bestreben sich höhere Beamte, Professoren und sonst verantwortliche Personen, aus Neutralitätsgründen das ominöse Wort zu vermeiden.
 
 <!-- id: freud-04-01-0451 -->
-
-<a id="freud-04-01-0451"></a>
 
 <!-- gw-pages: 81,82 -->
 <!-- gw-status: collated -->
@@ -3209,8 +2641,6 @@ Professor N. nun war gerade im Zuge, die praktische Bedeutung der Affekte zu bes
 
 <!-- id: freud-04-01-0452 -->
 
-<a id="freud-04-01-0452"></a>
-
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 286 -->
@@ -3219,8 +2649,6 @@ Professor N. nun war gerade im Zuge, die praktische Bedeutung der Affekte zu bes
 Sieht man da nicht förmlich, wie der korrekte Gelehrte vom Anfang der Erzählung sich zusammennimmt, um ja nicht der Gewohnheit und vielleicht auch der Versuchung nachzugeben und das sogar durch einen Bundeserlaß ausdrücklich verpönte Wort von dem Katheder der Universitätsaula fallen zu lassen! Und gerade im Augenblick, wo er glücklich das letztemal ganz korrekt ‚instituteur allemand‘ gesagt hat und innerlich aufatmend zum unverfänglichen Schlusse eilt, klammert sich die mühsam zurückgedrängte Vokabel an den Gleichklang des Wortes motte und — das Unheil ist geschehen. Die Angst vor der politischen Taktlosigkeit, vielleicht eine zurückgedrängte Lust, das gewohnte und von allen erwartete Wort doch zu gebrauchen, sowie der Unwillen des geborenen Republikaners und Demokraten gegen jeden Zwang in der freien Meinungsäußerung interferieren mit der auf die korrekte Wiedergabe des Beispiels gerichteten Hauptabsicht. Die interferierende Tendenz ist dem Redner bekannt und er hat, wie nicht anders anzunehmen ist, unmittelbar vor dem Versprechen an sie gedacht.
 
 <!-- id: freud-04-01-0453 -->
-
-<a id="freud-04-01-0453"></a>
 
 <!-- gw-pages: 82,83 -->
 <!-- gw-status: collated -->
@@ -3231,8 +2659,6 @@ Sein Versprechen hat Professor N. nicht bemerkt, wenigstens hat er es nicht verb
 
 <!-- id: freud-04-01-0454 -->
 
-<a id="freud-04-01-0454"></a>
-
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 288 -->
@@ -3241,8 +2667,6 @@ Sein Versprechen hat Professor N. nicht bemerkt, wenigstens hat er es nicht verb
 30&#41; Unter den betrübenden Eindrücken der Kriegszeit entstand auch das Versprechen, welches ein heimgekehrter österreichischer Offizier, Oberleutnant T., berichtet:
 
 <!-- id: freud-04-01-0455 -->
-
-<a id="freud-04-01-0455"></a>
 
 <!-- gw-pages: 83,84 -->
 <!-- gw-status: collated -->
@@ -3253,8 +2677,6 @@ Sein Versprechen hat Professor N. nicht bemerkt, wenigstens hat er es nicht verb
 
 <!-- id: freud-04-01-0456 -->
 
-<a id="freud-04-01-0456"></a>
-
 <!-- gw-pages: 84 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 290 -->
@@ -3263,8 +2685,6 @@ Sein Versprechen hat Professor N. nicht bemerkt, wenigstens hat er es nicht verb
 Am folgenden Nachmittag begruben wir den toten Gefährten. Der Weg von unserem Kerker bis zum Friedhof des kleinen, benachbarten Ortes war für uns gleicherweise bitter und entwürdigend; denn halbwüchsige, johlende Burschen, eine spöttische, höhnende Bevölkerung, derbe, schreiende Lärmer hatten diesen Anlaß benützt, um unverhohlen ihren von Neugierde und Haß gemischten Gefühlen Ausdruck zu verleihen. Die Empfindung, selbst in diesem wehrlosen Zustand nicht ungekränkt bleiben zu können, der Abscheu vor der bekundeten Roheit beherrschten mich bis zum Abend mit Erbitterung. Zur gleichen Stunde wie tagszuvor, in der nämlichen Begleitung begingen wir auch diesmal den Kiesweg rund um das Wohnhaus; und an dem Kellergitter vorüberkommend, hinter dem die Leiche gelegen hatte, überfiel mich die Erinnerung des Eindrucks, den ihr Anblick in mir hinterlassen hatte. An der Stelle, von der sich mir dann wiederum der erhellte Park darbot, unter dem gleichen Vollmondlichte, hielt ich an und äußerte zu meinem Begleiter: ‚Wir könnten uns hier ins Grab — — Gras setzen und eine Serenade sinkeu!‘ — Erst beim zweiten Versprechen wurde ich aufmerksam; das erstemal hatte ich verbessert, ohne des Sinnes im Fehler bewußt geworden zu sein. Nun überlegte ich und reihte aneinander: ‚ins Grab — sinken!“ Blitzartig folgten diese Bilder: im Mondschein tanzende, schwebende Elfen; der aufgebahrte Kamerad, der erweckte Eindruck; einzelne Szenen vom Begräbnis, die Empfindung des gehabten Ekels und. der gestörten Trauer; Erinnerung an einzelne Gespräche über die aufgetretene Seuche, Furchtäußerungen mehrerer Offiziere. Später entsann ich mich des Umstandes, daß es der Todestag meines Vaters sei, was für mich meines sonst sehr schlechten Datengedächtnisses wegen auffallend wurde.
 
 <!-- id: freud-04-01-0457 -->
-
-<a id="freud-04-01-0457"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
@@ -3275,8 +2695,6 @@ Beim nachherigen Überdenken wurde mir klar: das Zusammentreffen äußerer Bedin
 
 <!-- id: freud-04-01-0458 -->
 
-<a id="freud-04-01-0458"></a>
-
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 292 -->
@@ -3285,8 +2703,6 @@ Beim nachherigen Überdenken wurde mir klar: das Zusammentreffen äußerer Bedin
 Ich füge bei, daß ich zu jener Zeit an beängstigenden Träumen litt, in denen ich eine mir sehr nahestehende Angehörige wiederholt krank, einmal selbst tot sah. Ich hatte noch knapp vor meiner Gefangennahme die Nachricht erhalten, daß die Grippe gerade in der Heimat dieser Angehörigen mit besonderer Heftigkeit wüte, hatte ihr auch meine lebhaften Befürchtungen geäußert. Seither war ich ohne Verbindung geblieben. Monate später empfing ich die Kunde, daß sie zwei Wochen vor dem geschilderten Ereignis ein Opfer der Epidemie geworden sei!“
 
 <!-- id: freud-04-01-0459 -->
-
-<a id="freud-04-01-0459"></a>
 
 <!-- gw-pages: 85,86 -->
 <!-- gw-status: collated -->
@@ -3297,8 +2713,6 @@ Ich füge bei, daß ich zu jener Zeit an beängstigenden Träumen litt, in denen
 
 <!-- id: freud-04-01-0460 -->
 
-<a id="freud-04-01-0460"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 294 -->
@@ -3307,8 +2721,6 @@ Ich füge bei, daß ich zu jener Zeit an beängstigenden Träumen litt, in denen
 32&#41; Auf ein ganz besonders lehrreiches Beispiel von Versprechen möchte ich nicht verzichten, obwohl es sich nach Angabe meines Gewährsmannes vor etwa 20 Jahren zugetragen hat. „Eine Dame äußerte einmal in einer Gesellschaft — man hört es den Worten an, daß sie im Eifer und unter dem Drucke allerlei geheimer Regungen zustande gekommen sind: ‚Ja, eine Frau muß schön sein, wenn sie den Männern gefallen soll. Da hat es ein Mann viel besser; wenn er nur seine fünf geraden Glieder hat, mehr braucht er nicht!“ Dieses Beispiel gestattet uns einen guten Einblick in den intimen Mechanismus eines Versprechens durch Verdichtung oder einer Kontamination (vgl. S. 62). Es liegt nahe, anzunehmen, daß hier zwei sinnähnliche Redeweisen verschmolzen sind:
 
 <!-- id: freud-04-01-0461 -->
-
-<a id="freud-04-01-0461"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
@@ -3319,8 +2731,6 @@ wenn er seine vier geraden Glieder hat
 
 <!-- id: freud-04-01-0462 -->
 
-<a id="freud-04-01-0462"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 296 -->
@@ -3329,8 +2739,6 @@ wenn er seine vier geraden Glieder hat
 wenn er seine fünf Sinne beisammen hat.
 
 <!-- id: freud-04-01-0463 -->
-
-<a id="freud-04-01-0463"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
@@ -3341,8 +2749,6 @@ Oder aber das Element gerade ist das Gemeinsame zweier Redeintentionen gewesen, 
 
 <!-- id: freud-04-01-0464 -->
 
-<a id="freud-04-01-0464"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 298 -->
@@ -3351,8 +2757,6 @@ Oder aber das Element gerade ist das Gemeinsame zweier Redeintentionen gewesen, 
 wenn er nur seine geraden Glieder hat
 
 <!-- id: freud-04-01-0465 -->
-
-<a id="freud-04-01-0465"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
@@ -3363,8 +2767,6 @@ alle fünf gerade sein lassen.
 
 <!-- id: freud-04-01-0466 -->
 
-<a id="freud-04-01-0466"></a>
-
 <!-- gw-pages: 86,87 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 300 -->
@@ -3373,8 +2775,6 @@ alle fünf gerade sein lassen.
 Es hindert uns auch nichts anzunehmen, daß beide Redensarten, die von den fünf Sinnen und die von den geraden fünf mitgewirkt haben, um in den Satz von den geraden Gliedern zunächst eine Zahl und dann die geheimsinnige fünf anstatt der simpeln vier einzuführen. Diese Verschmelzung wäre aber gewiß nicht erfolgt, wenn sie nicht in der als Versprechen resultierenden Form einen eigenen guten Sinn hätte, den einer zynischen Wahrheit, wie sie von einer Frau allerdings nicht ohne Bemäntelung bekannt werden darf. — Endlich wollen wir nicht versäumen, aufmerksam zu machen, daß die Rede der Dame ihrem Wortlaut nach ebensowohl einen vortrefflichen Witz wie ein lustiges Versprechen bedeuten kann. Es hängt nur davon ab, ob sie diese Worte mit bewußter Absicht oder — mit unbewußter Absicht gesprochen hat. Das Benehmen der Rednerin in unserem Falle widerlegte allerdings die bewußte Absicht und schloß den Witz aus.“
 
 <!-- id: freud-04-01-0467 -->
-
-<a id="freud-04-01-0467"></a>
 
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
@@ -3385,8 +2785,6 @@ Die Annäherung eines Versprechens an einen Witz kann so weit gehen wie in dem v
 
 <!-- id: freud-04-01-0468 -->
 
-<a id="freud-04-01-0468"></a>
-
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 302 -->
@@ -3395,8 +2793,6 @@ Die Annäherung eines Versprechens an einen Witz kann so weit gehen wie in dem v
 33&#41; „Ein jung verheirateter Ehemann, dem seine um ihr mädchenhaftes Aussehen besorgte Frau den häufigen Geschlechtsverkehr nur ungern gestattet, erzählte mir folgende, nachträglich auch ihn und seine Frau höchst belustigende Geschichte: Nach einer Nacht, in welcher er das Abstinenzgebot seiner Frau wieder einmal übertreten hat, rasiert er sich morgens in ihrem gemeinsamen Schlafzimmer und benützt dabei — wie schon öfter aus Bequemlichkeit — die auf dem Nachtkästchen liegende Puderquaste seiner noch ruhenden Gattin. Die um ihren Teint äußerst besorgte Dame hatte ihm auch dies schon mehrmals verwiesen und ruft ihm darum geärgert zu: ‚Du puderst mich ja schon wieder mit deiner Quaste!‘ Durch des Mannes Gelächter auf ihr Versprechen aufmerksam gemacht (sie wollte sagen: du puderst dich schon wieder mit meiner Quaste), lacht sie schließlich belustigt mit (‚pudern‘ ist ein jedem Wiener geläufiger Ausdruck für koitieren, die Quaste als phallisches Symbol kaum zweifelhaft).“ (Internat. Zeitschr. f. Psychoanalyse, I, 1913.)
 
 <!-- id: freud-04-01-0469 -->
-
-<a id="freud-04-01-0469"></a>
 
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
@@ -3407,8 +2803,6 @@ Die Annäherung eines Versprechens an einen Witz kann so weit gehen wie in dem v
 
 <!-- id: freud-04-01-0470 -->
 
-<a id="freud-04-01-0470"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 304 -->
@@ -3417,8 +2811,6 @@ Die Annäherung eines Versprechens an einen Witz kann so weit gehen wie in dem v
 Frau B., die an einem Leiden, offenbar psychogenen Ursprungs, laboriert, wird wiederholt nahegelegt, den Psychoanalytiker X. zu konsultieren. Sie lehnt es stets mit der Bemerkung ab, so eine Behandlung sei doch nie etwas Rechtes, der Arzt würde doch alles fälschlicherweise auf sexuelle Dinge zurückführen. Schließlich ist sie einmal doch bereit, dem Rate Folge zu leisten und sie fragt: „Nun gut, wann ordinärt also dieser Dr. X.?“
 
 <!-- id: freud-04-01-0471 -->
-
-<a id="freud-04-01-0471"></a>
 
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
@@ -3429,8 +2821,6 @@ Die Verwandtschaft zwischen Witz und Versprechen bekundet sich auch darin, daß 
 
 <!-- id: freud-04-01-0472 -->
 
-<a id="freud-04-01-0472"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 306 -->
@@ -3439,8 +2829,6 @@ Die Verwandtschaft zwischen Witz und Versprechen bekundet sich auch darin, daß 
 35&#41; Ein junges Mädchen hat nach dem Verlassen der Schule den herrschenden Zeitströmungen Rechnung getragen, indem sie sich zum Studium der Medizin inskribierte. Nach wenigen Semestern hatte sie die Medizin mit der Chemie vertauscht. Von dieser Schwenkung erzählt sie einige Jahre später in folgender Rede: Ich hab’ mich ja im allgemeinen beim Sezieren nicht gegraust, aber wie ich einmal an einer Leiche die Nägel von den Fingern abziehen sollte, da habe ich die Lust an der ganzen — Chemie verloren.
 
 <!-- id: freud-04-01-0473 -->
-
-<a id="freud-04-01-0473"></a>
 
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
@@ -3451,8 +2839,6 @@ Die Verwandtschaft zwischen Witz und Versprechen bekundet sich auch darin, daß 
 
 <!-- id: freud-04-01-0474 -->
 
-<a id="freud-04-01-0474"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 308 -->
@@ -3461,8 +2847,6 @@ Die Verwandtschaft zwischen Witz und Versprechen bekundet sich auch darin, daß 
 37&#41; Derselbe Anatom ein andermal: „Beim weiblichen Genitale hat man trotz vieler Versuchungen — pardon, Versuche...“
 
 <!-- id: freud-04-01-0475 -->
-
-<a id="freud-04-01-0475"></a>
 
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
@@ -3473,8 +2857,6 @@ Die Verwandtschaft zwischen Witz und Versprechen bekundet sich auch darin, daß 
 
 <!-- id: freud-04-01-0476 -->
 
-<a id="freud-04-01-0476"></a>
-
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 310 -->
@@ -3483,8 +2865,6 @@ Die Verwandtschaft zwischen Witz und Versprechen bekundet sich auch darin, daß 
 „Une autre dame que j’ai cogneue, entretenant une autre grand dame plus quelle, et luy louant et exaltant ses beautez, elle luy dit après: ‚Non, madame, ce que je vous en dis: ce n’est point pour vous adultérer; voulant dire adulater, comme elle le rhabilla ainsi: pensez quelle songeoit a adulterer.“
 
 <!-- id: freud-04-01-0477 -->
-
-<a id="freud-04-01-0477"></a>
 
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
@@ -3495,8 +2875,6 @@ Die Verwandtschaft zwischen Witz und Versprechen bekundet sich auch darin, daß 
 
 <!-- id: freud-04-01-0092 -->
 
-<a id="freud-04-01-0092"></a>
-
 <!-- gw-pages: 89,90 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 312 -->
@@ -3505,8 +2883,6 @@ Die Verwandtschaft zwischen Witz und Versprechen bekundet sich auch darin, daß 
 Bei dem psychotherapeutischen Verfahren, dessen ich mich zur Auflösung und Beseitigung neurotischer Symptome bediene, ist sehr häufig die Aufgabe gestellt, aus den wie zufällig vorgebrachten Reden und Einfällen des Patienten einen Gedankeninhalt aufzuspüren, der zwar sich zu verbergen bemüht ist, aber doch nicht umhin kann, sich in mannigfaltigster Weise unabsichtlich zu verraten. Dabei leistet oft das Versprechen die wertvollsten Dienste, wie ich an den überzeugendsten und anderseits sonderbarsten Beispielen dartun könnte. Die Patienten sprechen z. B. von ihrer Tante und nennen sie konsequent, ohne das Versprechen zu bemerken, „meine Mutter“, oder bezeichnen ihren Mann als ihren „Bruder“. Sie machen mich auf diese Weise aufmerksam, daß sie diese Personen miteinander „identifiziert“, in eine Reihe gebracht haben, welche für ihr Gefühlsleben die Wiederkehr desselben Typus bedeutet. Oder: ein junger Mann von 20 Jahren stellt sich mir in der Sprechstunde mit den Worten vor: Ich bin der Vater des N. N., den Sie behandelt haben. — Pardon, ich will sagen, der Bruder; er ist ja um vier Jahre älter als ich. Ich verstehe, daß er durch dieses Versprechen ausdrücken will, daß er wie der Bruder durch die Schuld des Vaters erkrankt sei, wie der Bruder Heilung verlange, daß aber der Vater derjenige ist, dem die Heilung am dringlichsten wäre. Andere Male reicht eine ungewöhnlich klingende Wortfügung, eine gezwungen erscheinende Ausdrucksweise hin, um den Anteil eines verdrängten Gedankens an der anders motivierten Rede des Patienten aufzudecken.
 
 <!-- id: freud-04-01-0093 -->
-
-<a id="freud-04-01-0093"></a>
 
 <!-- gw-pages: 90,91 -->
 <!-- gw-status: collated -->
@@ -3517,8 +2893,6 @@ In groben wie in solchen feineren Redestörungen, die sich eben noch dem „Vers
 
 <!-- id: freud-04-01-0094 -->
 
-<a id="freud-04-01-0094"></a>
-
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 314 -->
@@ -3527,8 +2901,6 @@ In groben wie in solchen feineren Redestörungen, die sich eben noch dem „Vers
 Wenn ich diese „entfernteren psychischen Einflüsse“ nach Wundts Ausdruck für gesichert halte, so weiß ich anderseits von keiner Abhaltung um auch zuzugeben, daß bei beschleunigter Rede und einigermaßen abgelenkter Aufmerksamkeit die Bedingungen fürs Versprechen sich leicht auf das von Meringer und Mayer bestimmte Maß einschränken können. Bei einem Teile der von diesen Autoren gesammelten Beispiele ist wohl eine kompliziertere Auflösung wahrscheinlicher. Ich greife etwa den vorhin angeführten Fall heraus:
 
 <!-- id: freud-04-01-0095 -->
-
-<a id="freud-04-01-0095"></a>
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
@@ -3539,8 +2911,6 @@ Es war mir auf der Schwest...
 
 <!-- id: freud-04-01-0478 -->
 
-<a id="freud-04-01-0478"></a>
-
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 316 -->
@@ -3549,8 +2919,6 @@ Es war mir auf der Schwest...
 Brust so schwer.
 
 <!-- id: freud-04-01-0096 -->
-
-<a id="freud-04-01-0096"></a>
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
@@ -3561,8 +2929,6 @@ Geht es hier wohl so einfach zu, daß das schwe das gleichwertige Bru als Vorkla
 
 <!-- id: freud-04-01-0097 -->
 
-<a id="freud-04-01-0097"></a>
-
 <!-- gw-pages: 91,92 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 318 -->
@@ -3571,8 +2937,6 @@ Geht es hier wohl so einfach zu, daß das schwe das gleichwertige Bru als Vorkla
 Für anderes Versprechen läßt sich annehmen, daß der Anklang an obszöne Worte und Bedeutungen das eigentlich Störende ist. Die absichtliche Entstellung und Verzerrung der Worte und Redensarten, die bei unartigen Menschen so beliebt ist, bezweckt nichts anderes, als beim harmlosen Anlaß an das Verpönte zu mahnen, und diese Spielerei ist so häufig, daß es nicht wunderbar wäre, wenn sie sich auch unabsichtlich und wider Willen durchsetzen sollte. Beispiele wie: Eischeißweibchen für Eiweißscheibchen, Apopos Fritz für Apropos, Lokuskapitäl für Lotuskapitäl usw., vielleicht noch die Alabüsterbachse (Alabasterbüchse) der hl. Magdalena gehören wohl in diese Kategorie[²⁰](#freud-04-01-0479). — „Ich fordere Sie auf, auf das Wohl unseres Chefs aufzustoßen,“ ist kaum etwas anderes als eine unabsichtliche Parodie als Nachklang einer beabsichtigten. Wenn ich der Chef wäre, zu dessen Feierlichkeit der Festredner diesen Lapsus beigetragen hätte, würde ich wohl daran denken, wie klug die Römer gehandelt haben, als sie den Soldaten des triumphierenden Imperators gestatteten, den inneren Einspruch gegen den Gefeierten in Spottliedern laut zu äußern. — Meringer erzählt von sich selbst, daß er zu einer Person, die als die älteste der Gesellschaft mit dem vertraulichen Ehrennamen „Senexl“ oder „altes Senexl“ angesprochen wurde, einmal gesagt habe: „Prost, Senex altesl!“ Er erschrak selbst über diesen Fehler (S. 50). Wir können uns vielleicht seinen Affekt deuten, wenn wir daran mahnen, wie nahe „Altesl!“ an den Schimpf „alter Esel“ kommt. Auf die Verletzung der Ehrfurcht vor dem Alter (d. i., auf die Kindheit reduziert: vor dem Vater) sind große innere Strafen gesetzt.
 
 <!-- id: freud-04-01-0479 -->
-
-<a id="freud-04-01-0479"></a>
 
 <!-- gw-pages: 92 -->
 <!-- gw-status: collated -->
@@ -3586,8 +2950,6 @@ Für anderes Versprechen läßt sich annehmen, daß der Anklang an obszöne Wort
 
 <!-- id: freud-04-01-0098 -->
 
-<a id="freud-04-01-0098"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 320 -->
@@ -3597,8 +2959,6 @@ Ich hoffe, die Leser werden den Wertunterschied dieser Deutungen, die sich durch
 
 <!-- id: freud-04-01-0099 -->
 
-<a id="freud-04-01-0099"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 321 -->
@@ -3607,8 +2967,6 @@ Ich hoffe, die Leser werden den Wertunterschied dieser Deutungen, die sich durch
 Das Verdrehen von Namen entspricht einer Schmähung, wenn es absichtlich geschieht, und dürfte in einer ganzen Reihe von Fällen, wo es als unabsichtliches Versprechen auftritt, dieselbe Bedeutung haben. Jene Person, die nach Mayers Bericht einmal „Freuder“ sagte anstatt Freud, weil sie kurz darauf den Namen „Breuer“ vorbrachte. 38), ein andermal von einer Freuer-Breudschen Methode (S. 28) sprach, war wohl ein Fachgenosse und von dieser Methode nicht sonderlich entzückt. Einen gewiß nicht anders aufzuklärenden Fall von Namenentstellung werde ich weiter unten beim Verschreiben mitteilen[²¹](#freud-04-01-0480).
 
 <!-- id: freud-04-01-0480 -->
-
-<a id="freud-04-01-0480"></a>
 
 <!-- gw-pages: 93,94 -->
 <!-- gw-status: collated -->
@@ -3627,11 +2985,9 @@ Das Verdrehen von Namen entspricht einer Schmähung, wenn es absichtlich geschie
 > <!-- gw-note-anchor: freud-04-01-0099 -->
 > <!-- gw-note-head: freud-04-01-0480 -->
 > <!-- gw-type: note -->
-> <a id="freud-04-01-0484"></a>„Wenige Leute können sich einer Anwandlung von Ärger erwehren, wenn sie finden, daß man ihren Namen vergessen hat, besonders dann, wenn sie von der betreffenden Person gehofft oder erwartet hatten, sie würde den Namen behalten haben. Sie sagen sich sofort ohne Überlegung, daß die Person den Namen nicht vergessen hätte, wenn man einen stärkeren Eindruck bei ihr hinterlassen hätte; denn der Name ist ein wesentlicher Bestandteil der Persönlichkeit. Anderseits gibt es wenig Dinge, die schmeichelhafter empfunden werden, als wenn man von einer hohen Persönlichkeit, wo man es nicht erwartet hätte, mit seinem Namen angeredet wird. Napoleon, ein Meister in der Kunst, Menschen zu behandeln, gab während des unglücklichen Feldzuges von 1814 eine erstaunliche Probe seines Gedächtnisses nach dieser Richtung. Als er sich in einer Stadt bei Graonne befand, erinnerte er sich, daß er deren Bürgermeister De Bussy etwa 20 Jahre vorher in einem bestimmten Regiment kennen gelernt hatte; die Folge war, daß der entzückte De Bussy sich seinem Dienst mit schrankenloser Hingebung widmete. Dementsprechend gibt es auch kein verläßlicheres Mittel, einen Menschen zu beleidigen, als indem man so tut, als habe man seinen Namen vergessen; man drückt damit aus, die Person sei einem so gleichgültig, daß man sich nicht die Mühe zu nehmen brauche, sich ihren Namen zu merken. Dieser Kunstgriff spielt auch in der Literatur eine gewisse Rolle. So heißt es in Turgenjews ‚Rauch‘ einmal: ‚Sie finden Baden noch immer amüsant, Herr — Litvinov?‘ Ratmirov pflegte Litvinovs Namen immer zögernd auszusprechen, als ob er sich erst auf ihn besinnen müßte. Dadurch, wie durch die hochmütige Art, wie er seinen Hut beim Gruß lüftete, wollte er Litvinov in seinem Stolze kränken.“ An einer anderen Stelle in ‚Väter und Söhne‘ schreibt der Dichter: ‚Der Gouverneur lud Kirsanov und Bazarov zum Balle ein und wiederholte diese Einladung einige Minuten später, wobei er sie als Brüder zu betrachten schien und Kisarov ansprach.“ Hier ergibt das Vergessen der früheren Einladung, die Irrung in den Namen und die Unfähigkeit, die beiden jungen Männer auseinander zu halten, geradezu eine Häufung von kränkenden Momenten. Namenentstellung hat dieselbe Bedeutung wie Namenvergessen, es ist ein erster Schritt gegen das Vergessen hin.“
+> „Wenige Leute können sich einer Anwandlung von Ärger erwehren, wenn sie finden, daß man ihren Namen vergessen hat, besonders dann, wenn sie von der betreffenden Person gehofft oder erwartet hatten, sie würde den Namen behalten haben. Sie sagen sich sofort ohne Überlegung, daß die Person den Namen nicht vergessen hätte, wenn man einen stärkeren Eindruck bei ihr hinterlassen hätte; denn der Name ist ein wesentlicher Bestandteil der Persönlichkeit. Anderseits gibt es wenig Dinge, die schmeichelhafter empfunden werden, als wenn man von einer hohen Persönlichkeit, wo man es nicht erwartet hätte, mit seinem Namen angeredet wird. Napoleon, ein Meister in der Kunst, Menschen zu behandeln, gab während des unglücklichen Feldzuges von 1814 eine erstaunliche Probe seines Gedächtnisses nach dieser Richtung. Als er sich in einer Stadt bei Graonne befand, erinnerte er sich, daß er deren Bürgermeister De Bussy etwa 20 Jahre vorher in einem bestimmten Regiment kennen gelernt hatte; die Folge war, daß der entzückte De Bussy sich seinem Dienst mit schrankenloser Hingebung widmete. Dementsprechend gibt es auch kein verläßlicheres Mittel, einen Menschen zu beleidigen, als indem man so tut, als habe man seinen Namen vergessen; man drückt damit aus, die Person sei einem so gleichgültig, daß man sich nicht die Mühe zu nehmen brauche, sich ihren Namen zu merken. Dieser Kunstgriff spielt auch in der Literatur eine gewisse Rolle. So heißt es in Turgenjews ‚Rauch‘ einmal: ‚Sie finden Baden noch immer amüsant, Herr — Litvinov?‘ Ratmirov pflegte Litvinovs Namen immer zögernd auszusprechen, als ob er sich erst auf ihn besinnen müßte. Dadurch, wie durch die hochmütige Art, wie er seinen Hut beim Gruß lüftete, wollte er Litvinov in seinem Stolze kränken.“ An einer anderen Stelle in ‚Väter und Söhne‘ schreibt der Dichter: ‚Der Gouverneur lud Kirsanov und Bazarov zum Balle ein und wiederholte diese Einladung einige Minuten später, wobei er sie als Brüder zu betrachten schien und Kisarov ansprach.“ Hier ergibt das Vergessen der früheren Einladung, die Irrung in den Namen und die Unfähigkeit, die beiden jungen Männer auseinander zu halten, geradezu eine Häufung von kränkenden Momenten. Namenentstellung hat dieselbe Bedeutung wie Namenvergessen, es ist ein erster Schritt gegen das Vergessen hin.“
 
 <!-- id: freud-04-01-0481 -->
-
-<a id="freud-04-01-0481"></a>
 
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
@@ -3642,8 +2998,6 @@ In diesen Fällen mengt sich als störendes Moment eine Kritik ein, welche beise
 
 <!-- id: freud-04-01-0482 -->
 
-<a id="freud-04-01-0482"></a>
-
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 325 -->
@@ -3652,8 +3006,6 @@ In diesen Fällen mengt sich als störendes Moment eine Kritik ein, welche beise
 Umgekehrt muß die Namenersetzung, die Aneignung des fremden Namens, die Identifizierung mittels des Namenversprechens, eine Anerkennung bedeuten, die im Augenblick aus irgendwelchen Gründen im Hintergrunde verbleiben soll. Ein Erlebnis dieser Art erzählt S. Ferenczi aus seinen Schuljahren:
 
 <!-- id: freud-04-01-0483 -->
-
-<a id="freud-04-01-0483"></a>
 
 <!-- gw-pages: 94,95 -->
 <!-- gw-status: collated -->
@@ -3664,8 +3016,6 @@ Umgekehrt muß die Namenersetzung, die Aneignung des fremden Namens, die Identif
 
 <!-- id: freud-04-01-0485 -->
 
-<a id="freud-04-01-0485"></a>
-
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 327 -->
@@ -3674,8 +3024,6 @@ Umgekehrt muß die Namenersetzung, die Aneignung des fremden Namens, die Identif
 Eine ähnliche Identifizierung mittels des vertauschten Namens wurde mir von einem jungen Arzt berichtet, der sich zaghaft und verehrungsvoll dem berühmten Virchow mit den Worten vorstellte: Dr. Virchow. Der Professor wendete sich erstaunt zu ihm und fragte: Ah, heißen Sie auch Virchow? Ich weiß nicht, wie der junge Ehrgeizige das Versprechen rechtfertigte, ob er die anmutende Ausrede fand, er sei sich so klein neben dem großen Namen vorgekommen, daß ihm sein eigener entschwinden mußte, oder ob er den Mut hatte zu gestehen, er hoffe auch noch einmal ein so großer Mann wie Virchow zu werden, der Herr Geheimrat möge ihn darum nicht so geringschätzig behandeln. Einer dieser beiden Gedanken — oder vielleicht gleichzeitig beide — mag den jungen Mann bei seiner Vorstellung in Verwirrung gebracht haben.
 
 <!-- id: freud-04-01-0486 -->
-
-<a id="freud-04-01-0486"></a>
 
 <!-- gw-pages: 95,96 -->
 <!-- gw-status: collated -->
@@ -3686,8 +3034,6 @@ Aus höchst persönlichen Motiven muß ich es in der Schwebe lassen, ob eine äh
 
 <!-- id: freud-04-01-0487 -->
 
-<a id="freud-04-01-0487"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 329 -->
@@ -3696,8 +3042,6 @@ Aus höchst persönlichen Motiven muß ich es in der Schwebe lassen, ob eine äh
 In anderen und weit bedeutsameren Fällen ist es Selbstkritik, innerer Widerspruch gegen die eigene Äußerung, was zum Versprechen, ja zum Ersatz des Intendierten durch seinen Gegensatz nötigt. Man merkt dann mit Erstaunen, wie der Wortlaut einer Beteuerung die Absicht derselben aufhebt, und wie der Sprechfehler die innere Unaufrichtigkeit bloßgelegt hat[²²](#freud-04-01-0488). Das Versprechen wird hier zu einem mimischen Ausdrucksmittel, freilich oftmals für den Ausdruck dessen, was man nicht sagen wollte, zu einem Mittel des Selbstverrats. So z. B. wenn ein Mann, der in seinen Beziehungen zum Weibe den sogenannten normalen Verkehr nicht bevorzugt, in ein Gespräch über ein für kokett erklärtes Mädchen mit den Worten einfällt: Im Umgang mit mir würde sie sich das Koëttieren schon abgewöhnen. Kein Zweifel, daß es nur das andere Wort koitieren sein kann, dessen Einwirkung auf das intendierte kokettieren solche Abänderung zuzuschreiben ist. Oder im folgenden Falle: „Wir haben einen Onkel, der schon seit Monaten sehr beleidigt ist, weil wir ihn nie besuchen. Den Umzug in eine neue Wohnung nehmen wir zum Anlaß, um nach langer Zeit einmal bei ihm zu erscheinen. Er freut sich anscheinend sehr mit uns und sagt beim Abschied so recht gefühlvoll: ‚Von nun an hoffe ich euch noch seltener zu sehen als bisher‘.“
 
 <!-- id: freud-04-01-0488 -->
-
-<a id="freud-04-01-0488"></a>
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
@@ -3711,8 +3055,6 @@ In anderen und weit bedeutsameren Fällen ist es Selbstkritik, innerer Widerspru
 
 <!-- id: freud-04-01-0489 -->
 
-<a id="freud-04-01-0489"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 331 -->
@@ -3721,8 +3063,6 @@ In anderen und weit bedeutsameren Fällen ist es Selbstkritik, innerer Widerspru
 Die zufällige Gunst des Sprachmaterials läßt oft Beispiele von Versprechen entstehen, denen die geradezu niederschmetternde Wirkung einer Enthüllung oder der volle komische Effekt eines Witzes zukommt.
 
 <!-- id: freud-04-01-0490 -->
-
-<a id="freud-04-01-0490"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -3733,8 +3073,6 @@ So in nachstehendem von Dr. Reitler beobachteten und mitgeteilten Falle:
 
 <!-- id: freud-04-01-0491 -->
 
-<a id="freud-04-01-0491"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 333 -->
@@ -3743,8 +3081,6 @@ So in nachstehendem von Dr. Reitler beobachteten und mitgeteilten Falle:
 „Diesen neuen, reizenden Hut haben Sie wohl sich selbst aufgepatzt?‘ sagte eine Dame in bewunderndem Tone zu einer anderen. — Die Fortsetzung des beabsichtigten Lobes mußte nunmehr unterbleiben; denn die im stillen geübte Kritik, der Hutaufputz sei eine ‚Patzerei‘, hatte sich denn doch viel zu deutlich in dem unliebsamen Versprechen geäußert, als daß irgendwelche Phrasen konventioneller Bewunderung noch glaubwürdig erschienen wären.“
 
 <!-- id: freud-04-01-0492 -->
-
-<a id="freud-04-01-0492"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -3755,8 +3091,6 @@ Milder, aber doch auch unzweideutig ist die Kritik in folgendem Beispiel:
 
 <!-- id: freud-04-01-0493 -->
 
-<a id="freud-04-01-0493"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 335 -->
@@ -3765,8 +3099,6 @@ Milder, aber doch auch unzweideutig ist die Kritik in folgendem Beispiel:
 „Eine Dame machte bei einer Bekannten einen Besuch und wurde durch die wortreichen, weitschweifigen Erörterungen der Betreffenden sehr ungeduldig und müde. Endlich gelang es ihr, aufzubrechen, sich zu verabschieden, als sie, von der sie ins Vorzimmer begleitenden Bekannten mit einem neuerlichen Wortschwall aufgehalten wurde und nun, schon im Weggehen begriffen, vor der Tür stehen und neuerdings zuhören mußte. Endlich unterbrach sie sie mit der Frage: ‚Sind Sie im Vorzimmer zu Hause” Erst an der erstaunten Miene bemerkte sie ihr Versprechen. Sie wollte, durch das lange Stehen im Vorziminer ermüdet, das Gespräch mit der Frage:. ‚Sind Sie Vormittag zu Hause?‘ abbrechen und verriet so ihre Ungeduld über den neuerlichen Aufenthalt.“
 
 <!-- id: freud-04-01-0494 -->
-
-<a id="freud-04-01-0494"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -3777,8 +3109,6 @@ Einer Mahnung zur Selbstbesinnung entspricht das nächste von Dr. Max Graf erleb
 
 <!-- id: freud-04-01-0495 -->
 
-<a id="freud-04-01-0495"></a>
-
 <!-- gw-pages: 97,98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 337 -->
@@ -3787,8 +3117,6 @@ Einer Mahnung zur Selbstbesinnung entspricht das nächste von Dr. Max Graf erleb
 „In der Generalversammlung des Journalistenvereines ‚Concordia‘ hält ein junges, stets geldbedürftiges Mitglied eine heftige Oppositionsrede und sagt in seiner Erregung: ‚Die Herren Vorschußmitglieder‘ (anstatt Vorstands- oder Ausschußmitglieder). Dieselben haben das Recht, Darlehen zu bewilligen, und auch der junge Redner hat ein Darlehensgesuch eingebracht.“
 
 <!-- id: freud-04-01-0496 -->
-
-<a id="freud-04-01-0496"></a>
 
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
@@ -3799,8 +3127,6 @@ An dem Beispiel „Vorschwein“ haben wir gesehen, daß ein Versprechen leicht 
 
 <!-- id: freud-04-01-0497 -->
 
-<a id="freud-04-01-0497"></a>
-
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 339 -->
@@ -3810,8 +3136,6 @@ Ein Photograph, der sich vorgenommen hat, im Verkehr mit seinen ungeschickten An
 
 <!-- id: freud-04-01-0498 -->
 
-<a id="freud-04-01-0498"></a>
-
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 340 -->
@@ -3820,8 +3144,6 @@ Ein Photograph, der sich vorgenommen hat, im Verkehr mit seinen ungeschickten An
 Das nachstehende Beispiel zeigt einen ernsthaften Fall von Selbstverrat durch Versprechen. Einige Nebenumstände berechtigen seine vollständige Wiedergabe aus der Mitteilung von A. A. Brill im „Zentralbl. f. Psychoanalyse“, II. Jahrg.[²³](#freud-04-01-0500).
 
 <!-- id: freud-04-01-0500 -->
-
-<a id="freud-04-01-0500"></a>
 
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
@@ -3835,8 +3157,6 @@ Das nachstehende Beispiel zeigt einen ernsthaften Fall von Selbstverrat durch Ve
 
 <!-- id: freud-04-01-0499 -->
 
-<a id="freud-04-01-0499"></a>
-
 <!-- gw-pages: 98,99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 342 -->
@@ -3846,8 +3166,6 @@ Das nachstehende Beispiel zeigt einen ernsthaften Fall von Selbstverrat durch Ve
 
 <!-- id: freud-04-01-0501 -->
 
-<a id="freud-04-01-0501"></a>
-
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 343 -->
@@ -3856,8 +3174,6 @@ Das nachstehende Beispiel zeigt einen ernsthaften Fall von Selbstverrat durch Ve
 „Beim Verlassen des Kaffeehauses wandte er sich plötzlich an mich: ‚Ich möchte wissen, was Sie in folgendem Falle tun würden: Ich kenne eine Krankenpflegerin, die als Mitschuldige in einen Ehescheidungsprozeß verwickelt war. Die Ehefrau klagte ihren Mann auf Scheidung und bezeichnete die Pflegerin als Mitschuldige und er bekam die Scheidung[²⁴](#freud-04-01-0503).‘ — Ich unterbrach ihn, ‚Sie wollen sagen, sie bekam die Scheidung.‘ — Er verbesserte sofort: ‚Natürlich, sie bekam die Scheidung,‘ und erzählte weiter, daß die Pflegerin sich derart über den Prozeß und Skandal aufgeregt habe, daß sie zu trinken begann, schwer nervös wurde usw., und fragte mich um meinen Rat, wie er sie behandeln solle.“
 
 <!-- id: freud-04-01-0503 -->
-
-<a id="freud-04-01-0503"></a>
 
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
@@ -3871,8 +3187,6 @@ Das nachstehende Beispiel zeigt einen ernsthaften Fall von Selbstverrat durch Ve
 
 <!-- id: freud-04-01-0502 -->
 
-<a id="freud-04-01-0502"></a>
-
 <!-- gw-pages: 99,100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 345 -->
@@ -3881,8 +3195,6 @@ Das nachstehende Beispiel zeigt einen ernsthaften Fall von Selbstverrat durch Ve
 „Sobald ich den Fehler korrigiert hätte, bat ich ihn, ihn zu erklären, aber ich bekam die gewöhnlichen erstaunten Antworten: ob es nicht eines jeden Menschen gutes Recht sei, sich zu versprechen, daß das nur ein Zufall sei, nichts dahinter zu suchen sei usw. Ich erwiderte, daß jedes Fehlsprechen begründet sein müsse, und daß ich versucht wäre zu glauben, daß er selbst der Held der Geschichte sei, wenn er mir nicht früher mitgeteilt hätte, daß er unvermählt sei, denn dann wäre das Versprechen durch den Wunsch erklärt, seine Frau und nicht er hätte den Prozeß verlieren sollen, damit er nicht (nach unserem Eherecht) Alimente zu zahlen brauche und in der Stadt New York wieder heiraten könne. Er lehnte meine Vermutung hartnäckig ab, bestärkte sie aber gleichzeitig durch eine übertriebene Affektreaktion, deutliche Zeichen von Erregung und danach Gelächter. Auf meinen Appell, die Wahrheit im Interesse der wissensohaftliehen Klarstellung zu sagen, bekam ich die Antwort: ‚Wenn Sie nicht eine Lüge hören wollen, müssen Sie an mein Junggesellentum glauben, und daher ist Ihre psychoanalytische Erklärung durchaus falsch‘ — Er fügte noch hinzu, daß solch ein Mensch, der jede Kleinigkeit beachte, direkt gefährlich sei. Plötzlich fiel ihm ein anderes Rendezvous ein, und er verabschiedete sich.“
 
 <!-- id: freud-04-01-0504 -->
-
-<a id="freud-04-01-0504"></a>
 
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
@@ -3893,8 +3205,6 @@ Das nachstehende Beispiel zeigt einen ernsthaften Fall von Selbstverrat durch Ve
 
 <!-- id: freud-04-01-0505 -->
 
-<a id="freud-04-01-0505"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 347 -->
@@ -3903,8 +3213,6 @@ Das nachstehende Beispiel zeigt einen ernsthaften Fall von Selbstverrat durch Ve
 Der Selbstverrat ist ebenso unzweifelhaft in folgendem von O. Rank mitgeteilten Falle:
 
 <!-- id: freud-04-01-0506 -->
-
-<a id="freud-04-01-0506"></a>
 
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
@@ -3915,8 +3223,6 @@ Der Selbstverrat ist ebenso unzweifelhaft in folgendem von O. Rank mitgeteilten 
 
 <!-- id: freud-04-01-0507 -->
 
-<a id="freud-04-01-0507"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 349 -->
@@ -3925,8 +3231,6 @@ Der Selbstverrat ist ebenso unzweifelhaft in folgendem von O. Rank mitgeteilten 
 ‘Als Selbstverrat wird auch von der Partnerin des Gesprächs ein Versprechen gedeutet, das J. Stärcke (I. c.) berichtet, und zu dem er eine treffende, wenn auch die Aufgabe der Deutung überschreitende Bemerkung hinzufügt.
 
 <!-- id: freud-04-01-0508 -->
-
-<a id="freud-04-01-0508"></a>
 
 <!-- gw-pages: 100,101 -->
 <!-- gw-status: collated -->
@@ -3937,8 +3241,6 @@ Der Selbstverrat ist ebenso unzweifelhaft in folgendem von O. Rank mitgeteilten 
 
 <!-- id: freud-04-01-0509 -->
 
-<a id="freud-04-01-0509"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 351 -->
@@ -3947,8 +3249,6 @@ Der Selbstverrat ist ebenso unzweifelhaft in folgendem von O. Rank mitgeteilten 
 („Ich darf selbstverständlich meine eigenen Einfälle nicht den ihrigen hinzufügen oder daraus Schlüsse ziehen, aber beim Vernehmen dieser Versprechung ging mein Gedankengang sofort dahin, daß diese zwei lieben und geistreichen jungen Frauen unverheiratet sind und auch sehr wenig mit jungen Männern umgehen, und ich fragte mich selbst, ob sie mehr Kontakt mit jungen Leuten haben würden, wenn sie mehr Kontant hätten.“)
 
 <!-- id: freud-04-01-0510 -->
-
-<a id="freud-04-01-0510"></a>
 
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
@@ -3959,8 +3259,6 @@ Den Wert eines Selbstverrates hat auch nachstehendes, von Th. Reik (l. c.) mitge
 
 <!-- id: freud-04-01-0511 -->
 
-<a id="freud-04-01-0511"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 353 -->
@@ -3969,8 +3267,6 @@ Den Wert eines Selbstverrates hat auch nachstehendes, von Th. Reik (l. c.) mitge
 „Ein junges Mädchen sollte einem ihr unsympathischen jungen Manne verlobt werden. Um die beiden jungen Leute einander näherzubringen, verabredeten deren Eltern eine Zusammenkunft, der auch Braut und Bräutigam in spe beiwohnten. Das junge Mädchen besaß Selbstüberwindung genug, ihren. Freier, der sich sehr galant gegen sie benahm, ihre Abneigung nicht merken zu lassen. Doch auf die Frage ihrer Mutter, wie ihr der junge Mann gefiele, antwortete sie höflich: ‚Gut. Er ist sehr liebenswidrig!‘“
 
 <!-- id: freud-04-01-0512 -->
-
-<a id="freud-04-01-0512"></a>
 
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
@@ -3981,8 +3277,6 @@ Nicht minder aber ein anderes, das O. Rank als „witziges Versprechen“ beschr
 
 <!-- id: freud-04-01-0513 -->
 
-<a id="freud-04-01-0513"></a>
-
 <!-- gw-pages: 101,102 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 355 -->
@@ -3991,8 +3285,6 @@ Nicht minder aber ein anderes, das O. Rank als „witziges Versprechen“ beschr
 „Einer verheirateten Frau, die gern Anekdoten hört und von der man behauptet, daß sie auch außerehelichen Werbungen nicht abhold sei, wenn sie durch entsprechende Geschenke unterstützt werden, erzählt ein junger Mann, der sich auch um ihre Gunst bewirbt, nicht ohne Absicht die folgende altbekannte Geschichte. Von zwei Geschäftsfreunden bemüht sich der eine um die Gunst der etwas spröden Frau seines Kompagnons; schließlich will sie ihm diese gegen ein Geschenk von tausend Gulden gewähren. Als nun ihr Mann verreisen will, borgt sich sein Kompagnon von ihm tausend Gulden aus und verspricht sie noch am nächsten Tage seiner Frau zurückzustellen. Natürlich gibt er dann diesen Betrag als vermeintlichen Liebeslohn der Frau, die sich schließlich noch entdeckt glaubt, als ihr zurückgekehrter Mann die tausend Gulden verlangt und zum Schaden noch den Schimpf hat. — Als der junge Mann in der Erzählung dieser Geschichte bei der Stelle angelangt war, wo der Verführer zum Kompagnon sagt: ‚Ich werde das Geld morgen deiner Frau zurückgeben‘, unterbrach ihn seine Zuhörerin mit den vielsagenden Worten: ‚Sagen Sie, haben Sie mir das nicht schon — zurückgegeben? Ah, pardon, ich wollte sagen — erzählt” — Sie könnte ihre Bereitwilligkeit, sich unter denselben Bedingungen hinzugeben, kaum deutlicher kundgeben, ohne sie direkt auszusprechen.“ (Internat. Zeitschr. f. Psychoanalyse, I, 1914.)
 
 <!-- id: freud-04-01-0514 -->
-
-<a id="freud-04-01-0514"></a>
 
 <!-- gw-pages: 102,103 -->
 <!-- gw-status: collated -->
@@ -4003,8 +3295,6 @@ Einen schönen Fall von solchem Selbstverrat mit harmlosem Ausgang berichtet V. 
 
 <!-- id: freud-04-01-0515 -->
 
-<a id="freud-04-01-0515"></a>
-
 <!-- gw-pages: 103,104 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 357 -->
@@ -4013,8 +3303,6 @@ Einen schönen Fall von solchem Selbstverrat mit harmlosem Ausgang berichtet V. 
 Keineswegs harmlos wirkt folgender Fall von Versprechen, den ich nicht mitteilen würde, wenn ihn nicht der Gerichtsbeamte selbst während des Verhörs für diese Sammlung aufgezeichnet hätte:
 
 <!-- id: freud-04-01-0516 -->
-
-<a id="freud-04-01-0516"></a>
 
 <!-- gw-pages: 104 -->
 <!-- gw-status: collated -->
@@ -4025,8 +3313,6 @@ Ein des Einbruchs beschuldigter Volkswehrmann sagt aus: „Ich wurde seither aus
 
 <!-- id: freud-04-01-0517 -->
 
-<a id="freud-04-01-0517"></a>
-
 <!-- gw-pages: 104 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 359 -->
@@ -4035,8 +3321,6 @@ Ein des Einbruchs beschuldigter Volkswehrmann sagt aus: „Ich wurde seither aus
 Erheiternd wirkt das Versprechen, wenn es als Mittel benützt wird, um während eines Widerspruches zu bestätigen, was dem Arzte in der psychoanalytischen Arbeit sehr willkommen sein mag. Bei einem meiner Patienten hatte ich einst einen Traum zu deuten, in welchem der Name Jauner vorkam. Der Träumer kannte eine Person dieses Namens, es ließ sich aber nicht finden, weshalb diese Person in den Zusammenhang des Traumes aufgenommen war, und darum wagte ich die Vermutung, es könne bloß wegen des Namens, der an den Schimpf Gauner anklinge, geschehen sein. Der Patient widersprach rasch und energisch, versprach sich aber dabei und bestätigte meine Vermutung, indem er sich der Ersetzung ein zweitesmal bediente. Seine Antwort lautete: „Das erscheint mir doch zu jewagt.“ Als ich ihn auf das Versprechen aufmerksam machte, gab er meiner Deutung nach.
 
 <!-- id: freud-04-01-0518 -->
-
-<a id="freud-04-01-0518"></a>
 
 <!-- gw-pages: 104 -->
 <!-- gw-status: collated -->
@@ -4047,8 +3331,6 @@ Wenn im ernsthaften Wortstreit ein solches Versprechen, welches die Redeabsicht 
 
 <!-- id: freud-04-01-0519 -->
 
-<a id="freud-04-01-0519"></a>
-
 <!-- gw-pages: 104,105 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 361 -->
@@ -4057,8 +3339,6 @@ Wenn im ernsthaften Wortstreit ein solches Versprechen, welches die Redeabsicht 
 Es wird dabei klar, daß die Menschen ganz allgemein dem Versprechen wie anderen Fehlleistungen dieselbe Deutung geben, wie ich sie in diesem Buche vertrete, auch wenn sie sich in der Theorie nicht für diese Auffassung einsetzen, und wenn sie für ihre eigene Person nicht geneigt sind, auf die mit der Duldung der Fehlleistungen verbundene Bequemlichkeit zu verzichten. Die Heiterkeit und der Hohn, die solches Fehlgehen der Rede im entscheidenden Moment mit Gewißheit hervorrufen, zeugen gegen die angeblich allgemein zugelassene Konvention, ein Versprechen sei ein Lapsus linguae und psychologisch bedeutungslos. Es war kein geringerer als der deutsche Reichskanzler Fürst Bülow, der durch solchen Einspruch ‘die Situation zu retten versuchte, als ihm der Wortlaut seiner Verteidigungsrede für seinen Kaiser (November 1907) durch ein Versprechen ins Gegenteil umschlug.
 
 <!-- id: freud-04-01-0520 -->
-
-<a id="freud-04-01-0520"></a>
 
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
@@ -4069,8 +3349,6 @@ Es wird dabei klar, daß die Menschen ganz allgemein dem Versprechen wie anderen
 
 <!-- id: freud-04-01-0521 -->
 
-<a id="freud-04-01-0521"></a>
-
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 363 -->
@@ -4079,8 +3357,6 @@ Es wird dabei klar, daß die Menschen ganz allgemein dem Versprechen wie anderen
 Indes, der Satz des Fürsten Bülow war durch die Häufung der Negationen einigermaßen undurchsichtig ausgefallen; die Sympathie für den Redner und die Rücksicht auf seine schwierige Stellung wirkten dahin, daß dies Versprechen nicht weiter gegen ihn ausgenützt wurde. Schlimmer erging es ein Jahr später an demselben Orte einem anderen, der zu einer rückhaltlosen Kundgebung an den Kaiser auffordern wollte und dabei durch ein böses Versprechen an andere in seiner loyalen Brust wohnende Gefühle gemahnt wurde:
 
 <!-- id: freud-04-01-0522 -->
-
-<a id="freud-04-01-0522"></a>
 
 <!-- gw-pages: 105,106 -->
 <!-- gw-status: collated -->
@@ -4091,8 +3367,6 @@ Indes, der Satz des Fürsten Bülow war durch die Häufung der Negationen einige
 
 <!-- id: freud-04-01-0523 -->
 
-<a id="freud-04-01-0523"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 365 -->
@@ -4101,8 +3375,6 @@ Indes, der Satz des Fürsten Bülow war durch die Häufung der Negationen einige
 Der „Vorwärts“ vom 12. November 1908 versäumte es nicht, die psychologische Bedeutung dieses Versprechens aufzuzeigen: „Nie ist wohl je in einem Parlament von einem Abgeordneten in unfreiwilliger Selbstbezichtigung seine und der Parlamentsmehrheit Haltung gegenüber dem Monarchen so treffend gekennzeichnet worden, wie das dem Antisemiten Lattmann gelang, als er am zweiten Tage der Interpellation mit feierlichem Pathos in das Bekenntnis entgleiste, er und seine Freunde wollten dem Kaiser rückgratlos ihre Meinung sagen. — Stürmische Heiterkeit auf allen Seiten erstickte die weiteren Worte des Unglücklichen, der es noch für notwendig hielt, ausdrücklich entschuldigend zu stammeln, er meine eigentlich ‚rückhaltlos‘.“
 
 <!-- id: freud-04-01-0524 -->
-
-<a id="freud-04-01-0524"></a>
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
@@ -4113,8 +3385,6 @@ Ich füge noch ein Beispiel an, in dem das Versprechen den geradezu unheimlichen
 
 <!-- id: freud-04-01-0525 -->
 
-<a id="freud-04-01-0525"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 367 -->
@@ -4123,8 +3393,6 @@ Ich füge noch ein Beispiel an, in dem das Versprechen den geradezu unheimlichen
 Ein schönes Beispiel von Versprechen, welches nicht so sehr den Verrat des Redners als die Orientierung des außer der Szene stehenden Hörers bezweckt, findet sich im Wallenstein (Piccolomini, I. Aufzug, 5. Auftritt) und zeigt uns, daß der Dichter, der sich hier dieses Mittels bedient, Mechanismus und Sinn des Versprechens wohl gekannt hat. Max Piccolomini hat in der vorhergehenden Szene aufs leidenschaftlichste für den Herzog Partei genommen und dabei von den Segnungen des Friedens geschwärmt, die sich ihm auf seiner Reise enthüllt, während er die Tochter Wallensteins ins Lager begleitete. Er läßt seinen Vater und den Abgesandten des Hofes, Questenberg, in voller Bestürzung zurück. Und nun geht der fünfte Auftritt weiter:
 
 <!-- id: freud-04-01-0526 -->
-
-<a id="freud-04-01-0526"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -4135,8 +3403,6 @@ QUESTENBERG: O weh uns! Steht es so?
 
 <!-- id: freud-04-01-0527 -->
 
-<a id="freud-04-01-0527"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 369 -->
@@ -4145,8 +3411,6 @@ QUESTENBERG: O weh uns! Steht es so?
 Freund, und wir lassen ihn in diesem Wahn
 
 <!-- id: freud-04-01-0528 -->
-
-<a id="freud-04-01-0528"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -4157,8 +3421,6 @@ Dahingehen, rufen ihn nicht gleich
 
 <!-- id: freud-04-01-0529 -->
 
-<a id="freud-04-01-0529"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 371 -->
@@ -4167,8 +3429,6 @@ Dahingehen, rufen ihn nicht gleich
 Zurück, daß wir die Augen auf der Stelle
 
 <!-- id: freud-04-01-0530 -->
-
-<a id="freud-04-01-0530"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -4179,8 +3439,6 @@ Ihm öffnen?
 
 <!-- id: freud-04-01-0531 -->
 
-<a id="freud-04-01-0531"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 373 -->
@@ -4189,8 +3447,6 @@ Ihm öffnen?
 OCTAVIO (aus einem tiefen Nachdenken zu sich kommend):
 
 <!-- id: freud-04-01-0532 -->
-
-<a id="freud-04-01-0532"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -4201,8 +3457,6 @@ Mir hat er sie jetzt geöffnet,
 
 <!-- id: freud-04-01-0533 -->
 
-<a id="freud-04-01-0533"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 375 -->
@@ -4211,8 +3465,6 @@ Mir hat er sie jetzt geöffnet,
 Und mehr erblick’ ich, als mich freut.
 
 <!-- id: freud-04-01-0534 -->
-
-<a id="freud-04-01-0534"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -4223,8 +3475,6 @@ QUESTENBERG: Was ist, Freund?
 
 <!-- id: freud-04-01-0535 -->
 
-<a id="freud-04-01-0535"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 377 -->
@@ -4233,8 +3483,6 @@ QUESTENBERG: Was ist, Freund?
 OCTAVIO: Fluch über diese Reise!
 
 <!-- id: freud-04-01-0536 -->
-
-<a id="freud-04-01-0536"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -4245,8 +3493,6 @@ QUESTENBERG: Wieso? Was ist es?
 
 <!-- id: freud-04-01-0537 -->
 
-<a id="freud-04-01-0537"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 379 -->
@@ -4255,8 +3501,6 @@ QUESTENBERG: Wieso? Was ist es?
 OCTAVIO: Kommen Sie! Ich muß
 
 <!-- id: freud-04-01-0538 -->
-
-<a id="freud-04-01-0538"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -4267,8 +3511,6 @@ Sogleich die unglückselige Spur verfolgen,
 
 <!-- id: freud-04-01-0539 -->
 
-<a id="freud-04-01-0539"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 381 -->
@@ -4277,8 +3519,6 @@ Sogleich die unglückselige Spur verfolgen,
 Mit meinen Augen sehen — kommen Sie —
 
 <!-- id: freud-04-01-0540 -->
-
-<a id="freud-04-01-0540"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -4289,8 +3529,6 @@ Mit meinen Augen sehen — kommen Sie —
 
 <!-- id: freud-04-01-0541 -->
 
-<a id="freud-04-01-0541"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 383 -->
@@ -4299,8 +3537,6 @@ Mit meinen Augen sehen — kommen Sie —
 QUESTENBERG: Was denn? Wohin?
 
 <!-- id: freud-04-01-0542 -->
-
-<a id="freud-04-01-0542"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -4311,8 +3547,6 @@ OCTAVIO (pressiert): Zu ihr!
 
 <!-- id: freud-04-01-0543 -->
 
-<a id="freud-04-01-0543"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 385 -->
@@ -4321,8 +3555,6 @@ OCTAVIO (pressiert): Zu ihr!
 QUESTENBERG: Zu —
 
 <!-- id: freud-04-01-0544 -->
-
-<a id="freud-04-01-0544"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -4333,8 +3565,6 @@ OCTAVIO (korrigiert sich): Zum Herzog! Gehen wir! usw.
 
 <!-- id: freud-04-01-0545 -->
 
-<a id="freud-04-01-0545"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 387 -->
@@ -4343,8 +3573,6 @@ OCTAVIO (korrigiert sich): Zum Herzog! Gehen wir! usw.
 Dies kleine Versprechen „zu ihr“ anstatt „zu ihm“ soll uns verraten, daß der Vater das Motiv der Parteinahme seines Sohnes durchschaut hat, während der Höfling klagt: „daß er in lauter Rätseln zu ihm rede“.
 
 <!-- id: freud-04-01-0546 -->
-
-<a id="freud-04-01-0546"></a>
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
@@ -4355,8 +3583,6 @@ Ein anderes Beispiel von poetischer Verwertung des Versprechens hat Otto Rank be
 
 <!-- id: freud-04-01-0547 -->
 
-<a id="freud-04-01-0547"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 389 -->
@@ -4365,8 +3591,6 @@ Ein anderes Beispiel von poetischer Verwertung des Versprechens hat Otto Rank be
 „Ein dichterisch überaus fein motiviertes und technisch glänzend verwertetes Versprechen, welches wie das von Freud im „Wallenstein“ aufgezeigte verrät, daß die Dichter Mechanismus und Sinn dieser Fehlleistung wohl kennen und deren Verständnis auch beim Zuhörer voraussetzen, findet sich in Shakespeares „Kaufmann von Venedig“ (III Aufzug, 2. Szene). Die durch den Willen ihres Vaters an die Wahl eines Gatten durch das Los gefesselte Porzia ist bisher allen ihren unliebsamen Freiern durch das Glück des Zufalls entronnen. Da sie endlich in Bassanio den Bewerber gefunden hat, dem sie wirklich zugetan ist, muß sie fürchten, daß auch er das falsche Los ziehen werde. Sie möchte ihm nun am liebsten sagen, daß er auch in diesem Fall ihrer Liebe sicher sein könne, ist aber durch ihr Gelübde daran gehindert. In diesem inneren Zwiespalt läßt sie der Dichter zu dem willkommenen Freier sagen:
 
 <!-- id: freud-04-01-0548 -->
-
-<a id="freud-04-01-0548"></a>
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
@@ -4377,8 +3601,6 @@ Ich bitt’ Euch, wartet; ein, zwei Tage noch,
 
 <!-- id: freud-04-01-0549 -->
 
-<a id="freud-04-01-0549"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 391 -->
@@ -4387,8 +3609,6 @@ Ich bitt’ Euch, wartet; ein, zwei Tage noch,
 Bevor Ihr wagt: denn wählt Ihr falsch, so büße
 
 <!-- id: freud-04-01-0550 -->
-
-<a id="freud-04-01-0550"></a>
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
@@ -4399,8 +3619,6 @@ Ich Euern Umgang ein; darum verzieht.
 
 <!-- id: freud-04-01-0551 -->
 
-<a id="freud-04-01-0551"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 393 -->
@@ -4409,8 +3627,6 @@ Ich Euern Umgang ein; darum verzieht.
 Ein Etwas sagt mir (doch es ist nicht Liebe),
 
 <!-- id: freud-04-01-0552 -->
-
-<a id="freud-04-01-0552"></a>
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
@@ -4421,8 +3637,6 @@ Ich möcht’ Euch nicht verlieren; — — —
 
 <!-- id: freud-04-01-0553 -->
 
-<a id="freud-04-01-0553"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 395 -->
@@ -4431,8 +3645,6 @@ Ich möcht’ Euch nicht verlieren; — — —
 — — — Ich könnt’ Euch leiten
 
 <!-- id: freud-04-01-0554 -->
-
-<a id="freud-04-01-0554"></a>
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
@@ -4443,8 +3655,6 @@ Zur rechten Wahl, dann bräch’ ich meinen Eid;
 
 <!-- id: freud-04-01-0555 -->
 
-<a id="freud-04-01-0555"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 397 -->
@@ -4453,8 +3663,6 @@ Zur rechten Wahl, dann bräch’ ich meinen Eid;
 Das will ich nicht; so könnt Ihr mich verfehlen.
 
 <!-- id: freud-04-01-0556 -->
-
-<a id="freud-04-01-0556"></a>
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
@@ -4465,8 +3673,6 @@ Doch wenn Ihr’s tut, macht Ihr mich sündlich wünschen,
 
 <!-- id: freud-04-01-0557 -->
 
-<a id="freud-04-01-0557"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 399 -->
@@ -4475,8 +3681,6 @@ Doch wenn Ihr’s tut, macht Ihr mich sündlich wünschen,
 Ich hätt’ ihn nur gebrochen. O, der Augen,
 
 <!-- id: freud-04-01-0558 -->
-
-<a id="freud-04-01-0558"></a>
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
@@ -4487,8 +3691,6 @@ Die mich so übersehn und mich geteilt!
 
 <!-- id: freud-04-01-0559 -->
 
-<a id="freud-04-01-0559"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 401 -->
@@ -4497,8 +3699,6 @@ Die mich so übersehn und mich geteilt!
 Halb bin ich Euer, die andre Hälfte Euer —
 
 <!-- id: freud-04-01-0560 -->
-
-<a id="freud-04-01-0560"></a>
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
@@ -4509,8 +3709,6 @@ Mein wollt ich sagen; doch wenn mein, dann Euer,
 
 <!-- id: freud-04-01-0561 -->
 
-<a id="freud-04-01-0561"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 403 -->
@@ -4519,8 +3717,6 @@ Mein wollt ich sagen; doch wenn mein, dann Euer,
 Und so ganz Euer.
 
 <!-- id: freud-04-01-0562 -->
-
-<a id="freud-04-01-0562"></a>
 
 <!-- gw-pages: 108,109 -->
 <!-- gw-status: collated -->
@@ -4531,8 +3727,6 @@ Und so ganz Euer.
 
 <!-- id: freud-04-01-0563 -->
 
-<a id="freud-04-01-0563"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 405 -->
@@ -4541,8 +3735,6 @@ Und so ganz Euer.
 Bei dem Interesse, welches solche Parteinahme der großen Dichter für unsere Auffassung des Versprechens verdient, halte ich es für gerechtfertigt, ein drittes solches Beispiel anzuführen, welches von E. Jones mitgeteilt worden ist[²⁵](#freud-04-01-0565):
 
 <!-- id: freud-04-01-0565 -->
-
-<a id="freud-04-01-0565"></a>
 
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
@@ -4556,8 +3748,6 @@ Bei dem Interesse, welches solche Parteinahme der großen Dichter für unsere Au
 
 <!-- id: freud-04-01-0564 -->
 
-<a id="freud-04-01-0564"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 407 -->
@@ -4567,8 +3757,6 @@ Bei dem Interesse, welches solche Parteinahme der großen Dichter für unsere Au
 
 <!-- id: freud-04-01-0566 -->
 
-<a id="freud-04-01-0566"></a>
-
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 408 -->
@@ -4577,8 +3765,6 @@ Bei dem Interesse, welches solche Parteinahme der großen Dichter für unsere Au
 In einem Monolog über ihren Kummer spricht Klara folgendermaßen: ‚Wenn doch ein edler Mann mich sehen könnte, wie ich bin, und es nicht zu gering erachtete, mir zu helfen! Oh! befreit zu werden aus diesem Kerker von Dornen und Gestrüpp. Ich kann mir allein meinen Weg nicht bahnen. Ich bin ein Feigling. Ein Fingerzeig[²⁶](#freud-04-01-0570) — ich glaube, er würde mich verändern. Zu einem Kameraden könnt’ ich fliehn, blutig zerrissen und umbraust von Verachtung und Geschrei... Konstantia begegnete einem Soldaten. Vielleicht betete sie, und ihr Gebet ward erhört. Sie tat nicht recht. Aber, oh, wie lieb’ ich sie darum. Sein Name war Harry Oxford... Sie schwankte nicht, sie riß die Ketten, sie ging offen zu dem andern über. Tapferes Mädchen, wie denkst du über mich? Ich aber habe keinen Harry Whitford, ich bin allein‘ — —
 
 <!-- id: freud-04-01-0570 -->
-
-<a id="freud-04-01-0570"></a>
 
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
@@ -4592,8 +3778,6 @@ In einem Monolog über ihren Kummer spricht Klara folgendermaßen: ‚Wenn doch 
 
 <!-- id: freud-04-01-0567 -->
 
-<a id="freud-04-01-0567"></a>
-
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 410 -->
@@ -4602,8 +3786,6 @@ In einem Monolog über ihren Kummer spricht Klara folgendermaßen: ‚Wenn doch 
 Die plötzliche Erkenntnis, daß sie einen anderen Namen für Oxford gebraucht habe, traf sie wie ein Faustschlag und übergoß sie mit flammender Röte.
 
 <!-- id: freud-04-01-0568 -->
-
-<a id="freud-04-01-0568"></a>
 
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
@@ -4614,8 +3796,6 @@ Die Tatsache, daß die Namen beider Männer mit ‚ford‘ endigen, erleichtert 
 
 <!-- id: freud-04-01-0569 -->
 
-<a id="freud-04-01-0569"></a>
-
 <!-- gw-pages: 110,111 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 412 -->
@@ -4625,8 +3805,6 @@ An einer anderen Stelle kommt dasselbe Versprechen wieder vor. Es folgt ihm jene
 
 <!-- id: freud-04-01-0571 -->
 
-<a id="freud-04-01-0571"></a>
-
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 413 -->
@@ -4635,8 +3813,6 @@ An einer anderen Stelle kommt dasselbe Versprechen wieder vor. Es folgt ihm jene
 Noch an einer anderen Stelle verrät Klara durch ein anderes Versprechen ihren geheimen Wunsch nach einer innigeren Verbindung mit Vernon Whitford. Zu einem Burschen sprechend, sagt sie: ‚Sage abends dem Mr. Vernon — sage abends dem Mr. Whitford . . . usw[²⁷](#freud-04-01-0573).‘“
 
 <!-- id: freud-04-01-0573 -->
-
-<a id="freud-04-01-0573"></a>
 
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
@@ -4650,8 +3826,6 @@ Noch an einer anderen Stelle verrät Klara durch ein anderes Versprechen ihren g
 
 <!-- id: freud-04-01-0572 -->
 
-<a id="freud-04-01-0572"></a>
-
 <!-- gw-pages: 111,112 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 415 -->
@@ -4661,8 +3835,6 @@ Die hier vertretene Auffassung des Versprechens hält übrigens der Probe an dem
 
 <!-- id: freud-04-01-0100 -->
 
-<a id="freud-04-01-0100"></a>
-
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 416 -->
@@ -4671,8 +3843,6 @@ Die hier vertretene Auffassung des Versprechens hält übrigens der Probe an dem
 Man gelangt von hier aus zu jenen Redestörungen, die nicht mehr als Versprechen beschrieben werden, weil sie nicht das einzelne Wort, sondern Rhythmus und Ausführung der ganzen Rede beeinträchtigen, wie z. B. das Stammeln und Stottern der Verlegenheit. Aber hier wie dort ist es der innere Konflikt, der uns durch die Störung der Rede verraten wird. Ich glaube wirklich nicht, daß jemand sich versprechen würde in der Audienz bei Seiner Majestät, in einer ernstgemeinten Liebeswerbung, in einer Verteidigungsrede um Ehre und Namen vor den Geschworenen, kurz in all den Fällen, in denen man ganz dabei ist, wie wir so bezeichnend sagen. Selbst bis in die Schätzung des Stils, den ein Autor schreibt, dürfen wir und sind wir gewöhnt, das Erklärungsprinzip zu tragen, welches wir bei der Ableitung des einzelnen Sprechfehlers nicht entbehren können. Eine klare und unzweideutige Schreibweise belehrt uns, daß der Autor hier mit sich einig ist, und wo wir gezwungenen und gewundenen Ausdruck finden, der, wie so richtig gesagt wird, nach mehr als einem Scheine schielt, da können wir den Anteil eines nicht genugsam erledigten, komplizierenden Gedankens erkennen oder die erstickte Stimme der Selbstkritik des Autors heraushören[²⁸](#freud-04-01-0578).
 
 <!-- id: freud-04-01-0578 -->
-
-<a id="freud-04-01-0578"></a>
 
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
@@ -4686,8 +3856,6 @@ Man gelangt von hier aus zu jenen Redestörungen, die nicht mehr als Versprechen
 
 <!-- id: freud-04-01-0579 -->
 
-<a id="freud-04-01-0579"></a>
-
 <!-- gw-pages: 112,113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 418 -->
@@ -4696,8 +3864,6 @@ Man gelangt von hier aus zu jenen Redestörungen, die nicht mehr als Versprechen
 Seit dem ersten Erscheinen dieses Buches haben fremdsprachige Freunde und Kollegen begonnen, dem Versprechen, das sie in den Ländern ihrer Zunge beobachten konnten, ihre Aufmerksamkeit zuzuwenden. Sie haben, wie zu erwarten stand, gefunden, daß die Gesetze der Fehlleistung vom Sprachmaterial unabhängig sind, und haben dieselben Deutungen vorgenommen, die hier an Beispielen von Deutsch redenden Personen erläutert wurden. Ich führe nur ein Beispiel anstatt ungezählt vieler an:
 
 <!-- id: freud-04-01-0580 -->
-
-<a id="freud-04-01-0580"></a>
 
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
@@ -4708,8 +3874,6 @@ Dr. A. A. Brill (New York) berichtet von sich: A friend described to me a nervou
 
 <!-- id: freud-04-01-0581 -->
 
-<a id="freud-04-01-0581"></a>
-
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 420 -->
@@ -4718,8 +3882,6 @@ Dr. A. A. Brill (New York) berichtet von sich: A friend described to me a nervou
 Schließlich will ich für diejenigen Leser, die eine gewisse Anstrengung nicht scheuen und denen die Psychoanalyse nicht fremd ist, ein Beispiel anfügen, aus dem zu ersehen ist, in welche seelischen Tiefen auch die Verfolgung eines Versprechens führen kann.
 
 <!-- id: freud-04-01-0582 -->
-
-<a id="freud-04-01-0582"></a>
 
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
@@ -4730,8 +3892,6 @@ Dr. L. Jekels berichtet: „Am 11. Dezember werde ich von einer mir befreundeten
 
 <!-- id: freud-04-01-0583 -->
 
-<a id="freud-04-01-0583"></a>
-
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 422 -->
@@ -4740,8 +3900,6 @@ Dr. L. Jekels berichtet: „Am 11. Dezember werde ich von einer mir befreundeten
 Tochter: ‚Nun siehst du, ich bin schon fertig und du noch nicht!‘
 
 <!-- id: freud-04-01-0584 -->
-
-<a id="freud-04-01-0584"></a>
 
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
@@ -4752,8 +3910,6 @@ Mutter: ‚Du hast ja aber auch nur eine Bluse und ich zwölf Nägel‘
 
 <!-- id: freud-04-01-0585 -->
 
-<a id="freud-04-01-0585"></a>
-
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 424 -->
@@ -4762,8 +3918,6 @@ Mutter: ‚Du hast ja aber auch nur eine Bluse und ich zwölf Nägel‘
 Tochter: ‚Was”
 
 <!-- id: freud-04-01-0586 -->
-
-<a id="freud-04-01-0586"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
@@ -4774,8 +3928,6 @@ Mutter (ungeduldig): ‚Nun natürlich, ich habe ja doch zwölf Finger‘
 
 <!-- id: freud-04-01-0587 -->
 
-<a id="freud-04-01-0587"></a>
-
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 426 -->
@@ -4784,8 +3936,6 @@ Mutter (ungeduldig): ‚Nun natürlich, ich habe ja doch zwölf Finger‘
 Die Frage eines die Erzählung mitanhörenden Kollegen, was ihr zu zwölf einfalle, wird ebenso prompt wie bestimmt beantwortet: ‚Zwölf ist für mich kein Datum (von Bedeutung).
 
 <!-- id: freud-04-01-0588 -->
-
-<a id="freud-04-01-0588"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
@@ -4796,8 +3946,6 @@ Zu Finger wird unter einem leichten Zögern die Assoziation geliefert: ‚In der
 
 <!-- id: freud-04-01-0589 -->
 
-<a id="freud-04-01-0589"></a>
-
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 428 -->
@@ -4806,8 +3954,6 @@ Zu Finger wird unter einem leichten Zögern die Assoziation geliefert: ‚In der
 Am nächsten Morgen, dem 12. Dezember, besucht mich die Dame und erzählt mir sichtlich erregt: ‚Denken Sie, was mir passiert ist; seit etwa 20 Jahren gratuliere ich dem alten Onkel meines Mannes zu seinem Geburtstag, der heute fällig ist, schreibe ihm immer am 11. einen Brief; und diesmal habe ich es vergessen und mußte soeben telegraphieren.‘
 
 <!-- id: freud-04-01-0590 -->
-
-<a id="freud-04-01-0590"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
@@ -4818,8 +3964,6 @@ Ich erinnere mich und die Dame, mit welcher Bestimmtheit sie am gestrigen Abend 
 
 <!-- id: freud-04-01-0591 -->
 
-<a id="freud-04-01-0591"></a>
-
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 430 -->
@@ -4828,8 +3972,6 @@ Ich erinnere mich und die Dame, mit welcher Bestimmtheit sie am gestrigen Abend 
 Nun gesteht sie, dieser Onkel ihres Mannes sei ein Erbonkel, auf dessen Erbschaft sie eigentlich immer gerechnet habe, ganz besonders in ihrer jetzigen bedrängten finanziellen Lage.
 
 <!-- id: freud-04-01-0592 -->
-
-<a id="freud-04-01-0592"></a>
 
 <!-- gw-pages: 114,115 -->
 <!-- gw-status: collated -->
@@ -4840,8 +3982,6 @@ So sei er, respektive sein Tod, ihr sofort in den Sinn gekommen, als ihr vor ein
 
 <!-- id: freud-04-01-0593 -->
 
-<a id="freud-04-01-0593"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 432 -->
@@ -4850,8 +3990,6 @@ So sei er, respektive sein Tod, ihr sofort in den Sinn gekommen, als ihr vor ein
 Der Todeswunsch gegen den Onkel muß offenbar sehr intensiv aufgetreten sein, wenn sie der ihr prophezeienden Dame gesagt hat:.,Sie verleiten die Leute dazu, andere umzubringen.‘
 
 <!-- id: freud-04-01-0594 -->
-
-<a id="freud-04-01-0594"></a>
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
@@ -4862,8 +4000,6 @@ In diesen vier oder fünf Tagen, die zwischen der Prophezeiung und dem Geburtsta
 
 <!-- id: freud-04-01-0595 -->
 
-<a id="freud-04-01-0595"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 434 -->
@@ -4872,8 +4008,6 @@ In diesen vier oder fünf Tagen, die zwischen der Prophezeiung und dem Geburtsta
 Kein Wunder somit, daß bei so intensivem Wunsche nach seinem Tode die Tatsache und das Datum seines demnächst zu feiernden Geburtstages so stark unterdrückt wurden, daß es nicht bloß zum Vergessen eines sonst seit Jahren ausgeführten Vorsatzes gekommen ist, sondern auch, daß sie nicht einmal durch die Frage des Kollegen ins Bewußtsein gebracht wurden.
 
 <!-- id: freud-04-01-0596 -->
-
-<a id="freud-04-01-0596"></a>
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
@@ -4884,8 +4018,6 @@ In dem Lapsus ‚zwölf Finger‘ hat sich nun die unterdrückte Zwölf durchges
 
 <!-- id: freud-04-01-0597 -->
 
-<a id="freud-04-01-0597"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 436 -->
@@ -4894,8 +4026,6 @@ In dem Lapsus ‚zwölf Finger‘ hat sich nun die unterdrückte Zwölf durchges
 Ich meine: mitbestimmt, denn die auffällige Assoziation zu ‚Finger‘ läßt uns noch weitere Motivierungen ahnen; sie erklärt uns auch, warum der Zwölfer gerade diese so harmlose Redensart von den zehn Fingern verfälscht hat.
 
 <!-- id: freud-04-01-0598 -->
-
-<a id="freud-04-01-0598"></a>
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
@@ -4906,8 +4036,6 @@ Der Einfall lautete: ‚In der Familie meines Mannes kamen sechs Finger an den F
 
 <!-- id: freud-04-01-0599 -->
 
-<a id="freud-04-01-0599"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 438 -->
@@ -4916,8 +4044,6 @@ Der Einfall lautete: ‚In der Familie meines Mannes kamen sechs Finger an den F
 Sechs Zehen sind Merkmale einer gewissen Abnormität, somit sechs Finger ein abnormes Kind und
 
 <!-- id: freud-04-01-0600 -->
-
-<a id="freud-04-01-0600"></a>
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
@@ -4928,8 +4054,6 @@ zwölf Finger zwei abnorme Kinder.
 
 <!-- id: freud-04-01-0601 -->
 
-<a id="freud-04-01-0601"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 440 -->
@@ -4938,8 +4062,6 @@ zwölf Finger zwei abnorme Kinder.
 Und tatsächlich traf dies in diesem Falle zu.
 
 <!-- id: freud-04-01-0602 -->
-
-<a id="freud-04-01-0602"></a>
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
@@ -4950,8 +4072,6 @@ Die in sehr jungem Alter verheiratete Frau hatte als einzige Erbschaft nach ihre
 
 <!-- id: freud-04-01-0603 -->
 
-<a id="freud-04-01-0603"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 442 -->
@@ -4960,8 +4080,6 @@ Die in sehr jungem Alter verheiratete Frau hatte als einzige Erbschaft nach ihre
 Die ältere Tochter ist nach einem schweren katatonen Anfall vor kurzem nach Hause zurückgekehrt; bald nachher erkrankte auch die jüngere, in der Pubertät befindliche Tochter an einer schweren Neurose.
 
 <!-- id: freud-04-01-0604 -->
-
-<a id="freud-04-01-0604"></a>
 
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
@@ -4972,8 +4090,6 @@ Daß die Abnormität der Kinder hier zusammengestellt wird mit dem Sterbewunsche
 
 <!-- id: freud-04-01-0605 -->
 
-<a id="freud-04-01-0605"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 444 -->
@@ -4982,8 +4098,6 @@ Daß die Abnormität der Kinder hier zusammengestellt wird mit dem Sterbewunsche
 Die prävalierende Bedeutung des Zwölfers als Sterbewunsch erhellt aber schon daraus, daß in der Vorstellung der Erzählenden der Geburtstag des Onkels sehr innig assoziiert war mit dem Todesbegriffe. Denn ihr Mann hat sich am 13. das Leben genommen, also einen Tag nach dem Geburtstag ebendesselben Onkels, dessen Frau zu der jungen Witwe gesagt hatte: ‚Gestern gratulierte er noch so herzlich und lieb, — und heute!
 
 <!-- id: freud-04-01-0606 -->
-
-<a id="freud-04-01-0606"></a>
 
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
@@ -4994,8 +4108,6 @@ Ferner will ich noch hinzufügen, daß die Dame auch genug reale Gründe hatte, 
 
 <!-- id: freud-04-01-0607 -->
 
-<a id="freud-04-01-0607"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 446 -->
@@ -5004,8 +4116,6 @@ Ferner will ich noch hinzufügen, daß die Dame auch genug reale Gründe hatte, 
 Auch diesmal war sie außerordentlich bemüht, jeglichen Anlaß zur Verstimmung der Tochter, mit der sie zu Besuch ging, zu vermeiden; und man kann sich vorstellen, welchen Aufwand an Geduld und Selbstverleugnung einer Dementia praecox gegenüber dies verlangt, und wie viele Wutregungen dabei unterdrückt werden müssen.
 
 <!-- id: freud-04-01-0608 -->
-
-<a id="freud-04-01-0608"></a>
 
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
@@ -5016,8 +4126,6 @@ Demzufolge würde der Sinn der Fehlleistung lauten:
 
 <!-- id: freud-04-01-0609 -->
 
-<a id="freud-04-01-0609"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 448 -->
@@ -5026,8 +4134,6 @@ Demzufolge würde der Sinn der Fehlleistung lauten:
 Der Onkel soll sterben, diese abnormen Kinder sollen sterben (sozusagen diese ganze abnorme Familie), und ich soll das Geld von ihnen haben.
 
 <!-- id: freud-04-01-0610 -->
-
-<a id="freud-04-01-0610"></a>
 
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
@@ -5038,8 +4144,6 @@ Diese Fehlleistung besitzt nach meiner Ansicht mehrere Merkmale einer ungewöhnl
 
 <!-- id: freud-04-01-0611 -->
 
-<a id="freud-04-01-0611"></a>
-
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 450 -->
@@ -5048,8 +4152,6 @@ Diese Fehlleistung besitzt nach meiner Ansicht mehrere Merkmale einer ungewöhnl
 a) Das Vorhandensein von zwei Determinanten, die in einem Element verdichtet sind.
 
 <!-- id: freud-04-01-0612 -->
-
-<a id="freud-04-01-0612"></a>
 
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
@@ -5060,8 +4162,6 @@ b) Das Vorhandensein der zwei Determinanten spiegelt sich in der Doppelung‘ de
 
 <!-- id: freud-04-01-0613 -->
 
-<a id="freud-04-01-0613"></a>
-
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 452 -->
@@ -5070,8 +4170,6 @@ b) Das Vorhandensein der zwei Determinanten spiegelt sich in der Doppelung‘ de
 c) Auffällig ist, daß die eine Bedeutung des Zwölfers, nämlich die die Abnormität der Kinder ausdrückenden zwölf Finger, eine indirekte Darstellung repräsentiert; die psychische Abnormität wird hier durch die physische, das Oberste durch das Unterste dargestellt“[²⁹](#freud-04-01-0614).
 
 <!-- id: freud-04-01-0614 -->
-
-<a id="freud-04-01-0614"></a>
 
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
@@ -5085,8 +4183,6 @@ c) Auffällig ist, daß die eine Bedeutung des Zwölfers, nämlich die die Abnor
 
 <!-- id: freud-04-01-0615 -->
 
-<a id="freud-04-01-0615"></a>
-
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 454 -->
@@ -5095,8 +4191,6 @@ c) Auffällig ist, daß die eine Bedeutung des Zwölfers, nämlich die die Abnor
 ## VI
 
 <!-- id: freud-04-01-0616 -->
-
-<a id="freud-04-01-0616"></a>
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
@@ -5107,8 +4201,6 @@ c) Auffällig ist, daß die eine Bedeutung des Zwölfers, nämlich die die Abnor
 
 <!-- id: freud-04-01-0102 -->
 
-<a id="freud-04-01-0102"></a>
-
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 456 -->
@@ -5117,8 +4209,6 @@ c) Auffällig ist, daß die eine Bedeutung des Zwölfers, nämlich die die Abnor
 Daß für die Fehler im Lesen und Schreiben die nämlichen Gesichtspunkte und Bemerkungen Geltung haben wie für die Sprechfehler, ist bei der inneren Verwandtschaft dieser Funktionen nicht zu verwundern. Ich werde mich hier darauf beschränken, einige sorgfältig analysierte Beispiele mitzuteilen, und keinen Versuch unternehmen, das Ganze der Erscheinungen zu umfassen.
 
 <!-- id: freud-04-01-0103 -->
-
-<a id="freud-04-01-0103"></a>
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
@@ -5129,8 +4219,6 @@ Daß für die Fehler im Lesen und Schreiben die nämlichen Gesichtspunkte und Be
 
 <!-- id: freud-04-01-0104 -->
 
-<a id="freud-04-01-0104"></a>
-
 <!-- gw-pages: 118,119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 458 -->
@@ -5139,8 +4227,6 @@ Daß für die Fehler im Lesen und Schreiben die nämlichen Gesichtspunkte und Be
 1&#41; Ich durchblättere im Kaffeehaus eine Nummer der „Leipziger Illustrierten", die ich schräg vor mir halte, und lese als Unterschrift eines sich über die Seite erstreckenden Bildes: Eine Hochzeitsfeier in der Odyssee. Aufmerksam geworden und verwundert rücke ich mir das Blatt zurecht und korrigiere jetzt: Eine Hochzeitsfeier an der Ostsee. Wie komme ich zu diesem unsinnigen Lesefehler? Meine Gedanken lenken sich sofort auf ein Buch von Ruths „Experimentaluntersuchungen über Musikphantome usw.“[³⁰](#freud-04-01-0617), das mich in der letzten Zeit viel beschäftigt hat, weil es nahe an die von mir behandelten psychologischen Probleme streift. Der Autor verspricht für nächste Zeit ein Werk, welches „Analyse und Grundgesetze der Traumphänomene“ heißen wird. Kein Wunder, daß ich, der ich eben eine „Traumdeutung“ veröffentlicht habe, mit größter Spannung diesem Buche entgegensehe. In der Schrift Ruths über Musikphantome fand ich vorn im Inhaltsverzeichnis die Ankündigung des ausführlichen induktiven Nachweises, daß die althellenischen Mythen und Sagen ihre Hauptwurzeln in Schlummer- und Musikphantomen, in Traumphänomenen und auch in Delirien haben. Ich schlug damals sofort im Texte nach, um herauszufinden, ob er auch um die Zurückführung der Szene, wie Odysseus vor Nausikaa erscheint, auf den gemeinen Nacktheitstraum wisse. Mich hatte ein Freund auf die schöne Stelle in G. Kellers „Grünem Heinrich“ aufmerksam gemacht, welche diese Episode der Odyssee als Objektivierung der Träume des fern von der Heimat irrenden Schiffers aufklärt, und ich hatte die Beziehung zum Exhibitionstraum der Nacktheit hinzugefügt (8. Aufl., S..170). (Ges. Werke, Bd. II/III). Bei Ruths entdeckte ich nichts davon. Mich beschäftigen in diesem Falle offenbar Prioritätsgedanken.
 
 <!-- id: freud-04-01-0617 -->
-
-<a id="freud-04-01-0617"></a>
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
@@ -5154,8 +4240,6 @@ Daß für die Fehler im Lesen und Schreiben die nämlichen Gesichtspunkte und Be
 
 <!-- id: freud-04-01-0105 -->
 
-<a id="freud-04-01-0105"></a>
-
 <!-- gw-pages: 119,120,121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 460 -->
@@ -5164,8 +4248,6 @@ Daß für die Fehler im Lesen und Schreiben die nämlichen Gesichtspunkte und Be
 2&#41; Wie kam ich dazu, eines Tages aus der Zeitung zu lesen: „Im Faß durch Europa“, anstatt zu Fuß? Diese Auflösung bereitete mir lange Zeit Schwierigkeiten. Die nächsten Einfälle deuteten allerdings: Es müsse das Faß des Diogenes gemeint sein, und in einer Kunstgeschichte hatte ich unlängst etwas über die Kunst zur Zeit Alexanders gelesen. Es lag dann nahe, an die bekannte Rede Alexanders zu denken: Wenn ich nicht Alexander wäre, möchte ich Diogenes sein. Auch schwebte mir etwas von einem gewissen Hermann Zeitung vor, der in eine Kiste verpackt sich auf Reisen begeben hatte. Aber weiter wollte sich der Zusammenhang nicht herstellen, und es gelang mir nicht, die Seite in der Kunstgeschichte wieder aufzuschlagen, auf welcher mir jene Bemerkung ins Auge gefallen war. Erst Monate später fiel mir das beiseite geworfene Rätsel plötzlich wieder ein, und diesmal zugleich mit seiner Lösung. Ich erinnerte mich an die Bemerkung in einem Zeitungsartikel, was für sonderbare Arten der Beförderung die Leute jetzt wählten, um nach Paris zur Weltausstellung zu kommen, und dort war auch, wie ich glaube, scherzhaft mitgeteilt worden, daß irgend ein Herr die Absicht habe, sich von einem anderen Herrn in einem Faß nach Paris rollen zu lassen. Natürlich hätten diese Leute kein anderes Motiv, als durch solche Torheiten Aufsehen zu machen. Hermann Zeitung war in der Tat der Name desjenigen Mannes, der für solche außergewöhnliche Beförderung das erste Beispiel gegeben hatte. Dann fiel mir ein, daß ich einmal einen Patienten behandelt, dessen krankhafte Angst vor der Zeitung sich als Reaktion gegen den krankhaften Ehrgeiz auflöste, sich gedruckt und als berühmt in der Zeitung erwähnt zu sehen. Der mazedonische Alexander war gewiß einer der ehrgeizigsten Männer, die je gelebt. Er klagte ja, daß er keinen Homer finden werde, der seine Taten besinge. Aber wie konnte ich nur nicht daran denken, daß ein anderer Alexander mir näher stehe, daß Alexander der Name meines jüngeren Bruders ist! Ich fand nun sofort den anstößigen und der Verdrängung bedürftigen Gedanken in betreff dieses Alexanders und die aktuelle Veranlassung für ihn. Mein Bruder ist Sachverständiger in Dingen, die Tarife und Transporte angehen, und sollte zu einer gewissen Zeit für seine Lehrtätigkeit an einer kommerziellen Hochschule den Titel Professor erhalten. Für die gleiche Beförderung war ich an der Universität seit mehreren Jahren vorgeschlagen, ohne sie erreicht zu haben. Unsere Mutter äußerte damals ihr Befremden darüber, daß ihr kleiner Sohn eher Professor werden sollte als ihr großer. So stand es zur Zeit, als ich die Lösung für jenen Leseirrtum nicht finden konnte. Dann erhoben sich Schwierigkeiten auch bei meinem Bruder; seine Chancen, Professor zu werden, fielen noch unter die meinigen. Da aber wurde mir plötzlich der Sinn jenes Verlesens offenbar; es war, als hätte die Minderung in den Chancen des Bruders ein Hindernis beseitigt. Ich hatte mich so benommen, als läse ich die Ernennung des Bruders in der Zeitung, und sagte mir dabei: Merkwürdig, daß man wegen solcher Dummheiten (wie er sie als Beruf betreibt) in der Zeitung stehen (d. h. zum Professor ernannt werden) kann! Die Stelle über die hellenistische Kunst im Zeitalter Alexanders schlug ich dann ohne Mühe auf und überzeugte mich zu meinem Erstaunen, daß ich während des vorherigen Suchens wiederholt auf derselben Seite gelesen und jedesmal wie unter der Herrschaft einer negativen Halluzination den betreffenden Satz übergangen hatte. Dieser enthielt übrigens gar nichts, was mir Aufklärung brachte, was des Vergessens wert gewesen wäre. Ich meine, das Symptom des Nichtauffindens im Buche ist nur zu meiner Irreführung geschaffen worden. Ich sollte die Fortsetzung der Gedankenverknüpfung dort suchen, wo meiner Nachforschung ein Hindernis in den Weg gelegt war, also in irgend einer Idee über den mazedonischen Alexander, und sollte so vom gleichnamigen Bruder sicherer abgelenkt werden. Dies gelang auch vollkommen; ich richtete alle meine Bemühungen darauf, die verlorene Stelle in jener Kunstgeschichte wieder aufzufinden.
 
 <!-- id: freud-04-01-0106 -->
-
-<a id="freud-04-01-0106"></a>
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
@@ -5176,8 +4258,6 @@ Der Doppelsinn des Wortes „Beförderung“ ist in diesem Falle die Assoziation
 
 <!-- id: freud-04-01-0107 -->
 
-<a id="freud-04-01-0107"></a>
-
 <!-- gw-pages: 121,122 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 462 -->
@@ -5186,8 +4266,6 @@ Der Doppelsinn des Wortes „Beförderung“ ist in diesem Falle die Assoziation
 3&#41; Ich erhalte eines Tages einen Brief aus der Nähe Wiens, der mir eine erschütternde Nachricht mitteilt. Ich rufe auch sofort meine Frau an und fordere sie zur Teilnahme daran auf, daß die arme Wilhelm M. so schwer erkrankt und von den Ärzten aufgegeben ist. An den Worten, in welche ich mein Bedauern kleide, muß aber etwas falsch geklungen haben, denn meine Frau wird mißtrauisch, verlangt den Brief zu sehen und äußert als ihre Überzeugung, so könne es nicht darin stehen, denn niemand nenne eine Frau nach dem Namen des Mannes, und überdies sei der Korrespondentin der Vorname der Frau sehr wohl bekannt. Ich verteidige meine Behauptung hartnäckig und verweise auf die so gebräuchlichen Visitkarten, auf denen eine Frau sich selbst mit dem Vornamen des Mannes bezeichnet. Ich muß endlich den Brief zur Hand nehmen, und wir lesen darin tatsächlich „der arme W. M.“, ja sogar, was ich ganz übersehen hatte: „der arme Dr. W. M.“. Mein Versehen bedeutet also einen sozusagen krampfhaften Versuch, die traurige Neuigkeit von dem Manne auf die Frau zu überwälzen. Der zwischen Artikel, Beiwort und Name eingeschobene Titel paßt schlecht zu der Forderung, es müßte die Frau gemeint sein. Darum wurde er auch beim Lesen beseitigt. Das Motiv dieser Verfälschung war aber nicht, daß mir die Frau weniger sympathisch wäre als der Mann, sondern das Schicksal des armen Mannes hatte meine Besorgnisse um eine andere, mir nahe stehende Person rege gemacht, welche eine der mir bekannten Krankheitsbedingungen mit diesem Falle gemeinsam hatte.
 
 <!-- id: freud-04-01-0618 -->
-
-<a id="freud-04-01-0618"></a>
 
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
@@ -5198,8 +4276,6 @@ Der Doppelsinn des Wortes „Beförderung“ ist in diesem Falle die Assoziation
 
 <!-- id: freud-04-01-0619 -->
 
-<a id="freud-04-01-0619"></a>
-
 <!-- gw-pages: 122,123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 464 -->
@@ -5208,8 +4284,6 @@ Der Doppelsinn des Wortes „Beförderung“ ist in diesem Falle die Assoziation
 5&#41; Bleuler erzählt in seinem bedeutsamen Buche „Affektivität, Suggestibilität, Paranoia“ (1906), S. 121: „Beim Lesen hatte ich einmal das intellektuelle Gefühl, zwei Zeilen weiter unten meinen Namen zu sehen. Zu meinem Erstaunen finde ich nur das Wort ‚Blutkörperchen‘. Unter vielen Tausenden von mir analysierten Verlesungen des peripheren wie des zentralen Gesichtsfeldes ist dieses der krasseste Fall. Wenn ich etwa meinen Namen zu sehen glaubte, so war das Wort, das dazu Anlaß gab, meinem Namen meist viel ähnlicher, in den meisten Fällen mußten geradezu alle Buchstaben des Namens in der Nähe vorhanden sein, bis mir ein solcher Irrtum begegnen konnte. In diesem Falle ließ sich aber der Beziehungswahn und die Illusion sehr leicht begründen: Was ich gerade las, war das Ende einer Bemerkung über eine Art schlechten Stils von wissenschaftlichen Arbeiten, von der ich mich nicht frei fühlte.“
 
 <!-- id: freud-04-01-0620 -->
-
-<a id="freud-04-01-0620"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
@@ -5220,8 +4294,6 @@ Der Doppelsinn des Wortes „Beförderung“ ist in diesem Falle die Assoziation
 
 <!-- id: freud-04-01-0621 -->
 
-<a id="freud-04-01-0621"></a>
-
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 466 -->
@@ -5230,8 +4302,6 @@ Der Doppelsinn des Wortes „Beförderung“ ist in diesem Falle die Assoziation
 7&#41; Über einen Fall von Verlesen im’ Betriebe der philologischen Wissenschaft berichtet Dr. Marcell Eibenschütz im Zentralblatt für Psychoanalyse, I, 5/6. „Ich beschäftige mich mit der Überlieferung des ‚Buches der Märtyrer‘, eines mittelhochdeutschen Legendenwerkes, das ich in den ‚Deutschen Texten des Mittelalters‘, herausgegeben von der Preußischen Akademie der Wissenschaften, edieren soll. Über das bisher noch ungedruckte Werk war recht wenig bekannt; es bestand eine einzige Abhandlung darüber von J. Haupt ‚Über das mittelhochdeutsche Buch der Märtyrer‘, Wiener Sitzungsberichte, 1867, 70. Bd., S. 101 ff. — Haupt legte seiner Arbeit nicht eine alte Handschrift zugrunde, sondern eine aus neuerer Zeit (XIX. Jahrhundert) stammende Abschrift der Haupthandschrift C (Klosterneuburg), eine Abschrift, die in der Hofbibliothek aufbewahrt wird. Am Ende dieser Abschrift steht folgende Subskription:
 
 <!-- id: freud-04-01-0623 -->
-
-<a id="freud-04-01-0623"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
@@ -5242,8 +4312,6 @@ Anno Domini MDCCCL in vigilia exaltacionis sancte crucis ceptus est iste liber e
 
 <!-- id: freud-04-01-0624 -->
 
-<a id="freud-04-01-0624"></a>
-
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 468 -->
@@ -5252,8 +4320,6 @@ Anno Domini MDCCCL in vigilia exaltacionis sancte crucis ceptus est iste liber e
 Haupt teilt nun in seiner Abhandlung diese Subscriptio mit, in der Meinung, daß sie vom Schreiber von C selbst herrühre, und läßt C, mit konsequenter Verlesung der römisch geschriebenen Jahreszahl 1850, im Jahre 1350 geschrieben sein, trotzdem daß er die Subscriptio vollständig richtig kopiert hat, trotzdem daß sie in der Abhandlung am angeführten Orte vollständig richtig (nämlich MDCCCL) abgedruckt ist.
 
 <!-- id: freud-04-01-0625 -->
-
-<a id="freud-04-01-0625"></a>
 
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
@@ -5264,8 +4330,6 @@ Die Mitteilung Haupts bildete für mich eine Quelle von Verlegenheiten. Zunächs
 
 <!-- id: freud-04-01-0626 -->
 
-<a id="freud-04-01-0626"></a>
-
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 470 -->
@@ -5274,8 +4338,6 @@ Die Mitteilung Haupts bildete für mich eine Quelle von Verlegenheiten. Zunächs
 8&#41; In den „Witzigen und Satirischen Einfällen“ von Lichtenberg findet sich eine Bemerkung, die wohl einer Beobachtung entstammt und fast die ganze Theorie des Verlesens enthält: Er las immer Agamemnon statt „angenommen“, so sehr hatte er den Homer gelesen.
 
 <!-- id: freud-04-01-0627 -->
-
-<a id="freud-04-01-0627"></a>
 
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
@@ -5286,8 +4348,6 @@ In einer übergroßen Anzahl von Fällen ist es nämlich die Bereitschaft des Le
 
 <!-- id: freud-04-01-0628 -->
 
-<a id="freud-04-01-0628"></a>
-
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 472 -->
@@ -5296,8 +4356,6 @@ In einer übergroßen Anzahl von Fällen ist es nämlich die Bereitschaft des Le
 9&#41; Ich glaube, die Kriegszeit, die bei uns allen gewisse feste und langanhaltende Präokkupationen schuf, hat keine andere Fehlleistung so sehr begünstigt wie gerade das Verlesen. Ich konnte eine große Anzahl von solchen Beobachtungen machen, von denen ich leider nur einige wenige bewahrt habe. Eines Tages greife ich nach einem der Mittags- oder Abendblätter und finde darin groß gedruckt: Der Friede von Görz. Aber nein, es heißt ja nur: Die Feinde vor Görz. Wer gerade zwei Söhne als Kämpfer auf diesem Kriegsschauplatze hat, mag sich leicht so verlesen. Ein anderer findet in einem gewissen Zusammenhange eine alte Brotkarte erwähnt, die er bei besserer Aufmerksamkeit gegen alte Brokate eintauschen muß. Es ist immerhin mitteilenswert, daß er sich in einem Hause, wo er oft gern gesehener Gast ist, bei der Hausfrau durch die Abtretung von Brotkarten beliebt zu machen pflegt. Ein Ingenieur, dessen Ausrüstung der im Tunnel während des Baues herrschenden Feuchtigkeit nie lang gewachsen ist, liest zu seinem Erstaunen in einer Annonce Gegenstände aus „Schundleder“ angepriesen. Aber Händler sind selten so aufrichtig; was da zum Kaufe empfohlen wird, ist Seehundleder.
 
 <!-- id: freud-04-01-0629 -->
-
-<a id="freud-04-01-0629"></a>
 
 <!-- gw-pages: 125,126 -->
 <!-- gw-status: collated -->
@@ -5308,8 +4366,6 @@ Der Beruf oder die gegenwärtige Situation des Lesers bestimmt auch das Ergebnis
 
 <!-- id: freud-04-01-0630 -->
 
-<a id="freud-04-01-0630"></a>
-
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 474 -->
@@ -5319,8 +4375,6 @@ Der Beruf oder die gegenwärtige Situation des Lesers bestimmt auch das Ergebnis
 
 <!-- id: freud-04-01-0631 -->
 
-<a id="freud-04-01-0631"></a>
-
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 475 -->
@@ -5329,8 +4383,6 @@ Der Beruf oder die gegenwärtige Situation des Lesers bestimmt auch das Ergebnis
 „Leutnant X., der sich mit einer kriegstraumatischen Neurose in unserem Spital befindet, liest mir eines Tages den Schlußvers der letzten Strophe eines Gedichtes des so früh gefallenen Dichters Walter Heymann[³¹](#freud-04-01-0638) in sichtlicher Ergriffenheit folgendermaßen vor:
 
 <!-- id: freud-04-01-0638 -->
-
-<a id="freud-04-01-0638"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
@@ -5344,8 +4396,6 @@ Der Beruf oder die gegenwärtige Situation des Lesers bestimmt auch das Ergebnis
 
 <!-- id: freud-04-01-0632 -->
 
-<a id="freud-04-01-0632"></a>
-
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 477 -->
@@ -5354,8 +4404,6 @@ Der Beruf oder die gegenwärtige Situation des Lesers bestimmt auch das Ergebnis
 Wo aber steht’s geschrieben, frag’ ich, daß von allen
 
 <!-- id: freud-04-01-0633 -->
-
-<a id="freud-04-01-0633"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
@@ -5366,8 +4414,6 @@ Ich übrig bleiben soll, ein andrer für mich fallen?
 
 <!-- id: freud-04-01-0634 -->
 
-<a id="freud-04-01-0634"></a>
-
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 479 -->
@@ -5376,8 +4422,6 @@ Ich übrig bleiben soll, ein andrer für mich fallen?
 Wer immer von euch fällt, der stirbt gewiß für mich;
 
 <!-- id: freud-04-01-0635 -->
-
-<a id="freud-04-01-0635"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
@@ -5388,8 +4432,6 @@ Und ich soll übrig bleiben? warum denn nicht?
 
 <!-- id: freud-04-01-0636 -->
 
-<a id="freud-04-01-0636"></a>
-
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 481 -->
@@ -5398,8 +4440,6 @@ Und ich soll übrig bleiben? warum denn nicht?
 Durch mein Befremden aufmerksam gemacht, liest er dann, etwas betreten, richtig:
 
 <!-- id: freud-04-01-0637 -->
-
-<a id="freud-04-01-0637"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
@@ -5410,8 +4450,6 @@ Und ich soll übrig bleiben? warum denn ich?
 
 <!-- id: freud-04-01-0639 -->
 
-<a id="freud-04-01-0639"></a>
-
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 483 -->
@@ -5420,8 +4458,6 @@ Und ich soll übrig bleiben? warum denn ich?
 Dem Fall X. verdanke ich einigen analytischen Einblick in das psychische Material dieser ‚Traumatischen Neurosen des Krieges‘, und da war es mir möglich, trotz der unserer Art zu arbeiten so wenig günstigen Verhältnisse eines Kriegslazaretts mit starkem Belag und wenig Ärzten, ein wenig über die als ‚Ursache‘ hochbewerteten Granatexplosionen hinauszusehen.
 
 <!-- id: freud-04-01-0640 -->
-
-<a id="freud-04-01-0640"></a>
 
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
@@ -5432,8 +4468,6 @@ Es bestanden auch in diesem Falle die schweren Tremores, die den ausgesprochenen
 
 <!-- id: freud-04-01-0641 -->
 
-<a id="freud-04-01-0641"></a>
-
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 485 -->
@@ -5442,8 +4476,6 @@ Es bestanden auch in diesem Falle die schweren Tremores, die den ausgesprochenen
 Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären Krankheitsgewinnes, mußte sich jedem aufdrängen: Das Erscheinen des Spitalskommandanten, der von Zeit zu Zeit die Genesenden sich ansieht, auf der Abteilung, die Phrase eines Bekannten auf der Straße: ‚Sie schauen ja prächtig aus, sind gewiß schen gesund‘, genügen zur prompten Auslösung eines Brechanfalls.
 
 <!-- id: freud-04-01-0642 -->
-
-<a id="freud-04-01-0642"></a>
 
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
@@ -5454,8 +4486,6 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 
 <!-- id: freud-04-01-0644 -->
 
-<a id="freud-04-01-0644"></a>
-
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 487 -->
@@ -5464,8 +4494,6 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 11&#41; Andere Fälle von „Kriegs“-Verlesen hat Dr. Hanns Sachs mitgeteilt:
 
 <!-- id: freud-04-01-0645 -->
-
-<a id="freud-04-01-0645"></a>
 
 <!-- gw-pages: 127,128 -->
 <!-- gw-status: collated -->
@@ -5476,8 +4504,6 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 
 <!-- id: freud-04-01-0646 -->
 
-<a id="freud-04-01-0646"></a>
-
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 489 -->
@@ -5486,8 +4512,6 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 12&#41; „In der Tramway sitzend, dachte ich darüber nach, daß manche meiner Jugendfreunde, die immer als zart und schwächlich gegolten hatten, jetzt die allerhärtesten Strapazen zu ertragen imstande sind, denen ich ganz bestimmt erliegen würde. Mitten in diesem unerfreulichen Gedankenzuge las ich im Vorüberfahren mit halber Aufmerksamkeit die großen schwarzen Lettern einer Firmatafel: ‚Eisenkonstitution‘. Einen Augenblick später fiel mir ein, daß dieses Wort für eine Geschäftsaufschrift nicht recht passe; mich rasch umdrehend, erhaschte ich noch einen Blick auf die Inschrift und sah, daß sie richtig ‚Eisenkonstruktion lautete“. (L. c.)
 
 <!-- id: freud-04-01-0647 -->
-
-<a id="freud-04-01-0647"></a>
 
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
@@ -5498,8 +4522,6 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 
 <!-- id: freud-04-01-0108 -->
 
-<a id="freud-04-01-0108"></a>
-
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 491 -->
@@ -5508,8 +4530,6 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 ## B) VERSCHREIBEN
 
 <!-- id: freud-04-01-0109 -->
-
-<a id="freud-04-01-0109"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -5520,8 +4540,6 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 
 <!-- id: freud-04-01-0110 -->
 
-<a id="freud-04-01-0110"></a>
-
 <!-- gw-pages: 129,130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 493 -->
@@ -5530,8 +4548,6 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 2&#41; Ich erhalte die Korrektur meines Beitrags zum „Jahresbericht für Neurologie und Psychiatrie“ und muß natürlich mit besonderer Sorgfalt die Autornamen revidieren, die, weil verschiedenen Nationen angehörig, dem Setzer die größten Schwierigkeiten zu bereiten pflegen. Manchen fremd klingenden Namen finde ich wirklich noch zu korrigieren, aber einen einzigen Namen hat merkwürdigerweise der Setzer gegen mein Manuskript verbessert, und zwar mit vollem Rechte. Ich hatte nämlich Buckrhard geschrieben, während der Setzer Burckhard erriet. Ich hatte die Abhandlung eines Geburtshelfers über den Einfluß der Geburt auf die Entstehung der Kinderlähmungen selbst als verdienstlich gelobt, wüßte auch nichts gegen deren Autor zu sagen, aber den gleichen Namen wie er trägt auch ein Schriftsteller in Wien, der mich durch eine unverständige Kritik über meine „Traumdeutung“ geärgert hat. Es ist gerade so, als hätte ich mir bei der Niederschrift des Namens Burckhard, der den Geburtshelfer bezeichnete, etwas Arges über den anderen B., den Schriftsteller, gedacht, denn Namenverdrehen bedeutet häufig genug, wie ich schon beim Versprechen erwähnt habe, Schmähung[³²](#freud-04-01-0650).
 
 <!-- id: freud-04-01-0650 -->
-
-<a id="freud-04-01-0650"></a>
 
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
@@ -5550,7 +4566,7 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 > <!-- gw-note-anchor: freud-04-01-0110 -->
 > <!-- gw-note-head: freud-04-01-0650 -->
 > <!-- gw-type: note -->
-> <a id="freud-04-01-0651"></a>CINNA. Ehrlich, mein Name ist Cinna.
+> CINNA. Ehrlich, mein Name ist Cinna.
 >
 > <!-- id: freud-04-01-0652 -->
 > <!-- gw-pages: 130 -->
@@ -5559,7 +4575,7 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 > <!-- gw-note-anchor: freud-04-01-0110 -->
 > <!-- gw-note-head: freud-04-01-0650 -->
 > <!-- gw-type: note -->
-> <a id="freud-04-01-0652"></a>BÜRGER. Reißt ihn in Stücke! er ist ein Verschworener.
+> BÜRGER. Reißt ihn in Stücke! er ist ein Verschworener.
 >
 > <!-- id: freud-04-01-0653 -->
 > <!-- gw-pages: 130 -->
@@ -5568,7 +4584,7 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 > <!-- gw-note-anchor: freud-04-01-0110 -->
 > <!-- gw-note-head: freud-04-01-0650 -->
 > <!-- gw-type: note -->
-> <a id="freud-04-01-0653"></a>CINNA. Ich bin Cinna der Poet! Ich bin nicht Cinna der Verschworene.
+> CINNA. Ich bin Cinna der Poet! Ich bin nicht Cinna der Verschworene.
 >
 > <!-- id: freud-04-01-0654 -->
 > <!-- gw-pages: 130 -->
@@ -5577,11 +4593,9 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 > <!-- gw-note-anchor: freud-04-01-0110 -->
 > <!-- gw-note-head: freud-04-01-0650 -->
 > <!-- gw-type: note -->
-> <a id="freud-04-01-0654"></a>BÜRGER. Es tut nichts; sein Name ist Cinna, reißt ihm den Namen aus dem Herzen und laßt ihn laufen.
+> BÜRGER. Es tut nichts; sein Name ist Cinna, reißt ihm den Namen aus dem Herzen und laßt ihn laufen.
 
 <!-- id: freud-04-01-0648 -->
-
-<a id="freud-04-01-0648"></a>
 
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
@@ -5592,8 +4606,6 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 
 <!-- id: freud-04-01-0649 -->
 
-<a id="freud-04-01-0649"></a>
-
 <!-- gw-pages: 130,131 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 500 -->
@@ -5602,8 +4614,6 @@ Gerade des letzteren Symptoms Psychogeneität, zunächst im Dienste sekundären 
 „Im Dezember 1910 sah ich im Schaufenster einer Züricher Buchhandlung das damals neue Buch von Dr. Eduard Hitschmann über die Freudsche Neurosenlehre. Ich arbeitete damals gerade am Manuskript eines Vortrags, den ich demnächst in einem akademischen Verein über die Grundzüge der Freudschen Psychologie halten sollte. In der damals schon niedergeschriebenen Einleitung des Vortrags hatte ich auf die historische Entwicklung der Freudschen Psychologie aus Forschungen auf einem angewandten Gebiete, auf gewisse, daraus folgende Schwierigkeiten einer zusammenfassenden Darstellung der Grundzüge hingewiesen, und darauf, daß noch keine allgemeine Darstellung bestehe. Als ich das Buch (des mir bis dahin unbekannten Autors) im Schaufenster sah, dachte ich zunächst nicht daran, es zu kaufen. Einige Tage nachher beschloß ich aber, es zu tun. Das Buch war nicht mehr im Schaufenster. Ich nannte dem Buchhändler das vor kurzem erschienene Buch; als Autor nannte ich ‚Dr. Eduard Hartmann‘. Der Buchhändler verbesserte: ‚Sie meinen wohl Hitschmam‘, und brachte mir das Buch.
 
 <!-- id: freud-04-01-0655 -->
-
-<a id="freud-04-01-0655"></a>
 
 <!-- gw-pages: 131 -->
 <!-- gw-status: collated -->
@@ -5614,8 +4624,6 @@ Das unbewußte Motiv der Fehlleistung war naheliegend. Ich hatte es mir gewisser
 
 <!-- id: freud-04-01-0656 -->
 
-<a id="freud-04-01-0656"></a>
-
 <!-- gw-pages: 131 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 502 -->
@@ -5624,8 +4632,6 @@ Das unbewußte Motiv der Fehlleistung war naheliegend. Ich hatte es mir gewisser
 Einige Wochen später notierte ich mir jene Fehlleistung. Bei dieser Gelegenheit warf ich auch die Frage auf, warum ich Eduard Hitschmann gerade in Eduerd Hartmann umgeändert hatte. Sollte mich bloß die Namensähnlichkeit auf den Namen des bekannten Philosophen geführt haben? Meine erste Assoziation war die Erinnerung an einen Ausspruch, den ich einmal von Professor Hugo v. Meltzl, einem begeisterten Schopenhauerverehrer, gehört hatte und der ungefähr so lautete: ‚Eduard v. Hartmann ist der verhunzte, der auf seine linke Seite umgestülpte Schopenhauer‘. Die affektive Tendenz, durch die das Ersatzgebilde für den vergessenen Namen determiniert war, war also: ‚Ach, an diesem Hitschmann und seiner zusammenfassenden Darstellung wird wohl nicht viel daran sein; er verhält sich wohl zu Freud wie Hartmann zu Schopenhauer‘.
 
 <!-- id: freud-04-01-0657 -->
-
-<a id="freud-04-01-0657"></a>
 
 <!-- gw-pages: 131 -->
 <!-- gw-status: collated -->
@@ -5636,8 +4642,6 @@ Ich hatte also diesen Fall eines determinierten Vergessens mit Ersatzeinfall nie
 
 <!-- id: freud-04-01-0658 -->
 
-<a id="freud-04-01-0658"></a>
-
 <!-- gw-pages: 131 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 504 -->
@@ -5647,8 +4651,6 @@ Nach einem halben Jahre kam mir das Blatt, auf dem ich die Aufzeichnung gemacht 
 
 <!-- id: freud-04-01-0111 -->
 
-<a id="freud-04-01-0111"></a>
-
 <!-- gw-pages: 131,132,133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 505 -->
@@ -5657,8 +4659,6 @@ Nach einem halben Jahre kam mir das Blatt, auf dem ich die Aufzeichnung gemacht 
 4&#41; Ein anscheinend ernsterer Fall von Verschreiben, den ich vielleicht mit ebensoviel Recht dem „Vergreifen“ einordnen könnte: Ich habe die Absicht, mir aus der Postsparkasse die Summe von 300 Kronen kommen zu lassen, die ich einem zum Kurgebrauch abwesenden Verwandten schicken will. Ich bemerke dabei, daß mein Konto auf 4380 K lautet und nehme mir vor, es jetzt auf die runde Summe von 4000 K herunterzusetzen, die in der nächsten Zeit nicht angegriffen werden soll. Nachdem ich den Scheck ordnungsmäßig ausgeschrieben und die der Zahl entsprechenden Ziffern ausgeschnitten habe, merke ich plötzlich, daß ich nicht 380 K, wie ich wollte, sondern gerade 438 bestellt habe, und erschrecke über die Unzuverlässigkeit meines Tuns. Den Schreck erkenne ich bald als unberechtigt; ich bin ja jetzt nicht ärmer geworden, als ich vorher war. Aber ich muß eine ganze Weile darüber nachsinnen, welcher Einfluß hier meine erste Intention gestört hat, ohne sich meinem Bewußtsein anzukündigen. Ich gerate zuerst auf falsche Wege, will die beiden Zahlen, 380 und 438, voneinander abziehen, weiß aber dann nicht, was ich mit der Differenz anfangen soll. Endlich zeigt mir ein plötzlicher Einfall den wahren Zusammenhang. 438 entspricht ja zehn Prozent des ganzen Kontos von 4380 K! 10% Rabatt hat man aber beim Buchhändler. Ich besinne mich, daß ich vor wenigen Tagen eine Anzahl medizinischer Werke, die ihr Interesse für mich verloren haben, ausgesucht, um sie dem Buchhändler gerade für 300 K anzubieten. Er fand die Forderung zu hoch und versprach, in den nächsten Tagen endgültige Antwort zu sagen. Wenn er mein Angebot annimmt, so hat er mir gerade die Summe ersetzt, welche ich für den Kranken verausgaben soll. Es ist nicht zu verkennen, daß es mir um diese Ausgabe leid tut. Der Affekt bei der Wahrnehmung meines Irrtums läßt sich besser verstehen als Furcht, durch solche Ausgaben arm zu werden. Aber beides, das Bedauern wegen dieser Ausgabe und die an sie geknüpfte Verarmungsangst, sind meinem Bewußtsein völlig fremd; ich habe das Bedauern nicht verspürt, als ich jene Summe zusagte, und fände die Motivierung desselben lächerlich. Ich würde mir eine solche Regung wahrscheinlich gar nicht zutrauen, wenn ich nicht durch die Übung in Psychoanalysen bei Patienten mit dem Verdrängten im Seelenleben ziemlich vertraut wäre, und wenn ich nicht vor einigen Tagen einen Traum gehabt hätte, welcher die nämliche Lösung erforderte[³³](#freud-04-01-0663).
 
 <!-- id: freud-04-01-0663 -->
-
-<a id="freud-04-01-0663"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
@@ -5672,8 +4672,6 @@ Nach einem halben Jahre kam mir das Blatt, auf dem ich die Aufzeichnung gemacht 
 
 <!-- id: freud-04-01-0660 -->
 
-<a id="freud-04-01-0660"></a>
-
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 507 -->
@@ -5682,8 +4680,6 @@ Nach einem halben Jahre kam mir das Blatt, auf dem ich die Aufzeichnung gemacht 
 5&#41; Nach W. Stekel zitiere ich folgenden Fall, für dessen Authentizität ich gleichfalls einstehen kann: „Ein geradezu unglaubliches Beispiel von Verschreiben und Verlesen ist in der Redaktion eines verbreiteten Wochenblattes vorgekommen. Die betreffende Leitung wurde öffentlich als ‚käuflich‘ bezeichnet; es galt, einen Artikel der Abwehr und Verteidigung zu schreiben. Das geschah auch — mit großer Wärme und großem Pathos. Der Chefredakteur des Blattes las den Artikel, der Verfasser selbstverständlich mehrmals im Manuskript, dann noch im Bürstenabzug, alle waren sehr befriedigt. Plötzlich meldet sich der Korrektor und macht auf einen kleinen Fehler aufmerksam, der der Aufmerksamkeit aller entgangen war. Dort stand es ja deutlich: ‚Unsere Leser werden uns das Zeugnis ausstellen, daß wir immer in eigennützigster Weise für das Wohl der Allgemeinheit eingetreten sind.‘ Selbstverständlich sollte es uneigennützigster Weise heißen. Aber die wahren Gedanken brachen mit elementarer Gewalt durch die pathetische Rede.“
 
 <!-- id: freud-04-01-0661 -->
-
-<a id="freud-04-01-0661"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
@@ -5694,8 +4690,6 @@ Nach einem halben Jahre kam mir das Blatt, auf dem ich die Aufzeichnung gemacht 
 
 <!-- id: freud-04-01-0662 -->
 
-<a id="freud-04-01-0662"></a>
-
 <!-- gw-pages: 133,134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 509 -->
@@ -5704,8 +4698,6 @@ Nach einem halben Jahre kam mir das Blatt, auf dem ich die Aufzeichnung gemacht 
 „Als zweifellos darf auf Grund des absoluten Vertrauensverhältnisses, das während des ganzen Krieges zwischen uns und dem deutschen Verbündeten geherrscht hat, vorausgesetzt werden, daß die beiden Mächte in jedem Falle zu einer einmütigen Entschließung gelangen würden. Es ist überflüssig, noch ausdrücklich zu erwähnen, daß auch in der gegenwärtigen Phase ein reges und lückenhaftes Zusammenarbeiten der verbündeten Diplomatien stattfindet.“
 
 <!-- id: freud-04-01-0664 -->
-
-<a id="freud-04-01-0664"></a>
 
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
@@ -5716,8 +4708,6 @@ Nur wenige Wochen später konnte man sich über dieses „Vertrauensverhältnis�
 
 <!-- id: freud-04-01-0665 -->
 
-<a id="freud-04-01-0665"></a>
-
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 511 -->
@@ -5726,8 +4716,6 @@ Nur wenige Wochen später konnte man sich über dieses „Vertrauensverhältnis�
 7&#41; Ein in Europa weilender Amerikaner, der seine Frau in schlechtem Einvernehmen verlassen hat, glaubt, daß er sich nun mit ihr versöhnen könne, und fordert sie auf, ihm zu einem bestimmten Termin über den Ozean nachzukommen: „Es wäre schön,“ schreibt er, „wenn Du wie ich mit der ‚Mauretania‘ fahren könntest.“ Das Blatt, auf dem dieser Satz steht, getraut er sich dann aber nicht abzuschicken. Er zieht es vor, es neu zu schreiben. Denn er will nicht, daß sie die Korrektur bemerke, die an dem Namen des Schiffes notwendig geworden war. Er hatte nämlich anfänglich „Lusitania“ geschrieben.
 
 <!-- id: freud-04-01-0666 -->
-
-<a id="freud-04-01-0666"></a>
 
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
@@ -5738,8 +4726,6 @@ Dies Verschreiben bedarf keiner Erläuterung, es ist ohne weiteres deutbar. Doch
 
 <!-- id: freud-04-01-0667 -->
 
-<a id="freud-04-01-0667"></a>
-
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 513 -->
@@ -5748,8 +4734,6 @@ Dies Verschreiben bedarf keiner Erläuterung, es ist ohne weiteres deutbar. Doch
 8&#41; Ein Arzt hat ein Kind untersucht und schreibt nun ein Rezept für dasselbe nieder, in welchem Alcohol vorkommt. Die Mutter belästigt ihn während dieser Tätigkeit mit törichten und überflüssigen Fragen. Er nimmt sich innerlich fest vor, sich jetzt darüber nicht zu ärgern, führt diesen Vorsatz auch durch, hat sich aber während der Störung verschrieben. Auf dem Rezept steht anstatt Alcohol zu lesen Achol[³⁴](#freud-04-01-0669).
 
 <!-- id: freud-04-01-0669 -->
-
-<a id="freud-04-01-0669"></a>
 
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
@@ -5763,8 +4747,6 @@ Dies Verschreiben bedarf keiner Erläuterung, es ist ohne weiteres deutbar. Doch
 
 <!-- id: freud-04-01-0668 -->
 
-<a id="freud-04-01-0668"></a>
-
 <!-- gw-pages: 134,135 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 515 -->
@@ -5773,8 +4755,6 @@ Dies Verschreiben bedarf keiner Erläuterung, es ist ohne weiteres deutbar. Doch
 9&#41; Der stofflichen Verwandtschaft wegen reihe ich hier einen Fall an, den E. Jones von A. A. Brill berichtet. Letzterer hatte sich, obwohl sonst völlig abstinent, von einem Freunde verleiten lassen, etwas Wein zu trinken. Am nächsten Morgen gab ihm ein heftiger Kopfschmerz Anlaß, diese Nachgiebigkeit zu bedauern. Er hatte den Namen einer Patientin niederzuschreiben, die Ethel hieß, und schrieb anstatt dessen Ethyl[³⁵](#freud-04-01-0673). Es kam dabei wohl auch in Betracht, daß die betreffende Dame selbst mehr zu trinken pflegte, als ihr gut tat.
 
 <!-- id: freud-04-01-0673 -->
-
-<a id="freud-04-01-0673"></a>
 
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
@@ -5788,8 +4768,6 @@ Dies Verschreiben bedarf keiner Erläuterung, es ist ohne weiteres deutbar. Doch
 
 <!-- id: freud-04-01-0670 -->
 
-<a id="freud-04-01-0670"></a>
-
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 517 -->
@@ -5798,8 +4776,6 @@ Dies Verschreiben bedarf keiner Erläuterung, es ist ohne weiteres deutbar. Doch
 Da ein Verschreiben des Arztes beim Rezeptieren eine Bedeutung beansprucht, die weit über den sonstigen praktischen Wert der Fehlleistungen hinausgeht, bediene ich mich des Anlasses, um die einzige bis jetzt publizierte Analyse von solchem ärztlichen Verschreiben ausführlich mitzuteilen:
 
 <!-- id: freud-04-01-0671 -->
-
-<a id="freud-04-01-0671"></a>
 
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
@@ -5810,8 +4786,6 @@ Da ein Verschreiben des Arztes beim Rezeptieren eine Bedeutung beansprucht, die 
 
 <!-- id: freud-04-01-0672 -->
 
-<a id="freud-04-01-0672"></a>
-
 <!-- gw-pages: 135,136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 519 -->
@@ -5820,8 +4794,6 @@ Da ein Verschreiben des Arztes beim Rezeptieren eine Bedeutung beansprucht, die 
 Erster Fall: Der Arzt verschreibt einer an der Schwelle des Greisenalters stehenden armen Frau gegen spastische Obstipation zehnfach zu starke Belladonna-Zäpfchen. Er verläßt das Ambulatorium und etwa eine Stunde später fällt ihm zu Hause, während er Zeitung liest und frühstückt, plötzlich sein Irrtum ein; es überfällt ihn Angst, er eilt zunächst ins Ambulatorium zurück, um die Adresse der Patientin zu requirieren, und von dort in ihre weit entlegene Wohnung. Er findet das alte Weiblein noch mit unausgeführtem Rezept, worüber er höchst erfreut und beruhigt heimkehrt. Er entschuldigt sich vor sich selbst nicht ohne Berechtigung damit, daß ihm der gesprächige Chef der Ambulanz während der Rezeptur über die Schulter geschaut und ihn gestört hatte.
 
 <!-- id: freud-04-01-0675 -->
-
-<a id="freud-04-01-0675"></a>
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
@@ -5832,8 +4804,6 @@ Zweiter Fall: Der Arzt muß sich aus seiner Ordination von einer koketten und pi
 
 <!-- id: freud-04-01-0676 -->
 
-<a id="freud-04-01-0676"></a>
-
 <!-- gw-pages: 136,137 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 521 -->
@@ -5842,8 +4812,6 @@ Zweiter Fall: Der Arzt muß sich aus seiner Ordination von einer koketten und pi
 Dritter Fall: Der Arzt will seiner greisen Tante, Schwester seiner Mutter, die Mischung von Tinct. belladonnae und Tinct. opii in harmloser Dosis verschreiben. Das Rezept wird sofort durch das Mädchen in die Apotheke getragen. Ganz kurze Zeit später fällt dem Arzt ein, daß er anstatt tinctura ‚extractum‘ geschrieben habe, und gleich darauf telephoniert der Apotheker, über diesen Irrtum interpellierend. Der Arzt entschuldigt sich mit der erlogenen Ausrede, er hätte das Rezept noch nicht vollendet gehabt, es sei ihm durch die unerwartet rasche Wegnehmung des Rezepts vom Tische die Schuld abgenommen.
 
 <!-- id: freud-04-01-0677 -->
-
-<a id="freud-04-01-0677"></a>
 
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
@@ -5854,8 +4822,6 @@ Die auffällig gemeinsamen Punkte dieser drei Irrtümer in der Verschreibung sin
 
 <!-- id: freud-04-01-0678 -->
 
-<a id="freud-04-01-0678"></a>
-
 <!-- gw-pages: 137,138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 523 -->
@@ -5864,8 +4830,6 @@ Die auffällig gemeinsamen Punkte dieser drei Irrtümer in der Verschreibung sin
 Soweit Referent die Beziehungen dieses Sohnes zu seiner Mutter durchschaut, ist er zwar ein instinktiv liebevolles Kind, aber in der geistigen Schätzung der Mutter und im persönlichen Respekt keineswegs übertrieben. Mit dem um ein Jahr jüngeren Bruder und der Mutter in gemeinsamem Haushalt lebend, empfindet er dieses Zusammensein seit Jahren für seine erotische Freiheit als Hemmung, wobei wir allerdings aus psychoanalytischer Erfahrung wissen, daß solche Begründungen zum Vorwand für inneres Gebundensein gern mißbraucht werden. Der Arzt akzeptierte die Analyse unter ziemlicher Befriedigung über die Aufklärung und meinte lächelnd, das Wort Belladonna = schöne Frau könnte auch eine erotische Beziehung bedeuten. Er hat das Medikament früher gelegentlich auch selbst verwendet.“ (Internat. Zeitschr. f. Psychoanalyse, I, 1913.)
 
 <!-- id: freud-04-01-0679 -->
-
-<a id="freud-04-01-0679"></a>
 
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
@@ -5876,8 +4840,6 @@ Ich möchte urteilen, daß solche ernsthafte Fehlleistungen auf keinem anderen W
 
 <!-- id: freud-04-01-0680 -->
 
-<a id="freud-04-01-0680"></a>
-
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 525 -->
@@ -5886,8 +4848,6 @@ Ich möchte urteilen, daß solche ernsthafte Fehlleistungen auf keinem anderen W
 11&#41; Für ganz besonders harmlos wird man das nachstehende, von S. Ferenczi berichtete Verschreiben halten. Man kann es als Verdichtungsleistung infolge von Ungeduld deuten (vergl. das Versprechen: Der Apfe, S. 70) und wird diese Auffassung verteidigen dürfen, bis nicht etwa eine eingehende Analyse des Vorfalls ein stärkeres störendes Moment nachgewiesen hätte:
 
 <!-- id: freud-04-01-0681 -->
-
-<a id="freud-04-01-0681"></a>
 
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
@@ -5898,8 +4858,6 @@ Ich möchte urteilen, daß solche ernsthafte Fehlleistungen auf keinem anderen W
 
 <!-- id: freud-04-01-0682 -->
 
-<a id="freud-04-01-0682"></a>
-
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 527 -->
@@ -5908,8 +4866,6 @@ Ich möchte urteilen, daß solche ernsthafte Fehlleistungen auf keinem anderen W
 12&#41; Andere Male kann im Gegensatz hiezu der unscheinbarste Schreibfehler gefährlichen geheimen Sinn zum Ausdruck bringen. Ein Anonymus berichtet:
 
 <!-- id: freud-04-01-0683 -->
-
-<a id="freud-04-01-0683"></a>
 
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
@@ -5920,8 +4876,6 @@ Ich möchte urteilen, daß solche ernsthafte Fehlleistungen auf keinem anderen W
 
 <!-- id: freud-04-01-0684 -->
 
-<a id="freud-04-01-0684"></a>
-
 <!-- gw-pages: 138,139 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 529 -->
@@ -5930,8 +4884,6 @@ Ich möchte urteilen, daß solche ernsthafte Fehlleistungen auf keinem anderen W
 13&#41; Eine Dame richtet an ihre Schwester einige beglückwünschende Zeilen zum Einzug in deren neue und geräumige Wohnung. Eine dabei anwesende Freundin bemerkt, daß die Schreiberin eine falsche Adresse auf den Brief gesetzt hat, und zwar nicht die der eben verlassenen Wohnung, sondern die der ersten, längst aufgegebenen, welche die Schwester als eben verheiratete Frau bezogen hatte. Sie macht die Schreiberin darauf aufmerksam. Sie haben recht, muß diese zugeben, aber wie komme ich darauf? Warum habe ich das getan? Die Freundin meint: Wahrscheinlich gönnen Sie ihr die schöne große Wohnung nicht, die sie jetzt bekommen soll, während Sie sich selbst im Raum beengt fühlen, und versetzen sie darum in die erste Wohnung zurück, in der sie es auch nicht besser hatte. — Gewiß gönne ich ihr die neue Wohnung nicht, gesteht die andere ehrlich zu. Sie setzt dann fort: Wie schade, daß man bei diesen Dingen immer so gemein ist!
 
 <!-- id: freud-04-01-0685 -->
-
-<a id="freud-04-01-0685"></a>
 
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
@@ -5942,8 +4894,6 @@ Ich möchte urteilen, daß solche ernsthafte Fehlleistungen auf keinem anderen W
 
 <!-- id: freud-04-01-0686 -->
 
-<a id="freud-04-01-0686"></a>
-
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 531 -->
@@ -5952,8 +4902,6 @@ Ich möchte urteilen, daß solche ernsthafte Fehlleistungen auf keinem anderen W
 15&#41; Dr. R. Wagner erzählt von sich im Zentralblatt für Psychoanalyse, I&#93;, 12:
 
 <!-- id: freud-04-01-0687 -->
-
-<a id="freud-04-01-0687"></a>
 
 <!-- gw-pages: 139,140 -->
 <!-- gw-status: collated -->
@@ -5964,8 +4912,6 @@ Ich möchte urteilen, daß solche ernsthafte Fehlleistungen auf keinem anderen W
 
 <!-- id: freud-04-01-0688 -->
 
-<a id="freud-04-01-0688"></a>
-
 <!-- gw-pages: 140,141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 533 -->
@@ -5974,8 +4920,6 @@ Ich möchte urteilen, daß solche ernsthafte Fehlleistungen auf keinem anderen W
 16&#41; Frau Dr. v. Hug-Hellmuth: „Ein Arzt verordnet einer Patientin Levitico- statt Levicowasser. Dieser Irrtum, der einem Apotheker willkommenen Anlaß zu abfälligen Bemerkungen gegeben hatte, kann leicht einer milderen Auffassung begegnen, wenn man nach den möglichen Beweggründen aus dem Unbewußten forscht und ihnen, sind sie auch nur subjektive Annahme eines diesem Arzte Fernstehenden, eine gewisse Wahrscheinlichkeit nicht von vornherein abspricht: Dieser Arzt erfreute sich, trotzdem er seinen Patienten ihre wenig rationelle Ernährung in ziemlich derben Worten vorhielt, ihnen sozusagen die Leviten las, starken Zuspruchs, so daß sein Wartezimmer vor und in der Ordinationsstunde dicht besetzt war, was den Wunsch des Arztes rechtfertigte, das Ankleiden der absolvierten Patienten möge sich möglichst rasch, vite, vite vollziehen. Wie ich mich richtig zu erinnern glaubte, war seine Gattin aus Frankreich gebürtig, was die etwas kühn scheinende Annahme, daß er sich bei seinem Wunsche nach größerer Geschwindigkeit seiner Patienten gerade der französischen Sprache bediente, einigermaßen rechtfertigt. Übrigens ist es eine bei vielen Personen anzutreffende Gewohnheit, solchen Wünschen in fremder Sprache Worte zu verleihen, wie mein eigener Vater uns Kinder bei Spaziergängen gern durch den Zuruf ‚Avanti gioventü‘ oder ‚Marchez au pas‘ zur Eile drängte, dagegen wieder ein schon recht bejahrter Arzt, bei dem ich als junges Mädchen wegen eines Halsübels in Behandlung stand, meine ihm allzu raschen Bewegungen durch ein beschwichtigendes ‚Piano, piano‘ zu hemmen suchte. So erscheint es mir recht gut denkbar, daß auch jener Arzt dieser Gewohnheit huldigte; und so ‚verschreibt‘ er Levitico- — statt Levicowasser.“ (Zentralblatt für Psychoanalyse, II, 5.)
 
 <!-- id: freud-04-01-0689 -->
-
-<a id="freud-04-01-0689"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
@@ -5986,8 +4930,6 @@ Andere Beispiele aus der Jugenderinnerung der Verfasserin ebendaselbst (frazösi
 
 <!-- id: freud-04-01-0690 -->
 
-<a id="freud-04-01-0690"></a>
-
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 535 -->
@@ -5996,8 +4938,6 @@ Andere Beispiele aus der Jugenderinnerung der Verfasserin ebendaselbst (frazösi
 17&#41; Ein Verschreiben, das sich inhaltlich mit einem bekannten schlechten Witz deckt, bei dem aber die Witzabsicht sicherlich ausgeschlossen war, danke ich der Mitteilung eines Herrn J. G., von dem ein anderer Beitrag bereits Erwähnung gefunden hat:
 
 <!-- id: freud-04-01-0691 -->
-
-<a id="freud-04-01-0691"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
@@ -6008,8 +4948,6 @@ Andere Beispiele aus der Jugenderinnerung der Verfasserin ebendaselbst (frazösi
 
 <!-- id: freud-04-01-0692 -->
 
-<a id="freud-04-01-0692"></a>
-
 <!-- gw-pages: 141,142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 537 -->
@@ -6018,8 +4956,6 @@ Andere Beispiele aus der Jugenderinnerung der Verfasserin ebendaselbst (frazösi
 18&#41; Auslassungen im Schreiben haben natürlich Anspruch auf dieselbe Beurteilung wie Verschreibungen. Im Zentralblatt für Psychoanalyse, I, 12, hat Dr. jur. B. Dattner ein merkwürdiges Beispiel einer „historischen Fehlleistung“ mitgeteilt. In einem der Gesetzesartikel über finanzielle Verpflichtungen der beiden Staaten, welche in dem Ausgleich zwischen Österreich und Ungarn im Jahre 1867 vereinbart wurden, ist das Wort effektiv in der ungarischen Übersetzung weggeblieben, und Dattner macht es wahrscheinlich, daß die unbewußte Strömung der ungarischen Gesetzesredaktoren, Österreich möglichst wenig Vorteile zuzugestehen, an dieser Auslassung beteiligt gewesen sei.
 
 <!-- id: freud-04-01-0693 -->
-
-<a id="freud-04-01-0693"></a>
 
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
@@ -6030,8 +4966,6 @@ Wir haben auch allen Grund anzunehmen, daß die so häufigen Wiederholungen ders
 
 <!-- id: freud-04-01-0694 -->
 
-<a id="freud-04-01-0694"></a>
-
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 539 -->
@@ -6040,8 +4974,6 @@ Wir haben auch allen Grund anzunehmen, daß die so häufigen Wiederholungen ders
 19&#41; Es steht ferner nichts im Wege, die Druckfehler als „Verschreibungen“ des Setzers zu behandeln und sie als größtenteils motiviert aufzufassen. Eine systematische Sammlung solcher Fehlleistungen, die recht amüsant und lehrreich ausfallen könnte, habe ich nicht angelegt. Jones hat in seiner hier mehrfach erwähnten Arbeit den „Misprints“ einen besonderen Absatz gewidmet. Auch die Entstellungen in Telegrammen lassen sich gelegentlich als Verschreibungen des Telegraphisten verstehen. In den Sommerferien trifft mich ein Telegramm meines Verlags, dessen Text mir unbegreiflich ist. Es lautet:
 
 <!-- id: freud-04-01-0695 -->
-
-<a id="freud-04-01-0695"></a>
 
 <!-- gw-pages: 142,143 -->
 <!-- gw-status: collated -->
@@ -6052,8 +4984,6 @@ Wir haben auch allen Grund anzunehmen, daß die so häufigen Wiederholungen ders
 
 <!-- id: freud-04-01-0696 -->
 
-<a id="freud-04-01-0696"></a>
-
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 541 -->
@@ -6062,8 +4992,6 @@ Wir haben auch allen Grund anzunehmen, daß die so häufigen Wiederholungen ders
 „Vorrede erhalten, Einleitung X. dringend.“ Wir dürfen annehmen, daß er einer Bearbeitung durch den Hungerkomplex des Telegraphisten zum Opfer gefallen ist, wobei übrigens die beiden Hälften des Satzes in innigeren Zusammenhang gebracht wurden, als vom Absender beabsichtigt war. Nebstbei ein schönes Beispiel von „sekundärer Bearbeitung“, wie sie in den meisten Träumen nachweisbar ist[³⁶](#freud-04-01-1023).
 
 <!-- id: freud-04-01-1023 -->
-
-<a id="freud-04-01-1023"></a>
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
@@ -6077,8 +5005,6 @@ Wir haben auch allen Grund anzunehmen, daß die so häufigen Wiederholungen ders
 
 <!-- id: freud-04-01-0697 -->
 
-<a id="freud-04-01-0697"></a>
-
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 543 -->
@@ -6087,8 +5013,6 @@ Wir haben auch allen Grund anzunehmen, daß die so häufigen Wiederholungen ders
 H. Silberer erörtert in der Internat. Zeitschrift für Psychoanalyse, VII, 1922, die Möglichkeit „tendenziöser Druckfehler.“
 
 <!-- id: freud-04-01-0698 -->
-
-<a id="freud-04-01-0698"></a>
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
@@ -6099,8 +5023,6 @@ Gelegentlich sind von Anderen Druckfehler aufgezeigt worden, denen man eine Tend
 
 <!-- id: freud-04-01-0699 -->
 
-<a id="freud-04-01-0699"></a>
-
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 545 -->
@@ -6109,8 +5031,6 @@ Gelegentlich sind von Anderen Druckfehler aufgezeigt worden, denen man eine Tend
 20&#41; „Ein politischer Druckfehler findet sich in der Nummer des ‚März‘ vom 25. April d. J. In einem Briefe aus Argyrokastron wurden Äußerungen von Zographos, dem Führer der aufständischen Epiroten in Albanien (oder wenn man will: dem Präsidenten der unabhängigen Regierung des Epirus) wiedergegeben. Unter anderem heißt es: ‚Glauben Sie mir; ein autonomer Epirus läge im ureigensten Interesse des Fürsten Wied. Auf ihn könnte er sich stürzen...‘ Daß die Annahme der Stütze, die ihm die Epiroten anbieten, seinen Sturz bedeuten würde, weiß wohl der Fürst von Albanien auch ohne jenen fatalen Druckfehler.“
 
 <!-- id: freud-04-01-0701 -->
-
-<a id="freud-04-01-0701"></a>
 
 <!-- gw-pages: 143,144 -->
 <!-- gw-status: collated -->
@@ -6121,8 +5041,6 @@ Gelegentlich sind von Anderen Druckfehler aufgezeigt worden, denen man eine Tend
 
 <!-- id: freud-04-01-0702 -->
 
-<a id="freud-04-01-0702"></a>
-
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 547 -->
@@ -6131,8 +5049,6 @@ Gelegentlich sind von Anderen Druckfehler aufgezeigt worden, denen man eine Tend
 Es ist schwer, nicht an einen „politischen“ Druckfehler zu denken, wenn man in dem gedruckten Zirkular der rühmlich bekannten (ehemaligen k. Hof-)Buchdruckerei Karl Prochaska in Teschen folgende orthographische Verschreibung liest:
 
 <!-- id: freud-04-01-0703 -->
-
-<a id="freud-04-01-0703"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -6143,8 +5059,6 @@ Es ist schwer, nicht an einen „politischen“ Druckfehler zu denken, wenn man 
 
 <!-- id: freud-04-01-0704 -->
 
-<a id="freud-04-01-0704"></a>
-
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 549 -->
@@ -6153,8 +5067,6 @@ Es ist schwer, nicht an einen „politischen“ Druckfehler zu denken, wenn man 
 In amüsanter Weise mußte sich Th. Fontane einmal gegen einen allzu sinnreichen Druckfehler zur Wehre setzen. Er schrieb am 29. März 1860 an den Verleger Julius Springer:
 
 <!-- id: freud-04-01-0705 -->
-
-<a id="freud-04-01-0705"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -6165,8 +5077,6 @@ Sehr geehrter Herr!
 
 <!-- id: freud-04-01-0706 -->
 
-<a id="freud-04-01-0706"></a>
-
 <!-- gw-pages: 144,145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 551 -->
@@ -6175,8 +5085,6 @@ Sehr geehrter Herr!
 Es scheint mir nicht beschieden, meine kleinen Wünsche in Erfüllung gehen zu sehen. Ein Einblick in den Korrekturbogen[³⁷](#freud-04-01-0707), den ich beischließe, wird Ihnen sagen, was ich meine. Auch hat man mir nur einen Bogen geschickt, wiewohl ich zwei, aus angegebenen Gründen, brauche. Auch die Wiedereinsendung des ersten Bogens zu nochmaliger Durchsicht — namentlich der englischen Wörter und Sätze halber — ist nicht erfolgt. Mir liegt sehr daran. Seite 27 heißt es z. B. im heutigen Korrekturbogen in einer Szene zwischen John Knox und der Königin: „worauf Maria aasrief.“ Solchen fulminanten Sachen gegenüber will man gern die Beruhigung haben, daß der Fehler auch wirklich beseitigt ist. Es ist dies unglückliche „aas“ statt „aus“ um so schlimmer, als kein Zweifel ist, daß sie (die Königin) ihn im stillen wirklich so genannt haben wird. Mit bekannter Hochachtung
 
 <!-- id: freud-04-01-0707 -->
-
-<a id="freud-04-01-0707"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -6190,8 +5098,6 @@ Es scheint mir nicht beschieden, meine kleinen Wünsche in Erfüllung gehen zu s
 
 <!-- id: freud-04-01-0708 -->
 
-<a id="freud-04-01-0708"></a>
-
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 553 -->
@@ -6200,8 +5106,6 @@ Es scheint mir nicht beschieden, meine kleinen Wünsche in Erfüllung gehen zu s
 Ihr ergebenster Th. Fontane.
 
 <!-- id: freud-04-01-0112 -->
-
-<a id="freud-04-01-0112"></a>
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
@@ -6212,8 +5116,6 @@ Wundt gibt eine bemerkenswerte Begründung für die leicht zu bestätigende Tats
 
 <!-- id: freud-04-01-0113 -->
 
-<a id="freud-04-01-0113"></a>
-
 <!-- gw-pages: 145,146 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 555 -->
@@ -6222,8 +5124,6 @@ Wundt gibt eine bemerkenswerte Begründung für die leicht zu bestätigende Tats
 Die Beobachtung der Bedingungen, unter denen das Verlesen auftritt, gibt Anlaß zu einem Zweifel, den ich nicht unerwähnt lassen möchte, weil er nach meiner Schätzung der Ausgangspunkt einer fruchtbaren Untersuchung werden kann. Es ist jedermann bekannt, wie häufig beim Vorlesen die Aufmerksamkeit des Lesenden den Text verläßt und sich eigenen Gedanken zuwendet. Die Folge dieses Abschweifens der Aufmerksamkeit ist nicht selten, daß er überhaupt nicht anzugeben weiß, was er gelesen hat, wenn man ihn im Vorlesen unterbricht und befragt. Er hat dann wie automatisch gelesen, aber er hat fast immer richtig vorgelesen. Ich glaube nicht, daß die Lesefehler sich unter solchen Bedingungen merklich vermehren. Von einer ganzen Reihe von Funktionen sind wir auch gewohnt anzunehmen, daß sie automatisch, also von kaum bewußter Aufmerksamkeit begleitet, am exaktesten vollzogen werden. Daraus scheint zu folgen, daß die Aufmerksamkeitsbedingung der Sprech-, Lese- und Schreibfehler anders zu bestimmen ist, als sie bei Wundt lautet (Wegfall oder Nachlaß der Aufmerksamkeit). Die Beispiele, die wir der Analyse unterzogen haben, gaben uns eigentlich nicht ‘das Recht, eine quantitative Verminderung der Aufmerksamkeit anzunehmen; wir fanden, was vielleicht nicht ganz dasselbe ist, eine Störung der Aufmerksamkeit durch einen fremden, Anspruch erhebenden Gedanken.
 
 <!-- id: freud-04-01-0709 -->
-
-<a id="freud-04-01-0709"></a>
 
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
@@ -6234,8 +5134,6 @@ Zwischen „Verschreiben“ und „Vergessen“ darf man den Fall einschalten, d
 
 <!-- id: freud-04-01-0710 -->
 
-<a id="freud-04-01-0710"></a>
-
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 557 -->
@@ -6244,8 +5142,6 @@ Zwischen „Verschreiben“ und „Vergessen“ darf man den Fall einschalten, d
 „Ein sehr lehrreiches und durchsichtiges Beispiel, mit welcher Sicherheit die Dichter den Mechanismus der Fehl- und Symptomhandlungen im Sinne der Psychoanalyse zu verwenden wissen, enthält der Roman von John Galsworthy: ‚The Island Pharisees‘ Im Mittelpunkte steht das Schwanken eines jungen Mannes, der dem reichen Mittelstand angehört, zwischen tiefem sozialen Mitgefühl und den gesellschaftlichen Konventionen seiner Klasse. Im XXVI. Kapitel wird geschildert, wie er auf einen Brief eines jungen Vagabunden reagiert, den er, durch seine originelle Lebensauffassung angezogen, einigemal unterstützt hatte. Der Brief enthält keine direkte Bitte um Geld, aber die Schilderung einer großen Notlage, die keine andere Deutung zuläßt. Der Empfänger weist zunächst den Gedanken von sich, das Geld an einen Unverbesserlichen wegzuwerfen, statt damit wohltätige Anstalten zu unterstützen. ‚Eine helfende Hand, ein Stück von sich selbst, ein kameradschaftliches Nicken einem Mitgeschöpf zu geben, ohne Rücksicht auf einen Anspruch, nur weil es ihm eben schlecht ging, welch ein sentimentaler Unsinn! Irgendwo muß der Scheidestrich gezogen werden!‘ Aber während er diese Schlußfolgerung vor sich hinmurmelte, fühlte er, wie seine Aufrichtigkeit Einspruch erhob: ‚Schwindler! Du willst dein Geld behalten, das ist alles!“
 
 <!-- id: freud-04-01-0711 -->
-
-<a id="freud-04-01-0711"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -6256,8 +5152,6 @@ Er schreibt daraufhin einen freundlichen Brief, der mit den Worten endigt: ‚Ic
 
 <!-- id: freud-04-01-0712 -->
 
-<a id="freud-04-01-0712"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 559 -->
@@ -6266,8 +5160,6 @@ Er schreibt daraufhin einen freundlichen Brief, der mit den Worten endigt: ‚Ic
 ‚Bevor er noch den Scheck geschrieben hatte, lenkte eine Motte, die um die Kerze schwirrte, seine Aufmerksamkeit ab; er ging daran, sie zu fangen und im Freien loszulassen, darüber vergaß er aber, daß der Scheck nicht in den Brief eingeschlossen war.‘ Der Brief wird auch wirklich, so wie er ist, befördert.
 
 <!-- id: freud-04-01-0713 -->
-
-<a id="freud-04-01-0713"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -6278,8 +5170,6 @@ Das Vergessen ist aber noch feiner motiviert als durch die Durchsetzung der sche
 
 <!-- id: freud-04-01-0714 -->
 
-<a id="freud-04-01-0714"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 561 -->
@@ -6288,8 +5178,6 @@ Das Vergessen ist aber noch feiner motiviert als durch die Durchsetzung der sche
 Shelton fühlt sich auf dem Landsitz seiner künftigen Schwiegereltern mitten zwischen seiner Braut, ihrer Familie und deren Gästen vereinsamt; durch seine Fehlhandlung wird angedeutet, daß er sich nach seinem Schützling sehnt, der durch seine Vergangenheit und Lebensauffassung den vollsten Gegensatz zu der ihn umgebenden tadellosen, nach ein und derselben Konvention gleichförmig abgestempelten Umgebung bildet. Tatsächlich kommt dieser, der ohne die Unterstützung sich auf seinem Posten nicht mehr halten kann, einige Tage nachher an, um sich Aufklärung über die Gründe der Abwesenheit des angekündigten Schecks zu verschaffen.“
 
 <!-- id: freud-04-01-0715 -->
-
-<a id="freud-04-01-0715"></a>
 
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
@@ -6300,8 +5188,6 @@ Shelton fühlt sich auf dem Landsitz seiner künftigen Schwiegereltern mitten zw
 
 <!-- id: freud-04-01-0114 -->
 
-<a id="freud-04-01-0114"></a>
-
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 563 -->
@@ -6310,8 +5196,6 @@ Shelton fühlt sich auf dem Landsitz seiner künftigen Schwiegereltern mitten zw
 ## VERGESSEN VON EINDRÜCKEN UND VORSÄTZEN
 
 <!-- id: freud-04-01-0115 -->
-
-<a id="freud-04-01-0115"></a>
 
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
@@ -6322,8 +5206,6 @@ Wenn jemand geneigt sein sollte, den Stand unserer gegenwärtigen Kenntnis vom S
 
 <!-- id: freud-04-01-0116 -->
 
-<a id="freud-04-01-0116"></a>
-
 <!-- gw-pages: 148,149 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 565 -->
@@ -6332,8 +5214,6 @@ Wenn jemand geneigt sein sollte, den Stand unserer gegenwärtigen Kenntnis vom S
 Wir sind allerdings im Besitze einiger weniger Gesichtspunkte, für welche wir allgemeine Anerkennung erwarten. Wir nehmen an, daß das Vergessen ein spontaner Vorgang ist, dem man einen gewissen zeitlichen Ablauf zuschreiben kann. Wir heben hervor, daß beim Vergessen eine gewisse Auswahl unter den dargebotenen Eindrücken stattfindet und ebenso unter den Einzelheiten eines jeden Eindrucks oder Erlebnisses. Wir kennen einige der Bedingungen für die Haltbarkeit im Gedächtnis und für die Erweckbarkeit dessen, was sonst vergessen würde. Bei unzähligen Anlässen im täglichen Leben können wir aber bemerken, wie unvollständig und unbefriedigend unsere Erkenntnis ist. Man höre zu, wie zwei Personen, die gemeinsam äußere Eindrücke empfangen, z. B. eine Reise miteinander gemacht haben, eine Zeitlang später ihre Erinnerungen austauschen. Was dem einen fest im Gedächtnis geblieben ist, das hat der andere oft vergessen, als ob es nicht geschehen wäre, und zwar ohne daß man ein Recht zur Behauptung hätte, der Eindruck sei für den einen psychisch bedeutsamer gewesen als für den anderen. Eine ganze Anzahl der die Auswahl fürs Gedächtnis bestimmenden Momente entzieht sich offenbar noch unserer Kenntnis.
 
 <!-- id: freud-04-01-0117 -->
-
-<a id="freud-04-01-0117"></a>
 
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
@@ -6344,8 +5224,6 @@ In der Absicht, zur Kenntnis der Bedingungen des Vergessens einen kleinen Beitra
 
 <!-- id: freud-04-01-0118 -->
 
-<a id="freud-04-01-0118"></a>
-
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 567 -->
@@ -6354,8 +5232,6 @@ In der Absicht, zur Kenntnis der Bedingungen des Vergessens einen kleinen Beitra
 Die Verfügung über den Gedächtnisschatz ist seither bei mir immer schlechter geworden, doch habe ich mich bis in die letzte Zeit hinein überzeugt, daß ich mit Hilfe eines Kunstgriffes weit mehr erinnern kann, als ich mir sonst zutraue. Wenn z. B. ein Patient in der Sprechstunde sich darauf beruft, daß ich ihn schon einmal gesehen habe, und ich mich weder an die Tatsache noch an den Zeitpunkt erinnern kann, so helfe ich mir, indem ich rate, das heißt mir rasch eine Zahl von Jahren, von der Gegenwart an gerechnet, einfallen lasse. Wo Aufschreibungen oder die sichere Angabe des Patienten eine Kontrolle meines Einfalls ermöglichen, da zeigt es sich, daß ich selten um mehr als ein Halbjahr bei über zehn Jahren geirrt habe[³⁸](#freud-04-01-0716). Ähnlich, wenn ich einen entfernteren Bekannten treffe, den ich aus Höflichkeit nach seinen kleinen Kindern frage. Erzählt er von den Fortschritten derselben, so suche ich mir einfallen zu lassen, wie alt das Kind jetzt ist, kontrolliere durch die Auskunft des Vaters und gehe höchstens um einen Monat, bei älteren Kindern um ein Vierteljahr fehl, obwohl ich nicht angeben kann, welche Anhaltspunkte ich für diese Schätzung hatte. Ich bin zuletzt so kühn geworden, daß ich meine Schätzung immer spontan vorbringe, und laufe dabei nicht Gefahr, den Vater durch die Bloßstellung meiner Unwissenheit über seinen Sprößling zu kränken. Ich erweitere so mein bewußtes Erinnern durch Anrufen meines jedenfalls weit reichhaltigeren unbewußten Gedächtnisses.
 
 <!-- id: freud-04-01-0716 -->
-
-<a id="freud-04-01-0716"></a>
 
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
@@ -6369,8 +5245,6 @@ Die Verfügung über den Gedächtnisschatz ist seither bei mir immer schlechter 
 
 <!-- id: freud-04-01-0119 -->
 
-<a id="freud-04-01-0119"></a>
-
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 569 -->
@@ -6379,8 +5253,6 @@ Die Verfügung über den Gedächtnisschatz ist seither bei mir immer schlechter 
 Ich werde also über auffällige Beispiele von Vergessen, die ich zumeist an mir selbst beobachtet, berichten. Ich unterscheide Vergessen von Eindrücken und Erlebnissen, also von Wissen, und Vergessen von Vorsätzen, also Unterlassungen. Das einförmige Ergebnis der ganzen Reihe von Beobachtungen kann ich voranstellen: In allen Fällen erwies sich das Vergessen als begründet durch ein Unlustmotiv.
 
 <!-- id: freud-04-01-0120 -->
-
-<a id="freud-04-01-0120"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
@@ -6391,8 +5263,6 @@ Ich werde also über auffällige Beispiele von Vergessen, die ich zumeist an mir
 
 <!-- id: freud-04-01-0121 -->
 
-<a id="freud-04-01-0121"></a>
-
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 571 -->
@@ -6401,8 +5271,6 @@ Ich werde also über auffällige Beispiele von Vergessen, die ich zumeist an mir
 1&#41; In einem Sommer gab mir meine Frau einen an sich harmlosen Anlaß zu heftigem Ärger. Wir saßen an der Table d’hôte einem Herrn aus Wien gegenüber, den ich kannte und der sich wohl auch an mich zu erinnern wußte. Ich hatte aber meine Gründe, die Bekanntschaft nicht zu erneuern. Meine Frau, die nur den ansehnlichen Namen ihres Gegenüber gehört hatte, verriet zu sehr, daß sie seinem Gespräch mit den Nachbarn zuhörte, denn sie wandte sich von Zeit zu Zeit an mich mit Fragen, die den dort gesponnenen Faden aufnahmen. Ich wurde ungeduldig und endlich gereizt. Wenige Wochen später führte ich bei einer Verwandten Klage über dieses Verhalten meiner Frau. Ich war aber nicht imstande, auch nur ein Wort von der Unterhaltung jenes Herrn zu erinnern. Da ich sonst eher nachtragend bin und keine Einzelheit eines Vorfalles, der mich geärgert hat, vergessen kann, ist meine Amnesie in diesem Falle wohl durch Rücksichten auf die Person der Ehefrau motiviert. Ähnlich erging es mir erst vor kurzem wieder. Ich wollte mich gegen einen intim Bekannten über eine Äußerung meiner Frau lustig machen, die erst vor wenigen Stunden gefallen war, fand mich aber in diesem Vorsatz durch den bemerkenswerten Umstand gehindert, daß ich die betreffende Äußerung spurlos vergessen hatte. Ich mußte erst meine Frau bitten, mich an dieselbe zu erinnern. Es ist leicht zu verstehen, daß dies mein Vergessen analog zu fassen ist der typischen Urteilsstörung, welcher wir unterliegen, wenn es sich um unsere nächsten Angehörigen handelt.
 
 <!-- id: freud-04-01-0122 -->
-
-<a id="freud-04-01-0122"></a>
 
 <!-- gw-pages: 151,152,153 -->
 <!-- gw-status: collated -->
@@ -6413,8 +5281,6 @@ Ich werde also über auffällige Beispiele von Vergessen, die ich zumeist an mir
 
 <!-- id: freud-04-01-0123 -->
 
-<a id="freud-04-01-0123"></a>
-
 <!-- gw-pages: 153,154 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 573 -->
@@ -6424,8 +5290,6 @@ Ich werde also über auffällige Beispiele von Vergessen, die ich zumeist an mir
 
 <!-- id: freud-04-01-0124 -->
 
-<a id="freud-04-01-0124"></a>
-
 <!-- gw-pages: 154,155 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 574 -->
@@ -6434,8 +5298,6 @@ Ich werde also über auffällige Beispiele von Vergessen, die ich zumeist an mir
 4&#41; Ein Ding verlegen heißt ja nichts anderes als vergessen, wohin man es gelegt hat, und wie die meisten mit Schriften und Büchern hantierenden Personen bin ich auf meinem Schreibtisch wohl orientiert und weiß das Gesuchte mit einem Griffe hervorzuholen. Was anderen als Unordnung erscheint, ist für mich historisch gewordene Ordnung. Warum habe ich aber unlängst einen Bücherkatalog, der mir zugeschickt wurde, so verlegt, daß er unauffindbar geblieben ist? Ich hatte doch die Absicht, ein Buch, das ich darin angezeigt fand, „Über die Sprache“, zu bestellen, weil es von einem Autor herrührt, dessen geistreich belebten Stil ich liebe, dessen Einsicht in der Psychologie und dessen Kenntnisse in der Kulturhistorie ich zu schätzen weiß. Ich meine, gerade darum habe ich den Katalog verlegt. Ich pflege nämlich Bücher dieses Autors zur Aufklärung unter meinen Bekannten zu verleihen, und vor wenigen Tagen hat mir jemand bei der Rückstellung gesagt: „Der Stil erinnert mich ganz an den Ihrigen, und auch die Art zu denken ist dieselbe.“ Der Redner wußte nicht, an was er mit dieser Bemerkung rührte. Vor Jahren, als ich noch jünger und anschlußbedürftiger war, hat mir ungefähr das Nämliche ein älterer Kollege gesagt, dem ich die Schriften eines bekannten medizinischen Autors angepriesen hatte. „Ganz Ihr Stil und Ihre Art.“ So beeinflußt hatte ich diesem Autor einen um näheren Verkehr werbenden Brief geschrieben, wurde aber durch eine kühle Antwort in meine Schranken zurückgewiesen. Vielleicht verbergen sich außerdem noch frühere abschreckende Erfahrungen hinter dieser letzten, denn ich habe den verlegten Katalog nicht wiedergefunden und bin durch dieses Vorzeichen wirklich abgehalten worden, das angezeigte Buch zu bestellen, obwohl ein wirkliches Hindernis durch das Verschwinden des Katalogs nicht geschaffen worden ist. Ich habe ja die Namen des Buches und des Autors im Gedächtnis behalten[³⁹](#freud-04-01-0718).
 
 <!-- id: freud-04-01-0718 -->
-
-<a id="freud-04-01-0718"></a>
 
 <!-- gw-pages: 155 -->
 <!-- gw-status: collated -->
@@ -6449,8 +5311,6 @@ Ich werde also über auffällige Beispiele von Vergessen, die ich zumeist an mir
 
 <!-- id: freud-04-01-0717 -->
 
-<a id="freud-04-01-0717"></a>
-
 <!-- gw-pages: 155,156 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 576 -->
@@ -6459,8 +5319,6 @@ Ich werde also über auffällige Beispiele von Vergessen, die ich zumeist an mir
 5&#41; Ein anderer Fall von Verlegen verdient wegen der Bedingungen, unter denen das Verlegte wiedergefunden wurde, unser Interesse. Ein jüngerer Mann erzählt mir: „Es gab vor einigen Jahren Mißverständnisse in meiner Ehe, ich fand meine Frau zu kühl, und obwohl ich ihre vortrefflichen Eigenschaften gern anerkannte, lebten wir ohne Zärtlichkeit nebeneinander. Eines Tages brachte sie mir von einem Spaziergang ein Buch mit, das sie gekauft hatte, weil es mich interessieren dürfte. Ich dankte für dieses Zeichen von ‚Aufmerksamkeit‘, versprach das Buch zu lesen, legte es mir zurecht und fand es nicht wieder. Monate vergingen so, in denen ich mich gelegentlich an dies verschollene Buch erinnerte und es auch vergeblich aufzufinden versuchte. Etwa ein halbes Jahr später erkrankte meine, getrennt von uns wohnende, geliebte Mutter. Meine Frau verließ das Haus, um ihre Schwiegermutter zu pflegen. Der Zustand der Kranken wurde ernst und gab meiner Frau Gelegenheit, sich von ihren besten Seiten zu zeigen. Eines Abends komme ich begeistert von der Leistung meiner Frau und dankerfüllt gegen sie nach Hause. Ich trete zu meinem Schreibtisch, öffne ohne bestimmte Absicht, aber wie mit somnambuler Sicherheit, eine bestimmte Lade desselben und zu oberst in ihr finde ich das so lange vermißte, das verlegte Buch.“
 
 <!-- id: freud-04-01-0719 -->
-
-<a id="freud-04-01-0719"></a>
 
 <!-- gw-pages: 156 -->
 <!-- gw-status: collated -->
@@ -6471,8 +5329,6 @@ Einen Fall von Verlegen, der in dem letzten Charakter mit diesen zusammentrifft,
 
 <!-- id: freud-04-01-0720 -->
 
-<a id="freud-04-01-0720"></a>
-
 <!-- gw-pages: 156 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 578 -->
@@ -6481,8 +5337,6 @@ Einen Fall von Verlegen, der in dem letzten Charakter mit diesen zusammentrifft,
 6&#41; „Ein junges Mädchen hatte einen Lappen, aus welchem sie einen Kragen anfertigen wollte, im Zuschneiden verdorben. Nun mußte die Näherin kommen und versuchen, es noch zurechtzubringen. Als die Näherin gekommen war und das Mädchen den zerschnittenen Kragen aus der Schublade, in die sie ihn gelegt zu haben glaubte, zum Vorschein holen wollte, konnte sie ihn nicht finden. Sie warf das Unterste zu oberst, aber sie fand ihn nicht. Als sie nun im Zorne sich setzte und sich abfragte, warum er plötzlich verschwunden war und ob sie ihn vielleicht nicht finden wollte, überlegte sie, daß sie sich natürlich vor der Näherin schämte, weil sie etwas so Einfaches wie einen Kragen doch noch verdorben hatte. Als sie das bedacht hatte, stand sie auf, ging auf einen anderen Schrank zu und brachte daraus beim ersten Griff den zerschnittenen Kragen zum Vorschein.“
 
 <!-- id: freud-04-01-0721 -->
-
-<a id="freud-04-01-0721"></a>
 
 <!-- gw-pages: 156 -->
 <!-- gw-status: collated -->
@@ -6493,8 +5347,6 @@ Einen Fall von Verlegen, der in dem letzten Charakter mit diesen zusammentrifft,
 
 <!-- id: freud-04-01-0722 -->
 
-<a id="freud-04-01-0722"></a>
-
 <!-- gw-pages: 156,157 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 580 -->
@@ -6503,8 +5355,6 @@ Einen Fall von Verlegen, der in dem letzten Charakter mit diesen zusammentrifft,
 „Ein: in psychoanalytischer Behandlung stehender Patient, bei dem die sommerliche Unterbrechung der Kur in eine Periode des Widerstandes und schlechten Befindens fällt, legt abends beim Entkleiden seinen Schlüsselbund, wie er meint, auf den gewohnten Platz. Dann erinnert er sich, daß er für die Abreise am nächsten Tag, dem letzten der Kur, an dem auch das Honorar fällig wird, noch einige Gegenstände aus dem Schreibtisch nehmen will, wo er auch das Geld verwahrt hat. Aber die Schlüssel sind — verschwunden. Er beginnt seine kleine Wohnung systematisch, aber in steigender Erregung abzusuchen — ohne Erfolg. Da er das ‚Verlegen‘ der Schlüssel als Symptomhandlung, also als beabsichtigt, erkennt, weckt er seinen Diener, um mit Hilfe einer ‚unbefangenen‘ Person weiterzusuchen, Nach einer weiteren Stunde gibt er das Suchen auf und fürchtet, daß er die Schlüssel verloren habe. Am nächsten Morgen bestellt er beim Fabrikanten der Schreibtischkasse neue Schlüssel, die in aller Eile angefertigt werden. Zwei Bekannte, die ihn im Wagen nach Hause begleitet haben, wollen sich erinnern, etwas auf den Boden klirren gehört zu haben, als er aus dem Wagen stieg. Er ist überzeugt, daß ihm die Schlüssel aus der Tasche gefallen sind. Abends präsentierte ihm der Diener triumphierend die Schlüssel, Sie lagen zwischen einem dicken Buche und einer dünnen Broschüre (einer Arbeit eines meiner Schüler), die er zur Lektüre für die Ferien mitnehmen wollte, so geschickt hingelegt, daß niemand sie dort vermutet hätte. Es war ihm dann unmöglich, die Lage der Schlüssel so unsichtbar nachzuahmen. Die unbewußte Geschicklichkeit, mit der ein Gegenstand infolge von geheimen, aber starken Motiven verlegt wird, erinnert ganz an die ‚somnambule Sicherheit. Das Motiv war natürlich Unmut über die Unterbrechung der Kur und die geheime Wut, bei so schlechtem Befinden ein hohes Honorar zahlen zu müssen.“
 
 <!-- id: freud-04-01-0723 -->
-
-<a id="freud-04-01-0723"></a>
 
 <!-- gw-pages: 157,158 -->
 <!-- gw-status: collated -->
@@ -6515,8 +5365,6 @@ Einen Fall von Verlegen, der in dem letzten Charakter mit diesen zusammentrifft,
 
 <!-- id: freud-04-01-0724 -->
 
-<a id="freud-04-01-0724"></a>
-
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 582 -->
@@ -6525,8 +5373,6 @@ Einen Fall von Verlegen, der in dem letzten Charakter mit diesen zusammentrifft,
 E. Jones beobachtete an sich selbst, daß er jedesmal die Pfeife zu verlegen pflegte, nachdem er zuviel geraucht hatte und sich darum unwohl fühlte. Die Pfeife fand sich dann an allen möglichen Stellen, wo sie nicht hingehörte und wo sie für gewöhnlich nicht aufbewahrt wurde.
 
 <!-- id: freud-04-01-0725 -->
-
-<a id="freud-04-01-0725"></a>
 
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
@@ -6537,8 +5383,6 @@ E. Jones beobachtete an sich selbst, daß er jedesmal die Pfeife zu verlegen pfl
 
 <!-- id: freud-04-01-0726 -->
 
-<a id="freud-04-01-0726"></a>
-
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 584 -->
@@ -6547,8 +5391,6 @@ E. Jones beobachtete an sich selbst, daß er jedesmal die Pfeife zu verlegen pfl
 Fräulein Erna A. erzählt zwei Tage vor Weihnachten: „Denken Sie, gestern abend nahm ich aus meinem Pfefferkuchenpaket und aß; ich denke dabei, daß ich Fräulein S. (der Gesellschafterin ihrer Mutter), wenn sie mir Gutenacht sagen komme, davon anbieten müsse; ich hatte keine rechte Lust dazu, nahm mir aber trotzdem vor, es zu tun. Wie sie nachher kam und ich nach meinem Tischchen hin die Hand ausstreckte, um das Paket zu nehmen, fand ich es dort nicht. Ich suchte danach und fand es eingeschlossen in meinem Schranke. Da hatte ich das Paket, ohne es zu wissen, hineingestellt.“ Eine Analyse war überflüssig, die Erzählerin war sich selbst über den Zusammenhang klar. Die eben verdrängte Regung, das Gebäck für sich allein behalten zu wollen, war gleichwohl in automatischer Handlung durchgedrungen, um freilich in diesem Falle durch die nachfolgende bewußte Handlung wieder rückgängig gemacht zu werden. (Internationale Zeitschrift für Psychoanalyse, III, 1915.)
 
 <!-- id: freud-04-01-0727 -->
-
-<a id="freud-04-01-0727"></a>
 
 <!-- gw-pages: 159 -->
 <!-- gw-status: collated -->
@@ -6559,8 +5401,6 @@ Fräulein Erna A. erzählt zwei Tage vor Weihnachten: „Denken Sie, gestern abe
 
 <!-- id: freud-04-01-0728 -->
 
-<a id="freud-04-01-0728"></a>
-
 <!-- gw-pages: 159 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 586 -->
@@ -6569,8 +5409,6 @@ Fräulein Erna A. erzählt zwei Tage vor Weihnachten: „Denken Sie, gestern abe
 Wenn man die Fälle von Verlegen übersieht, wird es wirklich schwer anzunehmen, daß ein Verlegen jemals anders als infolge einer unbewußten Absicht erfolgt.
 
 <!-- id: freud-04-01-0125 -->
-
-<a id="freud-04-01-0125"></a>
 
 <!-- gw-pages: 159,160 -->
 <!-- gw-status: collated -->
@@ -6581,8 +5419,6 @@ Wenn man die Fälle von Verlegen übersieht, wird es wirklich schwer anzunehmen,
 
 <!-- id: freud-04-01-0126 -->
 
-<a id="freud-04-01-0126"></a>
-
 <!-- gw-pages: 160,161,162 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 588 -->
@@ -6591,8 +5427,6 @@ Wenn man die Fälle von Verlegen übersieht, wird es wirklich schwer anzunehmen,
 Ausstellungen an seiner Ehefrau — Freundschaft, die ins Gegenteil umgeschlagen hat — Irrtum in ärztlicher Diagnostik — Zurückweisung durch Gleichstrebende — Entlehnung von Ideen: es ist wohl kaum zufällig, daß eine Anzahl von Beispielen des Vergessens, die ohne Auswahl gesammelt worden sind, zu ihrer Auflösung des Eingehens auf so peinliche Themata bedürfen. Ich vermute vielmehr, daß jeder andere, der sein eigenes Vergessen einer Prüfung nach den Motiven unterziehen will, eine ähnliche Musterkarte von Widerwärtigkeiten aufzeichnen können wird. Die Neigung zum Vergessen des Unangenehmen scheint mir ganz allgemein zu sein; die Fähigkeit dazu ist wohl bei den verschiedenen Personen verschieden gut ausgebildet. Manches Ableugnen, das uns in der ärztlichen Tätigkeit begegnet, ist wahrscheinlich auf Vergessen zurückzuführen[⁴⁰](#freud-04-01-0729). Unsere Auffassung eines solchen Vergessens beschränkt den Unterschied zwischen dem und jenem Benehmen allerdings auf rein psychologische Verhältnisse und gestattet uns, in beiden Reaktionsweisen den Ausdruck desselben Motivs zu sehen. Von all den zahlreichen Beispielen der Verleugnung unangenehmer Erinnerungen, die ich bei Angehörigen von Kranken gesehen habe, ist mir eines als besonders seltsam im Gedächtnis geblieben. Eine Mutter informierte mich über die Kinderjahre ihres nervösen, in der Pubertät befindlichen Sohnes und erzählte dabei, daß er wie seine Geschwister bis in späte Jahre an Bettnässen gelitten habe, was ja für eine neurotische Krankengeschichte nicht bedeutungslos ist. Einige Wochen später, als sie sich Auskunft über den Stand der Behandlung holen wollte, hatte ich Anlaß, sie auf die Zeichen konstitutioneller Krankheitsveranlagung bei dem jungen Manne aufmerksam zu machen, und berief mich hiebei auf das anamnestisch erhobene Bettnässen. Zu meinem Erstaunen bestritt sie die Tatsache sowohl für dies als auch für die anderen Kinder, fragte mich, woher ich das wissen könne, und hörte endlich von mir, daß sie selbst es mir vor kurzer Zeit erzählt habe, was also von ihr vergessen worden war[⁴¹](#freud-04-01-0732).
 
 <!-- id: freud-04-01-0729 -->
-
-<a id="freud-04-01-0729"></a>
 
 <!-- gw-pages: 160,161 -->
 <!-- gw-status: collated -->
@@ -6606,8 +5440,6 @@ Ausstellungen an seiner Ehefrau — Freundschaft, die ins Gegenteil umgeschlagen
 
 <!-- id: freud-04-01-0732 -->
 
-<a id="freud-04-01-0732"></a>
-
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 590 -->
@@ -6620,8 +5452,6 @@ Ausstellungen an seiner Ehefrau — Freundschaft, die ins Gegenteil umgeschlagen
 
 <!-- id: freud-04-01-0127 -->
 
-<a id="freud-04-01-0127"></a>
-
 <!-- gw-pages: 162,163 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 591 -->
@@ -6630,8 +5460,6 @@ Ausstellungen an seiner Ehefrau — Freundschaft, die ins Gegenteil umgeschlagen
 Man findet also auch bei gesunden, nicht neurotischen Menschen reichlich Anzeichen dafür, daß sich der Erinnerung an peinliche Eindrücke, der Vorstellung peinlicher Gedanken, ein Widerstand entgegensetzt[⁴²](#freud-04-01-0733). Die volle Bedeutung dieser Tatsache läßt sich aber erst ermessen, wenn man in die Psychologie neurotischer Personen eingeht. Man ist genötigt, ein solches elementares Abwehrbestreben gegen Vorstellungen, welche Unlustempfindungen erwecken können, ein Bestreben, das sich nur dem Fluchtreflex bei Schmerzreizen an die Seite stellen läßt, zu einem der Hauptpfeiler des Mechanismus zu machen, welcher die hysterischen Symptome trägt. Man möge gegen die Annahme einer solchen Abwehrtendenz nicht einwenden, daß wir es im Gegenteil häufig genug unmöglich finden, peinliche Erinnerungen, die uns verfolgen, los zu werden und peinliche Affektregungen wie Reue, Gewissensvorwürfe zu verscheuchen. Es wird ja nicht behauptet, daß diese Abwehrtendenz sich überall durchzusetzen vermag, daß sie nicht im Spiele der psychischen Kräfte auf Faktoren stoßen kann, welche zu anderen Zwecken das Entgegengesetzte anstreben und ihr zum Trotze zustande bringen. Als das architektonische Prinzip des seelischen Apparates läßt sich die Schichtung, der Aufbau aus einander überlagernden Instanzen erraten, und es ist sehr wohl möglich, daß dies Abwehrbestreben einer niedrigen psychischen Instanz angehört, von höheren Instanzen aber gehemmt wird. Es spricht jedenfalls für die Existenz und Mächtigkeit dieser Tendenz zur Abwehr, wenn wir Vorgänge wie die in unseren Beispielen von Vergessen auf sie zurückführen können. Wir sehen, daß manches um seiner selbst willen vergessen wird; wo dies nicht möglich ist, verschiebt die Abwehrtendenz ihr Ziel und bringt wenigstens etwas anderes, minder Bedeutsames, zum Vergessen, was in assoziative Verknüpfung mit dem eigentlich Anstößigen geraten ist.
 
 <!-- id: freud-04-01-0733 -->
-
-<a id="freud-04-01-0733"></a>
 
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
@@ -6645,8 +5473,6 @@ Man findet also auch bei gesunden, nicht neurotischen Menschen reichlich Anzeich
 
 <!-- id: freud-04-01-0128 -->
 
-<a id="freud-04-01-0128"></a>
-
 <!-- gw-pages: 163,164 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 593 -->
@@ -6655,8 +5481,6 @@ Man findet also auch bei gesunden, nicht neurotischen Menschen reichlich Anzeich
 Der hier entwickelte Gesichtspunkt, daß peinliche Erinnerungen mit besonderer Leichtigkeit dem motivierten Vergessen verfallen, verdiente auf mehrere Gebiete bezogen zu werden, in denen er heute noch keine oder eine zu geringe Beachtung gefunden hat. So erscheint er mir noch immer nicht genügend scharf betont bei der Würdigung von Zeugenaussagen vor Gericht[⁴³](#freud-04-01-0734), wobei man offenbar der Beeidung des Zeugen einen allzu großen purifizierenden Einfluß auf dessen psychisches Kräftespiel zutraut. Daß man bei der Entstehung der Traditionen und der Sagengeschichte eines Volkes einem solchen Motiv, das dem Nationalgefühl Peinliche aus der Erinnerung auszumerzen, Rechnung tragen muß, wird allgemein zugestanden. Vielleicht würde sich bei genauerer Verfolgung eine vollständige Analogie herausstellen zwischen der Art, wie Völkertraditionen und wie die Kindheitserinnerungen des einzelnen Individuums gebildet werden. Der große Darwin hat aus seiner Einsicht in dies Unlustmotiv des Vergessens eine „goldene Regel“ für den wissenschaftlichen Arbeiter gezogen[⁴⁴](#freud-04-01-0735).
 
 <!-- id: freud-04-01-0734 -->
-
-<a id="freud-04-01-0734"></a>
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
@@ -6669,8 +5493,6 @@ Der hier entwickelte Gesichtspunkt, daß peinliche Erinnerungen mit besonderer L
 > [43)](#freud-04-01-0128) Vgl. Hans Groß, Kriminalpsychologie, 1898.
 
 <!-- id: freud-04-01-0735 -->
-
-<a id="freud-04-01-0735"></a>
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
@@ -6689,11 +5511,9 @@ Der hier entwickelte Gesichtspunkt, daß peinliche Erinnerungen mit besonderer L
 > <!-- gw-note-anchor: freud-04-01-0128 -->
 > <!-- gw-note-head: freud-04-01-0735 -->
 > <!-- gw-type: note -->
-> <a id="freud-04-01-0736"></a>„I had, during many years, followed a golden rule, namely, that whenever a published fact, a new observation or thought came across me, which was opposed to my general results, to make a memorandum of it without fail and at once; for I had found by experience that such facts and thoughts were far more apt to escape from the memory than favourable ones.“ — „Viele Jahre hindurch befolgte ich eine goldene Regel. Fand ich nämlich eine veröffentlichte Tatsache, eine neue Beobachtung oder einen Gedanken, welcher einem meiner allgemeinen Ergebnisse widersprach, so notierte ich denselben sofort möglichst wortgetreu. Denn die Erfahrung hatte mich gelehrt, daß solche Tatsachen und Erfahrungen dem Gedächtnisse leichter entschwinden als die uns genehmen.“
+> „I had, during many years, followed a golden rule, namely, that whenever a published fact, a new observation or thought came across me, which was opposed to my general results, to make a memorandum of it without fail and at once; for I had found by experience that such facts and thoughts were far more apt to escape from the memory than favourable ones.“ — „Viele Jahre hindurch befolgte ich eine goldene Regel. Fand ich nämlich eine veröffentlichte Tatsache, eine neue Beobachtung oder einen Gedanken, welcher einem meiner allgemeinen Ergebnisse widersprach, so notierte ich denselben sofort möglichst wortgetreu. Denn die Erfahrung hatte mich gelehrt, daß solche Tatsachen und Erfahrungen dem Gedächtnisse leichter entschwinden als die uns genehmen.“
 
 <!-- id: freud-04-01-0129 -->
-
-<a id="freud-04-01-0129"></a>
 
 <!-- gw-pages: 164,165 -->
 <!-- gw-status: collated -->
@@ -6704,8 +5524,6 @@ Ganz ähnlich wie beim Namenvergessen kann auch beim Vergessen von Eindrücken F
 
 <!-- id: freud-04-01-0130 -->
 
-<a id="freud-04-01-0130"></a>
-
 <!-- gw-pages: 165 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 598 -->
@@ -6715,8 +5533,6 @@ Als ich die späteren Abschnitte meines Buches über Traumdeutung schrieb, befan
 
 <!-- id: freud-04-01-0131 -->
 
-<a id="freud-04-01-0131"></a>
-
 <!-- gw-pages: 165,166 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 599 -->
@@ -6725,8 +5541,6 @@ Als ich die späteren Abschnitte meines Buches über Traumdeutung schrieb, befan
 Etwaige Ungenauigkeiten in der Wiedergabe dieser Phantasie, tröstete ich mich, würden sich leicht zu Hause verbessern lassen, wenn ich das Buch zur Hand nähme. Als ich dann aber den „Nabab“ durchblätterte, um die druckbereite Stelle meines Manuskripts zu vergleichen, fand ich zu meiner größten Beschämung und Bestürzung nichts von einer solchen Träumerei des Herrn Jocelyn darin, ja der arme Buchhalter trug gar nicht diesen Namen, sondern hieß Mr. Joyeuse. Dieser zweite Irrtum gab dann bald den Schlüssel zur Klärung des ersten, der Erinnerungstäuschung. Joyeux (wovon der Name die feminine Form darstellt): so und nicht anders müßte ich meinen eigenen Namen: Freud ins Französische übersetzen. Woher konnte also die fälschlich erinnerte Phantasie sein, die ich Daudet zugeschrieben hatte? Sie konnte nur ein eigenes Produkt sein, ein Tagtraum, den ich selbst gemacht und der mir nicht bewußt geworden, oder der mir einst bewußt gewesen, und den ich seither gründlich vergessen habe. Vielleicht daß ich ihn selbst in Paris gemacht, wo ich oft genug einsam und voll Sehnsucht durch die Straßen spaziert bin, eines Helfers und Protektors sehr bedürftig, bis Meister Charcot mich dann in seinen Verkehr zog. Den Dichter des „Nabab“ habe ich dann wiederholt im Hause Charcots gesehen[⁴⁵](#freud-04-01-0738).
 
 <!-- id: freud-04-01-0738 -->
-
-<a id="freud-04-01-0738"></a>
 
 <!-- gw-pages: 166 -->
 <!-- gw-status: collated -->
@@ -6740,8 +5554,6 @@ Etwaige Ungenauigkeiten in der Wiedergabe dieser Phantasie, tröstete ich mich, 
 
 <!-- id: freud-04-01-0737 -->
 
-<a id="freud-04-01-0737"></a>
-
 <!-- gw-pages: 166,167 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 601 -->
@@ -6750,8 +5562,6 @@ Etwaige Ungenauigkeiten in der Wiedergabe dieser Phantasie, tröstete ich mich, 
 Ein anderer Fall von Erinnerungstäuschung, der sich befriedigend aufklären ließ, mahnt an die später zu besprechende fausse reconnaissance: Ich hatte einem meiner Patienten, einem ehrgeizigen und befähigten Manne, erzählt, daß ein junger Student sich kürzlich durch eine interessante Arbeit „Der Künstler, Versuch einer Sexualpsychologie“ in den Kreis meiner Schüler eingeführt habe. Als diese Schrift eineinviertel Jahr später gedruckt vorlag, behauptete mein Patient, sich mit Sicherheit daran erinnern zu können, daß er die Ankündigung derselben bereits vor meiner ersten Mitteilung (einen Monat oder ein halbes Jahr vorher) irgendwo, etwa in einer Buchhändleranzeige, gelesen habe. Es sei ihm diese Notiz auch damals gleich in den Sinn gekommen, und er konstatierte überdies, daß der Autor den Titel verändert habe, da es nicht mehr „Versuch“, sondern „Ansätze zu einer Sexualpsychologie“ heiße. Sorgfältige Erkundigung beim Autor und Vergleichung aller Zeitangaben zeigten indes, daß mein Patient etwas Unmögliches erinnern wollte. Von jener Schrift war nirgends eine Anzeige vor dem Drucke erschienen, am wenigsten aber eineinviertel Jahr vor ihrer Drucklegung. Als ich eine Deutung dieser Erinnerungstäuschung unterließ,. brachte derselbe Mann eine gleichwertige Erneuerung derselben zustande. Er meinte, vor kurzem eine Schrift über „Agoraphobie“ in dem Auslagefenster einer Buchhandlung bemerkt zu haben, und suchte derselben nun durch Nachforschung in allen Verlagskatalogen habhaft zu werden. Ich konnte ihn dann aufklären, warum diese Bemühung erfolglos bleiben mußte. Die Schrift über Agoraphobie bestand erst in seiner Phantasie als unbewußter Vorsatz und sollte von ihm selbst abgefaßt werden. Sein Ehrgeiz, es jenem jungen Manne gleichzutun und durch eine solche wissenschaftliche Arbeit zum Schüler zu werden, hatte ihn zu jener ersten wie zur wiederholten Erinnerungstäuschung geführt. Er besann sich dann auch, daß die Buchhändleranzeige, welche ihm zu diesem falschen Erkennen gedient hatte, sich auf ein Werk, betitelt: „Genesis, das Gesetz der Zeugung“, bezog. Die von ihm erwähnte Abänderung des Titels kam aber auf meine Rechnung, denn ich wußte mich selbst zu erinnern, daß ich diese Ungenauigkeit in der Wiedergabe des Titels, „Versuch“ anstatt „Ansätze“ begangen hatte.
 
 <!-- id: freud-04-01-0132 -->
-
-<a id="freud-04-01-0132"></a>
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: collated -->
@@ -6762,8 +5572,6 @@ Ein anderer Fall von Erinnerungstäuschung, der sich befriedigend aufklären lie
 
 <!-- id: freud-04-01-0133 -->
 
-<a id="freud-04-01-0133"></a>
-
 <!-- gw-pages: 168,169 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 603 -->
@@ -6772,8 +5580,6 @@ Ein anderer Fall von Erinnerungstäuschung, der sich befriedigend aufklären lie
 Keine andere Gruppe von Phänomenen eignet sich besser zum Beweis der These, daß die Geringfügigkeit der Aufmerksamkeit für sich allein nicht hinreiche, die Fehlleistung zu erklären, als die des Vergessens von Vorsätzen. Ein Vorsatz ist ein Impuls zur Handlung, der bereits Billigung gefunden hat, dessen Ausführung aber auf einen geeigneten Zeitpunkt verschoben wurde. Nun kann in dem so geschaffenen Intervall allerdings eine derartige Veränderung in den Motiven eintreten, daß der Vorsatz nicht zur Ausführung gelangt, aber dann wird er nicht vergessen, sondern revidiert und aufgehoben. Das Vergessen von Vorsätzen, dem wir alltäglich und in allen möglichen Situationen unterliegen, pflegen wir uns nicht durch eine Neuerung in der Motivengleichung zu erklären, sondern lassen es gemeinhin unerklärt, oder wir suchen eine psychologische Erklärung in der Annahme, gegen die Zeit der Ausführung hin habe sich die erforderliche Aufmerksamkeit für die Handlung nicht mehr bereit gefunden, die doch für das Zustandekommen des Vorsatzes unerläßliche Bedingung war, damals also für die nämliche Handlung zur Verfügung stand. Die Beobachtung unseres normalen Verhaltens gegen Vorsätze läßt uns diesen Erklärungsversuch als willkürlich abweisen. Wenn ich des Morgens einen Vorsatz fasse, der abends ausgeführt werden soll, so kann ich im Laufe des Tages einigemal an ihn gemahnt werden. Er braucht aber tagsüber überhaupt nicht mehr bewußt zu werden. Wenn sich die Zeit der Ausführung nähert, fällt er mir plötzlich ein und veranlaßt mich, die zur vorgesetzten Handlung nötigen Vorbereitungen zu treffen. Wenn ich auf einen Spaziergang einen Brief mitnehme, welcher noch befördert werden soll, so brauche ich ihn als normales und nicht nervöses Individuum keineswegs die ganze Strecke über in der Hand zu tragen und unterdessen nach einem Briefkasten auszuspähen, in den ich ihn werfe, sondern ich pflege ihn in die Tasche zu stecken, meiner Wege zu gehen, meine Gedanken frei schweifen zu lassen, und ich rechne darauf, daß einer der nächsten Briefkasten meine Aufmerksamkeit erregen und mich veranlassen wird, in die Tasche zu greifen und den Brief hervorzuziehen. Das normale Verhalten beim gefaßten Vorsatz deckt sich vollkommen mit dem experimentell zu erzeugenden Benehmen von Personen, denen man eine sogenannte „posthypnotische Suggestion auf lange Sicht“ in der Hypnose eingegeben hat[⁴⁶](#freud-04-01-0739). Man ist gewöhnt, das Phänomen in folgender Art zu beschreiben: Der suggerierte Vorsatz schlummert in den betreffenden Personen, bis die Zeit seiner Ausführung herannaht. Dann wacht er auf und treibt zur Handlung.
 
 <!-- id: freud-04-01-0739 -->
-
-<a id="freud-04-01-0739"></a>
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
@@ -6787,8 +5593,6 @@ Keine andere Gruppe von Phänomenen eignet sich besser zum Beweis der These, da�
 
 <!-- id: freud-04-01-0134 -->
 
-<a id="freud-04-01-0134"></a>
-
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 605 -->
@@ -6797,8 +5601,6 @@ Keine andere Gruppe von Phänomenen eignet sich besser zum Beweis der These, da�
 In zweierlei Lebenslagen gibt sich auch der Laie Rechenschaft davon, daß das Vergessen in bezug auf Vorsätze keineswegs den Anspruch erheben darf, als ein nicht weiter zurückführbares Elementarphänomen zu gelten, sondern zum Schluß auf uneingestandene Motive berechtigt. Ich meine: im Liebesverhältnis und in der Militärabhängigkeit. Ein Liebhaber, der das Rendezvous versäumt hat, wird sich vergeblich bei seiner Dame entschuldigen, er habe leider ganz vergessen. Sie wird nicht versäumen, ihm zu antworten: „Vor einem Jahre hättest du es nicht vergessen. Es liegt dir eben nichts mehr an mir.“ Selbst wenn er nach der oben erwähnten psychologischen Erklärung griffe und sein Vergessen durch gehäufte Geschäfte entschuldigen wollte, würde er nur erreichen, daß die Dame — so scharfsichtig geworden wie der Arzt in der Psychoanalyse — zur Antwort gäbe: „Wie merkwürdig, daß sich solche geschäftliche Störungen früher nicht ereignet haben.“ Gewiß will auch die Dame die Möglichkeit des Vergessens nicht in Abrede stellen; sie meint nur, und nicht mit Unrecht, aus dem unabsichtlichen Vergessen sei ungefähr der nämliche Schluß auf ein gewisses Nichtwollen zu ziehen wie aus der bewußten Ausflucht.
 
 <!-- id: freud-04-01-0135 -->
-
-<a id="freud-04-01-0135"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
@@ -6809,8 +5611,6 @@ In zweierlei Lebenslagen gibt sich auch der Laie Rechenschaft davon, daß das Ve
 
 <!-- id: freud-04-01-0136 -->
 
-<a id="freud-04-01-0136"></a>
-
 <!-- gw-pages: 170,171 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 607 -->
@@ -6819,8 +5619,6 @@ In zweierlei Lebenslagen gibt sich auch der Laie Rechenschaft davon, daß das Ve
 Frauendienst wie Militärdienst erheben den Anspruch, daß alles zu ihnen gehörige dem Vergessen entrückt sein müsse, und erwecken so die Meinung, Vergessen sei zulässig bei unwichtigen Dingen, während es bei wichtigen Dingen ein Anzeichen davon sei, daß man sie wie unwichtige behandeln wolle, ihnen also die Wichtigkeit abspreche[⁴⁷](#freud-04-01-0740). Der Gesichtspunkt der psychischen Wertschätzung ist hier in der Tat nicht abzuweisen. Kein Mensch vergißt Handlungen auszuführen, die ihm selbst wichtig erscheinen, ohne sich dem Verdachte geistiger Störung auszusetzen. Unsere Untersuchung kann sich also nur auf das Vergessen von mehr oder minder nebensächlichen Vorsätzen erstrecken; für ganz und ‚gar gleichgültig werden wir keinen Vorsatz erachten, denn in diesem Falle wäre er wohl gewiß nicht gefaßt worden.
 
 <!-- id: freud-04-01-0740 -->
-
-<a id="freud-04-01-0740"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
@@ -6834,8 +5632,6 @@ Frauendienst wie Militärdienst erheben den Anspruch, daß alles zu ihnen gehör
 
 <!-- id: freud-04-01-0137 -->
 
-<a id="freud-04-01-0137"></a>
-
 <!-- gw-pages: 171,172 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 609 -->
@@ -6844,8 +5640,6 @@ Frauendienst wie Militärdienst erheben den Anspruch, daß alles zu ihnen gehör
 Ich habe nun wie bei den früheren Funktionsstörungen die bei mir selbst beobachteten Fälle von Unterlassung durch Vergessen gesammelt und aufzuklären gesucht und hiebei ganz allgemein gefunden, daß sie auf Einmengung unbekannter und uneingestandener Motive — oder, wie man sagen kann, auf einen Gegenwillen — zurückzuführen waren. In einer Reihe dieser Fälle befand ich mich in einer dem Dienstverhältnisse ähnlichen Lage, unter einem Zwange, gegen welchen ich es nicht ganz aufgegeben hatte, mich zu sträuben, so daß ich durch Vergessen gegen ihn demonstrierte. Dazu gehört, daß ich besonders leicht vergesse, zu Geburtstagen, Jubiläen, Hochzeitsfeiern und Standeserhöhungen zu gratulieren. Ich nehme es mir immer wieder vor und überzeuge mich immer mehr, daß es mir nicht gelingen will. Ich bin jetzt im Begriffe, darauf zu verzichten, und den Motiven, die sich sträuben, mit Bewußtsein recht zu geben. In einem Übergangsstadium habe ich einem Freund, der mich bat, auch für ihn ein Glückwunschtelegramm zum bestimmten Termin zu besorgen, vorher gesagt, ich würde an beide vergessen, und es war nicht zu verwundern, daß die Prophezeiung wahr wurde. Es hängt nämlich mit schmerzlichen Lebenserfahrungen zusammen, daß ich nicht imstande bin, Anteilnahme zu äußern, wo diese Äußerung notwendigerweise übertrieben ausfallen muß, da für den geringen Betrag meiner Ergriffenheit der entsprechende Ausdruck nicht zulässig ist. Seitdem ich erkannt, daß ich oft vorgebliche Sympathie bei anderen für echte genommen habe, befinde ich mich in einer Auflehnung gegen diese Konventionen der Mitgefühlsbezeigung, deren soziale Nützlichkeit ich andererseits einsehe. Kondolenzen bei Todesfällen sind von dieser zwiespältigen Behandlung ausgenommen; wenn ich mich zu ihnen entschlossen habe, versäume ich sie auch nicht. Wo meine Gefühlsbetätigung mit gesellschaftlicher Pflicht nichts mehr zu tun hat, da findet sie ihren Ausdruck auch niemals durch Vergessen gehemmt.
 
 <!-- id: freud-04-01-0741 -->
-
-<a id="freud-04-01-0741"></a>
 
 <!-- gw-pages: 172 -->
 <!-- gw-status: collated -->
@@ -6856,8 +5650,6 @@ Von einem solchen Vergessen, in dem der zunächst unterdrückte Vorsatz als „G
 
 <!-- id: freud-04-01-0138 -->
 
-<a id="freud-04-01-0138"></a>
-
 <!-- gw-pages: 172,173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 611 -->
@@ -6866,8 +5658,6 @@ Von einem solchen Vergessen, in dem der zunächst unterdrückte Vorsatz als „G
 Ähnlich erklären sich durch den Widerstreit einer konventionellen Pflicht und einer nicht eingestandenen inneren Schätzung die Fälle, in denen man Handlungen auszuführen vergißt, die man einem anderen zu seinen Gunsten auszuführen versprochen hat. Hier trifft es dann regelmäßig zu, daß nur der Gönner an die entschuldigende Kraft des Vergessens glaubt, während der Bittsteller sich ohne Zweifel die richtige Antwort gibt: Er hat kein Interesse daran, sonst hätte er es nicht vergessen. Es gibt Menschen, die man als allgemein vergeßlich bezeichnet und darum in ähnlicher Weise als entschuldigt gelten läßt wie etwa den Kurzsichtigen, wenn er auf der Straße nicht grüßt.[⁴⁸](#freud-04-01-0742) Diese Personen vergessen alle kleinen Versprechungen, die sie gegeben, lassen alle Aufträge unausgeführt, die sie empfangen haben, erweisen sich also in kleinen Dingen als unverläßlich und erheben dabei die Forderung, daß man ihnen diese kleineren Verstöße nicht übelnehmen, d. h. nicht durch ihren Charakter erklären, sondern auf organische Eigentümlichkeit zurückführen solle[⁴⁹](#freud-04-01-0743). Ich gehöre selbst nicht zu diesen Leuten und habe keine Gelegenheit gehabt, die Handlungen einer solchen Person zu analysieren, um durch die Auswahl des Vergessens die Motivierung desselben aufzudecken. Ich kann mich aber der Vermutung per analogiam nicht erwehren, daß hier ein ungewöhnlich großes Maß von nicht eingestandener Geringschätzung des anderen das Motiv ist, welches das konstitutionelle Moment für seine Zwecke ausbeutet[⁵⁰](#freud-04-01-0744).
 
 <!-- id: freud-04-01-0742 -->
-
-<a id="freud-04-01-0742"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
@@ -6881,8 +5671,6 @@ Von einem solchen Vergessen, in dem der zunächst unterdrückte Vorsatz als „G
 
 <!-- id: freud-04-01-0743 -->
 
-<a id="freud-04-01-0743"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 613 -->
@@ -6894,8 +5682,6 @@ Von einem solchen Vergessen, in dem der zunächst unterdrückte Vorsatz als „G
 > [49)](#freud-04-01-0138) S. Ferenczi berichtet von sich, daß er selbst ein „Zerstreuter“ gewesen ist. und seinen Bekannten durch die Häufigkeit und Sonderbarkeit seiner Fehlhandlungen auffällig war. Die Zeichen dieser „Zerstreutheit“ sind aber fast völlig geschwunden, seitdem er die psychoanalytische Behandlung von Kranken zu üben begann und sich genötigt sah, auch der Analyse seines eigenen Ichs Aufmerksamkeit zuzuwenden. Man verzichtet, meint er, auf die Fehlhandlungen, wenn man seine eigene Verantwortlichkeit um so vieles auszudehnen lernt. Er hält daher mit Recht die Zerstreutheit für einen Zustand, der von unbewußten Komplexen abhängig und durch die Psychoanalyse heilbar ist. Eines Tages aber stand er unter dem Selbstvorwurfe, bei einem Patienten einen Kunstfehler in der Psychoanalyse begangen zu haben. An diesem Tage stellten sich alle seine früheren „Zerstreutheiten“ wieder ein. Er stolperte mehrmals im Gehen auf der Straße (Darstellung jenes faux pas in der Behandlung), vergaß seine Brieftasche zu Hause, wollte auf der Trambahn einen Kreuzer weniger zahlen, hatte seine Kleidungsstücke nicht ordentlich zugeknöpft u. dgl.
 
 <!-- id: freud-04-01-0744 -->
-
-<a id="freud-04-01-0744"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
@@ -6909,8 +5695,6 @@ Von einem solchen Vergessen, in dem der zunächst unterdrückte Vorsatz als „G
 
 <!-- id: freud-04-01-0139 -->
 
-<a id="freud-04-01-0139"></a>
-
 <!-- gw-pages: 174 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 615 -->
@@ -6920,8 +5704,6 @@ Bei anderen Fällen sind die Motive des Vergessens weniger leicht aufzufinden un
 
 <!-- id: freud-04-01-0140 -->
 
-<a id="freud-04-01-0140"></a>
-
 <!-- gw-pages: 174,175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 616 -->
@@ -6930,8 +5712,6 @@ Bei anderen Fällen sind die Motive des Vergessens weniger leicht aufzufinden un
 Ich rühre ferner an Leiden, an welchen auch der größere Teil der mir bekannten Gesunden krankt, wenn ich zugestehe, daß ich besonders in früheren Jahren sehr leicht und für lange Zeit vergessen habe, entlehnte Bücher zurückzugeben, oder daß es mir besonders leicht begegnet ist, Zahlungen durch Vergessen aufzuschieben. Unlängst verließ ich eines Morgens die Tabaktrafik, in welcher ich meinen täglichen Zigarreneinkauf gemacht hatte, ohne ihn zu bezahlen. Es war eine höchst harmlose Unterlassung, denn ich bin dort bekannt und konnte daher erwarten, am nächsten Tag an die Schuld gemahnt zu werden. Aber die kleine Versäumnis, der Versuch, Schulden zu machen, steht gewiß nicht außer Zusammenhang mit den Budgeterwägungen, die mich den Vortag über beschäftigt hatten. In Bezug auf das Thema von Geld und Besitz lassen sich die Spuren eines zwiespältigen Verhaltens auch bei den meisten sogenannt anständigen Menschen leicht nachweisen. Die primitive Gier des Säuglings, der sich aller Objekte zu bemächtigen sucht (um sie zum Munde zu führen), zeigt sich vielleicht allgemein als nur unvollständig durch Kultur und Erziehung überwunden[⁵¹](#freud-04-01-0745).
 
 <!-- id: freud-04-01-0745 -->
-
-<a id="freud-04-01-0745"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
@@ -6945,8 +5725,6 @@ Ich rühre ferner an Leiden, an welchen auch der größere Teil der mir bekannte
 
 <!-- id: freud-04-01-0141 -->
 
-<a id="freud-04-01-0141"></a>
-
 <!-- gw-pages: 175,176 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 618 -->
@@ -6955,8 +5733,6 @@ Ich rühre ferner an Leiden, an welchen auch der größere Teil der mir bekannte
 Ich fürchte, ich bin mit allen bisherigen Beispielen einfach banal geworden. Es kann mir aber doch nur recht sein, wenn ich auf Dinge stoße, die jedermann bekannt sind, und die jeder in der nämlichen Weise versteht, da ich bloß vorhabe, das Alltägliche zu sammeln und wissenschaftlich zu verwerten. Ich sehe nicht ein, weshalb der Weisheit, die Niederschlag der gemeinen Lebenserfahrung ist, die Aufnahme unter die Erwerbungen der Wissenschaft versagt sein sollte. Nicht die Verschiedenheit der Objekte, sondern die strengere Methode bei der Feststellung und das Streben nach weitreichendem Zusammenhang machen den wesentlichen Charakter der wissenschaftlichen Arbeit aus.
 
 <!-- id: freud-04-01-0142 -->
-
-<a id="freud-04-01-0142"></a>
 
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
@@ -6967,8 +5743,6 @@ Für die Vorsätze von einigem Belang haben wir allgemein gefunden, daß sie dan
 
 <!-- id: freud-04-01-0143 -->
 
-<a id="freud-04-01-0143"></a>
-
 <!-- gw-pages: 176,177,178 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 620 -->
@@ -6977,8 +5751,6 @@ Für die Vorsätze von einigem Belang haben wir allgemein gefunden, daß sie dan
 Direkter Gegenwille und entferntere Motivierung treffen in folgendem Falle von Aufschub zusammen: In der Sammlung „Grenzfragen des Nerven- und Seelenlebens“ hatte ich eine kurze Abhandlung über den Traum geschrieben, welche den Inhalt meiner „Traumdeutung“ resümiert. Bergmann in Wiesbaden sendet eine Korrektur und bittet um umgehende Erledigung, weil er das Heft noch vor Weihnachten ausgeben will. Ich mache die Korrektur noch in der Nacht und lege sie auf meinen Schreibtisch, um sie am nächsten Morgen mitzunehmen. Am Morgen vergesse ich daran, erinnere mich erst nachmittags beim Anblick des Kreuzbandes auf meinem Schreibtisch. Ebenso vergesse ich die Korrektur am Nachmittag, am Abend und am nächsten Morgen, bis ich mich aufraffe und am Nachmittag des zweiten Tages die Korrektur zu einem Briefkasten trage, verwundert, was der Grund dieser Verzögerung sein mag. Ich will sie offenbar nicht absenden, aber ich finde nicht, warum. Auf demselben Spaziergang trete ich aber bei meinem Wiener Verleger, der auch das Traumbuch publiziert hat, ein, mache eine Bestellung und sage dann, wie von einem plötzlichen Einfall getrieben: „Sie wissen doch, daß ich den ‚Traum‘ ein zweites Mal geschrieben habe?“ — „Ah, da würde ich doch bitten.“ — „Beruhigen Sie sich, nur ein kurzer Aufsatz für die Löwenfeld-Kurellasche Sammlung.“ Es war ihm aber doch nicht recht; er besorgte, der Vortrag würde dem Absatz des Buches schaden. Ich widersprach und fragte endlich: „Wenn ich mich früher an Sie gewendet hätte, würden Sie mir die Publikation untersagt haben?“ — „Nein, das keineswegs.“ Ich glaube selbst, daß ich in meinem vollen Recht gehandelt und nichts anderes getan habe, als was allgemein üblich ist; doch scheint es mir gewiß, daß ein ähnliches Bedenken, wie es der Verleger äußerte, das Motiv meiner Zögerung war, die Korrektur abzusenden. Dies Bedenken geht auf eine frühere Gelegenheit zurück, bei welcher ein anderer Verleger Schwierigkeiten erhob, als ich, wie unvermeidlich, einige Blätter Text aus einer früheren, in anderem Verlage erschienenen Arbeit über zerebrale Kinderlähmung unverändert in die Bearbeitung desselben Themas im Handbuch von Nothnagel hinübernahm. Dort findet aber der Vorwurf abermals keine Anerkennung; ich hatte auch damals meinen ersten Verleger (identisch mit dem der „Traumdeutung“) loyal von meiner Absicht verständigt. Wenn aber diese Erinnerungsreihe noch weiter zurückgeht, so rückt sie mir einen noch früheren Anlaß vor, den einer Übersetzung aus dem Französischen, bei welchem ich wirklich die bei einer Publikation in Betracht kommenden Eigentumsrechte verletzt habe. Ich hatte dem übersetzten Text Anmerkungen beigefügt, ohne für diese Anmerkungen die Erlaubnis des Autors nachgesucht zu haben, und habe einige Jahre später Grund zur Annahme bekommen, daß der Autor mit dieser Eigenmächtigkeit unzufrieden war.
 
 <!-- id: freud-04-01-0144 -->
-
-<a id="freud-04-01-0144"></a>
 
 <!-- gw-pages: 178 -->
 <!-- gw-status: collated -->
@@ -6989,8 +5761,6 @@ Es gibt ein Sprichwort, welches die populäre Kenntnis verrät, daß das Vergess
 
 <!-- id: freud-04-01-0746 -->
 
-<a id="freud-04-01-0746"></a>
-
 <!-- gw-pages: 178 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 622 -->
@@ -6999,8 +5769,6 @@ Es gibt ein Sprichwort, welches die populäre Kenntnis verrät, daß das Vergess
 Ja, man kann sich mitunter des Eindrucks nicht erwehren, daß alles, was man über das Vergessen und die Fehlhandlungen überhaupt sagen kann, den Menschen ohnedies wie etwas Selbstverständliches bekannt ist. Wunderbar genug, daß es doch notwendig ist, ihnen dies so Wohlbekannte vors Bewußtsein zu rücken! Wie oft habe ich sagen gehört: Gib mir diesen Auftrag nicht, ich werde gewiß an ihn vergessen. Das Eintreffen dieser Vorhersagung hatte dann sicherlich nichts Mystisches an sich. Der so sprach, verspürte. in sich den Vorsatz, den Auftrag nicht auszuführen, und weigerte sich nur, sich zu ihm zu bekennen.
 
 <!-- id: freud-04-01-0747 -->
-
-<a id="freud-04-01-0747"></a>
 
 <!-- gw-pages: 178 -->
 <!-- gw-status: collated -->
@@ -7011,8 +5779,6 @@ Das Vergessen von Vorsätzen erfährt übrigens eine gute Beleuchtung durch etwa
 
 <!-- id: freud-04-01-0748 -->
 
-<a id="freud-04-01-0748"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 624 -->
@@ -7021,8 +5787,6 @@ Das Vergessen von Vorsätzen erfährt übrigens eine gute Beleuchtung durch etwa
 ## VIII
 
 <!-- id: freud-04-01-0749 -->
-
-<a id="freud-04-01-0749"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
@@ -7033,8 +5797,6 @@ Das Vergessen von Vorsätzen erfährt übrigens eine gute Beleuchtung durch etwa
 
 <!-- id: freud-04-01-0146 -->
 
-<a id="freud-04-01-0146"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 626 -->
@@ -7043,8 +5805,6 @@ Das Vergessen von Vorsätzen erfährt übrigens eine gute Beleuchtung durch etwa
 Der oben erwähnten Arbeit von Meringer und Mayer entnehme ich noch die Stelle (S. 98):
 
 <!-- id: freud-04-01-0147 -->
-
-<a id="freud-04-01-0147"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
@@ -7055,8 +5815,6 @@ Der oben erwähnten Arbeit von Meringer und Mayer entnehme ich noch die Stelle (
 
 <!-- id: freud-04-01-0148 -->
 
-<a id="freud-04-01-0148"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 628 -->
@@ -7065,8 +5823,6 @@ Der oben erwähnten Arbeit von Meringer und Mayer entnehme ich noch die Stelle (
 Ich bin also keinesfalls der erste, der Sinn und Absicht hinter den kleinen Funktionsstörungen des täglichen Lebens Gesunder vermutet[⁵²](#freud-04-01-0750).
 
 <!-- id: freud-04-01-0750 -->
-
-<a id="freud-04-01-0750"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
@@ -7080,8 +5836,6 @@ Ich bin also keinesfalls der erste, der Sinn und Absicht hinter den kleinen Funk
 
 <!-- id: freud-04-01-0149 -->
 
-<a id="freud-04-01-0149"></a>
-
 <!-- gw-pages: 179,180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 630 -->
@@ -7090,8 +5844,6 @@ Ich bin also keinesfalls der erste, der Sinn und Absicht hinter den kleinen Funk
 Wenn die Fehler beim Sprechen, das ja eine motorische Leistung ist, eine solche Auffassung zugelassen haben, so liegt es nahe, auf die Fehler unserer sonstigen motorischen Verrichtungen die nämliche Erwartung zu übertragen. Ich habe hier zwei Gruppen von Fällen gebildet; alle die Fälle, in denen der Fehleffekt das Wesentliche scheint, also die Abirrung von der Intention, bezeichne ich als „Vergreifen“, die anderen, in denen eher die ganze Handlung unzweckmäßig erscheint, benenne ich „Symptom- und Zufallshandlungen“. Die Scheidung ist aber wiederum nicht reinlich durchzuführen; wir kommen ja wohl zur Einsicht, daß alle in dieser Abhandlung gebrauchten Einteilungen nur deskriptiv bedeutsame sind und der inneren Einheit des Erscheinungsgebietes widersprechen.
 
 <!-- id: freud-04-01-0150 -->
-
-<a id="freud-04-01-0150"></a>
 
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
@@ -7102,8 +5854,6 @@ Das psychologische Verständnis des „Vergreifens“ erfährt offenbar keine be
 
 <!-- id: freud-04-01-0151 -->
 
-<a id="freud-04-01-0151"></a>
-
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 632 -->
@@ -7112,8 +5862,6 @@ Das psychologische Verständnis des „Vergreifens“ erfährt offenbar keine be
 a) In früheren Jahren, als ich Hausbesuche bei Patienten noch häufiger machte als gegenwärtig, geschah es mir oft, daß ich, vor der Tür, an die ich anklopfen oder anläuten sollte, angekommen, die Schlüssel meiner eigenen Wohnung aus der Tasche zog, um — sie dann fast beschämt wieder einzustecken. Wenn ich mir zusammenstelle, bei welchen Patienten dies der Fall war, so muß ich annehmen, die Fehlhandlung — Schlüssel herausziehen anstatt läuten — bedeutete eine Huldigung für das Haus, wo ich in diesen Mißgriff verfiel. Sie war äquivalent dem Gedanken: „Hier bin ich wie zu Hause,“ denn sie trug sich nur zu, wo ich den Kranken liebgewonnen hatte. (An meiner eigenen Wohnungstür läute ich natürlich niemals.)
 
 <!-- id: freud-04-01-0751 -->
-
-<a id="freud-04-01-0751"></a>
 
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
@@ -7124,8 +5872,6 @@ Die Fehlhandlung war also eine symbolische Darstellung eines doch eigentlich nic
 
 <!-- id: freud-04-01-0752 -->
 
-<a id="freud-04-01-0752"></a>
-
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 634 -->
@@ -7134,8 +5880,6 @@ Die Fehlhandlung war also eine symbolische Darstellung eines doch eigentlich nic
 Daß das sinnvoll fehlerhafte Hantieren mit dem Schlüssel keineswegs eine Besonderheit meiner Person ist, geht aus zahlreichen Selbstbeobachtungen anderer hervor.
 
 <!-- id: freud-04-01-0753 -->
-
-<a id="freud-04-01-0753"></a>
 
 <!-- gw-pages: 180,181 -->
 <!-- gw-status: collated -->
@@ -7146,8 +5890,6 @@ Eine fast identische Wiederholung meiner Erfahrungen beschreibt A. Maeder (Contr
 
 <!-- id: freud-04-01-0754 -->
 
-<a id="freud-04-01-0754"></a>
-
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 636 -->
@@ -7156,8 +5898,6 @@ Eine fast identische Wiederholung meiner Erfahrungen beschreibt A. Maeder (Contr
 E. Jones (l. c., p. 509): The use of keys is a fertile source of occurrences of this kind of which two examples may be given. If I am disturbed in the midst of some engrossing work at home by having to go to the hospital to carry out some routine work, I am very apt to find myself trying to open the door of my laboratory there with the key of my desk at home, although the two keys are quite unlike each other. The mistake unconsciously demonstrates where I. would rather be at the moment.
 
 <!-- id: freud-04-01-0755 -->
-
-<a id="freud-04-01-0755"></a>
 
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
@@ -7168,8 +5908,6 @@ Some years ago I was acting in a subordinate position at a certain institution, 
 
 <!-- id: freud-04-01-0756 -->
 
-<a id="freud-04-01-0756"></a>
-
 <!-- gw-pages: 181,182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 638 -->
@@ -7178,8 +5916,6 @@ Some years ago I was acting in a subordinate position at a certain institution, 
 Ähnlich berichtet Dr. Hanns Sachs: Ich trage stets zwei Schlüssel bei mir, von denen der eine die Tür zur Kanzlei, der andere die zu meiner Wohnung öffnet. Leicht verwechselbar sind sie durchaus nicht, da der Kanzleischlüssel mindestens dreimal so groß ist wie der Wohnungsschlüssel. Überdies trage ich den ersteren in der Hosentasche, den anderen in der Weste. Trotzdem geschah es öfters, daß ich vor der Tür stehend bemerkte, daß ich auf der Treppe den falschen Schlüssel vorbereitet hatte. Ich beschloß, einen statistischen Versuch zu machen; da ich ja täglich ungefähr in derselben Gemütsverfassung vor den beiden Türen stehe, mußte auch die Verwechslung der beiden Schlüssel, wenn anders sie psychisch determiniert sein sollte, eine regelmäßige Tendenz zeigen. Die Beobachtung bei späteren Fällen ergab dann, daß ich regelmäßig den Wohnungsschlüssel vor der Kanzleitür herausnahm, nur ein einziges Mal war das Umgekehrte der Fall: ich kam ermüdet nach Hause, wo, wie ich wußte, ein Gast meiner wartete. Vor der Tür machte ich einen Versuch, sie mit dem natürlich viel zu großen Kanzleischlüssel aufzusperren.
 
 <!-- id: freud-04-01-0152 -->
-
-<a id="freud-04-01-0152"></a>
 
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
@@ -7190,8 +5926,6 @@ b) In einem bestimmten Hause, wo ich seit sechs Jahren zweimal täglich zu festg
 
 <!-- id: freud-04-01-0153 -->
 
-<a id="freud-04-01-0153"></a>
-
 <!-- gw-pages: 182,183 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 640 -->
@@ -7200,8 +5934,6 @@ b) In einem bestimmten Hause, wo ich seit sechs Jahren zweimal täglich zu festg
 c) Auf meinem Schreibtisch liegen seit vielen Jahren nebeneinander ein Reflexhammer und eine Stimmgabel. Eines Tages eile ich nach Schluß der Sprechstunde fort, weil ich einen bestimmten Stadtbahnzug erreichen will, stecke bei vollem Tageslicht anstatt des Hammers die Stimmgabel in die Rocktasche und werde durch die Schwere des die Tasche herabziehenden Gegenstandes auf meinen Mißgriff aufmerksam gemacht. Wer sich über so kleine Vorkommnisse Gedanken zu machen nicht gewohnt ist, wird ohne Zweifel den Fehlgriff durch die Eile des Moments erklären und entschuldigen. Ich habe es trotzdem vorgezogen, mir die Frage zu stellen, warum ich eigentlich die Stimmgabel anstatt des Hammers genommen. Die Eilfertigkeit hätte ebensowohl ein Motiv sein können, den Griff richtig auszuführen, um nicht Zeit mit der Korrektur zu versäumen.
 
 <!-- id: freud-04-01-0154 -->
-
-<a id="freud-04-01-0154"></a>
 
 <!-- gw-pages: 183 -->
 <!-- gw-status: collated -->
@@ -7212,8 +5944,6 @@ Wer hat zuletzt nach der Stimmgabel gegriffen? lautet die Frage, die sich mir da
 
 <!-- id: freud-04-01-0155 -->
 
-<a id="freud-04-01-0155"></a>
-
 <!-- gw-pages: 183,184 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 642 -->
@@ -7222,8 +5952,6 @@ Wer hat zuletzt nach der Stimmgabel gegriffen? lautet die Frage, die sich mir da
 ‘Was soll aber dieses Geschimpfe? Man muß hier die Situation befragen. Ich eile zu einer Konsultation in einem Orte an der Westbahnstrecke, zu einer Kranken, die nach der brieflich mitgeteilten Anamnese vor Monaten vom Balkon herabgestürzt ist und seither nicht gehen kann. Der Arzt, der mich einlädt, schreibt, er wisse trotzdem nicht, ob es sich um Rückenmarksverletzung oder um traumatische Neurose — Hysterie — handle. Da soll ich nun entscheiden. Da wäre also eine Mahnung am Platze, in der heiklen Differentialdiagnose besonders vorsichtig zu sein. Die Kollegen meinen ohnedies, man diagnostiziere viel zu leichtsinnig Hysterie, wo es sich um ernstere Dinge handle. Aber die Beschimpfung ist noch nicht gerechtfertigt! Ja, es kommt hinzu, daß die kleine Bahnstation der nämliche Ort ist, an dem ich vor Jahren einen jungen Mann gesehen, der seit einer Gemütsbewegung nicht ordentlich gehen konnte. Ich diagnostizierte damals Hysterie und nahm den Kranken später in psychische Behandlung, und dann stellte es sich heraus, daß ich freilich nicht unrichtig diagnostiziert hatte, aber auch nicht richtig. Eine ganze Anzahl der Symptome des Kranken war hysterisch gewesen, und diese schwanden auch prompt im Laufe der Behandlung. Aber hinter diesen wurde nun ein für die Therapie unantastbarer Rest sichtbar, der sich nur auf eine multiple Sklerose beziehen ließ. Die den Kranken nach mir sahen, hatten es leicht, die organische Affektion zu erkennen; ich hätte kaum anders vorgehen und anders urteilen können, aber der Eindruck war doch der eines schweren Irrtums; das Versprechen der Heilung, das ich ihm gegeben hatte, war natürlich nicht zu halten. Der Mißgriff nach der Stimmgabel anstatt nach dem Hammer ließ sich also so in Worte übersetzen: Du Trottel, du Esel, nimm dich diesmal zusammen, daß du nicht wieder eine Hysterie diagnostizierst, wo eine unheilbare Krankheit vorliegt, wie bei dem armen Mann an demselben Ort vor Jahren! Und zum Glück für diese kleine Analyse, wenn auch zum Unglück für meine Stimmung, war dieser selbe Mann mit schwerer spastischer Lähmung wenige Tage vorher und einen Tag nach dem idiotischen Kind in meiner Sprechstunde gewesen.
 
 <!-- id: freud-04-01-0156 -->
-
-<a id="freud-04-01-0156"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
@@ -7234,8 +5962,6 @@ Man merkt, es ist diesmal die Stimme der Selbstkritik, die sich durch das Fehlgr
 
 <!-- id: freud-04-01-0157 -->
 
-<a id="freud-04-01-0157"></a>
-
 <!-- gw-pages: 184,185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 644 -->
@@ -7244,8 +5970,6 @@ Man merkt, es ist diesmal die Stimme der Selbstkritik, die sich durch das Fehlgr
 d) Selbstverständlich kann das Fehlgreifen auch einer ganzen Reihe anderer dunkler Absichten dienen. Hier ein erstes Beispiel: Es kommt sehr selten vor, daß ich etwas zerschlage. Ich bin nicht besonders geschickt, aber infolge der anatomischen Integrität meiner Nervmuskelapparate sind Gründe für so ungeschickte Bewegungen mit unerwünschtem Erfolge bei mir offenbar nicht gegeben. Ich weiß also kein Objekt in meinem Hause zu erinnern, dessengleichen ich je zerschlagen hätte. Ich war durch die Enge in meinem Studierzimmer oft genötigt, in den unbequemsten Stellungen mit einer Anzahl von antiken Ton- und Steinsachen, von denen ich eine kleine Sammlung habe, zu hantieren, so daß Zuschauer die Besorgnis ausdrückten, ich würde etwas herunterschleudern und zerschlagen. Es ist aber niemals geschehen. Warum habe ich also einmal den marmornen Deckel meines einfachen Tintengefäßes zu Boden geworfen, so daß er zerbrach?
 
 <!-- id: freud-04-01-0158 -->
-
-<a id="freud-04-01-0158"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -7256,8 +5980,6 @@ Mein Tintenzeug besteht aus einer Platte von Untersberger Marmor, die für die A
 
 <!-- id: freud-04-01-0159 -->
 
-<a id="freud-04-01-0159"></a>
-
 <!-- gw-pages: 185,186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 646 -->
@@ -7266,8 +5988,6 @@ Mein Tintenzeug besteht aus einer Platte von Untersberger Marmor, die für die A
 Ich glaube wirklich, daß man diese Beurteilung für eine ganze Reihe von anscheinend zufällig ungeschickten Bewegungen annehmen muß. Es ist richtig, daß diese etwas Gewaltsames, Schleuderndes, wie Spastisch-Ataktisches zur Schau tragen, aber sie erweisen sich als von einer Intention beherrscht und treffen ihr Ziel mit einer Sicherheit, die man den bewußt willkürlichen Bewegungen nicht allgemein nachrühmen kann. Beide Charaktere, die Gewaltsamkeit wie die Treffsicherheit, haben sie übrigens mit den motorischen Äußerungen der hysterischen Neurose und zum Teile auch mit den motorischen Leistungen des Somnambulismus gemeinsam, was wohl hier wie dort auf die nämliche unbekannte Modifikation des Innervationsvorganges hinweist.
 
 <!-- id: freud-04-01-0757 -->
-
-<a id="freud-04-01-0757"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
@@ -7278,8 +5998,6 @@ Auch eine von Frau Lou Andreas-Salomé mitgeteilte Selbstbeobachtung kann überz
 
 <!-- id: freud-04-01-0758 -->
 
-<a id="freud-04-01-0758"></a>
-
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 648 -->
@@ -7288,8 +6006,6 @@ Auch eine von Frau Lou Andreas-Salomé mitgeteilte Selbstbeobachtung kann überz
 „Genau von der Zeit an, wo die Milch seltene und kostbare Ware geworden war, geschah es mir, zu meinem ständigen Schrecken und Ärgernis, sie beständig überkochen zu lassen. Umsonst mühte ich mich, dessen Herr zu werden, obwohl ich durchaus nicht sagen kann, daß ich mich bei sonstigen Gelegenheiten zerstreut oder unachtsam bewiesen hätte. Eher hätte das Ursache gehabt nach dem Tode meines lieben weißen Terriers (der so berechtigterweise wie nur je ein Mensch ‚Freund‘ &#91;russisch Drujok&#93; hieß). Aber — siehe da! — niemals seitdem ist die Milch auch nur um ein Tröpfchen übergekocht. Mein nächster Gedanke darüber lautete: ‚Wie gut ist das, da das auf Herdplatte oder Fußboden sich Ergießende nun nicht einmal Verwendung fände!‘ — Und gleichzeitig sah ich meinen ‚Freund‘ vor mir, wie er gespannt dasaß, die Kochprozedur zu beobachten: den Kopf etwas schiefgeneigt und mit dem Schwanzende schon erwartungsvoll wedelnd, — mit getroster Sicherheit des sich vollziehenden prächtigen Unglücks gewärtig. Damit war freilich alles klar, und auch dies: daß er mir noch mehr lieb gewesen war, als. ich selbst wußte.“
 
 <!-- id: freud-04-01-0759 -->
-
-<a id="freud-04-01-0759"></a>
 
 <!-- gw-pages: 186,187 -->
 <!-- gw-status: collated -->
@@ -7300,8 +6016,6 @@ Es ist mir in den letzten Jahren, seitdem ich solche Beobachtungen sammle, noch 
 
 <!-- id: freud-04-01-0760 -->
 
-<a id="freud-04-01-0760"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 650 -->
@@ -7310,8 +6024,6 @@ Es ist mir in den letzten Jahren, seitdem ich solche Beobachtungen sammle, noch 
 Ach! die Venus ist perdü —
 
 <!-- id: freud-04-01-0761 -->
-
-<a id="freud-04-01-0761"></a>
 
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
@@ -7322,8 +6034,6 @@ Klickeradoms! — von Medici!
 
 <!-- id: freud-04-01-0762 -->
 
-<a id="freud-04-01-0762"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 652 -->
@@ -7332,8 +6042,6 @@ Klickeradoms! — von Medici!
 Dieses tolle Treiben und meine Ruhe bei dem Schaden finden ihre Aufklärung in der damaligen Situation. Wir hatten eine Schwerkranke in der Familie, an deren Genesung ich im stillen bereits verzweifelt hatte. An jenem Morgen hatte ich von einer großen Besserung erfahren; ich weiß, daß ich mir gesagt hatte: also bleibt sie doch am Leben. Dann diente mein Anfall von Zerstörungswut zum Ausdruck einer dankbaren Stimmung gegen das Schicksal und gestattete mir, eine „Opferhandlung“ zu vollziehen, gleichsam als hätte ich gelobt, wenn sie gesund wird, bringe ich dies oder jenes zum Opfer! Daß ich für dieses Opfer die Venus von Medici ausgesucht, sollte gewiß nichts anderes als eine galante Huldigung für die Genesende sein; unbegreiflich bleibt mir aber auch diesmal, daß ich so rasch entschlossen, so geschickt gezielt und kein anderes der in so großer Nähe befindlichen Objekte getroffen habe.
 
 <!-- id: freud-04-01-0763 -->
-
-<a id="freud-04-01-0763"></a>
 
 <!-- gw-pages: 187,188 -->
 <!-- gw-status: collated -->
@@ -7344,8 +6052,6 @@ Ein anderes Zerbrechen, für das ich mich wiederum des der Hand entfahrenden Fed
 
 <!-- id: freud-04-01-0764 -->
 
-<a id="freud-04-01-0764"></a>
-
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 654 -->
@@ -7354,8 +6060,6 @@ Ein anderes Zerbrechen, für das ich mich wiederum des der Hand entfahrenden Fed
 Ein drittes Zerbrechen stand in weniger ernsthaftem Zusammenhang; es war nur eine maskierte „Exekution“, um den Ausdruck von Th. Vischer („Auch einer“) zu gebrauchen, an einem Objekt, das sich meines Gefallens nicht mehr erfreute. Ich hatte eine Zeitlang einen Stock mit Silbergriff getragen; als die dünne Silberplatte einmal ohne mein Verschulden beschädigt worden war, wurde sie schlecht repariert. Bald nachdem der Stock zurückgekommen war, benützte ich den Griff, um im Übermut nach dem Beine eines meiner Kleinen zu angeln. Dabei brach er natürlich entzwei und ich war von ihm befreit.
 
 <!-- id: freud-04-01-0765 -->
-
-<a id="freud-04-01-0765"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -7366,8 +6070,6 @@ Der Gleichmut, mit dem man in all diesen Fällen den entstandenen Schaden aufnim
 
 <!-- id: freud-04-01-0766 -->
 
-<a id="freud-04-01-0766"></a>
-
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 656 -->
@@ -7376,8 +6078,6 @@ Der Gleichmut, mit dem man in all diesen Fällen den entstandenen Schaden aufnim
 Gelegentlich stößt man, wenn man den Begründungen einer so geringfügigen Fehlleistung nachforscht, wie es das Zerbrechen eines Gegenstandes ist, auf Zusammenhänge, die tief in die Vorgeschichte eines Menschen hineinführen und überdies an der gegenwärtigen Situation desselben haften. Nachstehende Analyse von L. Jekels soll hiefür ein Beispiel geben.
 
 <!-- id: freud-04-01-0767 -->
-
-<a id="freud-04-01-0767"></a>
 
 <!-- gw-pages: 188,189 -->
 <!-- gw-status: collated -->
@@ -7388,8 +6088,6 @@ Gelegentlich stößt man, wenn man den Begründungen einer so geringfügigen Feh
 
 <!-- id: freud-04-01-0768 -->
 
-<a id="freud-04-01-0768"></a>
-
 <!-- gw-pages: 189,190 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 658 -->
@@ -7398,8 +6096,6 @@ Gelegentlich stößt man, wenn man den Begründungen einer so geringfügigen Feh
 Während dieser Stimmung passiert es ihm nun, daß er, der sonst außerordentlich selten etwas zerbricht und seinen Muskelapparat gut beherrscht, beim Erneuern des Wassers in der Vase dieselbe durch eine organisch mit dieser Handlung gar nicht zusammenhängende, sonderbar ‚ungeschickte‘ Bewegung vom Tische wirft, so daß sie etwa in fünf oder sechs größere Stücke zerbricht. Und dies, nachdem er am Abend zuvor, nur nach vorherigem starken Zögern, sich entschlossen hatte, gerade diese Vase blumengefüllt vor die geladenen Gäste auf den Tisch des Speisezimmers zu stellen, und nachdem er knapp vor dem Zerbrechen an sie gedacht, sie in seinem Wohnzimmer angstvoll vermißt und eigenhändig aus dem anderen Zimmer geholt hat! Als er nun nach der anfänglichen Bestürzung die Stücke aufsammelt, und gerade als er durch Zusammenpassen derselben konstatiert, es werde noch möglich sein, die Vase fast lückenlos zu rekonstruieren, da — gleiten ihm die zwei oder drei größeren Bruchstücke aus den Händen; sie zerstieben in tausend Splitter und mit ihnen auch jegliche Hoffnung auf diese Vase.
 
 <!-- id: freud-04-01-0769 -->
-
-<a id="freud-04-01-0769"></a>
 
 <!-- gw-pages: 190 -->
 <!-- gw-status: collated -->
@@ -7410,8 +6106,6 @@ Fraglos hatte diese Fehlleistung die aktuelle Tendenz, dem Arzte das Verfolgen s
 
 <!-- id: freud-04-01-0770 -->
 
-<a id="freud-04-01-0770"></a>
-
 <!-- gw-pages: 190 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 660 -->
@@ -7420,8 +6114,6 @@ Fraglos hatte diese Fehlleistung die aktuelle Tendenz, dem Arzte das Verfolgen s
 Doch außer dieser direkten, besitzt für jeden Psychoanalytiker diese Fehlleistung noch eine weitere, ungleich tiefere und wichtigere, symbolische Determinierung; ist doch Vase ein unzweifelhaftes Symbol der Frau.
 
 <!-- id: freud-04-01-0771 -->
-
-<a id="freud-04-01-0771"></a>
 
 <!-- gw-pages: 190 -->
 <!-- gw-status: collated -->
@@ -7432,8 +6124,6 @@ Der Held dieser kleinen Geschichte hatte seine schöne, junge und heißgeliebte 
 
 <!-- id: freud-04-01-0772 -->
 
-<a id="freud-04-01-0772"></a>
-
 <!-- gw-pages: 190 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 662 -->
@@ -7442,8 +6132,6 @@ Der Held dieser kleinen Geschichte hatte seine schöne, junge und heißgeliebte 
 Bei seiner starken Libido ist es nun nicht verwunderlich, daß ihm als die adäquatesten die ihrer Natur nach doch passageren Beziehungen zu verheirateten Frauen vorschwebten (daher Zurückhalten der Vase eines anderen).
 
 <!-- id: freud-04-01-0773 -->
-
-<a id="freud-04-01-0773"></a>
 
 <!-- gw-pages: 190,191 -->
 <!-- gw-status: collated -->
@@ -7454,8 +6142,6 @@ Eine schöne Bestätigung für diese Symbolik findet sich in nachstehenden zwei 
 
 <!-- id: freud-04-01-0774 -->
 
-<a id="freud-04-01-0774"></a>
-
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 664 -->
@@ -7465,8 +6151,6 @@ Und genau zur Zeit, als er in der Übertragung die Phantasie bildete, die Tochte
 
 <!-- id: freud-04-01-0775 -->
 
-<a id="freud-04-01-0775"></a>
-
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 665 -->
@@ -7475,8 +6159,6 @@ Und genau zur Zeit, als er in der Übertragung die Phantasie bildete, die Tochte
 Voraussichtlich läßt sich die symbolische Bedeutung der Fehlleistung noch mannigfaltig variieren, z. B. die Vase nicht füllen wollen usw. Interessanter erscheint mir jedoch die Erwägung, daß das Vorhandensein von mehreren, mindestens zweien, wahrscheinlich auch getrennt aus dem Vor- und Unbewußten wirksamen Motiven, sich in der Doppelung der Fehlleistung — Umstoßen und Entgleiten der Vase — widerspiegelt[⁵³](#freud-04-01-0776).“
 
 <!-- id: freud-04-01-0776 -->
-
-<a id="freud-04-01-0776"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
@@ -7490,8 +6172,6 @@ Voraussichtlich läßt sich die symbolische Bedeutung der Fehlleistung noch mann
 
 <!-- id: freud-04-01-0160 -->
 
-<a id="freud-04-01-0160"></a>
-
 <!-- gw-pages: 191,192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 667 -->
@@ -7500,8 +6180,6 @@ Voraussichtlich läßt sich die symbolische Bedeutung der Fehlleistung noch mann
 e) Das Fallenlassen von Objekten, Umwerfen, Zerschlagen derselben scheint sehr häufig zum Ausdruck unbewußter Gedankengänge verwendet zu werden, wie man gelegentlich durch Analyse beweisen kann, häufiger aber aus den abergläubisch oder scherzhaft daran geknüpften Deutungen im Volksmunde erraten möchte. Es ist bekannt, welche Deutungen sich an das Ausschütten von Salz, Umwerfen eines Weinglases, Steckenbleiben eines zu Boden gefallenen Messers u. dgl. knüpfen. Welches Anrecht auf Beachtung solche abergläubische Deutungen haben, werde ich erst an späterer Stelle erörtern; hieher gehört nur die Bemerkung, daß die einzelne ungeschickte Verrichtung keineswegs einen konstanten Sinn hat, sondern je nach Umständen sich dieser oder jener Absicht als Darstellungsmittel bietet.
 
 <!-- id: freud-04-01-0777 -->
-
-<a id="freud-04-01-0777"></a>
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
@@ -7512,8 +6190,6 @@ Vor kurzem gab es in meinem Hause eine Zeit, in der ungewöhnlich viel Glas und 
 
 <!-- id: freud-04-01-0161 -->
 
-<a id="freud-04-01-0161"></a>
-
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 669 -->
@@ -7522,8 +6198,6 @@ Vor kurzem gab es in meinem Hause eine Zeit, in der ungewöhnlich viel Glas und 
 Wenn dienende Personen zerbrechliche Gegenstände durch Fallenlassen vernichten, so wird man an eine psychologische Erklärung hiefür zwar nicht in erster Linie denken, doch ist auch dabei ein Beitrag dunkler Motive nicht unwahrscheinlich. Nichts liegt dem Ungebildeten ferner als die Schätzung der Kunst und der Kunstwerke. Eine dumpfe Feindseligkeit gegen deren Erzeugnisse beherrscht unser dienendes Volk, zumal wenn die Gegenstände, deren Wert sie nicht einsehen, eine Quelle von Arbeitsanforderung für sie werden. Leute von derselben Bildungsstufe und Herkunft zeichnen sich dagegen in wissenschaftlichen Instituten oft durch große Geschicklichkeit und Verläßlichkeit in der Handhabung heikler Objekte aus, wenn sie erst begonnen haben, sich mit ihrem Herrn zu identifizieren und sich zum wesentlichen Personal des Instituts zu rechnen.
 
 <!-- id: freud-04-01-0778 -->
-
-<a id="freud-04-01-0778"></a>
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
@@ -7534,8 +6208,6 @@ Ich schalte hier die Mitteilung eines jungen Technikers ein, welche Einblick in 
 
 <!-- id: freud-04-01-0779 -->
 
-<a id="freud-04-01-0779"></a>
-
 <!-- gw-pages: 192,193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 671 -->
@@ -7544,8 +6216,6 @@ Ich schalte hier die Mitteilung eines jungen Technikers ein, welche Einblick in 
 „Vor einiger Zeit arbeitete ich mit mehreren Kollegen im Laboratorium der Hochschule an einer Reihe komplizierter Elastizitätsversuche, eine Arbeit, die wir freiwillig übernommen hatten, die aber begann, mehr Zeit zu beanspruchen, als wir erwartet hatten. Als ich eines Tages wieder mit meinem Kollegen F. ins Laboratorium ging, äußerte dieser, wie unangenehm es ihm gerade heute sei, so viel Zeit zu verlieren, er hätte zu Hause so viel anderes zu tun; ich konnte ihm nur beistimmen und äußerte noch halb scherzhaft, auf einen Vorfall der vergangenen Woche anspielend: ‚Hoffentlich wird wieder die Maschine versagen, so daß wir die Arbeit abbrechen und früher weggehen können!“ — Bei der Arbeitsteilung trifft es sich, daß Kollege F. das Ventil der Presse zu steuern bekommt, d. h. er hat die Druckflüssigkeit aus dem Akkumulator durch vorsichtiges Öffnen des Ventils langsam in den Zylinder der hydraulischen Presse einzulassen; der Leiter des Versuches steht beim Manometer und ruft, wenn der richtige Druck erreicht ist, ein lautes ‚Halt‘. Auf dieses Kommando faßt F. das Ventil und dreht es mit aller Kraft — nach links (alle Ventile werden ausnahmslos nach rechts geschlossen). Dadurch wird plötzlich der volle Druck des Akkumulators in der Presse wirksam, worauf die Rohrleitung nicht eingerichtet ist, so daß sofort eine Rohrverbindung platzt — ein ganz harmloser Maschinendefekt, der uns jedoch zwingt, für heute die Arbeit einzustellen und nach Hause zu gehen. — Charakteristisch ist übrigens, daß einige Zeit nachher, als wir diesen Vorfall besprachen, Freund F. sich an meine von mir mit Sicherheit erinnerte Äußerung absolut nicht erinnern wollte.“
 
 <!-- id: freud-04-01-0162 -->
-
-<a id="freud-04-01-0162"></a>
 
 <!-- gw-pages: 193,194 -->
 <!-- gw-status: collated -->
@@ -7556,8 +6226,6 @@ Sich selbst fallen lassen, einen Fehltritt machen, ausgleiten, braucht gleichfal
 
 <!-- id: freud-04-01-0780 -->
 
-<a id="freud-04-01-0780"></a>
-
 <!-- gw-pages: 194 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 673 -->
@@ -7566,8 +6234,6 @@ Sich selbst fallen lassen, einen Fehltritt machen, ausgleiten, braucht gleichfal
 Zum Vergreifen kann man auch den Fall rechnen, daß jemand einem Bettler anstatt einer Kupfer- oder kleinen Silbermünze ein Goldstück gibt. Die Auflösung solcher Fehlgriffe ist leicht; es sind Opferhandlungen, bestimmt, das Schicksal zu erweichen, Unheil abzuwehren u. dgl. Hat man die zärtliche Mutter oder Tante unmittelbar vor dem Spaziergang, auf dem sie sich so widerwillig großmütig erzeigt, eine Besorgnis über die Gesundheit eines Kindes äußern gehört, so kann man an dem Sinne des angeblich unliebsamen Zufalls nicht mehr zweifeln. Auf solche Art ermöglichen unsere Fehlleistungen die Ausübung aller jener frommen und abergläubischen Gebräuche, die wegen des Sträubens unserer ungläubig gewordenen Vernunft das Licht des Bewußtseins scheuen müssen.
 
 <!-- id: freud-04-01-0163 -->
-
-<a id="freud-04-01-0163"></a>
 
 <!-- gw-pages: 194,195 -->
 <!-- gw-status: collated -->
@@ -7578,8 +6244,6 @@ f) Daß zufällige Aktionen eigentlich absichtliche sind, wird auf keinem andere
 
 <!-- id: freud-04-01-0164 -->
 
-<a id="freud-04-01-0164"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 675 -->
@@ -7588,8 +6252,6 @@ f) Daß zufällige Aktionen eigentlich absichtliche sind, wird auf keinem andere
 Gelegentlich habe ich mir auch sagen müssen, daß das ärgerliche, ungeschickte Ausweichen auf der Straße, wobei man durch einige Sekunden hin und her, aber doch stets nach der nämlichen Seite wie der oder die andere, Schritte macht, bis endlich beide voreinander stehen bleiben, daß auch dieses „den Weg: Vertreten“ ein unartig provozierendes Benehmen früherer Jahre wiederholt und sexuelle Absichten unter der Maske der Ungeschicklichkeit verfolgt. Aus meinen Psychoanalysen Neurotischer weiß ich, daß die sogenannte Naivität junger Leute und Kinder häufig nur solch eine Maske ist, um das Unanständige unbeirrt durch Genieren aussprechen oder tun zu können.
 
 <!-- id: freud-04-01-0781 -->
-
-<a id="freud-04-01-0781"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
@@ -7600,8 +6262,6 @@ Ganz ähnliche Beobachtungen hat W. Stekel von seiner eigenen Person mitgeteilt:
 
 <!-- id: freud-04-01-0782 -->
 
-<a id="freud-04-01-0782"></a>
-
 <!-- gw-pages: 195,196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 677 -->
@@ -7610,8 +6270,6 @@ Ganz ähnliche Beobachtungen hat W. Stekel von seiner eigenen Person mitgeteilt:
 Ich habe schon wiederholt Proben dafür geben können, daß die Dichter Fehlleistungen ebenso als sinnvoll und motiviert auffassen, wie wir es hier vertreten. Es wird uns darum nicht verwundern, an einem neuen Beispiel zu ersehen, wie ein Dichter auch eine ungeschickte Bewegung bedeutungsvoll macht und zum Vorzeichen späterer Begebenheiten werden läßt.
 
 <!-- id: freud-04-01-0783 -->
-
-<a id="freud-04-01-0783"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
@@ -7622,8 +6280,6 @@ In Theodor Fontanes Roman: „L’Adultera“ heißt es (Bd. II, S. 64 der Gesam
 
 <!-- id: freud-04-01-0165 -->
 
-<a id="freud-04-01-0165"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 679 -->
@@ -7632,8 +6288,6 @@ In Theodor Fontanes Roman: „L’Adultera“ heißt es (Bd. II, S. 64 der Gesam
 g) Die Effekte, die durch das Fehlgreifen normaler Menschen zustandekommen, sind in der Regel von harmlosester Art. Gerade darum wird sich ein besonderes Interesse an die Frage knüpfen, ob Fehlgriffe von erheblicher Tragweite, die von bedeutsamen Folgen begleitet sein können, wie zum Beispiel die des Arztes oder Apothekers, nach irgendeiner Richtung unter unsere Gesichtspunkte fallen.
 
 <!-- id: freud-04-01-0166 -->
-
-<a id="freud-04-01-0166"></a>
 
 <!-- gw-pages: 196,197 -->
 <!-- gw-status: collated -->
@@ -7644,8 +6298,6 @@ Da ich sehr selten in die Lage komme, ärztliche Eingriffe vorzunehmen, habe ich
 
 <!-- id: freud-04-01-0167 -->
 
-<a id="freud-04-01-0167"></a>
-
 <!-- gw-pages: 197,198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 681 -->
@@ -7654,8 +6306,6 @@ Da ich sehr selten in die Lage komme, ärztliche Eingriffe vorzunehmen, habe ich
 Bei dem Versuche, den kleinen Fehlgriff zu analysieren, fiel mir zunächst die Phrase ein: „sich an der Alten vergreifen“, die den kurzen Weg zur Lösung weisen konnte. Ich stand unter dem Eindruck eines Traumes, den mir am Abend vorher ein junger Mann erzählt hatte, dessen Inhalt sich nur auf den sexuellen Verkehr mit der eigenen Mutter deuten ließ[⁵⁴](#freud-04-01-0784) Die Sonderbarkeit, daß die Sage keinen Anstoß an dem Alter der Königin Jokaste nimmt, schien mir gut zu dem Ergebnis zu stimmen, daß es sich bei der Verliebtheit in die eigene Mutter niemals um deren gegenwärtige Person handelt, sondern um ihr jugendliches Erinnerungsbild aus den Kinderjahren. Solche Inkongruenzen stellen sich immer heraus, wo eine zwischen zwei Zeiten schwankende Phantasie bewußt gemacht und dadurch an eine bestimmte Zeit gebunden wird. In Gedanken solcher Art versunken, kam ich zu meiner über neunzigjährigen Patientin, und ich muß wohl auf dem Wege gewesen sein, den allgemein menschlichen Charakter der Ödipusfabel als das Korrelat des Verhängnisses, das sich in den Orakeln äußert, zu erfassen, denn ich vergriff mich dann „bei oder an der Alten“. Indes dies Vergreifen war wiederum harmlos; ich hatte von den beiden möglichen Irrtümern, die Morphinlösung fürs Auge zu verwenden oder das Augenwasser zur Injektion zu nehmen, den bei weitem harmloseren gewählt. Es bleibt immer noch die Frage, ob man bei Fehlgriffen, die schweren Schaden stiften können, in ähnlicher Weise wie bei den hier behandelten eine unbewußte Absicht in Erwägung ziehen darf.
 
 <!-- id: freud-04-01-0784 -->
-
-<a id="freud-04-01-0784"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
@@ -7669,8 +6319,6 @@ Bei dem Versuche, den kleinen Fehlgriff zu analysieren, fiel mir zunächst die P
 
 <!-- id: freud-04-01-0168 -->
 
-<a id="freud-04-01-0168"></a>
-
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 683 -->
@@ -7679,8 +6327,6 @@ Bei dem Versuche, den kleinen Fehlgriff zu analysieren, fiel mir zunächst die P
 Hier läßt mich denn, wie zu erwarten steht, das Material im Stiche, und ich bleibe auf Vermutungen und Schlüsse angewiesen. Es ist bekannt, daß bei den schwereren Fällen von Psychoneurose Selbstbeschädigungen gelegentlich als Krankheitssymptome auftreten, und daß der Ausgang des psychischen Konflikts in Selbstmord bei ihnen niemals auszuschließen ist. Ich habe nun erfahren und kann es durch gut aufgeklärte Beispiele belegen, daß viele scheinbar zufällige Schädigungen, die solche Kranke treffen, eigentlich Selbstbeschädigungen sind, indem eine beständig lauernde Tendenz zur Selbstbestrafung, die sich sonst als Selbstvorwurf äußert, oder ihren Beitrag zur Symptombildung stellt, eine zufällig gebotene äußere Situation geschickt ausnützt, oder ihr etwa noch bis zur Erreichung des gewünschten schädigenden Effekts nachhilft. Solche Vorkommnisse sind auch bei mittelschweren Fällen keineswegs selten, und sie verraten den Anteil der unbewußten Absicht durch eine Reihe von besonderen Zügen, zum Beispiel durch die auffällige Fassung, welche die Kranken bei dem angeblichen Unglücksfalle bewahren[⁵⁵](#freud-04-01-0786).
 
 <!-- id: freud-04-01-0786 -->
-
-<a id="freud-04-01-0786"></a>
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
@@ -7694,8 +6340,6 @@ Hier läßt mich denn, wie zu erwarten steht, das Material im Stiche, und ich bl
 
 <!-- id: freud-04-01-0785 -->
 
-<a id="freud-04-01-0785"></a>
-
 <!-- gw-pages: 198,199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 685 -->
@@ -7704,8 +6348,6 @@ Hier läßt mich denn, wie zu erwarten steht, das Material im Stiche, und ich bl
 Aus meiner ärztlichen Erfahrung will ich anstatt vieler nur ein einziges Beispiel ausführlich berichten: Eine junge Frau bricht sich bei einem Wagenunfall die Knochen des einen Unterschenkels, so daß sie für Wochen bettlägerig wird, fällt dabei durch den Mangel an Schmerzensäußerungen und die Ruhe auf, mit der sie ihr Ungemach erträgt. Dieser Unfall leitet eine lange und schwere neurotische Erkrankung ein, von der sie endlich durch Psychoanalyse hergestellt wird. In der Behandlung erfahre ich die Nebenumstände des Unfalls sowie gewisse Ereignisse, die ihm vorausgegangen waren. Die junge Frau befand sich mit ihrem sehr eifersüchtigen Manne auf dem Gute einer verheirateten Schwester in Gesellschaft ihrer zahlreichen übrigen Geschwister und deren Männer und Frauen. Eines Abends gab sie in diesem intimen Kreise eine Vorstellung in einer ihrer Künste, sie tanzte kunstgerecht Cancan unter großem Beifall der Verwandten, aber zur geringen Befriedigung ihres Mannes, der ihr nachher zuzischelte: Du hast dich wieder benommen wie eine Dirne. Das Wort traf; wir wollen es dahingestellt sein lassen, ob gerade wegen der Tanzproduktion. Sie schlief die Nacht unruhig, am nächsten Vormittag begehrte sie eine Ausfahrt zu machen. Aber sie wählte die Pferde selbst, refüsierte das eine Paar und verlangte ein anderes. Die jüngste Schwester wollte ihren Säugling mit seiner Amme im Wagen mitfahren lassen; dem widersetzte sie sich energisch. Auf der Fahrt zeigte sie sich nervös, mahnte den Kutscher, daß die Pferde scheu würden, und als die unruhigen Tiere wirklich einen Augenblick Schwierigkeiten machten, sprang sie im Schrecken aus dem Wagen und brach sich den Fuß, während die im Wagen Verbliebenen heil davonkamen. Kann man nach der Aufdeckung dieser Einzelheiten kaum mehr bezweifeln, daß dieser Unfall eigentlich eine Veranstaltung war, so wollen wir doch nicht versäumen, die Geschicklichkeit zu bewundern, welche den Zufall nötigte, die Strafe. so passend für die Schuld auszuteilen. Denn nun war ihr das Cancantanzen für längere Zeit unmöglich gemacht.
 
 <!-- id: freud-04-01-0787 -->
-
-<a id="freud-04-01-0787"></a>
 
 <!-- gw-pages: 199,200 -->
 <!-- gw-status: collated -->
@@ -7716,8 +6358,6 @@ Von eigenen Selbstbeschädigungen weiß ich in ruhigen Zeiten wenig zu berichten
 
 <!-- id: freud-04-01-0788 -->
 
-<a id="freud-04-01-0788"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 687 -->
@@ -7726,8 +6366,6 @@ Von eigenen Selbstbeschädigungen weiß ich in ruhigen Zeiten wenig zu berichten
 Einer meiner Knaben, dessen lebhaftes Temperament der Krankenpflege Schwierigkeiten zu bereiten pflegte, hatte eines Morgens einen Zornanfall gehabt, weil man ihm zugemutet hatte, den Vormittag im Bette zuzubringen, und gedroht sich umzubringen, wie es ihm aus der Zeitung bekannt geworden war. Abends zeigte er mir eine Beule, die er sich durch Anstoßen an die Türklinke an der Seite des Brustkorbes zugezogen hatte. Auf meine ironische Frage, wozu er das getan und was er damit gewollt habe, antwortete das elfjährige Kind wie erleuchtet: Das war mein Selbstmordversuch, mit dem ich in der Früh gedroht habe. Ich glaube übrigens nicht, daß meine Anschauungen über die Selbstbeschädigung meinen Kindern damals zugänglich waren.
 
 <!-- id: freud-04-01-0169 -->
-
-<a id="freud-04-01-0169"></a>
 
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
@@ -7738,8 +6376,6 @@ Wer an das Vorkommen von halb absichtlicher Selbstbeschädigung — wenn der ung
 
 <!-- id: freud-04-01-0170 -->
 
-<a id="freud-04-01-0170"></a>
-
 <!-- gw-pages: 201,202 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 689 -->
@@ -7748,8 +6384,6 @@ Wer an das Vorkommen von halb absichtlicher Selbstbeschädigung — wenn der ung
 Auch die bewußte Selbstmordabsicht wählt ihre Zeit, Mittel und Gelegenheit; es ist ganz im Einklang damit, wenn die unbewußte einen Anlaß abwartet, der einen Teil der Verursachung auf sich nehmen und sie durch Inanspruchnahme der Abwehrkräfte der Person von ihrer Bedrückung frei machen kann[⁵⁶](#freud-04-01-0789). Es sind keineswegs müßige Erwägungen, die ich da vorbringe; mir ist mehr als ein Fall von anscheinend zufälligem Verunglücken (zu Pferde oder aus dem Wagen) bekannt geworden, dessen nähere Umstände den Verdacht auf unbewußt zugelassenen Selbstmord rechtfertigen. Da stürzt z. B. während eines Offizierswettrennens ein Offizier vom Pferde und verletzt sich so schwer, daß er mehrere Tage nachher erliegt. Sein Benehmen, nachdem er zu sich gekommen, ist in manchen Stücken auffällig. Noch bemerkenswerter ist sein Benehmen vorher gewesen. Er ist tief verstimmt durch den Tod seiner geliebten Mutter; wird von Weinkrämpfen in der Gesellschaft seiner Kameraden befallen, er äußert Lebensüberdruß gegen seine vertrauten Freunde, will den Dienst quittieren, um an einem Kriege in Afrika Anteil zu nehmen, der ihn sonst nicht berührt[⁵⁷](#freud-04-01-0790); früher ein schneidiger Reiter, weicht er jetzt dem Reiten aus, wo es nur möglich ist. Vor dem Wettrennen endlich, dem er sich nicht entziehen kann, äußert er eine trübe Ahnung; wir werden uns bei unserer Auffassung nicht mehr verwundern, daß diese Ahnung recht behielt. Man wird mir entgegenhalten, es sei ja ohne weiteres verständlich, daß ein Mensch in solch nervöser Depression das Tier nicht zu meistern versteht wie in gesunden Tagen. Ich bin ganz einverstanden; nur möchte ich den Mechanismus dieser motorischen Hemmung durch die „Nervosität“ in der hier betonten Selbstvernichtungsabsicht suchen.
 
 <!-- id: freud-04-01-0789 -->
-
-<a id="freud-04-01-0789"></a>
 
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
@@ -7763,8 +6397,6 @@ Auch die bewußte Selbstmordabsicht wählt ihre Zeit, Mittel und Gelegenheit; es
 
 <!-- id: freud-04-01-0790 -->
 
-<a id="freud-04-01-0790"></a>
-
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 691 -->
@@ -7777,8 +6409,6 @@ Auch die bewußte Selbstmordabsicht wählt ihre Zeit, Mittel und Gelegenheit; es
 
 <!-- id: freud-04-01-0791 -->
 
-<a id="freud-04-01-0791"></a>
-
 <!-- gw-pages: 202 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 692 -->
@@ -7787,8 +6417,6 @@ Auch die bewußte Selbstmordabsicht wählt ihre Zeit, Mittel und Gelegenheit; es
 S. Ferenczi in Budapest hat mir die Analyse eines Falles von angeblich zufälliger Schußverletzung, den er für einen unbewußten Selbstmordversuch erklärt, zur Veröffentlichung überlassen. Ich kann mich mit seiner Auffassung nur einverstanden erklären:
 
 <!-- id: freud-04-01-0792 -->
-
-<a id="freud-04-01-0792"></a>
 
 <!-- gw-pages: 202,203 -->
 <!-- gw-status: collated -->
@@ -7799,8 +6427,6 @@ S. Ferenczi in Budapest hat mir die Analyse eines Falles von angeblich zufällig
 
 <!-- id: freud-04-01-0793 -->
 
-<a id="freud-04-01-0793"></a>
-
 <!-- gw-pages: 203 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 694 -->
@@ -7809,8 +6435,6 @@ S. Ferenczi in Budapest hat mir die Analyse eines Falles von angeblich zufällig
 Eine andere, mir vom Beobachter überlassene Analyse einer anscheinend zufälligen Selbstbeschädigung bringt das Sprichwort: „Wer anderen eine Grube gräbt, fällt selbst hinein“ in Erinnerung.
 
 <!-- id: freud-04-01-0794 -->
-
-<a id="freud-04-01-0794"></a>
 
 <!-- gw-pages: 203,204 -->
 <!-- gw-status: collated -->
@@ -7821,8 +6445,6 @@ Eine andere, mir vom Beobachter überlassene Analyse einer anscheinend zufällig
 
 <!-- id: freud-04-01-0795 -->
 
-<a id="freud-04-01-0795"></a>
-
 <!-- gw-pages: 204 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 696 -->
@@ -7831,8 +6453,6 @@ Eine andere, mir vom Beobachter überlassene Analyse einer anscheinend zufällig
 Ich war mit dieser Determinierung ihres Unfalles nicht zufrieden und fragte, ob sie nicht vielleicht etwas mehr zu erzählen wüßte. Ja, gerade vor dem Unfall hatte sie in einem Laden von der entgegengesetzten Seite der Straße ein hübsches Bild gesehen, das sie sich ganz plötzlich als Schmuck für die Kinderstube wünschte und darum sofort kaufen wollte: da ging sie geradeaus auf den Laden zu, ohne auf die Straße zu achten, stolperte über den Steinhaufen und fiel mit ihrem Gesichte gegen die Hausmauer, ohne auch nur den leisesten Versuch zu machen, sich mit den Händen zu schützen. Der Vorsatz, das Bild zu kaufen, war gleich vergessen, und sie ging eiligst nach Hause. — ‚Aber warum haben Sie nicht besser zugeschaut?‘ fragte ich. — ‚Ja, antwortete sie, ‚es war vielleicht doch eine Strafe! Wegen der Geschichte, welche ich Ihnen schon im Vertrauen erzählt habe.‘ — ‚Hat diese Geschichte Sie dann noch immer so gequält?‘ — ‚Ja — nachher habe ich es sehr bedauert, mich selbst boshaft, verbrecherisch und unmoralisch gefunden, aber ich war damals fast verrückt vor Nervosität.‘
 
 <!-- id: freud-04-01-0796 -->
-
-<a id="freud-04-01-0796"></a>
 
 <!-- gw-pages: 204 -->
 <!-- gw-status: collated -->
@@ -7843,8 +6463,6 @@ Es hatte sich um einen Abortus gehandelt, welchen sie mit Einverständnis ihres 
 
 <!-- id: freud-04-01-0797 -->
 
-<a id="freud-04-01-0797"></a>
-
 <!-- gw-pages: 204,205 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 698 -->
@@ -7853,8 +6471,6 @@ Es hatte sich um einen Abortus gehandelt, welchen sie mit Einverständnis ihres 
 ‚Öfters mache ich mir den Vorwurf: aber du hast doch dein Kind töten lassen, und ich hatte Angst, daß so etwas doch nicht ohne Strafe bleiben könnte. Jetzt, da Sie mir versichert haben, daß mit den Augen nichts Schlimmes vorliegt, bin ich ganz beruhigt: ich bin nun sowieso schon genügend gestraft‘
 
 <!-- id: freud-04-01-0798 -->
-
-<a id="freud-04-01-0798"></a>
 
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->
@@ -7865,8 +6481,6 @@ Dieser Unfall war also eine Selbstbestrafung einerseits, um für ihre Untat zu b
 
 <!-- id: freud-04-01-0799 -->
 
-<a id="freud-04-01-0799"></a>
-
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 700 -->
@@ -7875,8 +6489,6 @@ Dieser Unfall war also eine Selbstbestrafung einerseits, um für ihre Untat zu b
 Dieser Gedanke wurde nicht bewußt, aber statt dessen benützte sie in diesem, ich möchte sagen, psychologischen Moment die Situation, um den Steinhaufen, der ihr dafür geeignet schien, in unauffälliger Weise für die Selbstbestrafung zu verwenden; deswegen streckte sie beim Fallen auch nicht einmal die Hände aus und darum kam es auch nicht zu einem heftigen Erschrecken. Die zweite, wahrscheinlich geringere Determinierung ihres Unfalles ist wohl die Selbstbestrafung wegen des unbewußten Beseitigungswunsches gegen ihren, allerdings in dieser Affäre mitschuldigen Mann. Dieser Wunsch hatte sich durch die vollkommen überflüssige Warnung verraten, in der Straße mit dem Steinhaufen ja gut aufzupassen, da der Mann, eben weil er schlecht zu Fuß war, sehr vorsichtig ging[⁵⁸](#freud-04-01-0800).“
 
 <!-- id: freud-04-01-0800 -->
-
-<a id="freud-04-01-0800"></a>
 
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->
@@ -7890,8 +6502,6 @@ Dieser Gedanke wurde nicht bewußt, aber statt dessen benützte sie in diesem, i
 
 <!-- id: freud-04-01-0801 -->
 
-<a id="freud-04-01-0801"></a>
-
 <!-- gw-pages: 206 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 702 -->
@@ -7901,8 +6511,6 @@ Wenn man die näheren Umstände des Falles erwägt, wird man auch geneigt sein, 
 
 <!-- id: freud-04-01-0802 -->
 
-<a id="freud-04-01-0802"></a>
-
 <!-- gw-pages: 206 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 703 -->
@@ -7911,8 +6519,6 @@ Wenn man die näheren Umstände des Falles erwägt, wird man auch geneigt sein, 
 „Eine Dame, deren Schwiegersohn nach Deutschland abreisen mußte, um dort in Militärdienst zu gehen, verbrühte sich den Fuß unter folgenden Umständen. Ihre Tochter erwartete bald die Niederkunft, und die Gedanken an die Kriegsgefahren stimmten selbstverständlich die ganze Familie nicht sehr munter. Am Tage vor der Abreise hatte sie ihren Schwiegersohn und ihre Tochter zum Essen eingeladen. Sie bereitete selber in der Küche das Essen, nachdem sie zuerst, sonderbar genug, ihre hohen Schnürstiefel mit Plattfußsohlen, auf denen sie bequem gehen kann und die sie auch zu Hause gewöhnlich trägt, mit einem Paar zu großer, oben offener Pantoffeln ihres Mannes vertauscht hatte. Als sie eine große Pfanne kochender Suppe vom Feuer nahm, ließ sie diese fallen und verbrühte sich dadurch ziemlich ernst einen Fuß, zumal den Fußrücken, der vom offenen Pantoffel nicht geschützt wurde. — Selbstverständlich wurde dieser Unfall von jedermann auf Rechnung ihrer begreiflichen ‚Nervosität‘ geschrieben. Die ersten Tage nach diesem Brandopfer war sie mit heißen Gegenständen sehr vorsichtig, wodurch sie aber nicht gehindert wurde, sich wenige Tage später den einen Puls mit heißer Brühe zu verbrühen[⁵⁹](#freud-04-01-0803).
 
 <!-- id: freud-04-01-0803 -->
-
-<a id="freud-04-01-0803"></a>
 
 <!-- gw-pages: 206 -->
 <!-- gw-status: collated -->
@@ -7931,11 +6537,9 @@ Wenn man die näheren Umstände des Falles erwägt, wird man auch geneigt sein, 
 > <!-- gw-note-anchor: freud-04-01-0802 -->
 > <!-- gw-note-head: freud-04-01-0803 -->
 > <!-- gw-type: note -->
-> <a id="freud-04-01-0804"></a>„Im September vorigen Jahres lernte ich ein Fräulein Z. kennen, Alter 34 Jahre. Sie lebte in wohlhabenden Verhältnissen, war vor dem Kriege verlobt gewesen, der Bräutigam jedoch als aktiver Offizier 1916 gefallen. Wir lernten einander kennen und lieben, zunächst ohne den Gedanken einer Heirat, da die Umstände, namentlich der Altersunterschied — ich selbst war 27 Jahre — es beiderseitig nicht zuzulassen schienen. Da wir in der gleichen Straße uns gegenüber wohnten und wir täglich zusammen waren, nahm der Verkehr im Laufe der Zeit intime Formen an. Damit rückte der Gedanke einer ehelichen Verbindung näher, und ich stimmte ihm schließlich selbst zu. Zu Ostern d. J. war die Verlobung geplant; Fräulein Z. beabsichtigte jedoch vorher eine Reise zu ihren Verwandten in M. zu unternehmen, die durch einen infolge des Kapp-Putsches hervorgerufenen Eisenbahnerstreik plötzlich verhindert wurde. Die trüben Aussichten, die sich für die weitere Zukunft durch den Sieg der Arbeiterschaft und dessen Folgen zu eröffnen schienen, machten sich kurze Zeit auch in unserer Stimmung, besonders aber bei Fräulein Z., die auch sonst recht wechselnden Stimmungen unterworfen war, geltend, da sie neue Hindernisse für unsere Zukunft zu sehen glaubte. Am Samstag, dem 20. März, jedoch befand sie sich in ausnehmend froher Gemütsverfassung, ein Umstand, der mich geradezu überraschte und mitriß, so daß wir alles in den rosigsten Farben zu sehen glaubten. Wir hatten einige Tage vorher davon gesprochen, gelegentlich gemeinsam zur Kirche zu gehen, ohne jedoch eine bestimmte Zeit festzusetzen. Am folgenden Morgen, Sonntag den 21. März, um 9 Uhr 15 Minuten, rief sie mich telephonisch an, ich möchte sie gleich zum Kirchgang abholen, was ich ihr indes abschlug, da ich nicht rechtzeitig hätte fertig werden können und überdies Arbeiten erledigen wollte. Fräulein Z. war merklich enttäuscht, machte sich dann allein auf den Weg, traf auf der Treppe ihres Hauses einen Bekannten, mit dem zusammen sie den kurzen Weg durch die Tauentzienstraße bis zur Rankestraße ging; in bester Stimmung, ohne daß sie irgend etwas uber unser Gespräch äußerte. Der Herr verabschiedete sich mit einem Scherzwort — Fräulein Z. hatte nur den an dieser Stelle verbreiterten und klar übersehbaren Damm zu überschreiten — da wurde sie dicht am Bürgersteig von einer Pferdedroschke überfahren (Leberquetschung, die einige Stunden später den Tod herbeiführte). — Die Stelle haben wir früher Hunderte von Malen begangen; Fräulein Z. war überaus vorsichtig, hat mich selbst sehr oft vor Unvorsichtigkeiten zurückgehalten, an diesem Morgen fuhren fast überhaupt keine Fuhrwerke, die Straßenbahnen, Onmibusse usw. streikten — gerade nm diese Zeit herrschte fast absolute Ruhe, die Droschke mußte sie, wenn nicht sehen, unbedingt hören! — Alle Welt ‚glaubt an einen ‚Zufall' — mein erster Gedanke war: Das ist unmöglich — von einer Absicht kann allerdings auch keine Rede sein. Ich versuchte eine psychologische Erklärung. Nach längerer Zeit glaubte ich sie in Ihrer ‚Psychopathologie des Alltagslebens‘ gefunden zu haben. Zumal Fräulein Z. bisweilen eine gewisse Neigung zum Selbstmord äußerte, ja, auch mich dazu zu veranlassen suchte, Gedanken, die ich ihr oft genug ausgeredet habe; z. B. begann sie noch zwei Tage vorher nach der Rückkehr von einem Spaziergang äußerlich ganz unmotiviert von ihrem Tode und Erbschaftsregulierungen zu sprechen; letztere hat sie übrigens nicht vorgenommen! Ein Zeichen, daß diese Äußerungen bestimmt auf keine Absicht zurückzuführen sind. Wenn ich mein unmaßgebliches Urteil darüber aussprechen darf, so wäre es das, daß ich in diesem Unglück nicht einen Zufall, auch keine Wirkung einer Bewußtseinstrübung, sondern eine in unbewußter Absicht ausgeführte absichtliche Selbstvernichtung sehe, die als zufällige Verunglückung maskiert war. Bestärkt werde ich in dieser Auffassung durch Äußerungen von Fräulein Z. gegenüber ihren Verwandten, sowohl früher, als sie mich noch nicht kannte, als auch später, wie auch mir gegenüber bis in die letzten Tage hinein — alles aufzufassen als eine Wirkung des Verlustes ihres früheren Bräutigams, den nichts in ihren Augen zu ersetzen imstande war.“
+> „Im September vorigen Jahres lernte ich ein Fräulein Z. kennen, Alter 34 Jahre. Sie lebte in wohlhabenden Verhältnissen, war vor dem Kriege verlobt gewesen, der Bräutigam jedoch als aktiver Offizier 1916 gefallen. Wir lernten einander kennen und lieben, zunächst ohne den Gedanken einer Heirat, da die Umstände, namentlich der Altersunterschied — ich selbst war 27 Jahre — es beiderseitig nicht zuzulassen schienen. Da wir in der gleichen Straße uns gegenüber wohnten und wir täglich zusammen waren, nahm der Verkehr im Laufe der Zeit intime Formen an. Damit rückte der Gedanke einer ehelichen Verbindung näher, und ich stimmte ihm schließlich selbst zu. Zu Ostern d. J. war die Verlobung geplant; Fräulein Z. beabsichtigte jedoch vorher eine Reise zu ihren Verwandten in M. zu unternehmen, die durch einen infolge des Kapp-Putsches hervorgerufenen Eisenbahnerstreik plötzlich verhindert wurde. Die trüben Aussichten, die sich für die weitere Zukunft durch den Sieg der Arbeiterschaft und dessen Folgen zu eröffnen schienen, machten sich kurze Zeit auch in unserer Stimmung, besonders aber bei Fräulein Z., die auch sonst recht wechselnden Stimmungen unterworfen war, geltend, da sie neue Hindernisse für unsere Zukunft zu sehen glaubte. Am Samstag, dem 20. März, jedoch befand sie sich in ausnehmend froher Gemütsverfassung, ein Umstand, der mich geradezu überraschte und mitriß, so daß wir alles in den rosigsten Farben zu sehen glaubten. Wir hatten einige Tage vorher davon gesprochen, gelegentlich gemeinsam zur Kirche zu gehen, ohne jedoch eine bestimmte Zeit festzusetzen. Am folgenden Morgen, Sonntag den 21. März, um 9 Uhr 15 Minuten, rief sie mich telephonisch an, ich möchte sie gleich zum Kirchgang abholen, was ich ihr indes abschlug, da ich nicht rechtzeitig hätte fertig werden können und überdies Arbeiten erledigen wollte. Fräulein Z. war merklich enttäuscht, machte sich dann allein auf den Weg, traf auf der Treppe ihres Hauses einen Bekannten, mit dem zusammen sie den kurzen Weg durch die Tauentzienstraße bis zur Rankestraße ging; in bester Stimmung, ohne daß sie irgend etwas uber unser Gespräch äußerte. Der Herr verabschiedete sich mit einem Scherzwort — Fräulein Z. hatte nur den an dieser Stelle verbreiterten und klar übersehbaren Damm zu überschreiten — da wurde sie dicht am Bürgersteig von einer Pferdedroschke überfahren (Leberquetschung, die einige Stunden später den Tod herbeiführte). — Die Stelle haben wir früher Hunderte von Malen begangen; Fräulein Z. war überaus vorsichtig, hat mich selbst sehr oft vor Unvorsichtigkeiten zurückgehalten, an diesem Morgen fuhren fast überhaupt keine Fuhrwerke, die Straßenbahnen, Onmibusse usw. streikten — gerade nm diese Zeit herrschte fast absolute Ruhe, die Droschke mußte sie, wenn nicht sehen, unbedingt hören! — Alle Welt ‚glaubt an einen ‚Zufall' — mein erster Gedanke war: Das ist unmöglich — von einer Absicht kann allerdings auch keine Rede sein. Ich versuchte eine psychologische Erklärung. Nach längerer Zeit glaubte ich sie in Ihrer ‚Psychopathologie des Alltagslebens‘ gefunden zu haben. Zumal Fräulein Z. bisweilen eine gewisse Neigung zum Selbstmord äußerte, ja, auch mich dazu zu veranlassen suchte, Gedanken, die ich ihr oft genug ausgeredet habe; z. B. begann sie noch zwei Tage vorher nach der Rückkehr von einem Spaziergang äußerlich ganz unmotiviert von ihrem Tode und Erbschaftsregulierungen zu sprechen; letztere hat sie übrigens nicht vorgenommen! Ein Zeichen, daß diese Äußerungen bestimmt auf keine Absicht zurückzuführen sind. Wenn ich mein unmaßgebliches Urteil darüber aussprechen darf, so wäre es das, daß ich in diesem Unglück nicht einen Zufall, auch keine Wirkung einer Bewußtseinstrübung, sondern eine in unbewußter Absicht ausgeführte absichtliche Selbstvernichtung sehe, die als zufällige Verunglückung maskiert war. Bestärkt werde ich in dieser Auffassung durch Äußerungen von Fräulein Z. gegenüber ihren Verwandten, sowohl früher, als sie mich noch nicht kannte, als auch später, wie auch mir gegenüber bis in die letzten Tage hinein — alles aufzufassen als eine Wirkung des Verlustes ihres früheren Bräutigams, den nichts in ihren Augen zu ersetzen imstande war.“
 
 <!-- id: freud-04-01-0171 -->
-
-<a id="freud-04-01-0171"></a>
 
 <!-- gw-pages: 207,208,209 -->
 <!-- gw-status: collated -->
@@ -7946,8 +6550,6 @@ Wenn so ein Wüten gegen die eigene Integrität und das eigene Leben hinter ansc
 
 <!-- id: freud-04-01-0805 -->
 
-<a id="freud-04-01-0805"></a>
-
 <!-- gw-pages: 209 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 707 -->
@@ -7957,8 +6559,6 @@ J. Stärcke (l. c.) hat ein Beispiel dafür gegeben, daß Dichter kein Bedenken 
 
 <!-- id: freud-04-01-0806 -->
 
-<a id="freud-04-01-0806"></a>
-
 <!-- gw-pages: 209 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 708 -->
@@ -7967,8 +6567,6 @@ J. Stärcke (l. c.) hat ein Beispiel dafür gegeben, daß Dichter kein Bedenken 
 „In einer der Skizzen von Heyermans[⁶⁰](#freud-04-01-0807) kommt ein Beispiel von Vergreifen oder, genauer gesagt, Fehlgreifen vor, das vom Autor als dramatisches Motiv angewandt wird.
 
 <!-- id: freud-04-01-0807 -->
-
-<a id="freud-04-01-0807"></a>
 
 <!-- gw-pages: 209 -->
 <!-- gw-status: collated -->
@@ -7982,8 +6580,6 @@ J. Stärcke (l. c.) hat ein Beispiel dafür gegeben, daß Dichter kein Bedenken 
 
 <!-- id: freud-04-01-0808 -->
 
-<a id="freud-04-01-0808"></a>
-
 <!-- gw-pages: 210 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 710 -->
@@ -7992,8 +6588,6 @@ J. Stärcke (l. c.) hat ein Beispiel dafür gegeben, daß Dichter kein Bedenken 
 Es ist die Skizze ‚Tom und Teddie. — Von einem Taucherpaar — das in einem Spezialitätentheater auftritt, längere Zeit unterm Wasser bleibt und dort Kunststücke ausführt in einem eisernen Bassin mit gläsernen Wänden — hält die Frau es seit kurzem mit einem anderen Mann, einem Dresseur. Der Mann-Taucher. hat sie gerade vor der Vorstellung zusammen im Ankleidezimmer ertappt. Stille Szene, drohende Blicke und der Taucher sagt: ‚Nachher!‘ — Die Vorstellung fängt an. — Der Taucher wird das schwierigste Kunststück machen, er bleibt ‚zwei und eine halbe Minute in einer hermetisch geschlossenen Kiste unterm Wasser. — Sie hatten dieses Kunststück schon öfters gemacht, die Kiste wurde geschlossen, und ‚Teddie zeigt dem Publikum, das auf seinen Uhren die Zeit kontrollierte, den Schlüssel‘. Sie ließ auch absichtlich den Schlüssel ein paarmal ins Bassin fallen und tauchte dann eilig danach, um nicht zu spät zu sein, wenn der Koffer geöffnet werden mußte.
 
 <!-- id: freud-04-01-0809 -->
-
-<a id="freud-04-01-0809"></a>
 
 <!-- gw-pages: 210 -->
 <!-- gw-status: collated -->
@@ -8004,8 +6598,6 @@ An diesem Abend des 31. Jänner wurde Tom wie gewöhnlich von den kleinen Finger
 
 <!-- id: freud-04-01-0810 -->
 
-<a id="freud-04-01-0810"></a>
-
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 712 -->
@@ -8014,8 +6606,6 @@ An diesem Abend des 31. Jänner wurde Tom wie gewöhnlich von den kleinen Finger
 Lachend, ohne zu zaudern, kletterte Teddie über den Rand des Bassins. Lachend — er hielt es wohl aus — kam sie die Leiter herunter. Lachend verschwand sie unter dem Fußgestell, um dort zu suchen, und als sie den Schlüssel nicht sofort fand, bückte sie sich mit einer Mimik zum Stehlen, mit einem Ausdruck auf ihrem Gesichte, als ob sie sagte: ‚O jemine, wie das doch lästig ist!“ an der Vorderseite des Flaggentuches.
 
 <!-- id: freud-04-01-0811 -->
-
-<a id="freud-04-01-0811"></a>
 
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
@@ -8026,8 +6616,6 @@ Unterdessen machte Tom seine drolligen Grimassen hinter dem Guckloch, wie wenn a
 
 <!-- id: freud-04-01-0812 -->
 
-<a id="freud-04-01-0812"></a>
-
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 714 -->
@@ -8036,8 +6624,6 @@ Unterdessen machte Tom seine drolligen Grimassen hinter dem Guckloch, wie wenn a
 Zwei Minuten und achtundfünfzig Sekunden...
 
 <!-- id: freud-04-01-0813 -->
-
-<a id="freud-04-01-0813"></a>
 
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
@@ -8048,8 +6634,6 @@ Drei Minuten sieben Sekunden... zwölf Sekunden...
 
 <!-- id: freud-04-01-0814 -->
 
-<a id="freud-04-01-0814"></a>
-
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 716 -->
@@ -8058,8 +6642,6 @@ Drei Minuten sieben Sekunden... zwölf Sekunden...
 Bravo! Bravo! Bravo!...
 
 <!-- id: freud-04-01-0815 -->
-
-<a id="freud-04-01-0815"></a>
 
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
@@ -8070,8 +6652,6 @@ Da entstand eine Bestürzung im Saale und ein Scharren mit den Füßen, weil auc
 
 <!-- id: freud-04-01-0816 -->
 
-<a id="freud-04-01-0816"></a>
-
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 718 -->
@@ -8080,8 +6660,6 @@ Da entstand eine Bestürzung im Saale und ein Scharren mit den Füßen, weil auc
 Sechs englische Tänzerinnen traten auf — dann der Mann mit den Ponys, Hunden und Affen. Und so weiter.
 
 <!-- id: freud-04-01-0817 -->
-
-<a id="freud-04-01-0817"></a>
 
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
@@ -8092,8 +6670,6 @@ Erst am nächsten Morgen vernahm das Publikum, daß ein Unglück geschehen war, 
 
 <!-- id: freud-04-01-0818 -->
 
-<a id="freud-04-01-0818"></a>
-
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 720 -->
@@ -8102,8 +6678,6 @@ Erst am nächsten Morgen vernahm das Publikum, daß ein Unglück geschehen war, 
 Aus dem Zitierten geht hervor, wie vorzüglich dieser Künstler selber das Wesen der Symptomhandlung verstanden. haben muß, um uns so treffend die tiefere Ursache der tödlichen Ungeschicklichkeit vorzuführen.“
 
 <!-- id: freud-04-01-0819 -->
-
-<a id="freud-04-01-0819"></a>
 
 <!-- gw-pages: 212 -->
 <!-- gw-status: collated -->
@@ -8114,8 +6688,6 @@ Aus dem Zitierten geht hervor, wie vorzüglich dieser Künstler selber das Wesen
 
 <!-- id: freud-04-01-0820 -->
 
-<a id="freud-04-01-0820"></a>
-
 <!-- gw-pages: 212 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 722 -->
@@ -8124,8 +6696,6 @@ Aus dem Zitierten geht hervor, wie vorzüglich dieser Künstler selber das Wesen
 ## SYMPTOM- UND ZUFALLSHANDLUNGEN
 
 <!-- id: freud-04-01-0173 -->
-
-<a id="freud-04-01-0173"></a>
 
 <!-- gw-pages: 212 -->
 <!-- gw-status: collated -->
@@ -8136,8 +6706,6 @@ Die bisher beschriebenen Handlungen, in denen wir die Ausführung einer unbewuß
 
 <!-- id: freud-04-01-0174 -->
 
-<a id="freud-04-01-0174"></a>
-
 <!-- gw-pages: 212,213 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 724 -->
@@ -8146,8 +6714,6 @@ Die bisher beschriebenen Handlungen, in denen wir die Ausführung einer unbewuß
 Ich habe eine große Anzahl solcher Zufallshandlungen bei mir und anderen gesammelt, und meine nach gründlicher Untersuchung der einzelnen Beispiele, daß sie eher den Namen von Symptomhandlungen verdienen. Sie bringen etwas zum Ausdruck, was der Täter selbst nicht in ihnen vermutet und was er in der Regel nicht mitzuteilen, sondern für sich zu behalten beabsichtigt. Sie spielen also ganz so wie alle anderen bisher betrachteten Phänomene die Rolle von Symptomen.
 
 <!-- id: freud-04-01-0175 -->
-
-<a id="freud-04-01-0175"></a>
 
 <!-- gw-pages: 213 -->
 <!-- gw-status: collated -->
@@ -8158,8 +6724,6 @@ Die reichste Ausbeute an solchen Zufalls- oder Symptomhandlungen erhält man all
 
 <!-- id: freud-04-01-0176 -->
 
-<a id="freud-04-01-0176"></a>
-
 <!-- gw-pages: 213 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 726 -->
@@ -8168,8 +6732,6 @@ Die reichste Ausbeute an solchen Zufalls- oder Symptomhandlungen erhält man all
 1&#41; Eine junge Frau erzählt als Einfall während der Sitzung, daß sie sich gestern beim Nägelschneiden „ins Fleisch geschnitten, während sie das feine Häutchen im Nagelbett abzutragen bemüht war“. Das ist so wenig interessant, daß man sich verwundert fragt, wozu es überhaupt erinnert und erwähnt wird, und auf die Vermutung gerät, man habe es mit einer Symptomhandlung zu tun. Es war auch wirklich der Ringfinger, an dem das kleine Ungeschick vorfiel, der Finger, an dem man den Ehering trägt. Es war überdies ihr Hochzeitstag, was der Verletzung des feinen Häutchens einen ganz bestimmten, leicht zu erratenden Sinn verleiht. Sie erzählt auch gleichzeitig einen Traum, der auf die Ungeschicklichkeit ihres Mannes und auf ihre Anästhesie als Frau anspielt. Warum war es aber der Ringfinger der linken Hand, an dem sie sich verletzte, da man doch den Ehering an der rechten Hand trägt? Ihr Mann ist Jurist, „Doktor der Rechte“, und ihre geheime Neigung hatte als Mädchen einem Arzt, (scherzhaft: „Doktor der Linke“) gehört. Eine Ehe zur linken Hand hat auch ihre bestimmte Bedeutung.
 
 <!-- id: freud-04-01-0177 -->
-
-<a id="freud-04-01-0177"></a>
 
 <!-- gw-pages: 213,214 -->
 <!-- gw-status: collated -->
@@ -8180,8 +6742,6 @@ Die reichste Ausbeute an solchen Zufalls- oder Symptomhandlungen erhält man all
 
 <!-- id: freud-04-01-0178 -->
 
-<a id="freud-04-01-0178"></a>
-
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 728 -->
@@ -8190,8 +6750,6 @@ Die reichste Ausbeute an solchen Zufalls- oder Symptomhandlungen erhält man all
 Die Besucherin war eine angesehene Dame, der sie bei einer anderen Wohltätigkeitsaktion beisteht. Diese Dame wollte eine Reihe Namen von Personen notieren, an die man sich um Unterstützung wenden könnte. Es fehlte an Papier, da griff meine Patientin nach dem Kuvert auf ihrem Schreibtisch und riß es, ohne sich an seinen Inhalt zu besinnen, in zwei Stücke, von denen sie eines selbst behielt, um ein Duplikat der Namenliste zu haben, das andere ihrer Besucherin übergab. Man bemerke die Harmlosigkeit dieses unzweckmäßigen Vorgehens. Eine Hundertguldennote erleidet bekanntlich keine Einbuße an ihrem Werte, wenn sie zerrissen wird, falls sie sich aus den Rißstücken vollständig zusammensetzen läßt. Daß die Dame das Stück Papier nicht wegwerfen würde, war durch die Wichtigkeit der darauf stehenden Namen verbürgt, und ebenso litt es keinen Zweifel, daß sie den wertvollen Inhalt zurückstellen würde, sobald sie ihn bemerkt hätte.
 
 <!-- id: freud-04-01-0179 -->
-
-<a id="freud-04-01-0179"></a>
 
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
@@ -8202,8 +6760,6 @@ Welchem unbewußten Gedanken sollte aber diese Zufallshandlung, die sich durch e
 
 <!-- id: freud-04-01-0180 -->
 
-<a id="freud-04-01-0180"></a>
-
 <!-- gw-pages: 214,215 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 730 -->
@@ -8212,8 +6768,6 @@ Welchem unbewußten Gedanken sollte aber diese Zufallshandlung, die sich durch e
 Es kommt aber anderes Material hinzu. Eines Tages vorher hatte eine Vermittlerin ganz anderer Art bei einer Verwandten angefragt, ob das gnädige Fräulein wohl die Bekanntschaft eines gewissen Herrn machen wolle, und am Morgen, einige Stunden vor dem Besuche der Dame, war der Werbebrief des Freiers eingetroffen, der viel Anlaß zur Heiterkeit gegeben hatte. Als nun die Dame das Gespräch mit einer Erkundigung nach dem Befinden meiner Patientin eröffnete, konnte diese wohl gedacht haben: „Den richtigen Arzt hast du mir zwar empfohlen, wenn du mir aber zum richtigen Manne (und dahinter: zu einem Kinde) verhelfen könntest, wäre ich dir doch dankbarer.“ Von diesem verdrängt gehaltenen Gedanken aus flossen ihr die beiden Vermittlerinnen in eins zusammen, und sie überreichte der Besucherin das Honorar, das ihre Phantasie der anderen zu geben bereit war. Völlig verbindlich wird diese Lösung, wenn ich hinzufüge, daß ich ihr erst am Abend vorher von solchen Zufalls- oder Symptomhandlungen erzählt hatte. Sie bediente sich dann der nächsten Gelegenheit, um etwas Analoges zu produzieren.
 
 <!-- id: freud-04-01-0181 -->
-
-<a id="freud-04-01-0181"></a>
 
 <!-- gw-pages: 215,216 -->
 <!-- gw-status: collated -->
@@ -8224,8 +6778,6 @@ Eine Gruppierung der so überaus häufigen Zufalls- und Symptomhandlungen könnt
 
 <!-- id: freud-04-01-0821 -->
 
-<a id="freud-04-01-0821"></a>
-
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 732 -->
@@ -8234,8 +6786,6 @@ Eine Gruppierung der so überaus häufigen Zufalls- und Symptomhandlungen könnt
 Ich kann es mir nicht versagen, an wenigstens einem Beispiel zu zeigen, wie innig eine gewohnheitsmäßig ausgeführte Symbolhandlung mit dem Intimsten und Wichtigsten im Leben eines Gesunden verknüpft sein kann[⁶¹](#freud-04-01-1024):
 
 <!-- id: freud-04-01-1024 -->
-
-<a id="freud-04-01-1024"></a>
 
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
@@ -8249,8 +6799,6 @@ Ich kann es mir nicht versagen, an wenigstens einem Beispiel zu zeigen, wie inni
 
 <!-- id: freud-04-01-0822 -->
 
-<a id="freud-04-01-0822"></a>
-
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 734 -->
@@ -8259,8 +6807,6 @@ Ich kann es mir nicht versagen, an wenigstens einem Beispiel zu zeigen, wie inni
 „Wie Professor Freud uns gelehrt hat, spielt die Symbolik im kindlichen Leben des Normalen eine größere Rolle, als man nach früheren psychoanalytischen Erfahrungen erwartete; im Hinblick darauf mag die folgende kurze Analyse von einigem Interesse sein, insbesondere wegen ihrer medizinischen Ausblicke.
 
 <!-- id: freud-04-01-0824 -->
-
-<a id="freud-04-01-0824"></a>
 
 <!-- gw-pages: 216,217 -->
 <!-- gw-status: collated -->
@@ -8271,8 +6817,6 @@ Ein Arzt stieß bei der Wiedereinrichtung seiner Möbel in einem neuen Heim auf 
 
 <!-- id: freud-04-01-0825 -->
 
-<a id="freud-04-01-0825"></a>
-
 <!-- gw-pages: 217,218 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 736 -->
@@ -8281,8 +6825,6 @@ Ein Arzt stieß bei der Wiedereinrichtung seiner Möbel in einem neuen Heim auf 
 Als erste Erinnerung fiel ihm die Tatsache ein, daß als Student der Medizin die Gewohnheit seines Spitalarztes auf ihn Eindruck gemacht hatte, der immerwährend ein einfaches Stethoskop bei seinen Besuchen in den Krankensälen in der Hand gehalten hatte, obgleich er es niemals benützte. Er hatte diesen Arzt sehr bewundert und war ihm außerordentlich zugetan. Später, als er selbst die Spitalpraxis ausübte, nahm er die gleiche Gewohnheit an und hätte sich unbehaglich gefühlt, wenn er durch ein Versehen sein Zimmer verlassen hätte, ohne das Instrument in der Hand zu schwingen. Die Nutzlosigkeit dieser Gewohnheit zeigte sich jedoch nicht nur in der Tatsache, daß das einzige Stethoskop, welches er in Wirklichkeit benutzte, eines für beide Ohren war, das er in der Tasche trug, sondern auch darin, daß sie fortgesetzt wurde, als er auf der chirurgischen Abteilung war und überhaupt kein Stethoskop mehr brauchte. Die Bedeutung dieser Beobachtungen wird sogleich klar, wenn wir auf die phallische Natur dieser symbolischen Handlung hinweisen.
 
 <!-- id: freud-04-01-0826 -->
-
-<a id="freud-04-01-0826"></a>
 
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
@@ -8293,8 +6835,6 @@ Als nächstes erinnerte er die Tatsache, daß ihn als kleinen Jungen die Gewohnh
 
 <!-- id: freud-04-01-0827 -->
 
-<a id="freud-04-01-0827"></a>
-
 <!-- gw-pages: 218,219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 738 -->
@@ -8304,8 +6844,6 @@ Im Alter von acht Jahren machte die Mitteilung eines älteren Knaben Eindruck au
 
 <!-- id: freud-04-01-0828 -->
 
-<a id="freud-04-01-0828"></a>
-
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 739 -->
@@ -8314,8 +6852,6 @@ Im Alter von acht Jahren machte die Mitteilung eines älteren Knaben Eindruck au
 Dann kam ein bereits anderwärts veröffentlichter Traum[⁶²](#freud-04-01-0833) von deutlich homosexuell-masochistischer Natur, in welchem ein Mann, der eine Ersatzfigur des Arztes ist, den Träumer mit einem „Schwert“ angriff. Das Schwert erinnerte ihn an eine Geschichte in der Völsung-Nibelungen-Sage, wo Sigurd ein bloßes Schwert zwischen sich und die schlafende Brünhilde legt. Die gleiche Geschichte kommt in der Arthus-Sage vor, die unser Mann ebenfalls genau kennt.
 
 <!-- id: freud-04-01-0833 -->
-
-<a id="freud-04-01-0833"></a>
 
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
@@ -8329,8 +6865,6 @@ Dann kam ein bereits anderwärts veröffentlichter Traum[⁶²](#freud-04-01-083
 
 <!-- id: freud-04-01-0829 -->
 
-<a id="freud-04-01-0829"></a>
-
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 741 -->
@@ -8339,8 +6873,6 @@ Dann kam ein bereits anderwärts veröffentlichter Traum[⁶²](#freud-04-01-083
 Der Sinn der Sypmtomhandlung wird nun klar. Der Arzt hatte das einfache Stethoskop zwischen sich und seine Patientinnen gestellt, genau so wie Sigurd sein Schwert zwischen sich und die Frau legte, die er nicht berühren durfte. Die Handlung war eine Kompromißbildung; sie diente zweierlei Regungen: in seiner Einbildung dem unterdrückten Wunsche nachzugeben, mit irgendeiner reizenden Patientin in sexuelle Beziehungen zu treten, ihn aber zugleich zu erinnern, daß dieser Wunsch nicht verwirklicht werden konnte. Es war sozusagen ein Zauber gegen die Anfechtungen der Versuchung.
 
 <!-- id: freud-04-01-0830 -->
-
-<a id="freud-04-01-0830"></a>
 
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
@@ -8351,8 +6883,6 @@ Ich möchte hinzufügen, daß auf den Knaben die Stelle aus Lord Lyttons ‚Rich
 
 <!-- id: freud-04-01-0831 -->
 
-<a id="freud-04-01-0831"></a>
-
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 743 -->
@@ -8362,8 +6892,6 @@ Ich möchte hinzufügen, daß auf den Knaben die Stelle aus Lord Lyttons ‚Rich
 
 <!-- id: freud-04-01-0832 -->
 
-<a id="freud-04-01-0832"></a>
-
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 744 -->
@@ -8372,8 +6900,6 @@ Ich möchte hinzufügen, daß auf den Knaben die Stelle aus Lord Lyttons ‚Rich
 The pen is mightier than the sword‘[⁶³](#freud-04-01-0834),
 
 <!-- id: freud-04-01-0834 -->
-
-<a id="freud-04-01-0834"></a>
 
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
@@ -8387,8 +6913,6 @@ The pen is mightier than the sword‘[⁶³](#freud-04-01-0834),
 
 <!-- id: freud-04-01-0835 -->
 
-<a id="freud-04-01-0835"></a>
-
 <!-- gw-pages: 220 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 746 -->
@@ -8397,8 +6921,6 @@ The pen is mightier than the sword‘[⁶³](#freud-04-01-0834),
 daß er ein fruchtbarer Schriftsteller geworden ist und eine außergewöhnlich große Füllfeder benützt. Als ich ihn fragte, wozu er dies nötig habe, erwiderte er charakteristischerweise: ‚Ich habe soviel auszudrücken.‘
 
 <!-- id: freud-04-01-0836 -->
-
-<a id="freud-04-01-0836"></a>
 
 <!-- gw-pages: 220 -->
 <!-- gw-status: collated -->
@@ -8409,8 +6931,6 @@ Diese Analyse mahnt uns wieder einmal daran, welch weitreichende Einblicke in da
 
 <!-- id: freud-04-01-0182 -->
 
-<a id="freud-04-01-0182"></a>
-
 <!-- gw-pages: 220,221 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 748 -->
@@ -8419,8 +6939,6 @@ Diese Analyse mahnt uns wieder einmal daran, welch weitreichende Einblicke in da
 Ich kann noch etwa aus meiner psychotherapeutischen Erfahrung einen Fall erzählen, in dem die mit einem Klumpen Brotkrume spielende Hand eine beredte Aussage ablegte. Mein Patient war ein noch nicht 13 jähriger, seit fast zwei Jahren schwer hysterischer Knabe, den ich endlich in psychoanalytische Behandlung nahm, nachdem ein längerer Aufenthalt in einer Wasserheilanstalt sich erfolglos erwiesen hatte. Er mußte nach meiner Voraussetzung sexuelle Erfahrungen gemacht haben und seiner Altersstufe entsprechend von sexuellen Fragen gequält sein; ich hütete mich aber, ihm mit Aufklärungen zu Hilfe zu kommen, weil ich wieder einmal eine Probe auf meine Voraussetzungen anstellen wollte. Ich durfte also neugierig sein, auf welchem Wege sich das Gesuchte bei ihm andeuten würde. Da fiel es mir auf, daß er eines Tages irgend etwas zwischen den Fingern der rechten Hand rollte, damit in die Tasche fuhr, dort weiter spielte, es wieder hervorzog usw. Ich fragte nicht, was er in der Hand habe; er zeigte es mir aber, indem er plötzlich die Hand öffnete. Es war Brotkrume, die zu einem Klumpen zusammengeknetet war. In der nächsten Sitzung brachte er wieder einen solchen Klumpen mit, formte aber aus ihm, während wir das Gespräch führten, mit unglaublicher Raschheit und bei geschlossenen Augen Figuren, die mein Interesse erregten. Es waren unzweifelhaft Männchen mit Kopf, zwei Armen, zwei Beinen, wie die rohesten prähistorischen Idole, und einem Fortsatz zwischen beiden Beinen, den er in eine lange Spitze auszog. Kaum daß dieser fertig war, knetete er das Männchen wieder zusammen; später ließ er es bestehen, zog aber einen ebensolchen Fortsatz an der Rückenfläche und an anderen Stellen aus, um die Bedeutung des ersten zu verhüllen. Ich wollte ihm zeigen, wie ich ihn verstanden hatte, ihm aber dabei die Ausflucht benehmen, daß er sich bei dieser menschenformenden Tätigkeit nichts gedacht habe. In dieser Absicht fragte ich ihn plötzlich, ob er sich an die Geschichte jenes römischen Königs erinnere, der dem Abgesandten seines Sohnes eine pantomimische Antwort im Garten gegeben. Der Knabe wollte sich nicht an das erinnern, was er doch vor so viel kürzerer Zeit als ich gelernt haben mußte. Er fragte, ob das die Geschichte von dem Sklaven sei, auf dessen glattrasierten Schädel man die Antwort geschrieben habe. Nein, das gehört in die griechische Geschichte, sagte ich und erzählte: Der König Tarquinius Superbus hatte seinen Sohn Sextus veranlaßt, sich in eine feindliche latinische Stadt einzuschleichen. Der Sohn, der sich unterdes Anhang in dieser Stadt verschafft hatte, schickte einen Boten an den König mit der Frage, was nun weiter geschehen solle. Der König gab keine Antwort, sondern ging in seinen Garten, ließ sich dort die Frage wiederholen und schlug schweigend die größten und schönsten Mohnköpfe ab. Dem Boten blieb nichts übrig, als dieses dem Sextus zu berichten, der den Vater verstand und es sich angelegen sein ließ, die angesehensten Bürger der Stadt durch Mord zu beseitigen.
 
 <!-- id: freud-04-01-0183 -->
-
-<a id="freud-04-01-0183"></a>
 
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
@@ -8431,8 +6949,6 @@ Während ich redete, hielt der Knabe in seinem Kneten inne, und als ich mich ans
 
 <!-- id: freud-04-01-0837 -->
 
-<a id="freud-04-01-0837"></a>
-
 <!-- gw-pages: 222,223 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 750 -->
@@ -8441,8 +6957,6 @@ Während ich redete, hielt der Knabe in seinem Kneten inne, und als ich mich ans
 Die Symptomhandlungen, die man in fast unerschöpflicher Reichhaltigkeit bei Gesunden wie bei Kranken beobachten kann, verdienen unser Interesse aus mehr als einem Grunde. Dem Arzt dienen sie oft als wertvolle Winke zur Orientierung in neuen oder ihm wenig bekannten Verhältnissen, dem Menschenbeobachter verraten sie oft alles, und mitunter selbst mehr, als er zu wissen wünscht. Wer mit ihrer Würdigung vertraut ist, darf sich gelegentlich wie der König Salomo vorkommen, der nach der orientalischen Sage die Sprache der Tiere verstand. Eines Tages sollte ich einen mir fremden jungen Mann im Hause seiner Mutter ärztlich untersuchen. Als er mir entgegentrat, fiel mir ein großer Eiweißfleck, kenntlich an seinen eigentümlich starren Rändern, auf seiner Hose auf. Der junge Mann entschuldigte sich nach kurzer Verlegenheit, er habe sich heiser gefühlt und darum ein rohes Ei getrunken, von dem wahrscheinlich etwas schlüpfriges Eiweiß auf seine Kleidung herabgeronnen sei, und konnte zur Bestätigung auf die Eierschale hinweisen, die noch auf einem Tellerchen im Zimmer zu sehen war. Somit war der suspekte Fleck in harmloser Weise aufgeklärt; als aber die Mutter uns allein gelassen hatte, dankte ich ihm, daß er mir die Diagnose so sehr erleichtert habe, und nahm ohne weiteres sein Geständnis, daß er unter den Beschwerden der Masturbation leide, zur Grundlage unserer Unterhaltung. Ein anderes Mal machte ich einen Besuch bei einer ebenso reichen wie geizigen und närrischen Dame, die dem Arzte die Aufgabe zu stellen pflegte, sich durch ein Heer von Klagen durchzuarbeiten, ehe man zur simplen Begründung ihrer Zustände gelangte. Als ich eintrat, saß sie bei einem Tischchen damit beschäftigt, Silbergulden in Häufchen zu schichten, und während sie sich erhob, warf sie einige der Geldstücke zu Boden. Ich half ihr beim Aufklauben derselben, unterbrach sie bald in der Schilderung ihres Elends und fragte: Hat Sie also der vornehme Schwiegersohn um so viel Geld gebracht? Sie antwortete mit erbitterter Verneinung, um die kürzeste Zeit nachher die klägliche Geschichte von der Aufregung über die Verschwendung des Schwiegersohnes zu erzählen, hat mich aber allerdings seither nicht wieder gerufen. Ich kann nicht behaupten, daß man sich immer Freunde unter denen wirbt, denen man die Bedeutung ihrer Symptomhandlungen mitteilt.
 
 <!-- id: freud-04-01-0838 -->
-
-<a id="freud-04-01-0838"></a>
 
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
@@ -8453,8 +6967,6 @@ Ein anderes „Eingeständnis durch Fehlhandlung“ berichtet Dr. J. E. G. van E
 
 <!-- id: freud-04-01-0839 -->
 
-<a id="freud-04-01-0839"></a>
-
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 752 -->
@@ -8463,8 +6975,6 @@ Ein anderes „Eingeständnis durch Fehlhandlung“ berichtet Dr. J. E. G. van E
 ‚Jetzt weiß ich aber sicher, daß Sie mir zuviel gerechnet haben, wollen Sie, daß ich mich an der Kasse erkundige?“
 
 <!-- id: freud-04-01-0840 -->
-
-<a id="freud-04-01-0840"></a>
 
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
@@ -8475,8 +6985,6 @@ Ein anderes „Eingeständnis durch Fehlhandlung“ berichtet Dr. J. E. G. van E
 
 <!-- id: freud-04-01-0841 -->
 
-<a id="freud-04-01-0841"></a>
-
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 754 -->
@@ -8485,8 +6993,6 @@ Ein anderes „Eingeständnis durch Fehlhandlung“ berichtet Dr. J. E. G. van E
 Selbstverständlich gönnte ich ihm den Rückzug und, nachdem er zwei Minuten später sich entschuldigte, unbegreiflicherweise mit einer anderen Speise im Irrtum gewesen zu sein, die zehn Pfennige als Belohnung für seinen Beitrag zur Psychopathologie des Alltagslebens.“
 
 <!-- id: freud-04-01-0842 -->
-
-<a id="freud-04-01-0842"></a>
 
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
@@ -8497,8 +7003,6 @@ Wer seine Nebenmenschen während des Essens beobachten will, wird die schönsten
 
 <!-- id: freud-04-01-0843 -->
 
-<a id="freud-04-01-0843"></a>
-
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 756 -->
@@ -8507,8 +7011,6 @@ Wer seine Nebenmenschen während des Essens beobachten will, wird die schönsten
 So erzählt Dr. Hanns Sachs:
 
 <!-- id: freud-04-01-0844 -->
-
-<a id="freud-04-01-0844"></a>
 
 <!-- gw-pages: 223,224 -->
 <!-- gw-status: collated -->
@@ -8519,8 +7021,6 @@ So erzählt Dr. Hanns Sachs:
 
 <!-- id: freud-04-01-0845 -->
 
-<a id="freud-04-01-0845"></a>
-
 <!-- gw-pages: 224 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 758 -->
@@ -8529,8 +7029,6 @@ So erzählt Dr. Hanns Sachs:
 Ein köstliches Beispiel dieser Art, das vom Beobachter sehr geschickt ausgebeutet wurde, verdanke ich Dr. Bernh. Dattner (Wien):
 
 <!-- id: freud-04-01-0846 -->
-
-<a id="freud-04-01-0846"></a>
 
 <!-- gw-pages: 224 -->
 <!-- gw-status: collated -->
@@ -8541,8 +7039,6 @@ Ein köstliches Beispiel dieser Art, das vom Beobachter sehr geschickt ausgebeut
 
 <!-- id: freud-04-01-0847 -->
 
-<a id="freud-04-01-0847"></a>
-
 <!-- gw-pages: 224,225 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 760 -->
@@ -8551,8 +7047,6 @@ Ein köstliches Beispiel dieser Art, das vom Beobachter sehr geschickt ausgebeut
 Der Sinn der symbolischen Symptomhandlung erleuchtet sich, wenn man ins Auge faßt, daß der Kollege Skrupel empfand, mir, der ihm ziemlich ferne steht, von seiner prekären materiellen Situation zu erzählen, daß sich dann der vordrängende Gedanke in eine Symptomhandlung kleidete, die symbolisch ausdrückt, was hätte verborgen werden sollen, und somit dem Sprecher aus dem Unbewußten Erleichterung schuf.“
 
 <!-- id: freud-04-01-0848 -->
-
-<a id="freud-04-01-0848"></a>
 
 <!-- gw-pages: 225 -->
 <!-- gw-status: collated -->
@@ -8563,8 +7057,6 @@ Wie sinnreich sich ein scheinbar nicht beabsichtigtes Wegnehmen oder Mitnehmen h
 
 <!-- id: freud-04-01-0849 -->
 
-<a id="freud-04-01-0849"></a>
-
 <!-- gw-pages: 225 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 762 -->
@@ -8573,8 +7065,6 @@ Wie sinnreich sich ein scheinbar nicht beabsichtigtes Wegnehmen oder Mitnehmen h
 Dr. B. Dattner: „Ein Kollege stattet seiner verehrten Jugendfreundin das erstemal nach ihrer Eheschließung einen Besuch ab. Er erzählt mir von dieser Visite und drückt mir sein Erstaunen darüber aus, daß es ihm nicht gelungen sei, nur ganz kurze Zeit, wie er es vor hatte, bei ihr zu verweilen. Dann aber berichtet er von einer sonderbaren Fehlleistung, die ihm dort zugestoßen sei. Der Mann seiner Freundin, der am Gespräche teilgenommen habe, hätte eine Zündhölzchenschachtel gesucht, die ganz bestimmt bei seiner Ankunft auf der Tischplatte gelegen sei. Auch der Kollege habe seine Taschen durchsucht, ob er ‚sie‘ nicht zufällig ‚eingesteckt‘ habe, doch vergebens. Geraume Zeit danach habe er ‚sie‘ tatsächlich in seiner Tasche entdeckt, wobei ihm aufgefallen sei, daß nur ein einziges Zündhölzchen in der Schachtel gelegen war. — Ein paar Tage später bestätigt ein Traum, der die Schachtelsymbolik aufdringlich zeigt und sich mit der Jugendfreundin beschäftigt, meine Erklärung, daß der Kollege mit seiner Symptomhandlung Prioritätsrechte reklamieren und die Ausschließlichkeit seines Besitzes (nur ein Zündhölzchen drinnen) darstellen wollte.“
 
 <!-- id: freud-04-01-0851 -->
-
-<a id="freud-04-01-0851"></a>
 
 <!-- gw-pages: 225,226 -->
 <!-- gw-status: collated -->
@@ -8585,8 +7075,6 @@ Dr. Hanns Sachs: „Unser Mädchen ißt eine bestimmte Torte besonders gern. An 
 
 <!-- id: freud-04-01-0852 -->
 
-<a id="freud-04-01-0852"></a>
-
 <!-- gw-pages: 226,227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 764 -->
@@ -8596,8 +7084,6 @@ Die Zufalls- oder Symptomhandlungen, die sich in Ehesachen ereignen, haben oft d
 
 <!-- id: freud-04-01-0853 -->
 
-<a id="freud-04-01-0853"></a>
-
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 765 -->
@@ -8606,8 +7092,6 @@ Die Zufalls- oder Symptomhandlungen, die sich in Ehesachen ereignen, haben oft d
 Den beachtenswerten, in französischer Sprache veröffentlichten Arbeiten von A. Maeder[⁶⁴](#freud-04-01-0857) in Zürich entnehme ich folgende Beobachtung, die ebensowohl einen Platz beim „Vergessen“ verdient hätte:
 
 <!-- id: freud-04-01-0857 -->
-
-<a id="freud-04-01-0857"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
@@ -8621,8 +7105,6 @@ Den beachtenswerten, in französischer Sprache veröffentlichten Arbeiten von A.
 
 <!-- id: freud-04-01-0854 -->
 
-<a id="freud-04-01-0854"></a>
-
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 767 -->
@@ -8631,8 +7113,6 @@ Den beachtenswerten, in französischer Sprache veröffentlichten Arbeiten von A.
 „Une dame nous racontait recemment qu’elle avait oublié d’essayer sa robe de noce et s’en souvint la veille du mariage à huit heures du soir, la couturiere desesperait de voir sa cliente. Ce détail suffit à montrer que la fiancée ne se sentait pas très heureuse de porter une robe d’épouse, elle cherchait à oublier cette representation penible. Elle est aujourd’hui... divorcee.“
 
 <!-- id: freud-04-01-0855 -->
-
-<a id="freud-04-01-0855"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
@@ -8643,8 +7123,6 @@ Von der großen Schauspielerin Eleonora Duse erzählte mir ein Freund, der auf Z
 
 <!-- id: freud-04-01-0856 -->
 
-<a id="freud-04-01-0856"></a>
-
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 769 -->
@@ -8653,8 +7131,6 @@ Von der großen Schauspielerin Eleonora Duse erzählte mir ein Freund, der auf Z
 Hier schließt an, was Th. Reik von anderen Symptomhandlungen mit Ringen erzählt.
 
 <!-- id: freud-04-01-0858 -->
-
-<a id="freud-04-01-0858"></a>
 
 <!-- gw-pages: 228 -->
 <!-- gw-status: collated -->
@@ -8665,8 +7141,6 @@ Hier schließt an, was Th. Reik von anderen Symptomhandlungen mit Ringen erzähl
 
 <!-- id: freud-04-01-0859 -->
 
-<a id="freud-04-01-0859"></a>
-
 <!-- gw-pages: 228,229 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 771 -->
@@ -8675,8 +7149,6 @@ Hier schließt an, was Th. Reik von anderen Symptomhandlungen mit Ringen erzähl
 An dem Thema des „Ringes“ kann man sich wieder einmal den Eindruck holen, wie schwer es für den Psychoanalytiker ist, etwas Neues zu finden, was nicht ein Dichter vor ihm gewußt hätte. In Fontanes Roman „Vor dem Sturm“ sagt Justizrat Turgany während eines Pfänderspieles: „Wollen Sie es glauben, meine Damen, daß sich die tiefsten Geheimnisse der Natur in der Abgabe der Pfänder offenbaren.“ Unter den Beispielen, mit denen er seine Behauptung erhärtet, verdient eines unser besonderes Interesse: „Ich entsinne mich einer im Embonpointalter stehenden Professorenfrau, die mal auf mal ihren Trauring als Pfand vom Finger zog. Erlassen Sie mir, ihnen das eheliche Glück des Hauses zu schildern.“ Er setzt dann fort: „In derselben Gesellschaft befand sich ein Herr, der nicht müde wurde, sein englisches Taschenmesser, zehn Klingen mit Korkzieher und Feuerstahl, in den Schoß der Damen zu deponieren, bis das Klingenmonstrum, nach Zerreißung mehrerer Seidenkleider, endlich vor dem allgemeinen Entrüstungsschrei verschwand.“
 
 <!-- id: freud-04-01-0860 -->
-
-<a id="freud-04-01-0860"></a>
 
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
@@ -8687,8 +7159,6 @@ Es wird uns nicht wundernehmen, daß ein Objekt von so reicher symbolischer Bede
 
 <!-- id: freud-04-01-0861 -->
 
-<a id="freud-04-01-0861"></a>
-
 <!-- gw-pages: 229,230 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 773 -->
@@ -8697,8 +7167,6 @@ Es wird uns nicht wundernehmen, daß ein Objekt von so reicher symbolischer Bede
 „Vor mehreren Jahren hat sich mir ein um vieles jüngerer Mann angeschlossen, der meine geistigen Bestrebungen teilt und zu mir etwa im Verhältnis eines Schülers zu seinem Lehrer steht. Ich habe ihm zu einer bestimmten Gelegenheit einen Ring geschenkt, und dieser hat ihm schon mehreremal Gelegenheit zu Symptom-, resp. Fehlhandlungen gegeben, sobald in unseren Beziehungen irgend etwas seine Mißbilligung gefunden hatte. Vor kurzem wußte er mir folgenden, besonders hübschen und durchsichtigen Fall zu berichten: Er war von einer einmal wöchentlich stattfindenden Zusammenkunft, bei der er mich regelmäßig zu sehen und zu sprechen pflegte, unter irgendeinem Vorwand ausgeblieben, da ihm eine Verabredung mit einer jungen Dame wünschenswerter erschienen war. Am darauffolgenden Vormittag bemerkte er, aber erst, als er schon längst das Haus verlassen hatte, daß er den Ring nicht am Finger trage. Er beunruhigte sich darüber nicht weiter, da er annahm, er habe ihn daheim auf dem Nachtkästchen, wo er ihn jeden Abend hinlegte, vergessen und werde ihn beim Nachhausekommen dort finden. Er sah auch gleich nach der Heimkehr nach ihm, aber vergeblich, und begann nun, ebenso erfolglos, das Zimmer zu durchsuchen. Endlich fiel ihm ein, daß der Ring — wie übrigens schon seit mehr als einem Jahre — auf dem Nachtkästchen neben einem kleinen Messerchen gelegen sei, das er in der Westentasche zu tragen gewohnt war; so verfiel er auf die Vermutung, er könnte ‚aus Zerstreutheit‘ den Ring mit dem Messer eingesteckt haben. Er griff also in die Tasche und fand dort wirklich den gesuchten Ring. — ‚Der Ehering in der Westentasche‘ ist die sprichwörtliche Aufbewahrungsart für den Ring, wenn der Mann die Frau, von der er ihn empfangen hat, zu betrügen beabsichtigt. Sein Schuldgefühl hat ihn also zunächst zur Selbstbestrafung (‚Du verdienst es nicht mehr, diesen Ring zu tragen‘), in zweiter Linie zu dem Eingeständnis seiner Untreue veranlaßt, allerdings bloß in der Form einer Fehlhandlung, die keinen Zeugen hatte. Erst auf dem Umweg über den Bericht davon — der allerdings voraussehbar war — kam es zum Eingeständnis der begangenen kleinen ‚Untreue‘.“
 
 <!-- id: freud-04-01-0862 -->
-
-<a id="freud-04-01-0862"></a>
 
 <!-- gw-pages: 230 -->
 <!-- gw-status: collated -->
@@ -8709,8 +7177,6 @@ Ich weiß auch von einem älteren Herrn, der ein sehr junges Mädchen zur Frau n
 
 <!-- id: freud-04-01-0863 -->
 
-<a id="freud-04-01-0863"></a>
-
 <!-- gw-pages: 230,231 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 775 -->
@@ -8719,8 +7185,6 @@ Ich weiß auch von einem älteren Herrn, der ein sehr junges Mädchen zur Frau n
 Es ist tröstlich zu denken, daß das „Verlieren“ der Menschen in ungeahnter Ausdehnung Symptomhandlung und somit wenigstens einer geheimen Absicht des Verlustträgers willkommen ist. Es ist oft nur ein Ausdruck der geringen Schätzung des verlorenen Gegenstandes oder einer geheimen Abneigung gegen denselben oder gegen die Person, von der er herstammt, oder die Verlustneigung hat sich auf diesen Gegenstand durch symbolische Gedankenverbindung von anderen und bedeutsameren Objekten her übertragen. Das Verlieren wertvoller Dinge dient mannigfachen Regungen zum Ausdruck, es soll entweder einen verdrängten Gedanken symbolisch darstellen, also eine Mahnung wiederholen, die man gern überhören möchte, oder es soll — und dies vor allem anderen — den dunklen Schicksalsmächten — Opfer bringen, deren Dienst auch unter uns noch nicht erloschen ist.
 
 <!-- id: freud-04-01-0864 -->
-
-<a id="freud-04-01-0864"></a>
 
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
@@ -8731,8 +7195,6 @@ Zur Erläuterung dieser Sätze über das Verlieren nur einige Beispiele:
 
 <!-- id: freud-04-01-0865 -->
 
-<a id="freud-04-01-0865"></a>
-
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 777 -->
@@ -8741,8 +7203,6 @@ Zur Erläuterung dieser Sätze über das Verlieren nur einige Beispiele:
 Dr. B. Dattner: „Ein Kollege berichtet mir, daß er seinen Penkalastift, den er bereits über zwei Jahre besessen habe und der ihm seiner Vorzüge wegen sehr wertvoll geworden sei, unvermutet verloren habe. Die Analyse ergab folgenden Tatbestand: Am Tage vorher hatte der Kollege von seinem Schwager einen empfindlich unangenehmen Brief erhalten, dessen Schlußsatz folgendermaßen lautete: ‚Ich habe vorläufig weder Lust noch Zeit, Deinen Leichtsinn und Deine Faulheit zu unterstützen.‘ Der Affekt, der sich an diesen Brief knüpfte, war so mächtig, daß der Kollege prompt am nächsten Tage den Penkala, ein Geschenk dieses Schwagers, opferte, um durch dessen Gnade nicht allzusehr beschwert zu sein.“
 
 <!-- id: freud-04-01-0866 -->
-
-<a id="freud-04-01-0866"></a>
 
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
@@ -8753,8 +7213,6 @@ Eine mir bekannte Dame hat sich, wie begreiflich, während der Trauer um ihre al
 
 <!-- id: freud-04-01-0867 -->
 
-<a id="freud-04-01-0867"></a>
-
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 779 -->
@@ -8763,8 +7221,6 @@ Eine mir bekannte Dame hat sich, wie begreiflich, während der Trauer um ihre al
 Man darf also annehmen, daß auch ein anderer Fall von Verlieren, den sie erlebte, nicht ohne gute Motivierung war.
 
 <!-- id: freud-04-01-0868 -->
-
-<a id="freud-04-01-0868"></a>
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
@@ -8775,8 +7231,6 @@ In einem Kurorte angekommen, entschließt sie sich, eine Pension zu besuchen, ni
 
 <!-- id: freud-04-01-0869 -->
 
-<a id="freud-04-01-0869"></a>
-
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 781 -->
@@ -8785,8 +7239,6 @@ In einem Kurorte angekommen, entschließt sie sich, eine Pension zu besuchen, ni
 Otto Rank hat in einer längeren Mitteilung[⁶⁵](#freud-04-01-0871) die diesem Akte zugrunde liegende Opferstimmung und dessen tiefer reichende Motivierungen mit Hilfe von Traumanalysen durchsichtig gemacht.[⁶⁶](#freud-04-01-0872) Interessant ist es dann, wenn er hinzufügt, daß manchmal nicht nur das Verlieren, sondern auch das Finden von Gegenständen determiniert erscheint. In welchem Sinne dies zu verstehen ist, mag aus seiner Beobachtung, die ich hieher setze, hervorgehen. Es ist klar, daß beim Verlieren das Objekt bereits gegeben ist, das beim Finden erst gesucht werden muß.
 
 <!-- id: freud-04-01-0871 -->
-
-<a id="freud-04-01-0871"></a>
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
@@ -8800,8 +7252,6 @@ Otto Rank hat in einer längeren Mitteilung[⁶⁵](#freud-04-01-0871) die diese
 
 <!-- id: freud-04-01-0872 -->
 
-<a id="freud-04-01-0872"></a>
-
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 783 -->
@@ -8814,8 +7264,6 @@ Otto Rank hat in einer längeren Mitteilung[⁶⁵](#freud-04-01-0871) die diese
 
 <!-- id: freud-04-01-0870 -->
 
-<a id="freud-04-01-0870"></a>
-
 <!-- gw-pages: 232,233,234 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 784 -->
@@ -8824,8 +7272,6 @@ Otto Rank hat in einer längeren Mitteilung[⁶⁵](#freud-04-01-0871) die diese
 „Ein materiell von seinen Eltern abhängiges junges Mädchen will sich ein billiges Schmuckstück kaufen. Sie fragt im Laden nach dem Preise des ihr zusagenden Objekts, erfährt aber zu ihrem Betrüben, daß es mehr kostet, als ihre Ersparnisse betragen. Und doch sind es nur zwei Kronen, deren Fehlen ihr diese kleine Freude verwehrt. In gedrückter Stimmung schlendert sie durch die abendlich belebten Straßen der Stadt nach Hause. Auf einem der stärkst frequentierten Plätze wird sie plötzlich — obwohl sie ihrer Angabe nach tief in Gedanken versunken war — auf ein am Boden liegendes kleines Blättchen aufmerksam, das sie eben achtlos passiert hatte. Sie wendet sich um, hebt es auf und bemerkt zu ihrem Erstaunen, daß es ein zusammengefalteter Zweikronenschein ist. Sie denkt sich: das hat mir das Schicksal zugeschickt, damit ich mir den Schmuck kaufen kann, und macht erfreut Kehrt, um diesem Winke zu folgen. Im selben Moment aber sagt sie sich, sie dürfe das doch nicht tun, weil das gefundene Geld ein Glücksgeld ist, das man nicht ausgeben darf. . Das Stückchen Analyse, das zum Verständnis dieser ‚Zufallshandlung‘ gehört, darf man wohl auch ohne persönliche Auskunft der Betroffenen aus der gegebenen Situation erschließen. Unter den Gedanken, die das Mädchen beim Nachhausegehen beschäftigten, wird sich wohl der ihrer Armut und materiellen Einschränkung im Vordergrunde befunden haben, und zwar, wie wir vermuten dürfen, im Sinne der wunscherfüllenden Aufhebung ihrer drückenden Verhältnisse. Die Idee, wie man auf leichteste Weise zu diesem fehlenden Geldbetrag kommen könnte, wird ihrem auf Befriedigung ihres bescheidenen Wunsches gerichteten Interesse kaum ferngeblieben sein und ihr die einfachste Lösung des Findens nahegebracht haben. Solcherart war ihr Unbewußtes (oder Vorbewußtes) auf ‚Finden‘ eingestellt, selbst wenn der Gedanke daran ihr — wegen anderweitiger Inanspruchnahme ihrer Aufmerksamkeit (‚in Gedanken versunken‘) — nicht voll bewußt geworden sein sollte. Ja wir dürfen auf Grund ähnlicher analysierter Fälle geradezu behaupten, daß die unbewußte ‚Such-Bereitschaft‘ viel eher zum Erfolg zu führen vermag als die bewußt gelenkte Aufmerksamkeit. Sonst wäre es auch kaum erklärlich, wieso gerade diese eine Person von den vielen Hunderten Vorübergehenden, noch dazu unter den erschwerenden Umständen der ungünstigen Abendbeleuchtung und der dichtgedrängten Menge, den für sie selbst überraschenden Fund machen konnte. In welch starkem Ausmaß diese un- oder vorbewußte Bereitschaft tatsächlich bestand, zeigt die sonderbare Tatsache, daß das Mädchen noch nach diesem Funde, also nachdem die Einstellung bereits überflüssig geworden und gewiß schon der bewußten Aufmerksamkeit entzogen war, auf ihrem weiteren Heimweg an einer dunklen und einsamen Stelle einer Vorstadtstraße ein Taschentuch fand.“[⁶⁷](#freud-04-01-0874)
 
 <!-- id: freud-04-01-0874 -->
-
-<a id="freud-04-01-0874"></a>
 
 <!-- gw-pages: 234 -->
 <!-- gw-status: collated -->
@@ -8839,8 +7285,6 @@ Otto Rank hat in einer längeren Mitteilung[⁶⁵](#freud-04-01-0871) die diese
 
 <!-- id: freud-04-01-0873 -->
 
-<a id="freud-04-01-0873"></a>
-
 <!-- gw-pages: 234 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 786 -->
@@ -8849,8 +7293,6 @@ Otto Rank hat in einer längeren Mitteilung[⁶⁵](#freud-04-01-0871) die diese
 Man muß sagen, daß gerade solche Symptomhandlungen oft den besten Zugang zur Erkenntnis des intimen Seelenlebens der Menschen gestatten..
 
 <!-- id: freud-04-01-0184 -->
-
-<a id="freud-04-01-0184"></a>
 
 <!-- gw-pages: 234,235 -->
 <!-- gw-status: collated -->
@@ -8861,8 +7303,6 @@ Von den vereinzelten Zufallshandlungen will ich ein Beispiel mitteilen, welches 
 
 <!-- id: freud-04-01-0185 -->
 
-<a id="freud-04-01-0185"></a>
-
 <!-- gw-pages: 235,236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 788 -->
@@ -8871,8 +7311,6 @@ Von den vereinzelten Zufallshandlungen will ich ein Beispiel mitteilen, welches 
 Bei diesem wie bei anderen ähnlichen Ergebnissen habe ich mir gesagt, daß die unabsichtlich ausgeführten Handlungen unvermeidlich zur Quelle von Mißverständnissen im menschlichen Verkehr werden müssen. Der Täter, der von einer mit ihnen verknüpften Absicht nichts weiß, rechnet sich dieselben nicht an und hält sich nicht verantwortlich für sie. Der andere hingegen erkennt, indem er regelmäßig auch solche Handlungen seines Partners zu Schlüssen über dessen Absichten und Gesinnungen verwertet, mehr von den psychischen Vorgängen des Fremden, als dieser selbst zuzugeben bereit ist und mitgeteilt zu haben glaubt. Letzterer aber entrüstet sich, wenn ihm diese aus seinen Symptomhandlungen gezogenen Schlüsse vorgehalten werden, erklärt sie für grundlos, da ihm das Bewußtsein für die Absicht bei der Ausführung fehlt, und klagt über Mißverständnis von seiten des anderen. Genau besehen beruht ein solches Mißverständnis auf einem Zufein- und Zuvielverstehen. Je „nervöser“ zwei Menschen sind, desto eher werden sie einander Anlaß zu Entzweiungen bieten, deren Begründung jeder für seine eigene Person ebenso bestimmt leugnet, wie er sie für die Person des anderen als gesichert annimmt. Und dies ist wohl die Strafe für die innere Unaufrichtigkeit, daß die Menschen unter den Vorwänden des Vergessens, Vergreifens und der Unabsichtlichkeit Regungen den Ausdruck gestatten, die sie besser sich und anderen eingestehen würden, wenn sie sie schon nicht beherrschen können. Man kann in der Tat ganz allgemein behaupten, daß jedermann fortwährend psychische Analyse an seinen Nebenmenschen betreibt und diese infolgedessen besser kennen lernt als jeder einzelne sich selbst. Der Weg zur Befolgung der Mahnung γνῶθι σεαυτόν führt durch das Studium seiner eigenen, scheinbar zufälligen Handlungen und Unterlassungen.
 
 <!-- id: freud-04-01-0876 -->
-
-<a id="freud-04-01-0876"></a>
 
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
@@ -8883,8 +7321,6 @@ Von all den Dichtern, die sich gelegentlich über die kleinen Symptomhandlungen 
 
 <!-- id: freud-04-01-0877 -->
 
-<a id="freud-04-01-0877"></a>
-
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 790 -->
@@ -8893,8 +7329,6 @@ Von all den Dichtern, die sich gelegentlich über die kleinen Symptomhandlungen 
 „Nach einer Weile kam der Graf wirklich und er trat ruhig an Esther heran, als habe er sie zu einem Stelldichein bestellt.
 
 <!-- id: freud-04-01-0878 -->
-
-<a id="freud-04-01-0878"></a>
 
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
@@ -8905,8 +7339,6 @@ Von all den Dichtern, die sich gelegentlich über die kleinen Symptomhandlungen 
 
 <!-- id: freud-04-01-0879 -->
 
-<a id="freud-04-01-0879"></a>
-
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 792 -->
@@ -8915,8 +7347,6 @@ Von all den Dichtern, die sich gelegentlich über die kleinen Symptomhandlungen 
 — Sechs Monate, wie du weißt, antwortete Esther; aber du hast mich heute gesehen?
 
 <!-- id: freud-04-01-0880 -->
-
-<a id="freud-04-01-0880"></a>
 
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
@@ -8927,8 +7357,6 @@ Von all den Dichtern, die sich gelegentlich über die kleinen Symptomhandlungen 
 
 <!-- id: freud-04-01-0881 -->
 
-<a id="freud-04-01-0881"></a>
-
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 794 -->
@@ -8937,8 +7365,6 @@ Von all den Dichtern, die sich gelegentlich über die kleinen Symptomhandlungen 
 — Es ist viel ‚geschehen‘ seit dem letztenmal.
 
 <!-- id: freud-04-01-0882 -->
-
-<a id="freud-04-01-0882"></a>
 
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
@@ -8949,8 +7375,6 @@ Von all den Dichtern, die sich gelegentlich über die kleinen Symptomhandlungen 
 
 <!-- id: freud-04-01-0883 -->
 
-<a id="freud-04-01-0883"></a>
-
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 796 -->
@@ -8959,8 +7383,6 @@ Von all den Dichtern, die sich gelegentlich über die kleinen Symptomhandlungen 
 — Wieso?
 
 <!-- id: freud-04-01-0884 -->
-
-<a id="freud-04-01-0884"></a>
 
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
@@ -8971,8 +7393,6 @@ Von all den Dichtern, die sich gelegentlich über die kleinen Symptomhandlungen 
 
 <!-- id: freud-04-01-0885 -->
 
-<a id="freud-04-01-0885"></a>
-
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 798 -->
@@ -8981,8 +7401,6 @@ Von all den Dichtern, die sich gelegentlich über die kleinen Symptomhandlungen 
 — Was du sagst! Jetzt erinnere ich mich an eine ganze Menge Fälle, die ich für Zufälle hielt. Ich bekam einmal ein Pincenez von meiner Großmutter, während wir gute Freunde waren. Es war aus geschliffenem Bergkristall und ausgezeichnet bei den Obduktionen, ein wahres Wunderwerk, das ich sorgfältig hütete. Eines Tages brach ich mit der Alten und sie wurde auf mich böse.
 
 <!-- id: freud-04-01-0886 -->
-
-<a id="freud-04-01-0886"></a>
 
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
@@ -8993,8 +7411,6 @@ Da geschah es bei der nächsten Obduktion, daß die Gläser ohne Ursache herausf
 
 <!-- id: freud-04-01-0887 -->
 
-<a id="freud-04-01-0887"></a>
-
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 800 -->
@@ -9003,8 +7419,6 @@ Da geschah es bei der nächsten Obduktion, daß die Gläser ohne Ursache herausf
 — Was du sagst! Wie eigentümlich, daß das, was die Augen betrifft, am empfindlichsten ist. Ich hatte ein Doppelglas von einem Freunde bekommen; das paßte für meine Augen so gut, daß der Gebrauch ein Genuß für mich war. Der Freund und ich wurden Unfreunde. Du weißt, dazu kommt es, ohne sichtbare Ursache; es scheint einem, als dürfe man nicht einig sein. Als ich das Opernglas das nächste Mal benutzen wollte, konnte ich nicht klar sehen. Der Schenkel war zu kurz und ich sah zwei Bilder. Ich brauche dir nicht zu sagen, daß sich weder der Schenkel verkürzt noch der Abstand der Augen vergrößert hatte! Es war ein Wunder, das alle Tage geschieht und das schlechte Beobachter nicht merken. Die Erklärung? Die psychische Kraft des Hasses ist wohl größer, als wir glauben. — Übrigens der Ring, den ich von dir bekommen habe, hat den Stein verloren — und läßt sich nicht reparieren, läßt sich nicht. Willst du dich jetzt von mir trennen?... (‚Die gotischen Zimmer‘, S. 258 f.)"
 
 <!-- id: freud-04-01-0888 -->
-
-<a id="freud-04-01-0888"></a>
 
 <!-- gw-pages: 237,238 -->
 <!-- gw-status: collated -->
@@ -9015,8 +7429,6 @@ Auch auf dem Gebiete der Symptomhandlungen muß die psychoanalytische Beobachtun
 
 <!-- id: freud-04-01-0889 -->
 
-<a id="freud-04-01-0889"></a>
-
 <!-- gw-pages: 238 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 802 -->
@@ -9025,8 +7437,6 @@ Auch auf dem Gebiete der Symptomhandlungen muß die psychoanalytische Beobachtun
 „und es wundert mich keineswegs, daß Gregorius von Nazianzum, als er am Julian die schnellen und unsteten Gebärden wahrnahm, voraussagte, daß er eines Tages abtrünnig werden würde; — oder daß St. Ambrosius seinen Amanuensem, wegen einer unanständigen Bewegung mit dem Kopfe, der ihm wie ein Dreschflegel hin und her ging, wegjagte. — Oder daß Democritus gleich merkte, daß Protagoras ein Gelehrter wäre, weil er ihn ein Bündel Reisholz binden und die dünnsten Reiser in die Mitte legen sah. — Es gibt tausend unbemerkte Öffnungen, fuhr mein Vater fort, durch welche ein scharfes Auge auf einmal die Seele entdecken kann; und ich behaupte, fügte er hinzu, daß ein vernünftiger Mann nicht seinen Hut niederlegen kann, wenn er in ein Zimmer kommt — oder aufnehmen, wenn er hinaus geht, oder es entwischt ihm etwas, das ihn verrät.“
 
 <!-- id: freud-04-01-0890 -->
-
-<a id="freud-04-01-0890"></a>
 
 <!-- gw-pages: 238 -->
 <!-- gw-status: collated -->
@@ -9037,8 +7447,6 @@ Hier noch eine kleine Sammlung mannigfaltiger Symptomhandlungen bei Gesunden und
 
 <!-- id: freud-04-01-0891 -->
 
-<a id="freud-04-01-0891"></a>
-
 <!-- gw-pages: 238 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 804 -->
@@ -9047,8 +7455,6 @@ Hier noch eine kleine Sammlung mannigfaltiger Symptomhandlungen bei Gesunden und
 Ein älterer Kollege, der nicht gern im Kartenspiel verliert, hat eines Abends eine größere Verlustsumme klaglos, aber in eigentümlich verhaltener Stimmung ausgezahlt. Nach seinem Weggehen wird entdeckt, daß er so ziemlich alles, was er bei sich trägt, auf seinem Platz zurückgelassen hat: Brille, Zigarrentasche und Sacktuch. Das fordert wohl die Übersetzung: Ihr Räuber, ihr habt mich da schön ausgeplündert.
 
 <!-- id: freud-04-01-0892 -->
-
-<a id="freud-04-01-0892"></a>
 
 <!-- gw-pages: 238 -->
 <!-- gw-status: collated -->
@@ -9059,8 +7465,6 @@ Ein Mann, der an gelegentlich auftretender sexueller Impotenz leidet, welche in 
 
 <!-- id: freud-04-01-0893 -->
 
-<a id="freud-04-01-0893"></a>
-
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 806 -->
@@ -9069,8 +7473,6 @@ Ein Mann, der an gelegentlich auftretender sexueller Impotenz leidet, welche in 
 Eine junge Dame reißt plötzlich die Tür des Behandlungszimmers auf, in dem sich noch ihre Vorgängerin befindet. Sie entschuldigt sich mit „Gedankenlosigkeit“; es ergibt sich bald, daß sie die Neugierde demonstriert hat, welche sie seinerzeit ins Schlafzimmer der Eltern dringen ließ.
 
 <!-- id: freud-04-01-0894 -->
-
-<a id="freud-04-01-0894"></a>
 
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
@@ -9081,8 +7483,6 @@ Mädchen, die auf ihre schönen Haare stolz sind, wissen so geschickt mit Kamm u
 
 <!-- id: freud-04-01-0895 -->
 
-<a id="freud-04-01-0895"></a>
-
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 808 -->
@@ -9091,8 +7491,6 @@ Mädchen, die auf ihre schönen Haare stolz sind, wissen so geschickt mit Kamm u
 Manche Männer zerstreuen während der Behandlung (in liegender Stellung) Kleingeld aus der Hosentasche und honorieren so die Arbeit der Behandlungsstunde je nach ihrer Schätzung.
 
 <!-- id: freud-04-01-0896 -->
-
-<a id="freud-04-01-0896"></a>
 
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
@@ -9103,8 +7501,6 @@ Wer bei einem Arzt einen mitgebrachten Gegenstand, wie Zwicker, Handschuhe, Täs
 
 <!-- id: freud-04-01-0897 -->
 
-<a id="freud-04-01-0897"></a>
-
 <!-- gw-pages: 239,240 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 810 -->
@@ -9113,8 +7509,6 @@ Wer bei einem Arzt einen mitgebrachten Gegenstand, wie Zwicker, Handschuhe, Täs
 ‚Die kleinsten gewohnheitsmäßigen und mit minimaler Aufmerksamkeit ausgeführten Verrichtungen, wie das Aufziehen der Uhr vor dem Schlafengehen, das Auslöschen des Lichtes vor dem Verlassen des Zimmers u. a., sind gelegentlich Störungen unterworfen, welche den Einfluß der unbewußten Komplexe auf die angeblich stärksten „Gewohnheiten“ unverkennbar demonstrieren. Maeder erzählt in der Zeitschrift „Coenobium“ von einem Spitalarzte, der sich eines Abends einer wichtigen Angelegenheit wegen entschloß, in die Stadt zu gehen, obwohl er Dienst hatte und das Spital nicht hätte verlassen sollen. Als er zurückkam, bemerkte er zu seinem Erstaunen Licht in seinem Zimmer. Er hatte, was ihm früher nie geschehen war, vergessen, bei seinem Weggehen dunkel zu machen. Er besann sich aber bald auf das Motiv dieses Vergessens.. Der im Hause wohnende Spitaldirektor mußte ja aus dem Lichte im Zimmer seines Internen den Schluß ziehen, daß dieser im Hause sei.
 
 <!-- id: freud-04-01-0898 -->
-
-<a id="freud-04-01-0898"></a>
 
 <!-- gw-pages: 240 -->
 <!-- gw-status: collated -->
@@ -9125,8 +7519,6 @@ Ein mit Sorgen überbürdeter und gelegentlich Verstimmungen unterworfener Mann 
 
 <!-- id: freud-04-01-0899 -->
 
-<a id="freud-04-01-0899"></a>
-
 <!-- gw-pages: 240 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 812 -->
@@ -9135,8 +7527,6 @@ Ein mit Sorgen überbürdeter und gelegentlich Verstimmungen unterworfener Mann 
 Ein anderer, mir persönlich unbekannt, schreibt: „Von einem harten Schicksalsschlage betroffen, erschien mir das Leben so hart und unfreundlich, daß ich mir einbildete, keine genügende Kraft zu finden, um den nächsten Tag durchzuleben, und da bemerkte ich, daß ich fast täglich meine Uhr aufzuziehen vergaß, was ich früher niemals unterließ und es vor dem Niederlegen regelmäßig fast mechanisch unbewußt tat. Nur selten erinnerte ich mich daran, wenn ich am folgenden Tage etwas Wichtiges oder mein Interesse besonders Fesselndes vor hatte. Sollte auch dies eine Symptomhandlung sein? Ich konnte mir dies gar nicht erklären.“
 
 <!-- id: freud-04-01-0900 -->
-
-<a id="freud-04-01-0900"></a>
 
 <!-- gw-pages: 240 -->
 <!-- gw-status: collated -->
@@ -9147,8 +7537,6 @@ Wer sich, wie Jung (Über die Psychologie der Dementia praecox, 1907, S. 62) ode
 
 <!-- id: freud-04-01-0901 -->
 
-<a id="freud-04-01-0901"></a>
-
 <!-- gw-pages: 240,241 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 814 -->
@@ -9157,8 +7545,6 @@ Wer sich, wie Jung (Über die Psychologie der Dementia praecox, 1907, S. 62) ode
 Auch die feinere Determinierung des Gedankenausdruckes in Rede oder Schrift verdiente eine sorgfältige Beachtung. Man glaubt doch im allgemeinen die Wahl zu haben, in welche Worte man seine Gedanken einkleiden oder durch welches Bild man sie verkleiden soll. Nähere Beobachtung zeigt, daß andere Rücksichten über diese Wahl entscheiden, und daß in der Form des Gedankens ein tieferer, oft nicht beabsichtigter Sinn durchschimmert. Die Bilder und Redensarten, deren sich eine Person vorzugsweise bedient, sind für ihre Beurteilung meist nicht gleichgültig, und andere erweisen sich oft als Anspielung auf ein Thema, welches derzeit im Hintergrunde gehalten wird, aber den Sprecher mächtig ergriffen hat. Ich hörte jemand zu einer gewissen Zeit wiederholt in theoretischen. Gesprächen die Redensart gebrauchen: „Wenn einem plötzlich etwas durch den Kopf schießt“, aber ich wußte, daß er vor kurzem die Nachricht erhalten hatte, seinem Sohn sei die Feldkappe, die er auf dem Kopfe trug, von vorn nach hinten durch ein russisches Projektil durchschossen worden.
 
 <!-- id: freud-04-01-0902 -->
-
-<a id="freud-04-01-0902"></a>
 
 <!-- gw-pages: 242 -->
 <!-- gw-status: collated -->
@@ -9169,8 +7555,6 @@ Auch die feinere Determinierung des Gedankenausdruckes in Rede oder Schrift verd
 
 <!-- id: freud-04-01-0903 -->
 
-<a id="freud-04-01-0903"></a>
-
 <!-- gw-pages: 242 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 816 -->
@@ -9179,8 +7563,6 @@ Auch die feinere Determinierung des Gedankenausdruckes in Rede oder Schrift verd
 ## IRRTÜMER
 
 <!-- id: freud-04-01-0187 -->
-
-<a id="freud-04-01-0187"></a>
 
 <!-- gw-pages: 242 -->
 <!-- gw-status: collated -->
@@ -9191,8 +7573,6 @@ Die Irrtümer des Gedächtnisses sind vom Vergessen mit Fehlerinnern nur durch d
 
 <!-- id: freud-04-01-0188 -->
 
-<a id="freud-04-01-0188"></a>
-
 <!-- gw-pages: 242 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 818 -->
@@ -9201,8 +7581,6 @@ Die Irrtümer des Gedächtnisses sind vom Vergessen mit Fehlerinnern nur durch d
 In meinem Buche „Die Traumdeutung“ (1900)[⁶⁸](#freud-04-01-0904) habe ich mich einer Reihe von Verfälschungen an geschichtlichem und überhaupt tatsächlichem Material schuldig gemacht, auf die ich nach dem Erscheinen des Buches mit Verwunderung aufmerksam geworden bin. Ich habe bei näherer Prüfung derselben gefunden, daß sie nicht meiner Unwissenheit entsprungen sind, sondern sich auf Irrtümer des Gedächtnisses zurückleiten, welche sich durch Analyse aufklären lassen.
 
 <!-- id: freud-04-01-0904 -->
-
-<a id="freud-04-01-0904"></a>
 
 <!-- gw-pages: 242 -->
 <!-- gw-status: collated -->
@@ -9216,8 +7594,6 @@ In meinem Buche „Die Traumdeutung“ (1900)[⁶⁸](#freud-04-01-0904) habe ic
 
 <!-- id: freud-04-01-0189 -->
 
-<a id="freud-04-01-0189"></a>
-
 <!-- gw-pages: 242,243 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 820 -->
@@ -9226,8 +7602,6 @@ In meinem Buche „Die Traumdeutung“ (1900)[⁶⁸](#freud-04-01-0904) habe ic
 1&#41; Auf S. 266 (der ersten Auflage) bezeichne ich als den Geburtsort Schillers die Stadt Marburg, deren Name in der Steiermark wiederkehrt. Der Irrtum findet sich in der Analyse eines Traumes während einer Nachtreise, aus dem ich durch den vom Kondukteur ausgerufenen Stationsnamen Marburg geweckt wurde. Im Trauminhalt wird nach einem Buche von Schiller gefragt. Nun ist Schiller nicht in der Universitätsstadt Marburg, sondern in dem schwäbischen Marbach geboren. Ich behaupte auch, daß ich dies immer gewußt habe.
 
 <!-- id: freud-04-01-0190 -->
-
-<a id="freud-04-01-0190"></a>
 
 <!-- gw-pages: 243 -->
 <!-- gw-status: collated -->
@@ -9238,8 +7612,6 @@ In meinem Buche „Die Traumdeutung“ (1900)[⁶⁸](#freud-04-01-0904) habe ic
 
 <!-- id: freud-04-01-0191 -->
 
-<a id="freud-04-01-0191"></a>
-
 <!-- gw-pages: 243 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 822 -->
@@ -9248,8 +7620,6 @@ In meinem Buche „Die Traumdeutung“ (1900)[⁶⁸](#freud-04-01-0904) habe ic
 3&#41; Auf S. 177 und. 370 behaupte ich, daß Zeus seinen Vater Kronos entmannt und ihn vom Throne stürzt. Diesen Greuel habe ich aber irrtümlich um eine Generation vorgeschoben; die griechische Mythologie läßt ihn von Kronos an seinem Vater Uranos verüben.[⁶⁹](#freud-04-01-0905)
 
 <!-- id: freud-04-01-0905 -->
-
-<a id="freud-04-01-0905"></a>
 
 <!-- gw-pages: 243 -->
 <!-- gw-status: collated -->
@@ -9263,8 +7633,6 @@ In meinem Buche „Die Traumdeutung“ (1900)[⁶⁸](#freud-04-01-0904) habe ic
 
 <!-- id: freud-04-01-0192 -->
 
-<a id="freud-04-01-0192"></a>
-
 <!-- gw-pages: 243 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 824 -->
@@ -9273,8 +7641,6 @@ In meinem Buche „Die Traumdeutung“ (1900)[⁶⁸](#freud-04-01-0904) habe ic
 Wie ist es nun zu erklären, daß mein Gedächtnis in diesen Punkten Ungetreues lieferte, während es mir sonst, wie sich Leser des Buches überzeugen können, das entlegenste und ungebräuchlichste Material zur Verfügung stellte? Und ferner, daß ich bei drei sorgfältig durchgeführten Korrekturen wie mit Blindheit geschlagen an diesen Irrtümern vorbeiging?
 
 <!-- id: freud-04-01-0193 -->
-
-<a id="freud-04-01-0193"></a>
 
 <!-- gw-pages: 243,244 -->
 <!-- gw-status: collated -->
@@ -9285,8 +7651,6 @@ Goethe hat von Lichtenberg gesagt: Wo er einen Spaß macht, liegt ein Problem ve
 
 <!-- id: freud-04-01-0194 -->
 
-<a id="freud-04-01-0194"></a>
-
 <!-- gw-pages: 244,245 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 826 -->
@@ -9295,8 +7659,6 @@ Goethe hat von Lichtenberg gesagt: Wo er einen Spaß macht, liegt ein Problem ve
 ad 1) Wer den auf S. 266 analysierten Traum durchliest, wird teils unverhüllt erfahren, teils aus Andeutungen erraten können, daß ich bei Gedanken abgebrochen habe, die eine unfreundliche Kritik am Vater enthalten hätten. In der Fortsetzung dieses Zuges von Gedanken und Erinnerungen liegt nun eine ärgerliche Geschichte, in welcher Bücher eine Rolle spielen, und ein Geschäftsfreund des Vaters, der den Namen Marburg führt, denselben Namen, durch dessen Ausruf in der gleichnamigen Südbahnstation ich aus dem Schlafe geweckt wurde. Diesen Herrn Marburg wollte ich bei der Analyse mir und den Lesern unterschlagen; er rächte sich dadurch, daß er sich dort einmengte, wo er nicht hingehört, und den Namen des Geburtsortes Schillers aus Marbach in Marburg veränderte.
 
 <!-- id: freud-04-01-0195 -->
-
-<a id="freud-04-01-0195"></a>
 
 <!-- gw-pages: 245 -->
 <!-- gw-status: collated -->
@@ -9307,8 +7669,6 @@ ad 2) Der Irrtum Hasdrubal anstatt Hamilkar, der Name des Bruders an Stelle des 
 
 <!-- id: freud-04-01-0196 -->
 
-<a id="freud-04-01-0196"></a>
-
 <!-- gw-pages: 245 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 828 -->
@@ -9317,8 +7677,6 @@ ad 2) Der Irrtum Hasdrubal anstatt Hamilkar, der Name des Bruders an Stelle des 
 ad 3) Dem Einfluß der Erinnerung an diesen selben Bruder schreibe ich es zu, daß ich die mythologischen Greuel der griechischen Götterwelt um eine Generation vorgeschoben habe. Von den Mahnungen des Bruders ist mir lange Zeit eine im Gedächtnis geblieben: „Vergiß nicht in Bezug auf Lebensführung eines,“ hatte er mir gesagt, „daß du nicht der zweiten, sondern eigentlich der dritten Generation vom Vater aus angehörst.“ Unser Vater hatte sich in späteren Jahren wieder verheiratet und war so um vieles älter als seine Kinder zweiter Ehe. Ich begehe den besprochenen Irrtum im Buche gerade dort, wo ich von der Pietät zwischen Eltern und Kindern handle.
 
 <!-- id: freud-04-01-0197 -->
-
-<a id="freud-04-01-0197"></a>
 
 <!-- gw-pages: 245,246 -->
 <!-- gw-status: collated -->
@@ -9329,8 +7687,6 @@ Es ist auch einigemal vorgekommen, daß Freunde und Patienten, deren Träume ich
 
 <!-- id: freud-04-01-0198 -->
 
-<a id="freud-04-01-0198"></a>
-
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 830 -->
@@ -9339,8 +7695,6 @@ Es ist auch einigemal vorgekommen, daß Freunde und Patienten, deren Träume ich
 Von diesen Irrtümern, die der Verdrängung entspringen, heben sich scharf andere ab, die auf wirklicher Unwissenheit beruhen. So war es z. B. Unwissenheit, wenn ich auf einem Ausflug in die Wachau den Aufenthalt des Revolutionärs Fischhof berührt zu haben glaubte. Die beiden Orte haben nur den Namen gemein; das Emmersdorf Fischhofs liegt in Kärnten. Ich wußte es aber nicht anders.
 
 <!-- id: freud-04-01-0906 -->
-
-<a id="freud-04-01-0906"></a>
 
 <!-- gw-pages: 246,247 -->
 <!-- gw-status: collated -->
@@ -9351,8 +7705,6 @@ Von diesen Irrtümern, die der Verdrängung entspringen, heben sich scharf ander
 
 <!-- id: freud-04-01-0907 -->
 
-<a id="freud-04-01-0907"></a>
-
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 832 -->
@@ -9361,8 +7713,6 @@ Von diesen Irrtümern, die der Verdrängung entspringen, heben sich scharf ander
 Man darf ganz allgemein erstaunt sein, daß der Wahrheitsdrang der Menschen soviel stärker ist, als man ihn für gewöhnlich einschätzt. Vielleicht ist es übrigens eine Folge meiner Beschäftigung mit der Psychoanalyse, daß ich kaum mehr lügen kann. So oft ich eine Entstellung versuche, unterliege ich einer Irrung oder anderen Fehlleistung, durch die sich meine Unaufrichtigkeit wie in diesem und den vorstehenden Beispielen verrät.
 
 <!-- id: freud-04-01-0908 -->
-
-<a id="freud-04-01-0908"></a>
 
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
@@ -9373,8 +7723,6 @@ Der Mechanismus des Irrtums scheint der lockerste unter allen Fehlleistungen, da
 
 <!-- id: freud-04-01-0909 -->
 
-<a id="freud-04-01-0909"></a>
-
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 834 -->
@@ -9383,8 +7731,6 @@ Der Mechanismus des Irrtums scheint der lockerste unter allen Fehlleistungen, da
 Um nicht ausschließlich eigene Irrtümer anzuführen, will ich noch einige Beispiele mitteilen, die allerdings ebensowohl beim Versprechen und Vergreifen hätten eingereiht werden können, was aber bei der Gleichwertigkeit all dieser Weisen von Fehlleistung bedeutungslos zu nennen ist.
 
 <!-- id: freud-04-01-0910 -->
-
-<a id="freud-04-01-0910"></a>
 
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
@@ -9395,8 +7741,6 @@ Um nicht ausschließlich eigene Irrtümer anzuführen, will ich noch einige Beis
 
 <!-- id: freud-04-01-0911 -->
 
-<a id="freud-04-01-0911"></a>
-
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 836 -->
@@ -9405,8 +7749,6 @@ Um nicht ausschließlich eigene Irrtümer anzuführen, will ich noch einige Beis
 6&#41; Eine junge Dame soll einen Besuch bei einer kürzlich verheirateten Freundin in der Habsburgergasse machen. Sie spricht davon während des Familientisches, sagt aber irrtümlicherweise, sie müsse in die Babenbergergasse gehen. Andere bei Tische Anwesende machen sie lachend auf den von ihr nicht bemerkten Irrtum — oder Versprechen, wenn man so lieber will — aufmerksam. Zwei Tage vorher ist nämlich in Wien die Republik ausgerufen worden, das Schwarzgelb ist verschwunden und hat den Farben der alten Ostmark: rot-weiß-rot Platz gemacht, die Habsburger sind abgetan; die Sprecherin hat diese Ersetzung in die Adresse der Freundin eingetragen. Es gibt übrigens in Wien eine sehr bekannte Babenbergerstiaße, aber kein Wiener würde von ihr als „Gasse“ reden.
 
 <!-- id: freud-04-01-0912 -->
-
-<a id="freud-04-01-0912"></a>
 
 <!-- gw-pages: 248,249 -->
 <!-- gw-status: collated -->
@@ -9417,8 +7759,6 @@ Um nicht ausschließlich eigene Irrtümer anzuführen, will ich noch einige Beis
 
 <!-- id: freud-04-01-0913 -->
 
-<a id="freud-04-01-0913"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 838 -->
@@ -9427,8 +7767,6 @@ Um nicht ausschließlich eigene Irrtümer anzuführen, will ich noch einige Beis
 8&#41; Brill erzählt von einer Dame, die sich bei ihm nach dem Befinden einer gemeinsamen Bekannten erkundigte, wobei sie dieselbe irrtümlich bei ihrem Mädchennamen nannte. Aufmerksam gemacht, mußte sie zugestehen, daß sie den Mann dieser Dame nicht möge und mit der Heirat derselben sehr unzufrieden gewesen sei.
 
 <!-- id: freud-04-01-0914 -->
-
-<a id="freud-04-01-0914"></a>
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
@@ -9439,8 +7777,6 @@ Um nicht ausschließlich eigene Irrtümer anzuführen, will ich noch einige Beis
 
 <!-- id: freud-04-01-0915 -->
 
-<a id="freud-04-01-0915"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 840 -->
@@ -9449,8 +7785,6 @@ Um nicht ausschließlich eigene Irrtümer anzuführen, will ich noch einige Beis
 10&#41; Ich füge hier einige andere Beobachtungen von Namenverwechslungen an, die natürlich mit ebensoviel Recht in anderen Abschnitten dieses Buches untergebracht worden wären.
 
 <!-- id: freud-04-01-0916 -->
-
-<a id="freud-04-01-0916"></a>
 
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
@@ -9461,8 +7795,6 @@ Eine Dame ist Mutter von drei Töchtern, von denen zwei längst verheiratet sind
 
 <!-- id: freud-04-01-0917 -->
 
-<a id="freud-04-01-0917"></a>
-
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 842 -->
@@ -9471,8 +7803,6 @@ Eine Dame ist Mutter von drei Töchtern, von denen zwei längst verheiratet sind
 Ebenso leicht deutbar sind die häufigen Fälle, in denen eine Mutter die Namen ihrer Töchter, Söhne oder Schwiegersöhne verwechselt.
 
 <!-- id: freud-04-01-0918 -->
-
-<a id="freud-04-01-0918"></a>
 
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
@@ -9483,8 +7813,6 @@ Ebenso leicht deutbar sind die häufigen Fälle, in denen eine Mutter die Namen 
 
 <!-- id: freud-04-01-0919 -->
 
-<a id="freud-04-01-0919"></a>
-
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 844 -->
@@ -9493,8 +7821,6 @@ Ebenso leicht deutbar sind die häufigen Fälle, in denen eine Mutter die Namen 
 „An der Table d’hôte (des Sanatoriums) gebrauche ich im Laufe eines mich wenig interessierenden und in ganz konventionellem Ton geführten Gespräches mit meiner Tischnachbarin eine Phrase von besonderer Liebenswürdigkeit. Das etwas ältliche Mädchen konnte nicht umhin zu bemerken, daß es sonst nicht meine Art sei, ihr gegenüber so liebenswürdig und galant zu sein — eine Entgegnung, die einerseits ein gewisses Bedauern und mehr noch eine deutliche Spitze gegen ein uns beiden bekanntes Fräulein enthielt, dem ich größere Aufmerksamkeit zu schenken pflegte. Ich verstehe natürlich augenblicklich. Im Laufe unseres weiteren Gespräches muß ich mich nun, was mir ungemein peinlich ist, von meiner Nachbarin wiederholt darauf aufmerksam machen lassen, daß ich sie mit dem Namen jenes Fräuleins angesprochen habe, das sie nicht mit Unrecht als ihre glücklichere Nebenbuhlerin ansah.“
 
 <!-- id: freud-04-01-0920 -->
-
-<a id="freud-04-01-0920"></a>
 
 <!-- gw-pages: 250,251 -->
 <!-- gw-status: collated -->
@@ -9505,8 +7831,6 @@ Ebenso leicht deutbar sind die häufigen Fälle, in denen eine Mutter die Namen 
 
 <!-- id: freud-04-01-0921 -->
 
-<a id="freud-04-01-0921"></a>
-
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 846 -->
@@ -9515,8 +7839,6 @@ Ebenso leicht deutbar sind die häufigen Fälle, in denen eine Mutter die Namen 
 13&#41; Eine Irrung eines meiner Patienten, die durch eine Wiederholung zum Gegensinn besonders lehrreich wird: Der überbedenkliche junge Mann hat sich nach langwierigen inneren Kämpfen dazu gebracht, dem Mädchen, das ihn seit langem liebt wie er sie, die Zusage der Ehe zu geben. Er begleitet die ihm Verlobte nach Hause, verabschiedet sich von ihr, steigt überglücklich in einen Tramwaywagen und verlangt von der Schaffnerin — zwei Fahrkarten. Etwa ein halbes Jahr später ist er bereits verheiratet, kann sich aber noch nicht recht in sein Eheglück finden. Er zweifelt, ob er recht getan hat zu heiraten, vermißt frühere freundschaftliche Beziehungen, hat an den Schwiegereltern allerlei auszusetzen. Eines Abends holt er seine junge Frau vom Hause ihrer Eltern ab, steigt mit ihr in den Wagen der Straßenbahn und begnügt sich damit, der Schaffnerin eine einzige Karte abzuverlangen.
 
 <!-- id: freud-04-01-0922 -->
-
-<a id="freud-04-01-0922"></a>
 
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
@@ -9527,8 +7849,6 @@ Ebenso leicht deutbar sind die häufigen Fälle, in denen eine Mutter die Namen 
 
 <!-- id: freud-04-01-0923 -->
 
-<a id="freud-04-01-0923"></a>
-
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 848 -->
@@ -9537,8 +7857,6 @@ Ebenso leicht deutbar sind die häufigen Fälle, in denen eine Mutter die Namen 
 15&#41; Einen analogen, wenngleich nicht voll geglückten Versuch, einem unterdrückten Wunsch durch den nämlichen Mechanismus der Irrung zum Ausdruck zu verhelfen, berichtet Dr. V. Tausk unter der Überschrift „Falsche Fahrtrichtung“:
 
 <!-- id: freud-04-01-0924 -->
-
-<a id="freud-04-01-0924"></a>
 
 <!-- gw-pages: 252,253 -->
 <!-- gw-status: collated -->
@@ -9549,8 +7867,6 @@ Ebenso leicht deutbar sind die häufigen Fälle, in denen eine Mutter die Namen 
 
 <!-- id: freud-04-01-0925 -->
 
-<a id="freud-04-01-0925"></a>
-
 <!-- gw-pages: 253,254 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 850 -->
@@ -9559,8 +7875,6 @@ Ebenso leicht deutbar sind die häufigen Fälle, in denen eine Mutter die Namen 
 16&#41; Ein sehr ähnliches Kunststück wie im Beispiel 14. ist mir selbst einmal gelungen. Ich hatte meinem gestrengen ältesten Bruder zugesagt, ihm in diesem Sommer den längst fälligen Besuch in einem englischen Seebad abzustatten, und dabei die Verpflichtung übernommen, da die Zeit drängte, auf dem kürzesten Wege ohne Aufenthalt zu reisen. Ich bat um einen Tag Aufschub für Holland, aber er meinte, das könnte ich für die Rückreise aufsparen. Ich fuhr also von München über Köln nach Rotterdam—Hoek van Holland, von wo das Schiff um Mitternacht nach Harwich übersetzt. In Köln hatte ich Wagenwechsel; ich verließ meinen Zug, um in den Eilzug nach Rotterdam umzusteigen, aber der war nicht zu entdecken. Ich fragte verschiedene Bahnbedienstete, wurde von einem Bahnsteig auf den anderen geschickt, geriet in eine übertriebene Verzweiflung und konnte mir bald berechnen, daß ich während dieses erfolglosen Suchens den Anschluß versäumt haben dürfte. Nachdem mir dieses bestätigt worden war, überlegte ich, ob ich in Köln übernachten sollte, wofür unter anderem auch die Pietät sprach, da nach einer alten Familientradition meine Ahnen einst bei einer Judenverfolgung aus dieser Stadt geflüchtet waren. Ich entschloß mich aber anders, fuhr mit einem späteren Zug nach Rotterdam, wo ich in tiefer Nachtzeit ankam, und war nun genötigt, einen Tag in Holland zuzubringen. Dieser Tag brachte mir die Erfüllung eines längst gehegten Wunsches; ich konnte die herrlichen Rembrandtbilder im Haag und im Reichsmuseum zu Amsterdam sehen. Erst am nächsten Vormittag, als ich während der Eisenbahnfahrt in England meine Eindrücke sammeln konnte, tauchte mir die unzweifelhafte Erinnerung auf, daß ich auf dem Bahnhofe in Köln wenige Schritte von der Stelle, wo ich ausgestiegen war, auf dem nämlichen Bahnsteig eine große Tafel Rotterdam—Hoek van Holland gesehen hatte. Dort wartete der Zug, in dem ich die Reise hätte fortsetzen sollen. Man müßte es als unbegreifliche „Verblendung“ bezeichnen, daß ich trotz dieser guten Anleitung weggeeilt und den Zug anderswo gesucht hatte, wenn man nicht annehmen wollte, daß es eben mein Vorsatz war, gegen die Vorschrift meines Bruders die Rembrandtbilder schon auf der Hinreise zu bewundern. Alles übrige, meine gut gespielte Ratlosigkeit, das Auftauchen der pietätvollen Absicht, in Köln zu übernachten, war nur Veranstaltung, um mir meinen Vorsatz zu verbergen, bis er sich vollkommen durchgesetzt hatte.
 
 <!-- id: freud-04-01-0926 -->
-
-<a id="freud-04-01-0926"></a>
 
 <!-- gw-pages: 254 -->
 <!-- gw-status: collated -->
@@ -9571,8 +7885,6 @@ Ebenso leicht deutbar sind die häufigen Fälle, in denen eine Mutter die Namen 
 
 <!-- id: freud-04-01-0927 -->
 
-<a id="freud-04-01-0927"></a>
-
 <!-- gw-pages: 254 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 852 -->
@@ -9581,8 +7893,6 @@ Ebenso leicht deutbar sind die häufigen Fälle, in denen eine Mutter die Namen 
 „Ich mußte einmal in einem Dorfe einen Vortrag mit Lichtbildern halten. Dieser Vortrag war aber um eine Woche verschoben. Ich hatte den Brief hinsichtlich dieses Aufschubes beantwortet und das geänderte Datum in meinem Notizbuch notiert. Ich wäre gern schon nachmittags nach diesem Dorfe gegangen, damit ich die Zeit hätte, um einem mir bekannten Schriftsteller, der dort wohnt, einen Besuch abzustatten. Zu meinem Bedauern konnte ich aber zurzeit keinen Nachmittag dafür frei machen. Nur ungern gab ich diesen Besuch auf.
 
 <!-- id: freud-04-01-0928 -->
-
-<a id="freud-04-01-0928"></a>
 
 <!-- gw-pages: 254,255 -->
 <!-- gw-status: collated -->
@@ -9593,8 +7903,6 @@ Als nun der Abend des Vortrages da war, machte ich mich, mit einer Tasche voll L
 
 <!-- id: freud-04-01-0199 -->
 
-<a id="freud-04-01-0199"></a>
-
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 854 -->
@@ -9603,8 +7911,6 @@ Als nun der Abend des Vortrages da war, machte ich mich, mit einer Tasche voll L
 Man wird vielleicht nicht geneigt sein, die Klasse von Irrtümern, für die ich hier die Aufklärung gebe, für sehr zahlreich oder besonders bedeutungsvoll zu halten. Ich gebe aber zu bedenken, ob man nicht Grund hat, die gleichen Gesichtspunkte auch auf die Beurteilung der ungleich wichtigeren Urteilsirrtümer der Menschen im Leben und in der Wissenschaft auszudehnen. Nur den auserlesensten und ausgeglichensten Geistern scheint es möglich zu sein, das Bild der wahrgenommenen äußeren Realität vor der Verzerrung zu bewahren, die es sonst beim Durchgang durch die psychische Individualität des Wahrnehmenden erfährt.
 
 <!-- id: freud-04-01-0929 -->
-
-<a id="freud-04-01-0929"></a>
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
@@ -9615,8 +7921,6 @@ Man wird vielleicht nicht geneigt sein, die Klasse von Irrtümern, für die ich 
 
 <!-- id: freud-04-01-0930 -->
 
-<a id="freud-04-01-0930"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 856 -->
@@ -9625,8 +7929,6 @@ Man wird vielleicht nicht geneigt sein, die Klasse von Irrtümern, für die ich 
 ## KOMBINIERTE FEHLLEISTUNGEN
 
 <!-- id: freud-04-01-0931 -->
-
-<a id="freud-04-01-0931"></a>
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
@@ -9637,8 +7939,6 @@ Zwei der letzterwähnten Beispiele, mein Irrtum, der die Mediceer nach Venedig b
 
 <!-- id: freud-04-01-0932 -->
 
-<a id="freud-04-01-0932"></a>
-
 <!-- gw-pages: 256,257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 858 -->
@@ -9647,8 +7947,6 @@ Zwei der letzterwähnten Beispiele, mein Irrtum, der die Mediceer nach Venedig b
 1&#41; Ein Freund teilt mir folgendes Erlebnis mit: „Ich habe vor einigen Jahren die Wahl in den Ausschuß einer bestimmten literarischen Vereinigung angenommen, weil ich vermutete, die Gesellschaft könnte mir einmal behilflich sein, eine Aufführung meines Dramas durchzusetzen, und nahm regelmäßig, wenn auch ohne viel Interesse, an den jeden Freitag stattfindenden Sitzungen teil. Vor einigen Monaten erhielt ich nun die Zusicherung einer Aufführung am Theater in F., und seither passierte es mir regelmäßig, daß ich die Sitzungen jenes Vereines vergaß. Als ich Ihre Schrift über diese Dinge las, schämte ich mich meines Vergessens, machte mir Vorwürfe, es sei doch eine Gemeinheit, daß ich jetzt ausbleibe, nachdem ich die Leute nicht mehr brauche, und beschloß, nächsten Freitag gewiß nicht zu vergessen. Ich erinnerte mich an diesen Vorsatz immer wieder, bis ich ihn ausführte und vor der Tür des Sitzungssaales stand. Zu meinem Erstaunen war sie geschlossen, die Sitzung war schon vorüber; ich hatte mich nämlich im Tage geirrt; es war schon Samstag!“
 
 <!-- id: freud-04-01-0933 -->
-
-<a id="freud-04-01-0933"></a>
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
@@ -9659,8 +7957,6 @@ Zwei der letzterwähnten Beispiele, mein Irrtum, der die Mediceer nach Venedig b
 
 <!-- id: freud-04-01-0934 -->
 
-<a id="freud-04-01-0934"></a>
-
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 860 -->
@@ -9669,8 +7965,6 @@ Zwei der letzterwähnten Beispiele, mein Irrtum, der die Mediceer nach Venedig b
 Eine Dame reist mit ihrem Schwager, einem berühmten Künstler, nach Rom. Der Besucher wird von den in Rom lebenden Deutschen sehr gefeiert und erhält unter anderem eine goldene Medaille antiker Herkunft zum Geschenke. Die Dame kränkt sich darüber, daß ihr Schwager das schöne Stück nicht genug zu schätzen weiß. Nachdem sie, von ihrer Schwester abgelöst, wieder zu Hause angelangt ist, entdeckt sie beim Auspacken, daß sie die Medaille — sie weiß nicht wie — mitgenommen hat. Sie teilt es sofort dem Schwager brieflich mit und kündigt ihm an, daß sie das Entführte am nächsten Tage nach Rom zurückschicken wird. Am nächsten Tage aber ist die Medaille so geschickt verlegt, daß sie unauffindbar und unabsendbar ist, und dann dämmert der Dame, was ihre „Zerstreutheit“ bedeute, nämlich, daß sie das Stück für sich selbst behalten wolle.
 
 <!-- id: freud-04-01-0935 -->
-
-<a id="freud-04-01-0935"></a>
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
@@ -9681,8 +7975,6 @@ Eine Dame reist mit ihrem Schwager, einem berühmten Künstler, nach Rom. Der Be
 
 <!-- id: freud-04-01-0936 -->
 
-<a id="freud-04-01-0936"></a>
-
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 862 -->
@@ -9691,8 +7983,6 @@ Eine Dame reist mit ihrem Schwager, einem berühmten Künstler, nach Rom. Der Be
 Jones (l. c., S. 483): Aus ihm unbekannten Motiven hatte er einst einen Brief mehrere Tage auf seinem Schreibtisch liegen lassen, ohne ihn aufzugeben. Endlich entschloß er sich dazu, aber er erhielt ihn vom „Dead letter office“ zurück, denn er hatte vergessen, die Adresse zu schreiben. Nachdem er ihn adressiert hatte, brachte er ihn wieder zur Post, aber diesmal ohne Briefmarke. Die Abneigung dagegen, den Brief überhaupt abzusenden, konnte er dann nicht mehr übersehen.
 
 <!-- id: freud-04-01-0937 -->
-
-<a id="freud-04-01-0937"></a>
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
@@ -9703,8 +7993,6 @@ Jones (l. c., S. 483): Aus ihm unbekannten Motiven hatte er einst einen Brief me
 
 <!-- id: freud-04-01-0938 -->
 
-<a id="freud-04-01-0938"></a>
-
 <!-- gw-pages: 258 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 864 -->
@@ -9713,8 +8001,6 @@ Jones (l. c., S. 483): Aus ihm unbekannten Motiven hatte er einst einen Brief me
 „Wie konsequent sich das Unbewußte durchzusetzen weiß, wenn es ein Motiv hat, einen Vorsatz nicht zur Ausführung gelangen zu lassen, und wie schwer es ist, sich gegen diese Tendenz zu sichern, dafür bietet der folgende Vorfall einen Beleg. Ein Bekannter ersucht mich, ihm ein Buch zu leihen und es ihm am nächsten Tage mitzubringen. Ich sage sogleich zu, empfinde aber ein lebhaftes Unlustgefühl, das ich mir zunächst nicht erklären kann. Später wird es mir klar: der Betreffende schuldet mir seit Jahren eine Summe Geldes, an deren Bezahlung er anscheinend nicht denkt. Ich denke nicht weiter an die Sache, erinnere mich aber ihrer am nächsten Vormittag mit dem gleichen Unlustgefühl und sage mir sofort: ‚Dein Unbewußtes wird darauf hinarbeiten, daß du das Buch vergißt. Du willst aber nicht ungefällig sein und wirst deshalb alles tun, um nicht zu vergessen.' Ich komme nach Hause, packe das Buch in Papier und lege es neben mich auf den Schreibtisch, an dem ich Briefe schreibe. Nach einiger Zeit gehe ich fort; nach wenigen Schritten erinnere ich mich, daß ich die Briefe, die ich zur Post mitnehmen wollte, auf dem Schreibtisch liegen gelassen habe. (Beiläufig bemerkt war einer darunter, in dem ich einer Person, die mich in einer bestimmten Angelegenheit fördern sollte, etwas Unangenehmes schreiben mußte.) Ich kehre um, hole die Briefe und gehe wieder weg. In der Elektrischen fällt mir ein, daß ich meiner Frau versprochen habe, ihr einen Einkauf zu besorgen, und ich bin recht befriedigt bei dem Gedanken, daß es nur ein kleines Päckchen sein wird. Hier stellt sich plötzlich die Assoziation Päckchen—Buch her und jetzt merke ich, daß ich das Buch nicht bei mir habe. Ich hatte es also nicht nur das erstemal, als ich fortging, vergessen, sondern auch konsequent übersehen, als ich die Briefe holte, neben denen es lag.“
 
 <!-- id: freud-04-01-0939 -->
-
-<a id="freud-04-01-0939"></a>
 
 <!-- gw-pages: 258 -->
 <!-- gw-status: collated -->
@@ -9725,8 +8011,6 @@ Jones (l. c., S. 483): Aus ihm unbekannten Motiven hatte er einst einen Brief me
 
 <!-- id: freud-04-01-0941 -->
 
-<a id="freud-04-01-0941"></a>
-
 <!-- gw-pages: 258,259,260,261 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 866 -->
@@ -9735,8 +8019,6 @@ Jones (l. c., S. 483): Aus ihm unbekannten Motiven hatte er einst einen Brief me
 „Ein peinlich ordentlicher und pedantisch genauer Mann berichtet das folgende, für ihn ganz außergewöhnliche Erlebnis. Eines Nachmittags, als er auf der Straße nach der Zeit sehen will, bemerkt er, daß er seine Uhr zu Hause vergessen hat, was seiner Erinnerung nach noch nie vorgekommen war. Da er für den Abend eine pünktliche Verabredung hat und nicht mehr Zeit findet, vorher seine Uhr zu holen, benützte er den Besuch bei einer befreundeten Dame, um sich ihre Uhr für den Abend auszuleihen; dies war um so eher angängig, als er die Dame infolge einer früheren Verabredung am nächsten Vormittag zu besuchen hatte und bei dieser Gelegenheit die Uhr zurückzustellen versprach. Zu seinem Erstaunen merkt er aber, als er tags darauf der Besitzerin die entlehnte Uhr überreichen will, daß er nun diese zu Hause vergaß; seine eigene Uhr hatte er diesmal zu sich gesteckt. Er nahm sich nun fest vor, die Damenuhr noch am Nachmittag zurückzustellen, und führte den Vorsatz auch aus. Als er aber beim Weggehen nach der Zeit sehen will, hat er zu seinem maßlosen Ärger und Erstaunen wieder die eigene Uhr vergessen. Diese Wiederholung der Fehlleistung kam dem sonst so ordnungsliebenden Manne derart pathologisch vor, daß er gern ihre psychologische Motivierung gekannt hätte, die sich auch prompt auf die psychoanalytische Fragestellung ergab, ob er an dem kritischen Tage des ersten Vergessens irgend etwas Unangenehmes erlebt habe, und in welchem Zusammenhange dies geschehen sei. Er erzählt darauf sogleich, daß er nach dem Mittagessen, kurz bevor er wegging und die Uhr vergaß, ein Gespräch mit seiner Mutter gehabt hatte, die ihm erzählte, ein leichtsinniger Verwandter, der ihm schon viel Kummer und Geldopfer verursacht hatte, hätte seine Uhr versetzt; da sie aber zu Hause gebraucht werde, ließe er ihn bitten, ihm das Geld zur Auslösung zu geben. Diese fast erzwungene Art des Geldleihens hatte unseren Mann sehr peinlich berührt und ihm all die Unannehmlichkeiten wieder in Erinnerung gebracht, die ihm dieser Verwandte seit vielen Jahren bereitet hatte. Seine Symptomhandlung erweist sich demnach als mehrfach determiniert: erstens gibt sie einem Gedankengange Ausdruck, der etwa. besagt, ich lasse mir das Geld nicht auf diese Weise abpressen, und wenn eine Uhr gebraucht wird, so lasse ich eben meine eigene zu Hause; da er sie jedoch abends zur Einhaltung eines Rendezvous braucht, kann sich diese Absicht nur auf unbewußtem Wege, in Form einer Symptomhandlung, durchsetzen; zweitens besagt das Vergessen soviel als: die ewigen Geldopfer für diesen Taugenichts werden mich noch gänzlich zugrunde richten, so daß ich alles werde hergeben müssen. Obwohl nun der Ärger über diese Mitteilung nach Angabe des Mannes nur ein momentaner gewesen war, zeigt doch die Wiederholung der gleichen Symptomhandlung, daß er im Unbewußten intensiv weiterwirkt, etwa wie wenn das Bewußtsein sagen würde: Diese Geschichte geht mir nicht aus dem Kopfe.[⁷⁰](#freud-04-01-0942) Daß dann das gleiche Schicksal einmal auch die entlehnte Damenuhr betrifft, wird uns nach dieser Einstellung des Unbewußten nicht wundernehmen. Doch begünstigen vielleicht noch spezielle Motive diese Übertragung auf die ‚unschuldige‘ Damenuhr. Das nächstliegende Motiv ist wohl, daß er sie vermutlich gern als Ersatz seiner eigenen, aufgeopferten Uhr behalten hätte und sie darum am nächsten Tage zurückzugeben vergißt; auch hätte er die Uhr vielleicht gern als Andenken an die Dame besessen. Ferner bietet ihm das Vergessen der Damenuhr Gelegenheit, die verehrte Dame ein zweites Mal zu besuchen; er hatte sie ja des Morgens einer anderen Sache wegen aufsuchen müssen und scheint mit dem Vergessen der Uhr gleichsam anzudeuten, daß ihm dieser schon längere Zeit vorher bestimmte Besuch zu schade sei, um ihn noch nebenbei zur Rückgabe der Uhr zu benützen. Auch spricht das zweimalige Vergessen der eigenen und die dadurch ermöglichte Rückstellung der fremden Uhr dafür, daß unser Mann es unbewußterweise zu vermeiden sucht, beide Uhren gleichzeitig zu tragen. Er trachtet offenbar, diesen Anschein des Überflusses zu vermeiden, der in zu auffälligem Gegensatz zu dem Mangel des Verwandten stünde; andererseits aber weiß er damit seiner anscheinlichen Heiratsabsicht der Dame gegenüber mit der Selbstmahnung zu begegnen, daß er seiner Familie (Mutter) gegenüber unlösbare Verpflichtungen habe. Ein weiterer Grund für das Vergessen einer Damenuhr mag endlich darin zu suchen sein, daß er sich am Abend zuvor als Junggeselle vor seinen Bekannten geniert hatte, auf die Damenuhr zu sehen, was er nur verstohlen tat, und daß er, um die Wiederholung dieser peinlichen Situation zu vermeiden, die Uhr nicht mehr zu sich stecken mochte. Da er sie aber andererseits zurückzustellen hatte, so resultiert auch hier die unbewußt vollzogene Symptomhandlung, die sich als Kompromißbildung zwischen widerstreitenden. Gefühlsregungen und als teuer erkaufter Sieg der unbewußten Instanz erweist.“ (Zentralblatt f. Psychoanalyse, ID, 5.)
 
 <!-- id: freud-04-01-0942 -->
-
-<a id="freud-04-01-0942"></a>
 
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
@@ -9750,8 +8032,6 @@ Jones (l. c., S. 483): Aus ihm unbekannten Motiven hatte er einst einen Brief me
 
 <!-- id: freud-04-01-0943 -->
 
-<a id="freud-04-01-0943"></a>
-
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 868 -->
@@ -9760,8 +8040,6 @@ Jones (l. c., S. 483): Aus ihm unbekannten Motiven hatte er einst einen Brief me
 Drei Beobachtungen von J. Stärcke (l. c.):
 
 <!-- id: freud-04-01-0944 -->
-
-<a id="freud-04-01-0944"></a>
 
 <!-- gw-pages: 261,262 -->
 <!-- gw-status: collated -->
@@ -9772,8 +8050,6 @@ Drei Beobachtungen von J. Stärcke (l. c.):
 
 <!-- id: freud-04-01-0945 -->
 
-<a id="freud-04-01-0945"></a>
-
 <!-- gw-pages: 262,263 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 870 -->
@@ -9782,8 +8058,6 @@ Drei Beobachtungen von J. Stärcke (l. c.):
 7&#41; Wiederholtes Vergessen — Vergreifen bei der endlichen Ausführung: „Eines Tages mußte ich einem Bekannten eine Postkarte senden, verschob es aber während mehrerer Tage immer wieder, wobei ich ein starkes Vermuten hatte, daß folgendes die Ursache davon war: In einem Briefe hatte er mir mitgeteilt, daß im Laufe jener Woche mich jemand besuchen wollte, auf dessen Besuch ich nicht sehr erpicht war. Als diese Woche vorüber war und die Aussicht des ungewünschten Besuches sehr gering geworden war, schrieb ich endlich die Postkarte, worin ich mitteilte, wann ich zu sprechen sein würde. Als ich diese Postkarte schrieb, wollte ich anfangs hinzufügen, daß ich wegen druk werk ($=$ emsige, angestrengte oder überhäufte Arbeit) am Schreiben behindert gewesen war, aber ich schrieb das am Ende nicht, weil diese gewöhnliche Ausrede doch von keinem vernünftigen Menschen mehr geglaubt wird. Ob diese kleine Unwahrheit sich doch äußern mußte, weiß ich nicht, aber als ich die Postkarte in den Briefkasten warf, warf ich sie irrtümlicherweise in die untere Öffnung des Kastens: ‚Drukwerk‘ (— Drucksachen).“
 
 <!-- id: freud-04-01-0946 -->
-
-<a id="freud-04-01-0946"></a>
 
 <!-- gw-pages: 263 -->
 <!-- gw-status: collated -->
@@ -9794,8 +8068,6 @@ Drei Beobachtungen von J. Stärcke (l. c.):
 
 <!-- id: freud-04-01-0947 -->
 
-<a id="freud-04-01-0947"></a>
-
 <!-- gw-pages: 263,264 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 872 -->
@@ -9804,8 +8076,6 @@ Drei Beobachtungen von J. Stärcke (l. c.):
 9&#41; Wie schon einige der vorstehenden Beobachtungen zeigen, kann die unbewußt störende Tendenz ihre Absicht auch erreichen, indem sie dieselbe Art der Fehlleistung hartnäckig wiederholt. Ich entnehme ein amüsantes Beispiel hiefür einem Büchlein „Frank Wedekind und das Theater“, das im Münchener Drei Masken-Verlag erschienen ist, muß aber die Verantwortung für das in Mark Twainscher Manier erzählte Geschichtchen dem Autor des Buches überlassen.
 
 <!-- id: freud-04-01-0948 -->
-
-<a id="freud-04-01-0948"></a>
 
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
@@ -9816,8 +8086,6 @@ Drei Beobachtungen von J. Stärcke (l. c.):
 
 <!-- id: freud-04-01-0949 -->
 
-<a id="freud-04-01-0949"></a>
-
 <!-- gw-pages: 264,265 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 874 -->
@@ -9826,8 +8094,6 @@ Drei Beobachtungen von J. Stärcke (l. c.):
 Rank hat auch den sehr interessanten Beziehungen von „Fehlleistung und Traum“ (Zentralbl. f. Psychoanalyse II.S. 266 u. Internat. Zeitschr. f. Psychoanalyse III, S. 158) Aufmerksamkeit geschenkt, denen man aber nicht ohne eingehende Analyse des Traumes folgen kann, welcher sich an die Fehlhandlung anschließt. Ich träumte einmal in einem längeren Zusammenhange, daß ich mein Portemonnaie verloren. Am Morgen vermißte ich es wirklich beim Ankleiden; ich hatte vergessen, es beim Auskleiden vor der Traumnacht aus der Hosentasche zu nehmen und an seinen gewohnten Platz zu legen. Dieses Vergessen war mir also nicht unbekannt, es sollte wahrscheinlich einem unbewußten Gedanken Ausdruck geben, der für das Auftreten im Trauminhalt vorbereitet war.[⁷¹](#freud-04-01-0951)
 
 <!-- id: freud-04-01-0951 -->
-
-<a id="freud-04-01-0951"></a>
 
 <!-- gw-pages: 265 -->
 <!-- gw-status: collated -->
@@ -9841,8 +8107,6 @@ Rank hat auch den sehr interessanten Beziehungen von „Fehlleistung und Traum�
 
 <!-- id: freud-04-01-0950 -->
 
-<a id="freud-04-01-0950"></a>
-
 <!-- gw-pages: 265,266 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 876 -->
@@ -9851,8 +8115,6 @@ Rank hat auch den sehr interessanten Beziehungen von „Fehlleistung und Traum�
 Ich will nicht behaupten, daß solche Fälle von kombinierten Fehlleistungen etwas Neues lehren können, was nicht schon aus den Einzelfällen zu ersehen wäre, aber dieser Formenwechsel der Fehlleistung bei Erhaltung desselben Erfolges gibt doch den plastischen Eindruck eines Willens, der nach einem bestimmten Ziele strebt, und widerspricht in ungleich energischerer Weise der‘ Auffassung, daß die Fehlleistung etwas Zufälliges und der Deutung nicht Bedürftiges sei. Es darf uns auch auffallen, daß es in diesen Beispielen einem bewußten Vorsatz so gründlich mißlingt, den Erfolg der Fehlleistung hintanzuhalten. Mein Freund setzt es doch nicht durch, die Vereinssitzung zu besuchen, und die Dame findet sich außerstande, sich von der Medaille zu trennen. Jenes Unbekannte, das sich gegen diese Vorsätze sträubt, findet einen anderen Ausweg, nachdem ihm der erste Weg versperrt wird. Zur Überwindung des unbekannten Motivs ist nämlich noch etwas anderes als der bewußte Gegenvorsatz erforderlich; es brauchte eine psychische Arbeit, welche das Unbekannte dem Bewußtsein bekannt macht.
 
 <!-- id: freud-04-01-0952 -->
-
-<a id="freud-04-01-0952"></a>
 
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
@@ -9863,8 +8125,6 @@ Ich will nicht behaupten, daß solche Fälle von kombinierten Fehlleistungen etw
 
 <!-- id: freud-04-01-0954 -->
 
-<a id="freud-04-01-0954"></a>
-
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 878 -->
@@ -9873,8 +8133,6 @@ Ich will nicht behaupten, daß solche Fälle von kombinierten Fehlleistungen etw
 ## DETERMINISMUS<br>ZUFALLS- UND ABERGLAUBEN<br>GESICHTSPUNKTE
 
 <!-- id: freud-04-01-0201 -->
-
-<a id="freud-04-01-0201"></a>
 
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
@@ -9885,8 +8143,6 @@ Als das allgemeine Ergebnis der vorstehenden Einzelerörterungen kann man folgen
 
 <!-- id: freud-04-01-0202 -->
 
-<a id="freud-04-01-0202"></a>
-
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 880 -->
@@ -9895,8 +8151,6 @@ Als das allgemeine Ergebnis der vorstehenden Einzelerörterungen kann man folgen
 Um in die Klasse der so zu erklärenden Phänomene eingereiht zu werden, muß eine psychische Fehlleistung folgenden Bedingungen genügen.
 
 <!-- id: freud-04-01-0203 -->
-
-<a id="freud-04-01-0203"></a>
 
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
@@ -9907,8 +8161,6 @@ a) Sie darf nicht über ein gewisses Maß hinausgehen, welches von unserer Schä
 
 <!-- id: freud-04-01-0204 -->
 
-<a id="freud-04-01-0204"></a>
-
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 882 -->
@@ -9917,8 +8169,6 @@ a) Sie darf nicht über ein gewisses Maß hinausgehen, welches von unserer Schä
 b) Sie muß den Charakter der momentanen und zeitweiligen Störung an sich tragen. Wir müssen die nämliche Leistung vorher korrekter ausgeführt haben oder uns jederzeit zutrauen, sie korrekter auszuführen. Wenn wir von anderer Seite korrigiert werden, müssen wir die Richtigkeit der Korrektur und die Unrichtigkeit unseres eigenen psychischen Vorganges sofort erkennen.
 
 <!-- id: freud-04-01-0205 -->
-
-<a id="freud-04-01-0205"></a>
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
@@ -9929,8 +8179,6 @@ c) Wenn wir die Fehlleistung überhaupt wahrnehmen, dürfen wir von einer Motivi
 
 <!-- id: freud-04-01-0956 -->
 
-<a id="freud-04-01-0956"></a>
-
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 884 -->
@@ -9939,8 +8187,6 @@ c) Wenn wir die Fehlleistung überhaupt wahrnehmen, dürfen wir von einer Motivi
 Es verbleiben somit in dieser Gruppe die Fälle von Vergessen und die Irrtümer bei besserem Wissen, das Versprechen, Verlesen, Verschreiben, Vergreifen und die sogenannten Zufallshandlungen.
 
 <!-- id: freud-04-01-0206 -->
-
-<a id="freud-04-01-0206"></a>
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
@@ -9951,8 +8197,6 @@ Die gleiche Zusammensetzung mit der Vorsilbe „ver-“ deutet für die meisten 
 
 <!-- id: freud-04-01-0207 -->
 
-<a id="freud-04-01-0207"></a>
-
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 886 -->
@@ -9961,8 +8205,6 @@ Die gleiche Zusammensetzung mit der Vorsilbe „ver-“ deutet für die meisten 
 A) Indem wir einen Teil unserer psychischen Leistungen als unaufklärbar durch Zielvorstellungen preisgeben, verkennen wir den Umfang der Determinierung im Seelenleben. Dieselbe reicht hier und noch auf anderen Gebieten weiter, als wir es vermuten. Ich habe im Jahre 1900 in einem Aufsatz des Literaturhistorikers R. M. Meyer in der „Zeit“ ausgeführt und an Beispielen erläutert gefunden, daß es unmöglich ist, absichtlich und willkürlich einen Unsinn zu komponieren. Seit längerer Zeit. weiß ich, daß man es nicht zustande bringt, sich eine Zahl nach freiem Belieben einfallen zu lassen, ebenso wenig wie etwa einen Namen. Untersucht man die scheinbar willkürlich gebildete, etwa mehrstellige, wie im Scherz oder Übermut ausgesprochene Zahl, so erweist sich deren strenge Determinierung, die man wirklich nicht für möglich gehalten hätte. Ich will nun zunächst ein Beispiel eines willkürlich gewählten Vornamens kurz erörtern und dann ein analoges Beispiel einer „gedankenlos hingeworfenen“ Zahl ausführlicher analysieren.
 
 <!-- id: freud-04-01-0208 -->
-
-<a id="freud-04-01-0208"></a>
 
 <!-- gw-pages: 268,269 -->
 <!-- gw-status: collated -->
@@ -9973,8 +8215,6 @@ A) Indem wir einen Teil unserer psychischen Leistungen als unaufklärbar durch Z
 
 <!-- id: freud-04-01-0957 -->
 
-<a id="freud-04-01-0957"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 888 -->
@@ -9983,8 +8223,6 @@ A) Indem wir einen Teil unserer psychischen Leistungen als unaufklärbar durch Z
 Diese kleine Begebenheit fand Jahre später eine unerwartete Fortsetzung. Als ich einmal die längst veröffentlichte Krankengeschichte des nun Dora genannten Mädchens in meiner Vorlesung besprach, fiel mir ein, daß ja eine meiner beiden Hörerinnen den gleichen Namen Dora, den ich in den verschiedensten Verknüpfungen so oft auszusprechen hatte, trage, und ich wandte mich an die junge Kollegin, die mir auch persönlich bekannt war, mit der Entschuldigung, ich hätte wirklich nicht daran gedacht, daß sie auch so heiße, sei aber gern bereit, den Namen in der Vorlesung durch einen anderen zu ersetzen. Ich hatte nun die Aufgabe, rasch einen anderen zu wählen, und überlegte dabei, jetzt dürfe ich nur nicht auf den Vornamen der anderen Hörerin kommen und ‘so den psychoanalytisch bereits geschulten Kollegen ein schlechtes Beispiel geben. Ich war also sehr zufrieden, als mir zum Ersatze für Dora der Name Erna einfiel, dessen ich mich nun im Vortrag bediente. Nach der Vorlesung fragte ich mich, woher wohl der Name Erna stammen möge, und mußte lachen, als ich merkte, daß die gefürchtete Möglichkeit sich bei der Wahl des Ersatznamens dennoch, wenigstens teilweise, durchgesetzt hatte. Die andere Dame hieß mit ihrem Familiennamen Lucernä, wovon Erna ein Stück ist.
 
 <!-- id: freud-04-01-0209 -->
-
-<a id="freud-04-01-0209"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
@@ -9995,8 +8233,6 @@ Diese kleine Begebenheit fand Jahre später eine unerwartete Fortsetzung. Als ic
 
 <!-- id: freud-04-01-0210 -->
 
-<a id="freud-04-01-0210"></a>
-
 <!-- gw-pages: 270,271 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 890 -->
@@ -10005,8 +8241,6 @@ Diese kleine Begebenheit fand Jahre später eine unerwartete Fortsetzung. Als ic
 „Noch rasch einen Beitrag zur Psychopathologie des Alltagslebens. Du findest im Briefe die Zahl 2467 als übermütige Willkürschätzung der Fehler, die sich im Traumbuch finden werden. Es soll heißen: irgend eine große Zahl, und da stellt sich diese ein. Nun gibt es aber nichts Willkürliches, Undeterminiertes im Psychischen. Du wirst also auch mit Recht erwarten, daß das Unbewußte sich beeilt hat, die Zahl zu determinieren, die von dem Bewußten freigelassen wurde. Nun hatte ich gerade vorher in der Zeitung gelesen, daß ein General E. M. als Feldzeugmeister in den Ruhestand getreten ist. Du mußt wissen, der Mann interessiert mich. Während ich als militärärztlicher Eleve diente, kam er einmal, damals Oberst, in den Krankenstand und sagte zum Arzte: ‚Sie müssen mich aber in acht Tagen gesund machen, denn ich habe etwas zu arbeiten, worauf der Kaiser wartet.‘ Damals nahm ich mir vor, die Laufbahn des Mannes zu verfolgen, und siehe da, heute (1899) ist er am Ende derselben, Feldzeugmeister und schon im Ruhestande. Ich wollte ausrechnen, in welcher Zeit er diesen Weg zurückgelegt, und nahm an, daß ich ihn 1882 im Spital gesehen. Das wären also 17 Jahre. Ich erzähle meiner Frau davon und sie bemerkt: ‚Da müßtest du also auch schon im Ruhestand sein?‘ Und ich protestiere: Davor bewahre mich Gott. Nach diesem Gespräche setzte ich mich an den Tisch, um Dir zu schreiben. Der frühere Gedankengang setzt sich aber fort und mit gutem Recht. Es war falsch gerechnet; ich habe einen festen Punkt dafür in meiner Erinnerung. Meine Großjährigkeit, meinen 24. Geburtstag also, habe ich im Militärarrest gefeiert (weil ich mich eigenmächtig absentiert hatte). Das war also 1880; es sind 19 Jahre her. Da hast Du nun die Zahl 24 in 2467! Nimm nun meine Alterszahl 43 und gib 24 Jahre hinzu, so bekommst Du 67! Das heißt, auf die Frage, ob ich auch in den Ruhestand treten will, habe ich mir im Wunsche noch 24 Jahre Arbeit zugelegt. Offenbar bin ich gekränkt darüber, daß ich es in dem Intervall, durch das ich den Obersten M. verfolgt, selbst nicht weit gebracht habe, und doch wie in einer Art von Triumph darüber, daß er jetzt schon fertig ist, während ich noch alles vor mir habe. Da darf man mit Recht sagen, daß nicht einmal die absichtslos hingeworfene Zahl 2467 ihrer Determinierung aus dem Unbewußten entbehrt.“
 
 <!-- id: freud-04-01-0960 -->
-
-<a id="freud-04-01-0960"></a>
 
 <!-- gw-pages: 272 -->
 <!-- gw-status: collated -->
@@ -10017,8 +8251,6 @@ Diese kleine Begebenheit fand Jahre später eine unerwartete Fortsetzung. Als ic
 
 <!-- id: freud-04-01-0961 -->
 
-<a id="freud-04-01-0961"></a>
-
 <!-- gw-pages: 272 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 892 -->
@@ -10027,8 +8259,6 @@ Diese kleine Begebenheit fand Jahre später eine unerwartete Fortsetzung. Als ic
 Gerade darum aber will ich es nicht versäumen, eine sehr interessante Analyse eines „Zahleneinfalls“ hier anzufügen, welche Dr. Alfred Adler (Wien) von einem ihm bekannten „durchaus gesunden“ Gewährsmann erhielt.[⁷²](#freud-04-01-0963) „Gestern abends“ — so berichtet dieser Gewährsmann — „habe ich mich über die ‚Psychopathologie des Alltags‘ hergemacht und ich hätte das Buch gleich ausgelesen, wenn mich nicht ein merkwürdiger Zwischenfall gehindert hätte. Als ich nämlich las, daß jede Zahl, die wir scheinbar ganz willkürlich ins Bewußtsein rufen, einen bestimmten Sinn hat, beschloß ich, einen Versuch zu machen. Es fiel mir die Zahl 1734 ein. Nun überstürzten sich folgende Einfälle: $1734:17 = 102$; $102:17 = 6$. Dann zerreiße ich die Zahl in 17 und 34. Ich bin 34 Jahre alt. Ich betrachte, wie ich Ihnen, glaube ich, einmal gesagt habe, das 34. Jahr als das letzte Jugendjahr, und ich habe mich darum an meinem letzten Geburtstag sehr miserabel gefühlt. Am Ende meines 17. Jahres begann für mich eine sehr schöne und interessante Periode meiner Entwicklung. Ich teile mein Leben in Abschnitte von 17 Jahren. Was haben nun die Divisionen zu bedeuten? Es fällt mir zu der Zahl 102 ein, daß die Nummer 102 der Reclamschen Universalbibliothek das Kotzebuesche Stück ‚Menschenhaß und Reue‘ enthält.“
 
 <!-- id: freud-04-01-0963 -->
-
-<a id="freud-04-01-0963"></a>
 
 <!-- gw-pages: 272 -->
 <!-- gw-status: collated -->
@@ -10042,8 +8272,6 @@ Gerade darum aber will ich es nicht versäumen, eine sehr interessante Analyse e
 
 <!-- id: freud-04-01-0962 -->
 
-<a id="freud-04-01-0962"></a>
-
 <!-- gw-pages: 272,273 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 894 -->
@@ -10052,8 +8280,6 @@ Gerade darum aber will ich es nicht versäumen, eine sehr interessante Analyse e
 „Mein gegenwärtiger psychischer Zustand ist Menschenhaß und Reue. Nr. 6 der U.-B. (ich weiß eine ganze Menge Nummern auswendig) ist Müllners ‚Schuld‘. Mich quält in einem fort der Gedanke, daß ich durch meine Schuld nicht geworden bin, was ich nach meinen Fähigkeiten hätte werden können. Weiter fällt mir ein, daß Nr. 34 der U.-B. eine Erzählung desselben Müllner, betitelt ‚Der Kaliber‘, enthält. Ich zerreiße das Wort in ‚Ka-liber‘; weiters fällt mir ein, daß es die Worte ‚Ali‘ und ‚Kali‘ enthält. Das erinnert mich daran, daß ich einmal mit meinem (sechsjährigen) Sohne Ali Reime machte. Ich forderte ihn auf, einen Reim auf Ali zu suchen. Es fiel ihm keiner ein und ich sagte ihm, als er einen von mir wollte: ‚Ali reinigt den Mund mit hypermangansaurem Kali.‘ Wir lachten viel und Ali war sehr lieb. In den letzten Tagen mußte ich mit Verdruß konstatieren, daß er ‚ka (kein) lieber Ali sei‘.“
 
 <!-- id: freud-04-01-0964 -->
-
-<a id="freud-04-01-0964"></a>
 
 <!-- gw-pages: 273 -->
 <!-- gw-status: collated -->
@@ -10064,8 +8290,6 @@ Gerade darum aber will ich es nicht versäumen, eine sehr interessante Analyse e
 
 <!-- id: freud-04-01-0965 -->
 
-<a id="freud-04-01-0965"></a>
-
 <!-- gw-pages: 273,274 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 896 -->
@@ -10074,8 +8298,6 @@ Gerade darum aber will ich es nicht versäumen, eine sehr interessante Analyse e
 Wir müssen bedauern, daß die Diskretion des Arztes uns keinen Einblick in die Bedeutung dieser Reihe von Einfällen gegönnt hat. Adler bemerkt, daß dem Manne die Synthese seiner Auseinandersetzungen nicht gelungen ist. Dieselben würden uns auch kaum mitteilenswert erschienen sein, wenn in deren Fortsetzung nicht etwas aufträte, was uns den Schlüssel zum Verständnis der Zahl 1734 und der ganzen Einfallsreihe in die Hand spielte.
 
 <!-- id: freud-04-01-0966 -->
-
-<a id="freud-04-01-0966"></a>
 
 <!-- gw-pages: 274 -->
 <!-- gw-status: collated -->
@@ -10086,8 +8308,6 @@ Wir müssen bedauern, daß die Diskretion des Arztes uns keinen Einblick in die 
 
 <!-- id: freud-04-01-0967 -->
 
-<a id="freud-04-01-0967"></a>
-
 <!-- gw-pages: 274 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 898 -->
@@ -10097,8 +8317,6 @@ Der Mann, der seine eigene Zahl nicht zu determinieren wußte, fand also sofort 
 
 <!-- id: freud-04-01-0968 -->
 
-<a id="freud-04-01-0968"></a>
-
 <!-- gw-pages: 274,275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 899 -->
@@ -10107,8 +8325,6 @@ Der Mann, der seine eigene Zahl nicht zu determinieren wußte, fand also sofort 
 Damit man nicht allzu geringschätzig von solchen „Spielereien“ denken möge, will ich hinzufügen, was ich kürzlich von Dr. Adler erfahren habe, daß ein Jahr nach Veröffentlichung dieser Analyse der Mann von seiner Frau geschieden war.[⁷³](#freud-04-01-0971)
 
 <!-- id: freud-04-01-0971 -->
-
-<a id="freud-04-01-0971"></a>
 
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
@@ -10122,8 +8338,6 @@ Damit man nicht allzu geringschätzig von solchen „Spielereien“ denken möge
 
 <!-- id: freud-04-01-0969 -->
 
-<a id="freud-04-01-0969"></a>
-
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 901 -->
@@ -10132,8 +8346,6 @@ Damit man nicht allzu geringschätzig von solchen „Spielereien“ denken möge
 4&#41; Ähnliche Aufklärungen gibt Adler für die Entstehung obsedierender Zahlen. Auch die Wahl sogenannter „Lieblingszahlen“ ist nicht ohne Beziehung auf das Leben der betreffenden Person und entbehrt nicht eines gewissen psychologischen Interesses. Ein Mann, der sich zu der besonderen Vorliebe für die Zahlen 17 und 19 bekannte, wußte nach kurzem Besinnen anzugeben, daß er mit 17 Jahren in die langersehnte akademische Freiheit, auf die Universität, gekommen, und daß er mit 19 Jahren seine erste große Reise und bald darauf seinen ersten wissenschaftlichen Fund gemacht. Die Fixierung dieser Vorliebe erfolgte aber zwei Lustren später, als die gleichen Zahlen zur Bedeutung für sein Liebesleben gelangten. — Ja, selbst Zahlen, die man anscheinend willkürlich in gewissem Zusammenhange besonders häufig gebraucht, lassen sich durch die Analyse auf unerwarteten Sinn zurückführen. So fiel es einem meiner Patienten eines Tages auf, daß er im Unmut besonders gern zu sagen pflegte: Das habe ich dir schon 17- bis 36mal gesagt, und er fragte sich, ob es auch dafür eine Motivierung gebe. Es fiel ihm alsbald ein, daß er an einem 27. Monatstag geboren sei, sein jüngerer Bruder aber an einem 26., und daß er Grund habe, darüber zu klagen, daß das Schicksal ihm soviel von den Gütern des Lebens geraubt, um sie diesem jüngeren Bruder zuzuwenden. Diese Parteilichkeit des Schicksals stellte er also dar, indem er von seinem Geburtsdatum zehn abzog und diese zum Datum des Bruders hinzufügte. „Ich bin der Ältere und dennoch so verkürzt worden.“
 
 <!-- id: freud-04-01-0970 -->
-
-<a id="freud-04-01-0970"></a>
 
 <!-- gw-pages: 275,276 -->
 <!-- gw-status: collated -->
@@ -10144,8 +8356,6 @@ Damit man nicht allzu geringschätzig von solchen „Spielereien“ denken möge
 
 <!-- id: freud-04-01-0972 -->
 
-<a id="freud-04-01-0972"></a>
-
 <!-- gw-pages: 276,277 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 903 -->
@@ -10154,8 +8364,6 @@ Damit man nicht allzu geringschätzig von solchen „Spielereien“ denken möge
 Somit war die Zahl aufgeklärt, aber es lag uns noch ob, den Zusammenhang zwischen dem ersten Stück der Deutung und den folgenden herzustellen. Das ergab sich sehr leicht aus der für die letzten Zahlen benötigten Bedingung: Wenn der Vater noch länger gelebt hätte. $42 = 6 \times 7$ bedeutete den Hohn gegen die Ärzte, die dem Vater nicht hatten helfen können, drückte also in dieser Form den Wunsch nach dem Fortleben des Vaters aus. Die ganze Zahl entsprach eigentlich der Erfüllung seiner beiden infantilen Wünsche in betreff seines Familienkreises, die beiden bösen Geschwister sollten sterben, und ein kleines Geschwisterchen hinter ihnen nachkommen, oder auf den kürzesten Ausdruck gebracht: Wenn doch lieber die beiden gestorben wären anstatt des geliebten Vaters&#33;[⁷⁴](#freud-04-01-0976)
 
 <!-- id: freud-04-01-0976 -->
-
-<a id="freud-04-01-0976"></a>
 
 <!-- gw-pages: 277 -->
 <!-- gw-status: collated -->
@@ -10169,8 +8377,6 @@ Somit war die Zahl aufgeklärt, aber es lag uns noch ob, den Zusammenhang zwisch
 
 <!-- id: freud-04-01-0973 -->
 
-<a id="freud-04-01-0973"></a>
-
 <!-- gw-pages: 277 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 905 -->
@@ -10179,8 +8385,6 @@ Somit war die Zahl aufgeklärt, aber es lag uns noch ob, den Zusammenhang zwisch
 6&#41; Ein kleines Beispiel aus meiner Korrespondenz. Ein Telegraphendirektor in L. schreibt, sein $18\frac{1}{2}$jähriger Sohn, der Medizin studieren wolle, beschäftige sich schon jetzt mit der Psychopathologie des Alltags und suche seine Eltern von der Richtigkeit meiner Aufstellungen zu überzeugen. Ich gebe einen der von ihm angestellten Versuche wieder, ohne mich über die daran geknüpfte Diskussion zu äußern.
 
 <!-- id: freud-04-01-0974 -->
-
-<a id="freud-04-01-0974"></a>
 
 <!-- gw-pages: 277 -->
 <!-- gw-status: collated -->
@@ -10191,8 +8395,6 @@ Somit war die Zahl aufgeklärt, aber es lag uns noch ob, den Zusammenhang zwisch
 
 <!-- id: freud-04-01-0975 -->
 
-<a id="freud-04-01-0975"></a>
-
 <!-- gw-pages: 277,278 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 907 -->
@@ -10201,8 +8403,6 @@ Somit war die Zahl aufgeklärt, aber es lag uns noch ob, den Zusammenhang zwisch
 Gegen diese Ausführungen meines Sohnes erhob ich zunächst den Einwand, daß Damen im allgemeinen nicht besonders rechneten und daß sich auch Mutter gewiß nicht klar gemacht habe, 79 sei die Hälfte von 158. Also setze seine Theorie die immerhin unwahrscheinliche Tatsache voraus, daß das Unterbewußtsein besser rechne als das normale Bewußtsein. ‚Durchaus nicht,‘ erhielt ich zur Antwort; ‚zugegeben, daß Mutter die Rechnung $158:2 = 79$ nicht gemacht hat, sie kann aber recht gut diese Gleichung gelegentlich gesehen haben; ja sie kann im Traume sich mit dem Hute beschäftigt und dabei sich klar gemacht haben, wie teuer er wäre, wenn er nur die Hälfte kostete.‘ “
 
 <!-- id: freud-04-01-0977 -->
-
-<a id="freud-04-01-0977"></a>
 
 <!-- gw-pages: 278,279 -->
 <!-- gw-status: collated -->
@@ -10213,8 +8413,6 @@ Gegen diese Ausführungen meines Sohnes erhob ich zunächst den Einwand, daß Da
 
 <!-- id: freud-04-01-0978 -->
 
-<a id="freud-04-01-0978"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 909 -->
@@ -10224,8 +8422,6 @@ Wer sich von der Art, wie das Material der Zahlen im unbewußten Denken verarbei
 
 <!-- id: freud-04-01-0211 -->
 
-<a id="freud-04-01-0211"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 910 -->
@@ -10234,8 +8430,6 @@ Wer sich von der Art, wie das Material der Zahlen im unbewußten Denken verarbei
 In eigenen Analysen dieser Art ist mir zweierlei besonders auffällig: Erstens die geradezu somnambule Sicherheit, mit der ich auf das mir unbekannte Ziel losgehe, mich in einen rechnenden Gedankengang versenke, der dann plötzlich bei der gesuchten Zahl angelangt ist, und die Raschheit, mit der sich die ganze Nacharbeit vollzieht; zweitens aber der Umstand, daß die Zahlen meinem unbewußten Denken so bereitwillig zur Verfügung stehen, während ich ein schlechter Rechner bin und die größten Schwierigkeiten habe, mir Jahreszahlen, Hausnummern und dergleichen bewußt zu merken. Ich finde übrigens in diesen unbewußten Gedankenoperationen mit Zahlen eine Neigung zum Aberglauben, deren Herkunft mir lange Zeit fremd geblieben ist.[⁷⁵](#freud-04-01-0979)
 
 <!-- id: freud-04-01-0979 -->
-
-<a id="freud-04-01-0979"></a>
 
 <!-- gw-pages: 279,280 -->
 <!-- gw-status: collated -->
@@ -10249,8 +8443,6 @@ In eigenen Analysen dieser Art ist mir zweierlei besonders auffällig: Erstens d
 
 <!-- id: freud-04-01-0980 -->
 
-<a id="freud-04-01-0980"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 912 -->
@@ -10259,8 +8451,6 @@ In eigenen Analysen dieser Art ist mir zweierlei besonders auffällig: Erstens d
 Es wird uns nicht überraschen zu finden, daß nicht nur Zahlen, sondern auch Worteinfälle anderer Art sich der analytischen Untersuchung regelmäßig als gut determiniert erweisen.
 
 <!-- id: freud-04-01-0983 -->
-
-<a id="freud-04-01-0983"></a>
 
 <!-- gw-pages: 280,281 -->
 <!-- gw-status: collated -->
@@ -10271,8 +8461,6 @@ Es wird uns nicht überraschen zu finden, daß nicht nur Zahlen, sondern auch Wo
 
 <!-- id: freud-04-01-0984 -->
 
-<a id="freud-04-01-0984"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 914 -->
@@ -10281,8 +8469,6 @@ Es wird uns nicht überraschen zu finden, daß nicht nur Zahlen, sondern auch Wo
 9&#41; Dr. E. Hitschmann verdanke ich die Auflösung eines anderen Falles, in dem sich ein Vers wiederholt in einer bestimmten Örtlichkeit als Einfall aufdrängte, ohne daß dessen Herkunft und Beziehungen ersichtlich gewesen wären.
 
 <!-- id: freud-04-01-0985 -->
-
-<a id="freud-04-01-0985"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-status: collated -->
@@ -10293,8 +8479,6 @@ Es wird uns nicht überraschen zu finden, daß nicht nur Zahlen, sondern auch Wo
 
 <!-- id: freud-04-01-0986 -->
 
-<a id="freud-04-01-0986"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 916 -->
@@ -10303,8 +8487,6 @@ Es wird uns nicht überraschen zu finden, daß nicht nur Zahlen, sondern auch Wo
 Ich erinnere mich, daß ich damals darüber nachdachte, woher diese Verse seien, und mich dessen nicht entsinnen konnte; nach dem Rhythmus mußten die Worte aus einem Gedicht stammen, welches aber meiner Erinnerung vollständig entfallen war. Ich glaube später, da mir die Verse wiederholt in den Sinn kamen, noch mehrere Leute danach gefragt zu haben, ohne etwas erfahren zu können.
 
 <!-- id: freud-04-01-0987 -->
-
-<a id="freud-04-01-0987"></a>
 
 <!-- gw-pages: 281,282 -->
 <!-- gw-status: collated -->
@@ -10315,8 +8497,6 @@ Im Vorjahre fuhr ich, von einer spanischen Reise zurückkehrend, auf derselben B
 
 <!-- id: freud-04-01-0988 -->
 
-<a id="freud-04-01-0988"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 918 -->
@@ -10325,8 +8505,6 @@ Im Vorjahre fuhr ich, von einer spanischen Reise zurückkehrend, auf derselben B
 Mehrere Monate nachher kamen mir zu Hause die Uhlandschen Gedichte in die Hand. Ich öffnete den Band und mein Blick fiel auf die Verse: ‚Aber frei ist schon die Seele, schwebet in dem Meer von Licht‘, die den Schluß eines Gedichtes: ‚Der Waller“ bilden. Ich las das Gedicht und erinnerte mich nun ganz dunkel, es einmal vor vielen Jahren gekannt zu haben. Der Schauplatz der Handlung ist in Spanien, und dies schien mir die einzige Beziehung der zitierten Verse zu der von mir beschriebenen Stelle der Eisenbahnstrecke zu bilden. Ich war von meiner Entdeckung nur halb befriedigt und blätterte mechanisch in dem Buche weiter. Die Verse, ‚Aber frei ist schon usw.‘ standen als die letzten auf einer Seite. Beim Umblättern fand ich auf der nächsten Seite ein Gedicht mit der Überschrift ‚Die Bidassoabrücke‘.
 
 <!-- id: freud-04-01-0989 -->
-
-<a id="freud-04-01-0989"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-status: collated -->
@@ -10337,8 +8515,6 @@ Ich bemerke noch, daß mir der Inhalt dieses letzten Gedichtes fast noch fremder
 
 <!-- id: freud-04-01-0212 -->
 
-<a id="freud-04-01-0212"></a>
-
 <!-- gw-pages: 282,283 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 920 -->
@@ -10347,8 +8523,6 @@ Ich bemerke noch, daß mir der Inhalt dieses letzten Gedichtes fast noch fremder
 B) Diese Einsicht in die Determinierung scheinbar willkürlich gewählter Namen und Zahlen kann vielleicht zur Klärung eines anderen Problems beitragen. Gegen die Annahme eines durchgehenden psychischen Determinismus berufen sich bekanntlich viele Personen auf ein besonderes Überzeugungsgefühl für die Existenz eines freien Willens. Dieses Überzeugungsgefühl besteht und weicht auch dem Glauben an den Determinismus nicht. Es muß wie alle normalen Gefühle durch irgend etwas berechtigt sein. Es äußert sich aber, soviel ich beobachten kann, nicht bei den großen und wichtigen Willensentscheidungen: bei diesen Gelegenheiten hat man vielmehr die Empfindung des psychischen Zwanges und beruft sich gern auf sie („Hier stehe ich, ich kann nicht anders“). Hingegen möchte man gerade bei den belanglosen, indifferenten Entschließungen versichern, daß man ebensowohl anders hätte handeln können, daß man aus freiem, nicht motiviertem Willen gehandelt hat. Nach unseren Analysen braucht man nun das Recht des Überzeugungsgefühls vom freien Willen nicht zu bestreiten. Führt man die Unterscheidung der Motivierung aus. dem Bewußten von der Motivierung aus dem Unbewußten ein, so berichtet uns das Überzeugungsgefühl, daß die bewußte Motivierung sich nicht auf alle unsere motorischen Entscheidungen erstreckt. Minima non curat praetor. Was aber so von der einen Seite freigelassen wird, das empfängt seine Motivierung von anderer Seite, aus dem Unbewußten, und so ist die Determinierung im Psychischen doch lückenlos durchgeführt.[⁷⁶](#freud-04-01-0990)
 
 <!-- id: freud-04-01-0990 -->
-
-<a id="freud-04-01-0990"></a>
 
 <!-- gw-pages: 283 -->
 <!-- gw-status: collated -->
@@ -10362,8 +8536,6 @@ B) Diese Einsicht in die Determinierung scheinbar willkürlich gewählter Namen 
 
 <!-- id: freud-04-01-0213 -->
 
-<a id="freud-04-01-0213"></a>
-
 <!-- gw-pages: 283 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 922 -->
@@ -10373,8 +8545,6 @@ C) Wenngleich dem bewußten Denken die Kenntnis von der Motivierung der besproch
 
 <!-- id: freud-04-01-0214 -->
 
-<a id="freud-04-01-0214"></a>
-
 <!-- gw-pages: 284 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 923 -->
@@ -10383,8 +8553,6 @@ C) Wenngleich dem bewußten Denken die Kenntnis von der Motivierung der besproch
 a) Es ist ein auffälliger und allgemein bemerkter Zug im Verhalten der Paranoiker, daß sie den kleinen, sonst von uns vernachlässigten Details im Benehmen der anderen die größte Bedeutung beilegen, dieselben ausdeuten und zur Grundlage weitgehender Schlüsse machen. Der letzte Paranoiker z. B., den ich gesehen habe, schloß auf ein allgemeines Einverständnis in seiner Umgebung, weil die Leute bei seiner Abreise auf dem Bahnhof eine gewisse Bewegung mit der einen Hand gemacht hatten. Ein anderer hat die Art notiert, wie die Leute auf der Straße gehen, mit den Spazierstöcken fuchteln u. dgl.[⁷⁷](#freud-04-01-0991)
 
 <!-- id: freud-04-01-0991 -->
-
-<a id="freud-04-01-0991"></a>
 
 <!-- gw-pages: 284 -->
 <!-- gw-status: collated -->
@@ -10398,8 +8566,6 @@ a) Es ist ein auffälliger und allgemein bemerkter Zug im Verhalten der Paranoik
 
 <!-- id: freud-04-01-0215 -->
 
-<a id="freud-04-01-0215"></a>
-
 <!-- gw-pages: 284,285 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 925 -->
@@ -10408,8 +8574,6 @@ a) Es ist ein auffälliger und allgemein bemerkter Zug im Verhalten der Paranoik
 Die Kategorie des Zufälligen, der Motivierung nicht Bedürftigen, welche der Normale für einen Teil seiner eigenen psychischen Leistungen und Fehlleistungen gelten läßt, verwirft der Paranoiker also in der Anwendung auf die psychischen Äußerungen der anderen. Alles, was er an den anderen bemerkt, ist bedeutungsvoll, alles ist deutbar. Wie kommt er nur dazu? Er projiziert wahrscheinlich in das Seelenleben der anderen, was im eigenen unbewußt vorhanden ist, hier wie in so vielen ähnlichen Fällen. In der Paranoia drängt sich ebenso vielerlei zum Bewußtsein durch, was wir bei Normalen und Neurotikern erst durch die Psychoanalyse als im Unbewußten vorhanden nachweisen.[⁷⁸](#freud-04-01-0992) Der Paranoiker hat also hierin in gewissem Sinne recht, er erkennt etwas, was dem Normalen entgeht, er sieht schärfer als das normale Denkvermögen, aber die Verschiebung des so erkannten Sachverhalts auf andere macht seine Erkenntnis wertlos. Die Rechtfertigung der einzelnen paranoischen Deutungen wird man dann hoffentlich von mir nicht erwarten. Das Stück Berechtigung aber, welches wir der Paranoia bei dieser Auffassung der Zufallshandlungen zugestehen, wird uns das psychologische Verständnis der Überzeugung erleichtern, welche sich beim Paranoiker an alle diese Deutungen geknüpft hat. Es ist eben etwas Wahres daran; auch unsere nicht als krankhaft zu bezeichnenden Urteilsirrtümer erwerben das ihnen zugehörige Überzeugungsgefühl auf keine andere Art. Dies Gefühl ist für ein gewisses Stück des irrtümlichen Gedankenganges oder für die Quelle, aus der er stammt, berechtigt und wird dann von uns auf den übrigen Zusammenhang ausgedehnt.
 
 <!-- id: freud-04-01-0992 -->
-
-<a id="freud-04-01-0992"></a>
 
 <!-- gw-pages: 284 -->
 <!-- gw-status: collated -->
@@ -10423,8 +8587,6 @@ Die Kategorie des Zufälligen, der Motivierung nicht Bedürftigen, welche der No
 
 <!-- id: freud-04-01-0216 -->
 
-<a id="freud-04-01-0216"></a>
-
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 927 -->
@@ -10433,8 +8595,6 @@ Die Kategorie des Zufälligen, der Motivierung nicht Bedürftigen, welche der No
 b) Ein anderer Hinweis auf die unbewußte und verschobene Kenntnis der Motivierung bei Zufalls- und Fehlleistungen findet sich in den Phänomen des Aberglaubens. Ich will meine Meinung durch die Diskussion des kleinen Erlebnisses klarlegen, welches für mich der Ausgangspunkt dieser Überlegungen war.
 
 <!-- id: freud-04-01-0217 -->
-
-<a id="freud-04-01-0217"></a>
 
 <!-- gw-pages: 285,286 -->
 <!-- gw-status: collated -->
@@ -10445,8 +8605,6 @@ Von den Ferien zurückgekehrt, richten sich meine Gedanken alsbald auf die Krank
 
 <!-- id: freud-04-01-0218 -->
 
-<a id="freud-04-01-0218"></a>
-
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 929 -->
@@ -10455,8 +8613,6 @@ Von den Ferien zurückgekehrt, richten sich meine Gedanken alsbald auf die Krank
 Ganz anders läge der Fall, wenn ich den Weg zu Fuß gemacht und dann in „Gedanken“, in der „Zerstreutheit“ vor das Haus der Parallelstraße anstatt vors richtige gekommen wäre. Das würde ich für keinen Zufall erklären, sondern für eine der Deutung bedürftige Handlung mit unbewußter Absicht. Diesem „Vergehen“ müßte ich wahrscheinlich die Deutung geben, daß ich die alte Dame bald nicht mehr anzutreffen erwarte.
 
 <!-- id: freud-04-01-0219 -->
-
-<a id="freud-04-01-0219"></a>
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
@@ -10467,8 +8623,6 @@ Ich unterscheide mich also von einem Abergläubischen in folgendem:
 
 <!-- id: freud-04-01-0220 -->
 
-<a id="freud-04-01-0220"></a>
-
 <!-- gw-pages: 286,287 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 931 -->
@@ -10477,8 +8631,6 @@ Ich unterscheide mich also von einem Abergläubischen in folgendem:
 Ich glaube nicht, daß ein Ereignis, an dessen Zustandekommen mein Seelenleben unbeteiligt ist, mir etwas Verborgenes über die zukünftige Gestaltung der Realität lehren kann; ich glaube aber, daß eine unbeabsichtigte Äußerung meiner eigenen Seelentätigkeit mir allerdings etwas Verborgenes enthüllt, was wiederum nur meinem Seelenleben angehört; ich glaube zwar an äußeren (realen) Zufall, aber nicht an innere (psychische) Zufälligkeit. Der Abergläubische umgekehrt: er weiß nichts von der Motivierung seiner zufälligen Handlungen und Fehlleistungen, er glaubt, daß es psychische Zufälligkeiten gibt; dafür ist er geneigt, dem äußeren Zufall eine Bedeutung zuzuschreiben, die sich im realen Geschehen äußern wird, im Zufall ein Ausdrucksmittel für etwas draußen ihm Verborgenes zu sehen. Die Unterschiede zwischen mir und dem Abergläubischen sind zwei: erstens projiziert er eine Motivierung nach außen, die ich innen suche; zweitens deutet er den Zufall durch ein Geschehen, den ich auf einen Gedanken zurückführe. Aber das Verborgene bei ihm entspricht dem Unbewußten bei mir, und der Zwang, den Zufall nicht als Zufall gelten zu lassen, sondern ihn zu deuten, ist uns beiden gemeinsam.[⁷⁹](#freud-04-01-0993)
 
 <!-- id: freud-04-01-0993 -->
-
-<a id="freud-04-01-0993"></a>
 
 <!-- gw-pages: 287 -->
 <!-- gw-status: collated -->
@@ -10492,8 +8644,6 @@ Ich glaube nicht, daß ein Ereignis, an dessen Zustandekommen mein Seelenleben u
 
 <!-- id: freud-04-01-0221 -->
 
-<a id="freud-04-01-0221"></a>
-
 <!-- gw-pages: 287,288 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 933 -->
@@ -10502,8 +8652,6 @@ Ich glaube nicht, daß ein Ereignis, an dessen Zustandekommen mein Seelenleben u
 Ich nehme nun an, daß diese bewußte Unkenntnis und unbewußte Kenntnis von der Motivierung der psychischen Zufälligkeiten eine der psychischen Wurzeln des Aberglaubens ist. Weil der Abergläubische von der Motivierung der eigenen zufälligen Handlungen nichts weiß, und weil die Tatsache dieser Motivierung nach einem Platze in seiner Anerkennung drängt, ist er genötigt, sie durch Verschiebung in der Außenwelt unterzubringen. Besteht ein solcher Zusammenhang, so wird er kaum auf diesen einzelnen Fall beschränkt sein. Ich glaube in der Tat, daß ein großes Stück der mythologischen Weltauffassung, die weit bis in die modernsten Religionen hinein reicht, nichts anderes ist als in die Außenwelt projizierte Psychologie. Die dunkle Erkenntnis (sozusagen endopsychische Wahrnehmung) psychischer Faktoren und Verhältnisse[⁸⁰](#freud-04-01-0994) des Unbewußten spiegelt sich — es ist schwer, es anders zu sagen, die Analogie mit der Paranoia muß hier zu Hilfe genommen werden — in der Konstruktion einer übersinnlichen Realität, welche von der Wissenschaft in Psychologie des Unbewußten zurückverwandelt werden soll. Man könnte sich getrauen, die Mythen vom Paradies und Sündenfall, von Gott, vom Guten und Bösen, von der Unsterblichkeit u. dgl. in solcher Weise aufzulösen, die Metaphysik in Metapsychologie umzusetzen. Die Kluft zwischen der Verschiebung des Paranoikers und der des Abergläubischen ist minder groß, als sie auf den ersten Blick erscheint. Als die Menschen zu denken begannen, waren sie bekanntlich genötigt, die. Außenwelt anthropomorphisch in eine Vielheit von Persönlichkeiten nach ihrem Gleichnis aufzulösen; die Zufälligkeiten, die sie abergläubisch deuteten, waren also Handlungen, Äußerungen von Personen, und sie haben sich demnach genau so benommen wie die Paranoiker, welche aus den unscheinbaren Anzeichen, die ihnen die anderen geben, Schlüsse ziehen, und wie die Gesunden alle, welche mit Recht die zufälligen und unbeabsichtigten Handlungen ihrer Nebenmenschen zur Grundlage der Schätzung ihres Charakters machen. Der Aberglaube erscheint nur so sehr deplaciert in unserer modernen, naturwissenschaftlichen, aber noch keineswegs abgerundeten Weltanschauung; in der Weltanschauung vorwissenschaftlicher Zeiten und Völker war er berechtigt und konsequent.
 
 <!-- id: freud-04-01-0994 -->
-
-<a id="freud-04-01-0994"></a>
 
 <!-- gw-pages: 287 -->
 <!-- gw-status: collated -->
@@ -10517,8 +8665,6 @@ Ich nehme nun an, daß diese bewußte Unkenntnis und unbewußte Kenntnis von der
 
 <!-- id: freud-04-01-0222 -->
 
-<a id="freud-04-01-0222"></a>
-
 <!-- gw-pages: 288,289 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 935 -->
@@ -10527,8 +8673,6 @@ Ich nehme nun an, daß diese bewußte Unkenntnis und unbewußte Kenntnis von der
 Der Römer, der eine wichtige Unternehmung aufgab, wenn ihm ein widriger Vogelflug begegnete, war also relativ im Recht; er handelte konsequent nach seinen Voraussetzungen. Wenn er aber von der Unternehmung abstand, weil er an der Schwelle seiner Tür gestolpert war („un Romain retournerait“), so war er uns Ungläubigen auch absolut überlegen, ein besserer Seelenkundiger, als wir uns zu sein bemühen. Denn dieses Stolpern mußte ihm die Existenz eines Zweifels, einer Gegenströmung in seinem Innern beweisen, deren Kraft sich im Moment der Ausführung von der Kraft seiner Intention abziehen konnte. Des vollen Erfolges ist man nämlich nur dann sicher, wenn alle Seelenkräfte einig dem gewünschten Ziel entgegenstreben. Wie antwortet Schillers Tell, der so lange gezaudert, den Apfel vom Haupte seines Knaben zu schießen, auf die Frage des Vogts, wozu er den zweiten Pfeil eingesteckt?
 
 <!-- id: freud-04-01-0995 -->
-
-<a id="freud-04-01-0995"></a>
 
 <!-- gw-pages: 289 -->
 <!-- gw-status: collated -->
@@ -10539,8 +8683,6 @@ Mit diesem Pfeil durchbohrt’ ich — Euch,
 
 <!-- id: freud-04-01-0996 -->
 
-<a id="freud-04-01-0996"></a>
-
 <!-- gw-pages: 289 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 937 -->
@@ -10549,8 +8691,6 @@ Mit diesem Pfeil durchbohrt’ ich — Euch,
 Wenn ich mein liebes Kind getroffen hätte,
 
 <!-- id: freud-04-01-0223 -->
-
-<a id="freud-04-01-0223"></a>
 
 <!-- gw-pages: 289 -->
 <!-- gw-status: collated -->
@@ -10561,8 +8701,6 @@ Und Euer — wahrlich — hätt’ ich nicht gefehlt,
 
 <!-- id: freud-04-01-0997 -->
 
-<a id="freud-04-01-0997"></a>
-
 <!-- gw-pages: 289 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 939 -->
@@ -10572,8 +8710,6 @@ D) Wer die Gelegenheit gehabt hat, die verborgenen Seelenregungen der Menschen m
 
 <!-- id: freud-04-01-0998 -->
 
-<a id="freud-04-01-0998"></a>
-
 <!-- gw-pages: 289,290 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 940 -->
@@ -10582,8 +8718,6 @@ D) Wer die Gelegenheit gehabt hat, die verborgenen Seelenregungen der Menschen m
 Wenn wir zugeben, daß wir die Psychologie des Aberglaubens mit diesen Bemerkungen keineswegs erschöpft haben, so werden wir auf der anderen Seite die Frage wenigstens streifen müssen, ob denn reale Wurzeln des Aberglaubens durchaus zu bestreiten seien, ob es gewiß keine Ahnungen, prophetische Träume, telepathische Erfahrungen, Äußerungen übersinnlicher Kräfte und dergleichen gebe. Ich bin nun weit davon entfernt, diese Phänomene überall so kurzerhand aburteilen zu wollen, über welche so viele eingehende Beobachtungen selbst intellektuell hervorragender Männer vorliegen, und die am besten die Objekte weiterer Untersuchungen bilden sollen. Es ist dann sogar zu hoffen, daß ein Teil dieser Beobachtungen durch unsere beginnende Erkenntnis der unbewußten seelischen Vorgänge zur Aufklärung gelangen wird, ohne uns zu grundstürzenden Abänderungen unserer heutigen Anschauungen zu nötigen.[⁸¹](#freud-04-01-1000) Wenn noch andere, wie z. B. die von den Spiritisten behaupteten Phänomene, erweisbar werden sollten, so werden wir eben die von der neuen Erfahrung geforderten Modifikationen unserer „Gesetze“ vornehmen, ohne an dem Zusammenhang der Dinge in der Welt irre zu werden.
 
 <!-- id: freud-04-01-1000 -->
-
-<a id="freud-04-01-1000"></a>
 
 <!-- gw-pages: 290 -->
 <!-- gw-status: collated -->
@@ -10597,8 +8731,6 @@ Wenn wir zugeben, daß wir die Psychologie des Aberglaubens mit diesen Bemerkung
 
 <!-- id: freud-04-01-0999 -->
 
-<a id="freud-04-01-0999"></a>
-
 <!-- gw-pages: 290,291 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 942 -->
@@ -10608,8 +8740,6 @@ Im Rahmen dieser Auseinandersetzungen kann ich die nun aufgeworfenen Fragen nich
 
 <!-- id: freud-04-01-1001 -->
 
-<a id="freud-04-01-1001"></a>
-
 <!-- gw-pages: 291 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 943 -->
@@ -10618,8 +8748,6 @@ Im Rahmen dieser Auseinandersetzungen kann ich die nun aufgeworfenen Fragen nich
 Der Glaube an prophetische Träume zählt viele. Anhänger, weil er sich darauf stützen kann, daß manches sich wirklich in der Zukunft so gestaltet, wie es der Wunsch im Traume vorher konstruiert hat.[⁸²](#freud-04-01-1003) Allein daran ist wenig zu verwundern, und zwischen dem Traum und der Erfüllung lassen sich in der Regel noch weitgehende Abweichungen nachweisen, welche die Gläubigkeit der Träumer zu vernachlässigen liebt. Ein schönes Beispiel eines mit Recht prophetisch zu nennenden Traumes bot mir einmal eine intelligente und wahrheitsliebende Patientin zur genauen Analyse. Sie erzählte, daß sie einmal geträumt, sie treffe ihren früheren Freund und Hausarzt vor einem bestimmten Laden einer gewissen Straße, und als sie am nächsten Morgen in die innere Stadt ging, traf sie ihn wirklich an der im Traume genannten Stelle. Ich bemerke, daß dieses wunderbare Zusammentreffen seine Bedeutung durch kein nachfolgendes Erlebnis erwies, also nicht aus dem Zukünftigen zu rechtfertigen war.
 
 <!-- id: freud-04-01-1003 -->
-
-<a id="freud-04-01-1003"></a>
 
 <!-- gw-pages: 291 -->
 <!-- gw-status: collated -->
@@ -10633,8 +8761,6 @@ Der Glaube an prophetische Träume zählt viele. Anhänger, weil er sich darauf 
 
 <!-- id: freud-04-01-1002 -->
 
-<a id="freud-04-01-1002"></a>
-
 <!-- gw-pages: 291,292 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 945 -->
@@ -10643,8 +8769,6 @@ Der Glaube an prophetische Träume zählt viele. Anhänger, weil er sich darauf 
 Das sorgfältige Examen stellte fest, daß kein Beweis dafür vorliege, die Dame habe den Traum bereits am Morgen nach der Traumnacht, also vor dem Spaziergang und der Begegnung, erinnert. Sie konnte nichts gegen eine Darstellung des Sachverhaltes einwenden, die der Begebenheit alles Wunderbare nimmt und nur ein interessantes psychologisches Problem. übrig läßt. Sie ist eines Vormittags durch die gewisse Straße gegangen, hat vor dem einen Laden ihren alten Hausarzt begegnet und nun bei seinem Anblick die Überzeugung bekommen, daß sie die letzte Nacht von diesem Zusammentreffen an der nämlichen Stelle geträumt habe. Die Analyse konnte dann mit großer Wahrscheinlichkeit andeuten, wie sie zu dieser Überzeugung gekommen war, welcher man ja nach allgemeinen Regeln ein gewisses Anrecht auf Glaubwürdigkeit nicht versagen darf. Ein Zusammentreffen am bestimmten Orte nach vorheriger Erwartung, das ist ja der Tatbestand eines Rendezvous. Der alte Hausarzt rief die Erinnerung an alte Zeiten in ihr wach, in denen Zusammenkünfte mit einer dritten, auch dem Arzt befreundeten Person für sie bedeutungsvoll gewesen waren. Mit diesem Herrn war sie seitdem in Verkehr geblieben und hat am Tage vor dem angeblichen Traum vergeblich auf ihn gewartet. Könnte ich die hier vorliegenden Beziehungen ausführlicher mitteilen, so wäre es mir leicht zu zeigen, daß die Illusion des prophetischen Traumes beim Anblick des Freundes aus früherer Zeit äquivalent ist etwa folgender Rede: „Ach, Herr Doktor, Sie erinnern mich jetzt an vergangene Zeiten, in denen ich niemals vergeblich auf N. zu warten brauchte, wenn wir eine Zusammenkunft bestellt hatten.“
 
 <!-- id: freud-04-01-1004 -->
-
-<a id="freud-04-01-1004"></a>
 
 <!-- gw-pages: 292,293 -->
 <!-- gw-status: collated -->
@@ -10655,8 +8779,6 @@ Von jenem bekannten „merkwürdigen Zusammentreffen“, daß man einer Person b
 
 <!-- id: freud-04-01-1005 -->
 
-<a id="freud-04-01-1005"></a>
-
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 947 -->
@@ -10665,8 +8787,6 @@ Von jenem bekannten „merkwürdigen Zusammentreffen“, daß man einer Person b
 Eine andere „Auflösung einer scheinbaren Vorahnung“ berichte ich nach Otto Rank:
 
 <!-- id: freud-04-01-1006 -->
-
-<a id="freud-04-01-1006"></a>
 
 <!-- gw-pages: 293,294 -->
 <!-- gw-status: collated -->
@@ -10677,8 +8797,6 @@ Eine andere „Auflösung einer scheinbaren Vorahnung“ berichte ich nach Otto 
 
 <!-- id: freud-04-01-1007 -->
 
-<a id="freud-04-01-1007"></a>
-
 <!-- gw-pages: 294,295 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 949 -->
@@ -10687,8 +8805,6 @@ Eine andere „Auflösung einer scheinbaren Vorahnung“ berichte ich nach Otto 
 In die Kategorie des Wunderbaren und Unheimlichen gehört auch jene eigentümliche Empfindung, die man in manchen Momenten und Situationen verspürt, als ob man genau das nämliche schon einmal erlebt hätte, sich in derselben Lage schon einmal befunden hätte, ohne daß es je dem Bemühen gelingt, das Frühere, das sich so anzeigt, deutlich zu erinnern. Ich weiß, daß ich bloß dem lockeren Sprachgebrauch folge, wenn ich das, was sich in solchen Momenten in einem regt, eine Empfindung heiße; es handelt sich wohl um ein Urteil, und zwar ein Erkennungsurteil, aber diese Fälle haben doch einen ganz eigentümlichen Charakter, und daß man sich niemals an das Gesuchte erinnert, darf nicht beiseite gelassen werden. Ich weiß nicht, ob dies Phänomen des „déjà vu“ im Ernst zum Erweis einer früheren psychischen Existenz des Einzelwesens herangezogen worden ist; wohl aber haben die Psychologen ihm ihr Interesse zugewendet und die Lösung des Rätsels auf den mannigfaltigsten spekulativen Wegen angestrebt. Keiner der beigebrachten Erklärungsversuche scheint mir richtig zu sein, weil in keinem etwas anderes als die Begleiterscheinungen und begünstigenden Bedingungen des Phänomens in Betracht gezogen wird. Jene psychischen Vorgänge, welche nach meinen Beobachtungen allein für die Erklärung des „déjà vu“ verantwortlich sind, die unbewußten Phantasien nämlich, werden ja heute noch von den Psychologen allgemein vernachlässigt.
 
 <!-- id: freud-04-01-1008 -->
-
-<a id="freud-04-01-1008"></a>
 
 <!-- gw-pages: 295 -->
 <!-- gw-status: collated -->
@@ -10699,8 +8815,6 @@ Ich meine, man tut unrecht, die Empfindung des schon einmal Erlebthabens als ein
 
 <!-- id: freud-04-01-1009 -->
 
-<a id="freud-04-01-1009"></a>
-
 <!-- gw-pages: 295,296,297 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 951 -->
@@ -10709,8 +8823,6 @@ Ich meine, man tut unrecht, die Empfindung des schon einmal Erlebthabens als ein
 Ich weiß, daß der Gegenstand der eingehendsten Behandlung würdig wäre, will aber hier nur die Analyse eines einzigen Falles von „déjà vu“ anführen, in dem sich die Empfindung durch besondere Intensität und Ausdauer auszeichnete. Eine jetzt 37jährige Dame behauptet, daß sie sich aufs schärfste erinnere, im Alter von zwölfeinhalb Jahren habe sie einen ersten Besuch bei Schulfreundinnen auf dem Lande gemacht, und als sie in den Garten eintrat, sofort die Empfindung gehabt, hier sei sie schon einmal gewesen; diese Empfindung habe sich, als sie die Wohnräume betrat, wiederholt, so daß sie vorher zu wissen glaubte, welcher Raum der nächste sein würde, welche Aussicht man von ihm aus haben werde usw. Es ist aber ganz ausgeschlossen und durch ihre Erkundigung bei den Eltern widerlegt, daß dieses Bekanntheitsgefühl in einem früheren Besuch des Hauses und Gartens, etwa in ihrer ersten Kindheit, seine Quelle haben könnte. Die Dame, die das berichtete, suchte nach keiner psychologischen Erklärung, sondern sah in dem Auftreten dieser Empfindung einen prophetischen Hinweis auf die Bedeutung, welche eben diese Freundinnen später für ihr Gefühlsleben gewannen. Die Erwägung der Umstände, unter denen das Phänomen bei ihr auftrat, zeigt uns aber den Weg zu einer anderen Auffassung. Als sie den Besuch unternahm, wußte sie, daß diese Mädchen einen einzigen, schwerkranken Bruder hatten. Sie bekam ihn bei dem Besuch auch zu Gesichte, fand ihn sehr schlecht aussehend und dachte sich, daß er bald sterben werde. Nun war ihr eigener einziger Bruder einige Monate vorher an Diphtherie gefährlich erkrankt gewesen; während seiner Krankheit hatte sie vom Elternhause entfernt wochenlang bei einer Verwandten gewohnt. Sie glaubt, daß der Bruder diesen Landbesuch mitmachte, meint sogar, es sei sein erster größerer Ausflug nach der Krankheit gewesen; doch ist ihre Erinnerung in diesen Punkten merkwürdig unbestimmt, während alle anderen Details, und besonders das Kleid, das sie an jenem Tag trug, ihr überdeutlich vor Augen stehen. Dem Kundigen wird es nicht schwer fallen, aus diesen Anzeichen zu schließen, daß die Erwartung, ihr Bruder werde sterben, bei dem Mädchen damals eine große Rolle gespielt hatte und entweder nie bewußt geworden oder nach dem glücklichen Ausgang der Krankheit energischer Verdrängung verfallen war. Im anderen Falle hätte sie ein anderes Kleid, nämlich. Trauerkleidung tragen müssen. Bei den Freundinnen fand sie nun die analoge Situation vor, den einzigen Bruder in Gefahr bald zu sterben, wie es auch kurz darauf wirklich eintraf. Sie hätte bewußt erinnern sollen, daß sie diese Situation vor wenigen Monaten selbst durchlebt hatte; anstatt dies zu erinnern, was durch die Verdrängung verhindert war, übertrug sie das Erinnerungsgefühl auf die Lokalitäten, Garten und Haus, und verfiel der „fausse reconnaissance“, daß sie das alles genau ebenso schon einmal gesehen habe. Aus der Tatsache der Verdrängung dürfen wir schließen, daß die seinerzeitige Erwartung, ihr Bruder werde sterben, nicht weit entfernt vom Charakter einer Wunschphantasie gewesen war. Sie wäre dann das einzige Kind geblieben. In ihrer späteren Neurose litt sie in intensivster Weise unter der Angst, ihre Eltern zu verlieren, hinter welcher die Analyse wie gewöhnlich den unbewußten Wunsch des gleichen Inhalts aufdecken konnte.
 
 <!-- id: freud-04-01-1010 -->
-
-<a id="freud-04-01-1010"></a>
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
@@ -10721,8 +8833,6 @@ Meine eigenen flüchtigen Erlebnisse von „deja vu“ habe ich mir in ähnliche
 
 <!-- id: freud-04-01-1011 -->
 
-<a id="freud-04-01-1011"></a>
-
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 953 -->
@@ -10732,8 +8842,6 @@ Ich habe später erfahren, daß Grasset 1904 eine Erklärung des Phänomens gege
 
 <!-- id: freud-04-01-1012 -->
 
-<a id="freud-04-01-1012"></a>
-
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 954 -->
@@ -10742,8 +8850,6 @@ Ich habe später erfahren, daß Grasset 1904 eine Erklärung des Phänomens gege
 Im Jahre 1913 habe ich in einer kleinen Abhandlung[⁸³](#freud-04-01-1014) ein anderes Phänomen beschrieben, welches dem „déjà vu“ recht nahe steht. Es ist das „deja raconté“, die Illusion, etwas bereits mitgeteilt zu haben, die besonders interessant ist, wenn sie während der psychoanalytischen Behandlung auftritt. Der Patient behauptet dann mit allen Anzeichen subjektiver Sicherheit, daß er eine bestimmte Erinnerung schon längst erzählt hat. Der Arzt ist aber des Gegenteils sicher und kann den Patienten in der Regel seines Irrtums überführen. Die Erklärung dieser interessanten Fehlleistung ist wohl die, daß der Patient den Impuls und Vorsatz gehabt hat, jene Mitteilung zu machen, aber versäumt hat, ihn auszuführen und daß er jetzt die Erinnerung an die ersteren als Ersatz für das letztere, die Ausführung des Vorsatzes, setzt.
 
 <!-- id: freud-04-01-1014 -->
-
-<a id="freud-04-01-1014"></a>
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
@@ -10757,8 +8863,6 @@ Im Jahre 1913 habe ich in einer kleinen Abhandlung[⁸³](#freud-04-01-1014) ein
 
 <!-- id: freud-04-01-1013 -->
 
-<a id="freud-04-01-1013"></a>
-
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 956 -->
@@ -10767,8 +8871,6 @@ Im Jahre 1913 habe ich in einer kleinen Abhandlung[⁸³](#freud-04-01-1014) ein
 Einen ähnlichen Tatbestand, wahrscheinlich auch den gleichen Mechanismus, zeigen die von Ferenczi so benannten „vermeintlichen Fehlhandlungen“.[⁸⁴](#freud-04-01-1015) Man glaubt, etwas — einen Gegenstand — vergessen, verlegt, verloren zu haben und kann sich. überzeugen, daß man nichts dergleichen getan hat, daß alles in Ordnung ist. Eine Patientin kommt z. B. ins Zimmer des Arztes zurück mit der Motivierung, sie wolle den Regenschirm holen, den sie dort stehen gelassen habe, aber der Arzt bemerkt, daß sie ja diesen Schirm — in der Hand hält. Es bestand also der Impuls zu einer solchen Fehlleistung und dieser genügte, um deren Ausführung zu ersetzen. Bis auf diesen Unterschied ist die vermeintliche Fehlleistung der wirklichen gleichzustellen. Sie ist aber sozusagen wohlfeiler.
 
 <!-- id: freud-04-01-1015 -->
-
-<a id="freud-04-01-1015"></a>
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
@@ -10782,8 +8884,6 @@ Einen ähnlichen Tatbestand, wahrscheinlich auch den gleichen Mechanismus, zeige
 
 <!-- id: freud-04-01-0224 -->
 
-<a id="freud-04-01-0224"></a>
-
 <!-- gw-pages: 298,299,300 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 958 -->
@@ -10792,8 +8892,6 @@ Einen ähnlichen Tatbestand, wahrscheinlich auch den gleichen Mechanismus, zeige
 E) Als ich unlängst Gelegenheit hatte, einem philosophisch gebildeten Kollegen einige Beispiele von Namenvergessen mit Analyse vorzutragen, beeilte er sich zu erwidern: Das ist sehr schön, aber bei mir geht das Namenvergessen anders zu. So leicht darf man es sich offenbar nicht machen; ich glaube nicht, daß mein Kollege je vorher an eine Analyse bei Namenvergessen gedacht hatte; er konnte auch nicht sagen, wie anders es bei ihm zugehe. Aber seine Bemerkung berührt doch ein Problem, welches viele in den Vordergrund zu stellen geneigt sein werden. Trifft die hier gegebene Auflösung der Fehl- und Zufallshandlungen allgemein zu oder nur vereinzelt, und wenn letzteres, welches sind die Bedingungen, unter denen sie zur Erklärung der auch anderswie ermöglichten Phänomene herangezogen werden darf? Bei der Beantwortung dieser Frage lassen mich meine Erfahrungen im Stiche. Ich kann nur davon abmahnen, den aufgezeigten Zusammenhang für selten zu halten, denn so oft ich bei mir selbst und bei meinen Patienten die Probe angestellt, hat er sich wie in den mitgeteilten Beispielen sicher nachweisen lassen, oder haben sich wenigstens gute Gründe, ihn zu vermuten, ergeben. Es ist nicht zu verwundern, wenn es nicht alle Male gelingt, den verborgenen Sinn der Symptomhandlung zu finden, da die Größe der inneren Widerstände, die sich der Lösung widersetzen, als entscheidender Faktor in Betracht kommt. Man ist auch nicht imstande, bei sich selbst oder bei den Patienten jeden einzelnen Traum zu deuten; es genügt, um die Allgemeingültigkeit der Theorie zu bestätigen, wenn man nur ein Stück weit in den verdeckten Zusammenhang einzudringen vermag. Der Traum, der sich beim Versuche, ihn am Tage nachher zu lösen, refraktär zeigt, läßt sich oft eine Woche oder einen Monat später sein Geheimnis entreißen, wenn eine unterdes erfolgte reale Veränderung die miteinander streitenden psychischen Wertigkeiten herabgesetzt hat. Das nämliche gilt für die Lösung der Fehl- und Symptomhandlungen; das Beispiel von Verlesen „Im Faß durch Europa“ (auf Seite 119) hat mir die Gelegenheit gegeben zu zeigen, wie ein anfänglich unlösbares Symptom der Analyse zugänglich wird, wenn das reale Interesse an den verdrängten Gedanken nachgelassen hat.[⁸⁵](#freud-04-01-1016) Solange die Möglichkeit bestand, daß mein Bruder den beneideten Titel vor mir erhalte, widerstand das genannte Verlesen allen wiederholten Bemühungen der Analyse; nachdem es sich herausgestellt hatte, daß diese Bevorzugung unwahrscheinlich sei, klärte sich mir plötzlich der Weg, der zur Auflösung desselben führte. Es wäre also unrichtig, von all den Fällen, welche der Analyse widerstehen, zu behaupten, sie seien durch einen anderen als den hier aufgedeckten psychischen Mechanismus entstanden; es brauchte für diese Annahme noch andere als negative Beweise. Auch die bei Gesunden wahrscheinlich allgemein vorhandene Bereitwilligkeit, an eine andere Erklärung der Fehl- und Symptomhandlungen zu glauben, ist jeder Beweiskraft bar; sie ist, wie selbstverständlich, eine Äußerung derselben seelischen Kräfte, die das Geheimnis hergestellt haben und die sich darum auch für dessen Bewahrung einsetzen, gegen dessen Aufhellung aber sträuben.
 
 <!-- id: freud-04-01-1016 -->
-
-<a id="freud-04-01-1016"></a>
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
@@ -10807,8 +8905,6 @@ E) Als ich unlängst Gelegenheit hatte, einem philosophisch gebildeten Kollegen 
 
 <!-- id: freud-04-01-0225 -->
 
-<a id="freud-04-01-0225"></a>
-
 <!-- gw-pages: 300,301 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 960 -->
@@ -10817,8 +8913,6 @@ E) Als ich unlängst Gelegenheit hatte, einem philosophisch gebildeten Kollegen 
 Auf der anderen Seite dürfen wir nicht übersehen, daß die verdrängten Gedanken und Regungen sich den Ausdruck in Symptom- und Fehlhandlungen ja nicht selbständig schaffen. Die technische Möglichkeit für solches Ausgleiten der Innervationen muß unabhängig von ihnen gegeben sein; diese wird dann von der Absicht des Verdrängten, zur bewußten Geltung zu kommen, gern ausgenützt. Welche Struktur- und Funktionsrelationen es sind, die sich solcher Absicht zur Verfügung stellen, das haben für den Fall der sprachlichen Fehlleistung eingehende Untersuchungen der Philosophen und Philologen festzustellen sich bemüht. Unterscheiden wir so an den Bedingungen der Fehl- und Symptomhandlung das unbewußte Motiv von den ihm entgegenkommenden physiologischen und psychophysischen Relationen, so bleibt die Frage offen, ob es innerhalb der Breite der Gesundheit noch andere Momente gibt, welche wie das unbewußte Motiv und an Stelle desselben, auf dem Wege dieser Relationen die Fehl- und Symptomhandlungen zu erzeugen vermögen. Es ist nicht meine Aufgabe, diese Frage zu beantworten.
 
 <!-- id: freud-04-01-1017 -->
-
-<a id="freud-04-01-1017"></a>
 
 <!-- gw-pages: 301 -->
 <!-- gw-status: collated -->
@@ -10829,8 +8923,6 @@ Es liegt übrigens auch nicht in meiner Absicht, die Verschiedenheiten zwischen 
 
 <!-- id: freud-04-01-0226 -->
 
-<a id="freud-04-01-0226"></a>
-
 <!-- gw-pages: 301,302 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 962 -->
@@ -10839,8 +8931,6 @@ Es liegt übrigens auch nicht in meiner Absicht, die Verschiedenheiten zwischen 
 F) Seit den Erörterungen über das Versprechen haben wir uns begnügt zu beweisen, daß die Fehlleistungen eine verborgene Motivierung haben, und uns mit dem Hilfsmittel der Psychoanalyse den Weg zur Kenntnis dieser Motivierung gebahnt. Die allgemeine Natur und die Besonderheiten der in den Fehlleistungen zum Ausdruck gebrachten psychischen Faktoren haben wir bisher fast ohne Berücksichtigung gelassen, jedenfalls noch nicht versucht, dieselben näher zu bestimmen und auf ihre Gesetzmäßigkeit zu prüfen. Wir werden auch jetzt keine gründliche Erledigung des Gegenstandes versuchen, denn die ersten Schritte werden uns bald belehrt haben, daß man in dieses Gebiet besser von anderer Seite einzudringen vermag.[⁸⁶](#freud-04-01-1018) Man kann sich hier mehrere Fragen vorlegen, die ich wenigstens anführen und in ihrem Umfang umschreiben will. 1 .) Welches Inhalts und welcher Herkunft sind die Gedanken und Regungen, die sich durch die Fehl- und Zufallshandlungen andeuten? 2.) Welches sind die Bedingungen dafür, daß ein Gedanke oder eine Regung genötigt und in den Stand gesetzt werde, sich dieser Vorfälle als Ausdrucksmittel zu bedienen? 3.) Lassen sich konstante und eindeutige Beziehungen zwischen der Art der Fehlleistungen und den Qualitäten des durch sie zum. Ausdruck Gebrachten nachweisen?
 
 <!-- id: freud-04-01-1018 -->
-
-<a id="freud-04-01-1018"></a>
 
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
@@ -10854,8 +8944,6 @@ F) Seit den Erörterungen über das Versprechen haben wir uns begnügt zu beweis
 
 <!-- id: freud-04-01-0227 -->
 
-<a id="freud-04-01-0227"></a>
-
 <!-- gw-pages: 302,303 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 964 -->
@@ -10864,8 +8952,6 @@ F) Seit den Erörterungen über das Versprechen haben wir uns begnügt zu beweis
 Ich beginne damit, einiges Material zur Beantwortung der letzten Frage zusammenzutragen. Bei der Erörterung der Beispiele von Versprechen haben wir es für nötig gefunden, über den Inhalt der intendierten Rede hinauszugehen, und haben die Ursache der Redestörung außerhalb der Intention suchen müssen. Dieselbe lag dann in einer Reihe von Fällen nahe und war dem Bewußtsein des Sprechenden bekannt. In den scheinbar einfachsten und durchsichtigsten Beispielen war es eine gleichberechtigt klingende, andere Fassung desselben Gedankens, die dessen Ausdruck störte, ohne daß man hätte angeben können, warum die eine unterlegen, die andere durchgedrungen war (Kontaminationen von Meringer ‘und Mayer). In einer zweiten Gruppe von Fällen war das Unterliegen der einen Fassung motiviert durch eine Rücksicht, die sich aber nicht stark genug zur völligen Zurückhaltung erwies („zum Vorschwein gekommen“). Auch die zurückgehaltene Fassung war klar bewußt. Von der dritten Gruppe erst kann man ohne Einschränkung behaupten, daß hier der störende Gedanke von dem intendierten verschieden war, und: kann hier eine, wie es scheint, wesentliche Unterscheidung aufstellen. Der störende Gedanke ist entweder mit dem gestörten durch Gedankenassoziationen verbunden (Störung durch inneren Widerspruch), oder er ist ihm wesensfremd, und durch eine befremdende äußerliche Assoziation ist gerade das gestörte Wort mit dem störenden Gedanken, der oft unbewußt ist, verknüpft. In den Beispielen, die ich aus meinen Psychoanalysen gebracht habe, steht die ganze Rede unter dem Einfluß gleichzeitig aktiv gewordener, aber völlig unbewußter Gedanken, die sich entweder durch die Störung selbst verraten (Klapperschlange — Kleopatra) oder einen indirekten Einfluß äußern, indem sie ermöglichen, daß die einzelnen Teile der bewußt intendierten Rede einander stören (Ase natmen: wo Hasenauerstraße, Reminiszenzen an eine Französin dahinterstehen). Die zurückgehaltenen oder unbewußten Gedanken, von denen die Sprechstörung ausgeht, sind von der mannigfaltigsten Herkunft. Eine Allgemeinheit enthüllt uns diese Überschau also nach keiner Richtung.
 
 <!-- id: freud-04-01-0228 -->
-
-<a id="freud-04-01-0228"></a>
 
 <!-- gw-pages: 303,304 -->
 <!-- gw-status: collated -->
@@ -10876,8 +8962,6 @@ Die vergleichende Prüfung der Beispiele von Verlesen und Verschreiben führt zu
 
 <!-- id: freud-04-01-0229 -->
 
-<a id="freud-04-01-0229"></a>
-
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 966 -->
@@ -10886,8 +8970,6 @@ Die vergleichende Prüfung der Beispiele von Verlesen und Verschreiben führt zu
 Auch beim Verlesen und Verschreiben fehlt es nicht an Beispielen, welche eine entferntere und kompliziertere Motivierung erkennen lassen. „Im Faß durch Europa“ ist eine Lesestörung, die sich durch den Einfluß eines entlegenen, wesensfremden Gedankens aufklärt, welcher einer verdrängten Regung von Eifersucht und Ehrgeiz entspringt, und den „Wechsel“ des Wortes „Beförderung“ zur Verknüpfung mit dem gleichgültigen und harmlosen Thema, das gelesen wurde, benützt. Im Falle Burckhard ist der Name selbst ein solcher „Wechsel“.
 
 <!-- id: freud-04-01-0230 -->
-
-<a id="freud-04-01-0230"></a>
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
@@ -10898,8 +8980,6 @@ Es ist unverkennbar, daß die Störungen der Sprechfunktionen leichter zustandek
 
 <!-- id: freud-04-01-0231 -->
 
-<a id="freud-04-01-0231"></a>
-
 <!-- gw-pages: 304,305 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 968 -->
@@ -10908,8 +8988,6 @@ Es ist unverkennbar, daß die Störungen der Sprechfunktionen leichter zustandek
 Auf anderem Boden steht man bei der Prüfung des Vergessens im eigentlichen Sinne, d. h. des Vergessens von vergangenen Erlebnissen (das Vergessen von Eigennamen und Fremdworten, wie in den Abschnitten I und II, könnte man als „Entfallen“, das von Vorsätzen als „Unterlassen“ von diesem Vergessen sensu strictiori absondern). Die Grundbedingungen des normalen Vorgangs beim Vergessen sind unbekannt.[⁸⁷](#freud-04-01-1019) Man wird auch daran gemahnt, daß nicht alles vergessen ist, was man dafür hält. Unsere Erklärung hat es hier nur mit jenen Fällen zu tun, in denen das Vergessen bei uns ein Befremden erweckt, insofern es die Regel verletzt, daß Unwichtiges vergessen, Wichtiges aber vom Gedächtnis bewahrt wird. Die Analyse der Beispiele von Vergessen, die uns nach einer besonderen Aufklärung zu verlangen scheinen, ergibt als Motiv des Vergessens jedesmal eine Unlust, etwas zu erinnern, was peinliche Empfindungen erwecken kann. Wir gelangen zur Vermutung, daß dieses Motiv im psychischen Leben sich ganz allgemein zu äußern strebt, aber durch andere gegenwirkende Kräfte verhindert wird, sich irgendwie regelmäßig durchzusetzen. Umfang und Bedeutung dieser Erinnerungsunlust gegen peinliche Eindrücke scheinen der sorgfältigsten psychologischen Prüfung wert zu sein; auch die Frage, welche besonderen Bedingungen das allgemein angestrebte Vergessen in einzelnen Fällen ermöglichen, ist aus diesem weiteren Zusammenhange nicht zu lösen.
 
 <!-- id: freud-04-01-1019 -->
-
-<a id="freud-04-01-1019"></a>
 
 <!-- gw-pages: 304,305 -->
 <!-- gw-status: collated -->
@@ -10923,8 +9001,6 @@ Auf anderem Boden steht man bei der Prüfung des Vergessens im eigentlichen Sinn
 
 <!-- id: freud-04-01-0232 -->
 
-<a id="freud-04-01-0232"></a>
-
 <!-- gw-pages: 305,306 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 970 -->
@@ -10933,8 +9009,6 @@ Auf anderem Boden steht man bei der Prüfung des Vergessens im eigentlichen Sinn
 Beim Vergessen von Vorsätzen tritt ein anderes Moment in den Vordergrund; der beim Verdrängen des peinlich zu Erinnernden nur vermutete Konflikt wird hier greifbar, und man erkennt bei der Analyse der Beispiele regelmäßig einen Gegenwillen, der sich dem Vorsatz widersetzt, ohne ihn aufzuheben. Wie bei früher besprochenen Fehlleistungen erkennt man auch hier zwei Typen des psychischen Vorganges; der Gegenwille kehrt sich entweder direkt gegen den Vorsatz (bei Absichten von einigem Belang) oder er ist dem Vorsatz selbst wesensfremd und stellt seine Verbindung mit ihm durch eine äußerliche Assoziation her (bei fast indifferenten Vorsätzen).
 
 <!-- id: freud-04-01-0233 -->
-
-<a id="freud-04-01-0233"></a>
 
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
@@ -10945,8 +9019,6 @@ Derselbe Konflikt beherrscht die Phänomene des Vergreifens. Der Impuls, der sic
 
 <!-- id: freud-04-01-0234 -->
 
-<a id="freud-04-01-0234"></a>
-
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 972 -->
@@ -10955,8 +9027,6 @@ Derselbe Konflikt beherrscht die Phänomene des Vergreifens. Der Impuls, der sic
 Der innere Konflikt tritt dann bei den Zufalls- oder Symptomhandlungen immer mehr zurück. Diese vom Bewußtsein gering geschätzten oder ganz übersehenen motorischen Äußerungen dienen so mannigfachen unbewußten oder zurückgehaltenen Regungen zum Ausdruck; sie stellen meist Phantasien oder Wünsche symbolisch dar.
 
 <!-- id: freud-04-01-0235 -->
-
-<a id="freud-04-01-0235"></a>
 
 <!-- gw-pages: 306,307 -->
 <!-- gw-status: collated -->
@@ -10967,8 +9037,6 @@ Zur ersten Frage, welcher Herkunft die Gedanken und Regungen seien, die sich in 
 
 <!-- id: freud-04-01-0236 -->
 
-<a id="freud-04-01-0236"></a>
-
 <!-- gw-pages: 307,308 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 974 -->
@@ -10977,8 +9045,6 @@ Zur ersten Frage, welcher Herkunft die Gedanken und Regungen seien, die sich in 
 Wir stehen nun vor der Beantwortung der zweiten Frage, welche psychologischen Bedingungen dafür gelten, daß ein Gedanke seinen Ausdruck nicht in voller Form, sondern in gleichsam parasitärer, als Modifikation und Störung eines anderen suchen müsse. Es liegt nach den auffälligsten Beispielen von Fehlhandlung nahe, diese Bedingungen in einer Beziehung zur Bewußtseinsfähigkeit zu suchen, in dem mehr oder minder entschieden ausgeprägten Charakter des „Verdrängten“. Aber die Verfolgung durch die Reihe der Beispiele löst diesen Charakter in immer mehr verschwommene Andeutungen auf. Die Neigung, über etwas als zeitraubend hinwegzukommen, — die Erwägung, daß der betreffende Gedanke nicht eigentlich zur intendierten Sache gehört, — scheinen als Motive für die Zurückdrängung eines Gedankens, der dann auf den Ausdruck durch Störung eines anderen angewiesen ist, dieselbe Rolle zu spielen wie die moralische Verurteilung einer unbotmäßigen Gefühlsregung oder die Abkunft von völlig unbewußten Gedankenzügen. Eine Einsicht in die allgemeine Natur der Bedingtheit von Fehl- und Zufallsleistungen läßt sich auf diese Weise nicht gewinnen. Einer einzigen bedeutsamen Tatsache wird man bei diesen Untersuchungen habhaft; je harmloser die Motivierung der Fehlleistung ist, je weniger anstößig und darum weniger bewußtseinsunfähig der Gedanke ist, der sich in ihr zum Ausdruck bringt, desto leichter wird auch die Auflösung des Phänomens, wenn man ihm seine Aufmerksamkeit zugewendet hat; die leichtesten Fälle des Versprechens werden sofort bemerkt und spontan korrigiert. Wo es sich um Motivierung durch wirklich verdrängte Regungen handelt, da bedarf es zur Lösung einer sorgfältigen Analyse, die selbst zeitweise auf Schwierigkeiten stoßen oder mißlingen kann.
 
 <!-- id: freud-04-01-0237 -->
-
-<a id="freud-04-01-0237"></a>
 
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
@@ -10989,8 +9055,6 @@ Es ist also wohl berechtigt, das Ergebnis dieser letzten Untersuchung als einen 
 
 <!-- id: freud-04-01-0238 -->
 
-<a id="freud-04-01-0238"></a>
-
 <!-- gw-pages: 308,309 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 976 -->
@@ -10999,8 +9063,6 @@ Es ist also wohl berechtigt, das Ergebnis dieser letzten Untersuchung als einen 
 G) Einige Worte sollen zum mindesten die Richtung nach diesem weiteren Zusammenhange andeuten. Der Mechanismus der Fehl- und Zufallshandlungen, wie wir ihn durch die Anwendung der Analyse kennen gelernt haben, zeigt in den wesentlichsten Punkten eine Übereinstimmung mit dem Mechanismus der Traumbildung, den ich in dem Abschnitt „Traumarbeit“ meines Buches über die Traumdeutung auseinandergesetzt habe. Die Verdichtungen und Kompromißbildungen (Kontaminationen) findet man hier wie dort; die Situation ist die nämliche, daß unbewußte Gedanken sich auf ungewöhnlichen Wegen, über äußere Assoziationen, als Modifikation von anderen Gedanken zum Ausdruck bringen. Die Ungereimtheiten, Absurditäten und Irrtümer des Trauminhaltes, denen zufolge der Traum kaum als Produkt psychischer Leistung anerkannt wird, entstehen auf dieselbe Weise, freilich mit freierer Benutzung der vorhandenen Mittel, wie die gemeinen Fehler unseres Alltagslebens; hier wie dort löst sich der Anschein inkorrekter Funktion durch die eigentümliche Interferenz zweier oder mehrerer korrekter Leistungen. Aus diesem Zusammentreffen ist ein wichtiger Schluß zu ziehen: Die eigentümliche Arbeitsweise, deren auffälligste Leistung wir im Trauminhalt erkennen, darf nicht auf den Schlafzustand des Seelenlebens zurückgeführt werden, wenn wir in den Fehlhandlungen so reichliche Zeugnisse für ihre Wirksamkeit während des wachen Lebens besitzen. Derselbe Zusammenhang verbietet uns auch, tiefgreifenden Zerfall der Seelentätigkeit, krankhafte Zustände der Funktion als die Bedingung dieser uns abnorm und fremdartig erscheinenden psychischen Vorgänge anzusehen.[⁸⁸](#freud-04-01-1022)
 
 <!-- id: freud-04-01-1022 -->
-
-<a id="freud-04-01-1022"></a>
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
@@ -11014,8 +9076,6 @@ G) Einige Worte sollen zum mindesten die Richtung nach diesem weiteren Zusammenh
 
 <!-- id: freud-04-01-0239 -->
 
-<a id="freud-04-01-0239"></a>
-
 <!-- gw-pages: 309,310 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 978 -->
@@ -11024,8 +9084,6 @@ G) Einige Worte sollen zum mindesten die Richtung nach diesem weiteren Zusammenh
 Die richtige Beurteilung der sonderbaren psychischen Arbeit, welche die Fehlleistung wie die Traumbilder entstehen läßt, wird uns erst ermöglicht, wenn wir erfahren haben, daß die psychoneurotischen Symptome, speziell die psychischen Bildungen der Hysterie und der Zwangsneurose, in ihrem Mechanismus alle wesentlichen Züge dieser Arbeitsweise wiederholen. An dieser Stelle schlösse sich also die Fortsetzung unserer Untersuchungen an. Für uns hat es aber noch ein besonderes Interesse, die Fehl-, Zufalls- und Symptomhandlungen in dem Lichte dieser letzten Analogie zu betrachten. Wenn wir sie den Leistungen der Psychoneurosen, den neurotischen Symptomen, gleichstellen, gewinnen zwei oft wiederkehrende Behauptungen, daß die Grenze zwischen nervöser Norm und Abnormität eine fließende, und daß wir alle ein wenig nervös seien, Sinn und Unterlage. Man kann sich vor aller ärztlichen Erfahrung verschiedene Typen von solcher bloß angedeuteter Nervosität — von formes frustes der Neurosen — konstruieren: Fälle, in denen nur wenige Symptome, oder diese selten oder nicht heftig auftreten, die Abschwächung also in die Zahl, in die Intensität, in die zeitliche Ausbreitung der krankhaften Erscheinungen verlegen; vielleicht würde man aber gerade den Typus nicht erraten, welcher als der häufigste den Übergang zwischen Gesundheit und Krankheit zu vermitteln scheint. Der uns vorliegende Typus, dessen Krankheitsäußerungen die Fehl- und Symptomhandlungen sind, zeichnet sich nämlich dadurch aus, daß die Symptome in die mindest wichtigen psychischen Leistungen verlegt sind, während alles, was höheren psychischen Wert beanspruchen kann, frei von Störung vor sich geht. Die gegenteilige Unterbringung der Symptome, ihr Hervortreten an den wichtigsten individuellen und sozialen Leistungen, so daß sie Nahrungsaufnahme und Sexualverkehr, Berufsarbeit und Geselligkeit zu stören vermögen, kommt den schweren Fällen von Neurose zu und charakterisiert diese besser als etwa die Mannigfaltigkeit oder die Lebhaftigkeit der Krankheitsäußerungen.
 
 <!-- id: freud-04-01-0240 -->
-
-<a id="freud-04-01-0240"></a>
 
 <!-- gw-pages: 310 -->
 <!-- gw-status: collated -->

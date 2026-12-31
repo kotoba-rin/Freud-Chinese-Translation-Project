@@ -14,8 +14,6 @@ GW X, 363–391 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n37
 
 <!-- id: freud-10-18-0001 -->
 
-<a id="freud-10-18-0001"></a>
-
 <!-- gw-pages: 364 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 363–391 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n37
 Wenn der Arzt die psychoanalytische Behandlung eines Nervösen durchführt, so ist sein Interesse keineswegs in erster Linie auf dessen Charakter gerichtet. Er möchte viel eher wissen, was seine Symptome bedeuten, welche Triebregungen sich hinter ihnen verbergen und durch sie befriedigen, und über welche Stationen der geheimnisvolle Weg von jenen Triebwünschen zu diesen Symptomen geführt hat. Aber die Technik, der er folgen muß, nötigt den Arzt bald, seine Wißbegierde vorerst auf andere Objekte zu richten. Er bemerkt, daß seine Forschung durch Widerstände bedroht wird, die ihm der Kranke entgegensetzt, und darf diese Widerstände dem Charakter des Kranken zurechnen. Nun hat dieser Charakter den ersten Anspruch an sein Interesse.
 
 <!-- id: freud-10-18-0002 -->
-
-<a id="freud-10-18-0002"></a>
 
 <!-- gw-pages: 364,365 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Was sich der Bemühung des Arztes widersetzt, sind nicht immer die Charakterzüg
 
 <!-- id: freud-10-18-0078 -->
 
-<a id="freud-10-18-0078"></a>
-
 <!-- gw-pages: 365 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Was sich der Bemühung des Arztes widersetzt, sind nicht immer die Charakterzüg
 ## I
 
 <!-- id: freud-10-18-0079 -->
-
-<a id="freud-10-18-0079"></a>
 
 <!-- gw-pages: 365 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Was sich der Bemühung des Arztes widersetzt, sind nicht immer die Charakterzüg
 
 <!-- id: freud-10-18-0004 -->
 
-<a id="freud-10-18-0004"></a>
-
 <!-- gw-pages: 365,366 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Was sich der Bemühung des Arztes widersetzt, sind nicht immer die Charakterzüg
 Die psychoanalytische Arbeit sieht sich immer wieder vor die Aufgabe gestellt, den Kranken zum Verzicht auf einen naheliegenden und unmittelbaren Lustgewinn zu bewegen. Er soll nicht auf Lust überhaupt verzichten; das kann man vielleicht keinem Menschen zumuten, und selbst die Religion muß ihre Forderung, irdische Lust fahren zu lassen, mit dem Versprechen begründen, dafür ein ungleich höheres Maß von wertvollerer Lust in einem Jenseits zu gewähren. Nein, der Kranke soll bloß auf solche Befriedigungen verzichten, denen eine Schädigung unfehlbar nachfolgt, er soll bloß zeitweilig entbehren, nur den unmittelbaren Lustgewinn gegen einen besser gesicherten, wenn auch aufgeschobenen, eintauschen lernen. Oder mit anderen Worten, er soll unter der ärztlichen Leitung jenen Fortschritt vom Lustprinzip zum Realitätsprinzip machen, durch welchen sich der reife Mann vom Kinde scheidet. Bei diesem Erziehungswerk spielt die bessere Einsicht des Arztes kaum eine entscheidende Rolle; er weiß ja in der Regel dem Kranken nichts anderes zu sagen, als was diesem sein eigener Verstand sagen kann. Aber es ist nicht dasselbe, etwas bei sich zu wissen und dasselbe von anderer Seite zu hören; der Arzt übernimmt die Rolle dieses wirksamen anderen; er bedient sich des Einflusses, den ein Mensch auf den anderen ausübt. Oder: erinnern wir uns daran, daß es in der Psychoanalyse üblich ist, das Ursprüngliche und Wurzelhafte an Stelle des Abgeleiteten und Gemilderten einzusetzen, und sagen wir, der Arzt bedient sich bei seinem Erziehungswerk irgend einer Komponente der Liebe. Er wiederholt bei solcher Nacherziehung wahrscheinlich nur den Vorgang, der überhaupt die erste Erziehung ermöglicht hat. Neben der Lebensnot ist die Liebe die große Erzieherin, und der unfertige Mensch wird durch die Liebe der ihm Nächsten dazu bewogen, auf die Gebote der Not zu achten und sich die Strafen für deren Übertretung zu ersparen.
 
 <!-- id: freud-10-18-0005 -->
-
-<a id="freud-10-18-0005"></a>
 
 <!-- gw-pages: 366 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Fordert man so von den Kranken einen vorläufigen Verzicht auf irgend eine Lustb
 
 <!-- id: freud-10-18-0006 -->
 
-<a id="freud-10-18-0006"></a>
-
 <!-- gw-pages: 366,367 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Fordert man so von den Kranken einen vorläufigen Verzicht auf irgend eine Lustb
 Nun ist es wohl unzweifelhaft, daß ein jeder sich für eine „Ausnahme“ ausgeben und Vorrechte vor den anderen beanspruchen möchte. Aber gerade darum bedarf es einer besonderen und nicht überall vorfindlichen Begründung, wenn er sich wirklich als Ausnahme verkündet und benimmt. Es mag mehr als nur eine solche Begründung geben; in den von mir untersuchten Fällen gelang es, eine gemeinsame Eigentümlichkeit der Kranken in deren früheren Lebensschicksalen nachzuweisen: Ihre Neurose knüpfte an ein Erlebnis oder an ein Leiden an, das sie in den ersten Kinderzeiten betroffen hatte, an dem sie sich unschuldig wußten, und das sie als eine ungerechte Benachteiligung ihrer Person bewerten konnten. Die Vorrechte, die sie aus diesem Unrecht ableiteten, und die Unbotmäßigkeit, die sich daraus ergab, hatten nicht wenig dazu beigetragen, um die Konflikte, die später zum Ausbruch der Neurose führten, zu verschärfen. Bei einer dieser Patientinnen wurde die. besprochene Einstellung zum Leben vollzogen, als sie erfuhr, daß ein schmerzhaftes organisches Leiden, welches sie an der Erreichung ihrer Lebensziele gehindert hatte, kongenitalen Ursprungs war. Solange sie dieses Leiden für eine zufällige spätere Erwerbung hielt, ertrug sie es geduldig; von ihrer Aufklärung an, es sei ein Stück mitgebrachter Erbschaft, wurde sie rebellisch. Der junge Mann, der sich von einer besonderen Vorsehung bewacht glaubte, war als Säugling das Opfer einer zufälligen Infektion durch seine Amme geworden und hatte sein ganzes späteres Leben von seinen Entschädigungsansprüchen wie von einer Unfallsrente gezehrt, ohne zu ahnen, worauf er seine Ansprüche gründete. In seinem Falle wurde die Analyse, welche dieses Ergebnis aus dunklen Erinnerungsresten und Symptomdeutungen konstruierte, durch Mitteilungen der Familie objektiv bestätigt.
 
 <!-- id: freud-10-18-0007 -->
-
-<a id="freud-10-18-0007"></a>
 
 <!-- gw-pages: 367 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Aus leicht verständlichen Gründen kann ich von diesen und anderen Krankengesch
 
 <!-- id: freud-10-18-0008 -->
 
-<a id="freud-10-18-0008"></a>
-
 <!-- gw-pages: 367 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Aus leicht verständlichen Gründen kann ich von diesen und anderen Krankengesch
 Im einleitenden Monolog zu Shakespeares Richard III. sagt Gloster, der spätere König:
 
 <!-- id: freud-10-18-0080 -->
-
-<a id="freud-10-18-0080"></a>
 
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Doch ich, zu Possenspielen nicht gemacht,
 
 <!-- id: freud-10-18-0081 -->
 
-<a id="freud-10-18-0081"></a>
-
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Doch ich, zu Possenspielen nicht gemacht,
 Noch um zu buhlen mit verliebten Spiegeln;
 
 <!-- id: freud-10-18-0082 -->
-
-<a id="freud-10-18-0082"></a>
 
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Ich, roh geprägt, entblößt von Liebes-Majestät
 
 <!-- id: freud-10-18-0009 -->
 
-<a id="freud-10-18-0009"></a>
-
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Ich, roh geprägt, entblößt von Liebes-Majestät
 Vor leicht sich dreh’nden Nymphen sich zu brüsten;
 
 <!-- id: freud-10-18-0083 -->
-
-<a id="freud-10-18-0083"></a>
 
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ Ich, um dies schöne Ebenmaß verkürzt,
 
 <!-- id: freud-10-18-0084 -->
 
-<a id="freud-10-18-0084"></a>
-
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Ich, um dies schöne Ebenmaß verkürzt,
 Von der Natur um Bildung falsch betrogen,
 
 <!-- id: freud-10-18-0085 -->
-
-<a id="freud-10-18-0085"></a>
 
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Entstellt, verwahrlost, vor der Zeit gesandt
 
 <!-- id: freud-10-18-0086 -->
 
-<a id="freud-10-18-0086"></a>
-
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Entstellt, verwahrlost, vor der Zeit gesandt
 In diese Welt des Atmens, halb kaum fertig
 
 <!-- id: freud-10-18-0087 -->
-
-<a id="freud-10-18-0087"></a>
 
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ Gemacht, und zwar so lahm und ungeziemend,
 
 <!-- id: freud-10-18-0088 -->
 
-<a id="freud-10-18-0088"></a>
-
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Gemacht, und zwar so lahm und ungeziemend,
 Daß Hunde bellen, hink’ ich wo vorbei;
 
 <!-- id: freud-10-18-0089 -->
-
-<a id="freud-10-18-0089"></a>
 
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
@@ -234,8 +194,6 @@ Und darum, weil ich nicht als ein Verliebter
 
 <!-- id: freud-10-18-0090 -->
 
-<a id="freud-10-18-0090"></a>
-
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Und darum, weil ich nicht als ein Verliebter
 Kann kürzen diese fein beredten Tage,
 
 <!-- id: freud-10-18-0091 -->
-
-<a id="freud-10-18-0091"></a>
 
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
@@ -256,8 +212,6 @@ Bin ich gewillt ein Bösewicht zu werden
 
 <!-- id: freud-10-18-0092 -->
 
-<a id="freud-10-18-0092"></a>
-
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Bin ich gewillt ein Bösewicht zu werden
 Und Feind den eitlen Freuden dieser Tage.
 
 <!-- id: freud-10-18-0010 -->
-
-<a id="freud-10-18-0010"></a>
 
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
@@ -278,8 +230,6 @@ Unser erster Eindruck von dieser Programmrede wird vielleicht die Beziehung zu u
 
 <!-- id: freud-10-18-0011 -->
 
-<a id="freud-10-18-0011"></a>
-
 <!-- gw-pages: 368,369 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Unser erster Eindruck von dieser Programmrede wird vielleicht die Beziehung zu u
 Ich meine darum, der Monolog Richards sagt nicht alles; er deutet bloß an und überläßt es uns, das Angedeutete auszuführen. Wenn wir aber diese Vervollständigung vornehmen, dann schwindet der Anschein von Frivolität, dann kommt die Bitterkeit und Ausführlichkeit, mit der Richard seine Mißgestalt geschildert hat, zu ihrem Rechte, und uns wird die Gemeinsamkeit klar gemacht, die unsere Sympathie auch für den Bösewicht erzwingt. Es heißt dann: Die Natur hat ein schweres Unrecht an mir begangen, indem sie mir die Wohlgestalt versagt hat, welche die Liebe der Menschen gewinnt. Das Leben ist mir eine Entschädigung dafür schuldig, die ich mir holen werde. Ich habe den Anspruch darauf, eine Ausnahme zu sein, mich über die Bedenken hinwegzusetzen, durch die sich andere hindern lassen. Ich darf selbst Unrecht tun, denn an mir ist Unrecht geschehen, — und nun fühlen wir, daß wir selbst so werden könnten wie Richard, ja daß wir es im kleinen Maßstabe bereits sind. Richard ist eine gigantische Vergrößerung dieser einen Seite, die wir auch in uns finden. Wir glauben alle Grund zu haben, daß wir mit Natur und Schicksal wegen kongenitaler und infantiler Benachteiligung grollen; wir fordern alle Entschädigung für frühzeitige Kränkungen unseres Narzißmus, unserer Eigenliebe. Warum hat uns die Natur nicht die goldenen Locken Balders geschenkt oder die Stärke Siegfrieds oder die hohe Stirne des Genies, den edlen Gesichtsschnitt des Aristokraten? Warum sind wir in der Bürgerstube geboren anstatt im Königsschloß? Wir würden es ebenso gut treffen, schön und vornehm zu sein wie alle, die wir jetzt darum beneiden müssen.
 
 <!-- id: freud-10-18-0012 -->
-
-<a id="freud-10-18-0012"></a>
 
 <!-- gw-pages: 369 -->
 <!-- gw-status: collated -->
@@ -300,8 +248,6 @@ Es ist aber eine feine ökonomische Kunst des Dichters, daß er seinen Helden ni
 
 <!-- id: freud-10-18-0013 -->
 
-<a id="freud-10-18-0013"></a>
-
 <!-- gw-pages: 369,370 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Es ist aber eine feine ökonomische Kunst des Dichters, daß er seinen Helden ni
 Wir wollen aber die „Ausnahmen“ nicht verlassen, ohne zu bedenken, daß der Anspruch der Frauen auf Vorrechte und Befreiung von soviel Nötigungen des Lebens auf demselben Grunde ruht. Wie wir aus der psychoanalytischen Arbeit erfahren, betrachten sich die Frauen als infantil geschädigt, ohne ihre Schuld um ein Stück verkürzt und zurückgesetzt, und die Erbitterung so mancher Tochter gegen ihre Mutter hat zur letzten Wurzel den Vorwurf, daß sie sie als Weib anstatt als Mann zur Welt gebracht hat.
 
 <!-- id: freud-10-18-0093 -->
-
-<a id="freud-10-18-0093"></a>
 
 <!-- gw-pages: 370 -->
 <!-- gw-status: collated -->
@@ -322,8 +266,6 @@ Wir wollen aber die „Ausnahmen“ nicht verlassen, ohne zu bedenken, daß der 
 
 <!-- id: freud-10-18-0094 -->
 
-<a id="freud-10-18-0094"></a>
-
 <!-- gw-pages: 370 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Wir wollen aber die „Ausnahmen“ nicht verlassen, ohne zu bedenken, daß der 
 ## Die am Erfolge scheitern
 
 <!-- id: freud-10-18-0015 -->
-
-<a id="freud-10-18-0015"></a>
 
 <!-- gw-pages: 370 -->
 <!-- gw-status: collated -->
@@ -344,8 +284,6 @@ Die psychoanalytische Arbeit hat uns den Satz geschenkt: Die Menschen erkranken 
 
 <!-- id: freud-10-18-0016 -->
 
-<a id="freud-10-18-0016"></a>
-
 <!-- gw-pages: 370,371 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Die psychoanalytische Arbeit hat uns den Satz geschenkt: Die Menschen erkranken 
 Um so mehr muß es überraschend, ja verwirrend wirken, wenn man als Arzt die Erfahrung macht, daß Menschen gelegentlich gerade dann erkranken, wenn ihnen ein tief begründeter und lange gehegter Wunsch in Erfüllung gegangen ist. Es sieht dann so aus, als ob sie ihr Glück nicht vertragen würden, denn an dem ursächlichen Zusammenhange zwischen dem Erfolge und der Erkrankung kann man nicht zweifeln. So hatte ich Gelegenheit, in das Schicksal einer Frau Einsicht zu nehmen, das ich als vorbildlich für solche tragische Wendungen beschreiben will.
 
 <!-- id: freud-10-18-0017 -->
-
-<a id="freud-10-18-0017"></a>
 
 <!-- gw-pages: 371 -->
 <!-- gw-status: collated -->
@@ -366,8 +302,6 @@ Von guter Herkunft und wohlerzogen, konnte sie als ganz junges Mädchen ihre Leb
 
 <!-- id: freud-10-18-0018 -->
 
-<a id="freud-10-18-0018"></a>
-
 <!-- gw-pages: 371 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ Von guter Herkunft und wohlerzogen, konnte sie als ganz junges Mädchen ihre Leb
 Eine andere Beobachtung zeigte mir einen höchst respektablen Mann, der, selbst akademischer Lehrer, durch viele Jahre den begreiflichen Wunsch genährt hatte, der Nachfolger seines Meisters zu werden, der ihn selbst in die Wissenschaft eingeführt hatte. Als nach dem Rücktritte jenes Alten die Kollegen ihm mitteilten, daß kein anderer als er zu dessen Nachfolger ausersehen sei, begann er zaghaft zu werden, verkleinerte seine Verdienste, erklärte sich für unwürdig, die ihm zugedachte Stellung auszufüllen, und verfiel in eine Melancholie, die ihn für die nächsten Jahre von jeder Tätigkeit ausschaltete.
 
 <!-- id: freud-10-18-0019 -->
-
-<a id="freud-10-18-0019"></a>
 
 <!-- gw-pages: 371 -->
 <!-- gw-status: collated -->
@@ -388,8 +320,6 @@ So verschieden diese beiden Fälle sonst sind, so treffen sie doch in dem einen 
 
 <!-- id: freud-10-18-0020 -->
 
-<a id="freud-10-18-0020"></a>
-
 <!-- gw-pages: 372 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -398,8 +328,6 @@ So verschieden diese beiden Fälle sonst sind, so treffen sie doch in dem einen 
 Der Widerspruch zwischen solchen Erfahrungen und dem Satze, der Mensch erkranke an Versagung, ist nicht unlösbar. Die Unterscheidung einer äußerlichen von einer inneren Versagung hebt ihn auf. Wenn in der Realität das Objekt weggefallen ist, an dem die Libido ihre Befriedigung finden kann, so ist dies eine äußerliche Versagung. Sie ist an sich wirkungslos, noch nicht pathogen, solange sich nicht eine innere Versagung zu ihr gesellt. Diese muß vom Ich ausgehen und der Libido andere Objekte streitig machen, deren sie sich nun bemächtigen will. Erst dann entsteht ein Konflikt und die Möglichkeit einer neurotischen Erkrankung, d. h. einer Ersatzbefriedigung auf dem Umwege über das verdrängte Unbewußte. Die innere Versagung kommt also in allen Fällen in Betracht, nur tritt sie nicht eher in Wirkung, als bis die äußerliche reale Versagung die Situation für sie vorbereitet hat. In den Ausnahmsfällen, wenn die Menschen am Erfolge erkranken, hat die innere Versagung für sich allein gewirkt, ja sie ist erst hervorgetreten, nachdem die äußerliche Versagung der Wunscherfüllung Platz gemacht hat. Daran bleibt etwas für den ersten Anschein Auffälliges, aber bei näherer Erwägung besinnen wir uns doch, es sei gar nicht ungewöhnlich, daß das Ich einen Wunsch als harmlos toleriert, solange er ein Dasein als Phantasie führt und ferne von der Erfüllung scheint, während es sich scharf gegen ihn zur Wehr setzt, sobald er sich der Erfüllung nähert und Realität zu werden droht. Der Unterschied gegen wohlbekannte Situationen der Neurosenbildung liegt nur darin, daß sonst innerliche Steigerungen der Libidobesetzung die bisher geringgeschätzte und geduldete Phantasie zum gefürchteten Gegner machen, während in unseren Fällen das Signal zum Ausbruch des Konflikts durch eine reale äußere Wandlung gegeben wird.
 
 <!-- id: freud-10-18-0021 -->
-
-<a id="freud-10-18-0021"></a>
 
 <!-- gw-pages: 372,373 -->
 <!-- gw-status: collated -->
@@ -410,8 +338,6 @@ Die analytische Arbeit zeigt uns leicht, daß es Gewissensmächte sind, welche d
 
 <!-- id: freud-10-18-0022 -->
 
-<a id="freud-10-18-0022"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -420,8 +346,6 @@ Die analytische Arbeit zeigt uns leicht, daß es Gewissensmächte sind, welche d
 Eine Person, die nach erreichtem Erfolge zusammenbricht, nachdem sie mit unbeirrter Energie um ihn gerungen hat, ist Shakespeares Lady Macbeth. Es ist vorher kein Schwanken und kein Anzeichen eines inneren Kampfes in ihr, kein anderes Streben, als die Bedenken ihres ehrgeizigen und doch mildfühlenden Mannes zu besiegen. Dem Mordvorsatz will sie selbst ihre Weiblichkeit opfern, ohne zu erwägen, welche entscheidende Rolle dieser Weiblichkeit zufallen muß, wenn es dann gelten soll, das durch Verbrechen erreichte Ziel ihres Ehrgeizes zu behaupten.
 
 <!-- id: freud-10-18-0095 -->
-
-<a id="freud-10-18-0095"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
@@ -432,8 +356,6 @@ Eine Person, die nach erreichtem Erfolge zusammenbricht, nachdem sie mit unbeirr
 
 <!-- id: freud-10-18-0096 -->
 
-<a id="freud-10-18-0096"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -442,8 +364,6 @@ Eine Person, die nach erreichtem Erfolge zusammenbricht, nachdem sie mit unbeirr
 „Kommt, ihr Geister,
 
 <!-- id: freud-10-18-0097 -->
-
-<a id="freud-10-18-0097"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
@@ -454,8 +374,6 @@ Die ihr auf Mordgedanken lauscht, entweibt mich.
 
 <!-- id: freud-10-18-0098 -->
 
-<a id="freud-10-18-0098"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -464,8 +382,6 @@ Die ihr auf Mordgedanken lauscht, entweibt mich.
 — — — — — — — — — An meine Brüste,
 
 <!-- id: freud-10-18-0023 -->
-
-<a id="freud-10-18-0023"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
@@ -476,8 +392,6 @@ Ihr Mordhelfer! Saugt mir Milch zu Galle!“
 
 <!-- id: freud-10-18-0099 -->
 
-<a id="freud-10-18-0099"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -486,8 +400,6 @@ Ihr Mordhelfer! Saugt mir Milch zu Galle!“
 (Akt I, Szene 7):
 
 <!-- id: freud-10-18-0100 -->
-
-<a id="freud-10-18-0100"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
@@ -498,8 +410,6 @@ Ihr Mordhelfer! Saugt mir Milch zu Galle!“
 
 <!-- id: freud-10-18-0101 -->
 
-<a id="freud-10-18-0101"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -508,8 +418,6 @@ Ihr Mordhelfer! Saugt mir Milch zu Galle!“
 Wie zärtlich man das Kind liebt, das man tränkt.
 
 <!-- id: freud-10-18-0102 -->
-
-<a id="freud-10-18-0102"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
@@ -520,8 +428,6 @@ Und doch, dieweil es mir ins Antlitz lächelt,
 
 <!-- id: freud-10-18-0103 -->
 
-<a id="freud-10-18-0103"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -530,8 +436,6 @@ Und doch, dieweil es mir ins Antlitz lächelt,
 Wollt’ reißen ich von meinem Mutterbusen
 
 <!-- id: freud-10-18-0024 -->
-
-<a id="freud-10-18-0024"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
@@ -542,8 +446,6 @@ Sein zahnlos Mündlein, und sein Hirn ausschmettern,
 
 <!-- id: freud-10-18-0104 -->
 
-<a id="freud-10-18-0104"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -552,8 +454,6 @@ Sein zahnlos Mündlein, und sein Hirn ausschmettern,
 Hätt’ ich’s geschworen, wie du jenes schwurst!“
 
 <!-- id: freud-10-18-0025 -->
-
-<a id="freud-10-18-0025"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
@@ -564,8 +464,6 @@ Eine einzige leise Regung des Widerstrebens ergreift sie vor der Tat:
 
 <!-- id: freud-10-18-0105 -->
 
-<a id="freud-10-18-0105"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 51 -->
@@ -574,8 +472,6 @@ Eine einzige leise Regung des Widerstrebens ergreift sie vor der Tat:
 (Akt II, Szene 2):
 
 <!-- id: freud-10-18-0026 -->
-
-<a id="freud-10-18-0026"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
@@ -586,8 +482,6 @@ Eine einzige leise Regung des Widerstrebens ergreift sie vor der Tat:
 
 <!-- id: freud-10-18-0106 -->
 
-<a id="freud-10-18-0106"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -596,8 +490,6 @@ Eine einzige leise Regung des Widerstrebens ergreift sie vor der Tat:
 Als er so schlief, ich hätt’s getan.“
 
 <!-- id: freud-10-18-0027 -->
-
-<a id="freud-10-18-0027"></a>
 
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
@@ -608,8 +500,6 @@ Nun, da sie Königin geworden durch den Mord an Duncan, meldet sich flüchtig et
 
 <!-- id: freud-10-18-0107 -->
 
-<a id="freud-10-18-0107"></a>
-
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
@@ -618,8 +508,6 @@ Nun, da sie Königin geworden durch den Mord an Duncan, meldet sich flüchtig et
 (Akt III, Szene 2):
 
 <!-- id: freud-10-18-0108 -->
-
-<a id="freud-10-18-0108"></a>
 
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
@@ -630,8 +518,6 @@ Nun, da sie Königin geworden durch den Mord an Duncan, meldet sich flüchtig et
 
 <!-- id: freud-10-18-0109 -->
 
-<a id="freud-10-18-0109"></a>
-
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
@@ -640,8 +526,6 @@ Nun, da sie Königin geworden durch den Mord an Duncan, meldet sich flüchtig et
 Gelingt der Wunsch, und fehlt doch die Genüge,
 
 <!-- id: freud-10-18-0110 -->
-
-<a id="freud-10-18-0110"></a>
 
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
@@ -652,8 +536,6 @@ Gelingt der Wunsch, und fehlt doch die Genüge,
 
 <!-- id: freud-10-18-0028 -->
 
-<a id="freud-10-18-0028"></a>
-
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 59 -->
@@ -662,8 +544,6 @@ Gelingt der Wunsch, und fehlt doch die Genüge,
 Als durch Zerstörung ew’ger Angst zu schwören.“
 
 <!-- id: freud-10-18-0029 -->
-
-<a id="freud-10-18-0029"></a>
 
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
@@ -674,8 +554,6 @@ Doch hält sie aus. In der nach diesen Worten folgenden Szene des Banketts bewah
 
 <!-- id: freud-10-18-0030 -->
 
-<a id="freud-10-18-0030"></a>
-
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
@@ -684,8 +562,6 @@ Doch hält sie aus. In der nach diesen Worten folgenden Szene des Banketts bewah
 „Pfui, mein Gemahl, pfui, ein Soldat und furchtsam? — Was haben wir zu fürchten, wer es weiß? Niemand zieht unsere Macht zur Rechenschaft.“ — — —
 
 <!-- id: freud-10-18-0031 -->
-
-<a id="freud-10-18-0031"></a>
 
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
@@ -696,8 +572,6 @@ Sie hört das Klopfen ans Tor, das ihren Mann nach der Tat erschreckte. Daneben 
 
 <!-- id: freud-10-18-0113 -->
 
-<a id="freud-10-18-0113"></a>
-
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 63 -->
@@ -706,8 +580,6 @@ Sie hört das Klopfen ans Tor, das ihren Mann nach der Tat erschreckte. Daneben 
 „Sie konnte später sterben..
 
 <!-- id: freud-10-18-0032 -->
-
-<a id="freud-10-18-0032"></a>
 
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
@@ -718,8 +590,6 @@ Es war noch Zeit genug für solch ein Wort.“
 
 <!-- id: freud-10-18-0033 -->
 
-<a id="freud-10-18-0033"></a>
-
 <!-- gw-pages: 374,375 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
@@ -729,8 +599,6 @@ Und nun fragt man sich, was hat diesen Charakter zerbrochen, der aus dem härtes
 
 <!-- id: freud-10-18-0034 -->
 
-<a id="freud-10-18-0034"></a>
-
 <!-- gw-pages: 375 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 66 -->
@@ -739,8 +607,6 @@ Und nun fragt man sich, was hat diesen Charakter zerbrochen, der aus dem härtes
 Ich halte es für unmöglich, hier eine Entscheidung zu treffen. Shakespeares Macbeth ist ein Gelegenheitsstück, zur Thronbesteigung des bisherigen Schottenkönigs James gedichtet. Der Stoff war gegeben und gleichzeitig von anderen Autoren behandelt worden, deren Arbeit Shakespeare wahrscheinlich in gewohnter Weise genützt hat. Er bot merkwürdige Anspielungen an die gegenwärtige Situation. Die „jungfräuliche“ Elisabeth, von der ein Gerede wissen wollte, daß sie nie imstande gewesen wäre, ein Kind zu gebären, die sich einst bei der Nachricht von James’ Geburt im schmerzlichen Aufschrei als „einen dürren Stamm“ bezeichnet hatte,[¹](#freud-10-18-0114) war eben durch ihre Kinderlosigkeit genötigt worden, den Schottenkönig zu ihrem Nachfolger werden zu lassen. Der war aber der Sohn jener Maria, deren Hinrichtung sie, wenn auch widerwillig, angeordnet hatte, und die trotz aller Trübung der Beziehungen durch politische Rücksichten doch ihre Blutsverwandte und ihr Gast genannt werden konnte.
 
 <!-- id: freud-10-18-0114 -->
-
-<a id="freud-10-18-0114"></a>
 
 <!-- gw-pages: 375 -->
 <!-- gw-status: collated -->
@@ -759,11 +625,9 @@ Ich halte es für unmöglich, hier eine Entscheidung zu treffen. Shakespeares Ma
 > <!-- gw-note-anchor: freud-10-18-0034 -->
 > <!-- gw-note-head: freud-10-18-0114 -->
 > <!-- gw-type: note -->
-> <a id="freud-10-18-0115"></a>„Auf mein Haupt setzten sie unfruchtbar Gold,<br>Ein dürres Zepter reichten sie der Faust,<br>Daß es entgleite dann in fremde Hand,<br>Da nicht mein Sohn mir nachfolgt.“ — — —
+> „Auf mein Haupt setzten sie unfruchtbar Gold,<br>Ein dürres Zepter reichten sie der Faust,<br>Daß es entgleite dann in fremde Hand,<br>Da nicht mein Sohn mir nachfolgt.“ — — —
 
 <!-- id: freud-10-18-0035 -->
-
-<a id="freud-10-18-0035"></a>
 
 <!-- gw-pages: 375,376 -->
 <!-- gw-status: collated -->
@@ -774,8 +638,6 @@ Die Thronbesteigung Jakobs I. war wie eine Demonstration des Fluches der Unfruch
 
 <!-- id: freud-10-18-0120 -->
 
-<a id="freud-10-18-0120"></a>
-
 <!-- gw-pages: 376 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 70 -->
@@ -784,8 +646,6 @@ Die Thronbesteigung Jakobs I. war wie eine Demonstration des Fluches der Unfruch
 (Akt I, Szene 7):
 
 <!-- id: freud-10-18-0121 -->
-
-<a id="freud-10-18-0121"></a>
 
 <!-- gw-pages: 376 -->
 <!-- gw-status: collated -->
@@ -796,8 +656,6 @@ Die Thronbesteigung Jakobs I. war wie eine Demonstration des Fluches der Unfruch
 
 <!-- id: freud-10-18-0122 -->
 
-<a id="freud-10-18-0122"></a>
-
 <!-- gw-pages: 376 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 72 -->
@@ -806,8 +664,6 @@ Die Thronbesteigung Jakobs I. war wie eine Demonstration des Fluches der Unfruch
 Nur Männer sollte dein unschreckbar Mark
 
 <!-- id: freud-10-18-0132 -->
-
-<a id="freud-10-18-0132"></a>
 
 <!-- gw-pages: 376 -->
 <!-- gw-status: collated -->
@@ -818,8 +674,6 @@ Zusammensetzen.“ — — — — — — — —
 
 <!-- id: freud-10-18-0037 -->
 
-<a id="freud-10-18-0037"></a>
-
 <!-- gw-pages: 376 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 74 -->
@@ -828,8 +682,6 @@ Zusammensetzen.“ — — — — — — — —
 Und ebenso klar ist, wenn er in dieser Erwartung getäuscht wird, dann muß er sich dem Schicksal unterwerfen, oder sein Handeln verliert Ziel und Zweck und verwandelt sich in das blinde Wüten eines zum Untergange Verurteilten, der vorher noch, was ihm erreichbar ist, vernichten will. Wir sehen, daß Macbeth diese Entwicklung durchmacht, und auf der Höhe der Tragödie finden wir jenen erschütternden, so oft schon als vieldeutig erkannten Ausruf, der den Schlüssel für seine Wandlung enthalten könnte, den Ausruf Macduffs:
 
 <!-- id: freud-10-18-0123 -->
-
-<a id="freud-10-18-0123"></a>
 
 <!-- gw-pages: 376 -->
 <!-- gw-status: collated -->
@@ -840,8 +692,6 @@ Und ebenso klar ist, wenn er in dieser Erwartung getäuscht wird, dann muß er s
 
 <!-- id: freud-10-18-0124 -->
 
-<a id="freud-10-18-0124"></a>
-
 <!-- gw-pages: 376 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 76 -->
@@ -850,8 +700,6 @@ Und ebenso klar ist, wenn er in dieser Erwartung getäuscht wird, dann muß er s
 „Er hat keine Kinder.“
 
 <!-- id: freud-10-18-0039 -->
-
-<a id="freud-10-18-0039"></a>
 
 <!-- gw-pages: 376,377 -->
 <!-- gw-status: collated -->
@@ -862,8 +710,6 @@ Das heißt gewiß: Nur weil er selbst kinderlos ist, konnte er meine Kinder mord
 
 <!-- id: freud-10-18-0040 -->
 
-<a id="freud-10-18-0040"></a>
-
 <!-- gw-pages: 377 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 78 -->
@@ -873,8 +719,6 @@ Es wäre nun durchaus im Sinne der auf Talion aufgebauten poetischen Gerechtigke
 
 <!-- id: freud-10-18-0041 -->
 
-<a id="freud-10-18-0041"></a>
-
 <!-- gw-pages: 377,378 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
@@ -883,8 +727,6 @@ Es wäre nun durchaus im Sinne der auf Talion aufgebauten poetischen Gerechtigke
 In der Chronik von Holinshed (1577), aus welcher Shakespeare den Stoff des Macbeth schöpfte, findet die Lady nur eine einzige Erwähnung als Ehrgeizige, die ihren Mann zum Morde aufstachelt, um selbst Königin zu werden. Von ihren weiteren Schicksalen und von einer Entwicklung ihres Charakters ist nicht die Rede. Dagegen scheint es, als ob dort die Wandlung im Charakter Macbeths zum blutigen Wüterich ähnlich motiviert werden sollte, wie wir es eben versucht haben. Denn bei Holinshed liegen zwischen dem Morde an Duncan, durch den Macbeth König wird, und seinen weiteren Missetaten zehn Jahre, in denen er sich als strenger, aber gerechter Herrscher erweist. Erst nach diesem Zeitraume tritt bei ihm die Änderung ein, unter dem Einflusse der quälenden Befürchtung, daß die Banquo erteilte Prophezeiung sich ebenso erfüllen könne wie die seines eigenen Schicksals. Nun erst läßt er Banquo töten und wird wie bei Shakespeare von einem Verbrechen zum andern fortgerissen. Es wird auch bei Holinshed nicht ausdrücklich gesagt, daß es seine Kinderlosigkeit ist, welche ihn auf diesen Weg treibt, aber es bleibt Zeit und Raum für diese naheliegende Motivierung. Anders bei Shakespeare. In atemraubender Hast jagen in der Tragödie die Ereignisse an uns vorüber, so daß sich aus den Angaben der Personen im Stücke etwa eine Woche als die Zeitdauer ihres Ablaufes berechnen läßt.[²](#freud-10-18-0126) Durch diese Beschleunigung wird all unseren Konstruktionen über die Motivierung des Umschwungs im Charakter Macbeths und seiner Lady der Boden entzogen. Es fehlt die Zeit, innerhalb welcher die fortgesetzte Enttäuschung der Kinderhoffnung das Weib zermürben und den Mann in trotzige Raserei treiben könnte, und es bleibt der Widerspruch bestehen, daß so viele feine Zusammenhänge innerhalb des Stückes und zwischen ihm und seinem Anlaß ein Zusammentreffen im Motiv der Kinderlosigkeit anstreben, während die zeitliche Ökonomie der Tragödie eine Charakterentwicklung aus anderen als den innerlichsten Motiven ausdrücklich ablehnt.
 
 <!-- id: freud-10-18-0126 -->
-
-<a id="freud-10-18-0126"></a>
 
 <!-- gw-pages: 378 -->
 <!-- gw-status: collated -->
@@ -898,8 +740,6 @@ In der Chronik von Holinshed (1577), aus welcher Shakespeare den Stoff des Macbe
 
 <!-- id: freud-10-18-0042 -->
 
-<a id="freud-10-18-0042"></a>
-
 <!-- gw-pages: 378,379 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 81 -->
@@ -908,8 +748,6 @@ In der Chronik von Holinshed (1577), aus welcher Shakespeare den Stoff des Macbe
 Welches aber diese Motive sein können, die in so kurzer Zeit aus dem zaghaften Ehrgeizigen einen hemmungslosen Wüterich und aus der stahlharten Anstifterin eine von Reue zerknirschte Kranke machen, das läßt sich meines Erachtens nicht erraten. Ich meine, wir müssen darauf verzichten, das dreifach geschichtete Dunkel zu durchdringen, zu dem sich die schlechte Erhaltung des Textes, die unbekannte Intention des Dichters und der geheime Sinn der Sage hier verdichtet haben. Ich möchte es auch nicht gelten lassen, daß jemand einwende, solche Untersuchungen seien müßig angesichts der großartigen Wirkung, die die Tragödie auf den Zuschauer ausübt. Der Dichter kann uns zwar durch seine Kunst während der Darstellung überwältigen und unser Denken dabei lähmen, aber er kann uns nicht daran hindern, daß wir uns nachträglich bemühen, diese Wirkung aus ihrem psychologischen Mechanismus zu begreifen. Auch die Bemerkung, es stehe dem Dichter frei, die natürliche Zeitfolge der von ihm vorgeführten Begebenheiten in beliebiger Weise zu verkürzen, wenn er durch das Opfer der gemeinen Wahrscheinlichkeit eine Steigerung des dramatischen Effekts erzielen kann, scheint mir hier nicht an ihrem Platze. Denn ein solches Opfer ist doch nur zu rechtfertigen, wo es bloß die Wahrscheinlichkeit stört,[³](#freud-10-18-0127) aber nicht, wo es die kausale Verknüpfung aufhebt, und der dramatischen Wirkung wäre kaum Abbruch geschehen, wenn der Zeitablauf unbestimmt gelassen wäre, anstatt durch ausdrückliche Äußerungen auf wenige Tage eingeengt zu werden.
 
 <!-- id: freud-10-18-0127 -->
-
-<a id="freud-10-18-0127"></a>
 
 <!-- gw-pages: 379 -->
 <!-- gw-status: collated -->
@@ -923,8 +761,6 @@ Welches aber diese Motive sein können, die in so kurzer Zeit aus dem zaghaften 
 
 <!-- id: freud-10-18-0043 -->
 
-<a id="freud-10-18-0043"></a>
-
 <!-- gw-pages: 379,380 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -933,8 +769,6 @@ Welches aber diese Motive sein können, die in so kurzer Zeit aus dem zaghaften 
 Es fällt so schwer, ein Problem wie das des Macbeth als unlösbar zu verlassen, daß ich noch den Versuch wage, eine Bemerkung anzufügen, die nach einem neuen Ausweg weist. Ludwig Jekels hat kürzlich in einer Shakespeare-Studie ein Stück der Technik des Dichters zu erraten geglaubt, welches auch für Macbeth in Betracht kommen könnte. Er meint, daß Shakespeare häufig einen Charakter in zwei Personen zerlegt, von denen dann jede unvollkommen begreiflich erscheint, solange man sie nicht mit der anderen wiederum zur Einheit zusammensetzt. So könnte es auch mit Macbeth und der Lady sein, und dann würde es natürlich zu nichts führen, wollte man sie als selbständige Person fassen und nach der Motivierung ihrer Umwandlung forschen, ohne auf den sie ergänzenden Macbeth Rücksicht zu nehmen. Ich folge dieser Spur nicht weiter, aber ich will doch anführen, was in so auffälliger Weise diese Auffassung stützt, daß die Angstkeime, die in der Mordnacht bei Macbeth hervorbrechen, nicht bei ihm, sondern bei der Lady zur Entwicklung gelangen.[⁴](#freud-10-18-0128) Er ist es, der vor der Tat die Halluzination des Dolches gehabt hat, aber sie, die später der geistigen Erkrankung verfällt; er hat nach dem Morde im Hause schreien gehört: Schlaft nicht mehr, Macbeth mordet den Schlaf und also soll Macbeth nicht mehr schlafen, aber wir vernehmen nichts davon, daß König Macbeth nicht mehr schläft, während wir sehen, daß die Königin aus ihrem Schlafe aufsteht und nachtwandelnd ihre Schuld verrät; er stand hilflos da mit blutigen Händen und klagte, daß all des Meergottes Flut nicht reinwasche seine Hand; sie tröstete damals: Ein wenig Wasser spült uns ab die Tat, aber dann ist sie es, die eine Viertelstunde lang ihre Hände wäscht und die Befleckung des Blutes nicht beseitigen kann. „Alle Wohlgerüche Arabiens machen nicht süßduftend diese kleine Hand.“ (Akt V, Szene 1.) So erfüllt sich an ihr, was er in seiner Gewissensangst gefürchtet; sie wird die Reue nach der Tat, er wird der Trotz, sie erschöpfen miteinander die Möglichkeiten der Reaktion auf das Verbrechen, wie zwei uneinige Anteile einer einzigen psychischen Individualität und vielleicht Nachbilder eines einzigen Vorbildes.
 
 <!-- id: freud-10-18-0128 -->
-
-<a id="freud-10-18-0128"></a>
 
 <!-- gw-pages: 380 -->
 <!-- gw-status: collated -->
@@ -948,8 +782,6 @@ Es fällt so schwer, ein Problem wie das des Macbeth als unlösbar zu verlassen,
 
 <!-- id: freud-10-18-0044 -->
 
-<a id="freud-10-18-0044"></a>
-
 <!-- gw-pages: 380 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
@@ -958,8 +790,6 @@ Es fällt so schwer, ein Problem wie das des Macbeth als unlösbar zu verlassen,
 Haben wir an der Gestalt der Lady Macbeth die Frage nicht beantworten können, warum sie nach dem Erfolge als Kranke zusammenbricht, so winkt uns vielleicht eine bessere Aussicht bei der Schöpfung eines anderen großen Dramatikers, der die Aufgabe der psychologischen Rechenschaft mit unnachsichtiger Strenge zu verfolgen liebt.
 
 <!-- id: freud-10-18-0045 -->
-
-<a id="freud-10-18-0045"></a>
 
 <!-- gw-pages: 380,381 -->
 <!-- gw-status: collated -->
@@ -970,8 +800,6 @@ Rebekka Gamvik, die Tochter einer Hebamme, ist von ihrem Adoptivvater Doktor Wes
 
 <!-- id: freud-10-18-0046 -->
 
-<a id="freud-10-18-0046"></a>
-
 <!-- gw-pages: 381,382 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
@@ -980,8 +808,6 @@ Rebekka Gamvik, die Tochter einer Hebamme, ist von ihrem Adoptivvater Doktor Wes
 Seit Jahr und Tag leben nun Rebekka und Rosmer allein auf Rosmersholm in einem Verhältnis, welches er für eine rein geistige und ideelle Freundschaft halten will. Als aber von außen her die ersten Schatten der Nachrede auf dieses Verhältnis fallen, und gleichzeitig quälende Zweifel in Rosmer rege gemacht werden, aus welchen Motiven seine Frau in den Tod gegangen ist, bittet er Rebekka, seine zweite Frau zu werden, um der traurigen Vergangenheit eine neue lebendige Wirklichkeit entgegenstellen zu können. (Akt II.) Sie jubelt bei diesem Antrage einen Augenblick lang auf, aber schon im nächsten erklärt sie, es sei unmöglich, und wenn er weiter in sie dringe, werde sie „den Weg gehen, den Beate gegangen ist“. Verständnislos nimmt Rosmer die Abweisung entgegen; noch unverständlicher aber ist sie für uns, die wir mehr von Rebekkas Tun und Absichten wissen. Wir dürfen bloß nicht daran zweifeln, daß ihr Nein ernst gemeint ist.
 
 <!-- id: freud-10-18-0047 -->
-
-<a id="freud-10-18-0047"></a>
 
 <!-- gw-pages: 382 -->
 <!-- gw-status: collated -->
@@ -992,8 +818,6 @@ Wie konnte es kommen, daß die Abenteurerin mit dem mutigen, freigeborenen Wille
 
 <!-- id: freud-10-18-0048 -->
 
-<a id="freud-10-18-0048"></a>
-
 <!-- gw-pages: 382 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 89 -->
@@ -1002,8 +826,6 @@ Wie konnte es kommen, daß die Abenteurerin mit dem mutigen, freigeborenen Wille
 Und wodurch wurde ihr Gewissen geweckt? Hören wir sie selbst und überlegen wir dann, ob wir ihr voll Glauben schenken dürfen: „Es ist die Lebensanschauung des Hauses Rosmer — oder wenigstens deine Lebensanschauung, — die meinen Willen angesteckt hat... Und ihn krank gemacht hat. Ihn geknechtet hat mit Gesetzen, die früher für mich nicht gegolten haben. Das Zusammenleben mit dir, — du, das hat meinen Sinn geadelt.“
 
 <!-- id: freud-10-18-0049 -->
-
-<a id="freud-10-18-0049"></a>
 
 <!-- gw-pages: 382 -->
 <!-- gw-status: collated -->
@@ -1014,8 +836,6 @@ Dieser Einfluß, ist hinzuzunehmen, hat sich erst geltend gemacht, als sie mit R
 
 <!-- id: freud-10-18-0050 -->
 
-<a id="freud-10-18-0050"></a>
-
 <!-- gw-pages: 382 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 91 -->
@@ -1024,8 +844,6 @@ Dieser Einfluß, ist hinzuzunehmen, hat sich erst geltend gemacht, als sie mit R
 Kurz vorher hatte sie die andere Seite dieser Wandlung beklagt: „Weil Rosmersholm mir die Kraft genommen hat, hier ist mein mutiger Wille gelähmt worden. Und verschandelt! Für mich ist die Zeit vorbei, da ich alles und jedes wagen durfte. Ich habe die Energie zum Handeln verloren, Rosmer.“
 
 <!-- id: freud-10-18-0051 -->
-
-<a id="freud-10-18-0051"></a>
 
 <!-- gw-pages: 383 -->
 <!-- gw-status: collated -->
@@ -1036,8 +854,6 @@ Diese Erklärung gibt Rebekka, nachdem sie sich durch ein freiwilliges Geständn
 
 <!-- id: freud-10-18-0052 -->
 
-<a id="freud-10-18-0052"></a>
-
 <!-- gw-pages: 383 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 93 -->
@@ -1046,8 +862,6 @@ Diese Erklärung gibt Rebekka, nachdem sie sich durch ein freiwilliges Geständn
 Gewiß, wir haben keinen Grund, ihrer Aussage zu mißtrauen, daß die Luft auf Rosmersholm, ihr Umgang mit dem edlen Rosmer, veredelnd und — lähmend auf sie gewirkt hat. Sie sagt damit, was sie weiß und empfunden hat. Aber es brauchte nicht alles zu sein, was in ihr vorgegangen ist; auch ist es nicht notwendig, daß sie sich über alles Rechenschaft geben konnte. Der Einfluß Rosmers konnte auch nur ein Deckmantel sein, hinter dem sich eine andere Wirkung verbirgt, und nach dieser anderen Richtung weist ein bemerkenswerter Zug.
 
 <!-- id: freud-10-18-0053 -->
-
-<a id="freud-10-18-0053"></a>
 
 <!-- gw-pages: 383,384 -->
 <!-- gw-status: collated -->
@@ -1058,8 +872,6 @@ Noch nach ihrem Geständnis, in der letzten Unterredung, die das Stück beendet,
 
 <!-- id: freud-10-18-0054 -->
 
-<a id="freud-10-18-0054"></a>
-
 <!-- gw-pages: 384 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
@@ -1068,8 +880,6 @@ Noch nach ihrem Geständnis, in der letzten Unterredung, die das Stück beendet,
 Rosmer lehnt es ab, von dieser Vergangenheit zu hören. Wir können sie erraten, obwohl alles, was dahin weist, im Stücke sozusagen unterirdisch bleibt und aus Andeutungen erschlossen werden muß. Aus Andeutungen freilich, die mit solcher Kunst eingefügt sind, daß ein Mißverständnis derselben unmöglich wird.
 
 <!-- id: freud-10-18-0055 -->
-
-<a id="freud-10-18-0055"></a>
 
 <!-- gw-pages: 384 -->
 <!-- gw-status: collated -->
@@ -1080,8 +890,6 @@ Zwischen Rebekkas erster Ablehnung und ihrem Geständnis geht etwas vor, was von
 
 <!-- id: freud-10-18-0056 -->
 
-<a id="freud-10-18-0056"></a>
-
 <!-- gw-pages: 384,385 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
@@ -1090,8 +898,6 @@ Zwischen Rebekkas erster Ablehnung und ihrem Geständnis geht etwas vor, was von
 Aber Kroll war im Irrtum. Rebekka hatte nichts davon gewußt, daß sie die Tochter des Dr. West sein sollte. Als Kroll mit dunklen Anspielungen auf ihre Vergangenheit begann, mußte sie annehmen, er meine etwas anderes. Nachdem sie begriffen hat, worauf er sich bezieht, kann sie noch eine Weile ihre Fassung bewahren, denn sie darf glauben, daß ihr Feind seiner Berechnung jenes Alter zugrunde gelegt hat, das sie ihm bei einem früheren Besuche fälschlich angegeben. Aber nachdem Kroll diese Einwendung siegreich zurückgewiesen: „Mag sein. Aber die Rechnung mag dennoch richtig sein, denn ein Jahr, ehe er angestellt wurde, ist West dort oben vorübergehend zu Besuch gewesen“, nach dieser neuen Mitteilung verliert sie jeden Halt. „Das ist nicht wahr.“ — Sie geht umher und ringt die Hände: „Es ist unmöglich. Sie wollen mir das bloß einreden. Das kann ja nun und nimmermehr wahr sein. Kann nicht wahr sein! Nun und nimmermehr —!“ Ihre Ergriffenheit ist so arg, daß Kroll sie nicht auf seine Mitteilung zurückzuführen vermag.
 
 <!-- id: freud-10-18-0057 -->
-
-<a id="freud-10-18-0057"></a>
 
 <!-- gw-pages: 385 -->
 <!-- gw-status: collated -->
@@ -1102,8 +908,6 @@ Kroll: „Aber, meine Liebe, — warum um Gottes willen, werden Sie denn so heft
 
 <!-- id: freud-10-18-0133 -->
 
-<a id="freud-10-18-0133"></a>
-
 <!-- gw-pages: 385 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1112,8 +916,6 @@ Kroll: „Aber, meine Liebe, — warum um Gottes willen, werden Sie denn so heft
 Rebekka: „Nichts. Sie sollen weder etwas glauben noch etwas denken.“
 
 <!-- id: freud-10-18-0058 -->
-
-<a id="freud-10-18-0058"></a>
 
 <!-- gw-pages: 385 -->
 <!-- gw-status: collated -->
@@ -1124,8 +926,6 @@ Kroll: „Dann müßten Sie mir aber wirklich erklären, warum Sie sich diese Sa
 
 <!-- id: freud-10-18-0059 -->
 
-<a id="freud-10-18-0059"></a>
-
 <!-- gw-pages: 385 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1134,8 +934,6 @@ Kroll: „Dann müßten Sie mir aber wirklich erklären, warum Sie sich diese Sa
 Rebekka (faßt sich wieder): „Das ist doch sehr einfach, Herr Rektor. Ich habe doch keine Lust, für ein uneheliches Kind zu gelten.“
 
 <!-- id: freud-10-18-0060 -->
-
-<a id="freud-10-18-0060"></a>
 
 <!-- gw-pages: 385 -->
 <!-- gw-status: collated -->
@@ -1146,8 +944,6 @@ Das Rätsel im Benehmen Rebekkas läßt nur eine Lösung zu. Die Mitteilung, da�
 
 <!-- id: freud-10-18-0061 -->
 
-<a id="freud-10-18-0061"></a>
-
 <!-- gw-pages: 386 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 103 -->
@@ -1156,8 +952,6 @@ Das Rätsel im Benehmen Rebekkas läßt nur eine Lösung zu. Die Mitteilung, da�
 Aber nun verstehen wir freilich, daß diese Vergangenheit ihr als das schwerere Hindernis der Eheschließung erscheint, als das schwerere — Verbrechen.
 
 <!-- id: freud-10-18-0062 -->
-
-<a id="freud-10-18-0062"></a>
 
 <!-- gw-pages: 386 -->
 <!-- gw-status: collated -->
@@ -1168,8 +962,6 @@ Nachdem sie erfahren hat, daß sie die Geliebte ihres eigenen Vaters gewesen ist
 
 <!-- id: freud-10-18-0063 -->
 
-<a id="freud-10-18-0063"></a>
-
 <!-- gw-pages: 386 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 105 -->
@@ -1178,8 +970,6 @@ Nachdem sie erfahren hat, daß sie die Geliebte ihres eigenen Vaters gewesen ist
 Wer uns so weit gefolgt ist, wird jetzt nicht versäumen, einen Einwand vorzubringen, der dann manchen Zweifel rechtfertigen kann. Die erste Abweisung Rosmers durch Rebekka erfolgt ja vor dem zweiten Besuch Krolls, also vor seiner Aufdeckung ihrer unehelichen Geburt, und zu einer Zeit, da sie um ihren Inzest noch nicht weiß, — wenn wir den Dichter richtig verstanden haben. Doch ist diese Abweisung energisch und ernst gemeint. Das Schuldbewußtsein, das sie auf den Gewinn aus ihren Taten verzichten heißt, ist also schon vor ihrer Kenntnis um ihr Kapitalverbrechen wirksam, und wenn wir so viel zugeben, dann ist der Inzest als Quelle des Schuldbewußtseins vielleicht überhaupt zu streichen.
 
 <!-- id: freud-10-18-0064 -->
-
-<a id="freud-10-18-0064"></a>
 
 <!-- gw-pages: 386,387 -->
 <!-- gw-status: collated -->
@@ -1190,8 +980,6 @@ Wir haben bisher Rebekka West behandelt, als wäre sie eine lebende Person und n
 
 <!-- id: freud-10-18-0065 -->
 
-<a id="freud-10-18-0065"></a>
-
 <!-- gw-pages: 387,388 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1200,8 +988,6 @@ Wir haben bisher Rebekka West behandelt, als wäre sie eine lebende Person und n
 Mit Recht dürfen wir aber verlangen, daß das vorgeschobene Motiv nicht ohne inneren Zusammenhang mit dem von ihm gedeckten sei, sondern sich als eine Milderung und Ableitung aus dem letzteren erweise. Und wenn wir dem Dichter zutrauen dürfen, daß seine bewußte poetische Kombination folgerichtig aus unbewußten Voraussetzungen hervorgegangen ist, so können wir auch den Versuch machen zu zeigen, daß er diese Forderung erfüllt hat. Rebekkas Schuldbewußtsein entspringt aus der Quelle des Inzestvorwurfs, noch ehe der Rektor ihr diesen mit analytischer Schärfe zum Bewußtsein gebracht hat. Wenn wir ausführend und ergänzend ihre vom Dichter angedeutete Vergangenheit rekonstruieren, so werden wir sagen, sie kann nicht ohne Ahnung der intimen Beziehung zwischen ihrer Mutter und dem Doktor West gewesen sein. Es muß ihr einen großen Eindruck gemacht haben, als sie die Nachfolgerin der Mutter bei diesem Manne wurde, und sie stand unter der Herrschaft des Ödipus-Komplexes, auch wenn sie nicht wußte, daß diese allgemeine Phantasie in ihrem Falle zur Wirklichkeit geworden war. Als sie nach Rosmersholm kam, trieb sie die innere Gewalt jenes ersten Erlebnisses dazu an, durch tatkräftiges Handeln dieselbe Situation herbeizuführen, die sich das erstemal ohne ihr Dazutun verwirklicht hatte, die Frau und Mutter zu beseitigen, um beim Manne und Vater ihre Stelle einzunehmen. Sie schildert mit überzeugender Eindringlichkeit, wie sie gegen ihren Willen genötigt. wurde, Schritt um Schritt zur Beseitigung Beatens zu tun.
 
 <!-- id: freud-10-18-0066 -->
-
-<a id="freud-10-18-0066"></a>
 
 <!-- gw-pages: 388 -->
 <!-- gw-status: collated -->
@@ -1212,8 +998,6 @@ Mit Recht dürfen wir aber verlangen, daß das vorgeschobene Motiv nicht ohne in
 
 <!-- id: freud-10-18-0067 -->
 
-<a id="freud-10-18-0067"></a>
-
 <!-- gw-pages: 388 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1222,8 +1006,6 @@ Mit Recht dürfen wir aber verlangen, daß das vorgeschobene Motiv nicht ohne in
 Das ist nicht Beschönigung, sondern wahrhafte Rechenschaft. Alles, was auf Rosmersholm mit ihr vorging, die Verliebtheit in Rosmer und die Feindseligkeit gegen seine Frau, war bereits Erfolg des Ödipus-Komplexes, erzwungene Nachbildung ihres Verhältnisses zu ihrer Mutter und zu Dr. West.
 
 <!-- id: freud-10-18-0068 -->
-
-<a id="freud-10-18-0068"></a>
 
 <!-- gw-pages: 388 -->
 <!-- gw-status: collated -->
@@ -1234,8 +1016,6 @@ Und darum ist das Schuldgefühl, das sie zuerst die Werbung Rosmers abweisen lä
 
 <!-- id: freud-10-18-0069 -->
 
-<a id="freud-10-18-0069"></a>
-
 <!-- gw-pages: 388,389 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1244,8 +1024,6 @@ Und darum ist das Schuldgefühl, das sie zuerst die Werbung Rosmers abweisen lä
 Der psychoanalytisch arbeitende Arzt weiß, wie häufig oder wie regelmäßig das Mädchen, welches als Dienerin, Gesellschafterin, Erzieherin in ein Haus eintritt, dort bewußt oder unbewußt am Tagtraum spinnt, dessen Inhalt dem Ödipus-Komplex entnommen ist, daß die Frau des Hauses irgendwie wegfallen und der Herr an deren Stelle sie zur Frau nehmen wird. „Rosmersholm“ ist das höchste Kunstwerk der Gattung, welche diese alltägliche Phantasie der Mädchen behandelt. Es wird eine tragische Dichtung durch den Zusatz, daß dem Tagtraum der Heldin die ganz entsprechende Wirklichkeit in ihrer Vorgeschichte vorausgegangen ist.[⁵](#freud-10-18-0131)
 
 <!-- id: freud-10-18-0131 -->
-
-<a id="freud-10-18-0131"></a>
 
 <!-- gw-pages: 389 -->
 <!-- gw-status: collated -->
@@ -1259,8 +1037,6 @@ Der psychoanalytisch arbeitende Arzt weiß, wie häufig oder wie regelmäßig da
 
 <!-- id: freud-10-18-0070 -->
 
-<a id="freud-10-18-0070"></a>
-
 <!-- gw-pages: 389 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 113 -->
@@ -1269,8 +1045,6 @@ Der psychoanalytisch arbeitende Arzt weiß, wie häufig oder wie regelmäßig da
 Nach langern Aufenthalte bei der Dichtung kehren wir nun zur ärztlichen Erfahrung zurück. Aber nur, um mit wenigen Worten die volle Übereinstimmung beider festzustellen. Die psychoanalytische Arbeit lehrt, daß die Gewissenskräfte, welche am Erfolg erkranken lassen anstatt wie sonst an der Versagung, in intimer Weise mit dem Ödipus-Komplex zusammenhängen, mit dem Verhältnis zu Vater und Mutter, wie vielleicht unser Schuldbewußtsein überhaupt.
 
 <!-- id: freud-10-18-0129 -->
-
-<a id="freud-10-18-0129"></a>
 
 <!-- gw-pages: 389 -->
 <!-- gw-status: collated -->
@@ -1281,8 +1055,6 @@ Nach langern Aufenthalte bei der Dichtung kehren wir nun zur ärztlichen Erfahru
 
 <!-- id: freud-10-18-0130 -->
 
-<a id="freud-10-18-0130"></a>
-
 <!-- gw-pages: 389 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 115 -->
@@ -1291,8 +1063,6 @@ Nach langern Aufenthalte bei der Dichtung kehren wir nun zur ärztlichen Erfahru
 ## Die Verbrecher aus Schuldbewußtsein
 
 <!-- id: freud-10-18-0072 -->
-
-<a id="freud-10-18-0072"></a>
 
 <!-- gw-pages: 389,390 -->
 <!-- gw-status: collated -->
@@ -1303,8 +1073,6 @@ In den Mitteilungen über ihre Jugend, besonders über die Jahre der Vorpubertä
 
 <!-- id: freud-10-18-0073 -->
 
-<a id="freud-10-18-0073"></a>
-
 <!-- gw-pages: 390 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 117 -->
@@ -1313,8 +1081,6 @@ In den Mitteilungen über ihre Jugend, besonders über die Jahre der Vorpubertä
 So paradox es klingen mag, ich muß behaupten, daß das Schuldbewußtsein früher da war als das Vergehen, daß es nicht aus diesem hervorging, sondern umgekehrt, das Vergehen aus dem Schuldbewußtsein. Diese Personen durfte man mit gutem Recht als Verbrecher aus Schuldbewußtsein bezeichnen. Die Präexistenz des Schuldgefühls hatte sich natürlich durch eine ganze Reihe von anderen Äußerungen und Wirkungen nachweisen lassen.
 
 <!-- id: freud-10-18-0074 -->
-
-<a id="freud-10-18-0074"></a>
 
 <!-- gw-pages: 390 -->
 <!-- gw-status: collated -->
@@ -1325,8 +1091,6 @@ Die Feststellung eines Kuriosums setzt der wissenschaftlichen Arbeit aber kein Z
 
 <!-- id: freud-10-18-0075 -->
 
-<a id="freud-10-18-0075"></a>
-
 <!-- gw-pages: 390,391 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 119 -->
@@ -1336,8 +1100,6 @@ Die Verfolgung der ersten Frage versprach eine Auskunft über die Quelle des men
 
 <!-- id: freud-10-18-0076 -->
 
-<a id="freud-10-18-0076"></a>
-
 <!-- gw-pages: 391 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 120 -->
@@ -1346,8 +1108,6 @@ Die Verfolgung der ersten Frage versprach eine Auskunft über die Quelle des men
 Die Beantwortung der zweiten Frage geht über die psychoanalytische Arbeit hinaus. Bei Kindern kann man ohneweiters beobachten, daß sie „schlimm“ werden, um Strafe zu provozieren, und nach der Bestrafung beruhigt und zufrieden sind. Eine spätere analytische Untersuchung führt oft auf die Spur des Schuldgefühls, welches sie die Strafe suchen hieß. Von den erwachsenen Verbrechern muß man wohl alle die abziehen, die ohne Schuldgefühl Verbrechen begehen, die entweder keine moralischen Hemmungen entwickelt haben oder sich im Kampf mit der Gesellschaft zu ihrem Tun berechtigt glauben. Aber bei der Mehrzahl der anderen Verbrecher, bei denen, für die die Strafsatzungen eigentlich gemacht sind, könnte eine solche Motivierung des Verbrechens sehr wohl in Betracht kommen, manche dunkle Punkte in der Psychologie des Verbrechers erhellen, und der Strafe eine neue psychologische Fundierung geben.
 
 <!-- id: freud-10-18-0077 -->
-
-<a id="freud-10-18-0077"></a>
 
 <!-- gw-pages: 391 -->
 <!-- gw-status: collated -->

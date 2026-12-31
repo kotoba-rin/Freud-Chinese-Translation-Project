@@ -14,8 +14,6 @@ GW IX, 1–194 · [Imago](https://archive.org/details/freud-1940-gw-9/page/n10/m
 
 <!-- id: freud-09-01-0001 -->
 
-<a id="freud-09-01-0001"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ GW IX, 1–194 · [Imago](https://archive.org/details/freud-1940-gw-9/page/n10/m
 
 <!-- id: freud-09-01-0002 -->
 
-<a id="freud-09-01-0002"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ GW IX, 1–194 · [Imago](https://archive.org/details/freud-1940-gw-9/page/n10/m
 Die nachstehenden vier Aufsätze, die unter dem Untertitel dieses Buches in den beiden ersten Jahrgängen der von mir herausgegebenen Zeitschrift „Imago“ erschienen sind, entsprechen einem ersten Versuch von meiner Seite, Gesichtspunkte und Ergebnisse der Psychoanalyse auf ungeklärte Probleme der Völkerpsychologie anzuwenden. Sie enthalten also einen methodischen Gegensatz einerseits zu dem groß angelegten Werke von W. Wundt, welches die Annahmen und Arbeitsweisen der nicht analytischen Psychologie derselben Absicht dienstbar macht, und anderseits zu den Arbeiten der Züricher psychoanalytischen Schule, die umgekehrt Probleme der Individualpsychologie durch Heranziehung von völkerpsychologischem Material zu erledigen streben.[¹](#freud-09-01-0464) Es sei gern zugestanden, daß von diesen beiden Seiten die nächste Anregung zu meinen eigenen Arbeiten ausgegangen ist.
 
 <!-- id: freud-09-01-0464 -->
-
-<a id="freud-09-01-0464"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
@@ -50,8 +44,6 @@ Die nachstehenden vier Aufsätze, die unter dem Untertitel dieses Buches in den 
 
 <!-- id: freud-09-01-0463 -->
 
-<a id="freud-09-01-0463"></a>
-
 <!-- gw-pages: 3,4 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ Die nachstehenden vier Aufsätze, die unter dem Untertitel dieses Buches in den 
 Die Mängel dieser letzteren sind mir wohlbekannt. Ich will diejenigen nicht berühren, die von dem Erstlingscharakter dieser Untersuchungen abhängen. Andere aber erfordern ein Wort der Einführung. Die vier hier vereinigten Aufsätze machen auf das Interesse eines größeren Kreises von Gebildeten Anspruch und können eigentlich doch nur von den wenigen verstanden und beurteilt werden, denen die Psychoanalyse nach ihrer Eigenart nicht mehr fremd ist. Sie wollen zwischen Ethnologen, Sprachforschern, Folkloristen usw. einerseits und Psychoanalytikern anderseits vermitteln und können doch beiden nicht geben, was ihnen abgeht: den ersteren eine genügende Einführung in die neue psychologische Technik, den letzteren eine zureichende Beherrschung des der Verarbeitung harrenden Materials. So werden sie sich wohl damit begnügen müssen, hier wie dort Aufmerksamkeit zu erregen und die Erwartung hervorzurufen, daß ein öfteres Zusammentreffen von beiden Seiten nicht ertraglos für die Forschung bleiben kann.
 
 <!-- id: freud-09-01-0003 -->
-
-<a id="freud-09-01-0003"></a>
 
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
@@ -72,8 +62,6 @@ Die beiden Hauptthemata, welche diesem kleinen Buch den Namen geben, der Totem u
 
 <!-- id: freud-09-01-0004 -->
 
-<a id="freud-09-01-0004"></a>
-
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Die beiden Hauptthemata, welche diesem kleinen Buch den Namen geben, der Totem u
 Rom, im September 1913.
 
 <!-- id: freud-09-01-0465 -->
-
-<a id="freud-09-01-0465"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
@@ -94,8 +80,6 @@ Rom, im September 1913.
 
 <!-- id: freud-09-01-0466 -->
 
-<a id="freud-09-01-0466"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ Rom, im September 1913.
 ## DIE INZESTSCHEU
 
 <!-- id: freud-09-01-0006 -->
-
-<a id="freud-09-01-0006"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
@@ -116,8 +98,6 @@ Den Menschen der Vorzeit kennen wir in den Entwicklungsstadien, die er durchlauf
 
 <!-- id: freud-09-01-0007 -->
 
-<a id="freud-09-01-0007"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -126,8 +106,6 @@ Den Menschen der Vorzeit kennen wir in den Entwicklungsstadien, die er durchlauf
 Wenn diese Voraussetzung zutreffend ist, so wird eine Vergleichung der „Psychologie der Naturvölker“, wie die Völkerkunde sie lehrt, mit der Psychologie des Neurotikers, wie sie durch die Psychoanalyse bekennt geworden ist, zahlreiche Übereinstimmungen aufweisen müssen, und wird uns gestatten, bereits Bekanntes hier und dort in neuem Lichte zu sehen.
 
 <!-- id: freud-09-01-0008 -->
-
-<a id="freud-09-01-0008"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
@@ -138,8 +116,6 @@ Aus äußeren wie aus inneren Gründen wähle ich für diese Vergleichung jene V
 
 <!-- id: freud-09-01-0009 -->
 
-<a id="freud-09-01-0009"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -148,8 +124,6 @@ Aus äußeren wie aus inneren Gründen wähle ich für diese Vergleichung jene V
 Die Ureinwohner Australiens werden als eine besondere Rasse betrachtet, die weder physisch noch sprachlich Verwandtschaft mit ihren nächsten Nachbarn, den melanesischen, polynesischen und malaiischen Völkern erkennen läßt. Sie bauen weder Häuser noch feste Hütten, bearbeiten den Boden nicht, halten keine Haustiere bis auf den Hund, kennen nicht einmal die Kunst der Töpferei. Sie nähren sich ausschließlich von dem Fleische aller möglichen Tiere, die sie erlegen, und von Wurzeln, die sie graben. Könige oder Häuptlinge sind bei ihnen unbekannt, die Versammlung der gereiften Männer entscheidet über die gemeinsamen Angelegenheiten. Es ist durchaus zweifelhaft, ob man ihnen Spuren von Religion in Form der Verehrung höherer Wesen zugestehen darf. Die Stämme im Innern des Kontinents, die infolge von Wasserarmut mit den härtesten Lebensbedingungen zu ringen haben, scheinen in allen Stücken primitiver zu sein als die der Küste nahewohnenden.
 
 <!-- id: freud-09-01-0010 -->
-
-<a id="freud-09-01-0010"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
@@ -160,8 +134,6 @@ Von diesen armen, nackten Kannibalen werden wir gewiß nicht erwarten, daß sie 
 
 <!-- id: freud-09-01-0011 -->
 
-<a id="freud-09-01-0011"></a>
-
 <!-- gw-pages: 6,7 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -171,8 +143,6 @@ An Stelle aller fehlenden religiösen und sozialen Institutionen findet sich bei
 
 <!-- id: freud-09-01-0012 -->
 
-<a id="freud-09-01-0012"></a>
-
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -181,8 +151,6 @@ An Stelle aller fehlenden religiösen und sozialen Institutionen findet sich bei
 Der Totem ist entweder in mütterlicher oder in väterlicher Linie erblich; die erstere Art ist möglicherweise überall die ursprüngliche und erst später durch die letztere abgelöst worden. Die Zugehörigkeit zum Totem ist die Grundlage aller sozialen Verpflichtungen des Australiers, setzt sich einerseits über die Stammesangehörigkeit hinaus und drängt anderseits die Blutsverwandtschaft zurück.[²](#freud-09-01-0467)
 
 <!-- id: freud-09-01-0467 -->
-
-<a id="freud-09-01-0467"></a>
 
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
@@ -196,8 +164,6 @@ Der Totem ist entweder in mütterlicher oder in väterlicher Linie erblich; die 
 
 <!-- id: freud-09-01-0013 -->
 
-<a id="freud-09-01-0013"></a>
-
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -206,8 +172,6 @@ Der Totem ist entweder in mütterlicher oder in väterlicher Linie erblich; die 
 An Boden und Örtlichkeit ist der Totem nicht gebunden; die Totemgenossen wohnen voneinander getrennt und mit den Anhängern anderer Totem friedlich beisammen.[³](#freud-09-01-0468)
 
 <!-- id: freud-09-01-0468 -->
-
-<a id="freud-09-01-0468"></a>
 
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: collated -->
@@ -226,7 +190,7 @@ An Boden und Örtlichkeit ist der Totem nicht gebunden; die Totemgenossen wohnen
 > <!-- gw-note-anchor: freud-09-01-0013 -->
 > <!-- gw-note-head: freud-09-01-0468 -->
 > <!-- gw-type: note -->
-> <a id="freud-09-01-0470"></a>Wie kamen die vorzeitlichen Menschen nur dazu, sich einen Totem beizulegen, d. h. die Abstammung von dem oder jenem Tier zur Grundlage ihrer sozialen Verpflichtungen und, wie wir hören werden, auch ihrer sexuellen Beschränkungen zu machen? Es gibt darüber zahlreiche Theorien, deren Übersicht der deutsche Leser in Wundts Völkerpsychologie (Bd. II, Mythus und Religion) finden kann, aber keine Einigung. Ich verspreche, das Problem des Totemismus demnächst zum Gegenstand einer besonderen Studie zu machen, in welcher dessen Lösung durch Anwendung psychoanalytischer Denkweise versucht werden soll. (Vgl. die vierte Abhandlung dieses Bandes.)
+> Wie kamen die vorzeitlichen Menschen nur dazu, sich einen Totem beizulegen, d. h. die Abstammung von dem oder jenem Tier zur Grundlage ihrer sozialen Verpflichtungen und, wie wir hören werden, auch ihrer sexuellen Beschränkungen zu machen? Es gibt darüber zahlreiche Theorien, deren Übersicht der deutsche Leser in Wundts Völkerpsychologie (Bd. II, Mythus und Religion) finden kann, aber keine Einigung. Ich verspreche, das Problem des Totemismus demnächst zum Gegenstand einer besonderen Studie zu machen, in welcher dessen Lösung durch Anwendung psychoanalytischer Denkweise versucht werden soll. (Vgl. die vierte Abhandlung dieses Bandes.)
 >
 > <!-- id: freud-09-01-0471 -->
 > <!-- gw-pages: 8 -->
@@ -235,11 +199,9 @@ An Boden und Örtlichkeit ist der Totem nicht gebunden; die Totemgenossen wohnen
 > <!-- gw-note-anchor: freud-09-01-0013 -->
 > <!-- gw-note-head: freud-09-01-0468 -->
 > <!-- gw-type: note -->
-> <a id="freud-09-01-0471"></a>Aber nicht nur, daß die Theorie des Totemismus strittig ist, auch die Tatsachen desselben sind kaum in allgemeinen Sätzen auszusprechen, wie oben versucht wurde. Es gibt kaum eine Behauptung, zu welcher man nicht Ausnahmen oder Widersprüche hinzufügen müßte. Man darf aber nicht vergessen, daß auch die primitivsten und konservativsten Völker in gewissem Sinne alte Völker sind und eine lange Zeit hinter sich haben, in welcher das Ursprüngliche bei ihnen viel Entwicklung und Entstellung erfahren hat. So findet man den Totemismus heute bei den Völkern, die ihn noch zeigen, in den mannigfaltigsten Stadien des Verfalles, der Abbröcklung, des Überganges zu anderen sozialen und religiösen Institutionen, oder aber in stationären Ausgestaltungen, die sich weit genug von seinem ursprünglichen Wesen entfernt haben mögen. Die Schwierigkeit liegt dann darin, daß es nicht ganz leicht ist zu entscheiden, was an den aktuellen Verhältnissen als getreues Abbild der sinnvollen Vergangenheit, was als sekundäre Entstellung derselben gefaßt werden darf.
+> Aber nicht nur, daß die Theorie des Totemismus strittig ist, auch die Tatsachen desselben sind kaum in allgemeinen Sätzen auszusprechen, wie oben versucht wurde. Es gibt kaum eine Behauptung, zu welcher man nicht Ausnahmen oder Widersprüche hinzufügen müßte. Man darf aber nicht vergessen, daß auch die primitivsten und konservativsten Völker in gewissem Sinne alte Völker sind und eine lange Zeit hinter sich haben, in welcher das Ursprüngliche bei ihnen viel Entwicklung und Entstellung erfahren hat. So findet man den Totemismus heute bei den Völkern, die ihn noch zeigen, in den mannigfaltigsten Stadien des Verfalles, der Abbröcklung, des Überganges zu anderen sozialen und religiösen Institutionen, oder aber in stationären Ausgestaltungen, die sich weit genug von seinem ursprünglichen Wesen entfernt haben mögen. Die Schwierigkeit liegt dann darin, daß es nicht ganz leicht ist zu entscheiden, was an den aktuellen Verhältnissen als getreues Abbild der sinnvollen Vergangenheit, was als sekundäre Entstellung derselben gefaßt werden darf.
 
 <!-- id: freud-09-01-0014 -->
-
-<a id="freud-09-01-0014"></a>
 
 <!-- gw-pages: 8 -->
 <!-- gw-status: collated -->
@@ -250,8 +212,6 @@ Und nun müssen wir endlich jener Eigentümlichkeit des totemistischen Systems g
 
 <!-- id: freud-09-01-0015 -->
 
-<a id="freud-09-01-0015"></a>
-
 <!-- gw-pages: 8,9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -260,8 +220,6 @@ Und nun müssen wir endlich jener Eigentümlichkeit des totemistischen Systems g
 Dieses streng gehandhabte Verbot ist sehr merkwürdig. Es wird durch nichts vorbereitet, was wir vom Begriff oder den Eigenschaften des Totem bisher erfahren haben; man versteht also nicht, wie es in das System des Totemismus hineingeraten ist. Wir verwundern uns darum nicht, wenn manche Forscher geradezu annehmen, die Exogamie habe ursprünglich — im Beginne der Zeiten und dem Sinne nach — nichts mit dem Totemismus zu tun, sondern sei ihm irgend einmal, als sich Heiratsbeschränkungen notwendig erwiesen, ohne tieferen Zusammenhang angefügt worden. Wie immer dem sein mag, die Vereinigung von Totemismus und Exogamie besteht und erweist sich als eine sehr feste.
 
 <!-- id: freud-09-01-0016 -->
-
-<a id="freud-09-01-0016"></a>
 
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
@@ -272,8 +230,6 @@ Machen wir uns die Bedeutung dieses Verbots durch weitere Erörterungen klar.
 
 <!-- id: freud-09-01-0017 -->
 
-<a id="freud-09-01-0017"></a>
-
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -282,8 +238,6 @@ Machen wir uns die Bedeutung dieses Verbots durch weitere Erörterungen klar.
 a) Die Übertretung dieses Verbotes wird nicht einer sozusagen automatisch eintretenden Bestrafung der Schuldigen überlassen wie bei anderen Totemverboten (z. B. das Totemtier zu töten), sondern wird vom ganzen Stamme aufs energischeste geahndet, als gelte es eine die ganze Gemeinschaft bedrohende Gefahr oder eine sie bedrückende Schuld abzuwehren. Einige Sätze aus dem Buche von Frazer[⁴](#freud-09-01-0472) mögen zeigen, wie ernst solche Verfehlungen von diesen, nach unserem Maßstabe sonst recht unsittlichen Wilden behandelt werden.
 
 <!-- id: freud-09-01-0472 -->
-
-<a id="freud-09-01-0472"></a>
 
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
@@ -297,8 +251,6 @@ a) Die Übertretung dieses Verbotes wird nicht einer sozusagen automatisch eintr
 
 <!-- id: freud-09-01-0018 -->
 
-<a id="freud-09-01-0018"></a>
-
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -307,8 +259,6 @@ a) Die Übertretung dieses Verbotes wird nicht einer sozusagen automatisch eintr
 „In Australia the regular penalty for sexual intercourse with a person of a forbidden clan is death. It matters not whether the woman be of the same local group or has been captured in war from another tribe; a man of the wrong clan who uses her as his wife is hunted down and killed by his clansmen, and so is the woman; though in some cases, if they succeed in eluding capture for a certain time, the offence may be condoned. In the Ta-Ta-thi tribe, New South Wales, in the rare cases which occur, the man is killed but the woman is only beaten or speared, or both, till she is nearly dead; the reason given for not actually killing her being that she was probably coerced. Even in casual amours the clan prohibitions are strictly observed, any violations of these prohibitions ‘are regarded with the utmost abhorrence and are punished by death’ (Howitt).“
 
 <!-- id: freud-09-01-0019 -->
-
-<a id="freud-09-01-0019"></a>
 
 <!-- gw-pages: 10 -->
 <!-- gw-status: collated -->
@@ -319,8 +269,6 @@ b) Da dieselbe harte Bestrafung auch gegen flüchtige Liebschaften geübt wird, 
 
 <!-- id: freud-09-01-0020 -->
 
-<a id="freud-09-01-0020"></a>
-
 <!-- gw-pages: 10 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -329,8 +277,6 @@ b) Da dieselbe harte Bestrafung auch gegen flüchtige Liebschaften geübt wird, 
 c) Da der Totem hereditär ist und durch die Heirat nicht verändert wird, so lassen sich die Folgen des Verbotes etwa bei mütterlicher Erblichkeit leicht übersehen. Gehört der Mann z. B. einem Clan mit dem Totem Känguruh an und heiratet eine Frau vom Totem Emu, so sind die Kinder, Knaben und Mädchen, alle Emu. Einem Sohne dieser Ehe wird also durch die Totemregel der inzestuöse Verkehr mit seiner Mutter und seinen Schwestern, die Emu sind wie er, unmöglich gemacht.[⁵](#freud-09-01-0473)
 
 <!-- id: freud-09-01-0473 -->
-
-<a id="freud-09-01-0473"></a>
 
 <!-- gw-pages: 10 -->
 <!-- gw-status: collated -->
@@ -344,8 +290,6 @@ c) Da der Totem hereditär ist und durch die Heirat nicht verändert wird, so la
 
 <!-- id: freud-09-01-0021 -->
 
-<a id="freud-09-01-0021"></a>
-
 <!-- gw-pages: 10 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -354,8 +298,6 @@ c) Da der Totem hereditär ist und durch die Heirat nicht verändert wird, so la
 d) Es bedarf aber nur einer Mahnung, um einzusehen, daß die mit dem Totem verbundene Exogamie mehr leistet, also mehr bezweckt, als die Verhütung des Inzests mit Mutter und Schwestern. Sie macht dem Manne auch die sexuelle Vereinigung mit allen Frauen seiner eigenen Sippe unmöglich, also mit einer Anzahl von weiblichen Personen, die ihm nicht blutsverwandt sind, indem sie alle diese Frauen wie Blutsverwandte behandelt. Die psychologische Berechtigung dieser großartigen Einschränkung, die weit über alles hinausgeht, was sich ihr bei zivilisierten Völkern an die Seite stellen läßt, ist zunächst nicht ersichtlich. Man glaubt nur zu verstehen, daß die Rolle des Totem (Tieres) als Ahnherrn dabei sehr ernst genommen wird. Alles, was von dem gleichen Totem abstammt, ist blutsverwandt, ist eine Familie, und in dieser Familie werden die entferntesten Verwandtschaftsgrade als absolutes Hindernis der sexuellen Vereinigung anerkannt.
 
 <!-- id: freud-09-01-0022 -->
-
-<a id="freud-09-01-0022"></a>
 
 <!-- gw-pages: 11 -->
 <!-- gw-status: collated -->
@@ -366,8 +308,6 @@ So zeigen uns denn diese Wilden einen ungewohnt hohen Grad von Inzestscheu oder 
 
 <!-- id: freud-09-01-0023 -->
 
-<a id="freud-09-01-0023"></a>
-
 <!-- gw-pages: 11 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -377,8 +317,6 @@ Auf welche Weise es dabei zum Ersatz der wirklichen Familie durch die Totemsippe
 
 <!-- id: freud-09-01-0024 -->
 
-<a id="freud-09-01-0024"></a>
-
 <!-- gw-pages: 11,12 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -387,8 +325,6 @@ Auf welche Weise es dabei zum Ersatz der wirklichen Familie durch die Totemsippe
 Der Sprachgebrauch dieser australischen Stämme[⁶](#freud-09-01-0474) weist eine Eigentümlichkeit auf, welche unzweifelhaft in diesen Zusammenhang gehört. Die Verwandtschaftsbezeichnungen nämlich, deren sie sich bedienen, fassen nicht die Beziehung zwischen zwei Individuen, sondern zwischen einem Individuum und einer Gruppe ins Auge; sie gehören nach dem Ausdruck L. H. Morgans dem „klassifizierenden“ System an. Das will heißen, ein Mann nennt „Vater“ nicht nur seinen Erzeuger, sondern auch jeden anderen Mann, der nach den Stammessatzungen seine Mutter hätte heiraten und so sein Vater hätte werden können; er nennt „Mutter“ jede andere Frau neben seiner Gebärerin, die ohne Verletzung der Stammesgesetze seine Mutter hätte werden können; er heißt „Brüder“, „Schwestern“ nicht nur die Kinder seiner wirklichen Eltern, sondern auch die Kinder all der genannten Personen, die in der elterlichen Gruppenbeziehung zu ihm stehen usw. Die Verwandtschaftsnamen, die zwei Australier einander geben, deuten also nicht notwendig auf eine Blutsverwandtschaft zwischen ihnen hin, wie sie es nach unserem Sprachgebrauche müßten; sie bezeichnen vielmehr soziale als physische Beziehungen. Eine Annäherung an dieses klassifikatorische System findet sich bei uns etwa in der Kinderstube, wenn das Kind veranlaßt wird, jeden Freund und jede Freundin der Eltern als „Onkel“ und „Tante“ zu begrüßen, oder im übertragenen Sinn, wenn wir von „Brüdern in Apoll“, „Schwestern in Christo“ sprechen.
 
 <!-- id: freud-09-01-0474 -->
-
-<a id="freud-09-01-0474"></a>
 
 <!-- gw-pages: 11 -->
 <!-- gw-status: collated -->
@@ -402,8 +338,6 @@ Der Sprachgebrauch dieser australischen Stämme[⁶](#freud-09-01-0474) weist ei
 
 <!-- id: freud-09-01-0025 -->
 
-<a id="freud-09-01-0025"></a>
-
 <!-- gw-pages: 12 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -413,8 +347,6 @@ Die Erklärung dieses für uns so sehr befremdenden Sprachgebrauches ergibt sich
 
 <!-- id: freud-09-01-0026 -->
 
-<a id="freud-09-01-0026"></a>
-
 <!-- gw-pages: 12,13 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -423,8 +355,6 @@ Die Erklärung dieses für uns so sehr befremdenden Sprachgebrauches ergibt sich
 Obwohl manche Autoren, wie z. B. Westermarck in seiner „Geschichte der menschlichen Ehe“,[⁷](#freud-09-01-0475) sich den Folgerungen widersetzen, welche andere aus der Existenz der Gruppenverwandtschaftsnamen gezogen haben, so stimmen doch gerade die besten Kenner der australischen Wilden darin überein, daß die klassifikatorischen Verwandtschaftsnamen als Überrest aus Zeiten der Gruppenehe zu betrachten sind. Ja, nach Spencer und Gillen[⁸](#freud-09-01-0476) läßt sich eine gewisse Form der Gruppenehe bei den Stämmen der Urabunna und der Dieri noch als heute bestehend feststellen. Die Gruppenehe sei also bei diesen Völkern der individuellen Ehe vorausgegangen und nicht geschwunden, ohne deutliche Spuren in Sprache und Sitten zurückzulassen.
 
 <!-- id: freud-09-01-0475 -->
-
-<a id="freud-09-01-0475"></a>
 
 <!-- gw-pages: 12 -->
 <!-- gw-status: collated -->
@@ -438,8 +368,6 @@ Obwohl manche Autoren, wie z. B. Westermarck in seiner „Geschichte der menschl
 
 <!-- id: freud-09-01-0476 -->
 
-<a id="freud-09-01-0476"></a>
-
 <!-- gw-pages: 12 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -452,8 +380,6 @@ Obwohl manche Autoren, wie z. B. Westermarck in seiner „Geschichte der menschl
 
 <!-- id: freud-09-01-0027 -->
 
-<a id="freud-09-01-0027"></a>
-
 <!-- gw-pages: 13 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -463,8 +389,6 @@ Ersetzen wir aber die individuelle Ehe durch die Gruppenehe, so wird uns das sch
 
 <!-- id: freud-09-01-0028 -->
 
-<a id="freud-09-01-0028"></a>
-
 <!-- gw-pages: 13 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -473,8 +397,6 @@ Ersetzen wir aber die individuelle Ehe durch die Gruppenehe, so wird uns das sch
 Glauben wir so, die Heiratsbeschränkungen der Wilden Australiens in ihrer Motivierung verstanden zu haben, so müssen wir noch erfahren, daß die wirklichen Verhältnisse eine weit größere, auf den ersten Anblick verwirrende, Kompliziertheit erkennen lassen. Es gibt nämlich nur wenige Stämme in Australien, die kein anderes Verbot als die Totemschranke zeigen. Die meisten sind derart organisiert, daß sie zunächst in zwei Abteilungen zerfallen, die man Heiratsklassen (englisch: phrathries) genannt hat. Jede dieser Heiratsklassen ist exogam und schließt eine Mehrzahl von Totemsippen ein. Gewöhnlich teilt sich noch jede Heiratsklasse in zwei Unterklassen (subphrathries), der ganze Stamm also in vier; die Unterklassen stehen so zwischen den Phrathrien und den Totemsippen.
 
 <!-- id: freud-09-01-0029 -->
-
-<a id="freud-09-01-0029"></a>
 
 <!-- gw-pages: 13 -->
 <!-- gw-status: collated -->
@@ -490,8 +412,6 @@ Phratrien · GW IX, 13
 
 <!-- id: freud-09-01-0030 -->
 
-<a id="freud-09-01-0030"></a>
-
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
@@ -500,8 +420,6 @@ Phratrien · GW IX, 13
 Die zwölf Totemsippen sind in vier Unterklassen und zwei Klassen untergebracht. Alle Abteilungen sind exogam.[⁹](#freud-09-01-0477) Die Subklasse c bildet mit e, die Subklasse d mit f eine exogame Einheit. Der Erfolg, also die Tendenz, dieser Einrichtungen ist nicht zweifelhaft: es wird auf diesem Wege eine weitere Einschränkung der Heiratswahl und der sexuellen Freiheit herbeigeführt. Bestünden nur die zwölf Totemsippen, so wäre jedem Mitglied einer Sippe — bei Voraussetzung der gleichen Menschenanzahl in jeder Sippe — $\frac{11}{12}$ aller Frauen des Stammes zur Auswahl zugänglich. Die Existenz der beiden Phrathrien beschränkt diese Anzahl auf $\frac{6}{12} = \frac{1}{2}$; ein Mann vom Totem α kann nur eine Frau der Sippen 1 bis 6 heiraten. Bei Einführung der beiden Unterklassen sinkt die Auswahl auf $\frac{3}{12} = \frac{1}{4}$; ein Mann vom Totem α muß seine Ehewahl auf die Frauen der Totem 4, 5, 6 beschränken.
 
 <!-- id: freud-09-01-0477 -->
-
-<a id="freud-09-01-0477"></a>
 
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
@@ -515,8 +433,6 @@ Die zwölf Totemsippen sind in vier Unterklassen und zwei Klassen untergebracht.
 
 <!-- id: freud-09-01-0031 -->
 
-<a id="freud-09-01-0031"></a>
-
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -526,8 +442,6 @@ Die historischen Beziehungen der Heiratsklassen — deren bei einigen Stämmen b
 
 <!-- id: freud-09-01-0032 -->
 
-<a id="freud-09-01-0032"></a>
-
 <!-- gw-pages: 14,15 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -536,8 +450,6 @@ Die historischen Beziehungen der Heiratsklassen — deren bei einigen Stämmen b
 In der weiteren Ausbildung des Heiratsklassensystems zeigt sich ein Bestreben, über die Verhütung des natürlichen und des Gruppeninzests hinauszugehen und Ehen zwischen entfernteren Gruppenverwandten zu verbieten, ähnlich wie es die katholische Kirche tat, indem sie die seit jeher für Geschwister geltenden Heiratsverbote auf die Vetternschaft ausdehnte und die geistlichen Verwandtschaftsgrade dazu erfand.[¹⁰](#freud-09-01-0478)
 
 <!-- id: freud-09-01-0478 -->
-
-<a id="freud-09-01-0478"></a>
 
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
@@ -551,8 +463,6 @@ In der weiteren Ausbildung des Heiratsklassensystems zeigt sich ein Bestreben, �
 
 <!-- id: freud-09-01-0033 -->
 
-<a id="freud-09-01-0033"></a>
-
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -561,8 +471,6 @@ In der weiteren Ausbildung des Heiratsklassensystems zeigt sich ein Bestreben, �
 Es würde unserem Interesse wenig dienen, wenn wir in die außerordentlich verwickelten und ungeklärten Diskussionen über Herkunft und Bedeutung der Heiratsklassen, sowie über deren Verhältnis zum Totem, tiefer eindringen wollten. Für unsere Zwecke genügt der Hinweis auf die große Sorgfalt, welche die Australier sowie andere wilde Völker zur Verhütung des Inzests aufwenden.[¹¹](#freud-09-01-0479) Wir müssen sagen, diese Wilden sind selbst inzestempfindlicher als wir. Wahrscheinlich liegt ihnen die Versuchung näher, so daß sie eines ausgiebigeren Schutzes gegen dieselbe bedürfen.
 
 <!-- id: freud-09-01-0479 -->
-
-<a id="freud-09-01-0479"></a>
 
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
@@ -576,8 +484,6 @@ Es würde unserem Interesse wenig dienen, wenn wir in die außerordentlich verwi
 
 <!-- id: freud-09-01-0034 -->
 
-<a id="freud-09-01-0034"></a>
-
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -587,8 +493,6 @@ Die Inzestscheu dieser Völker begnügt sich aber nicht mit der Aufrichtung der 
 
 <!-- id: freud-09-01-0035 -->
 
-<a id="freud-09-01-0035"></a>
-
 <!-- gw-pages: 15,16 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 50 -->
@@ -597,8 +501,6 @@ Die Inzestscheu dieser Völker begnügt sich aber nicht mit der Aufrichtung der 
 In Melanesien richten sich solche einschränkende Verbote gegen den Verkehr des Knaben mit Mutter und Schwestern. So z. B. verläßt auf Lepers Island, einer der Neuhebriden, der Knabe von einem bestimmten Alter an das mütterliche Heim und übersiedelt ins „Klubhaus“, wo er jetzt regelmäßig schläft und seine Mahlzeiten einnimmt. Er darf sein Heim zwar noch besuchen, um dort Nahrung zu verlangen; wenn aber seine Schwester zu Hause ist, muß er fortgehen, ehe er gegessen hat; ist keine Schwester anwesend, so darf er sich in der Nähe der Türe zum Essen niedersetzen. Begegnen sich Bruder und Schwester zufällig im Freien, so muß sie weglaufen oder sich seitwärts verstecken. Wenn der Knabe gewisse Fußspuren im Sande als die seiner Schwester erkennt, so wird er ihnen nicht folgen, ebensowenig wie sie den seinigen. Ja, er wird nicht einmal ihren Namen aussprechen und wird sich hüten, ein geläufiges Wort zu gebrauchen, wenn es als Bestandteil in ihrem Namen enthalten ist. Diese Vermeidung, die mit der Pubertätszeremonie beginnt, wird über das ganze Leben festgehalten. Die Zurückhaltung zwischen einer Mutter und ihrem Sohne nimmt mit den Jahren zu, ist übrigens überwiegend auf Seite der Mutter. Wenn sie ihm etwas zu essen bringt, reicht sie es ihm nicht selbst, sondern stellt es vor ihn hin, sie redet ihn auch nicht vertraut an, sagt ihm — nach unserem Sprachgebrauch — nicht „Du“; sondern „Sie“. Ähnliche Gebräuche herrschen in Neukaledonien. Wenn Bruder und Schwester einander begegnen, so flüchtet sie ins Gebüsch, und er geht vorüber, ohne den Kopf nach ihr zu wenden.[¹²](#freud-09-01-0480)
 
 <!-- id: freud-09-01-0480 -->
-
-<a id="freud-09-01-0480"></a>
 
 <!-- gw-pages: 16 -->
 <!-- gw-status: collated -->
@@ -612,8 +514,6 @@ In Melanesien richten sich solche einschränkende Verbote gegen den Verkehr des 
 
 <!-- id: freud-09-01-0036 -->
 
-<a id="freud-09-01-0036"></a>
-
 <!-- gw-pages: 16 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 52 -->
@@ -622,8 +522,6 @@ In Melanesien richten sich solche einschränkende Verbote gegen den Verkehr des 
 Auf der Gazellen-Halbinsel in Neubritannien darf eine Schwester von ihrer Heirat an mit ihrem Bruder nicht mehr sprechen, sie spricht auch seinen Namen nicht mehr aus, sondern bezeichnet ihn mit einer Umschreibung.[¹³](#freud-09-01-0481)
 
 <!-- id: freud-09-01-0481 -->
-
-<a id="freud-09-01-0481"></a>
 
 <!-- gw-pages: 16 -->
 <!-- gw-status: collated -->
@@ -637,8 +535,6 @@ Auf der Gazellen-Halbinsel in Neubritannien darf eine Schwester von ihrer Heirat
 
 <!-- id: freud-09-01-0037 -->
 
-<a id="freud-09-01-0037"></a>
-
 <!-- gw-pages: 16,17 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 54 -->
@@ -647,8 +543,6 @@ Auf der Gazellen-Halbinsel in Neubritannien darf eine Schwester von ihrer Heirat
 Auf Neumecklenburg werden Vetter und Base (obwohl nicht jeder Art) von solchen Beschränkungen getroffen, ebenso aber Bruder und Schwester. Sie dürfen sich einander nicht nähern, einander nicht die Hand geben, keine Geschenke machen, dürfen aber in der Entfernung von einigen Schritten miteinander sprechen. Die Strafe für den Inzest mit der Schwester ist der Tod durch Erhängen.[¹⁴](#freud-09-01-0482)
 
 <!-- id: freud-09-01-0482 -->
-
-<a id="freud-09-01-0482"></a>
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
@@ -662,8 +556,6 @@ Auf Neumecklenburg werden Vetter und Base (obwohl nicht jeder Art) von solchen B
 
 <!-- id: freud-09-01-0038 -->
 
-<a id="freud-09-01-0038"></a>
-
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
@@ -672,8 +564,6 @@ Auf Neumecklenburg werden Vetter und Base (obwohl nicht jeder Art) von solchen B
 Auf den Fiji-Inseln sind diese Vermeidungsregeln besonders strenge; sie betreffen dort nicht nur die blutsverwandte, sondern selbst die Gruppenschwester. Um so sonderbarer berührt es uns, wenn wir hören, daß diese Wilden heilige Orgien kennen, in denen eben diese verbotenen Verwandtschaftsgrade die geschlechtliche Vereinigung aufsuchen, wenn wir es nicht vorziehen, diesen Gegensatz zur Aufklärung des Verbotes zu verwenden, anstatt uns über ihn zu verwundern.[¹⁵](#freud-09-01-0483)
 
 <!-- id: freud-09-01-0483 -->
-
-<a id="freud-09-01-0483"></a>
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
@@ -687,8 +577,6 @@ Auf den Fiji-Inseln sind diese Vermeidungsregeln besonders strenge; sie betreffe
 
 <!-- id: freud-09-01-0039 -->
 
-<a id="freud-09-01-0039"></a>
-
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
@@ -697,8 +585,6 @@ Auf den Fiji-Inseln sind diese Vermeidungsregeln besonders strenge; sie betreffe
 Unter den Battas auf Sumatra betreffen die Vermeidungsgebote alle nahen Verwandtschaftsbeziehungen. Es wäre für einen Batta z. B. höchst anstößig, seine eigene Schwester zu einer Abendgesellschaft zu begleiten. Ein Battabruder wird sich in Gesellschaft seiner Schwester unbehaglich fühlen, selbst wenn noch andere Personen mit anwesend sind. Wenn der eine von ihnen ins Haus kommt, so zieht es der andere Teil vor, wegzugehen. Ein Vater wird auch nicht allein im Hause mit seiner Tochter bleiben, ebensowenig wie eine Mutter mit ihrem Sohne. Der holländische Missionär, der über diese Sitten berichtet, fügt hinzu, er müsse sie leider für sehr wohlbegründet halten. Es wird bei diesem Volke ohneweiters angenommen, daß ein Alleinsein eines Mannes mit einer Frau zu ungehöriger Intimität führen werde, und da sie vom Verkehr naher Blutsverwandter alle möglichen Strafen und üblen Folgen erwarten, tun sie recht daran, allen Versuchungen durch solche Verbote auszuweichen.[¹⁶](#freud-09-01-0484)
 
 <!-- id: freud-09-01-0484 -->
-
-<a id="freud-09-01-0484"></a>
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
@@ -712,8 +598,6 @@ Unter den Battas auf Sumatra betreffen die Vermeidungsgebote alle nahen Verwandt
 
 <!-- id: freud-09-01-0040 -->
 
-<a id="freud-09-01-0040"></a>
-
 <!-- gw-pages: 17,18 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
@@ -722,8 +606,6 @@ Unter den Battas auf Sumatra betreffen die Vermeidungsgebote alle nahen Verwandt
 Bei den Barongos an der Delagoa-Bucht in Afrika gelten merkwürdigerweise die strengsten Vorsichten der Schwägerin, der Frau des Bruders der eigenen Frau. Wenn ein Mann diese ihm gefährliche Person irgendwo begegnet, so weicht er ihr sorgsam aus. Er wagt es nicht, aus einer Schüssel mit ihr zu essen, er spricht sie nur zagend an, getraut sich nicht, in ihre Hütte einzutreten, und begrüßt sie nur mit zitternder Stimme.[¹⁷](#freud-09-01-0486)
 
 <!-- id: freud-09-01-0486 -->
-
-<a id="freud-09-01-0486"></a>
 
 <!-- gw-pages: 18 -->
 <!-- gw-status: collated -->
@@ -737,8 +619,6 @@ Bei den Barongos an der Delagoa-Bucht in Afrika gelten merkwürdigerweise die st
 
 <!-- id: freud-09-01-0041 -->
 
-<a id="freud-09-01-0041"></a>
-
 <!-- gw-pages: 18 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
@@ -747,8 +627,6 @@ Bei den Barongos an der Delagoa-Bucht in Afrika gelten merkwürdigerweise die st
 Bei den Akamba (oder Wakamba) in Britisch-Ostafrika herrscht ein Gebot der Vermeidung, welches man häufiger anzutreffen erwartet hätte. Ein Mädchen muß zwischen ihrer Pubertät und ihrer Verheiratung dem eigenen Vater sorgfältig ausweichen. Sie versteckt sich, wenn sie ihn auf der Straße begegnet, sie versucht es niemals, sich neben ihn hinzusetzen, und benimmt sich so bis zum Moment ihrer Verlobung. Von der Heirat an ist ihrem Verkehr mit dem Vater kein Hindernis mehr in den Weg gelegt.[¹⁸](#freud-09-01-0487)
 
 <!-- id: freud-09-01-0487 -->
-
-<a id="freud-09-01-0487"></a>
 
 <!-- gw-pages: 18 -->
 <!-- gw-status: collated -->
@@ -762,8 +640,6 @@ Bei den Akamba (oder Wakamba) in Britisch-Ostafrika herrscht ein Gebot der Verme
 
 <!-- id: freud-09-01-0042 -->
 
-<a id="freud-09-01-0042"></a>
-
 <!-- gw-pages: 18 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 64 -->
@@ -772,8 +648,6 @@ Bei den Akamba (oder Wakamba) in Britisch-Ostafrika herrscht ein Gebot der Verme
 Die bei weitem verbreitetste, strengste und auch für zivilisierte Völker interessanteste Vermeidung ist die, welche den Verkehr zwischen einem Manne und seiner Schwiegermutter einschränkt. Sie ist in Australien ganz allgemein, ist aber auch bei den melanesischen, polynesischen und den Negervölkern Afrikas in Kraft, soweit die Spuren des Totemismus und der Gruppenverwandtschaft reichen, und wahrscheinlich noch darüber hinaus. Bei manchen dieser Völker bestehen ähnliche Verbote gegen den harmlosen Verkehr einer Frau mit ihrem Schwiegervater, doch sind sie lange nicht so konstant und so ernsthaft. In vereinzelten Fällen werden beide Schwiegereltern Gegenstand der Vermeidung.
 
 <!-- id: freud-09-01-0043 -->
-
-<a id="freud-09-01-0043"></a>
 
 <!-- gw-pages: 18 -->
 <!-- gw-status: collated -->
@@ -784,8 +658,6 @@ Da wir uns weniger für die ethnographische Verbreitung als für den Inhalt und 
 
 <!-- id: freud-09-01-0485 -->
 
-<a id="freud-09-01-0485"></a>
-
 <!-- gw-pages: 18,19 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 66 -->
@@ -795,8 +667,6 @@ Auf den Banks-Inseln sind diese Gebote sehr strenge und peinlich genau. Ein Mann
 
 <!-- id: freud-09-01-0044 -->
 
-<a id="freud-09-01-0044"></a>
-
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
@@ -805,8 +675,6 @@ Auf den Banks-Inseln sind diese Gebote sehr strenge und peinlich genau. Ein Mann
 In Vanna Lava (Port Patteson) wird ein Mann nicht einmal hinter seiner Schwiegermutter am Strande einhergehen, ehe die steigende Flut nicht die Spur ihrer Fußtritte im Sande weggeschwemmt hat. Doch dürfen sie aus einer gewissen Entfernung miteinander sprechen. Es ist ganz ausgeschlossen, daß er je den Namen seiner Schwiegermutter ausspricht oder sie den ihres Schwiegersohnes.[¹⁹](#freud-09-01-0488)
 
 <!-- id: freud-09-01-0488 -->
-
-<a id="freud-09-01-0488"></a>
 
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
@@ -820,8 +688,6 @@ In Vanna Lava (Port Patteson) wird ein Mann nicht einmal hinter seiner Schwieger
 
 <!-- id: freud-09-01-0045 -->
 
-<a id="freud-09-01-0045"></a>
-
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 69 -->
@@ -830,8 +696,6 @@ In Vanna Lava (Port Patteson) wird ein Mann nicht einmal hinter seiner Schwieger
 Auf den Salomons-Inseln darf der Mann von seiner Heirat an seine Schwiegermutter weder sehen noch mit ihr sprechen. Wenn er ihr begegnet, tut er nicht, als ob er sie kennen würde, sondern läuft, so schnell er kann, davon, um sich zu verstecken.[²⁰](#freud-09-01-0489)
 
 <!-- id: freud-09-01-0489 -->
-
-<a id="freud-09-01-0489"></a>
 
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
@@ -845,8 +709,6 @@ Auf den Salomons-Inseln darf der Mann von seiner Heirat an seine Schwiegermutter
 
 <!-- id: freud-09-01-0046 -->
 
-<a id="freud-09-01-0046"></a>
-
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
@@ -855,8 +717,6 @@ Auf den Salomons-Inseln darf der Mann von seiner Heirat an seine Schwiegermutter
 Bei den Zulukaffern verlangt die Sitte, daß ein Mann sich seiner Schwiegermutter schäme, daß er alles tue, um ihrer Gesellschaft auszuweichen. Er tritt nicht in die Hütte ein, in der sie sich befindet, und wenn sie einander begegnen, geht er oder sie bei Seite, etwa indem sie sich hinter einem Busch versteckt, während er seinen Schild vors Gesicht hält. Wenn sie einander nicht ausweichen können und das Weib nichts anderes hat, um sich zu verhüllen, so bindet sie wenigstens ein Grasbüschel um ihren Kopf, damit dem Zeremoniell Genüge getan sei. Der Verkehr zwischen ihnen muß entweder durch eine dritte Person besorgt werden, oder sie dürfen aus einiger Entfernung einander zuschreien, wenn sie irgend eine Schranke, z. B. die Einfassung des Kraals, zwischen sich haben. Keiner von ihnen darf den Namen des andern in den Mund nehmen.[²¹](#freud-09-01-0490)
 
 <!-- id: freud-09-01-0490 -->
-
-<a id="freud-09-01-0490"></a>
 
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
@@ -870,8 +730,6 @@ Bei den Zulukaffern verlangt die Sitte, daß ein Mann sich seiner Schwiegermutte
 
 <!-- id: freud-09-01-0047 -->
 
-<a id="freud-09-01-0047"></a>
-
 <!-- gw-pages: 19,20 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 73 -->
@@ -880,8 +738,6 @@ Bei den Zulukaffern verlangt die Sitte, daß ein Mann sich seiner Schwiegermutte
 Bei den Basoga, einem Negerstamme im Quellengebiete des Nils, darf ein Mann zu seiner Schwiegermutter nur sprechen, wenn sie in einem anderen Raume des Hauses ist und von ihm nicht gesehen wird. Dieses Volk verabscheut übrigens den Inzest so sehr, daß es ihn selbst bei Haustieren nicht straflos läßt.[²²](#freud-09-01-0491)
 
 <!-- id: freud-09-01-0491 -->
-
-<a id="freud-09-01-0491"></a>
 
 <!-- gw-pages: 20 -->
 <!-- gw-status: collated -->
@@ -895,8 +751,6 @@ Bei den Basoga, einem Negerstamme im Quellengebiete des Nils, darf ein Mann zu s
 
 <!-- id: freud-09-01-0048 -->
 
-<a id="freud-09-01-0048"></a>
-
 <!-- gw-pages: 20 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 75 -->
@@ -905,8 +759,6 @@ Bei den Basoga, einem Negerstamme im Quellengebiete des Nils, darf ein Mann zu s
 Während Absicht und Bedeutung der anderen Vermeidungen zwischen nahen Verwandten einem Zweifel nicht unterliegen, so daß sie von allen Beobachtern als Schutzmaßregeln gegen den Inzest aufgefaßt werden, haben die Verbote, welche den Verkehr mit der Schwiegermutter betreffen, von manchen Seiten eine andere Deutung erfahren. Es erschien mit Recht unverständlich, daß alle diese Völker so große Angst vor der Versuchung zeigen sollten, die dem Manne in der Gestalt einer älteren Frau entgegentritt, welche seine Mutter sein könnte, ohne es wirklich zu sein.[²³](#freud-09-01-0492)
 
 <!-- id: freud-09-01-0492 -->
-
-<a id="freud-09-01-0492"></a>
 
 <!-- gw-pages: 20 -->
 <!-- gw-status: collated -->
@@ -920,8 +772,6 @@ Während Absicht und Bedeutung der anderen Vermeidungen zwischen nahen Verwandte
 
 <!-- id: freud-09-01-0049 -->
 
-<a id="freud-09-01-0049"></a>
-
 <!-- gw-pages: 20 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 77 -->
@@ -930,8 +780,6 @@ Während Absicht und Bedeutung der anderen Vermeidungen zwischen nahen Verwandte
 Diese Einwendung wurde auch gegen die Auffassung von Fison erhoben, der darauf aufmerksam machte, daß gewisse Heiratsklassensysteme darin eine Lücke zeigen, daß sie die Ehe zwischen einem Manne und seiner Schwiegermutter nicht theoretisch unmöglich machen; es hätte darum einer besonderen Sicherung gegen diese Möglichkeit bedurft.
 
 <!-- id: freud-09-01-0050 -->
-
-<a id="freud-09-01-0050"></a>
 
 <!-- gw-pages: 20 -->
 <!-- gw-status: collated -->
@@ -942,8 +790,6 @@ Sir J. Lubbock führt in seinem Werke „Origin of civilisation“ das Benehmen 
 
 <!-- id: freud-09-01-0051 -->
 
-<a id="freud-09-01-0051"></a>
-
 <!-- gw-pages: 20,21 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
@@ -952,8 +798,6 @@ Sir J. Lubbock führt in seinem Werke „Origin of civilisation“ das Benehmen 
 E. B. Tylor meint, die Behandlung des Schwiegersohnes von seiten der Schwiegermutter sei nichts anderes als eine Form der „Nichtanerkennung“ (cutting) von seiten der Familie der Frau. Der Mann gilt als Fremder, und dies so lange, bis das erste Kind geboren wird. Allein abgesehen von den Fällen, in denen letztere Bedingung das Verbot nicht aufhebt, unterliegt diese Erklärung dem Einwand, daß sie die Orientierung der Sitte auf das Verhältnis zwischen Schwiegersohn und Schwiegermutter nicht aufhellt, also den geschlechtlichen Faktor übersieht, und daß sie dem Moment des geradezu heiligen Abscheus nicht Rechnung trägt, welcher in den Vermeidungsgeboten zum Ausdruck kommt.[²⁴](#freud-09-01-0493)
 
 <!-- id: freud-09-01-0493 -->
-
-<a id="freud-09-01-0493"></a>
 
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
@@ -967,8 +811,6 @@ E. B. Tylor meint, die Behandlung des Schwiegersohnes von seiten der Schwiegermu
 
 <!-- id: freud-09-01-0052 -->
 
-<a id="freud-09-01-0052"></a>
-
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 81 -->
@@ -977,8 +819,6 @@ E. B. Tylor meint, die Behandlung des Schwiegersohnes von seiten der Schwiegermu
 Eine Zulufrau, die nach der Begründung des Verbotes gefragt wurde, gab die von Zartgefühl getragene Antwort: Es ist nicht recht, daß er die Brüste sehen soll, die seine Frau gesäugt haben.[²⁵](#freud-09-01-0494)
 
 <!-- id: freud-09-01-0494 -->
-
-<a id="freud-09-01-0494"></a>
 
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
@@ -992,8 +832,6 @@ Eine Zulufrau, die nach der Begründung des Verbotes gefragt wurde, gab die von 
 
 <!-- id: freud-09-01-0053 -->
 
-<a id="freud-09-01-0053"></a>
-
 <!-- gw-pages: 21,22 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -1002,8 +840,6 @@ Eine Zulufrau, die nach der Begründung des Verbotes gefragt wurde, gab die von 
 Es ist bekannt, daß das Verhältnis zwischen Schwiegersohn und Schwiegermutter auch bei den zivilisierten Völkern zu den heikeln Seiten der Familienorganisation gehört. Es bestehen in der Gesellschaft der weißen Völker Europas und Amerikas zwar keine Vermeidungsgebote mehr für die beiden, aber es würde oft viel Streit und Unlust vermieden, wenn solche noch als Sitte bestünden und nicht von den einzelnen Individuen wieder aufgerichtet werden müßten. Manchen Europäern mag es als ein Akt hoher Weisheit erscheinen, daß die wilden Völker durch ihre Vermeidungsgebote die Herstellung eines Einvernehmens zwischen den beiden so nahe verwandt gewordenen Personen von vornherein ausgeschlossen haben. Es ist kaum zweifelhaft, daß in der psychologischen Situation von Schwiegermutter und Schwiegersohn etwas enthalten ist, was die Feindseligkeit zwischen ihnen befördert und ihr Zusammenleben erschwert. Daß der Witz der zivilisierten Völker gerade das Schwiegermutterthema so gern zum Objekt nimmt, scheint mir darauf hinzudeuten, daß die Gefühlsrelationen zwischen den beiden außerdem Komponenten führen, die in scharfem Gegensatz zueinander stehen. Ich meine, daß dies Verhältnis eigentlich ein „ambivalentes“, aus widerstreitenden, zärtlichen und feindseligen Regungen zusammengesetztes ist.
 
 <!-- id: freud-09-01-0054 -->
-
-<a id="freud-09-01-0054"></a>
 
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
@@ -1014,8 +850,6 @@ Ein gewisser Anteil dieser Regungen liegt klar zutage: Von seiten der Schwiegerm
 
 <!-- id: freud-09-01-0055 -->
 
-<a id="freud-09-01-0055"></a>
-
 <!-- gw-pages: 22,23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
@@ -1024,8 +858,6 @@ Ein gewisser Anteil dieser Regungen liegt klar zutage: Von seiten der Schwiegerm
 Die Kenntnis versteckter Seelenregungen, welche die psychoanalytische Untersuchung einzelner Menschen verleiht, gestattet uns, zu diesen Motiven noch andere hinzuzufügen. Wo die psychosexuellen Bedürfnisse der Frau in der Ehe und im Familienleben befriedigt werden sollen, da droht ihr immer die Gefahr der Unbefriedigung durch den frühzeitigen Ablauf der ehelichen Beziehung und die Ereignislosigkeit in ihrem Gefühlsleben. Die alternde Mutter schützt sich davor durch Einfühlung in ihre Kinder, Identifizierung mit ihnen, indem sie deren gefühlsbetonte Erlebnisse zu den eigenen macht. Man sagt, die Eltern bleiben jung mit ihren Kindern; es ist dies in der Tat einer der wertvollsten seelischen Gewinste, den Eltern aus ihren Kindern ziehen. Im Falle der Kinderlosigkeit entfällt so eine der besten Möglichkeiten, die für die eigene Ehe erforderliche Resignation zu ertragen. Diese Einfühlung in die Tochter geht bei der Mutter leicht so weit, daß sie sich in den von ihr geliebten Mann — mitverliebt, was in grellen Fällen infolge des heftigen seelischen Sträubens gegen diese Gefühlsanlage zu schweren Formen neurotischer Erkrankung führt. Eine Tendenz zu solcher Verliebtheit ist bei der Schwiegermutter jedenfalls sehr häufig, und entweder diese selbst oder die ihr entgegenarbeitende Strebung schließen sich dem Gewühle der miteinander ringenden Kräfte in der Seele der Schwiegermutter an. Recht häufig wird gerade die unzärtliche, sadistische Komponente der Liebeserregung dem Schwiegersohne zugewendet, um die verpönte, zärtliche um so sicherer zu unterdrücken.
 
 <!-- id: freud-09-01-0056 -->
-
-<a id="freud-09-01-0056"></a>
 
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
@@ -1036,8 +868,6 @@ Für den Mann kompliziert sich das Verhältnis zur Schwiegermutter durch ähnlic
 
 <!-- id: freud-09-01-0057 -->
 
-<a id="freud-09-01-0057"></a>
-
 <!-- gw-pages: 23,24 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
@@ -1046,8 +876,6 @@ Für den Mann kompliziert sich das Verhältnis zur Schwiegermutter durch ähnlic
 Ich sehe keine Abhaltung von der Annahme, daß es gerade dieser, der inzestuöse Faktor des Verhältnisses ist, welcher die Vermeidung zwischen Schwiegersohn und Schwiegermutter bei den Wilden motiviert. Wir würden also in der Aufklärung der so streng gehandhabten „Vermeidungen“ dieser primitiven Völker die ursprünglich von Fison geäußerte Meinung bevorzugen, die in diesen Vorschriften wiederum nur einen Schutz gegen den möglichen Inzest erblickt. Das nämliche würde für alle anderen Vermeidungen zwischen Bluts- oder Heiratsverwandten gelten. Nur bliebe der Unterschied, daß im ersteren Falle der Inzest ein direkter ist, die Verhütungsabsicht eine bewußte sein könnte; im anderen Falle, der das Schwiegermutterverhältnis mit einschließt, wäre der Inzest eine Phantasieversuchung, ein durch unbewußte Zwischenglieder vermittelter.
 
 <!-- id: freud-09-01-0058 -->
-
-<a id="freud-09-01-0058"></a>
 
 <!-- gw-pages: 24,25 -->
 <!-- gw-status: collated -->
@@ -1058,8 +886,6 @@ Wir haben in den vorstehenden Ausführungen wenig Gelegenheit gehabt zu zeigen, 
 
 <!-- id: freud-09-01-0495 -->
 
-<a id="freud-09-01-0495"></a>
-
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 89 -->
@@ -1068,8 +894,6 @@ Wir haben in den vorstehenden Ausführungen wenig Gelegenheit gehabt zu zeigen, 
 ## II
 
 <!-- id: freud-09-01-0059 -->
-
-<a id="freud-09-01-0059"></a>
 
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
@@ -1080,8 +904,6 @@ Wir haben in den vorstehenden Ausführungen wenig Gelegenheit gehabt zu zeigen, 
 
 <!-- id: freud-09-01-0060 -->
 
-<a id="freud-09-01-0060"></a>
-
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 91 -->
@@ -1090,8 +912,6 @@ Wir haben in den vorstehenden Ausführungen wenig Gelegenheit gehabt zu zeigen, 
 ## 1
 
 <!-- id: freud-09-01-0061 -->
-
-<a id="freud-09-01-0061"></a>
 
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
@@ -1102,8 +922,6 @@ Tabu ist ein polynesisches Wort, dessen Übersetzung uns Schwierigkeiten bereite
 
 <!-- id: freud-09-01-0062 -->
 
-<a id="freud-09-01-0062"></a>
-
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 93 -->
@@ -1112,8 +930,6 @@ Tabu ist ein polynesisches Wort, dessen Übersetzung uns Schwierigkeiten bereite
 Uns geht die Bedeutung des Tabu nach zwei entgegengesetzten Richtungen auseinander. Es heißt uns einerseits: heilig, geweiht, anderseits: unheimlich, gefährlich, verboten, unrein. Der Gegensatz von Tabu heißt im Polynesischen noa = gewöhnlich, allgemein zugänglich. Somit haftet am Tabu etwas wie der Begriff einer Reserve, das Tabu äußert sich auch wesentlich in Verboten und Einschränkungen. Unsere Zusammensetzung „heilige Scheu“ würde sich oft mit dem Sinn des Tabu decken.
 
 <!-- id: freud-09-01-0063 -->
-
-<a id="freud-09-01-0063"></a>
 
 <!-- gw-pages: 26,27 -->
 <!-- gw-status: collated -->
@@ -1124,8 +940,6 @@ Die Tabubeschränkungen sind etwas anderes als die religiösen oder moralischen 
 
 <!-- id: freud-09-01-0064 -->
 
-<a id="freud-09-01-0064"></a>
-
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
@@ -1134,8 +948,6 @@ Die Tabubeschränkungen sind etwas anderes als die religiösen oder moralischen 
 Wundt[²⁶](#freud-09-01-0497) nennt das Tabu den ältesten ungeschriebenen Gesetzeskodex der Menschheit. Es wird allgemein angenommen, daß das Tabu älter ist als die Götter und in die Zeiten vor jeder Religion zurückreicht.
 
 <!-- id: freud-09-01-0497 -->
-
-<a id="freud-09-01-0497"></a>
 
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
@@ -1149,8 +961,6 @@ Wundt[²⁶](#freud-09-01-0497) nennt das Tabu den ältesten ungeschriebenen Ges
 
 <!-- id: freud-09-01-0065 -->
 
-<a id="freud-09-01-0065"></a>
-
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
@@ -1159,8 +969,6 @@ Wundt[²⁶](#freud-09-01-0497) nennt das Tabu den ältesten ungeschriebenen Ges
 Da wir einer unparteiischen Darstellung des Tabu bedürfen, um dieses der psychoanalytischen Betrachtung zu unterziehen, lasse ich nun einen Auszug aus dem Artikel „taboo“ der „Encyclopaedia Britannica“[²⁷](#freud-09-01-0498) folgen, der den Anthropologen Northcote W. Thomas zum Verfasser hat.
 
 <!-- id: freud-09-01-0498 -->
-
-<a id="freud-09-01-0498"></a>
 
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
@@ -1174,8 +982,6 @@ Da wir einer unparteiischen Darstellung des Tabu bedürfen, um dieses der psycho
 
 <!-- id: freud-09-01-0066 -->
 
-<a id="freud-09-01-0066"></a>
-
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1184,8 +990,6 @@ Da wir einer unparteiischen Darstellung des Tabu bedürfen, um dieses der psycho
 „Streng genommen umfaßt tabu nur a) den heiligen (oder unreinen) Charakter von Personen oder Dingen, b) die Art der Beschränkung, welche sich aus diesem Charakter ergibt, und c) die Heiligkeit (oder Unreinheit), welche aus der Verletzung dieses Verbotes hervorgeht. Das Gegenteil von tabu heißt in Polynesien ‚noa‘, was ‚gewöhnlich‘ oder ‚gemein‘ bedeutet... .“
 
 <!-- id: freud-09-01-0067 -->
-
-<a id="freud-09-01-0067"></a>
 
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
@@ -1196,8 +1000,6 @@ Da wir einer unparteiischen Darstellung des Tabu bedürfen, um dieses der psycho
 
 <!-- id: freud-09-01-0068 -->
 
-<a id="freud-09-01-0068"></a>
-
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1206,8 +1008,6 @@ Da wir einer unparteiischen Darstellung des Tabu bedürfen, um dieses der psycho
 „Die Ziele des Tabu sind mannigfacher Art: Direkte Tabu bezwecken a) den Schutz bedeutsamer Personen wie Häuptlinge, Priester und Gegenstände u. dgl. gegen mögliche Schädigung; b) die Sicherung der Schwachen — Frauen, Kinder und gewöhnlicher Menschen im allgemeinen — gegen das mächtige Mana (die magische Kraft) der Priester und Häuptlinge; c) den Schutz gegen Gefahren, die mit der Berührung von Leichen, mit dem Genuß gewisser Speisen usw. verbunden sind; d) die Versicherung gegen die Störung wichtiger Lebensakte wie Geburt, Männerweihe, Heirat, sexuelle Tätigkeiten; e) den Schutz menschlicher Wesen gegen die Macht oder den Zorn von Göttern und Dämonen;[²⁸](#freud-09-01-0499) f) die Behütung Ungeborener und kleiner Kinder gegen die mannigfachen Gefahren, die ihnen infolge ihrer besonderen sympathetischen Abhängigkeit von ihren Eltern drohen, wenn diese z. B. gewisse Dinge tun oder Speisen zu sich nehmen, deren Genuß den Kindern besondere Eigenschaften übertragen könnte. Eine andere Verwendung des Tabu ist die zum Schutze des Eigentums einer Person, ihrer Werkzeuge, ihres Feldes usw. gegen Diebe.“
 
 <!-- id: freud-09-01-0499 -->
-
-<a id="freud-09-01-0499"></a>
 
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
@@ -1221,8 +1021,6 @@ Da wir einer unparteiischen Darstellung des Tabu bedürfen, um dieses der psycho
 
 <!-- id: freud-09-01-0069 -->
 
-<a id="freud-09-01-0069"></a>
-
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 103 -->
@@ -1231,8 +1029,6 @@ Da wir einer unparteiischen Darstellung des Tabu bedürfen, um dieses der psycho
 „Die Strafe für die Übertretung eines Tabu wird wohl ursprünglich einer inneren, automatisch wirkenden Einrichtung überlassen. Das verletzte Tabu rächt sich selbst. Wenn Vorstellungen von Göttern und Dämonen hinzukommen, mit denen das Tabu in Beziehung tritt, so wird von der Macht der Gottheit eine automatische Bestrafung erwartet. In anderen Fällen, wahrscheinlich infolge einer weiteren Entwicklung des Begriffes, übernimmt die Gesellschaft die Bestrafung des Verwegenen, dessen Vorgehen seine Genossen in Gefahr gebracht hat. So knüpfen auch die ersten Strafsysteme der Menschheit an das Tabu an.“
 
 <!-- id: freud-09-01-0070 -->
-
-<a id="freud-09-01-0070"></a>
 
 <!-- gw-pages: 28,29 -->
 <!-- gw-status: collated -->
@@ -1243,8 +1039,6 @@ Da wir einer unparteiischen Darstellung des Tabu bedürfen, um dieses der psycho
 
 <!-- id: freud-09-01-0071 -->
 
-<a id="freud-09-01-0071"></a>
-
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 105 -->
@@ -1253,8 +1047,6 @@ Da wir einer unparteiischen Darstellung des Tabu bedürfen, um dieses der psycho
 „Als die Quelle des Tabu wird eine eigentümliche Zauberkraft angesehen, die an Personen und Geistern haftet und von ihnen aus durch unbelebte Gegenstände hindurch übertragen werden kann. Personen oder Dinge, die tabu sind, können mit elektrisch geladenen Gegenständen verglichen werden; sie sind der Sitz einer furchtbaren Kraft, welche sich durch Berührung mitteilt und mit unheilvollen Wirkungen entbunden wird, wenn der Organismus, der die Entladung hervorruft, zu schwach ist, ihr zu widerstehen. Der Erfolg einer Verletzung des Tabu hängt also nicht nur von der Intensität der magischen Kraft ab, die an dem Tabuobjekt haftet, sondern auch von der Stärke des Mana, die sich dieser Kraft bei dem Frevler entgegensetzt. So sind z. B. Könige und Priester Inhaber einer großartigen Kraft, und es wäre Tod für ihre Untertanen, in unmittelbare Berührung mit ihnen zu treten, aber ein Minister oder eine andere Person von mehr als gewöhnlichem Mana kann ungefährdet mit ihnen verkehren, und diese Mittelspersonen können wiederum ihren Untergebenen ihre Annäherung gestatten, ohne sie in Gefahr zu bringen. Auch mitgeteilte Tabu hängen in ihrer Bedeutung von dem Mana der Person ab, von der sie ausgehen; wenn ein König oder Priester ein Tabu auferlegt, ist es wirksamer, als wenn es von einem gewöhnlichen Menschen käme."
 
 <!-- id: freud-09-01-0072 -->
-
-<a id="freud-09-01-0072"></a>
 
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
@@ -1265,8 +1057,6 @@ Die Übertragbarkeit eines Tabu ist wohl jener Charakter, der dazu Veranlassung 
 
 <!-- id: freud-09-01-0073 -->
 
-<a id="freud-09-01-0073"></a>
-
 <!-- gw-pages: 29,30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1275,8 +1065,6 @@ Die Übertragbarkeit eines Tabu ist wohl jener Charakter, der dazu Veranlassung 
 „Es gibt permanente und zeitweilige Tabu. Priester und Häuptlinge sind das erstere, ebenso Tote und alles, was zu ihnen gehört hat. Zeitweilige Tabu schließen sich an gewisse Zustände an, so an die Menstruation und das Kindbett, an den Stand des Kriegers vor und nach der Expedition, an die Tätigkeiten des Fischens und Jagens u. dgl. Ein allgemeines Tabu kann auch wie das kirchliche Interdikt über einen großen Bezirk verhängt werden und dann jahrelang anhalten."
 
 <!-- id: freud-09-01-0074 -->
-
-<a id="freud-09-01-0074"></a>
 
 <!-- gw-pages: 30,31 -->
 <!-- gw-status: collated -->
@@ -1287,8 +1075,6 @@ Wenn ich die Eindrücke meiner Leser richtig abzuschätzen weiß, so getraue ich
 
 <!-- id: freud-09-01-0075 -->
 
-<a id="freud-09-01-0075"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1297,8 +1083,6 @@ Wenn ich die Eindrücke meiner Leser richtig abzuschätzen weiß, so getraue ich
 „Tabu“ heißt aber alles, sowohl die Personen als auch die Örtlichkeiten, Gegenstände und die vorübergehenden Zustände, welche Träger oder Quelle dieser geheimnisvollen Eigenschaft sind. Tabu heißt auch das Verbot, welches sich aus dieser Eigenschaft herleitet, und Tabu heißt endlich seinem Wortsinn nach etwas, was zugleich heilig, über das Gewöhnliche erhaben, wie auch gefährlich, unrein, unheimlich umfaßt.
 
 <!-- id: freud-09-01-0076 -->
-
-<a id="freud-09-01-0076"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -1309,8 +1093,6 @@ In diesem Wort und in dem System, das es bezeichnet, drückt sich ein Stück See
 
 <!-- id: freud-09-01-0077 -->
 
-<a id="freud-09-01-0077"></a>
-
 <!-- gw-pages: 31,32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1320,8 +1102,6 @@ Warum sollen wir überhaupt unser Interesse an das Rätsel des Tabu wenden? Ich 
 
 <!-- id: freud-09-01-0078 -->
 
-<a id="freud-09-01-0078"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 112 -->
@@ -1330,8 +1110,6 @@ Warum sollen wir überhaupt unser Interesse an das Rätsel des Tabu wenden? Ich 
 Wir werden also in besonders erwartungsvoller Spannung aufhorchen, wenn ein Forscher wie W. Wundt uns seine Auffassung des Tabu mitteilt, zumal da er verspricht, „zu den letzten Wurzeln der Tabuvorstellungen zurückzugehen.“[²⁹](#freud-09-01-0500)
 
 <!-- id: freud-09-01-0500 -->
-
-<a id="freud-09-01-0500"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -1345,8 +1123,6 @@ Wir werden also in besonders erwartungsvoller Spannung aufhorchen, wenn ein Fors
 
 <!-- id: freud-09-01-0079 -->
 
-<a id="freud-09-01-0079"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 114 -->
@@ -1355,8 +1131,6 @@ Wir werden also in besonders erwartungsvoller Spannung aufhorchen, wenn ein Fors
 Vom Begriff des Tabu sagt Wundt, daß es „alle die Bräuche umfaßt, in denen sich die Scheu vor bestimmten mit den kultischen Vorstellungen zusammenhängenden Objekten oder vor den sich auf diese beziehenden Handlungen ausdrückt.“[³⁰](#freud-09-01-0501)
 
 <!-- id: freud-09-01-0501 -->
-
-<a id="freud-09-01-0501"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -1370,8 +1144,6 @@ Vom Begriff des Tabu sagt Wundt, daß es „alle die Bräuche umfaßt, in denen 
 
 <!-- id: freud-09-01-0080 -->
 
-<a id="freud-09-01-0080"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 116 -->
@@ -1381,8 +1153,6 @@ Ein andermal: „Verstehen wir darunter (unter dem Tabu), wie es dem allgemeinen
 
 <!-- id: freud-09-01-0081 -->
 
-<a id="freud-09-01-0081"></a>
-
 <!-- gw-pages: 32,33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 117 -->
@@ -1391,8 +1161,6 @@ Ein andermal: „Verstehen wir darunter (unter dem Tabu), wie es dem allgemeinen
 Wundt führt dann aus, weshalb es ihm zweckmäßiger erscheint, die Natur des Tabu an den primitiven Verhältnissen der australischen Wilden als in der höheren Kultur der polynesischen Völker zu studieren. Bei den Australiern ordnet er die Tabuverbote in drei Klassen, je nachdem sie Tiere, Menschen oder andere Objekte betreffen. Das Tabu der Tiere, das wesentlich im Verbot des Tötens und Verzehrens besteht, bildet den Kern des Totemismus.[³¹](#freud-09-01-0502) Das Tabu der zweiten Art, das den Menschen zu seinem Objekt hat, ist wesentlich anderen Charakters. Es ist von vornherein auf Bedingungen eingeschränkt, die für den Tabuierten eine ungewöhnliche Lebenslage herbeiführen. So sind Jünglinge tabu heim Fest der Männerweihe, Frauen während der Menstruation und unmittelbar nach der Geburt, neugeborene Kinder, Kranke und vor allem die Toten. Auf dem fortwährend gebrauchten Eigentum eines Menschen liegt ein dauerndes Tabu für jeden anderen; so auf seinen Kleidern, Werkzeugen und Waffen. Zum persönlichsten Eigentum gehört in Australien auch der neue Name, den ein Knabe bei seiner Männerweihe erhält, dieser ist tabu und muß geheim gehalten werden. Die Tabu der dritten Art, die auf Bäumen, Pflanzen, Häusern, Örtlichkeiten ruhen, sind veränderlicher, scheinen nur der Regel zu folgen, daß dem Tabu unterworfen wird, was aus irgend welcher Ursache Scheu erregt oder unheimlich ist.
 
 <!-- id: freud-09-01-0502 -->
-
-<a id="freud-09-01-0502"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -1406,8 +1174,6 @@ Wundt führt dann aus, weshalb es ihm zweckmäßiger erscheint, die Natur des Ta
 
 <!-- id: freud-09-01-0082 -->
 
-<a id="freud-09-01-0082"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 119 -->
@@ -1417,8 +1183,6 @@ Die Veränderungen, die das Tabu in der reicheren Kultur der Polynesier und der 
 
 <!-- id: freud-09-01-0083 -->
 
-<a id="freud-09-01-0083"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 120 -->
@@ -1427,8 +1191,6 @@ Die Veränderungen, die das Tabu in der reicheren Kultur der Polynesier und der 
 Die eigentlichen Quellen des Tabu liegen aber tiefer als in den Interessen der privilegierten Stände; „sie entspringen da, wo die primitivsten und zugleich dauerndsten menschlichen Triebe ihren Ursprung nehmen, in der Furcht vor der Wirkung dämonischer. Mächte.“[³²](#freud-09-01-0503) „Ursprünglich nichts anderes als die objektiv gewordene Furcht vor der in dem tabuierten Gegenstand verborgen gedachten dämonischen Macht, verbietet das Tabu, diese Macht zu reizen, und es gebietet, wo es wissentlich oder unwissentlich verletzt worden ist, die Rache des Dämons zu beseitigen."
 
 <!-- id: freud-09-01-0503 -->
-
-<a id="freud-09-01-0503"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
@@ -1442,8 +1204,6 @@ Die eigentlichen Quellen des Tabu liegen aber tiefer als in den Interessen der p
 
 <!-- id: freud-09-01-0084 -->
 
-<a id="freud-09-01-0084"></a>
-
 <!-- gw-pages: 33,34 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 122 -->
@@ -1452,8 +1212,6 @@ Die eigentlichen Quellen des Tabu liegen aber tiefer als in den Interessen der p
 Allmählich wird dann das Tabu zu einer in sich selbst begründeten Macht, die sich vom Dämonismus losgelöst hat. Es wird zum Zwang der Sitte und des Herkommens und schließlich des Gesetzes. „Das Gebot aber, das unausgesprochen hinter den nach Ort und Zeit mannigfach wechselnden Tabuverboten steht, ist ursprünglich das eine: Hüte dich vor dem Zorn der Dämonen.“
 
 <!-- id: freud-09-01-0085 -->
-
-<a id="freud-09-01-0085"></a>
 
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
@@ -1464,8 +1222,6 @@ Wundt lehrt uns also, das Tabu sei ein Ausdruck und Ausfluß des Glaubens der pr
 
 <!-- id: freud-09-01-0086 -->
 
-<a id="freud-09-01-0086"></a>
-
 <!-- gw-pages: 34,35 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 124 -->
@@ -1474,8 +1230,6 @@ Wundt lehrt uns also, das Tabu sei ein Ausdruck und Ausfluß des Glaubens der pr
 Über die Doppelbedeutung des Tabu äußert Wundt bedeutsame, aber nicht ganz klar zu fassende Ansichten. Für die primitiven Anfänge des Tabu besteht nach ihm eine Scheidung von heilig und unrein noch nicht. Eben darum fehlen hier jene Begriffe überhaupt in der Bedeutung, die sie eben erst durch den Gegensatz, in den sie zueinander traten, annehmen konnten. Das Tier, der Mensch, der Ort, auf dem ein Tabu ruht, sind dämonisch, nicht heilig und darum auch noch nicht in dem späteren Sinne unrein. Gerade für diese noch indifferent in der Mitte stehende Bedeutung des Dämonischen, das nicht berührt werden darf, ist der Ausdruck Tabu wohl geeignet, da er ein Merkmal hervorhebt, das schließlich dem Heiligen wie dem Unreinen für alle Zeiten gemeinsam bleibt: die Scheu vor seiner Berührung. In dieser bleibenden Gemeinschaft eines wichtigen Merkmals liegt aber zugleich ein Hinweis darauf, daß hier zwischen beiden Gebieten eine ursprüngliche Übereinstimmung obwaltet, die erst infolge weiterer Bedingungen einer Differenzierung gewichen ist, durch welche sich beide schließlich zu Gegensätzen entwickelt haben.
 
 <!-- id: freud-09-01-0087 -->
-
-<a id="freud-09-01-0087"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
@@ -1486,8 +1240,6 @@ Der dem ursprünglichen Tabu eigene Glaube an eine dämonische Macht, die in dem
 
 <!-- id: freud-09-01-0088 -->
 
-<a id="freud-09-01-0088"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 126 -->
@@ -1496,8 +1248,6 @@ Der dem ursprünglichen Tabu eigene Glaube an eine dämonische Macht, die in dem
 Wie aber entsteht diese Sonderung? Nach Wundt durch die Verpflanzung der Tabugebote aus dem Gebiet der Dämonen — in das der Göttervorstellungen. Der Gegensatz von Heilig und unrein fällt mit der Aufeinanderfolge zweier mythologischer Stufen zusammen, von denen die frühere nicht vollkommen verschwindet, wenn die folgende erreicht ist, sondern in der Form einer niedrigeren und allmählich mit Verachtung sich paarenden Wertschätzung fortbesteht. In der Mythologie gilt allgemein das Gesetz, daß eine vorangegangene Stufe eben deshalb, weil sie von der höheren überwunden und zurückgedrängt wird, nun neben dieser in erniedrigter Form fortbesteht, so daß die Objekte ihrer Verehrung in solche des Abscheus sich umwandeln.[³³](#freud-09-01-0504)
 
 <!-- id: freud-09-01-0504 -->
-
-<a id="freud-09-01-0504"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
@@ -1511,8 +1261,6 @@ Wie aber entsteht diese Sonderung? Nach Wundt durch die Verpflanzung der Tabugeb
 
 <!-- id: freud-09-01-0089 -->
 
-<a id="freud-09-01-0089"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 128 -->
@@ -1521,8 +1269,6 @@ Wie aber entsteht diese Sonderung? Nach Wundt durch die Verpflanzung der Tabugeb
 Die weiteren Ausführungen Wundts beziehen sich auf das Verhältnis der Tabuvorstellungen zur Reinigung und zum Opfer.
 
 <!-- id: freud-09-01-0090 -->
-
-<a id="freud-09-01-0090"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
@@ -1533,8 +1279,6 @@ Die weiteren Ausführungen Wundts beziehen sich auf das Verhältnis der Tabuvors
 
 <!-- id: freud-09-01-0091 -->
 
-<a id="freud-09-01-0091"></a>
-
 <!-- gw-pages: 35,36 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 130 -->
@@ -1543,8 +1287,6 @@ Die weiteren Ausführungen Wundts beziehen sich auf das Verhältnis der Tabuvors
 Wer von der Psychoanalyse, das heißt von der Erforschung des unbewußten Anteils am individuellen Seelenleben her an das Problem des Tabu herantritt, der wird sich nach kurzem Besinnen sagen, daß ihm diese Phänomene nicht fremd sind. Er kennt Personen, die sich solche Tabuverbote individuell geschaffen haben und sie ebenso streng befolgen wie die Wilden die ihrem Stamme oder ihrer Gesellschaft gemeinsamen. Wenn er nicht gewohnt wäre, diese vereinzelten Personen als „Zwangskranke“ zu bezeichnen, würde er den Namen „Tabukrankheit“ für deren Zustand angemessen finden müssen. Von dieser Zwangskrankheit hat er aber durch die psychoanalytische Untersuchung soviel erfahren, die klinische Ätiologie und das Wesentliche des psychischen Mechanismus, daß er es sich nicht versagen kann, das hier Gelernte zur Aufklärung der entsprechenden völkerpsychologischen Erscheinung zu verwenden.
 
 <!-- id: freud-09-01-0092 -->
-
-<a id="freud-09-01-0092"></a>
 
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
@@ -1555,8 +1297,6 @@ Eine Warnung wird bei diesem Versuche angehört werden müssen. Die Ähnlichkeit
 
 <!-- id: freud-09-01-0093 -->
 
-<a id="freud-09-01-0093"></a>
-
 <!-- gw-pages: 36,37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 132 -->
@@ -1565,8 +1305,6 @@ Eine Warnung wird bei diesem Versuche angehört werden müssen. Die Ähnlichkeit
 Die nächste und auffälligste Übereinstimmung der Zwangsverbote (bei den Nervösen) mit dem Tabu besteht nun darin, daß diese Verbote ebenso unmotiviert und in ihrer Herkunft rätselhaft sind. Sie sind irgend einmal aufgetreten und müssen nun infolge einer unbezwingbaren Angst gehalten werden. Eine äußere Strafandrohung ist überflüssig, weil eine innere Sicherheit (ein Gewissen) besteht, die Übertretung werde zu einem unerträglichen Unheil führen. Das Äußerste, was die Zwangskranken mitteilen können, ist die unbestimmte Ahnung, es werde eine gewisse Person ihrer Umgebung durch die Übertretung zu Schaden kommen. Welches diese Schädigung sein soll, wird nicht erkannt, auch erhält man diese kümmerliche Auskunft eher bei den später zu besprechenden Sühne- und Abwehrhandlungen als bei den Verboten selbst.
 
 <!-- id: freud-09-01-0094 -->
-
-<a id="freud-09-01-0094"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
@@ -1577,8 +1315,6 @@ Das Haupt- und Kernverbot der Neurose ist wie beim Tabu das der Berührung, dahe
 
 <!-- id: freud-09-01-0095 -->
 
-<a id="freud-09-01-0095"></a>
-
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 134 -->
@@ -1587,8 +1323,6 @@ Das Haupt- und Kernverbot der Neurose ist wie beim Tabu das der Berührung, dahe
 Ein Teil der Verbote ist nach seiner Absicht ohneweiters verständlich, ein anderer Teil dagegen erscheint uns unbegreiflich, läppisch, sinnlos. Wir bezeichnen solche Gebote als „Zeremoniell“ und finden, daß die Tabugebräuche dieselbe Verschiedenheit erkennen lassen.
 
 <!-- id: freud-09-01-0096 -->
-
-<a id="freud-09-01-0096"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
@@ -1599,8 +1333,6 @@ Den Zwangsverboten ist eine großartige Verschiebbarkeit zu eigen, sie dehnen si
 
 <!-- id: freud-09-01-0097 -->
 
-<a id="freud-09-01-0097"></a>
-
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 136 -->
@@ -1610,8 +1342,6 @@ Ich stelle zwei Beispiele von Übertragung (besser Verschiebung) des Verbotes zu
 
 <!-- id: freud-09-01-0098 -->
 
-<a id="freud-09-01-0098"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 137 -->
@@ -1620,8 +1350,6 @@ Ich stelle zwei Beispiele von Übertragung (besser Verschiebung) des Verbotes zu
 „Ein Maorihäuptling wird kein Feuer mit seinem Hauch anfachen, denn sein geheiligter Atem würde seine Kraft dem Feuer mitteilen, dieses dem Topf, der im Feuer steht, der Topf der Speise, die in ihm gekocht wird, die Speise der Person, die von ihr ißt, und so müßte die Person sterben, die gegessen von der Speise, die gekocht in dem Topf, der gestanden im Feuer, in das geblasen der Häuptling mit seinem heiligen und gefährlichen Hauch.“[³⁴](#freud-09-01-0505)
 
 <!-- id: freud-09-01-0505 -->
-
-<a id="freud-09-01-0505"></a>
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
@@ -1635,8 +1363,6 @@ Ich stelle zwei Beispiele von Übertragung (besser Verschiebung) des Verbotes zu
 
 <!-- id: freud-09-01-0099 -->
 
-<a id="freud-09-01-0099"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 139 -->
@@ -1645,8 +1371,6 @@ Ich stelle zwei Beispiele von Übertragung (besser Verschiebung) des Verbotes zu
 Die Patientin verlangt, daß ein Gebrauchsgegenstand, den ihr Mann vom Einkauf nach Hause gebracht, entfernt werde, er würde ihr sonst den Raum, in dem sie wohnt, unmöglich machen. Denn sie hat gehört, daß dieser Gegenstand in einem Laden gekauft wurde, welcher in der, sagen wir: Hirschengasse liegt. Aber Hirsch ist heute der Name einer Freundin, die in einer fernen Stadt lebt, und die sie in ihrer Jugend unter ihrem Mädchennamen gekannt hat. Diese Freundin ist ihr heute „unmöglich“, tabu, und der hier in Wien gekaufte Gegenstand ist ebenso tabu wie die Freundin selbst, mit der sie nicht in Berührung kommen will.
 
 <!-- id: freud-09-01-0100 -->
-
-<a id="freud-09-01-0100"></a>
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
@@ -1657,8 +1381,6 @@ Die Zwangsverbote bringen großartigen Verzicht und Einschränkungen des Lebens 
 
 <!-- id: freud-09-01-0101 -->
 
-<a id="freud-09-01-0101"></a>
-
 <!-- gw-pages: 38,39 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 141 -->
@@ -1668,8 +1390,6 @@ Resümieren wir nun, in welchen Punkten sich die Übereinstimmung der Tabugebrä
 
 <!-- id: freud-09-01-0102 -->
 
-<a id="freud-09-01-0102"></a>
-
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 142 -->
@@ -1678,8 +1398,6 @@ Resümieren wir nun, in welchen Punkten sich die Übereinstimmung der Tabugebrä
 Die klinische Geschichte wie der psychische Mechanismus der Fälle von Zwangskrankheit sind uns aber durch die Psychoanalyse bekannt geworden. Erstere lautet für einen typischen Fall von Berührungsangst wie folgt: Zu allem Anfang, in ganz früher Kinderzeit, äußerte sich eine starke Berührungslust, deren Ziel weit spezialisierter war, als man geneigt wäre zu erwarten. Dieser Lust trat alsbald von außen ein Verbot entgegen, gerade diese Berührung nicht auszuführen.[³⁵](#freud-09-01-0506) Das Verbot wurde aufgenommen, denn es konnte sich auf starke innere Kräfte stützen;[³⁶](#freud-09-01-0507) es erwies sich stärker als der Trieb, der sich in der Berührung äußern wollte. Aber infolge der primitiven psychischen Konstitution des Kindes gelang es dem Verbot nicht, den Trieb aufzuheben. Der Erfolg des Verbotes war nur, den Trieb — die Berührungslust — zu verdrängen und ihn ins Unbewußte zu verbannen. Verbot und Trieb blieben beide erhalten; der Trieb, weil er nur verdrängt, nicht aufgehoben war, das Verbot, weil mit seinem Aufhören der Trieb zum Bewußtsein und zur Ausführung durchgedrungen wäre. Es war eine unerledigte Situation, eine psychische Fixierung geschaffen, und aus dem fortdauernden Konflikt von Verbot und Trieb leitet sich nun alles weitere ab.
 
 <!-- id: freud-09-01-0506 -->
-
-<a id="freud-09-01-0506"></a>
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
@@ -1693,8 +1411,6 @@ Die klinische Geschichte wie der psychische Mechanismus der Fälle von Zwangskra
 
 <!-- id: freud-09-01-0507 -->
 
-<a id="freud-09-01-0507"></a>
-
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 144 -->
@@ -1707,8 +1423,6 @@ Die klinische Geschichte wie der psychische Mechanismus der Fälle von Zwangskra
 
 <!-- id: freud-09-01-0103 -->
 
-<a id="freud-09-01-0103"></a>
-
 <!-- gw-pages: 39,40 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 145 -->
@@ -1717,8 +1431,6 @@ Die klinische Geschichte wie der psychische Mechanismus der Fälle von Zwangskra
 Der Hauptcharakter der psychologischen Konstellation, die so fixiert worden ist, liegt in dem, was man das ambivalente Verhalten des Individuums gegen das eine Objekt, vielmehr die eine Handlung an ihm, heißen könnte.[³⁷](#freud-09-01-0508) Es will diese Handlung — die Berührung — immer wieder ausführen, es verabscheut sie auch. Der Gegensatz der beiden Strömungen ist auf kurzem Wege nicht ausgleichbar, weil sie — wir können nur sagen — im Seelenleben so lokalisiert sind, daß sie nicht zusammenstoßen können. Das Verbot wird laut bewußt, die fortdauernde Berührungslust ist unbewußt, die Person weiß nichts von ihr. Bestünde dieses psychologische Moment nicht, so könnte eine Ambivalenz weder sich so lange erhalten, noch könnte sie zu solchen Folgeerscheinungen führen.
 
 <!-- id: freud-09-01-0508 -->
-
-<a id="freud-09-01-0508"></a>
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
@@ -1732,8 +1444,6 @@ Der Hauptcharakter der psychologischen Konstellation, die so fixiert worden ist,
 
 <!-- id: freud-09-01-0104 -->
 
-<a id="freud-09-01-0104"></a>
-
 <!-- gw-pages: 40,41 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 147 -->
@@ -1742,8 +1452,6 @@ Der Hauptcharakter der psychologischen Konstellation, die so fixiert worden ist,
 In der klinischen Geschichte des Falles haben wir das Eindringen des Verbotes in so frühem Kindesalter als das maßgebende hervorgehoben; für die weitere Gestaltung fällt diese Rolle dem Mechanismus der Verdrängung auf dieser Altersstufe zu. Infolge der stattgehabten Verdrängung, die mit einem Vergessen — Amnesie — verbunden ist, bleibt die Motivierung des bewußt gewordenen Verbotes unbekannt und müssen alle Versuche scheitern, es intellektuell zu zersetzen, da diese den Punkt nicht finden, an dem sie angreifen könnten. Das Verbot verdankt seine Stärke — seinen Zwangscharakter — gerade der Beziehung zu seinem unbewußten Gegenpart, der im Verborgenen ungedämpften Lust, also einer inneren Notwendigkeit, in welche die bewußte Einsicht fehlt. Die Übertragbarkeit und Fortpflanzungsfähigkeit des Verbotes spiegelt einen Vorgang wieder, der sich mit der unbewußten Lust zuträgt und unter den psychologischen Bedingungen des Unbewußten besonders erleichtert ist. Die Trieblust verschiebt sich beständig, um der Absperrung, in der sie sich befindet, zu entgehen, und sucht Surrogate für das Verbotene — Ersatzobjekte und Ersatzhandlungen — zu gewinnen. Darum wandert auch das Verbot und dehnt sich auf die neuen Ziele der verpönten Regung aus. Jeden neuen Vorstoß der verdrängten Libido beantwortet das Verbot mit einer neuen Verschärfung. Die gegenseitige Hemmung der beiden ringenden Mächte erzeugt ein Bedürfnis nach Abfuhr, nach Verringerung der herrschenden Spannung, in welchem man die Motivierung der Zwangshandlungen erkennen darf. Diese sind bei der Neurose deutlich Kompromißaktionen, in der einen Ansicht Bezeugungen von Reue, Bemühungen zur Sühne u. dgl., in der anderen aber gleichzeitig Ersatzhandlungen, welche den Trieb für das Verbotene entschädigen. Es ist ein Gesetz der neurotischen Erkrankung, daß diese Zwangshandlungen immer mehr in den Dienst des Triebes treten und immer näher an die ursprünglich verbotene Handlung herankommen.
 
 <!-- id: freud-09-01-0105 -->
-
-<a id="freud-09-01-0105"></a>
 
 <!-- gw-pages: 41 -->
 <!-- gw-status: collated -->
@@ -1754,8 +1462,6 @@ Unternehmen wir jetzt den Versuch, das Tabu zu behandeln, als wäre es von derse
 
 <!-- id: freud-09-01-0106 -->
 
-<a id="freud-09-01-0106"></a>
-
 <!-- gw-pages: 41,42 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 149 -->
@@ -1764,8 +1470,6 @@ Unternehmen wir jetzt den Versuch, das Tabu zu behandeln, als wäre es von derse
 Wir würden dann zunächst sagen, es habe keinen Sinn, die Wilden nach der wirklichen Motivierung ihrer Verbote, nach der Genese des Tabu zu fragen. Nach unserer Voraussetzung müssen sie unfähig sein, darüber etwas mitzuteilen, denn diese Motivierung sei ihnen „unbewußt“. Wir konstruieren die Geschichte des Tabu aber folgendermaßen nach dem Vorbild der Zwangsverbote. Die Tabu seien uralte Verbote, einer Generation von primitiven Menschen dereinst von außen aufgedrängt, das heißt also doch wohl von der früheren Generation ihr gewalttätig eingeschärft. Diese Verbote haben Tätigkeiten betroffen, zu denen eine starke Neigung bestand. Die Verbote haben sich nun von Generation zu Generation erhalten, vielleicht bloß infolge der Tradition durch elterliche und gesellschaftliche Autorität. Vielleicht aber haben sie sich in den späteren Organisationen bereits „organisiert“ als ein Stück ererbten. psychischen Besitzes. Ob es solche „angeborene Ideen“ gibt, ob sie allein oder im Zusammenwirken mit der Erziehung die Fixierung der Tabu bewirkt haben, wer vermöchte es gerade für den in Rede stehenden Fall zu entscheiden? Aber aus der Festhaltung der Tabu ginge eines hervor, daß die ursprüngliche Lust, jenes Verbotene zu tun, auch noch bei den Tabuvölkern fortbesteht. Diese haben also zu ihren Tabuverboten eine ambivalente Einstellung; sie möchten im Unbewußten nichts lieber als sie übertreten, aber sie fürchten sich auch davor; sie fürchten sich gerade darum, weil sie es möchten, und die Furcht ist stärker als die Lust. Die Lust dazu ist aber bei jeder Einzelperson des Volkes unbewußt wie bei dem Neurotiker.
 
 <!-- id: freud-09-01-0107 -->
-
-<a id="freud-09-01-0107"></a>
 
 <!-- gw-pages: 42 -->
 <!-- gw-status: collated -->
@@ -1776,8 +1480,6 @@ Die ältesten und wichtigsten Tabuverbote sind die beiden Grundgesetze des Totem
 
 <!-- id: freud-09-01-0108 -->
 
-<a id="freud-09-01-0108"></a>
-
 <!-- gw-pages: 42 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 151 -->
@@ -1786,8 +1488,6 @@ Die ältesten und wichtigsten Tabuverbote sind die beiden Grundgesetze des Totem
 Das müßten also die ältesten und stärksten Gelüste der Menschen sein. Wir können das nicht verstehen und können demnach unsere Voraussetzung nicht an diesen Beispielen prüfen, solange uns Sinn und Abkunft des totemistischen Systems so völlig unbekannt sind. Aber wer die Ergebnisse der psychoanalytischen Erforschung des Einzelmenschen kennt, der wird selbst durch den Wortlaut dieser beiden Tabu und durch ihr Zusammentrefien an etwas ganz Bestimmtes gemahnt, was die Psychoanalytiker für den Knotenpunkt des infantilen Wunschlebens und dann für den Kern der Neurose erklären.[³⁸](#freud-09-01-0509)
 
 <!-- id: freud-09-01-0509 -->
-
-<a id="freud-09-01-0509"></a>
 
 <!-- gw-pages: 42 -->
 <!-- gw-status: collated -->
@@ -1801,8 +1501,6 @@ Das müßten also die ältesten und stärksten Gelüste der Menschen sein. Wir k
 
 <!-- id: freud-09-01-0109 -->
 
-<a id="freud-09-01-0109"></a>
-
 <!-- gw-pages: 42 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 153 -->
@@ -1811,8 +1509,6 @@ Das müßten also die ältesten und stärksten Gelüste der Menschen sein. Wir k
 Die sonstige Mannigfaltigkeit der Tabuerscheinungen, die zu den früher mitgeteilten Klassifizierungsversuchen geführt hat, wächst für uns auf folgende Art zu einer Einheit zusammen: Grundlage des Tabu ist ein verbotenes Tun, zu dem eine starke Neigung im Unbewußten besteht.
 
 <!-- id: freud-09-01-0110 -->
-
-<a id="freud-09-01-0110"></a>
 
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
@@ -1823,8 +1519,6 @@ Wir wissen, ohne es zu verstehen, wer das Verbotene tut, das Tabu übertritt, wi
 
 <!-- id: freud-09-01-0111 -->
 
-<a id="freud-09-01-0111"></a>
-
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 155 -->
@@ -1833,8 +1527,6 @@ Wir wissen, ohne es zu verstehen, wer das Verbotene tut, das Tabu übertritt, wi
 Der Mensch, der ein Tabu übertreten hat, wird selbst tabu, weil er die gefährliche Eignung hat, andere zu versuchen, daß sie seinem Beispiel folgen. Er erweckt Neid; warum sollte ihm gestattet sein, was anderen verboten ist? Er ist also wirklich ansteckend, insofern jedes Beispiel zur Nachahmung ansteckt, und darum muß er selbst gemieden werden.
 
 <!-- id: freud-09-01-0112 -->
-
-<a id="freud-09-01-0112"></a>
 
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
@@ -1845,8 +1537,6 @@ Ein Mensch braucht aber kein Tabu übertreten zu haben und kann doch permanent o
 
 <!-- id: freud-09-01-0113 -->
 
-<a id="freud-09-01-0113"></a>
-
 <!-- gw-pages: 43,44 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 157 -->
@@ -1855,8 +1545,6 @@ Ein Mensch braucht aber kein Tabu übertreten zu haben und kann doch permanent o
 Wir verstehen jetzt auch, warum die Manakräfte verschiedener Personen sich voneinander abziehen, einander teilweise aufheben können. Das Tabu eines Königs ist zu stark für seinen Untertan, weil die soziale Differenz zwischen ihnen zu groß ist. Aber ein Minister kann etwa den unschädlichen Vermittler zwischen ihnen machen. Das heißt aus der Sprache des Tabu in die der Normalpsychologie übersetzt: Der Untertan, der die großartige Versuchung scheut, welche ihm die Berührung mit dem König bereitet, kann etwa den Umgang des Beamten vertragen, den er nicht so sehr zu beneiden braucht, und dessen Stellung ihm vielleicht selbst erreichbar scheint. Der Minister aber kann seinen Neid gegen den König durch die Erwägung der Macht ermäßigen, die ihm selbst eingeräumt ist. So sind geringere Differenzen der in Versuchung führenden Zauberkraft weniger zu fürchten als besonders große.
 
 <!-- id: freud-09-01-0114 -->
-
-<a id="freud-09-01-0114"></a>
 
 <!-- gw-pages: 44 -->
 <!-- gw-status: collated -->
@@ -1867,8 +1555,6 @@ Es ist ebenso klar, wieso die Übertretung gewisser Tabuverbote eine soziale Gef
 
 <!-- id: freud-09-01-0115 -->
 
-<a id="freud-09-01-0115"></a>
-
 <!-- gw-pages: 44 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 159 -->
@@ -1877,8 +1563,6 @@ Es ist ebenso klar, wieso die Übertretung gewisser Tabuverbote eine soziale Gef
 Daß die Berührung beim Tabuverbot eine ähnliche Rolle spielt wie beim délire de toucher, obwohl der geheime Sinn des Verbotes beim Tabu unmöglich ein so spezieller sein kann wie bei der Neurose, darf uns nicht wundernehmen. Die Berührung ist der Beginn jeder Bemächtigung, jedes Versuches, sich eine Person oder Sache dienstbar zu machen.
 
 <!-- id: freud-09-01-0116 -->
-
-<a id="freud-09-01-0116"></a>
 
 <!-- gw-pages: 44 -->
 <!-- gw-status: collated -->
@@ -1889,8 +1573,6 @@ Wir haben die ansteckende Kraft, die dem Tabu innewohnt, durch die Eignung, in V
 
 <!-- id: freud-09-01-0117 -->
 
-<a id="freud-09-01-0117"></a>
-
 <!-- gw-pages: 44,45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 161 -->
@@ -1899,8 +1581,6 @@ Wir haben die ansteckende Kraft, die dem Tabu innewohnt, durch die Eignung, in V
 Diese Übertragbarkeit des Tabu spiegelt die bei der Neurose nachgewiesene Neigung des unbewußten Triebes wieder, sich auf assoziativen Wegen auf immer neue Objekte zu verschieben. Wir werden so aufmerksam gemacht, daß der gefährlichen Zauberkraft des „Mana“ zweierlei realere Fähigkeiten entsprechen, die Eignung, den Menschen an seine verbotenen Wünsche zu erinnern, und die scheinbar bedeutsamere, ihn zur Übertretung des Verbotes im Dienste dieser Wünsche zu verleiten. Beide Leistungen treten aber wieder zu einer einzigen zusammen, wenn wir annehmen, es läge im Sinne eines primitiven Seelenlebens, daß mit der Erweckung der Erinnerung an das verbotene Tun auch die Erweckung der Tendenz, es durchzusetzen, verknüpft sei. Dann fallen Erinnerung und Versuchung wieder zusammen. Man muß auch zugestehen, wenn das Beispiel eines Menschen, der ein Verbot übertreten hat, einen anderen zur gleichen Tat verführt, so hat sich der Ungehorsam gegen das Verbot fortgepflanzt wie eine Ansteckung, wie sich das Tabu von einer Person auf einen Gegenstand und von diesem auf einen anderen überträgt.
 
 <!-- id: freud-09-01-0118 -->
-
-<a id="freud-09-01-0118"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
@@ -1911,8 +1591,6 @@ Wenn die Übertretung eines Tabu gutgemacht werden kann durch eine Sühne oder B
 
 <!-- id: freud-09-01-0119 -->
 
-<a id="freud-09-01-0119"></a>
-
 <!-- gw-pages: 45,46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 163 -->
@@ -1921,8 +1599,6 @@ Wenn die Übertretung eines Tabu gutgemacht werden kann durch eine Sühne oder B
 Fassen wir nun zusammen, welches Verständnis des Tabu sich uns aus der Gleichstellung mit dem Zwangsverbot des Neurotikers ergeben hat: Das Tabu ist ein uraltes Verbot, von außen (von einer Autorität) aufgedrängt und gegen die stärksten Gelüste der Menschen gerichtet. Die Lust, es zu übertreten, besteht in deren Unbewußten fort; die Menschen, die dem Tabu gehorchen, haben eine ambivalente Einstellung gegen das vom Tabu Betroffene. Die dem Tabu zugeschriebene Zauberkraft führt sich auf die Fähigkeit zurück, die Menschen in Versuchung zu führen; sie benimmt sich wie eine Ansteckung, weil das Beispiel ansteckend ist, und weil sich das verbotene Gelüste im Unbewußten auf anderes verschiebt. Die Sühne der Übertretung des Tabu durch einen Verzicht erweist, daß der Befolgung des Tabu ein Verzicht zugrunde liegt.
 
 <!-- id: freud-09-01-0120 -->
-
-<a id="freud-09-01-0120"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1933,8 +1609,6 @@ Fassen wir nun zusammen, welches Verständnis des Tabu sich uns aus der Gleichst
 
 <!-- id: freud-09-01-0121 -->
 
-<a id="freud-09-01-0121"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 165 -->
@@ -1943,8 +1617,6 @@ Fassen wir nun zusammen, welches Verständnis des Tabu sich uns aus der Gleichst
 Wir wollen nun wissen, welchen Wert unsere Gleichstellung des Tabu mit der Zwangsneurose und die auf Grund dieser Vergleichung gegebene Auffassung des Tabu beanspruchen kann. Ein solcher Wert liegt offenbar nur vor, wenn unsere Auffassung einen Vorteil bietet, der sonst nicht zu haben ist, wenn sie ein besseres Verständnis des Tabu gestattet, als uns sonst möglich wird. Wir sind vielleicht geneigt zu behaupten, daß wir diesen Nachweis der Brauchbarkeit im vorstehenden bereits erbracht haben; wir werden aber versuchen müssen, ihn zu verstärken, indem wir die Erklärung der Tabuverbote und Gebräuche ins einzelne fortsetzen.
 
 <!-- id: freud-09-01-0122 -->
-
-<a id="freud-09-01-0122"></a>
 
 <!-- gw-pages: 46,47 -->
 <!-- gw-status: collated -->
@@ -1955,8 +1627,6 @@ Es steht uns aber auch ein anderer Weg offen. Wir können die Untersuchung anste
 
 <!-- id: freud-09-01-0123 -->
 
-<a id="freud-09-01-0123"></a>
-
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 167 -->
@@ -1965,8 +1635,6 @@ Es steht uns aber auch ein anderer Weg offen. Wir können die Untersuchung anste
 Die beiden fundamentalen Tabuverbote sind, wie vorhin erwähnt, für unsere Analyse durch die Zugehörigkeit zum Totemismus unzugänglich; ein anderer Anteil der Tabusatzungen ist sekundärer Abkunft und für unsere Absicht nicht verwertbar. Das Tabu ist nämlich bei den entsprechenden Völkern die allgemeine Form der Gesetzgebung geworden und in den Dienst von sozialen Tendenzen getreten, die sicherlich jünger sind als das Tabu selbst, wie z. B. die Tabu, die von Häuptlingen und Priestern auferlegt werden, um sich Eigentum und Vorrechte zu sichern. Doch bleibt uns eine große Gruppe von Vorschriften übrig, an denen unsere Untersuchung vorgenommen werden kann; ich hebe aus dieser die Tabu heraus, die sich a) an Feinde, b) an Häuptlinge, c) an Tote knüpfen, und werde das zu behandelnde Material der ausgezeichneten Sammlung von J.G. Frazer in seinem großen Werke: „The golden bough“ entnehmen.[³⁹](#freud-09-01-0510)
 
 <!-- id: freud-09-01-0510 -->
-
-<a id="freud-09-01-0510"></a>
 
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
@@ -1980,8 +1648,6 @@ Die beiden fundamentalen Tabuverbote sind, wie vorhin erwähnt, für unsere Anal
 
 <!-- id: freud-09-01-0124 -->
 
-<a id="freud-09-01-0124"></a>
-
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 169 -->
@@ -1990,8 +1656,6 @@ Die beiden fundamentalen Tabuverbote sind, wie vorhin erwähnt, für unsere Anal
 ## a) Die Behandlung der Feinde
 
 <!-- id: freud-09-01-0125 -->
-
-<a id="freud-09-01-0125"></a>
 
 <!-- gw-pages: 47,48 -->
 <!-- gw-status: collated -->
@@ -2002,8 +1666,6 @@ Wenn wir geneigt waren, den wilden und halbwilden Völkern ungehemmte und reuelo
 
 <!-- id: freud-09-01-0126 -->
 
-<a id="freud-09-01-0126"></a>
-
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 171 -->
@@ -2012,8 +1674,6 @@ Wenn wir geneigt waren, den wilden und halbwilden Völkern ungehemmte und reuelo
 Die Versöhnungsgebräuche auf der Insel Timor, nachdem eine siegreiche Kriegerschar mit den abgeschnittenen Köpfen der besiegten Feinde zurückkehrt, sind darum besonders bedeutsam, weil überdies der Führer der Expedition von schweren Beschränkungen betroffen wird (s. u.). „Bei dem feierlichen Einzug der Sieger werden Opfer dargebracht, um die Seelen der Feinde zu versöhnen; sonst müßte man Unheil für die Sieger vorhersehen. Es wird ein Tanz aufgeführt, und dabei ein Gesang vorgetragen, in welchem der erschlagene Feind beklagt und seine Verzeihung erbeten wird: ‚Zürne uns nicht, weil wir deinen Kopf hier bei uns haben; wäre uns das Glück nicht hold gewesen, so hingen jetzt vielleicht unsere Köpfe in deinem Dorf. Wir haben dir ein Opfer gebracht, um dich zu besänftigen. Nun darf dein Geist zufrieden sein und uns in Ruhe lassen. Warum bist du unser Feind gewesen? Wären wir nicht besser Freunde geblieben? Dann wäre dein Blut nicht vergossen und dein Kopf nicht abgeschnitten worden.’“[⁴⁰](#freud-09-01-0511)
 
 <!-- id: freud-09-01-0511 -->
-
-<a id="freud-09-01-0511"></a>
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
@@ -2027,8 +1687,6 @@ Die Versöhnungsgebräuche auf der Insel Timor, nachdem eine siegreiche Kriegers
 
 <!-- id: freud-09-01-0127 -->
 
-<a id="freud-09-01-0127"></a>
-
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 173 -->
@@ -2038,8 +1696,6 @@ Die Versöhnungsgebräuche auf der Insel Timor, nachdem eine siegreiche Kriegers
 
 <!-- id: freud-09-01-0128 -->
 
-<a id="freud-09-01-0128"></a>
-
 <!-- gw-pages: 48,49 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 174 -->
@@ -2048,8 +1704,6 @@ Die Versöhnungsgebräuche auf der Insel Timor, nachdem eine siegreiche Kriegers
 Andere Völker haben das Mittel gefunden, um aus ihren früheren Feinden nach deren Tod Freunde, Wächter und Beschützer zu machen. Es besteht in der zärtlichen Behandlung der abgeschnittenen Köpfe, wie manche wilde Stämme Borneos sich deren rühmen. Wenn die See-Dayaks von Sarawak von einem Kriegszug einen Kopf nach Hause bringen, so wird dieser Monate hindurch mit der ausgesuchtesten Liebenswürdigkeit behandelt und mit den zärtlichsten Namen angesprochen, über die ihre Sprache verfügt. Die besten Bissen von ihren Mahlzeiten werden ihm in den Mund gesteckt, Leckerbissen und Zigarren. Er wird wiederholt gebeten, seine früheren Freunde zu hassen und seinen neuen Wirten seine Liebe zu schenken, da er jetzt einer der Ihrigen ist. Man würde sehr irre gehen, wenn man an dieser uns gräßlich erscheinenden Behandlung dem Hohn einen Anteil zuschriebe.[⁴¹](#freud-09-01-0512)
 
 <!-- id: freud-09-01-0512 -->
-
-<a id="freud-09-01-0512"></a>
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
@@ -2063,8 +1717,6 @@ Andere Völker haben das Mittel gefunden, um aus ihren früheren Feinden nach de
 
 <!-- id: freud-09-01-0129 -->
 
-<a id="freud-09-01-0129"></a>
-
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 176 -->
@@ -2073,8 +1725,6 @@ Andere Völker haben das Mittel gefunden, um aus ihren früheren Feinden nach de
 Bei mehreren der wilden Stämme Nordamerikas ist die Trauer um den erschlagenen und skalpierten Feind den Beobachtern aufgefallen. Wenn ein Choctaw einen Feind getötet hatte, so begann für ihn eine monatlange Trauer, während welcher er sich schweren Einschränkungen unterwarf. Ebenso trauerten die Dakota-Indianer. Wenn die Osagen, bemerkt ein Gewährsmann, ihre eigenen Toten betrauert hatten, so trauerten sie dann um den Feind, als ob er ein Freund gewesen wäre.[⁴²](#freud-09-01-0513)
 
 <!-- id: freud-09-01-0513 -->
-
-<a id="freud-09-01-0513"></a>
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
@@ -2088,8 +1738,6 @@ Bei mehreren der wilden Stämme Nordamerikas ist die Trauer um den erschlagenen 
 
 <!-- id: freud-09-01-0130 -->
 
-<a id="freud-09-01-0130"></a>
-
 <!-- gw-pages: 49,50 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 178 -->
@@ -2098,8 +1746,6 @@ Bei mehreren der wilden Stämme Nordamerikas ist die Trauer um den erschlagenen 
 Noch ehe wir auf die anderen Klassen von Tabugebräuchen zur Behandlung der Feinde eingehen, müssen wir' gegen eine naheliegende Einwendung Stellung nehmen. Die Motivierung dieser Versöhnungsvorschriften, wird man uns mit Frazer und anderen entgegenhalten, ist einfach genug und hat nichts mit einer „Ambivalenz“ zu tun. Diese Völker werden von abergläubischer Furcht vor den Geistern der Erschlagenen beherrscht, einer Furcht, die auch dem klassischen Altertum nicht fremd war, die der große britische Dramatiker in den Halluzinationen Macbeths und Richards III. auf die Bühne gebracht hat. Aus diesem Aberglauben leiten sich folgerichtig alle die Versöhnungsvorschriften ab, wie auch die später zu besprechenden Beschränkungen und Sühnungen; für diese Auffassung sprechen noch die in der vierten Gruppe vereinigten Zeremonien, die keine andere Auslegung zulassen als von Bemühungen, die den Mördern folgenden Geister der Erschlagenen zu verjagen.[⁴³](#freud-09-01-0514) Zum Überfluß gestehen die Wilden ihre. Angst vor den Geistern der getöteten Feinde direkt ein und führen die besprochenen Tabugebräuche selbst auf sie zurück.
 
 <!-- id: freud-09-01-0514 -->
-
-<a id="freud-09-01-0514"></a>
 
 <!-- gw-pages: 50 -->
 <!-- gw-status: collated -->
@@ -2113,8 +1759,6 @@ Noch ehe wir auf die anderen Klassen von Tabugebräuchen zur Behandlung der Fein
 
 <!-- id: freud-09-01-0131 -->
 
-<a id="freud-09-01-0131"></a>
-
 <!-- gw-pages: 50 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 180 -->
@@ -2124,8 +1768,6 @@ Diese Einwendung ist in der Tat naheliegend, und wenn sie ebenso ausreichend wä
 
 <!-- id: freud-09-01-0132 -->
 
-<a id="freud-09-01-0132"></a>
-
 <!-- gw-pages: 50,51 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 181 -->
@@ -2134,8 +1776,6 @@ Diese Einwendung ist in der Tat naheliegend, und wenn sie ebenso ausreichend wä
 Kehren wir nun zu den anderen Klassen von Tabuvorschriften zurück. Die Beschränkungen des siegreichen Mörders sind ungemein häufig und meist von ernster Art. Auf Timor (vgl. die Versöhnungsgebräuche oben) darf der Führer der Expedition nicht ohneweiters in sein Haus zurückkehren. Es wird für ihn eine besondere Hütte errichtet, in welcher er zwei Monate mit der Befolgung verschiedener Reinigungsvorschriften verbringt. In dieser Zeit darf er sein Weib nicht sehen, auch sich nicht selbst ernähren, eine andere Person muß ihm das Essen in den Mund schieben.[⁴⁴](#freud-09-01-0515) — Bei einigen Dayakstämmen müssen die vom erfolgreichen Kriegszug Heimkehrenden einige Tage lang abgesondert bleiben und sich gewisser Speisen enthalten, sie dürfen auch kein Essen berühren und bleiben ihren Frauen fern. — In Logea, einer Insel nahe Neuguinea, schließen sich Männer, die Feinde getötet oder daran teilgenommen haben, für eine Woche in ihren Häusern ein. Sie vermeiden jeden Umgang mit ihren Frauen und ihren Freunden, rühren Nahrungsmittel nicht mit ihren Händen an und nähren sich nur von Pflanzenkost, die in besonderen Gefäßen für sie gekocht wird. Als Grund für diese letzte Beschränkung wird angegeben, daß sie das Blut der Erschlagenen nicht riechen dürfen; sie würden sonst erkranken und sterben. — Bei dem Toaripi- oder Motumotu-Stamm auf Neuguinea darf ein Mann, der einen anderen getötet hat, seinem Weib nicht nahe kommen und Nahrung nicht mit seinen Fingern berühren. Er wird von anderen Personen mit besonderer Nahrung gefüttert. Dies dauert bis zum nächsten Neumond.
 
 <!-- id: freud-09-01-0515 -->
-
-<a id="freud-09-01-0515"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
@@ -2149,8 +1789,6 @@ Kehren wir nun zu den anderen Klassen von Tabuvorschriften zurück. Die Beschrä
 
 <!-- id: freud-09-01-0133 -->
 
-<a id="freud-09-01-0133"></a>
-
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 183 -->
@@ -2159,8 +1797,6 @@ Kehren wir nun zu den anderen Klassen von Tabuvorschriften zurück. Die Beschrä
 Ich unterlasse es, die bei Frazer mitgeteilten Fälle von Beschränkungen des siegreichen Mörders vollzählig anzuführen, und hebe nur noch solche Beispiele hervor, in denen der Tabucharakter besonders auffällig ist oder die Beschränkung im Verein mit Sühne, Reinigung und Zeremoniell auftritt.
 
 <!-- id: freud-09-01-0134 -->
-
-<a id="freud-09-01-0134"></a>
 
 <!-- gw-pages: 51,52 -->
 <!-- gw-status: collated -->
@@ -2171,8 +1807,6 @@ Bei den Monumbos in Deutsch-Neuguinea wird jeder, der einen Feind im Kampfe get�
 
 <!-- id: freud-09-01-0135 -->
 
-<a id="freud-09-01-0135"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 185 -->
@@ -2181,8 +1815,6 @@ Bei den Monumbos in Deutsch-Neuguinea wird jeder, der einen Feind im Kampfe get�
 Bei den Natchez in Nordamerika waren junge Krieger, die den ersten Skalp erbeutet hatten, durch sechs Monate zur Befolgung gewisser Entsagungen genötigt. Sie durften nicht bei ihren Frauen schlafen und kein Fleisch essen, erhielten nur Fisch und Maispudding zur Nahrung. Wenn ein Choctaw einen Feind getötet und skalpiert hatte, begann für ihn eine Trauerzeit von einem Monat, während welcher er sein Haar nicht kämmen durfte. Wenn es ihn am Kopfe juckte, durfte er sich nicht mit der Hand kratzen, sondern bediente sich dazu eines kleinen Steckens.
 
 <!-- id: freud-09-01-0136 -->
-
-<a id="freud-09-01-0136"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
@@ -2193,8 +1825,6 @@ Wenn ein Pima-Indianer einen Apachen getötet hatte, so mußte er sich schweren 
 
 <!-- id: freud-09-01-0137 -->
 
-<a id="freud-09-01-0137"></a>
-
 <!-- gw-pages: 52,53 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 187 -->
@@ -2203,8 +1833,6 @@ Wenn ein Pima-Indianer einen Apachen getötet hatte, so mußte er sich schweren 
 So interessant die Einzelheiten und Variationen der Sühne- und Reinigungszeremonien nach Tötung eines Feindes für eine tiefer eindringende Betrachtung auch sein mögen, so breche ich deren Mitteilung doch ab, weil sie uns keine neuen Gesichtspunkte eröffnen können. Vielleicht führe ich noch an, daß die zeitweilige oder permanente Isolierung des berufsmäßigen Henkers, die sich bis in unsere Neuzeit erhalten hat, in diesen Zusammenhang gehört. Die Stellung des „Freimannes“ in der mittelalterlichen Gesellschaft vermittelt in der Tat eine gute Vorstellung von dem „Tabu“ der Wilden.[⁴⁵](#freud-09-01-0516)
 
 <!-- id: freud-09-01-0516 -->
-
-<a id="freud-09-01-0516"></a>
 
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
@@ -2218,8 +1846,6 @@ So interessant die Einzelheiten und Variationen der Sühne- und Reinigungszeremo
 
 <!-- id: freud-09-01-0138 -->
 
-<a id="freud-09-01-0138"></a>
-
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 189 -->
@@ -2228,8 +1854,6 @@ So interessant die Einzelheiten und Variationen der Sühne- und Reinigungszeremo
 In der gangbaren Erklärung all dieser Versöhnungs-, Beschränkungs-, Sühne- und Reinigungsvorschriften werden zwei Prinzipien miteinander kombiniert. Die Fortsetzung des Tabu vom Toten her auf alles, was mit ihm in Berührung gekommen ist, und die Furcht vor dem Geist des Getöteten: Auf welche Weise diese beiden Momente miteinander zur Erklärung des Zeremoniells zu kombinieren sind, ob sie als gleichwertig aufgefaßt werden sollen, ob das eine das primäre, das andere sekundär ist, und welches, das wird nicht gesagt und ist in der Tat nicht leicht anzugeben. Demgegenüber betonen wir die Einheitlichkeit unserer Auffassung, wenn wir all diese Vorschriften aus der Ambivalenz der Gefühlsregungen gegen den Feind ableiten.
 
 <!-- id: freud-09-01-0139 -->
-
-<a id="freud-09-01-0139"></a>
 
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
@@ -2240,8 +1864,6 @@ In der gangbaren Erklärung all dieser Versöhnungs-, Beschränkungs-, Sühne- u
 
 <!-- id: freud-09-01-0140 -->
 
-<a id="freud-09-01-0140"></a>
-
 <!-- gw-pages: 53,54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 191 -->
@@ -2250,8 +1872,6 @@ In der gangbaren Erklärung all dieser Versöhnungs-, Beschränkungs-, Sühne- u
 Das Benehmen primitiver Völker gegen ihre Häuptlinge, Könige, Priester wird von zwei Grundsätzen regiert, die einander eher zu ergänzen als zu widersprechen scheinen. Man muß sich vor ihnen hüten und man muß sie behüten.[⁴⁶](#freud-09-01-0517) Beides geschieht vermittels einer Unzahl von Tabuvorschriften. Warum man sich vor den Herrschern hüten muß, ist uns bereits bekannt geworden: weil sie die Träger jener geheimnisvollen und gefährlichen Zauberkraft sind, die sich wie eine elektrische Ladung durch Berührung mitteilt und dem selbst nicht durch eine ähnliche Ladung Geschützten Tod und Verderben bringt. Man vermeidet also jede mittelbare oder unmittelbare Berührung mit der gefährlichen Heiligkeit und hat, wo solche nicht zu vermeiden ist, ein Zeremoniell gefunden, um die gefürchteten Folgen abzuwenden. Die Nubas in Ostafrika glauben z. B., daß sie sterben müssen, wenn sie das Haus ihres Priesterkönigs betreten, daß sie aber dieser Gefahr entgehen, wenn sie beim Eintritt die linke Schulter entblößen und den König veranlassen, diese mit seiner Hand zu berühren. So trifft das Merkwürdige ein, daß die Berührung des Königs das Heil- und Schutzmittel gegen die Gefahren wird, welche aus der Berührung des Königs hervorgehen, aber es handelt sich dabei wohl um die Heilkraft der absichtlichen, vom König ausgehenden Berührung im Gegensatz zur Gefahr, daß man ihn berühre, um den Gegensatz der Passivität und der Aktivität gegen den König.
 
 <!-- id: freud-09-01-0517 -->
-
-<a id="freud-09-01-0517"></a>
 
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
@@ -2265,8 +1885,6 @@ Das Benehmen primitiver Völker gegen ihre Häuptlinge, Könige, Priester wird v
 
 <!-- id: freud-09-01-0141 -->
 
-<a id="freud-09-01-0141"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 193 -->
@@ -2276,8 +1894,6 @@ Wenn es sich um die Heilwirkung der königlichen Berührung handelt, brauchen wi
 
 <!-- id: freud-09-01-0142 -->
 
-<a id="freud-09-01-0142"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 194 -->
@@ -2286,8 +1902,6 @@ Wenn es sich um die Heilwirkung der königlichen Berührung handelt, brauchen wi
 Dieser König soll im Laufe seiner Regierung bei hunderttausend Skrofulöse berührt haben. Das Gedränge der Heilungsuchenden pflegte bei dieser Gelegenheit so groß zu sein, daß einmal sechs oder sieben von ihnen anstatt der Heilung den Tod durch Erdrücktwerden fanden. Der skeptische Oranier Wilhelm III., der nach der Vertreibung der Stuarts König von England wurde, weigerte sich des Zaubers; das einzigemal, als er sich zu einer solchen Berührung herbeiließ, tat er es mit den Worten: „Gott gebe Euch eine bessere Gesundheit und mehr Verstand.“[⁴⁷](#freud-09-01-0518)
 
 <!-- id: freud-09-01-0518 -->
-
-<a id="freud-09-01-0518"></a>
 
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
@@ -2301,8 +1915,6 @@ Dieser König soll im Laufe seiner Regierung bei hunderttausend Skrofulöse ber�
 
 <!-- id: freud-09-01-0143 -->
 
-<a id="freud-09-01-0143"></a>
-
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 196 -->
@@ -2311,8 +1923,6 @@ Dieser König soll im Laufe seiner Regierung bei hunderttausend Skrofulöse ber�
 Von der fürchterlichen Wirkung der Berührung, in welcher man, ob auch unabsichtlich, gegen den König oder das, was zu ihm gehört, aktiv wird, mag folgender Bericht Zeugnis ablegen. Ein Häuptling von hohem Rang und großer Heiligkeit auf Neuseeland hatte einst die Reste seiner Mahlzeit am Wege stehen lassen. Da kam ein Sklave daher, ein junger, kräftiger, hungriger Gesell, sah das Zurückgelassene und machte sich darüber, um es aufzuessen. Kaum war er fertig worden, da teilte ihm ein entsetzter Zuschauer mit, daß es die Mahlzeit des Häuptlings gewesen sei, an welcher er sich vergangen habe. Er war ein starker, mutiger Krieger gewesen, aber sobald er diese Auskunft vernommen hatte, stürzte er zusammen, wurde von gräßlichen Zuckungen befallen und starb gegen Sonnenuntergang des nächsten Tages.[⁴⁸](#freud-09-01-0519) Eine Maorifrau hatte gewisse Früchte gegessen und dann erfahren, daß diese von einem mit Tabu belegten Orte herrührten. Sie schrie auf, der Geist des Häuptlings, den sie so beleidigt, werde sie gewiß töten. Dies geschah am Nachmittag und am nächsten Tag um zwölf Uhr war sie tot.[⁴⁹](#freud-09-01-0520) Das Feuerzeug eines Maori-Häuptlings brachte einmal mehrere Personen ums Leben. Der Häuptling hatte es verloren, andere fanden es und bedienten sich seiner, um ihre Pfeifen anzuzünden. Als sie erfuhren, wessen Eigentum das Feuerzeug sei, starben sie vor Schrecken.[⁵⁰](#freud-09-01-0521)
 
 <!-- id: freud-09-01-0519 -->
-
-<a id="freud-09-01-0519"></a>
 
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
@@ -2326,8 +1936,6 @@ Von der fürchterlichen Wirkung der Berührung, in welcher man, ob auch unabsich
 
 <!-- id: freud-09-01-0520 -->
 
-<a id="freud-09-01-0520"></a>
-
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 198 -->
@@ -2339,8 +1947,6 @@ Von der fürchterlichen Wirkung der Berührung, in welcher man, ob auch unabsich
 > [49)](#freud-09-01-0143) W. Brown, New Zealand and its Aborigines (London 1845), bei Frazer ibid.
 
 <!-- id: freud-09-01-0521 -->
-
-<a id="freud-09-01-0521"></a>
 
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
@@ -2354,8 +1960,6 @@ Von der fürchterlichen Wirkung der Berührung, in welcher man, ob auch unabsich
 
 <!-- id: freud-09-01-0144 -->
 
-<a id="freud-09-01-0144"></a>
-
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 200 -->
@@ -2364,8 +1968,6 @@ Von der fürchterlichen Wirkung der Berührung, in welcher man, ob auch unabsich
 Es ist nicht zu verwundern, wenn sich das Bedürfnis fühlbar machte, so gefährliche Personen wie Häuptlinge und Priester von den anderen zu isolieren, eine Mauer um sie aufzuführen, hinter welcher sie für die anderen unzugänglich waren. Es mag uns die Erkenntnis dämmern, daß diese ursprünglich aus Tabuvorschriften gefügte Mauer heute noch als höfisches Zeremoniell existiert.
 
 <!-- id: freud-09-01-0145 -->
-
-<a id="freud-09-01-0145"></a>
 
 <!-- gw-pages: 55,56 -->
 <!-- gw-status: collated -->
@@ -2376,8 +1978,6 @@ Aber der vielleicht größere Teil dieses Tabu der Herrscher läßt sich nicht a
 
 <!-- id: freud-09-01-0146 -->
 
-<a id="freud-09-01-0146"></a>
-
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 202 -->
@@ -2386,8 +1986,6 @@ Aber der vielleicht größere Teil dieses Tabu der Herrscher läßt sich nicht a
 Die Notwendigkeit, den König vor allen erdenklichen Gefahren zu schützen, ergibt sich aus seiner ungeheuren Bedeutung für das Wohl und Wehe seiner Untertanen. Streng genommen ist es seine Person, die den Lauf der Welt reguliert; sein Volk hat ihm nicht nur für den Regen und Sonnenschein zu danken, der die Früchte der Erde gedeihen läßt, sondern auch für den Wind, der Schiffe an ihre Küste bringt, und für den festen Boden, auf den sie ihre Füße setzen.[⁵¹](#freud-09-01-0522)
 
 <!-- id: freud-09-01-0522 -->
-
-<a id="freud-09-01-0522"></a>
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
@@ -2401,8 +1999,6 @@ Die Notwendigkeit, den König vor allen erdenklichen Gefahren zu schützen, ergi
 
 <!-- id: freud-09-01-0147 -->
 
-<a id="freud-09-01-0147"></a>
-
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 204 -->
@@ -2412,8 +2008,6 @@ Diese Könige der Wilden sind mit einer Machtfülle und einer Fähigkeit zu begl
 
 <!-- id: freud-09-01-0148 -->
 
-<a id="freud-09-01-0148"></a>
-
 <!-- gw-pages: 56,57 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 205 -->
@@ -2422,8 +2016,6 @@ Diese Könige der Wilden sind mit einer Machtfülle und einer Fähigkeit zu begl
 Es erscheint ein offenbarer Widerspruch, daß Personen von solcher Machtvollkommenheit selbst der größten Sorgfalt bedürfen, um vor den sie bedrohenden Gefahren beschützt zu werden, aber es ist nicht der einzige Widerspruch, der in der Behandlung königlicher Personen bei den Wilden zutage tritt. Diese Völker halten es auch für notwendig, ihre Könige zu überwachen, daß sie ihre Kräfte im rechten Sinne verwenden; sie sind ihrer guten Intentionen oder ihrer Gewissenhaftigkeit keineswegs sicher. Ein Zug von Mißtrauen mengt sich der Motivierung der Tabuvorschriften für den König bei. „Die Idee, daß urzeitliches Königstum ein Despotismus ist,“ sagt Frazer,[⁵²](#freud-09-01-0523) „demzufolge das Volk nur für seinen Herrscher existiert, ist auf die Monarchien, die wir hier im Auge haben, ganz und gar nicht anwendbar. Im Gegenteile, in diesen lebt der Herrscher nur für seine Untertanen; sein Leben hat einen Wert nur so lange, als er die Pflichten seiner Stellung erfüllt, den Lauf der Natur zum Besten seines Volkes regelt. Sobald er darin nachläßt oder versagt, wandeln sich die Sorgfalt, die Hingebung, die religiöse Verehrung, deren Gegenstand er bisher im ausgiebigsten Maße war, in Haß und Verachtung um. Er wird schmählich davongejagt und mag froh sein, wenn er das nackte Leben rettet. Heute noch als Gott verehrt, mag es ihm passieren, morgen als Verbrecher erschlagen zu werden. Aber wir haben kein Recht, dies veränderte Benehmen seines Volkes als Unbeständigkeit oder Widerspruch zu verurteilen, das Volk bleibt vielmehr durchaus konsequent. Wenn ihr König ihr Gott ist, so denken sie, muß er sich auch als ihr Beschützer erweisen; und wenn er sie nicht beschützen will, soll er einem anderen, der bereitwilliger ist, den Platz räumen. Solange er aber ihren Erwartungen entspricht, kennt ihre Sorgfalt für ihn keine Grenzen, und sie nötigen ihn dazu, sich selbst mit der gleichen Fürsorge zu behandeln. Ein solcher König lebt wie eingemauert hinter einem System von Zeremoniell und Etikette, eingesponnen in ein Netz von Gebräuchen und Verboten, deren Absicht keineswegs dahin geht, seine Würde zu erhöhen, noch weniger sein Wohlbehagen zu steigern, sondern die einzig und allein bezwecken, ihn vor Schritten zurückzuhalten, welche die Harmonie der Natur stören und so ihn, sein Volk und das ganze Weltall gleichzeitig zugrunde richten könnten. Diese Vorschriften, weit entfernt, seinem Behagen zu dienen, mengen sich in jede seiner Handlungen, heben seine Freiheit auf und machen ihm das Leben, das sie angeblich versichern wollen, zur Bürde und zur Qual.“
 
 <!-- id: freud-09-01-0523 -->
-
-<a id="freud-09-01-0523"></a>
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
@@ -2437,8 +2029,6 @@ Es erscheint ein offenbarer Widerspruch, daß Personen von solcher Machtvollkomm
 
 <!-- id: freud-09-01-0149 -->
 
-<a id="freud-09-01-0149"></a>
-
 <!-- gw-pages: 57,58 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 207 -->
@@ -2447,8 +2037,6 @@ Es erscheint ein offenbarer Widerspruch, daß Personen von solcher Machtvollkomm
 Eines der grellsten Beispiele von solcher Fesselung und Lähmung eines heiligen Herrschers durch das Tabuzeremoniell scheint in der Lebensweise des Mikado von Japan in früheren Jahrhunderten erzielt worden zu sein. Eine Beschreibung, die jetzt über zweihundert Jahre alt ist,[⁵³](#freud-09-01-0524) erzählt: „Der Mikado glaubt, daß es seiner Würde und Heiligkeit nicht angemessen sei, den Boden mit den Füßen zu berühren; wenn er also irgendwohin gehen will, muß er auf den Schultern von Männern hingetragen werden. Es geht aber noch viel weniger an, daß er seine heilige Person der freien Luft aussetze, und die Sonne wird der Ehre nicht gewürdigt, auf sein Haupt zu scheinen. Allen Teilen seines Körpers wird eine so hohe Heiligkeit zugeschrieben, daß weder sein Haupthaar, noch sein Bart geschoren und seine Nägel nicht geschnitten werden dürfen. Damit er aber nicht zu sehr verwahrlose, waschen sie ihn nachts, wenn er schläft: sie sagen, was man in diesem Zustand von seinem Körper nimmt, kann nur als gestohlen aufgefaßt werden, und ein solcher Diebstahl tut seiner Würde und Heiligkeit keinen Eintrag. In noch früheren Zeiten mußte er jeden Vormittag einige Stunden lang mit der Kaiserkrone auf dem Haupte auf dem Throne sitzen, aber er mußte sitzen wie eine Statue, ohne Hände, Füße, Kopf oder Augen zu bewegen; nur so, meinte man, könne er Ruhe und Frieden im Reiche erhalten. Wenn er unseligerweise sich nach der einen oder der anderen Seite wenden sollte, oder eine Zeitlang den Blick bloß auf einen Teil seines Reiches richtete, so würden Krieg, Hungersnot, Feuer, Pest oder sonst ein großes Unheil hereinbrechen, um das Land zu verheeren.“
 
 <!-- id: freud-09-01-0524 -->
-
-<a id="freud-09-01-0524"></a>
 
 <!-- gw-pages: 57 -->
 <!-- gw-status: collated -->
@@ -2462,8 +2050,6 @@ Eines der grellsten Beispiele von solcher Fesselung und Lähmung eines heiligen 
 
 <!-- id: freud-09-01-0150 -->
 
-<a id="freud-09-01-0150"></a>
-
 <!-- gw-pages: 58,59 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 209 -->
@@ -2472,8 +2058,6 @@ Eines der grellsten Beispiele von solcher Fesselung und Lähmung eines heiligen 
 Einige der Tabu, denen barbarische Könige unterworfen sind, mahnen lebhaft an die Beschränkungen der Mörder. In Shark Point bei Kap Padron in Unter-Guinea (Westafrika) lebt ein Priesterkönig, Kukulu, allein in einem Wald. Er darf kein Weib berühren, auch sein Haus nicht verlassen, ja nicht einmal von seinem Stuhl aufstehen, in dem er sitzend schlafen muß. Wenn er sich niederlegte, würde der Wind aufhören und die Schiffahrt gestört sein. Seine Funktion ist es, die Stürme in Schranken zu halten und im allgemeinen für einen gleichmäßig gesunden Zustand der Atmosphäre zu sorgen.[⁵⁴](#freud-09-01-0525) Je mächtiger ein König von Loango ist, sagt Bastian, desto mehr Tabu muß er beobachten. Auch der Thronfolger ist von Kindheit an an sie gebunden, aber sie häufen sich um ihn, während er heranwächst; im Momente der Thronbesteigung ist er von ihnen erstickt.
 
 <!-- id: freud-09-01-0525 -->
-
-<a id="freud-09-01-0525"></a>
 
 <!-- gw-pages: 58 -->
 <!-- gw-status: collated -->
@@ -2487,8 +2071,6 @@ Einige der Tabu, denen barbarische Könige unterworfen sind, mahnen lebhaft an d
 
 <!-- id: freud-09-01-0151 -->
 
-<a id="freud-09-01-0151"></a>
-
 <!-- gw-pages: 59 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 211 -->
@@ -2498,8 +2080,6 @@ Unser Raum gestattet es nicht und unser Interesse erfordert es nicht, daß wir i
 
 <!-- id: freud-09-01-0152 -->
 
-<a id="freud-09-01-0152"></a>
-
 <!-- gw-pages: 59 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 212 -->
@@ -2508,8 +2088,6 @@ Unser Raum gestattet es nicht und unser Interesse erfordert es nicht, daß wir i
 Der Flamen Dialis, der Oberpriester des Jupiter im alten Rom, hatte eine außerordentlich große Anzahl von Tabugeboten zu beobachten. Er durfte nicht reiten, kein Pferd, keine Bewaffneten sehen, keinen Ring tragen, der nicht zerbrochen war, keinen Knoten an seinen Gewändern haben, Weizenmehl und Sauerteig nicht berühren, eine Ziege, einen Hund, rohes Fleisch, Bohnen und Efeu nicht einmal beim Namen nennen; sein Haar durfte nur von einem freien Mann mit einem Bronzemesser geschnitten, seine Haare und Nägelabfälle mußten unter einem glückbringenden Baum vergraben werden; er durfte keinen Toten anrühren, nicht unbedeckten Hauptes unter freiem Himmel stehen u.dgl. Seine Frau, die Flaminica, hatte überdies ihre eigenen Verbote: Sie durfte auf einer gewissen Art von Treppen nicht höher als drei Stufen steigen, an gewissen Festtagen ihr Haar nicht kämmen; das Leder ihrer Schuhe durfte von keinem Tier genommen werden, das eines natürlichen Todes gestorben war, sondern nur von einem geschlachteten oder geopferten; wenn sie Donner hörte, war sie unrein, bis sie ein Sühnopfer dargebracht hatte.[⁵⁵](#freud-09-01-0526)
 
 <!-- id: freud-09-01-0526 -->
-
-<a id="freud-09-01-0526"></a>
 
 <!-- gw-pages: 59 -->
 <!-- gw-status: collated -->
@@ -2523,8 +2101,6 @@ Der Flamen Dialis, der Oberpriester des Jupiter im alten Rom, hatte eine außero
 
 <!-- id: freud-09-01-0153 -->
 
-<a id="freud-09-01-0153"></a>
-
 <!-- gw-pages: 60 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 214 -->
@@ -2533,8 +2109,6 @@ Der Flamen Dialis, der Oberpriester des Jupiter im alten Rom, hatte eine außero
 Die alten Könige von Irland waren einer Reihe von höchst sonderbaren Beschränkungen unterworfen, von deren Einhaltung aller Segen, von deren Übertretung alles Unheil für das Land erwartet wurde. Das vollständige Verzeichnis dieser Tabu ist in dem Book of Rights gegeben, dessen älteste handschriftliche Exemplare die Jahreszahlen 1390 und 1418 tragen. Die Verbote sind äußerst detailliert, betreffen gewisse Tätigkeiten an bestimmten Orten und zu bestimmten Zeiten; in dieser Stadt darf der König nicht an einem gewissen Wochentag weilen, jenen Fluß nicht um eine genannte Stunde übersetzen, nicht volle neun Tage auf einer gewissen Ebene lagern u. dgl.[⁵⁶](#freud-09-01-0527)
 
 <!-- id: freud-09-01-0527 -->
-
-<a id="freud-09-01-0527"></a>
 
 <!-- gw-pages: 60 -->
 <!-- gw-status: collated -->
@@ -2548,8 +2122,6 @@ Die alten Könige von Irland waren einer Reihe von höchst sonderbaren Beschrän
 
 <!-- id: freud-09-01-0154 -->
 
-<a id="freud-09-01-0154"></a>
-
 <!-- gw-pages: 60,61 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 216 -->
@@ -2558,8 +2130,6 @@ Die alten Könige von Irland waren einer Reihe von höchst sonderbaren Beschrän
 Die Härte der Tabubeschränkungen für die Priesterkönige hat bei vielen wilden Völkern eine Folge gehabt, die historisch bedeutsam und für unsere Gesichtspunkte besonders interessant ist. Die Priersterkönigswürde hörte auf, etwas Begehrenswertes zu sein; wem sie bevorstand, der wandte oft alle Mittel an, um ihr zu entgehen. So wird es auf Combodscha, wo es einen Feuer- und einen Wasserkönig gibt, oft notwendig, die Nachfolger mit Gewalt zur Annahme der Würde zu zwingen. Auf Nine oder Savage Island, einer Koralleninsel im Stillen Ozean, kam die Monarchie tatsächlich zu Ende, weil sich niemand mehr bereit finden wollte, das verantwortliche und gefährliche Amt zu übernehmen. In manchen Teilen von Westafrika wird nach dem Tode des Königs ein geheimes Konzil abgehalten, um den Nachfolger zu bestimmen. Der, auf welchen die Wahl fällt, wird gepackt, gebunden und im Fetischhaus in Gewahrsam gehalten, bis er sich bereit erklärt hat, die Krone anzunehmen. Gelegentlich findet der präsumtive Thronfolger Mittel und Wege, um sich der ihm zugedachten Ehre zu entziehen; so wird von einem Häuptling berichtet, daß er Tag und Nacht Waffen zu tragen pflegte, um jedem Versuch, ihn auf den Thron zu setzen, mit Gewalt zu widerstehen.[⁵⁷](#freud-09-01-0528) Bei den Negern von Sierra Leone ward das Widerstreben gegen die Annahme der Königswürde so groß, daß die meisten Stämme genötigt waren, Fremde zu ihren Königen zu machen.
 
 <!-- id: freud-09-01-0528 -->
-
-<a id="freud-09-01-0528"></a>
 
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
@@ -2573,8 +2143,6 @@ Die Härte der Tabubeschränkungen für die Priesterkönige hat bei vielen wilde
 
 <!-- id: freud-09-01-0155 -->
 
-<a id="freud-09-01-0155"></a>
-
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 218 -->
@@ -2583,8 +2151,6 @@ Die Härte der Tabubeschränkungen für die Priesterkönige hat bei vielen wilde
 Frazer führt es auf diese Verhältnisse zurück, daß sich in der Entwicklung der Geschichte endlich eine Scheidung des ursprünglichen Priesterkönigtums in eine geistliche und weltliche Macht vollzog. Die von der Bürde ihrer Heiligkeit erdrückten Könige wurden unfähig, die Herrschaft in realen Dingen auszuüben, und mußten diese geringeren, aber tatkräftigen Personen überlassen, welche bereit waren, auf die Ehren der Königswürde zu verzichten. Aus diesen erwuchsen dann die weltlichen Herrscher, während die nun praktisch bedeutungslose geistliche Oberhoheit den früheren Tabukönigen verblieb. Es ist bekannt, wieweit diese Aufstellung in der Geschichte des alten Japans Bestätigung findet.
 
 <!-- id: freud-09-01-0156 -->
-
-<a id="freud-09-01-0156"></a>
 
 <!-- gw-pages: 61,62 -->
 <!-- gw-status: collated -->
@@ -2595,8 +2161,6 @@ Wenn wir nun das Bild der Beziehungen der primitiven Menschen zu ihren Herrscher
 
 <!-- id: freud-09-01-0157 -->
 
-<a id="freud-09-01-0157"></a>
-
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 220 -->
@@ -2606,8 +2170,6 @@ Es liegt nahe, folgende Erklärung für das komplizierte und widerspruchsvolle V
 
 <!-- id: freud-09-01-0158 -->
 
-<a id="freud-09-01-0158"></a>
-
 <!-- gw-pages: 62,63,64 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 221 -->
@@ -2616,8 +2178,6 @@ Es liegt nahe, folgende Erklärung für das komplizierte und widerspruchsvolle V
 Das wäre soweit gut, aber die psychoanalytische Technik wird gestatten, tiefer in den Zusammenhang einzudringen und Näheres über die Natur dieser mannigfaltigen Tendenzen auszusagen. Wenn wir den geschilderten Sachverhalt der Analyse unterziehen, gleichsam als ob er sich im Symptombild einer Neurose fände, so werden wir zunächst an das Übermaß von ängstlicher Sorge anknüpfen, welches als Begründung des Tabuzeremoniells ausgegeben wird. Dies Vorkommen einer solchen Überzärtlichkeit ist in der Neurose, speziell bei der Zwangsneurose, die wir in erster Linie zum Vergleich heranziehen, sehr gewöhnlich. Ihre Herkunft ist uns sehr wohl verständlich geworden. Sie tritt überall dort auf, wo außer der vorherrschenden Zärtlichkeit eine gegensätzliche aber unbewußte Strömung von Feindseligkeit besteht, also der typische Fall der ambivalenten Gefühlseinstellung realisiert ist. Dann wird die Feindseligkeit überschrieen durch eine übermäßige Steigerung der Zärtlichkeit, die sich als Ängstlichkeit äußert und die zwanghaft wird, weil sie sonst ihrer Aufgabe, die unbewußte Gegenströmung in der Verdrängung zu erhalten, nicht genügen würde. Jeder Psychoanalytiker hat es erfahren, mit welcher Sicherheit die ängstliche Überzärtlichkeit unter den unwahrscheinlichsten Verhältnissen, z. B. zwischen Mutter und Kind oder bei zärtlichen Eheleuten, diese Auflösung gestattet. Auf die Behandlung der privilegierten Personen angewendet, ergäbe sich die Einsicht, daß der Verehrung, ja Vergötterung derselben im Unbewußten eine intensive feindselige Strömung entgegensteht, daß also hier, wie wir es erwartet haben, die Situation der ambivalenten Gefühlseinstellung verwirklicht ist. Das Mißtrauen, welches als Beitrag zur Motivierung der Königstabu unabweisbar erscheint, wäre eine andere direktere Äußerung derselben unbewußten Feindseligkeit. Ja, wir wären — infolge der Mannigfaltigkeit der Endausgänge eines solchen Konflikts bei verschiedenen Völkern — nicht um Beispiele verlegen, in denen uns der Nachweis einer solchen Feindseligkeit noch viel leichter fiele. Die wilden Timmes von Sierra Leone, hören wir bei Frazer,[⁵⁸](#freud-09-01-0529) haben sich das Recht vorbehalten, ihren gewählten König am Abend vor seiner Krönung durchzuprügeln, und sie bedienen sich dieses konstitutionellen Vorrechtes mit solcher Gründlichkeit, daß der unglückliche Herrscher gelegentlich seine Erhebung auf den Thron um nicht lange Zeit überlebt, daher haben es sich die Großen des Volkes zur Regel gemacht, wenn sie einen Groll gegen einen bestimmten Mann haben, diesen zum König zu wählen. Immerhin wird auch in solchen grellen Fällen die Feindseligkeit sich nicht als solche bekennen, sondern sich als Zeremoniell gebärden.
 
 <!-- id: freud-09-01-0529 -->
-
-<a id="freud-09-01-0529"></a>
 
 <!-- gw-pages: 63 -->
 <!-- gw-status: collated -->
@@ -2631,8 +2191,6 @@ Das wäre soweit gut, aber die psychoanalytische Technik wird gestatten, tiefer 
 
 <!-- id: freud-09-01-0159 -->
 
-<a id="freud-09-01-0159"></a>
-
 <!-- gw-pages: 64 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 223 -->
@@ -2641,8 +2199,6 @@ Das wäre soweit gut, aber die psychoanalytische Technik wird gestatten, tiefer 
 Ein anderes Stück im Verhalten der Primitiven gegen ihre Herrscher ruft die Erinnerung an einen Vorgang wach, der, in der Neurose allgemein verbreitet, in dem sogenannten Verfolgungswahn offen zutage tritt. Es wird hier die Bedeutung einer bestimmten Person außerordentlich erhöht, ihre Machtvollkommenheit ins Unwahrscheinliche gesteigert, um ihr desto eher die Verantwortlichkeit für alles Widrige, was dem Kranken widerfährt, aufladen zu können. Eigentlich verfahren ja die Wilden mit ihren Königen nicht anders, wenn sie ihnen die Macht über Regen und Sonnenschein, Wind und Wetter zuschreiben und sie dann absetzen oder töten, weil die Natur ihre Erwartungen auf eine gute Jagd oder eine reiche Ernte enttäuscht hat: Das Vorbild, welches der Paranoiker im Verfolgungswahn wiederherstellt, liegt im Verhältnis des Kindes zu seinem Vater. Dem Vater kommt eine derartige Machtfülle in der Vorstellung des Sohnes regelmäßig zu, und es zeigt sich, daß das Mißtrauen gegen den Vater mit seiner Hochschätzung innig verknüpft ist. Wenn der Paranoiker eine Person seiner Lebensbeziehungen zu seinem „Verfolger“ ernennt, so hebt er sie damit in die Väterreihe, bringt sie unter die Bedingungen, die ihm gestatten, sie für alles Unglück seiner Empfindung verantwortlich zu machen. So mag uns diese zweite Analogie zwischen dem Wilden und dem Neurotiker die Einsicht ahnen lassen, wie vieles im Verhältnis des Wilden zu seinem Herrscher aus der infantilen Einstellung des Kindes zum Vater hervorgeht.
 
 <!-- id: freud-09-01-0160 -->
-
-<a id="freud-09-01-0160"></a>
 
 <!-- gw-pages: 65 -->
 <!-- gw-status: collated -->
@@ -2653,8 +2209,6 @@ Den stärksten Anhaltspunkt für unsere Betrachtungsweise, welche die Tabuverbot
 
 <!-- id: freud-09-01-0161 -->
 
-<a id="freud-09-01-0161"></a>
-
 <!-- gw-pages: 65,66 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 225 -->
@@ -2663,8 +2217,6 @@ Den stärksten Anhaltspunkt für unsere Betrachtungsweise, welche die Tabuverbot
 Warum die Gefühlseinstellung gegen die Herrscher einen so mächtigen unbewußten Beitrag von Feindseligkeit enthalten sollte, ist ein sehr interessantes, aber die Grenzen dieser Arbeit überschreitendes Problem. Den Hinweis auf den infantilen Vaterkomplex haben wir bereits gegeben; fügen wir hinzu, daß die Verfolgung der Vorgeschichte des Königtums uns die entscheidenden Aufklärungen bringen müßte. Nach Frazers eindrucksvollen, aber nach eigenem Zugeständnis nicht ganz zwingenden Erörterungen waren die ersten Könige Fremde, die nach kurzer Herrschaft zum Opfertod bei feierlichen Festen als Repräsentanten der Gottheit bestimmt waren.[⁵⁹](#freud-09-01-0530) Noch die Mythen des Christentums wären von der Nachwirkung dieser Entwicklungsgeschichte der Könige berührt.
 
 <!-- id: freud-09-01-0530 -->
-
-<a id="freud-09-01-0530"></a>
 
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
@@ -2678,8 +2230,6 @@ Warum die Gefühlseinstellung gegen die Herrscher einen so mächtigen unbewußte
 
 <!-- id: freud-09-01-0162 -->
 
-<a id="freud-09-01-0162"></a>
-
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 227 -->
@@ -2688,8 +2238,6 @@ Warum die Gefühlseinstellung gegen die Herrscher einen so mächtigen unbewußte
 ## c) Das Tabu der Toten
 
 <!-- id: freud-09-01-0163 -->
-
-<a id="freud-09-01-0163"></a>
 
 <!-- gw-pages: 66 -->
 <!-- gw-status: collated -->
@@ -2700,8 +2248,6 @@ Wir wissen, daß die Toten mächtige Herrscher sind; wir werden vielleicht ersta
 
 <!-- id: freud-09-01-0164 -->
 
-<a id="freud-09-01-0164"></a>
-
 <!-- gw-pages: 66,67 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 229 -->
@@ -2711,8 +2257,6 @@ Das Tabu der Toten erweist, wenn wir auf dem Boden des Vergleiches mit der Infek
 
 <!-- id: freud-09-01-0165 -->
 
-<a id="freud-09-01-0165"></a>
-
 <!-- gw-pages: 67 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 230 -->
@@ -2721,8 +2265,6 @@ Das Tabu der Toten erweist, wenn wir auf dem Boden des Vergleiches mit der Infek
 Die Tabugebräuche nach der körperlichen Berührung von Toten sind in ganz Polynesien, Melanesien und in einem Teil von Afrika die nämlichen; ihr konstantestes Stück ist das Verbot, Nahrung selbst zu berühren, und die sich daraus ergebende Notwendigkeit, von anderen gefüttert zu werden. Es ist bemerkenswert, daß in Polynesien oder vielleicht nur in Hawaii[⁶⁰](#freud-09-01-0531) Priesterkönige während der Ausübung heiliger Handlungen denselben Beschränkungen unterlagen. Bei den Tabu der Toten auf Tonga tritt die Abstufung und allmähliche Aufhebung der Verbote durch die eigene Tabukraft sehr deutlich hervor. Wer den Leichnam eines toten Häuptlings berührt hatte, war durch zehn Monate unrein; wenn er aber selbst ein Häuptling war, nur durch drei, vier oder fünf Monate, je nach dem Rang des Verstorbenen; aber wenn es sich um die Leiche des vergötterten Oberhäuptlings handelte, wurden selbst die größten Häuptlinge durch zehn Monate tabu. Die Wilden glauben fest daran, daß, wer solche Tabuvorschriften übertritt, schwer erkranken und sterben muß, so fest, daß sie nach der Meinung eines Beobachters noch niemals den Versuch gewagt haben, sich vom Gegenteil zu überzeugen.[⁶¹](#freud-09-01-0532)
 
 <!-- id: freud-09-01-0531 -->
-
-<a id="freud-09-01-0531"></a>
 
 <!-- gw-pages: 67 -->
 <!-- gw-status: collated -->
@@ -2736,8 +2278,6 @@ Die Tabugebräuche nach der körperlichen Berührung von Toten sind in ganz Poly
 
 <!-- id: freud-09-01-0532 -->
 
-<a id="freud-09-01-0532"></a>
-
 <!-- gw-pages: 67 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 232 -->
@@ -2750,8 +2290,6 @@ Die Tabugebräuche nach der körperlichen Berührung von Toten sind in ganz Poly
 
 <!-- id: freud-09-01-0166 -->
 
-<a id="freud-09-01-0166"></a>
-
 <!-- gw-pages: 68 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 233 -->
@@ -2760,8 +2298,6 @@ Die Tabugebräuche nach der körperlichen Berührung von Toten sind in ganz Poly
 Im wesentlichen gleichartig, aber für unsere Zwecke interessanter sind die Tabubeschränkungen jener Personen, deren Berührung mit den Toten im übertragenen Sinne zu verstehen ist, der trauernden Angehörigen, der Witwer und Witwen. Sehen wir in den bisher erwähnten Vorschriften nur den typischen Ausdruck der Virulenz und der Ausbreitungsfähigkeit des Tabu, so schimmern in den nun mitzuteilenden die Motive der Tabu durch, und zwar sowohl die vorgeblichen als auch solche, die wir für die tiefliegenden, echten halten dürfen.
 
 <!-- id: freud-09-01-0167 -->
-
-<a id="freud-09-01-0167"></a>
 
 <!-- gw-pages: 68 -->
 <!-- gw-status: collated -->
@@ -2772,8 +2308,6 @@ Bei den Shuswap in Britisch-Kolumbia müssen Witwen und Witwer während ihrer Tr
 
 <!-- id: freud-09-01-0168 -->
 
-<a id="freud-09-01-0168"></a>
-
 <!-- gw-pages: 68,69 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 235 -->
@@ -2782,8 +2316,6 @@ Bei den Shuswap in Britisch-Kolumbia müssen Witwen und Witwer während ihrer Tr
 Bei den Agutainos, die auf Palawan, einer der Philippinen, wohnen, darf eine Witwe ihre Hütte die ersten sieben oder acht Tage nach dem Todesfall nicht verlassen, es sei denn zur Nachtzeit, wenn sie Begegnungen nicht zu erwarten hat. Wer sie erschaut, gerät in Gefahr augenblicklich zu sterben, und darum warnt sie selbst vor ihrer Annäherung, indem sie bei jedem Schritt mit einem hölzernen Stab gegen die Bäume schlägt; diese Bäume aber verdorren. Worin die Gefährlichkeit einer solchen Witwe bestehen mag, wird uns durch eine andere Beobachtung erläutert. Im Mekeobezirk von Britisch-Neuguinea wird ein Witwer aller bürgerlichen Rechte verlustig und lebt für eine Weile wie ein Ausgestoßener. Er darf keinen Garten bebauen, sich nicht öffentlich zeigen, das Dorf und die Straße nicht betreten. Er schleicht wie ein wildes Tier im hohen Gras oder im Gebüsch umher, und muß sich im Dickicht verstecken, wenn er jemanden, besonders aber ein Weib, herannahen sieht. Diese letztere Andeutung macht es uns leicht, die Gefährlichkeit des Witwers oder der Witwe auf die Gefahr der Versuchung zurückzuführen. Der Mann, der sein Weib verloren hat, soll dem Begehren nach einem Ersatz ausweichen; die Witwe hat mit demselben Wunsch zu kämpfen und mag überdies als herrenlos die Begehrlichkeit anderer Männer erwecken. Jede solche Ersatzbefriedigung läuft gegen den Sinn der Trauer; sie müßte den Zorn des Geistes auflodern lassen.[⁶²](#freud-09-01-0533)
 
 <!-- id: freud-09-01-0533 -->
-
-<a id="freud-09-01-0533"></a>
 
 <!-- gw-pages: 69 -->
 <!-- gw-status: collated -->
@@ -2797,8 +2329,6 @@ Bei den Agutainos, die auf Palawan, einer der Philippinen, wohnen, darf eine Wit
 
 <!-- id: freud-09-01-0169 -->
 
-<a id="freud-09-01-0169"></a>
-
 <!-- gw-pages: 69 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 237 -->
@@ -2808,8 +2338,6 @@ Eines der befremdendsten, aber auch lehrreichsten Tabugebräuche der Trauer bei 
 
 <!-- id: freud-09-01-0170 -->
 
-<a id="freud-09-01-0170"></a>
-
 <!-- gw-pages: 69,70 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 238 -->
@@ -2818,8 +2346,6 @@ Eines der befremdendsten, aber auch lehrreichsten Tabugebräuche der Trauer bei 
 Außer bei den Australiern und Polynesiern, welche uns die Tabugebräuche in ihrer besten Erhaltung zu zeigen pflegen, findet sich dieses Verbot bei so entfernten und einander so fremden Völkern wie die Samojeden in Sibirien und die Todas in Südindien, die Mongolen der Tartarei und die Tuaregs der Sahara, die Aino in Japan und die Akamba und Nandi in Zentralafrika, die Tinguanen auf den Philippinen und die Einwohner der Nikobarischen Inseln, von Madagaskar und Borneo.[⁶³](#freud-09-01-0534) Bei einigen dieser Völker gilt das Verbot und die aus ihm sich ableitenden Folgen nur für die Zeit der Trauer, bei anderen bleibt es permanent, doch scheint es in allen Fällen mit der Entfernung vom Zeitpunkte des Todesfalles abzublassen.
 
 <!-- id: freud-09-01-0534 -->
-
-<a id="freud-09-01-0534"></a>
 
 <!-- gw-pages: 70 -->
 <!-- gw-status: collated -->
@@ -2833,8 +2359,6 @@ Außer bei den Australiern und Polynesiern, welche uns die Tabugebräuche in ihr
 
 <!-- id: freud-09-01-0171 -->
 
-<a id="freud-09-01-0171"></a>
-
 <!-- gw-pages: 70,71 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 240 -->
@@ -2843,8 +2367,6 @@ Außer bei den Australiern und Polynesiern, welche uns die Tabugebräuche in ihr
 Die Vermeidung des Namens des Verstorbenen wird in der Regel außerordentlich streng gehandhabt. So gilt es bei manchen südamerikanischen Stämmen als die schwerste Beleidigung der Überlebenden, den Namen des verstorbenen Angehörigen vor ihnen auszusprechen, und die darauf gesetzte Strafe ist nicht geringer als die für eine Mordtat selbst festgesetzte.[⁶⁴](#freud-09-01-0535) Warum die Nennung des Namens so verabscheut werden sollte, ist zunächst nicht leicht zu erraten, aber die mit ihr verbundenen Gefahren haben eine ganze Reihe von Auskunftsmitteln entstehen lassen, die nach verschiedenen Richtungen interessant und bedeutungsvoll sind. So sind die Masai in Afrika auf die Ausflucht gekommen, den Namen des Verstorbenen unmittelbar nach seinem Tode zu ändern; er darf nun ohne Scheu mit dem neuen Namen erwähnt werden, während alle Verbote an den alten geknüpft bleiben. Es scheint dabei vorausgesetzt, daß der Geist seinen neuen Namen nicht kennt und nicht erfahren wird. Die australischen Stämme an der Adelaide und der Encounter Bay sind in ihrer Vorsicht so konsequent, daß nach einem Todesfall alle Personen ihre Namen gegen einen anderen vertauschen, welche ebenso oder sehr ähnlich geheißen haben wie der Verstorbene. Manchmal wird in weiterer Ausdehnung derselben Erwägung die Namensänderung nach einem Todesfall bei allen Angehörigen des Verstorbenen vorgenommen, ohne Rücksicht auf den Gleichklang der Namen, so bei einigen Stämmen in Victoria und in Nordwestamerika. Ja bei den Guaycurus in Paraguay pflegte der Häuptling bei so traurigem Anlaß allen Mitgliedern des Stammes neue Namen zu geben, die sie fortan erinnerten, als ob sie sie von jeher getragen hätten.[⁶⁵](#freud-09-01-0536)
 
 <!-- id: freud-09-01-0535 -->
-
-<a id="freud-09-01-0535"></a>
 
 <!-- gw-pages: 70 -->
 <!-- gw-status: collated -->
@@ -2858,8 +2380,6 @@ Die Vermeidung des Namens des Verstorbenen wird in der Regel außerordentlich st
 
 <!-- id: freud-09-01-0536 -->
 
-<a id="freud-09-01-0536"></a>
-
 <!-- gw-pages: 71 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 242 -->
@@ -2872,8 +2392,6 @@ Die Vermeidung des Namens des Verstorbenen wird in der Regel außerordentlich st
 
 <!-- id: freud-09-01-0172 -->
 
-<a id="freud-09-01-0172"></a>
-
 <!-- gw-pages: 71 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 243 -->
@@ -2882,8 +2400,6 @@ Die Vermeidung des Namens des Verstorbenen wird in der Regel außerordentlich st
 Ferner, wenn der Name des Verstorbenen sich mit der Bezeichnung eines Tieres, Gegenstandes usw. gedeckt hatte, erschien es manchen unter den angeführten Völkern notwendig, auch diese Tiere und Objekte neu zu benennen, damit man beim Gebrauch dieser Worte nicht an den Verstorbenen erinnert werde. Daraus mußte sich eine nie zur Ruhe kommende Veränderung des Sprachschatzes ergeben, die den Missionären Schwierigkeiten genug bereitete, besonders wo die Namensverpönung eine permanente war. In den sieben Jahren, die der Missionär Dobrizhofer bei den Abiponen in Paraguay verbrachte, wurde der Name für Jaguar dreimal abgeändert, und die Worte für Krokodil, Dornen und Tierschlachten hatten ähnliche Schicksale.[⁶⁶](#freud-09-01-0537) Die Scheu, einen Namen auszusprechen, der einem Verstorbenen angehört hat, dehnt sich aber auch nach der Richtung hin aus, daß man alles zu erwähnen vermeidet, wobei dieser Verstorbene eine Rolle spielte, und als bedeutsame Folge dieses Unterdrückungsprozesses ergibt sich, daß diese Völker keine Tradition, keine historischen Reminiszenzen haben und einer Erforschung ihrer Vorgeschichte die größten Schwierigkeiten in den Weg legen. Bei einer Reihe dieser primitiven Völker haben sich aber auch kompensierende Gebräuche eingebürgert, um die Namen der Verstorbenen nach einer langen Zeit von Trauer wieder zu erwecken, indem man sie an Kinder verleiht, die als die Wiedergeburt der Toten betrachtet werden.
 
 <!-- id: freud-09-01-0537 -->
-
-<a id="freud-09-01-0537"></a>
 
 <!-- gw-pages: 71 -->
 <!-- gw-status: collated -->
@@ -2897,8 +2413,6 @@ Ferner, wenn der Name des Verstorbenen sich mit der Bezeichnung eines Tieres, Ge
 
 <!-- id: freud-09-01-0173 -->
 
-<a id="freud-09-01-0173"></a>
-
 <!-- gw-pages: 71,72 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 245 -->
@@ -2907,8 +2421,6 @@ Ferner, wenn der Name des Verstorbenen sich mit der Bezeichnung eines Tieres, Ge
 Das Befremdende dieses Namentabu ermäßigt sich, wenn wir daran gemahnt werden, daß für die Wilden der Name ein wesentliches Stück und ein wichtiger Besitz der Persönlichkeit ist, daß sie dem Worte volle Dingbedeutung zuschreiben. Dasselbe tun, wie ich an anderen Orten ausgeführt habe, unsere Kinder, die sich darum niemals mit der Annahme einer bedeutungslosen Wortähnlichkeit begnügen, sondern konsequent schließen, wenn zwei Dinge mit gleichklingenden Namen genannt werden, so müßte damit eine tiefgehende Übereinstimmung zwischen beiden bezeichnet sein. Auch der zivilisierte Erwachsene mag an manchen Besonderheiten seines Benehmens noch erraten, daß er von dem Voll- und Wichtignehmen der Eigennamen nicht so weit entfernt ist, wie er glaubt, und daß sein Name in einer ganz besonderen Art mit seiner Person verwachsen ist. Es stimmt dann hiezu, wenn die psychoanalytische Praxis vielfachen Anlaß findet, auf die Bedeutung der Namen in der unbewußten Denktätigkeit hinzuweisen.[⁶⁷](#freud-09-01-0538)
 
 <!-- id: freud-09-01-0538 -->
-
-<a id="freud-09-01-0538"></a>
 
 <!-- gw-pages: 72 -->
 <!-- gw-status: collated -->
@@ -2922,8 +2434,6 @@ Das Befremdende dieses Namentabu ermäßigt sich, wenn wir daran gemahnt werden,
 
 <!-- id: freud-09-01-0174 -->
 
-<a id="freud-09-01-0174"></a>
-
 <!-- gw-pages: 72 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 247 -->
@@ -2932,8 +2442,6 @@ Das Befremdende dieses Namentabu ermäßigt sich, wenn wir daran gemahnt werden,
 Die Zwangsneurotiker benehmen sich dann, wie zu erwarten stand, in betreff der Namen ganz wie die Wilden. Sie zeigen die volle „Komplexempfindlichkeit“ gegen das Aussprechen und Anhören bestimmter Worte und Namen (ähnlich wie auch andere Neurotiker), und leiten aus ihrer Behandlung des eigenen Namens eine gute Anzahl von oft schweren Hemmungen ab. Eine solche Tabukranke, die ich kannte, hatte die Vermeidung angenommen, ihren Namen niederzuschreiben, aus Angst, er könnte in jemandes Hand geraten, der damit in den Besitz eines Stückes von ihrer Persönlichkeit gekommen wäre. In der krampfhaften Treue, durch die sie sich gegen die Versuchungen ihrer Phantasie schützen mußte, hatte sie sich das Gebot geschaffen, „nichts von ihrer Person herzugeben“. Dazu gehörte zunächst der Name, in weiterer Ausdehnung die Handschrift, und darum gab sie schließlich das Schreiben auf.
 
 <!-- id: freud-09-01-0175 -->
-
-<a id="freud-09-01-0175"></a>
 
 <!-- gw-pages: 72,73 -->
 <!-- gw-status: collated -->
@@ -2944,8 +2452,6 @@ So finden wir es nicht mehr auffällig, wenn von den Wilden der Name des Toten a
 
 <!-- id: freud-09-01-0176 -->
 
-<a id="freud-09-01-0176"></a>
-
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 249 -->
@@ -2955,8 +2461,6 @@ Die naheliegendste Erklärung würde auf das natürliche Grauen hinweisen, welch
 
 <!-- id: freud-09-01-0177 -->
 
-<a id="freud-09-01-0177"></a>
-
 <!-- gw-pages: 73,74 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 250 -->
@@ -2965,8 +2469,6 @@ Die naheliegendste Erklärung würde auf das natürliche Grauen hinweisen, welch
 Sie machen nämlich kein Hehl daraus, daß sie sich vor der Gegenwart und der Wiederkehr des Geistes des Verstorbenen fürchten; sie üben eine Menge von Zeremonien, um ihn fernzuhalten, ihn zu vertreiben.[⁶⁸](#freud-09-01-0539) Seinen Namen auszusprechen, dünkt ihnen eine Beschwörung, der seine Gegenwart auf dem Fuße folgen wird.[⁶⁹](#freud-09-01-0540) Sie tun darum folgerichtig alles, um einer solchen Beschwörung und Erweckung aus dem Wege zu gehen. Sie verkleiden sich, damit der Geist sie nicht erkenne,[⁷⁰](#freud-09-01-0541) oder sie entstellen seinen oder den eigenen Namen; sie wüten gegen den rücksichtslosen Fremden, der den Geist durch Nennung seines Namens auf seine Hinterbliebenen hetzt. Es ist unmöglich, der Folgerung auszuweichen, daß sie, nach Wundts Ausdruck, an der Furcht „vor seiner zum Dämon gewordenen Seele“ leiden.[⁷¹](#freud-09-01-0542)
 
 <!-- id: freud-09-01-0539 -->
-
-<a id="freud-09-01-0539"></a>
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
@@ -2980,8 +2482,6 @@ Sie machen nämlich kein Hehl daraus, daß sie sich vor der Gegenwart und der Wi
 
 <!-- id: freud-09-01-0540 -->
 
-<a id="freud-09-01-0540"></a>
-
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 252 -->
@@ -2993,8 +2493,6 @@ Sie machen nämlich kein Hehl daraus, daß sie sich vor der Gegenwart und der Wi
 > [69)](#freud-09-01-0177) Vielleicht ist hiezu die Bedingung zu fügen: solange noch etwas von seinen körperlichen Überresten existiert. Frazer, l. c., p. 372.
 
 <!-- id: freud-09-01-0541 -->
-
-<a id="freud-09-01-0541"></a>
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
@@ -3008,8 +2506,6 @@ Sie machen nämlich kein Hehl daraus, daß sie sich vor der Gegenwart und der Wi
 
 <!-- id: freud-09-01-0542 -->
 
-<a id="freud-09-01-0542"></a>
-
 <!-- gw-pages: 74 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 254 -->
@@ -3022,8 +2518,6 @@ Sie machen nämlich kein Hehl daraus, daß sie sich vor der Gegenwart und der Wi
 
 <!-- id: freud-09-01-0178 -->
 
-<a id="freud-09-01-0178"></a>
-
 <!-- gw-pages: 74 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 255 -->
@@ -3033,8 +2527,6 @@ Mit dieser Einsicht wären wir bei der Bestätigung der Auffassung Wundts angela
 
 <!-- id: freud-09-01-0179 -->
 
-<a id="freud-09-01-0179"></a>
-
 <!-- gw-pages: 74 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 256 -->
@@ -3043,8 +2535,6 @@ Mit dieser Einsicht wären wir bei der Bestätigung der Auffassung Wundts angela
 Die Voraussetzung dieser Lehre, daß das teure Familienmitglied mit dem Augenblicke seines Todes zum Dämon wird, von dem die Hinterbliebenen nur Feindseliges zu erwarten haben, und gegen dessen böse Gelüste sie sich mit allen Mitteln schützen müssen, ist so sonderbar, daß man ihr zunächst den Glauben versagen wird. Allein so ziemlich alle maßgebenden Autoren sind darin einig, den Primitiven diese Auffassung zuzuschreiben. Westermarck, der in seinem Werke: „Ursprung und Entwicklung der Moralbegriffe“ dem Tabu, nach meiner Schätzung, viel zu wenig Beachtung schenkt, äußert in dem Abschnitt: Verhalten gegen Verstorbene direkt: „Überhaupt läßt mich mein Tatsachenmaterial den Schluß ziehen, daß die Toten häufiger als Feinde denn als Freunde angesehen werden[⁷²](#freud-09-01-0543) und daß Jevons und Grant Allen im Irrtum sind mit ihrer Behauptung, man habe früher geglaubt, die Böswilligkeit der Toten richte sich in der Regel nur gegen Fremde, während sie für Leben und Ergehen ihrer Nachkommen und Clangenossen väterlich besorgt seien.“
 
 <!-- id: freud-09-01-0543 -->
-
-<a id="freud-09-01-0543"></a>
 
 <!-- gw-pages: 74 -->
 <!-- gw-status: collated -->
@@ -3058,8 +2548,6 @@ Die Voraussetzung dieser Lehre, daß das teure Familienmitglied mit dem Augenbli
 
 <!-- id: freud-09-01-0180 -->
 
-<a id="freud-09-01-0180"></a>
-
 <!-- gw-pages: 74,75 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 258 -->
@@ -3068,8 +2556,6 @@ Die Voraussetzung dieser Lehre, daß das teure Familienmitglied mit dem Augenbli
 R. Kleinpaul hat in einem eindrucksvollen Buche die Reste des alten Seelenglaubens bei den zivilisierten Völkern zur Darstellung des Verhältnisses zwischen den Lebendigen und den Toten verwertet.[⁷³](#freud-09-01-0544) Es gipfelt auch nach ihm in der Überzeugung, daß die Toten mordlustig die Lebendigen nach sich ziehen. Die Toten töten; das Skelett, als welches der Tod heute gebildet wird, stellt dar, daß der Tod selbst nur ein Toter ist. Nicht eher fühlte sich der Lebendige vor der Nachstellung des Toten sicher, als bis er ein trennendes Wasser zwischen sich und ihn gebracht hat. Daher begrub man die Toten gern auf Inseln, brachte sie auf die andere Seite eines Flusses; die Ausdrücke Diesseits und Jenseits sind hievon ausgegangen. Eine spätere Milderung hat die Böswilligkeit der Toten auf jene Kategorien beschränkt, denen man ein besonderes Recht zum Groll einräumen mußte, auf die Ermordeten, die ihren Mörder als böse Geister verfolgen, auf die in ungestillter Sehnsucht Gestorbenen wie die Bräute. Aber ursprünglich, meint Kleinpaul, waren alle Toten Vampyre, alle grollten den Lebenden und trachteten, ihnen zu schaden, sie des Lebens zu berauben. Der Leichnam hat überhaupt erst den Begriff eines bösen Geistes geliefert.
 
 <!-- id: freud-09-01-0544 -->
-
-<a id="freud-09-01-0544"></a>
 
 <!-- gw-pages: 75 -->
 <!-- gw-status: collated -->
@@ -3083,8 +2569,6 @@ R. Kleinpaul hat in einem eindrucksvollen Buche die Reste des alten Seelenglaube
 
 <!-- id: freud-09-01-0181 -->
 
-<a id="freud-09-01-0181"></a>
-
 <!-- gw-pages: 75,76 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 260 -->
@@ -3093,8 +2577,6 @@ R. Kleinpaul hat in einem eindrucksvollen Buche die Reste des alten Seelenglaube
 Die Annahme, die liebsten Verstorbenen wandelten sich nach dem Tode zu Dämonen, läßt offenbar eine weitere Fragestellung zu. Was bewog die Primitiven dazu, ihren teuren Toten eine solche Sinnesänderung zuzuschreiben? Warum machten sie sie zu Dämonen? Westermarck glaubt, diese Frage leicht zu beantworten[⁷⁴](#freud-09-01-0545) „Da der Tod zumeist für das schlimmste Unglück gehalten wird, das den Menschen treffen kann, glaubt man, daß die Abgeschiedenen mit ihrem Schicksal äußerst unzufrieden seien. Nach Auffassung der Naturvölker stirbt man nur durch Tötung, sei es gewaltsame, sei es durch Zauberei bewirkte, und schon deshalb sieht man die Seele als rachsüchtig und reizbar an; vermeintlich beneidet sie die Lebenden und sehnt sich nach der Gesellschaft der alten Angehörigen — es ist daher begreiflich, daß sie trachtet, sie durch Krankheiten zu töten, um mit ihnen vereinigt zu werden...
 
 <!-- id: freud-09-01-0545 -->
-
-<a id="freud-09-01-0545"></a>
 
 <!-- gw-pages: 75 -->
 <!-- gw-status: collated -->
@@ -3108,8 +2590,6 @@ Die Annahme, die liebsten Verstorbenen wandelten sich nach dem Tode zu Dämonen,
 
 <!-- id: freud-09-01-0182 -->
 
-<a id="freud-09-01-0182"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 262 -->
@@ -3118,8 +2598,6 @@ Die Annahme, die liebsten Verstorbenen wandelten sich nach dem Tode zu Dämonen,
 ... Eine weitere Erklärung der Bösartigkeit, die man den Seelen zuschreibt, liegt in der instinktiven Furcht vor diesen, welche Furcht ihrerseits das Ergebnis der Angst vor dem Tode ist.“
 
 <!-- id: freud-09-01-0546 -->
-
-<a id="freud-09-01-0546"></a>
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
@@ -3130,8 +2608,6 @@ Das Studium der psychoneurotischen Störungen weist uns auf eine umfassendere Er
 
 <!-- id: freud-09-01-0183 -->
 
-<a id="freud-09-01-0183"></a>
-
 <!-- gw-pages: 76,77 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 264 -->
@@ -3140,8 +2616,6 @@ Das Studium der psychoneurotischen Störungen weist uns auf eine umfassendere Er
 Wenn eine Frau ihren Mann, eine Tochter ihre Mutter durch den Tod verloren hat, so ereignet es sich nicht selten, daß die Überlebende von peinigenden Bedenken, die wir „Zwangsvorwürfe“ heißen, befallen wird, ob sie nicht selbst durch eine Unvorsichtigkeit oder Nachlässigkeit den Tod der geliebten Person verschuldet habe. Keine Erinnerung daran, wie sorgfältig sie den Kranken gepflegt, keine sachliche Zurückweisung der behaupteten Verschuldung vermag der Qual ein Ende zu machen, die etwa den pathologischen Ausdruck einer Trauer darstellt und mit der Zeit langsam abklingt. Die psychoanalytische Untersuchung solcher Fälle hat uns die geheimen Triebfedern des Leidens kennen gelehrt. Wir haben erfahren, daß diese Zwangsvorwürfe in gewissem Sinne berechtigt und nur darum gegen Widerlegung und Einspruch gefeit sind. Nicht als ob die Trauernde den Tod wirklich verschuldet oder die Vernachlässigung wirklich begangen hätte, wie es der Zwangsvorwurf behauptet; aber es war doch etwas in ihr vorhanden, ein ihr selbst unbewußter Wunsch, der mit dem Tode nicht unzufrieden war, und der ihn herbeigeführt hätte, wenn er im Besitze der Macht gewesen wäre. Gegen diesen unbewußten Wunsch reagiert nun der Vorwurf nach dem Tode der geliebten Person. Solche im Unbewußten versteckte Feindseligkeit hinter zärtlicher Liebe gibt es nun in fast allen Fällen von intensiver Bindung des Gefühls an eine bestimmte Person, es ist der klassische Fall, das Vorbild, der Ambivalenz menschlicher Gefühlsregungen. Von solcher Ambivalenz ist bei einem Menschen bald mehr, bald weniger in der Anlage vorgesehen; normalerweise ist es nicht so viel, daß die beschriebenen Zwangsvorwürfe daraus entstehen können. Wo sie aber ausgiebig angelegt ist, da wird sie sich gerade im Verhältnis zu den allergeliebtesten Personen, da, wo man es am wenigsten erwarten würde, manifestieren. Die Disposition zur Zwangsneurose, die wir in der Tabufrage so oft zum Vergleich herangezogen haben, denken wir uns durch ein besonders hohes Maß solcher ursprünglicher Gefühlsambivalenz ausgezeichnet.
 
 <!-- id: freud-09-01-0184 -->
-
-<a id="freud-09-01-0184"></a>
 
 <!-- gw-pages: 77,78 -->
 <!-- gw-status: collated -->
@@ -3152,8 +2626,6 @@ Wir kennen nun das Moment, welches uns das vermeintliche Dämonentum der frisch 
 
 <!-- id: freud-09-01-0185 -->
 
-<a id="freud-09-01-0185"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 266 -->
@@ -3162,8 +2634,6 @@ Wir kennen nun das Moment, welches uns das vermeintliche Dämonentum der frisch 
 Die Tabuvorschriften benehmen sich auch hier zwiespältig wie die neurotischen Symptome. Sie bringen einerseits durch ihren Charakter als Einschränkungen die Trauer zum Ausdruck, anderseits aber verraten sie sehr deutlich, was sie verbergen wollen, die Feindseligkeit gegen den Toten, die jetzt als Notwehr motiviert ist. Einen gewissen Anteil der Tabuverbote haben wir als Versuchungsangst verstehen gelernt. Der Tote ist wehrlos, das muß zur Befriedigung der feindseligen Gelüste an ihm reizen, und dieser Versuchung muß das Verbot entgegengesetzt werden.
 
 <!-- id: freud-09-01-0186 -->
-
-<a id="freud-09-01-0186"></a>
 
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
@@ -3174,8 +2644,6 @@ Westermarck hat aber Recht, wenn er für die Auffassung der Wilden keinen Unters
 
 <!-- id: freud-09-01-0187 -->
 
-<a id="freud-09-01-0187"></a>
-
 <!-- gw-pages: 78,79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 268 -->
@@ -3184,8 +2652,6 @@ Westermarck hat aber Recht, wenn er für die Auffassung der Wilden keinen Unters
 Wir haben vorhin einer Auffassung von Wundt widersprochen, welche das Wesen des Tabu in der Furcht vor den Dämonen findet, und doch haben wir soeben der Erklärung zugestimmt, welche das Tabu der Toten auf die Furcht vor der zum Dämon gewordenen Seele des Verstorbenen zurückführt. Das schiene ein Widerspruch: es wird uns aber nicht schwer werden, ihn aufzulösen. Wir haben die Dämonen zwar angenommen, aber nicht als etwas Letztes und für die Psychologie Unauflösbares gelten lassen. Wir sind gleichsam hinter die Dämonen gekommen, indem wir sie als Projektionen der feindseligen Gefühle erkannten, welche die Überlebenden gegen die Toten hegen.
 
 <!-- id: freud-09-01-0188 -->
-
-<a id="freud-09-01-0188"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -3196,8 +2662,6 @@ Die nach unserer gut begründeten Annahme zwiespältigen — zärtlichen und fei
 
 <!-- id: freud-09-01-0189 -->
 
-<a id="freud-09-01-0189"></a>
-
 <!-- gw-pages: 79,80 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 270 -->
@@ -3206,8 +2670,6 @@ Die nach unserer gut begründeten Annahme zwiespältigen — zärtlichen und fei
 Es ist nicht abzuweisen, daß dieser Projektionsvorgang, welcher die Verstorbenen zu böswilligen Feinden macht, eine Anlehnung an den reellen Feindseligkeiten findet, die man von letzteren erinnern und ihnen wirklich zum Vorwurf machen kann. Also an ihrer Härte, Herrschsucht, Ungerechtigkeit, und was sonst den Hintergrund auch der zärtlichsten Beziehungen unter den Menschen bildet. Aber es kann nicht so einfach zugehen, daß uns dieses Moment für sich allein die Projektionsschöpfung der Dämonen begreiflich mache. Die Verschuldungen der Verstorbenen enthalten gewiß einen Teil der Motivierung für die Feindseligkeit der Überlebenden, aber sie wären unwirksam, wenn nicht die letzteren diese Feindseligkeit aus eigenem entwickeln würden, und der Zeitpunkt ihres Todes wäre gewiß der ungeeignetste Anlaß, die Erinnerung an die Vorwürfe zu wecken, die man ihnen zu machen berechtigt war. Wir können die unbewußte Feindseligkeit als das regelmäßig wirkende und eigentlich treibende Motiv nicht entbehren. Diese feindselige Strömung gegen die nächsten und teuersten Angehörigen konnte zu deren Lebzeiten latent bleiben, das heißt sich dem Bewußtsein weder direkt noch indirekt durch irgend eine Ersatzbildung verraten. Mit dem Ableben der gleichzeitig geliebten und gehaßten Personen war dies nicht mehr möglich, der Konflikt wurde akut. Die aus der gesteigerten Zärtlichkeit stammende Trauer wurde einerseits unduldsamer gegen die latente Feindseligkeit, anderseits durfte sie es nicht zulassen, daß sich aus letzterer nun ein Gefühl der Befriedigung ergebe. Somit kam es zur Verdrängung der unbewußten Feindseligkeit auf dem Wege der Projektion, zur Bildung jenes Zeremoniells, in dem die Furcht vor der Bestrafung durch die Dämonen Ausdruck findet, und mit dem zeitlichen Ablauf der Trauer verliert auch der Konflikt an Schärfe, so daß das Tabu dieser Toten sich abschwächen oder in Vergessenheit versinken darf.
 
 <!-- id: freud-09-01-0190 -->
-
-<a id="freud-09-01-0190"></a>
 
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
@@ -3218,8 +2680,6 @@ Es ist nicht abzuweisen, daß dieser Projektionsvorgang, welcher die Verstorbene
 
 <!-- id: freud-09-01-0191 -->
 
-<a id="freud-09-01-0191"></a>
-
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 272 -->
@@ -3228,8 +2688,6 @@ Es ist nicht abzuweisen, daß dieser Projektionsvorgang, welcher die Verstorbene
 Haben wir so den Boden geklärt, auf dem das überaus lehrreiche Tabu der Toten erwachsen ist, so wollen wir nicht versäumen, einige Bemerkungen anzuknüpfen, die für das Verständnis des Tabu überhaupt bedeutungsvoll werden können.
 
 <!-- id: freud-09-01-0192 -->
-
-<a id="freud-09-01-0192"></a>
 
 <!-- gw-pages: 80,81 -->
 <!-- gw-status: collated -->
@@ -3240,8 +2698,6 @@ Die Projektion der unbewußten Feindseligkeit beim Tabu der Toten auf die Dämon
 
 <!-- id: freud-09-01-0193 -->
 
-<a id="freud-09-01-0193"></a>
-
 <!-- gw-pages: 81,82 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 274 -->
@@ -3250,8 +2706,6 @@ Die Projektion der unbewußten Feindseligkeit beim Tabu der Toten auf die Dämon
 Die Projektion der eigenen bösen Regungen in die Dämonen ist nur ein Stück eines Systems, welches die „Weltanschauung“ der Primitiven geworden ist, und das wir in der nächsten Abhandlung dieser Reihe als das „animistische“ kennen lernen werden. Wir werden dann die psychologischen Charaktere einer solchen Systembildung festzustellen haben und unsere Anhaltspunkte wiederum in der Analyse jener Systembildungen finden, welche uns die Neurosen entgegenbringen. Wir wollen vorläufig nur verraten, daß die sogenannte „sekundäre Bearbeitung“ des Trauminhalts das Vorbild für alle diese Systembildungen ist. Vergessen wir auch nicht daran, daß es vom Stadium der Systembildung an zweierlei Ableitungen für jeden vom Bewußtsein beurteilten Akt gibt, die systematische und die reale, aber unbewußte.[⁷⁵](#freud-09-01-0547)
 
 <!-- id: freud-09-01-0547 -->
-
-<a id="freud-09-01-0547"></a>
 
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
@@ -3265,8 +2719,6 @@ Die Projektion der eigenen bösen Regungen in die Dämonen ist nur ein Stück ei
 
 <!-- id: freud-09-01-0194 -->
 
-<a id="freud-09-01-0194"></a>
-
 <!-- gw-pages: 82,83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 276 -->
@@ -3275,8 +2727,6 @@ Die Projektion der eigenen bösen Regungen in die Dämonen ist nur ein Stück ei
 Wundt[⁷⁶](#freud-09-01-0548) bemerkt, daß „unter den Wirkungen, die der Mythus allerorten den Dämonen zuschreibt, zunächst die unheilvollen überwiegen, so daß im Glauben der Völker sichtlich die bösen Dämonen älter sind als die guten“. Es ist nun sehr wohl möglich, daß der Begriff des Dämons überhaupt aus der so bedeutsamen Relation zu den Toten gewonnen wurde. Die diesem Verhältnis innewohnende Ambivalenz hat sich dann im weiteren Verlaufe der Menschheitsentwicklung darin geäußert, daß sie aus der nämlichen Wurzel zwei völlig entgegengesetzte psychische Bildungen hervorgehen ließ: Dämonen- und Gespensterfurcht einerseits, die Ahnenverehrung anderseits.[⁷⁷](#freud-09-01-0549) Daß die Dämonen stets als die Geister kürzlich Verstorbener aufgefaßt werden, bezeugt wie nichts anderes den Finfluß der Trauer auf die Entstehung des Dämonenglaubens. Die Trauer hat eine ganz bestimmte psychische Aufgabe zu erledigen, sie soll die Erinnerungen und Erwartungen der Überlebenden von den Toten ablösen. Ist diese Arbeit geschehen, so läßt der Schmerz nach, mit ihm die Reue und der Vorwurf und darum auch die Angst vor dem Dämon. Dieselben Geister aber, die zunächst als Dämonen gefürchtet wurden, gehen nun der freundlicheren Bestimmung entgegen, als Ahnen verehrt und zur Hilfeleistung angerufen zu werden.
 
 <!-- id: freud-09-01-0548 -->
-
-<a id="freud-09-01-0548"></a>
 
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
@@ -3290,8 +2740,6 @@ Wundt[⁷⁶](#freud-09-01-0548) bemerkt, daß „unter den Wirkungen, die der M
 
 <!-- id: freud-09-01-0549 -->
 
-<a id="freud-09-01-0549"></a>
-
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 278 -->
@@ -3304,8 +2752,6 @@ Wundt[⁷⁶](#freud-09-01-0548) bemerkt, daß „unter den Wirkungen, die der M
 
 <!-- id: freud-09-01-0195 -->
 
-<a id="freud-09-01-0195"></a>
-
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 279 -->
@@ -3314,8 +2760,6 @@ Wundt[⁷⁶](#freud-09-01-0548) bemerkt, daß „unter den Wirkungen, die der M
 Überblickt man das Verhältnis der Überlebenden zu den Toten im Wandel der Zeiten, so ist es unverkennbar, daß dessen Ambivalenz außerordentlich nachgelassen hat. Es gelingt jetzt leicht, die. unbewußte, immer noch nachweisbare Feindseligkeit gegen die Toten niederzuhalten, ohne daß es eines. besonderen seelischen Aufwandes hiefür bedürfte. Wo früher der befriedigte Haß und die schmerzhafte Zärtlichkeit miteinander gerungen haben, da erhebt sich heute wie eine Narbenbildung die Pietät und fordert das: De mortuis nil nisi bene. Nur die Neurotiker trüben noch die Trauer um den Verlust eines ihrer Teuren durch Anfälle von Zwangsvorwürfen, welche in der Psychoanalyse die alte ambivalente Gefühlseinstellung als ihr Geheimnis verraten. Auf welchem Wege diese Änderung herbeigeführt wurde, inwieweit sich konstitutionelle Änderung und reale Besserung der familiären Beziehungen in deren Verursachung teilen, das braucht hier nicht erörtert zu werden. Aber man könnte durch dieses Beispiel zur Annahme geführt werden, es sei den Seelenregungen der Primitiven überhaupt ein höheres Maß von Ambivalenz zuzugestehen, als bei dem heute lebenden Kulturmenschen aufzufinden ist. Mit der Abnahme dieser Ambivalenz schwand auch langsam das Tabu, das Kompromißsymptom des Ambivalenzkonfliktes. Von den Neurotikern, welche genötigt sind, diesen Kampf und das aus ihm hervorgehende Tabu zu reproduzieren, würden wir sagen, daß sie eine archaistische Konstitution als atavistischen Rest mit sich gebracht haben, deren Kompensation im Dienste der Kulturanforderung sie nun zu so ungeheuerlichem seelischen Aufwand zwingt.
 
 <!-- id: freud-09-01-0196 -->
-
-<a id="freud-09-01-0196"></a>
 
 <!-- gw-pages: 83,84 -->
 <!-- gw-status: collated -->
@@ -3326,8 +2770,6 @@ Wir erinnern uns an dieser Stelle der durch ihre Unklarheit verwirrenden Auskunf
 
 <!-- id: freud-09-01-0197 -->
 
-<a id="freud-09-01-0197"></a>
-
 <!-- gw-pages: 84 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 281 -->
@@ -3336,8 +2778,6 @@ Wir erinnern uns an dieser Stelle der durch ihre Unklarheit verwirrenden Auskunf
 Im Gegensatze hiezu leiten wir aus unseren Erörterungen mühelos ab, daß dem Worte Tabu von allem Anfang an die erwähnte Doppelbedeutung zukommt, daß es zur Bezeichnung einer bestimmten Ambivalenz dient und alles dessen, was auf dem Boden dieser Ambivalenz erwachsen ist. Tabu ist selbst ein ambivalentes Wort, und nachträglich meinen wir, man hätte aus dem festgestellten Sinne dieses Wortes allein erraten können, was sich als Ergebnis weitläufiger Untersuchung herausgestellt hat, daß das Tabuverbot als das Resultat einer Gefühlsambivalenz zu verstehen ist. Das Studium der ältesten Sprachen hat uns belehrt, daß es einst viele solche Worte gab, welche Gegensätze in sich faßten, in gewissem — wenn auch nicht in ganz dem nämlichen Sinne — wie das Wort Tabu ambivalent waren.[⁷⁸](#freud-09-01-0550) Geringe lautliche Modifikationen des gegensinnigen Urwortes haben später dazu gedient, um den beiden hier vereinigten Gegensätzen einen gesonderten sprachlichen Ausdruck zu schaffen.
 
 <!-- id: freud-09-01-0550 -->
-
-<a id="freud-09-01-0550"></a>
 
 <!-- gw-pages: 84 -->
 <!-- gw-status: collated -->
@@ -3351,8 +2791,6 @@ Im Gegensatze hiezu leiten wir aus unseren Erörterungen mühelos ab, daß dem W
 
 <!-- id: freud-09-01-0198 -->
 
-<a id="freud-09-01-0198"></a>
-
 <!-- gw-pages: 84 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 283 -->
@@ -3361,8 +2799,6 @@ Im Gegensatze hiezu leiten wir aus unseren Erörterungen mühelos ab, daß dem W
 Das Wort Tabu hat ein anderes Schicksal gehabt; mit der abnehmenden Wichtigkeit der von ihm bezeichneten Ambivalenz ist es selbst, respektive sind die ihm analogen Worte aus dem Sprachschatz geschwunden. Ich hoffe, in späterem Zusammenhange wahrscheinlich machen zu können, daß sich hinter dem Schicksal dieses Begriffes eine greifbare historische Wandlung verbirgt, daß das Wort zuerst an ganz bestimmten menschlichen Relationen haftete, denen die große Gefühlsambivalenz eigen war, und daß es von hier aus auf andere, analoge Relationen ausgedehnt wurde.
 
 <!-- id: freud-09-01-0199 -->
-
-<a id="freud-09-01-0199"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
@@ -3373,8 +2809,6 @@ Wenn wir nicht irren, so wirft das Verständnis des Tabu auch ein Licht auf die 
 
 <!-- id: freud-09-01-0200 -->
 
-<a id="freud-09-01-0200"></a>
-
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 285 -->
@@ -3384,8 +2818,6 @@ Denn was ist „Gewissen“? Nach dem Zeugnis der Sprache gehört es zu dem, was
 
 <!-- id: freud-09-01-0201 -->
 
-<a id="freud-09-01-0201"></a>
-
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 286 -->
@@ -3394,8 +2826,6 @@ Denn was ist „Gewissen“? Nach dem Zeugnis der Sprache gehört es zu dem, was
 Gewissen ist die innere Wahrnehmung von der Verwerfung bestimmter in uns bestehender Wunschregungen; der Ton liegt aber darauf, daß diese Verwerfung sich auf nichts anderes zu berufen braucht, daß sie ihrer selbst gewiß ist. Noch deutlicher wird dies beim Schuldbewußtsein, der Wahrnehmung der inneren Verurteilung solcher Akte, durch die wir bestimmte Wunschregungen vollzogen haben. Eine Begründung erscheint hier überflüssig; jeder, der ein Gewissen hat, muß die Berechtigung der Verurteilung, den Vorwurf der vollzogenen Handlung, in sich verspüren. Diesen nämlichen Charakter zeigt aber das Verhalten der Wilden gegen das Tabu; das Tabu ist ein Gewissensgebot, seine Verletzung läßt ein entsetzliches Schuldgefühl entstehen, welches ebenso selbstverständlich wie nach seiner Herkunft unbekannt ist.[⁷⁹](#freud-09-01-0551)
 
 <!-- id: freud-09-01-0551 -->
-
-<a id="freud-09-01-0551"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
@@ -3409,8 +2839,6 @@ Gewissen ist die innere Wahrnehmung von der Verwerfung bestimmter in uns bestehe
 
 <!-- id: freud-09-01-0202 -->
 
-<a id="freud-09-01-0202"></a>
-
 <!-- gw-pages: 85,86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 288 -->
@@ -3419,8 +2847,6 @@ Gewissen ist die innere Wahrnehmung von der Verwerfung bestimmter in uns bestehe
 Also entsteht wahrscheinlich auch das Gewissen auf dem Boden einer Gefühlsambivalenz aus ganz bestimmten menschlichen Relationen, an denen diese Ambivalenz haftet, und unter den für das Tabu und die Zwangsneurose geltend gemachten Bedingungen, daß das eine Glied des Gegensatzes unbewußt sei und durch das zwanghaft herrschende andere verdrängt erhalten werde. Zu diesem Schlusse stimmt mehrerlei, was wir aus der Analyse der Neurose gelernt haben. Erstens, daß im Charakter der Zwangsneurotiker der Zug der peinlichen Gewissenhaftigkeit hervortritt als Reaktionssymptom gegen die im Unbewußten lauernde Versuchung, und daß bei Steigerung des Krankseins die höchsten Grade von Schuldbewußtsein von ihnen entwickelt werden. Man kann in der Tat den Ausspruch wagen, wenn wir nicht an den Zwangskranken die Herkunft des Schuldbewußtseins ergründen können, so haben wir überhaupt keine Aussicht, dieselbe zu erfahren. Die Lösung dieser Aufgabe gelingt nun beim einzelnen neurotischen Individuum; für die Völker getrauen wir uns eine ähnliche Lösung zu erschließen.
 
 <!-- id: freud-09-01-0203 -->
-
-<a id="freud-09-01-0203"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
@@ -3431,8 +2857,6 @@ Zweitens muß es uns auffallen, daß das Schuldbewußtsein viel von der Natur de
 
 <!-- id: freud-09-01-0204 -->
 
-<a id="freud-09-01-0204"></a>
-
 <!-- gw-pages: 86,87 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 290 -->
@@ -3441,8 +2865,6 @@ Zweitens muß es uns auffallen, daß das Schuldbewußtsein viel von der Natur de
 Wenn das Tabu sich vorwiegend in Verboten äußert, so ist eine Überlegung denkbar, die uns sagt, es sei ganz selbstverständlich und bedürfe keines weitläufigen Beweises aus der Analogie mit der Neurose, daß ihm eine positive, begehrende Strömung zugrunde liege. Denn, was niemand zu tun begehrt, das braucht man doch nicht zu verbieten, und jedenfalls muß das, was aufs nachdrücklichste verboten wird, doch Gegenstand eines Begehrens sein. Wenden wir diesen plausiblen Satz auf unsere Primitiven an, so müßten wir schließen, es gehöre zu ihren stärksten Versuchungen, ihre Könige und Priester zu töten, Inzest zu verüben, ihre Toten zu mißhandeln u. dgl. Das ist nun kaum wahrscheinlich; den entschiedensten Widerspruch erwecken wir aber, wenn wir den nämlichen Satz an den Fällen messen, in welchen wir selbst die Stimme des Gewissens am deutlichsten zu vernehmen glauben. Wir würden dann mit einer nicht zu übertreffenden Sicherheit behaupten, daß wir nicht die geringste Versuchung verspüren, eines dieser Gebote zu übertreten, z. B. das Gebot: Du sollst nicht morden, und daß wir vor der Übertretung desselben nichts anderes verspüren als Abscheu.
 
 <!-- id: freud-09-01-0205 -->
-
-<a id="freud-09-01-0205"></a>
 
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
@@ -3453,8 +2875,6 @@ Mißt man dieser Aussage unseres Gewissens die Bedeutung bei, die sie beanspruch
 
 <!-- id: freud-09-01-0206 -->
 
-<a id="freud-09-01-0206"></a>
-
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 292 -->
@@ -3463,8 +2883,6 @@ Mißt man dieser Aussage unseres Gewissens die Bedeutung bei, die sie beanspruch
 Wenn wir aber der durch die Psychoanalyse — an den Träumen Gesunder — gefundenen Tatsache Rechnung tragen, daß die Versuchung, den anderen zu töten, auch bei uns stärker und häufiger ist als wir ahnen, und daß sie psychische Wirkungen äußert, auch wo sie sich unserem Bewußtsein nicht kundgibt, wenn wir ferner in den Zwangsvorschriften gewisser Neurotiker die Sicherungen und Selbstbestrafungen gegen den verstärkten Impuls zu morden erkannt haben, dann werden wir zu dem vorhin aufgestellten Satz: Wo ein Verbot vorliegt, muß ein Begehren dahinter sein, mit neuer Schätzung zurückkehren. Wir werden annehmen, daß dies Begehren, zu morden, tatsächlich im Unbewußten vorhanden ist, und daß das Tabu wie das Moralverbot psychologisch keineswegs überflüssig ist, vielmehr durch die ambivalente Einstellung gegen den Mordimpuls erklärt und gerechtfertigt wird.
 
 <!-- id: freud-09-01-0207 -->
-
-<a id="freud-09-01-0207"></a>
 
 <!-- gw-pages: 87,88 -->
 <!-- gw-status: collated -->
@@ -3475,8 +2893,6 @@ Der eine so häufig als fundamental hervorgehobene Charakter dieses Ambivalenzve
 
 <!-- id: freud-09-01-0208 -->
 
-<a id="freud-09-01-0208"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 294 -->
@@ -3485,8 +2901,6 @@ Der eine so häufig als fundamental hervorgehobene Charakter dieses Ambivalenzve
 Zum Schlusse dieser Erörterungen wollen wir eine spätere Untersuchungen vorbereitende Bemerkung nicht versäumen. Wenn wir auch an der Wesensgleichheit von Tabuverbot und Moralverbot festhalten, so wollen wir doch nicht bestreiten, daß eine psychologische Verschiedenheit zwischen beiden bestehen muß. Eine Veränderung in den Verhältnissen der grundlegenden Ambivalenz kann allein die Ursache sein, daß das Verbot nicht mehr in der Form des Tabu erscheint.
 
 <!-- id: freud-09-01-0552 -->
-
-<a id="freud-09-01-0552"></a>
 
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
@@ -3497,8 +2911,6 @@ Wir haben uns bisher in der analytischen Betrachtung der Tabuphänomene von den 
 
 <!-- id: freud-09-01-0209 -->
 
-<a id="freud-09-01-0209"></a>
-
 <!-- gw-pages: 88,89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 296 -->
@@ -3507,8 +2919,6 @@ Wir haben uns bisher in der analytischen Betrachtung der Tabuphänomene von den 
 Ich will hier wiederum eine einzelne Tatsache zum Ausgangspunkt nehmen. Von der Übertretung eines Tabu wird bei den Primitiven eine Strafe befürchtet, meist eine schwere Erkrankung oder der Tod. Diese Strafe droht nun dem, der sich die Übertretung hat zuschulden kommen lassen. Bei der Zwangsneurose ist dies anders. Wenn der Kranke etwas ihm Verbotenes ausführen soll, so fürchtet er die Strafe nicht für sich, sondern für eine andere Person, die meist unbestimmt gelassen ist, aber durch die Analyse leicht als eine der ihm nächsten und von ihm geliebtesten Personen erkannt wird. Der Neurotiker verhält sich also hiebei wie altruistisch, der Primitive wie egoistisch. Erst wenn die Tabuübertretung sich im Missetäter nicht spontan gerächt hat, dann erwacht bei den Wilden ein kollektives Gefühl, daß sie durch den Frevel alle bedroht wären, und sie beeilen sich, die ausgebliebene Bestrafung selbst zu vollstrecken. Wir haben es leicht, uns den Mechanismus dieser Solidarität zu erklären. Die Angst vor dem ansteckenden Beispiel, vor der Versuchung zur Nachahmung, also vor der Infektionsfähigkeit des Tabu ist hier im Spiele. Wenn einer es zustande gebracht hat, das verdrängte Begehren zu befriedigen, so muß sich in allen Gesellschaftsgenossen das gleiche Begehren regen; um diese Versuchung niederzuhalten, muß der eigentlich Beneidete um die Frucht seines Wagnisses gebracht werden, und die Strafe gibt den Vollstreckern nicht selten Gelegenheit, unter der Rechtfertigung der Sühne: dieselbe frevle Tat auch ihrerseits zu begehen. Es ist dies ja eine der Grundlagen der menschlichen Strafordnung, und sie hat, wie gewiß richtig, die Gleichartigkeit der verbotenen Regungen beim Verbrecher wie bei der rächenden Gesellschaft zur Voraussetzung.
 
 <!-- id: freud-09-01-0210 -->
-
-<a id="freud-09-01-0210"></a>
 
 <!-- gw-pages: 89,90 -->
 <!-- gw-status: collated -->
@@ -3519,8 +2929,6 @@ Die Psychoanalyse bestätigt hier, was die Frommen zu sagen pflegen, wir seien a
 
 <!-- id: freud-09-01-0211 -->
 
-<a id="freud-09-01-0211"></a>
-
 <!-- gw-pages: 90,91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 298 -->
@@ -3529,8 +2937,6 @@ Die Psychoanalyse bestätigt hier, was die Frommen zu sagen pflegen, wir seien a
 Ohne uns bei der Entstehung dieser sozialen Regungen und ihrer Beziehung zu den anderen Grundtrieben des Menschen aufzuhalten, wollen wir an einem anderen Beispiel den zweiten Hauptcharakter der Neurose zum Vorschein bringen. Das Tabu hat in seiner Erscheinungsform die größte Ähnlichkeit mit der Berührungsangst der Neurotiker, dem délire de toucher. Nun handelt es sich bei dieser Neurose regelmäßig um das Verbot sexueller Berührung, und die Psychoanalyse hat ganz allgemein gezeigt, daß die Triebkräfte, welche in der Neurose abgelenkt und verschoben werden, sexueller Herkunft sind. Beim Tabu hat die verbotene Berührung offenbar nicht nur sexuelle Bedeutung, sondern vielmehr die allgemeinere des Angreifens, der Bemächtigung, des Geltendmachens der eigenen Person. Wenn es verboten ist, den Häuptling oder etwas, was mit ihm in Berührung war, selbst zu berühren, so soll damit demselben Impuls eine Hemmung ängelegt werden, der sich andere Male in der argwöhnischen Überwachung des Häuptlings, ja in seiner körperlichen Mißhandlung vor der Krönung (s. o.) zum Ausdruck bringt. Somit ist das Überwiegen der sexuellen Triebanteile gegen die sozialen das für die Neurose charakteristische Moment. Die sozialen Triebe sind aber selbst durch Zusammentreten von egoistischen und erotischen Komponenten zu besonderen Einheiten entstanden.
 
 <!-- id: freud-09-01-0212 -->
-
-<a id="freud-09-01-0212"></a>
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
@@ -3541,8 +2947,6 @@ An dem einen Beispiele vom Vergleich des Tabu mit der Zwangsneurose läßt sich 
 
 <!-- id: freud-09-01-0213 -->
 
-<a id="freud-09-01-0213"></a>
-
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 300 -->
@@ -3551,8 +2955,6 @@ An dem einen Beispiele vom Vergleich des Tabu mit der Zwangsneurose läßt sich 
 Die Neurosen zeigen einerseits auffällige und tiefreichende Übereinstimmungen mit den großen sozialen Produktionen der Kunst, der Religion und der Philosophie, anderseits erscheinen sie wie Verzerrungen derselben. Man könnte den Ausspruch wagen, eine Hysterie sei ein Zerrbild einer Kunstschöpfung, eine Zwangsneurose ein Zerrbild einer Religion, ein paranoischer Wahn ein Zerrbild eines philosophischen Systems. Diese Abweichung führt sich in letzter Auflösung darauf zurück, daß die Neurosen asoziale Bildungen sind; sie suchen mit privaten Mitteln zu leisten, was in der Gesellschaft durch kollektive Arbeit entstand. Bei der Triebanalyse der Neurosen erfährt man, daß in ihnen die Triebkräfte sexueller Herkunft den bestimmenden Einfluß ausüben, während die entsprechenden Kulturbildungen auf sozialen Trieben ruhen, solchen, die aus der Vereinigung egoistischer und erotischer Anteile hervorgegangen sind. Das Sexualbedürfnis ist eben nicht imstande, die Menschen in ähnlicher Weise wie die Anforderungen der Selbsterhaltung zu einigen; die Sexualbefriedigung ist zunächst die Privatsache des Individuums.
 
 <!-- id: freud-09-01-0214 -->
-
-<a id="freud-09-01-0214"></a>
 
 <!-- gw-pages: 92 -->
 <!-- gw-status: collated -->
@@ -3563,8 +2965,6 @@ Genetisch ergibt sich die asoziale Natur der Neurose aus deren ursprünglichster
 
 <!-- id: freud-09-01-0554 -->
 
-<a id="freud-09-01-0554"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 302 -->
@@ -3573,8 +2973,6 @@ Genetisch ergibt sich die asoziale Natur der Neurose aus deren ursprünglichster
 ## III
 
 <!-- id: freud-09-01-0215 -->
-
-<a id="freud-09-01-0215"></a>
 
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
@@ -3585,8 +2983,6 @@ Genetisch ergibt sich die asoziale Natur der Neurose aus deren ursprünglichster
 
 <!-- id: freud-09-01-0216 -->
 
-<a id="freud-09-01-0216"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 304 -->
@@ -3596,8 +2992,6 @@ Genetisch ergibt sich die asoziale Natur der Neurose aus deren ursprünglichster
 
 <!-- id: freud-09-01-0217 -->
 
-<a id="freud-09-01-0217"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 305 -->
@@ -3606,8 +3000,6 @@ Genetisch ergibt sich die asoziale Natur der Neurose aus deren ursprünglichster
 Es ist ein notwendiger Mangel der Arbeiten, welche Gesichtspunkte der Psychoanalyse auf Themen der Geisteswissenschaften anwenden wollen, daß sie dem Leser von beiden zu wenig bieten müssen. Sie beschränken sich darum auf den Charakter von Anregungen, sie machen dem Fachmanne Vorschläge, die er bei seiner Arbeit in Erwägung ziehen soll. Dieser Mangel wird sich aufs äußerste fühlbar machen in einem Aufsatz, welcher das ungeheure Gebiet dessen, was man Animismus nennt, behandeln will.[⁸⁰](#freud-09-01-0556)
 
 <!-- id: freud-09-01-0556 -->
-
-<a id="freud-09-01-0556"></a>
 
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
@@ -3621,8 +3013,6 @@ Es ist ein notwendiger Mangel der Arbeiten, welche Gesichtspunkte der Psychoanal
 
 <!-- id: freud-09-01-0218 -->
 
-<a id="freud-09-01-0218"></a>
-
 <!-- gw-pages: 93,94 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 307 -->
@@ -3631,8 +3021,6 @@ Es ist ein notwendiger Mangel der Arbeiten, welche Gesichtspunkte der Psychoanal
 Animismus im engeren Sinne heißt die Lehre von den Seelenvorstellungen, im weiteren die von geistigen Wesen überhaupt. Man unterscheidet noch Animatismus, die Lehre von der Belebtheit der uns unbelebt erscheinenden Natur, und reiht hier den Animalismus und Manismus an. Der Name Animismus, früher für ein bestimmtes philosophisches System verwendet, scheint seine gegenwärtige Bedeutung durch E. B. Tylor erhalten zu haben.[⁸¹](#freud-09-01-0557)
 
 <!-- id: freud-09-01-0557 -->
-
-<a id="freud-09-01-0557"></a>
 
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
@@ -3646,8 +3034,6 @@ Animismus im engeren Sinne heißt die Lehre von den Seelenvorstellungen, im weit
 
 <!-- id: freud-09-01-0219 -->
 
-<a id="freud-09-01-0219"></a>
-
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 309 -->
@@ -3656,8 +3042,6 @@ Animismus im engeren Sinne heißt die Lehre von den Seelenvorstellungen, im weit
 Was zur Aufstellung dieser Namen Anlaß gegeben hat, ist die Einsicht in die höchst merkwürdige Natur- und Weltauffassung der uns bekannten primitiven Völker, der historischen sowohl wie der jetzt noch lebenden. Diese bevölkern die Welt mit einer Unzahl von geistigen Wesen, die ihnen wohlwollend oder übelgesinnt sind; sie schreiben diesen Geistern und Dämonen die Verursachung der Naturvorgänge zu und halten nicht nur die Tiere und Pflanzen, sondern auch die unbelebten Dinge der Welt für durch sie belebt. Ein drittes und vielleicht wichtigstes Stück dieser primitiven „Naturphilosophie“ erscheint uns weit weniger auffällig, weil wir selbst noch nicht weit genug von ihm entfernt sind, während wir doch die Existenz der Geister sehr eingeschränkt haben und die Naturvorgänge heute durch die Annahme unpersönlicher physikalischer Kräfte erklären. Die Primitiven glauben nämlich an eine ähnliche „Beseelung“ auch der menschlichen Einzelwesen. Die menschlichen Personen enthalten Seelen, welche ihren Wohnsitz verlassen und in andere Menschen einwandern können; diese Seelen sind die Träger der geistigen Tätigkeiten und bis zu einem gewissen Grad von den „Leibern“ unabhängig. Ursprünglich wurden die Seelen als sehr ähnlich den Individuen vorgestellt und erst im Laufe einer langen Entwicklung haben sie die Charaktere des Materiellen bis zu einem hohen Grad von „Vergeistigung“ abgestreift.[⁸²](#freud-09-01-0558)
 
 <!-- id: freud-09-01-0558 -->
-
-<a id="freud-09-01-0558"></a>
 
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
@@ -3671,8 +3055,6 @@ Was zur Aufstellung dieser Namen Anlaß gegeben hat, ist die Einsicht in die hö
 
 <!-- id: freud-09-01-0220 -->
 
-<a id="freud-09-01-0220"></a>
-
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 311 -->
@@ -3682,8 +3064,6 @@ Die Mehrzahl der Autoren neigt zu der Annahme, daß diese Seelenvorstellungen de
 
 <!-- id: freud-09-01-0221 -->
 
-<a id="freud-09-01-0221"></a>
-
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 312 -->
@@ -3692,8 +3072,6 @@ Die Mehrzahl der Autoren neigt zu der Annahme, daß diese Seelenvorstellungen de
 Wie sind die primitiven Menschen zu den eigentümlich dualistischen Grundanschauungen gekommen, auf denen dieses animistische System ruht? Man meint, durch die Beobachtung der Phänomene des Schlafes (mit dem Traum) und des ihm so ähnlichen Todes, und durch die Bemühung, sich diese jeden Einzelnen so nahe angehenden Zustände zu erklären. Vor allem müßte das Todesproblem der Ausgangspunkt der Theoriebildung geworden sein. Für den Primitiven wäre die Fortdauer des Lebens — die Unsterblichkeit — das Selbstverständliche. Die Vorstellung des Todes ist etwas spät und nur zögernd Rezipiertes, sie ist ja auch für uns noch inhaltsleer und unvollziehbar. Über den Anteil, den andere Beobachtungen und Erfahrungen an der Gestaltung der animistischen Grundlehren gehabt haben mögen, die über Traumbilder, Schatten, Spiegelbilder u. dgl, haben sehr lebhafte, zu keinem Abschluß gelangte Diskussionen stattgefunden.[⁸³](#freud-09-01-0559)
 
 <!-- id: freud-09-01-0559 -->
-
-<a id="freud-09-01-0559"></a>
 
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
@@ -3707,8 +3085,6 @@ Wie sind die primitiven Menschen zu den eigentümlich dualistischen Grundanschau
 
 <!-- id: freud-09-01-0222 -->
 
-<a id="freud-09-01-0222"></a>
-
 <!-- gw-pages: 95,96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 314 -->
@@ -3717,8 +3093,6 @@ Wie sind die primitiven Menschen zu den eigentümlich dualistischen Grundanschau
 Wenn der Primitive auf die sein Nachdenken anregenden Phänomene mit der Bildung der Seelenvorstellungen reagierte und diese dann auf die Objekte der Außenwelt übertrug, so wird sein Verhalten dabei als durchaus natürlich und weiter nicht rätselhaft beurteilt. Wundt äußert angesichts der Tatsache, daß sich die nämlichen animistischen Vorstellungen bei den verschiedensten Völkern und zu allen Zeiten übereinstimmend gezeigt haben, dieselben „seien das notwendige psychologische Erzeugnis des mythenbildenden Bewußtseins und der primitive Animismus dürfte als der geistige Ausdruck des menschlichen Naturzustandes gelten, insoweit dieser überhaupt für unsere Beobachtung erreichbar ist“.[⁸⁴](#freud-09-01-0560) Die Rechtfertigung der Belebung des Unbelebten hat bereits Hume in seiner „Natural History of Religion“ gegeben, indem er schrieb: „There is an universal tendency among mankind to conceive all beings like themselves and to transfer to every object those qualities with which they are familiarly acquainted and of which they are intimately conscious.“[⁸⁵](#freud-09-01-0561)
 
 <!-- id: freud-09-01-0560 -->
-
-<a id="freud-09-01-0560"></a>
 
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
@@ -3732,8 +3106,6 @@ Wenn der Primitive auf die sein Nachdenken anregenden Phänomene mit der Bildung
 
 <!-- id: freud-09-01-0561 -->
 
-<a id="freud-09-01-0561"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 316 -->
@@ -3746,8 +3118,6 @@ Wenn der Primitive auf die sein Nachdenken anregenden Phänomene mit der Bildung
 
 <!-- id: freud-09-01-0223 -->
 
-<a id="freud-09-01-0223"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 317 -->
@@ -3756,8 +3126,6 @@ Wenn der Primitive auf die sein Nachdenken anregenden Phänomene mit der Bildung
 Der Animismus ist ein Denksystem, er gibt nicht nur die Erklärung eines einzelnen Phänomens, sondern gestattet es, das Ganze der Welt als einen einzigen Zusammenhang, aus einem Punkte, zu begreifen. Die Menschheit hat, wenn wir den Autoren folgen wollen, drei solcher Denksysteme, drei große Weltanschauungen im Laufe der Zeiten hervorgebracht: Die animistische (mythologische), die religiöse und die wissenschaftliche. Unter diesen ist die erstgeschaffene, die des Animismus, vielleicht die folgerichtigste und erschöpfendste, eine, die das Wesen der Welt restlos erklärt. Diese erste Weltanschauung der Menschheit ist nun eine psychologische Theorie. Es geht über unsere Absicht hinaus zu zeigen, wieviel von ihr noch im Leben der Gegenwart nachweisbar ist, entweder entwertet in der Form des Aberglaubens, oder lebendig als Grundlage unseres Sprechens, Glaubens und Philosophierens.
 
 <!-- id: freud-09-01-0224 -->
-
-<a id="freud-09-01-0224"></a>
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
@@ -3768,8 +3136,6 @@ Es greift auf die Stufenfolge der drei Weltanschauungen zurück, wenn gesagt wir
 
 <!-- id: freud-09-01-0225 -->
 
-<a id="freud-09-01-0225"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 319 -->
@@ -3779,8 +3145,6 @@ Es greift auf die Stufenfolge der drei Weltanschauungen zurück, wenn gesagt wir
 
 <!-- id: freud-09-01-0226 -->
 
-<a id="freud-09-01-0226"></a>
-
 <!-- gw-pages: 96,97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 320 -->
@@ -3789,8 +3153,6 @@ Es greift auf die Stufenfolge der drei Weltanschauungen zurück, wenn gesagt wir
 Unsere psychoanalytische Arbeit wird an anderer Stelle einsetzen. — Man darf nicht annehmen, daß die Menschen sich aus reiner spekulativer Wißbegierde zur Schöpfung ihres ersten Weltsystems aufgeschwungen haben. Das praktische Bedürfnis, sich der Welt zu bemächtigen, muß seinen Anteil an dieser Bemühung haben. Wir sind darum nicht erstaunt zu erfahren, daß mit dem animistischen System etwas anderes Hand in Hand geht, eine Anweisung, wie man verfahren müsse, um der Menschen, Tiere und Dinge, respektive ihrer Geister, Herr zu werden. Diese Anweisung, welche unter dem Namen „Zauberei und Magie“ bekannt ist, will S. Reinach[⁸⁶](#freud-09-01-0562) die Strategie des Animismus heißen; ich würde es vorziehen, sie mit Hubert und Mauß der Technik zu vergleichen.[⁸⁷](#freud-09-01-0563)
 
 <!-- id: freud-09-01-0562 -->
-
-<a id="freud-09-01-0562"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -3804,8 +3166,6 @@ Unsere psychoanalytische Arbeit wird an anderer Stelle einsetzen. — Man darf n
 
 <!-- id: freud-09-01-0563 -->
 
-<a id="freud-09-01-0563"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 322 -->
@@ -3818,8 +3178,6 @@ Unsere psychoanalytische Arbeit wird an anderer Stelle einsetzen. — Man darf n
 
 <!-- id: freud-09-01-0227 -->
 
-<a id="freud-09-01-0227"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 323 -->
@@ -3828,8 +3186,6 @@ Unsere psychoanalytische Arbeit wird an anderer Stelle einsetzen. — Man darf n
 Kann man Zauberei und Magie begrifflich voneinander trennen? Es ist möglich, wenn man sich mit einiger Eigenmächtigkeit über die Schwankungen des Sprachgebrauches hinwegsetzen will. Dann ist Zauberei im wesentlichen die Kunst, die Geister zu beeinflussen, indem man sie behandelt wie unter gleichen Bedingungen die Menschen, also indem man sie beschwichtigt, versöhnt, sich geneigt macht, sie einschüchtert, ihrer Macht beraubt, sie seinem Willen unterwirft, durch dieselben Mittel, die man für lebende Menschen wirksam gefunden hat. Magie ist aber etwas anderes; sie sieht im Grunde von den Geistern ab und sie bedient sich besonderer Mittel, nicht der banalen psychologischen Methodik. Wir werden leicht erraten, daß die Magie das ursprünglichere und bedeutsamere Stück der animistischen Technik ist, denn unter den Mitteln, mit denen Geister behandelt werden sollen, befinden sich auch magische,[⁸⁸](#freud-09-01-0564) und die Magie findet ihre Anwendung auch in Fällen, wo die Vergeistigung der Natur, wie uns scheint, nicht durchgeführt worden ist.
 
 <!-- id: freud-09-01-0564 -->
-
-<a id="freud-09-01-0564"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -3843,8 +3199,6 @@ Kann man Zauberei und Magie begrifflich voneinander trennen? Es ist möglich, we
 
 <!-- id: freud-09-01-0228 -->
 
-<a id="freud-09-01-0228"></a>
-
 <!-- gw-pages: 97,98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 325 -->
@@ -3854,8 +3208,6 @@ Die Magie muß den mannigfaltigsten Absichten dienen, die Naturvorgänge dem Wil
 
 <!-- id: freud-09-01-0229 -->
 
-<a id="freud-09-01-0229"></a>
-
 <!-- gw-pages: 98,99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 326 -->
@@ -3864,8 +3216,6 @@ Die Magie muß den mannigfaltigsten Absichten dienen, die Naturvorgänge dem Wil
 Eine der verbreitetsten magischen Prozeduren, um einem Feind zu schaden, besteht darin, sich ein Ebenbild von ihm aus beliebigem Material zu machen. Auf die Ähnlichkeit kommt es dabei wenig an. Man kann auch irgend ein Objekt zu seinem Bild „ernennen“. Was man dann diesem Ebenbild antut, das stößt auch dem gehaßten Urbild zu; an welcher Körperstelle man das erstere verletzt, an derselben erkrankt das letztere. Man kann dieselbe magische Technik anstatt in den Dienst privater Feindseligkeit auch in den der Frömmigkeit stellen und so Göttern gegen böse Dämonen zu Hilfe kommen. Ich zitiere nach Frazer:[⁸⁹](#freud-09-01-0565) „Jede Nacht, wenn der Sonnengott Ra (im alten Ägypten) zu seinem Heim im glühenden Westen herabstieg, hatte er einen bitteren Kampf gegen eine Schar von Dämonen zu bestehen, die ihn unter der Führung des Erzfeindes Apepi überfielen. Er kämpfte mit ihnen die ganze Nacht und häufig waren die Mächte der Finsternis stark genug, noch des Tags dunkle Wolken an den blauen Himmel zu senden, die seine Kraft schwächten und sein Licht abhielten. Um dem Gotte beizustehen, wurde in seinem Tempel zu Theben täglich folgende Zeremonie aufgeführt: Es wurde aus Wachs ein Bild seines Feindes Apepi gemacht, in der Gestalt eines scheußlichen Krokodils oder einer langgeringelten Schlange und der Name des Dämons mit grüner Tinte darauf geschrieben. In ein Papyrusgehäuse gehüllt, auf dem eine ähnliche Zeichnung angebracht war, wurde dann diese Figur mit schwarzem Haar umwickelt, vom Priester angespuckt, mit einem Steinmesser bearbeitet und auf den Boden geworfen. Dann trat er mit seinem linken Fuß auf sie und endlich verbrannte er sie in einem von gewissen Pflanzen genährten Feuer. Nachdem Apepi in solcher Weise beseitigt worden war, geschah mit allen Dämonen seines Gefolges das nämliche. Dieser Gottesdienst, bei dem gewisse Reden hergesagt werden mußten, wurde nicht nur‘ morgens, mittags und abends wiederholt, sondern auch jederzeit dazwischen, wenn ein Sturm wütete, wenn ein heftiger Regenguß niederging oder schwarze Wolken die Sonnenscheibe am Himmel verdeckten. Die bösen Feinde verspürten die Züchtigung, die ihren Bildern widerfahren war, als ob sie sie selbst erlitten hätten; sie flohen und der Sonnengott triumphierte von neuem.“[⁹⁰](#freud-09-01-0566)
 
 <!-- id: freud-09-01-0565 -->
-
-<a id="freud-09-01-0565"></a>
 
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
@@ -3879,8 +3229,6 @@ Eine der verbreitetsten magischen Prozeduren, um einem Feind zu schaden, besteht
 
 <!-- id: freud-09-01-0566 -->
 
-<a id="freud-09-01-0566"></a>
-
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 328 -->
@@ -3893,8 +3241,6 @@ Eine der verbreitetsten magischen Prozeduren, um einem Feind zu schaden, besteht
 
 <!-- id: freud-09-01-0230 -->
 
-<a id="freud-09-01-0230"></a>
-
 <!-- gw-pages: 99,100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 329 -->
@@ -3903,8 +3249,6 @@ Eine der verbreitetsten magischen Prozeduren, um einem Feind zu schaden, besteht
 Aus der unübersehbaren Fülle ähnlich begründeter magischer Handlungen will ich nur noch zweierlei hervorheben, die bei den primitiven Völkern jederzeit eine große Rolle gespielt haben und zum Teil im Mythus und Kultus höherer Entwicklungsstufen erhalten geblieben sind, nämlich die Arten des Regen- und des Fruchtbarkeitzaubers. Man erzeugt den Regen auf magischem Wege, indem man ihn imitiert, etwa auch noch die ihn erzeugenden Wolken oder den Sturm nachahmt. Es sieht aus, als ob man „regnen spielen“ wollte. Die japanischen Ainos z. B. machen Regen in der Weise, daß ein Teil von ihnen Wasser aus großen Sieben ausgießt, während ein anderer eine große Schüssel mit Segel und Ruder ausstattet, als ob sie ein Schiff wäre, und sie so um Dorf und Gärten herumzieht. Die Fruchtbarkeit des Bodens sicherte man sich aber auf magische Weise, indem man ihm das Schauspiel eines menschlichen Geschlechtsverkehrs zeigte. So pflegen — ein Beispiel anstatt unendlich vieler — in manchen Teilen Javas zur Zeit des Herannahens der Reisblüte Bauer und Bäuerin sich nachts auf die Felder zu begeben, um durch das Beispiel, das sie ihm geben, den Reis zur Fruchtbarkeit anzuregen.[⁹¹](#freud-09-01-0568) Dagegen fürchtete man von verpönten inzestuösen Geschlechtsbeziehungen, daß sie Mißwuchs und Unfruchtbarkeit des Bodens erzeugen würden.[⁹²](#freud-09-01-0569)
 
 <!-- id: freud-09-01-0568 -->
-
-<a id="freud-09-01-0568"></a>
 
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
@@ -3918,8 +3262,6 @@ Aus der unübersehbaren Fülle ähnlich begründeter magischer Handlungen will i
 
 <!-- id: freud-09-01-0569 -->
 
-<a id="freud-09-01-0569"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 331 -->
@@ -3932,8 +3274,6 @@ Aus der unübersehbaren Fülle ähnlich begründeter magischer Handlungen will i
 
 <!-- id: freud-09-01-0231 -->
 
-<a id="freud-09-01-0231"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 332 -->
@@ -3942,8 +3282,6 @@ Aus der unübersehbaren Fülle ähnlich begründeter magischer Handlungen will i
 Auch gewisse negative Vorschriften — magische Vorsichten also — sind dieser ersten Gruppe einzureihen. Wenn ein Teil der Bewohner eines Dayakdorfes auf Wildschweinjagd ausgezogen ist, so dürfen die Zurückgebliebenen unterdes weder Öl noch Wasser mit ihren Händen berühren, sonst würden die Jäger weiche Finger bekommen und die Beute aus ihren Händen schlüpfen lassen.[⁹³](#freud-09-01-0570) Oder, wenn ein Gilyakjäger im Walde dem Wilde nachstellt, so ist es seinen Kindern zu Hause verboten, Zeichnungen auf Holz oder im Sand zu machen. Die Pfade im dichten Wald könnten sonst so verschlungen werden wie die Linien der Zeichnung, so daß der Jäger den Weg nach Hause nicht fände.[⁹⁴](#freud-09-01-0571)
 
 <!-- id: freud-09-01-0570 -->
-
-<a id="freud-09-01-0570"></a>
 
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
@@ -3957,8 +3295,6 @@ Auch gewisse negative Vorschriften — magische Vorsichten also — sind dieser 
 
 <!-- id: freud-09-01-0571 -->
 
-<a id="freud-09-01-0571"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 334 -->
@@ -3971,8 +3307,6 @@ Auch gewisse negative Vorschriften — magische Vorsichten also — sind dieser 
 
 <!-- id: freud-09-01-0232 -->
 
-<a id="freud-09-01-0232"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 335 -->
@@ -3981,8 +3315,6 @@ Auch gewisse negative Vorschriften — magische Vorsichten also — sind dieser 
 Wenn in diesen letzten wie in so vielen anderen Beispielen magischer Wirkung die Entfernung keine Rolle spielt, die Telepathie also als selbstverständlich hingenommen wird, so wird auch uns das Verständnis dieser Eigentümlichkeit der Magie keine Schwierigkeit bereiten.
 
 <!-- id: freud-09-01-0233 -->
-
-<a id="freud-09-01-0233"></a>
 
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
@@ -3993,8 +3325,6 @@ Es unterliegt keinem Zweifel, was an all diesen Beispielen als das Wirksame betr
 
 <!-- id: freud-09-01-0234 -->
 
-<a id="freud-09-01-0234"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 337 -->
@@ -4004,8 +3334,6 @@ In einer anderen Gruppe von magischen Handlungen kommt das Prinzip der Ähnlichk
 
 <!-- id: freud-09-01-0235 -->
 
-<a id="freud-09-01-0235"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 338 -->
@@ -4014,8 +3342,6 @@ In einer anderen Gruppe von magischen Handlungen kommt das Prinzip der Ähnlichk
 Um einem Feinde zu schaden, kann man sich auch eines anderen Verfahrens bedienen. Man bemächtigt sich seiner Haare, Nägel, Abfallstoffe oder selbst eines Teiles seiner Kleidung und stellt mit diesen Dingen etwas Feindseliges an. Es ist dann gerade so, als hätte man sich der Person selbst bemächtigt, und was man den von der Person herrührenden Dingen angetan hat, muß ihr selbst widerfahren. Zu den wesentlichen Bestandteilen einer Persönlichkeit gehört nach der Anschauung der Primitiven ihr Name; wenn man also den Namen einer Person oder eines Geistes weiß, hat man eine gewisse Macht über den Träger des Namens erworben. Daher die merkwürdigen Vorsichten und Beschränkungen im Gebrauche der Namen, die in dem Aufsatz über das Tabu gestreift worden sind.[⁹⁵](#freud-09-01-0572) Die Ähnlichkeit wird in diesen Beispielen offenbar ersetzt durch Zusammengehörigkeit.
 
 <!-- id: freud-09-01-0572 -->
-
-<a id="freud-09-01-0572"></a>
 
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
@@ -4029,8 +3355,6 @@ Um einem Feinde zu schaden, kann man sich auch eines anderen Verfahrens bedienen
 
 <!-- id: freud-09-01-0236 -->
 
-<a id="freud-09-01-0236"></a>
-
 <!-- gw-pages: 101,102 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 340 -->
@@ -4039,8 +3363,6 @@ Um einem Feinde zu schaden, kann man sich auch eines anderen Verfahrens bedienen
 Der Kannibalismus der Primitiven leitet seine sublimere Motivierung in ähnlicher Weise ab. Indem man Teile vom Leib einer Person durch den Akt des Verzehrens in sich aufnimmt, eignet man sich auch die Eigenschaften an, welche dieser Person angehört haben. Daraus erfolgen dann Vorsichten und Beschränkungen der Diät unter besonderen Umständen. Eine Frau wird in der Gravidität vermeiden, das Fleisch gewisser Tiere zu genießen, weil deren unerwünschte Eigenschaften, z. B. die Feigheit, so auf das von ihr genährte Kind übergehen könnten. Es macht für die magische Wirkung keinen Unterschied, auch wenn der Zusammenhang ein bereits aufgehobener ist, oder wenn er überhaupt nur in einmaliger, bedeutungsvoller Berührung bestand. So ist z. B. der Glaube an ein magisches Band, welches das Schicksal einer Wunde mit dem der Waffe verknüpft, durch welche sie hervorgerufen wurde, unverändert durch Jahrtausende zu verfolgen. Wenn ein Melanesier sich des Bogens bemächtigt hat, durch den er verwundet wurde, so wird er ihn sorgfältig an einem kühlen Ort verwahren, um so die Entzündung der Wunde niederzuhalten. Ist der Bogen aber im Besitz der Feinde geblieben, so wird er gewiß in nächster Nähe eines Feuers aufgehängt werden, damit die Wunde nur ja recht entzündet werde und brenne. Plinius rät in seiner Nat. Hist. XXVIII, wenn man bereut, einen anderen verletzt zu haben, solle man auf die Hand spucken, welche die Verletzung verschuldet hat; der Schmerz des Verletzten werde dann sofort gelindert. Francis Bacon erwähnt in seiner Natural History den allgemein gültigen Glauben, daß das Salben einer Waffe, welche eine Wunde geschlagen hat, diese Wunde selbst heilt. Die englischen Bauern sollen noch heute nach diesem Rezept handeln, und wenn sie sich mit einer Sichel geschnitten haben, das Instrument von da an sorgfältig rein halten, damit die Wunde nicht in Eiterung gerate. Im Juni des Jahres 1902, berichtete eine lokale englische Wochenschrift, stieß sich eine Frau namens Matilda Henry in Norwich zufällig einen eisernen Nagel in die Sohle. Ohne die Wunde untersuchen zu lassen oder auch nur den Strumpf auszuziehen, hieß sie ihre Tochter, den Nagel gut einölen, in der Erwartung, daß ihr dann nichts geschehen könne. Sie selbst starb einige Tage später an Wundstarrkrampf[⁹⁶](#freud-09-01-0573) infolge dieser verschobenen Antisepsis.
 
 <!-- id: freud-09-01-0573 -->
-
-<a id="freud-09-01-0573"></a>
 
 <!-- gw-pages: 102 -->
 <!-- gw-status: collated -->
@@ -4054,8 +3376,6 @@ Der Kannibalismus der Primitiven leitet seine sublimere Motivierung in ähnliche
 
 <!-- id: freud-09-01-0237 -->
 
-<a id="freud-09-01-0237"></a>
-
 <!-- gw-pages: 102,103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 342 -->
@@ -4064,8 +3384,6 @@ Der Kannibalismus der Primitiven leitet seine sublimere Motivierung in ähnliche
 Die Beispiele der letzteren Gruppe erläutern, was Frazer als kontagiöse Magie von der imitativen sondert. Was in ihnen als wirksam gedacht wird, ist nicht mehr die Ähnlichkeit, sondern der Zusammenhang im Raum, die Kontiguität, wenigstens die vorgestellte Kontiguität, die Erinnerung an ihr Vorhandensein. Da aber Ähnlichkeit und Kontiguität die beiden wesentlichen Prinzipien der Assoziationsvorgänge sind, stellt sich als Erklärung für all die Tollheit der magischen Vorschriften wirklich die Herrschaft der Ideenassoziation heraus. Man sieht, wie zutreffend sich Tylors oben zitierte Charakteristik der Magie erweist: mistaking an ideal connexion for a real one, oder wie es fast gleichlautend Frazer ausgedrückt hat: men mistook the order of their ideas for the order of nature, and hence imagined that the control which they have, or seem to have, over their thoughts, permitted them to exercise a corresponding control over things.[⁹⁷](#freud-09-01-0574)
 
 <!-- id: freud-09-01-0574 -->
-
-<a id="freud-09-01-0574"></a>
 
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
@@ -4079,8 +3397,6 @@ Die Beispiele der letzteren Gruppe erläutern, was Frazer als kontagiöse Magie 
 
 <!-- id: freud-09-01-0238 -->
 
-<a id="freud-09-01-0238"></a>
-
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 344 -->
@@ -4089,8 +3405,6 @@ Die Beispiele der letzteren Gruppe erläutern, was Frazer als kontagiöse Magie 
 Es wird dann zunächst befremdend wirken, daß diese einleuchtende Erklärung der Magie von manchen Autoren als unbefriedigend verworfen werden konnte.[⁹⁸](#freud-09-01-0575) Bei näherer Überlegung muß man aber dem Einwand Recht geben, daß die Assoziationstheorie der Magie bloß die Wege aufklärt, welche die Magie geht, aber nicht deren eigentliches Wesen, nämlich nicht das Mißverständnis, welches sie psychologische Gesetze an die Stelle natürlicher setzen heißt. Es bedarf hier offenbar eines dynamischen Moments, aber während die Suche nach einem solchen die Kritiker der Frazerschen Lehre in die Irre führt, wird es leicht, eine befriedigende Aufklärung der Magie zu geben, wenn man nur die Assoziationstheorie derselben weiterführen und vertiefen will.
 
 <!-- id: freud-09-01-0575 -->
-
-<a id="freud-09-01-0575"></a>
 
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
@@ -4104,8 +3418,6 @@ Es wird dann zunächst befremdend wirken, daß diese einleuchtende Erklärung de
 
 <!-- id: freud-09-01-0239 -->
 
-<a id="freud-09-01-0239"></a>
-
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 346 -->
@@ -4114,8 +3426,6 @@ Es wird dann zunächst befremdend wirken, daß diese einleuchtende Erklärung de
 Betrachten wir zunächst den einfacheren und bedeutsameren Fall der imitativen Magie. Nach Frazer kann diese allein geübt werden, während die kontagiöse Magie in der Regel die imitative voraussetzt.[⁹⁹](#freud-09-01-0576) Die Motive, welche zur Ausübung der Magie drängen, sind leicht zu erkennen, es sind die Wünsche des Menschen. Wir brauchen nun bloß anzunehmen, daß der primitive Mensch ein großartiges Zutrauen zur Macht seiner Wünsche hat. Im Grund muß all das, was er auf magischem Wege herstellt, doch nur darum geschehen, weil er es will. So ist anfänglich bloß sein Wunsch das Betonte.
 
 <!-- id: freud-09-01-0576 -->
-
-<a id="freud-09-01-0576"></a>
 
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
@@ -4129,8 +3439,6 @@ Betrachten wir zunächst den einfacheren und bedeutsameren Fall der imitativen M
 
 <!-- id: freud-09-01-0240 -->
 
-<a id="freud-09-01-0240"></a>
-
 <!-- gw-pages: 103,104,105 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 348 -->
@@ -4139,8 +3447,6 @@ Betrachten wir zunächst den einfacheren und bedeutsameren Fall der imitativen M
 Für das Kind, welches sich unter analogen psychischen Bedingungen befindet, aber motorisch noch nicht leistungsfähig ist, haben wir an anderer Stelle die Annahme vertreten, daß es seine Wünsche zunächst halluzinatorisch befriedigt, indem es die befriedigende Situation durch die zentrifugalen Erregungen seiner Sinnesorgane herstellen läßt.[¹⁰⁰](#freud-09-01-0577) Für den erwachsenen Primitiven ergibt sich ein anderer Weg. An seinem Wunsch hängt ein motorischer Impuls, der Wille, und dieser — der später im Dienst der Wunschbefriedigung das Antlitz der Erde verändern wird — wird jetzt dazu verwendet, die Befriedigung darzustellen, so daß man sie gleichsam durch motorische Halluzinationen erleben kann. Eine solche Darstellung des befriedigten Wunsches ist dem Spiele der Kinder völlig vergleichbar, welches bei diesen die rein sensorische Technik der Befriedigung ablöst. Wenn Spiel und imitative Darstellung dem Kinde und dem Primitiven genügen, so ist dies nicht ein Zeichen von Bescheidenheit in unserem Sinne oder von Resignation infolge Erkenntnis ihrer realen Ohnmacht, sondern die wohl verständliche Folge der überwiegenden Wertung ihres Wunsches, des von ihm abhängigen Willens und der von ihm eingeschlagenen Wege. Mit der Zeit verschiebt sich der psychische Akzent von den Motiven der magischen Handlung auf deren Mittel, auf die Handlung selbst. Vielleicht sagen wir richtiger, an diesen Mitteln erst wird ihm die Überschätzung seiner psychischen Akte evident. Nun hat es den Anschein, als wäre es nichts anderes als die magische Handlung, die kraft ihrer Ähnlichkeit mit dem Gewünschten dessen Geschehen erzwingt. Auf der Stufe des animistischen Denkens gibt es noch keine Gelegenheit, den wahren Sachverhalt objektiv zu erweisen, wohl aber auf späteren, wenn alle solche Prozeduren noch gepflegt werden, aber das psychische Phänomen des Zweifels als Ausdruck einer Verdrängungsneigung bereits möglich ist. Dann werden die Menschen zugeben, daß die Beschwörungen von Geistern nichts leisten, wenn nicht der Glaube an sie dabei ist, und daß auch die Zauberkraft des Gebets versagt, wenn keine Frömmigkeit dahinter wirkt.[¹⁰¹](#freud-09-01-0578)
 
 <!-- id: freud-09-01-0577 -->
-
-<a id="freud-09-01-0577"></a>
 
 <!-- gw-pages: 104 -->
 <!-- gw-status: collated -->
@@ -4154,8 +3460,6 @@ Für das Kind, welches sich unter analogen psychischen Bedingungen befindet, abe
 
 <!-- id: freud-09-01-0578 -->
 
-<a id="freud-09-01-0578"></a>
-
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 350 -->
@@ -4168,8 +3472,6 @@ Für das Kind, welches sich unter analogen psychischen Bedingungen befindet, abe
 
 <!-- id: freud-09-01-0241 -->
 
-<a id="freud-09-01-0241"></a>
-
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 351 -->
@@ -4179,8 +3481,6 @@ Die Möglichkeit einer auf der Kontiguitätsassoziation beruhenden kontagiösen 
 
 <!-- id: freud-09-01-0242 -->
 
-<a id="freud-09-01-0242"></a>
-
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 352 -->
@@ -4189,8 +3489,6 @@ Die Möglichkeit einer auf der Kontiguitätsassoziation beruhenden kontagiösen 
 Heben wir übrigens hervor, daß die beiden Prinzipien der Assoziation — Ähnlichkeit und Kontiguität — in der höheren Einheit der Berührung zusammentreffen. Kontiguitätsassoziation ist Berührung im direkten, Ähnlichkeitsassoziation solche im übertragenen Sinne. Eine von uns noch nicht erfaßte Identität im psychischen Vorgang wird wohl durch den Gebrauch des nämlichen Wortes für beide Arten der Verknüpfung verbürgt. Es ist derselbe Umfang des Begriffes Berührung, der sich bei der Analyse des Tabu herausstellte.[¹⁰²](#freud-09-01-0579)
 
 <!-- id: freud-09-01-0579 -->
-
-<a id="freud-09-01-0579"></a>
 
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
@@ -4204,8 +3502,6 @@ Heben wir übrigens hervor, daß die beiden Prinzipien der Assoziation — Ähnl
 
 <!-- id: freud-09-01-0243 -->
 
-<a id="freud-09-01-0243"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 354 -->
@@ -4214,8 +3510,6 @@ Heben wir übrigens hervor, daß die beiden Prinzipien der Assoziation — Ähnl
 Zusammenfassend können wir nun sagen: das Prinzip, welches die Magie, die Technik der animistischen Denkweise, regiert, ist das der „Allmacht der Gedanken“.
 
 <!-- id: freud-09-01-0244 -->
-
-<a id="freud-09-01-0244"></a>
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
@@ -4226,8 +3520,6 @@ Zusammenfassend können wir nun sagen: das Prinzip, welches die Magie, die Techn
 
 <!-- id: freud-09-01-0245 -->
 
-<a id="freud-09-01-0245"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 356 -->
@@ -4236,8 +3528,6 @@ Zusammenfassend können wir nun sagen: das Prinzip, welches die Magie, die Techn
 Die Bezeichnung „Allmacht der Gedanken“ habe ich von einem hochintelligenten, an Zwangsvorstellungen leidenden Manne angenommen, dem es nach seiner Herstellung durch psychoanalytische Behandlung möglich geworden ist, auch seine Tüchtigkeit und Verständigkeit zu erweisen.[¹⁰³](#freud-09-01-0580) Er hatte sich dieses Wort geprägt zur Begründung aller jener sonderbaren und unheimlichen Geschehnisse, die ihn wie andere mit seinem Leiden Behaftete zu verfolgen schienen. Dachte er eben an eine Person, so kam sie ihm auch schon entgegen, als ob er sie beschworen hätte; erkundigte er sich plötzlich nach dem Befinden eines lange vermißten Bekannten, so mußte er hören, daß dieser eben gestorben sei, so daß er glauben konnte, jener habe sich ihm telepathisch bemerkbar gemacht; stieß er gegen einen Fremden eine nicht einmal ganz ernst gemeinte Verwünschung aus, so durfte er erwarten, daß dieser bald darauf starb und ihn mit der Verantwortlichkeit für sein Ableben belastete. Von den meisten dieser Fälle konnte er mir im Laufe der Behandlung selbst mitteilen, wie der täuschende Anschein entstanden war, und was er selbst an Veranstaltungen hinzugetan hatte, um sich in seinen abergläubischen Erwartungen zu bestärken.[¹⁰⁴](#freud-09-01-0581) Alle Zwangskranken sind in solcher Weise, meist gegen ihre bessere Einsicht, abergläubisch.
 
 <!-- id: freud-09-01-0580 -->
-
-<a id="freud-09-01-0580"></a>
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
@@ -4251,8 +3541,6 @@ Die Bezeichnung „Allmacht der Gedanken“ habe ich von einem hochintelligenten
 
 <!-- id: freud-09-01-0581 -->
 
-<a id="freud-09-01-0581"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 358 -->
@@ -4265,8 +3553,6 @@ Die Bezeichnung „Allmacht der Gedanken“ habe ich von einem hochintelligenten
 
 <!-- id: freud-09-01-0246 -->
 
-<a id="freud-09-01-0246"></a>
-
 <!-- gw-pages: 106,107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 359 -->
@@ -4276,8 +3562,6 @@ Der Fortbestand der Allmacht der Gedanken tritt uns bei der Zwangsneurose am deu
 
 <!-- id: freud-09-01-0247 -->
 
-<a id="freud-09-01-0247"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 360 -->
@@ -4286,8 +3570,6 @@ Der Fortbestand der Allmacht der Gedanken tritt uns bei der Zwangsneurose am deu
 Die primären Zwangshandlungen dieser Neurotiker sind eigentlich durchaus magischer Natur. Sie sind, wenn nicht Zauber, so doch Gegenzauber, zur Abwehr der Unheilserwartungen bestimmt, mit denen die Neurose zu beginnen pflegt. So oft ich das Geheimnis zu durchdringen vermochte, zeigte es sich, daß diese Unheilserwartung den Tod zum Inhalt hatte. Das Todesproblem steht nach Schopenhauer am Eingang jeder Philosophie; wir haben gehört, daß auch die Bildung der Seelenvorstellungen und des Dämonenglaubens, die den Animismus kennzeichnen, auf den Eindruck zurückgeführt wird, den der Tod auf den Menschen macht. Ob diese ersten Zwangs- oder Schutzhandlungen dem Prinzip der Ähnlichkeit, respektive des Kontrastes folgen, ist schwer zu beurteilen, denn sie werden unter den Bedingungen der Neurose gewöhnlich durch die Verschiebung auf irgend ein Kleinstes, eine an sich höchst geringfügige Aktion entstellt.[¹⁰⁵](#freud-09-01-0582) Auch die Schutzformeln der Zwangsneurose finden ihr Gegenstück in den Zauberformeln der Magie. Die Entwicklungsgeschichte der Zwangshandlungen kann man aber beschreiben, indem man hervorhebt, wie sie, vom Sexuellen möglichst weit entfernt, als Zauber gegen böse Wünsche beginnen, um als Ersatz für verbotenes sexuelles Tun, das sie möglichst getreu nachahmen, zu enden.
 
 <!-- id: freud-09-01-0582 -->
-
-<a id="freud-09-01-0582"></a>
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
@@ -4301,8 +3583,6 @@ Die primären Zwangshandlungen dieser Neurotiker sind eigentlich durchaus magisc
 
 <!-- id: freud-09-01-0248 -->
 
-<a id="freud-09-01-0248"></a>
-
 <!-- gw-pages: 108,109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 362 -->
@@ -4311,8 +3591,6 @@ Die primären Zwangshandlungen dieser Neurotiker sind eigentlich durchaus magisc
 Wenn wir die vorhin erwähnte Entwicklungsgeschichte der menschlichen Weltanschauungen annehmen, in welcher die animistische Phase von der religiösen, diese von der wissenschaftlichen abgelöst wird, wird es uns nicht schwer, die Schicksale der „Allmacht der Gedanken“ durch diese Phasen zu verfolgen. Im animistischen Stadium schreibt der Mensch sich selbst die Allmacht zu; im religiösen hat er sie den Göttern abgetreten, aber nicht ernstlich auf sie verzichtet, denn er behält sich vor, die Götter durch mannigfache Beeinflussungen nach seinen Wünschen zu lenken. In der wissenschaftlichen Weltanschauung ist kein Raum mehr für die Allmacht des Menschen, er hat sich zu seiner Kleinheit bekannt und sich resigniert dem Tode wie allen anderen Naturnotwendigkeiten unterworfen. Aber in dem Vertrauen auf die Macht des Menschengeistes, welcher mit den Gesetzen der Wirklichkeit rechnet, lebt ein Stück des primitiven Allmachtglaubens weiter.
 
 <!-- id: freud-09-01-0249 -->
-
-<a id="freud-09-01-0249"></a>
 
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
@@ -4323,8 +3601,6 @@ Bei der Rückverfolgung der Entwicklung libidinöser Strebungen im Einzelmensche
 
 <!-- id: freud-09-01-0250 -->
 
-<a id="freud-09-01-0250"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 364 -->
@@ -4333,8 +3609,6 @@ Bei der Rückverfolgung der Entwicklung libidinöser Strebungen im Einzelmensche
 Es hat sich bei weiterem Studium als zweckmäßig, ja als unabweisbar gezeigt, zwischen diesen beiden Stadien ein drittes einzuschieben, oder, wenn man so will, das erste Stadium des Autoerotismus in zwei zu zerlegen. In diesem Zwischenstadium, dessen Bedeutsamkeit sich der Forschung immer mehr aufdrängt, haben die vorher vereinzelten Sexualtriebe sich bereits zu einer Einheit zusammengesetzt und auch ein Objekt gefunden; dies Objekt ist aber kein äußeres, dem Individuum fremdes, sondern es ist das eigene, um diese Zeit konstituierte Ich. Mit Rücksicht auf später zu beobachtende pathologische Fixierungen dieses Zustandes heißen wir das neue Stadium das des Narzißmus. Die Person verhält sich so, als wäre sie in sich selbst verliebt; die Ichtriebe und die libidinösen Wünsche sind für unsere Analyse noch nicht voneinander zu sondern.
 
 <!-- id: freud-09-01-0251 -->
-
-<a id="freud-09-01-0251"></a>
 
 <!-- gw-pages: 109,110 -->
 <!-- gw-status: collated -->
@@ -4345,8 +3619,6 @@ Wenngleich uns eine genügend scharfe Charakteristik dieses narzißtischen Stadi
 
 <!-- id: freud-09-01-0252 -->
 
-<a id="freud-09-01-0252"></a>
-
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 366 -->
@@ -4355,8 +3627,6 @@ Wenngleich uns eine genügend scharfe Charakteristik dieses narzißtischen Stadi
 Es liegt nun nahe, die von uns aufgefundene Hochschätzung der psychischen Aktionen — die wir von unserem Standpunkt aus eine Überschätzung heißen — bei den Primitiven und Neurotikern in Beziehung zum Narzißmus zu bringen und sie als wesentliches Teilstück desselben aufzufassen. Wir würden sagen, das Denken ist bei den Primitiven noch in hohem Maße sexualisiert, daher rührt der Glaube an die Allmacht der Gedanken, die unerschütterliche Zuversicht auf die Möglichkeit der Weltbeherrschung und die Unzugänglichkeit gegen die leicht zu machenden Erfahrungen, welche den Menschen über seine wirkliche Stellung in der Welt belehren könnten. Bei den Neurotikern ist einerseits ein beträchtliches Stück dieser primitiven Einstellung konstitutionell verblieben, anderseits wird durch die bei ihnen eingetretene Sexualverdrängung eine neuerliche Sexualisierung der Denkvorgänge herbeigeführt. Die psychischen Folgen müssen in beiden Fällen dieselben sein, bei ursprünglicher wie bei regressiv erzielter libidinöser Überbesetzung des Denkens: intellektueller Narzißmus, Allmacht der Gedanken.[¹⁰⁶](#freud-09-01-0583)
 
 <!-- id: freud-09-01-0583 -->
-
-<a id="freud-09-01-0583"></a>
 
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
@@ -4370,8 +3640,6 @@ Es liegt nun nahe, die von uns aufgefundene Hochschätzung der psychischen Aktio
 
 <!-- id: freud-09-01-0253 -->
 
-<a id="freud-09-01-0253"></a>
-
 <!-- gw-pages: 110,111 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 368 -->
@@ -4380,8 +3648,6 @@ Es liegt nun nahe, die von uns aufgefundene Hochschätzung der psychischen Aktio
 Wenn wir im Nachweis der Allmacht der Gedanken bei den Primitiven ein Zeugnis für den Narzißmus erblicken dürfen, so können wir den Versuch wagen, die Entwicklungsstufen der menschlichen Weltanschauung mit den Stadien der libidinösen Entwicklung des Einzelnen in Vergleich zu ziehen. Es entspricht dann zeitlich wie inhaltlich die animistische Phase dem Narzißmus, die religiöse Phase jener Stufe der Objektfindung, welche durch die Bindung an die Eltern charakterisiert ist, und die wissenschaftliche Phase hat ihr volles Gegenstück in jenem Reifezustand des Individuums, welcher auf das Lustprinzip verzichtet hat und unter Anpassung an die Realität sein Objekt in der Außenwelt sucht.[¹⁰⁷](#freud-09-01-0584)
 
 <!-- id: freud-09-01-0584 -->
-
-<a id="freud-09-01-0584"></a>
 
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
@@ -4395,8 +3661,6 @@ Wenn wir im Nachweis der Allmacht der Gedanken bei den Primitiven ein Zeugnis f�
 
 <!-- id: freud-09-01-0254 -->
 
-<a id="freud-09-01-0254"></a>
-
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 370 -->
@@ -4405,8 +3669,6 @@ Wenn wir im Nachweis der Allmacht der Gedanken bei den Primitiven ein Zeugnis f�
 Nur auf einem Gebiete ist auch in unserer Kultur die „Allmacht der Gedanken“ erhalten geblieben, auf dem der Kunst. In der Kunst allein kommt es noch vor, daß ein von Wünschen verzehrter Mensch etwas der Befriedigung Ähnliches macht, und daß dieses Spielen — dank der künstlerischen Illusion — Affektwirkungen hervorruft, als wäre es etwas Reales. Mit Recht spricht man vom Zauber der Kunst und vergleicht den Künstler mit einem Zauberer. Aber dieser Vergleich ist vielleicht bedeutsamer, als er zu sein beansprucht. Die Kunst, die gewiß nicht als l’art pour Part begonnen hat, stand ursprünglich im Dienste von Tendenzen, die heute zum großen Teil erloschen sind. Unter diesen lassen sich mancherlei magische Absichten vermuten.[¹⁰⁸](#freud-09-01-0585)
 
 <!-- id: freud-09-01-0585 -->
-
-<a id="freud-09-01-0585"></a>
 
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
@@ -4420,8 +3682,6 @@ Nur auf einem Gebiete ist auch in unserer Kultur die „Allmacht der Gedanken“
 
 <!-- id: freud-09-01-0255 -->
 
-<a id="freud-09-01-0255"></a>
-
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 372 -->
@@ -4431,8 +3691,6 @@ Nur auf einem Gebiete ist auch in unserer Kultur die „Allmacht der Gedanken“
 
 <!-- id: freud-09-01-0256 -->
 
-<a id="freud-09-01-0256"></a>
-
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 373 -->
@@ -4441,8 +3699,6 @@ Nur auf einem Gebiete ist auch in unserer Kultur die „Allmacht der Gedanken“
 Die erste Weltauffassung, welche den Menschen gelang, die des Animismus, war also eine psychologische, sie bedurfte noch keiner Wissenschaft zu ihrer Begründung, denn Wissenschaft setzt erst ein, wenn man eingesehen hat, daß man die Welt nicht kennt und darum nach Wegen suchen muß, um sie kennen zu lernen. Der Animismus war aber dem primitiven Menschen natürlich und selbstgewiß; er wußte, wie die Dinge der Welt sind, nämlich so wie der Mensch sich selbst verspürte. Wir sind also darauf vorbereitet zu finden, daß der primitive Mensch Strukturverhältnisse seiner eigenen Psyche in die Außenwelt verlegte,[¹⁰⁹](#freud-09-01-0586) und dürfen anderseits den Versuch machen, was der Animismus von der Natur der Dinge lehrt, in die menschliche Seele zurückzuversetzen.
 
 <!-- id: freud-09-01-0586 -->
-
-<a id="freud-09-01-0586"></a>
 
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
@@ -4456,8 +3712,6 @@ Die erste Weltauffassung, welche den Menschen gelang, die des Animismus, war als
 
 <!-- id: freud-09-01-0257 -->
 
-<a id="freud-09-01-0257"></a>
-
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 375 -->
@@ -4466,8 +3720,6 @@ Die erste Weltauffassung, welche den Menschen gelang, die des Animismus, war als
 Die Technik des Animismus, die Magie, zeigt uns am deutlichsten und unvermengtesten die Absicht, den realen Dingen die Gesetze des Seelenlebens aufzuzwingen, wobei Geister noch keine Rolle spielen müssen, während auch Geister zu Objekten magischer Behandlung genommen werden können. Die Voraussetzungen der Magie sind also ursprünglicher und älter als die Geisterlehre, die den Kern des Animismus bildet. Unsere psychoanalytische Betrachtung trifft hier mit einer Lehre von R. R. Marett zusammen, welcher ein präanimistisches Stadium dem Animismus vorhergehen läßt, dessen Charakter am besten durch den Namen Animatismus (Lehre von der allgemeinen Belebtheit) angedeutet wird. Es ist wenig mehr aus der Erfahrung über den Präanimismus zu sagen, da man noch kein Volk angetroffen hat, welches der Geistervorstellungen entbehrte.[¹¹⁰](#freud-09-01-0587)
 
 <!-- id: freud-09-01-0587 -->
-
-<a id="freud-09-01-0587"></a>
 
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
@@ -4481,8 +3733,6 @@ Die Technik des Animismus, die Magie, zeigt uns am deutlichsten und unvermengtes
 
 <!-- id: freud-09-01-0258 -->
 
-<a id="freud-09-01-0258"></a>
-
 <!-- gw-pages: 112,113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 377 -->
@@ -4492,8 +3742,6 @@ Während die Magie noch alle Allmacht den Gedanken vorbehält, hat der Animismus
 
 <!-- id: freud-09-01-0259 -->
 
-<a id="freud-09-01-0259"></a>
-
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 378 -->
@@ -4502,8 +3750,6 @@ Während die Magie noch alle Allmacht den Gedanken vorbehält, hat der Animismus
 Die Geister und Dämonen sind, wie an anderer Stelle angedeutet wurde, nichts als die Projektionen seiner Gefühlsregungen;[¹¹¹](#freud-09-01-0588) er macht seine Affektbesetzungen zu Personen, bevölkert mit ihnen die Welt, und findet nun seine inneren seelischen Vorgänge außer seiner wieder, ganz ähnlich wie der geistreiche Paranoiker Schreber, der die Bindungen und Lösungen seiner Libido in den Schicksalen der von ihm kombinierten „Gottesstrahlen“ gespiegelt fand.[¹¹²](#freud-09-01-0589)
 
 <!-- id: freud-09-01-0588 -->
-
-<a id="freud-09-01-0588"></a>
 
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
@@ -4517,8 +3763,6 @@ Die Geister und Dämonen sind, wie an anderer Stelle angedeutet wurde, nichts al
 
 <!-- id: freud-09-01-0589 -->
 
-<a id="freud-09-01-0589"></a>
-
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 380 -->
@@ -4531,8 +3775,6 @@ Die Geister und Dämonen sind, wie an anderer Stelle angedeutet wurde, nichts al
 
 <!-- id: freud-09-01-0260 -->
 
-<a id="freud-09-01-0260"></a>
-
 <!-- gw-pages: 113,114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 381 -->
@@ -4541,8 +3783,6 @@ Die Geister und Dämonen sind, wie an anderer Stelle angedeutet wurde, nichts al
 Wir wollen hier wie bei einem früheren Anlasse[¹¹³](#freud-09-01-0590) dem Problem ausweichen, woher die Neigung überhaupt rührt, seelische Vorgänge nach außen zu projizieren. Der einen Annahme dürfen wir uns aber getrauen, daß diese Neigung dort eine Verstärkung erfährt, wo die Projektion den Vorteil einer psychischen Erleichterung mit sich bringt. Ein solcher Vorteil ist mit Bestimmtheit zu erwarten, wenn die nach Allmacht strebenden Regungen in Konflikt miteinander geraten sind; dann können sie offenbar nicht alle allmächtig werden. Der Krankheitsprozeß der Paranoia bedient sich tatsächlich des Mechanismus der Projektion, um solche im Seelenleben entstandenen Konflikte zu erledigen. Nun ist der vorbildliche Fall eines solchen Konflikts der zwischen den beiden Gliedern eines Gegensatzpaares, der Fall der ambivalenten Einstellung, den wir in der Situation des Trauernden beim Tode eines teuern Angehörigen eingehend zergliedert haben. Ein solcher Fall wird uns besonders geeignet scheinen, die Schöpfung von Projektionsgebilden zu motivieren. Wir treffen hier wiederum mit Meinungen der Autoren zusammen, welche die bösen Geister für die erstgeborenen unter den Geistern erklären und die Entstehung der Seelenvorstellungen aus dem Eindruck des Todes auf die Überlebenden ableiten. Wir machen nur den einen Unterschied, daß wir nicht das intellektuelle Problem voranstellen, welches der Tod dem Lebenden aufgibt, sondern die zur Erforschung treibende Kraft in den Gefühlskonflikt verlegen, in welchen diese Situation den Überlebenden stürzt.
 
 <!-- id: freud-09-01-0590 -->
-
-<a id="freud-09-01-0590"></a>
 
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
@@ -4556,8 +3796,6 @@ Wir wollen hier wie bei einem früheren Anlasse[¹¹³](#freud-09-01-0590) dem P
 
 <!-- id: freud-09-01-0261 -->
 
-<a id="freud-09-01-0261"></a>
-
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 383 -->
@@ -4567,8 +3805,6 @@ Die erste theoretische Leistung des Menschen — die Schöpfung der Geister — 
 
 <!-- id: freud-09-01-0262 -->
 
-<a id="freud-09-01-0262"></a>
-
 <!-- gw-pages: 114,115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 384 -->
@@ -4577,8 +3813,6 @@ Die erste theoretische Leistung des Menschen — die Schöpfung der Geister — 
 Wenn wir den Mut zur weiteren Ausbeutung unserer Voraussetzungen haben, können wir fragen, welches wesentliche Stück unserer psychologischen Struktur in der Projektionsschöpfung der Seelen und Geister seine Spiegelung und Wiederkehr findet. Es ist dann schwer zu bestreiten, daß die primitive Seelenvorstellung, soweit sie auch noch von der späteren völlig immateriellen Seele absteht, doch im wesentlichen mit dieser zusammentrifft, also Person oder Ding als eine Zweiheit auffaßt, auf deren beide Bestandteile die bekannten Eigenschaften und Veränderungen des Ganzen verteilt sind. Diese ursprüngliche Dualität — nach einem Ausdruck von H. Spencer[¹¹⁴](#freud-09-01-0591) — ist bereits identisch mit jenem Dualismus, der sich in der uns geläufigen Trennung von Geist und Körper kundgibt, und dessen unzerstörbare sprachliche Äußerungen wir z. B. in der Beschreibung des Ohnmächtigen oder Rasenden: er sei nicht bei sich, erkennen.[¹¹⁵](#freud-09-01-0592)
 
 <!-- id: freud-09-01-0591 -->
-
-<a id="freud-09-01-0591"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
@@ -4592,8 +3826,6 @@ Wenn wir den Mut zur weiteren Ausbeutung unserer Voraussetzungen haben, können 
 
 <!-- id: freud-09-01-0592 -->
 
-<a id="freud-09-01-0592"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 386 -->
@@ -4606,8 +3838,6 @@ Wenn wir den Mut zur weiteren Ausbeutung unserer Voraussetzungen haben, können 
 
 <!-- id: freud-09-01-0263 -->
 
-<a id="freud-09-01-0263"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 387 -->
@@ -4616,8 +3846,6 @@ Wenn wir den Mut zur weiteren Ausbeutung unserer Voraussetzungen haben, können 
 Was wir so, ganz ähnlich wie der Primitive, in die äußere Realität projizieren, kann kaum etwas anderes sein als die Erkenntnis eines Zustandes, in dem ein Ding den Sinnen und dem Bewußtsein gegeben, präsent ist, neben welchem ein anderer besteht, in dem dasselbe latent ist, aber wiedererscheinen kann, also die Koexistenz von Wahrnehmen und Erinnern, oder, ins Allgemeine ausgedehnt, die Existenz unbewußter Seelenvorgänge neben den bewußten.[¹¹⁶](#freud-09-01-0593) Man könnte sagen, der „Geist“ einer Person oder eines Dinges reduziere sich in letzter Analyse auf deren Fähigkeit erinnert und vorgestellt zu werden, wenn sie der Wahrnehmung entzogen sind.
 
 <!-- id: freud-09-01-0593 -->
-
-<a id="freud-09-01-0593"></a>
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
@@ -4631,8 +3859,6 @@ Was wir so, ganz ähnlich wie der Primitive, in die äußere Realität projizier
 
 <!-- id: freud-09-01-0264 -->
 
-<a id="freud-09-01-0264"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 389 -->
@@ -4641,8 +3867,6 @@ Was wir so, ganz ähnlich wie der Primitive, in die äußere Realität projizier
 Man wird nun freilich weder von der primitiven noch von der heutigen Vorstellung der „Seele“ erwarten dürfen, daß ihre Abgrenzung vom anderen Teile die Linien einhalte, welche unsere heutige Wissenschaft zwischen der bewußten und der unbewußten Seelentätigkeit zieht. Die animistische Seele vereinigt vielmehr Bestimmungen von beiden Seiten in sich. Ihre Flüchtigkeit und Beweglichkeit, ihre Fähigkeit, den Körper zu verlassen, dauernd oder vorübergehend von einem anderen Leibe Besitz zu nehmen, dies sind Charaktere, die unverkennbar an das Wesen des Bewußtseins erinnern. Aber die Art, wie sie sich hinter der persönlichen Erscheinung verborgen hält, mahnt an das Unbewußte; die Unveränderlichkeit und Unzerstörbarkeit schreiben wir heute nicht mehr den bewußten, sondern den unbewußten Vorgängen zu, und diese betrachten wir auch als die eigentlichen Träger der seelischen Tätigkeit.
 
 <!-- id: freud-09-01-0265 -->
-
-<a id="freud-09-01-0265"></a>
 
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
@@ -4653,8 +3877,6 @@ Wir sagten vorhin, der Animismus sei ein Denksystem, die erste vollständige The
 
 <!-- id: freud-09-01-0266 -->
 
-<a id="freud-09-01-0266"></a>
-
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 391 -->
@@ -4664,8 +3886,6 @@ Die sekundäre Bearbeitung des Produkts der Traumarbeit ist ein vortreffliches B
 
 <!-- id: freud-09-01-0267 -->
 
-<a id="freud-09-01-0267"></a>
-
 <!-- gw-pages: 117,118 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 392 -->
@@ -4674,8 +3894,6 @@ Die sekundäre Bearbeitung des Produkts der Traumarbeit ist ein vortreffliches B
 Zur Erläuterung ein Beispiel aus der Neurose: In der Abhandlung über das Tabu erwähnte ich eine Kranke, deren Zwangsverbote die schönsten Übereinstimmungen mit dem Tabu der Maori zeigen.[¹¹⁷](#freud-09-01-0594) Die Neurose dieser Frau ist auf ihren Mann gerichtet; sie gipfelt in der Abwehr des unbewußten Wunsches nach seinem Tod. Ihre manifeste, systematische Phobie gilt aber der Erwähnung des Todes überhaupt, wobei ihr Mann völlig ausgeschaltet ist und niemals Gegenstand bewußter Sorge wird. Eines Tages hört sie den Mann den Auftrag erteilen, seine stumpf gewordenen Rasiermesser sollen in einen bestimmten Laden zum Schleifen gebracht werden. Von einer eigentümlichen Unruhe getrieben, macht sie sich selbst auf den Weg nach diesem Laden und fordert nach ihrer Rückkehr von dieser Rekognoszierung von ihrem Manne, er müsse diese Messer für alle Zeiten aus dem Wege räumen, denn sie habe entdeckt, daß neben dem von ihm genannten Laden sich eine Niederlage von Särgen, Trauerwaren u. dgl. befindet. Die Messer seien durch seine Absicht in eine unlösbare Verbindung mit dem Gedanken an den Tod geraten. Dies ist nun die systematische Motivierung des Verbotes. Wir dürfen sicher sein, daß die Kranke auch ohne die Entdeckung jener Nachbarschaft das Verbot der Rasiermesser nach Hause gebracht hätte. Denn es hätte dazu hingereicht, daß sie auf dem Wege nach dem Laden einem Leichenwagen, einer Person in Trauerkleidung oder einer Trägerin eines Leichenkranzes begegnete. Das Netz der Bedingungen war weit genug ausgespannt, um die Beute in jedem Falle zu fangen; es lag dann an ihr, ob sie es zuziehen wollte oder nicht. Man konnte mit Sicherheit feststellen, daß sie für andere Fälle die Bedingungen des Verbotes nicht aktivierte. Dann hieß es eben, es sei ein „besserer Tag“ gewesen. Die wirkliche Ursache des Verbotes der Rasiermesser war natürlich, wie wir mit Leichtigkeit erraten, ihr Sträuben gegen eine Lustbetonung der Vorstellung, ihr Mann könne sich mit dem geschärften Rasiermesser den Hals abschneiden.
 
 <!-- id: freud-09-01-0594 -->
-
-<a id="freud-09-01-0594"></a>
 
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
@@ -4689,8 +3907,6 @@ Zur Erläuterung ein Beispiel aus der Neurose: In der Abhandlung über das Tabu 
 
 <!-- id: freud-09-01-0268 -->
 
-<a id="freud-09-01-0268"></a>
-
 <!-- gw-pages: 118,119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 394 -->
@@ -4699,8 +3915,6 @@ Zur Erläuterung ein Beispiel aus der Neurose: In der Abhandlung über das Tabu 
 In ganz ähnlicher Weise vervollständigt und detailliert sich eine Gehhemmung, eine Abasie oder Agoraphobie, wenn es diesem Symptom einmal gelungen ist, sich zur Vertretung eines unbewußten Wunsches und der Abwehr gegen denselben aufzuschwingen. Was sonst noch an unbewußten Phantasien und an wirksamen Reminiszenzen in dem Kranken vorhanden ist, drängt diesem einmal eröffneten Ausweg zum symptomatischen Ausdruck zu und bringt sich in zweckmäßiger Neuordnung im Rahmen der Gehstörung unter. Es wäre also ein vergebliches, eigentlich ein törichtes Beginnen, wenn man das symptomatische Gefüge und die Einzelheiten, z. B. einer Agoraphobie aus der Grundvoraussetzung derselben verstehen wollte. Alle Konsequenz und Strenge des Zusammenhanges ist doch nur scheinbar. Schärfere Beobachtung kann, wie bei der Fassadenbildung des Traumes, die ärgsten Inkonsequenzen und Willkürlichkeiten der Symptombildung aufdecken. Die Einzelheiten einer solchen systematischen Phobie entnehmen ihre reale Motivierung versteckten Determinanten, die mit der Gehhemmung nichts zu tun haben müssen, und darum fallen. auch die Gestaltungen einer solchen Phobie bei verschiedenen Personen so mannigfaltig und so widersprechend aus.
 
 <!-- id: freud-09-01-0269 -->
-
-<a id="freud-09-01-0269"></a>
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
@@ -4711,8 +3925,6 @@ Suchen wir nun den Rückweg zu dem uns beschäftigenden System des Animismus, so
 
 <!-- id: freud-09-01-0270 -->
 
-<a id="freud-09-01-0270"></a>
-
 <!-- gw-pages: 119,120,121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 396 -->
@@ -4721,8 +3933,6 @@ Suchen wir nun den Rückweg zu dem uns beschäftigenden System des Animismus, so
 Betrachtet man die Triebverdrängung als ein Maß des erreichten Kulturniveaus, so muß man zugestehen, daß auch unter dem animistischen System Fortschritte und Entwicklungen vorgefallen sind, die man mit Unrecht ihrer abergläubischen Motivierung wegen gering schätzt. Wenn wir hören, daß Krieger eines wilden Volksstammes sich die größte Keuschheit und Reinlichkeit auferlegen, sobald sie sich auf den Kriegspfad begeben,[¹¹⁸](#freud-09-01-0595) so wird uns die Erklärung nahegelegt, daß sie ihren Unrat beseitigen, damit sich der Feind dieses Teiles ihrer Person nicht bemächtige, um ihnen auf magische Weise zu schaden, und für ihre Enthaltsamkeit sollen wir analoge abergläubische Motivierungen vermuten. Nichtsdestoweniger bleibt die Tatsache des Triebverzichts bestehen, und wir verstehen den Fall wohl besser, wenn wir annehmen, daß der wilde Krieger sich solche Beschränkungen zur Ausgleichung auferlegt, weil er im Begriffe steht, sich die sonst untersagte Befriedigung grausamer und feindseliger Regungen im vollen Ausmaße zu gestatten. Dasselbe gilt für die zahlreichen Fälle von sexueller Beschränkung, solange man mit schwierigen oder verantwortlichen Arbeiten beschäftigt ist.[¹¹⁹](#freud-09-01-0596) Mag sich die Begründung dieser Verbote immerhin auf einen magischen Zusammenhang berufen, die fundamentale Vorstellung, durch Verzicht auf Triebbefriedigung größere Kraft zu gewinnen, bleibt doch unverkennbar, und die hygienische Wurzel des Verbotes ist neben der magischen Rationalisierung derselben nicht zu vernachlässigen. Wenn die Männer eines wilden Volksstammes zur Jagd, zum Fischfang, zum Krieg, zum Einsammeln kostbarer Pflanzenstoffe ausgezogen sind, so bleiben ihre Frauen unterdes im Hause zahlreichen drückenden Beschränkungen unterworfen, denen von den Wilden selbst eine in die Ferne reichende, sympathetische Wirkung auf das Gelingen der Expedition zugeschrieben wird. Doch gehört wenig Scharfsinn dazu, um zu erraten, daß jenes in die Ferne wirkende Moment kein anderes als das Heimwärtsdenken, die Sehnsucht der Abwesenden, ist, und daß hinter diesen Einkleidungen die gute psychologische Einsicht steckt, die Männer werden ihr Bestes nur dann tun, wenn sie über den Verbleib der unbeaufsichtigten Frauen vollauf beruhigt sind. Andere Male wird es direkt, ohne magische Motivierung, ausgesprochen, daß die eheliche Untreue der Frau die Bemühungen des in verantwortlicher Tätigkeit abwesenden Mannes zum Scheitern bringt.
 
 <!-- id: freud-09-01-0595 -->
-
-<a id="freud-09-01-0595"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -4736,8 +3946,6 @@ Betrachtet man die Triebverdrängung als ein Maß des erreichten Kulturniveaus, 
 
 <!-- id: freud-09-01-0596 -->
 
-<a id="freud-09-01-0596"></a>
-
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 398 -->
@@ -4750,8 +3958,6 @@ Betrachtet man die Triebverdrängung als ein Maß des erreichten Kulturniveaus, 
 
 <!-- id: freud-09-01-0271 -->
 
-<a id="freud-09-01-0271"></a>
-
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 399 -->
@@ -4760,8 +3966,6 @@ Betrachtet man die Triebverdrängung als ein Maß des erreichten Kulturniveaus, 
 Die unzähligen Tabuvorschriften, denen die Frauen der Wilden während ihrer Menstruation unterliegen, werden durch die abergläubische Scheu vor dem Blute motiviert und haben in ihr wohl auch eine reale Begründung. Aber es wäre unrecht, die Möglichkeit zu übersehen, daß diese Blutscheu hier auch ästhetischen und hygienischen Absichten dient, die sich in allen Fällen mit magischen Motivierungen drapieren müßten.
 
 <!-- id: freud-09-01-0272 -->
-
-<a id="freud-09-01-0272"></a>
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
@@ -4772,8 +3976,6 @@ Wir täuschen uns wohl nicht darüber, daß wir uns durch solche Erklärungsvers
 
 <!-- id: freud-09-01-0273 -->
 
-<a id="freud-09-01-0273"></a>
-
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 401 -->
@@ -4782,8 +3984,6 @@ Wir täuschen uns wohl nicht darüber, daß wir uns durch solche Erklärungsvers
 Ich will noch einer Gruppe von bisher unerklärten Tabuvorschriften gedenken, weil sie eine dem Psychoanalytiker vertraute Aufklärung zuläßt. Bei vielen wilden Völkern ist es unter verschiedenen Verhältnissen verboten, scharfe Waffen und schneidende Instrumente im Hause zu halten.[¹²⁰](#freud-09-01-0597) Frazer zitiert einen deutschen Aberglauben, daß man ein Messer nicht mit der Schneide nach oben liegen lassen dürfe. Gott und die Engel könnten sich daran verletzen. Soll man in diesem Tabu nicht die Ahnung gewisser „Symptomhandlungen“ erkennen, zu denen die scharfe Waffe durch unbewußte böse Regungen gebraucht werden könnte?
 
 <!-- id: freud-09-01-0597 -->
-
-<a id="freud-09-01-0597"></a>
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
@@ -4797,8 +3997,6 @@ Ich will noch einer Gruppe von bisher unerklärten Tabuvorschriften gedenken, we
 
 <!-- id: freud-09-01-0598 -->
 
-<a id="freud-09-01-0598"></a>
-
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 403 -->
@@ -4807,8 +4005,6 @@ Ich will noch einer Gruppe von bisher unerklärten Tabuvorschriften gedenken, we
 ## IV
 
 <!-- id: freud-09-01-0599 -->
-
-<a id="freud-09-01-0599"></a>
 
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
@@ -4819,8 +4015,6 @@ Ich will noch einer Gruppe von bisher unerklärten Tabuvorschriften gedenken, we
 
 <!-- id: freud-09-01-0275 -->
 
-<a id="freud-09-01-0275"></a>
-
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 405 -->
@@ -4829,8 +4023,6 @@ Ich will noch einer Gruppe von bisher unerklärten Tabuvorschriften gedenken, we
 Von der Psychoanalyse, welche zuerst die regelmäßige Überdeterminierung psychischer Akte und Bildungen aufgedeckt hat, braucht man nicht zu besorgen, daß sie versucht sein werde, etwas so Kompliziertes wie die Religion aus einem einzigen Ursprung abzuleiten. Wenn sie in notgedrungener, eigentlich pflichtgemäßer Einseitigkeit eine einzige der Quellen dieser Institution zur Anerkennung bringen will, so beansprucht sie zunächst für dieselbe die Ausschließlichkeit so wenig wie den ersten Rang unter den zusammenwirkenden Momenten. Erst eine Synthese aus verschiedenen Gebieten der Forschung kann entscheiden, welche relative Bedeutung dem hier zu erörternden Mechanismus in der Genese der Religion zuzuteilen ist; eine solche Arbeit überschreitet aber sowohl die Mittel als auch die Absicht des Psychoanalytikers.
 
 <!-- id: freud-09-01-0276 -->
-
-<a id="freud-09-01-0276"></a>
 
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
@@ -4841,8 +4033,6 @@ Von der Psychoanalyse, welche zuerst die regelmäßige Überdeterminierung psych
 
 <!-- id: freud-09-01-0277 -->
 
-<a id="freud-09-01-0277"></a>
-
 <!-- gw-pages: 122,123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 407 -->
@@ -4851,8 +4041,6 @@ Von der Psychoanalyse, welche zuerst die regelmäßige Überdeterminierung psych
 In der ersten Abhandlung dieser Reihe haben wir den Begriff des Totemismus kennen gelernt. Wir haben gehört, daß der Totemismus ein System ist, welches bei gewissen primitiven Völkern in Australien, Amerika, Afrika die Stelle einer Religion vertritt und die Grundlage der sozialen Organisation abgibt. Wir wissen, daß der Schotte Mac Lennan 1869 das allgemeinste Interesse für die bis dahin nur als Kuriosa gewürdigten Phänomene des Totemismus in Anspruch nahm, indem er die Vermutung aussprach, eine große Anzahl von Sitten und Gebräuchen in verschiedenen alten wie modernen Gesellschaften seien als Überreste einer totemistischen Epoche zu verstehen. Die Wissenschaft hat seither diese Bedeutung des Totemismus im vollen Umfange anerkannt. Als eine der letzten Äußerungen über diese Frage will ich eine Stelle aus den Elementen der Völkerpsychologie von W. Wundt (1912) zitieren:[¹²¹](#freud-09-01-0601) „Nehmen wir alles dies zusammen, so ergibt sich mit hoher Wahrscheinlichkeit der Schluß, daß die totemistische Kultur überall einmal eine Vorstufe der späteren Entwicklungen und eine Übergangsstufe zwischen dem Zustand des primitiven Menschen und dem Helden- und Götterzeitalter gebildet hat.“
 
 <!-- id: freud-09-01-0601 -->
-
-<a id="freud-09-01-0601"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
@@ -4866,8 +4054,6 @@ In der ersten Abhandlung dieser Reihe haben wir den Begriff des Totemismus kenne
 
 <!-- id: freud-09-01-0278 -->
 
-<a id="freud-09-01-0278"></a>
-
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 409 -->
@@ -4876,8 +4062,6 @@ In der ersten Abhandlung dieser Reihe haben wir den Begriff des Totemismus kenne
 Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Eingehen auf die Charaktere des Totemismus. Aus Gründen, welche später ersichtlich werden sollen, bevorzuge ich hier eine Darstellung von S. Reinach, der im Jahre 1900 nachstehenden Code du totemisme in zwölf Artikeln, gleichsam einen Katechismus der totemistischen Religion, entworfen hat:[¹²²](#freud-09-01-0602)
 
 <!-- id: freud-09-01-0602 -->
-
-<a id="freud-09-01-0602"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
@@ -4891,8 +4075,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 
 <!-- id: freud-09-01-0279 -->
 
-<a id="freud-09-01-0279"></a>
-
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 411 -->
@@ -4901,8 +4083,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 1&#46; Gewisse Tiere dürfen weder getötet noch gegessen werden, aber die Menschen ziehen Individuen dieser Tiergattungen auf und schenken ihnen Pflege.
 
 <!-- id: freud-09-01-0280 -->
-
-<a id="freud-09-01-0280"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
@@ -4913,8 +4093,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 
 <!-- id: freud-09-01-0281 -->
 
-<a id="freud-09-01-0281"></a>
-
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 413 -->
@@ -4923,8 +4101,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 3&#46; Das Speiseverbot bezieht sich gelegentlich nur auf einen bestimmten Körperteil des Tieres.
 
 <!-- id: freud-09-01-0282 -->
-
-<a id="freud-09-01-0282"></a>
 
 <!-- gw-pages: 123,124 -->
 <!-- gw-status: collated -->
@@ -4935,8 +4111,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 
 <!-- id: freud-09-01-0283 -->
 
-<a id="freud-09-01-0283"></a>
-
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 415 -->
@@ -4945,8 +4119,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 5&#46; Wenn das Tier rituell geopfert wird, wird es feierlich beweint.
 
 <!-- id: freud-09-01-0284 -->
-
-<a id="freud-09-01-0284"></a>
 
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
@@ -4957,8 +4129,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 
 <!-- id: freud-09-01-0285 -->
 
-<a id="freud-09-01-0285"></a>
-
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 417 -->
@@ -4967,8 +4137,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 7&#46; Stämme und Einzelpersonen legen sich Tiernamen bei, eben die der Totemtiere.
 
 <!-- id: freud-09-01-0286 -->
-
-<a id="freud-09-01-0286"></a>
 
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
@@ -4979,8 +4147,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 
 <!-- id: freud-09-01-0287 -->
 
-<a id="freud-09-01-0287"></a>
-
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 419 -->
@@ -4989,8 +4155,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 9&#46; Wenn der Totem zu den gefürchteten und gefährlichen Tieren gehört, so wird angenommen, daß er die Mitglieder des nach ihm genannten Stammes verschont.
 
 <!-- id: freud-09-01-0288 -->
-
-<a id="freud-09-01-0288"></a>
 
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
@@ -5001,8 +4165,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 
 <!-- id: freud-09-01-0289 -->
 
-<a id="freud-09-01-0289"></a>
-
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 421 -->
@@ -5011,8 +4173,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 11&#46; Das Totemtier kündigt seinen Getreuen die Zukunft an und dient ihnen als Führer.
 
 <!-- id: freud-09-01-0290 -->
-
-<a id="freud-09-01-0290"></a>
 
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
@@ -5023,8 +4183,6 @@ Die Absichten der vorliegenden Abhandlungen nötigen uns zu einem tieferen Einge
 
 <!-- id: freud-09-01-0291 -->
 
-<a id="freud-09-01-0291"></a>
-
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 423 -->
@@ -5034,8 +4192,6 @@ Man kann diesen Katechismus der Totemreligion erst würdigen, wenn man in Betrac
 
 <!-- id: freud-09-01-0292 -->
 
-<a id="freud-09-01-0292"></a>
-
 <!-- gw-pages: 124,125 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 424 -->
@@ -5044,8 +4200,6 @@ Man kann diesen Katechismus der Totemreligion erst würdigen, wenn man in Betrac
 Um von den Charakteren des Totemismus ein richtiges Bild zu gewinnen, wenden wir uns an einen Autor, welcher dem Thema ein vierbändiges Werk gewidmet hat, das die vollständigste Sammlung der hieher gehörigen Beobachtungen mit der eingehendsten Diskussion der durch sie angeregten Probleme verbindet. Wir werden J. G. Frazer, dem Verfasser von „Totemism and Exogamy“ (1910), für Genuß und Belehrung verpflichtet bleiben, auch wenn die psychoanalytische Untersuchung zu Ergebnissen führen sollte, welche weit von den seinigen abweichen.[¹²³](#freud-09-01-0603)
 
 <!-- id: freud-09-01-0603 -->
-
-<a id="freud-09-01-0603"></a>
 
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
@@ -5064,11 +4218,9 @@ Um von den Charakteren des Totemismus ein richtiges Bild zu gewinnen, wenden wir
 > <!-- gw-note-anchor: freud-09-01-0292 -->
 > <!-- gw-note-head: freud-09-01-0603 -->
 > <!-- gw-type: note -->
-> <a id="freud-09-01-0604"></a>Zunächst: die Personen, welche die Beobachtungen sammeln, sind nicht dieselben, welche sie verarbeiten und diskutieren, die ersteren Reisende und Missionäre, die letzteren Gelehrte, welche die Objekte ihrer Forschung vielleicht niemals gesehen haben. — Die Verständigung mit den Wilden ist nicht leicht. Nicht alle der Beobachter waren mit den Sprachen derselben vertraut, sondern mußten sich der Hilfe von Dolmetschern bedienen oder in der Hilfssprache des pidgin-english mit den Ausgefragten verkehren. Die Wilden sind nicht mitteilsam über die intimsten Angelegenheiten ihrer Kultur und eröffnen sich nur solchen Fremden, die viele Jahre in ihrer Mitte zugebracht haben. Sie geben aus den verschiedenartigsten Motiven (vgl. Frazer, The Beginnings of Religion and Totemism among the Australian Aborigines, Fortnightly Review, 1905; T. and. Ex. I, p. 150) oft falsche oder mißverständliche Auskünfte. — Man darf nicht daran vergessen, daß die primitiven Völker keine jungen Völker sind, sondern eigentlich ebenso alt wie die zivilisiertesten, und daß man kein Recht zur Erwartung hat, sie würden ihre ursprünglichen Ideen und Institutionen ohne jede Entwicklung und Entstellung für unsere Kenntnisnahme aufbewahrt haben. Es ist vielmehr sicher, daß sich bei den Primitiven tiefgreifende Wandlungen nach allen Richtungen vollzogen haben, so daß man niemals ohne Bedenken entscheiden kann, was an ihren gegenwärtigen Zuständen und Meinungen nach Art eines Petrefakts die ursprüngliche Vergangenheit erhalten hat, und was einer Entstellung und Veränderung derselben entspricht. Daher die überreichlichen Streitigkeiten unter den Autoren, was an den Eigentümlichkeiten einer primitiven Kultur als primär und was als spätere sekundäre Gestaltung aufzufassen sei. Die Feststellung des ursprünglichen Zustandes bleibt also jedesmal eine Sache der Konstruktion. — Es ist endlich nicht leicht, sich in die Denkungsart der Primitiven einzufühlen. Wir mißverstehen sie ebenso leicht wie die Kinder und sind immer geneigt, ihr Tun und Fühlen nach unseren eigenen psychischen Konstellationen zu deuten.
+> Zunächst: die Personen, welche die Beobachtungen sammeln, sind nicht dieselben, welche sie verarbeiten und diskutieren, die ersteren Reisende und Missionäre, die letzteren Gelehrte, welche die Objekte ihrer Forschung vielleicht niemals gesehen haben. — Die Verständigung mit den Wilden ist nicht leicht. Nicht alle der Beobachter waren mit den Sprachen derselben vertraut, sondern mußten sich der Hilfe von Dolmetschern bedienen oder in der Hilfssprache des pidgin-english mit den Ausgefragten verkehren. Die Wilden sind nicht mitteilsam über die intimsten Angelegenheiten ihrer Kultur und eröffnen sich nur solchen Fremden, die viele Jahre in ihrer Mitte zugebracht haben. Sie geben aus den verschiedenartigsten Motiven (vgl. Frazer, The Beginnings of Religion and Totemism among the Australian Aborigines, Fortnightly Review, 1905; T. and. Ex. I, p. 150) oft falsche oder mißverständliche Auskünfte. — Man darf nicht daran vergessen, daß die primitiven Völker keine jungen Völker sind, sondern eigentlich ebenso alt wie die zivilisiertesten, und daß man kein Recht zur Erwartung hat, sie würden ihre ursprünglichen Ideen und Institutionen ohne jede Entwicklung und Entstellung für unsere Kenntnisnahme aufbewahrt haben. Es ist vielmehr sicher, daß sich bei den Primitiven tiefgreifende Wandlungen nach allen Richtungen vollzogen haben, so daß man niemals ohne Bedenken entscheiden kann, was an ihren gegenwärtigen Zuständen und Meinungen nach Art eines Petrefakts die ursprüngliche Vergangenheit erhalten hat, und was einer Entstellung und Veränderung derselben entspricht. Daher die überreichlichen Streitigkeiten unter den Autoren, was an den Eigentümlichkeiten einer primitiven Kultur als primär und was als spätere sekundäre Gestaltung aufzufassen sei. Die Feststellung des ursprünglichen Zustandes bleibt also jedesmal eine Sache der Konstruktion. — Es ist endlich nicht leicht, sich in die Denkungsart der Primitiven einzufühlen. Wir mißverstehen sie ebenso leicht wie die Kinder und sind immer geneigt, ihr Tun und Fühlen nach unseren eigenen psychischen Konstellationen zu deuten.
 
 <!-- id: freud-09-01-0293 -->
-
-<a id="freud-09-01-0293"></a>
 
 <!-- gw-pages: 125,126 -->
 <!-- gw-status: collated -->
@@ -5078,8 +4230,6 @@ Um von den Charakteren des Totemismus ein richtiges Bild zu gewinnen, wenden wir
 Ein Totem, schrieb Frazer in seinem ersten Aufsatz,[¹²⁴](#freud-09-01-0605) ist ein materielles Objekt, welchem der Wilde einen abergläubischen Respekt bezeugt, weil er glaubt, daß zwischen seiner eigenen Person und jedem Ding dieser Gattung eine ganz besondere Beziehung besteht. Die Verbindung zwischen einem Menschen und seinem Totem ist eine wechselseitige, der Totem beschützt den Menschen und der Mensch beweist seine Achtung vor dem Totem auf verschiedene Arten, so z. B. daß er ihn nicht tötet, wenn es ein Tier, und nicht abpflückt, wenn es eine Pflanze ist. Der Totem unterscheidet sich vom Fetisch darin, daß er nie ein Einzelding ist wie dieser, sondern immer eine Gattung, in der Regel eine Tier- oder Pflanzenart, seltener eine Klasse von unbelebten Dingen und noch seltener von künstlich hergestellten Gegenständen.
 
 <!-- id: freud-09-01-0605 -->
-
-<a id="freud-09-01-0605"></a>
 
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
@@ -5093,8 +4243,6 @@ Ein Totem, schrieb Frazer in seinem ersten Aufsatz,[¹²⁴](#freud-09-01-0605) 
 
 <!-- id: freud-09-01-0294 -->
 
-<a id="freud-09-01-0294"></a>
-
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 429 -->
@@ -5103,8 +4251,6 @@ Ein Totem, schrieb Frazer in seinem ersten Aufsatz,[¹²⁴](#freud-09-01-0605) 
 Man kann mindestens drei Arten von Totem unterscheiden:
 
 <!-- id: freud-09-01-0295 -->
-
-<a id="freud-09-01-0295"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
@@ -5115,8 +4261,6 @@ Man kann mindestens drei Arten von Totem unterscheiden:
 
 <!-- id: freud-09-01-0296 -->
 
-<a id="freud-09-01-0296"></a>
-
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 431 -->
@@ -5125,8 +4269,6 @@ Man kann mindestens drei Arten von Totem unterscheiden:
 2&#46; den Geschlechtstotem, der allen männlichen oder allen weiblichen Mitgliedern eines Stammes mit Ausschluß des anderen Geschlechtes angehört, und
 
 <!-- id: freud-09-01-0297 -->
-
-<a id="freud-09-01-0297"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
@@ -5137,8 +4279,6 @@ Man kann mindestens drei Arten von Totem unterscheiden:
 
 <!-- id: freud-09-01-0298 -->
 
-<a id="freud-09-01-0298"></a>
-
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 433 -->
@@ -5147,8 +4287,6 @@ Man kann mindestens drei Arten von Totem unterscheiden:
 Der Stammestotem (Clantotem) ist Gegenstand der Verehrung einer Gruppe von Männern und Frauen, die sich nach dem Totem nennen, sich für blutsverwandte Abkömmlinge eines gemeinsamen Ahnen halten und durch gemeinsame Pflichten gegeneinander wie durch den Glauben an ihren Totem miteinander fest verbunden sind.
 
 <!-- id: freud-09-01-0299 -->
-
-<a id="freud-09-01-0299"></a>
 
 <!-- gw-pages: 126,127 -->
 <!-- gw-status: collated -->
@@ -5159,8 +4297,6 @@ Der Totemismus ist sowohl ein religiöses wie ein soziales System. Nach seiner r
 
 <!-- id: freud-09-01-0300 -->
 
-<a id="freud-09-01-0300"></a>
-
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 435 -->
@@ -5169,8 +4305,6 @@ Der Totemismus ist sowohl ein religiöses wie ein soziales System. Nach seiner r
 In der speziellen Beschreibung des Totemismus als eines religiösen Systems stellt Frazer voran, daß die Mitglieder eines Stammes sich nach ihrem Totem nennen und in der Regel auch glauben, daß sie von ihm abstammen. Die Folge dieses Glaubens ist es, daß sie das Totemtier nicht jagen, nicht töten und nicht essen und sich jeden anderen Gebrauch des Totem versagen, wenn er etwas anderes als ein Tier ist. Die Verbote, den Totem nicht zu töten und nicht zu essen, sind nicht die einzigen Tabu, die ihn betreffen; manchmal ist es auch verboten, ihn zu berühren, ja, ihn anzuschauen; in einer Anzahl von Fällen darf der Totem nicht bei seinem richtigen Namen genannt werden. Die Übertretung dieser den Totem schützenden Tabugebote straft sich automatisch durch schwere Erkrankungen oder Tod.[¹²⁵](#freud-09-01-0606)
 
 <!-- id: freud-09-01-0606 -->
-
-<a id="freud-09-01-0606"></a>
 
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
@@ -5184,8 +4318,6 @@ In der speziellen Beschreibung des Totemismus als eines religiösen Systems stel
 
 <!-- id: freud-09-01-0301 -->
 
-<a id="freud-09-01-0301"></a>
-
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 437 -->
@@ -5194,8 +4326,6 @@ In der speziellen Beschreibung des Totemismus als eines religiösen Systems stel
 Exemplare des Totemtieres werden gelegentlich von dem Clan aufgezogen und in der Gefangenschaft gehegt.[¹²⁶](#freud-09-01-0607) Ein tot aufgefundenes Totemtier wird betrauert und bestattet wie ein Clangenosse. Mußte man ein Totemtier töten, so geschah es unter einem vorgeschriebenen Rituale von Entschuldigungen und Sühnezeremonien.
 
 <!-- id: freud-09-01-0607 -->
-
-<a id="freud-09-01-0607"></a>
 
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
@@ -5209,8 +4339,6 @@ Exemplare des Totemtieres werden gelegentlich von dem Clan aufgezogen und in der
 
 <!-- id: freud-09-01-0302 -->
 
-<a id="freud-09-01-0302"></a>
-
 <!-- gw-pages: 127,128 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 439 -->
@@ -5219,8 +4347,6 @@ Exemplare des Totemtieres werden gelegentlich von dem Clan aufgezogen und in der
 Von seinem Totem erwartete der Stamm Schutz und Schonung. Wenn er ein gefährliches Tier war (Raubtier, Giftschlange), so setzte man voraus, daß er seinen Genossen nichts zu Leide tun würde, und wo sich diese Voraussetzung nicht bestätigte, wurde der Beschädigte aus dem Stamme ausgestoßen. Eide, meint Frazer, waren ursprünglich Ordalien; viele Abstammungs- und Echtheitsproben wurden so dem Totem zur Entscheidung überlassen. Der Totem hilft in Krankheiten; gibt dem Stamme Vorzeichen und Warnungen. Die Erscheinung des Totemtieres in der Nähe eines Hauses wurde häufig als Ankündigung eines Todesfalles angesehen. Der Totem war gekommen, seinen Verwandten zu holen.[¹²⁷](#freud-09-01-0609)
 
 <!-- id: freud-09-01-0609 -->
-
-<a id="freud-09-01-0609"></a>
 
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
@@ -5234,8 +4360,6 @@ Von seinem Totem erwartete der Stamm Schutz und Schonung. Wenn er ein gefährlic
 
 <!-- id: freud-09-01-0608 -->
 
-<a id="freud-09-01-0608"></a>
-
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 441 -->
@@ -5244,8 +4368,6 @@ Von seinem Totem erwartete der Stamm Schutz und Schonung. Wenn er ein gefährlic
 Unter verschiedenen bedeutsamen Verhältnissen sucht der Clangenosse seine Verwandtschaft mit dem Totem zu betonen, indem er sich ihm äußerlich ähnlich macht, sich in die Haut des Totemtieres hüllt, sich das Bild desselben einritzt u. dgl. Bei den feierlichen Gelegenheiten der Geburt, der Männerweihe, des Begräbnisses wird diese Identifizierung mit dem Totem in Taten und Worten durchgeführt. Tänze, bei denen alle Genossen des Stammes sich in ihren Totem verkleiden und wie er gebärden, dienen mannigfaltigen magischen und religiösen Absichten. Endlich gibt es Zeremonien, bei denen das Totemtier in feierlicher Weise getötet wird.[¹²⁸](#freud-09-01-0610)
 
 <!-- id: freud-09-01-0610 -->
-
-<a id="freud-09-01-0610"></a>
 
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
@@ -5259,8 +4381,6 @@ Unter verschiedenen bedeutsamen Verhältnissen sucht der Clangenosse seine Verwa
 
 <!-- id: freud-09-01-0303 -->
 
-<a id="freud-09-01-0303"></a>
-
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 443 -->
@@ -5270,8 +4390,6 @@ Die soziale Seite des Totemismus prägt sich vor allem in einem streng gehaltene
 
 <!-- id: freud-09-01-0304 -->
 
-<a id="freud-09-01-0304"></a>
-
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 444 -->
@@ -5280,8 +4398,6 @@ Die soziale Seite des Totemismus prägt sich vor allem in einem streng gehaltene
 Die entsprechende Tabubeschränkung aber besteht in dem Verbot, daß Mitglieder desselben Totemclans einander nicht heiraten und überhaupt nicht in Sexualverkehr miteinander treten dürfen. Dies ist die berühmte und rätselhafte, mit dem Totemismus verknüpfte Exogamie. Wir haben ihr die ganze erste Abhandlung dieser Reihe gewidmet und brauchen darum hier nur anzuführen, daß sie der verschärften Inzestscheu der Primitiven entspringt, daß sie als Sicherung gegen Inzest bei Gruppenehe vollkommen verständlich würde, und daß sie zunächst die Inzestverhütung für die jüngere Generation besorgt und erst in weiterer Ausbildung auch der älteren Generation zum Hindernis wird.[¹²⁹](#freud-09-01-0611)
 
 <!-- id: freud-09-01-0611 -->
-
-<a id="freud-09-01-0611"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -5295,8 +4411,6 @@ Die entsprechende Tabubeschränkung aber besteht in dem Verbot, daß Mitglieder 
 
 <!-- id: freud-09-01-0305 -->
 
-<a id="freud-09-01-0305"></a>
-
 <!-- gw-pages: 129,130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 446 -->
@@ -5305,8 +4419,6 @@ Die entsprechende Tabubeschränkung aber besteht in dem Verbot, daß Mitglieder 
 An diese Darstellung des Totemismus bei Frazer, eine der frühesten in der Literatur des Gegenstandes, will ich nun einige Auszüge aus einer der letzten Zusammenfassungen anschließen. In den 1912 erschienenen Elementen der Völkerpsychologie sagt W. Wundt:[¹³⁰](#freud-09-01-0612) „Das Totemtier gilt als Ahnentier der betreffenden Gruppe. ‚Totem‘ ist also einerseits Gruppen-, anderseits Abstammungsname, und in letzterer Beziehung hat dieser Name zugleich eine mythologische Bedeutung. Alle diese Verwendungen des Begriffes spielen aber ineinander und die einzelnen dieser Bedeutungen können zurücktreten, so daß in manchen Fällen die Totems fast zu einer bloßen Nomenklatur der Stammesabteilungen geworden sind, während in anderen die Vorstellung der Abstammung oder aber auch die kultische Bedeutung des Totems im Vordergrund steht... Der Begriff des Totem wird für die Stammesgliederung und Stammesorganisation maßgebend. Mit diesen Normen und mit ihrer Befestigung im Glauben und Fühlen der Stammesgenossen hängt es zusammen, daß man das Totemtier ursprünglich jedenfalls nicht bloß als einen Namen für eine Gruppe von Stammesgliedern betrachtete, sondern daß das Tier meist als Stammvater der betreffenden Abteilung gilt... Damit hängt dann zusammen, daß diese Tierahnen einen Kult genießen... Dieser Tierkult äußert sich ursprünglich, abgesehen von bestimmten Zeremonien und zeremoniellen Festen, vor allem in dem Verhalten gegenüber dem Totemtier: nicht nur ein einzelnes Tier, sondern jeder Repräsentant der gleichen Spezies ist in gewissem Grade ein geheiligtes Tier, es ist den Totemgenossen verboten oder nur unter gewissen Umständen erlaubt, das Fleisch des Totemtieres zu genießen. Dem entspricht die in solchem Zusammenhange bedeutsame Gegenerscheinung, daß unter gewissen Bedingungen eine Art von zeremoniellem Genuß des Totemfleisches stattfindet...“
 
 <!-- id: freud-09-01-0612 -->
-
-<a id="freud-09-01-0612"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -5320,8 +4432,6 @@ An diese Darstellung des Totemismus bei Frazer, eine der frühesten in der Liter
 
 <!-- id: freud-09-01-0306 -->
 
-<a id="freud-09-01-0306"></a>
-
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 448 -->
@@ -5331,8 +4441,6 @@ An diese Darstellung des Totemismus bei Frazer, eine der frühesten in der Liter
 
 <!-- id: freud-09-01-0307 -->
 
-<a id="freud-09-01-0307"></a>
-
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 449 -->
@@ -5341,8 +4449,6 @@ An diese Darstellung des Totemismus bei Frazer, eine der frühesten in der Liter
 Wenn wir durch all das hindurch, was späterer Fortbildung oder Abschwächung entsprechen mag, zu einer Charakteristik des ursprünglichen Totemismus gelangen wollen, so ergeben sich uns folgende wesentliche Züge: Die Totem waren ursprünglich nur Tiere, sie galten als die Ahnen der einzelnen Stämme. Der Totem vererbte sich nur in weiblicher Linie; es war verboten, den Totem zu töten (oder zu essen, was für primitive Verhältnisse zusammenfällt); es war den Totemgenossen verboten, Sexualverkehr miteinander zu pflegen.[¹³¹](#freud-09-01-0613)
 
 <!-- id: freud-09-01-0613 -->
-
-<a id="freud-09-01-0613"></a>
 
 <!-- gw-pages: 130,131 -->
 <!-- gw-status: collated -->
@@ -5356,8 +4462,6 @@ Wenn wir durch all das hindurch, was späterer Fortbildung oder Abschwächung en
 
 <!-- id: freud-09-01-0308 -->
 
-<a id="freud-09-01-0308"></a>
-
 <!-- gw-pages: 131 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 451 -->
@@ -5366,8 +4470,6 @@ Wenn wir durch all das hindurch, was späterer Fortbildung oder Abschwächung en
 Es darf uns nun auffallen, daß in dem Code du totemisme, den Reinach aufgestellt hat, das eine der Haupttabu, das der Exogamie, überhaupt nicht vorkommt, während die Voraussetzung des zweiten, die Abstammung vom Totemtier, nur eine beiläufige Erwähnung findet. Ich habe aber die Darstellung Reinachs, eines um den Gegenstand sehr verdienten Autors, ausgewählt, um auf die Meinungsverschiedenheiten unter den Autoren vorzubereiten, welche uns nun beschäftigen sollen.
 
 <!-- id: freud-09-01-0309 -->
-
-<a id="freud-09-01-0309"></a>
 
 <!-- gw-pages: 131 -->
 <!-- gw-status: collated -->
@@ -5378,8 +4480,6 @@ Es darf uns nun auffallen, daß in dem Code du totemisme, den Reinach aufgestell
 
 <!-- id: freud-09-01-0310 -->
 
-<a id="freud-09-01-0310"></a>
-
 <!-- gw-pages: 131 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 453 -->
@@ -5389,8 +4489,6 @@ Je unabweisbarer die Einsicht auftrat, daß der Totemismus eine regelmäßige Ph
 
 <!-- id: freud-09-01-0311 -->
 
-<a id="freud-09-01-0311"></a>
-
 <!-- gw-pages: 131,132 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 454 -->
@@ -5399,8 +4497,6 @@ Je unabweisbarer die Einsicht auftrat, daß der Totemismus eine regelmäßige Ph
 Meine Leser werden nun gewiß erstaunt sein zu hören, von wie verschiedenen Gesichtspunkten her die Beantwortung dieser Fragen versucht wurde, und wie weit die Meinungen der sachkundigen Forscher hierüber auseinandergehen. Es steht so ziemlich alles in Frage, was man allgemein über Totemismus und Exogamie behaupten möchte; auch das vorangeschickte, aus einer von Frazer 1887 veröffentlichten Schrift geschöpfte Bild kann der Kritik nicht entgehen, eine willkürliche Vorliebe des Referenten auszudrücken, und würde heute von Frazer selbst, der seine Ansichten über den Gegenstand wiederholt geändert hat, beanständet werden.[¹³²](#freud-09-01-0614)
 
 <!-- id: freud-09-01-0614 -->
-
-<a id="freud-09-01-0614"></a>
 
 <!-- gw-pages: 132 -->
 <!-- gw-status: collated -->
@@ -5414,8 +4510,6 @@ Meine Leser werden nun gewiß erstaunt sein zu hören, von wie verschiedenen Ges
 
 <!-- id: freud-09-01-0312 -->
 
-<a id="freud-09-01-0312"></a>
-
 <!-- gw-pages: 132,133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 456 -->
@@ -5424,8 +4518,6 @@ Meine Leser werden nun gewiß erstaunt sein zu hören, von wie verschiedenen Ges
 Es ist eine naheliegende Annahme, daß man das Wesen des Totemismus und der Exogamie am ehesten erfassen könnte, wenn man den Ursprüngen der beiden Institutionen näher käme. Dann ist aber für die Beurteilung der Sachlage die Bemerkung von Andrew Lang nicht zu vergessen, daß auch die primitiven Völker uns diese ursprünglichen Formen der Institutionen und die Bedingungen für deren Entstehung nicht mehr aufbewahrt haben, so daß wir einzig und allein auf Hypothesen angewiesen bleiben, um die mangelnde Beobachtung zu ersetzen.[¹³³](#freud-09-01-0615) Unter den vorgebrachten Erklärungsversuchen erscheinen einige dem Urteil des Psychologen von vornherein als inadäquat. Sie sind allzu rationell und nehmen auf den Gefühlscharakter der zu erklärenden Dinge keine Rücksicht. Andere ruhen auf Voraussetzungen, denen die Beobachtung die Bestätigung versagt; noch andere berufen sich auf ein Material, welches besser einer anderen Deutung unterworfen werden sollte. Die Widerlegung der verschiedenen Ansichten hat in der Regel wenig Schwierigkeiten; die Autoren sind wie gewöhnlich in der Kritik, die sie aneinander üben, stärker als in ihren eigenen Produktionen. Ein Non liquet ist für die meisten der behandelten Punkte das Endergebnis. Es ist daher nicht zu verwundern, wenn in der neuesten, hier meist übergangenen Literatur des Gegenstandes das unverkennbare Bestreben auftritt, eine allgemeine Lösung der totemistischen Probleme als undurchführbar abzuweisen. So z. B. Goldenweiser im J. of Am. Folk-Lore XXIII, 1910. (Referat in Britannica Year Book 1913.) Ich habe mir gestattet, bei der Mitteilung dieser einander widerstreitenden Hypothesen von deren Zeitfolge abzusehen.
 
 <!-- id: freud-09-01-0615 -->
-
-<a id="freud-09-01-0615"></a>
 
 <!-- gw-pages: 132 -->
 <!-- gw-status: collated -->
@@ -5439,8 +4531,6 @@ Es ist eine naheliegende Annahme, daß man das Wesen des Totemismus und der Exog
 
 <!-- id: freud-09-01-0313 -->
 
-<a id="freud-09-01-0313"></a>
-
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 458 -->
@@ -5450,8 +4540,6 @@ Es ist eine naheliegende Annahme, daß man das Wesen des Totemismus und der Exog
 
 <!-- id: freud-09-01-0314 -->
 
-<a id="freud-09-01-0314"></a>
-
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 459 -->
@@ -5460,8 +4548,6 @@ Es ist eine naheliegende Annahme, daß man das Wesen des Totemismus und der Exog
 Die Frage nach der Entstehung des Totemismus läßt sich auch so formulieren: Wie kamen primitive Menschen dazu, sich (ihre Stämme) nach Tieren, Pflanzen, leblosen Gegenständen zu benennen?[¹³⁴](#freud-09-01-0616)
 
 <!-- id: freud-09-01-0616 -->
-
-<a id="freud-09-01-0616"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
@@ -5475,8 +4561,6 @@ Die Frage nach der Entstehung des Totemismus läßt sich auch so formulieren: Wi
 
 <!-- id: freud-09-01-0315 -->
 
-<a id="freud-09-01-0315"></a>
-
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 461 -->
@@ -5485,8 +4569,6 @@ Die Frage nach der Entstehung des Totemismus läßt sich auch so formulieren: Wi
 Der Schotte Mac Lennan, der Totemismus und Exogamie für die Wissenschaft entdeckte,[¹³⁵](#freud-09-01-0617) enthielt sich, eine Ansicht über die Entstehung des Totemismus zu veröffentlichen. Nach einer Mitteilung von A. Lang[¹³⁶](#freud-09-01-0618) war er eine Zeitlang geneigt, den Totemismus auf die Sitte des Tätowierens zurückzuführen. Die verlautbarten Theorien zur Ableitung des Totemismus möchte ich in drei Gruppen bringen, als α) nominalistische, β) soziologische, γ) psychologische.
 
 <!-- id: freud-09-01-0617 -->
-
-<a id="freud-09-01-0617"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
@@ -5500,8 +4582,6 @@ Der Schotte Mac Lennan, der Totemismus und Exogamie für die Wissenschaft entdec
 
 <!-- id: freud-09-01-0618 -->
 
-<a id="freud-09-01-0618"></a>
-
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 463 -->
@@ -5514,8 +4594,6 @@ Der Schotte Mac Lennan, der Totemismus und Exogamie für die Wissenschaft entdec
 
 <!-- id: freud-09-01-0316 -->
 
-<a id="freud-09-01-0316"></a>
-
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 464 -->
@@ -5524,8 +4602,6 @@ Der Schotte Mac Lennan, der Totemismus und Exogamie für die Wissenschaft entdec
 ## α) Die nominalistischen Theorien
 
 <!-- id: freud-09-01-0317 -->
-
-<a id="freud-09-01-0317"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
@@ -5536,8 +4612,6 @@ Die Mitteilungen über diese Theorien werden deren Zusammenfassung unter dem von
 
 <!-- id: freud-09-01-0318 -->
 
-<a id="freud-09-01-0318"></a>
-
 <!-- gw-pages: 133,134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 466 -->
@@ -5546,8 +4620,6 @@ Die Mitteilungen über diese Theorien werden deren Zusammenfassung unter dem von
 Schon Garcilaso del Vega, ein Abkömmling der peruanischen Inka, der im XVII. Jahrhundert die Geschichte seines Volkes schrieb, soll, was ihm von totemistischen Phänomenen bekannt war, auf das Bedürfnis der Stämme, sich durch Namen voneinander zu unterscheiden, zurückgeführt haben.[¹³⁷](#freud-09-01-0619) Derselbe Gedanke taucht Jahrhunderte später in der Ethnology von A. K. Keane auf: Die Totem seien aus „heraldic badges“ (Wappenabzeichen) hervorgegangen, durch die Individuen, Familien und Stämme sich voneinander unterscheiden wollten.[¹³⁸](#freud-09-01-0620)
 
 <!-- id: freud-09-01-0619 -->
-
-<a id="freud-09-01-0619"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
@@ -5561,8 +4633,6 @@ Schon Garcilaso del Vega, ein Abkömmling der peruanischen Inka, der im XVII. Ja
 
 <!-- id: freud-09-01-0620 -->
 
-<a id="freud-09-01-0620"></a>
-
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 468 -->
@@ -5575,8 +4645,6 @@ Schon Garcilaso del Vega, ein Abkömmling der peruanischen Inka, der im XVII. Ja
 
 <!-- id: freud-09-01-0319 -->
 
-<a id="freud-09-01-0319"></a>
-
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 469 -->
@@ -5585,8 +4653,6 @@ Schon Garcilaso del Vega, ein Abkömmling der peruanischen Inka, der im XVII. Ja
 Max Müller äußerte dieselbe Ansicht über die Bedeutung der Totem in seinen Contributions to the Science of Mythology.[¹³⁹](#freud-09-01-0621) Ein Totem sei: 1. ein Clanabzeichen, 2. ein Clanname, 3. der Name des Ahnherrn des Clan, 4. der Name des vom Clan verehrten Gegenstandes. Später J. Pikler 1899: Die Menschen bedurften eines bleibenden, schriftlich fixierbaren Namens für Gemeinschaften und Individuen... So entspringt also der Totemismus nicht aus dem religiösen, sondern aus dem nüchternen Alltagsbedürfnis der Menschheit. Der Kern des Totemismus, die Benennung, ist eine Folge der primitiven Schrifttechnik. Der Charakter der Totem ist auch der von leicht darstellbaren Schriftzeichen. Wenn die Wilden aber erst den Namen eines Tieres trugen, so leiteten sie daraus die Idee einer Verwandtschaft mit diesem Tiere ab.[¹⁴⁰](#freud-09-01-0622)
 
 <!-- id: freud-09-01-0621 -->
-
-<a id="freud-09-01-0621"></a>
 
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
@@ -5600,8 +4666,6 @@ Max Müller äußerte dieselbe Ansicht über die Bedeutung der Totem in seinen C
 
 <!-- id: freud-09-01-0622 -->
 
-<a id="freud-09-01-0622"></a>
-
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 471 -->
@@ -5614,8 +4678,6 @@ Max Müller äußerte dieselbe Ansicht über die Bedeutung der Totem in seinen C
 
 <!-- id: freud-09-01-0320 -->
 
-<a id="freud-09-01-0320"></a>
-
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 472 -->
@@ -5624,8 +4686,6 @@ Max Müller äußerte dieselbe Ansicht über die Bedeutung der Totem in seinen C
 Herbert Spencer[¹⁴¹](#freud-09-01-0623) legte gleichfalls der Namengebung die entscheidende Bedeutung für die Entstehung des Totemismus bei. Einzelne Individuen, führte er aus, hätten durch ihre Eigenschaften herausgefordert, sie nach Tieren zu benennen, und seien so zu Ehrennamen oder Spitznamen gekommen, welche sich auf ihre Nachkommen fortsetzten. Infolge der Unbestimmtheit und Unverständlichkeit der primitiven Sprachen seien diese Namen von den späteren Generationen so aufgefaßt worden, als seien sie ein Zeugnis für ihre Abstammung von diesen Tieren selbst. Der Totemismus hätte sich so als mißverständliche Ahnenverehrung ergeben.
 
 <!-- id: freud-09-01-0623 -->
-
-<a id="freud-09-01-0623"></a>
 
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
@@ -5639,8 +4699,6 @@ Herbert Spencer[¹⁴¹](#freud-09-01-0623) legte gleichfalls der Namengebung di
 
 <!-- id: freud-09-01-0321 -->
 
-<a id="freud-09-01-0321"></a>
-
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 474 -->
@@ -5650,8 +4708,6 @@ Ganz ähnlich, obwohl ohne Hervorhebung des Mißverständnisses hat Lord Avebury
 
 <!-- id: freud-09-01-0322 -->
 
-<a id="freud-09-01-0322"></a>
-
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 475 -->
@@ -5660,8 +4716,6 @@ Ganz ähnlich, obwohl ohne Hervorhebung des Mißverständnisses hat Lord Avebury
 Einen, wie es scheint, unwiderleglichen Einwand gegen solche Zurückführung der Totemnamen auf die Namen von Individuen hat Fison vorgebracht.[¹⁴²](#freud-09-01-0624) Er zeigt an den Verhältnissen von Australien, daß der Totem stets das Merkzeichen einer Gruppe von Menschen, nie eines einzelnen ist. Wäre es aber anders und der Totem ursprünglich der Name eines einzelnen Menschen, so könnte er bei dem System der mütterlichen Vererbung nie auf dessen Kinder übergehen.
 
 <!-- id: freud-09-01-0624 -->
-
-<a id="freud-09-01-0624"></a>
 
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
@@ -5675,8 +4729,6 @@ Einen, wie es scheint, unwiderleglichen Einwand gegen solche Zurückführung der
 
 <!-- id: freud-09-01-0323 -->
 
-<a id="freud-09-01-0323"></a>
-
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 477 -->
@@ -5686,8 +4738,6 @@ Die bisher mitgeteilten Theorien sind übrigens in offenkundiger Weise unzureich
 
 <!-- id: freud-09-01-0324 -->
 
-<a id="freud-09-01-0324"></a>
-
 <!-- gw-pages: 135,136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 478 -->
@@ -5696,8 +4746,6 @@ Die bisher mitgeteilten Theorien sind übrigens in offenkundiger Weise unzureich
 A. Lang meint, es sei zunächst gleichgültig, auf welche Weise die Clans zu ihren Tiernamen gekommen seien. Man wolle nur annehmen, sie erwachten eines Tages zum Bewußtsein, daß sie solche tragen, und wußten sich keine Rechenschaft zu geben, woher. Der Ursprung dieser Namen sei vergessen. Dann würden sie versuchen, sich durch Spekulation Auskunft darüber zu schaffen, und bei ihren Überzeugungen von der Bedeutung der Namen müßten sie notwendigerweise zu all den Ideen kommen, die im totemistischen System enthalten sind. Namen sind für die Primitiven — wie für die heutigen Wilden und selbst für unsere Kinder[¹⁴³](#freud-09-01-0625) — nicht etwa etwas Gleichgültiges und Konventionelles, wie sie uns erscheinen, sondern etwas Bedeutungsvolles und Wesentliches. Der Name eines Menschen ist ein Hauptbestandteil seiner Person, vielleicht ein Stück seiner Seele. Die Gleichnamigkeit mit dem Tiere mußte die Primitiven dazu führen, ein geheimnisvolles und bedeutsames Band zwischen ihren Personen und dieser Tiergattung anzunehmen. Welches Band konnte da anders in Betracht kommen als das der Blutsverwandtschaft? War diese aber infolge der Namensgleichheit einmal angenommen, so ergaben sich aus ihr als direkte Folgen des Bluttabu alle Totemvorschriften mit Einschluß der Exogamie.
 
 <!-- id: freud-09-01-0625 -->
-
-<a id="freud-09-01-0625"></a>
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
@@ -5711,8 +4759,6 @@ A. Lang meint, es sei zunächst gleichgültig, auf welche Weise die Clans zu ihr
 
 <!-- id: freud-09-01-0325 -->
 
-<a id="freud-09-01-0325"></a>
-
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 480 -->
@@ -5721,8 +4767,6 @@ A. Lang meint, es sei zunächst gleichgültig, auf welche Weise die Clans zu ihr
 „No more than these three things — a group animal name of unknown origin; belief in a transcendental connection between all bearers, human and bestial, of the same name; and belief in the blood superstitions — was needed to give rise to all the totemic creeds and practices, including exogamy.“ (Secret of the Totem, p. 126.)
 
 <!-- id: freud-09-01-0326 -->
-
-<a id="freud-09-01-0326"></a>
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
@@ -5733,8 +4777,6 @@ Langs Erklärung ist sozusagen zweizeitig. Sie leitet das totemistische System m
 
 <!-- id: freud-09-01-0327 -->
 
-<a id="freud-09-01-0327"></a>
-
 <!-- gw-pages: 136,137 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 482 -->
@@ -5743,8 +4785,6 @@ Langs Erklärung ist sozusagen zweizeitig. Sie leitet das totemistische System m
 Dies andere Stück der Langschen Theorie entfernt sich nicht wesentlich von den übrigen, die ich „nominalistisch“ genannt habe. Das praktische Bedürfnis nach Unterscheidung nötigte die einzelnen Stämme Namen anzunehmen, und darum ließen sie sich die Namen gefallen, die jedem Stamm von den anderen gegeben wurden. Dies „naming from without“ ist die Eigentümlichkeit der Langschen Konstruktion. Daß die Namen, die so zustande kamen, von Tieren entlehnt waren, ist nicht weiter auffällig und braucht von den Primitiven nicht als Schimpf oder Spott empfunden worden zu sein. Übrigens hat Lang die keineswegs vereinzelten Fälle aus späteren Epochen der Geschichte herangezogen, in denen von außen gegebene, ursprünglich als Spott gemeinte Namen von den so Bezeichneten akzeptiert und bereitwillig getragen wurden (Geusen, Whigs und Tories). Die Annahme, daß die Entstehung dieser Namen im Laufe der Zeit vergessen wurde, verknüpft dies zweite Stück der Langschen Theorie mit dem vorhin dargestellten ersten.
 
 <!-- id: freud-09-01-0626 -->
-
-<a id="freud-09-01-0626"></a>
 
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
@@ -5755,8 +4795,6 @@ Dies andere Stück der Langschen Theorie entfernt sich nicht wesentlich von den 
 
 <!-- id: freud-09-01-0329 -->
 
-<a id="freud-09-01-0329"></a>
-
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 484 -->
@@ -5765,8 +4803,6 @@ Dies andere Stück der Langschen Theorie entfernt sich nicht wesentlich von den 
 S. Reinach, der den Überbleibseln des totemistischen Systems in Kult und Sitte späterer Perioden erfolgreich nachgespürt, aber von Anfang an das Moment der Abstammung vom Totemtier gering geschätzt hat, äußert einmal ohne Bedenken, der Totemismus scheine ihm nichts anderes zu sein als „une hypertrophie de l’instinct social“.[¹⁴⁴](#freud-09-01-0627)
 
 <!-- id: freud-09-01-0627 -->
-
-<a id="freud-09-01-0627"></a>
 
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
@@ -5780,8 +4816,6 @@ S. Reinach, der den Überbleibseln des totemistischen Systems in Kult und Sitte 
 
 <!-- id: freud-09-01-0330 -->
 
-<a id="freud-09-01-0330"></a>
-
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 486 -->
@@ -5791,8 +4825,6 @@ Dieselbe Auffassung scheint das neue Werk von E. Durkheim: Les formes élémenta
 
 <!-- id: freud-09-01-0331 -->
 
-<a id="freud-09-01-0331"></a>
-
 <!-- gw-pages: 137,138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 487 -->
@@ -5801,8 +4833,6 @@ Dieselbe Auffassung scheint das neue Werk von E. Durkheim: Les formes élémenta
 Andere Autoren haben nach näherer Begründung für diese Beteiligung der sozialen Triebe an der Bildung der totemistischen Institutionen gesucht. So hat A. C. Haddon angenommen, daß jeder primitive Stamm ursprünglich von einer besonderen Tier- oder Pflanzenart lebte, vielleicht auch mit diesem Nahrungsmittel Handel trieb und ihn anderen Stämmen im Austausch zuführte. So konnte es nicht fehlen, daß der Stamm den anderen unter dem Namen des Tieres, welches für ihn eine so wichtige Rolle spielte, bekannt wurde. Gleichzeitig mußte sich bei diesem Stamm eine besondere Vertreutheit mit dem betreffenden Tier und eine Art von Interesse für dasselbe entwickeln, welches aber auf kein anderes psychisches Motiv als auf das elementarste und dringendste der menschlichen Bedürfnisse, den Hunger, gegründet war.[¹⁴⁵](#freud-09-01-0628)
 
 <!-- id: freud-09-01-0628 -->
-
-<a id="freud-09-01-0628"></a>
 
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
@@ -5816,8 +4846,6 @@ Andere Autoren haben nach näherer Begründung für diese Beteiligung der sozial
 
 <!-- id: freud-09-01-0332 -->
 
-<a id="freud-09-01-0332"></a>
-
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 489 -->
@@ -5826,8 +4854,6 @@ Andere Autoren haben nach näherer Begründung für diese Beteiligung der sozial
 Die Einwendungen gegen diese rationalste aller Totemtheorien besagen, daß ein solcher Zustand der Ernährung bei den Primitiven nirgends gefunden werde und wahrscheinlich niemals bestanden habe. Die Wilden seien omnivor, und zwar um so mehr, je niedriger sie stehen. Ferner sei es nicht zu verstehen, wie aus solcher ausschließlicher Diät sich ein fast religiöses Verhältnis zu dem Totem entwickelt haben konnte, das in der absoluten Enthaltung von der Vorzugsnahrung gipfelte.
 
 <!-- id: freud-09-01-0333 -->
-
-<a id="freud-09-01-0333"></a>
 
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
@@ -5838,8 +4864,6 @@ Die erste der drei Theorien, welche Frazer über die Entstehung des Totemismus a
 
 <!-- id: freud-09-01-0334 -->
 
-<a id="freud-09-01-0334"></a>
-
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 491 -->
@@ -5848,8 +4872,6 @@ Die erste der drei Theorien, welche Frazer über die Entstehung des Totemismus a
 Die zweite hier zu besprechende Theorie Frazers entstand unter dem Eindruck der bedeutungsvollen Publikation zweier Forscher über die Eingeborenen von Zentralaustralien.[¹⁴⁶](#freud-09-01-0629)
 
 <!-- id: freud-09-01-0629 -->
-
-<a id="freud-09-01-0629"></a>
 
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
@@ -5863,8 +4885,6 @@ Die zweite hier zu besprechende Theorie Frazers entstand unter dem Eindruck der 
 
 <!-- id: freud-09-01-0335 -->
 
-<a id="freud-09-01-0335"></a>
-
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 493 -->
@@ -5873,8 +4893,6 @@ Die zweite hier zu besprechende Theorie Frazers entstand unter dem Eindruck der 
 Spencer und Gillen beschrieben bei einer Gruppe von Stämmen, der sogenannten Aruntanation, eine Reihe von eigentümlichen Einrichtungen, Gebräuchen und Ansichten, und Frazer schloß sich ihrem Urteile an, daß diese Besonderheiten als Züge eines primären Zustandes zu betrachten seien und über den ersten und eigentlichen Sinn des Totemismus Aufschluß geben können.
 
 <!-- id: freud-09-01-0336 -->
-
-<a id="freud-09-01-0336"></a>
 
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
@@ -5885,8 +4903,6 @@ Diese Eigentümlichkeiten sind bei dem Aruntastamm selbst (einem Teil der Arunta
 
 <!-- id: freud-09-01-0337 -->
 
-<a id="freud-09-01-0337"></a>
-
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 495 -->
@@ -5895,8 +4911,6 @@ Diese Eigentümlichkeiten sind bei dem Aruntastamm selbst (einem Teil der Arunta
 1&#46; Sie haben die Gliederung in Totemclans, aber der Totem wird nicht erblich übertragen, sondern (auf später mitzuteilende Weise) individuell bestimmt.
 
 <!-- id: freud-09-01-0338 -->
-
-<a id="freud-09-01-0338"></a>
 
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
@@ -5907,8 +4921,6 @@ Diese Eigentümlichkeiten sind bei dem Aruntastamm selbst (einem Teil der Arunta
 
 <!-- id: freud-09-01-0339 -->
 
-<a id="freud-09-01-0339"></a>
-
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 497 -->
@@ -5917,8 +4929,6 @@ Diese Eigentümlichkeiten sind bei dem Aruntastamm selbst (einem Teil der Arunta
 3&#46; Die Funktion der Totemclans besteht in der Ausführung einer Zeremonie, welche auf exquisit magische Weise die Vermehrung des eßbaren Totemobjekts bezweckt (diese Zeremonie heißt Intichiuma).
 
 <!-- id: freud-09-01-0340 -->
-
-<a id="freud-09-01-0340"></a>
 
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
@@ -5929,8 +4939,6 @@ Diese Eigentümlichkeiten sind bei dem Aruntastamm selbst (einem Teil der Arunta
 
 <!-- id: freud-09-01-0341 -->
 
-<a id="freud-09-01-0341"></a>
-
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 499 -->
@@ -5940,8 +4948,6 @@ Zwei Momente scheinen Frazer zum Glauben bewogen zu haben, daß man in den Einri
 
 <!-- id: freud-09-01-0342 -->
 
-<a id="freud-09-01-0342"></a>
-
 <!-- gw-pages: 140 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 500 -->
@@ -5950,8 +4956,6 @@ Zwei Momente scheinen Frazer zum Glauben bewogen zu haben, daß man in den Einri
 Indem Frazer sich für die Beurteilung des Totemismus an die Intichiumazeremonie hielt, erschien ihm das totemistische System auf einmal in gänzlich verändertem Lichte als eine durchwegs praktische Organisation zur Bestreitung der natürlichsten Bedürfnisse des Menschen (vgl. oben Haddon).[¹⁴⁷](#freud-09-01-0630) Das System war einfach ein großartiges Stück von „cooperative magic“. Die Primitiven bildeten sozusagen einen magischen Produktions- und Konsumverein. Jeder Totemclan hatte die Aufgabe übernommen, für die Reichlichkeit eines gewissen Nahrungsmittels zu sorgen. Wenn es sich um nicht eßbare Totem handelte, wie um schädliche Tiere, um Regen, Wind u. dgl., so war die Pflicht des Totemclan, dieses Stück Natur zu beherrschen und dessen Schädlichkeit abzuwehren. Die Leistungen eines jeden Clan kamen allen anderen zugute. Da der Clan von seinem Totem nichts oder nur sehr wenig essen durfte, so beschaffte er dieses wertvolle Gut für die anderen und wurde dafür von ihnen mit dem versorgt, was sie selbst als ihre soziale Totempflicht zu besorgen hatten. Im Lichte dieser durch die Intichiumazeremonie vermittelten Auffassung wollte es Frazer scheinen, als wäre man durch das Verbot, von seinem Totem zu essen, verblendet worden, die wichtigere Seite des Verhältnisses zu vernachlässigen, nämlich das Gebot, möglichst viel von dem eßbaren Totem für den Bedarf der anderen herbeizuschaffen.
 
 <!-- id: freud-09-01-0630 -->
-
-<a id="freud-09-01-0630"></a>
 
 <!-- gw-pages: 140 -->
 <!-- gw-status: collated -->
@@ -5965,8 +4969,6 @@ Indem Frazer sich für die Beurteilung des Totemismus an die Intichiumazeremonie
 
 <!-- id: freud-09-01-0343 -->
 
-<a id="freud-09-01-0343"></a>
-
 <!-- gw-pages: 140,141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 502 -->
@@ -5975,8 +4977,6 @@ Indem Frazer sich für die Beurteilung des Totemismus an die Intichiumazeremonie
 Frazer nahm die Tradition der Arunta an, daß jeder Totemclan sich ursprünglich ohne Einschränkung von seinem Totem genährt habe. Dann bereitete es Schwierigkeiten, die folgende Entwicklung zu verstehen, die sich damit begnügte, den Totem für andere zu sichern, während man selbst auf seinen Genuß fast verzichtete. Er nahm dann an, diese Einschränkung sei keineswegs aus einer Art von religiösem Respekt hervorgegangen, sondern vielleicht aus der Beobachtung, daß kein Tier seinesgleichen zu verzehren pflege, so daß dieser Abbruch der Identifizierung mit dem Totem der Macht, die man über denselben zu erlangen wünschte, Schaden brächte. Oder aus einem Bestreben, sich das Wesen geneigt zu machen, indem man es selbst verschonte. Frazer verhehlte sich aber die Schwierigkeiten dieser Erklärung nicht[¹⁴⁸](#freud-09-01-0632) und ebensowenig getraute er sich anzugeben, auf welchem Wege die von den Mythen der Arunta behauptete Gewohnheit, innerhalb des Totem zu heiraten, sich zur Exogamie gewandelt habe.
 
 <!-- id: freud-09-01-0632 -->
-
-<a id="freud-09-01-0632"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
@@ -5990,8 +4990,6 @@ Frazer nahm die Tradition der Arunta an, daß jeder Totemclan sich ursprünglich
 
 <!-- id: freud-09-01-0344 -->
 
-<a id="freud-09-01-0344"></a>
-
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 504 -->
@@ -6000,8 +4998,6 @@ Frazer nahm die Tradition der Arunta an, daß jeder Totemclan sich ursprünglich
 Die auf das Intichiuma gegründete Theorie Frazers steht und fällt mit der Anerkennung der primitiven Natur der Aruntainstitutionen. Es scheint aber unmöglich, diese letztere gegen die von Durkheim[¹⁴⁹](#freud-09-01-0633) und Lang[¹⁵⁰](#freud-09-01-0634) vorgebrachten Einwendungen zu halten. Die Arunta scheinen vielmehr die entwickeltsten der australischen Stämme zu sein, eher ein Auflösungsstadium als den Beginn des Totemismus zu repräsentieren. Die Mythen, welche auf Frazer so großen Eindruck gemacht haben, weil sie im Gegensatz zu den heute herrschenden Institutionen die Freiheit betonen, vom Totem zu essen und innerhalb des Totem zu heiraten, würden sich uns leicht als Wunschphantasien erklären, welche in die Vergangenheit projiziert sind, ähnlich wie der Mythus vom goldenen Zeitalter.
 
 <!-- id: freud-09-01-0633 -->
-
-<a id="freud-09-01-0633"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
@@ -6015,8 +5011,6 @@ Die auf das Intichiuma gegründete Theorie Frazers steht und fällt mit der Aner
 
 <!-- id: freud-09-01-0634 -->
 
-<a id="freud-09-01-0634"></a>
-
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 506 -->
@@ -6029,8 +5023,6 @@ Die auf das Intichiuma gegründete Theorie Frazers steht und fällt mit der Aner
 
 <!-- id: freud-09-01-0631 -->
 
-<a id="freud-09-01-0631"></a>
-
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 507 -->
@@ -6040,8 +5032,6 @@ Die auf das Intichiuma gegründete Theorie Frazers steht und fällt mit der Aner
 
 <!-- id: freud-09-01-0346 -->
 
-<a id="freud-09-01-0346"></a>
-
 <!-- gw-pages: 141,142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 508 -->
@@ -6050,8 +5040,6 @@ Die auf das Intichiuma gegründete Theorie Frazers steht und fällt mit der Aner
 Die erste psychologische Theorie Frazers, noch vor seiner Bekanntschaft mit den Beobachtungen von Spencer und Gillen geschaffen, ruhte auf dem Glauben an die „äußerliche Seele“,[¹⁵¹](#freud-09-01-0635) Der Totem sollte einen sicheren Zufluchtsort für die Seele darstellen, an dem sie deponiert wird, um den Gefahren, die sie bedrohen, entzogen zu bleiben. Wenn der Primitive seine Seele in seinem Totem untergebracht hatte, so war er selbst unverletzlich und natürlich hütete er sich, den Träger seiner Seele selbst zu beschädigen. Da er aber nicht wußte, welches Individuum der Tierart sein Seelenträger war, lag es ihm nahe, die ganze Art zu verschonen. Frazer hat diese Ableitung des Totemismus aus dem Seelenglauben später selbst aufgegeben.
 
 <!-- id: freud-09-01-0635 -->
-
-<a id="freud-09-01-0635"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
@@ -6065,8 +5053,6 @@ Die erste psychologische Theorie Frazers, noch vor seiner Bekanntschaft mit den 
 
 <!-- id: freud-09-01-0347 -->
 
-<a id="freud-09-01-0347"></a>
-
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 510 -->
@@ -6075,8 +5061,6 @@ Die erste psychologische Theorie Frazers, noch vor seiner Bekanntschaft mit den 
 Als er mit den Beobachtungen von Spencer und Gillen bekannt wurde, stellte er die andere soziologische Theorie des Totemismus auf, welche eben vorhin mitgeteilt wurde, aber er fand dann selbst, daß das Motiv, aus dem er den Totemismus abgeleitet, allzu „rationell“ sei, und daß er dabei eine soziale Organisation vorausgesetzt habe, die allzu kompliziert sei, als daß man sie primitiv heißen dürfe[¹⁵²](#freud-09-01-0636) Die magischen Kooperativgesellschaften erschienen ihm jetzt eher als späte Früchte denn als Keime des Totemismus. Er suchte ein einfacheres Moment, einen primitiven Aberglauben, hinter diesen Bildungen, um aus ihm die Entstehung des Totemismus abzuleiten. Dieses ursprüngliche Moment fand er dann in der merkwürdigen Konzeptionstheorie der Arunta.
 
 <!-- id: freud-09-01-0636 -->
-
-<a id="freud-09-01-0636"></a>
 
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
@@ -6090,8 +5074,6 @@ Als er mit den Beobachtungen von Spencer und Gillen bekannt wurde, stellte er di
 
 <!-- id: freud-09-01-0348 -->
 
-<a id="freud-09-01-0348"></a>
-
 <!-- gw-pages: 142,143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 512 -->
@@ -6100,8 +5082,6 @@ Als er mit den Beobachtungen von Spencer und Gillen bekannt wurde, stellte er di
 Die Arunta heben, wie bereits erwähnt, den Zusammenhang der Konzeption mit dem Geschlechtsakt auf. Wenn ein Weib sich Mutter fühlt, so ist in diesem Augenblick einer der auf Wiedergeburt lauernden Geister von der nächstliegenden Geisterstätte in ihren Leib eingedrungen und wird von ihr als Kind geboren. Dies Kind hat denselben Totem wie alle an der gewissen Stelle lauernden Geister. Diese Konzeptionstheorie kann den Totemismus nicht erklären, denn sie setzt den Totem voraus. Aber wenn man einen Schritt weiter zurückgehen und annehmen will, daß das Weib ursprünglich geglaubt, das Tier, die Pflanze, der Stein, das Objekt, welches ihre Phantasie in dem Moment beschäftigte, da sie sich zuerst Mutter fühlte, sei wirklich in sie eingedrungen und werde dann von ihr in menschlicher Form geboren, dann wäre die Identität eines Menschen mit seinem Totem durch den Glauben der Mutter wirklich begründet, und alle weiteren Totemgebote (mit Ausschluß der Exogamie) ließen sich leicht daraus ableiten. Der Mensch würde sich weigern, von diesem Tier, dieser Pflanze zu essen, weil er damit gleichsam sich selbst essen würde. Er würde sich aber veranlaßt finden, gelegentlich in zeremoniöser Weise etwas von seinem Totem zu genießen, weil er dadurch seine Identifizierung init dem Totem, welche das Wesentliche am Totemismus ist, verstärken könnte. Beobachtungen von W. H. R. Rivers an den Eingeborenen der Banksinseln schienen die direkte Identifizierung der Menschen mit ihrem Totem auf Grund einer solchen Konzeptionstheorie zu erweisen.[¹⁵³](#freud-09-01-0637)
 
 <!-- id: freud-09-01-0637 -->
-
-<a id="freud-09-01-0637"></a>
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
@@ -6115,8 +5095,6 @@ Die Arunta heben, wie bereits erwähnt, den Zusammenhang der Konzeption mit dem 
 
 <!-- id: freud-09-01-0349 -->
 
-<a id="freud-09-01-0349"></a>
-
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 514 -->
@@ -6125,8 +5103,6 @@ Die Arunta heben, wie bereits erwähnt, den Zusammenhang der Konzeption mit dem 
 Die letzte Quelle des Totemismus wäre also die Unwissenheit der Wilden über den Prozeß, wie Menschen und Tiere ihr Geschlecht fortpflanzen. Des besonderen die Unkenntnis der Rolle, welche das Männchen bei der Befruchtung spielt. Diese Unkenntnis muß erleichtert werden durch das lange Intervall, welches sich zwischen den befruchtenden Akt und die Geburt des Kindes (oder das Verspüren der ersten Kindsbewegungen) einschiebt. Der Totemismus ist daher eine Schöpfung nicht des männlichen, sondern des weiblichen Geistes. Die Gelüste (sick fancies) des schwangeren Weibes sind die Wurzel desselben. „Anything indeed that struck a woman at that mysterious moment of her life when she first knows herself to be a mother might easily be identified by her with the child in her womb. Such maternal fancies, so natural and seemingly so universal, appear to be the root of totemism.“[¹⁵⁴](#freud-09-01-0638)
 
 <!-- id: freud-09-01-0638 -->
-
-<a id="freud-09-01-0638"></a>
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
@@ -6140,8 +5116,6 @@ Die letzte Quelle des Totemismus wäre also die Unwissenheit der Wilden über de
 
 <!-- id: freud-09-01-0350 -->
 
-<a id="freud-09-01-0350"></a>
-
 <!-- gw-pages: 143,144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 516 -->
@@ -6150,8 +5124,6 @@ Die letzte Quelle des Totemismus wäre also die Unwissenheit der Wilden über de
 Der Haupteinwand gegen diese dritte Frazersche Theorie ist derselbe, der bereits gegen die zweite, soziologische, vorgebracht wurde. Die Arunta scheinen sich von den Anfängen des Totemismus weit weg entfernt zu haben. Ihre Verleugnung der Vaterschaft scheint nicht auf primitiver Unwissenheit zu beruhen; sie haben selbst in manchen Stücken väterliche Vererbung. Sie scheinen die Vaterschaft einer Art von Spekulation geopfert zu haben, welche die Ahnengeister zu Ehren bringen will.[¹⁵⁵](#freud-09-01-0639) Wenn sie den Mythus der unbefleckten Empfängnis durch den Geist zur allgemeinen Konzeptionstheorie erheben, darf man ihnen darum Unwissenheit über die Bedingungen der Fortpflanzung ebensowenig zumuten, wie den alten Völkern um die Zeit der Entstehung der christliohen Mythen.
 
 <!-- id: freud-09-01-0639 -->
-
-<a id="freud-09-01-0639"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -6165,8 +5137,6 @@ Der Haupteinwand gegen diese dritte Frazersche Theorie ist derselbe, der bereits
 
 <!-- id: freud-09-01-0351 -->
 
-<a id="freud-09-01-0351"></a>
-
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 518 -->
@@ -6175,8 +5145,6 @@ Der Haupteinwand gegen diese dritte Frazersche Theorie ist derselbe, der bereits
 Eine andere psychologische Theorie der Herkunft des Totemismus hat der Holländer G. A. Wilcken aufgestellt. Sie stellt eine Verknüpfung des Totemismus mit der Seelenwanderung her. „Dasjenige Tier, in welches die Seelen der Toten nach allgemeinem Glauben übergingen, wurde zum Blutsverwandten, Ahnherrn und als solcher verehrt.“ Aber der Glauben an die Tierwanderung der Seelen mag eher aus dem Totemismus abgeleitet sein als umgekehrt.[¹⁵⁶](#freud-09-01-0640)
 
 <!-- id: freud-09-01-0640 -->
-
-<a id="freud-09-01-0640"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -6190,8 +5158,6 @@ Eine andere psychologische Theorie der Herkunft des Totemismus hat der Hollände
 
 <!-- id: freud-09-01-0352 -->
 
-<a id="freud-09-01-0352"></a>
-
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 520 -->
@@ -6200,8 +5166,6 @@ Eine andere psychologische Theorie der Herkunft des Totemismus hat der Hollände
 Eine andere Theorie des Totemismus wird von ausgezeichneten amerikanischen Ethnologen, Fr. Boas, Hill-Tout u.a., vertreten. Sie geht von den Beobachtungen an totemistischen Indianerstämmen aus und behauptet, der Totem sei ursprünglich der Schutzgeist eines Ahnen, den dieser durch einen Traum -erworben und auf seine Nachkommenschaft vererbt habe. Wir haben schon früher gehört, welche Schwierigkeiten die Ableitung des Totemismus aus der Vererbung von einem einzelnen her bietet; überdies sollen die australischen Beobachtungen die Zurückführung des Totem auf den Schutzgeist keineswegs unterstützen.[¹⁵⁷](#freud-09-01-0641)
 
 <!-- id: freud-09-01-0641 -->
-
-<a id="freud-09-01-0641"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -6215,8 +5179,6 @@ Eine andere Theorie des Totemismus wird von ausgezeichneten amerikanischen Ethno
 
 <!-- id: freud-09-01-0353 -->
 
-<a id="freud-09-01-0353"></a>
-
 <!-- gw-pages: 144,145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 522 -->
@@ -6225,8 +5187,6 @@ Eine andere Theorie des Totemismus wird von ausgezeichneten amerikanischen Ethno
 Für die letzte der psychologischen Theorien, die von Wundt ausgesprochene, sind die beiden Tatsachen entscheidend geworden, daß erstens das ursprüngliche Totemobjekt und das dauernd verbreitetste das Tier ist, und daß zweitens unter den Totemtieren wieder die ursprünglichsten mit Seelentieren zusammenfallen.[¹⁵⁸](#freud-09-01-0643) Seelentiere, wie Vögel, Schlange, Eidechse, Maus eignen sich durch ihre schnelle Beweglichkeit, ihren Flug in der Luft, durch andere Überraschung und Grauen erregende Eigenschaften dazu, als die Träger der den Körper verlassenden Seele erkannt zu werden. Das Totemtier ist ein Abkömmling der Tierverwandlungen der Hauchseele. So mündet hier für Wundt der Totemismus unmittelbar in den Seelenglauben oder Animismus ein.
 
 <!-- id: freud-09-01-0643 -->
-
-<a id="freud-09-01-0643"></a>
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
@@ -6240,8 +5200,6 @@ Für die letzte der psychologischen Theorien, die von Wundt ausgesprochene, sind
 
 <!-- id: freud-09-01-0642 -->
 
-<a id="freud-09-01-0642"></a>
-
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 524 -->
@@ -6250,8 +5208,6 @@ Für die letzte der psychologischen Theorien, die von Wundt ausgesprochene, sind
 ## b) und c) Die Herkunft der Exogamie und ihre Beziehung zum Totemismus
 
 <!-- id: freud-09-01-0355 -->
-
-<a id="freud-09-01-0355"></a>
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
@@ -6262,8 +5218,6 @@ Ich habe die Theorien des Totemismus mit einiger Ausführlichkeit vorgebracht un
 
 <!-- id: freud-09-01-0356 -->
 
-<a id="freud-09-01-0356"></a>
-
 <!-- gw-pages: 145,146 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 526 -->
@@ -6272,8 +5226,6 @@ Ich habe die Theorien des Totemismus mit einiger Ausführlichkeit vorgebracht un
 Die Stellung eines Autors zu den Problemen der Exogamie ist natürlich nicht unabhängig von seiner Parteinahme für diese oder jene Totemtheorie. Einige von diesen Erklärungen des Totemismus lassen jede Anknüpfung an die Exogamie vermissen, so daß die beiden Institutionen glatt auseinanderfallen. So stehen hier zwei Anschauungen einander gegenüber, die eine, welche den ursprünglichen Anschein festhalten will, die Exogamie sei ein wesentliches Stück des totemistischen Systems, und eine andere, welche einen solchen Zusammenhang bestreitet und an ein zufälliges Zusammentreffen der beiden Züge ältester Kulturen glaubt. Frazer hat in seinen späteren Arbeiten diesen letzteren Standpunkt mit Entschiedenheit vertreten.
 
 <!-- id: freud-09-01-0357 -->
-
-<a id="freud-09-01-0357"></a>
 
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
@@ -6284,8 +5236,6 @@ Die Stellung eines Autors zu den Problemen der Exogamie ist natürlich nicht una
 
 <!-- id: freud-09-01-0358 -->
 
-<a id="freud-09-01-0358"></a>
-
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 528 -->
@@ -6294,8 +5244,6 @@ Die Stellung eines Autors zu den Problemen der Exogamie ist natürlich nicht una
 Er warnt direkt vor der gegenteiligen Ansicht als einer Quelle unendlicher Schwierigkeiten und Mißverständnisse. Im Gegensatz hiezu haben andere Autoren den Weg gefunden, die Exogamie als notwendige Folge der totemistischen Grundanschauungen zu begreifen. Durkheim hat in seinen Arbeiten[¹⁵⁹](#freud-09-01-0644) ausgeführt, wie das an den Totem geknüpfte Tabu das Verbot mit sich bringen mußte, ein Weib des nämlichen Totem zum geschlechtlichen Verkehr zu gebrauchen. Der Totem ist von demselben Blut wie der Mensch, und darum verbietet der Blutbann (mit Rücksicht auf Defloration und Menstruation) den sexuellen Verkehr mit dem Weibe, das demselben Totem angehört.[¹⁶⁰](#freud-09-01-0645) A. Lang, der sich hierin Durkheim anschließt, meint sogar, es bedürfte nicht des Bluttabu, um das Verbot der Frauen des gleichen Stammes zu bewirken.[¹⁶¹](#freud-09-01-0646) Das allgemeine Totemtabu, welches z. B. verbietet, im Schatten des Totembaumes zu sitzen, würde hiefür hingereicht haben. A. Lang verficht übrigens auch eine andere Ableitung der Exogamie (s. u.) und läßt es zweifelhaft, wie sich diese beiden Erklärungen zueinander verhalten.
 
 <!-- id: freud-09-01-0644 -->
-
-<a id="freud-09-01-0644"></a>
 
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
@@ -6309,8 +5257,6 @@ Er warnt direkt vor der gegenteiligen Ansicht als einer Quelle unendlicher Schwi
 
 <!-- id: freud-09-01-0645 -->
 
-<a id="freud-09-01-0645"></a>
-
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 530 -->
@@ -6322,8 +5268,6 @@ Er warnt direkt vor der gegenteiligen Ansicht als einer Quelle unendlicher Schwi
 > [160)](#freud-09-01-0358) Siehe die Kritik der Erörterungen Durkheims bei Frazer. T. and Ex. IV, p. 101.
 
 <!-- id: freud-09-01-0646 -->
-
-<a id="freud-09-01-0646"></a>
 
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
@@ -6337,8 +5281,6 @@ Er warnt direkt vor der gegenteiligen Ansicht als einer Quelle unendlicher Schwi
 
 <!-- id: freud-09-01-0359 -->
 
-<a id="freud-09-01-0359"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 532 -->
@@ -6347,8 +5289,6 @@ Er warnt direkt vor der gegenteiligen Ansicht als einer Quelle unendlicher Schwi
 In betreff der zeitlichen Verhältnisse huldigt die Mehrzahl der Autoren der Ansicht, der Totemismus sei die ältere Institution, die Exogamie später hinzugekommen.[¹⁶²](#freud-09-01-0648)
 
 <!-- id: freud-09-01-0648 -->
-
-<a id="freud-09-01-0648"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -6362,8 +5302,6 @@ In betreff der zeitlichen Verhältnisse huldigt die Mehrzahl der Autoren der Ans
 
 <!-- id: freud-09-01-0647 -->
 
-<a id="freud-09-01-0647"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 534 -->
@@ -6373,8 +5311,6 @@ Unter den Theorien, welche die Exogamie unabhängig vom Totemismus erklären wol
 
 <!-- id: freud-09-01-0360 -->
 
-<a id="freud-09-01-0360"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 535 -->
@@ -6383,8 +5319,6 @@ Unter den Theorien, welche die Exogamie unabhängig vom Totemismus erklären wol
 Mac Lennan[¹⁶³](#freud-09-01-0649) hatte die Exogamie in geistreicher Weise aus den Überresten von Sitten erraten, welche auf den ehemaligen Frauenraub hindeuteten. Er nahm nun an, daß es in Urzeiten allgemein gebräuchlich gewesen sei, sich das Weib aus einem fremden Stamm zu holen, und die Heirat mit einem Weib aus dem eigenen Stamm sei allmählich unerlaubt geworden, weil sie ungewöhnlich war.[¹⁶⁴](#freud-09-01-0650) Das Motiv für diese Gewohnheit der Exogamie suchte er in einem Frauenmangel jener primitiven Stämme, der sich aus dem Gebrauch, die meisten weiblichen Kinder bei der Geburt zu töten, ergeben hatte. Wir haben es hier nicht mit der Nachprüfung zu tun, ob die tatsächlichen Verhältnisse die Annahmen Mac Lennans bestätigen. Weit mehr interessiert uns das Argument, daß es unter den Voraussetzungen des Autors doch unerklärlich bliebe, warum sich die männlichen Mitglieder des Stammes auch die wenigen Frauen aus ihrem Blut unzugänglich machen sollten, und die Art, wie hier das Inzestproblem gänzlich beiseite gelassen wird.[¹⁶⁵](#freud-09-01-0651)
 
 <!-- id: freud-09-01-0649 -->
-
-<a id="freud-09-01-0649"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -6398,8 +5332,6 @@ Mac Lennan[¹⁶³](#freud-09-01-0649) hatte die Exogamie in geistreicher Weise 
 
 <!-- id: freud-09-01-0650 -->
 
-<a id="freud-09-01-0650"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 537 -->
@@ -6411,8 +5343,6 @@ Mac Lennan[¹⁶³](#freud-09-01-0649) hatte die Exogamie in geistreicher Weise 
 > [164)](#freud-09-01-0360) „Improper because it was unusual.“
 
 <!-- id: freud-09-01-0651 -->
-
-<a id="freud-09-01-0651"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -6426,8 +5356,6 @@ Mac Lennan[¹⁶³](#freud-09-01-0649) hatte die Exogamie in geistreicher Weise 
 
 <!-- id: freud-09-01-0361 -->
 
-<a id="freud-09-01-0361"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 539 -->
@@ -6436,8 +5364,6 @@ Mac Lennan[¹⁶³](#freud-09-01-0649) hatte die Exogamie in geistreicher Weise 
 Im Gegensatz hiezu und offenbar mit mehr Recht haben andere Forscher die Exogamie als eine Institution zur Verhütung des Inzests erfaßt.[¹⁶⁶](#freud-09-01-0652)
 
 <!-- id: freud-09-01-0652 -->
-
-<a id="freud-09-01-0652"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -6451,8 +5377,6 @@ Im Gegensatz hiezu und offenbar mit mehr Recht haben andere Forscher die Exogami
 
 <!-- id: freud-09-01-0362 -->
 
-<a id="freud-09-01-0362"></a>
-
 <!-- gw-pages: 147,148 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 541 -->
@@ -6461,8 +5385,6 @@ Im Gegensatz hiezu und offenbar mit mehr Recht haben andere Forscher die Exogami
 Überblickt man die allmählich wachsende Komplikation der australischen Heiratsbeschränkungen, so kann man nicht anders als der Ansicht von Morgan, Frazer, Howitt, Baldwin Spencer[¹⁶⁷](#freud-09-01-0654) beistimmen, daß diese Einrichtungen das Gepräge zielbewußter Absicht („deliberate design“ nach Frazer) an sich tragen, und daß sie das erreichen sollten, was sie tatsächlich geleistet haben. „In no other way does it seem possible to explain in all its details a system at once so complex and so regular.“[¹⁶⁸](#freud-09-01-0655)
 
 <!-- id: freud-09-01-0654 -->
-
-<a id="freud-09-01-0654"></a>
 
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
@@ -6476,8 +5398,6 @@ Im Gegensatz hiezu und offenbar mit mehr Recht haben andere Forscher die Exogami
 
 <!-- id: freud-09-01-0655 -->
 
-<a id="freud-09-01-0655"></a>
-
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 543 -->
@@ -6490,8 +5410,6 @@ Im Gegensatz hiezu und offenbar mit mehr Recht haben andere Forscher die Exogami
 
 <!-- id: freud-09-01-0653 -->
 
-<a id="freud-09-01-0653"></a>
-
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 544 -->
@@ -6500,8 +5418,6 @@ Im Gegensatz hiezu und offenbar mit mehr Recht haben andere Forscher die Exogami
 Es ist interessant hervorzuheben, daß die ersten der durch die Einführung von Heiratsklassen erzeugten Beschränkungen die Sexualfreiheit der jüngeren Generation, also den Inzest von Geschwistern und von Söhnen mit ihrer Mutter trafen, während der Inzest zwischen Vater und Tochter erst durch weitergehende Maßregeln aufgehoben wurde.
 
 <!-- id: freud-09-01-0363 -->
-
-<a id="freud-09-01-0363"></a>
 
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
@@ -6512,8 +5428,6 @@ Die Zurückführung der exogamischen Sexualbeschränkungen auf gesetzgeberische 
 
 <!-- id: freud-09-01-0364 -->
 
-<a id="freud-09-01-0364"></a>
-
 <!-- gw-pages: 148,149 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 546 -->
@@ -6522,8 +5436,6 @@ Die Zurückführung der exogamischen Sexualbeschränkungen auf gesetzgeberische 
 Westermarck[¹⁶⁹](#freud-09-01-0656) machte zur Erklärung der Inzestscheu geltend, „daß zwischen Personen, die von Kindheit an beisammen leben, eine angeborene Abneigung gegen den Geschlechtsverkehr herrscht, und daß dieses Gefühl, da diese Personen in der Regel blutsverwandt sind, in Sitte und Gesetz einen natürlichen Ausdruck findet durch den Abscheu vor dem Geschlechtsumgang unter nahen Verwandten“. Havelock Ellis bestritt zwar den triebhaften Charakter dieser Abneigung in seinen „Studies in the psychology of sex“, trat aber sonst im wesentlichen derselben Erklärung bei, indem er äußerte: „das normale Unterbleiben des Zutagetretens des Paarungstriebes dort, wo es sich um Brüder und Schwestern oder um von Kindheit auf beisammenlebende Mädchen und Knaben handelt, ist eine rein negative Erscheinung, welche daher kommt, daß unter jenen Umständen die den Paarungstrieb erweckenden Vorbedingungen durchaus fehlen müssen... Zwischen Personen, die von Kindheit zusammen aufgewachsen sind, hat die Gewöhnung alle sinnlichen Reize des Sehens, des Hörens und der Berührung abgestumpft, in die Bahn einer ruhigen Zuneigung gelenkt und ihrer Macht beraubt, die zur Erzeugung geschlechtlicher Tumeszenz erforderliche nötige erethistische Erregung hervorzurufen.“
 
 <!-- id: freud-09-01-0656 -->
-
-<a id="freud-09-01-0656"></a>
 
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
@@ -6537,8 +5449,6 @@ Westermarck[¹⁶⁹](#freud-09-01-0656) machte zur Erklärung der Inzestscheu g
 
 <!-- id: freud-09-01-0365 -->
 
-<a id="freud-09-01-0365"></a>
-
 <!-- gw-pages: 149,150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 548 -->
@@ -6548,8 +5458,6 @@ Es erscheint mir sehr merkwürdig, daß Westermarck diese angeborene Abneigung g
 
 <!-- id: freud-09-01-0366 -->
 
-<a id="freud-09-01-0366"></a>
-
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 549 -->
@@ -6558,8 +5466,6 @@ Es erscheint mir sehr merkwürdig, daß Westermarck diese angeborene Abneigung g
 „Es ist nicht leicht einzusehen, warum ein tief wurzelnder menschlicher Instinkt die Verstärkung durch ein Gesetz benötigen sollte. Es gibt kein Gesetz, welches den Menschen befiehlt zu essen und zu trinken, oder ihnen verbietet, ihre Hände ins Feuer zu stecken. Die Menschen essen und trinken und halten ihre Hände vom Feuer weg, instinktgemäß, aus Angst vor natürlichen und nicht vor gesetzlichen Strafen, die sie sich durch Beleidigung dieser Triebe zuziehen würden. Das Gesetz verbietet dem Menschen nur, was sie unter dem Drängen ihrer Triebe ausführen könnten. Was die Natur selbst verbietet und bestraft, das braucht nicht erst das Gesetz zu verbieten und zu strafen. Wir dürfen daher auch ruhig annehmen, daß Verbrechen, die durch ein Gesetz verboten werden, Verbrechen sind, die viele Menschen aus natürlichen Neigungen gern begehen würden. Wenn es keine solche Neigung gäbe, kämen keine solche Verbrechen vor, und wenn solche Verbrechen nicht begangen würden, wozu brauchte man sie zu verbieten? Anstatt also aus dem gesetzlichen Verbot des Inzests zu schließen, daß eine natürliche Abneigung gegen den Inzest besteht, sollten wir eher den Schluß ziehen, daß ein natürlicher Instinkt zum Inzest treibt, und daß, wenn das Gesetz diesen Trieb wie andere natürliche Triebe unterdrückt, dies seinen Grund in der Einsicht zivilisierter Menschen hat, daß die Befriedigung dieser natürlichen Triebe der Gesellschaft Schaden bringt.“[¹⁷⁰](#freud-09-01-0657)
 
 <!-- id: freud-09-01-0657 -->
-
-<a id="freud-09-01-0657"></a>
 
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
@@ -6573,8 +5479,6 @@ Es erscheint mir sehr merkwürdig, daß Westermarck diese angeborene Abneigung g
 
 <!-- id: freud-09-01-0367 -->
 
-<a id="freud-09-01-0367"></a>
-
 <!-- gw-pages: 150,151 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 551 -->
@@ -6584,8 +5488,6 @@ Ich kann dieser kostbaren Argumentation Frazers noch hinzufügen, daß die Erfah
 
 <!-- id: freud-09-01-0368 -->
 
-<a id="freud-09-01-0368"></a>
-
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 552 -->
@@ -6594,8 +5496,6 @@ Ich kann dieser kostbaren Argumentation Frazers noch hinzufügen, daß die Erfah
 Die Auffassung der Inzestscheu als eines angeborenen Instinkts muß also fallen gelassen werden. Nicht besser steht es um eine andere Ableitung des Inzestverbots, welche sich zahlreicher Anhänger erfreut, um die Annahme, daß die primitiven Völker frühzeitig bemerkt haben, mit welchen Gefahren die Inzucht ihr Geschlecht bedrohe, und daß sie darum in bewußter Absicht das Inzestverbot erlassen hätten. Die Einwendungen gegen diesen Erklärungsversuch drängen einander.[¹⁷¹](#freud-09-01-0658) Nicht nur, daß das Inzestverbot älter sein muß als alle Haustierwirtschaft, an welcher der Mensch Erfahrungen über die Wirkung der Inzucht auf die Eigenschaften der Rasse machen konnte, sondern die schädlichen Folgen der Inzucht sind auch heute noch nicht über jeden Zweifel sichergestellt und beim Menschen nur schwer nachweisbar. Ferner macht alles, was wir über die heutigen Wilden wissen, es sehr unwahrscheinlich, daß die Gedanken ihrer entferntesten Ahnen bereits mit der Verhütung von Schäden für ihre spätere Nachkommenschaft beschäftigt waren. Es klingt fast lächerlich, wenn man diesen ohne jeden Vorbedacht lebenden Menschenkindern hygienische und eugenische Motive zumuten will, wie sie noch kaum in unserer heutigen Kultur Berücksichtigung gefunden haben.[¹⁷²](#freud-09-01-0659)
 
 <!-- id: freud-09-01-0658 -->
-
-<a id="freud-09-01-0658"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
@@ -6609,8 +5509,6 @@ Die Auffassung der Inzestscheu als eines angeborenen Instinkts muß also fallen 
 
 <!-- id: freud-09-01-0659 -->
 
-<a id="freud-09-01-0659"></a>
-
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 554 -->
@@ -6623,8 +5521,6 @@ Die Auffassung der Inzestscheu als eines angeborenen Instinkts muß also fallen 
 
 <!-- id: freud-09-01-0369 -->
 
-<a id="freud-09-01-0369"></a>
-
 <!-- gw-pages: 151,152 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 555 -->
@@ -6633,8 +5529,6 @@ Die Auffassung der Inzestscheu als eines angeborenen Instinkts muß also fallen 
 Endlich wird man auch geltend machen müssen, daß das aus praktisch hygienischen Motiven gegebene Verbot der Inzucht als eines die Rasse schwächenden Moments ganz unangemessen erscheint, um den tiefen Abscheu zu erklären, welcher sich in unserer Gesellschaft gegen den Inzest erhebt. Wie ich an anderer Stelle dargetan habe,[¹⁷³](#freud-09-01-0660) erscheint diese Inzestscheu bei den heute lebenden primitiven Völkern eher noch reger und stärker als bei den zivilisierten.
 
 <!-- id: freud-09-01-0660 -->
-
-<a id="freud-09-01-0660"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
@@ -6648,8 +5542,6 @@ Endlich wird man auch geltend machen müssen, daß das aus praktisch hygienische
 
 <!-- id: freud-09-01-0370 -->
 
-<a id="freud-09-01-0370"></a>
-
 <!-- gw-pages: 152 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 557 -->
@@ -6658,8 +5550,6 @@ Endlich wird man auch geltend machen müssen, daß das aus praktisch hygienische
 Während man erwarten konnte, auch für die Ableitung der Inzestscheu die Wahl zu haben zwischen soziologischen, biologischen und psychologischen Erklärungsmöglichkeiten, wobei noch die psychologischen Motive vielleicht als Repräsentanz von biologischen Mächten zu würdigen wären, sieht man sich am Ende der Untersuchung genötigt, dem resignierten Ausspruch Frazers beizutreten: Wir kennen die Herkunft der Inzestscheu nicht und wissen selbst nicht, worauf wir raten sollen. Keine der bisher vorgebrachten Lösungen des Rätsels erscheint uns befriedigend.[¹⁷⁴](#freud-09-01-0662)
 
 <!-- id: freud-09-01-0662 -->
-
-<a id="freud-09-01-0662"></a>
 
 <!-- gw-pages: 152 -->
 <!-- gw-status: collated -->
@@ -6673,8 +5563,6 @@ Während man erwarten konnte, auch für die Ableitung der Inzestscheu die Wahl z
 
 <!-- id: freud-09-01-0661 -->
 
-<a id="freud-09-01-0661"></a>
-
 <!-- gw-pages: 152 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 559 -->
@@ -6684,8 +5572,6 @@ Ich muß noch eines Versuches erwähnen, die Entstehung der Inzestscheu zu erkl�
 
 <!-- id: freud-09-01-0371 -->
 
-<a id="freud-09-01-0371"></a>
-
 <!-- gw-pages: 152,153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 560 -->
@@ -6694,8 +5580,6 @@ Ich muß noch eines Versuches erwähnen, die Entstehung der Inzestscheu zu erkl�
 Dieser Versuch knüpft an eine Hypothese von Ch. Darwin über den sozialen Urzustand des Menschen an. Darwin schloß aus den Lebensgewohnheiten der höheren Affen, daß auch der Mensch ursprünglich in kleineren Horden gelebt habe, innerhalb welcher die Eifersucht des ältesten und stärksten Männchens die sexuelle Promiskuität verhinderte. „Wir können in der Tat, nach dem was wir von der Eifersucht aller Säugetiere wissen, von denen viele mit speziellen Waffen zum Kämpfen mit ihren Nebenbuhlern bewaffnet sind, schließen, daß allgemeine Vermischung der Geschlechter im Naturzustand äußerst unwahrscheinlich ist... Wenn wir daher im Strome der Zeit weit genug zurückblicken und nach den sozialen Gewohnheiten des Menschen, wie er jetzt existiert, schließen, ist die wahrscheinlichste Ansicht die, daß der Mensch ursprünglich in kleinen Gesellschaften lebte, jeder Mann mit einer Frau oder, hatte er die Macht, mit mehreren, welche er eifersüchtig gegen alle anderen Männer verteidigte. Oder er mag kein soziales Tier gewesen sein und doch mit mehreren Frauen für sich allein gelebt haben wie der Gorilla; denn alle Eingeborenen stimmen darin überein, daß nur ein erwachsenes Männchen in einer Gruppe zu sehen ist. Wächst das junge Männchen heran, so findet ein Kampf um die Herrschaft statt, und der Stärkste setzt sich dann, indem er die anderen getötet oder vertrieben hat, als Oberhaupt der Gesellschaft fest (Dr. Savage in Boston Journal of Natur. Hist. V., 1845 bis 1847). Die jüngeren Männchen, welche hiedurch ausgestoßen sind und nun herumwandern, werden auch, wenn sie zuletzt beim Finden einer Gattin erfolgreich sind, die zu enge Inzucht innerhalb der Glieder einer und derselben Familie verhüten.“[¹⁷⁵](#freud-09-01-0663)
 
 <!-- id: freud-09-01-0663 -->
-
-<a id="freud-09-01-0663"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
@@ -6709,8 +5593,6 @@ Dieser Versuch knüpft an eine Hypothese von Ch. Darwin über den sozialen Urzus
 
 <!-- id: freud-09-01-0372 -->
 
-<a id="freud-09-01-0372"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 562 -->
@@ -6719,8 +5601,6 @@ Dieser Versuch knüpft an eine Hypothese von Ch. Darwin über den sozialen Urzus
 Atkinson[¹⁷⁶](#freud-09-01-0664) scheint zuerst erkannt zu haben, daß diese Verhältnisse der Darwinschen Urhorde die Exogamie der jungen Männer praktisch durchsetzen mußten. Jeder dieser Vertriebenen konnte eine ähnliche Horde gründen, in welcher dasselbe Verbot des Geschlechtsverkehrs dank der Eifersucht des Oberhauptes galt, und im Laufe der Zeit würde sich aus diesen Zuständen die jetzt als Gesetz bewußte Regel ergeben haben: Kein Sexualverkehr mit den Herdgenossen. Nach Einsetzung des Totemismus hätte sich die Regel in die andere Form gewandelt: Kein Sexualverkehr innerhalb des Totem.
 
 <!-- id: freud-09-01-0664 -->
-
-<a id="freud-09-01-0664"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
@@ -6734,8 +5614,6 @@ Atkinson[¹⁷⁶](#freud-09-01-0664) scheint zuerst erkannt zu haben, daß dies
 
 <!-- id: freud-09-01-0373 -->
 
-<a id="freud-09-01-0373"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 564 -->
@@ -6744,8 +5622,6 @@ Atkinson[¹⁷⁶](#freud-09-01-0664) scheint zuerst erkannt zu haben, daß dies
 A. Lang[¹⁷⁷](#freud-09-01-0665) hat sich dieser Erklärung der Exogamie angeschlossen. Er vertritt aber in demselben Buche die andere (Durkheimsche) Theorie, welche die Exogamie als Konsequenz aus den Totemgesetzen hervorgehen läßt. Es ist nicht ganz einfach, die beiden Auffassungen miteinander zu vereinigen; im ersten Falle hätte die Exogamie vor dem Totemismus bestanden, im zweiten wäre sie eine Folge desselben.[¹⁷⁸](#freud-09-01-0666)
 
 <!-- id: freud-09-01-0665 -->
-
-<a id="freud-09-01-0665"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
@@ -6759,8 +5635,6 @@ A. Lang[¹⁷⁷](#freud-09-01-0665) hat sich dieser Erklärung der Exogamie ang
 
 <!-- id: freud-09-01-0666 -->
 
-<a id="freud-09-01-0666"></a>
-
 <!-- gw-pages: 153,154 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 566 -->
@@ -6773,8 +5647,6 @@ A. Lang[¹⁷⁷](#freud-09-01-0665) hat sich dieser Erklärung der Exogamie ang
 
 <!-- id: freud-09-01-0374 -->
 
-<a id="freud-09-01-0374"></a>
-
 <!-- gw-pages: 154 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 567 -->
@@ -6783,8 +5655,6 @@ A. Lang[¹⁷⁷](#freud-09-01-0665) hat sich dieser Erklärung der Exogamie ang
 ## 3
 
 <!-- id: freud-09-01-0375 -->
-
-<a id="freud-09-01-0375"></a>
 
 <!-- gw-pages: 154 -->
 <!-- gw-status: collated -->
@@ -6795,8 +5665,6 @@ Einen einzigen Lichtstrahl wirft die psychoanalytische Erfahrung in dieses Dunke
 
 <!-- id: freud-09-01-0376 -->
 
-<a id="freud-09-01-0376"></a>
-
 <!-- gw-pages: 154 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 569 -->
@@ -6805,8 +5673,6 @@ Einen einzigen Lichtstrahl wirft die psychoanalytische Erfahrung in dieses Dunke
 Das Verhältnis des Kindes zum Tiere hat viel Ähnlichkeit mit dem des Primitiven zum Tiere. Das Kind zeigt noch keine Spur von jenem Hochmut, welcher dann den erwachsenen Kulturmenschen bewegt, seine eigene Natur durch eine scharfe Grenzlinie von allem anderen Animalischen abzusetzen. Es gesteht dem Tiere ohne Bedenken die volle Ebenbürtigkeit zu; im ungehemmten Bekennen zu seinen Bedürfnissen fühlt es sich wohl dem Tiere verwandter als dem ihm wahrscheinlich rätselhaften Erwachsenen.
 
 <!-- id: freud-09-01-0377 -->
-
-<a id="freud-09-01-0377"></a>
 
 <!-- gw-pages: 154,155 -->
 <!-- gw-status: collated -->
@@ -6817,8 +5683,6 @@ In diesem ausgezeichneten Einverständnis zwischen Kind und Tier tritt nicht sel
 
 <!-- id: freud-09-01-0378 -->
 
-<a id="freud-09-01-0378"></a>
-
 <!-- gw-pages: 155 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 571 -->
@@ -6828,8 +5692,6 @@ Die Tierphobien der Kinder sind noch nicht Gegenstand aufmerksamer analytischer 
 
 <!-- id: freud-09-01-0379 -->
 
-<a id="freud-09-01-0379"></a>
-
 <!-- gw-pages: 155,156 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 572 -->
@@ -6838,8 +5700,6 @@ Die Tierphobien der Kinder sind noch nicht Gegenstand aufmerksamer analytischer 
 Jeder in der Psychoanalyse Erfahrene hat gewiß solche Fälle gesehen und von ihnen den nämlichen Eindruck empfangen. Doch kann ich mich nur auf wenige ausführliche Publikationen darüber berufen. Es ist dies ein Zufall der Literatur, aus welchem nicht geschlossen werden sollte, daß wir unsere Behauptung überhaupt nur auf vereinzelte Beobachtungen stützen können. Ich erwähne z. B. einen Autor, welcher sich verständnisvoll mit den Neurosen des Kindesalters beschäftigt hat, M. Wulff (Odessa). Er erzählt im Zusammenhange der Krankengeschichte eines neunjährigen Knaben, daß dieser mit vier Jahren an einer Hundephobie gelitten hat. „Als er auf der Straße einen Hund vorbeilaufen sah, weinte er und schrie: ‚Lieber Hund, fasse mich nicht, ich will artig sein.‘ Unter ‚artig sein‘ meinte er: ‚nicht mehr Geige spielen‘ (onanieren).“[¹⁷⁹](#freud-09-01-0667)
 
 <!-- id: freud-09-01-0667 -->
-
-<a id="freud-09-01-0667"></a>
 
 <!-- gw-pages: 156 -->
 <!-- gw-status: collated -->
@@ -6853,8 +5713,6 @@ Jeder in der Psychoanalyse Erfahrene hat gewiß solche Fälle gesehen und von ih
 
 <!-- id: freud-09-01-0380 -->
 
-<a id="freud-09-01-0380"></a>
-
 <!-- gw-pages: 156 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 574 -->
@@ -6863,8 +5721,6 @@ Jeder in der Psychoanalyse Erfahrene hat gewiß solche Fälle gesehen und von ih
 Derselbe Autor resumiert später: „Seine Hundephobie ist eigentlich die auf die Hunde verschobene Angst vor dem Vater, denn seine sonderbare Äußerung: ‚Hund, ich will artig sein‘ — d. h. nicht masturbieren — bezieht sich doch eigentlich auf den Vater, der die Masturbation verboten hat.“ In einer Anmerkung setzt er dann hinzu, was sich eben so völlig mit meiner Erfahrung deckt und gleichzeitig die Reichlichkeit solcher Erfahrungen bezeugt: „Selche Phobien (Pferdephobien, Hundephobien, Katzen, Hühner und andere Haustiere) sind, glaube ich, im Kindesalter mindestens ebenso verbreitet wie der pavor nocturnus und lassen sich in der Analyse fast immer als eine Verschiebung der Angst von einem der Eltern auf die Tiere entpuppen. Ob die so verbreitete Mäuse- und Rattenphobie denselben Mechanismus hat, möchte ich nicht behaupten.“
 
 <!-- id: freud-09-01-0381 -->
-
-<a id="freud-09-01-0381"></a>
 
 <!-- gw-pages: 156,157 -->
 <!-- gw-status: collated -->
@@ -6875,8 +5731,6 @@ Im ersten Band des Jahrbuches für psychoanalytische und psychopathologische For
 
 <!-- id: freud-09-01-0382 -->
 
-<a id="freud-09-01-0382"></a>
-
 <!-- gw-pages: 157 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 576 -->
@@ -6885,8 +5739,6 @@ Im ersten Band des Jahrbuches für psychoanalytische und psychopathologische For
 Die Analyse weist die inhaltlich bedeutsamen wie die zufälligen Assoziationswege nach, auf welchen eine solche Verschiebung vor sich geht. Sie läßt auch die Motive derselben erraten. Der aus der Nebenbuhlerschaft bei der Mutter hervergehende Haß kann sich im Seelenleben des Knaben nicht ungehemmt ausbreiten, er hat mit der seit jeher bestehenden Zärtlichkeit und Bewunderung für dieselbe Person zu kämpfen, das Kind befindet sich in doppelsinniger — ambivalenter — Gefühlseinstellung gegen den Vater und schafft sich Erleichterung in diesem Ambivalenzkonflikt, wenn es seine feindseligen und ängstlichen Gefühle auf ein Vatersurrogat verschiebt. Die Verschiebung kann den Konflikt allerdings nicht in der Weise erledigen, daß sie eine glatte Scheidung der zärtlichen von den feindseligen Gefühlen herstellt. Der Konflikt setzt sich vielmehr auf das Verschiebungsobjekt fort, die Ambivalenz greift auf dieses letztere über. Es ist unverkennbar, daß der kleine Hans den Pferden nicht nur Angst, sondern auch Respekt und Interesse entgegenbringt. Sowie sich seine Angst ermäßigt hat, identifiziert er sich selbst mit dem gefürchteten Tier, springt als Pferd herum und beißt nun seinerseits den Vater.[¹⁸⁰](#freud-09-01-0668) In einem anderen Auflösungsstadium der Phobie macht es ihm nichts, die Eltern mit anderen großen Tieren zu identifizieren.[¹⁸¹](#freud-09-01-0669)
 
 <!-- id: freud-09-01-0668 -->
-
-<a id="freud-09-01-0668"></a>
 
 <!-- gw-pages: 157 -->
 <!-- gw-status: collated -->
@@ -6900,8 +5752,6 @@ Die Analyse weist die inhaltlich bedeutsamen wie die zufälligen Assoziationsweg
 
 <!-- id: freud-09-01-0669 -->
 
-<a id="freud-09-01-0669"></a>
-
 <!-- gw-pages: 157 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 578 -->
@@ -6914,8 +5764,6 @@ Die Analyse weist die inhaltlich bedeutsamen wie die zufälligen Assoziationsweg
 
 <!-- id: freud-09-01-0383 -->
 
-<a id="freud-09-01-0383"></a>
-
 <!-- gw-pages: 157,158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 579 -->
@@ -6924,8 +5772,6 @@ Die Analyse weist die inhaltlich bedeutsamen wie die zufälligen Assoziationsweg
 Man darf den Eindruck aussprechen, daß in diesen Tierphobien der Kinder gewisse Züge des Totemismus in negativer Ausprägung wiederkehren. Wir verdanken aber S. Ferenczi die vereinzelt schöne Beobachtung eines Falles, den man nur als positiven Totemismus bei einem Kinde bezeichnen kann.[¹⁸²](#freud-09-01-0670) Bei dem kleinen Arpäd, von dem Ferenczi berichtet, erwachen die totemistischen Interessen allerdings nicht direkt im Zusammenhang des Ödipus-Komplexes, sondern auf Grund der narzißtischen Voraussetzung desselben, der Kastrationsangst. Wer aber die Geschichte des kleinen Hans aufmerksam durchsieht, wird auch in dieser die reichlichsten Zeugnisse dafür finden, daß der Vater als der Besitzer des großen Genitales bewundert und als der Bedroher des eigenen Genitales gefürchtet wird. Im Ödipus- wie im Kastrations-Komplex spielt der Vater die nämliche Rolle, die des gefürchteten Gegners der infantilen Sexualinteressen. Die Kastration und ihr Ersatz durch die Blendung ist die von ihm drohende Strafe.[¹⁸³](#freud-09-01-0671)
 
 <!-- id: freud-09-01-0670 -->
-
-<a id="freud-09-01-0670"></a>
 
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
@@ -6939,8 +5785,6 @@ Man darf den Eindruck aussprechen, daß in diesen Tierphobien der Kinder gewisse
 
 <!-- id: freud-09-01-0671 -->
 
-<a id="freud-09-01-0671"></a>
-
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 581 -->
@@ -6953,8 +5797,6 @@ Man darf den Eindruck aussprechen, daß in diesen Tierphobien der Kinder gewisse
 
 <!-- id: freud-09-01-0384 -->
 
-<a id="freud-09-01-0384"></a>
-
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 582 -->
@@ -6963,8 +5805,6 @@ Man darf den Eindruck aussprechen, daß in diesen Tierphobien der Kinder gewisse
 Als der kleine Arpäd zweieinhalb Jahre alt war, versuchte er einmal in einem Sommeraufenthalte ins Geflügelhaus zu urinieren, wobei ihn ein Huhn ins Glied biß oder nach seinem Glied schnappte. Als er ein Jahr später an denselben Ort zurückkehrte, wurde er selbst zum Huhn, er interessierte sich nur mehr für das Geflügelhaus und alles, was darin vorging, und gab seine menschliche Sprache gegen Gackern und Krähen auf. Zur Zeit. der Beobachtung (fünf Jahre) sprach er wieder, aber beschäftigte sich auch in der Rede ausschließlich nur mit Hühnern und anderem Geflügel. Er spielte mit keinem anderen Spielzeug, sang nur Lieder, in denen etwas vom Federvieh vorkam. Sein Benehmen gegen sein Totemtier war exquisit ambivalent, übermäßiges Hassen und Lieben. Am liebsten spielte er Hühnerschlachten. „Das Schlachten des Federviehs ist ihm überhaupt ein Fest. Er ist imstande, stundenlang um die Tierleichen erregt herumzutanzen.“ Aber dann küßte und. streichelte er das geschlachtete Tier, reinigte und liebkoste die von ihm selbst mißhandelten Ebenbilder von Hühnern.
 
 <!-- id: freud-09-01-0385 -->
-
-<a id="freud-09-01-0385"></a>
 
 <!-- gw-pages: 159 -->
 <!-- gw-status: collated -->
@@ -6975,8 +5815,6 @@ Der kleine Arpäd sorgte selbst dafür, daß der Sinn seines sonderbaren Treiben
 
 <!-- id: freud-09-01-0386 -->
 
-<a id="freud-09-01-0386"></a>
-
 <!-- gw-pages: 159 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 584 -->
@@ -6986,8 +5824,6 @@ Der kleine Arpäd sorgte selbst dafür, daß der Sinn seines sonderbaren Treiben
 
 <!-- id: freud-09-01-0387 -->
 
-<a id="freud-09-01-0387"></a>
-
 <!-- gw-pages: 159,160 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 585 -->
@@ -6996,8 +5832,6 @@ Der kleine Arpäd sorgte selbst dafür, daß der Sinn seines sonderbaren Treiben
 Wir werden an späterer Stelle die Würdigung dieser Beobachtung vervollständigen können; heben wir jetzt nur als wertvolle Übereinstimmungen mit dem Totemismus zwei Züge hervor: Die volle Identifizierung mit dem Totemtier[¹⁸⁴](#freud-09-01-0672) und die ambivalente Gefühlseinstellung gegen dasselbe. Wir halten uns nach diesen Beobachtungen für berechtigt, in die Formel des Totemismus — für den Mann — den Vater an Stelle des Totemtieres einzusetzen. Wir merken dann, daß wir damit keinen neuen oder besonders kühnen Schritt getan haben. Die Primitiven sagen es ja selbst und bezeichnen, soweit noch heute das totemistische System in Kraft besteht, den Totem als ihren Ahnherrn und Urvater. Wir haben nur eine Aussage dieser Völker wörtlich genommen, mit welcher die Ethnologen wenig anzufangen wußten, und die sie darum gern in den Hintergrund gerückt haben. Die Psychoanalyse mahnt uns, im Gegenteile gerade diesen Punkt hervorzusuchen und an ihn den Erklärungsversuch des Totemismus zu knüpfen.[¹⁸⁵](#freud-09-01-0673)
 
 <!-- id: freud-09-01-0672 -->
-
-<a id="freud-09-01-0672"></a>
 
 <!-- gw-pages: 159 -->
 <!-- gw-status: collated -->
@@ -7011,8 +5845,6 @@ Wir werden an späterer Stelle die Würdigung dieser Beobachtung vervollständig
 
 <!-- id: freud-09-01-0673 -->
 
-<a id="freud-09-01-0673"></a>
-
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 587 -->
@@ -7025,8 +5857,6 @@ Wir werden an späterer Stelle die Würdigung dieser Beobachtung vervollständig
 
 <!-- id: freud-09-01-0388 -->
 
-<a id="freud-09-01-0388"></a>
-
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 588 -->
@@ -7035,8 +5865,6 @@ Wir werden an späterer Stelle die Würdigung dieser Beobachtung vervollständig
 Das erste Ergebnis unserer Ersetzung ist sehr merkwürdig. Wenn das Totemtier der Vater ist, dann fallen die beiden Hauptgebote des Totemismus, die beiden Tabuvorschriften, die seinen Kern ausmachen, den Totem nicht zu töten und kein Weib, das dem Totem angehört, sexuell zu gebrauchen, inhaltlich zusammen mit den beiden Verbrechen des Ödipus, der seinen Vater tötete und seine Mutter zum Weibe nahm, und mit den beiden Urwünschen des Kindes, deren ungenügende Verdrängung oder deren Wiedererweckung den Kern vielleicht aller Psychoneurosen bildet. Sollte diese Gleichung mehr als ein irreleitendes Spiel des Zufalls sein, so müßte sie uns gestatten, ein Licht auf die Entstehung des Totemismus in unvordenklichen Zeiten zu werfen. Mit anderen Worten, es müßte uns gelingen wahrscheinlich zu machen, daß das totemistische System sich aus den Bedingungen des Ödipus-Komplexes ergeben hat wie die Tierphobie des „kleinen Hans“ und die Geflügelperversion des „kleinen Arpäd“. Um dieser Möglichkeit nachzugehen, werden wir im folgenden eine Eigentümlichkeit des totemistischen Systems oder, wie wir sagen können, der Totemreligion studieren, welche bisher kaum Erwähnung finden konnte.
 
 <!-- id: freud-09-01-0389 -->
-
-<a id="freud-09-01-0389"></a>
 
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
@@ -7047,8 +5875,6 @@ Das erste Ergebnis unserer Ersetzung ist sehr merkwürdig. Wenn das Totemtier de
 
 <!-- id: freud-09-01-0390 -->
 
-<a id="freud-09-01-0390"></a>
-
 <!-- gw-pages: 160,161 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 590 -->
@@ -7057,8 +5883,6 @@ Das erste Ergebnis unserer Ersetzung ist sehr merkwürdig. Wenn das Totemtier de
 Der im Jahre 1894 verstorbene W. Robertson Smith, Physiker, Philologe, Bibelkritiker und Altertumsforscher, ein ebenso vielseitiger wie scharfsichtiger und freidenkender Mann, sprach in seinem 1889 veröffentlichten Werke über die Religion der Semiten[¹⁸⁶](#freud-09-01-0674) die Annahme aus, daß eine eigentümliche Zeremonie) die sogenannte Totemmahlzeit, von allem Anfang an einen integrierenden Bestandteil des totemistischen Systems gebildet habe. Zur Stütze dieser Vermutung stand ihm damals nur eine einzige, aus dem V. Jahrhundert n. Chr. überlieferte Beschreibung eines solchen Aktes zu Gebote, aber er verstand es, die Annahme durch die Analyse des Opferwesens bei den alten Semiten zu einem hohen Grad von Wahrscheinlichkeit zu erheben. Da das Opfer eine göttliche Person voraussetzt, handelt es sich dabei um den Rückschluß von einer höheren Phase des religiösen Ritus auf die niedrigste des Totemismus.
 
 <!-- id: freud-09-01-0674 -->
-
-<a id="freud-09-01-0674"></a>
 
 <!-- gw-pages: 161 -->
 <!-- gw-status: collated -->
@@ -7072,8 +5896,6 @@ Der im Jahre 1894 verstorbene W. Robertson Smith, Physiker, Philologe, Bibelkrit
 
 <!-- id: freud-09-01-0391 -->
 
-<a id="freud-09-01-0391"></a>
-
 <!-- gw-pages: 161 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 592 -->
@@ -7082,8 +5904,6 @@ Der im Jahre 1894 verstorbene W. Robertson Smith, Physiker, Philologe, Bibelkrit
 Ich will nun versuchen, aus dem ausgezeichneten Buch von Robertson Smith die für unser Interesse entscheidenden Sätze über Ursprung und Bedeutung des Opferritus herauszuheben unter Weglassung aller oft so reizvollen Details und mit konsequenter Hintansetzung aller späteren Entwicklungen. Es ist ganz ausgeschlossen, in einem solchen Auszug dem Leser etwas von der Luzidität oder von der Beweiskraft der Darstellung im Original zu übermitteln.
 
 <!-- id: freud-09-01-0392 -->
-
-<a id="freud-09-01-0392"></a>
 
 <!-- gw-pages: 161 -->
 <!-- gw-status: collated -->
@@ -7094,8 +5914,6 @@ Robertson Smith führt aus, daß das Opfer am Altar das wesentliche Stück im Ri
 
 <!-- id: freud-09-01-0393 -->
 
-<a id="freud-09-01-0393"></a>
-
 <!-- gw-pages: 161,162 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 594 -->
@@ -7104,8 +5922,6 @@ Robertson Smith führt aus, daß das Opfer am Altar das wesentliche Stück im Ri
 Das Opfer — die heilige Handlung κατ’ ἐξοχήν (sacrificium, ἱερουργία) — bedeutete aber ursprünglich etwas anderes, als was spätere Zeiten darunter verstanden: die Darbringung an die Gottheit, um sie zu versöhnen oder sich geneigt zu machen. (Von dem Nebensinn der Selbstentäußerung ging dann die profane Verwendung des Wortes aus.) Das Opfer war nachweisbar zuerst nichts anderes als „an act of social fellowship between the deity and his worshippers“, em Akt der Geselligkeit, eine Kommunion der Gläubigen mit ihrem Gotte.
 
 <!-- id: freud-09-01-0394 -->
-
-<a id="freud-09-01-0394"></a>
 
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
@@ -7116,8 +5932,6 @@ Als Opfer wurden dargebracht eßbare und trinkbare Dinge; dasselbe, wovon der Me
 
 <!-- id: freud-09-01-0395 -->
 
-<a id="freud-09-01-0395"></a>
-
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 596 -->
@@ -7126,8 +5940,6 @@ Als Opfer wurden dargebracht eßbare und trinkbare Dinge; dasselbe, wovon der Me
 Es ist aus sprachlichen Überresten gewiß, daß der dem Gott bestimmte Anteil des Opfers zuerst als seine wirkliche Nahrung angesehen wurde. Mit der fortschreitenden Dematerialisierung des göttlichen Wesens wurde diese Vorstellung anstößig; man wich ihr aus, indem man allein den flüssigen Anteil der Mahlzeit der Gottheit zuwies. Später gestattete der Gebrauch des Feuers, welcher das Opferfleisch auf dem Altar in Rauch aufgehen ließ, eine Zurichtung der menschlichen Nahrungsmittel, durch welche sie dem göttlichen Wesen angemessener wurden. Die Substanz des Trinkopfers war ursprünglich das Blut der Opfertiere; Wein wurde später der Ersatz des Blutes. Der Wein galt den Alten als das „Blut der Rebe“, wie ihn unsere Dichter jetzt noch heißen.
 
 <!-- id: freud-09-01-0396 -->
-
-<a id="freud-09-01-0396"></a>
 
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
@@ -7138,8 +5950,6 @@ Die älteste Form des Opfers, älter als der Gebrauch des Feuers und die Kenntni
 
 <!-- id: freud-09-01-0397 -->
 
-<a id="freud-09-01-0397"></a>
-
 <!-- gw-pages: 162,163 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 598 -->
@@ -7148,8 +5958,6 @@ Die älteste Form des Opfers, älter als der Gebrauch des Feuers und die Kenntni
 Ein solches Opfer war eine öffentliche Zeremonie, das Fest eines ganzen Clan. Die Religion war überhaupt eine allgemeine Angelegenheit, die religiöse Pflicht ein Stück der sozialen Verpflichtung. Opfer und Festlichkeit fallen bei allen Völkern zusammen, jedes Opfer bringt ein Fest mit sich und kein Fest kann ohne Opfer gefeiert werden. Das Opferfest war eine Gelegenheit der freudigen Erhebung über die eigenen Interessen, der Betonung der Zusammengehörigkeit untereinander und mit der Gottheit.
 
 <!-- id: freud-09-01-0398 -->
-
-<a id="freud-09-01-0398"></a>
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
@@ -7160,8 +5968,6 @@ Die ethische Macht der öffentlichen Opfermahlzeit ruhte auf uralten Vorstellung
 
 <!-- id: freud-09-01-0399 -->
 
-<a id="freud-09-01-0399"></a>
-
 <!-- gw-pages: 163,164 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 600 -->
@@ -7170,8 +5976,6 @@ Die ethische Macht der öffentlichen Opfermahlzeit ruhte auf uralten Vorstellung
 Warum wird aber dem gemeinsamen Essen und Trinken diese bindende Kraft zugeschrieben? In den primitivsten Gesellschaften gibt es nur ein Band, welches unbedingt und ausnahmslos einigt, das der Stammesgemeinschaft (kinship). Die Mitglieder dieser Gemeinschaft treten solidarisch für einander ein, ein Kin ist eine Gruppe von Personen, deren Leben solcherart zu einer physischen Einheit verbunden sind, daß man sie wie Stücke eines gemeinsamen Lebens betrachten kann. Es heißt dann beim Mord eines einzelnen aus dem Kin nicht: das Blut dieses oder jenes ist vergossen worden, sondern unser Blut ist vergossen worden. Die hebräische Phrase, mit welcher die Stammesverwandtschaft anerkannt wird, lautet: Du bist mein Bein und mein Fleisch. Kinship bedeutet also einen Anteil haben an einer gemeinsamen Substanz. Es ist dann natürlich, daß sie nicht nur auf die Tatsache gegründet wird, daß man ein Teil von der Substanz seiner Mutter ist, von der‘ man geboren und mit deren Milch man genährt wurde, sondern daß auch die Nahrung, die man späterhin genießt und durch die man seinen Körper erneuert, Kinship erwerben und bestärken kann. Teilte man die Mahlzeit mit seinem Gotte, so drückte es die Überzeugung aus, daß man von einem Stoff mit ihm sei, und wen man als Fremden erkannte, mit dem teilte man keine Mahlzeit.
 
 <!-- id: freud-09-01-0400 -->
-
-<a id="freud-09-01-0400"></a>
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
@@ -7182,8 +5986,6 @@ Die Opfermahlzeit war also ursprünglich ein Festmahl von Stammverwandten, dem G
 
 <!-- id: freud-09-01-0401 -->
 
-<a id="freud-09-01-0401"></a>
-
 <!-- gw-pages: 164,165 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 602 -->
@@ -7192,8 +5994,6 @@ Die Opfermahlzeit war also ursprünglich ein Festmahl von Stammverwandten, dem G
 Wenden wir uns nun zum Opfertier. Es gab, wie wir gehört, keine Stammeszusammenkunft ohne Tieropfer, aber — was nun bedeutsam ist — auch kein Schlachten eines Tieres außer für solche feierliche Gelegenheit. Man nährte sich ohne Bedenken von Früchten, Wild und von der Milch der Haustiere, aber religiöse Skrupel machten es dem einzelnen unmöglich, ein Haustier für seinen eigenen Gebrauch zu töten. Es leidet nicht den leisesten Zweifel, sagt Robertson Smith, daß jedes Opfer ursprünglich Clanopfer war, und daß das Töten eines Schlachtopfers ursprünglich zu jenen Handlungen gehörte, die dem einzelnen verboten sind und nur dann gerechtfertigt werden, wenn der ganze Stamm die Verantwortlichkeit mit übernimmt. Es gibt bei den Primitiven nur eine Klasse von Handlungen, für welche diese Charakteristik zutrifft, nämlich Handlungen, welche an die Heiligkeit des dem Stamme gemeinsamen Blutes rühren. Ein Leben, welches kein einzelner wegnehmen darf, und das nur durch die Zustimmung, unter der Teilnahme, aller Clangenossen geopfert werden kann, steht auf derselben Stufe wie das Leben der Stammesgenossen selbst. Die Regel, daß jeder Gast der Opfermahlzeit vom Fleisch des Opfertieres genießen müsse, hat denselben Sinn wie die Vorschrift, daß die Exekution an einem schuldigen Stammesgenossen von dem ganzen Stamm zu vollziehen sei. Mit anderen Worten: Das Opfertier wurde behandelt wie ein Stammverwandter, die opfernde Gemeinde, ihr Gott und das Opfertier waren eines Blutes, Mitglieder eines Clan.
 
 <!-- id: freud-09-01-0402 -->
-
-<a id="freud-09-01-0402"></a>
 
 <!-- gw-pages: 165,166 -->
 <!-- gw-status: collated -->
@@ -7204,8 +6004,6 @@ Robertson Smith identifiziert auf Grund einer reichen Evidenz das Opfertier mit 
 
 <!-- id: freud-09-01-0403 -->
 
-<a id="freud-09-01-0403"></a>
-
 <!-- gw-pages: 166 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 604 -->
@@ -7214,8 +6012,6 @@ Robertson Smith identifiziert auf Grund einer reichen Evidenz das Opfertier mit 
 Die Zähmung von Haustieren und das Emporkommen der Viehzucht scheint überall dem reinen und strengen Totemismus der Urzeit ein Ende bereitet zu haben.[¹⁸⁷](#freud-09-01-0675) Aber was in der nun „pastoralen“ Religion den Haustieren an Heiligkeit verblieb, ist deutlich genug, um den ursprünglichen Totemcharakter derselben erkennen zu lassen. Noch in späten klassischen Zeiten schrieb der Ritus an verschiedenen Orten dem Opferer vor, nach vollzogenem Opfer die Flucht zu ergreifen, wie um sich einer Ahndung zu entziehen. In Griechenland muß die Idee, daß die Tötung eines Ochsen eigentlich ein Verbrechen sei, einst allgemein geherrscht haben. An dem athenischen Fest der Bouphonien wurde nach dem Opfer ein förmlicher Prozeß eingeleitet, bei dem alle Beteiligten zum Verhör kamen. Endlich einigte man sich, die Schuld an der Mordtat auf das Messer abzuwälzen, welches dann ins Meer geworfen wurde.
 
 <!-- id: freud-09-01-0675 -->
-
-<a id="freud-09-01-0675"></a>
 
 <!-- gw-pages: 166 -->
 <!-- gw-status: collated -->
@@ -7229,8 +6025,6 @@ Die Zähmung von Haustieren und das Emporkommen der Viehzucht scheint überall d
 
 <!-- id: freud-09-01-0404 -->
 
-<a id="freud-09-01-0404"></a>
-
 <!-- gw-pages: 166,167 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 606 -->
@@ -7239,8 +6033,6 @@ Die Zähmung von Haustieren und das Emporkommen der Viehzucht scheint überall d
 Trotz der Scheu, welche das Leben des heiligen Tieres als eines Stammesgenossen schützt, wird es zur Notwendigkeit, ein solches Tier von Zeit zu Zeit in feierlicher Gemeinschaft zu töten und Fleisch und Blut desselben unter die Clangenossen zu verteilen. Das Motiv, welches diese Tat gebietet, gibt den tiefsten Sinn des Opferwesens preis. Wir haben gehört, daß in späteren Zeiten jedes gemeinsame Essen, die Teilnahme an der nämlichen Substanz, welche in ihre Körper eindringt, ein heiliges Band zwischen den Commensalen herstellt; in ältesten Zeiten scheint diese Bedeutung nur der Teilnahme an der Substanz eines heiligen Opfers zuzukommen. Das heilige Mysterium des Opfertodes rechtfertigt sich, indem nur auf diesem Wege das heilige Band hergestellt werden kann, welches die Teilnehmer untereinander und mit ihrem Gotte einigt.[¹⁸⁸](#freud-09-01-0676)
 
 <!-- id: freud-09-01-0676 -->
-
-<a id="freud-09-01-0676"></a>
 
 <!-- gw-pages: 167 -->
 <!-- gw-status: collated -->
@@ -7254,8 +6046,6 @@ Trotz der Scheu, welche das Leben des heiligen Tieres als eines Stammesgenossen 
 
 <!-- id: freud-09-01-0405 -->
 
-<a id="freud-09-01-0405"></a>
-
 <!-- gw-pages: 167 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 608 -->
@@ -7264,8 +6054,6 @@ Trotz der Scheu, welche das Leben des heiligen Tieres als eines Stammesgenossen 
 Dieses Band ist nichts anderes als das Leben des Opfertieres, welches in seinem Fleisch und in seinem Blute wohnt und durch die Opfermahlzeit allen Teilnehmern mitgeteilt wird. Eine solche Vorstellung liegt allen Blutbündnissen zugrunde, durch die sich noch in späten Zeiten Menschen gegeneinander verpflichten. Die durchaus realistische Auffassung der Blutsgemeinschaft als Identität der Substanz läßt die Notwendigkeit verstehen, sie von Zeit zu Zeit durch den physischen Prozeß der Opfermahlzeit zu erneuern.
 
 <!-- id: freud-09-01-0406 -->
-
-<a id="freud-09-01-0406"></a>
 
 <!-- gw-pages: 167 -->
 <!-- gw-status: collated -->
@@ -7276,8 +6064,6 @@ Brechen wir hier die Mitteilung der Gedankengänge von Robertson Smith ab, um ih
 
 <!-- id: freud-09-01-0407 -->
 
-<a id="freud-09-01-0407"></a>
-
 <!-- gw-pages: 167,168 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 610 -->
@@ -7287,8 +6073,6 @@ Aus dieser Analyse des Opferwesens zog Robertson Smith den Schluß, daß die per
 
 <!-- id: freud-09-01-0408 -->
 
-<a id="freud-09-01-0408"></a>
-
 <!-- gw-pages: 168,169 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 611 -->
@@ -7297,8 +6081,6 @@ Aus dieser Analyse des Opferwesens zog Robertson Smith den Schluß, daß die per
 Viele Autoren haben sich geweigert, der Konzeption der Totemmahlzeit Gewicht beizulegen, weil sie durch die direkte Beobachtung auf der Stufe des Totemismus nicht erhärtet werden konnte. Robertson Smith hat noch selbst auf die Beispiele hingewiesen, in denen die sakramentale Bedeutung der Opfer gesichert scheint, z. B. bei den Menschenopfern der Azteken, und auf andere, welche an die Bedingungen der Totemmahlzeit erinnern, die Bärenopfer des Bärenstammes der Ouataouaks in Amerika und die Bärenfeste der Ainos in Japan. Frazer hat diese und ähnliche Fälle in den beiden letzterschienenen Abteilungen seines großen Werkes ausführlich mitgeteilt.[¹⁸⁹](#freud-09-01-0677) Ein Indianerstamm in Kalifornien, der einen großen Raubvogel (Bussard) verehrt, tötet diesen in feierlicher Zeremonie einmal im Jahre, worauf er betrauert und seine Haut mit den Federn aufbewahrt wird. Die Zuniindianer in Neumexiko verfahren ebenso mit ihrer heiligen Schildkröte.
 
 <!-- id: freud-09-01-0677 -->
-
-<a id="freud-09-01-0677"></a>
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: collated -->
@@ -7312,8 +6094,6 @@ Viele Autoren haben sich geweigert, der Konzeption der Totemmahlzeit Gewicht bei
 
 <!-- id: freud-09-01-0409 -->
 
-<a id="freud-09-01-0409"></a>
-
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 613 -->
@@ -7322,8 +6102,6 @@ Viele Autoren haben sich geweigert, der Konzeption der Totemmahlzeit Gewicht bei
 In den Intichiumazeremonien der zentralaustralischen Stämme ist ein Zug beobachtet worden, welcher zu den Voraussetzungen von Robertson Smith vortrefflich stimmt. Jeder Stamm, der für die Vermehrung seines Totem, dessen Genuß ihm doch selbst verwehrt ist, Magie treibt, ist gehalten, bei der Zeremonie etwas von seinem Totem selbst zu genießen, ehe derselbe den anderen Stämmen zugänglich wird. Das schönste Beispiel für den sakramentalen Genuß des sonst verbotenen Totem soll sich nach Frazer bei den Bini in Westafrika in Verbindung mit dem Begräbniszeremoniell dieser Stämme finden.[¹⁹⁰](#freud-09-01-0678)
 
 <!-- id: freud-09-01-0678 -->
-
-<a id="freud-09-01-0678"></a>
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
@@ -7337,8 +6115,6 @@ In den Intichiumazeremonien der zentralaustralischen Stämme ist ein Zug beobach
 
 <!-- id: freud-09-01-0410 -->
 
-<a id="freud-09-01-0410"></a>
-
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 615 -->
@@ -7347,8 +6123,6 @@ In den Intichiumazeremonien der zentralaustralischen Stämme ist ein Zug beobach
 Wir aber wollen Robertson Smith in der Annahme folgen, daß die sakramentale Tötung und gemeinsame Aufzehrung des sonst verbotenen Totemtieres ein bedeutungsvoller Zug der Totemreligion gewesen sei.[¹⁹¹](#freud-09-01-0679)
 
 <!-- id: freud-09-01-0679 -->
-
-<a id="freud-09-01-0679"></a>
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
@@ -7362,8 +6136,6 @@ Wir aber wollen Robertson Smith in der Annahme folgen, daß die sakramentale Tö
 
 <!-- id: freud-09-01-0411 -->
 
-<a id="freud-09-01-0411"></a>
-
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 617 -->
@@ -7373,8 +6145,6 @@ Wir aber wollen Robertson Smith in der Annahme folgen, daß die sakramentale Tö
 
 <!-- id: freud-09-01-0412 -->
 
-<a id="freud-09-01-0412"></a>
-
 <!-- gw-pages: 169,170 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 618 -->
@@ -7383,8 +6153,6 @@ Wir aber wollen Robertson Smith in der Annahme folgen, daß die sakramentale Tö
 Stellen wir uns nun die Szene einer solchen Totemmahlzeit vor und statten sie noch mit einigen wahrscheinlichen Zügen aus, die bisher nicht gewürdigt werden konnten. Der Clan, der sein Totemtier bei feierlichem Anlasse auf grausame Art tötet und es roh verzehrt, Blut, Fleisch und Knochen; dabei sind die Stammesgenossen in die Ähnlichkeit des Totem verkleidet, imitieren es in Lauten und Bewegungen, als ob sie seine und ihre Identität betonen wollten. Es ist das Bewußtsein dabei, daß man eine jedem einzelnen verbotene Handlung ausführt, die nur durch die Teilnahme aller gerechtfertigt werden kann; es darf sich auch keiner von der Tötung und der Mahlzeit ausschließen. Nach der Tat wird das hingemordete Tier beweint und beklagt. Die Totenklage ist eine zwangsmäßige, durch die Furcht vor einer drohenden Vergeltung erzwungene, ihre Hauptabsicht geht dahin, wie Robertson Smith bei einer analogen Gelegenheit bemerkt, die Verantwortlichkeit für die Tötung von sich abzuwälzen.[¹⁹²](#freud-09-01-0680)
 
 <!-- id: freud-09-01-0680 -->
-
-<a id="freud-09-01-0680"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
@@ -7398,8 +6166,6 @@ Stellen wir uns nun die Szene einer solchen Totemmahlzeit vor und statten sie no
 
 <!-- id: freud-09-01-0413 -->
 
-<a id="freud-09-01-0413"></a>
-
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 620 -->
@@ -7408,8 +6174,6 @@ Stellen wir uns nun die Szene einer solchen Totemmahlzeit vor und statten sie no
 Aber nach dieser Trauer folgt die lauteste Festfreude, die Entfesselung aller Triebe und Gestattung aller Befriedigungen. Die Einsicht in das Wesen des Festes fällt uns hier ohne jede Mühe zu.
 
 <!-- id: freud-09-01-0414 -->
-
-<a id="freud-09-01-0414"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
@@ -7420,8 +6184,6 @@ Ein Fest ist ein gestatteter, vielmehr ein gebotener Exzeß, ein feierlicher Dur
 
 <!-- id: freud-09-01-0415 -->
 
-<a id="freud-09-01-0415"></a>
-
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 622 -->
@@ -7430,8 +6192,6 @@ Ein Fest ist ein gestatteter, vielmehr ein gebotener Exzeß, ein feierlicher Dur
 Was soll aber die Eihleitung zu dieser Festesfrende, die Trauer über den Tod des Totemtieres? Wenn man sich über die Tötung des Totem, die sonst versagt ist, freut, warum trauert man auch über sie?
 
 <!-- id: freud-09-01-0416 -->
-
-<a id="freud-09-01-0416"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
@@ -7442,8 +6202,6 @@ Wir haben gehört, daß sich die Clangenossen durch den Genuß des Totem heilige
 
 <!-- id: freud-09-01-0417 -->
 
-<a id="freud-09-01-0417"></a>
-
 <!-- gw-pages: 170,171 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 624 -->
@@ -7452,8 +6210,6 @@ Wir haben gehört, daß sich die Clangenossen durch den Genuß des Totem heilige
 Die Psychoanalyse hat uns verraten, daß das Totemtier wirklich der Ersatz des Vaters ist, und dazu stimmte wohl der Widerspruch, daß es sonst verboten ist, es zu töten, und daß seine Tötung zur Festlichkeit wird, daß man das Tier tötet und es doch betrauert. Die ambivalente Gefühlseinstellung, welche den Vaterkomplex heute noch bei unseren Kindern auszeichnet und sich oft ins Leben der Erwachsenen fortsetzt, würde sich auch auf den Vaterersatz des Totemtieres erstrecken.
 
 <!-- id: freud-09-01-0418 -->
-
-<a id="freud-09-01-0418"></a>
 
 <!-- gw-pages: 171 -->
 <!-- gw-status: collated -->
@@ -7464,8 +6220,6 @@ Allein, wenn man die von der Psychoanalyse gegebene Übersetzung des Totem mit d
 
 <!-- id: freud-09-01-0419 -->
 
-<a id="freud-09-01-0419"></a>
-
 <!-- gw-pages: 171 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 626 -->
@@ -7475,8 +6229,6 @@ Die Darwinsche Urhorde hat natürlich keinen Raum für die Anfänge des Totemism
 
 <!-- id: freud-09-01-0420 -->
 
-<a id="freud-09-01-0420"></a>
-
 <!-- gw-pages: 171,172 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 627 -->
@@ -7485,8 +6237,6 @@ Die Darwinsche Urhorde hat natürlich keinen Raum für die Anfänge des Totemism
 Die Berufung auf die Feier der Totemmahlzeit gestattet uns eine Antwort zu geben: Eines Tages[¹⁹³](#freud-09-01-0681) taten sich die ausgetriebenen Brüder zusammen, erschlugen und verzehrten den Vater und machten so der Vaterhorde ein Ende. Vereint wagten sie und brachten zustande, was dem einzelnen unmöglich geblieben wäre. (Vielleicht hatte ein Kulturfortschritt, die Handhabung einer neuen Waffe, ihnen das Gefühl der Überlegenheit gegeben.) Daß sie den Getöteten auch verzehrten, ist für den kannibalen Wilden selbstverständlich. Der gewalttätige Urvater war gewiß das beneidete und gefürchtete Vorbild eines jeden aus der Brüderschar gewesen. Nun setzten sie im Akte des Verzehrens die Identifizierung mit ihm durch, eigneten sich ein jeder ein Stück seiner Stärke an. Die Totemmahlzeit, vielleicht das erste Fest der Menschheit, wäre die Wiederholung und die Gedenkfeier dieser denkwürdigen, verbrecherischen Tat, mit welcher so vieles seinen Anfang nahm, die sozialen Organisationen, die sittlichen Einschränkungen und die Religion.[¹⁹⁴](#freud-09-01-0682)
 
 <!-- id: freud-09-01-0681 -->
-
-<a id="freud-09-01-0681"></a>
 
 <!-- gw-pages: 171 -->
 <!-- gw-status: collated -->
@@ -7499,8 +6249,6 @@ Die Berufung auf die Feier der Totemmahlzeit gestattet uns eine Antwort zu geben
 > [193)](#freud-09-01-0420) Zu dieser Darstellung, die sonst mißverständlich würde, bitte ich die Schlußsätze der nachfolgenden Anmerkung als Korrektiv hinzuzunehmen.
 
 <!-- id: freud-09-01-0682 -->
-
-<a id="freud-09-01-0682"></a>
 
 <!-- gw-pages: 172 -->
 <!-- gw-status: collated -->
@@ -7519,7 +6267,7 @@ Die Berufung auf die Feier der Totemmahlzeit gestattet uns eine Antwort zu geben
 > <!-- gw-note-anchor: freud-09-01-0420 -->
 > <!-- gw-note-head: freud-09-01-0682 -->
 > <!-- gw-type: note -->
-> <a id="freud-09-01-0683"></a>So viel über die höchst bemerkenswerte Theorie von Atkinson, ihre Übereinstimmung mit der hier vorgetragenen im wesentlichen Punkte und ihre Abweichung davon, welche den Verzicht auf den Zusammenhang mit so vielem anderen mit sich bringt.
+> So viel über die höchst bemerkenswerte Theorie von Atkinson, ihre Übereinstimmung mit der hier vorgetragenen im wesentlichen Punkte und ihre Abweichung davon, welche den Verzicht auf den Zusammenhang mit so vielem anderen mit sich bringt.
 >
 > <!-- id: freud-09-01-0684 -->
 > <!-- gw-pages: 172 -->
@@ -7528,11 +6276,9 @@ Die Berufung auf die Feier der Totemmahlzeit gestattet uns eine Antwort zu geben
 > <!-- gw-note-anchor: freud-09-01-0420 -->
 > <!-- gw-note-head: freud-09-01-0682 -->
 > <!-- gw-type: note -->
-> <a id="freud-09-01-0684"></a>Die Unbestimmtheit, die zeitliche Verkürzung und inhaltliche Zusammendrängung der Angaben in meinen obenstehenden Ausführungen darf ich als eine durch die Natur des Gegenstandes geforderte Enthaltung hinstellen. Es wäre ebenso unsinnig, in dieser Materie Exaktheit anzustreben, wie es unbillig wäre, Sicherheiten zu fordern.
+> Die Unbestimmtheit, die zeitliche Verkürzung und inhaltliche Zusammendrängung der Angaben in meinen obenstehenden Ausführungen darf ich als eine durch die Natur des Gegenstandes geforderte Enthaltung hinstellen. Es wäre ebenso unsinnig, in dieser Materie Exaktheit anzustreben, wie es unbillig wäre, Sicherheiten zu fordern.
 
 <!-- id: freud-09-01-0421 -->
-
-<a id="freud-09-01-0421"></a>
 
 <!-- gw-pages: 172,173 -->
 <!-- gw-status: collated -->
@@ -7542,8 +6288,6 @@ Die Berufung auf die Feier der Totemmahlzeit gestattet uns eine Antwort zu geben
 Um, von der Voraussetzung absehend, diese Folgen glaubwürdig zu finden, braucht man nur anzunehmen, daß die sich zusammenrottende Brüderschar von denselben einander widersprechenden Gefühlen gegen den Vater beherrscht war, die wir als Inhalt der Ambivalenz des Vaterkomplexes bei jedem unserer Kinder und unserer Neurotiker nachweisen können. Sie haßten den Vater, der ihrem Machtbedürfnis und ihren sexuellen Ansprüchen so mächtig im Wege stand, aber sie liebten und bewunderten ihn auch. Nachdem sie ihn beseitigt, ihren Haß befriedigt und ihren Wunsch nach Identifizierung mit ihm durchgesetzt hatten, mußten sich die dabei überwältigten zärtlichen Regungen zur Geltung bringen.[¹⁹⁵](#freud-09-01-0685) Es geschah in der Form der Reue, es entstand ein Schuldbewußtsein, welches hier mit der gemeinsam empfundenen Reue zusammenfällt. Der Tote wurde nun stärker, als der Lebende gewesen war; all dies, wie wir es noch heute an Menschenschicksalen sehen. Was er früher durch seine Existenz verhindert hatte, das verboten sie sich jetzt selbst in der psychischen Situation des uns aus den Psychoanalysen so wohl bekannten „nachträglichen Gehorsams“, Sie widerriefen ihre Tat, indem sie die Tötung des Vaterersatzes, des Totem, für unerlaubt erklärten, und verzichteten auf deren Früchte, indem sie sich die freigewordenen Frauen versagten. So schufen sie aus dem Schuldbewußtsein des Sohnes die beiden fundamentalen Tabu des Totemismus, die eben darum mit den beiden verdrängten Wünschen des Ödipus-Komplexes übereinstimmen mußten. Wer dawiderhandelte, machte sich der beiden einzigen Verbrechen schuldig, welche die primitive Gesellschaft bekümmerten.[¹⁹⁶](#freud-09-01-0686)
 
 <!-- id: freud-09-01-0685 -->
-
-<a id="freud-09-01-0685"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
@@ -7557,8 +6301,6 @@ Um, von der Voraussetzung absehend, diese Folgen glaubwürdig zu finden, braucht
 
 <!-- id: freud-09-01-0686 -->
 
-<a id="freud-09-01-0686"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 634 -->
@@ -7571,8 +6313,6 @@ Um, von der Voraussetzung absehend, diese Folgen glaubwürdig zu finden, braucht
 
 <!-- id: freud-09-01-0422 -->
 
-<a id="freud-09-01-0422"></a>
-
 <!-- gw-pages: 173,174 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 635 -->
@@ -7581,8 +6321,6 @@ Um, von der Voraussetzung absehend, diese Folgen glaubwürdig zu finden, braucht
 Die beiden Tabu des Totemismus, mit denen die Sittlichkeit der Menschen beginnt, sind psychologisch nicht gleichwertig. Nur das eine, die Schonung des Totemtieres, ruht ganz auf Gefühlsmotiven; der Vater war ja beseitigt, in der Realität war nichts mehr gutzumachen. Das andere aber, das Inzestverbot, hatte auch eine starke praktische Begründung. Das sexuelle Bedürfnis einigt die Männer nicht, sondern entzweit sie. Hatten sich die Brüder verbündet, um den Vater zu überwältigen, so war jeder des anderen Nebenbuhler bei den Frauen. Jeder hätte sie wie der Vater alle für sich haben wollen, und in dem Kampfe aller gegen alle wäre die neue Organisation zugrunde gegangen. Es war kein Überstarker mehr da, der die Rolle des Vaters mit Erfolg hätte aufnehmen können. Somit blieb den Brüdern, wenn sie miteinander leben wollten, nichts übrig, als — vielleicht nach Überwindung schwerer Zwischenfälle — das Inzestverbot aufzurichten, mit welchem sie alle zugleich auf die von ihnen begehrten Frauen verzichteten, um deren wegen sie doch in erster Linie den Vater beseitigt hatten. Sie retteten so die Organisation, welche sie stark gemacht hatte, und die auf homosexuellen Gefühlen und Betätigungen ruhen konnte, welche sich in der Zeit der Vertreibung bei ihnen eingestellt haben mochten. Vielleicht war es auch diese Situation, welche den Keim zu den von Bachofen erkannten Institutionen des Mutterrechts legte, bis dieses von der patriarchalischen Familienordnung abgelöst wurde.
 
 <!-- id: freud-09-01-0423 -->
-
-<a id="freud-09-01-0423"></a>
 
 <!-- gw-pages: 174,175 -->
 <!-- gw-status: collated -->
@@ -7593,8 +6331,6 @@ An das andere Tabu, welches das Leben des Totemtieres beschützt, knüpft hingeg
 
 <!-- id: freud-09-01-0424 -->
 
-<a id="freud-09-01-0424"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 637 -->
@@ -7603,8 +6339,6 @@ An das andere Tabu, welches das Leben des Totemtieres beschützt, knüpft hingeg
 Es wurden hiebei Züge geschaffen, die fortan für den Charakter der Religion bestimmend blieben. Die Totemreligion war aus dem Schuldbewußtsein der Söhne hervorgegangen als Versuch, dies Gefühl zu beschwichtigen und den beleidigten Vater durch den nachträglichen Gehorsam zu versöhnen. Alle späteren Religionen erweisen sich als Lösungsversuche desselben Problems, variabel je nach dem kulturellen Zustand, in dem sie unternommen werden, und nach den Wegen, die sie einschlagen, aber es sind alle gleichzielende Reaktionen auf dieselbe große Begebenheit, mit der die Kultur begonnen hat, und die seitdem die Menschheit nicht zur Ruhe kommen läßt.
 
 <!-- id: freud-09-01-0425 -->
-
-<a id="freud-09-01-0425"></a>
 
 <!-- gw-pages: 175,176 -->
 <!-- gw-status: collated -->
@@ -7615,8 +6349,6 @@ Auch ein anderer Charakter, den die Religion treu hewahrt hat, ist damals schon 
 
 <!-- id: freud-09-01-0426 -->
 
-<a id="freud-09-01-0426"></a>
-
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 639 -->
@@ -7625,8 +6357,6 @@ Auch ein anderer Charakter, den die Religion treu hewahrt hat, ist damals schon 
 Verfolgen wir in Religion und sittlicher Vorschrift, die im Totemismus noch wenig scharf gesondert sind, bisher die Folgen der in Reue verwandelten zärtlichen Strömung gegen den Vater, so wollen wir doch nicht übersehen, daß im wesentlichen die Tendenzen, welche zum Vatermord gedrängt haben, den Sieg behalten. Die sozialen Brudergefühle, auf denen die große Umwälzung ruht, bewahren von nun an über lange Zeiten den tiefstgehenden Einfluß auf die Entwicklung der Gesellschaft. Sie schaffen sich Ausdruck in der Heiligung des gemeinsamen Blutes, in der Betonung der Solidarität aller Leben desselben Clan. Indem die Brüder sich einander so das Leben zusichern, sprechen sie aus, daß niemand von ihnen vom anderen behandelt werden dürfe, wie der Vater von ihnen allen gemeinsam. Sie schließen eine Wiederholung des Vaterschicksals aus. Zum religiös begründeten Verbot, den Totem zu töten, kommt nun das sozial begründete Verbot des Brudermordes hinzu. Es wird dann noch lange währen, bis das Gebot die Einschränkung auf den Stammesgenossen abstreifen und den einfachen Wortlaut annehmen wird: Du sollst nicht morden. Zunächst ist an Stelle der Vaterhorde der Brüderclan getreten, welcher sich durch das Blutband versichert hat. Die Gesellschaft ruht jetzt auf der Mitschuld an dem gemeinsam verübten Verbrechen, die Religion auf dem Schuldbewußtsein und der Reue darüber, die Sittlichkeit teils auf den Notwendigkeiten dieser Gesellschaft, zum anderen Teil auf den vom Schuldbewußtsein geforderten Bußen.
 
 <!-- id: freud-09-01-0427 -->
-
-<a id="freud-09-01-0427"></a>
 
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
@@ -7637,8 +6367,6 @@ Im Gegensatz zu den neueren und in Anlehnung an die älteren Auffassungen des to
 
 <!-- id: freud-09-01-0428 -->
 
-<a id="freud-09-01-0428"></a>
-
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 641 -->
@@ -7648,8 +6376,6 @@ Im Gegensatz zu den neueren und in Anlehnung an die älteren Auffassungen des to
 
 <!-- id: freud-09-01-0429 -->
 
-<a id="freud-09-01-0429"></a>
-
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 642 -->
@@ -7658,8 +6384,6 @@ Im Gegensatz zu den neueren und in Anlehnung an die älteren Auffassungen des to
 Ich stehe unter der Einwirkung einer großen Anzahl von starken Motiven, die mich vom Versuche zurückhalten werden, die weitere Entwicklung der Religionen von ihrem Beginn im Totemismus an bis zu ihrem heutigen Stande zu schildern. Ich will nur zwei Fäden hindurch verfolgen, wo ich sie im Gewebe besonders deutlich auftauchen sehe: Das Motiv des Totemopfers und das Verhältnis des Sohnes zum Vater.[¹⁹⁷](#freud-09-01-0688)
 
 <!-- id: freud-09-01-0688 -->
-
-<a id="freud-09-01-0688"></a>
 
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
@@ -7673,8 +6397,6 @@ Ich stehe unter der Einwirkung einer großen Anzahl von starken Motiven, die mic
 
 <!-- id: freud-09-01-0687 -->
 
-<a id="freud-09-01-0687"></a>
-
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 644 -->
@@ -7683,8 +6405,6 @@ Ich stehe unter der Einwirkung einer großen Anzahl von starken Motiven, die mic
 Robertson Smith hat uns belehrt, daß die alte Totemmahlzeit in der ursprünglichen Form des Opfers wiederkehrt. Der Sinn der Handlung ist derselbe: Die Heiligung durch die Teilnahme an der gemeinsamen Mahlzeit; auch das Schuldbewußtsein ist dabei geblieben, welches nur durch die Solidarität aller Teilnehmer beschwichtigt werden kann. Neu hinzugekommen ist die Stammesgottheit, in deren gedachter Gegenwart das Opfer stattfindet, die an dem Mahle teilnimmt wie ein Stammesgenosse, und mit der man sich durch den Genuß am Opfer identifiziert. Wie kommt der Gott in die ihm ursprünglich fremde Situation?
 
 <!-- id: freud-09-01-0430 -->
-
-<a id="freud-09-01-0430"></a>
 
 <!-- gw-pages: 177,178 -->
 <!-- gw-status: collated -->
@@ -7695,8 +6415,6 @@ Die Antwort könnte lauten, es sei unterdes — unbekannt woher — die Gottesid
 
 <!-- id: freud-09-01-0431 -->
 
-<a id="freud-09-01-0431"></a>
-
 <!-- gw-pages: 178 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 646 -->
@@ -7705,8 +6423,6 @@ Die Antwort könnte lauten, es sei unterdes — unbekannt woher — die Gottesid
 Wir wissen, daß mehrfache Beziehungen zwischen dem Gott und dem heiligen Tier (Totem, Opfertier) bestehen: 1. Jedem Gott ist gewöhnlich ein Tier heilig, nicht selten selbst mehrere; 2. in gewissen, besonders heiligen Opfern, den „mystischen“, wurde dem Gotte gerade das ihm geheiligte Tier zum Opfer dargebracht;[¹⁹⁸](#freud-09-01-0690) 3. der Gott wurde häufig in der Gestalt eines Tieres verehrt oder, anders gesehen, Tiere genossen göttliche Verehrung lange nach dem Zeitalter des Totemismus; 4. in den Mythen verwandelt sich der Gott häufig in ein Tier, oft in das ihm geheiligte. So läge die Annahme nahe, daß der Gott selbst das Totemtier wäre, sich auf einer späteren Stufe des religiösen Fühlens aus dem Totemtier entwickelt hätte. Aller weiteren Diskussion überhebt uns aber die Erwägung, daß der Totem selbst nichts anderes ist als ein Vaterersatz. So mag er die erste Form des Vaterersatzes sein, der Gott aber eine spätere, in welcher der Vater seine menschliche Gestalt wiedergewonnen. Eine solche Neuschöpfung aus der Wurzel aller Religionsbildung, der Vatersehnsucht, konnte möglich werden, wenn sich im Laufe der Zeiten am Verhältnis zum Vater — und vielleicht auch zum Tiere — Wesentliches geändert hatte.
 
 <!-- id: freud-09-01-0690 -->
-
-<a id="freud-09-01-0690"></a>
 
 <!-- gw-pages: 178 -->
 <!-- gw-status: collated -->
@@ -7720,8 +6436,6 @@ Wir wissen, daß mehrfache Beziehungen zwischen dem Gott und dem heiligen Tier (
 
 <!-- id: freud-09-01-0432 -->
 
-<a id="freud-09-01-0432"></a>
-
 <!-- gw-pages: 178,179,180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 648 -->
@@ -7730,8 +6444,6 @@ Wir wissen, daß mehrfache Beziehungen zwischen dem Gott und dem heiligen Tier (
 Solche Veränderungen lassen sich leicht erraten, auch wenn man von dem Beginn einer psychischen Entfremdung von dem Tiere und von der Zersetzung des Totemismus durch die Domestikation absehen will.[¹⁹⁹](#freud-09-01-0691) In der durch die Beseitigung des Vaters hergestellten Situation lag ein Moment, welches im Laufe der Zeit eine außerordentliche Steigerung der Vatersehnsucht erzeugen mußte. Die Brüder, welche sich zur Tötung des Vaters zusammengetan hatten, waren ja jeder für sich vom Wunsche heseelt gewesen, dem Vater gleich zu werden, und hatten diesem Wunsche durch Einverleibung von Teilen seines Ersatzes in der Totemmahlzeit Ausdruck gegeben. Dieser Wunsch mußte infolge des Druckes, welchen die Bande des Brüderclan auf jeden Teilnehmer übten, unerfüllt bleiben. Es konnte und durfte niemand mehr die Machtvollkommenheit des Vaters erreichen, nach der sie doch alle gestrebt hatten. Somit konnte im Laufe langer Zeiten die Erbitterung gegen den Vater, die zur Tat gedrängt hatte, nachlassen, die Sehnsucht nach ihm wachsen, und es konnte ein Ideal entstehen, welches die Machtfülle und Unbeschränktheit des einst bekämpften Urvaters und die Bereitwilligkeit, sich ihm zu unterwerfen, zum Inhalt hatte. Die ursprüngliche demokratische Gleichstellung aller einzelnen Stammesgenossen war infolge einschneidender kultureller Veränderungen nicht mehr festzuhalten; somit zeigte sich eine Geneigtheit, in Anlehnung an die Verehrung einzelner Menschen, die sich vor anderen hervorgetan hatten, das alte Vaterideal in der Schöpfung von Göttern wieder zu beleben. Daß ein Mensch zum Gott wird und daß ein Gott stirbt, was uns heute als empörende Zumutung erscheint, war ja noch für das Vorstellungsvermögen des klassischen Altertums keineswegs anstößig.[²⁰⁰](#freud-09-01-0692) Die Erhöhung des einst gemordeten Vaters zum Gott, von dem nun der Stamm seine Herkunft ableitete, war aber ein weit ernsthafterer Sühneversuch als seinerzeit der Vertrag mit dem Totem.
 
 <!-- id: freud-09-01-0691 -->
-
-<a id="freud-09-01-0691"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
@@ -7745,8 +6457,6 @@ Solche Veränderungen lassen sich leicht erraten, auch wenn man von dem Beginn e
 
 <!-- id: freud-09-01-0692 -->
 
-<a id="freud-09-01-0692"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 650 -->
@@ -7759,8 +6469,6 @@ Solche Veränderungen lassen sich leicht erraten, auch wenn man von dem Beginn e
 
 <!-- id: freud-09-01-0433 -->
 
-<a id="freud-09-01-0433"></a>
-
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 651 -->
@@ -7769,8 +6477,6 @@ Solche Veränderungen lassen sich leicht erraten, auch wenn man von dem Beginn e
 Wo sich in dieser Entwicklung die Stelle für die großen Muttergottheiten findet, die vielleicht allgemein den Vatergöttern vorhergegangen sind, weiß ich nicht anzugeben. Sicher scheint aber, daß die Wandlung im Verhältnis zum Vater sich nicht auf das religiöse Gebiet beschränkte, sondern folgerichtig auf die andere durch die Beseitigung des Vaters beeinflußte Seite des menschlichen Lebens, auf die soziale Organisation, übergriff. Mit der Einsetzung der Vatergottheiten wandelte sich die vaterlose Gesellschaft allmählich in die patriarchalisch geordnete um. Die Familie war eine Wiederherstellung der einstigen Urhorde und gab den Vätern auch ein großes Stück ihrer früheren Rechte wieder. Es gab jetzt wieder Väter, aber die sozialen Errungenschaften des Brüderclan waren nicht aufgegeben worden, und der faktische Abstand der neuen Familienväter vom unumschränkten Urvater der Horde war groß genug, um die Fortdauer des religiösen Bedürfnisses, die Erhaltung der ungestillten Vatersehnsucht, zu versichern.
 
 <!-- id: freud-09-01-0434 -->
-
-<a id="freud-09-01-0434"></a>
 
 <!-- gw-pages: 180,181 -->
 <!-- gw-status: collated -->
@@ -7781,8 +6487,6 @@ In der Opferszene vor dem Stammesgott ist also der Vater wirklich zweimal enthal
 
 <!-- id: freud-09-01-0435 -->
 
-<a id="freud-09-01-0435"></a>
-
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 653 -->
@@ -7791,8 +6495,6 @@ In der Opferszene vor dem Stammesgott ist also der Vater wirklich zweimal enthal
 In weiterer Folge verliert das Tier seine Heiligkeit und das Opfer die Beziehung zur Totemfeier; es wird zu einer einfachen Darbringung an die Gottheit, zu einer Selbstentäußerung zugunsten des Gottes. Gott selbst ist jetzt so hoch über den Menschen erhaben, daß man mit ihm nur durch die Vermittlung des Priesters verkehren kann. Gleichzeitig kennt die soziale Ordnung göttergleiche Könige, welche das patriarchalische System auf den Staat übertragen: Wir müssen sagen, die Rache des gestürzten und wiedereingesetzten Vaters ist eine harte geworden, die Herrschaft der Autorität steht auf ihrer Höhe. Die unterworfenen Söhne haben das neue Verhältnis dazu benützt, um ihr Schuldbewußtsein noch weiter zu entlasten. Das Opfer, wie es jetzt ist, fällt ganz aus ihrer Verantwortlichkeit heraus. Gott selbst hat es verlangt und angeordnet. Zu dieser Phase gehören Mythen, in welchen der Gott selbst das Tier tötet, das ihm heilig ist, das er eigentlich selbst ist. Dies ist die äußerste Verleugnung der großen Untat, mit welcher die Gesellschaft und das Schuldbewußtsein begann. Eine zweite Bedeutung dieser letzteren Opferdarstellung ist nicht zu verkennen. Sie drückt die Befriedigung darüber aus, daß man den früheren Vaterersatz zugunsten der höheren Gottesvorstellung verlassen hat. Die flach allegorische Übersetzung der Szene fällt hier ungefähr mit ihrer psychoanalytischen Deutung zusammen. Jene lautet: Es werde dargestellt, daß der Gott den tierischen Anteil seines Wesens überwindet.[²⁰¹](#freud-09-01-0693)
 
 <!-- id: freud-09-01-0693 -->
-
-<a id="freud-09-01-0693"></a>
 
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
@@ -7806,8 +6508,6 @@ In weiterer Folge verliert das Tier seine Heiligkeit und das Opfer die Beziehung
 
 <!-- id: freud-09-01-0436 -->
 
-<a id="freud-09-01-0436"></a>
-
 <!-- gw-pages: 181,182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 655 -->
@@ -7816,8 +6516,6 @@ In weiterer Folge verliert das Tier seine Heiligkeit und das Opfer die Beziehung
 Es wäre indes irrig, wenn man glauben wollte, in diesen Zeiten der erneuerten Vaterautorität seien die feindseligen Regungen, welche dem Vaterkomplex zugehören, völlig verstummt. Aus den ersten Phasen der Herrschaft der beiden neuen Vaterersatzbildungen, der Götter und der Könige, kennen wir vielmehr die energischesten Äußerungen jener Ambivalenz, welche für die Religion charakteristisch bleibt.
 
 <!-- id: freud-09-01-0437 -->
-
-<a id="freud-09-01-0437"></a>
 
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
@@ -7828,8 +6526,6 @@ Frazer hat in seinem großen Werk „The Golden Bough“ die Vermutung ausgespro
 
 <!-- id: freud-09-01-0438 -->
 
-<a id="freud-09-01-0438"></a>
-
 <!-- gw-pages: 182,183 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 657 -->
@@ -7838,8 +6534,6 @@ Frazer hat in seinem großen Werk „The Golden Bough“ die Vermutung ausgespro
 So hatte sich die Erinnerung an jene erste große Opfertat als unzerstörbar erwiesen, trotz aller Bemühungen, sie zu vergessen, und gerade als man sich von ihren Motiven am weitesten entfernen wollte, mußte in der Form des Gottesopfers ihre unentstellte Wiederholung zutage treten. Welche Entwicklungen des religiösen Denkens als Rationalisierungen diese Wiederkehr ermöglicht haben, brauche ich an dieser Stelle nicht auszuführen. Robertson Smith, dem ja unsere Zurückführung des Opfers auf jenes große Ereignis der menschlichen Urgeschichte fern liegt, gibt an, daß die Zeremonien jener Feste, mit denen die alten Semiten den Tod einer Gottheit feierten, als „commemoration of a mythical tragedy“ ausgelegt wurden, und daß die Klage dabei nicht den Charakter einer spontanen Teilnahme hatte, sondern etwas Zwangsmäßiges, von der Furcht vor dem göttlichen Zorn Gebotenes an sich trug[²⁰²](#freud-09-01-0694) Wir glauben zu erkennen, daß diese Auslegung im Rechte war, und daß die Gefühle der Feiernden in der zugrunde liegenden Situation ihre gute Aufklärung fanden.
 
 <!-- id: freud-09-01-0694 -->
-
-<a id="freud-09-01-0694"></a>
 
 <!-- gw-pages: 183 -->
 <!-- gw-status: collated -->
@@ -7853,8 +6547,6 @@ So hatte sich die Erinnerung an jene erste große Opfertat als unzerstörbar erw
 
 <!-- id: freud-09-01-0439 -->
 
-<a id="freud-09-01-0439"></a>
-
 <!-- gw-pages: 183 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 659 -->
@@ -7864,8 +6556,6 @@ Nehmen wir es nun als Tatsache hin, daß auch in der weiteren Entwicklung der Re
 
 <!-- id: freud-09-01-0440 -->
 
-<a id="freud-09-01-0440"></a>
-
 <!-- gw-pages: 183,184 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 660 -->
@@ -7874,8 +6564,6 @@ Nehmen wir es nun als Tatsache hin, daß auch in der weiteren Entwicklung der Re
 Mit immer größerer Deutlichkeit tritt das Bestreben des Sohnes hervor, sich an die Stelle des Vatergottes zu setzen. Mit der Einführung des Ackerbaues hebt sich die Bedeutung des Sohnes in der patriarchalischen Familie. Er getraut sich neuer Äußerungen seiner inzestuösen Libido, die in der Bearbeitung der Mutter Erde eine symbolische Befriedigung findet. Es entstehen die Göttergestalten des Attis, Adonis, Tammuz u. a., Vegetationsgeister und zugleich jugendliche Gottheiten, welche die Liebesgunst mütterlicher Gottheiten genießen, den Mutterinzest dem Vater zum Trotze durchsetzen. Allein das Schuldbewußtsein, welches durch diese Schöpfungen nicht beschwichtigt ist, drückt sich in den Mythen aus, die diesen jugendlichen Geliebten der Muttergöttinnen ein kurzes Leben und eine Bestrafung durch Entmannung oder durch den Zorn des Vatergottes in Tierform bescheiden. Adonis wird durch den Eber getötet, das heilige Tier der Aphrodite; Attis, der Geliebte der Kybele, stirbt an Entmannung.[²⁰³](#freud-09-01-0695) Die Beweinung und die Freude über die Auferstehung dieser Götter ist in das Rituale einer anderen Sohnesgottheit übergegangen, welche zu dauerndem Erfolge bestimmt war.
 
 <!-- id: freud-09-01-0695 -->
-
-<a id="freud-09-01-0695"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
@@ -7889,8 +6577,6 @@ Mit immer größerer Deutlichkeit tritt das Bestreben des Sohnes hervor, sich an
 
 <!-- id: freud-09-01-0441 -->
 
-<a id="freud-09-01-0441"></a>
-
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 662 -->
@@ -7899,8 +6585,6 @@ Mit immer größerer Deutlichkeit tritt das Bestreben des Sohnes hervor, sich an
 Als das Christentum seinen Einzug in die antike Welt begann, traf es auf die Konkurrenz der Mithrasreligion, und es war für eine Weile zweifelhaft, welcher Gottheit der Sieg zufallen würde.
 
 <!-- id: freud-09-01-0442 -->
-
-<a id="freud-09-01-0442"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
@@ -7911,8 +6595,6 @@ Die lichtumflossene Gestalt des persischen Götterjünglings ist doch unserem Ve
 
 <!-- id: freud-09-01-0443 -->
 
-<a id="freud-09-01-0443"></a>
-
 <!-- gw-pages: 184,185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 664 -->
@@ -7921,8 +6603,6 @@ Die lichtumflossene Gestalt des persischen Götterjünglings ist doch unserem Ve
 Die Lehre von der Erbsünde ist orphischer Herkunft; sie wurde in den Mysterien erhalten und drang von da aus in die Philosophenschulen des griechischen Altertums ein.[²⁰⁴](#freud-09-01-0696) Die Menschen waren die Nachkommen von Titanen, welche den jungen Dionysos-Zagreus getötet und zerstückelt hatten; die Last dieses Verbrechens drückte auf sie. In einem Fragment von Anaximander wird gesagt, daß die Einheit der Welt durch ein urzeitliches Verbrechen zerstört worden sei, und daß alles, was daraus hervorgegangen, die Strafe dafür weiter tragen muß.[²⁰⁵](#freud-09-01-0697) Erinnert die Tat der Titanen durch die Züge der Zusammenrottung, der Tötung und Zerreißung deutlich genug an das von St. Nilus beschriebene Totemopfer, — wie übrigens viele andere Mythen des Altertums, z. B. der Tod des Orpheus selbst — so stört uns hier doch die Abweichung, daß die Mordtat an einem jugendlichen Gotte vollzogen wird.
 
 <!-- id: freud-09-01-0696 -->
-
-<a id="freud-09-01-0696"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -7936,8 +6616,6 @@ Die Lehre von der Erbsünde ist orphischer Herkunft; sie wurde in den Mysterien 
 
 <!-- id: freud-09-01-0697 -->
 
-<a id="freud-09-01-0697"></a>
-
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 666 -->
@@ -7950,8 +6628,6 @@ Die Lehre von der Erbsünde ist orphischer Herkunft; sie wurde in den Mysterien 
 
 <!-- id: freud-09-01-0444 -->
 
-<a id="freud-09-01-0444"></a>
-
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 667 -->
@@ -7960,8 +6636,6 @@ Die Lehre von der Erbsünde ist orphischer Herkunft; sie wurde in den Mysterien 
 Im christlichen Mythus ist die Erbsünde des Menschen unzweifelhaft eine Versündigung gegen Gottvater. Wenn nun Christus die Menschen von dem Drucke der Erbsünde erlöst, indem er sein eigenes Leben opfert, so zwingt er uns zu dem Schlusse, daß diese Sünde eine Mordtat war. Nach dem im menschlichen Fühlen tiefgewurzelten Gesetz der Talion kann ein Mord nur durch die Opferung eines anderen Lebens gesühnt werden; die Selbstaufopferung weist auf eine Blutschuld zurück.[²⁰⁶](#freud-09-01-0698) Und wenn dies Opfer des eigenen Lebens die Versöhnung mit Gottvater herbeiführt, so kann das zu sühnende Verbrechen kein anderes als der Mord am Vater gewesen sein.
 
 <!-- id: freud-09-01-0698 -->
-
-<a id="freud-09-01-0698"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -7975,8 +6649,6 @@ Im christlichen Mythus ist die Erbsünde des Menschen unzweifelhaft eine Versün
 
 <!-- id: freud-09-01-0445 -->
 
-<a id="freud-09-01-0445"></a>
-
 <!-- gw-pages: 185,186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 669 -->
@@ -7985,8 +6657,6 @@ Im christlichen Mythus ist die Erbsünde des Menschen unzweifelhaft eine Versün
 So bekennt sich denn in der christlichen Lehre die Menschheit am unverhülltesten zu der schuldvollen Tat der Urzeit, weil sie nun im Opfertod des einen Sohnes die ausgiebigste Sühne für sie gefunden hat. Die Versöhnung mit dem Vater ist um so gründlicher, weil gleichzeitig mit diesem Opfer der volle Verzicht auf das Weib erfolgt, um dessenwillen man sich gegen den Vater empört hatte. Aber nun fordert auch das psychologische Verhängnis der Ambivalenz seine Rechte. Mit der gleichen Tat, welche dem Vater die größtmögliche Sühne bietet, erreicht auch der Sohn das Ziel seiner Wünsche gegen den Vater. Er wird selbst zum Gott neben, eigentlich an Stelle des Vaters. Die Sohnesreligion löst die Vaterreligion ab. Zum Zeichen dieser Ersetzung wird die alte Totemmahlzeit als Kommunion wieder belebt, in welcher nun die Brüderschar vom Fleisch und Blut des Sohnes, nicht mehr des Vaters, genießt, sich durch diesen Genuß heiligt und mit ihm identifiziert. Unser Blick verfolgt durch die Länge der Zeiten die Identität der Totemmahlzeit mit dem Tieropfer, dem theanthropischen Menschenopfer und mit der christlichen Eucharistie und erkennt in all diesen Feierlichkeiten die Nachwirkung jenes Verbrechens, welches die Menschen so sehr bedrückte, und auf das sie doch so stolz sein mußten. Die christliche Kommunion ist aber im Grunde eine neuerliche Beseitigung des Vaters, eine Wiederholung der zu sühnenden Tat. Wir merken, wie berechtigt der Satz von Frazer ist, daß „the Christian communion has absorbed within itself a sacrament which is doubtless far older than Christianity.“[²⁰⁷](#freud-09-01-0699)
 
 <!-- id: freud-09-01-0699 -->
-
-<a id="freud-09-01-0699"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
@@ -8000,8 +6670,6 @@ So bekennt sich denn in der christlichen Lehre die Menschheit am unverhüllteste
 
 <!-- id: freud-09-01-0446 -->
 
-<a id="freud-09-01-0446"></a>
-
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 671 -->
@@ -8011,8 +6679,6 @@ So bekennt sich denn in der christlichen Lehre die Menschheit am unverhüllteste
 
 <!-- id: freud-09-01-0447 -->
 
-<a id="freud-09-01-0447"></a>
-
 <!-- gw-pages: 186,187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 672 -->
@@ -8021,8 +6687,6 @@ So bekennt sich denn in der christlichen Lehre die Menschheit am unverhüllteste
 Ein Vorgang wie die Beseitigung des Urvaters durch die Brüderschar mußte unvertilgbare Spuren in der Geschichte der Menschheit hinterlassen und sich in desto zahlreicheren Ersatzbildungen zum Ausdruck bringen, je weniger er selbst erinnert werden sollte.[²⁰⁸](#freud-09-01-0700) Ich gehe der Versuchung aus dem Wege, diese Spuren in der Mythologie, wo sie nicht schwer zu finden sind, nachzuweisen und wende mich einem anderen Gebiete zu, indem ich einem Fingerzeig von S. Reinach in einer inhaltsreichen Abhandlung über den Tod des Orpheus folge.[²⁰⁹](#freud-09-01-0714)
 
 <!-- id: freud-09-01-0700 -->
-
-<a id="freud-09-01-0700"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
@@ -8041,7 +6705,7 @@ Ein Vorgang wie die Beseitigung des Urvaters durch die Brüderschar mußte unver
 > <!-- gw-note-anchor: freud-09-01-0447 -->
 > <!-- gw-note-head: freud-09-01-0700 -->
 > <!-- gw-type: note -->
-> <a id="freud-09-01-0703"></a>Full fathom five thy father lies:<br>Of his bones are coral made;<br>Those are pearls that were his eyes;<br>Nothing of him that doth fade<br>But doth suffer a sea-change<br>Into something rich and strange.
+> Full fathom five thy father lies:<br>Of his bones are coral made;<br>Those are pearls that were his eyes;<br>Nothing of him that doth fade<br>But doth suffer a sea-change<br>Into something rich and strange.
 >
 > <!-- id: freud-09-01-0707 -->
 > <!-- gw-pages: 187 -->
@@ -8050,7 +6714,7 @@ Ein Vorgang wie die Beseitigung des Urvaters durch die Brüderschar mußte unver
 > <!-- gw-note-anchor: freud-09-01-0447 -->
 > <!-- gw-note-head: freud-09-01-0700 -->
 > <!-- gw-type: note -->
-> <a id="freud-09-01-0707"></a>In der schönen Übersetzung von Schlegel:
+> In der schönen Übersetzung von Schlegel:
 >
 > <!-- id: freud-09-01-0711 -->
 > <!-- gw-pages: 187 -->
@@ -8059,11 +6723,9 @@ Ein Vorgang wie die Beseitigung des Urvaters durch die Brüderschar mußte unver
 > <!-- gw-note-anchor: freud-09-01-0447 -->
 > <!-- gw-note-head: freud-09-01-0700 -->
 > <!-- gw-type: note -->
-> <a id="freud-09-01-0711"></a>Fünf Faden tief liegt Vater dein.<br>Sein Gebein wird zu Korallen,<br>Perlen sind die Augen sein.<br>Nichts an ihm, das soll verfallen,<br>Das nicht wandelt Meeres-Hut<br>In ein reich und seltnes Gut.
+> Fünf Faden tief liegt Vater dein.<br>Sein Gebein wird zu Korallen,<br>Perlen sind die Augen sein.<br>Nichts an ihm, das soll verfallen,<br>Das nicht wandelt Meeres-Hut<br>In ein reich und seltnes Gut.
 
 <!-- id: freud-09-01-0714 -->
-
-<a id="freud-09-01-0714"></a>
 
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
@@ -8077,8 +6739,6 @@ Ein Vorgang wie die Beseitigung des Urvaters durch die Brüderschar mußte unver
 
 <!-- id: freud-09-01-0449 -->
 
-<a id="freud-09-01-0449"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 678 -->
@@ -8087,8 +6747,6 @@ Ein Vorgang wie die Beseitigung des Urvaters durch die Brüderschar mußte unver
 In der Geschichte der griechischen Kunst gibt es eine Situation, welche auffällige Ähnlichkeiten und nicht minder tiefgehende Verschiedenheiten mit der von Robertson Smith erkannten Szene der Totemmahlzeit zeigt. Es ist die Situation der ältesten griechischen Tragödie. Eine Schar von Personen, alle gleich benannt und gleich gekleidet, umsteht einen einzigen, von dessen Reden und Handeln sie alle abhängig sind: es ist der Chor und der ursprünglich einzige Heldendarsteller. Spätere Entwicklungen brachten einen zweiten und dritten Schauspieler, um Gegenspieler und Abspaltungen des Helden darzustellen, aber der Charakter des Helden wie sein Verhältnis zum Chor blieben unverändert. Der Held der Tragödie mußte leiden; dies ist noch heute der wesentliche Inhalt einer Tragödie. Er hatte die sogenannte „tragische Schuld“ auf sich geladen, die nicht immer leicht zu begründen ist; sie ist oft keine Schuld im Sinne des bürgerlichen Lebens. Zumeist bestand sie in der Auflehnung gegen eine göttliche oder menschliche Autorität, und der Chor begleitete den Helden mit seinen sympathischen Gefühlen, snchte ihn zurückzuhalten, zu warnen, zu mäßigen und beklagte ihn, nachdem er für sein kühnes Unternehmen die als verdient hingestellte Bestrafung gefunden hatte.
 
 <!-- id: freud-09-01-0450 -->
-
-<a id="freud-09-01-0450"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -8099,8 +6757,6 @@ Warum muß aber der Held der Tragödie leiden, und was bedeutet seine „tragisc
 
 <!-- id: freud-09-01-0451 -->
 
-<a id="freud-09-01-0451"></a>
-
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 680 -->
@@ -8110,8 +6766,6 @@ Waren speziell in der griechischen Tragödie die Leiden des göttlichen Bockes D
 
 <!-- id: freud-09-01-0452 -->
 
-<a id="freud-09-01-0452"></a>
-
 <!-- gw-pages: 188,189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 681 -->
@@ -8120,8 +6774,6 @@ Waren speziell in der griechischen Tragödie die Leiden des göttlichen Bockes D
 So möchte ich denn zum Schlusse dieser mit äußerster Verkürzung geführten Untersuchung das Ergebnis aussprechen, daß im Ödipus-Komplex die Anfänge von Religion, Sittlichkeit, Gesellschaft und Kunst zusammentreffen, in voller Übereinstimmung mit der Feststellung der Psychoanalyse, daß dieser Komplex den Kern aller Neurosen bildet, so weit sie bis jetzt unserem Verständnis nachgegeben haben. Es erscheint mir als eine große Überraschung, daß auch diese Probleme des Völkerseelenlebens eine Auflösung von einem einzigen konkreten Punkte her, wie es das Verhältnis zum Vater ist, gestatten sollten. Vielleicht ist selbst ein anderes psychologisches Problem in diesen Zusammenhang einzubeziehen. Wir haben so oft Gelegenheit gehabt, die Gefühlsambivalenz im eigentlichen Sinne, also das Zusammentreffen von Liebe und Haß gegen dasselbe Objekt, an der Wurzel wichtiger Kulturbildungen aufzuzeigen. Wir wissen nichts über die Herkunft dieser Ambivalenz. Man kann die Annahme machen, daß sie ein fundamentales Phänomen unseres Gefühlslebens sei. Aber auch die andere Möglichkeit scheint mir wohl beachtenswert, daß sie, dem Gefühlsleben ursprünglich fremd, von der Menschheit an dem Vaterkomplex[²¹⁰](#freud-09-01-0715) erworben wurde, wo die psychoanalytische Erforschung des Einzelmenschen heute noch ihre stärkste Ausprägung nachweist.[²¹¹](#freud-09-01-0716)
 
 <!-- id: freud-09-01-0715 -->
-
-<a id="freud-09-01-0715"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -8135,8 +6787,6 @@ So möchte ich denn zum Schlusse dieser mit äußerster Verkürzung geführten U
 
 <!-- id: freud-09-01-0716 -->
 
-<a id="freud-09-01-0716"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 683 -->
@@ -8149,8 +6799,6 @@ So möchte ich denn zum Schlusse dieser mit äußerster Verkürzung geführten U
 
 <!-- id: freud-09-01-0453 -->
 
-<a id="freud-09-01-0453"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 684 -->
@@ -8159,8 +6807,6 @@ So möchte ich denn zum Schlusse dieser mit äußerster Verkürzung geführten U
 Bevor ich nun abschließe, muß ich der Bemerkung Raum geben, daß der hohe Grad von Konvergenz zu einem umfassenden Zusammenhange, den wir in diesen Ausführungen erreicht haben, uns nicht gegen die Unsicherheiten unserer Voraussetzungen und die Schwierigkeiten unserer Resultate verblenden kann. Von den letzteren will ich nur noch zwei behandeln, die sich manchem Leser aufgedrängt haben dürften.
 
 <!-- id: freud-09-01-0454 -->
-
-<a id="freud-09-01-0454"></a>
 
 <!-- gw-pages: 189,190 -->
 <!-- gw-status: collated -->
@@ -8171,8 +6817,6 @@ Es kann zunächst niemandem entgangen sein, daß wir überall die Annahme einer 
 
 <!-- id: freud-09-01-0455 -->
 
-<a id="freud-09-01-0455"></a>
-
 <!-- gw-pages: 190,191 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 686 -->
@@ -8181,8 +6825,6 @@ Es kann zunächst niemandem entgangen sein, daß wir überall die Annahme einer 
 Allein eine weitere Erwägung zeigt, daß wir die Verantwortlichkeit für solche Kühnheit nicht allein zu tragen haben. Ohne die Annahme einer Massenpsyche, einer Kontinuität im Gefühlsleben der Menschen, welche gestattet, sich über die Unterbrechungen der seelischen Akte durch das Vergehen der Individuen hinwegzusetzen, kann die Völkerpsychologie überhaupt nicht bestehen. Setzen sich die psychischen Prozesse der einen Generation nicht auf die nächste fort, müßte jede ihre Einstellung zum Leben neu erwerben, so gäbe es auf diesem Gebiet keinen Fortschritt und so gut wie keine Entwicklung. Es erheben sich nun zwei neue Fragen, wieviel man der psychischen Kontinuität innerhalb der Generationsreihen zutrauen kann, und welcher Mittel und Wege sich die eine Generation bedient, um ihre psychischen Zustände auf die nächste zu übertragen. Ich werde nicht behaupten, daß diese Probleme weit genug geklärt sind, oder daß die direkte Mitteilung und Tradition, an die man zunächst denkt, für das Erfordernis hinreichen. Im allgemeinen kümmert sich die Völkerpsychologie wenig darum, auf welche Weise die verlangte Kontinuität im Seelenleben der einander ablösenden Generationen hergestellt wird. Ein Teil der Aufgabe scheint durch die Vererbung psychischer Dispositionen besorgt zu werden, welche aber doch gewisser Anstöße im individuellen Leben bedürfen, um zur Wirksamkeit zu erwachen. Es mag dies der Sinn des Dichterwortes sein: Was du ererbt von deinen Vätern hast, erwirb es, um es zu besitzen. Das Problem erschiene noch schwieriger, wenn wir zugestehen könnten, daß es seelische Regungen gibt, welche so spurlos unterdrückt werden können, daß sie keine Resterscheinungen zurücklassen. Allein solche gibt es nicht. Die stärkste Unterdrückung muß Raum lassen für entstellte Ersatzregungen und aus ihnen folgende Reaktionen. Dann dürfen wir aber annehmen, daß keine Generation imstande ist, bedeutsamere seelische Vorgänge vor der nächsten zu verbergen. Die Psychoanalyse hat uns nämlich gelehrt, daß jeder Mensch in seiner unbewußten Geistestätigkeit einen Apparat besitzt, der ihm gestattet, die Reaktionen anderer Menschen zu deuten, das heißt die Entstellungen wieder rückgängig zu machen, welche der andere an dem Ausdruck seiner Gefühlsregungen vorgenommen hat. Auf diesem Wege des unbewußten Verständnisses all der Sitten, Zeremonien und Satzungen, welche das ursprüngliche Verhältnis zum Urvater zurückgelassen hatte, mag auch den späteren Generationen die Übernahme jener Gefühlserbschaft gelungen sein.
 
 <!-- id: freud-09-01-0458 -->
-
-<a id="freud-09-01-0458"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
@@ -8193,8 +6835,6 @@ Ein anderes Bedenken dürfte gerade von seiten der analytischen Denkweise erhobe
 
 <!-- id: freud-09-01-0459 -->
 
-<a id="freud-09-01-0459"></a>
-
 <!-- gw-pages: 191,192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 688 -->
@@ -8203,8 +6843,6 @@ Ein anderes Bedenken dürfte gerade von seiten der analytischen Denkweise erhobe
 Wir haben die ersten Moralvorschriften und sittlichen Beschränkungen der primitiven Gesellschaft als Reaktion auf eine Tat aufgefaßt, welche ihren Urhebern den Begriff des Verbrechens gab. Sie bereuten diese Tat und beschlossen, daß sie nicht mehr wiederholt werden solle, und daß ihre Ausführung keinen Gewinn gebracht haben dürfe. Dies schöpferische Schuldbewußtsein ist nun unter uns nicht erloschen. Wir finden es bei den Neurotikern in asozialer Weise wirkend, um neue Moralvorschriften, fortgesetzte Einschränkungen zu produzieren, als Sühne für die begangenen und als Vorsicht gegen neu zu begehende Untaten.[²¹²](#freud-09-01-0717) Wenn wir aber bei diesen Neurotikern nach den Taten forschen, welche solche Reaktionen wachgerufen haben, so werden wir enttäuscht. Wir finden nicht Taten, sondern nur Impulse, Gefühlsregungen, welche nach dem Bösen verlangen, aber von der Ausführung abgehalten worden sind. Dem Schuldbewußtsein der Neurotiker liegen nur psychische Realitäten zugrunde, nicht faktische. Die Neurose ist dadurch charakterisiert, daß sie die psychische Realität über die faktische setzt, auf Gedanken ebenso ernsthaft reagiert wie die Normalen nur auf Wirklichkeiten.
 
 <!-- id: freud-09-01-0717 -->
-
-<a id="freud-09-01-0717"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
@@ -8218,8 +6856,6 @@ Wir haben die ersten Moralvorschriften und sittlichen Beschränkungen der primit
 
 <!-- id: freud-09-01-0460 -->
 
-<a id="freud-09-01-0460"></a>
-
 <!-- gw-pages: 192,193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 690 -->
@@ -8228,8 +6864,6 @@ Wir haben die ersten Moralvorschriften und sittlichen Beschränkungen der primit
 Kann es sich bei den Primitiven nicht ähnlich verhalten haben? Wir sind berechtigt, ihnen eine außerordentliche Überschätzung ihrer psychischen Akte als Teilerscheinung ihrer narzißtischen Organisation zuzuschreiben.[²¹³](#freud-09-01-0718) Demnach könnten die bloßen Impulse von Feindseligkeit gegen den Vater, die Existenz der Wunschphantasie, ihn zu töten und zu verzehren, hingereicht haben, um jene moralische Reaktion zu erzeugen, die Totemismus und Tabu geschaffen hat. Man würde so der Notwendigkeit entgehen, den Beginn unseres kulturellen Besitzes, auf den wir mit Recht so stolz sind, auf ein gräßliches, alle unsere Gefühle beleidigendes Verbrechen zurückzuführen. Die kausale, von jenem Anfang bis in unsere Gegenwart reichende Verknüpfung litte dabei keinen Schaden, denn die psychische Realität wäre bedeutsam genug, um alle diese Folgen zu tragen. Man wird dagegen einwenden, daß ja eine Veränderung der Gesellschaft von der Form der Vaterhorde zu der des Brüderclan wirklich vorgefallen ist. Dies ist ein starkes Argument, aber doch nicht entscheidend. Die Veränderung könnte auf minder gewaltsame Weise erreicht wurden sein und doch die Bedingung für das Hervortreten der moralischen Reaktion enthalten haben. Solange der Druck des Urvaters sich fühlbar machte, waren die feindseligen Gefühle gegen ihn berechtigt, und die Reue über sie mußte einen anderen Zeitpunkt abwarten. Ebensowenig ist der zweite Einwand stichhaltig, daß alles, was sich aus der ambivalenten Relation zum Vater ableitet, Tabu und Opfervorschrift, den Charakter des höchsten Ernstes und der vollsten Realität an sich trägt. Auch das Zeremoniell und die Hemmungen der Zwangsneurotiker zeigen diesen Charakter und gehen doch nur auf psychische Realität, auf Vorsatz und nicht auf Ausführungen zurück. Wir müssen uns hüten, aus unserer nüchternen Welt, die voll ist von materiellen Werten, die Geringschätzung des bloß Gedachten und Gewünschten in die nur innerlich reiche Welt des Primitiven und des Neurotikers einzutragen.
 
 <!-- id: freud-09-01-0718 -->
-
-<a id="freud-09-01-0718"></a>
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
@@ -8243,8 +6877,6 @@ Kann es sich bei den Primitiven nicht ähnlich verhalten haben? Wir sind berecht
 
 <!-- id: freud-09-01-0461 -->
 
-<a id="freud-09-01-0461"></a>
-
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 692 -->
@@ -8253,8 +6885,6 @@ Kann es sich bei den Primitiven nicht ähnlich verhalten haben? Wir sind berecht
 Wir stehen hier vor einer Entscheidung, die uns wirklich nicht leicht gemacht ist. Beginnen wir aber mit dem Bekenntnis, daß der Unterschied, der anderen fundamental erscheinen kann, für unser Urteil nicht das Wesentliche des Gegenstandes trifft. Wenn für den Primitiven Wünsche und Impulse den vollen Wert von Tatsachen haben, so ist es an uns, solcher Auffassung verständnisvoll zu folgen, anstatt sie nach unserem Maßstab zu korrigieren. Dann aber wollen wir das Vorbild der Neurose, das uns in diesen Zweifel gebracht hat, selbst schärfer ins Auge fassen. Es ist nicht richtig, daß die Zwangsneurotiker, welche heute unter dem Drucke einer Übermoral stehen, sich nur gegen die psychische Realität von Versuchungen verteidigen und wegen bloß verspürter Impulse bestrafen. Es ist auch ein Stück historischer Realität dabei; in ihrer Kindheit hatten diese Menschen nichts anderes als die bösen Impulse, und insoweit sie in der Ohnmacht des Kindes es konnten, haben sie diese Impulse auch in Handlungen umgesetzt. Jeder von diesen Überguten hatte in der Kindheit seine böse Zeit, eine perverse Phase als Vorläufer und Voraussetzung der späteren übermoralischen. Die Analogie der Primitiven mit den Neurotikern wird also viel gründlicher hergestellt, wenn wir annehmen, daß auch bei den ersteren die psychische Realität, an deren Gestaltung kein Zweifel ist, anfänglich mit der faktischen Realität zusammenfiel, daß die Primitiven das wirklich getan haben, was sie nach allen Zeugnissen zu tun beabsichtigten.
 
 <!-- id: freud-09-01-0462 -->
-
-<a id="freud-09-01-0462"></a>
 
 <!-- gw-pages: 193,194 -->
 <!-- gw-status: collated -->

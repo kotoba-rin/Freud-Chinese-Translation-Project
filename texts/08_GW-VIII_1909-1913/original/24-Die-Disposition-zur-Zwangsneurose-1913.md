@@ -14,8 +14,6 @@ GW VIII, 441–452 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 <!-- id: freud-08-24-0001 -->
 
-<a id="freud-08-24-0001"></a>
-
 <!-- gw-pages: 442 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VIII, 441–452 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 ## Ein Beitrag zum Problem der Neurosenwahl
 
 <!-- id: freud-08-24-0002 -->
-
-<a id="freud-08-24-0002"></a>
 
 <!-- gw-pages: 442 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Das Problem, warum und wieso ein Mensch an einer Neurose erkranken kann, gehört
 
 <!-- id: freud-08-24-0003 -->
 
-<a id="freud-08-24-0003"></a>
-
 <!-- gw-pages: 442 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Das Problem, warum und wieso ein Mensch an einer Neurose erkranken kann, gehört
 Was wissen wir bis jetzt zu diesem Problem? Eigentlich ist hier nur ein einziger allgemeiner Satz gesichert. Wir unterscheiden die für die Neurosen in Betracht kommenden Krankheitsursachen in solche, die der Mensch ins Leben mitbringt, und solche, die das Leben an ihn heranbringt, konstitutionelle und akzidentelle, durch deren Zusammenwirken erst in der Regel die Krankheitsverursachung hergestellt wird. Nun besagt der eben angekündigte Satz, daß die Gründe für die Entscheidung der Neurosenwahl durchwegs von der ersteren Art sind, also von der Natur der Dispositionen, und unabhängig von den pathogen wirkenden Erlebnissen.
 
 <!-- id: freud-08-24-0004 -->
-
-<a id="freud-08-24-0004"></a>
 
 <!-- gw-pages: 443 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Worin suchen wir die Herkunft dieser Dispositionen? Wir sind aufmerksam darauf g
 
 <!-- id: freud-08-24-0005 -->
 
-<a id="freud-08-24-0005"></a>
-
 <!-- gw-pages: 443 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Worin suchen wir die Herkunft dieser Dispositionen? Wir sind aufmerksam darauf g
 Unsere Dispositionen sind also Entwicklungshemmungen. Die Analogie mit den Tatsachen der allgemeinen Pathologie anderer Krankheiten bestärkt uns in dieser Auffassung. Bei der Frage, welche Faktoren solche Störungen der Entwicklung hervorrufen können, macht aber die psychoanalytische Arbeit Halt und überläßt dies Problem der biologischen Forschung.[¹](#freud-08-24-0025)
 
 <!-- id: freud-08-24-0025 -->
-
-<a id="freud-08-24-0025"></a>
 
 <!-- gw-pages: 443 -->
 <!-- gw-status: collated -->
@@ -83,8 +71,6 @@ Unsere Dispositionen sind also Entwicklungshemmungen. Die Analogie mit den Tatsa
 
 <!-- id: freud-08-24-0006 -->
 
-<a id="freud-08-24-0006"></a>
-
 <!-- gw-pages: 443,444 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ Unsere Dispositionen sind also Entwicklungshemmungen. Die Analogie mit den Tatsa
 Mit Hilfe dieser Voraussetzungen haben wir uns bereits vor einigen Jahren an das Problem der Neurosenwahl herangewagt. Unsere Arbeitsrichtung, welche dahin geht, die normalen Verhältnisse aus ihren Störungen zu erraten, hat uns dazu geführt, einen ganz besonderen und unerwarteten Angriffspunkt zu wählen. Die Reihenfolge, in welcher die Hauptformen der Psychoneurosen gewöhnlich aufgeführt werden — Hysterie, Zwangsneurose, Paranoia, Dementia praecox — entspricht (wenn auch nicht völlig genau) der Zeitfolge, in der diese Affektionen im Leben hervorbrechen. Die hysterischen Krankheitsformen können schon in der ersten Kindheit beobachtet werden, die Zwangsneurose offenbart ihre ersten Symptome gewöhnlich in der zweiten Periode der Kindheit (von sechs bis acht Jahren an); die beiden anderen, von mir als Paraphrenie zusammengefaßten Psychoneurosen zeigen sich erst nach der Pubertät und im Alter der Reife. Diese zuletzt auftretenden Affektionen haben sich nun unserer Forschung nach den in die Neurosenwahl auslaufenden Dispositionen zuerst zugänglich erwiesen. Die ihnen beiden eigentümlichen Charaktere des Größenwahns, der Abwendung von der Welt der Objekte und der Erschwerung der Übertragung haben uns zum Schlusse genötigt, daß deren disponierende Fixierung in einem Stadium der Libidoentwicklung vor der Herstellung der Objektwahl, also in der Phase des Autoerotismus und des Narzißmus zu suchen ist. Diese so spät auftretenden Erkrankungsformen gehen also auf sehr frühzeitige Hemmungen und Fixierungen zurück.
 
 <!-- id: freud-08-24-0007 -->
-
-<a id="freud-08-24-0007"></a>
 
 <!-- gw-pages: 444 -->
 <!-- gw-status: collated -->
@@ -105,8 +89,6 @@ Demnach würden wir darauf hingewiesen, die Disposition für Hysterie und Zwangs
 
 <!-- id: freud-08-24-0008 -->
 
-<a id="freud-08-24-0008"></a>
-
 <!-- gw-pages: 444,445 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -115,8 +97,6 @@ Demnach würden wir darauf hingewiesen, die Disposition für Hysterie und Zwangs
 Ich kehre nun auf den Boden der klinischen Einzelbeobachtung zurück. Ich habe lange Zeit hindurch eine Kranke studiert, deren Neurose eine ungewöhnliche Wandlung durchgemacht hatte. Dieselbe begann nach einem traumatischen Erlebnis als glatte Angsthysterie und behielt diesen Charakter durch einige Jahre bei. Eines Tages aber verwandelte sie sich plötzlich in eine Zwangsneurose von der schwersten Art. Ein solcher Fall mußte nach mehr als einer Richtung bedeutsam werden. Einerseits konnte er vielleicht den Wert eines bilinguen Dokuments beanspruchen und zeigen, wie ein identischer Inhalt von den beiden Neurosen in verschiedenen Sprachen ausgedrückt wird. Anderseits drohte er, unserer Theorie der Disposition durch Entwicklungshemmung überhaupt zu widersprechen, wenn man sich nicht zur Annahme entschließen wollte, daß eine Person auch mehr als eine einzige schwache Stelle in ihrer Libidoentwicklung mitbringen könne. Ich sagte mir, daß man kein Recht habe, diese letztere Möglichkeit abzuweisen, war aber auf das Verständnis dieses Krankheitsfalles sehr gespannt.
 
 <!-- id: freud-08-24-0026 -->
-
-<a id="freud-08-24-0026"></a>
 
 <!-- gw-pages: 445 -->
 <!-- gw-status: collated -->
@@ -127,8 +107,6 @@ Als dieses im Laufe der Analyse kam, mußte ich sehen, daß die Sachlage ganz an
 
 <!-- id: freud-08-24-0009 -->
 
-<a id="freud-08-24-0009"></a>
-
 <!-- gw-pages: 445,446 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -137,8 +115,6 @@ Als dieses im Laufe der Analyse kam, mußte ich sehen, daß die Sachlage ganz an
 Ich kann leider — aus bekannten Motiven — auf die Krankengeschichte des Falles nicht so weit eingehen, wie ich gern möchte, sondern muß mich auf nachstehende Mitteilungen beschränken. Die Patientin war bis zu ihrer Erkrankung eine glückliche, fast völlig befriedigte Frau gewesen. Sie wünschte sich Kinder aus Motiven infantiler Wunschfixierung und erkrankte, als sie erfuhr, daß sie von ihrem ausschließend geliebten Manne keine Kinder bekommen könne. Die Angsthysterie, mit welcher sie auf diese Versagung reagierte, entsprach, wie sie bald selbst verstehen lernte, der Abweisung von Versuchungsphantasien, in denen sich der festgehaltene Wunsch nach einem Kinde durchsetzte. Sie tat nun alles dazu, um ihren Mann nicht erraten zu lassen, daß sie infolge der durch ihn determinierten Versagung erkrankt sei. Aber ich habe nicht ohne gute Gründe behauptet, daß jeder Mensch in seinem eigenen Unbewußten ein Instrument besitzt, mit dem er die Äußerungen des Unbewußten beim anderen zu deuten vermag; der Mann verstand ohne Geständnis oder Erklärung, was die Angst seiner Frau bedeute, kränkte sich darüber, ohne es zu zeigen, und reagierte nun seinerseits neurotisch, indem er — zum erstenmal — beim Eheverkehr versagte. Unmittelbar darauf reiste er ab, die Frau hielt ihn für dauernd impotent geworden und produzierte die ersten Zwangssymptome an dem Tage vor seiner erwarteten Rückkunft.
 
 <!-- id: freud-08-24-0010 -->
-
-<a id="freud-08-24-0010"></a>
 
 <!-- gw-pages: 446 -->
 <!-- gw-status: collated -->
@@ -149,8 +125,6 @@ Der Inhalt ihrer Zwangsneurose bestand in einem peinlichen Wasch- und Reinlichke
 
 <!-- id: freud-08-24-0011 -->
 
-<a id="freud-08-24-0011"></a>
-
 <!-- gw-pages: 446,447 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -159,8 +133,6 @@ Der Inhalt ihrer Zwangsneurose bestand in einem peinlichen Wasch- und Reinlichke
 An diesen Punkt hat das kleine, von mir neugebildete Stückchen Theorie angeknüpft, welches natürlich nur scheinbar auf dieser einen Beobachtung ruht, in Wirklichkeit eine große Summe früherer Eindrücke zusammenfaßt, die aber erst nach dieser letzten Erfahrung fähig wurden, eine Einsicht zu ergeben. Ich sagte mir, daß mein Entwicklungsschema der libidinösen Funktion einer neuen Einschaltung bedarf. Ich hatte zuerst nur unterschieden die Phase des Autoerotismus, in welcher die einzelnen Partialtriebe, jeder für sich, ihre Lustbefriedigung am eigenen Leibe suchen, und dann die Zusammenfassung aller Partialtriebe zur Objektwahl unter dem Primat der Genitalien im Dienste der Fortpflanzung. Die Analyse der Paraphrenien hat uns, wie bekannt, genötigt, dazwischen ein Stadium des Narzißmus einzuschieben, in dem die Objektwahl bereits erfolgt ist, aber das Objekt noch mit dem eigenen Ich zusammenfällt. Und nun sehen wir die Notwendigkeit ein, ein weiteres Stadium vor der Endgestaltung gelten zu lassen, in dem die Partialtriebe bereits zur Objektwahl zusammengefaßt sind, das Objekt sich der eigenen Person schon als eine fremde gegenüberstellt, aber der Primat der Genitalzonen noch nicht aufgerichtet ist. Die Partialtriebe, welche diese prägenitale Organisation des Sexuallebens beherrschen, sind vielmehr die analerotischen und die sadistischen.
 
 <!-- id: freud-08-24-0012 -->
-
-<a id="freud-08-24-0012"></a>
 
 <!-- gw-pages: 447 -->
 <!-- gw-status: collated -->
@@ -171,8 +143,6 @@ Ich weiß, daß jede solche Aufstellung zunächst befremdend klingt. Erst durch 
 
 <!-- id: freud-08-24-0013 -->
 
-<a id="freud-08-24-0013"></a>
-
 <!-- gw-pages: 447 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -181,8 +151,6 @@ Ich weiß, daß jede solche Aufstellung zunächst befremdend klingt. Erst durch 
 a) Es ist bereits vielen Beobachtern aufgefallen und zuletzt mit besonderer Schärfe von E. Jones hervorgehoben worden, welche außerordentliche Rolle die Regungen von Haß und Analerotik in der Symptomatologie der Zwangsneurose spielen.[²](#freud-08-24-0027) Dies leitet sich nun unmittelbar aus unserer Aufstellung ab, wenn es diese Partialtriebe sind, welche in der Neurose die Vertretung der Genitaltriebe wieder übernommen haben, deren Vorgänger sie in der Entwicklung waren.
 
 <!-- id: freud-08-24-0027 -->
-
-<a id="freud-08-24-0027"></a>
 
 <!-- gw-pages: 447 -->
 <!-- gw-status: collated -->
@@ -196,8 +164,6 @@ a) Es ist bereits vielen Beobachtern aufgefallen und zuletzt mit besonderer Sch�
 
 <!-- id: freud-08-24-0014 -->
 
-<a id="freud-08-24-0014"></a>
-
 <!-- gw-pages: 447 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -206,8 +172,6 @@ a) Es ist bereits vielen Beobachtern aufgefallen und zuletzt mit besonderer Sch�
 Hier fügt sich nun das bisher zurückgehaltene Stück aus der Krankengeschichte unseres Falles ein. Das Sexualleben der Patientin begann im zartesten Kindesalter mit sadistischen Schlagephantasien. Nach deren Unterdrückung setzte eine ungewöhnlich lange Latenzzeit ein, in welcher das Mädchen eine hochreichende moralische Entwicklung durchmachte, ohne zum weiblichen Sexualempfinden zu erwachen. Mit der in jungen Jahren geschlossenen Ehe begann eine Periode normaler Sexualbetätigung als glückliche Frau, die durch eine Reihe von Jahren anhielt, bis die erste große Versagung die hysterische Neurose brachte. Mit der darauf folgenden Entwertung des Genitallebens sank ihr Sexualleben, wie erwähnt, auf die infantile Stufe des Sadismus zurück.
 
 <!-- id: freud-08-24-0015 -->
-
-<a id="freud-08-24-0015"></a>
 
 <!-- gw-pages: 448 -->
 <!-- gw-status: collated -->
@@ -218,8 +182,6 @@ Es ist nicht schwer, den Charakter zu bestimmen, in welchem sich dieser Fall von
 
 <!-- id: freud-08-24-0016 -->
 
-<a id="freud-08-24-0016"></a>
-
 <!-- gw-pages: 448 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -228,8 +190,6 @@ Es ist nicht schwer, den Charakter zu bestimmen, in welchem sich dieser Fall von
 b) Wenn wir von unserer Aufstellung aus den Anschluß an biologische Zusammenhänge suchen, dürfen wir nicht vergessen, daß der Gegensatz von männlich und weiblich, welcher von der Fortpflanzungsfunktion eingeführt wird, auf der Stufe der prägenitalen Objektwahl noch nicht vorhanden sein kann. An seiner Statt finden wir den Gegensatz von Strebungen mit aktivem und passivem Ziel, der sich späterhin mit dem Gegensatz der Geschlechter verlöten wird. Die Aktivität wird vom gemeinen Bemächtigungstrieb beigestellt, den wir eben Sadismus heißen, wenn wir ihn im Dienste der Sexualfunktion finden; er hat auch im vollentwickelten normalen Sexualleben wichtige Helferdienste zu verrichten. Die passive Strömung wird von der Analerotik gespeist, deren erogene Zone der alten, undifferenzierten Kloake entspricht. Die Betonung dieser Analerotik auf der prägenitalen Organisationsstufe wird beim Manne eine bedeutsame Prädisposition zur Homosexualität hinterlassen, wenn die nächste Stufe der Sexualfunktion, die des Primats der Genitalien, erreicht wird. Der Aufbau dieser letzten Phase über der vorigen und die dabei erfolgende Umarbeitung der Libidobesetzungen bietet der analytischen Forschung die interessantesten Aufgaben.
 
 <!-- id: freud-08-24-0017 -->
-
-<a id="freud-08-24-0017"></a>
 
 <!-- gw-pages: 448,449 -->
 <!-- gw-status: collated -->
@@ -240,8 +200,6 @@ Man kann der Meinung sein, daß man sich allen hier in Betracht kommenden Schwie
 
 <!-- id: freud-08-24-0018 -->
 
-<a id="freud-08-24-0018"></a>
-
 <!-- gw-pages: 449 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -250,8 +208,6 @@ Man kann der Meinung sein, daß man sich allen hier in Betracht kommenden Schwie
 c) Auf dem Gebiete der Charakterentwicklung müssen wir denselben Triebkräften begegnen, deren Spiel wir in den Neurosen aufgedeckt haben. Eine scharfe theoretische Scheidung der beiden wird aber durch den einen Umstand geboten, daß beim Charakter wegfällt, was dem Neurosenmechanismus eigentümlich ist, das Mißglücken der Verdrängung und die Wiederkehr des Verdrängten Bei der Charakterbildung tritt die Verdrängung entweder nicht in Aktion oder sie erreicht glatt ihr Ziel, das Verdrängte durch Reaktionsbildungen und Sublimierungen zu ersetzen. Darum sind die Prozesse der Charakterbildung undurchsichtiger und der Analyse unzugänglicher als die neurotischen.
 
 <!-- id: freud-08-24-0019 -->
-
-<a id="freud-08-24-0019"></a>
 
 <!-- gw-pages: 449,450 -->
 <!-- gw-status: collated -->
@@ -262,8 +218,6 @@ Gerade auf dem Gebiete der Charakterentwicklung begegnet uns aber eine gute Anal
 
 <!-- id: freud-08-24-0020 -->
 
-<a id="freud-08-24-0020"></a>
-
 <!-- gw-pages: 450 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -272,8 +226,6 @@ Gerade auf dem Gebiete der Charakterentwicklung begegnet uns aber eine gute Anal
 Der Vergleich einer solchen Charakterveränderung mit der Zwangsneurose ist sehr eindrucksvoll. In beiden Fällen das Werk der Regression, aber im ersten Falle volle Regression nach glatt vollzogener Verdrängung (oder Unterdrückung); im Falle der Neurose: Konflikt, Bemühung, die Regression nicht gelten zu lassen, Reaktionsbildungen gegen dieselbe und Symptombildungen durch Kompromisse von beiden Seiten her, Spaltung der psychischen Tätigkeiten in bewußtseinsfähige und unbewußte.
 
 <!-- id: freud-08-24-0021 -->
-
-<a id="freud-08-24-0021"></a>
 
 <!-- gw-pages: 450 -->
 <!-- gw-status: collated -->
@@ -284,8 +236,6 @@ d) Unsere Aufstellung einer prägenitalen Sexualorganisation ist nach zwei Richt
 
 <!-- id: freud-08-24-0022 -->
 
-<a id="freud-08-24-0022"></a>
-
 <!-- gw-pages: 451 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -294,8 +244,6 @@ d) Unsere Aufstellung einer prägenitalen Sexualorganisation ist nach zwei Richt
 Ein zweiter Mangel ist weit bedeutsamer. Wir wissen, daß die entwicklungsgeschichtliche Disposition für eine Neurose nur dann vollständig ist, wenn sie die Phase der Ichentwicklung, in welcher die Fixierung eintritt, ebenso berücksichtigt wie die der Libidoentwicklung. Unsere Aufstellung hat sich aber nur auf die letztere bezogen, sie enthält also nicht die ganze Kenntnis, die wir fordern dürfen. Die Entwicklungsstadien der Ichtriebe sind uns bis jetzt sehr wenig bekannt; ich weiß nur von einem vielversprechenden Versuch von Ferenczi, sich diesen Fragen zu nähern.[³](#freud-08-24-0028) Ich weiß nicht, ob es zu gewagt erscheint, wenn ich den vorhandenen Spuren folgend die Annahme ausspreche, daß ein zeitliches Voraneilen der Ichentwicklung vor der Libidoentwicklung in die Disposition zur Zwangsneurose einzutragen ist. Eine solche Voreiligkeit würde von den Ichtrieben her zur Objektwahl nötigen, während die Sexualfunktion ihre letzte Gestaltung noch nicht erreicht hat, und somit eine Fixierung auf der Stufe der prägenitalen Sexualordnung hinterlassen. Erwägt man, daß die Zwangsneurotiker eine Übermoral entwickeln müssen, um ihre Objektliebe gegen die hinter ihr lauernde Feindseligkeit zu verteidigen, so wird man geneigt sein, ein gewisses Maß von diesem Voraneilen der Ichentwicklung als typisch für die menschliche Natur hinzustellen und die Fähigkeit zur Entstehung der Moral in dem Umstand begründet zu finden, daß nach der Entwicklung der Haß der Vorläufer der Liebe ist. Vielleicht ist dies die Bedeutung eines Satzes von W. Stekel, der mir seinerzeit unfaßbar erschien, daß der Haß und nicht die Liebe die primäre Gefühlsbeziehung zwischen den Menschen sei.[⁴](#freud-08-24-0029)
 
 <!-- id: freud-08-24-0028 -->
-
-<a id="freud-08-24-0028"></a>
 
 <!-- gw-pages: 451 -->
 <!-- gw-status: collated -->
@@ -309,8 +257,6 @@ Ein zweiter Mangel ist weit bedeutsamer. Wir wissen, daß die entwicklungsgeschi
 
 <!-- id: freud-08-24-0029 -->
 
-<a id="freud-08-24-0029"></a>
-
 <!-- gw-pages: 451 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -323,8 +269,6 @@ Ein zweiter Mangel ist weit bedeutsamer. Wir wissen, daß die entwicklungsgeschi
 
 <!-- id: freud-08-24-0023 -->
 
-<a id="freud-08-24-0023"></a>
-
 <!-- gw-pages: 451,452 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -333,8 +277,6 @@ Ein zweiter Mangel ist weit bedeutsamer. Wir wissen, daß die entwicklungsgeschi
 e) Für die Hysterie erübrigt nach dem Vorstehenden die innige Beziehung zur letzten Phase der Libidoentwicklung, die durch den Primat der Genitalien und die Einführung der Fortpflanzungsfunktion ausgezeichnet ist. Dieser Erwerb unterliegt in der hysterischen Neurose der Verdrängung, mit welcher eine Regression auf die prägenitale Stufe nicht verbunden ist. Die Lücke in der Bestimmung der Disposition infolge unserer Unkenntnis der Ichentwicklung ist hier noch fühlbarer als bei der Zwangsneurose.
 
 <!-- id: freud-08-24-0024 -->
-
-<a id="freud-08-24-0024"></a>
 
 <!-- gw-pages: 452 -->
 <!-- gw-status: collated -->

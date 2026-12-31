@@ -14,8 +14,6 @@ GW I, 461–488 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n474
 
 <!-- id: freud-01-12-0001 -->
 
-<a id="freud-01-12-0001"></a>
-
 <!-- gw-pages: 463 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW I, 461–488 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n474
 ## A. VOR ERLANGUNG DER DOCENTUR
 
 <!-- id: freud-01-12-0002 -->
-
-<a id="freud-01-12-0002"></a>
 
 <!-- gw-pages: 463 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ GW I, 461–488 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n474
 
 <!-- id: freud-01-12-0003 -->
 
-<a id="freud-01-12-0003"></a>
-
 <!-- gw-pages: 463 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ GW I, 461–488 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n474
 1877 Beobachtungen über Gestaltung und feineren Bau der als Hoden beschriebenen Lappenorgane des Aals
 
 <!-- id: freud-01-12-0004 -->
-
-<a id="freud-01-12-0004"></a>
 
 <!-- gw-pages: 463 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ GW I, 461–488 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n474
 
 <!-- id: freud-01-12-0005 -->
 
-<a id="freud-01-12-0005"></a>
-
 <!-- gw-pages: 463 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ GW I, 461–488 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n474
 Dr. Syrski hatte kurz vorher in einem paarigen, lappenartig eingekerbten Organ in der Bauchhöhle des Aals die lange gesuchten männlichen Geschlechtsorgane des Tieres erkannt. Auf Anregung des Prof. Claus untersuchte ich in der zoologischen Station zu Triest das Vorkommen und die gewebliche Zusammensetzung dieser Lappenorgane.
 
 <!-- id: freud-01-12-0006 -->
-
-<a id="freud-01-12-0006"></a>
 
 <!-- gw-pages: 463 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Dr. Syrski hatte kurz vorher in einem paarigen, lappenartig eingekerbten Organ i
 
 <!-- id: freud-01-12-0007 -->
 
-<a id="freud-01-12-0007"></a>
-
 <!-- gw-pages: 463 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Dr. Syrski hatte kurz vorher in einem paarigen, lappenartig eingekerbten Organ i
 1877 Über den Ursprung der hinteren Nervenwurzeln im Rückenmarke von Ammocoetes (Petromyzon Planeri)
 
 <!-- id: freud-01-12-0008 -->
-
-<a id="freud-01-12-0008"></a>
 
 <!-- gw-pages: 463 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Dr. Syrski hatte kurz vorher in einem paarigen, lappenartig eingekerbten Organ i
 
 <!-- id: freud-01-12-0009 -->
 
-<a id="freud-01-12-0009"></a>
-
 <!-- gw-pages: 463 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Dr. Syrski hatte kurz vorher in einem paarigen, lappenartig eingekerbten Organ i
 (Mit I Tafel.)
 
 <!-- id: freud-01-12-0010 -->
-
-<a id="freud-01-12-0010"></a>
 
 <!-- gw-pages: 463 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Dr. Syrski hatte kurz vorher in einem paarigen, lappenartig eingekerbten Organ i
 
 <!-- id: freud-01-12-0011 -->
 
-<a id="freud-01-12-0011"></a>
-
 <!-- gw-pages: 463,464 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Dr. Syrski hatte kurz vorher in einem paarigen, lappenartig eingekerbten Organ i
 Im Rückenmarke des Petromyzon ließ sich nachweisen, daß die von Reissner beschriebenen großen Nervenzellen der hinteren grauen Substanz (Hinterzellen) Wurzelfasern der hinteren Wurzeln den Ursprung geben. — Die vorderen und hinteren Spinalwurzeln des Petromyzon sind wenigstens in der Caudalregion in ihren Ursprüngen gegen einander verschoben und bleiben in ihrem peripherischen Verlaufe von einander gesondert.
 
 <!-- id: freud-01-12-0012 -->
-
-<a id="freud-01-12-0012"></a>
 
 <!-- gw-pages: 464 -->
 <!-- gw-status: read -->
@@ -146,8 +122,6 @@ Im Rückenmarke des Petromyzon ließ sich nachweisen, daß die von Reissner besc
 
 <!-- id: freud-01-12-0013 -->
 
-<a id="freud-01-12-0013"></a>
-
 <!-- gw-pages: 464 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Im Rückenmarke des Petromyzon ließ sich nachweisen, daß die von Reissner besc
 1878 Über Spinalganglien und Rückenmark des Petromyzon
 
 <!-- id: freud-01-12-0014 -->
-
-<a id="freud-01-12-0014"></a>
 
 <!-- gw-pages: 464 -->
 <!-- gw-status: read -->
@@ -168,8 +140,6 @@ Im Rückenmarke des Petromyzon ließ sich nachweisen, daß die von Reissner besc
 
 <!-- id: freud-01-12-0015 -->
 
-<a id="freud-01-12-0015"></a>
-
 <!-- gw-pages: 464 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Im Rückenmarke des Petromyzon ließ sich nachweisen, daß die von Reissner besc
 (Mit 4 Tafeln und 2 Holzschnitten.)
 
 <!-- id: freud-01-12-0016 -->
-
-<a id="freud-01-12-0016"></a>
 
 <!-- gw-pages: 464 -->
 <!-- gw-status: read -->
@@ -190,8 +158,6 @@ Im Rückenmarke des Petromyzon ließ sich nachweisen, daß die von Reissner besc
 
 <!-- id: freud-01-12-0017 -->
 
-<a id="freud-01-12-0017"></a>
-
 <!-- gw-pages: 464,465 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Im Rückenmarke des Petromyzon ließ sich nachweisen, daß die von Reissner besc
 Die Spinalganglienzellen der Fische waren seit langem als bipolar erkannt, jene der höheren Tiere galten als unipolar. Ranvier hatte von den letzteren Elementen nachgewiesen, dass ihr einziger Fortsatz sich nach kurzem Verlaufe T-förmig teilt. — Die Spinalganglien des Petromyzon ließen sich nach Anwendung einer Gold-Maceration vollständig überschauen; ihre Nervenzellen zeigen alle Übergänge von der Bipolarität zur Unipolarität mit T-förmiger Faserteilung; die Faseranzahl der hinteren Wurzel übersteigt regelmäßig die Anzahl der Nervenzellen im Ganglion; es gibt also „durchziehende“ und auch „angelehnte“ Nervenfasern, welch letztere sich den Wurzelelementen bloß beimengen. — Eine Verknüpfung zwischen den Spinalganglienzellen und den im Rückenmarke beschriebenen Hinterzellen wird bei Petromyzon durch zellige Elemente hergestellt, welche zwischen hinterer Wurzel und Ganglion an der Oberfläche des Rückenmarkes freiliegen. Diese versprengten Zellen bezeichnen den Weg, den die Spinalganglienzellen entwicklungsgeschichtlich zurückgelegt haben. — Aus dem Rückenmarke des Petromyzon werden ferner beschrieben Faserteilungen im zentralen Verlaufe der hinteren Wurzelfasern und gabelige Verästelung von Fasern der vorderen Commissur, Einschaltung von Nervenzellen in die spinalen Stücke der vorderen Wurzeln, und ein durch Goldchlorid zu färbendes feinstes Nervennetz der Pia mater.
 
 <!-- id: freud-01-12-0018 -->
-
-<a id="freud-01-12-0018"></a>
 
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
@@ -212,8 +176,6 @@ Die Spinalganglienzellen der Fische waren seit langem als bipolar erkannt, jene 
 
 <!-- id: freud-01-12-0019 -->
 
-<a id="freud-01-12-0019"></a>
-
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Die Spinalganglienzellen der Fische waren seit langem als bipolar erkannt, jene 
 1879 Notiz über eine Methode zur anatomischen Präparation des Nervensystems
 
 <!-- id: freud-01-12-0020 -->
-
-<a id="freud-01-12-0020"></a>
 
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
@@ -234,8 +194,6 @@ Die Spinalganglienzellen der Fische waren seit langem als bipolar erkannt, jene 
 
 <!-- id: freud-01-12-0021 -->
 
-<a id="freud-01-12-0021"></a>
-
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Die Spinalganglienzellen der Fische waren seit langem als bipolar erkannt, jene 
 Modifikation einer von Reichert empfohlenen Methode. — Eine Mischung aus 1 Teil conc. Salpetersäure, 3 Teilen Wasser und 1 Teil conc. Glycerin eignet sich, indem sie Bindegewebe zerstört, Knochen und Muskeln leicht entfernbar macht, zur Darstellung des centralen Nervensystems mit seinen peripherischen Verzweigungen, insbesondere bei kleineren Säugetieren.
 
 <!-- id: freud-01-12-0022 -->
-
-<a id="freud-01-12-0022"></a>
 
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
@@ -256,8 +212,6 @@ Modifikation einer von Reichert empfohlenen Methode. — Eine Mischung aus 1 Tei
 
 <!-- id: freud-01-12-0023 -->
 
-<a id="freud-01-12-0023"></a>
-
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Modifikation einer von Reichert empfohlenen Methode. — Eine Mischung aus 1 Tei
 1882 Über den Bau der Nervenfasern und Nervenzellen beim Flußkrebs
 
 <!-- id: freud-01-12-0024 -->
-
-<a id="freud-01-12-0024"></a>
 
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
@@ -278,8 +230,6 @@ Modifikation einer von Reichert empfohlenen Methode. — Eine Mischung aus 1 Tei
 
 <!-- id: freud-01-12-0025 -->
 
-<a id="freud-01-12-0025"></a>
-
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Modifikation einer von Reichert empfohlenen Methode. — Eine Mischung aus 1 Tei
 Die Nervenfasern des Flußkrebses zeigen, lebensfrisch untersucht, durchwegs fibrilläre Struktur. Die Nervenzellen, deren überlebender Zustand an den Inhaltskörperchen des Kernes erkannt wird, scheinen aus zwei Substanzen zusammengesetzt, von denen die eine, netzförmig angeordnete, sich in die Fibrillen der Nervenfasern, die andere, homogene, in die Zwischensubstanz derselben fortsetzt.
 
 <!-- id: freud-01-12-0026 -->
-
-<a id="freud-01-12-0026"></a>
 
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
@@ -300,8 +248,6 @@ Die Nervenfasern des Flußkrebses zeigen, lebensfrisch untersucht, durchwegs fib
 
 <!-- id: freud-01-12-0027 -->
 
-<a id="freud-01-12-0027"></a>
-
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Die Nervenfasern des Flußkrebses zeigen, lebensfrisch untersucht, durchwegs fib
 1882 Die Struktur der Elemente des Nervensystems
 
 <!-- id: freud-01-12-0028 -->
-
-<a id="freud-01-12-0028"></a>
 
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
@@ -322,8 +266,6 @@ Die Nervenfasern des Flußkrebses zeigen, lebensfrisch untersucht, durchwegs fib
 
 <!-- id: freud-01-12-0029 -->
 
-<a id="freud-01-12-0029"></a>
-
 <!-- gw-pages: 465 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Die Nervenfasern des Flußkrebses zeigen, lebensfrisch untersucht, durchwegs fib
 Wie V
 
 <!-- id: freud-01-12-0030 -->
-
-<a id="freud-01-12-0030"></a>
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
@@ -344,8 +284,6 @@ Wie V
 
 <!-- id: freud-01-12-0031 -->
 
-<a id="freud-01-12-0031"></a>
-
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Wie V
 1884 Eine neue Methode zum Studium des Faserverlaufes im Zentralnervensystem
 
 <!-- id: freud-01-12-0032 -->
-
-<a id="freud-01-12-0032"></a>
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
@@ -366,8 +302,6 @@ Wie V
 
 <!-- id: freud-01-12-0033 -->
 
-<a id="freud-01-12-0033"></a>
-
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ Wie V
 Durch Behandlung von feinen Schnitten des in Chromsalzen gehärteten Zentralorganes mit Goldchlorid, starker Natronlauge und 10% Jodkaliumlösung erhält man eine Rot- bis Blaufärbung, welche entweder die Markscheiden oder bloß die Achsencylinder betrifft. Die Methode ist nicht verläßlicher als andere Goldfärbungen.
 
 <!-- id: freud-01-12-0034 -->
-
-<a id="freud-01-12-0034"></a>
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
@@ -388,8 +320,6 @@ Durch Behandlung von feinen Schnitten des in Chromsalzen gehärteten Zentralorga
 
 <!-- id: freud-01-12-0035 -->
 
-<a id="freud-01-12-0035"></a>
-
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
 <!-- gw-order: 35 -->
@@ -398,8 +328,6 @@ Durch Behandlung von feinen Schnitten des in Chromsalzen gehärteten Zentralorga
 1884 A new histological method for the study of nerve-tracts in the brain and spinal chord
 
 <!-- id: freud-01-12-0036 -->
-
-<a id="freud-01-12-0036"></a>
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
@@ -410,8 +338,6 @@ Durch Behandlung von feinen Schnitten des in Chromsalzen gehärteten Zentralorga
 
 <!-- id: freud-01-12-0037 -->
 
-<a id="freud-01-12-0037"></a>
-
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
 <!-- gw-order: 37 -->
@@ -420,8 +346,6 @@ Durch Behandlung von feinen Schnitten des in Chromsalzen gehärteten Zentralorga
 Wie VII
 
 <!-- id: freud-01-12-0038 -->
-
-<a id="freud-01-12-0038"></a>
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
@@ -432,8 +356,6 @@ Wie VII
 
 <!-- id: freud-01-12-0039 -->
 
-<a id="freud-01-12-0039"></a>
-
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
 <!-- gw-order: 39 -->
@@ -442,8 +364,6 @@ Wie VII
 1884 Ein Fall von Hirnblutung mit indirekten basalen Herdsymptomen bei Scorbut
 
 <!-- id: freud-01-12-0040 -->
-
-<a id="freud-01-12-0040"></a>
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
@@ -454,8 +374,6 @@ Wie VII
 
 <!-- id: freud-01-12-0041 -->
 
-<a id="freud-01-12-0041"></a>
-
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
 <!-- gw-order: 41 -->
@@ -464,8 +382,6 @@ Wie VII
 Mitteilung eines unter kontinuierlicher Beobachtung rapid verlaufenden Falles von Hirnblutung bei Scorbut und Erklärung von dessen Symptomen mit Bezug auf die Wernicke’sche Lehre von der indirekten Wirkung der Herdläsionen.
 
 <!-- id: freud-01-12-0042 -->
-
-<a id="freud-01-12-0042"></a>
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
@@ -476,8 +392,6 @@ Mitteilung eines unter kontinuierlicher Beobachtung rapid verlaufenden Falles vo
 
 <!-- id: freud-01-12-0043 -->
 
-<a id="freud-01-12-0043"></a>
-
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
 <!-- gw-order: 43 -->
@@ -486,8 +400,6 @@ Mitteilung eines unter kontinuierlicher Beobachtung rapid verlaufenden Falles vo
 1884 Über Coca
 
 <!-- id: freud-01-12-0044 -->
-
-<a id="freud-01-12-0044"></a>
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: read -->
@@ -498,8 +410,6 @@ Mitteilung eines unter kontinuierlicher Beobachtung rapid verlaufenden Falles vo
 
 <!-- id: freud-01-12-0045 -->
 
-<a id="freud-01-12-0045"></a>
-
 <!-- gw-pages: 466,467 -->
 <!-- gw-status: read -->
 <!-- gw-order: 45 -->
@@ -508,8 +418,6 @@ Mitteilung eines unter kontinuierlicher Beobachtung rapid verlaufenden Falles vo
 Das von Niemann dargestellte Alkaloïd der Cocapflanze hatte damals noch wenig Beachtung für ärztliche Zwecke gefunden. Meine Arbeit brachte botanische und historische Notizen über die Cocapflanze nach den Angaben der Autoren, bestätigte durch Versuche an normalen Menschen die merkwürdige, stimulierende, Hunger, Durst und Schlaf aufhebende Wirkung des Cocaïns und bemühte sich, Indikationen für die therapeutische Anwendung des Mittels aufzustellen.
 
 <!-- id: freud-01-12-0046 -->
-
-<a id="freud-01-12-0046"></a>
 
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
@@ -520,8 +428,6 @@ Von diesen Indikationen ist der Hinweis auf die Brauchbarkeit des Cocaïns bei d
 
 <!-- id: freud-01-12-0047 -->
 
-<a id="freud-01-12-0047"></a>
-
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
 <!-- gw-order: 47 -->
@@ -530,8 +436,6 @@ Von diesen Indikationen ist der Hinweis auf die Brauchbarkeit des Cocaïns bei d
 ## X
 
 <!-- id: freud-01-12-0048 -->
-
-<a id="freud-01-12-0048"></a>
 
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
@@ -542,8 +446,6 @@ Von diesen Indikationen ist der Hinweis auf die Brauchbarkeit des Cocaïns bei d
 
 <!-- id: freud-01-12-0049 -->
 
-<a id="freud-01-12-0049"></a>
-
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
 <!-- gw-order: 49 -->
@@ -552,8 +454,6 @@ Von diesen Indikationen ist der Hinweis auf die Brauchbarkeit des Cocaïns bei d
 (Aus: Wiener med. Wochenschr. 1885, Nr.5.)
 
 <!-- id: freud-01-12-0050 -->
-
-<a id="freud-01-12-0050"></a>
 
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
@@ -564,8 +464,6 @@ Dynamometrischer Nachweis der Steigerung der motorischen Kraft während der Coca
 
 <!-- id: freud-01-12-0051 -->
 
-<a id="freud-01-12-0051"></a>
-
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
 <!-- gw-order: 51 -->
@@ -574,8 +472,6 @@ Dynamometrischer Nachweis der Steigerung der motorischen Kraft während der Coca
 ## XI
 
 <!-- id: freud-01-12-0052 -->
-
-<a id="freud-01-12-0052"></a>
 
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
@@ -586,8 +482,6 @@ Dynamometrischer Nachweis der Steigerung der motorischen Kraft während der Coca
 
 <!-- id: freud-01-12-0053 -->
 
-<a id="freud-01-12-0053"></a>
-
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
 <!-- gw-order: 53 -->
@@ -596,8 +490,6 @@ Dynamometrischer Nachweis der Steigerung der motorischen Kraft während der Coca
 (Aus: Neurolog. Centralbl. 1885, Nr. 12.)
 
 <!-- id: freud-01-12-0054 -->
-
-<a id="freud-01-12-0054"></a>
 
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
@@ -608,8 +500,6 @@ Kurze Angaben über den Verlauf der Acusticuswurzeln und den Zusammenhang der Ol
 
 <!-- id: freud-01-12-0055 -->
 
-<a id="freud-01-12-0055"></a>
-
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
 <!-- gw-order: 55 -->
@@ -618,8 +508,6 @@ Kurze Angaben über den Verlauf der Acusticuswurzeln und den Zusammenhang der Ol
 ## XII
 
 <!-- id: freud-01-12-0056 -->
-
-<a id="freud-01-12-0056"></a>
 
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
@@ -630,8 +518,6 @@ Kurze Angaben über den Verlauf der Acusticuswurzeln und den Zusammenhang der Ol
 
 <!-- id: freud-01-12-0057 -->
 
-<a id="freud-01-12-0057"></a>
-
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
 <!-- gw-order: 57 -->
@@ -640,8 +526,6 @@ Kurze Angaben über den Verlauf der Acusticuswurzeln und den Zusammenhang der Ol
 (Aus: Wiener med. Wochenschr. 1885, Nr. 13 u. 14.)
 
 <!-- id: freud-01-12-0058 -->
-
-<a id="freud-01-12-0058"></a>
 
 <!-- gw-pages: 467,468 -->
 <!-- gw-status: read -->
@@ -652,8 +536,6 @@ Die Kombination von bilateraler Muskelatrophie, eben solcher Sensibilitätsstör
 
 <!-- id: freud-01-12-0059 -->
 
-<a id="freud-01-12-0059"></a>
-
 <!-- gw-pages: 469 -->
 <!-- gw-status: read -->
 <!-- gw-order: 59 -->
@@ -662,8 +544,6 @@ Die Kombination von bilateraler Muskelatrophie, eben solcher Sensibilitätsstör
 ## B. SEIT ERLANGUNG DER DOCENTUR
 
 <!-- id: freud-01-12-0060 -->
-
-<a id="freud-01-12-0060"></a>
 
 <!-- gw-pages: 469 -->
 <!-- gw-status: read -->
@@ -674,8 +554,6 @@ Die Kombination von bilateraler Muskelatrophie, eben solcher Sensibilitätsstör
 
 <!-- id: freud-01-12-0061 -->
 
-<a id="freud-01-12-0061"></a>
-
 <!-- gw-pages: 469 -->
 <!-- gw-status: read -->
 <!-- gw-order: 61 -->
@@ -684,8 +562,6 @@ Die Kombination von bilateraler Muskelatrophie, eben solcher Sensibilitätsstör
 1886 Akute multiple Neuritis der spinalen und Hirnnerven
 
 <!-- id: freud-01-12-0062 -->
-
-<a id="freud-01-12-0062"></a>
 
 <!-- gw-pages: 469 -->
 <!-- gw-status: read -->
@@ -696,8 +572,6 @@ Die Kombination von bilateraler Muskelatrophie, eben solcher Sensibilitätsstör
 
 <!-- id: freud-01-12-0063 -->
 
-<a id="freud-01-12-0063"></a>
-
 <!-- gw-pages: 469 -->
 <!-- gw-status: read -->
 <!-- gw-order: 63 -->
@@ -706,8 +580,6 @@ Die Kombination von bilateraler Muskelatrophie, eben solcher Sensibilitätsstör
 Ein 18jähriger Mann erkrankt fieberlos unter Allgemeinerscheinungen und ziehenden Schmerzen in Brust und Beinen. Er zeigt zunächst die Symptome einer Endocarditis, später steigern sich die Schmerzen, es tritt Druckempfindlichkeit der Wirbelsäule auf, regionäre Druckempfindlichkeit der Haut, Muskeln und Nervenstämme in der Weise, daß die Affektion um Extremitätenbezirke weiterschreitet. Reflexsteigerung, Schweißausbrüche, lokale Abmagerung, endlich Doppeltsehen, Schlingstörung, Gesichtsparese, Heiserkeit. Am Ende Fieber, hochgradige Pulsbeschleunigung, Lungenaffektion. Die während des Krankheitsverlaufes auf akute multiple Neuritis gestellte Diagnose wurde durch den Sektionsbefund bestätigt, welcher ergab, daß sämtliche spinale Nerven in ihren Scheiden injiziert, graurot, wie aufgebündelt waren. Ähnliche Veränderungen an den Hirnnerven. Endocarditis. — Nach der Mitteilung des Obduzenten der erste Sektionsbefund von Polyneuritis in dieser Stadt.
 
 <!-- id: freud-01-12-0064 -->
-
-<a id="freud-01-12-0064"></a>
 
 <!-- gw-pages: 470 -->
 <!-- gw-status: read -->
@@ -718,8 +590,6 @@ Ein 18jähriger Mann erkrankt fieberlos unter Allgemeinerscheinungen und ziehend
 
 <!-- id: freud-01-12-0065 -->
 
-<a id="freud-01-12-0065"></a>
-
 <!-- gw-pages: 470 -->
 <!-- gw-status: read -->
 <!-- gw-order: 65 -->
@@ -728,8 +598,6 @@ Ein 18jähriger Mann erkrankt fieberlos unter Allgemeinerscheinungen und ziehend
 1886 Über die Beziehung des Strickkörpers zum Hinterstrang und Hinterstrangskern nebst Bemerkungen über zwei Felder der Oblongata
 
 <!-- id: freud-01-12-0066 -->
-
-<a id="freud-01-12-0066"></a>
 
 <!-- gw-pages: 470 -->
 <!-- gw-status: read -->
@@ -740,8 +608,6 @@ Ein 18jähriger Mann erkrankt fieberlos unter Allgemeinerscheinungen und ziehend
 
 <!-- id: freud-01-12-0067 -->
 
-<a id="freud-01-12-0067"></a>
-
 <!-- gw-pages: 470 -->
 <!-- gw-status: read -->
 <!-- gw-order: 67 -->
@@ -750,8 +616,6 @@ Ein 18jähriger Mann erkrankt fieberlos unter Allgemeinerscheinungen und ziehend
 Aus: Neurolog. Centralbl. 1886. Nr. 6.)
 
 <!-- id: freud-01-12-0068 -->
-
-<a id="freud-01-12-0068"></a>
 
 <!-- gw-pages: 470 -->
 <!-- gw-status: read -->
@@ -762,8 +626,6 @@ Durch das Studium markunfertiger Präparate läßt sich das Corpus restiforme in
 
 <!-- id: freud-01-12-0069 -->
 
-<a id="freud-01-12-0069"></a>
-
 <!-- gw-pages: 470 -->
 <!-- gw-status: read -->
 <!-- gw-order: 69 -->
@@ -772,8 +634,6 @@ Durch das Studium markunfertiger Präparate läßt sich das Corpus restiforme in
 ## XV
 
 <!-- id: freud-01-12-0070 -->
-
-<a id="freud-01-12-0070"></a>
 
 <!-- gw-pages: 470 -->
 <!-- gw-status: read -->
@@ -784,8 +644,6 @@ Durch das Studium markunfertiger Präparate läßt sich das Corpus restiforme in
 
 <!-- id: freud-01-12-0071 -->
 
-<a id="freud-01-12-0071"></a>
-
 <!-- gw-pages: 470 -->
 <!-- gw-status: read -->
 <!-- gw-order: 71 -->
@@ -794,8 +652,6 @@ Durch das Studium markunfertiger Präparate läßt sich das Corpus restiforme in
 (Aus Monatsschrift für Ohrenheilkunde 1886, Nr. 8 u. 9.)
 
 <!-- id: freud-01-12-0072 -->
-
-<a id="freud-01-12-0072"></a>
 
 <!-- gw-pages: 470,471 -->
 <!-- gw-status: read -->
@@ -806,8 +662,6 @@ Beschreibung des Acusticusursprunges nach Präparaten vom menschlichen Fötus, e
 
 <!-- id: freud-01-12-0073 -->
 
-<a id="freud-01-12-0073"></a>
-
 <!-- gw-pages: 471 -->
 <!-- gw-status: read -->
 <!-- gw-order: 73 -->
@@ -816,8 +670,6 @@ Beschreibung des Acusticusursprunges nach Präparaten vom menschlichen Fötus, e
 ## XVI
 
 <!-- id: freud-01-12-0074 -->
-
-<a id="freud-01-12-0074"></a>
 
 <!-- gw-pages: 471 -->
 <!-- gw-status: read -->
@@ -828,8 +680,6 @@ Beschreibung des Acusticusursprunges nach Präparaten vom menschlichen Fötus, e
 
 <!-- id: freud-01-12-0075 -->
 
-<a id="freud-01-12-0075"></a>
-
 <!-- gw-pages: 471 -->
 <!-- gw-status: read -->
 <!-- gw-order: 75 -->
@@ -838,8 +688,6 @@ Beschreibung des Acusticusursprunges nach Präparaten vom menschlichen Fötus, e
 Die Untersuchung des Sehorgans von Dozenten Dr. Königstein.
 
 <!-- id: freud-01-12-0076 -->
-
-<a id="freud-01-12-0076"></a>
 
 <!-- gw-pages: 471 -->
 <!-- gw-status: read -->
@@ -850,8 +698,6 @@ Die Untersuchung des Sehorgans von Dozenten Dr. Königstein.
 
 <!-- id: freud-01-12-0077 -->
 
-<a id="freud-01-12-0077"></a>
-
 <!-- gw-pages: 471 -->
 <!-- gw-status: read -->
 <!-- gw-order: 77 -->
@@ -860,8 +706,6 @@ Die Untersuchung des Sehorgans von Dozenten Dr. Königstein.
 Krankengeschichte eines 29jährigen Ciseleurs aus belasteter Familie, der, nach einem Streit mit seinem Bruder erkrankt, das Symptom der sensibeln und sensoriellen Hemianästhesie in klassischer Ausbildung demonstrieren läßt. — Gesichtsfeld- und Farbensinnsstörung beschrieben von Dr. Königstein.
 
 <!-- id: freud-01-12-0078 -->
-
-<a id="freud-01-12-0078"></a>
 
 <!-- gw-pages: 471 -->
 <!-- gw-status: read -->
@@ -872,8 +716,6 @@ Krankengeschichte eines 29jährigen Ciseleurs aus belasteter Familie, der, nach 
 
 <!-- id: freud-01-12-0079 -->
 
-<a id="freud-01-12-0079"></a>
-
 <!-- gw-pages: 471 -->
 <!-- gw-status: read -->
 <!-- gw-order: 79 -->
@@ -882,8 +724,6 @@ Krankengeschichte eines 29jährigen Ciseleurs aus belasteter Familie, der, nach 
 1887 Bemerkungen über Cocaïnsucht und Cocaïnfurcht
 
 <!-- id: freud-01-12-0080 -->
-
-<a id="freud-01-12-0080"></a>
 
 <!-- gw-pages: 471 -->
 <!-- gw-status: read -->
@@ -894,8 +734,6 @@ Mit Beziehung auf einen Vortrag W. A. Hammond’s.
 
 <!-- id: freud-01-12-0081 -->
 
-<a id="freud-01-12-0081"></a>
-
 <!-- gw-pages: 471 -->
 <!-- gw-status: read -->
 <!-- gw-order: 81 -->
@@ -904,8 +742,6 @@ Mit Beziehung auf einen Vortrag W. A. Hammond’s.
 (Aus: Wiener med. Wochenschr. 1887, Nr. 28.)
 
 <!-- id: freud-01-12-0082 -->
-
-<a id="freud-01-12-0082"></a>
 
 <!-- gw-pages: 471 -->
 <!-- gw-status: read -->
@@ -916,8 +752,6 @@ Die Anwendung des Cocaïns zur Erleichterung der Morphinabstinenz hatte den Miß
 
 <!-- id: freud-01-12-0083 -->
 
-<a id="freud-01-12-0083"></a>
-
 <!-- gw-pages: 472 -->
 <!-- gw-status: read -->
 <!-- gw-order: 83 -->
@@ -926,8 +760,6 @@ Die Anwendung des Cocaïns zur Erleichterung der Morphinabstinenz hatte den Miß
 ## XVIII
 
 <!-- id: freud-01-12-0084 -->
-
-<a id="freud-01-12-0084"></a>
 
 <!-- gw-pages: 472 -->
 <!-- gw-status: read -->
@@ -938,8 +770,6 @@ Die Anwendung des Cocaïns zur Erleichterung der Morphinabstinenz hatte den Miß
 
 <!-- id: freud-01-12-0085 -->
 
-<a id="freud-01-12-0085"></a>
-
 <!-- gw-pages: 472 -->
 <!-- gw-status: read -->
 <!-- gw-order: 85 -->
@@ -948,8 +778,6 @@ Die Anwendung des Cocaïns zur Erleichterung der Morphinabstinenz hatte den Miß
 (Aus: Wiener med. Wochenschr. 1888, Nr. 32 u. 33.)
 
 <!-- id: freud-01-12-0086 -->
-
-<a id="freud-01-12-0086"></a>
 
 <!-- gw-pages: 472 -->
 <!-- gw-status: read -->
@@ -960,8 +788,6 @@ Nachweis der halbseitigen Sehstörung bei zwei Kindern von 26 Monaten und $3\fra
 
 <!-- id: freud-01-12-0087 -->
 
-<a id="freud-01-12-0087"></a>
-
 <!-- gw-pages: 472 -->
 <!-- gw-status: read -->
 <!-- gw-order: 87 -->
@@ -970,8 +796,6 @@ Nachweis der halbseitigen Sehstörung bei zwei Kindern von 26 Monaten und $3\fra
 ## XIX
 
 <!-- id: freud-01-12-0088 -->
-
-<a id="freud-01-12-0088"></a>
 
 <!-- gw-pages: 472 -->
 <!-- gw-status: read -->
@@ -982,8 +806,6 @@ Nachweis der halbseitigen Sehstörung bei zwei Kindern von 26 Monaten und $3\fra
 
 <!-- id: freud-01-12-0089 -->
 
-<a id="freud-01-12-0089"></a>
-
 <!-- gw-pages: 472 -->
 <!-- gw-status: read -->
 <!-- gw-order: 89 -->
@@ -992,8 +814,6 @@ Nachweis der halbseitigen Sehstörung bei zwei Kindern von 26 Monaten und $3\fra
 Eine kritische Studie.
 
 <!-- id: freud-01-12-0090 -->
-
-<a id="freud-01-12-0090"></a>
 
 <!-- gw-pages: 472 -->
 <!-- gw-status: read -->
@@ -1004,8 +824,6 @@ Eine kritische Studie.
 
 <!-- id: freud-01-12-0091 -->
 
-<a id="freud-01-12-0091"></a>
-
 <!-- gw-pages: 472,473 -->
 <!-- gw-status: read -->
 <!-- gw-order: 91 -->
@@ -1014,8 +832,6 @@ Eine kritische Studie.
 Nachdem die Auffindung und topische Fixierung einer motorischen und einer sensorischen Aphasie (Broca und Wernicke) die festen Punkte für das Verständnis der cerebralen Sprachstörung gesichert hatten, unternahmen es die Autoren, auch die feinere Symptomatik der Aphasie auf Momente der Lokalisation zurückzuführen, und gelangten so zur Aufstellung einer Leitungsaphasie, subcorticaler und transcorticaler, motorischer wie sensorischer Formen. Gegen diese Auffassung der Sprachstörungen wendet sich die kritische Studie und versucht, anstatt der topischen funktionelle Momente zur Erklärung heranzuziehen. Die als subcortical und transcortical bezeichneten Formen sind nicht durch besondere Lokalisation der Läsion zu erklären, sondern durch Zustände verminderter Leitungsfähigkeit in den Sprachapparaten. In Wirklichkeit gibt es keine Aphasien durch subcorticale Läsion. Auch die Berechtigung, Zentrums- und Leitungsaphasie zu unterscheiden, wird bestritten. Das Sprachgebiet der Rinde stellt sich vielmehr dar als ein zusammenhängender Rindenbezirk, eingeschaltet zwischen den motorischen Rindenfeldern und denen des Nervus opticus und des Nervus acusticus, innerhalb dessen alle der Sprachfunktion dienenden Übertragungen und Verknüpfungen vor sich gehen. Die von der Hirnpathologie aufgedeckten, sogenannten Zentren der Sprache entsprechen bloß den Ecken dieses Sprachfeldes; sie sind funktionell vor den inneren Gebieten nicht ausgezeichnet, nur in Folge ihrer Lageverhältnisse zu den anstoßenden Hirnrindenzentren macht sich ihre Erkrankung durch deutlichere Anzeichen bemerkbar.
 
 <!-- id: freud-01-12-0092 -->
-
-<a id="freud-01-12-0092"></a>
 
 <!-- gw-pages: 473 -->
 <!-- gw-status: read -->
@@ -1026,8 +842,6 @@ Die Natur des hier abgehandelten Gegenstandes erforderte vielfach ein näheres E
 
 <!-- id: freud-01-12-0093 -->
 
-<a id="freud-01-12-0093"></a>
-
 <!-- gw-pages: 473 -->
 <!-- gw-status: read -->
 <!-- gw-order: 93 -->
@@ -1036,8 +850,6 @@ Die Natur des hier abgehandelten Gegenstandes erforderte vielfach ein näheres E
 ## XX
 
 <!-- id: freud-01-12-0094 -->
-
-<a id="freud-01-12-0094"></a>
 
 <!-- gw-pages: 473 -->
 <!-- gw-status: read -->
@@ -1048,8 +860,6 @@ Die Natur des hier abgehandelten Gegenstandes erforderte vielfach ein näheres E
 
 <!-- id: freud-01-12-0095 -->
 
-<a id="freud-01-12-0095"></a>
-
 <!-- gw-pages: 473 -->
 <!-- gw-status: read -->
 <!-- gw-order: 95 -->
@@ -1058,8 +868,6 @@ Die Natur des hier abgehandelten Gegenstandes erforderte vielfach ein näheres E
 (In Gemeinschaft mit Dr. O. Rie.)
 
 <!-- id: freud-01-12-0096 -->
-
-<a id="freud-01-12-0096"></a>
 
 <!-- gw-pages: 473 -->
 <!-- gw-status: read -->
@@ -1070,8 +878,6 @@ Die Natur des hier abgehandelten Gegenstandes erforderte vielfach ein näheres E
 
 <!-- id: freud-01-12-0097 -->
 
-<a id="freud-01-12-0097"></a>
-
 <!-- gw-pages: 473,474 -->
 <!-- gw-status: read -->
 <!-- gw-order: 97 -->
@@ -1080,8 +886,6 @@ Die Natur des hier abgehandelten Gegenstandes erforderte vielfach ein näheres E
 Monographische Darstellung dieser Affektion nach Studien am Material des von Kassowitz geleiteten I. öffentlichen Kinderkranken-Institutes in Wien. Sie behandelt in zehn Abschnitten: 1. Geschichte und Literatur der cerebralen Kinderlähmung; 2. 35 eigene Beobachtungen, die dann tabellarisch zusammengefasst und einzeln charakterisiert werden; 3. die Analyse der einzelnen Symptome des Krankheitsbildes; 4. die pathologische Anatomie; 5. die Beziehungen der Kinderlähmung zur Epilepsie; 6. zur Poliomyelitis infantilis; 7. die Differentialdiagnose und 8. die Therapie. Den Autoren eigentümlich ist die Aufstellung einer „choreatischen Parese“, welche sich durch besondere Charaktere des Auftretens und Verlaufes auszeichnet, und bei der die halbseitige Lähmung von Anfang an durch Hemichorea vertreten wird; ein Sektionsbefund (lobäre Sklerose in Folge von Embolie der A. cerebri media), erhoben in Paris an einer in der Iconographie de la Salpêtrière beschriebenen Kranken; die Betonung der engen Beziehungen zwischen Epilepsie und cerebraler Kinderlähmung, in Folge deren manche Fälle von anscheinender Epilepsie die Bezeichnung „Kinderlähmung ohne Lähmung“ beanspruchen können. In der viel umstrittenen Frage nach der Existenz einer Polioencephalitis acuta, welche die anatomische Grundlage der halbseitigen Cerebrallähmung bilden und eine volle Analogie mit der Poliomyelitis infantilis darstellen soll, sprechen sich die Autoren gegen diese Strümpell’sche Aufstellung aus, halten aber an der Erwartung fest, daß eine geänderte Auffassung der Poliomyelitis acuta infantilis deren Gleichstellung mit der Cerebrallähmung auf anderer Grundlage gestatten wird. Im therapeutischen Abschnitt werden die bisher publizierten Berichte über die hirnchirurgischen Eingriffe zur Heilung genuiner oder traumatischer Epilepsie gesammelt.
 
 <!-- id: freud-01-12-0098 -->
-
-<a id="freud-01-12-0098"></a>
 
 <!-- gw-pages: 474 -->
 <!-- gw-status: read -->
@@ -1092,8 +896,6 @@ Monographische Darstellung dieser Affektion nach Studien am Material des von Kas
 
 <!-- id: freud-01-12-0099 -->
 
-<a id="freud-01-12-0099"></a>
-
 <!-- gw-pages: 474 -->
 <!-- gw-status: read -->
 <!-- gw-order: 99 -->
@@ -1102,8 +904,6 @@ Monographische Darstellung dieser Affektion nach Studien am Material des von Kas
 1892/3 Ein Fall von hypnotischer Heilung nebst Bemerkungen über die Entstehung hysterischer Symptome durch den „Gegenwillen“
 
 <!-- id: freud-01-12-0100 -->
-
-<a id="freud-01-12-0100"></a>
 
 <!-- gw-pages: 474 -->
 <!-- gw-status: read -->
@@ -1114,8 +914,6 @@ Monographische Darstellung dieser Affektion nach Studien am Material des von Kas
 
 <!-- id: freud-01-12-0101 -->
 
-<a id="freud-01-12-0101"></a>
-
 <!-- gw-pages: 474,475 -->
 <!-- gw-status: read -->
 <!-- gw-order: 101 -->
@@ -1124,8 +922,6 @@ Monographische Darstellung dieser Affektion nach Studien am Material des von Kas
 Eine junge Frau war nach ihrer ersten Entbindung durch einen hysterischen Symptomkomplex (Appetitmangel, Schlaflosigkeit, Schmerzen in den Brüsten, Versiegen der Milchsekretion, Aufregung) genötigt worden, auf das Säugen des Kindes zu verzichten. Als sich diese Hindernisse nach einer zweiten Geburt neuerdings einstellten, gelang es, dieselben durch zweimalige tiefe Hypnotisierung mit Gegensuggestionen aufzuheben, so daß die Wöchnerin eine ausgezeichnete Nährmutter wurde. Derselbe Erfolg stellte sich ein Jahr später bei dem gleichen Anlasse nach neuerlichen zwei Hypnosen ein. Im Anschlusse Bemerkungen über die bei Hysterischen mögliche Realisierung peinlicher Kontrast- oder Angstvorstellungen, die der Normale zu hemmen vermag, und Zurückführung mehrerer Beobachtungen von Tic auf diesen Mechanismus des „Gegenwillens“.
 
 <!-- id: freud-01-12-0102 -->
-
-<a id="freud-01-12-0102"></a>
 
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
@@ -1136,8 +932,6 @@ Eine junge Frau war nach ihrer ersten Entbindung durch einen hysterischen Sympto
 
 <!-- id: freud-01-12-0103 -->
 
-<a id="freud-01-12-0103"></a>
-
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
 <!-- gw-order: 103 -->
@@ -1146,8 +940,6 @@ Eine junge Frau war nach ihrer ersten Entbindung durch einen hysterischen Sympto
 1893 Charcot
 
 <!-- id: freud-01-12-0104 -->
-
-<a id="freud-01-12-0104"></a>
 
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
@@ -1158,8 +950,6 @@ Eine junge Frau war nach ihrer ersten Entbindung durch einen hysterischen Sympto
 
 <!-- id: freud-01-12-0105 -->
 
-<a id="freud-01-12-0105"></a>
-
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
 <!-- gw-order: 105 -->
@@ -1168,8 +958,6 @@ Eine junge Frau war nach ihrer ersten Entbindung durch einen hysterischen Sympto
 Nachruf für den 1893 verstorbenen Meister der Neuropathologie, zu dessen Schülern der Verfasser sich zählt.
 
 <!-- id: freud-01-12-0106 -->
-
-<a id="freud-01-12-0106"></a>
 
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
@@ -1180,8 +968,6 @@ Nachruf für den 1893 verstorbenen Meister der Neuropathologie, zu dessen Schül
 
 <!-- id: freud-01-12-0107 -->
 
-<a id="freud-01-12-0107"></a>
-
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
 <!-- gw-order: 107 -->
@@ -1190,8 +976,6 @@ Nachruf für den 1893 verstorbenen Meister der Neuropathologie, zu dessen Schül
 1893 Über ein Symptom, das häufig die Enuresis nocturna der Kinder begleitet
 
 <!-- id: freud-01-12-0108 -->
-
-<a id="freud-01-12-0108"></a>
 
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
@@ -1202,8 +986,6 @@ Nachruf für den 1893 verstorbenen Meister der Neuropathologie, zu dessen Schül
 
 <!-- id: freud-01-12-0109 -->
 
-<a id="freud-01-12-0109"></a>
-
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
 <!-- gw-order: 109 -->
@@ -1212,8 +994,6 @@ Nachruf für den 1893 verstorbenen Meister der Neuropathologie, zu dessen Schül
 In etwa der Hälfte der Fälle findet man an den mit Enuresis behafteten Kindern eine in ihrer Bedeutung und in ihren Beziehungen unaufgeklärte Hypertonie der unteren Extremitäten.
 
 <!-- id: freud-01-12-0110 -->
-
-<a id="freud-01-12-0110"></a>
 
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
@@ -1224,8 +1004,6 @@ In etwa der Hälfte der Fälle findet man an den mit Enuresis behafteten Kindern
 
 <!-- id: freud-01-12-0111 -->
 
-<a id="freud-01-12-0111"></a>
-
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
 <!-- gw-order: 111 -->
@@ -1234,8 +1012,6 @@ In etwa der Hälfte der Fälle findet man an den mit Enuresis behafteten Kindern
 1893 Über den psychischen Mechanismus hysterischer Phänomene
 
 <!-- id: freud-01-12-0112 -->
-
-<a id="freud-01-12-0112"></a>
 
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
@@ -1246,8 +1022,6 @@ In etwa der Hälfte der Fälle findet man an den mit Enuresis behafteten Kindern
 
 <!-- id: freud-01-12-0113 -->
 
-<a id="freud-01-12-0113"></a>
-
 <!-- gw-pages: 475 -->
 <!-- gw-status: read -->
 <!-- gw-order: 113 -->
@@ -1256,8 +1030,6 @@ In etwa der Hälfte der Fälle findet man an den mit Enuresis behafteten Kindern
 (Neurolog. Centralbl. 1893 Nr. 1 u. 2.)
 
 <!-- id: freud-01-12-0114 -->
-
-<a id="freud-01-12-0114"></a>
 
 <!-- gw-pages: 475,476 -->
 <!-- gw-status: read -->
@@ -1268,8 +1040,6 @@ Der Mechanismus, auf welchen Charcot die hystero-traumatischen Lähmungen zurüc
 
 <!-- id: freud-01-12-0115 -->
 
-<a id="freud-01-12-0115"></a>
-
 <!-- gw-pages: 476 -->
 <!-- gw-status: read -->
 <!-- gw-order: 115 -->
@@ -1278,8 +1048,6 @@ Der Mechanismus, auf welchen Charcot die hystero-traumatischen Lähmungen zurüc
 Die Erinnerungen, welche sich als „pathogene“, als die Wurzeln der hysterischen Symptome erweisen, sind dem Kranken regelmäßig „unbewußt“ gewesen. Es scheint, daß sie sich durch dieses Unbewußtbleiben der Usur entzogen haben, welcher der psychische Inhalt sonst verfällt. Eine solche Usur geschieht auf dem Wege des „Abreagierens“. Die pathogenen Erinnerungen entgehen der Erledigung durch das Abreagieren, entweder weil die betreffenden Erlebnisse in besonderen psychischen Zuständen vorfallen, zu denen die Hysterischen an sich geneigt sind, oder weil sie von einem Affekt begleitet sind, welcher beim Hysterischen einen besonderen psychischen Zustand herstellt. Die Neigung zur „Bewußtseinsspaltung“ wird somit als das psychische Grundphänomen einer Hysterie hingestellt.
 
 <!-- id: freud-01-12-0116 -->
-
-<a id="freud-01-12-0116"></a>
 
 <!-- gw-pages: 477 -->
 <!-- gw-status: read -->
@@ -1290,8 +1058,6 @@ Die Erinnerungen, welche sich als „pathogene“, als die Wurzeln der hysterisc
 
 <!-- id: freud-01-12-0117 -->
 
-<a id="freud-01-12-0117"></a>
-
 <!-- gw-pages: 477 -->
 <!-- gw-status: read -->
 <!-- gw-order: 117 -->
@@ -1300,8 +1066,6 @@ Die Erinnerungen, welche sich als „pathogene“, als die Wurzeln der hysterisc
 1893 Zur Kenntnis der cerebralen Diplegien des Kindesalters (im Anschlusse an die Little’sche Krankheit)
 
 <!-- id: freud-01-12-0118 -->
-
-<a id="freud-01-12-0118"></a>
 
 <!-- gw-pages: 477 -->
 <!-- gw-status: read -->
@@ -1312,8 +1076,6 @@ Die Erinnerungen, welche sich als „pathogene“, als die Wurzeln der hysterisc
 
 <!-- id: freud-01-12-0119 -->
 
-<a id="freud-01-12-0119"></a>
-
 <!-- gw-pages: 477 -->
 <!-- gw-status: read -->
 <!-- gw-order: 119 -->
@@ -1322,8 +1084,6 @@ Die Erinnerungen, welche sich als „pathogene“, als die Wurzeln der hysterisc
 Ergänzung der unter XX angeführten „Klinischen Studie über die halbseitige Cerebrallähmung der Kinder“. In ähnlicher Anordnung wie dort werden hier Geschichte, pathologische Anatomie und Physiologie der Affektion behandelt, und die hierher gehörigen klinischen Bilder durch 53 eigene Beobachtungen erläutert. Es mußte aber außerdem der Umkreis der als „Cerebrale Diplegien“ zu bezeichnenden Formen gezogen und deren klinische Gemeinsamkeit dargetan werden. Der Verfasser hat angesichts der in der Literatur dieser Affektionen herrschenden Meinungsverschiedenheiten die Gesichtspunkte eines älteren Autors, Little, wieder aufgenommen und ist so zur Aufstellung von 4 Haupttypen gelangt, die als allgemeine Starre, paraplegische Starre, allgemeine Chorea und bilaterale Athetose, doppelseitige spastische Hemiplegie (spastische Diplegie) bezeichnet werden.
 
 <!-- id: freud-01-12-0120 -->
-
-<a id="freud-01-12-0120"></a>
 
 <!-- gw-pages: 477 -->
 <!-- gw-status: read -->
@@ -1334,8 +1094,6 @@ Unter die allgemeine Starre fallen die Formen, welche sonst den Namen „Little�
 
 <!-- id: freud-01-12-0121 -->
 
-<a id="freud-01-12-0121"></a>
-
 <!-- gw-pages: 477,478 -->
 <!-- gw-status: read -->
 <!-- gw-order: 121 -->
@@ -1344,8 +1102,6 @@ Unter die allgemeine Starre fallen die Formen, welche sonst den Namen „Little�
 Es werden die Beziehungen dieser klinischen Typen zu den hier als wirksam angenommenen, ätiologischen Momenten und zu den in ungenügender Anzahl erhobenen Sektionsbefunden erörtert, wobei sich folgende Sätze ergeben:
 
 <!-- id: freud-01-12-0122 -->
-
-<a id="freud-01-12-0122"></a>
 
 <!-- gw-pages: 478 -->
 <!-- gw-status: read -->
@@ -1356,8 +1112,6 @@ Die cerebralen Diplegien können nach ihrer Entstehung eingeteilt werden in a) c
 
 <!-- id: freud-01-12-0123 -->
 
-<a id="freud-01-12-0123"></a>
-
 <!-- gw-pages: 478 -->
 <!-- gw-status: read -->
 <!-- gw-order: 123 -->
@@ -1366,8 +1120,6 @@ Die cerebralen Diplegien können nach ihrer Entstehung eingeteilt werden in a) c
 Die pathologischen Befunde bei den Diplegien sind mannigfacher Art, im Allgemeinen die nämlichen wie bei den Hemiplegien; sie haben meist die Bedeutung von Endveränderungen, von denen uns der Rückschluß auf die Initialläsionen nicht regelmäßig gelingt. Sie gestatten in der Regel nicht die Entscheidung darüber, in welche ätiologische Kategorie ein Fall einzureihen ist. Auch ist man zumeist außer Stande, aus dem Sektionsbefunde die klinische Gestaltung zu erschließen, so daß die Annahme intimer und ausschließlicher Beziehungen zwischen klinischen Typen und anatomischen Veränderungen gleichfalls abzuweisen ist.
 
 <!-- id: freud-01-12-0124 -->
-
-<a id="freud-01-12-0124"></a>
 
 <!-- gw-pages: 478,479 -->
 <!-- gw-status: read -->
@@ -1378,8 +1130,6 @@ Die pathologische Physiologie der cerebralen Diplegien hat es wesentlich mit der
 
 <!-- id: freud-01-12-0125 -->
 
-<a id="freud-01-12-0125"></a>
-
 <!-- gw-pages: 479 -->
 <!-- gw-status: read -->
 <!-- gw-order: 125 -->
@@ -1388,8 +1138,6 @@ Die pathologische Physiologie der cerebralen Diplegien hat es wesentlich mit der
 Ein besonderer Abschnitt lenkt die Aufmerksamkeit auf die zahlreichen familiär und hereditär auftretenden Affektionen des Kindesalters, welche eine klinische Verwandtschaft mit den cerebralen Diplegien verraten.
 
 <!-- id: freud-01-12-0126 -->
-
-<a id="freud-01-12-0126"></a>
 
 <!-- gw-pages: 479 -->
 <!-- gw-status: read -->
@@ -1400,8 +1148,6 @@ Ein besonderer Abschnitt lenkt die Aufmerksamkeit auf die zahlreichen familiär 
 
 <!-- id: freud-01-12-0127 -->
 
-<a id="freud-01-12-0127"></a>
-
 <!-- gw-pages: 479 -->
 <!-- gw-status: read -->
 <!-- gw-order: 127 -->
@@ -1410,8 +1156,6 @@ Ein besonderer Abschnitt lenkt die Aufmerksamkeit auf die zahlreichen familiär 
 1893 Über familiäre Formen von cerebralen Diplegien
 
 <!-- id: freud-01-12-0128 -->
-
-<a id="freud-01-12-0128"></a>
 
 <!-- gw-pages: 479 -->
 <!-- gw-status: read -->
@@ -1422,8 +1166,6 @@ Ein besonderer Abschnitt lenkt die Aufmerksamkeit auf die zahlreichen familiär 
 
 <!-- id: freud-01-12-0129 -->
 
-<a id="freud-01-12-0129"></a>
-
 <!-- gw-pages: 479 -->
 <!-- gw-status: read -->
 <!-- gw-order: 129 -->
@@ -1432,8 +1174,6 @@ Ein besonderer Abschnitt lenkt die Aufmerksamkeit auf die zahlreichen familiär 
 Beobachtung zweier Brüder, $6\frac{1}{2}$ und 5 Jahre alt, die, von blutsverwandten Eltern stammend, ein kompliziertes Krankheitsbild, der eine seit Geburt, der andere seit dem zweiten Jahre allmählich entwickelt, darbieten. Die Symptome dieser familiären Affektion: seitlicher Nystagmus der Augen, Atrophia n. optici, Strabismus convergens alternans, monotone und wie skandierende Sprache, Intentionstremor der Arme, spastische Schwäche der Beine, dabei vorzügliche Intelligenz — geben Veranlassung, eine neue Affektion zu konstruieren, die als spastisches Gegenstück zur Friedreichschen Krankheit bezeichnet und unterdessen den familiären cerebralen Diplegien eingereiht wird. Die weitgehende Ähnlichkeit dieser Fälle mit den 1885 von Pelizaeus als multiple Sklerose beschriebenen wird hervorgehoben.
 
 <!-- id: freud-01-12-0130 -->
-
-<a id="freud-01-12-0130"></a>
 
 <!-- gw-pages: 480 -->
 <!-- gw-status: read -->
@@ -1444,8 +1184,6 @@ Beobachtung zweier Brüder, $6\frac{1}{2}$ und 5 Jahre alt, die, von blutsverwan
 
 <!-- id: freud-01-12-0131 -->
 
-<a id="freud-01-12-0131"></a>
-
 <!-- gw-pages: 480 -->
 <!-- gw-status: read -->
 <!-- gw-order: 131 -->
@@ -1454,8 +1192,6 @@ Beobachtung zweier Brüder, $6\frac{1}{2}$ und 5 Jahre alt, die, von blutsverwan
 1893 Les diplégies cérébrales infantiles
 
 <!-- id: freud-01-12-0132 -->
-
-<a id="freud-01-12-0132"></a>
 
 <!-- gw-pages: 480 -->
 <!-- gw-status: read -->
@@ -1466,8 +1202,6 @@ Beobachtung zweier Brüder, $6\frac{1}{2}$ und 5 Jahre alt, die, von blutsverwan
 
 <!-- id: freud-01-12-0133 -->
 
-<a id="freud-01-12-0133"></a>
-
 <!-- gw-pages: 480 -->
 <!-- gw-status: read -->
 <!-- gw-order: 133 -->
@@ -1476,8 +1210,6 @@ Beobachtung zweier Brüder, $6\frac{1}{2}$ und 5 Jahre alt, die, von blutsverwan
 Zusammenfassung der Ergebnisse aus der unter XXV angeführten Monographie.
 
 <!-- id: freud-01-12-0134 -->
-
-<a id="freud-01-12-0134"></a>
 
 <!-- gw-pages: 480 -->
 <!-- gw-status: read -->
@@ -1488,8 +1220,6 @@ Zusammenfassung der Ergebnisse aus der unter XXV angeführten Monographie.
 
 <!-- id: freud-01-12-0135 -->
 
-<a id="freud-01-12-0135"></a>
-
 <!-- gw-pages: 480 -->
 <!-- gw-status: read -->
 <!-- gw-order: 135 -->
@@ -1498,8 +1228,6 @@ Zusammenfassung der Ergebnisse aus der unter XXV angeführten Monographie.
 1893 Quelques considérations pour une étude comparative des paralysies motrices organiques et hystériques
 
 <!-- id: freud-01-12-0136 -->
-
-<a id="freud-01-12-0136"></a>
 
 <!-- gw-pages: 480 -->
 <!-- gw-status: read -->
@@ -1510,8 +1238,6 @@ Zusammenfassung der Ergebnisse aus der unter XXV angeführten Monographie.
 
 <!-- id: freud-01-12-0137 -->
 
-<a id="freud-01-12-0137"></a>
-
 <!-- gw-pages: 480 -->
 <!-- gw-status: read -->
 <!-- gw-order: 137 -->
@@ -1520,8 +1246,6 @@ Zusammenfassung der Ergebnisse aus der unter XXV angeführten Monographie.
 Eine unter dem Einflusse Charcot’s angestellte Vergleichung organischer und hysterischer Lähmungen, um hieraus zu Gesichtspunkten über das Wesen der hysterischen Affektion zu gelangen. Die organische Lähmung ist entweder eine peripherisch-spinale oder eine cerebrale; erstere, die mit Bezug auf Ausführungen der kritischen Studie über die Aphasien Projektionslähmung genannt wird, ist eine Lähmung im Detail, letztere, die Repräsentationslähmung, eine Lähmung en masse. Die Hysterie ahmt nur die letztere Kategorie von Lähmung nach, besitzt aber eine besondere Freiheit der Spezialisierung, welche sie den Projektionslähmungen annähert; sie kann die Lähmungsgebiete, die sich bei corticaler Affektion regelmäßig ergeben, dissociieren. Die hysterische Lähmung zeigt die Neigung zur excessiven Ausbildung, sie kann höchst intensiv und dabei doch streng auf ein kleines Gebiet beschränkt sein, während die corticale Lähmung mit der Steigerung ihrer Intensität regelmäßig ihre Ausdehnung vergrößert. Die Sensibilität zeigt bei beiden Arten von Lähmung ein geradezu gegensätzliches Verhalten.
 
 <!-- id: freud-01-12-0138 -->
-
-<a id="freud-01-12-0138"></a>
 
 <!-- gw-pages: 480,481 -->
 <!-- gw-status: read -->
@@ -1532,8 +1256,6 @@ Die speziellen Charaktere der corticalen Lähmung sind durch die Eigentümlichke
 
 <!-- id: freud-01-12-0139 -->
 
-<a id="freud-01-12-0139"></a>
-
 <!-- gw-pages: 481 -->
 <!-- gw-status: read -->
 <!-- gw-order: 139 -->
@@ -1542,8 +1264,6 @@ Die speziellen Charaktere der corticalen Lähmung sind durch die Eigentümlichke
 ## XXIX
 
 <!-- id: freud-01-12-0140 -->
-
-<a id="freud-01-12-0140"></a>
 
 <!-- gw-pages: 481 -->
 <!-- gw-status: read -->
@@ -1554,8 +1274,6 @@ Die speziellen Charaktere der corticalen Lähmung sind durch die Eigentümlichke
 
 <!-- id: freud-01-12-0141 -->
 
-<a id="freud-01-12-0141"></a>
-
 <!-- gw-pages: 481 -->
 <!-- gw-status: read -->
 <!-- gw-order: 141 -->
@@ -1564,8 +1282,6 @@ Die speziellen Charaktere der corticalen Lähmung sind durch die Eigentümlichke
 Versuch einer psychologischen Theorie der aquirierten Hysterie, vieler Phobien und Zwangsvorstellungen und gewisser halluzinatorischer Psychosen.
 
 <!-- id: freud-01-12-0142 -->
-
-<a id="freud-01-12-0142"></a>
 
 <!-- gw-pages: 481 -->
 <!-- gw-status: read -->
@@ -1576,8 +1292,6 @@ Versuch einer psychologischen Theorie der aquirierten Hysterie, vieler Phobien u
 
 <!-- id: freud-01-12-0143 -->
 
-<a id="freud-01-12-0143"></a>
-
 <!-- gw-pages: 481 -->
 <!-- gw-status: read -->
 <!-- gw-order: 143 -->
@@ -1586,8 +1300,6 @@ Versuch einer psychologischen Theorie der aquirierten Hysterie, vieler Phobien u
 Die erste einer nun folgenden Reihe von kurzen Abhandlungen, welche sich die Aufgabe stellen, für eine in Bearbeitung begriffene Gesamtdarstellung der Neurosen auf neuer Grundlage vorzubereiten.
 
 <!-- id: freud-01-12-0144 -->
-
-<a id="freud-01-12-0144"></a>
 
 <!-- gw-pages: 481,482 -->
 <!-- gw-status: read -->
@@ -1598,8 +1310,6 @@ Die Bewußtseinsspaltung der Hysterie ist kein primärer, auf degenerativer Schw
 
 <!-- id: freud-01-12-0145 -->
 
-<a id="freud-01-12-0145"></a>
-
 <!-- gw-pages: 482 -->
 <!-- gw-status: read -->
 <!-- gw-order: 145 -->
@@ -1608,8 +1318,6 @@ Die Bewußtseinsspaltung der Hysterie ist kein primärer, auf degenerativer Schw
 ## XXX
 
 <!-- id: freud-01-12-0146 -->
-
-<a id="freud-01-12-0146"></a>
 
 <!-- gw-pages: 482 -->
 <!-- gw-status: read -->
@@ -1620,8 +1328,6 @@ Die Bewußtseinsspaltung der Hysterie ist kein primärer, auf degenerativer Schw
 
 <!-- id: freud-01-12-0147 -->
 
-<a id="freud-01-12-0147"></a>
-
 <!-- gw-pages: 482 -->
 <!-- gw-status: read -->
 <!-- gw-order: 147 -->
@@ -1630,8 +1336,6 @@ Die Bewußtseinsspaltung der Hysterie ist kein primärer, auf degenerativer Schw
 (Aus: Revue neurologique III, 1895, Nr. 2.)
 
 <!-- id: freud-01-12-0148 -->
-
-<a id="freud-01-12-0148"></a>
 
 <!-- gw-pages: 482 -->
 <!-- gw-status: read -->
@@ -1642,8 +1346,6 @@ Obsessionen und Phobien sind als selbstständige neurotische Affektionen von der
 
 <!-- id: freud-01-12-0149 -->
 
-<a id="freud-01-12-0149"></a>
-
 <!-- gw-pages: 482 -->
 <!-- gw-status: read -->
 <!-- gw-order: 149 -->
@@ -1652,8 +1354,6 @@ Obsessionen und Phobien sind als selbstständige neurotische Affektionen von der
 ## XXXI
 
 <!-- id: freud-01-12-0150 -->
-
-<a id="freud-01-12-0150"></a>
 
 <!-- gw-pages: 482 -->
 <!-- gw-status: read -->
@@ -1664,8 +1364,6 @@ Obsessionen und Phobien sind als selbstständige neurotische Affektionen von der
 
 <!-- id: freud-01-12-0151 -->
 
-<a id="freud-01-12-0151"></a>
-
 <!-- gw-pages: 482 -->
 <!-- gw-status: read -->
 <!-- gw-order: 151 -->
@@ -1674,8 +1372,6 @@ Obsessionen und Phobien sind als selbstständige neurotische Affektionen von der
 (In Gemeinschaft mit Dr. J. Breuer.)
 
 <!-- id: freud-01-12-0152 -->
-
-<a id="freud-01-12-0152"></a>
 
 <!-- gw-pages: 482 -->
 <!-- gw-status: read -->
@@ -1686,8 +1382,6 @@ Obsessionen und Phobien sind als selbstständige neurotische Affektionen von der
 
 <!-- id: freud-01-12-0153 -->
 
-<a id="freud-01-12-0153"></a>
-
 <!-- gw-pages: 482,483 -->
 <!-- gw-status: read -->
 <!-- gw-order: 153 -->
@@ -1696,8 +1390,6 @@ Obsessionen und Phobien sind als selbstständige neurotische Affektionen von der
 Dieses Buch enthält die Ausführung des in der vorläufigen Mitteilung XXIV aufgestellten Themas vom psychischen Mechanismus hysterischer Phänomene. Obwohl aus gemeinsamer Arbeit der beiden Autoren hervorgegangen, zerfällt es doch in einzelne Aufsätze, von denen vier ausführliche Krankengeschichten samt ihren Epikrisen und ein Versuch „Zur Psychotherapie der Hysterie“ meinen Anteil darstellen. Im Inhalte des Buches wird energischer als in der „vorläufigen Mitteilung“ die ätiologische Rolle des sexuellen Momentes betont, auch der Begriff der „Konversion“ zur Aufklärung der hysterischen Symptombildung verwendet. Der Aufsatz über Psychotherapie bemüht sich, einen Einblick in die Technik des psychoanalytischen Verfahrens zu geben, welches allein zur Erforschung des unbewußten psychischen Inhaltes führen kann, und von dessen Anwendung auch wichtige psychologische Aufklärungen erwartet werden.
 
 <!-- id: freud-01-12-0154 -->
-
-<a id="freud-01-12-0154"></a>
 
 <!-- gw-pages: 483 -->
 <!-- gw-status: read -->
@@ -1708,8 +1400,6 @@ Dieses Buch enthält die Ausführung des in der vorläufigen Mitteilung XXIV auf
 
 <!-- id: freud-01-12-0155 -->
 
-<a id="freud-01-12-0155"></a>
-
 <!-- gw-pages: 483 -->
 <!-- gw-status: read -->
 <!-- gw-order: 155 -->
@@ -1718,8 +1408,6 @@ Dieses Buch enthält die Ausführung des in der vorläufigen Mitteilung XXIV auf
 1895 Über die Berechtigung von Neurasthenie einen bestimmten Symptomenkomplex als „Angstneurose“ abzutrennen
 
 <!-- id: freud-01-12-0156 -->
-
-<a id="freud-01-12-0156"></a>
 
 <!-- gw-pages: 483 -->
 <!-- gw-status: read -->
@@ -1730,8 +1418,6 @@ Dieses Buch enthält die Ausführung des in der vorläufigen Mitteilung XXIV auf
 
 <!-- id: freud-01-12-0157 -->
 
-<a id="freud-01-12-0157"></a>
-
 <!-- gw-pages: 483,484 -->
 <!-- gw-status: read -->
 <!-- gw-order: 157 -->
@@ -1740,8 +1426,6 @@ Dieses Buch enthält die Ausführung des in der vorläufigen Mitteilung XXIV auf
 Das Zusammentreffen einer konstanten Gruppierung der Symptome mit einer besonderen ätiologischen Bedingung gestattet es, aus dem Sammelgebiet „Neurasthenie“ einen Komplex herauszugreifen, welcher den Namen Angstneurose verdient, weil dessen sämtliche Bestandteile sich aus dem Symptom der Angst ergeben. Dieselben sind entweder direkt als „Äußerungen der Angst oder als Rudimente und Aequivalente von solchen aufzufassen (E. Hecker), und stehen oft in polarem Gegensatze zu den Symptomen, welche die eigentliche Neurasthenie konstituieren. Auch die Aetiologie der beiden Neurosen weist auf solchen Gegensatz hin. Während die echte Neurasthenie nach spontanen Pollutionen entsteht oder durch Masturbation erworben wird, gehören zur Aetiologie der Angstneurose solche Momente, die einer Zurückhaltung sexueller Erregung entsprechen wie: Abstinenz bei vorhandener Libido, frustrane Erregung und vor allem coitus interruptus. Die beiden so gesonderten Neurosen kommen im Leben zumeist kombiniert vor, doch sind auch reine Fälle sicherzustellen. Wo man eine solche gemischte Neurose der Analyse unterzieht, kann man die Vermengung mehrerer spezifischer Aetiologien nachweisen.
 
 <!-- id: freud-01-12-0158 -->
-
-<a id="freud-01-12-0158"></a>
 
 <!-- gw-pages: 484 -->
 <!-- gw-status: read -->
@@ -1752,8 +1436,6 @@ Ein Versuch, eine Theorie der Angstneurose zu erreichen, führt zur Formel, ihr 
 
 <!-- id: freud-01-12-0159 -->
 
-<a id="freud-01-12-0159"></a>
-
 <!-- gw-pages: 484 -->
 <!-- gw-status: read -->
 <!-- gw-order: 159 -->
@@ -1762,8 +1444,6 @@ Ein Versuch, eine Theorie der Angstneurose zu erreichen, führt zur Formel, ihr 
 ## XXXIII
 
 <!-- id: freud-01-12-0160 -->
-
-<a id="freud-01-12-0160"></a>
 
 <!-- gw-pages: 484 -->
 <!-- gw-status: read -->
@@ -1774,8 +1454,6 @@ Ein Versuch, eine Theorie der Angstneurose zu erreichen, führt zur Formel, ihr 
 
 <!-- id: freud-01-12-0161 -->
 
-<a id="freud-01-12-0161"></a>
-
 <!-- gw-pages: 484 -->
 <!-- gw-status: read -->
 <!-- gw-order: 161 -->
@@ -1784,8 +1462,6 @@ Ein Versuch, eine Theorie der Angstneurose zu erreichen, führt zur Formel, ihr 
 (Aus: Wiener klin. Rundschau, 1895.)
 
 <!-- id: freud-01-12-0162 -->
-
-<a id="freud-01-12-0162"></a>
 
 <!-- gw-pages: 484,485 -->
 <!-- gw-status: read -->
@@ -1796,8 +1472,6 @@ Erwiderung auf Einwendungen Löwenfeld’s gegen den Inhalt der Abhandlung XXXII
 
 <!-- id: freud-01-12-0163 -->
 
-<a id="freud-01-12-0163"></a>
-
 <!-- gw-pages: 485 -->
 <!-- gw-status: read -->
 <!-- gw-order: 163 -->
@@ -1806,8 +1480,6 @@ Erwiderung auf Einwendungen Löwenfeld’s gegen den Inhalt der Abhandlung XXXII
 ## XXXIV
 
 <!-- id: freud-01-12-0164 -->
-
-<a id="freud-01-12-0164"></a>
 
 <!-- gw-pages: 485 -->
 <!-- gw-status: read -->
@@ -1818,8 +1490,6 @@ Erwiderung auf Einwendungen Löwenfeld’s gegen den Inhalt der Abhandlung XXXII
 
 <!-- id: freud-01-12-0165 -->
 
-<a id="freud-01-12-0165"></a>
-
 <!-- gw-pages: 485 -->
 <!-- gw-status: read -->
 <!-- gw-order: 165 -->
@@ -1828,8 +1498,6 @@ Erwiderung auf Einwendungen Löwenfeld’s gegen den Inhalt der Abhandlung XXXII
 (Aus Neurolog. Centralbl. 1895, Nr. 11.)
 
 <!-- id: freud-01-12-0166 -->
-
-<a id="freud-01-12-0166"></a>
 
 <!-- gw-pages: 485 -->
 <!-- gw-status: read -->
@@ -1840,8 +1508,6 @@ Selbstbeobachtung dieser harmlosen, wahrscheinlich auf lokale Neuritis zurückzu
 
 <!-- id: freud-01-12-0167 -->
 
-<a id="freud-01-12-0167"></a>
-
 <!-- gw-pages: 485 -->
 <!-- gw-status: read -->
 <!-- gw-order: 167 -->
@@ -1850,8 +1516,6 @@ Selbstbeobachtung dieser harmlosen, wahrscheinlich auf lokale Neuritis zurückzu
 ## XXXV
 
 <!-- id: freud-01-12-0168 -->
-
-<a id="freud-01-12-0168"></a>
 
 <!-- gw-pages: 485 -->
 <!-- gw-status: read -->
@@ -1862,8 +1526,6 @@ Selbstbeobachtung dieser harmlosen, wahrscheinlich auf lokale Neuritis zurückzu
 
 <!-- id: freud-01-12-0169 -->
 
-<a id="freud-01-12-0169"></a>
-
 <!-- gw-pages: 485 -->
 <!-- gw-status: read -->
 <!-- gw-order: 169 -->
@@ -1872,8 +1534,6 @@ Selbstbeobachtung dieser harmlosen, wahrscheinlich auf lokale Neuritis zurückzu
 (Aus: Neurolog. Centralbl. 1896, Nr. 10.)
 
 <!-- id: freud-01-12-0170 -->
-
-<a id="freud-01-12-0170"></a>
 
 <!-- gw-pages: 485 -->
 <!-- gw-status: read -->
@@ -1884,8 +1544,6 @@ Selbstbeobachtung dieser harmlosen, wahrscheinlich auf lokale Neuritis zurückzu
 
 <!-- id: freud-01-12-0171 -->
 
-<a id="freud-01-12-0171"></a>
-
 <!-- gw-pages: 485 -->
 <!-- gw-status: read -->
 <!-- gw-order: 171 -->
@@ -1894,8 +1552,6 @@ Selbstbeobachtung dieser harmlosen, wahrscheinlich auf lokale Neuritis zurückzu
 2&#46; Wesen und Mechanismus der Zwangsneurose. Zwangsvorstellungen sind jedesmal verwandelte, aus der Verdrängung wiederkehrende Vorwürfe, die sich immer auf eine sexuelle, mit Lust ausgeführte Aktion der Kinderzeit beziehen. Es wird der Verlauf dieser Wiederkehr des Verdrängten, und die Erfolge einer primären und sekundären Abwehrarbeit aufgezeigt.
 
 <!-- id: freud-01-12-0172 -->
-
-<a id="freud-01-12-0172"></a>
 
 <!-- gw-pages: 485,486 -->
 <!-- gw-status: read -->
@@ -1906,8 +1562,6 @@ Selbstbeobachtung dieser harmlosen, wahrscheinlich auf lokale Neuritis zurückzu
 
 <!-- id: freud-01-12-0173 -->
 
-<a id="freud-01-12-0173"></a>
-
 <!-- gw-pages: 486 -->
 <!-- gw-status: read -->
 <!-- gw-order: 173 -->
@@ -1916,8 +1570,6 @@ Selbstbeobachtung dieser harmlosen, wahrscheinlich auf lokale Neuritis zurückzu
 ## XXXVI
 
 <!-- id: freud-01-12-0174 -->
-
-<a id="freud-01-12-0174"></a>
 
 <!-- gw-pages: 486 -->
 <!-- gw-status: read -->
@@ -1928,8 +1580,6 @@ Selbstbeobachtung dieser harmlosen, wahrscheinlich auf lokale Neuritis zurückzu
 
 <!-- id: freud-01-12-0175 -->
 
-<a id="freud-01-12-0175"></a>
-
 <!-- gw-pages: 486 -->
 <!-- gw-status: read -->
 <!-- gw-order: 175 -->
@@ -1938,8 +1588,6 @@ Selbstbeobachtung dieser harmlosen, wahrscheinlich auf lokale Neuritis zurückzu
 (Aus: Wiener klin. Rundschau, 1896, Nr. 22 bis 26.)
 
 <!-- id: freud-01-12-0176 -->
-
-<a id="freud-01-12-0176"></a>
 
 <!-- gw-pages: 486 -->
 <!-- gw-status: read -->
@@ -1950,8 +1598,6 @@ Eingehendere Mitteilungen über die infantilen Sexualerlebnisse, die sich als Ae
 
 <!-- id: freud-01-12-0177 -->
 
-<a id="freud-01-12-0177"></a>
-
 <!-- gw-pages: 486 -->
 <!-- gw-status: read -->
 <!-- gw-order: 177 -->
@@ -1960,8 +1606,6 @@ Eingehendere Mitteilungen über die infantilen Sexualerlebnisse, die sich als Ae
 ## XXXVII
 
 <!-- id: freud-01-12-0178 -->
-
-<a id="freud-01-12-0178"></a>
 
 <!-- gw-pages: 486 -->
 <!-- gw-status: read -->
@@ -1972,8 +1616,6 @@ Eingehendere Mitteilungen über die infantilen Sexualerlebnisse, die sich als Ae
 
 <!-- id: freud-01-12-0179 -->
 
-<a id="freud-01-12-0179"></a>
-
 <!-- gw-pages: 486 -->
 <!-- gw-status: read -->
 <!-- gw-order: 179 -->
@@ -1982,8 +1624,6 @@ Eingehendere Mitteilungen über die infantilen Sexualerlebnisse, die sich als Ae
 (Aus: Revue neurologique T. IV, 1896, Nr. 6.)
 
 <!-- id: freud-01-12-0180 -->
-
-<a id="freud-01-12-0180"></a>
 
 <!-- gw-pages: 486,487 -->
 <!-- gw-status: read -->
@@ -1994,8 +1634,6 @@ Die bisherigen Resultate der Psychoanalyse betreffs der Aetiologie der Neurosen 
 
 <!-- id: freud-01-12-0181 -->
 
-<a id="freud-01-12-0181"></a>
-
 <!-- gw-pages: 487 -->
 <!-- gw-status: read -->
 <!-- gw-order: 181 -->
@@ -2004,8 +1642,6 @@ Die bisherigen Resultate der Psychoanalyse betreffs der Aetiologie der Neurosen 
 ## XXXVIII
 
 <!-- id: freud-01-12-0182 -->
-
-<a id="freud-01-12-0182"></a>
 
 <!-- gw-pages: 487 -->
 <!-- gw-status: read -->
@@ -2016,8 +1652,6 @@ Die bisherigen Resultate der Psychoanalyse betreffs der Aetiologie der Neurosen 
 
 <!-- id: freud-01-12-0183 -->
 
-<a id="freud-01-12-0183"></a>
-
 <!-- gw-pages: 487 -->
 <!-- gw-status: read -->
 <!-- gw-order: 183 -->
@@ -2026,8 +1660,6 @@ Die bisherigen Resultate der Psychoanalyse betreffs der Aetiologie der Neurosen 
 (Aus: Nothnagel’s Handbuch der speziellen Pathologie und Therapie, 1897, IX. Bd., II. T., II.Abt.)
 
 <!-- id: freud-01-12-0184 -->
-
-<a id="freud-01-12-0184"></a>
 
 <!-- gw-pages: 487,488 -->
 <!-- gw-status: read -->
@@ -2038,8 +1670,6 @@ Zusammenfassung der beiden 1891 und 1893 veröffentlichten Arbeiten über das gl
 
 <!-- id: freud-01-12-0185 -->
 
-<a id="freud-01-12-0185"></a>
-
 <!-- gw-pages: 488 -->
 <!-- gw-status: read -->
 <!-- gw-order: 185 -->
@@ -2048,8 +1678,6 @@ Zusammenfassung der beiden 1891 und 1893 veröffentlichten Arbeiten über das gl
 ## ANHANG
 
 <!-- id: freud-01-12-0186 -->
-
-<a id="freud-01-12-0186"></a>
 
 <!-- gw-pages: 488 -->
 <!-- gw-status: read -->
@@ -2060,8 +1688,6 @@ Zusammenfassung der beiden 1891 und 1893 veröffentlichten Arbeiten über das gl
 
 <!-- id: freud-01-12-0187 -->
 
-<a id="freud-01-12-0187"></a>
-
 <!-- gw-pages: 488 -->
 <!-- gw-status: read -->
 <!-- gw-order: 187 -->
@@ -2070,8 +1696,6 @@ Zusammenfassung der beiden 1891 und 1893 veröffentlichten Arbeiten über das gl
 1892 E. Rosénthal, Contribution à l’étude des diplégies cérébrales de l’enfance. Thèse de Lyon (Médaille d’argent).
 
 <!-- id: freud-01-12-0188 -->
-
-<a id="freud-01-12-0188"></a>
 
 <!-- gw-pages: 488 -->
 <!-- gw-status: read -->
@@ -2082,8 +1706,6 @@ Zusammenfassung der beiden 1891 und 1893 veröffentlichten Arbeiten über das gl
 
 <!-- id: freud-01-12-0189 -->
 
-<a id="freud-01-12-0189"></a>
-
 <!-- gw-pages: 488 -->
 <!-- gw-status: read -->
 <!-- gw-order: 189 -->
@@ -2092,8 +1714,6 @@ Zusammenfassung der beiden 1891 und 1893 veröffentlichten Arbeiten über das gl
 (Aus Kassowitz’ Beiträge zur Kinderheilkunde. N.F.IV.)
 
 <!-- id: freud-01-12-0190 -->
-
-<a id="freud-01-12-0190"></a>
 
 <!-- gw-pages: 488 -->
 <!-- gw-status: read -->
@@ -2104,8 +1724,6 @@ Zusammenfassung der beiden 1891 und 1893 veröffentlichten Arbeiten über das gl
 
 <!-- id: freud-01-12-0191 -->
 
-<a id="freud-01-12-0191"></a>
-
 <!-- gw-pages: 488 -->
 <!-- gw-status: read -->
 <!-- gw-order: 191 -->
@@ -2114,8 +1732,6 @@ Zusammenfassung der beiden 1891 und 1893 veröffentlichten Arbeiten über das gl
 1886 J. M. Charcot, Neue Vorlesungen über die Krankheiten des Nervensystems, insbesondere über Hysterie. Toeplitz &amp; Deuticke, Wien, 1886.
 
 <!-- id: freud-01-12-0192 -->
-
-<a id="freud-01-12-0192"></a>
 
 <!-- gw-pages: 488 -->
 <!-- gw-status: read -->
@@ -2126,8 +1742,6 @@ Zusammenfassung der beiden 1891 und 1893 veröffentlichten Arbeiten über das gl
 
 <!-- id: freud-01-12-0193 -->
 
-<a id="freud-01-12-0193"></a>
-
 <!-- gw-pages: 488 -->
 <!-- gw-status: read -->
 <!-- gw-order: 193 -->
@@ -2136,8 +1750,6 @@ Zusammenfassung der beiden 1891 und 1893 veröffentlichten Arbeiten über das gl
 1892 H. Bernheim, Neue Studien über Hypnotismus, Suggestion und Psychotherapie. Fr. Deuticke, Wien, 1892.
 
 <!-- id: freud-01-12-0194 -->
-
-<a id="freud-01-12-0194"></a>
 
 <!-- gw-pages: 488 -->
 <!-- gw-status: read -->

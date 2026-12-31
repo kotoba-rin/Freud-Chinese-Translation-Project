@@ -14,8 +14,6 @@ GW XII, 1–12 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n10/
 
 <!-- id: freud-12-01-0001 -->
 
-<a id="freud-12-01-0001"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XII, 1–12 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n10/
 Ich will gleich zum Eingang sagen, daß ich nicht eine intellektuelle Schwierigkeit meine, etwas, was die Psychoanalyse für das Verständnis des Empfängers (Hörers oder Lesers) unzugänglich macht, sondern eine affektive Schwierigkeit: etwas, wodurch sich die Psychoanalyse die Gefühle des Empfängers entfremdet, so daß er weniger geneigt wird, ihr Interesse oder Glauben zu schenken. Wie man merkt, kommen beiderlei Schwierigkeiten auf dasselbe hinaus. Wer für eine Sache nicht genug Sympathie aufbringen kann, wird sie auch nicht so leicht verstehen.
 
 <!-- id: freud-12-01-0002 -->
-
-<a id="freud-12-01-0002"></a>
 
 <!-- gw-pages: 3,4 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Aus Rücksicht auf den Leser, den ich mir noch als völlig unbeteiligt vorstelle
 
 <!-- id: freud-12-01-0003 -->
 
-<a id="freud-12-01-0003"></a>
-
 <!-- gw-pages: 4 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Aus Rücksicht auf den Leser, den ich mir noch als völlig unbeteiligt vorstelle
 Die Psychologie, die auf unseren Schulen gelehrt wird, gibt uns nur sehr wenig befriedigende Antworten, wenn wir sie nach den Problemen des Seelenlebens befragen. Auf keinem Gebiet sind aber ihre Auskünfte kümmerlicher als auf dem der Triebe.
 
 <!-- id: freud-12-01-0004 -->
-
-<a id="freud-12-01-0004"></a>
 
 <!-- gw-pages: 4 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Es bleibt uns überlassen, wie wir uns hier eine erste Orientierung schaffen wol
 
 <!-- id: freud-12-01-0005 -->
 
-<a id="freud-12-01-0005"></a>
-
 <!-- gw-pages: 4,5 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Es bleibt uns überlassen, wie wir uns hier eine erste Orientierung schaffen wol
 Auf dem Boden dieser Annahme machen wir dann die erste bedeutungsvolle Entdeckung. Wir erfahren, daß für das Verständnis der neurotischen Erkrankungen den Sexualtrieben die weitaus größere Bedeutung zukommt, daß die Neurosen sozusagen die spezifischen Erkrankungen der Sexualfunktion sind. Daß es von der Quantität der Libido und von der Möglichkeit, sie zu befriedigen und durch Befriedigung abzuführen, abhängt, ob ein Mensch überhaupt an einer Neurose erkrankt. Daß die Form der Erkrankung bestimmt wird durch die Art, wie der einzelne den Entwicklungsweg der Sexualfunktion zurückgelegt hat, oder, wie wir sagen, durch die Fixierungen, welche seine Libido im Laufe ihrer Entwicklung erfahren hat. Und daß wir in einer gewissen, nicht sehr einfachen Technik der psychischen Beeinflussung ein Mittel haben, manche Gruppen der Neurosen gleichzeitig aufzuklären und rückgängig zu machen. Den besten Erfolg hat unsere therapeutische Bemühung bei einer gewissen Klasse von Neurosen, die aus dem Konflikt zwischen den Ich-Trieben und den Sexualtrieben hervorgehen. Beim Menschen kommt es nämlich vor, daß die Anforderungen der Sexualtriebe, die ja weit über das Einzelwesen hinausgreifen, dem Ich als Gefahr erscheinen, die seine Selbsterhaltung oder seine Selbstachtung bedrohen. Dann setzt sich das Ich zur Wehr, versagt den Sexualtrieben die gewünschte Befriedigung, nötigt sie zu jenen Umwegen einer Ersatzbefriedigung, die sich als nervöse Symptome kundgeben.
 
 <!-- id: freud-12-01-0006 -->
-
-<a id="freud-12-01-0006"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Die psychoanalytische Therapie bringt es dann zustande, den Verdrängungsprozeß
 
 <!-- id: freud-12-01-0007 -->
 
-<a id="freud-12-01-0007"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Die psychoanalytische Therapie bringt es dann zustande, den Verdrängungsprozeß
 Während der therapeutischen Arbeit müssen wir uns um die Verteilung der Libido bei dem Kranken bekümmern, wir forschen nach, an welche Objektvorstellungen seine Libido gebunden ist, und machen sie frei, um sie dem Ich zur Verfügung zu stellen. Dabei sind wir dazu gekommen, uns ein sehr merkwürdiges Bild von der anfänglichen, der Urverteilung der Libido beim Menschen zu machen. Wir mußten annehmen, daß zu Beginn der individuellen Entwicklung alle Libido (alles erotische Streben, alle Liebesfähigkeit) an die eigene Person geknüpft ist, wie wir sagen, das eigene Ich besetzt. Erst später geschieht es in Anlehnung an die Befriedigung der großen Lebensbedürfnisse, daß die Libido vom Ich auf die äußeren Objekte überfließt, wodurch wir erst in die Lage kommen, die libidinösen Triebe als solche zu erkennen und von den Ich-Trieben zu unterscheiden. Von diesen Objekten kann die Libido wieder abgelöst und ins Ich zurückgezogen werden.
 
 <!-- id: freud-12-01-0008 -->
-
-<a id="freud-12-01-0008"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Den Zustand, in dem das Ich die Libido bei sich behält, heißen wir Narzißmus,
 
 <!-- id: freud-12-01-0009 -->
 
-<a id="freud-12-01-0009"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Den Zustand, in dem das Ich die Libido bei sich behält, heißen wir Narzißmus,
 Wir schreiben also dem Individuum einen Fortschritt zu vom Narzißmus zur Objektliebe. Aber wir glauben nicht, daß jemals die gesamte Libido des Ichs auf die Objekte übergeht. Ein gewisser Betrag von Libido verbleibt immer beim Ich, ein gewisses Maß von Narzißmus bleibt trotz hochentwickelter Objektliebe fortbestehen. Das Ich ist ein großes Reservoir, aus dem die für die Objekte bestimmte Libido ausströmt, und dem sie von den Objekten her wieder zufließt. Die Objektlibido war zuerst Ich-Libido und kann sich wieder in Ich-Libido umsetzen. Es ist für die volle Gesundheit der Person wesentlich, daß ihre Libido die volle Beweglichkeit nicht verliere. Zur Versinnlichung dieses Verhältnisses denken wir an ein Protoplasmatierchen, dessen zähflüssige Substanz Pseudopodien (Scheinfüßchen) aussendet, Fortsetzungen, in welche sich die Leibessubstanz hineinerstreckt, die aber jederzeit wieder eingezogen werden können, so daß die Form des Protoplasmaklümpchens wieder hergestellt wird.
 
 <!-- id: freud-12-01-0010 -->
-
-<a id="freud-12-01-0010"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Was ich durch diese Andeutungen zu beschreiben versucht habe, ist die Libidotheo
 
 <!-- id: freud-12-01-0011 -->
 
-<a id="freud-12-01-0011"></a>
-
 <!-- gw-pages: 6,7 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Was ich durch diese Andeutungen zu beschreiben versucht habe, ist die Libidotheo
 Nach dieser Einleitung möchte ich ausführen, daß der allgemeine Narzißmus, die Eigenliebe der Menschheit, bis jetzt drei schwere Kränkungen von seiten der wissenschaftlichen Forschung erfahren hat.
 
 <!-- id: freud-12-01-0012 -->
-
-<a id="freud-12-01-0012"></a>
 
 <!-- gw-pages: 7 -->
 <!-- gw-status: read -->
@@ -146,8 +122,6 @@ a) Der Mensch glaubte zuerst in den Anfängen seiner Forschung, daß sich sein W
 
 <!-- id: freud-12-01-0013 -->
 
-<a id="freud-12-01-0013"></a>
-
 <!-- gw-pages: 7 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ a) Der Mensch glaubte zuerst in den Anfängen seiner Forschung, daß sich sein W
 Die Zerstörung dieser narzißtischen Illusion knüpft sich für uns an den Namen und das Werk des Nik. Kopernikus im sechzehnten Jahrhundert. Lange vor ihm hatten die Pythagoräer an der bevorzugten Stellung der Erde gezweifelt, und Aristarch von Samos hatte im dritten vorchristlichen Jahrhundert ausgesprochen, daß die Erde viel kleiner sei als die Sonne und sich um diesen Himmelskörper bewege. Auch die große Entdeckung des Kopernikus war also schon vor ihm gemacht worden. Als sie aber allgemeine Anerkennung fand, hatte die menschliche Eigenliebe ihre erste, die kosmologische Kränkung erfahren.
 
 <!-- id: freud-12-01-0014 -->
-
-<a id="freud-12-01-0014"></a>
 
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: read -->
@@ -168,8 +140,6 @@ b) Der Mensch warf sich im Laufe seiner Kulturentwicklung zum Herrn über seine 
 
 <!-- id: freud-12-01-0015 -->
 
-<a id="freud-12-01-0015"></a>
-
 <!-- gw-pages: 8 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ b) Der Mensch warf sich im Laufe seiner Kulturentwicklung zum Herrn über seine 
 Wir wissen es alle, daß die Forschung Ch. Darwins, seiner Mitarbeiter und Vorgänger, vor wenig mehr als einem halben Jahrhundert dieser Überhebung des Menschen ein Ende bereitet hat. Der Mensch ist nichts anderes und nichts Besseres als die Tiere, er ist selbst aus der Tierreihe hervorgegangen, einigen Arten näher, anderen ferner verwandt. Seine späteren Erwerbungen vermochten es nicht, die Zeugnisse der Gleichwertigkeit zu verwischen, die in seinem Körperbau wie in seinen seelischen Anlagen gegeben sind. Dies ist aber die zweite, die biologische Kränkung des menschlichen Narzißmus.
 
 <!-- id: freud-12-01-0016 -->
-
-<a id="freud-12-01-0016"></a>
 
 <!-- gw-pages: 8 -->
 <!-- gw-status: read -->
@@ -190,8 +158,6 @@ c) Am empfindlichsten trifft wohl die dritte Kränkung, die psychologischer Natu
 
 <!-- id: freud-12-01-0017 -->
 
-<a id="freud-12-01-0017"></a>
-
 <!-- gw-pages: 8,9 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ c) Am empfindlichsten trifft wohl die dritte Kränkung, die psychologischer Natu
 Der Mensch, ob auch draußen erniedrigt, fühlt sich souverän in seiner eigenen Seele. Irgendwo im Kern seines Ichs hat er sich ein Aufsichtsorgan geschaffen, welches seine eigenen Regungen und Handlungen überwacht, ob sie mit seinen Anforderungen zusammenstimmen. Tun sie das nicht, so werden sie unerbittlich gehemmt und zurückgezogen. Seine innere Wahrnehmung, das Bewußtsein, gibt dem Ich Kunde von allen bedeutungsvollen Vorgängen im seelischen Getriebe, und der durch diese Nachrichten gelenkte Wille führt aus, was das Ich anordnet, ändert ab, was sich selbständig vollziehen möchte. Denn diese Seele ist nichts Einfaches, vielmehr eine Hierarchie von über- und untergeordneten Instanzen, ein Gewirre von Impulsen, die unabhängig voneinander zur Ausführung drängen, entsprechend der Vielheit von Trieben und von Beziehungen zur Außenwelt, viele davon einander gegensätzlich und miteinander unverträglich. Es ist für die Funktion erforderlich, daß die oberste Instanz von allem Kenntnis erhalte, was sich vorbereitet, und daß ihr Wille überallhin dringen könne, um seinen Einfluß zu üben. Aber das Ich fühlt sich sicher sowohl der Vollständigkeit und Verläßlichkeit der Nachrichten als auch der Wegsamkeit für seine Befehle.
 
 <!-- id: freud-12-01-0018 -->
-
-<a id="freud-12-01-0018"></a>
 
 <!-- gw-pages: 9 -->
 <!-- gw-status: read -->
@@ -212,8 +176,6 @@ In gewissen Krankheiten, allerdings gerade bei den von uns studierten Neurosen, 
 
 <!-- id: freud-12-01-0019 -->
 
-<a id="freud-12-01-0019"></a>
-
 <!-- gw-pages: 9,10 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ In gewissen Krankheiten, allerdings gerade bei den von uns studierten Neurosen, 
 Die Psychiatrie bestreitet zwar für solche Vorfälle, daß sich böse, fremde Geister ins Seelenleben eingedrängt haben, aber sonst sagt sie nur achselzuckend: Degeneration, hereditäre Disposition, konstitutionelle Minderwertigkeit! Die Psychoanalyse unternimmt es, diese unheimlichen Krankheitsfälle aufzuklären, sie stellt sorgfältige und langwierige Untersuchungen an, schafft sich Hilfsbegriffe und wissenschaftliche Konstruktionen und kann dem Ich endlich sagen: „Es ist nichts Fremdes in dich gefahren; ein Teil von deinem eigenen Seelenleben hat sich deiner Kenntnis und der Herrschaft deines Willens entzogen. Darum bist du auch so schwach in der Abwehr; du kämpfst mit einem Teil deiner Kraft gegen den anderen Teil, kannst nicht wie gegen einen äußeren Feind deine ganze Kraft zusammennehmen. Und es ist nicht einmal der schlechteste oder unwichtigste Anteil deiner seelischen Kräfte, der so in Gegensatz zu dir getreten und unabhängig von dir geworden ist. Die Schuld, muß ich sagen, liegt an dir selbst. Du hast deine Kraft überschätzt, wenn du geglaubt hast, du könntest mit deinen Sexualtrieben anstellen, was du willst, und brauchtest auf ihre Absichten nicht die mindeste Rücksicht zu nehmen. Da haben sie sich denn empört und sind ihre eigenen dunklen Wege gegangen, um sich der Unterdrückung zu entziehen, haben sich ihr Recht geschaffen auf eine Weise, die dir nicht mehr recht sein kann. Wie sie das zustande gebracht haben, und welche Wege sie gewandelt sind, das hast du nicht erfahren; nur das Ergebnis dieser Arbeit, das Symptom, das du als Leiden empfindest, ist zu deiner Kenntnis gekommen. Du erkennst es dann nicht als Abkömmling deiner eigenen verstoßenen Triebe und weißt nicht, daß es deren Ersatzbefriedigung ist.“
 
 <!-- id: freud-12-01-0020 -->
-
-<a id="freud-12-01-0020"></a>
 
 <!-- gw-pages: 10,11 -->
 <!-- gw-status: read -->
@@ -234,8 +194,6 @@ Die Psychiatrie bestreitet zwar für solche Vorfälle, daß sich böse, fremde G
 
 <!-- id: freud-12-01-0021 -->
 
-<a id="freud-12-01-0021"></a>
-
 <!-- gw-pages: 11 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Die Psychiatrie bestreitet zwar für solche Vorfälle, daß sich böse, fremde G
 So wollte die Psychoanalyse das Ich belehren. Aber die beiden Aufklärungen, daß das Triebleben der Sexualität in uns nicht voll zu bändigen ist, und daß die seelischen Vorgänge an sich unbewußt sind und nur durch eine unvollständige und unzuverlässige Wahrnehmung dem Ich zugänglich und ihm unterworfen werden, kommen der Behauptung gleich, daß das Ich nicht Herr sei in seinem eigenen Haus. Sie stellen miteinander die dritte Kränkung der Eigenliebe dar, die ich die psychologische nennen möchte. Kein Wunder daher, daß das Ich der Psychoanalyse nicht seine Gunst zuwendet und ihr hartnäckig den Glauben verweigert.
 
 <!-- id: freud-12-01-0022 -->
-
-<a id="freud-12-01-0022"></a>
 
 <!-- gw-pages: 11,12 -->
 <!-- gw-status: read -->

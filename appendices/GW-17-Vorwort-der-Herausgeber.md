@@ -11,8 +11,6 @@
 
 <!-- id: gw-ed-17-0001 -->
 
-<a id="gw-ed-17-0001"></a>
-
 <!-- gw-pages: vii -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -21,8 +19,6 @@
 Der wissenschaftliche Nachlass Sigmund Freuds, den die Herausgeber in diesem Band zusammenfassen, ist seinem Umfang nach gering. Die Ursache dafür liegt in der Arbeitsweise des Autors. Freud schrieb für die Publikation; er übergab der Öffentlichkeit, was fertiggestellt war, und vernichtete wieder, was als Vorarbeit überholt war oder ihm nicht druckreif schien. Die wenigen in diesem Band enthaltenen Entwürfe und Skizzen sind Ausnahmen, die diesem Schicksal aus verschiedenen Gründen entgangen sind.
 
 <!-- id: gw-ed-17-0002 -->
-
-<a id="gw-ed-17-0002"></a>
 
 <!-- gw-pages: vii -->
 <!-- gw-status: read -->
@@ -33,8 +29,6 @@ Beispiele für zufällige Erhaltung sind die drei kurzen „Beiträge zu den Stu
 
 <!-- id: gw-ed-17-0003 -->
 
-<a id="gw-ed-17-0003"></a>
-
 <!-- gw-pages: vii -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -43,8 +37,6 @@ Beispiele für zufällige Erhaltung sind die drei kurzen „Beiträge zu den Stu
 Das Vorhandensein des Artikels „Eine erfüllte Traumahnung” und der unausgeführten Skizze „Das Medusenhaupt” ist nicht weiter begründet. Beide dürften der Vernichtung durch Zufall entgangen sein.
 
 <!-- id: gw-ed-17-0004 -->
-
-<a id="gw-ed-17-0004"></a>
 
 <!-- gw-pages: vii,viii -->
 <!-- gw-status: read -->
@@ -55,8 +47,6 @@ Das Vorhandensein des Artikels „Eine erfüllte Traumahnung” und der unausgef
 
 <!-- id: gw-ed-17-0005 -->
 
-<a id="gw-ed-17-0005"></a>
-
 <!-- gw-pages: viii -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -65,8 +55,6 @@ Das Vorhandensein des Artikels „Eine erfüllte Traumahnung” und der unausgef
 Auch die „Ansprache an die Mitglieder usw.” ist für die mündliche Mitteilung und nicht für den Druck geschrieben. Es ist im Augenblick nicht möglich festzustellen, ob sie in den „B’nai B’rith Mitteilungen für Österreich” Jahrgang 1926, (für „dem Verbande nicht Angehörende als Manuskript gedruckt”) erschienen ist. Die Herausgeber entschlossen sich zu ihrer Aufnahme in diesen Band nicht wegen des wissenschaftlichen Inhalts, sondern weil sie bestimmte Gedankengänge Freuds zu Problemen von allgemeinem Interesse entwickelt.
 
 <!-- id: gw-ed-17-0006 -->
-
-<a id="gw-ed-17-0006"></a>
 
 <!-- gw-pages: viii -->
 <!-- gw-status: read -->
@@ -77,8 +65,6 @@ Wichtiger als diese mehr zufällige Auswahl aus den früheren Schriften sind die
 
 <!-- id: gw-ed-17-0007 -->
 
-<a id="gw-ed-17-0007"></a>
-
 <!-- gw-pages: ix -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -87,8 +73,6 @@ Wichtiger als diese mehr zufällige Auswahl aus den früheren Schriften sind die
 Im Besitze der Herausgeber befinden sich ausser dem hier veröffentlichten Material noch die zahlreichen Briefe Freuds, die zum Teil wertvolle wissenschaftliche Hinweise enthalten, einige verstreute Anmerkungen zu verschiedenen Themen, die durch andere Veröffentlichungen überholt erscheinen, eine ausführliche Krankengeschichte des „Rattenmannes” (Bemerkungen zu einem Fall von Zwangsneurose), die sich aus Gründen der ärztlichen Diskretion zur Publikation nicht eignet, und eine erste Fassung des „Moses”, die vielleicht in einem späteren Zeitpunkt der Öffentlichkeit übergeben werden kann.
 
 <!-- id: gw-ed-17-0008 -->
-
-<a id="gw-ed-17-0008"></a>
 
 <!-- gw-pages: ix -->
 <!-- gw-status: read -->

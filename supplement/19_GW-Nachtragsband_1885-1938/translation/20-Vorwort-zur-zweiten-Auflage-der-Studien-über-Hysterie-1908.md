@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-20-0001 -->
 
-<a id="freud-nb-20-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/20-Vorwort-zur-zweiten-Auflage-der-Studien-%C3%BCber-Hysterie-1908.pdf#page=1) [↗](../../../sources/nb/20-Vorwort-zur-zweiten-Auflage-der-Studien-%C3%BCber-Hysterie-1908.pdf#page=2)
 
 <!-- id: freud-nb-20-0002 -->
-
-<a id="freud-nb-20-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->

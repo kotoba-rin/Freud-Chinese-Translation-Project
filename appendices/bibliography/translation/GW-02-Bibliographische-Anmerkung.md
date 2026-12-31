@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-02-0001 -->
 
-<a id="gw-bib-02-0001"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -20,8 +18,6 @@
 ## 释梦
 
 <!-- id: gw-bib-02-0002 -->
-
-<a id="gw-bib-02-0002"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 2 -->
@@ -31,8 +27,6 @@
 
 <!-- id: gw-bib-02-0003 -->
 
-<a id="gw-bib-02-0003"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 3 -->
 <!-- gw-type: entry -->
@@ -40,8 +34,6 @@
 1900 年　弗朗茨·多伊蒂克出版社，莱比锡、维也纳。
 
 <!-- id: gw-bib-02-0004 -->
-
-<a id="gw-bib-02-0004"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 4 -->
@@ -51,8 +43,6 @@
 
 <!-- id: gw-bib-02-0005 -->
 
-<a id="gw-bib-02-0005"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 5 -->
 <!-- gw-type: entry -->
@@ -60,8 +50,6 @@
 1911 年　第三版，增订本，同一出版社。
 
 <!-- id: gw-bib-02-0006 -->
-
-<a id="gw-bib-02-0006"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 6 -->
@@ -71,8 +59,6 @@
 
 <!-- id: gw-bib-02-0007 -->
 
-<a id="gw-bib-02-0007"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 7 -->
 <!-- gw-type: entry -->
@@ -80,8 +66,6 @@
 1919 年　第五版，增订本，附奥托·兰克博士撰文，同一出版社。
 
 <!-- id: gw-bib-02-0008 -->
-
-<a id="gw-bib-02-0008"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 8 -->
@@ -91,8 +75,6 @@
 
 <!-- id: gw-bib-02-0009 -->
 
-<a id="gw-bib-02-0009"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 9 -->
 <!-- gw-type: entry -->
@@ -100,8 +82,6 @@
 1922 年　第七版，附奥托·兰克博士撰文，同一出版社。
 
 <!-- id: gw-bib-02-0010 -->
-
-<a id="gw-bib-02-0010"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 10 -->
@@ -111,8 +91,6 @@
 
 <!-- id: gw-bib-02-0011 -->
 
-<a id="gw-bib-02-0011"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 11 -->
 <!-- gw-type: entry -->
@@ -120,8 +98,6 @@
 1930 年　第八版，修订本，弗朗茨·多伊蒂克出版社，莱比锡、维也纳。
 
 <!-- id: gw-bib-02-0012 -->
-
-<a id="gw-bib-02-0012"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 12 -->
@@ -131,8 +107,6 @@
 
 <!-- id: gw-bib-02-0013 -->
 
-<a id="gw-bib-02-0013"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 13 -->
 <!-- gw-type: entry -->
@@ -140,8 +114,6 @@
 1913 年　A. A. Brill 译，George Allen & Co. Ltd.，伦敦。
 
 <!-- id: gw-bib-02-0014 -->
-
-<a id="gw-bib-02-0014"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 14 -->
@@ -151,8 +123,6 @@
 
 <!-- id: gw-bib-02-0015 -->
 
-<a id="gw-bib-02-0015"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 15 -->
 <!-- gw-type: entry -->
@@ -160,8 +130,6 @@
 1932 年　第三版，校订本，George Allen & Unwin Ltd.，伦敦，麦克米伦公司，纽约。
 
 <!-- id: gw-bib-02-0016 -->
-
-<a id="gw-bib-02-0016"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 16 -->
@@ -171,8 +139,6 @@
 
 <!-- id: gw-bib-02-0017 -->
 
-<a id="gw-bib-02-0017"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 17 -->
 <!-- gw-type: entry -->
@@ -180,8 +146,6 @@
 1926 年　J. Meyerson 译，《当代哲学丛书》，Felix Alcan 书局，巴黎。
 
 <!-- id: gw-bib-02-0018 -->
-
-<a id="gw-bib-02-0018"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 18 -->
@@ -191,8 +155,6 @@
 
 <!-- id: gw-bib-02-0019 -->
 
-<a id="gw-bib-02-0019"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 19 -->
 <!-- gw-type: entry -->
@@ -200,8 +162,6 @@
 1930 年　Shiuseki Riozo 译，Ars 出版社，东京。
 
 <!-- id: gw-bib-02-0020 -->
-
-<a id="gw-bib-02-0020"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 20 -->
@@ -211,8 +171,6 @@
 
 <!-- id: gw-bib-02-0021 -->
 
-<a id="gw-bib-02-0021"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 21 -->
 <!-- gw-type: entry -->
@@ -220,8 +178,6 @@
 1913 年　Kotik 博士译，莫斯科。
 
 <!-- id: gw-bib-02-0022 -->
-
-<a id="gw-bib-02-0022"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 22 -->
@@ -231,8 +187,6 @@
 
 <!-- id: gw-bib-02-0023 -->
 
-<a id="gw-bib-02-0023"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 23 -->
 <!-- gw-type: entry -->
@@ -240,8 +194,6 @@
 1927 年　John Landquist 译，Albert Bonnier 出版社，斯德哥尔摩。
 
 <!-- id: gw-bib-02-0024 -->
-
-<a id="gw-bib-02-0024"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 24 -->
@@ -251,8 +203,6 @@
 
 <!-- id: gw-bib-02-0025 -->
 
-<a id="gw-bib-02-0025"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-order: 25 -->
 <!-- gw-type: entry -->
@@ -260,8 +210,6 @@
 1922 年　Luis Lopez-Ballesteros y de Torres 译，作为《全集》（Obras Completas）第 VI、VII 卷出版，Biblioteca Nueva 出版社，马德里。
 
 <!-- id: gw-bib-02-0026 -->
-
-<a id="gw-bib-02-0026"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-order: 26 -->
@@ -273,8 +221,6 @@
 
 <!-- id: gw-bib-02-0027 -->
 
-<a id="gw-bib-02-0027"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 27 -->
 <!-- gw-type: language -->
@@ -282,8 +228,6 @@
 <em>捷克文</em>
 
 <!-- id: gw-bib-02-0028 -->
-
-<a id="gw-bib-02-0028"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 28 -->
@@ -293,8 +237,6 @@
 
 <!-- id: gw-bib-02-0029 -->
 
-<a id="gw-bib-02-0029"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 29 -->
 <!-- gw-type: language -->
@@ -302,8 +244,6 @@
 <em>匈牙利文</em>
 
 <!-- id: gw-bib-02-0030 -->
-
-<a id="gw-bib-02-0030"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 30 -->
@@ -313,8 +253,6 @@
 
 <!-- id: gw-bib-02-0031 -->
 
-<a id="gw-bib-02-0031"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 31 -->
 <!-- gw-type: heading -->
@@ -322,8 +260,6 @@
 ## 论梦
 
 <!-- id: gw-bib-02-0032 -->
-
-<a id="gw-bib-02-0032"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 32 -->
@@ -333,8 +269,6 @@
 
 <!-- id: gw-bib-02-0033 -->
 
-<a id="gw-bib-02-0033"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 33 -->
 <!-- gw-type: entry -->
@@ -342,8 +276,6 @@
 1901 年　收入勒文费尔德和库雷拉主编的《神经活动与心理活动的交界问题》，J. F. 贝格曼出版社，威斯巴登。
 
 <!-- id: gw-bib-02-0034 -->
-
-<a id="gw-bib-02-0034"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 34 -->
@@ -353,8 +285,6 @@
 
 <!-- id: gw-bib-02-0035 -->
 
-<a id="gw-bib-02-0035"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 35 -->
 <!-- gw-type: entry -->
@@ -362,8 +292,6 @@
 1922 年　第三版，同一出版社。
 
 <!-- id: gw-bib-02-0036 -->
-
-<a id="gw-bib-02-0036"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 36 -->
@@ -373,8 +301,6 @@
 
 <!-- id: gw-bib-02-0037 -->
 
-<a id="gw-bib-02-0037"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 37 -->
 <!-- gw-type: entry -->
@@ -382,8 +308,6 @@
 1931 年　收入《性学说与梦学说短篇论著集》小八开本，同一出版社。
 
 <!-- id: gw-bib-02-0038 -->
-
-<a id="gw-bib-02-0038"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 38 -->
@@ -393,8 +317,6 @@
 
 <!-- id: gw-bib-02-0039 -->
 
-<a id="gw-bib-02-0039"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 39 -->
 <!-- gw-type: entry -->
@@ -402,8 +324,6 @@
 1914 年　M. D. Eder 译，W. Heinemann 出版社，伦敦。
 
 <!-- id: gw-bib-02-0040 -->
-
-<a id="gw-bib-02-0040"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 40 -->
@@ -413,8 +333,6 @@
 
 <!-- id: gw-bib-02-0041 -->
 
-<a id="gw-bib-02-0041"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 41 -->
 <!-- gw-type: entry -->
@@ -422,8 +340,6 @@
 1925 年　Hélène Legros 译，收入《蓝色文献》（Les Documents Bleus），巴黎。
 
 <!-- id: gw-bib-02-0042 -->
-
-<a id="gw-bib-02-0042"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 42 -->
@@ -433,8 +349,6 @@
 
 <!-- id: gw-bib-02-0043 -->
 
-<a id="gw-bib-02-0043"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 43 -->
 <!-- gw-type: entry -->
@@ -442,8 +356,6 @@
 1920 年　Otto Gelsted 译，与《无意识》和《论精神分析》合刊一册，Martins 出版社，哥本哈根。
 
 <!-- id: gw-bib-02-0044 -->
-
-<a id="gw-bib-02-0044"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 44 -->
@@ -453,8 +365,6 @@
 
 <!-- id: gw-bib-02-0045 -->
 
-<a id="gw-bib-02-0045"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 45 -->
 <!-- gw-type: entry -->
@@ -462,8 +372,6 @@
 1913 年　J. Stärcke 译，S. C. van Doesburgn 出版社，莱顿。
 
 <!-- id: gw-bib-02-0046 -->
-
-<a id="gw-bib-02-0046"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 46 -->
@@ -473,8 +381,6 @@
 
 <!-- id: gw-bib-02-0047 -->
 
-<a id="gw-bib-02-0047"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 47 -->
 <!-- gw-type: language -->
@@ -482,8 +388,6 @@
 <em>意大利文</em>
 
 <!-- id: gw-bib-02-0048 -->
-
-<a id="gw-bib-02-0048"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 48 -->
@@ -493,8 +397,6 @@
 
 <!-- id: gw-bib-02-0049 -->
 
-<a id="gw-bib-02-0049"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 49 -->
 <!-- gw-type: language -->
@@ -502,8 +404,6 @@
 <em>日文</em>
 
 <!-- id: gw-bib-02-0050 -->
-
-<a id="gw-bib-02-0050"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 50 -->
@@ -513,8 +413,6 @@
 
 <!-- id: gw-bib-02-0051 -->
 
-<a id="gw-bib-02-0051"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-order: 51 -->
 <!-- gw-type: language -->
@@ -522,8 +420,6 @@
 <em>波兰文</em>
 
 <!-- id: gw-bib-02-0052 -->
-
-<a id="gw-bib-02-0052"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-order: 52 -->
@@ -535,8 +431,6 @@
 
 <!-- id: gw-bib-02-0053 -->
 
-<a id="gw-bib-02-0053"></a>
-
 <!-- gw-pages: 703 -->
 <!-- gw-order: 53 -->
 <!-- gw-type: language -->
@@ -544,8 +438,6 @@
 <em>俄文</em>
 
 <!-- id: gw-bib-02-0054 -->
-
-<a id="gw-bib-02-0054"></a>
 
 <!-- gw-pages: 703 -->
 <!-- gw-order: 54 -->
@@ -555,8 +447,6 @@
 
 <!-- id: gw-bib-02-0055 -->
 
-<a id="gw-bib-02-0055"></a>
-
 <!-- gw-pages: 703 -->
 <!-- gw-order: 55 -->
 <!-- gw-type: language -->
@@ -564,8 +454,6 @@
 <em>瑞典文</em>
 
 <!-- id: gw-bib-02-0056 -->
-
-<a id="gw-bib-02-0056"></a>
 
 <!-- gw-pages: 703 -->
 <!-- gw-order: 56 -->
@@ -575,8 +463,6 @@
 
 <!-- id: gw-bib-02-0057 -->
 
-<a id="gw-bib-02-0057"></a>
-
 <!-- gw-pages: 703 -->
 <!-- gw-order: 57 -->
 <!-- gw-type: language -->
@@ -584,8 +470,6 @@
 <em>西班牙文</em>
 
 <!-- id: gw-bib-02-0058 -->
-
-<a id="gw-bib-02-0058"></a>
 
 <!-- gw-pages: 703 -->
 <!-- gw-order: 58 -->
@@ -595,8 +479,6 @@
 
 <!-- id: gw-bib-02-0059 -->
 
-<a id="gw-bib-02-0059"></a>
-
 <!-- gw-pages: 703 -->
 <!-- gw-order: 59 -->
 <!-- gw-type: language -->
@@ -605,8 +487,6 @@
 
 <!-- id: gw-bib-02-0060 -->
 
-<a id="gw-bib-02-0060"></a>
-
 <!-- gw-pages: 703 -->
 <!-- gw-order: 60 -->
 <!-- gw-type: entry -->
@@ -614,8 +494,6 @@
 1915 年　S. Ferenczi 译，Mano Dick 出版社，布达佩斯。
 
 <!-- id: gw-bib-02-0061 -->
-
-<a id="gw-bib-02-0061"></a>
 
 <!-- gw-pages: 703 -->
 <!-- gw-order: 61 -->

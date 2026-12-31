@@ -14,8 +14,6 @@ GW VIII, 331–345 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 <!-- id: freud-08-15-0001 -->
 
-<a id="freud-08-15-0001"></a>
-
 <!-- gw-pages: 332 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VIII, 331–345 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 ## ZUR EINLEITUNG DER ONANIE-DISKUSSION
 
 <!-- id: freud-08-15-0002 -->
-
-<a id="freud-08-15-0002"></a>
 
 <!-- gw-pages: 332 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Die Diskussionen in der „Wiener Psychoanalytischen Vereinigung“ verfolgen ni
 
 <!-- id: freud-08-15-0003 -->
 
-<a id="freud-08-15-0003"></a>
-
 <!-- gw-pages: 332 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Die Diskussionen in der „Wiener Psychoanalytischen Vereinigung“ verfolgen ni
 Die Diskussion über Onanie, von der hier eigentlich nur Bruchstücke veröffentlicht werden, dauerte mehrere Monate und spielte sich in der Weise ab, daß jeder Redner ein Referat erstattete, an welches sich eine ausführliche Debatte anschloß. In diese Publikation sind nur die Referate aufgenommen worden, nicht auch die an Anregung reichen Debatten, in denen die Gegensätze ausgesprochen und verfochten wurden. Dies Heft hätte sonst einen Umfang annehmen müssen, der seiner Verbreitung und Wirkung sicherlich im Wege gestanden wäre.
 
 <!-- id: freud-08-15-0004 -->
-
-<a id="freud-08-15-0004"></a>
 
 <!-- gw-pages: 332,333 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Die Wahl des Themas bedarf in unserer Zeit, in der endlich der Versuch gemacht w
 
 <!-- id: freud-08-15-0005 -->
 
-<a id="freud-08-15-0005"></a>
-
 <!-- gw-pages: 333 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Die Wahl des Themas bedarf in unserer Zeit, in der endlich der Versuch gemacht w
 Unsere Absicht war, diesmal zu zeigen, auf welche Wege die Forschung über die Probleme der Onanie durch das Auftauchen der psychoanalytischen Arbeitsweise gedrängt worden ist. Wieweit uns diese Absicht gelungen ist, wird sich aus dem Beifall und vielleicht noch deutlicher aus dem Tadel der Leser ergeben.
 
 <!-- id: freud-08-15-0006 -->
-
-<a id="freud-08-15-0006"></a>
 
 <!-- gw-pages: 333 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Wien, im Sommer 1912.
 
 <!-- id: freud-08-15-0007 -->
 
-<a id="freud-08-15-0007"></a>
-
 <!-- gw-pages: 334 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Wien, im Sommer 1912.
 ## SCHLUSSWORT DER ONANIE-DISKUSSION
 
 <!-- id: freud-08-15-0008 -->
-
-<a id="freud-08-15-0008"></a>
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Meine Herren! Die älteren Mitglieder dieses Kreises werden sich zu erinnern wis
 
 <!-- id: freud-08-15-0009 -->
 
-<a id="freud-08-15-0009"></a>
-
 <!-- gw-pages: 334 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Meine Herren! Die älteren Mitglieder dieses Kreises werden sich zu erinnern wis
 Ich habe wirklich den Eindruck, daß die Übereinstimmungen unter uns über das Thema der Onanie jetzt stärker und tiefgehender sind als die — sonst nicht zu verleugnenden — Uneinigkeiten. Mancher Anschein eines Widerspruches wird nur durch die Vielseitigkeit der Gesichtspunkte, die Sie entwickelt haben, hervorgerufen, während es sich in Wahrheit um Ansichten handelt, die gut nebeneinander Raum finden.
 
 <!-- id: freud-08-15-0010 -->
-
-<a id="freud-08-15-0010"></a>
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Gestatten Sie mir, daß ich Ihnen ein Resumé vorführe, über welche Punkte wir
 
 <!-- id: freud-08-15-0011 -->
 
-<a id="freud-08-15-0011"></a>
-
 <!-- gw-pages: 334 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Gestatten Sie mir, daß ich Ihnen ein Resumé vorführe, über welche Punkte wir
 Einig sind wir wohl alle:
 
 <!-- id: freud-08-15-0012 -->
-
-<a id="freud-08-15-0012"></a>
 
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
@@ -146,8 +122,6 @@ a) über die Bedeutung der den onanistischen Akt begleitenden oder ihn vertreten
 
 <!-- id: freud-08-15-0013 -->
 
-<a id="freud-08-15-0013"></a>
-
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ a) über die Bedeutung der den onanistischen Akt begleitenden oder ihn vertreten
 b) über die Bedeutung des mit der Onanie verknüpften Schuldbewußtseins, woher immer dieses stammen mag,
 
 <!-- id: freud-08-15-0014 -->
-
-<a id="freud-08-15-0014"></a>
 
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
@@ -168,8 +140,6 @@ c) über die Unmöglichkeit, eine qualitative Bedingung für die Schädlichkeit 
 
 <!-- id: freud-08-15-0015 -->
 
-<a id="freud-08-15-0015"></a>
-
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ c) über die Unmöglichkeit, eine qualitative Bedingung für die Schädlichkeit 
 Unausgeglichene Meinungsverschiedenheiten haben sich gezeigt:
 
 <!-- id: freud-08-15-0016 -->
-
-<a id="freud-08-15-0016"></a>
 
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
@@ -190,8 +158,6 @@ a) in Betreff der Leugnung des somatischen Faktors der Onaniewirkung,
 
 <!-- id: freud-08-15-0017 -->
 
-<a id="freud-08-15-0017"></a>
-
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ a) in Betreff der Leugnung des somatischen Faktors der Onaniewirkung,
 b) in Betreff der Abweisung der Onanieschädlichkeit überhaupt,
 
 <!-- id: freud-08-15-0018 -->
-
-<a id="freud-08-15-0018"></a>
 
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
@@ -212,8 +176,6 @@ c) in Bezug auf die Herkunft des Schuldgefühls, das die einen von Ihnen direkt 
 
 <!-- id: freud-08-15-0019 -->
 
-<a id="freud-08-15-0019"></a>
-
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ c) in Bezug auf die Herkunft des Schuldgefühls, das die einen von Ihnen direkt 
 d) in Bezug auf die Ubiquität der Kinderonanie.
 
 <!-- id: freud-08-15-0020 -->
-
-<a id="freud-08-15-0020"></a>
 
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
@@ -234,8 +194,6 @@ Endlich bestehen bedeutungsvolle Unsicherheiten:
 
 <!-- id: freud-08-15-0021 -->
 
-<a id="freud-08-15-0021"></a>
-
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Endlich bestehen bedeutungsvolle Unsicherheiten:
 a) über den Mechanismus der schädlichen Wirkung der Onanie, falls eine solche anzuerkennen ist,
 
 <!-- id: freud-08-15-0022 -->
-
-<a id="freud-08-15-0022"></a>
 
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
@@ -256,8 +212,6 @@ b) über die ätiologische Beziehung der Onanie zu den Aktualneurosen.
 
 <!-- id: freud-08-15-0023 -->
 
-<a id="freud-08-15-0023"></a>
-
 <!-- gw-pages: 335 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ b) über die ätiologische Beziehung der Onanie zu den Aktualneurosen.
 In den meisten der zwischen uns strittigen Punkte danken wir die Infragestellung der auf starke und selbständige Erfahrung gestützten Kritik unseres Kollegen W. Stekel. Gewiß haben wir einer künftigen Schar von Beobachtern und Forschern noch sehr viel zur Feststellung und Klärung übrig gelassen, aber wir wollen uns damit trösten, daß wir ehrlich und nicht engherzig gearbeitet und dabei Richtungen eingeschlagen haben, auf denen sich auch die spätere Forschung bewegen wird.
 
 <!-- id: freud-08-15-0024 -->
-
-<a id="freud-08-15-0024"></a>
 
 <!-- gw-pages: 335,336 -->
 <!-- gw-status: read -->
@@ -278,8 +230,6 @@ Von meinen eigenen Beiträgen zu den uns beschäftigenden Fragen dürfen Sie nun
 
 <!-- id: freud-08-15-0025 -->
 
-<a id="freud-08-15-0025"></a>
-
 <!-- gw-pages: 336 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Von meinen eigenen Beiträgen zu den uns beschäftigenden Fragen dürfen Sie nun
 Ich habe bekanntlich die Onanie nach den Lebensaltern geschieden in 1) die Säuglingsonanie, unter der alle autoerotischen, der sexuellen Befriedigung dienenden Vornahmen verstanden sind, 2) die Kinderonanie, die aus ersterer unmittelbar hervorgeht und sich bereits an bestimmten erogenen Zonen fixiert hat, und 3) die Pubertätsonanie, welche entweder an die Kinderonanie anschließt oder durch die Latenzzeit von ihr getrennt ist. In manchen der Darstellungen, die ich von Ihnen gehört habe, ist diese zeitliche Scheidung nicht ganz zu ihrem Recht gekommen. Die durch den medizinischen Sprachgebrauch nahegelegte angebliche Einheit der Onanie hat manche allgemeine Behauptung veranlaßt, wo die Differenzierung nach jenen drei Lebensepochen eher berechtigt gewesen wäre. Ich habe es auch bedauert, daß wir die Onanie des Weibes nicht in ähnlichem Maße wie die des Mannes berücksichtigen konnten, und meine, die weibliche Onanie sei eines besonderen Studiums wert, und gerade bei ihr fiele ein starker Akzent auf die durch das Lebensalter bedingten Modifikationen.
 
 <!-- id: freud-08-15-0026 -->
-
-<a id="freud-08-15-0026"></a>
 
 <!-- gw-pages: 336 -->
 <!-- gw-status: read -->
@@ -300,8 +248,6 @@ Ich komme nun zu den Einwendungen, die Reitler gegen mein teleologisches Argumen
 
 <!-- id: freud-08-15-0027 -->
 
-<a id="freud-08-15-0027"></a>
-
 <!-- gw-pages: 337 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Ich komme nun zu den Einwendungen, die Reitler gegen mein teleologisches Argumen
 Auch Reitlers Bemerkung, daß gewisse nur dem Menschen eigentümliche Einrichtungen am Genitalapparat die Hintanhaltung des Sexualverkehrs im Kindesalter anzustreben scheinen, muß ich für sinnreich und bedeutsam erklären. Aber hier knüpfen meine Bedenken an. Der Verschluß der weiblichen Sexualhöhlung und der Wegfall des die Erektion versichernden Penisknochens sind doch nur gegen den Koitus selbst gerichtet, nicht gegen die sexuellen Erregungen überhaupt. Reitler scheint mir die Zielstrebigkeit der Natur allzu menschenähnlich zu erfassen, als handle es sich bei ihr wie bei Menschenwerk um die konsequente Durchführung einer einzigen Absicht. Soviel wir sehen, gehen aber in den natürlichen Vorgängen meist eine ganze Reihe von Zielstrebungen nebeneinander her, ohne einander aufzuheben. Wenn wir schon in menschlichen Terminis von der Natur sprechen, müssen wir sagen, sie erscheine uns als das, was wir beim Menschen inkonsequent heißen würden. Ich glaube meinerseits, Reitler sollte nicht soviel Gewicht auf seine eigenen teleologischen Argumente legen. Die Verwertung der Teleologie als heuristische Hypothese hat ihre Bedenken; man weiß im einzelnen Falle nie, ob man an eine „Harmonie“ oder an eine „Disharmonie“ geraten ist. Es ist, wie wenn man einen Nagel in eine Zimmerwand einzuschlagen hat; man weiß nicht, trifft man auf eine Fuge oder auf den Stein.
 
 <!-- id: freud-08-15-0028 -->
-
-<a id="freud-08-15-0028"></a>
 
 <!-- gw-pages: 337,338 -->
 <!-- gw-status: read -->
@@ -322,8 +266,6 @@ In der Frage des Zusammenhanges der Onanie und der Pollutionen mit der Verursach
 
 <!-- id: freud-08-15-0029 -->
 
-<a id="freud-08-15-0029"></a>
-
 <!-- gw-pages: 338,339 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ In der Frage des Zusammenhanges der Onanie und der Pollutionen mit der Verursach
 Kollege Stekel teilt mit mehreren außerhalb der Psychoanalyse stehenden Autoren die Neigung, die morphologischen Differenzierungen, die wir innerhalb des Gewirres der Neurosen statuiert haben, zu verwerfen und sie alle unter einen Hut — etwa den der Psychasthenie — zu bringen. Wir haben ihm darin oftmals widersprochen und halten an der Erwartung fest, daß sich die morphologisch-klinischen Differenzen als noch unverstandene Anzeichen wesensverschiedener Prozesse wertvoll erweisen werden. Wenn er uns — mit Recht — vorhält, daß er bei den sog. Neurasthenikern regelmäßig dieselben Komplexe und Konflikte vorgefunden hat wie bei anderen Neurotikern, so trifft dies Argument wohl nicht die Streitfrage. Wir wissen längst, daß wir die nämlichen Komplexe und Konflikte auch bei allen Gesunden und Normalen zu erwarten haben. Ja, wir haben uns daran gewöhnt, jedem Kulturmenschen ein gewisses Maß von Verdrängung perverser Regungen, von Analerotik, Homosexualität u. dgl. sowie ein Stück Vater- und Mutterkomplex und noch andere Komplexe zuzumuten, wie wir bei der Elementaranalyse eines organischen Körpers die Elemente: Kohlenstoff, Sauerstoff, Wasserstoff, Stickstoff und etwas Schwefel mit Sicherheit nachzuweisen hoffen. Was die organischen Körper voneinander unterscheidet, ist das Mengenverhältnis dieser Elemente und die Konstitution der Verbindungen, die sie miteinander eingehen. So handelt es sich bei den Normalen und Neurotikern nicht um die Existenz dieser Komplexe und Konflikte, sondern um die Frage, ob dieselben pathogen geworden sind, und wenn, welche Mechanismen sie dabei in Anspruch genommen haben.
 
 <!-- id: freud-08-15-0030 -->
-
-<a id="freud-08-15-0030"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-status: read -->
@@ -344,8 +284,6 @@ Das Wesentliche meiner seinerzeit aufgestellten und heute verteidigten Lehren ü
 
 <!-- id: freud-08-15-0031 -->
 
-<a id="freud-08-15-0031"></a>
-
 <!-- gw-pages: 339,340 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Das Wesentliche meiner seinerzeit aufgestellten und heute verteidigten Lehren ü
 Sollte ich aber in der theoretischen Frage der Aktualneurosen am Ende des Irrtums überwiesen werden, so werde ich mich mit dem Fortschritt unserer Erkenntnis, der den Standpunkt des Einzelnen entwerten muß, zu trösten wissen. Sie werden nun fragen, warum ich bei so lobenswerten Einsichten in die notwendige Begrenztheit der eigenen Unfehlbarkeit nicht lieber gleich den neuen Anregungen nachgebe und es vorziehe, das oft gesehene Schauspiel des alten Mannes zu wiederholen, der starr an seinen Meinungen festhält. Ich antworte, weil ich die Evidenz noch nicht erkenne, der ich nachgeben soll. In früheren Jahren haben meine Ansichten manche Veränderung erfahren, die ich vor der Öffentlichkeit nicht verheimlicht habe. Man hat mir aus diesen Wandlungen Vorwürfe gemacht, wie man sie heute aus meinen Beharrungen machen wird. Nicht, daß mich diese oder jene Vorwürfe abschrecken würden. Aber ich weiß, ich habe ein Schicksal zu erfüllen. Ich kann ihm nicht entkommen und brauche ihm nicht entgegen zu gehen. Ich werde es abwarten und mich unterdes gegen unsere Wissenschaft so verhalten, wie ich es von früher her erlernt habe.
 
 <!-- id: freud-08-15-0032 -->
-
-<a id="freud-08-15-0032"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-status: read -->
@@ -366,8 +302,6 @@ Ungern nehme ich Stellung zu der von Ihnen viel behandelten Frage nach der Schä
 
 <!-- id: freud-08-15-0033 -->
 
-<a id="freud-08-15-0033"></a>
-
 <!-- gw-pages: 340,341 -->
 <!-- gw-status: read -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ Ungern nehme ich Stellung zu der von Ihnen viel behandelten Frage nach der Schä
 Ich gestehe es, ich kann auch hierin nicht den Standpunkt Stekels teilen, trotz der vielen tapferen und richtigen Bemerkungen, die er uns über diese Frage vorgetragen hat. Für ihn ist die Schädlichkeit der Onanie eigentlich ein unsinniges Vorurteil, welchem wir nur infolge persönlicher Beengung nicht gründlich genug abschwören wollen. Ich meine aber, wenn wir das Problem sine ira et studio — soweit es eben uns möglich ist — ins Auge fassen, müssen wir eher aussagen, daß solche Parteinahme unseren grundlegenden Ansichten über die Ätiologie der Neurosen widerspricht. Die Onanie entspricht im wesentlichen der infantilen Sexualbetätigung und dann der Festhaltung derselben in reiferen Jahren. Die Neurosen leiten wir ab von einem Konflikt zwischen den Sexualstrebungen eines Individuums und seinen sonstigen (Ich-)Tendenzen. Nun könnte jemand sagen: für mich liegt der pathogene Faktor dieses ätiologischen Verhältnisses nur in der Reaktion des Ichs gegen seine Sexualität. Er würde damit etwa behaupten, jede Person könnte sich frei von Neurose halten, wenn sie nur ihre sexuellen Strebungen ohne Einschränkung befriedigen wollte. Aber es ist offenbar willkürlich und sichtlich auch unzweckmäßig, so zu entscheiden und nicht auch die Sexualstrebungen selbst an der Pathogeneität teilnehmen zu lassen. Geben Sie aber zu, daß die sexuellen Antriebe pathogen wirken können, so dürfen Sie diese Bedeutung nicht mehr der Onanie streitig machen, die ja nur in der Ausführung solcher sexuellen Triebregungen besteht. Gewiß werden Sie in jedem Falle, der die Onanie als pathogen zu beschuldigen scheint, die Wirkung weiter zurückführen können, auf die Triebe, die sich in der Onanie äußern, und auf die Widerstände, die sich gegen diese Triebe richten; die Onanie ist ja weder somatisch noch psychologisch etwas Letztes, kein wirkliches Agens, sondern nur ein Name für gewisse Tätigkeiten, aber trotz aller Weiterführungen bleibt das Urteil über die Krankheitsverursachung doch mit Recht an diese Tätigkeit geknüpft. Vergessen Sie auch nicht daran, die Onanie ist nicht gleichzusetzen der Sexualbetätigung überhaupt, sondern ist solche Betätigung mit gewissen einschränkenden Bedingungen. Es bleibt also auch möglich, daß gerade diese Besonderheiten der onanistischen Betätigung die Träger ihrer pathogenen Wirkung seien.
 
 <!-- id: freud-08-15-0034 -->
-
-<a id="freud-08-15-0034"></a>
 
 <!-- gw-pages: 341,342 -->
 <!-- gw-status: read -->
@@ -388,8 +320,6 @@ Wir werden also vom Argument weg wieder an die klinische Beobachtung gewiesen, u
 
 <!-- id: freud-08-15-0035 -->
 
-<a id="freud-08-15-0035"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-status: read -->
 <!-- gw-order: 35 -->
@@ -398,8 +328,6 @@ Wir werden also vom Argument weg wieder an die klinische Beobachtung gewiesen, u
 Dieser Schaden scheint sich auf drei verschiedenen Wegen durchzusetzen:
 
 <!-- id: freud-08-15-0036 -->
-
-<a id="freud-08-15-0036"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-status: read -->
@@ -410,8 +338,6 @@ a) als organische Schädigung nach unbekanntem Mechanismus, wobei die von Ihnen 
 
 <!-- id: freud-08-15-0037 -->
 
-<a id="freud-08-15-0037"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-status: read -->
 <!-- gw-order: 37 -->
@@ -420,8 +346,6 @@ a) als organische Schädigung nach unbekanntem Mechanismus, wobei die von Ihnen 
 b) auf dem Wege der psychischen Vorbildlichkeit, insoferne zur Befriedigung eines großen Bedürfnisses nicht die Veränderung der Außenwelt angestrebt werden muß. Wo sich aber eine ausgiebige Reaktion auf diese Vorbildlichkeit entwickelt, können die wertvollsten Charaktereigenschaften angebahnt werden.
 
 <!-- id: freud-08-15-0038 -->
-
-<a id="freud-08-15-0038"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-status: read -->
@@ -432,8 +356,6 @@ c) durch die Ermöglichung der Fixierung infantiler Sexualziele und des Verbleib
 
 <!-- id: freud-08-15-0039 -->
 
-<a id="freud-08-15-0039"></a>
-
 <!-- gw-pages: 343 -->
 <!-- gw-status: read -->
 <!-- gw-order: 39 -->
@@ -442,8 +364,6 @@ c) durch die Ermöglichung der Fixierung infantiler Sexualziele und des Verbleib
 Eine dauernde Abschwächung der Potenz kann ich nach meinen ärztlichen Erfahrungen nicht aus der Reihe der Onaniefolgen ausschließen, wenngleich ich Stekel zugebe, daß sie in einer Anzahl von Fällen als bloß scheinbare zu entlarven ist. Gerade diese Folge der Onanie kann man aber nicht ohne weiteres zu den Schädigungen rechnen. Eine gewisse Herabsetzung der männlichen Potenz und der mit ihr verknüpften brutalen Initiative ist kulturell recht verwertbar. Sie erleichtert dem Kulturmenschen die Einhaltung der von ihm geforderten Tugenden der sexuellen Mäßigkeit und Verläßlichkeit. Tugend bei voller Potenz wird meist als eine schwierige Aufgabe erfunden.
 
 <!-- id: freud-08-15-0040 -->
-
-<a id="freud-08-15-0040"></a>
 
 <!-- gw-pages: 343 -->
 <!-- gw-status: read -->
@@ -454,8 +374,6 @@ Wenn Ihnen diese Behauptung zynisch erscheint, so nehmen Sie an, daß sie nicht 
 
 <!-- id: freud-08-15-0041 -->
 
-<a id="freud-08-15-0041"></a>
-
 <!-- gw-pages: 343 -->
 <!-- gw-status: read -->
 <!-- gw-order: 41 -->
@@ -464,8 +382,6 @@ Wenn Ihnen diese Behauptung zynisch erscheint, so nehmen Sie an, daß sie nicht 
 Ich meine übrigens, daß wir mit Vorteil von einander trennen können, was man die direkten Schädigungen durch die Onanie heißen kann, und was sich in indirekter Weise aus dem Widerstand und der Auflehnung des Ichs gegen diese Sexualbetätigung ableitet. Auf diese letzteren Wirkungen bin ich hier nicht eingegangen.
 
 <!-- id: freud-08-15-0042 -->
-
-<a id="freud-08-15-0042"></a>
 
 <!-- gw-pages: 343 -->
 <!-- gw-status: read -->
@@ -476,8 +392,6 @@ Nun noch einige notgedrungene Worte zur zweiten der an uns gerichteten peinliche
 
 <!-- id: freud-08-15-0043 -->
 
-<a id="freud-08-15-0043"></a>
-
 <!-- gw-pages: 343,344 -->
 <!-- gw-status: read -->
 <!-- gw-order: 43 -->
@@ -487,8 +401,6 @@ Ich möchte mit der Mehrzahl von Ihnen eine allgemeine Beantwortung dieser Frage
 
 <!-- id: freud-08-15-0044 -->
 
-<a id="freud-08-15-0044"></a>
-
 <!-- gw-pages: 344,345 -->
 <!-- gw-status: read -->
 <!-- gw-order: 44 -->
@@ -497,8 +409,6 @@ Ich möchte mit der Mehrzahl von Ihnen eine allgemeine Beantwortung dieser Frage
 Ich könnte Sie noch auf ein Thema aufmerksam machen, welches in unseren Besprechungen zu wenig behandelt worden ist, das der sogenannten unbewußten Onanie. Ich meine die Onanie im Schlafe, in abnormen Zuständen, in Anfällen. Sie erinnern sich, wieviel hysterische Anfälle den onanistischen Akt in versteckter oder unkenntlicher Weise wiederbringen, nachdem das Individuum auf diese Art der Befriedigung verzichtet hat, und wieviel Symptome der Zwangsneurose diese einst verbotene Art der Sexualbetätigung zu ersetzen und zu wiederholen suchen. Man kann auch von einer therapeutischen Wiederkehr der Onanie sprechen. Mehrere von Ihnen werden bereits wie ich die Erfahrung gemacht haben, daß es einen großen Fortschritt bedeutet, wenn der Patient sich während der Behandlung wiederum der Onanie getraut, wenngleich er nicht die Absicht hat, dauernd auf dieser infantilen Station zu verweilen. Ich darf Sie dabei auch daran mahnen, daß eine ansehnliche Zahl gerade der schwersten Neurotiker in den historischen Zeiten ihrer Erinnerung die Onanie vermieden hat, während sich durch die Psychoanalyse nachweisen läßt, daß ihnen diese Sexualtätigkeit in vergessenen Frühzeiten keineswegs fremd geblieben war.
 
 <!-- id: freud-08-15-0045 -->
-
-<a id="freud-08-15-0045"></a>
 
 <!-- gw-pages: 345 -->
 <!-- gw-status: read -->

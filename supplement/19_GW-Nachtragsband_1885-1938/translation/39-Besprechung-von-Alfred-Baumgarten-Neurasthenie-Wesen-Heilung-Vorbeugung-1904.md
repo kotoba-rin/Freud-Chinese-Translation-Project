@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-39-0001 -->
 
-<a id="freud-nb-39-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -23,8 +21,6 @@
 [↗](../../../sources/nb/39-Besprechung-von-Alfred-Baumgarten-Neurasthenie-Wesen-Heilung-Vorbeugung-1904.pdf#page=1)
 
 <!-- id: freud-nb-39-0002 -->
-
-<a id="freud-nb-39-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->

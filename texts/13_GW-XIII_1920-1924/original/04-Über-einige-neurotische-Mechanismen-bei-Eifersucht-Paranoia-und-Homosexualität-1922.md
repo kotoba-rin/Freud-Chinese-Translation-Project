@@ -14,8 +14,6 @@ GW XIII, 193–207 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-04-0001 -->
 
-<a id="freud-13-04-0001"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 193–207 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 ## A
 
 <!-- id: freud-13-04-0002 -->
-
-<a id="freud-13-04-0002"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Die Eifersucht gehört zu den Affektzuständen, die man ähnlich wie die Trauer 
 
 <!-- id: freud-13-04-0003 -->
 
-<a id="freud-13-04-0003"></a>
-
 <!-- gw-pages: 195,196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ Die Eifersucht gehört zu den Affektzuständen, die man ähnlich wie die Trauer 
 
 <!-- id: freud-13-04-0004 -->
 
-<a id="freud-13-04-0004"></a>
-
 <!-- gw-pages: 196,197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -57,8 +49,6 @@ Die Eifersucht gehört zu den Affektzuständen, die man ähnlich wie die Trauer 
 Die Eifersucht der zweiten Schichte oder die projizierte geht beim Manne wie beim Weibe aus der eigenen, im Leben betätigten Untreue oder aus Antrieben zur Untreue hervor, die der Verdrängung verfallen sind. Es ist eine alltägliche Erfahrung, daß die Treue, zumal die in der Ehe geforderte, nur gegen beständige Versuchungen aufrechterhalten werden kann. Wer dieselben in sich verleugnet, verspürt deren Andrängen doch so stark, daß er gerne einen unbewußten Mechanismus zu seiner Erleichterung in Anspruch nimmt. Eine solche Erleichterung, ja einen Freispruch vor seinem Gewissen erreicht er, wenn er die eigenen Antriebe zur Untreue auf die andere Partei, welcher er die Treue schuldig ist, projiziert. Dieses starke Motiv kann sich dann des Wahrnehmungsmaterials bedienen, welches die gleichartigen unbewußten Regungen des anderen Teiles verrät, und könnte sich durch die Überlegung rechtfertigen, daß der Partner oder die Partnerin wahrscheinlich auch nicht viel besser ist, als man selbst.[¹](#freud-13-04-0027)
 
 <!-- id: freud-13-04-0027 -->
-
-<a id="freud-13-04-0027"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
@@ -77,7 +67,7 @@ Die Eifersucht der zweiten Schichte oder die projizierte geht beim Manne wie bei
 > <!-- gw-note-anchor: freud-13-04-0004 -->
 > <!-- gw-note-head: freud-13-04-0027 -->
 > <!-- gw-type: note -->
-> <a id="freud-13-04-0029"></a>I called him thou false one, what answered he then?<br>If I court more women, you will couch with more men.
+> I called him thou false one, what answered he then?<br>If I court more women, you will couch with more men.
 >
 > <!-- id: freud-13-04-0031 -->
 > <!-- gw-pages: 197 -->
@@ -86,11 +76,9 @@ Die Eifersucht der zweiten Schichte oder die projizierte geht beim Manne wie bei
 > <!-- gw-note-anchor: freud-13-04-0004 -->
 > <!-- gw-note-head: freud-13-04-0027 -->
 > <!-- gw-type: note -->
-> <a id="freud-13-04-0031"></a>(Ich nannt’ ihn: Du Falscher. Was sagt er dazu?<br>Schau ich nach den Mägdlein, nach den Büblein schielst du.)
+> (Ich nannt’ ihn: Du Falscher. Was sagt er dazu?<br>Schau ich nach den Mägdlein, nach den Büblein schielst du.)
 
 <!-- id: freud-13-04-0005 -->
-
-<a id="freud-13-04-0005"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
@@ -101,8 +89,6 @@ Die gesellschaftlichen Sitten haben diesem allgemeinen Sachverhalt in kluger Wei
 
 <!-- id: freud-13-04-0006 -->
 
-<a id="freud-13-04-0006"></a>
-
 <!-- gw-pages: 197,198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +98,6 @@ Die durch solche Projektion entstandene Eifersucht hat zwar fast wahnhaften Char
 
 <!-- id: freud-13-04-0032 -->
 
-<a id="freud-13-04-0032"></a>
-
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -122,8 +106,6 @@ Die durch solche Projektion entstandene Eifersucht hat zwar fast wahnhaften Char
 Ich liebe ihn ja nicht, sie liebt ihn.[²](#freud-13-04-0033)
 
 <!-- id: freud-13-04-0033 -->
-
-<a id="freud-13-04-0033"></a>
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
@@ -137,8 +119,6 @@ Ich liebe ihn ja nicht, sie liebt ihn.[²](#freud-13-04-0033)
 
 <!-- id: freud-13-04-0007 -->
 
-<a id="freud-13-04-0007"></a>
-
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -147,8 +127,6 @@ Ich liebe ihn ja nicht, sie liebt ihn.[²](#freud-13-04-0033)
 In einem Falle von Eifersuchtswahn wird man darauf vorbereitet sein, die Eifersucht aus allen drei Schichten zu finden, niemals die aus der dritten allein.
 
 <!-- id: freud-13-04-0008 -->
-
-<a id="freud-13-04-0008"></a>
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
@@ -159,8 +137,6 @@ In einem Falle von Eifersuchtswahn wird man darauf vorbereitet sein, die Eifersu
 
 <!-- id: freud-13-04-0009 -->
 
-<a id="freud-13-04-0009"></a>
-
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -169,8 +145,6 @@ In einem Falle von Eifersuchtswahn wird man darauf vorbereitet sein, die Eifersu
 Paranoia. Aus bekannten Gründen entziehen sich Fälle von Paranoia zumeist der analytischen Untersuchung. Indes konnte ich doch in letzter Zeit aus dem intensiven Studium zweier Paranoiker einiges, was mir neu war, entnehmen.
 
 <!-- id: freud-13-04-0010 -->
-
-<a id="freud-13-04-0010"></a>
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
@@ -181,8 +155,6 @@ Der erste Fall betraf einen jugendlichen Mann mit voll ausgebildeter Eifersuchts
 
 <!-- id: freud-13-04-0011 -->
 
-<a id="freud-13-04-0011"></a>
-
 <!-- gw-pages: 198,199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -191,8 +163,6 @@ Der erste Fall betraf einen jugendlichen Mann mit voll ausgebildeter Eifersuchts
 Sein Material bezog der Anfall aus der Beobachtung der kleinsten Anzeichen, durch welche sich die völlig unbewußte Koketterie der Frau, einem anderen unmerklich, ihm verraten hatte. Bald hatte sie den Herrn, der neben ihr saß, unabsichtlich mit ihrer Hand gestreift, bald ihr Gesicht zu sehr gegen ihn geneigt oder ein freundlicheres Lächeln aufgesetzt, als wenn sie mit ihrem Mann allein war. Für all diese Äußerungen ihres Unbewußten zeigte er eine außerordentliche Aufmerksamkeit und verstand sie immer richtig zu deuten, so daß er eigentlich immer Recht hatte und die Analyse noch zur Rechtfertigung seiner Eifersucht anrufen konnte. Eigentlich reduzierte sich seine Abnormität darauf, daß er das Unbewußte seiner Frau schärfer beobachtete und dann weit höher einschätzte, als einem anderen eingefallen wäre.
 
 <!-- id: freud-13-04-0012 -->
-
-<a id="freud-13-04-0012"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
@@ -203,8 +173,6 @@ Wir erinnern uns daran, daß auch die verfolgten Paranoiker sich ganz ähnlich b
 
 <!-- id: freud-13-04-0013 -->
 
-<a id="freud-13-04-0013"></a>
-
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -213,8 +181,6 @@ Wir erinnern uns daran, daß auch die verfolgten Paranoiker sich ganz ähnlich b
 Es ahnt uns nun, daß wir das Verhalten des eifersüchtigen wie des verfolgten Paranoikers sehr ungenügend beschreiben, wenn wir sagen, sie projizieren nach außen auf Andere hin, was sie im eigenen Innern nicht wahrnehmen wollen.
 
 <!-- id: freud-13-04-0014 -->
-
-<a id="freud-13-04-0014"></a>
 
 <!-- gw-pages: 199,200 -->
 <!-- gw-status: collated -->
@@ -225,8 +191,6 @@ Gewiß tun sie das, aber sie projizieren sozusagen nicht ins Blaue hinaus, nicht
 
 <!-- id: freud-13-04-0015 -->
 
-<a id="freud-13-04-0015"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -235,8 +199,6 @@ Gewiß tun sie das, aber sie projizieren sozusagen nicht ins Blaue hinaus, nicht
 Die Träume meines Eifersüchtigen bereiteten mir eine große Überraschung. Sie zeigten sich zwar nicht gleichzeitig mit dem Ausbruch des Anfalls, aber doch noch unter der Herrschaft des Wahns, waren vollkommen wahnfrei und ließen die zugrundeliegenden homosexuellen Regungen in nicht stärkerer Verkleidung als sonst gewöhnlich erkennen. Bei meiner geringen Erfahrung über die Träume von Paranoikern lag es mir damals nahe, allgemein anzunehmen, die Paranoia dringe nicht in den Traum.
 
 <!-- id: freud-13-04-0016 -->
-
-<a id="freud-13-04-0016"></a>
 
 <!-- gw-pages: 200,201 -->
 <!-- gw-status: collated -->
@@ -247,8 +209,6 @@ Der Zustand der Homosexualität war bei diesem Patienten leicht zu überblicken.
 
 <!-- id: freud-13-04-0017 -->
 
-<a id="freud-13-04-0017"></a>
-
 <!-- gw-pages: 201,202 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -257,8 +217,6 @@ Der Zustand der Homosexualität war bei diesem Patienten leicht zu überblicken.
 Mein zweiter Fall wäre wahrscheinlich ohne Analyse nicht als Paranoia persecutoria klassifiziert worden, aber ich mußte den jungen Mann als einen Kandidaten für diesen Krankheitsausgang auffassen. Es bestand bei ihm eine Ambivalenz im Verhältnis zum Vater von ganz außerordentlicher Spannweite. Er war einerseits der ausgesprochenste Rebell, der sich manifest in allen Stücken von den Wünschen und Idealen des Vaters weg entwickelt hatte, anderseits in tieferer Schicht noch immer der unterwürfigste Sohn, der nach dem Tode des Vaters sich in zärtlichem Schuldbewußtsein den Genuß des Weibes versagte. Seine realen Beziehungen zu Männern standen offenbar unter dem Zeichen des Mißtrauens; mit seinem starken Intellekte wußte er diese Einstellung zu rationalisieren und verstand es so einzurichten, daß er von Bekannten und Freunden betrogen und ausgebeutet wurde. Was ich Neues an ihm lernte, war, daß klassische Verfolgungsgedanken vorhanden sein können, ohne Glauben und Anwert zu finden. Sie blitzten während seiner Analyse gelegentlich auf, aber er legte ihnen keine Bedeutung bei und bespöttelte sie regelmäßig. Dies mag in vielen Fällen von Paranoia ähnlich vorkommen, und wenn eine solche Erkrankung losbricht, halten wir vielleicht die geäußerten Wahnideen für Neuproduktionen, während sie längst bestanden haben mögen.
 
 <!-- id: freud-13-04-0018 -->
-
-<a id="freud-13-04-0018"></a>
 
 <!-- gw-pages: 202 -->
 <!-- gw-status: collated -->
@@ -269,8 +227,6 @@ Es scheint mir eine wichtige Einsicht, daß ein qualitatives Moment, das Vorhand
 
 <!-- id: freud-13-04-0019 -->
 
-<a id="freud-13-04-0019"></a>
-
 <!-- gw-pages: 202,203 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -279,8 +235,6 @@ Es scheint mir eine wichtige Einsicht, daß ein qualitatives Moment, das Vorhand
 Ein lehrreicher Gegensatz zeigte sich bei meinen zwei Fällen von Paranoia im Verhalten der Träume. Während im ersten Fall die Träume, wie erwähnt, wahnfrei waren, produzierte der andere Patient in großer Zahl Verfolgungsträume, die man als Vorläufer oder Ersatzbildungen für die Wahnideen gleichen Inhalts ansehen kann. Das Verfolgende, dem er sich nur mit großer Angst entziehen konnte, war in der Regel ein starker Stier oder ein anderes Symbol der Männlichkeit, das er manchmal noch im Traum selbst als Vatervertretung erkannte. Einmal berichtete er einen sehr charakteristischen paranoischen Übertragungstraum. Er sah, daß ich mich in seiner Gegenwart rasierte, und merkte am Geruche, daß ich dabei dieselbe Seife wie sein Vater gebrauchte. Das tat ich, um ihn zur Vaterübertragung auf meine Person zu nötigen. In der Wahl der geträumten Situation erwies sich unverkennbar die Geringschätzung des Patienten für seine paranoischen Phantasien und sein Unglaube gegen sie, denn der tägliche Augenschein konnte ihn belehren, daß ich überhaupt nicht in die Lage komme, mich einer Rasierseife zu bedienen und also in diesem Punkte der Vaterübertragung keinen Anhalt biete.
 
 <!-- id: freud-13-04-0020 -->
-
-<a id="freud-13-04-0020"></a>
 
 <!-- gw-pages: 203,204 -->
 <!-- gw-status: collated -->
@@ -291,8 +245,6 @@ Der Vergleich der Träume bei unseren beiden Patienten belehrt uns aber, daß un
 
 <!-- id: freud-13-04-0021 -->
 
-<a id="freud-13-04-0021"></a>
-
 <!-- gw-pages: 204 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -301,8 +253,6 @@ Der Vergleich der Träume bei unseren beiden Patienten belehrt uns aber, daß un
 ## C
 
 <!-- id: freud-13-04-0022 -->
-
-<a id="freud-13-04-0022"></a>
 
 <!-- gw-pages: 204,205 -->
 <!-- gw-status: collated -->
@@ -313,8 +263,6 @@ Homosexualität. Die Anerkennung des organischen Faktors der Homosexualität üb
 
 <!-- id: freud-13-04-0023 -->
 
-<a id="freud-13-04-0023"></a>
-
 <!-- gw-pages: 205,206 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -323,8 +271,6 @@ Homosexualität. Die Anerkennung des organischen Faktors der Homosexualität üb
 Wir haben aber niemals geglaubt, daß diese Analyse der Entstehung der Homosexualität vollständig ist. Ich kann heute auf einen neuen Mechanismus hinweisen, der zur homosexuellen Objektwahl führt, wenngleich ich nicht angeben kann, wie groß seine Rolle bei der Gestaltung der extremen, der manifesten und ausschließlichen Homosexualität anzuschlagen ist. Die Beobachtung machte mich auf mehrere Fälle aufmerksam, bei denen in früher Kindheit besonders starke eifersüchtige Regungen aus dem Mutterkomplex gegen Rivalen, meist ältere Brüder, aufgetreten waren. Diese Eifersucht führte zu intensiv feindseligen und aggressiven Einstellungen gegen die Geschwister, die sich bis zum Todeswunsch steigern konnten, aber der Entwicklung nicht standhielten. Unter den Einflüssen der Erziehung, gewiß auch infolge der anhaltenden Ohnmacht dieser Regungen, kam es zur Verdrängung derselben und zu einer Gefühlsumwandlung, so daß die früheren Rivalen nun die ersten homosexuellen Liebesobjekte wurden. Ein solcher Ausgang der Mutterbindung zeigt mehrfache interessante Beziehungen zu anderen uns bekannten Prozessen. Er ist zunächst das volle Gegenstück zur Entwicklung der Paranoia persecutoria, bei welcher die zuerst geliebten Personen zu den gehaßten Verfolgern werden, während hier die gehaßten Rivalen sich in Liebesobjekte umwandeln. Er stellt sich ferner als eine Übertreibung des Vorganges dar, welcher nach meiner Anschauung zur individuellen Genese der sozialen Triebe führt.[³](#freud-13-04-0036) Hier wie dort sind zunächst eifersüchtige und feindselige Regungen vorhanden, die es nicht zur Befriedigung bringen können, und die zärtlichen wie die sozialen Identifizierungsgefühle entstehen als Reaktionsbildungen gegen die verdrängten Aggressionsimpulse.
 
 <!-- id: freud-13-04-0036 -->
-
-<a id="freud-13-04-0036"></a>
 
 <!-- gw-pages: 206 -->
 <!-- gw-status: collated -->
@@ -338,8 +284,6 @@ Wir haben aber niemals geglaubt, daß diese Analyse der Entstehung der Homosexua
 
 <!-- id: freud-13-04-0024 -->
 
-<a id="freud-13-04-0024"></a>
-
 <!-- gw-pages: 206 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -349,8 +293,6 @@ Dieser neue Mechanismus der homosexuellen Objektwahl, die Entstehung aus überwu
 
 <!-- id: freud-13-04-0025 -->
 
-<a id="freud-13-04-0025"></a>
-
 <!-- gw-pages: 206,207 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -359,8 +301,6 @@ Dieser neue Mechanismus der homosexuellen Objektwahl, die Entstehung aus überwu
 Es ist bekannt, daß eine ziemliche Anzahl homosexueller Personen sich durch besondere Entwicklung der sozialen Triebregungen und durch Hingabe an gemeinnützige Interessen auszeichnet. Man wäre versucht, dafür die theoretische Erklärung zu geben, daß ein Mann, der in anderen Männern mögliche Liebesobjekte sieht, sich gegen die Gemeinschaft der Männer anders benehmen muß, als ein anderer, der genötigt ist, im Mann zunächst den Rivalen beim Weibe zu erblicken. Dem steht nur die Erwägung entgegen, daß es auch bei homosexueller Liebe Eifersucht und Rivalität gibt, und daß die Gemeinschaft der Männer auch diese möglichen Rivalen umschließt. Aber auch, wenn man von dieser spekulativen Begründung absieht, kann die Tatsache für den Zusammenhang von Homosexualität und sozialem Empfinden nicht gleichgültig sein, daß die homosexuelle Objektwahl nicht selten aus frühzeitiger Überwindung der Rivalität mit dem Manne hervorgeht.
 
 <!-- id: freud-13-04-0026 -->
-
-<a id="freud-13-04-0026"></a>
 
 <!-- gw-pages: 207 -->
 <!-- gw-status: collated -->

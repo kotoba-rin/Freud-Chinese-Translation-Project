@@ -14,8 +14,6 @@ GW XIV, 319–322 · [Imago · GW XIV, 321](https://archive.org/details/freud-19
 
 <!-- id: freud-14-10-0003 -->
 
-<a id="freud-14-10-0003"></a>
-
 <!-- gw-pages: Tafel gegenüber 321 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -30,8 +28,6 @@ Moses-Statuette des Nicholas von Verdun · GW XIV, Tafel gegenüber 321
 
 <!-- id: freud-14-10-0001 -->
 
-<a id="freud-14-10-0001"></a>
-
 <!-- gw-pages: 321 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 2 -->
@@ -40,8 +36,6 @@ Moses-Statuette des Nicholas von Verdun · GW XIV, Tafel gegenüber 321
 Mehrere Jahre nach dem Erscheinen meiner Arbeit über den Moses des Michelangelo, die 1914 in der Zeitschrift „Imago“ — ohne Nennung meines Namens — abgedruckt wurde,[¹](#freud-14-10-0007) geriet durch die Güte von E. Jones eine Nummer des „Burlington Magazine for Connoisseurs“ in meine Hand (Nr. CCXVII, Vol. XXXVIII., April 1921), durch welche mein Interesse von neuem auf die vorgeschlagene Deutung der Statue gelenkt werden mußte. In dieser Nummer findet sich ein kurzer Artikel von H. P. Mitchell über zwei Bronzen des zwölften Jahrhunderts, gegenwärtig im Ashmolean Museum, Oxford, die einem hervorragenden Künstler jener Zeit, Nicholas von Verdun, zugeschrieben werden. Von diesem Manne sind noch andere Werke in Tournay, Arras und Klosterneuburg bei Wien erhalten; als sein Meisterwerk gilt der Schrein der heiligen drei Könige in Köln.
 
 <!-- id: freud-14-10-0007 -->
-
-<a id="freud-14-10-0007"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-status: collated -->
@@ -55,8 +49,6 @@ Mehrere Jahre nach dem Erscheinen meiner Arbeit über den Moses des Michelangelo
 
 <!-- id: freud-14-10-0002 -->
 
-<a id="freud-14-10-0002"></a>
-
 <!-- gw-pages: 321,322 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -66,8 +58,6 @@ Eine der beiden von Mitchell gewürdigten Statuetten ist nun ein Moses (über 23
 
 <!-- id: freud-14-10-0004 -->
 
-<a id="freud-14-10-0004"></a>
-
 <!-- gw-pages: 322 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -76,8 +66,6 @@ Eine der beiden von Mitchell gewürdigten Statuetten ist nun ein Moses (über 23
 Ein Blick auf die beistehende Abbildung läßt den Hauptunterschied der beiden, durch mehr als drei Jahrhunderte getrennten Darstellungen erkennen. Der Moses des lothringischen Künstlers hält die Tafeln mit seiner linken Hand bei ihrem oberen Rand und stützt sie auf sein Knie; überträgt man die Tafeln auf die andere Seite und vertraut sie dem rechten Arm an, so hat man die Ausgangssituation für den Moses des Michelangelo hergestellt. Wenn meine Auffassung der Geste des In-den-Bart-Greifens zulässig ist, so gibt uns der Moses aus dem Jahre 1180 einen Moment aus dem Sturm der Leidenschaften wieder, die Statue in S. Pietro in vincoli aber die Ruhe nach dem Sturme.
 
 <!-- id: freud-14-10-0005 -->
-
-<a id="freud-14-10-0005"></a>
 
 <!-- gw-pages: 322 -->
 <!-- gw-status: collated -->

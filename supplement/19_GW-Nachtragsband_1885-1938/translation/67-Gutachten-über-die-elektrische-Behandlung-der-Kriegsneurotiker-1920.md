@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-67-0001 -->
 
-<a id="freud-nb-67-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/67-Gutachten-%C3%BCber-die-elektrische-Behandlung-der-Kriegsneurotiker-1920.pdf#page=1)
 
 <!-- id: freud-nb-67-0002 -->
-
-<a id="freud-nb-67-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-67-0003 -->
 
-<a id="freud-nb-67-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -47,8 +41,6 @@
 [↗](../../../sources/nb/67-Gutachten-%C3%BCber-die-elektrische-Behandlung-der-Kriegsneurotiker-1920.pdf#page=1)
 
 <!-- id: freud-nb-67-0004 -->
-
-<a id="freud-nb-67-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -61,8 +53,6 @@
 
 <!-- id: freud-nb-67-0005 -->
 
-<a id="freud-nb-67-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -73,8 +63,6 @@
 [↗](../../../sources/nb/67-Gutachten-%C3%BCber-die-elektrische-Behandlung-der-Kriegsneurotiker-1920.pdf#page=1)
 
 <!-- id: freud-nb-67-0006 -->
-
-<a id="freud-nb-67-0006"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
@@ -87,8 +75,6 @@
 
 <!-- id: freud-nb-67-0007 -->
 
-<a id="freud-nb-67-0007"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
@@ -99,8 +85,6 @@
 [↗](../../../sources/nb/67-Gutachten-%C3%BCber-die-elektrische-Behandlung-der-Kriegsneurotiker-1920.pdf#page=2)
 
 <!-- id: freud-nb-67-0008 -->
-
-<a id="freud-nb-67-0008"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
@@ -115,8 +99,6 @@
 
 <!-- id: freud-nb-67-0009 -->
 
-<a id="freud-nb-67-0009"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
@@ -129,8 +111,6 @@
 [↗](../../../sources/nb/67-Gutachten-%C3%BCber-die-elektrische-Behandlung-der-Kriegsneurotiker-1920.pdf#page=3) [↗](../../../sources/nb/67-Gutachten-%C3%BCber-die-elektrische-Behandlung-der-Kriegsneurotiker-1920.pdf#page=4)
 
 <!-- id: freud-nb-67-0010 -->
-
-<a id="freud-nb-67-0010"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
@@ -145,8 +125,6 @@
 
 <!-- id: freud-nb-67-0011 -->
 
-<a id="freud-nb-67-0011"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
@@ -157,8 +135,6 @@
 [↗](../../../sources/nb/67-Gutachten-%C3%BCber-die-elektrische-Behandlung-der-Kriegsneurotiker-1920.pdf#page=4) [↗](../../../sources/nb/67-Gutachten-%C3%BCber-die-elektrische-Behandlung-der-Kriegsneurotiker-1920.pdf#page=5)
 
 <!-- id: freud-nb-67-0012 -->
-
-<a id="freud-nb-67-0012"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->
@@ -174,8 +150,6 @@
 [↗](../../../sources/nb/67-Gutachten-%C3%BCber-die-elektrische-Behandlung-der-Kriegsneurotiker-1920.pdf#page=5) [↗](../../../sources/nb/67-Gutachten-%C3%BCber-die-elektrische-Behandlung-der-Kriegsneurotiker-1920.pdf#page=6)
 
 <!-- id: freud-nb-67-0013 -->
-
-<a id="freud-nb-67-0013"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 13 -->

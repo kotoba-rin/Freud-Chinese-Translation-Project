@@ -58,9 +58,8 @@ def sources(path):
     result = {}
     for block in blocks:
         key = block.id
-        if (key in result or anchors[key] != 1
-                or not block.raw.lstrip().startswith(f'<a id="{key}"></a>')):
-            raise ValueError(f"{path} {key} 段号或主锚点缺失、错位或重复")
+        if key in result or anchors[key] != 1:
+            raise ValueError(f"{path} {key} 段号重复或与别名冲突")
         # Link destinations and figure filenames are not attestations.
         result[key] = re.sub(r"\]\([^)\n]+\)", "]", block.translated_text())
     return result

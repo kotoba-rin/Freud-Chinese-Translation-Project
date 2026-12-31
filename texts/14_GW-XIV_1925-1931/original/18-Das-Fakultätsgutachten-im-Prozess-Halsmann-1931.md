@@ -16,8 +16,6 @@ GW XIV, 539–542 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-18-0001 -->
 
-<a id="freud-14-18-0001"></a>
-
 <!-- gw-pages: 541 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XIV, 539–542 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-18-0002 -->
 
-<a id="freud-14-18-0002"></a>
-
 <!-- gw-pages: 541 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -38,8 +34,6 @@ GW XIV, 539–542 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 Der Ödipuskomplex ist, soweit wir wissen, in der Kindheit bei allen Menschen vorhanden gewesen, hat in den Entwicklungsjahren große Veränderungen erfahren und wird bei vielen Individuen in wechselnder Stärke auch in reifen Zeiten gefunden. Seine wesentlichen Charaktere, seine Allgemeinheit, sein Inhalt, sein Schicksal wurden, lange vor der Zeit der Psychoanalyse, von einem scharfsinnigen Denker wie Diderot erkannt, wie eine Stelle seines berühmten Dialogs „Le neveu de Rameau“ beweist. In Goethes Übersetzung dieser Schrift (Band 45 der Sophienausgabe) steht auf Seite 136 zu lesen: „Wäre der kleine Wilde sich selbst überlassen und bewahrte seine ganze Schwäche (imbécillité), vereinigte mit der geringen Vernunft des Kindes in der Wiege die Gewalt der Leidenschaften des Mannes von dreißig Jahren, so bräch’ er seinem Vater den Hals und entehrte die Mutter.“
 
 <!-- id: freud-14-18-0003 -->
-
-<a id="freud-14-18-0003"></a>
 
 <!-- gw-pages: 541,542 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ Wäre es objektiv erwiesen, daß Philipp Halsmann seinen Vater erschlagen hat, s
 
 <!-- id: freud-14-18-0004 -->
 
-<a id="freud-14-18-0004"></a>
-
 <!-- gw-pages: 542 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -61,8 +53,6 @@ In dem großartigen Roman Dostojewskis „Die Brüder Karamasoff“ steht die Ö
 
 <!-- id: freud-14-18-0005 -->
 
-<a id="freud-14-18-0005"></a>
-
 <!-- gw-pages: 542 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -71,8 +61,6 @@ In dem großartigen Roman Dostojewskis „Die Brüder Karamasoff“ steht die Ö
 Das Gutachten der Innsbrucker medizinischen Fakultät scheint geneigt, dem Philipp Halsmann einen „wirksamen“ Ödipuskomplex zuzuschreiben, verzichtet aber darauf, das Ausmaß dieser Wirksamkeit zu bestimmen, weil unter dem Druck der Anklage die Voraussetzungen für „eine rückhaltlose Aufschließung“ bei Philipp Halsmann nicht gegeben sind. Wenn sie es dann ablehnt, auch im „Falle der Täterschaft des Angeklagten die Wurzel der Tat in einem Ödipuskomplex zu suchen“, so geht sie ohne Nötigung in der Verleugnung zu weit.
 
 <!-- id: freud-14-18-0006 -->
-
-<a id="freud-14-18-0006"></a>
 
 <!-- gw-pages: 542 -->
 <!-- gw-status: read -->

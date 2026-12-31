@@ -9,6 +9,8 @@ ALT = '<p class="alternate-title">'
 
 
 def combine(html):
+    # Reading links are useful on individual pages, not in the printed corpus.
+    html = re.sub(r'<details class="seminar-links"[^>]*>.*?</details>', '', html, flags=re.S)
     # Each original entry directly follows its parallel Chinese entry in SUMMARY.
     # Keep its original title ID, imprint and editorial notes with the Chinese
     # preface, then discard just the second copy of the aligned paragraphs.

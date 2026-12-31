@@ -14,8 +14,6 @@ GW VIII, 61–64 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n70
 
 <!-- id: freud-08-02-0001 -->
 
-<a id="freud-08-02-0001"></a>
-
 <!-- gw-pages: 62 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VIII, 61–64 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n70
 ## ZUR EINLEITUNG DER SELBSTMORD-DISKUSSION
 
 <!-- id: freud-08-02-0002 -->
-
-<a id="freud-08-02-0002"></a>
 
 <!-- gw-pages: 62,63 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Meine Herren! Sie haben alle mit hoher Befriedigung das Plaidoyer des Schulmanne
 
 <!-- id: freud-08-02-0003 -->
 
-<a id="freud-08-02-0003"></a>
-
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Meine Herren! Sie haben alle mit hoher Befriedigung das Plaidoyer des Schulmanne
 ## SCHLUSSWORT DER SELBSTMORD-DISKUSSION
 
 <!-- id: freud-08-02-0004 -->
-
-<a id="freud-08-02-0004"></a>
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->

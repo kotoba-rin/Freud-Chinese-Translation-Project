@@ -14,8 +14,6 @@ GW XIII, 403–427 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-15-0001 -->
 
-<a id="freud-13-15-0001"></a>
-
 <!-- gw-pages: 405 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 403–427 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 ## I
 
 <!-- id: freud-13-15-0002 -->
-
-<a id="freud-13-15-0002"></a>
 
 <!-- gw-pages: 405 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Die Psychoanalyse ist sozusagen mit dem zwanzigsten Jahrhundert geboren; die Ver
 
 <!-- id: freud-13-15-0003 -->
 
-<a id="freud-13-15-0003"></a>
-
 <!-- gw-pages: 405,406 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Die Psychoanalyse ist sozusagen mit dem zwanzigsten Jahrhundert geboren; die Ver
 Die Psychoanalyse ist auf einem engbegrenzten Boden erwachsen. Sie kannte ursprünglich nur das eine Ziel, etwas von der Natur der sogenannt „funktionellen“ Nervenkrankheiten zu verstehen, um die bisherige ärztliche Ohnmacht in der Behandlung derselben zu überwinden. Die Neurologen dieser Zeit waren in der Hochschätzung chemisch-physikalischer und pathologisch-anatomischer Tatsachen erzogen worden, sie standen zuletzt unter dem Eindruck der Funde von Hitzig und Fritsch, Ferrier, Goltz u. a., welche eine innige, vielleicht eine ausschließliche Bindung gewisser Funktionen an bestimmte Teile des Gehirns zu erweisen scheinen. Mit dem psychischen Moment wußten sie nichts anzufangen, sie konnten es nicht erfassen, überließen es den Philosophen, Mystikern und — Kurpfuschern und hielten es auch für unwissenschaftlich sich mit ihm abzugeben; dementsprechend eröffnete sich auch kein Zugang zu den Geheimnissen der Neurosen, vor allem der rätselhaften „Hysterie“, die ja das Vorbild der ganzen Gattung war. Noch als ich 1885 an der Salpêtrière hospitierte, erfuhr ich, daß man sich für die hysterischen Lähmungen mit der Formel begnügte, sie seien in leichten funktionellen Störungen derselben Hirnpartien begründet, deren schwere Schädigung die entsprechende organische Lähmung hervorrufe.
 
 <!-- id: freud-13-15-0004 -->
-
-<a id="freud-13-15-0004"></a>
 
 <!-- gw-pages: 406,407 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Unter dem Mangel an Verständnis litt natürlich auch die Therapie dieser Krankh
 
 <!-- id: freud-13-15-0005 -->
 
-<a id="freud-13-15-0005"></a>
-
 <!-- gw-pages: 407 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Unter dem Mangel an Verständnis litt natürlich auch die Therapie dieser Krankh
 Man kann die Bedeutung des Hypnotismus für die Entstehungsgeschichte der Psychoanalyse nicht leicht überschätzen. In theoretischer wie therapeutischer Hinsicht verwaltet die Psychoanalyse ein Erbe, das sie vom Hypnotismus übernommen hat.
 
 <!-- id: freud-13-15-0006 -->
-
-<a id="freud-13-15-0006"></a>
 
 <!-- gw-pages: 407 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Die Hypnose erwies sich auch als ein wertvolles Hilfsmittel zum Studium der Neur
 
 <!-- id: freud-13-15-0007 -->
 
-<a id="freud-13-15-0007"></a>
-
 <!-- gw-pages: 407,408 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Die Hypnose erwies sich auch als ein wertvolles Hilfsmittel zum Studium der Neur
 Die Psychoanalyse knüpfte aber keineswegs an diese Forschungen Janets an. Für sie wurde die Erfahrung eines Wiener Arztes, Dr. Josef Breuer, maßgebend, der unabhängig von fremdem Einfluß um das Jahr 1881 ein hysterisch erkranktes Mädchen von hoher Begabung mit Hilfe der Hypnose studieren und herstellen konnte. Breuers Ergebnisse sind der Öffentlichkeit erst fünfzehn Jahre später mitgeteilt worden, nachdem er den Referenten (Freud) zum Mitarbeiter angenommen hatte. Der von ihm behandelte Fall hat seine einzigartige Bedeutung für unser Verständnis der Neurosen bis auf den heutigen Tag behalten, so daß es unvermeidlich ist, länger bei ihm zu verweilen. Es ist notwendig, klar zu erfassen, worin die Eigentümlichkeit des Breuerschen Falles bestand. Das Mädchen war an der Pflege ihres zärtlich geliebten Vaters erkrankt. Breuer konnte nun nachweisen, daß alle ihre Symptome sich auf diese Krankenpflege bezogen und durch sie ihre Aufklärung fanden. Es war also zum erstenmal ein Fall der rätselhaften Neurose restlos durchschaut worden, und alle Krankheitserscheinungen hatten sich als sinnvoll herausgestellt. Ferner war es ein allgemeiner Charakter der Symptome, daß sie in Situationen entstanden waren, welche einen Impuls zu einer Handlung enthielten, der aber dann nicht ausgeführt, sondern infolge anderer Motive unterdrückt worden war. An Stelle dieser unterbliebenen Aktionen waren eben die Symptome aufgetreten. Somit wurde man für die Ätiologie der hysterischen Symptome auf das Gefühlsleben (die Affektivität) und auf das Spiel der seelischen Kräfte (den Dynamismus) verwiesen, und diese beiden Gesichtspunkte sind seither niemals wieder fallen gelassen worden.
 
 <!-- id: freud-13-15-0008 -->
-
-<a id="freud-13-15-0008"></a>
 
 <!-- gw-pages: 408,409 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Die Anlässe für die Entstehung der Symptome wurden von Breuer den Charcotschen
 
 <!-- id: freud-13-15-0009 -->
 
-<a id="freud-13-15-0009"></a>
-
 <!-- gw-pages: 409 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Die Anlässe für die Entstehung der Symptome wurden von Breuer den Charcotschen
 Nachdem Referent in den ersten neunziger Jahren die Breuerschen Ergebnisse an einer größeren Anzahl von Kranken bestätigt hatte, entschlossen sich die beiden, Breuer und Freud, zu einer Publikation, welche ihre Erfahrungen und den Versuch einer auf sie gegründeten Theorie enthielt (Studien über Hysterie, 1895). Diese sagte aus, das hysterische Symptom entstehe, wenn der Affekt eines stark affektiv besetzten seelischen Vorgangs von der normalen bewußten Verarbeitung abgedrängt und somit auf eine falsche Bahn gewiesen werde. Er gehe dann im Falle der Hysterie in ungewöhnliche Körperinnervation über (Konversion), könne aber durch Auffrischung des Erlebnisses in der Hypnose anders gelenkt und erledigt werden (Abreagieren). Die Autoren nannten ihr Verfahren Katharsis (Reinigung, Befreiung vom eingeklemmten Affekt).
 
 <!-- id: freud-13-15-0010 -->
-
-<a id="freud-13-15-0010"></a>
 
 <!-- gw-pages: 409 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Die kathartische Methode ist der unmittelbare Vorläufer der Psychoanalyse und t
 
 <!-- id: freud-13-15-0011 -->
 
-<a id="freud-13-15-0011"></a>
-
 <!-- gw-pages: 409 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Die kathartische Methode ist der unmittelbare Vorläufer der Psychoanalyse und t
 ## II
 
 <!-- id: freud-13-15-0012 -->
-
-<a id="freud-13-15-0012"></a>
 
 <!-- gw-pages: 409,410 -->
 <!-- gw-status: read -->
@@ -146,8 +122,6 @@ Bald nach der Veröffentlichung der „Studien über Hysterie“ brach die Arbei
 
 <!-- id: freud-13-15-0013 -->
 
-<a id="freud-13-15-0013"></a>
-
 <!-- gw-pages: 410,411 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Bald nach der Veröffentlichung der „Studien über Hysterie“ brach die Arbei
 Die Hypnose hatte aber den Dienst geleistet, das vom Kranken Vergessene seiner bewußten Erinnerung zuzuführen. Sie mußte durch eine andere Technik ersetzt werden. Freud verfiel damals darauf, an ihre Stelle die Methode der freien Assoziation zu setzen, d. h. er verpflichtete die Kranken dazu, auf alles bewußte Nachdenken zu verzichten und sich in ruhiger Konzentration der Verfolgung ihrer spontanen (ungewollten) Einfälle hinzugeben („die Oberfläche ihres Bewußtseins abzutasten“). Diese Einfälle sollten sie dem Arzt mitteilen, auch wenn sie Einwendungen dagegen verspürten, wie z. B. der Gedanke sei zu unangenehm, zu unsinnig oder zu unwichtig oder er gehöre nicht hieher. Die Wahl der freien Assoziation als Hilfsmittel zur Erforschung des vergessenen Unbewußten erscheint so befremdend, daß ein Wort zu ihrer Rechtfertigung nicht überflüssig wird. Freud wurde dabei von der Erwartung geleitet, daß sich die sogenannte freie Assoziation in Wirklichkeit als unfrei erweisen werde, indem nach der Unterdrückung aller bewußten Denkabsichten eine Determinierung der Einfälle durch das unbewußte Material zum Vorschein käme. Diese Erwartung ist durch die Erfahrung gerechtfertigt worden. Durch die Verfolgung der freien Assoziation unter Einhaltung der oben gegebenen „analytischen Grundregel“ erhielt man ein reiches Material von Einfällen, welches auf die Spur des vom Kranken Vergessenen führen konnte. Dies Material brachte zwar nicht das Vergessene selbst, aber so deutliche und reichliche Andeutungen desselben, daß der Arzt mit gewissen Ergänzungen und Deutungen das Vergessene daraus erraten (rekonstruieren) konnte. Freie Assoziation und Deutungskunst leisteten also nun das Gleiche wie früher die Versetzung in Hypnose.
 
 <!-- id: freud-13-15-0014 -->
-
-<a id="freud-13-15-0014"></a>
 
 <!-- gw-pages: 411,412 -->
 <!-- gw-status: read -->
@@ -168,8 +140,6 @@ Anscheinend hatte man sich die Arbeit sehr erschwert und kompliziert; der unsch�
 
 <!-- id: freud-13-15-0015 -->
 
-<a id="freud-13-15-0015"></a>
-
 <!-- gw-pages: 412 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Anscheinend hatte man sich die Arbeit sehr erschwert und kompliziert; der unsch�
 Als Motiv der Verdrängung und somit als Ursache jeder neurotischen Erkrankung mußte man den Konflikt zwischen zwei Gruppen von seelischen Strebungen ansehen. Und nun lehrte die Erfahrung eine ganz neue und überraschende Tatsache über die Natur der miteinander ringenden Kräfte kennen. Die Verdrängung ging regelmäßig von der bewußten Persönlichkeit (dem Ich) des Erkrankten aus und berief sich auf ethische und ästhetische Motive; von der Verdrängung betroffen wurden Regungen von Selbstsucht und Grausamkeit, die man allgemein als böse zusammenfassen kann, vor allem aber sexuelle Wunschregungen, oft von der grellsten und verbotensten Art. Die Krankheitssymptome waren also ein Ersatz für verbotene Befriedigungen, und die Krankheit schien einer unvollkommenen Bändigung des Unmoralischen im Menschen zu entsprechen.
 
 <!-- id: freud-13-15-0016 -->
-
-<a id="freud-13-15-0016"></a>
 
 <!-- gw-pages: 412,413 -->
 <!-- gw-status: read -->
@@ -190,8 +158,6 @@ Der Fortschritt der Erkenntnis machte es immer deutlicher, welch ungeheuer groß
 
 <!-- id: freud-13-15-0017 -->
 
-<a id="freud-13-15-0017"></a>
-
 <!-- gw-pages: 413 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Der Fortschritt der Erkenntnis machte es immer deutlicher, welch ungeheuer groß
 Seit dem Ersatz der Hypnose durch die Technik der freien Assoziation war das kathartische Verfahren Breuers zur Psychoanalyse geworden, die nun durch länger als ein Jahrzehnt von dem Referenten (Freud) allein entwickelt wurde. Die Psychoanalyse kam in dieser Zeit allmählich in den Besitz einer Theorie, welche über die Entstehung, den Sinn und die Absicht der neurotischen Symptome zureichende Auskunft zu geben schien und eine rationelle Grundlage für die ärztlichen Bemühungen zur Aufhebung des Leidens lieferte. Ich will die Momente, welche den Inhalt dieser Theorie ausmachen, nochmals zusammenstellen. Es sind: die Betonung des Trieblebens (Affektivität), der seelischen Dynamik, der durchgehenden Sinnhaftigkeit und Determinierung auch der anscheinend dunkelsten und willkürlichsten seelischen Phänomene, die Lehre vom psychischen Konflikt und von der pathogenen Natur der Verdrängung, die Auffassung der Krankheitssymptome als Ersatzbefriedigungen, die Erkenntnis von der ätiologischen Bedeutung des Sexuallebens, insbesondere der Ansätze zur kindlichen Sexualität. In philosophischer Hinsicht mußte diese Theorie den Standpunkt einnehmen, daß das Seelische nicht mit dem Bewußten zusammenfalle, daß die seelischen Vorgänge an sich unbewußt seien und nur durch die Leistung besonderer Organe (Instanzen, Systeme) bewußt gemacht würden. Ich füge als ergänzend zu dieser Aufzählung hinzu, daß sich unter den affektiven Einstellungen der Kindheit die komplizierte Gefühlsbeziehung zu den Eltern, der sogenannte Ödipus-Komplex, hervorhob, in welchem man immer deutlicher den Kern eines jeden Falles von Neurose erkannte, und daß im Benehmen des Analysierten gegen den Arzt gewisse Erscheinungen der Gefühlsübertragung auffielen, welche eine für die Theorie wie für die Technik gleich große Bedeutung gewannen.
 
 <!-- id: freud-13-15-0018 -->
-
-<a id="freud-13-15-0018"></a>
 
 <!-- gw-pages: 413,414 -->
 <!-- gw-status: read -->
@@ -212,8 +176,6 @@ Die psychoanalytische Theorie der Neurosen enthielt in dieser Ausgestaltung scho
 
 <!-- id: freud-13-15-0019 -->
 
-<a id="freud-13-15-0019"></a>
-
 <!-- gw-pages: 414 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Die psychoanalytische Theorie der Neurosen enthielt in dieser Ausgestaltung scho
 ## III
 
 <!-- id: freud-13-15-0020 -->
-
-<a id="freud-13-15-0020"></a>
 
 <!-- gw-pages: 414 -->
 <!-- gw-status: read -->
@@ -234,8 +194,6 @@ Um halbwegs zu verstehen, wie sich bei einem hysterischen Mädchen ein verbotene
 
 <!-- id: freud-13-15-0021 -->
 
-<a id="freud-13-15-0021"></a>
-
 <!-- gw-pages: 414,415 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Um halbwegs zu verstehen, wie sich bei einem hysterischen Mädchen ein verbotene
 Der Nachweis ihrer Brauchbarkeit zur Aufklärung anderer als krankhafter Seelentätigkeit gelang der Psychoanalyse frühzeitig an zweierlei Phänomenen, bei den so häufigen alltäglichen Fehlleistungen, Vergessen, Versprechen, Verlegen usw., und bei den Träumen gesunder und psychisch normaler Menschen. Die kleinen Fehlleistungen, wie das zeitweilige Vergessen von sonst bekannten Eigennamen, das Versprechen, Verschreiben und ähnliches waren bisher einer Erklärung überhaupt nicht gewürdigt worden oder sollten in Zuständen von Ermüdung, Ablenkung der Aufmerksamkeit u. dgl. ihre Aufklärung finden. Referent wies nun in seiner „Psychopathologie des Alltagslebens“ (1901 und 1904) an zahlreichen Beispielen nach, daß solche Vorkommnisse sinnreich sind und durch die Störung einer bewußten Intention durch eine andere, unterdrückte, oft direkt unbewußte, entstehen. Meist reicht eine rasche Besinnung oder eine kurze Analyse hin, um den störenden Einfluß aufzufinden. Bei der Häufigkeit solcher Fehlleistungen wie das Versprechen wird es jedermann leicht gemacht, sich an der eigenen Person die Überzeugung von der Existenz nicht bewußter seelischer Vorgänge zu holen, die doch wirksam sind und sich wenigstens als Hemmungen und Modifikationen anderer; beabsichtigter, Akte Ausdruck verschaffen.
 
 <!-- id: freud-13-15-0022 -->
-
-<a id="freud-13-15-0022"></a>
 
 <!-- gw-pages: 415,416 -->
 <!-- gw-status: read -->
@@ -256,8 +212,6 @@ Weiter führte die Analyse der Träume, die Referent schon 1900 in der „Traumd
 
 <!-- id: freud-13-15-0023 -->
 
-<a id="freud-13-15-0023"></a>
-
 <!-- gw-pages: 416 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Weiter führte die Analyse der Träume, die Referent schon 1900 in der „Traumd
 Nun ist der Traum kein krankhaftes Symptom, sondern eine Leistung des normalen Seelenlebens. Die Wünsche, die er als erfüllt darstellt, sind die nämlichen, die in der Neurose der Verdrängung verfallen. Der Traum verdankt die Möglichkeit seiner Entstehung bloß dem günstigen Umstand, daß sich während des Schlafzustandes, der die Motilität des Menschen lähmt, die Verdrängung zur Traumzensur ermäßigt. Doch wenn die Traumbildung gewisse Grenzen überschreitet, macht ihm der Träumer ein Ende und wacht erschreckt auf. Es ist also erwiesen, daß im normalen Seelenleben dieselben Kräfte und dieselben Vorgänge zwischen ihnen bestehen wie im krankhaften. Von der Traumdeutung an hatte die Psychoanalyse eine zweifache Bedeutung, sie war nicht nur eine neue Therapie der Neurosen, sondern auch eine neue Psychologie; sie erhob den Anspruch, nicht nur von Nervenärzten, sondern von allen, die eine Geisteswissenschaft betrieben, beachtet zu werden.
 
 <!-- id: freud-13-15-0024 -->
-
-<a id="freud-13-15-0024"></a>
 
 <!-- gw-pages: 416,417 -->
 <!-- gw-status: read -->
@@ -278,8 +230,6 @@ Der Empfang aber, der ihr in der wissenschaftlichen Welt bereitet wurde, war kei
 
 <!-- id: freud-13-15-0025 -->
 
-<a id="freud-13-15-0025"></a>
-
 <!-- gw-pages: 417 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Der Empfang aber, der ihr in der wissenschaftlichen Welt bereitet wurde, war kei
 Die allgemeine Feindseligkeit konnte indes nicht verhindern, daß sich die Psychoanalyse im Laufe des nächsten Jahrzehnts ständig nach zwei Richtungen ausdehnte; auf der Landkarte, indem das Interesse für sie in immer neuen Ländern auftauchte, und auf dem Felde der Geisteswissenschaften, indem sie auf immer neue Disziplinen Anwendung fand. 1909 lud Präsident G. Stanley Hall Freud und Jung ein, an der von ihm geleiteten Clark University in Worcester, Mass., Vorlesungen über Psychoanalyse zu halten, denen auch eine freundliche Aufnahme zuteil wurde. Die Psychoanalyse ist seither in Amerika populär geblieben, wenngleich gerade in diesem Lande viel Seichtigkeit und mancher Mißbrauch sich mit ihrem Namen deckt. Schon 1911 konnte Havelock Ellis konstatieren, daß die Analyse nicht nur in Österreich und der Schweiz, sondern ebensowohl in den Vereinigten Staaten, in England, Indien, Kanada und gewiß auch in Australien gepflegt und betrieben werde.
 
 <!-- id: freud-13-15-0026 -->
-
-<a id="freud-13-15-0026"></a>
 
 <!-- gw-pages: 417,418 -->
 <!-- gw-status: read -->
@@ -300,8 +248,6 @@ In dieser Zeit des Kampfes und der ersten Blüte entstanden auch die literarisch
 
 <!-- id: freud-13-15-0027 -->
 
-<a id="freud-13-15-0027"></a>
-
 <!-- gw-pages: 418,419 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ In dieser Zeit des Kampfes und der ersten Blüte entstanden auch die literarisch
 Ein wesentlicher Unterschied dieses zweiten Jahrzehnts der Psychoanalyse vom ersten lag darin, daß Referent nicht mehr ihr einziger Vertreter war. Ein stetig wachsender Kreis von Schülern und Anhängern hatte sich um ihn gesammelt, deren Arbeit zuerst für die Ausbreitung der psychoanalytischen Lehren sorgte und dieselben dann fortführte, ergänzte und vertiefte. Von diesen Anhängern fielen im Laufe der Jahre, wie unvermeidlich, mehrere ab, gingen ihre eigenen Wege oder wandten sich zu einer Opposition, welche die Kontinuität in der Entwicklung der Psychoanalyse zu bedrohen schien. Zwischen 1911 und 1913 waren es C. G. Jung in Zürich und Alfred Adler in Wien, die durch ihre Umdeutungsversuche an den analytischen Tatsachen und ihre Bestrebungen zur Ablenkung von den Gesichtspunkten der Analyse eine gewisse Erschütterung hervorriefen, aber es zeigte sich bald, daß diese Sezessionen keinen nachhaltigen Schaden gestiftet haben. Was ihnen an zeitweiligem Erfolg zugefallen war, erklärte sich leicht aus der Bereitwilligkeit der Menge, sich vom Druck der psychoanalytischen Anforderungen befreien zu lassen, welchen Weg immer man ihnen dazu eröffnete. Die überwiegende Mehrzahl der Mitarbeiter hielt aus und setzte die Arbeit längs der ihnen angezeigten Richtlinien fort. Wir werden ihren Namen in der nun folgenden, sehr verkürzten Darstellung der Ergebnisse der Psychoanalyse auf den mannigfachen Gebieten ihrer Anwendung wiederholt begegnen.
 
 <!-- id: freud-13-15-0028 -->
-
-<a id="freud-13-15-0028"></a>
 
 <!-- gw-pages: 419 -->
 <!-- gw-status: read -->
@@ -322,8 +266,6 @@ Ein wesentlicher Unterschied dieses zweiten Jahrzehnts der Psychoanalyse vom ers
 
 <!-- id: freud-13-15-0029 -->
 
-<a id="freud-13-15-0029"></a>
-
 <!-- gw-pages: 419 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Ein wesentlicher Unterschied dieses zweiten Jahrzehnts der Psychoanalyse vom ers
 Die geräuschvolle Ablehnung, welche der Psychoanalyse von seiten der ärztlichen Welt widerfuhr, hat ihre Anhänger nicht abhalten können, sie zunächst in ihrer ursprünglichen Absicht zu einer speziellen Pathologie und Therapie der Neurosen zu entwickeln, eine Aufgabe, welche auch gegenwärtig noch nicht vollkommen gelöst ist. Die unleugbaren Heilerfolge, welche weit über alles bisher Erreichte hinausgingen, spornten zu immer neuen Bemühungen an, und die Schwierigkeiten, die sich bei tieferem Eindringen in die Materie erhoben, veranlaßten tiefgreifende Veränderungen der analytischen Technik und bedeutsame Korrekturen an den Annahmen und Voraussetzungen der Theorie.
 
 <!-- id: freud-13-15-0030 -->
-
-<a id="freud-13-15-0030"></a>
 
 <!-- gw-pages: 419,420 -->
 <!-- gw-status: read -->
@@ -344,8 +284,6 @@ Die Technik der Psychoanalyse ist im Laufe dieser Entwicklung so bestimmt und so
 
 <!-- id: freud-13-15-0031 -->
 
-<a id="freud-13-15-0031"></a>
-
 <!-- gw-pages: 420 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Die Technik der Psychoanalyse ist im Laufe dieser Entwicklung so bestimmt und so
 Unter den Hilfsbegriffen, welche dem Arzt die Bewältigung des analytischen Materials ermöglichen, ist an erster Stelle der der „Libido“ zu nennen. Libido bedeutet in der Psychoanalyse zunächst die (als quantitativ veränderlich und meßbar gedachte) Kraft der auf das Objekt gerichteten Sexualtriebe (in dem durch die analytische Theorie erweiterten Sinne). Bei weiterem Studium ergab sich die Nötigung, dieser „Objektlibido“ eine auf das eigene Ich gerichtete „narzißtische oder Ichlibido“ an die Seite zu stellen, und die Wechselwirkungen dieser beiden Kräfte haben es gestattet, von einer großen Anzahl normaler wie pathologischer Vorgänge im Seelenleben Rechenschaft zu geben. Es ergab sich bald die grobe Scheidung der sogenannten „Übertragungsneurosen“ von den narzißtischen Affektionen, die ersteren (Hysterie und Zwangsneurose) die eigentlichen Objekte der psychoanalytischen Therapie, während die anderen, die narzißtischen Neurosen, zwar die Untersuchung mit Hilfe der Analyse gestatten, aber einer therapeutischen Beeinflussung prinzipielle Schwierigkeiten bereiten. Es ist richtig, daß die Libidotheorie der Psychoanalyse keineswegs abgeschlossen und ihr Verhältnis zu einer allgemeinen Trieblehre noch nicht geklärt ist, die Psychoanalyse ist eben eine junge, durchweg unfertige, in rascher Entwicklung begriffene Wissenschaft, aber es ist hier die Stelle zu betonen, wie irrig der Vorwurf des Pansexualismus ist, der so häufig gegen die Psychoanalyse erhoben wird. Er will besagen, daß die psychoanalytische Theorie keine anderen seelischen Triebkräfte als bloß sexuelle kennt, und macht sich dabei populäre Vorurteile zunutze, indem er „sexuell“ nicht im analytischen, sondern im vulgären Sinne verwendet.
 
 <!-- id: freud-13-15-0032 -->
-
-<a id="freud-13-15-0032"></a>
 
 <!-- gw-pages: 420,421 -->
 <!-- gw-status: read -->
@@ -366,8 +302,6 @@ Zu den narzißtischen Affektionen müßte die psychoanalytische Auffassung auch 
 
 <!-- id: freud-13-15-0033 -->
 
-<a id="freud-13-15-0033"></a>
-
 <!-- gw-pages: 421,422 -->
 <!-- gw-status: read -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ Zu den narzißtischen Affektionen müßte die psychoanalytische Auffassung auch 
 In solcher Art wurde die Psychiatrie das nächste Anwendungsgebiet der Psychoanalyse und ist es auch seither geblieben. Dieselben Forscher, welche am meisten für eine vertiefte analytische Kenntnis der Neurosen getan haben, wie K. Abraham in Berlin und S. Ferenczi in Budapest (um nur die hervorragendsten zu nennen), sind auch in der analytischen Durchleuchtung der Psychosen führend geblieben. Die Überzeugung von der Einheit und Zusammengehörigkeit all der Störungen, die sich uns als neurotische und psychotische Phänomene kundgeben, setzt sich trotz alles Sträubens der Psychiater immer stärker durch. Man fängt an zu verstehen, — vielleicht am besten in Amerika, — daß nur das psychoanalytische Studium der Neurosen die Vorbereitung für ein Verständnis der Psychosen ergeben kann, daß die Psychoanalyse dazu berufen ist, eine wissenschaftliche Psychiatrie der Zukunft zu ermöglichen, die sich nicht mehr mit der Beschreibung sonderbarer Zustandsbilder, unbegreiflicher Abläufe, und mit der Verfolgung des Einflusses grober anatomischer und toxischer Traumen auf den unserer Kenntnis unzugänglichen seelischen Apparat zu begnügen braucht.
 
 <!-- id: freud-13-15-0034 -->
-
-<a id="freud-13-15-0034"></a>
 
 <!-- gw-pages: 422 -->
 <!-- gw-status: read -->
@@ -388,8 +320,6 @@ In solcher Art wurde die Psychiatrie das nächste Anwendungsgebiet der Psychoana
 
 <!-- id: freud-13-15-0035 -->
 
-<a id="freud-13-15-0035"></a>
-
 <!-- gw-pages: 422 -->
 <!-- gw-status: read -->
 <!-- gw-order: 35 -->
@@ -399,8 +329,6 @@ Aber niemals hätte die Psychoanalyse durch ihre Bedeutung für die Psychiatrie 
 
 <!-- id: freud-13-15-0036 -->
 
-<a id="freud-13-15-0036"></a>
-
 <!-- gw-pages: 422,423 -->
 <!-- gw-status: read -->
 <!-- gw-order: 36 -->
@@ -409,8 +337,6 @@ Aber niemals hätte die Psychoanalyse durch ihre Bedeutung für die Psychiatrie 
 Hielt man an den psychologischen Einsichten fest, die man durch das Studium der Träume gewonnen hatte, so war nur noch ein Schritt zu tun, um die Psychoanalyse als Lehre von den tieferen, dem Bewußtsein nicht direkt zugänglichen, seelischen Vorgängen, als „Tiefenpsychologie“ proklamieren und auf fast sämtliche Geisteswissenschaften anwenden zu können. Dieser Schritt bestand in dem Übergang von der seelischen Tätigkeit des Einzelmenschen zu den psychischen Leistungen von menschlichen Gemeinschaften und Völkern, also von der Individual- zur Massenpsychologie, und man sah sich durch viele überraschende Analogien zu ihm gedrängt. So hatte man z. B. erfahren, daß in den tiefen Schichten unbewußter Geistestätigkeit Gegensätze nicht voneinander unterschieden, sondern durch das nämliche Element ausgedrückt werden. Aber der Sprachforscher K. Abel hatte schon 1884 die Behauptung aufgestellt („Über den Gegensinn der Urworte“), daß die ältesten uns bekannten Sprachen mit dem Gegensatz nicht anders verfahren sind. So hat das Altägyptische z. B. für stark und schwach zunächst nur ein Wort, und erst später werden die beiden Seiten der Antithese durch leichte Modifikationen auseinandergehalten. Noch in den modernsten Sprachen lassen sich deutliche Überreste dieses Gegensinnes aufzeigen, so im deutschen „Boden“ — das Oberste wie das Unterste im Haus, ähnlich wie „altus“ — hoch und tief — im Lateinischen. So ist die Gleichstellung der Gegensätze im Traum ein allgemeiner archaischer Zug menschlichen Denkens.
 
 <!-- id: freud-13-15-0037 -->
-
-<a id="freud-13-15-0037"></a>
 
 <!-- gw-pages: 423,424 -->
 <!-- gw-status: read -->
@@ -422,8 +348,6 @@ Um ein Beispiel aus einem anderen Gebiet zu geben: es ist unmöglich, sich dem E
 
 <!-- id: freud-13-15-0038 -->
 
-<a id="freud-13-15-0038"></a>
-
 <!-- gw-pages: 424 -->
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
@@ -432,8 +356,6 @@ Um ein Beispiel aus einem anderen Gebiet zu geben: es ist unmöglich, sich dem E
 Wenn wir die allgemeinsten Verhältnisse des unbewußten Seelenlebens (die Konflikte der Triebregungen, die Verdrängungen und Ersatzbefriedigungen) als überall vorhanden annehmen dürfen, und wenn es eine Tiefenpsychologie gibt, welche zur Kenntnis dieser Verhältnisse führt, so ist es eine billige Erwartung, daß die Anwendung der Psychoanalyse auf die mannigfachsten Gebiete der menschlichen Geistestätigkeit überall wichtige und bisher unerreichbare Resultate zutage fördern wird. Eine überaus gehaltvolle Studie von Otto Rank und H. Sachs hat sich bemüht zusammenzustellen, inwieweit die Arbeit der Psychoanalytiker diese Erwartungen bis zum Jahre 1913 erfüllen konnte. Der Raummangel verbietet es mir, hier eine Vervollständigung dieser Aufzählung zu versuchen. Ich kann nur das wichtigste Ergebnis herausheben und einige Einzelheiten daren anlehnen.
 
 <!-- id: freud-13-15-0039 -->
-
-<a id="freud-13-15-0039"></a>
 
 <!-- gw-pages: 424,425 -->
 <!-- gw-status: read -->
@@ -444,8 +366,6 @@ Wenn man von wenig bekannten inneren Antrieben absieht, so darf man sagen, der H
 
 <!-- id: freud-13-15-0040 -->
 
-<a id="freud-13-15-0040"></a>
-
 <!-- gw-pages: 425 -->
 <!-- gw-status: read -->
 <!-- gw-order: 40 -->
@@ -454,8 +374,6 @@ Wenn man von wenig bekannten inneren Antrieben absieht, so darf man sagen, der H
 Wir haben gehört, daß ein Stück der menschlichen Geistestätigkeit auf die Bewältigung der realen Außenwelt gerichtet ist. Nun fügt die Psychoanalyse hinzu, ein anderes, besonders hochgeschätztes Stück des seelischen Schaffens dient der Wunscherfüllung, der Ersatzbefriedigung jener verdrängten Wünsche, die seit den Jahren der Kindheit unbefriedigt in der Seele eines jeden wohnen. Zu diesen Schöpfungen, deren Zusammenhang mit einem unfaßbaren Unbewußten immer vermutet wurde, gehören Mythus, Dichtung und Kunst, und wirklich hat die Arbeit der Psychoanalytiker eine Fülle von Licht auf die Gebiete der Mythologie, der Literaturwissenschaft und der Künstlerpsychologie geworfen; als Vorbild sei hier nur die Leistung von O. Rank erwähnt. Man hat gezeigt, daß Mythen und Märchen eine Deutung zulassen wie die Träume, hat die verschlungenen Wege verfolgt, die vom Antrieb des unbewußten Wunsches bis zur Realisierung im Kunstwerk führen, hat die affektive Wirkung des Kunstwerks auf den Empfänger verstehen gelernt und beim Künstler selbst dessen innere Verwandtschaft wie seine Verschiedenheit vom Neurotiker geklärt und den Zusammenhang zwischen seiner Anlage, seinem zufälligen Erleben und seiner Leistung aufgezeigt. Die ästhetische Würdigung des Kunstwerks sowie die Aufklärung der künstlerischen Begabung kommen zwar als Aufgaben für die Psychoanalyse nicht in Betracht. Es scheint aber, daß die Psychoanalyse imstande ist, in all den Fragen, die das menschliche Phantasieleben betreffen, das entscheidende Wort zu sprechen.
 
 <!-- id: freud-13-15-0041 -->
-
-<a id="freud-13-15-0041"></a>
 
 <!-- gw-pages: 425,426 -->
 <!-- gw-status: read -->
@@ -466,8 +384,6 @@ Und nun zudritt: Die Psychoanalyse hat uns zu unserem wachsenden Erstaunen erken
 
 <!-- id: freud-13-15-0042 -->
 
-<a id="freud-13-15-0042"></a>
-
 <!-- gw-pages: 426 -->
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
@@ -476,8 +392,6 @@ Und nun zudritt: Die Psychoanalyse hat uns zu unserem wachsenden Erstaunen erken
 Wie als Anhang muß ich noch erwähnen, daß auch die Pädogogik es nicht unterlassen kann, sich die Winke zunutze zu machen, die ihr die analytische Erforschung des kindlichen Seelenlebens gibt. Ferner, daß sich unter den Therapeuten Stimmen erhoben haben (Groddeck, Jelliffe), die auch die psychoanalytische Behandlung schwerer organischer Leiden für aussichtsvoll erklären, da bei vielen dieser Affektionen auch ein psychischer Faktor mitgewirkt hat, auf den man Einfluß gewinnen kann.
 
 <!-- id: freud-13-15-0043 -->
-
-<a id="freud-13-15-0043"></a>
 
 <!-- gw-pages: 426,427 -->
 <!-- gw-status: read -->

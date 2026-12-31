@@ -16,8 +16,6 @@ GW XVII, 63–138 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n
 
 <!-- id: freud-17-09-0021 -->
 
-<a id="freud-17-09-0021"></a>
-
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XVII, 63–138 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n
 
 <!-- id: freud-17-09-0022 -->
 
-<a id="freud-17-09-0022"></a>
-
 <!-- gw-pages: 65 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -38,8 +34,6 @@ GW XVII, 63–138 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n
 ## I. TEIL
 
 <!-- id: freud-17-09-0023 -->
-
-<a id="freud-17-09-0023"></a>
 
 <!-- gw-pages: 65 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ GW XVII, 63–138 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n
 
 <!-- id: freud-17-09-0024 -->
 
-<a id="freud-17-09-0024"></a>
-
 <!-- gw-pages: 67 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ GW XVII, 63–138 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n
 ## 1&#46; KAPITEL
 
 <!-- id: freud-17-09-0025 -->
-
-<a id="freud-17-09-0025"></a>
 
 <!-- gw-pages: 67 -->
 <!-- gw-status: read -->
@@ -72,8 +62,6 @@ GW XVII, 63–138 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n
 
 <!-- id: freud-17-09-0026 -->
 
-<a id="freud-17-09-0026"></a>
-
 <!-- gw-pages: 67 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ GW XVII, 63–138 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n
 Die Psychoanalyse macht eine Grundvoraussetzung, deren Diskussion philosophischem Denken vorbehalten bleibt, deren Rechtfertigung in ihren Resultaten liegt. Von dem, was wir unsere Psyche (Seelenleben) nennen, ist uns zweierlei bekannt, erstens das körperliche Organ und Schauplatz desselben, das Gehirn (Nervensystem), anderseits unsere Bewusstseinsakte, die unmittelbar gegeben sind und uns durch keinerlei Beschreibung näher gebracht werden können. Alles dazwischen ist uns unbekannt, eine direkte Beziehung zwischen beiden Endpunkten unseres Wissens ist nicht gegeben. Wenn sie bestünde, würde sie höchstens eine genaue Lokalisation der Bewusstseinsvorgänge liefern und für deren Verständnis nichts leisten.
 
 <!-- id: freud-17-09-0027 -->
-
-<a id="freud-17-09-0027"></a>
 
 <!-- gw-pages: 67 -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@ Unsere beiden Annahmen setzen an diesen Enden oder Anfängen unseres Wissens an.
 
 <!-- id: freud-17-09-0028 -->
 
-<a id="freud-17-09-0028"></a>
-
 <!-- gw-pages: 67,68 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ Unsere beiden Annahmen setzen an diesen Enden oder Anfängen unseres Wissens an.
 Zur Kenntnis dieses psychischen Apparates sind wir durch das Studium der individuellen Entwicklung des menschlichen Wesens gekommen. Die älteste dieser psychischen Provinzen oder Instanzen nennen wir das Es; sein Inhalt ist alles, was ererbt, bei Geburt mitgebracht, konstitutionell festgelegt ist, vor allem also die aus der Körperorganisation stammenden Triebe, die hier einen ersten uns in seinen Formen unbekannten psychischen Ausdruck finden.[¹](#freud-17-09-0031)
 
 <!-- id: freud-17-09-0031 -->
-
-<a id="freud-17-09-0031"></a>
 
 <!-- gw-pages: 68 -->
 <!-- gw-status: read -->
@@ -119,8 +101,6 @@ Zur Kenntnis dieses psychischen Apparates sind wir durch das Studium der individ
 
 <!-- id: freud-17-09-0029 -->
 
-<a id="freud-17-09-0029"></a>
-
 <!-- gw-pages: 68 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -129,8 +109,6 @@ Zur Kenntnis dieses psychischen Apparates sind wir durch das Studium der individ
 Unter dem Einfluss der uns umgebenden realen Aussenwelt hat ein Teil des Es eine besondere Entwicklung erfahren. Ursprünglich als Rindenschicht mit den Organen zur Reizaufnahme und den Einrichtungen zum Reizschutz ausgestattet, hat sich eine besondere Organisation hergestellt, die von nun an zwischen Es und Aussenwelt vermittelt. Diesem Bezirk unseres Seelenlebens lassen wir den Namen des Ichs.
 
 <!-- id: freud-17-09-0030 -->
-
-<a id="freud-17-09-0030"></a>
 
 <!-- gw-pages: 68,69 -->
 <!-- gw-status: read -->
@@ -141,8 +119,6 @@ Die hauptsächlichen Charaktere des Ichs. Infolge der vorgebildeten Beziehung zw
 
 <!-- id: freud-17-09-0032 -->
 
-<a id="freud-17-09-0032"></a>
-
 <!-- gw-pages: 69 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -151,8 +127,6 @@ Die hauptsächlichen Charaktere des Ichs. Infolge der vorgebildeten Beziehung zw
 Als Niederschlag der langen Kindheitsperiode, während der der werdende Mensch in Abhängigkeit von seinen Eltern lebt, bildet sich in seinem Ich eine besondere Instanz heraus, in der sich dieser elterliche Einfluss fortsetzt. Sie hat den Namen des Überichs erhalten. Insoweit dieses Überich sich vom Ich sondert oder sich ihm entgegenstellt, ist es eine dritte Macht, der das Ich Rechnung tragen muss.
 
 <!-- id: freud-17-09-0033 -->
-
-<a id="freud-17-09-0033"></a>
 
 <!-- gw-pages: 69 -->
 <!-- gw-status: read -->
@@ -163,8 +137,6 @@ Eine Handlung des Ichs ist dann korrekt, wenn sie gleichzeitig den Anforderungen
 
 <!-- id: freud-17-09-0034 -->
 
-<a id="freud-17-09-0034"></a>
-
 <!-- gw-pages: 69 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -173,8 +145,6 @@ Eine Handlung des Ichs ist dann korrekt, wenn sie gleichzeitig den Anforderungen
 Dies allgemeine Schema eines psychischen Apparates wird man auch für die höheren, dem Menschen seelisch ähnlichen Tiere gelten lassen. Ein Überich ist überall dort anzunehmen, wo es wie beim Menschen eine längere Zeit kindlicher Abhängigkeit gegeben hat. Eine Scheidung von Ich und Es ist unvermeidlich anzunehmen.
 
 <!-- id: freud-17-09-0035 -->
-
-<a id="freud-17-09-0035"></a>
 
 <!-- gw-pages: 69 -->
 <!-- gw-status: read -->
@@ -185,8 +155,6 @@ Die Tierpsychologie hat die interessante Aufgabe, die sich hier ergibt noch nich
 
 <!-- id: freud-17-09-0036 -->
 
-<a id="freud-17-09-0036"></a>
-
 <!-- gw-pages: 70 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
@@ -195,8 +163,6 @@ Die Tierpsychologie hat die interessante Aufgabe, die sich hier ergibt noch nich
 ## 2&#46; KAPITEL
 
 <!-- id: freud-17-09-0037 -->
-
-<a id="freud-17-09-0037"></a>
 
 <!-- gw-pages: 70 -->
 <!-- gw-status: read -->
@@ -207,8 +173,6 @@ Die Tierpsychologie hat die interessante Aufgabe, die sich hier ergibt noch nich
 
 <!-- id: freud-17-09-0038 -->
 
-<a id="freud-17-09-0038"></a>
-
 <!-- gw-pages: 70 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
@@ -218,8 +182,6 @@ Die Macht des Es drückt die eigentliche Lebensabsicht des Einzelwesens aus. Sie
 
 <!-- id: freud-17-09-0039 -->
 
-<a id="freud-17-09-0039"></a>
-
 <!-- gw-pages: 70,71 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -228,8 +190,6 @@ Die Macht des Es drückt die eigentliche Lebensabsicht des Einzelwesens aus. Sie
 Die Kräfte, die wir hinter den Bedürfnisspannungen des Es annehmen, heissen wir Triebe. Sie repräsentieren die körperlichen Anforderungen an das Seelenleben. Obwohl letzte Ursache jeder Aktivität, sind sie konservativer Natur; aus jedem Zustand, den ein Wesen erreicht hat, geht ein Bestreben hervor, diesen Zustand wiederherzustellen, sobald er verlassen worden ist. Man kann also eine unbestimmte Anzahl von Trieben unterscheiden, tut es auch in der gewöhnlichen Übung. Für uns ist die Möglichkeit bedeutsam, ob man nicht all diese vielfachen Triebe auf einige wenige Grundtriebe zurückführen könne. Wir haben erfahren, dass die Triebe ihr Ziel verändern können (durch Verschiebung), auch dass sie einander ersetzen können, indem die Energie des einen Triebs auf einen anderen übergeht. Der letztere Vorgang ist noch wenig gut verstanden. Nach langem Zögern und Schwanken haben wir uns entschlossen, nur zwei Grundtriebe anzunehmen, den Eros und den Destruktionstrieb. (Der Gegensatz von Selbsterhaltungs- und Arterhaltungstrieb sowie der andere von Ichliebe und Objektliebe fällt noch innerhalb des Eros.) Das Ziel des ersten ist, immer grössere Einheiten herzustellen und so zu erhalten, also Bindung, das Ziel des anderen im Gegenteil, Zusammenhänge aufzulösen und so die Dinge zu zerstören. Beim Destruktionstrieb können wir daran denken, dass als sein letztes Ziel erscheint, das Lebende in den anorganischen Zustand zu überführen. Wir heissen ihn darum auch Todestrieb. Wenn wir annehmen, dass das Lebende später als das Leblose gekommen und aus ihm entstanden ist, so fügt sich der Todestrieb der erwähnten Formel, dass ein Trieb die Rückkehr zu einem früheren Zustand anstrebt. Für den Eros (oder Liebestrieb) können wir eine solche Anwendung nicht durchführen. Es würde voraussetzen, dass die lebende Substanz einmal eine Einheit war, die dann zerrissen wurde und die nun die Wiedervereinigung anstrebt.[²](#freud-17-09-0043)
 
 <!-- id: freud-17-09-0043 -->
-
-<a id="freud-17-09-0043"></a>
 
 <!-- gw-pages: 71 -->
 <!-- gw-status: read -->
@@ -243,8 +203,6 @@ Die Kräfte, die wir hinter den Bedürfnisspannungen des Es annehmen, heissen wi
 
 <!-- id: freud-17-09-0040 -->
 
-<a id="freud-17-09-0040"></a>
-
 <!-- gw-pages: 71 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -253,8 +211,6 @@ Die Kräfte, die wir hinter den Bedürfnisspannungen des Es annehmen, heissen wi
 In den biologischen Funktionen wirken die beiden Grundtriebe gegeneinander oder kombinieren sich miteinander. So ist der Akt des Essens eine Zerstörung des Objekts mit dem Endziel der Einverleibung, der Sexualakt eine Aggression mit der Absicht der innigsten Vereinigung. Dieses Mit- und Gegeneinanderwirken der beiden Grundtriebe ergibt die ganze Buntheit der Lebenserscheinungen. Über den Bereich des Lebenden hinaus führt die Analogie unserer beiden Grundtriebe zu dem im Anorganischen herrschenden Gegensatzpaar von Anziehung und Abstossung.[³](#freud-17-09-0044)
 
 <!-- id: freud-17-09-0044 -->
-
-<a id="freud-17-09-0044"></a>
 
 <!-- gw-pages: 71 -->
 <!-- gw-status: read -->
@@ -268,8 +224,6 @@ In den biologischen Funktionen wirken die beiden Grundtriebe gegeneinander oder 
 
 <!-- id: freud-17-09-0041 -->
 
-<a id="freud-17-09-0041"></a>
-
 <!-- gw-pages: 71 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -278,8 +232,6 @@ In den biologischen Funktionen wirken die beiden Grundtriebe gegeneinander oder 
 Veränderungen im Mischungsverhältnis der Triebe haben die greifbarsten Folgen. Ein stärkerer Zusatz zur sexuellen Aggression führt vom Liebhaber zum Lustmörder, eine starke Herabsetzung des aggressiven Faktors macht ihn scheu oder impotent.
 
 <!-- id: freud-17-09-0042 -->
-
-<a id="freud-17-09-0042"></a>
 
 <!-- gw-pages: 71,72 -->
 <!-- gw-status: read -->
@@ -290,8 +242,6 @@ Es kann keine Rede davon sein, den einen oder anderen der Grundtriebe auf eine d
 
 <!-- id: freud-17-09-0045 -->
 
-<a id="freud-17-09-0045"></a>
-
 <!-- gw-pages: 72 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -300,8 +250,6 @@ Es kann keine Rede davon sein, den einen oder anderen der Grundtriebe auf eine d
 Solange dieser Trieb als Todestrieb im Inneren wirkt, bleibt er stumm, er stellt sich uns erst, wenn er als Destruktionstrieb nach aussen gewendet wird. Dass dies geschehe, scheint eine Notwendigkeit für die Erhaltung des Individuums. Das Muskelsystem dient dieser Ableitung. Mit der Einsetzung des Überichs werden ansehnliche Beträge des Aggressionstriebes im Innern des Ichs fixiert und wirken dort selbstzerstörend. Es ist eine der hygienischen Gefahren, die der Mensch auf seinem Weg zur Kulturentwicklung auf sich nimmt. Zurückhaltung von Aggression ist überhaupt ungesund, wirkt krankmachend (Kränkung). Den Übergang von verhinderter Aggression in Selbstzerstörung durch Wendung der Aggression gegen die eigene Person demonstriert oft eine Person im Wutanfall, wenn sie sich die Haare rauft, mit den Fäusten ihr Gesicht bearbeitet, wobei sie offenbar diese Behandlung lieber einem anderen zugedacht hätte. Ein Anteil von Selbstzerstörung verbleibt unter allen Umständen im Inneren, bis es ihm endlich gelingt, das Individuum zu töten, vielleicht erst, wenn dessen Libido aufgebraucht oder unvorteilhaft fixiert ist. So kann man allgemein vermuten, das Individuum stirbt an seinen inneren Konflikten, die Art hingegen an ihrem erfolglosen Kampf gegen die Aussenwelt, wenn diese sich in einer Weise geändert hat, für die die von der Art erworbenen Anpassungen nicht zureichen.
 
 <!-- id: freud-17-09-0046 -->
-
-<a id="freud-17-09-0046"></a>
 
 <!-- gw-pages: 72,73 -->
 <!-- gw-status: read -->
@@ -312,8 +260,6 @@ Es ist schwer, etwas über das Verhalten der Libido im Es und im Überich auszus
 
 <!-- id: freud-17-09-0047 -->
 
-<a id="freud-17-09-0047"></a>
-
 <!-- gw-pages: 73 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -322,8 +268,6 @@ Es ist schwer, etwas über das Verhalten der Libido im Es und im Überich auszus
 Es ist unverkennbar, dass die Libido somatische Quellen hat, dass sie von verschiedenen Organen und Körperstellen her dem Ich zuströmt. Man sieht das am deutlichsten an jenem Anteil der Libido, der nach seinem Triebziel als Sexualerregung bezeichnet wird. Die hervorragendsten der Körperstellen, von denen diese Libido ausgeht, zeichnet man durch den Namen erogene Zonen aus, aber eigentlich ist der ganze Körper eine solche erogene Zone. Das Beste was wir vom Eros, also von seinem Exponenten, der Libido, wissen, ist durch das Studium der Sexualfunktion gewonnen worden, die sich ja in der landläufigen Auffassung, wenn auch nicht in unserer Theorie, mit dem Eros deckt. Wir konnten uns ein Bild davon machen, wie das Sexualstreben, das dazu bestimmt ist, unser Leben entscheidend zu beeinflussen, sich allmählich entwickelt aus den aufeinanderfolgenden Beiträgen von mehreren Partialtrieben, die bestimmte erogene Zonen vertreten.
 
 <!-- id: freud-17-09-0048 -->
-
-<a id="freud-17-09-0048"></a>
 
 <!-- gw-pages: 74 -->
 <!-- gw-status: read -->
@@ -334,8 +278,6 @@ Es ist unverkennbar, dass die Libido somatische Quellen hat, dass sie von versch
 
 <!-- id: freud-17-09-0049 -->
 
-<a id="freud-17-09-0049"></a>
-
 <!-- gw-pages: 74 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -344,8 +286,6 @@ Es ist unverkennbar, dass die Libido somatische Quellen hat, dass sie von versch
 ## DIE ENTWICKLUNG DER SEXUALFUNKTION
 
 <!-- id: freud-17-09-0050 -->
-
-<a id="freud-17-09-0050"></a>
 
 <!-- gw-pages: 74 -->
 <!-- gw-status: read -->
@@ -356,8 +296,6 @@ Der landläufigen Auffassung nach besteht das menschliche Sexualleben im wesentl
 
 <!-- id: freud-17-09-0051 -->
 
-<a id="freud-17-09-0051"></a>
-
 <!-- gw-pages: 74 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -366,8 +304,6 @@ Der landläufigen Auffassung nach besteht das menschliche Sexualleben im wesentl
 Es ist begreiflich, dass die Psychoanalyse Aufsehen und Widerspruch hervorrief, als sie, zum Teil anknüpfend an diese drei geringgeschätzten Tatsachen, allen populären Ansichten über die Sexualität widersprach. Ihre Hauptergebnisse sind folgende:
 
 <!-- id: freud-17-09-0052 -->
-
-<a id="freud-17-09-0052"></a>
 
 <!-- gw-pages: 75 -->
 <!-- gw-status: read -->
@@ -378,8 +314,6 @@ a) Das Sexualleben beginnt nicht erst mit der Pubertät, sondern setzt bald nach
 
 <!-- id: freud-17-09-0053 -->
 
-<a id="freud-17-09-0053"></a>
-
 <!-- gw-pages: 75 -->
 <!-- gw-status: read -->
 <!-- gw-order: 33 -->
@@ -388,8 +322,6 @@ a) Das Sexualleben beginnt nicht erst mit der Pubertät, sondern setzt bald nach
 b) Es ist notwendig, zwischen den Begriffen sexuell und genital scharf zu unterscheiden. Der erstere ist der weitere Begriff und umfasst viele Tätigkeiten, die mit den Genitalien nichts zu tun haben.
 
 <!-- id: freud-17-09-0054 -->
-
-<a id="freud-17-09-0054"></a>
 
 <!-- gw-pages: 75 -->
 <!-- gw-status: read -->
@@ -400,8 +332,6 @@ c) Das Sexualleben umfasst die Funktion der Lustgewinnung aus Körperzonen, die 
 
 <!-- id: freud-17-09-0055 -->
 
-<a id="freud-17-09-0055"></a>
-
 <!-- gw-pages: 75,76 -->
 <!-- gw-status: read -->
 <!-- gw-order: 35 -->
@@ -410,8 +340,6 @@ c) Das Sexualleben umfasst die Funktion der Lustgewinnung aus Körperzonen, die 
 Das Hauptinteresse richtet sich natürlich auf die erste Behauptung, die unerwartetste von allen. Es hat sich gezeigt, dass es im frühen Kindesalter Anzeichen von körperlicher Tätigkeit gibt, denen nur ein altes Vorurteil den Namen sexuell verweigern konnte und die mit psychischen Phänomenen verbunden sind, die wir später im erwachsenen Liebesleben finden, wie etwa die Fixierung an bestimmte Objekte, Eifersucht usw. Es zeigt sich aber darüber hinaus, dass diese in der frühen Kindheit auftauchenden Phänomene einer gesetzmässigen Entwicklung angehören, eine regelmässige Steigerung durchmachen, etwa gegen Ende des fünften Lebensjahres einen Höhepunkt erreichen, dem dann eine Ruhepause folgt. Während dieser steht der Fortschritt stille, vieles wird verlernt und wieder rückgebildet. Nach Ablauf dieser sogenannten Latenzzeit setzt sich mit der Pubertät das Sexualleben fort, wir könnten sagen, es blüht wieder auf. Wir stossen hier auf die Tatsache eines zweizeitigen Ansatzes des Sexuallebens, die ausser beim Menschen nicht bekannt und offenbar sehr wichtig für die Menschwerdung ist.[⁴](#freud-17-09-0056) Es ist nicht gleichgiltig, dass die Ereignisse dieser Frühzeit der Sexualität der infantilen Amnesie bis auf Reste zum Opfer fallen. Unsere Anschauungen über die Ätiologie der Neurosen und unsere Technik der analytischen Therapie knüpft an diese Auffassungen an. Die Verfolgung der Entwicklungsvorgänge dieser Frühzeit hat auch Beweise für andere Behauptungen geliefert.
 
 <!-- id: freud-17-09-0056 -->
-
-<a id="freud-17-09-0056"></a>
 
 <!-- gw-pages: 75 -->
 <!-- gw-status: read -->
@@ -425,8 +353,6 @@ Das Hauptinteresse richtet sich natürlich auf die erste Behauptung, die unerwar
 
 <!-- id: freud-17-09-0057 -->
 
-<a id="freud-17-09-0057"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: read -->
 <!-- gw-order: 37 -->
@@ -436,8 +362,6 @@ Das erste Organ, das als erogene Zone auftritt und einen libidinösen Anspruch a
 
 <!-- id: freud-17-09-0058 -->
 
-<a id="freud-17-09-0058"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
@@ -446,8 +370,6 @@ Das erste Organ, das als erogene Zone auftritt und einen libidinösen Anspruch a
 Schon während dieser oralen Phase treten mit Erscheinen der Zähne sadistische Impulse isoliert auf. In viel grösserem Umfang in der zweiten Phase, die wir die sadistisch-anale heissen, weil hier die Befriedigung in der Aggression und in der Funktion der Exkretion gesucht wird. Wir begründen das Recht, die aggressiven Strebungen unter der Libido anzuführen auf die Auffassung, dass der Sadismus eine Triebmischung von rein libidinösen mit rein destruktiven Strebungen ist, eine Mischung, die von da an nicht aufhören wird.[⁵](#freud-17-09-0060)
 
 <!-- id: freud-17-09-0060 -->
-
-<a id="freud-17-09-0060"></a>
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: read -->
@@ -461,8 +383,6 @@ Schon während dieser oralen Phase treten mit Erscheinen der Zähne sadistische 
 
 <!-- id: freud-17-09-0059 -->
 
-<a id="freud-17-09-0059"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: read -->
 <!-- gw-order: 40 -->
@@ -471,8 +391,6 @@ Schon während dieser oralen Phase treten mit Erscheinen der Zähne sadistische 
 Die dritte ist die sogenannte phallische Phase, die, gleichsam als Vorläufer, der Endgestaltung des Sexuallebens bereits recht ähnlich ist. Es ist bemerkenswert, dass nicht die Genitalien beider Geschlechter hier eine Rolle spielen, sondern nur das männliche (Phallus). Das weibliche Genitale bleibt lange unbekannt, das Kind huldigt in seinem Versuch, die sexuellen Vorgänge zu verstehen, der ehrwürdigen Cloakentheorie, die genetisch ihre Berechtigung hat.[⁶](#freud-17-09-0061)
 
 <!-- id: freud-17-09-0061 -->
-
-<a id="freud-17-09-0061"></a>
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: read -->
@@ -486,8 +404,6 @@ Die dritte ist die sogenannte phallische Phase, die, gleichsam als Vorläufer, d
 
 <!-- id: freud-17-09-0062 -->
 
-<a id="freud-17-09-0062"></a>
-
 <!-- gw-pages: 77 -->
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
@@ -496,8 +412,6 @@ Die dritte ist die sogenannte phallische Phase, die, gleichsam als Vorläufer, d
 Mit und in der phallischen Phase erreicht die frühkindliche Sexualität ihre Höhe und nähert sich dem Untergang. Knabe und Mädchen haben von jetzt an gesonderte Schicksale. Beide haben begonnen, ihre intellektuelle Tätigkeit in den Dienst der Sexualforschung zu stellen, beide gehen von der Voraussetzung des Allgemeinvorkommens des Penis aus. Aber jetzt scheiden sich die Wege der Geschlechter. Der Knabe tritt in die Ödipusphase ein, er beginnt die manuelle Betätigung am Penis mit gleichzeitigen Phantasien von irgendeiner sexuellen Betätigung desselben an der Mutter, bis er durch Zusammenwirkung einer Kastrationsdrohung und dem Anblick der weiblichen Penislosigkeit das grösste Trauma seines Lebens erfährt, das die Latenzzeit mit allen ihren Folgen einleitet. Das Mädchen erlebt nach vergeblichem Versuch, es dem Knaben gleichzutun, die Erkenntnis ihres Penismangels oder besser ihrer Klitorisminderwertigkeit mit dauernden Folgen für die Charakterentwicklung; infolge dieser ersten Enttäuschung in der Rivalität häufig mit erster Abwendung vom Sexualleben überhaupt.
 
 <!-- id: freud-17-09-0063 -->
-
-<a id="freud-17-09-0063"></a>
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: read -->
@@ -508,8 +422,6 @@ Es wäre missverständlich zu glauben, dass diese drei Phasen einander glatt abl
 
 <!-- id: freud-17-09-0064 -->
 
-<a id="freud-17-09-0064"></a>
-
 <!-- gw-pages: 77,78 -->
 <!-- gw-status: read -->
 <!-- gw-order: 44 -->
@@ -518,8 +430,6 @@ Es wäre missverständlich zu glauben, dass diese drei Phasen einander glatt abl
 Dieser Prozess vollzieht sich nicht immer tadellos. Die Hemmungen in seiner Entwicklung geben sich als die mannigfachen Störungen des Sexuallebens kund. Es sind dann Fixierungen der Libido an Zustände früherer Phasen vorhanden, deren vom normalen Sexualziel unabhängige Strebung als Perversion bezeichnet wird. Eine solche Entwicklungshemmung ist z.B. die Homosexualität, wenn sie manifest ist. Die Analyse weist nach, dass eine homosexuelle Objektbindung in allen Fällen vorhanden war und in den meisten auch latent erhalten geblieben ist. Die Verhältnisse werden dadurch kompliziert, dass in der Regel die zur Herstellung des normalen Ausgangs erforderten Vorgänge sich nicht etwa vollziehen oder ausbleiben, sondern dass sie sich partiell vollziehen, so dass die Endgestaltung von diesen quantitativen Relationen abhängig bleibt. Die genitale Organisation ist dann zwar erreicht, aber geschwächt um die Anteile der Libido, die sie nicht mitgemacht haben und an prägenitale Objekte und Ziele fixiert geblieben sind. Diese Schwächung zeigt sich in der Neigung der Libido, im Falle von genitaler Nichtbefriedigung oder realer Schwierigkeiten in die früheren prägenitalen Besetzungen zurückzukehren (Regression).
 
 <!-- id: freud-17-09-0065 -->
-
-<a id="freud-17-09-0065"></a>
 
 <!-- gw-pages: 78 -->
 <!-- gw-status: read -->
@@ -530,8 +440,6 @@ Während des Studiums der Sexualfunktionen konnten wir eine erste, vorläufige �
 
 <!-- id: freud-17-09-0066 -->
 
-<a id="freud-17-09-0066"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: read -->
 <!-- gw-order: 46 -->
@@ -540,8 +448,6 @@ Während des Studiums der Sexualfunktionen konnten wir eine erste, vorläufige �
 ## 4&#46; KAPITEL
 
 <!-- id: freud-17-09-0067 -->
-
-<a id="freud-17-09-0067"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: read -->
@@ -552,8 +458,6 @@ Während des Studiums der Sexualfunktionen konnten wir eine erste, vorläufige �
 
 <!-- id: freud-17-09-0068 -->
 
-<a id="freud-17-09-0068"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: read -->
 <!-- gw-order: 48 -->
@@ -563,8 +467,6 @@ Wir haben den Bau des psychischen Apparats beschrieben, die Energien oder Kräft
 
 <!-- id: freud-17-09-0069 -->
 
-<a id="freud-17-09-0069"></a>
-
 <!-- gw-pages: 79,80 -->
 <!-- gw-status: read -->
 <!-- gw-order: 49 -->
@@ -573,8 +475,6 @@ Wir haben den Bau des psychischen Apparats beschrieben, die Energien oder Kräft
 Den Ausgang für diese Untersuchung gibt die unvergleichliche, jeder Erklärung und Beschreibung trotzende Tatsache des Bewusstseins. Spricht man von Bewusstsein, so weiss man trotzdem unmittelbar aus eigenster Erfahrung, was damit gemeint ist.[⁷](#freud-17-09-0070) Vielen innerhalb wie ausserhalb der Wissenschaft genügt es anzunehmen, das Bewusstsein sei allein das Psychische und dann bleibt in der Psychologie nichts anderes zu tun, als innerhalb der psychischen Phänomenologie Wahrnehmungen, Gefühle, Denkvorgänge und Willensakte zu unterscheiden. Diese bewussten Vorgänge bilden aber nach allgemeiner Übereinstimmung keine lückenlosen, in sich abgeschlossenen Reihen, so dass nichts anderes übrig bliebe als physische oder somatische Begleitvorgänge des Psychischen anzunehmen, denen man eine grössere Vollständigkeit als den psychischen Reihen zugestehen muss, da einige von ihnen bewusste Parallelvorgänge haben, andere aber nicht. Es liegt dann natürlich nahe, in der Psychologie den Akzent auf diese somatischen Vorgänge zu legen, in ihnen das eigentlich Psychische anzuerkennen und für die bewussten Vorgänge eine andere Würdigung zu suchen. Dagegen sträuben sich nun die meisten Philosophen sowie viele andere und erklären ein unbewusst Psychisches für einen Widersinn.
 
 <!-- id: freud-17-09-0070 -->
-
-<a id="freud-17-09-0070"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: read -->
@@ -588,8 +488,6 @@ Den Ausgang für diese Untersuchung gibt die unvergleichliche, jeder Erklärung 
 
 <!-- id: freud-17-09-0071 -->
 
-<a id="freud-17-09-0071"></a>
-
 <!-- gw-pages: 80 -->
 <!-- gw-status: read -->
 <!-- gw-order: 51 -->
@@ -598,8 +496,6 @@ Den Ausgang für diese Untersuchung gibt die unvergleichliche, jeder Erklärung 
 Gerade das ist es, was die Psychoanalyse tun muss und dies ist ihre zweite fundamentale Annahme. Sie erklärt die vorgeblichen somatischen Begleitvorgänge für das eigentliche Psychische, sieht dabei zunächst von der Qualität des Bewusstseins ab. Sie ist dabei nicht allein. Manche Denker wie z.B. Th. Lipps haben dasselbe in den nämlichen Worten geäussert, und das allgemeine Ungenügen an der gebräuchlichen Auffassung des Psychischen hat zur Folge gehabt, dass ein Begriff des Unbewussten immer dringlicher Aufnahme ins psychologische Denken verlangte, obwohl in so unbestimmter und unfassbarer Weise, dass er keinen Einfluss auf die Wissenschaft gewinnen konnte.
 
 <!-- id: freud-17-09-0072 -->
-
-<a id="freud-17-09-0072"></a>
 
 <!-- gw-pages: 80,81 -->
 <!-- gw-status: read -->
@@ -610,8 +506,6 @@ Nun scheint es sich in dieser Differenz zwischen der Psychoanalyse und der Philo
 
 <!-- id: freud-17-09-0073 -->
 
-<a id="freud-17-09-0073"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: read -->
 <!-- gw-order: 53 -->
@@ -620,8 +514,6 @@ Nun scheint es sich in dieser Differenz zwischen der Psychoanalyse und der Philo
 Alle Wissenschaften ruhen auf Beobachtungen und Erfahrungen, die unser psychischer Apparat vermittelt. Da aber unsere Wissenschaft diesen Apparat selbst zum Objekt hat, findet hier die Analogie ein Ende. Wir machen unsere Beobachtungen mittels desselben Wahrnehmungsapparats, gerade mit Hilfe der Lücken im Psychischen, indem wir das Ausgelassene durch nahe liegende Schlussfolgerungen ergänzen und es in bewusstes Material übersetzen. Wir stellen so gleichsam eine bewusste Ergänzungsreihe zum unbewussten Psychischen her. Auf der Verbindlichkeit dieser Schlüsse ruht die relative Sicherheit unserer psychischen Wissenschaft. Wer sich in diese Arbeit vertieft, wird finden, dass unsere Technik jeder Kritik standhält.
 
 <!-- id: freud-17-09-0074 -->
-
-<a id="freud-17-09-0074"></a>
 
 <!-- gw-pages: 81,82 -->
 <!-- gw-status: read -->
@@ -632,8 +524,6 @@ Während dieser Arbeit drängen sich uns die Unterscheidungen auf, die wir als p
 
 <!-- id: freud-17-09-0075 -->
 
-<a id="freud-17-09-0075"></a>
-
 <!-- gw-pages: 82,83 -->
 <!-- gw-status: read -->
 <!-- gw-order: 55 -->
@@ -642,8 +532,6 @@ Während dieser Arbeit drängen sich uns die Unterscheidungen auf, die wir als p
 Andere psychische Vorgänge, Inhalte haben keinen so leichten Zugang zum Bewusstwerden, sondern müssen auf die beschriebene Weise erschlossen, erraten und in bewussten Ausdruck übersetzt werden. Für diese reservieren wir den Namen des eigentlich Unbewussten. Wir haben also den psychischen Vorgängen drei Qualitäten zugeschrieben, sie sind entweder bewusst, vorbewusst oder unbewusst. Die Scheidung zwischen den drei Klassen von Inhalten, welche diese Qualitäten tragen, ist weder eine absolute noch eine permanente. Das was vorbewusst ist, wird, wie wir sehen, ohne unser Zutun bewusst, das Unbewusste kann durch unsere Bemühung bewusst gemacht werden, wobei wir die Empfindung haben dürfen, dass wir oft sehr starke Widerstände überwinden. Wenn wir diesen Versuch bei einem anderen Individuum machen, dürfen wir nicht vergessen, dass die bewusste Ausfüllung seiner Wahrnehmungslücke, die Konstruktion die wir ihm geben, noch nicht bedeutet, dass wir den betreffenden unbewussten Inhalt bei ihm bewusst gemacht haben. Sondern dieser Inhalt ist zunächst bei ihm in zweifacher Fixierung vorhanden, einmal in der von ihm vernommenen bewussten Rekonstruktion und ausserdem in seinem ursprünglichen unbewussten Zustand. Unserer fortgesetzten Bemühung gelingt es dann zumeist, dass dies Unbewusste ihm selbst bewusst wird, wodurch die beiden Fixierungen zusammenfallen. Das Mass unserer Bemühung, nach dem wir den Widerstand gegen das Bewusstwerden schätzen, ist für die einzelnen Fälle verschieden gross. Was z.B. bei der analytischen Behandlung der Erfolg unserer Bemühung ist, kann auch spontan geschehen, ein sonst unbewusster Inhalt kann sich in einen vorbewussten verwandeln und dann bewusst werden, wie es sich im grossen Umfang in psychotischen Zuständen ereignet. Wir schliessen daraus, dass die Aufrechterhaltung bestimmter innerer Widerstände eine Bedingung der Normalität ist. Regelmässig erfolgt ein solcher Nachlass der Widerstände mit daraus folgendem Vordringen von unbewusstem Inhalt im Schlafzustand, womit die Bedingung für die Traumbildung hergestellt ist. Umgekehrt kann vorbewusster Inhalt zeitweilig unzugänglich, durch Widerstände abgesperrt werden, wie es beim zeitweiligen Vergessen (Entfallen) der Fall ist, oder ein vorbewusster Gedanke kann selbst zeitweilig in den unbewussten Zustand zurückversetzt werden, was die Bedingung des Witzes zu sein scheint. Wir werden sehen, dass eine solche Rückverwandlung vorbewusster Inhalte (oder Vorgänge) in den unbewussten Zustand eine grosse Rolle in der Verursachung neurotischer Störungen spielt.
 
 <!-- id: freud-17-09-0076 -->
-
-<a id="freud-17-09-0076"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: read -->
@@ -654,8 +542,6 @@ In dieser Allgemeinheit und Vereinfachung dargestellt scheint die Lehre von den 
 
 <!-- id: freud-17-09-0077 -->
 
-<a id="freud-17-09-0077"></a>
-
 <!-- gw-pages: 83,84 -->
 <!-- gw-status: read -->
 <!-- gw-order: 57 -->
@@ -664,8 +550,6 @@ In dieser Allgemeinheit und Vereinfachung dargestellt scheint die Lehre von den 
 Das Bewusstwerden ist vor allem geknüpft an die Wahrnehmungen, die unsere Sinnesorgane von der Aussenwelt gewinnen. Es ist also für die topische Betrachtung ein Phänomen, das sich in der äussersten Rindenschicht des Ichs zuträgt. Wir erhalten allerdings auch bewusste Nachrichten aus dem Körperinneren, die Gefühle, die sogar unser Seelenleben gebieterischer beeinflussen als die äusseren Wahrnehmungen, und unter gewissen Umständen liefern auch die Sinnesorgane Gefühle, Schmerzempfindungen, ausser ihren spezifischen Wahrnehmungen. Da aber diese Empfindungen, wie sie zum Unterschied von bewussten Wahrnehmungen heissen, gleichfalls von den Endorganen ausgehen und wir alle diese als Verlängerung, Ausläufer der Rindenschicht auffassen, können wir obige Behauptung aufrecht halten. Der Unterschied wäre nur, dass für die Endorgane der Empfindungen und Gefühle der Körper selbst die Aussenwelt ersetzen würde.
 
 <!-- id: freud-17-09-0078 -->
-
-<a id="freud-17-09-0078"></a>
 
 <!-- gw-pages: 84 -->
 <!-- gw-status: read -->
@@ -676,8 +560,6 @@ Bewusste Vorgänge an der Peripherie des Ichs, alle anderen im Ich unbewusst, da
 
 <!-- id: freud-17-09-0079 -->
 
-<a id="freud-17-09-0079"></a>
-
 <!-- gw-pages: 84,85 -->
 <!-- gw-status: read -->
 <!-- gw-order: 59 -->
@@ -686,8 +568,6 @@ Bewusste Vorgänge an der Peripherie des Ichs, alle anderen im Ich unbewusst, da
 Das Innere des Ichs, das vor allem die Denkvorgänge umfasst, hat die Qualität des Vorbewussten. Diese ist für das Ich charakteristisch, kommt ihm allein zu. Es wäre aber nicht richtig, die Verbindung mit den Erinnerungsresten der Sprache zur Bedingung für den vorbewussten Zustand zu machen, dieser ist vielmehr unabhängig davon, wenngleich die Sprachbedingung einen sicheren Schluss auf die vorbewusste Natur des Vorganges gestattet. Der vorbewusste Zustand, einerseits durch seinen Zugang zum Bewusstsein, anderseits durch seine Verknüpfung mit den Sprachresten ausgezeichnet, ist doch etwas besonderes, dessen Natur durch diese beiden Charaktere nicht erschöpft ist. Der Beweis hiefür ist, dass grosse Anteile des Ichs, vor allem des Überichs, dem man den Charakter des Vorbewussten nicht bestreiten kann, doch zumeist unbewusst im phänomenologischen Sinne bleiben. Wir wissen nicht, warum dies so sein muss. Das Problem, welches die wirkliche Natur des Vorbewussten ist, werden wir später anzugreifen versuchen.
 
 <!-- id: freud-17-09-0080 -->
-
-<a id="freud-17-09-0080"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: read -->
@@ -698,8 +578,6 @@ Das Unbewusste ist die allein herrschende Qualität im Es. Es und Unbewusstes ge
 
 <!-- id: freud-17-09-0081 -->
 
-<a id="freud-17-09-0081"></a>
-
 <!-- gw-pages: 85 -->
 <!-- gw-status: read -->
 <!-- gw-order: 61 -->
@@ -708,8 +586,6 @@ Das Unbewusste ist die allein herrschende Qualität im Es. Es und Unbewusstes ge
 Wenn wir uns aber zur topischen Zerlegung des psychischen Apparates in Ich und Es, mit der die Unterscheidung der Qualität vorbewusst und unbewusst parallel läuft, entschlossen haben und diese Qualität nur als ein Anzeichen des Unterschieds, nicht als das Wesen desselben, gelten lassen, worin besteht dann die eigentliche Natur des Zustandes, der sich im Es durch die Qualität des Unbewussten, im Ich durch die des Vorbewussten verrät, und worin liegt der Unterschied zwischen beiden?
 
 <!-- id: freud-17-09-0082 -->
-
-<a id="freud-17-09-0082"></a>
 
 <!-- gw-pages: 85,86 -->
 <!-- gw-status: read -->
@@ -720,8 +596,6 @@ Nun, darüber wissen wir nichts und von dem tiefdunkeln Hintergrund dieser Unwis
 
 <!-- id: freud-17-09-0083 -->
 
-<a id="freud-17-09-0083"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: read -->
 <!-- gw-order: 63 -->
@@ -730,8 +604,6 @@ Nun, darüber wissen wir nichts und von dem tiefdunkeln Hintergrund dieser Unwis
 Hinter all diesen Unsicherheiten ruht aber eine neue Tatsache, deren Entdeckung wir der psychoanalytischen Forschung danken. Wir haben erfahren, dass die Vorgänge im Unbewussten oder im Es anderen Gesetzen gehorchen als die im vorbewussten Ich. Wir nennen diese Gesetze in ihrer Gesamtheit den Primärvorgang im Gegensatz zum Sekundärvorgang, der die Abläufe im Vorbewussten, im Ich, regelt. So hätte am Ende das Studium der psychischen Qualitäten sich doch nicht als unfruchtbar erwiesen.
 
 <!-- id: freud-17-09-0084 -->
-
-<a id="freud-17-09-0084"></a>
 
 <!-- gw-pages: 87 -->
 <!-- gw-status: read -->
@@ -742,8 +614,6 @@ Hinter all diesen Unsicherheiten ruht aber eine neue Tatsache, deren Entdeckung 
 
 <!-- id: freud-17-09-0085 -->
 
-<a id="freud-17-09-0085"></a>
-
 <!-- gw-pages: 87 -->
 <!-- gw-status: read -->
 <!-- gw-order: 65 -->
@@ -752,8 +622,6 @@ Hinter all diesen Unsicherheiten ruht aber eine neue Tatsache, deren Entdeckung 
 ## ERLÄUTERUNG AN DER TRAUMDEUTUNG
 
 <!-- id: freud-17-09-0086 -->
-
-<a id="freud-17-09-0086"></a>
 
 <!-- gw-pages: 87,88 -->
 <!-- gw-status: read -->
@@ -764,8 +632,6 @@ Die Untersuchung normaler, stabiler Zustände, in denen die Grenzen des Ichs geg
 
 <!-- id: freud-17-09-0087 -->
 
-<a id="freud-17-09-0087"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: read -->
 <!-- gw-order: 67 -->
@@ -774,8 +640,6 @@ Die Untersuchung normaler, stabiler Zustände, in denen die Grenzen des Ichs geg
 Den Weg zum Verständnis („Deutung”) des Traumes beschreiten wir, indem wir annehmen, dass das, was wir als Traum nach dem Erwachen erinnern, nicht der wirkliche Traumvorgang ist, sondern nur eine Fassade, hinter welcher sich dieser verbirgt. Dies ist unsere Unterscheidung eines manifesten Trauminhaltes und der latenten Traumgedanken. Den Vorgang, der aus den letzteren den ersteren hervorgehen liess, heissen wir die Traumarbeit. Das Studium der Traumarbeit lehrt uns an einem ausgezeichneten Beispiel, wie unbewusstes Material aus dem Es, ursprüngliches und verdrängtes, sich dem Ich aufdrängt, vorbewusst wird und durch das Sträuben des Ichs jene Veränderungen erfährt, die wir als die Traumentstellung kennen. Es gibt keinen Charakter des Traumes, der nicht auf diese Weise seine Aufklärung fände.
 
 <!-- id: freud-17-09-0088 -->
-
-<a id="freud-17-09-0088"></a>
 
 <!-- gw-pages: 88,89 -->
 <!-- gw-status: read -->
@@ -786,8 +650,6 @@ Wir beginnen am besten mit der Feststellung, dass es zweierlei Anlässe zur Trau
 
 <!-- id: freud-17-09-0089 -->
 
-<a id="freud-17-09-0089"></a>
-
 <!-- gw-pages: 89,90 -->
 <!-- gw-status: read -->
 <!-- gw-order: 69 -->
@@ -797,8 +659,6 @@ Was aber den Traum so unschätzbar für unsere Einsicht macht, ist der Umstand, 
 
 <!-- id: freud-17-09-0090 -->
 
-<a id="freud-17-09-0090"></a>
-
 <!-- gw-pages: 90,91 -->
 <!-- gw-status: read -->
 <!-- gw-order: 70 -->
@@ -807,8 +667,6 @@ Was aber den Traum so unschätzbar für unsere Einsicht macht, ist der Umstand, 
 Die Gesetze des Ablaufes im Unbewussten, die auf solche Art zum Vorschein kommen, sind sonderbar genug und ausreichend, das meiste, was uns am Traum fremdartig ist, zu erklären. Da ist vor allem eine auffällige Tendenz zur Verdichtung, eine Neigung, neue Einheiten zu bilden aus Elementen, die wir im Wachdenken gewiss auseinander gehalten hätten. Demzufolge vertritt oft ein einziges Element des manifesten Traumes eine ganze Anzahl von latenten Traumgedanken, als wäre es eine allen gemeinsame Anspielung, und ist überhaupt der Umfang des manifesten Traumes ausserordentlich verkürzt im Vergleich zu dem reichen Stoff, aus dem er hervorgegangen ist. Eine andere von der früheren nicht ganz unabhängige Eigentümlichkeit der Traumarbeit ist die Leichtigkeit der Verschiebung psychischer Intensitäten (Besetzungen) von einem Element auf ein anderes, so dass oft im manifesten Traum ein Element als das deutlichste und dementsprechend wichtigste erscheint, das in den Traumgedanken nebensächlich war, und umgekehrt wesentliche Elemente der Traumgedanken im manifesten Traum nur durch geringfügige Andeutungen vertreten werden. Ausserdem genügen der Traumarbeit meist recht unscheinbare Gemeinsamkeiten, um ein Element für alle weiteren Operationen durch ein anderes zu ersetzen. Man begreift leicht, wie sehr durch diese Mechanismen der Verdichtung und Verschiebung die Deutung des Traumes und die Aufdeckung der Beziehungen zwischen manifestem Traum und latenten Traumgedanken erschwert werden kann. Unsere Theorie zieht aus dem Nachweis dieser beiden Tendenzen zur Verdichtung und Verschiebung den Schluss, dass im unbewussten Es die Energie sich in einem Zustand freier Beweglichkeit befindet und dass es dem Es auf die Möglichkeit der Abfuhr für Erregungsquantitäten mehr ankommt als auf alles andere,[⁸](#freud-17-09-0093) und sie verwendet beide Eigentümlichkeiten zur Charakteristik des dem Es zugeschriebenen Primärvorgangs.
 
 <!-- id: freud-17-09-0093 -->
-
-<a id="freud-17-09-0093"></a>
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: read -->
@@ -822,8 +680,6 @@ Die Gesetze des Ablaufes im Unbewussten, die auf solche Art zum Vorschein kommen
 
 <!-- id: freud-17-09-0091 -->
 
-<a id="freud-17-09-0091"></a>
-
 <!-- gw-pages: 91 -->
 <!-- gw-status: read -->
 <!-- gw-order: 72 -->
@@ -832,8 +688,6 @@ Die Gesetze des Ablaufes im Unbewussten, die auf solche Art zum Vorschein kommen
 Durch das Studium der Traumarbeit haben wir noch viele andere, ebenso merkwürdige wie wichtige Besonderheiten der Vorgänge im Unbewussten kennen gelernt, von denen nur wenige hier erwähnt werden sollen. Die entscheidenden Regeln der Logik haben im Unbewussten keine Geltung, man kann sagen, es ist das Reich der Unlogik. Strebungen mit entgegengesetzten Zielen bestehen im Unbewussten nebeneinander, ohne dass ein Bedürfnis nach deren Abgleichung sich regte. Entweder sie beeinflussen einander überhaupt nicht oder wenn, so kommt keine Entscheidung, sondern ein Kompromiss zustande, das unsinnig wird, weil es miteinander unverträgliche Einzelheiten einschliesst. Dem steht nahe, dass Gegensätze nicht auseinandergehalten, sondern wie identisch behandelt werden, so dass im manifesten Traum jedes Element auch sein Gegenteil bedeuten kann. Einige Sprachforscher haben erkannt, dass es in den ältesten Sprachen ebenso war und dass Gegensätze wie stark-schwach, hell-dunkel, hoch-tief ursprünglich durch dieselbe Wurzel ausgedrückt wurden, bis zwei verschiedene Modifikationen des Urwortes die beiden Bedeutungen von einander sonderten. Reste des ursprünglichen Doppelsinns sollen noch in einer so hoch entwickelten Sprache wie dem Lateinischen im Gebrauch von altus (hoch und tief), sacer (heilig und verrucht) u.a. erhalten sein.
 
 <!-- id: freud-17-09-0092 -->
-
-<a id="freud-17-09-0092"></a>
 
 <!-- gw-pages: 91,92 -->
 <!-- gw-status: read -->
@@ -844,8 +698,6 @@ Angesichts der Komplikation und der Vieldeutigkeit der Beziehungen zwischen mani
 
 <!-- id: freud-17-09-0094 -->
 
-<a id="freud-17-09-0094"></a>
-
 <!-- gw-pages: 92,93 -->
 <!-- gw-status: read -->
 <!-- gw-order: 74 -->
@@ -854,8 +706,6 @@ Angesichts der Komplikation und der Vieldeutigkeit der Beziehungen zwischen mani
 Es erübrigt uns noch die dynamische Aufklärung zu geben, warum das schlafende Ich überhaupt die Aufgabe der Traumarbeit auf sich nimmt. Sie ist zum Glück leicht zu finden. Jeder in Bildung begriffene Traum erhebt mit Hilfe des Unbewussten einen Anspruch an das Ich auf Befriedigung eines Triebes, wenn er vom Es, — auf Lösung eines Konfliktes, Aufhebung eines Zweifels, Herstellung eines Vorsatzes, wenn er von einem Rest der vorbewussten Tätigkeit im Wachleben ausgeht. Das schlafende Ich ist aber auf den Wunsch den Schlaf festzuhalten eingestellt, empfindet diesen Anspruch als eine Störung und sucht diese Störung zu beseitigen. Dies gelingt dem Ich durch einen Akt scheinbarer Nachgiebigkeit, indem es dem Anspruch eine unter diesen Umständen harmlose Wunscherfüllung entgegensetzt und ihn so aufhebt. Diese Ersetzung des Anspruches durch Wunscherfüllung bleibt die wesentliche Leistung der Traumarbeit. Vielleicht ist es nicht überflüssig, dies an drei einfachen Beispielen zu erläutern, einem Hungertraum, einem Bequemlichkeitstraum und einem vom sexuellen Bedürfnis eingegebenen. Beim Träumer meldet sich im Schlaf ein Bedürfnis nach Nahrung, er träumt von einer herrlichen Mahlzeit und schläft weiter. Er hatte natürlich die Wahl aufzuwachen, um zu essen, oder den Schlaf fortzusetzen. Er hat sich für letzteres entschieden und den Hunger durch den Traum befriedigt. Wenigstens für eine Weile; hält der Hunger an, so wird er doch erwachen müssen. Der andere Fall: der Schläfer soll erwachen, um zu bestimmter Zeit auf der Klinik zu sein. Er schläft aber weiter und träumt, dass er sich schon auf der Klinik befindet, als Patient allerdings, der sein Bett nicht verlassen braucht. Oder nächtlicher Weile regt sich die Sehnsucht nach dem Genuss eines verbotenen Sexualobjekts, der Frau eines Freundes. Er träumt vom Sexualverkehr, freilich nicht mit dieser Person, aber doch einer anderen, die denselben Namen trägt, wenngleich sie selbst ihm gleichgiltig ist. Oder sein Sträuben äussert sich darin, dass die Geliebte überhaupt anonym bleibt.
 
 <!-- id: freud-17-09-0095 -->
-
-<a id="freud-17-09-0095"></a>
 
 <!-- gw-pages: 93 -->
 <!-- gw-status: read -->
@@ -866,8 +716,6 @@ Natürlich liegen nicht alle Fälle so einfach; besonders in den Träumen, die v
 
 <!-- id: freud-17-09-0096 -->
 
-<a id="freud-17-09-0096"></a>
-
 <!-- gw-pages: 93,94 -->
 <!-- gw-status: read -->
 <!-- gw-order: 76 -->
@@ -876,8 +724,6 @@ Natürlich liegen nicht alle Fälle so einfach; besonders in den Träumen, die v
 Wie die Traumarbeit vor sich geht, hat sich das eine Mal das Unbewusste besser durchgesetzt, das andere Mal das Ich energischer gewehrt. Die Angstträume sind meist diejenigen, deren Inhalt die geringste Entstellung erfahren hat. Wird der Anspruch des Unbewussten zu gross, so dass das schlafende Ich nicht imstande ist, ihn durch die verfügbaren Mittel abzuwehren, so gibt es den Schlafwunsch auf und kehrt ins wache Leben zurück. Man trägt allen Erfahrungen Rechnung, wenn man sagt, der Traum sei jedes Mal ein Versuch, die Schlafstörung durch Wunscherfüllung zu beseitigen, er sei also der Hüter des Schlafes. Dieser Versuch kann mehr oder weniger vollkommen gelingen, er kann auch misslingen und dann wacht der Schläfer auf, anscheinend durch eben diesen Traum geweckt. Auch dem braven Nachtwächter, der den Schlaf des Städtchens behüten soll, bleibt ja unter Umständen nichts übrig, als Lärm zu schlagen und die schlafenden Bürger zu wecken.
 
 <!-- id: freud-17-09-0097 -->
-
-<a id="freud-17-09-0097"></a>
 
 <!-- gw-pages: 94 -->
 <!-- gw-status: read -->
@@ -888,8 +734,6 @@ An den Schluss dieser Erörterungen setzen wir die Mitteilung, die unser langes 
 
 <!-- id: freud-17-09-0098 -->
 
-<a id="freud-17-09-0098"></a>
-
 <!-- gw-pages: 95 -->
 <!-- gw-status: read -->
 <!-- gw-order: 78 -->
@@ -898,8 +742,6 @@ An den Schluss dieser Erörterungen setzen wir die Mitteilung, die unser langes 
 ## II. TEIL
 
 <!-- id: freud-17-09-0099 -->
-
-<a id="freud-17-09-0099"></a>
 
 <!-- gw-pages: 95 -->
 <!-- gw-status: read -->
@@ -910,8 +752,6 @@ An den Schluss dieser Erörterungen setzen wir die Mitteilung, die unser langes 
 
 <!-- id: freud-17-09-0100 -->
 
-<a id="freud-17-09-0100"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: read -->
 <!-- gw-order: 80 -->
@@ -920,8 +760,6 @@ An den Schluss dieser Erörterungen setzen wir die Mitteilung, die unser langes 
 ## 6&#46; KAPITEL
 
 <!-- id: freud-17-09-0101 -->
-
-<a id="freud-17-09-0101"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: read -->
@@ -932,8 +770,6 @@ An den Schluss dieser Erörterungen setzen wir die Mitteilung, die unser langes 
 
 <!-- id: freud-17-09-0002 -->
 
-<a id="freud-17-09-0002"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: read -->
 <!-- gw-order: 82 -->
@@ -942,8 +778,6 @@ An den Schluss dieser Erörterungen setzen wir die Mitteilung, die unser langes 
 Der Traum ist also eine Psychose, mit allen Ungereimtheiten, Wahnbildungen, Sinnestäuschungen einer solchen. Eine Psychose zwar von kurzer Dauer, harmlos, selbst mit einer nützlichen Funktion betraut, von der Zustimmung der Person eingeleitet, durch einen Willensakt von ihr beendet. Aber doch eine Psychose und wir lernen an ihr, dass selbst eine so tief gehende Veränderung des Seelenlebens rückgängig werden, der normalen Funktion Raum geben kann. Ist es dann kühn zu hoffen, dass es möglich sein müsste, auch die gefürchteten spontanen Erkrankungen des Seelenlebens unserem Einfluss zu unterwerfen und sie zur Heilung zu bringen?
 
 <!-- id: freud-17-09-0003 -->
-
-<a id="freud-17-09-0003"></a>
 
 <!-- gw-pages: 97,98 -->
 <!-- gw-status: read -->
@@ -954,8 +788,6 @@ Wir wissen schon manches zur Vorbereitung für diese Unternehmung. Nach unserer 
 
 <!-- id: freud-17-09-0004 -->
 
-<a id="freud-17-09-0004"></a>
-
 <!-- gw-pages: 98 -->
 <!-- gw-status: read -->
 <!-- gw-order: 84 -->
@@ -964,8 +796,6 @@ Wir wissen schon manches zur Vorbereitung für diese Unternehmung. Nach unserer 
 Auf diese Einsichten gründen wir unseren Heilungsplan. Das Ich ist durch den inneren Konflikt geschwächt, wir müssen ihm zur Hilfe kommen. Es ist wie in einem Bürgerkrieg, der durch den Beistand eines Bundesgenossen von aussen entschieden werden soll. Der analytische Arzt und das geschwächte Ich des Kranken sollen, an die reale Aussenwelt angelehnt, eine Partei bilden gegen die Feinde, die Triebansprüche des Es und die Gewissensansprüche des Überichs. Wir schliessen einen Vertrag miteinander. Das kranke Ich verspricht uns vollste Aufrichtigkeit, d.h. die Verfügung über allen Stoff, den ihm seine Selbstwahrnehmung liefert, wir sichern ihm strengste Diskretion zu und stellen unsere Erfahrung in der Deutung des vom Unbewussten beeinflussten Materials in seinen Dienst. Unser Wissen soll sein Unwissen gutmachen, soll seinem Ich die Herrschaft über verlorene Bezirke des Seelenlebens wiedergeben. In diesem Vertrag besteht die analytische Situation.
 
 <!-- id: freud-17-09-0005 -->
-
-<a id="freud-17-09-0005"></a>
 
 <!-- gw-pages: 98,99 -->
 <!-- gw-status: read -->
@@ -976,8 +806,6 @@ Schon nach diesem Schritt erwartet uns die erste Enttäuschung, die erste Mahnun
 
 <!-- id: freud-17-09-0006 -->
 
-<a id="freud-17-09-0006"></a>
-
 <!-- gw-pages: 99 -->
 <!-- gw-status: read -->
 <!-- gw-order: 86 -->
@@ -986,8 +814,6 @@ Schon nach diesem Schritt erwartet uns die erste Enttäuschung, die erste Mahnun
 Es gibt aber eine andere Klasse von psychisch Kranken, die den Psychotikern offenbar sehr nahe stehen, die ungeheure Anzahl der schwer leidenden Neurotiker. Die Krankheitsbedingungen wie die pathogenen Mechanismen müssen bei ihnen dieselben sein oder wenigstens sehr ähnlich. Aber ihr Ich hat sich widerstandsfähiger gezeigt, ist weniger desorganisiert worden. Viele von ihnen konnten sich trotz all ihrer Beschwerden und der von ihnen verursachten Unzulänglichkeiten noch im realen Leben behaupten. Diese Neurotiker mögen sich bereit zeigen, unsere Hilfe anzunehmen. Wir wollen unser Interesse auf sie beschränken und versuchen, wie weit und auf welchen Wegen wir sie „heilen” können.
 
 <!-- id: freud-17-09-0007 -->
-
-<a id="freud-17-09-0007"></a>
 
 <!-- gw-pages: 99 -->
 <!-- gw-status: read -->
@@ -998,8 +824,6 @@ Mit den Neurotikern schliessen wir also den Vertrag: volle Aufrichtigkeit gegen 
 
 <!-- id: freud-17-09-0008 -->
 
-<a id="freud-17-09-0008"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: read -->
 <!-- gw-order: 88 -->
@@ -1008,8 +832,6 @@ Mit den Neurotikern schliessen wir also den Vertrag: volle Aufrichtigkeit gegen 
 Aber weit entfernt davon, dass die Rolle seines Ichs sich darauf beschränken würde, in passivem Gehorsam uns das verlangte Material zu bringen und unsere Übersetzung desselben gläubig hinzunehmen. Es ereignet sich manches andere, einiges was wir voraussehen durften, anderes was uns überraschen muss. Das Merkwürdigste ist, dass der Patient nicht dabei bleibt, den Analytiker im Lichte der Realität zu betrachten als den Helfer und Berater, den man überdies für seine Mühewaltung entlohnt und der sich selbst gern mit der Rolle etwa eines Bergführers auf einer schwierigen Gebirgstour begnügen würde, sondern dass er in ihm eine Wiederkehr — Reinkarnation — einer wichtigen Person aus seiner Kindheit, Vergangenheit erblickt und darum Gefühle und Reaktionen auf ihn überträgt, die sicherlich diesem Vorbild gegolten haben. Diese Tatsache der Übertragung erweist sich bald als ein Moment von ungeahnter Bedeutung, einerseits ein Hilfsmittel von unersetzlichem Wert, anderseits eine Quelle ernster Gefahren. Diese Übertragung ist ambivalent, sie umfasst positive, zärtliche, wie negative, feindselige Einstellungen gegen den Analytiker, der in der Regel an die Stelle eines Elternteils, des Vaters oder der Mutter, gesetzt wird. Solange sie positiv ist, leistet sie uns die besten Dienste. Sie verändert die ganze analytische Situation, drängt die rationelle Absicht, gesund und leidensfrei zu werden, zur Seite. An ihre Stelle tritt die Absicht, dem Analytiker zu gefallen, seinen Beifall, seine Liebe zu gewinnen. Sie wird die eigentliche Triebfeder der Mitarbeit des Patienten, das schwache Ich wird stark, unter ihrem Einfluss bringt er Leistungen zustande, die ihm sonst unmöglich wären, stellt seine Symptome ein, wird anscheinend gesund, nur dem Analytiker zu Liebe. Der Analytiker mag sich beschämt eingestehen, dass er eine schwierige Unternehmung begonnen, ohne zu ahnen, welch ausserordentliche Machtmittel sich ihm zur Verfügung stellen würden.
 
 <!-- id: freud-17-09-0009 -->
-
-<a id="freud-17-09-0009"></a>
 
 <!-- gw-pages: 100,101 -->
 <!-- gw-status: read -->
@@ -1020,8 +842,6 @@ Das Verhältnis der Übertragung bringt ausserdem noch zwei andere Vorteile mit 
 
 <!-- id: freud-17-09-0010 -->
 
-<a id="freud-17-09-0010"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: read -->
 <!-- gw-order: 90 -->
@@ -1030,8 +850,6 @@ Das Verhältnis der Übertragung bringt ausserdem noch zwei andere Vorteile mit 
 Ein anderer Vorteil der Übertragung ist noch, dass der Patient uns in ihr mit plastischer Deutlichkeit ein wichtiges Stück seiner Lebensgeschichte vorführt, über das er uns wahrscheinlich sonst nur ungenügende Auskunft gegeben hätte. Er agiert gleichsam vor uns, anstatt uns zu berichten.
 
 <!-- id: freud-17-09-0011 -->
-
-<a id="freud-17-09-0011"></a>
 
 <!-- gw-pages: 101,102 -->
 <!-- gw-status: read -->
@@ -1042,8 +860,6 @@ Und nun zur anderen Seite des Verhältnisses. Da die Übertragung die Beziehung 
 
 <!-- id: freud-17-09-0012 -->
 
-<a id="freud-17-09-0012"></a>
-
 <!-- gw-pages: 102,103 -->
 <!-- gw-status: read -->
 <!-- gw-order: 92 -->
@@ -1052,8 +868,6 @@ Und nun zur anderen Seite des Verhältnisses. Da die Übertragung die Beziehung 
 Die Heilerfolge, die unter der Herrschaft der positiven Übertragung zustande kamen, stehen im Verdacht suggestiver Natur zu sein. Gewinnt die negative Übertragung die Oberhand, so werden sie wie Spreu vor dem Wind hinweggeweht. Man merkt mit Schrecken, dass alle Mühe und Arbeit bisher vergeblich war. Ja, auch was man für einen bleibenden intellektuellen Gewinn des Patienten halten durfte, sein Verständnis für die Psychoanalyse, sein Vertrauen in deren Wirksamkeit, sind plötzlich verschwunden. Er benimmt sich wie das Kind, das kein eigenes Urteil hat, das blind dem glaubt, dem seine Liebe gehört, und keinem Fremden. Offenbar besteht die Gefahr dieser Übertragungszustände darin, dass der Patient ihre Natur verkennt und sie für neue reale Erlebnisse hält anstatt für Spiegelungen der Vergangenheit. Verspürt er (oder sie) das starke erotische Bedürfnis, das sich hinter der positiven Übertragung birgt, so glaubt er, sich leidenschaftlich verliebt zu haben; schlägt die Übertragung um, so hält er sich für beleidigt und vernachlässigt, hasst den Analytiker als seinen Feind und ist bereit, die Analyse aufzugeben. In beiden extremen Fällen hat er den Vertrag vergessen, den er zu Eingang der Behandlung angenommen hatte, ist er für die Fortsetzung der gemeinsamen Arbeit unbrauchbar geworden. Der Analytiker hat die Aufgabe, den Patienten jedesmal aus der gefahrdrohenden Illusion zu reissen, ihm immer wieder zu zeigen, dass es eine Spiegelung der Vergangenheit ist, was er für ein neues reales Leben hält. Und damit er nicht in einen Zustand gerate, der ihn unzugänglich für alle Beweismittel macht, sorgt man dafür, dass weder die Verliebtheit noch die Feindseligkeit eine extreme Höhe erreichen. Man tut dies, indem man ihn frühzeitig auf diese Möglichkeiten vorbereitet und deren erste Anzeichen nicht unbeachtet lässt. Solche Sorgfalt in der Handhabung der Übertragung pflegt sich reichlich zu lohnen. Gelingt es, wie zumeist, den Patienten über die wirkliche Natur der Übertragungsphänomene zu belehren, so hat man seinem Widerstand eine mächtige Waffe aus der Hand geschlagen, Gefahren in Gewinne verwandelt, denn was der Patient in den Formen der Übertragung erlebt hat, das vergisst er nicht wieder, das hat für ihn stärkere Überzeugungskraft als alles auf andere Art Erworbene.
 
 <!-- id: freud-17-09-0013 -->
-
-<a id="freud-17-09-0013"></a>
 
 <!-- gw-pages: 103 -->
 <!-- gw-status: read -->
@@ -1064,8 +878,6 @@ Es ist uns sehr unerwünscht, wenn der Patient ausserhalb der Übertragung agier
 
 <!-- id: freud-17-09-0014 -->
 
-<a id="freud-17-09-0014"></a>
-
 <!-- gw-pages: 103,104 -->
 <!-- gw-status: read -->
 <!-- gw-order: 94 -->
@@ -1074,8 +886,6 @@ Es ist uns sehr unerwünscht, wenn der Patient ausserhalb der Übertragung agier
 Unser Weg, das geschwächte Ich zu stärken, geht von der Erweiterung seiner Selbsterkenntnis aus. Wir wissen, dies ist nicht alles, aber es ist der erste Schritt. Der Verlust an solcher Kenntnis bedeutet für das Ich Einbusse an Macht und Einfluss, er ist das nächste greifbare Anzeichen dafür, dass es von den Anforderungen des Es und des Überichs eingeengt und behindert ist. Somit ist das erste Stück unserer Hilfeleistung eine intellektuelle Arbeit von unserer Seite und eine Aufforderung zur Mitarbeit daran für den Patienten. Wir wissen, diese erste Tätigkeit soll uns den Weg bahnen zu einer anderen, schwierigeren Aufgabe. Wir werden den dynamischen Anteil derselben auch während der Einleitung nicht aus den Augen verlieren. Den Stoff für unsere Arbeit gewinnen wir aus verschiedenen Quellen, aus dem, was uns seine Mitteilungen und freien Assoziationen andeuten, was er uns in seinen Übertragungen zeigt, was wir aus der Deutung seiner Träume entnehmen, was er durch seine Fehlleistungen verrät. All das Material verhilft uns zu Konstruktionen über das, was mit ihm vorgegangen ist und was er vergessen hat, wie über das, was jetzt in ihm vorgeht, ohne dass er es versteht. Wir versäumen dabei aber nie, unser Wissen und sein Wissen strenge auseinander zu halten. Wir vermeiden es, ihm, was wir oft sehr frühzeitig erraten haben, sofort mitzuteilen oder ihm alles mitzuteilen, was wir glauben erraten zu haben. Wir überlegen uns sorgfältig, wann wir ihn zum Mitwisser einer unserer Konstruktionen machen sollen, warten einen Moment ab, der uns der Geeignete zu sein scheint, was nicht immer leicht zu entscheiden ist. In der Regel verzögern wir die Mitteilung einer Konstruktion, die Aufklärung, bis er sich selbst derselben so weit genähert hat, dass ihm nur ein Schritt, allerdings die entscheidende Synthese, zu tun übrig bleibt. Würden wir anders verfahren, ihn mit unseren Deutungen überfallen, ehe er für sie vorbereitet ist, so bliebe die Mitteilung entweder erfolglos oder sie würde einen heftigen Ausbruch von Widerstand hervorrufen, der die Forsetzung der Arbeit erschweren oder selbst in Frage stellen könnte. Haben wir aber alles richtig vorbereitet, so erreichen wir oft, dass der Patient unsere Konstruktion unmittelbar bestätigt und den vergessenen inneren oder äusseren Vorgang selbst erinnert. Je genauer sich die Konstruktion mit den Einzelheiten des Vergessenen deckt, desto leichter wird ihm seine Zustimmung. Unser Wissen in diesem Stück ist dann auch sein Wissen geworden.
 
 <!-- id: freud-17-09-0015 -->
-
-<a id="freud-17-09-0015"></a>
 
 <!-- gw-pages: 104,105 -->
 <!-- gw-status: read -->
@@ -1086,8 +896,6 @@ Mit der Erwähnung des Widerstandes sind wir an den zweiten wichtigeren Teil uns
 
 <!-- id: freud-17-09-0016 -->
 
-<a id="freud-17-09-0016"></a>
-
 <!-- gw-pages: 105 -->
 <!-- gw-status: read -->
 <!-- gw-order: 96 -->
@@ -1096,8 +904,6 @@ Mit der Erwähnung des Widerstandes sind wir an den zweiten wichtigeren Teil uns
 Die Überwindung der Widerstände ist der Teil unserer Arbeit, der die meiste Zeit und die grösste Mühe in Anspruch nimmt. Er lohnt sich aber auch, denn er bringt eine vorteilhafte Ichveränderung zustande, die sich unabhängig vom Erfolg der Übertragung erhalten und im Leben bewähren wird. Gleichzeitig haben wir auch an der Beseitigung jener Ichveränderung gearbeitet, die sich unter dem Einfluss des Unbewussten hergestellt hatte, denn wann immer wir solche Abkömmlinge desselben im Ich nachweisen konnten, haben wir ihre illegitime Herkunft aufgezeigt und das Ich zu ihrer Verwerfung angeregt. Wir erinnern uns, es war eine der Vorbedingungen unserer vertragsmässigen Hilfeleistung, dass eine solche Ichveränderung durch das Eindringen unbewusster Elemente ein gewisses Ausmass nicht überstiegen habe.
 
 <!-- id: freud-17-09-0017 -->
-
-<a id="freud-17-09-0017"></a>
 
 <!-- gw-pages: 105,106 -->
 <!-- gw-status: read -->
@@ -1108,8 +914,6 @@ Je weiter unsere Arbeit fortschreitet und je tiefer sich unsere Einsicht in das 
 
 <!-- id: freud-17-09-0018 -->
 
-<a id="freud-17-09-0018"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: read -->
 <!-- gw-order: 98 -->
@@ -1118,8 +922,6 @@ Je weiter unsere Arbeit fortschreitet und je tiefer sich unsere Einsicht in das 
 Weniger leicht ist es, die Existenz eines anderen Widerstandes zu erweisen, in dessen Bekämpfung wir uns besonders unzulänglich finden. Es gibt unter den Neurotikern Personen, bei denen, nach all ihren Reaktionen zu urteilen, der Trieb zur Selbsterhaltung geradezu eine Verkehrung erfahren hat. Sie scheinen auf nichts anderes als auf Selbstschädigung und Selbstzerstörung auszugehen. Vielleicht gehören auch die Personen, welche am Ende wirklich Selbstmord begehen, zu dieser Gruppe. Wir nehmen an, dass bei ihnen weitgehende Triebentmischungen stattgefunden haben, in deren Folge übergrosse Quantitäten des nach innen gewendeten Destruktionstriebs frei geworden sind. Solche Patienten können die Herstellung durch unsere Behandlung nicht erträglich finden, sie widerstreben ihr mit allen Mitteln. Aber wir gestehen es zu, dies ist ein Fall, dessen Aufklärung uns noch nicht ganz geglückt ist.
 
 <!-- id: freud-17-09-0019 -->
-
-<a id="freud-17-09-0019"></a>
 
 <!-- gw-pages: 106,107,108 -->
 <!-- gw-status: read -->
@@ -1130,8 +932,6 @@ Weniger leicht ist es, die Existenz eines anderen Widerstandes zu erweisen, in d
 
 <!-- id: freud-17-09-0020 -->
 
-<a id="freud-17-09-0020"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: read -->
 <!-- gw-order: 100 -->
@@ -1140,8 +940,6 @@ Weniger leicht ist es, die Existenz eines anderen Widerstandes zu erweisen, in d
 Wir sind nicht enttäuscht, sondern finden es durchaus begreiflich, wenn wir zum Schluss kommen, dass der Endausgang des Kampfes, den wir aufgenommen haben, von quantitativen Relationen abhängt, von dem Energiebetrag, den wir zu unseren Gunsten beim Patienten mobilisieren können, im Vergleich zur Summe der Energien der Mächte, die gegen uns wirken. Gott ist hier wieder einmal mit den stärkeren Bataillonen — gewiss erreichen wir nicht immer zu siegen, aber wenigstens können wir meistens erkennen, warum wir nicht gesiegt haben. Wer unseren Ausführungen nur aus therapeutischem Interesse gefolgt ist, wird sich vielleicht nach diesem Eingeständnis geringschätzig abwenden. Aber uns beschäftigt die Therapie hier nur insoweit sie mit psychologischen Mitteln arbeitet, derzeit haben wir keine anderen. Die Zukunft mag uns lehren, mit besonderen chemischen Stoffen die Energiemengen und deren Verteilungen im seelischen Apparat direkt zu beeinflussen. Vielleicht ergeben sich noch ungeahnte andere Möglichkeiten der Therapie; vorläufig steht uns nichts besseres zu Gebote als die psychoanalytische Technik und darum sollte man sie trotz ihrer Beschränkungen nicht verachten.
 
 <!-- id: freud-17-09-0102 -->
-
-<a id="freud-17-09-0102"></a>
 
 <!-- gw-pages: 109 -->
 <!-- gw-status: read -->
@@ -1152,8 +950,6 @@ Wir sind nicht enttäuscht, sondern finden es durchaus begreiflich, wenn wir zum
 
 <!-- id: freud-17-09-0103 -->
 
-<a id="freud-17-09-0103"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: read -->
 <!-- gw-order: 102 -->
@@ -1162,8 +958,6 @@ Wir sind nicht enttäuscht, sondern finden es durchaus begreiflich, wenn wir zum
 ## EINE PROBE PSYCHOANALYTISCHER ARBEIT
 
 <!-- id: freud-17-09-0104 -->
-
-<a id="freud-17-09-0104"></a>
 
 <!-- gw-pages: 109 -->
 <!-- gw-status: read -->
@@ -1174,8 +968,6 @@ Wir haben uns eine allgemeine Kenntnis des psychischen Apparates verschafft, der
 
 <!-- id: freud-17-09-0105 -->
 
-<a id="freud-17-09-0105"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: read -->
 <!-- gw-order: 104 -->
@@ -1184,8 +976,6 @@ Wir haben uns eine allgemeine Kenntnis des psychischen Apparates verschafft, der
 Eines unserer Hauptergebnisse wollen wir unserer Darstellung voranschicken. Die Neurosen haben nicht wie z.B. die Infektionskrankheiten spezifische Krankheitsursachen. Es wäre müssig, bei ihnen nach Krankheitserregern zu suchen. Sie sind durch fliessende Übergänge mit der sogenannten Norm verbunden und anderseits gibt es kaum einen als normal anerkannten Zustand, in dem nicht Andeutungen neurotischer Züge nachweisbar wären. Die Neurotiker bringen ungefähr die gleichen Anlagen mit wie andere Menschen, sie erleben das nämliche, sie haben keine anderen Aufgaben zu erledigen. Warum also leben sie um soviel schlechter und schwieriger und leiden dabei an mehr Unlustempfindungen, Angst und Schmerzen?
 
 <!-- id: freud-17-09-0106 -->
-
-<a id="freud-17-09-0106"></a>
 
 <!-- gw-pages: 109,110 -->
 <!-- gw-status: read -->
@@ -1196,8 +986,6 @@ Die Antwort auf diese Frage brauchen wir nicht schuldig zu bleiben. Es sind quan
 
 <!-- id: freud-17-09-0107 -->
 
-<a id="freud-17-09-0107"></a>
-
 <!-- gw-pages: 110 -->
 <!-- gw-status: read -->
 <!-- gw-order: 106 -->
@@ -1206,8 +994,6 @@ Die Antwort auf diese Frage brauchen wir nicht schuldig zu bleiben. Es sind quan
 Wir werden uns aber sehr bald sagen, diese Erklärung sei nicht befriedigend. Sie ist zu allgemein, sie erklärt zuviel. Die angegebene Ätiologie gilt für alle Fälle von seelischem Leid, Elend und Lähmung, aber nicht alle solchen Zustände können neurotisch genannt werden. Die Neurosen haben spezifische Charaktere, sie sind ein Elend besonderer Art. So werden wir also doch erwarten müssen, spezifische Ursachen für sie zu finden, oder wir können uns die Vorstellung bilden, dass unter den Aufgaben, die das Seelenleben bewältigen soll, einige sind, an denen es besonders leicht scheitert, so dass sich die Besonderheit der oft sehr merkwürdigen neurotischen Phänomene daraus ableiten liesse, ohne dass wir unsere vorigen Behauptungen zu widerrufen brauchten. Wenn es richtig bleibt, dass die Neurosen sich in nichts Wesentlichem von der Norm entfernen, so verspricht ihr Studium uns wertvolle Beiträge zur Kenntnis dieser Norm zu liefern. Wir werden dabei vielleicht die „schwachen Punkte” einer normalen Organisation entdecken.
 
 <!-- id: freud-17-09-0108 -->
-
-<a id="freud-17-09-0108"></a>
 
 <!-- gw-pages: 110 -->
 <!-- gw-status: read -->
@@ -1218,8 +1004,6 @@ Unsere obige Vermutung bestätigt sich. Die analytischen Erfahrungen lehren uns,
 
 <!-- id: freud-17-09-0109 -->
 
-<a id="freud-17-09-0109"></a>
-
 <!-- gw-pages: 111,112 -->
 <!-- gw-status: read -->
 <!-- gw-order: 108 -->
@@ -1228,8 +1012,6 @@ Unsere obige Vermutung bestätigt sich. Die analytischen Erfahrungen lehren uns,
 Über die Rolle der Lebenszeit können wir uns mit ziemlicher Sicherheit äussern. Es scheint, dass Neurosen nur in der ersten Kindheit (bis zum 6. Jahr) erworben werden, wenn auch ihre Symptome erst viel später zum Vorschein kommen mögen. Die Kindheitsneurose mag für kurze Zeit manifest werden oder selbst übersehen werden. Die spätere neurotische Erkrankung knüpft in allen Fällen an das Vorspiel in der Kindheit an. Vielleicht macht die sogenannte traumatische Neurose (durch überstarken Schreck, schwere somatische Erschütterungen wie Eisenbahnzusammenstoss, Verschüttung u.dgl.) hievon eine Ausnahme; ihre Beziehungen zur infantilen Bedingung haben sich bisher der Untersuchung entzogen. Die ätiologische Bevorzugung der ersten Kindheitsperiode ist leicht zu begründen. Die Neurosen sind, wie wir wissen, Affektionen des Ichs und es ist nicht zu verwundern, dass das Ich, solange es schwach, unfertig und widerstandsunfähig ist, an der Bewältigung von Aufgaben scheitert, die es späterhin spielend erledigen könnte. (Die Triebansprüche von innen wie die Erregungen von der Aussenwelt wirken dann als „Traumen”, besonders wenn ihnen gewisse Dispositionen entgegenkommen.) Das hilflose Ich erwehrt sich ihrer durch Fluchtversuche (Verdrängungen), die sich später als unzweckmässig herausstellen und dauernde Einschränkungen für die weitere Entwicklung bedeuten. Die Schädigungen des Ichs durch seine ersten Erlebnisse erscheinen uns unverhältnismässig gross, aber man braucht zur Analogie nur an den Unterschied des Effekts zu denken, wenn man wie in den Versuchen von Roux einen Nadelstich gegen den in Teilung begriffenen Haufen von Keimzellen führt, anstatt gegen das fertige Tier, das sich später daraus entwickelt hat. Keinem menschlichen Individuum werden solche traumatische Erlebnisse erspart, keines wird der durch sie angeregten Verdrängungen enthoben. Diese bedenklichen Reaktionen des Ichs sind vielleicht unentbehrlich für die Erreichung eines anderen Ziels, das derselben Lebenszeit gesteckt ist. Der kleine Primitive soll in wenigen Jahren ein zivilisiertes Menschenkind geworden sein, ein ungeheuer langes Stück der menschlichen Kulturentwicklung in fast unheimlicher Verkürzung durchgemacht haben. Dies wird durch heriditäre Disposition ermöglicht, kann aber fast niemals die Nachhilfe der Erziehung, des Elterneinflusses, entbehren, die als Vorläufer des Überichs die Aktivität des Ichs durch Verbote und Strafen einschränkt und die Vornahme von Verdrängungen begünstigt oder erzwingt. Somit darf man nicht vergessen, auch den Kultureinfluss unter die Bedingungen der Neurose aufzunehmen. Der Barbar, erkennen wir, hat es leicht gesund zu sein, für den Kulturmenschen ist es eine schwere Aufgabe. Die Sehnsucht nach einem starken ungehemmten Ich mögen wir begreiflich finden; wie uns die gegenwärtige Zeit lehrt, ist sie im tiefsten Sinn kulturfeindlich. Und da die Kulturforderungen durch die Erziehung in der Familie vertreten werden, müssen wir auch dieses biologischen Charakters der Menschenart, der verlängerten Periode kindlicher Abhängigkeit, in der Ätiologie der Neurosen gedenken.
 
 <!-- id: freud-17-09-0110 -->
-
-<a id="freud-17-09-0110"></a>
 
 <!-- gw-pages: 112,113 -->
 <!-- gw-status: read -->
@@ -1240,8 +1022,6 @@ Was den anderen Punkt, das spezifische Triebmoment anbelangt, so entdecken wir h
 
 <!-- id: freud-17-09-0111 -->
 
-<a id="freud-17-09-0111"></a>
-
 <!-- gw-pages: 113,114 -->
 <!-- gw-status: read -->
 <!-- gw-order: 110 -->
@@ -1250,8 +1030,6 @@ Was den anderen Punkt, das spezifische Triebmoment anbelangt, so entdecken wir h
 Wenn die analytische Erfahrung uns von der vollen Richtigkeit der oft gehörten Behauptung überzeugt hat, das Kind sei psychologisch der Vater des Erwachsenen und die Erlebnisse seiner ersten Jahre seien von unübertroffener Bedeutung für sein ganzes späteres Leben, so wird es ein besonderes Interesse für uns haben, wenn es etwas gibt, was man als das zentrale Erlebnis dieser Kindheitsperiode bezeichnen darf. Unsere Aufmerksamkeit wird zunächst von den Wirkungen gewisser Einflüsse angezogen, die nicht alle Kinder betreffen, obwohl sie häufig genug vorkommen, wie der sexuelle Missbrauch von Kindern durch Erwachsene, ihre Verführung durch andere wenig ältere Kinder (Geschwister) und, unerwartet genug, ihr Ergriffensein durch die Teilnahme als Ohren- und Augenzeugen an sexuellen Vorgängen zwischen Erwachsenen (den Eltern) meist zu einer Zeit, da man ihnen weder Interesse noch Verständnis für solche Eindrücke zutraut, noch die Fähigkeit, sich später an sie zu erinnern. Es ist leicht festzustellen, in welchem Ausmass die sexuelle Empfänglichkeit des Kindes durch solche Erlebnisse geweckt und sein eigenes Sexualstreben in bestimmte Bahnen gedrängt wird, die es nicht wieder verlassen kann. Da diese Eindrücke entweder sofort oder sobald sie als Erinnerung wiederkehren wollen, der Verdrängung verfallen, stellen sie die Bedingung für den neurotischen Zwang her, der es dem Ich später unmöglich machen wird, die Sexualfunktion zu beherrschen und es wahrscheinlich veranlassen wird, sich dauernd von ihr abzuwenden. Die letztere Reaktion wird eine Neurose zur Folge haben, wenn sie ausbleibt, werden sich mannigfache Perversionen entwickeln oder eine volle Unbotmässigkeit der nicht nur für die Fortpflanzung, sondern auch für die ganze Lebensgestaltung so unermesslich wichtigen Funktion.
 
 <!-- id: freud-17-09-0112 -->
-
-<a id="freud-17-09-0112"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: read -->
@@ -1262,8 +1040,6 @@ So lehrreich solche Fälle auch sein mögen, unser Interesse gebührt in noch h�
 
 <!-- id: freud-17-09-0113 -->
 
-<a id="freud-17-09-0113"></a>
-
 <!-- gw-pages: 114,115 -->
 <!-- gw-status: read -->
 <!-- gw-order: 112 -->
@@ -1272,8 +1048,6 @@ So lehrreich solche Fälle auch sein mögen, unser Interesse gebührt in noch h�
 Wir müssen hier die Entwicklung von Knabe und Mädchen — Mann und Weib — gesondert beschreiben, denn nun gewinnt der Geschlechtsunterschied seinen ersten psychologischen Ausdruck. In grosser Rätselhaftigkeit erhebt sich vor uns die biologische Tatsache der Zweiheit der Geschlechter, ein Letztes für unsere Kenntnis, jeder Zurückführung auf Anderes trotzend. Die Psychoanalyse hat nichts zur Klärung dieses Problems beigetragen, es gehört offenbar ganz der Biologie an. Im Seelenleben finden wir nur Reflexe jenes grossen Gegensatzes, deren Deutung durch die längst geahnte Tatsache erschwert wird, dass kein Einzelwesen sich auf die Reaktionsweisen eines einzigen Geschlechts einschränkt, sondern stets denen des entgegengesetzten einen gewissen Raum lässt, gerade wie sein Körper neben den ausgebildeten Organen des einen Geschlechts auch die verkümmerten, oft nutzlos gewordenen Rudimente des anderen mit sich trägt. Zur Unterscheidung des Männlichen vom Weiblichen im Seelenleben dient uns eine offenbar ungenügende empirische und konventionelle Gleichstellung. Wir heissen alles, was stark und aktiv ist, männlich, was schwach und passiv ist, weiblich. Diese Tatsache auch der psychologischen Bisexualität belastet alle unsere Ermittlungen, erschwert ihre Beschreibung.
 
 <!-- id: freud-17-09-0114 -->
-
-<a id="freud-17-09-0114"></a>
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: read -->
@@ -1284,8 +1058,6 @@ Das erste erotische Objekt des Kindes ist die ernährende Mutterbrust, die Liebe
 
 <!-- id: freud-17-09-0115 -->
 
-<a id="freud-17-09-0115"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: read -->
 <!-- gw-order: 114 -->
@@ -1295,8 +1067,6 @@ Diese Einleitung ist nicht überflüssig, sie kann uns das Verständnis für die
 
 <!-- id: freud-17-09-0116 -->
 
-<a id="freud-17-09-0116"></a>
-
 <!-- gw-pages: 116,117 -->
 <!-- gw-status: read -->
 <!-- gw-order: 115 -->
@@ -1305,8 +1075,6 @@ Diese Einleitung ist nicht überflüssig, sie kann uns das Verständnis für die
 Die Mutter hat sehr wohl verstanden, dass die sexuelle Erregung des Knaben ihrer eigenen Person gilt. Irgendeinmal besinnt sie sich darauf, dass es nicht recht ist, sie gewähren zu lassen. Sie glaubt das Richtige zu tun, wenn sie ihm die manuelle Beschäftigung mit seinem Glied verbietet. Das Verbot nützt wenig, bringt höchstens eine Modifikation in der Art der Selbstbefriedigung zustande. Endlich greift die Mutter zum schärfsten Mittel, sie droht, dass sie ihm das Ding wegnehmen wird, mit dem er ihr trotzt. Gewöhnlich schiebt sie die Ausführung der Drohung dem Vater zu, um sie schreckhafter und glaubwürdiger zu machen. Sie wird es dem Vater sagen und er wird das Glied abschneiden. Merkwürdigerweise wirkt diese Drohung nur, wenn auch vorher und nachher eine andere Bedingung erfüllt ist. An sich erscheint es dem Knaben allzu unvorstellbar, dass etwas derartiges geschehen könnte. Aber wenn er sich bei dieser Drohung an den Anblick eines weiblichen Genitales erinnern kann oder kurz nachher ein solches Genitale zu Gesicht bekommt, ein Genitale, dem dies über alles geschätzte Stück wirklich fehlt, dann glaubt er an den Ernst dessen, was er gehört hat, und erlebt, indem er unter den Einfluss des Kastrationskomplexes gerät, das stärkste Trauma seines jungen Lebens.[⁹](#freud-17-09-0118)
 
 <!-- id: freud-17-09-0118 -->
-
-<a id="freud-17-09-0118"></a>
 
 <!-- gw-pages: 117 -->
 <!-- gw-status: read -->
@@ -1320,8 +1088,6 @@ Die Mutter hat sehr wohl verstanden, dass die sexuelle Erregung des Knaben ihrer
 
 <!-- id: freud-17-09-0117 -->
 
-<a id="freud-17-09-0117"></a>
-
 <!-- gw-pages: 117,118 -->
 <!-- gw-status: read -->
 <!-- gw-order: 117 -->
@@ -1331,8 +1097,6 @@ Die Wirkungen der Kastrationsdrohung sind mannigfaltig und unübersehbar, sie be
 
 <!-- id: freud-17-09-0119 -->
 
-<a id="freud-17-09-0119"></a>
-
 <!-- gw-pages: 118,119 -->
 <!-- gw-status: read -->
 <!-- gw-order: 118 -->
@@ -1341,8 +1105,6 @@ Die Wirkungen der Kastrationsdrohung sind mannigfaltig und unübersehbar, sie be
 Gewiss hat der Eingriff der Kastrationsdrohung in das keimende Sexualleben des Knaben nicht immer diese gefürchteten Folgen. Es wird wiederum von quantitativen Beziehungen abhängen, wieviel Schaden angerichtet und wieviel verhütet wird. Die ganze Begebenheit, in der man wohl das zentrale Erlebnis der Kinderjahre erblicken darf, das grösste Problem der Frühzeit und die stärkste Quelle späterer Unzulänglichkeit, wird so gründlich vergessen, dass dessen Rekonstruktion in der analytischen Arbeit auf den entschiedensten Unglauben des Erwachsenen stösst. Ja die Abwendung geht soweit, dass man jede Erwähnung des verpönten Gegenstandes zum Schweigen bringen will und in seltsamer intellektueller Verblendung die nächstliegenden Mahnungen an denselben verkennt. So hat man den Einwand hören können, die Sage vom König Ödipus habe eigentlich nichts mit der Konstruktion der Analyse zu tun, es sei ein ganz anderer Fall, denn Ödipus habe ja nicht gewusst, dass es sein Vater sei, den er getötet, und seine Mutter, die er geheiratet habe. Man übersieht dabei nur, dass eine solche Entstellung unerlässlich ist, wenn eine poetische Gestaltung des Stoffes versucht wird, und dass sie nichts Fremdes einträgt, sondern nur die im Thema gegebenen Momente geschickt verwertet. Die Unwissenheit des Öpidus ist die legitime Darstellung der Unbewusstheit, in die für den Erwachsenen das ganze Erlebnis versunken ist, und der Zwang des Orakels, der den Helden schuldlos macht oder schuldlos machen sollte, die Anerkennung der Unerlässlichkeit des Schicksals, das alle Söhne verurteilt hat, den Ödipuskomplex zu durchleben. Als ein andermal von psychoanalytischer Seite darauf aufmerksam gemacht wurde, wie leicht sich das Rätsel eines anderen Helden der Dichtung, des von Shakespeare geschilderten Zauderers Hamlet, durch die Verweisung auf den Öpiduskomplex lösen lässt, da der Prinz ja an der Aufgabe scheitert, an einem anderen zu strafen, was sich mit dem Inhalt seiner eigenen Ödipuswünsche deckt, da zeigte die allgemeine Verständnislosigkeit der literarischen Welt, wie sehr die Masse der Menschen bereit war, an ihren infantilen Verdrängungen festzuhalten.[¹⁰](#freud-17-09-0121)
 
 <!-- id: freud-17-09-0121 -->
-
-<a id="freud-17-09-0121"></a>
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: read -->
@@ -1356,8 +1118,6 @@ Gewiss hat der Eingriff der Kastrationsdrohung in das keimende Sexualleben des K
 
 <!-- id: freud-17-09-0120 -->
 
-<a id="freud-17-09-0120"></a>
-
 <!-- gw-pages: 119,120 -->
 <!-- gw-status: read -->
 <!-- gw-order: 120 -->
@@ -1366,8 +1126,6 @@ Gewiss hat der Eingriff der Kastrationsdrohung in das keimende Sexualleben des K
 Und doch hatte mehr als ein Jahrhundert vor dem Auftauchen der Psychoanalyse der Franzose Diderot die Bedeutung des Ödipuskomplexes bezeugt, indem er den Unterschied zwischen Urzeit und Kultur in dem Satz ausdrückte: Si le petit sauvage était abandonné à lui-même qu’il conserva toute son imbécillité, et qu’il réunit au peu de raison de l’enfant au berceau la violence des passions de l’homme de trente ans, il tordrait le cou à son père et coucherait avec sa mère. Ich getraue mich zu sagen, wenn die Psychoanalyse sich keiner anderen Leistung rühmen könnte als der Aufdeckung des verdrängten Ödipuskomplexes, dies allein würde ihr den Anspruch geben, unter die wertvollen Neuerwerbungen der Menschheit eingereiht zu werden.
 
 <!-- id: freud-17-09-0122 -->
-
-<a id="freud-17-09-0122"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: read -->
@@ -1378,8 +1136,6 @@ Die Wirkungen des Kastrationskomplexes sind beim kleinen Mädchen einförmiger u
 
 <!-- id: freud-17-09-0123 -->
 
-<a id="freud-17-09-0123"></a>
-
 <!-- gw-pages: 120,121 -->
 <!-- gw-status: read -->
 <!-- gw-order: 122 -->
@@ -1388,8 +1144,6 @@ Die Wirkungen des Kastrationskomplexes sind beim kleinen Mädchen einförmiger u
 Wenn das kleine Weib bei ihrem ersten Wunsch beharrt, ein „Bub” zu werden, so wird sie im extremen Fall als manifeste Homosexuelle enden, sonst in ihrer späteren Lebensführung ausgeprägt männliche Züge zum Ausdruck bringen, einen männlichen Beruf wählen u. dgl. Der andere Weg führt über die Ablösung von der geliebten Mutter, der die Tochter unter dem Einfluss des Penisneides nicht verzeihen kann, dass sie sie so mangelhaft ausgestattet in die Welt geschickt hat. Im Groll darüber gibt sie die Mutter auf und ersetzt sie durch ein andere Person als Liebesobjekt, durch den Vater. Wenn man ein Liebesobjekt verloren hat, so ist die nächstliegende Reaktion, dass man sich mit ihm identifiziert, es gleichsam durch Identifizierung von innen her ersetzt. Dieser Mechanismus kommt hier dem kleinen Mädchen zur Hilfe. Die Mutteridentifizierung kann nun die Mutterbindung ablösen. Das Töchterchen setzt sich an die Stelle der Mutter, wie sie in ihren Spielen immer getan hat, will sie beim Vater ersetzen und hasst nun die vorher geliebte Mutter mit zweifacher Motivierung, aus Eifersucht wie aus Kränkung über den versagten Penis. Ihr neues Verhältnis zum Vater mag zunächst den Wunsch zum Inhalt haben, über seinen Penis zu verfügen, es gipfelt aber in dem anderen Wunsch, von ihm ein Kind zum Geschenk zu bekommen. Der Wunsch nach dem Kind ist so an die Stelle des Peniswunsches getreten oder hat sich wenigstens von ihm abgespalten.
 
 <!-- id: freud-17-09-0124 -->
-
-<a id="freud-17-09-0124"></a>
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: read -->
@@ -1400,8 +1154,6 @@ Es ist interessant, dass das Verhältnis zwischen Ödipus- und Kastrationskomple
 
 <!-- id: freud-17-09-0125 -->
 
-<a id="freud-17-09-0125"></a>
-
 <!-- gw-pages: 121 -->
 <!-- gw-status: read -->
 <!-- gw-order: 124 -->
@@ -1410,8 +1162,6 @@ Es ist interessant, dass das Verhältnis zwischen Ödipus- und Kastrationskomple
 Wenn man die Erfahrung des Analytikers befragt, welche psychische Formationen seiner Patienten sich der Beeinflussung am wenigsten zugänglich erwiesen haben, so wird die Antwort lauten, beim Weib ist es der Peniswunsch, beim Mann die feminine Einstellung zum eigenen Geschlecht, die ja den Penisverlust zur Voraussetzung hat.
 
 <!-- id: freud-17-09-0126 -->
-
-<a id="freud-17-09-0126"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: read -->
@@ -1422,8 +1172,6 @@ Wenn man die Erfahrung des Analytikers befragt, welche psychische Formationen se
 
 <!-- id: freud-17-09-0127 -->
 
-<a id="freud-17-09-0127"></a>
-
 <!-- gw-pages: 123 -->
 <!-- gw-status: read -->
 <!-- gw-order: 126 -->
@@ -1432,8 +1180,6 @@ Wenn man die Erfahrung des Analytikers befragt, welche psychische Formationen se
 ## DER THEORETISCHE GEWINN
 
 <!-- id: freud-17-09-0128 -->
-
-<a id="freud-17-09-0128"></a>
 
 <!-- gw-pages: 125 -->
 <!-- gw-status: read -->
@@ -1444,8 +1190,6 @@ Wenn man die Erfahrung des Analytikers befragt, welche psychische Formationen se
 
 <!-- id: freud-17-09-0129 -->
 
-<a id="freud-17-09-0129"></a>
-
 <!-- gw-pages: 125 -->
 <!-- gw-status: read -->
 <!-- gw-order: 128 -->
@@ -1454,8 +1198,6 @@ Wenn man die Erfahrung des Analytikers befragt, welche psychische Formationen se
 ## DER PSYCHISCHE APPARAT UND DIE AUSSENWELT
 
 <!-- id: freud-17-09-0130 -->
-
-<a id="freud-17-09-0130"></a>
 
 <!-- gw-pages: 125 -->
 <!-- gw-status: read -->
@@ -1466,8 +1208,6 @@ Natürlich sind auch alle die allgemeinen Einsichten und Voraussetzungen, die wi
 
 <!-- id: freud-17-09-0131 -->
 
-<a id="freud-17-09-0131"></a>
-
 <!-- gw-pages: 125,126 -->
 <!-- gw-status: read -->
 <!-- gw-order: 130 -->
@@ -1476,8 +1216,6 @@ Natürlich sind auch alle die allgemeinen Einsichten und Voraussetzungen, die wi
 Um aber zunächst bei der Psychologie zu verbleiben: Wir haben erkannt, dass die Abgrenzung der psychischen Norm von der Abnormalität wissenschaftlich nicht durchführbar ist, so dass dieser Unterscheidung trotz ihrer praktischen Wichtigkeit nur ein konventioneller Wert zukommt. Wir haben damit das Anrecht begründet, das normale Seelenleben aus seinen Störungen zu verstehen, was nicht gestattet wäre, wenn diese Krankheitszustände, Neurosen und Psychosen, spezifische, nach der Art von Fremdkörpern wirkende Ursachen hätten.
 
 <!-- id: freud-17-09-0132 -->
-
-<a id="freud-17-09-0132"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: read -->
@@ -1488,8 +1226,6 @@ Das Studium einer flüchtigen, harmlosen, ja einer nützlichen Funktion dienende
 
 <!-- id: freud-17-09-0133 -->
 
-<a id="freud-17-09-0133"></a>
-
 <!-- gw-pages: 126,127 -->
 <!-- gw-status: read -->
 <!-- gw-order: 132 -->
@@ -1498,8 +1234,6 @@ Das Studium einer flüchtigen, harmlosen, ja einer nützlichen Funktion dienende
 Unsere Annahme eines räumlich ausgedehnten, zweckmässig zusammengesetzten, durch die Bedürfnisse des Lebens entwickelten psychischen Apparates, der nur an einer bestimmten Stelle unter gewissen Bedingungen den Phänomenen des Bewusstseins Entstehung gibt, hat uns in den Stand gesetzt, die Psychologie auf einer ähnlichen Grundlage aufzurichten wie jede andere Naturwissenschaft, z.B. wie die Physik. Hier wie dort besteht die Aufgabe darin, hinter den unserer Wahrnehmung direkt gegebenen Eigenschaften (Qualitäten) des Forschungsobjektes anderes aufzudecken, was von der besonderen Aufnahmsfähigkeit unserer Sinnesorgane unabhängiger und dem vermuteten realen Sachverhalt besser angenähert ist. Diesen selbst hoffen wir nicht erreichen zu können, denn wir sehen, dass wir alles, was wir neu erschlossen haben, doch wieder in die Sprache unserer Wahrnehmungen übersetzen müssen, von der wir uns nun einmal nicht frei machen können. Aber dies ist eben die Natur und Begrenztheit unserer Wissenschaft. Es ist, als sagten wir in der Physik: Wenn wir so scharf sehen könnten, würden wir finden, dass der anscheinend feste Körper aus Teilchen von solcher Gestalt, Grösse und gegenseitiger Lagerung besteht. Wir versuchen unterdes, die Leistungsfähigkeit unserer Sinnesorgane durch künstliche Hilfsmittel aufs Äusserste zu steigern, aber man darf erwarten, dass alle solche Bemühungen am Endergebnis nichts ändern werden. Das Reale wird immer „unerkennbar” bleiben. Der Gewinn, den die wissenschaftliche Arbeit an unseren primären Sinneswahrnehmungen zu Tage fördert, wird in der Einsicht in Zusammenhänge und Abhängigkeiten bestehen, die in der Aussenwelt vorhanden sind, in der Innenwelt unseres Denkens irgendwie zuverlässig reproduziert oder gespiegelt werden können, und deren Kenntnis uns befähigt, etwas in der Aussenwelt zu „verstehen”, es vorauszusehen und möglicher Weise abzuändern. Ganz ähnlich verfahren wir in der Psychoanalyse. Wir haben die technischen Mittel gefunden, um die Lücken unserer Bewusstseinsphänomene auszufüllen, deren wir uns also bedienen wie die Physiker des Experiments. Wir erschliessen auf diesem Wege eine Anzahl von Vorgängen, die an und für sich „unerkennbar” sind, schalten sie in die uns bewussten ein und wenn wir z.B. sagen, hier hat eine unbewusste Erinnerung eingegriffen, so heisst das eben: Hier ist etwas für uns ganz Unfassbares vorgefallen, was aber, wenn es uns zum Bewusstsein gekommen wäre, nur so und so hätte beschrieben werden können.
 
 <!-- id: freud-17-09-0134 -->
-
-<a id="freud-17-09-0134"></a>
 
 <!-- gw-pages: 127,128 -->
 <!-- gw-status: read -->
@@ -1510,8 +1244,6 @@ Mit welchem Recht und mit welchem Grad von Sicherheit wir solche Schlüsse und I
 
 <!-- id: freud-17-09-0135 -->
 
-<a id="freud-17-09-0135"></a>
-
 <!-- gw-pages: 128 -->
 <!-- gw-status: read -->
 <!-- gw-order: 134 -->
@@ -1520,8 +1252,6 @@ Mit welchem Recht und mit welchem Grad von Sicherheit wir solche Schlüsse und I
 Wir können uns nicht die Aufgabe stellen, hier ein vollständiges Bild des psychischen Apparats und seiner Leistungen zu entwerfen, fänden uns auch durch den Umstand behindert, dass die Psychoanalyse noch nicht Zeit gehabt hat, alle Funktionen gleichmässig zu studieren. Wir begnügen uns darum bei einer ausführlichen Wiederholung der Angaben in unserem einleitenden Abschnitt. Den Kern unseres Wesens bildet also das dunkle Es, das nicht direkt mit der Aussenwelt verkehrt und auch unserer Kenntnis nur durch die Vermittlung einer anderen Instanz zugänglich wird. In diesem Es wirken die organischen Triebe, selbst aus Mischungen von zwei Urkräften (Eros und Destruktion) in wechselnden Ausmassen zusammengesetzt und durch ihre Beziehung zu Organen oder Organsystemen von einander differenziert. Das einzige Streben dieser Triebe ist nach Befriedigung, die von bestimmten Veränderungen an den Organen mit Hilfe von Objekten der Aussenwelt erwartet wird. Aber sofortige und rücksichtslose Triebbefriedigung, wie sie das Es fordert, würde oft genug zu gefährlichen Konflikten mit der Aussenwelt und zum Untergang führen. Das Es kennt keine Fürsorge für die Sicherung des Fortbestandes, keine Angst, oder vielleicht sagen wir richtiger, es kann zwar die Empfindungselemente der Angst entwickeln, aber nicht sie verwerten. Die Vorgänge, die an und zwischen den supponierten psychischen Elementen im Es möglich sind (Primärvorgang), unterscheiden sich weitgehend von jenen, die uns durch bewusste Wahrnehmung in unserem intellektuellen und Gefühlsleben bekannt sind, auch gelten für sie nicht die kritischen Einschränkungen der Logik, die einen Anteil dieser Vorgänge als unstatthaft verwirft und rückgängig machen will.
 
 <!-- id: freud-17-09-0136 -->
-
-<a id="freud-17-09-0136"></a>
 
 <!-- gw-pages: 128,129 -->
 <!-- gw-status: read -->
@@ -1532,8 +1262,6 @@ Das Es, von der Aussenwelt abgeschnitten, hat seine eigene Wahrnehmungswelt. Es 
 
 <!-- id: freud-17-09-0137 -->
 
-<a id="freud-17-09-0137"></a>
-
 <!-- gw-pages: 129,130 -->
 <!-- gw-status: read -->
 <!-- gw-order: 136 -->
@@ -1542,8 +1270,6 @@ Das Es, von der Aussenwelt abgeschnitten, hat seine eigene Wahrnehmungswelt. Es 
 Die andere psychische Instanz, die wir am besten zu kennen glauben und in der wir am ehesten uns selbst erkennen, das sogenannte Ich, hat sich aus der Rindenschicht des Es entwickelt, die durch ihre Einrichtung zur Reizaufnahme und Reizabhaltung in direktem Kontakt mit der Aussenwelt (der Realität) steht. Es hat von der bewussten Wahrnehmung her immer grössere Bezirke und tiefere Schichten des Es seinem Einfluss unterworfen, zeigt in seiner festgehaltenen Abhängigkeit von der Aussenwelt den untilgbaren Stempel seiner Herkunft. (Etwa wie: made in Germany.) Seine psychologische Leistung besteht darin, dass es die Abläufe im Es auf ein höheres dynamisches Niveau hebt (etwa frei bewegliche Energie in gebundene verwandelt, wie sie dem vorbewussten Zustand entspricht); seine konstruktive, dass es zwischen Triebanspruch und Befriedigungshandlung die Denktätigkeit einschaltet, die nach Orientierung in der Gegenwart und Verwertung früherer Erfahrungen durch Probehandlungen den Erfolg der beabsichtigten Unternehmungen zu erraten sucht. Das Ich trifft auf diese Weise die Entscheidung, ob der Versuch zur Befriedigung ausgeführt oder verschoben werden soll oder ob der Anspruch des Triebes nicht überhaupt als gefährlich unterdrückt werden muss (Realitätsprinzip). Wie das Es ausschliesslich auf Lustgewinn ausgeht, so ist das Ich von der Rücksicht auf Sicherheit beherrscht. Das Ich hat sich die Aufgabe der Selbsterhaltung gestellt, die das Es zu vernachlässigen scheint. Es bedient sich der Angstsensationen als eines Signals, das seiner Integrität drohende Gefahren anzeigt. Da Erinnerungsspuren ebenso bewusst werden können wie Wahrnehmungen, besonders durch ihre Assoziation mit Sprachresten, besteht hier die Möglichkeit einer Verwechslung, die zur Verkennung der Realität führen würde. Das Ich schützt sich gegen sie durch die Einrichtung der Realitätsprüfung, die im Traum nach den Bedingungen des Schlafzustandes entfallen därf. Gefahren drohen dem Ich, das sich in einer Umgebung von übermächtigen mechanischen Gewalten behaupten will, in erster Linie von der äusseren Realität her, aber nicht allein von dort. Das eigene Es ist eine Quelle ähnlicher Gefahren und zwar mit zwei verschiedenen Begründungen. Erstens können übergrosse Triebstärken das Ich in ähnlicher Weise schädigen wie die übergrossen „Reize” der Aussenwelt. Sie können es zwar nicht vernichten, wohl aber die ihm eigene dynamische Organisation zerstören, das Ich wiederum in einen Teil des Es verwandeln. Zweitens mag die Erfahrung das Ich gelehrt haben, dass die Befriedigung eines an sich nicht unerträglichen Triebanspruches Gefahren in der Aussenwelt mit sich bringen würde, so dass solcher Art der Triebanspruch selbst zur Gefahr wird. Das Ich kämpft also auf zwei Fronten, es hat sich seiner Existenz zu wehren gegen eine mit Vernichtung drohende Aussenwelt wie gegen eine allzu anspruchsvolle Innenwelt. Es wendet die gleichen Methoden der Verteidigung gegen beide an, aber die Abwehr des inneren Feindes ist in besonderer Weise unzulänglich. Infolge der ursprünglichen Identität und des späterhin innigsten Zusammenlebens gelingt es schwer, den inneren Gefahren zu entfliehen. Sie verbleiben als Drohungen, auch wenn sie zeitweilig niedergehalten werden können.
 
 <!-- id: freud-17-09-0138 -->
-
-<a id="freud-17-09-0138"></a>
 
 <!-- gw-pages: 130,131,132 -->
 <!-- gw-status: read -->
@@ -1554,8 +1280,6 @@ Wir haben gehört, dass das schwache und unfertige Ich der ersten Kindheitsperio
 
 <!-- id: freud-17-09-0139 -->
 
-<a id="freud-17-09-0139"></a>
-
 <!-- gw-pages: 132,133 -->
 <!-- gw-status: read -->
 <!-- gw-order: 138 -->
@@ -1564,8 +1288,6 @@ Wir haben gehört, dass das schwache und unfertige Ich der ersten Kindheitsperio
 Wenn wir bisher immer wieder betonen mussten, das Ich verdanke seine Entstehung wie die wichtigsten seiner erworbenen Charaktere der Beziehung zur realen Aussenwelt, so haben wir uns vorbereitet anzunehmen, dass die Krankheitszustände des Ichs, in denen es sich dem Es wiederum am meisten annähert, durch Aufhebung oder Lockerung dieser Aussenweltsbeziehung begründet sind. Dazu stimmt es sehr gut, dass uns die klinische Erfahrung lehrt, der Anlass für den Ausbruch einer Psychose sei entweder, dass die Realität unerträglich schmerzhaft geworden ist, oder dass die Triebe eine ausserordentliche Verstärkung gewonnen haben, was bei den rivalisierenden Ansprüchen von Es und Aussenwelt an das Ich die gleiche Wirkung erzielen muss. Das Problem der Psychose wäre einfach und durchsichtig, wenn die Ablösung des Ichs von der Realität restlos durchführbar wäre. Aber das scheint nur selten, vielleicht niemals vorzukommen. Selbst von Zuständen, die sich von der Wirklichkeit der Aussenwelt so weit entfernt haben wie der einer halluzinatorischen Verworrenheit (Amentia), erfährt man durch die Mitteilung der Kranken nach ihrer Genesung, dass damals in einem Winkel ihrer Seele, wie sie sich ausdrücken, eine normale Person sich verborgen hielt, die den Krankheitsspuk wie ein unbeteiligter Beobachter an sich vorüberziehen liess. Ich weiss nicht, ob man annehmen darf, es sei allgemein so, aber ich kann über andere, weniger stürmisch verlaufende Psychosen ähnliches berichten. Ich gedenke eines Falles von chronischer Paranoia, bei dem nach jedem Eifersuchtsanfall ein Traum die korrekte, völlig wahnfreie Darstellung des Anlasses zur Kenntnis des Analytikers brachte. Es ergab sich so der interessante Gegensatz, dass während wir sonst aus den Träumen des Neurotikers die seinem Wachleben fremde Eifersucht erraten, hier beim Psychotiker der tagsüber herrschende Wahn durch den Traum berichtigt wurde. Wir dürfen wahrscheinlich als allgemein gültig vermuten, was in all solchen Fällen vor sich ginge, sei eine psychische Spaltung. Es bildeten sich zwei psychische Einstellungen anstatt einer einzigen, die eine, die der Realität Rechnung trägt, die normale, und eine andere, die unter Triebeinfluss das Ich von der Realität ablöst. Die beiden bestehen nebeneinander. Der Ausgang hängt von ihrer relativen Stärke ab. Ist oder wird die letztere die stärkere, so ist damit die Bedingung der Psychose gegeben. Kehrt sich das Verhältnis um, so ergibt sich eine anscheinende Heilung der Wahnkrankheit. In Wirklichkeit ist sie nur ins Unbewusste zurückgetreten, wie man ja auch aus zahlreichen Beobachtungen erschliessen muss, dass der Wahn lange Zeit fertig gebildet lag, ehe er manifest zum Durchbruch kam.
 
 <!-- id: freud-17-09-0140 -->
-
-<a id="freud-17-09-0140"></a>
 
 <!-- gw-pages: 133,134 -->
 <!-- gw-status: read -->
@@ -1576,8 +1298,6 @@ Der Gesichtspunkt, der bei allen Psychosen eine Ichspaltung postuliert, könnte 
 
 <!-- id: freud-17-09-0141 -->
 
-<a id="freud-17-09-0141"></a>
-
 <!-- gw-pages: 134,135 -->
 <!-- gw-status: read -->
 <!-- gw-order: 140 -->
@@ -1586,8 +1306,6 @@ Der Gesichtspunkt, der bei allen Psychosen eine Ichspaltung postuliert, könnte 
 Man darf nicht glauben, dass der Fetischismus einen Ausnahmsfall in Bezug auf die Ichspaltung darstellt, er ist nur ein besonders günstiges Studienobjekt dafür. Wir greifen auf die Angabe zurück, dass das kindliche Ich unter der Herrschaft der Realwelt unliebsame Triebansprüche durch die sogenannten Verdrängungen erledigt. Wir ergänzen sie jetzt durch die weitere Feststellung, dass das Ich in der gleichen Lebensperiode oft genug in die Lage kommt, sich einer peinlich empfundenen Zumutung der Aussenwelt zu erwehren, was durch die Verleugnung der Wahrnehmungen geschieht, die von diesem Anspruch der Realität Kenntnis geben. Solche Verleugnungen fallen sehr häufig vor, nicht nur bei Fetischisten, und wo immer wir in die Lage kommen, sie zu studieren, erweisen sie sich als halbe Massregeln, unvollkommene Versuche zur Ablösung von der Realität. Die Ablehnung wird jedesmal durch eine Anerkennung ergänzt, es stellen sich immer zwei gegensätzliche von einander unabhängige Einstellungen her, die den Tatbestand einer Ichspaltung ergeben. Der Erfolg hängt wiederum davon ab, welche von beiden die grössere Intensität an sich reissen kann.
 
 <!-- id: freud-17-09-0142 -->
-
-<a id="freud-17-09-0142"></a>
 
 <!-- gw-pages: 135 -->
 <!-- gw-status: read -->
@@ -1598,8 +1316,6 @@ Die Tatsachen der Ichspaltung, die wir hier beschrieben haben, sind nicht so neu
 
 <!-- id: freud-17-09-0143 -->
 
-<a id="freud-17-09-0143"></a>
-
 <!-- gw-pages: 136 -->
 <!-- gw-status: read -->
 <!-- gw-order: 142 -->
@@ -1608,8 +1324,6 @@ Die Tatsachen der Ichspaltung, die wir hier beschrieben haben, sind nicht so neu
 ## 9&#46; KAPITEL
 
 <!-- id: freud-17-09-0144 -->
-
-<a id="freud-17-09-0144"></a>
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: read -->
@@ -1620,8 +1334,6 @@ Die Tatsachen der Ichspaltung, die wir hier beschrieben haben, sind nicht so neu
 
 <!-- id: freud-17-09-0145 -->
 
-<a id="freud-17-09-0145"></a>
-
 <!-- gw-pages: 136 -->
 <!-- gw-status: read -->
 <!-- gw-order: 144 -->
@@ -1631,8 +1343,6 @@ Wir haben keinen anderen Weg, von einem komplizierten Nebeneinander Kenntnis zu 
 
 <!-- id: freud-17-09-0146 -->
 
-<a id="freud-17-09-0146"></a>
-
 <!-- gw-pages: 136,137 -->
 <!-- gw-status: read -->
 <!-- gw-order: 145 -->
@@ -1641,8 +1351,6 @@ Wir haben keinen anderen Weg, von einem komplizierten Nebeneinander Kenntnis zu 
 Die Vorstellung eines Ichs, das zwischen Es und Aussenwelt vermittelt, die Triebansprüche des einen übernimmt, um sie zur Befriedigung zu führen, an dem anderen Wahrnehmungen macht, die es als Erinnerungen verwertet, das auf seine Selbsterhaltung bedacht sich gegen überstarke Zumutungen von beiden Seiten her zur Wehre setzt, dabei in all seinen Entscheidungen von den Weisungen eines modifizierten Lustprinzips geleitet wird, diese Vorstellung trifft eigentlich nur für das Ich bis zum Ende der ersten Kindheitsperiode (um 5 Jahre) zu. Um diese Zeit hat sich eine wichtige Veränderung vollzogen. Ein Stück der Aussenwelt ist als Objekt, wenigstens partiell, aufgegeben und dafür (durch Identifizierung) ins Ich aufgenommen, also ein Bestandteil der Innenwelt geworden. Diese neue psychische Instanz setzt die Funktionen fort, die jene Personen der Aussenwelt ausgeübt hatten, sie beobachtet das Ich, gibt ihm Befehle, richtet es und droht ihm mit Strafen, ganz wie die Eltern, deren Stelle es eingenommen hat. Wir heissen diese Instanz das Überich, empfinden sie in ihren richterlichen Funktionen als unser Gewissen. Bemerkenswert bleibt es, dass das Überich häufig eine Strenge entfaltet, zu der die realen Eltern nicht das Vorbild gegeben haben. Auch dass es das Ich nicht nur wegen seiner Taten zur Rechenschaft zieht, sondern ebenso wegen seiner Gedanken und unausgeführten Absichten, die ihm bekannt zu sein scheinen. Wir werden daran gemahnt, dass auch der Held der Ödipussage sich wegen seiner Taten schuldig fühlt und sich einer Selbstbestrafung unterwirft, obwohl doch der Zwang des Orakels ihn in unserem wie im eigenen Urteil schuldfrei sprechen sollte. In der Tat ist das Überich der Erbe des Ödipuskomplexes und wird erst nach der Erledigung desselben eingesetzt. Seine Überstrenge folgt darum nicht einem realen Vorbild, sondern entspricht der Stärke der Abwehr, die gegen die Versuchung des Ödipuskomplexes aufgewendet wurde. Eine Ahnung dieses Sachverhaltes liegt wohl der Behauptung der Philosophen und der Gläubigen zu Grunde, dass der moralische Sinn dem Menschen nicht anerzogen oder von ihm im Gemeinschaftsleben erworben wird, sondern ihm von einer höheren Stelle eingepflanzt worden ist.
 
 <!-- id: freud-17-09-0147 -->
-
-<a id="freud-17-09-0147"></a>
 
 <!-- gw-pages: 137,138 -->
 <!-- gw-status: read -->

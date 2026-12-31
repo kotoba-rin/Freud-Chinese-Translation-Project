@@ -14,8 +14,6 @@ GW VIII, 223–225 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 <!-- id: freud-08-10-0001 -->
 
-<a id="freud-08-10-0001"></a>
-
 <!-- gw-pages: 224 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VIII, 223–225 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 Hochgeehrter Herr Doktor!
 
 <!-- id: freud-08-10-0002 -->
-
-<a id="freud-08-10-0002"></a>
 
 <!-- gw-pages: 224 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Sie haben mir die Frage gestellt, auf welchen wissenschaftlichen Wert das Sammel
 
 <!-- id: freud-08-10-0003 -->
 
-<a id="freud-08-10-0003"></a>
-
 <!-- gw-pages: 224,225 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Sie haben mir die Frage gestellt, auf welchen wissenschaftlichen Wert das Sammel
 Ich möchte hier vor allem zwei Gesichtspunkte geltend machen. Die erotischen Schnurren und Schwänke, die Sie in den Bänden der Anthropophyteia gesammelt vorlegen, sind ja doch nur produziert und weitererzählt worden, weil sie Erzählern wie Hörern Lust bereitet haben. Es ist nicht schwer zu erraten, welche Komponenten des so hoch zusammengesetzten Sexualtriebes dabei Befriedigung gefunden haben. Diese Geschichtchen geben uns direkte Auskunft darüber, welche Partialtriebe der Sexualität bei einer gewissen Gruppe von Menschen als besonders tauglich zur Lustgewinnung erhalten sind, und bestätigen so aufs schönste die Folgerungen, zu denen die psychoanalytische Untersuchung neurotischer Personen geführt hat. Gestatten Sie mir, auf das wichtigste Beispiel dieser Art hinzuweisen. Die Psychoanalyse hat uns zur Behauptung genötigt, daß die Afterregion — normalerweise und auch bei nicht perversen Individuen — der Sitz einer erogenen Empfindlichkeit ist und sich in gewissen Stücken ganz wie ein Genitale benimmt. Ärzte und Psychologen, denen man von einer Analerotik und dem daraus entspringenden Analcharakter sprach, sind darüber in hellste Entrüstung geraten. Die Anthropophyteia kommt hier der Psychoanalyse zu Hilfe, indem sie zeigt, wie ganz allgemein die Menschen mit Lustbetonung bei dieser Körperregion, ihren Verrichtungen, ja dem Produkt ihrer Funktion verweilen. Wäre es anders, so müßten alle diese Geschichten bei denen, die sie anhören, Ekel erregen, oder das Volk müßte in seiner ganzen Masse „pervers“ sein im Sinne einer moralisierenden Psychopathia sexualis. Es würde nicht schwer fallen, auch an anderen Beispielen zu zeigen, wie wertvoll das von den Autoren der Anthropophyteia gesammelte Material für die sexualpsychologische Erkenntnis ist. Vielleicht wird dessen Wert noch durch den Umstand erhöht, — der an und für sich keinen Vorteil darstellt, — daß die Sammler von den theoretischen Ergebnissen der Psychoanalyse nichts wissen und das Material ohne leitende Gesichtspunkte zusammentragen.
 
 <!-- id: freud-08-10-0004 -->
-
-<a id="freud-08-10-0004"></a>
 
 <!-- gw-pages: 225 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Ein anderer psychologischer Gewinn von mehr allgemeiner Natur ergibt sich ganz s
 
 <!-- id: freud-08-10-0005 -->
 
-<a id="freud-08-10-0005"></a>
-
 <!-- gw-pages: 225 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -69,8 +59,6 @@ So darf man sich also der Hoffnung hingeben, daß der Wert des Folklore für die
 
 <!-- id: freud-08-10-0006 -->
 
-<a id="freud-08-10-0006"></a>
-
 <!-- gw-pages: 225 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -79,8 +67,6 @@ So darf man sich also der Hoffnung hingeben, daß der Wert des Folklore für die
 Ich bin, geehrter Herr Doktor, Ihr in besonderer Hochachtung ergebener
 
 <!-- id: freud-08-10-0007 -->
-
-<a id="freud-08-10-0007"></a>
 
 <!-- gw-pages: 225 -->
 <!-- gw-status: read -->

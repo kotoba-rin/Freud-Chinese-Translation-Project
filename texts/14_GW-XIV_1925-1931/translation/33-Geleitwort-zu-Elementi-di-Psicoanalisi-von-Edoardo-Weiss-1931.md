@@ -9,8 +9,6 @@
 
 <!-- id: freud-14-33-0001 -->
 
-<a id="freud-14-33-0001"></a>
-
 <!-- gw-pages: 573 -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -18,8 +16,6 @@
 ## 为埃多阿尔多·魏斯《精神分析原理》（Elementi di Psicoanalisi）而作。米兰，乌尔里科·赫普利，1931 年。
 
 <!-- id: freud-14-33-0002 -->
-
-<a id="freud-14-33-0002"></a>
 
 <!-- gw-pages: 573 -->
 <!-- gw-order: 2 -->

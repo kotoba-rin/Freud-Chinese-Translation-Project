@@ -44,7 +44,7 @@ def segment(key, translated):
     result = dict(original=preview(b.body), name=preview(work.title),
                   path="../" + quote(work.source) + "#" + key)
     if translated:
-        result.update(chinese=preview(draft[1][key].body),
+        result.update(chinese=preview(draft[1][b.id].body),
                       zhPath="../" + quote(work.translation) + "#" + key)
     for alt, src in re.findall(r"!\[([^\]]*)\]\(([^)]+)\)", b.body):
         image = (work.path.parent / unquote(src)).resolve()

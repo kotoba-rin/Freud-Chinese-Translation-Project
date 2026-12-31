@@ -7,11 +7,19 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
+from lacan import FREUD_ID, render_lacan
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / ".agents/skills/translate-freud-texts/scripts"))
 from freud_notes import arrange_translator_notes, detach_translator_notes
 
-START = re.compile(r"(?=^<!-- id: [\w-]+ -->$)", re.M)
-IDS = re.compile(r"^(?:> )?<!-- id: ([\w-]+) -->$", re.M)
+PARAGRAPH_ID = rf"(?:{FREUD_ID.pattern}|gw-(?:ed|bib)-[0-9]{{2}}-[0-9]{{4}})"
+START = re.compile(rf"(?=^<!-- id: {PARAGRAPH_ID} -->$)", re.M)
+IDS = re.compile(rf"^(?:> )?<!-- id: ({PARAGRAPH_ID}) -->$", re.M)
+ALIASES = re.compile(rf"<!-- gw-alias: ({PARAGRAPH_ID}) -->")
+CONTINUATION = re.compile(
+    rf"^> <!-- id: ({PARAGRAPH_ID}) -->\n(?:> <!-- gw-[^\n]+ -->\n)*> (?!<!--|$)", re.M
+)
+INLINE_ID = re.compile(rf'<a id="({PARAGRAPH_ID})"></a>')
 QUOTES = re.compile(r'^(?:<a id="nb-[\w-]+"></a>\n\n)?>(?: [^\n]*)?(?:\n>(?: [^\n]*)?)*', re.M)
 
 
@@ -53,19 +61,44 @@ def secondary_text(text, source, dest, prefix, aliases):
     return re.sub(r"\]\((?![a-z]+:|/)([^)#\n]+)", rebase, text)
 
 
+def source_ids(text):
+    """Include historical inline destinations without treating them as new paragraphs."""
+    return IDS.findall(text) + ALIASES.findall(text)
+
+
 def split_article(text, path):
+    ids = IDS.findall(text)
+    aliases = ALIASES.findall(text)
+    if (len(ids) != text.count("<!-- id:") or len(aliases) != text.count("<!-- gw-alias:")
+            or len(ids) != text.count("<!-- gw-pages:") or len(ids) != text.count("<!-- gw-type:")):
+        raise ValueError(f"Missing or malformed paragraph ID or metadata: {path}")
+    if len(set(ids + aliases)) != len(ids) + len(aliases):
+        raise ValueError(f"Duplicate paragraph ID or alias: {path}")
+    if INLINE_ID.search(text) or re.search(rf"\^{PARAGRAPH_ID}\b", text):
+        raise ValueError(f"Use hidden comments for paragraph IDs: {path}")
     if path.parent.name == "translation":
         text = arrange_translator_notes(text)
     header, *parts = START.split(text)
+    if source_ids(header):
+        raise ValueError(f"Orphan paragraph ID or alias: {path}")
     blocks = {}
     for part in parts:
         pid = field(part, "id")
-        anchor = f'<a id="{pid}"></a>'
-        if pid in blocks or part.count(anchor) != 1:
-            raise ValueError(f"Missing or duplicate paragraph anchor: {path}#{pid}")
-        blocks[pid] = part.replace(anchor, "", 1).strip()
+        # Insert the anchor after the quoted metadata, on the same line as
+        # the text. An extra quoted line would split or indent the note.
+        def continuation(match):
+            if (field(part, "gw-type") != "note" or f"> <!-- gw-note-head: {pid} -->\n" not in match[0]
+                    or not match[0].endswith("> <!-- gw-type: note -->\n> ")):
+                raise ValueError(f"Wrong note continuation owner or type: {path}#{match[1]}")
+            return match[0] + f'<a id="{match[1]}"></a>'
+
+        part = CONTINUATION.sub(continuation, part)
+        part = ALIASES.sub(r'<a id="\1"></a>', part)
+        blocks[pid] = part.strip()
     if not blocks:
         raise ValueError(f"No paragraphs in {path}")
+    if len(blocks) + sum(len(INLINE_ID.findall(block)) for block in blocks.values()) != len(ids) + len(aliases):
+        raise ValueError(f"Missing continuation anchor: {path}")
     return header.strip(), blocks
 
 
@@ -77,7 +110,7 @@ def citation(volume, pages):
     return f'<span class="gw-pages">GW {escape(volume)}, {escape(label)}</span>'
 
 
-def article(pages, path, other=None, backlinks=None):
+def article(pages, path, other=None, backlinks=None, seminars=None):
     """Build either public entry point. The supplement has Chinese text only."""
     header, primary = split_article(pages[path], path)
     language = escape(field(header, "source-language"))
@@ -85,7 +118,7 @@ def article(pages, path, other=None, backlinks=None):
     chinese = path.parent.name == "translation"
     out = [annotations(header)]
     if other:
-        if IDS.findall(pages[path]) != IDS.findall(pages[other]):
+        if source_ids(pages[path]) != source_ids(pages[other]):
             raise ValueError(f"Paragraph IDs differ: {path}, {other}")
         _, secondary = split_article(pages[other], other)
         if primary.keys() != secondary.keys():
@@ -100,6 +133,7 @@ def article(pages, path, other=None, backlinks=None):
     out.append('<div class="parallel-text">')
     for pid, first in primary.items():
         ids = " ".join(IDS.findall(first))
+        destinations = [pid, *INLINE_ID.findall(first)]
         kind = field(first, "gw-type")
         ref = citation(volume, field(first, "gw-pages"))
         second = ""
@@ -132,7 +166,7 @@ def article(pages, path, other=None, backlinks=None):
         # A continued note can have several cited IDs in a single section.
         if backlinks:
             cards = {}
-            for key in ids.split():
+            for key in destinations:
                 cards.update(backlinks.get(key, {}))
             if cards:
                 links = []
@@ -140,6 +174,10 @@ def article(pages, path, other=None, backlinks=None):
                     href = os.path.relpath(dest, path.parent).replace(" ", "%20")
                     links.append(f"[{label}]({href})")
                 out.append('<div class="knowledge-links">\n\n相关知识卡　' + "　·　".join(links) + "\n\n</div>")
+        if seminars:
+            links = render_lacan(destinations, seminars)
+            if links:
+                out.append(links)
         out.append("</section>")
         for quote_text in trailing:
             out.append(f'<div class="translation-block note-block" data-note-for="{escape(owner)}">\n\n'

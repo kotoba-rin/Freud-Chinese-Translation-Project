@@ -14,8 +14,6 @@ GW XIV, 570–571 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-31-0001 -->
 
-<a id="freud-14-31-0001"></a>
-
 <!-- gw-pages: 570 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 570–571 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 Dr. Feigenbaum hat mich aufgefordert, einige Worte für die von ihm übernommene Review zu schreiben, und ich benütze den Anlaß, seiner Tätigkeit besten Erfolg zu wünschen.
 
 <!-- id: freud-14-31-0002 -->
-
-<a id="freud-14-31-0002"></a>
 
 <!-- gw-pages: 570,571 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Ich höre oft, daß die Psychoanalyse in den U. S. sehr populär ist und daß si
 
 <!-- id: freud-14-31-0003 -->
 
-<a id="freud-14-31-0003"></a>
-
 <!-- gw-pages: 571 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Ich höre oft, daß die Psychoanalyse in den U. S. sehr populär ist und daß si
 Viele dieser von mir mit Bedauern erwähnten Übelstände leiten sich gewiß davon ab, daß in Amerika die allgemeine Tendenz besteht, Studium und Vorbereitung zu verkürzen und möglichst rasch zur praktischen Verwendung zu kommen. Man zieht es auch vor, einen Gegenstand wie die Psychoanalyse nicht aus den originellen Quellen, sondern aus sekundären, oft minderwertigen Darstellungen zu studieren. Dabei muß die Gründlichkeit Schaden leiden.
 
 <!-- id: freud-14-31-0004 -->
-
-<a id="freud-14-31-0004"></a>
 
 <!-- gw-pages: 571 -->
 <!-- gw-status: read -->

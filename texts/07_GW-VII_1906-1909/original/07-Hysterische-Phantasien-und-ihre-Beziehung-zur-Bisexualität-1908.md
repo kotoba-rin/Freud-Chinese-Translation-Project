@@ -14,8 +14,6 @@ GW VII, 189–199 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n1
 
 <!-- id: freud-07-07-0001 -->
 
-<a id="freud-07-07-0001"></a>
-
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ Allgemein bekannt sind die Wahndichtungen der Paranoiker, welche die Größe und
 
 <!-- id: freud-07-07-0002 -->
 
-<a id="freud-07-07-0002"></a>
-
 <!-- gw-pages: 191,192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ Allgemein bekannt sind die Wahndichtungen der Paranoiker, welche die Größe und
 Gemeinsame Quelle und normales Vorbild all dieser phantastischen Schöpfungen sind die sogenannten Tagträume der Jugend, die in der Literatur bereits eine gewisse, obwohl noch nicht zureichende, Beachtung gefunden haben.[¹](#freud-07-07-0026) Bei beiden Geschlechtern vielleicht gleich häufig, scheinen sie bei Mädchen und Frauen durchweg erotischer, bei Männern erotischer oder ehrgeiziger Natur zu sein. Doch darf man die Bedeutung des erotischen Moments auch bei Männern nicht in die zweite Linie rücken wollen; bei näherem Eingehen in den Tagtraum des Mannes ergibt sich gewöhnlich, daß all diese Heldentaten nur verrichtet, alle Erfolge nur errungen werden, um einem Weib zu gefallen und von ihr anderen Männern vorgezogen zu werden.[²](#freud-07-07-0027) Diese Phantasien sind Wunschbefriedigungen, aus der Entbehrung und der Sehnsucht hervorgegangen; sie führen den Namen „Tagträume“ mit Recht, denn sie geben den Schlüssel zum Verständnis der nächtlichen Träume, in denen nichts anderes als solche komplizierte, entstellte und von der bewußten psychischen Instanz mißverstandene Tagesphantasien den Kern der Traumbildung herstellen.[³](#freud-07-07-0028)
 
 <!-- id: freud-07-07-0026 -->
-
-<a id="freud-07-07-0026"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
@@ -50,8 +44,6 @@ Gemeinsame Quelle und normales Vorbild all dieser phantastischen Schöpfungen si
 
 <!-- id: freud-07-07-0027 -->
 
-<a id="freud-07-07-0027"></a>
-
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -63,8 +55,6 @@ Gemeinsame Quelle und normales Vorbild all dieser phantastischen Schöpfungen si
 > [2)](#freud-07-07-0002) Ähnlich urteilt hierüber H. Ellis, l. c., 185 f.
 
 <!-- id: freud-07-07-0028 -->
-
-<a id="freud-07-07-0028"></a>
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
@@ -78,8 +68,6 @@ Gemeinsame Quelle und normales Vorbild all dieser phantastischen Schöpfungen si
 
 <!-- id: freud-07-07-0003 -->
 
-<a id="freud-07-07-0003"></a>
-
 <!-- gw-pages: 192,193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -89,8 +77,6 @@ Diese Tagträume werden mit großem Interesse besetzt, sorgfältig gepflegt und 
 
 <!-- id: freud-07-07-0004 -->
 
-<a id="freud-07-07-0004"></a>
-
 <!-- gw-pages: 193,194 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -99,8 +85,6 @@ Diese Tagträume werden mit großem Interesse besetzt, sorgfältig gepflegt und 
 Die unbewußten Phantasien sind entweder von jeher unbewußt gewesen, im Unbewußten gebildet worden oder, was der häufigere Fall ist, sie waren einmal bewußte Phantasien, Tagträume, und sind dann mit Absicht vergessen worden, durch die „Verdrängung“ ins Unbewußte geraten. Ihr Inhalt ist dann entweder der nämliche geblieben oder er hat Abänderungen erfahren, so daß die jetzt unbewußte Phantasie einen Abkömmling der einst bewußten darstellt. Die unbewußte Phantasie steht nun in einer sehr wichtigen Beziehung zum Sexualleben der Person; sie ist nämlich identisch mit der Phantasie, welche derselben während einer Periode von Masturbation zur sexuellen Befriedigung gedient hat. Der masturbatorische (im weitesten Sinne: onanistische) Akt setzte sich damals aus zwei Stücken zusammen, aus der Hervorrufung der Phantasie und aus der aktiven Leistung zur Selbstbefriedigung auf der Höhe derselben. Diese Zusammensetzung ist bekanntlich selbst eine Verlötung.[⁴](#freud-07-07-0029) Ursprünglich war die Aktion eine rein autoerotische Vornahme zur Lustgewinnung von einer bestimmten, erogen zu nennenden Körperstelle. Später verschmolz diese Aktion mit einer Wunschvorstellung aus dem Kreise der Objektliebe und diente zur teilweisen Realisierung der Situation, in welcher diese Phantasie gipfelte. Wenn dann die Person auf diese Art der masturbatorisch-phantastischen Befriedigung verzichtet, so wird die Aktion unterlassen, die Phantasie aber wird aus einer bewußten zu einer unbewußten. Tritt keine andere Weise der sexuellen Befriedigung ein, verbleibt die Person in der Abstinenz und gelingt es ihr nicht, ihre Libido zu sublimieren, das heißt die sexuelle Erregung auf ein höheres Ziel abzulenken, so ist jetzt die Bedingung dafür gegeben, daß die unbewußte Phantasie aufgefrischt werde, wuchere und sich mit der ganzen Macht des Liebesbedürfnisses wenigstens in einem Stück ihres Inhalts als Krankheitssymptom durchsetze.
 
 <!-- id: freud-07-07-0029 -->
-
-<a id="freud-07-07-0029"></a>
 
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
@@ -114,8 +98,6 @@ Die unbewußten Phantasien sind entweder von jeher unbewußt gewesen, im Unbewu�
 
 <!-- id: freud-07-07-0005 -->
 
-<a id="freud-07-07-0005"></a>
-
 <!-- gw-pages: 194 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -124,8 +106,6 @@ Die unbewußten Phantasien sind entweder von jeher unbewußt gewesen, im Unbewu�
 Für eine ganze Reihe von hysterischen Symptomen sind solcher Art die unbewußten Phantasien die nächsten psychischen Vorstufen. Die hysterischen Symptome sind nichts anderes als die durch „Konversion“ zur Darstellung gebrachten unbewußten Phantasien, und insofern es somatische Symptome sind, werden sie häufig genug aus dem Kreise der nämlichen Sexualempfindungen und motorischen Innervationen entnommen, welche ursprünglich die damals noch bewußte Phantasie begleitet hatten. Auf diese Weise wird die Onanieentwöhnung eigentlich rückgängig gemacht und das Endziel des ganzen pathologischen Vorganges, die Herstellung der seinerzeitigen primären Sexualbefriedigung, wird dabei zwar niemals vollkommen, aber immer in einer Art von Annäherung erreicht.
 
 <!-- id: freud-07-07-0006 -->
-
-<a id="freud-07-07-0006"></a>
 
 <!-- gw-pages: 194,195 -->
 <!-- gw-status: collated -->
@@ -136,8 +116,6 @@ Das Interesse desjenigen, der die Hysterie studiert, wendet sich alsbald von den
 
 <!-- id: freud-07-07-0007 -->
 
-<a id="freud-07-07-0007"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -147,8 +125,6 @@ Alles, was man über die Sexualität der Psychoneurotiker erfahren kann, wird au
 
 <!-- id: freud-07-07-0008 -->
 
-<a id="freud-07-07-0008"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -157,8 +133,6 @@ Alles, was man über die Sexualität der Psychoneurotiker erfahren kann, wird au
 Wahrscheinlich infolge der Schwierigkeiten, die dem Bestreben der unbewußten Phantasien, sich Ausdruck zu verschaffen, im Wege stehen, ist das Verhältnis der Phantasien zu den Symptomen kein einfaches, sondern ein mehrfach kompliziertes.[⁵](#freud-07-07-0030) In der Regel, das heißt bei voller Entwicklung und nach längerem Bestande der Neurose, entspricht ein Symptom nicht einer einzigen unbewußten Phantasie, sondern einer Mehrzahl von solchen, und zwar nicht in willkürlicher Weise, sondern in gesetzmäßiger Zusammensetzung. Zu Beginn des Krankheitsfalles werden wohl nicht alle diese Komplikationen entwickelt sein.
 
 <!-- id: freud-07-07-0030 -->
-
-<a id="freud-07-07-0030"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
@@ -172,8 +146,6 @@ Wahrscheinlich infolge der Schwierigkeiten, die dem Bestreben der unbewußten Ph
 
 <!-- id: freud-07-07-0009 -->
 
-<a id="freud-07-07-0009"></a>
-
 <!-- gw-pages: 195,196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -182,8 +154,6 @@ Wahrscheinlich infolge der Schwierigkeiten, die dem Bestreben der unbewußten Ph
 Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser Mitteilung und füge eine Reihe von Formeln ein, die sich bemühen, das Wesen der hysterischen Symptome fortschreitend zu erschöpfen. Sie widersprechen einander nicht, sondern entsprechen teils vollständigeren und schärferen Fassungen, teils der Anwendung verschiedener Gesichtspunkte.
 
 <!-- id: freud-07-07-0010 -->
-
-<a id="freud-07-07-0010"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
@@ -194,8 +164,6 @@ Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser
 
 <!-- id: freud-07-07-0011 -->
 
-<a id="freud-07-07-0011"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -204,8 +172,6 @@ Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser
 2.) Das hysterische Symptom ist der durch „Konversion“ erzeugte Ersatz für die assoziative Wiederkehr dieser traumatischen Erlebnisse.
 
 <!-- id: freud-07-07-0012 -->
-
-<a id="freud-07-07-0012"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
@@ -216,8 +182,6 @@ Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser
 
 <!-- id: freud-07-07-0013 -->
 
-<a id="freud-07-07-0013"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -226,8 +190,6 @@ Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser
 4.) Das hysterische Symptom ist die Realisierung einer der Wunscherfüllung dienenden, unbewußten Phantasie.
 
 <!-- id: freud-07-07-0014 -->
-
-<a id="freud-07-07-0014"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
@@ -238,8 +200,6 @@ Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser
 
 <!-- id: freud-07-07-0015 -->
 
-<a id="freud-07-07-0015"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -248,8 +208,6 @@ Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser
 6.) Das hysterische Symptom entspricht der Wiederkehr einer Weise der Sexualbefriedigung, die im infantilen Leben real gewesen und seither verdrängt worden ist.
 
 <!-- id: freud-07-07-0016 -->
-
-<a id="freud-07-07-0016"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
@@ -260,8 +218,6 @@ Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser
 
 <!-- id: freud-07-07-0017 -->
 
-<a id="freud-07-07-0017"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -270,8 +226,6 @@ Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser
 8.) Das hysterische Symptom kann die Vertretung verschiedener unbewußter, nicht sexueller Regungen übernehmen, einer sexuellen Bedeutung aber nicht entbehren.
 
 <!-- id: freud-07-07-0018 -->
-
-<a id="freud-07-07-0018"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
@@ -282,8 +236,6 @@ Unter diesen verschiedenen Bestimmungen ist es die siebente, welche das Wesen de
 
 <!-- id: freud-07-07-0019 -->
 
-<a id="freud-07-07-0019"></a>
-
 <!-- gw-pages: 196,197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -292,8 +244,6 @@ Unter diesen verschiedenen Bestimmungen ist es die siebente, welche das Wesen de
 Infolge dieses Verhältnisses zwischen Symptomen und Phantasien gelingt es unschwer, von der Psychoanalyse der Symptome zur Kenntnis der das Individuum beherrschenden Komponenten des Sexualtriebes zu gelangen, wie ich es in den „Drei Abhandlungen zur Sexualtheorie“ ausgeführt habe. Diese Untersuchung ergibt aber für manche Fälle ein unerwartetes Resultat. Sie zeigt, daß für viele Symptome die Auflösung durch eine unbewußte sexuelle Phantasie, oder durch eine Reihe von Phantasien, von denen eine, die bedeutsamste und ursprünglichste, sexueller Natur ist, nicht genügt, sondern daß man zur Lösung des Symptoms zweier sexueller Phantasien bedarf, von denen die eine männlichen, die andere weiblichen Charakter hat, so daß eine dieser Phantasien einer homosexuellen Regung entspringt. Der in Formel 7 ausgesprochene Satz wird durch diese Neuheit nicht berührt, so daß ein hysterisches Symptom notwendigerweise einem Kompromiß zwischen einer libidinösen und einer Verdrängungsregung entspricht, nebstbei aber einer Vereinigung zweier libidinöser Phantasien von entgegengesetztem Geschlechtscharakter entsprechen kann.
 
 <!-- id: freud-07-07-0020 -->
-
-<a id="freud-07-07-0020"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
@@ -304,8 +254,6 @@ Ich enthalte mich, Beispiele für diesen Satz zu geben. Die Erfahrung hat mich g
 
 <!-- id: freud-07-07-0021 -->
 
-<a id="freud-07-07-0021"></a>
-
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -314,8 +262,6 @@ Ich enthalte mich, Beispiele für diesen Satz zu geben. Die Erfahrung hat mich g
 Ich begnüge mich also damit, den Satz aufzustellen und seine Bedeutung zu erläutern:
 
 <!-- id: freud-07-07-0022 -->
-
-<a id="freud-07-07-0022"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
@@ -326,8 +272,6 @@ Ich begnüge mich also damit, den Satz aufzustellen und seine Bedeutung zu erlä
 
 <!-- id: freud-07-07-0023 -->
 
-<a id="freud-07-07-0023"></a>
-
 <!-- gw-pages: 197,198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -336,8 +280,6 @@ Ich begnüge mich also damit, den Satz aufzustellen und seine Bedeutung zu erlä
 Ich bemerke ausdrücklich, daß ich diesem Satze eine ähnliche Allgemeingültigkeit nicht zusprechen kann, wie ich sie für die anderen Formeln in Anspruch genommen habe. Er trifft, soviel ich sehen kann, weder für alle Symptome eines Falles, noch für alle Fälle zu. Es ist im Gegenteile nicht schwer, Fälle aufzuzeigen, bei denen die entgegengesetztgeschlechtlichen Regungen gesonderten symptomatischen Ausdruck gefunden haben, so daß sich die Symptome der Hetero- und der Homosexualität so scharf voneinander scheiden lassen, wie die hinter ihnen verborgenen Phantasien. Doch ist das in der neunten Formel behauptete Verhältnis häufig genug, und wo es sich findet, bedeutsam genug, um eine besondere Hervorhebung zu verdienen. Es scheint mir die höchste Stufe der Kompliziertheit, zu der sich die Determinierung eines hysterischen Symptoms erheben kann, zu bedeuten, und ist also nur bei langem Bestande einer Neurose und bei großer Organisationsarbeit innerhalb derselben zu erwarten.[⁶](#freud-07-07-0031)
 
 <!-- id: freud-07-07-0031 -->
-
-<a id="freud-07-07-0031"></a>
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
@@ -351,8 +293,6 @@ Ich bemerke ausdrücklich, daß ich diesem Satze eine ähnliche Allgemeingültig
 
 <!-- id: freud-07-07-0024 -->
 
-<a id="freud-07-07-0024"></a>
-
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -361,8 +301,6 @@ Ich bemerke ausdrücklich, daß ich diesem Satze eine ähnliche Allgemeingültig
 Die in immerhin zahlreichen Fällen nachweisbare bisexuelle Bedeutung hysterischer Symptome ist gewiß ein interessanter Beleg für die von mir aufgestellte Behauptung,[⁷](#freud-07-07-0032) daß die supponierte bisexuelle Anlage des Menschen sich bei den Psychoneurotikern durch Psychoanalyse besonders deutlich erkennen läßt. Ein durchaus analoger Vorgang aus dem nämlichen Gebiete ist es, wenn der Masturbant in seinen bewußten Phantasien sich sowohl in den Mann, als auch in das Weib der vorgestellten Situation einzufühlen versucht, und weitere Gegenstücke zeigen gewisse hysterische Anfälle, in denen die Kranke gleichzeitig beide Rollen der zugrunde liegenden sexuellen Phantasie spielt, also zum Beispiel wie in einem Falle meiner Beobachtung, mit der einen Hand das Gewand an den Leib preßt (als Weib), mit der anderen es abzureißen sucht (als Mann). Diese widerspruchsvolle Gleichzeitigkeit bedingt zum guten Teile die Unverständlichkeit der doch sonst im Anfalle so plastisch dargestellten Situation und eignet sich also vortrefflich zur Verhüllung der wirksamen unbewußten Phantasie.
 
 <!-- id: freud-07-07-0032 -->
-
-<a id="freud-07-07-0032"></a>
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
@@ -375,8 +313,6 @@ Die in immerhin zahlreichen Fällen nachweisbare bisexuelle Bedeutung hysterisch
 > [7)](#freud-07-07-0024) Drei Abhandlungen zur Sexualtheorie.
 
 <!-- id: freud-07-07-0025 -->
-
-<a id="freud-07-07-0025"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->

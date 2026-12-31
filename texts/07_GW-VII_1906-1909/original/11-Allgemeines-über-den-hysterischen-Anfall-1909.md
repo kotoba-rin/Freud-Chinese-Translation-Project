@@ -14,8 +14,6 @@ GW VII, 233–240 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n2
 
 <!-- id: freud-07-11-0001 -->
 
-<a id="freud-07-11-0001"></a>
-
 <!-- gw-pages: 235 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VII, 233–240 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n2
 ## A
 
 <!-- id: freud-07-11-0002 -->
-
-<a id="freud-07-11-0002"></a>
 
 <!-- gw-pages: 235,236 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Wenn man eine Hysterika, deren Leiden sich in Anfällen äußert, der Psychoanal
 
 <!-- id: freud-07-11-0003 -->
 
-<a id="freud-07-11-0003"></a>
-
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ Wenn man eine Hysterika, deren Leiden sich in Anfällen äußert, der Psychoanal
 
 <!-- id: freud-07-11-0004 -->
 
-<a id="freud-07-11-0004"></a>
-
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -57,8 +49,6 @@ Wenn man eine Hysterika, deren Leiden sich in Anfällen äußert, der Psychoanal
 2.) Der Anfall wird dadurch undurchsichtig, daß die Kranke die Tätigkeiten beider in der Phantasie auftretenden Personen auszuführen unternimmt, also durch mehrfache Identifizierung. Vergleiche etwa das Beispiel, welches ich in dem Aufsatze „Hysterische Phantasien und ihre Beziehung zur Bisexualität“ in Hirschfelds Zeitschrift für Sexualwissenschaft, Bd. I, Nr. 1,[¹](#freud-07-11-0017) erwähnt habe, indem die Kranke mit der einen Hand (als Mann) das Kleid herunterreißt, während sie es mit der anderen (als Weib) an den Leib preßt.
 
 <!-- id: freud-07-11-0017 -->
-
-<a id="freud-07-11-0017"></a>
 
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
@@ -72,8 +62,6 @@ Wenn man eine Hysterika, deren Leiden sich in Anfällen äußert, der Psychoanal
 
 <!-- id: freud-07-11-0005 -->
 
-<a id="freud-07-11-0005"></a>
-
 <!-- gw-pages: 236,237 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Wenn man eine Hysterika, deren Leiden sich in Anfällen äußert, der Psychoanal
 3.) Ganz außerordentlich entstellend wirkt die antagonistische Verkehrung der Innervationen, welche der in der Traumarbeit üblichen Verwandlung eines Elementes in sein Gegenteil analog ist, z. B. wenn im Anfall eine Umarmung dadurch dargestellt wird, daß die Arme krampfhaft nach rückwärts gezogen werden, bis sich die Hände über der Wirbelsäule begegnen. — Möglicherweise ist der bekannte Arc de cercle der großen hysterischen Attacke nichts anderes als eine solche energische Verleugnung einer für den sexuellen Verkehr geeigneten Körperstellung durch antagonistische Innervation.
 
 <!-- id: freud-07-11-0006 -->
-
-<a id="freud-07-11-0006"></a>
 
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
@@ -94,8 +80,6 @@ Wenn man eine Hysterika, deren Leiden sich in Anfällen äußert, der Psychoanal
 
 <!-- id: freud-07-11-0007 -->
 
-<a id="freud-07-11-0007"></a>
-
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ Wenn man eine Hysterika, deren Leiden sich in Anfällen äußert, der Psychoanal
 Die beiden letztangeführten Entstellungen können uns die Intensität der Widerstände ahnen lassen, denen das Verdrängte noch bei seinem Durchbruche im hysterischen Anfalle Rechnung tragen muß.
 
 <!-- id: freud-07-11-0008 -->
-
-<a id="freud-07-11-0008"></a>
 
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
@@ -116,8 +98,6 @@ Die beiden letztangeführten Entstellungen können uns die Intensität der Wider
 
 <!-- id: freud-07-11-0009 -->
 
-<a id="freud-07-11-0009"></a>
-
 <!-- gw-pages: 237,238 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -126,8 +106,6 @@ Die beiden letztangeführten Entstellungen können uns die Intensität der Wider
 Das Auftreten der hysterischen Anfälle folgt leichtverständlichen Gesetzen. Da der verdrängte Komplex aus Libidobesetzung und Vorstellungsinhalt (Phantasie) besteht, kann der Anfall wachgerufen werden: 1.) assoziativ, wenn der (genügend besetzte) Komplexinhalt durch eine Anknüpfung des bewußten Lebens angespielt wird, 2.) organisch, wenn aus inneren somatischen Gründen und durch psychische Beeinflussung von außen die Libidobesetzung über ein gewisses Maß steigt, 3.) im Dienste der primären Tendenz, als Ausdruck der „Flucht in die Krankheit“, wenn die Wirklichkeit peinlich oder schreckhaft wird, also zur Tröstung, 4.) im Dienste der sekundären Tendenzen, mit denen sich das Kranksein verbündet hat, sobald durch die Produktion des Anfalles ein dem Kranken nützlicher Zweck erreicht werden kann. Im letzteren Falle ist der Anfall für gewisse Personen berechnet, kann für sie zeitlich verschoben werden und macht den Eindruck bewußter Simulation.
 
 <!-- id: freud-07-11-0010 -->
-
-<a id="freud-07-11-0010"></a>
 
 <!-- gw-pages: 238 -->
 <!-- gw-status: collated -->
@@ -138,8 +116,6 @@ Das Auftreten der hysterischen Anfälle folgt leichtverständlichen Gesetzen. Da
 
 <!-- id: freud-07-11-0011 -->
 
-<a id="freud-07-11-0011"></a>
-
 <!-- gw-pages: 238 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -148,8 +124,6 @@ Das Auftreten der hysterischen Anfälle folgt leichtverständlichen Gesetzen. Da
 Die Erforschung der Kindergeschichte Hysterischer lehrt, daß der hysterische Anfall zum Ersatze einer ehemals geübten und seither aufgegebenen autoerotischen Befriedigung bestimmt ist. In einer großen Zahl von Fällen kehrt diese Befriedigung (die Masturbation durch Berührung oder Schenkeldruck, die Zungenbewegung u. dgl.) auch im Anfalle selbst unter Abwendung des Bewußtseins wieder. Das Auftreten des Anfalles durch Libidosteigerung und im Dienste der primären Tendenz als Tröstung wiederholt auch genau die Bedingungen, unter denen diese autoerotische Befriedigung seinerzeit vom Kranken mit Absicht aufgesucht wurde. Die Anamnese des Kranken ergibt folgende Stadien: a) autoerotische Befriedigung ohne Vorstellungsinhalt, b) die nämliche im Anschlusse an eine Phantasie, welche in die Befriedigungsaktion ausläuft, c) Verzicht auf die Aktion mit Beibehaltung der Phantasie, d) Verdrängung dieser Phantasie, die sich dann, entweder unverändert oder modifiziert und neuen Lebenseindrücken angepaßt, im hysterischen Anfalle durchsetzt und e) eventuell selbst die ihr zugehörige, angeblich abgewöhnte Befriedigungsaktion wiederbringt. Ein typischer Zyklus von infantiler Sexualbetätigung — Verdrängung — Mißglücken der Verdrängung und Wiederkehr des Verdrängten.
 
 <!-- id: freud-07-11-0012 -->
-
-<a id="freud-07-11-0012"></a>
 
 <!-- gw-pages: 238,239 -->
 <!-- gw-status: collated -->
@@ -160,8 +134,6 @@ Der unwillkürliche Harnabgang darf gewiß nicht für unvereinbar mit der Diagno
 
 <!-- id: freud-07-11-0013 -->
 
-<a id="freud-07-11-0013"></a>
-
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -170,8 +142,6 @@ Der unwillkürliche Harnabgang darf gewiß nicht für unvereinbar mit der Diagno
 Der Bewußtseinsverlust, die Absence des hysterischen Anfalles geht aus jenem flüchtigen, aber unverkennbaren Bewußtseinsentgang hervor, der auf der Höhe einer jeden intensiven Sexualbefriedigung (auch der autoerotischen) zu verspüren ist. Bei der Entstehung hysterischer Absencen aus den Pollutionsanwandlungen junger weiblicher Individuen ist diese Entwicklung am sichersten zu verfolgen. Die sogenannten hypnoiden Zustände, die Absencen während der Träumerei, die bei Hysterischen so häufig sind, lassen die gleiche Herkunft erkennen. Der Mechanismus dieser Absencen ist ein relativ einfacher. Zunächst wird alle Aufmerksamkeit auf den Ablauf des Befriedigungsvorganges eingestellt, und mit dem Eintritte der Befriedigung wird diese ganze Aufmerksamkeitsbesetzung plötzlich aufgehoben, so daß eine momentane Bewußtseinsleere entsteht. Diese sozusagen physiologische Bewußtseinslücke wird dann im Dienste der Verdrängung erweitert, bis sie all das aufnehmen kann, was die verdrängende Instanz von sich weist.
 
 <!-- id: freud-07-11-0014 -->
-
-<a id="freud-07-11-0014"></a>
 
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
@@ -182,8 +152,6 @@ Der Bewußtseinsverlust, die Absence des hysterischen Anfalles geht aus jenem fl
 
 <!-- id: freud-07-11-0015 -->
 
-<a id="freud-07-11-0015"></a>
-
 <!-- gw-pages: 239,240 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -192,8 +160,6 @@ Der Bewußtseinsverlust, die Absence des hysterischen Anfalles geht aus jenem fl
 Die Einrichtung, welche der verdrängten Libido den Weg zur motorischen Abfuhr im Anfalle weist, ist der bei jedermann, auch beim Weibe, bereitgehaltene Reflexmechanismus der Koitusaktion, den wir bei schrankenloser Hingabe an die Sexualtätigkeit manifest werden sehen. Schon die Alten sagten, der Koitus sei eine „kleine Epilepsie“. Wir dürfen abändern! Der hysterische Krampfanfall ist ein Koitusäquivalent. Die Analogie mit dem epileptischen Anfalle hilft uns wenig, da dessen Genese noch unverstandener ist als die des hysterischen.
 
 <!-- id: freud-07-11-0016 -->
-
-<a id="freud-07-11-0016"></a>
 
 <!-- gw-pages: 240 -->
 <!-- gw-status: collated -->

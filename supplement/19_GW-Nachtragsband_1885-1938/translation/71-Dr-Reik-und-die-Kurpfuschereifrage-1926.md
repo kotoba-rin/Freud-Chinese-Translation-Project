@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-71-0001 -->
 
-<a id="freud-nb-71-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -22,8 +20,6 @@
 
 <!-- id: freud-nb-71-0002 -->
 
-<a id="freud-nb-71-0002"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
@@ -34,8 +30,6 @@
 [↗](../../../sources/nb/71-Dr-Reik-und-die-Kurpfuschereifrage-1926.pdf#page=1)
 
 <!-- id: freud-nb-71-0003 -->
-
-<a id="freud-nb-71-0003"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
@@ -50,8 +44,6 @@
 
 <!-- id: freud-nb-71-0004 -->
 
-<a id="freud-nb-71-0004"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
@@ -62,8 +54,6 @@
 [↗](../../../sources/nb/71-Dr-Reik-und-die-Kurpfuschereifrage-1926.pdf#page=1)
 
 <!-- id: freud-nb-71-0005 -->
-
-<a id="freud-nb-71-0005"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->

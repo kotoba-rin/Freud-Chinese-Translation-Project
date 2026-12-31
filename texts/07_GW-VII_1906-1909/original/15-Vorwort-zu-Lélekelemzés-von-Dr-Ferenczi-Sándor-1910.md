@@ -14,8 +14,6 @@ GW VII, 469 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n478/mod
 
 <!-- id: freud-07-15-0001 -->
 
-<a id="freud-07-15-0001"></a>
-
 <!-- gw-pages: 469 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ GW VII, 469 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n478/mod
 
 <!-- id: freud-07-15-0002 -->
 
-<a id="freud-07-15-0002"></a>
-
 <!-- gw-pages: 469 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ GW VII, 469 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n478/mod
 Die psychoanalytische Untersuchung der Neurosen (mannigfacher Formen von seelisch bedingter Nervosität) hat den Zusammenhang dieser Störungen mit dem Triebleben, mit den Beeinträchtigungen desselben durch die Ansprüche der Kultur, mit der Phantasie- und Traumtätigkeit des normalen Einzelwesens und mit den Schöpfungen der Volksseele in Religion, Mythus und Märchen aufzudecken erstrebt. Die auf diese Untersuchungsmethode begründete psychoanalytische Behandlung der Nervösen stellt an Arzt und Patient weit höhere Ansprüche, als die bisher gebräuchlichen mit Medikamenten, Diät, Wasserprozeduren und Suggestion, bringt aber den Kranken so viel mehr Erleichterung und anhaltende Stärkung für die Aufgaben des Lebens, daß man sich über die unaufhaltsamen Fortschritte dieser therapeutischen Methode trotz heftiger Opposition nicht zu verwundern braucht.
 
 <!-- id: freud-07-15-0003 -->
-
-<a id="freud-07-15-0003"></a>
 
 <!-- gw-pages: 469 -->
 <!-- gw-status: read -->

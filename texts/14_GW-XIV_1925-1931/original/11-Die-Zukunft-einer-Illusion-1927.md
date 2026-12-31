@@ -14,8 +14,6 @@ GW XIV, 323–380 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-11-0109 -->
 
-<a id="freud-14-11-0109"></a>
-
 <!-- gw-pages: 325 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 323–380 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 ## I
 
 <!-- id: freud-14-11-0002 -->
-
-<a id="freud-14-11-0002"></a>
 
 <!-- gw-pages: 325,326 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Wenn man eine ganze Weile innerhalb einer bestimmten Kultur gelebt und sich oft 
 
 <!-- id: freud-14-11-0003 -->
 
-<a id="freud-14-11-0003"></a>
-
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Wenn man eine ganze Weile innerhalb einer bestimmten Kultur gelebt und sich oft 
 Wer also der Versuchung nachgibt, eine Äußerung über die wahrscheinliche Zukunft unserer Kultur von sich zu geben, wird gut daran tun, sich der vorhin angedeuteten Bedenken zu erinnern, ebenso wie der Unsicherheit, die ganz allgemein an jeder Vorhersage haftet. Daraus folgt für mich, daß ich in eiliger Flucht vor der zu großen Aufgabe alsbald das kleine Teilgebiet aufsuchen werde, dem auch bisher meine Aufmerksamkeit gegolten hat, nachdem ich nur seine Stellung im großen Ganzen bestimmt habe.
 
 <!-- id: freud-14-11-0004 -->
-
-<a id="freud-14-11-0004"></a>
 
 <!-- gw-pages: 326,327 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Die menschliche Kultur — ich meine all das, worin sich das menschliche Leben �
 
 <!-- id: freud-14-11-0005 -->
 
-<a id="freud-14-11-0005"></a>
-
 <!-- gw-pages: 327,328 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Die menschliche Kultur — ich meine all das, worin sich das menschliche Leben �
 So bekommt man den Eindruck, daß die Kultur etwas ist, was einer widerstrebenden Mehrheit von einer Minderzahl auferlegt wurde, die es verstanden hat, sich in den Besitz von Macht- und Zwangsmitteln zu setzen. Es liegt natürlich nahe anzunehmen, daß diese Schwierigkeiten nicht am Wesen der Kultur selbst haften, sondern von den Unvollkommenheiten der Kulturformen bedingt werden, die bis jetzt entwickelt worden sind. In der Tat ist es nicht schwer, diese Mängel aufzuzeigen. Während die Menschheit in der Beherrschung der Natur ständige Fortschritte gemacht hat und noch größere erwarten darf, ist ein ähnlicher Fortschritt in der Regelung der menschlichen Angelegenheiten nicht sicher festzustellen und wahrscheinlich zu jeder Zeit, wie auch jetzt wieder, haben sich viele Menschen gefragt, ob denn dieses Stück des Kulturerwerbs überhaupt der Verteidigung wert ist. Man sollte meinen, es müßte eine Neuregelung der menschlichen Beziehungen möglich sein, welche die Quellen der Unzufriedenheit mit der Kultur versagen macht, indem sie auf den Zwang und die Triebunterdrückung verzichtet, so daß die Menschen sich ungestört durch inneren Zwist der Erwerbung von Gütern und dem Genuß derselben hingeben könnten. Das wäre das goldene Zeitalter, allein es fragt sich, ob ein solcher Zustand zu verwirklichen ist. Es scheint vielmehr, daß sich jede Kultur auf Zwang und Triebverzicht aufbauen muß; es scheint nicht einmal gesichert, daß beim Aufhören des Zwanges die Mehrzahl der menschlichen Individuen bereit sein wird, die Arbeitsleistung auf sich zu nehmen, deren es zur Gewinnung neuer Lebensgüter bedarf. Man hat, meine ich, mit der Tatsache zu rechnen, daß bei allen Menschen destruktive, also antisoziale und antikulturelle Tendenzen vorhanden sind und daß diese bei einer großen Anzahl von Personen stark genug sind, um ihr Verhalten in der menschlichen Gesellschaft zu bestimmen.
 
 <!-- id: freud-14-11-0006 -->
-
-<a id="freud-14-11-0006"></a>
 
 <!-- gw-pages: 328,329 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Dieser psychologischen Tatsache kommt eine entscheidende Bedeutung für die Beur
 
 <!-- id: freud-14-11-0007 -->
 
-<a id="freud-14-11-0007"></a>
-
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Dieser psychologischen Tatsache kommt eine entscheidende Bedeutung für die Beur
 Ich weiß, was man gegen diese Ausführungen einwenden wird. Man wird sagen, der hier geschilderte Charakter der Menschenmassen, der die Unerläßlichkeit des Zwanges zur Kulturarbeit beweisen soll, ist selbst nur die Folge fehlerhafter kultureller Einrichtungen, durch die die Menschen erbittert, rachsüchtig, unzugänglich geworden sind. Neue Generationen, liebevoll und zur Hochschätzung des Denkens erzogen, die frühzeitig die Wohltaten der Kultur erfahren haben, werden auch ein anderes Verhältnis zu ihr haben, sie als ihr eigenstes Besitztum empfinden, bereit sein, die Opfer an Arbeit und Triebbefriedigung für sie zu bringen, deren es zu ihrer Erhaltung bedarf. Sie werden den Zwang entbehren können und sich wenig von ihren Führern unterscheiden. Wenn es menschliche Massen von solcher Qualität bisher in keiner Kultur gegeben hat, so kommt es daher, daß keine Kultur noch die Einrichtungen getroffen hatte, um die Menschen in solcher Weise, und zwar von Kindheit an, zu beeinflussen.
 
 <!-- id: freud-14-11-0008 -->
-
-<a id="freud-14-11-0008"></a>
 
 <!-- gw-pages: 329,330 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Man kann daran zweifeln, ob es überhaupt oder jetzt schon, beim gegenwärtigen 
 
 <!-- id: freud-14-11-0009 -->
 
-<a id="freud-14-11-0009"></a>
-
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Man kann daran zweifeln, ob es überhaupt oder jetzt schon, beim gegenwärtigen 
 Ich möchte nicht den Eindruck erwecken, daß ich mich weit weg von dem vorgezeichneten Weg meiner Untersuchung verirrt habe. Ich will darum ausdrücklich versichern, daß es mir ferne liegt, das große Kulturexperiment zu beurteilen, das gegenwärtig in dem weiten Land zwischen Europa und Asien angestellt wird. Ich habe weder die Sachkenntnis noch die Fähigkeit, über dessen Ausführbarkeit zu entscheiden, die Zweckmäßigkeit der angewandten Methoden zu prüfen oder die Weite der unvermeidlichen Kluft zwischen Absicht und Durchführung zu messen. Was dort vorbereitet wird, entzieht sich als unfertig einer Betrachtung, zu der unsere längst konsolidierte Kultur den Stoff bietet.
 
 <!-- id: freud-14-11-0110 -->
-
-<a id="freud-14-11-0110"></a>
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Ich möchte nicht den Eindruck erwecken, daß ich mich weit weg von dem vorgezei
 
 <!-- id: freud-14-11-0011 -->
 
-<a id="freud-14-11-0011"></a>
-
 <!-- gw-pages: 330,331 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Ich möchte nicht den Eindruck erwecken, daß ich mich weit weg von dem vorgezei
 Wir sind unversehens aus dem Ökonomischen ins Psychologische hinübergeglitten. Anfangs waren wir versucht, den Kulturbesitz in den vorhandenen Gütern und den Einrichtungen zu ihrer Verteilung zu suchen. Mit der Erkenntnis, daß jede Kultur auf Arbeitszwang und Triebverzicht beruht und darum unvermeidlich eine Opposition bei den von diesen Anforderungen Betroffenen hervorruft, wurde es klar, daß die Güter selbst, die Mittel zu ihrer Gewinnung und Anordnungen zu ihrer Verteilung nicht das Wesentliche oder das Alleinige der Kultur sein können. Denn sie sind durch die Auflehnung und Zerstörungssucht der Kulturteilhaber bedroht. Neben die Güter treten jetzt die Mittel, die dazu dienen können, die Kultur zu verteidigen, die Zwangsmittel und andere, denen es gelingen soll, die Menschen mit ihr auszusöhnen und für ihre Opfer zu entschädigen. Letztere können aber als der seelische Besitz der Kultur beschrieben werden.
 
 <!-- id: freud-14-11-0012 -->
-
-<a id="freud-14-11-0012"></a>
 
 <!-- gw-pages: 331,332 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Einer gleichförmigen Ausdrucksweise zuliebe wollen wir die Tatsache, daß ein T
 
 <!-- id: freud-14-11-0013 -->
 
-<a id="freud-14-11-0013"></a>
-
 <!-- gw-pages: 332,333 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Einer gleichförmigen Ausdrucksweise zuliebe wollen wir die Tatsache, daß ein T
 Schon bei diesen ältesten Triebverzichten kommt ein psychologischer Faktor in Betracht, der auch für alle weiteren bedeutungsvoll bleibt. Es ist nicht richtig, daß die menschliche Seele seit den ältesten Zeiten keine Entwicklung durchgemacht hat und im Gegensatz zu den Fortschritten der Wissenschaft und der Technik heute noch dieselbe ist wie zu Anfang der Geschichte, Einen dieser seelischen Fortschritte können wir hier nachweisen. Es liegt in der Richtung unserer Entwicklung, daß äußerer Zwang allmählich verinnerlicht wird, indem eine besondere seelische Instanz, das Über-Ich des Menschen, ihn unter seine Gebote aufnimmt. Jedes Kind führt uns den Vorgang einer solchen Umwandlung vor, wird erst durch sie moralisch und sozial. Diese Erstarkung des Über-Ichs ist ein höchst wertvoller psychologischer Kulturbesitz. Die Personen, bei denen sie sich vollzogen hat, werden aus Kulturgegnern zu Kulturträgern. Je größer ihre Anzahl in einem Kulturkreis ist, desto gesicherter ist diese Kultur, desto eher kann sie der äußeren Zwangsmittel entbehren. Das Maß dieser Verinnerlichung ist nun für die einzelnen Triebverbote sehr verschieden. Für die erwähnten ältesten Kulturforderungen scheint die Verinnerlichung, wenn wir die unerwünschte Ausnahme der Neurotiker beiseite lassen, weitgehend erreicht. Dies Verhältnis ändert sich, wenn man sich zu den anderen Triebanforderungen wendet. Man merkt dann mit Überraschung und Besorgnis, daß eine Überzahl von Menschen den diesbezüglichen Kulturverboten nur unter dem Druck des äußeren Zwanges gehorcht, also nur dort, wo er sich geltend machen kann und solange er zu befürchten ist. Dies trifft auch auf jene sogenannt moralischen Kulturforderungen zu, die in gleicher Weise für alle bestimmt sind. Das meiste, was man von der moralischen Unzuverlässigkeit der Menschen erfährt, gehört hieher. Unendlich viele Kulturmenschen, die vor Mord oder Inzest zurückschrecken würden, versagen sich nicht die Befriedigung ihrer Habgier, ihrer Aggressionslust, ihrer sexuellen Gelüste, unterlassen es nicht, den Anderen durch Lüge, Betrug, Verleumdung zu schädigen, wenn sie dabei straflos bleiben können, und das war wohl seit vielen kulturellen Zeitaltern immer ebenso.
 
 <!-- id: freud-14-11-0014 -->
-
-<a id="freud-14-11-0014"></a>
 
 <!-- gw-pages: 333 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ Bei. den Einschränkungen, die sich nur auf bestimmte Klassen der Gesellschaft b
 
 <!-- id: freud-14-11-0015 -->
 
-<a id="freud-14-11-0015"></a>
-
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Bei. den Einschränkungen, die sich nur auf bestimmte Klassen der Gesellschaft b
 Das Maß von Verinnerlichung der Kulturvorschriften — populär und unpsychologisch ausgedrückt: das moralische Niveau der Teilnehmer — ist nicht das einzige seelische Gut, das für die Würdigung einer Kultur in Betracht kommt. Daneben steht ihr Besitz an Idealen und an Kunstschöpfungen, d. h. die Befriedigungen, die aus beiden gewonnen werden.
 
 <!-- id: freud-14-11-0016 -->
-
-<a id="freud-14-11-0016"></a>
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Man wird nur allzuleicht geneigt sein, die Ideale einer Kultur, d. h. die Wertun
 
 <!-- id: freud-14-11-0017 -->
 
-<a id="freud-14-11-0017"></a>
-
 <!-- gw-pages: 334,335 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Man wird nur allzuleicht geneigt sein, die Ideale einer Kultur, d. h. die Wertun
 Die narzißtische Befriedigung aus dem Kulturideal gehört auch zu jenen Mächten, die der Kulturfeindschaft innerhalb des Kulturkreises erfolgreich entgegenwirken. Nicht nur die bevorzugten Klassen, welche die Wohltaten dieser Kultur genießen, sondern auch die Unterdrückten können an ihr Anteil haben, indem die Berechtigung, die Außenstehenden zu verachten, sie für die Beeinträchtigung in ihrem eigenen Kreis entschädigt. Man ist zwar ein elender, von Schulden und Kriegsdiensten geplagter Plebejer, aber dafür ist man Römer, hat seinen Anteil an der Aufgabe, andere Nationen zu beherrschen und ihnen Gesetze vorzuschreiben. Diese Identifizierung der Unterdrückten mit der sie beherrschenden und ausbeutenden Klasse ist aber nur ein Stück eines größeren Zusammenhanges. Anderseits können jene affektiv an diese gebunden sein, trotz der Feindseligkeit ihre Ideale in ihren Herren erblicken. Wenn nicht solche im Grunde befriedigende Beziehungen bestünden, bliebe es unverständlich, daß so manche Kulturen sich trotz berechtigter Feindseligkeit großer Menschenmassen so lange Zeit erhalten haben.
 
 <!-- id: freud-14-11-0018 -->
-
-<a id="freud-14-11-0018"></a>
 
 <!-- gw-pages: 335 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ Von anderer Art ist die Befriedigung, welche die Kunst den Teilhabern an einem K
 
 <!-- id: freud-14-11-0111 -->
 
-<a id="freud-14-11-0111"></a>
-
 <!-- gw-pages: 335 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Von anderer Art ist die Befriedigung, welche die Kunst den Teilhabern an einem K
 Das vielleicht bedeutsamste Stück des psychischen Inventars einer Kultur hat noch keine Erwähnung gefunden. Es sind ihre im weitesten Sinn religiösen Vorstellungen, mit anderen später zu rechtfertigenden Worten, ihre Illusionen.
 
 <!-- id: freud-14-11-0112 -->
-
-<a id="freud-14-11-0112"></a>
 
 <!-- gw-pages: 335 -->
 <!-- gw-status: collated -->
@@ -234,8 +194,6 @@ Das vielleicht bedeutsamste Stück des psychischen Inventars einer Kultur hat no
 
 <!-- id: freud-14-11-0122 -->
 
-<a id="freud-14-11-0122"></a>
-
 <!-- gw-pages: 335 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Das vielleicht bedeutsamste Stück des psychischen Inventars einer Kultur hat no
 Worin liegt der besondere Wert der religiösen Vorstellungen?
 
 <!-- id: freud-14-11-0021 -->
-
-<a id="freud-14-11-0021"></a>
 
 <!-- gw-pages: 335,336 -->
 <!-- gw-status: collated -->
@@ -256,8 +212,6 @@ Wir haben von Kulturfeindseligkeit gesprochen, erzeugt durch den Druck, den die 
 
 <!-- id: freud-14-11-0022 -->
 
-<a id="freud-14-11-0022"></a>
-
 <!-- gw-pages: 336 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Wir haben von Kulturfeindseligkeit gesprochen, erzeugt durch den Druck, den die 
 Aber wie undankbar, wie kurzsichtig überhaupt, eine Aufhebung der Kultur anzustreben! Was dann übrig bleibt, ist der Naturzustand und der ist weit schwerer zu ertragen. Es ist wahr, die Natur verlangte von uns keine Triebeinschränkungen, sie ließe uns gewähren, aber sie hat ihre besonders wirksame Art uns zu beschränken, sie bringt uns um, kalt, grausam, rücksichtslos wie uns scheint, möglicherweise gerade bei den Anlässen unserer Befriedigung. Eben wegen dieser Gefahren, mit denen die Natur uns droht, haben wir uns ja zusammengetan und die Kultur geschaffen, die unter anderem auch unser Zusammenleben möglich machen soll. Es ist ja die Hauptaufgabe der Kultur, ihr eigentlicher Daseinsgrund, uns gegen die Natur zu verteidigen.
 
 <!-- id: freud-14-11-0023 -->
-
-<a id="freud-14-11-0023"></a>
 
 <!-- gw-pages: 336,337 -->
 <!-- gw-status: collated -->
@@ -278,8 +230,6 @@ Es ist bekannt, daß sie es in manchen Stücken schon jetzt leidlich gut trifft,
 
 <!-- id: freud-14-11-0024 -->
 
-<a id="freud-14-11-0024"></a>
-
 <!-- gw-pages: 337 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Es ist bekannt, daß sie es in manchen Stücken schon jetzt leidlich gut trifft,
 Wie für die Menschheit im ganzen, so ist für den Einzelnen das Leben schwer zu ertragen. Ein Stück Entbehrung legt ihm die Kultur auf, an der er Teil hat, ein Maß Leiden bereiten ihm die anderen Menschen, entweder trotz der Kulturvorschriften oder infolge der Unvollkommenheit dieser Kultur. Dazu kommt, was ihm die unbezwungene Natur — er nennt es Schicksal — an Schädigung zufügt. Ein ständiger ängstlicher Erwartungszustand und eine schwere Kränkung des natürlichen Narzißmus sollte die Folge dieses Zustandes sein. Wie der Einzelne gegen die Schädigungen durch die Kultur und die Anderen reagiert, wissen wir bereits, er entwickelt ein entsprechendes Maß von Widerstand gegen die Einrichtungen dieser Kultur, von Kulturfeindschaft. Aber wie setzt er sich gegen die Übermächte der Natur, des Schicksals, zur Wehr, die ihm wie allen anderen drohen?
 
 <!-- id: freud-14-11-0025 -->
-
-<a id="freud-14-11-0025"></a>
 
 <!-- gw-pages: 337,338 -->
 <!-- gw-status: collated -->
@@ -300,8 +248,6 @@ Die Kultur nimmt ihm diese Leistung ab, sie besorgt sie für alle in gleicher We
 
 <!-- id: freud-14-11-0026 -->
 
-<a id="freud-14-11-0026"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Die Kultur nimmt ihm diese Leistung ab, sie besorgt sie für alle in gleicher We
 Mit dem ersten Schritt ist bereits sehr viel gewonnen. Und dieser ist, die Natur zu vermenschlichen. An die unpersönlichen Kräfte und Schicksale kann man nicht heran, sie bleiben ewig fremd. Aber wenn in den Elementen Leidenschaften toben wie in der eigenen Seele, wenn selbst der Tod nichts Spontanes ist, sondern die Gewalttat eines bösen Willens, wenn man überall in der Natur Wesen um sich hat, wie man sie aus der eigenen Gesellschaft kennt, dann atmet man auf, fühlt sich heimisch im Unheimlichen, kann seine sinnlose Angst psychisch bearbeiten. Man ist vielleicht noch wehrlos, aber nicht mehr hilflos gelähmt, man kann zum mindesten reagieren, ja vielleicht ist man nicht einmal wehrlos, man kann gegen diese gewalttätigen Übermenschen draußen dieselben Mittel in Anwendung bringen, deren man sich in seiner Gesellschaft bedient, kann versuchen, sie zu beschwören, beschwichtigen, bestechen, raubt ihnen durch solche Beeinflussung einen Teil ihrer Macht. Solch ein Ersatz einer Naturwissenschaft durch Psychologie schafft nicht bloß sofortige Erleichterung, er zeigt auch den Weg zu einer weiteren Bewältigung der Situation.
 
 <!-- id: freud-14-11-0027 -->
-
-<a id="freud-14-11-0027"></a>
 
 <!-- gw-pages: 338,339 -->
 <!-- gw-status: collated -->
@@ -322,8 +266,6 @@ Denn diese Situation ist nichts Neues, sie hat ein infantiles Vorbild, ist eigen
 
 <!-- id: freud-14-11-0028 -->
 
-<a id="freud-14-11-0028"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Denn diese Situation ist nichts Neues, sie hat ein infantiles Vorbild, ist eigen
 Mit der Zeit werden die ersten Beobachtungen von Regel- und Gesetzmäßigkeit an den Naturerscheinungen gemacht, die Naturkräfte verlieren damit ihre menschlichen Züge. Aber die Hilflosigkeit der Menschen bleibt und damit ihre Vatersehnsucht und die Götter. Die Götter behalten ihre dreifache Aufgabe, die Schrecken der Natur zu bannen, mit der Grausamkeit des Schicksals, besonders wie es sich im Tode zeigt, zu versöhnen und für die Leiden und Entbehrungen zu entschädigen, die dem Menschen durch das kulturelle Zusammenleben auferlegt werden.
 
 <!-- id: freud-14-11-0029 -->
-
-<a id="freud-14-11-0029"></a>
 
 <!-- gw-pages: 339,340 -->
 <!-- gw-status: collated -->
@@ -344,8 +284,6 @@ Aber allmählich verschiebt sich innerhalb dieser Leistungen der Akzent. Man mer
 
 <!-- id: freud-14-11-0030 -->
 
-<a id="freud-14-11-0030"></a>
-
 <!-- gw-pages: 340,341 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Aber allmählich verschiebt sich innerhalb dieser Leistungen der Akzent. Man mer
 So wird ein Schatz von Vorstellungen geschaffen, geboren aus dem Bedürfnis, die menschliche Hilflosigkeit erträglich zu machen, erbaut aus dem Material der Erinnerungen an die Hilflosigkeit der eigenen und der Kindheit des Menschengeschlechts. Es ist deutlich erkennbar, daß dieser Besitz den Menschen nach zwei Richtungen beschützt, gegen die Gefahren der Natur und des Schicksals und gegen die Schädigungen aus der menschlichen Gesellschaft selbst. Im Zusammenhang lautet es: das Leben in dieser Welt dient einem höheren Zweck, der zwar nicht leicht zu erraten ist, aber gewiß eine Vervollkommnung des menschlichen Wesens bedeutet. Wahrscheinlich soll das Geistige des Menschen, die Seele, die sich im Lauf der Zeiten so langsam und widerstrebend vom Körper getrennt hat, das Objekt dieser Erhebung und Erhöhung sein. Alles, was in dieser Welt vor sich geht, ist Ausführung der Absichten einer uns überlegenen Intelligenz, die, wenn auch auf schwer zu verfolgenden Wegen und Umwegen, schließlich alles zum Guten, d. h. für uns Erfreulichen, lenkt. Über jedem von uns wacht eine gütige, nur scheinbar gestrenge Vorsehung, die nicht zuläßt, daß wir zum Spielball der überstarken und schonungslosen Naturkräfte werden; der Tod selbst ist keine Vernichtung, keine Rückkehr zum anorganisch Leblosen, sondern der Anfang einer neuen Art von Existenz, die auf dem Wege der Höherentwicklung liegt. Und nach der anderen Seite gewendet, dieselben Sittengesetze, die unsere Kulturen aufgestellt haben, beherrschen auch alles Weltgeschehen, nur werden sie von einer höchsten richterlichen Instanz mit ungleich mehr Macht und Konsequenz behütet. Alles Gute findet endlich seinen Lohn, alles Böse seine Strafe, wenn nicht schon in dieser Form des Lebens, so in den späteren Existenzen, die nach dem Tod beginnen. Somit sind alle Schrecken, Leiden und Härten des Lebens zur Austilgung bestimmt; das Leben nach dem Tode, das unser irdisches Leben fortsetzt, wie das unsichtbare Stück des Spektrums dem sichtbaren angefügt ist, bringt all die Vollendung, die wir hier vielleicht vermißt haben. Und die überlegene Weisheit, die diesen Ablauf lenkt, die Allgüte, die sich in ihm äußert, die Gerechtigkeit, die sich in ihm durchsetzt, das sind die Eigenschaften der göttlichen Wesen, die auch uns und die Welt im ganzen geschaffen haben. Oder vielmehr des einen göttlichen Wesens, zu dem sich in unserer Kultur alle Götter der Vorzeiten verdichtet haben. Das Volk, dem zuerst solche Konzentrierung der göttlichen - Eigenschaften gelang, war nicht wenig stolz auf diesen Fortschritt. Es hatte den väterlichen Kern, der von jeher hinter jeder Gottesgestalt verborgen war, freigelegt; im Grunde war es eine Rückkehr zu den historischen Anfängen der Gottesidee, Nun, da Gott ein Einziger war, konnten die Beziehungen zu ihm die Innigkeit und Intensität des kindlichen Verhältnisses zum Vater wiedergewinnen. Wenn man soviel für den Vater getan hatte, wollte man aber auch belohnt werden, zum mindesten das einziggeliebte Kind sein, das auserwählte Volk. Sehr viel später erhebt das fromme Amerika den Anspruch, „God’s own country“ zu sein, und für eine der Formen, unter denen die Menschen die Gottheit verehren, trifft es auch zu.
 
 <!-- id: freud-14-11-0031 -->
-
-<a id="freud-14-11-0031"></a>
 
 <!-- gw-pages: 341,342 -->
 <!-- gw-status: collated -->
@@ -366,8 +302,6 @@ Die religiösen Vorstellungen, die vorhin zusammengefaßt wurden, haben natürli
 
 <!-- id: freud-14-11-0113 -->
 
-<a id="freud-14-11-0113"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ Die religiösen Vorstellungen, die vorhin zusammengefaßt wurden, haben natürli
 ## IV
 
 <!-- id: freud-14-11-0033 -->
-
-<a id="freud-14-11-0033"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-status: collated -->
@@ -388,8 +320,6 @@ Eine Untersuchung, die ungestört fortschreitet wie ein Monolog, ist nicht ganz 
 
 <!-- id: freud-14-11-0034 -->
 
-<a id="freud-14-11-0034"></a>
-
 <!-- gw-pages: 342 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -398,8 +328,6 @@ Eine Untersuchung, die ungestört fortschreitet wie ein Monolog, ist nicht ganz 
 Ich höre ihn sagen: „Sie haben wiederholt die Ausdrücke gebraucht: die Kultur schafft diese religiösen Vorstellungen, die Kultur stellt sie ihren Teilnehmern zur Verfügung, daran klingt etwas befremdend; ich könnte selbst nicht sagen warum, es hört sich nicht so selbstverständlich an, wie daß die Kultur Anordnungen geschaffen hat über die Verteilung des Arbeitsertrags oder über die Rechte an Weib und Kind."
 
 <!-- id: freud-14-11-0035 -->
-
-<a id="freud-14-11-0035"></a>
 
 <!-- gw-pages: 342,343 -->
 <!-- gw-status: collated -->
@@ -410,8 +338,6 @@ Ich meine aber doch, daß man berechtigt ist, sich so auszudrücken. Ich habe ve
 
 <!-- id: freud-14-11-0036 -->
 
-<a id="freud-14-11-0036"></a>
-
 <!-- gw-pages: 343 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -420,8 +346,6 @@ Ich meine aber doch, daß man berechtigt ist, sich so auszudrücken. Ich habe ve
 „Ein anderer Punkt, der mir wichtiger erscheint. Sie lassen die Vermenschlichung der Natur aus dem Bedürfnis hervorgehen, der menschlichen Rat- und Hilflosigkeit gegen deren gefürchtete Kräfte ein Ende zu machen, sich in Beziehung zu ihnen zu setzen und sie endlich zu beeinflussen. Aber ein solches Motiv scheint überflüssig zu sein. Der primitive Mensch hat ja keine Wahl, keinen anderen Weg des Denkens. Es ist ihm natürlich, wie eingeboren, daß er sein Wesen in die Welt hinausprojiziert, alle Vorgänge, die er beobachtet, als Äußerungen von Wesen ansieht, die im Grunde ähnlich sind wie er selbst. Es ist das die einzige Methode seines Begreifens. Und es ist keineswegs selbstverständlich, viel mehr ein merkwürdiges Zusammentreffen, wenn es ihm gelingen sollte, durch solches Gewährenlassen seiner natürlichen Anlage eines seiner großen Bedürfnisse zu befriedigen.“
 
 <!-- id: freud-14-11-0037 -->
-
-<a id="freud-14-11-0037"></a>
 
 <!-- gw-pages: 344 -->
 <!-- gw-status: collated -->
@@ -432,8 +356,6 @@ Ich finde das nicht so auffällig. Meinen Sie denn, daß das Denken der Menschen
 
 <!-- id: freud-14-11-0038 -->
 
-<a id="freud-14-11-0038"></a>
-
 <!-- gw-pages: 344 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -442,8 +364,6 @@ Ich finde das nicht so auffällig. Meinen Sie denn, daß das Denken der Menschen
 „Und jetzt noch ein drittes: Sie haben ja den Ursprung der Religion früher einmal behandelt, in Ihrem Buch ‚Totem und Tabu‘. Aber dort sieht es anders aus. Alles ist das Sohn-Vater-Verhältnis, Gott ist der erhöhte Vater, die Vatersehnsucht ist die Wurzel des religiösen Bedürfnisses. Seither, scheint es, haben Sie das Moment der menschlichen Ohnmacht und Hilflosigkeit entdeckt, dem ja allgemein die größte Rolle bei der Religionsbildung zugeschrieben wird, und nun schreiben Sie alles auf Hilflosigkeit um, was früher Vaterkomplex war. Darf ich Sie um Auskunft über diese Wandlung bitten?"
 
 <!-- id: freud-14-11-0039 -->
-
-<a id="freud-14-11-0039"></a>
 
 <!-- gw-pages: 344,345 -->
 <!-- gw-status: collated -->
@@ -454,8 +374,6 @@ Gern, ich wartete nur auf diese Aufforderung. Wenn es wirklich eine Wandlung ist
 
 <!-- id: freud-14-11-0040 -->
 
-<a id="freud-14-11-0040"></a>
-
 <!-- gw-pages: 345 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -464,8 +382,6 @@ Gern, ich wartete nur auf diese Aufforderung. Wenn es wirklich eine Wandlung ist
 Warum der tierische Gott auf die Dauer nicht genügte und durch den menschlichen abgelöst wurde, das ist in „Totem und Tabu“ kaum gestreift worden, andere Probleme der Religionsbildung finden dort überhaupt keine Erwähnung. Halten Sie solche Beschränkung für identisch mit einer Verleugnung? Meine Arbeit ist ein gutes Beispiel von strenger Isolierung des Anteils, den die psychoanalytische Betrachtung zur Lösung des religiösen Problems leisten kann. Wenn ich jetzt versuche, das andere, weniger tief Versteckte hinzuzufügen, so sollen Sie mich nicht des Widerspruchs beschuldigen wie früher der Einseitigkeit. Es ist natürlich meine Aufgabe, die Verbindungswege zwischen dem früher Gesagten und dem jetzt Vorgebrachten, der tieferen und der manifesten Motivierung, dem Vaterkomplex und der Hilflosigkeit und Schutzbedürftigkeit des Menschen aufzuzeigen.
 
 <!-- id: freud-14-11-0041 -->
-
-<a id="freud-14-11-0041"></a>
 
 <!-- gw-pages: 345,346 -->
 <!-- gw-status: collated -->
@@ -476,8 +392,6 @@ Diese Verbindungen sind nicht schwer zu finden. Es sind die Beziehungen der Hilf
 
 <!-- id: freud-14-11-0042 -->
 
-<a id="freud-14-11-0042"></a>
-
 <!-- gw-pages: 346 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -486,8 +400,6 @@ Diese Verbindungen sind nicht schwer zu finden. Es sind die Beziehungen der Hilf
 In dieser Funktion wird die Mutter bald von dem stärkeren Vater abgelöst, dem sie nun über die ganze Kindheit verbleibt. Das Verhältnis zum Vater ist aber mit einer eigentümlichen Ambivalenz behaftet. Er war selbst eine Gefahr, vielleicht von dem früheren Verhältnis zur Mutter her. So fürchtet man ihn nicht minder, als man sich nach ihm sehnt und ihn bewundert. Die Anzeichen dieser Ambivalenz des Vaterverhältnisses sind allen Religionen tief eingeprägt, wie auch in „Totem und Tabu“ ausgeführt wird. Wenn nun der Heranwachsende merkt, daß es ihm bestimmt ist, immer ein Kind zu bleiben, daß er des Schutzes gegen fremde Übermächte nie entbehren kann, verleiht er diesen die Züge der Vatergestalt, er schafft sich die Götter, vor denen er sich fürchtet, die er zu gewinnen sucht und denen er doch seinen Schutz überträgt. So ist das Motiv der Vatersehnsucht identisch mit dem Bedürfnis nach Schutz gegen die Folgen der menschlichen Ohnmacht; die Abwehr der kindlichen Hilflosigkeit verleiht der Reaktion auf die Hilflosigkeit, die der Erwachsene anerkennen muß, eben der Religionsbildung, ihre charakteristischen Züge. Aber es ist nicht unsere Absicht, die Entwicklung der Gottesidee weiter zu erforschen; wir haben es hier mit dem fertigen Schatz von religiösen Vorstellungen zu tun, wie ihn die Kultur dem Einzelnen übermittelt.
 
 <!-- id: freud-14-11-0114 -->
-
-<a id="freud-14-11-0114"></a>
 
 <!-- gw-pages: 346 -->
 <!-- gw-status: collated -->
@@ -498,8 +410,6 @@ In dieser Funktion wird die Mutter bald von dem stärkeren Vater abgelöst, dem 
 
 <!-- id: freud-14-11-0044 -->
 
-<a id="freud-14-11-0044"></a>
-
 <!-- gw-pages: 346,347 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -508,8 +418,6 @@ In dieser Funktion wird die Mutter bald von dem stärkeren Vater abgelöst, dem 
 Um den Faden der Untersuchung wieder aufzunehmen: Welches ist also die psychologische Bedeutung der religiösen Vorstellungen, als was können wir sie klassifizieren? Die Frage ist zunächst gar nicht leicht zu beantworten. Nach Abweisung verschiedener Formulierungen wird man bei der einen stehen bleiben: Es sind Lehrsätze, Aussagen über Tatsachen und Verhältnisse der äußeren (oder inneren) Realität, die etwas mitteilen, was man selbst nicht gefunden hat und die beanspruchen, daß man ihnen Glauben schenkt. Da sie Auskunft geben über das für uns Wichtigste und Interessanteste im Leben, werden sie besonders hochgeschätzt. Wer nichts von ihnen weiß, ist sehr unwissend; wer sie in sein Wissen aufgenommen hat, darf sich für sehr bereichert halten.
 
 <!-- id: freud-14-11-0045 -->
-
-<a id="freud-14-11-0045"></a>
 
 <!-- gw-pages: 347 -->
 <!-- gw-status: collated -->
@@ -520,8 +428,6 @@ Es gibt natürlich viele solche Lehrsätze über die verschiedenartigsten Dinge 
 
 <!-- id: freud-14-11-0046 -->
 
-<a id="freud-14-11-0046"></a>
-
 <!-- gw-pages: 347,348 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -530,8 +436,6 @@ Es gibt natürlich viele solche Lehrsätze über die verschiedenartigsten Dinge 
 Alle solche Lehrsätze verlangen also Glauben für ihre Inhalte, aber nicht ohne ihren Anspruch zu begründen. Sie geben sich als das abgekürzte Resultat eines längeren, auf Beobachtung, gewiß auch Schlußfolgerung gegründeten Denkprozesses; wer die Absicht hat, diesen Prozeß selbst durchzumachen, anstatt sein Ergebnis anzunehmen, dem zeigen sie den Weg dazu. Es wird immer auch hinzugesetzt, woher man die Kenntnis hat, die der Lehrsatz verkündet, wo er nicht, wie bei geographischen Behauptungen, selbstverständlich ist. Zum Beispiel die Erde hat die Gestalt einer Kugel; als Beweise dafür werden angeführt der Foucaultsche Pendelversuch, das Verhalten des Horizonts, die Möglichkeit, die Erde zu umschiffen. Da es, wie alle Beteiligten einsehen, untunlich ist, alle Schulkinder auf Erdumseglungen zu schicken, bescheidet man sich damit, die Lehren der Schule auf „Treu und Glauben" annehmen zu lassen, aber man weiß, der Weg zur persönlichen Überzeugung bleibt offen.
 
 <!-- id: freud-14-11-0047 -->
-
-<a id="freud-14-11-0047"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: collated -->
@@ -542,8 +446,6 @@ Versuchen wir die religiösen Lehrsätze mit demselben Maß zu messen. Wenn wir 
 
 <!-- id: freud-14-11-0048 -->
 
-<a id="freud-14-11-0048"></a>
-
 <!-- gw-pages: 348,349 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -552,8 +454,6 @@ Versuchen wir die religiösen Lehrsätze mit demselben Maß zu messen. Wenn wir 
 Dieser dritte Punkt muß unsere stärksten Bedenken wecken. Ein solches Verbot kann doch nur die eine Motivierung haben, daß die Gesellschaft die Unsicherheit des Anspruchs sehr wohl kennt, den sie für ihre religiösen Lehren erhebt. Wäre es anders, so würde sie gewiß jedem, der sich selbst eine Überzeugung schaffen will, das Material dazu bereitwilligst zur Verfügung stellen. Wir gehen darum mit einem nicht leicht zu beschwichtigenden Mißtrauen an die Prüfung der beiden anderen Beweisgründe. Wir sollen glauben, weil unsere Urväter geglaubt haben. Aber diese unsere Ahnen waren weit unwissender als wir, sie haben an Dinge geglaubt, die wir heute unmöglich annehmen können. Die Möglichkeit regt sich, daß auch die religiösen Lehren von solcher Art sein könnten. Die Beweise, die sie uns hinterlassen haben, sind in Schriften niedergelegt, die selbst alle Charaktere der Unzuverlässigkeit an sich tragen. Sie sind widerspruchsvoll, überarbeitet, verfälscht; wo sie von tatsächlichen Beglaubigungen berichten, selbst unbeglaubigt. Es hilft nicht viel, wenn für ihren Wortlaut oder auch nur für ihren Inhalt die Herkunft von göttlicher Offenbarung behauptet wird, denn diese Behauptung ist bereits selbst ein Stück jener Lehren, die auf ihre Glaubwürdigkeit untersucht werden sollen, und kein Satz kann sich doch selbst beweisen.
 
 <!-- id: freud-14-11-0049 -->
-
-<a id="freud-14-11-0049"></a>
 
 <!-- gw-pages: 349 -->
 <!-- gw-status: collated -->
@@ -564,8 +464,6 @@ So kommen wir zu dem sonderbaren Ergebnis, daß gerade diejenigen Mitteilungen u
 
 <!-- id: freud-14-11-0050 -->
 
-<a id="freud-14-11-0050"></a>
-
 <!-- gw-pages: 349 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 51 -->
@@ -574,8 +472,6 @@ So kommen wir zu dem sonderbaren Ergebnis, daß gerade diejenigen Mitteilungen u
 Dieser Sachverhalt ist an sich ein sehr merkwürdiges psychologisches Problem. Auch möge niemand glauben, daß die vorstehenden Bemerkungen über die Unbeweisbarkeit der religiösen Lehren etwas Neues enthalten. Sie ist zu jeder Zeit verspürt worden, gewiß auch von den Urahnen, die solche Erbschaft hinterlassen haben. Wahrscheinlich haben viele von ihnen dieselben Zweifel genährt wie wir, es lastete aber ein zu starker Druck auf ihnen, als daß sie gewagt hätten, dieselben zu äußern. Und seither haben sich unzählige Menschen mit den nämlichen Zweifeln gequält, die sie unterdrücken wollten, weil sie sich für verpflichtet hielten zu glauben, sind viele glänzende Intellekte an diesem Konflikt gescheitert, haben viele Charaktere an den Kompromissen Schaden gelitten, in denen sie einen Ausweg suchten.
 
 <!-- id: freud-14-11-0051 -->
-
-<a id="freud-14-11-0051"></a>
 
 <!-- gw-pages: 349,350 -->
 <!-- gw-status: collated -->
@@ -586,8 +482,6 @@ Wenn alle Beweise, die man für die Glaubwürdigkeit der religiösen Lehrsätze 
 
 <!-- id: freud-14-11-0052 -->
 
-<a id="freud-14-11-0052"></a>
-
 <!-- gw-pages: 350,351 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -597,8 +491,6 @@ Man muß nun zweier Versuche gedenken, die den Eindruck krampfhafter Bemühung m
 
 <!-- id: freud-14-11-0053 -->
 
-<a id="freud-14-11-0053"></a>
-
 <!-- gw-pages: 351 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 54 -->
@@ -607,8 +499,6 @@ Man muß nun zweier Versuche gedenken, die den Eindruck krampfhafter Bemühung m
 Der zweite Versuch ist der der Philosophie des „Als ob“. Er führt aus, daß es in unserer Denktätigkeit reichlich Annahmen gibt, deren Grundlosigkeit, ja deren Absurdität wir voll einsehen. Sie werden Fiktionen geheißen, aber aus mannigfachen praktischen Motiven müßten wir uns so benehmen, „als ob“ wir an diese Fiktionen glaubten. Dies treffe für die religiösen Lehren wegen ihrer unvergleichlichen Wichtigkeit für die Aufrechterhaltung der menschlichen Gesellschaft zu.[¹](#freud-14-11-0115) Diese Argumentation ist von dem Credo quia absurdum nicht weit entfernt. Aber ich meine die Forderung des „Als ob“ ist eine solche, wie sie nur ein Philosoph aufstellen kann. Der durch die Künste der Philosophie in seinem Denken nicht beeinflußte Mensch wird sie nie annehmen können, für ihn ist mit dem Zugeständnis der Absurdität, der Vernunftwidrigkeit, alles erledigt. Er kann nicht dazu verhalten werden, gerade in der Behandlung seiner wichtigsten Interessen auf die Sicherheiten zu verzichten, die er sonst für alle seine gewöhnlichen Tätigkeiten verlangt. Ich erinnere mich an eines meiner Kinder, das sich frühzeitig durch eine besondere Betonung der Sachlichkeit auszeichnete. Wenn den Kindern ein Märchen erzählt wurde, dem sie andächtig lauschten, kam er hinzu und fragte: Ist das eine wahre Geschichte? Nachdem man es verneint hatte, zog er mit einer geringschätzigen Miene ab. Es steht zu erwarten, daß sich die Menschen gegen die religiösen Märchen bald ähnlich benehmen werden, trotz der Fürsprache des „Als ob".
 
 <!-- id: freud-14-11-0115 -->
-
-<a id="freud-14-11-0115"></a>
 
 <!-- gw-pages: 351 -->
 <!-- gw-status: collated -->
@@ -622,8 +512,6 @@ Der zweite Versuch ist der der Philosophie des „Als ob“. Er führt aus, daß
 
 <!-- id: freud-14-11-0054 -->
 
-<a id="freud-14-11-0054"></a>
-
 <!-- gw-pages: 352 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
@@ -632,8 +520,6 @@ Der zweite Versuch ist der der Philosophie des „Als ob“. Er führt aus, daß
 Aber sie benehmen sich derzeit noch ganz anders und in vergangenen Zeiten haben die religiösen Vorstellungen trotz ihres unbestreitbaren Mangels an Beglaubigung den allerstärksten Einfluß auf die Menschheit geübt. Das ist ein neues psychologisches Problem. Man muß fragen, worin besteht die innere Kraft dieser Lehren, welchem Umstand verdanken sie ihre von der vernünftigen Anerkennung unabhängige Wirksamkeit?
 
 <!-- id: freud-14-11-0116 -->
-
-<a id="freud-14-11-0116"></a>
 
 <!-- gw-pages: 352 -->
 <!-- gw-status: collated -->
@@ -644,8 +530,6 @@ Aber sie benehmen sich derzeit noch ganz anders und in vergangenen Zeiten haben 
 
 <!-- id: freud-14-11-0057 -->
 
-<a id="freud-14-11-0057"></a>
-
 <!-- gw-pages: 352,353 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
@@ -654,8 +538,6 @@ Aber sie benehmen sich derzeit noch ganz anders und in vergangenen Zeiten haben 
 Ich meine, wir haben die Antwort auf beide Fragen genügend vorbereitet. Sie ergibt sich, wenn wir die psychische Genese der religiösen Vorstellungen ins Auge fassen. Diese, die sich als Lehrsätze ausgeben, sind nicht Niederschläge der Erfahrung oder Endresultate des Denkens, es sind Illusionen, Erfüllungen der ältesten, stärksten, dringendsten Wünsche der Menschheit; das Geheimnis ihrer Stärke ist die Stärke dieser Wünsche. Wir wissen schon, der schreckende Eindruck der kindlichen Hilflosigkeit hat das Bedürfnis nach Schutz — Schutz durch Liebe — erweckt, dem der Vater abgeholfen hat, die Erkenntnis von der Fortdauer dieser Hilflosigkeit durchs ganze Leben hat das Festhalten an der Existenz eines — aber nun mächtigeren Vaters — verursacht. Durch das gütige Walten der göttlichen Vorsehung wird die Angst vor den Gefahren des Lebens beschwichtigt, die Einsetzung einer sittlichen Weltordnung versichert die Erfüllung der Gerechtigkeitsforderung, die innerhalb der menschlichen Kultur so oft unerfüllt geblieben ist, die Verlängerung der irdischen Existenz durch ein zukünftiges Leben stellt den örtlichen und zeitlichen Rahmen bei, in dem sich diese Wunscherfüllungen vollziehen sollen. Antworten auf Rätselfragen der menschlichen Wißbegierde, wie nach der Entstehung der Welt und der Beziehung zwischen Körperlichem und Seelischem werden unter den Voraussetzungen dieses Systems entwickelt; es bedeutet eine großartige Erleichterung für die Einzelpsyche, wenn die nie ganz überwundenen Konflikte der Kinderzeit aus dem Vaterkomplex ihr abgenommen und einer von allen angenommenen Lösung zugeführt werden.
 
 <!-- id: freud-14-11-0058 -->
-
-<a id="freud-14-11-0058"></a>
 
 <!-- gw-pages: 353,354 -->
 <!-- gw-status: collated -->
@@ -666,8 +548,6 @@ Wenn ich sage, das alles sind Illusionen, muß ich die Bedeutung des Wortes abgr
 
 <!-- id: freud-14-11-0059 -->
 
-<a id="freud-14-11-0059"></a>
-
 <!-- gw-pages: 354 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
@@ -676,8 +556,6 @@ Wenn ich sage, das alles sind Illusionen, muß ich die Bedeutung des Wortes abgr
 Wenden wir uns nach dieser Orientierung wieder zu den religiösen Lehren, so dürfen wir wiederholend sagen: Sie sind sämtlich Illusionen, unbeweisbar, niemand darf gezwungen werden, sie für wahr zu halten, an sie zu glauben. Einige von ihnen sind so unwahrscheinlich, so sehr im Widerspruch zu allem, was wir mühselig über die Realität der Welt erfahren haben, daß man sie — mit entsprechender Berücksichtigung der psychologischen Unterschiede — den Wahnideen vergleichen kann. Über den Realitätswert der meisten von ihnen kann man nicht urteilen. So wie sie unbeweisbar sind, sind sie auch unwiderlegbar. Man weiß noch zu wenig, um ihnen kritisch näher zu rücken. Die Rätsel der Welt entschleiern sich unserer Forschung nur langsam, die Wissenschaft kann auf viele Fragen heute noch keine Antwort geben. Die wissenschaftliche Arbeit ist aber für uns der einzige Weg, der zur Kenntnis der Realität außer uns führen kann. Es ist wiederum nur Illusion, wenn man von der Intuition und der Selbstversenkung etwas erwartet; sie kann uns nichts geben als — schwer deutbare — Aufschlüsse über unser eigenes Seelenleben, niemals Auskunft über die Fragen, deren Beantwortung der religiösen Lehre so leicht wird. Die eigene Willkür in die Lücke eintreten zu lassen und nach persönlichem Ermessen dies oder jenes Stück des religiösen Systems für mehr oder weniger annehmbar zu erklären, wäre frevelhaft. Dafür sind diese Fragen zu bedeutungsvoll, man möchte sagen: zu heilig.
 
 <!-- id: freud-14-11-0060 -->
-
-<a id="freud-14-11-0060"></a>
 
 <!-- gw-pages: 354,355 -->
 <!-- gw-status: collated -->
@@ -688,8 +566,6 @@ An dieser Stelle kann man auf den Einwand gefaßt sein: Also, wenn selbst die ve
 
 <!-- id: freud-14-11-0061 -->
 
-<a id="freud-14-11-0061"></a>
-
 <!-- gw-pages: 356 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
@@ -698,8 +574,6 @@ An dieser Stelle kann man auf den Einwand gefaßt sein: Also, wenn selbst die ve
 Es liegt nicht im Plane dieser Untersuchung, zum Wahrheitswert der religiösen Lehren Stellung zu nehmen. Es genügt uns, sie in ihrer psychologischen Natur als Illusionen erkannt zu haben. Aber wir brauchen nicht zu verhehlen, daß diese Aufdeckung auch unsere Einstellung zu der Frage, die vielen als die wichtigste erscheinen muß, mächtig beeinflußt. Wir wissen ungefähr, zu welchen Zeiten die religiösen Lehren geschaffen worden sind und von was für Menschen. Erfahren wir noch, aus welchen Motiven es geschah, so erfährt unser Standpunkt zum religiösen Problem eine merkliche Verschiebung. Wir sagen uns, es wäre ja sehr schön, wenn es einen Gott gäbe als Weltenschöpfer und gütige Vorsehung, eine sittliche Weltordnung und ein jenseitiges Leben, aber es ist doch sehr auffällig, daß dies alles so ist, wie wir es uns wünschen müssen. Und es wäre noch sonderbarer, daß unseren armen, unwissenden, unfreien Vorvätern die Lösung all dieser schwierigen Welträtsel geglückt sein sollte.
 
 <!-- id: freud-14-11-0117 -->
-
-<a id="freud-14-11-0117"></a>
 
 <!-- gw-pages: 356 -->
 <!-- gw-status: collated -->
@@ -710,8 +584,6 @@ Es liegt nicht im Plane dieser Untersuchung, zum Wahrheitswert der religiösen L
 
 <!-- id: freud-14-11-0063 -->
 
-<a id="freud-14-11-0063"></a>
-
 <!-- gw-pages: 356,357 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 64 -->
@@ -720,8 +592,6 @@ Es liegt nicht im Plane dieser Untersuchung, zum Wahrheitswert der religiösen L
 Wenn wir die religiösen Lehren als Illusionen erkannt haben, erhebt sich sofort die weitere Frage, ob nicht auch anderer Kulturbesitz, den wir hochhalten und von dem wir unser Leben beherrschen lassen, ähnlicher Natur ist. Ob nicht die Voraussetzungen, die unsere staatlichen Einrichtungen regeln, gleichfalls Illusionen genannt werden müssen, ob nicht die Beziehungen der Geschlechter in unserer Kultur durch eine oder eine Reihe von erotischen Illusionen getrübt werden? Ist unser Mißtrauen einmal rege geworden, so werden wir auch vor der Frage nicht zurückschrecken, ob unsere Überzeugung, durch die Anwendung des Beobachtens und Denkens in wissenschaftlicher Arbeit etwas von der äußeren Realität erfahren zu können, eine bessere Begründung hat. Nichts darf uns abhalten, die Wendung der Beobachtung auf unser eigenes Wesen und die Verwendung des Denkens zu seiner eigenen Kritik gutzuheißen. Eine Reihe von Untersuchungen eröffnet sich hier, deren Ausfall entscheidend für den Aufbau einer „Weltanschauung“ werden müßte. Wir ahnen auch, daß eine solche Bemühung nicht verschwendet sein und daß sie unserem Argwohn wenigstens teilweise Rechtfertigung bringen wird. Aber das Vermögen des Autors verweigert sich einer so umfassenden Aufgabe, notgedrungen engt er seine Arbeit auf die Verfolgung einer einzigen von diesen Illusionen, eben der religiösen, ein.
 
 <!-- id: freud-14-11-0064 -->
-
-<a id="freud-14-11-0064"></a>
 
 <!-- gw-pages: 357 -->
 <!-- gw-status: collated -->
@@ -732,8 +602,6 @@ Die laute Stimme unseres Gegners gebietet uns nun halt. Wir werden zur Rechensch
 
 <!-- id: freud-14-11-0065 -->
 
-<a id="freud-14-11-0065"></a>
-
 <!-- gw-pages: 357,358 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 66 -->
@@ -742,8 +610,6 @@ Die laute Stimme unseres Gegners gebietet uns nun halt. Wir werden zur Rechensch
 „Archäologische Interessen sind ja recht lobenswert, aber man stellt keine Ausgrabungen an, wenn man durch sie die Wohnstätten der Lebenden untergräbt, so daß sie einstürzen und die Menschen unter ihren Trümmern verschütten. Die religiösen Lehren sind kein Gegenstand, über den man klügeln kann wie über einen beliebigen anderen. Unsere Kultur ist auf ihnen aufgebaut, die Erhaltung der menschlichen Gesellschaft hat zur Voraussetzung, daß die Menschen in ihrer Überzahl an die Wahrheit dieser Lehren glauben. Wenn man sie lehrt, daß es keinen allmächtigen und allgerechten Gott gibt, keine göttliche Weltordnung und kein künftiges Leben, so werden sie sich aller Verpflichtung zur Befolgung der Kulturvorschriften ledig fühlen. Jeder wird ungehemmt, angstfrei, seinen asozialen, egoistischen Trieben folgen, seine Macht zu betätigen suchen, das Chaos wird wieder beginnen, das wir in vieltausendjähriger Kulturarbeit gebannt haben. Selbst wenn man es wüßte und beweisen könnte, daß die Religion nicht im Besitz der Wahrheit ist, müßte man es verschweigen und sich so benehmen, wie es die Philosophie des ‚Als ob‘ verlangt. Im Interesse der Erhaltung Aller! Und von der Gefährlichkeit des Unternehmens abgesehen, es ist auch eine zwecklose Grausamkeit. Unzählige Menschen finden in den Lehren der Religion ihren einzigen Trost, können nur durch ihre Hilfe das Leben ertragen. Man will ihnen diese ihre Stütze rauben und hat ihnen nichts Besseres dafür zu geben. Es ist zugestanden worden, daß die Wissenschaft derzeit nicht viel leistet, aber auch wenn sie viel weiter fortgeschritten wäre, würde sie den Menschen nicht genügen. Der Mensch hat noch andere imperative Bedürfnisse, die nie durch die kühle Wissenschaft befriedigt werden können, und es ist sehr sonderbar, geradezu ein Gipfel der Inkonsequenz, wenn ein Psycholog, der immer betont hat, wie sehr im Leben der Menschen die Intelligenz gegen das Triebleben zurücktritt, sich nun bemüht, den Menschen eine kostbare Wunschbefriedigung zu rauben und sie dafür mit intellektueller Kost entschädigen will.“
 
 <!-- id: freud-14-11-0066 -->
-
-<a id="freud-14-11-0066"></a>
 
 <!-- gw-pages: 358 -->
 <!-- gw-status: collated -->
@@ -754,8 +620,6 @@ Das sind viel Anklagen auf einmal! Aber ich bin vorbereitet, ihnen allen zu wide
 
 <!-- id: freud-14-11-0067 -->
 
-<a id="freud-14-11-0067"></a>
-
 <!-- gw-pages: 358,359 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 68 -->
@@ -764,8 +628,6 @@ Das sind viel Anklagen auf einmal! Aber ich bin vorbereitet, ihnen allen zu wide
 Vielleicht mit der Versicherung, daß ich selbst mein Unternehmen für völlig harmlos und ungefährlich halte. Die Überschätzung des Intellekts ist diesmal nicht auf meiner Seite. Wenn die Menschen so sind, wie die Gegner sie beschreiben, — und ich mag dem nicht widersprechen, — so besteht keine Gefahr, daß ein Frommgläubiger sich, durch meine Ausführungen überwältigt, seinen Glauben entreißen läßt. Außerdem habe ich nichts gesagt, was nicht andere, bessere Männer viel vollständiger, kraftvoller und eindrucksvoller vor mir gesagt haben. Die Namen dieser Männer sind bekannt; ich werde sie nicht anführen, es soll nicht der Anschein geweckt werden, daß ich mich in ihre Reihe stellen will. Ich habe bloß — dies ist das einzig Neue an meiner Darstellung — der Kritik meiner großen Vorgänger etwas psychologische Begründung hinzugefügt. Daß gerade dieser Zusatz die Wirkung erzwingen wird, die den früheren versagt geblieben ist, ist kaum zu erwarten. Freilich könnte man mich jetzt fragen, wozu schreibt man solche Dinge, wenn man ihrer Wirkungslosigkeit sicher ist. Aber darauf kommen wir später zurück.
 
 <!-- id: freud-14-11-0068 -->
-
-<a id="freud-14-11-0068"></a>
 
 <!-- gw-pages: 359 -->
 <!-- gw-status: collated -->
@@ -776,8 +638,6 @@ Der einzige, dem diese Veröffentlichung Schaden bringen kann, bin ich selbst. I
 
 <!-- id: freud-14-11-0069 -->
 
-<a id="freud-14-11-0069"></a>
-
 <!-- gw-pages: 359 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 70 -->
@@ -786,8 +646,6 @@ Der einzige, dem diese Veröffentlichung Schaden bringen kann, bin ich selbst. I
 Es tauchte dann bei mir die Frage auf, ob die Veröffentlichung dieser Schrift nicht doch jemand Unheil bringen könnte. Zwar keiner Person, aber einer Sache, der Sache der Psychoanalyse. Es ist ja nicht zu leugnen, daß sie meine Schöpfung ist, man hat ihr reichlich Mißtrauen und Übelwollen bezeigt; wenn ich jetzt mit so unliebsamen ‚ Äußerungen hervortrete, wird man für die Verschiebung von meiner Person auf die Psychoanalyse nur allzu bereit sein. Jetzt sieht man, wird es heißen, wohin die Psychoanalyse führt. Die Maske ist gefallen; zur Leugnung von Gott und sittlichem Ideal, wie wir es ja immer vermutet haben. Um uns von der Entdeckung abzuhalten, hat man uns vorgespiegelt, die Psychoanalyse habe keine Weltanschauung und könne keine bilden.
 
 <!-- id: freud-14-11-0070 -->
-
-<a id="freud-14-11-0070"></a>
 
 <!-- gw-pages: 360 -->
 <!-- gw-status: collated -->
@@ -798,8 +656,6 @@ Dieser Lärm wird mir wirklich unangenehm sein, meiner vielen Mitarbeiter wegen,
 
 <!-- id: freud-14-11-0071 -->
 
-<a id="freud-14-11-0071"></a>
-
 <!-- gw-pages: 360,361 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 72 -->
@@ -808,8 +664,6 @@ Dieser Lärm wird mir wirklich unangenehm sein, meiner vielen Mitarbeiter wegen,
 Nun, um in der Verteidigung fortzufahren: die Religion hat der menschlichen Kultur offenbar große Dienste geleistet, zur Bändigung der asozialen Triebe viel beigetragen, aber nicht genug. Sie hat durch viele Jahrtausende die menschliche Gesellschaft beherrscht; hatte Zeit zu zeigen, was sie leisten kann. Wenn es ihr gelungen wäre, die Mehrzahl der Menschen zu beglücken, zu trösten, mit dem Leben auszusöhnen, sie zu Kulturträgern zu machen, so würde es niemand einfallen, nach einer Änderung der bestehenden Verhältnisse zu streben. Was sehen wir anstatt dessen? Daß eine erschreckend große Anzahl von Menschen mit der Kultur unzufrieden und in ihr unglücklich ist, sie als ein Joch empfindet, das man abschütteln muß, daß diese Menschen entweder alle Kräfte an eine Abänderung dieser Kultur setzen, oder in ihrer Kulturfeindschaft so weit gehen, daß sie von Kultur und Triebeinschränkung überhaupt nichts wissen wollen. Man wird uns hier einwerfen, dieser Zustand komme eben daher, daß die Religion einen Teil ihres Einflusses auf die Menschenmassen eingebüßt hat, gerade infolge der bedauerlichen Wirkung der Fortschritte in der Wissenschaft. Wir werden uns dieses Zugeständnis und seine Begründung merken und es später für unsere Absichten verwerten, aber der Einwand selbst ist kraftlos.
 
 <!-- id: freud-14-11-0072 -->
-
-<a id="freud-14-11-0072"></a>
 
 <!-- gw-pages: 361 -->
 <!-- gw-status: collated -->
@@ -820,8 +674,6 @@ Es ist zweifelhaft, ob die Menschen zur Zeit der uneingeschränkten Herrschaft d
 
 <!-- id: freud-14-11-0073 -->
 
-<a id="freud-14-11-0073"></a>
-
 <!-- gw-pages: 361,362 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 74 -->
@@ -830,8 +682,6 @@ Es ist zweifelhaft, ob die Menschen zur Zeit der uneingeschränkten Herrschaft d
 Man überlege die unverkennbare gegenwärtige Situation. Wir haben das Zugeständnis gehört, daß die Religion nicht mehr denselben Einfluß auf die Menschen hat wie früher. (Es handelt sich hier um die europäisch-christliche Kultur.) Dies nicht darum, weil ihre Versprechungen geringer geworden sind, sondern weil sie den Menschen weniger glaubwürdig erscheinen. Geben wir zu, daß der Grund dieser Wandlung die Erstarkung des wissenschaftlichen Geistes in den Oberschichten der menschlichen Gesellschaft ist. (Es ist vielleicht nicht der einzige.) Die Kritik hat die Beweiskraft der religiösen Dokumente angenagt, die Naturwissenschaft die in ihnen enthaltenen Irrtümer aufgezeigt, der vergleichenden Forschung ist die fatale Ähnlichkeit der von uns verehrten religiösen Vorstellungen mit den geistigen Produktionen primitiver Völker und Zeiten aufgefallen.
 
 <!-- id: freud-14-11-0074 -->
-
-<a id="freud-14-11-0074"></a>
 
 <!-- gw-pages: 362 -->
 <!-- gw-status: collated -->
@@ -842,8 +692,6 @@ Der wissenschaftliche Geist erzeugt eine bestimmte Art, wie man sich zu den Ding
 
 <!-- id: freud-14-11-0075 -->
 
-<a id="freud-14-11-0075"></a>
-
 <!-- gw-pages: 362,363 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 76 -->
@@ -852,8 +700,6 @@ Der wissenschaftliche Geist erzeugt eine bestimmte Art, wie man sich zu den Ding
 Von den Gebildeten und geistigen Arbeitern ist für die Kultur wenig zu befürchten. Die Ersetzung der religiösen Motive für kulturelles Benehmen durch andere weltliche würde bei ihnen geräuschlos vor sich gehen, überdies sind sie zum guten Teil selbst Kulturträger. Anders steht es um die große Masse der Ungebildeten, Unterdrückten, die allen Grund haben, Feinde der Kultur zu sein. Solange sie nicht erfahren, daß man nicht mehr an Gott glaubt, ist es gut. Aber sie erfahren es, unfehlbar, auch wenn diese meine Schrift nicht veröffentlicht wird. Und sie sind bereit, die Resultate des wissenschaftlichen Denkens anzunehmen, ohne daß sich in ihnen die Veränderung eingestellt hätte, welche das wissenschaftliche Denken beim Menschen herbeiführt. Besteht da nicht die Gefahr, daß die Kulturfeindschaft dieser Massen sich auf den schwachen Punkt stürzen wird, den sie an ihrer Zwangsherrin erkannt haben? Wenn man seinen Nebenmenschen nur darum nicht erschlagen darf, weil der liebe Gott es verboten hat und es in diesem oder jenem Leben schwer ahnden wird, man erfährt aber, es gibt keinen lieben Gott, man braucht sich vor seiner Strafe nicht zu fürchten, dann erschlägt man ihn gewiß unbedenklich und kann nur durch irdische Gewalt davon abgehalten werden. Also entweder strengste Niederhaltung dieser gefährlichen Massen, sorgsamste Absperrung von allen Gelegenheiten zur geistigen Erweckung oder gründliche Revision der Beziehung zwischen Kultur und Religion.
 
 <!-- id: freud-14-11-0118 -->
-
-<a id="freud-14-11-0118"></a>
 
 <!-- gw-pages: 363 -->
 <!-- gw-status: collated -->
@@ -864,8 +710,6 @@ Von den Gebildeten und geistigen Arbeitern ist für die Kultur wenig zu befürch
 
 <!-- id: freud-14-11-0077 -->
 
-<a id="freud-14-11-0077"></a>
-
 <!-- gw-pages: 363 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 78 -->
@@ -874,8 +718,6 @@ Von den Gebildeten und geistigen Arbeitern ist für die Kultur wenig zu befürch
 Man sollte meinen, daß der Ausführung dieses letzteren Vorschlags keine besonderen Schwierigkeiten im Wege stehen. Es ist richtig, daß man dann auf etwas verzichtet, aber man gewinnt vielleicht mehr und vermeidet eine große Gefahr. Aber man schreckt sich davor, als ob man dadurch die Kultur einer noch größeren Gefahr aussetzen würde. Als Sankt Bonifazius den von den Sachsen als heilig verehrten Baum umhieb, erwarteten die Umstehenden ein fürchterliches Ereignis als Folge des Frevels. Es traf nicht ein und die Sachsen nahmen die Taufe an.
 
 <!-- id: freud-14-11-0078 -->
-
-<a id="freud-14-11-0078"></a>
 
 <!-- gw-pages: 363,364 -->
 <!-- gw-status: collated -->
@@ -886,8 +728,6 @@ Wenn die Kultur das Gebot aufgestellt hat, den Nachbar nicht zu töten, den man 
 
 <!-- id: freud-14-11-0079 -->
 
-<a id="freud-14-11-0079"></a>
-
 <!-- gw-pages: 364,365 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 80 -->
@@ -896,8 +736,6 @@ Wenn die Kultur das Gebot aufgestellt hat, den Nachbar nicht zu töten, den man 
 Diese rationelle Begründung des Verbots zu morden teilen wir aber nicht mit, sondern wir behaupten, Gott habe das Verbot erlassen. Wir getrauen uns also seine Absichten zu erraten und finden, auch er will nicht, daß die Menschen einander ausrotten. Indem wir so verfahren, umkleiden wir das Kulturverbot mit einer ganz besonderen Feierlichkeit, riskieren aber dabei, daß wir dessen Befolgung von dem Glauben an Gott abhängig machen. Wenn wir diesen Schritt zurücknehmen, unseren Willen nicht mehr Gott zuschieben und uns mit der sozialen Begründung begnügen, haben wir zwar auf jene Verklärung des Kulturverbots verzichtet, aber auch seine Gefährdung vermieden. Wir gewinnen aber auch etwas anderes. Durch eine Art von Diffusion oder Infektion hat sich der Charakter der Heiligkeit, Unverletzlichkeit, der Jenseitigkeit möchte man sagen, von einigen wenigen großen Verboten auf alle weiteren kulturellen Einrichtungen, Gesetze und Verordnungen ausgebreitet. Diesen steht aber der Heiligenschein oft schlecht zu Gesicht; nicht nur, daß sie einander selbst entwerten, indem sie je nach Zeit und Örtlichkeit entgegengesetzte Entscheidungen treffen, sie tragen auch sonst alle Anzeichen menschlicher Unzulänglichkeit zur Schau. Man erkennt unter ihnen leicht, was nur Produkt einer kurzsichtigen Ängstlichkeit, Äußerung engherziger Interessen oder Folgerung aus unzureichenden Voraussetzungen sein kann. Die Kritik, die man an ihnen üben muß, setzt in unerwünschtem Maße auch den Respekt vor anderen, besser gerechtfertigten Kulturforderungen herab. Da es eine mißliche Aufgabe ist zu scheiden, was Gott selbst gefordert hat und was sich eher von der Autorität eines allvermögenden Parlaments oder eines hohen Magistrats ableitet, wäre es ein unzweifelhafter Vorteil, Gott überhaupt aus dem Spiele zu lassen und ehrlich den rein menschlichen Ursprung aller kulturellen Einrichtungen und Vorschriften einzugestehen. Mit der beanspruchten Heiligkeit würde auch die Starrheit und Unwandelbarkeit dieser Gebote und Gesetze fallen. Die Menschen könnten verstehen, daß diese geschaffen sind, nicht so sehr um sie zu beherrschen, sondern vielmehr um ihren Interessen zu dienen, sie würden ein freundlicheres Verhältnis zu ihnen gewinnen, sich anstatt ihrer Abschaffung nur ihre Verbesserung zum Ziel setzen. Dies wäre ein wichtiger Fortschritt auf dem Wege, der zur Versöhnung mit dem Druck der Kultur führt.
 
 <!-- id: freud-14-11-0080 -->
-
-<a id="freud-14-11-0080"></a>
 
 <!-- gw-pages: 365 -->
 <!-- gw-status: collated -->
@@ -908,8 +746,6 @@ Unser Plaidoyer für eine rein rationelle Begründung der Kulturvorschriften, al
 
 <!-- id: freud-14-11-0081 -->
 
-<a id="freud-14-11-0081"></a>
-
 <!-- gw-pages: 365,366 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 82 -->
@@ -918,8 +754,6 @@ Unser Plaidoyer für eine rein rationelle Begründung der Kulturvorschriften, al
 Aber jener Urvater ist nach Ausführungen, die ich hier nicht zu wiederholen brauche, das Urbild Gottes gewesen, das Modell, nach dem spätere Generationen die Gottesgestalt gebildet haben. Somit hat die religiöse Darstellung recht, Gott war wirklich an der Entstehung jenes Verbots beteiligt, sein Einfluß, nicht die Einsicht in die soziale Notwendigkeit hat es geschaffen. Und die Verschiebung des menschlichen Willens auf Gott ist vollberechtigt, die Menschen wußten ja, daß sie den Vater gewalttätig beseitigt hatten und in der Reaktion auf ihre Freveltat setzten sie sich vor, seinen Willen fortan zu respektieren. Die religiöse Lehre teilt uns also die historische Wahrheit mit, freilich in einer gewissen Umformung und Verkleidung; unsere rationelle Darstellung verleugnet sie.
 
 <!-- id: freud-14-11-0082 -->
-
-<a id="freud-14-11-0082"></a>
 
 <!-- gw-pages: 366,367 -->
 <!-- gw-status: collated -->
@@ -930,8 +764,6 @@ Wir bemerken jetzt, daß der Schatz der religiösen Vorstellungen nicht allein W
 
 <!-- id: freud-14-11-0083 -->
 
-<a id="freud-14-11-0083"></a>
-
 <!-- gw-pages: 367 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 84 -->
@@ -940,8 +772,6 @@ Wir bemerken jetzt, daß der Schatz der religiösen Vorstellungen nicht allein W
 Unser Verhalten sollte sich dann nach dem Vorbild eines verständigen Erziehers richten, der sich einer bevorstehenden Neugestaltung nicht widersetzt, sondern sie zu fördern und die Gewaltsamkeit ihres Durchbruchs einzudämmen sucht. Das Wesen der Religion ist mit dieser Analogie allerdings nicht erschöpft. Bringt sie einerseits Zwangseinschränkungen, wie nur eine individuelle Zwangsneurose, so enthält sie anderseits ein System von Wunschillusionen mit Verleugnung der Wirklichkeit, wie wir es isoliert nur bei einer Amentia, einer glückseligen halluzinatorischen Verworrenheit, finden. Es sind eben nur Vergleichungen, mit denen wir uns um das Verständnis des sozialen Phänomens bemühen, die Individualpathologie gibt uns kein vollwertiges Gegenstück dazu.
 
 <!-- id: freud-14-11-0084 -->
-
-<a id="freud-14-11-0084"></a>
 
 <!-- gw-pages: 367 -->
 <!-- gw-status: collated -->
@@ -952,8 +782,6 @@ Es ist wiederholt darauf hingewiesen worden (von mir und besonders von Th. Reik)
 
 <!-- id: freud-14-11-0085 -->
 
-<a id="freud-14-11-0085"></a>
-
 <!-- gw-pages: 367,368 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 86 -->
@@ -962,8 +790,6 @@ Es ist wiederholt darauf hingewiesen worden (von mir und besonders von Th. Reik)
 Die Erkenntnis des historischen Werts gewisser religiöser Lehren steigert unseren Respekt vor ihnen, macht aber unseren Vorschlag, sie aus der Motivierung der kulturellen Vorschriften zurückzuziehen, nicht wertlos. Im Gegenteil! Mit Hilfe dieser historischen Reste hat sich uns die Auffassung der religiösen Lehrsätze als gleichsam neurotischer Relikte ergeben und nun dürfen wir sagen, es ist wahrscheinlich an der Zeit, wie in der analytischen Behandlung des Neurotikers die Erfolge der Verdrängung durch die Ergebnisse der rationellen Geistesarbeit zu ersetzen. Daß es bei dieser Umarbeitung nicht beim Verzicht auf die feierliche Verklärung der kulturellen Vorschriften bleiben wird, daß eine allgemeine Revision derselben für viele die Aufhebung zur Folge haben muß, ist vorauszusehen, aber kaum zu bedauern. Die uns gestellte Aufgabe der Versöhnung der Menschen mit der Kultur wird auf diesem Wege weitgehend gelöst werden. Um den Verzicht auf die historische Wahrheit bei rationeller Motivierung der Kulturvorschriften darf es uns nicht leid tun. Die Wahrheiten, welche die religiösen Lehren enthalten, sind doch so entstellt und systematisch verkleidet, daß die Masse der Menschen sie nicht als Wahrheit erkennen kann. Es ist ein ähnlicher Fall, wie wenn wir dem Kind erzählen, daß der Storch die Neugebornen bringt. Auch damit sagen wir die Wahrheit in symbolischer Verhüllung, denn wir wissen, was der große Vogel bedeutet. Aber das Kind weiß es nicht, es hört nur den Anteil der Entstellung heraus, hält sich für betrogen, und wir wissen, wie oft sein Mißtrauen gegen die Erwachsenen und seine Widersetzlichkeit gerade an diesen Eindruck anknüpft. Wir sind zur Überzeugung gekommen, daß es besser ist, die Mitteilung solcher symbolischer Verschleierungen der Wahrheit zu unterlassen und dem Kind die Kenntnis der realen Verhältnisse in Anpassung an seine intellektuelle Stufe nicht zu versagen.
 
 <!-- id: freud-14-11-0119 -->
-
-<a id="freud-14-11-0119"></a>
 
 <!-- gw-pages: 368 -->
 <!-- gw-status: collated -->
@@ -974,8 +800,6 @@ Die Erkenntnis des historischen Werts gewisser religiöser Lehren steigert unser
 
 <!-- id: freud-14-11-0087 -->
 
-<a id="freud-14-11-0087"></a>
-
 <!-- gw-pages: 368,369 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 88 -->
@@ -984,8 +808,6 @@ Die Erkenntnis des historischen Werts gewisser religiöser Lehren steigert unser
 „Sie gestatten sich Widersprüche, die schwer miteinander zu vereinbaren sind. Zuerst behaupten Sie, eine Schrift wie die Ihrige sei ganz ungefährlich. Niemand werde sich durch solche Erörterungen seinen religiösen Glauben rauben lassen. Da es aber doch Ihre Absicht ist, diesen Glauben zu stören, wie sich später herausstellt, darf man fragen: warum veröffentlichen Sie sie eigentlich? An einer anderen Stelle geben Sie aber doch zu, daß es gefährlich, ja sogar sehr gefährlich werden kann, wenn jemand erfährt, daß man nicht mehr an Gott glaubt. Er war bis dahin gefügig und nun wirft er den Gehorsam gegen die Kulturvorschriften beiseite. Ihr ganzes Argument, daß die religiöse Motivierung der Kulturgebote eine Gefahr für die Kultur bedeute, ruht ja auf der Annahme, daß der Gläubige zum Ungläubigen gemacht werden kann, das ist doch ein voller Widerspruch."
 
 <!-- id: freud-14-11-0088 -->
-
-<a id="freud-14-11-0088"></a>
 
 <!-- gw-pages: 369 -->
 <!-- gw-status: collated -->
@@ -996,8 +818,6 @@ Die Erkenntnis des historischen Werts gewisser religiöser Lehren steigert unser
 
 <!-- id: freud-14-11-0089 -->
 
-<a id="freud-14-11-0089"></a>
-
 <!-- gw-pages: 369 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 90 -->
@@ -1006,8 +826,6 @@ Die Erkenntnis des historischen Werts gewisser religiöser Lehren steigert unser
 „Übrigens, haben Sie nichts aus der Geschichte gelernt? Ein solcher Versuch, die Religion durch die Vernunft ablösen zu lassen, ist ja schon einmal gemacht worden, offiziell und in großem Stil. Sie erinnern sich doch an die französische Revolution und Robespierre? Aber auch an die Kurzlebigkeit und klägliche Erfolglosigkeit des Experiments. Es wird jetzt in Rußland wiederholt, wir brauchen nicht neugierig zu sein, wie es ausgehen wird. Meinen Sie nicht, daß wir annehmen dürfen, der Mensch kann die Religion nicht entbehren?“
 
 <!-- id: freud-14-11-0090 -->
-
-<a id="freud-14-11-0090"></a>
 
 <!-- gw-pages: 369 -->
 <!-- gw-status: collated -->
@@ -1018,8 +836,6 @@ Die Erkenntnis des historischen Werts gewisser religiöser Lehren steigert unser
 
 <!-- id: freud-14-11-0091 -->
 
-<a id="freud-14-11-0091"></a>
-
 <!-- gw-pages: 369,370 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 92 -->
@@ -1028,8 +844,6 @@ Die Erkenntnis des historischen Werts gewisser religiöser Lehren steigert unser
 Der Anschein des Widerspruchs ist wahrscheinlich entstanden, weil ich komplizierte Dinge zu eilig behandelt habe. Einiges können wir nachholen. Ich behaupte noch immer, daß meine Schrift in einer Hinsicht ganz ungefährlich ist. Kein Glaubender wird sich durch diese oder ähnliche Argumente in seinem Glauben beirren lassen. Ein Glaubender hat bestimmte zärtliche Bindungen an die Inhalte der Religion. Es gibt gewiß ungezählt viele Andere, die nicht in demselben Sinne gläubig sind. Sie sind den Kulturvorschriften gehorsam, weil sie sich durch die Drohungen der Religion einschüchtern lassen, und sie fürchten die Religion, solange sie dieselbe für ein Stück der sie einschränkenden Realität halten müssen. Diese sind es, die losbrechen, sobald sie den Glauben an ihren Realitätswert aufgeben dürfen, aber auch darauf haben Argumente keinen Einfluß. Sie hören auf, die Religion zu fürchten, wenn sie merken, daß auch andere sie nicht fürchten, und von ihnen habe ich behauptet, daß sie vom Niedergang des religiösen Einflusses erfahren würden, auch wenn ich meine Schrift nicht publizierte.
 
 <!-- id: freud-14-11-0092 -->
-
-<a id="freud-14-11-0092"></a>
 
 <!-- gw-pages: 370,371 -->
 <!-- gw-status: collated -->
@@ -1040,8 +854,6 @@ Ich glaube aber, Sie legen selbst mehr Wert auf den anderen Widerspruch, den Sie
 
 <!-- id: freud-14-11-0093 -->
 
-<a id="freud-14-11-0093"></a>
-
 <!-- gw-pages: 371,372 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 94 -->
@@ -1050,8 +862,6 @@ Ich glaube aber, Sie legen selbst mehr Wert auf den anderen Widerspruch, den Sie
 Aber ich will meinen Eifer ermäßigen und die Möglichkeit zugestehen, daß auch ich einer Illusion nachjage. Vielleicht ist die Wirkung des religiösen Denkverbots nicht so arg wie ich's annehme, vielleicht stellt es sich heraus, daß die menschliche Natur dieselbe bleibt, auch wenn man die Erziehung nicht zur Unterwerfung unter die Religion mißbraucht. Ich weiß es nicht und Sie können es auch nicht wissen. Nicht nur die großen Probleme dieses Lebens scheinen derzeit unlösbar, sondern auch viele geringere Fragen sind schwer zu entscheiden. Aber gestehen Sie mir zu, daß hier eine Berechtigung für eine Zukunftshoffnung vorhanden ist, daß vielleicht ein Schatz zu heben ist, der die Kultur bereichern kann, daß es sich der Mühe lohnt, den Versuch einer irreligiösen Erziehung zu unternehmen. Fällt er unbefriedigend aus, so bin ich bereit, die Reform aufzugeben und zum früheren, rein deskriptiven Urteil zurückzukehren: der Mensch ist ein Wesen von schwacher Intelligenz, das von seinen Triebwünschen beherrscht wird.
 
 <!-- id: freud-14-11-0094 -->
-
-<a id="freud-14-11-0094"></a>
 
 <!-- gw-pages: 372 -->
 <!-- gw-status: collated -->
@@ -1062,8 +872,6 @@ In einem anderen Punkte stimme ich Ihnen ohne Rückhalt bei. Es ist gewiß ein u
 
 <!-- id: freud-14-11-0095 -->
 
-<a id="freud-14-11-0095"></a>
-
 <!-- gw-pages: 372,373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 96 -->
@@ -1072,8 +880,6 @@ In einem anderen Punkte stimme ich Ihnen ohne Rückhalt bei. Es ist gewiß ein u
 Ich widerspreche Ihnen also, wenn Sie weiter folgern, daß der Mensch überhaupt den Trost der religiösen Illusion nicht entbehren kann, daß er ohne sie die Schwere des Lebens, die grausame Wirklichkeit, nicht ertragen würde. Ja, der Mensch nicht, dem Sie das süße — oder bittersüße — Gift von Kindheit an eingeflößt haben. Aber der andere, der nüchtern aufgezogen wurde? Vielleicht braucht der, der nicht an der Neurose leidet, auch keine Intoxikation, um sie zu betäuben. Gewiß wird der Mensch sich dann in einer schwierigen Situation befinden, er wird sich seine ganze Hilflosigkeit, seine Geringfügigkeit im Getriebe der Welt eingestehen müssen, nicht mehr der Mittelpunkt der Schöpfung, nicht mehr das Objekt zärtlicher Fürsorge einer gütigen Vorsehung, Er wird in derselben Lage sein wie das Kind, welches das Vaterhaus verlassen hat, in dem es ihm so warm und behaglich war. Aber nicht wahr, der Infantilismus ist dazu bestimmt, überwunden zu werden? Der Mensch kann nicht ewig Kind bleiben, er muß endlich hinaus, ins „feindliche Leben“. Man darf das „die Erziehung zur Realität“ heißen, brauche ich Ihnen noch zu verraten, daß es die einzige Absicht meiner Schrift ist, auf die Notwendigkeit dieses Fortschritts aufmerksam zu machen?
 
 <!-- id: freud-14-11-0096 -->
-
-<a id="freud-14-11-0096"></a>
 
 <!-- gw-pages: 373,374 -->
 <!-- gw-status: collated -->
@@ -1084,8 +890,6 @@ Sie fürchten wahrscheinlich, er wird die schwere Probe nicht bestehen? Nun, las
 
 <!-- id: freud-14-11-0097 -->
 
-<a id="freud-14-11-0097"></a>
-
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 98 -->
@@ -1094,8 +898,6 @@ Sie fürchten wahrscheinlich, er wird die schwere Probe nicht bestehen? Nun, las
 Den Himmel überlassen wir
 
 <!-- id: freud-14-11-0098 -->
-
-<a id="freud-14-11-0098"></a>
 
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
@@ -1106,8 +908,6 @@ Den Engeln und den Spatzen.
 
 <!-- id: freud-14-11-0120 -->
 
-<a id="freud-14-11-0120"></a>
-
 <!-- gw-pages: 374 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 100 -->
@@ -1116,8 +916,6 @@ Den Engeln und den Spatzen.
 ## X
 
 <!-- id: freud-14-11-0100 -->
-
-<a id="freud-14-11-0100"></a>
 
 <!-- gw-pages: 374,375 -->
 <!-- gw-status: collated -->
@@ -1128,8 +926,6 @@ Den Engeln und den Spatzen.
 
 <!-- id: freud-14-11-0101 -->
 
-<a id="freud-14-11-0101"></a>
-
 <!-- gw-pages: 375,376 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 102 -->
@@ -1138,8 +934,6 @@ Den Engeln und den Spatzen.
 „Nun sollen Sie sich nicht verwundern, wenn ich für die Beibehaltung des religiösen Lehrsystems als Grundlage der Erziehung und des menschlichen Zusammenlebens eintrete. Es ist ein praktisches Problem, nicht eine Frage des Realitätswerts. Da wir im Interesse der Erhaltung unserer Kultur mit der Beeinflussung des Einzelnen nicht warten können, bis er kulturreif geworden ist, — viele würden es überhaupt niemals werden, — da wir genötigt sind, dem Heranwachsenden irgendein System von Lehren aufzudrängen, das bei ihm als der Kritik entzogene Voraussetzung wirken soll, erscheint mir das religiöse System dazu als das weitaus geeignetste. Natürlich gerade wegen seiner wunscherfüllenden und tröstenden Kraft, an der Sie die ‚Illusion‘ erkannt haben wollen. Angesichts der Schwierigkeiten etwas von der Realität zu erkennen, ja der Zweifel, ob dies uns überhaupt möglich ist, wollen wir doch nicht übersehen, daß auch die menschlichen Bedürfnisse ein Stück der Realität sind, und zwar ein wichtiges, eines, das uns besonders nahe angeht."
 
 <!-- id: freud-14-11-0102 -->
-
-<a id="freud-14-11-0102"></a>
 
 <!-- gw-pages: 376 -->
 <!-- gw-status: collated -->
@@ -1150,8 +944,6 @@ Den Engeln und den Spatzen.
 
 <!-- id: freud-14-11-0103 -->
 
-<a id="freud-14-11-0103"></a>
-
 <!-- gw-pages: 376,377 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 104 -->
@@ -1161,8 +953,6 @@ Sie sollen mich nicht für Ihre Kritik unzugänglich finden. Ich weiß, wie schw
 
 <!-- id: freud-14-11-0104 -->
 
-<a id="freud-14-11-0104"></a>
-
 <!-- gw-pages: 377,378 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 105 -->
@@ -1171,8 +961,6 @@ Sie sollen mich nicht für Ihre Kritik unzugänglich finden. Ich weiß, wie schw
 Und bei zwei Punkten muß ich noch verweilen. Erstens, die Schwäche meiner Position bedeutet keine Stärkung der Ihrigen. Ich meine, Sie verteidigen eine verlorene Sache. Wir mögen noch so oft betonen, der menschliche Intellekt sei kraftlos im Vergleich zum menschlichen Triebleben, und Recht damit haben. Aber es ist doch etwas Besonderes um diese Schwäche; die Stimme des Intellekts ist leise, aber sie ruht nicht, ehe sie sich Gehör geschafft hat. Am Ende, nach unzählig oft wiederholten Abweisungen, findet sie es doch. Dies ist einer der wenigen Punkte, in denen man für die Zukunft der Menschheit optimistisch sein darf, aber er bedeutet an sich nicht wenig. An ihn kann man noch andere Hoffnungen anknüpfen. Der Primat des Intellekts liegt gewiß in weiter, weiter, aber wahrscheinlich doch nicht in unendlicher Ferne. Und da er sich voraussichtlich dieselben Ziele setzen wird, deren Verwirklichung Sie von Ihrem Gott erwarten — in menschlicher Ermäßigung natürlich, soweit die äußere Realität, die Ἀνάγκη, es gestattet —: die Menschenliebe und die Einschränkung des Leidens, dürfen wir uns sagen, daß unsere Gegnerschaft nur eine einstweilige ist, keine unversöhnliche. Wir erhoffen dasselbe, aber Sie sind ungeduldiger, anspruchsvoller und — warum soll ich es nicht sagen? — selbstsüchtiger als ich und die Meinigen. Sie wollen die Seligkeit gleich nach dem Tod beginnen lassen, verlangen von ihr das Unmögliche und wollen den Anspruch der Einzelpersonen nicht aufgeben. Unser Gott Λόγος[²](#freud-14-11-0121) wird von diesen Wünschen verwirklichen, was die Natur außer uns gestattet, aber sehr allmählich, erst in unabsehbarer Zukunft und für neue Menschenkinder. Eine Entschädigung für uns, die wir schwer am Leben leiden, verspricht er nicht. Auf dem Wege zu diesem fernen Ziel müssen Ihre religiösen Lehren fallen gelassen werden, gleichgiltig ob die ersten Versuche mißlingen, gleichgiltig ob sich die ersten Ersatzbildungen als haltlos erweisen. Sie wissen warum; auf die Dauer kann der Vernunft und der Erfahrung nichts widerstehen, und der Widerspruch der Religion gegen beide ist allzu greifbar. Auch die geläuterten religiösen Ideen können sich diesem Schicksal nicht entziehen, solange sie noch etwas vom Trostgehalt der Religion retten wollen. Freilich, wenn sie sich auf die Behauptung eines höheren geistigen Wesens einschränken, dessen Eigenschaften unbestimmbar, dessen Absichten unerkennbar sind, dann sind sie gegen den Einspruch der Wissenschaft gefeit, dann werden sie aber auch vom Interesse der Menschen verlassen.
 
 <!-- id: freud-14-11-0121 -->
-
-<a id="freud-14-11-0121"></a>
 
 <!-- gw-pages: 378 -->
 <!-- gw-status: collated -->
@@ -1186,8 +974,6 @@ Und bei zwei Punkten muß ich noch verweilen. Erstens, die Schwäche meiner Posi
 
 <!-- id: freud-14-11-0105 -->
 
-<a id="freud-14-11-0105"></a>
-
 <!-- gw-pages: 378 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1197,8 +983,6 @@ Und zweitens: Beachten Sie die Verschiedenheit Ihres und meines Verhaltens gegen
 
 <!-- id: freud-14-11-0106 -->
 
-<a id="freud-14-11-0106"></a>
-
 <!-- gw-pages: 378,379,380 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 108 -->
@@ -1207,8 +991,6 @@ Und zweitens: Beachten Sie die Verschiedenheit Ihres und meines Verhaltens gegen
 Die vom Druck der religiösen Lehren befreite Erziehung wird vielleicht nicht viel am psychologischen Wesen des Menschen ändern, unser Gott Λόγος ist vielleicht nicht sehr allmächtig, kann nur einen kleinen Teil von dem erfüllen, was seine Vorgänger versprochen haben. Wenn wir es einsehen müssen, werden wir es in Ergebung hinnehmen. Das Interesse an Welt und Leben werden wir darum nicht verlieren, denn wir haben an einer Stelle einen sicheren Anhalt, der Ihnen fehlt. Wir glauben daran, daß es der wissenschaftlichen Arbeit möglich ist, etwas über die Realität der Welt zu erfahren, wodurch wir unsere Macht steigern und wonach wir unser Leben einrichten können. Wenn dieser Glaube eine Illusion ist, dann sind wir in derselben Lage wie Sie, aber die Wissenschaft hat uns durch zahlreiche und bedeutsame Erfolge den Beweis erbracht, daß sie keine Illusion ist. Sie hat viele offene und noch mehr verkappte Feinde unter denen, die ihr nicht verzeihen können, daß sie den religiösen Glauben entkräftet hat und ihn zu stürzen droht. Man wirft ihr vor, wie wenig sie uns gelehrt und wie unvergleichlich mehr sie im Dunkel gelassen hat. Aber dabei vergißt man, wie jung sie ist, wie beschwerlich ihre Anfänge waren und wie verschwindend klein der Zeitraum, seitdem der menschliche Intellekt für ihre Aufgaben erstarkt ist. Fehlen wir nicht alle darin, daß wir unseren Urteilen zu kurze Zeiträume zugrunde legen? Wir sollten uns an den Geologen ein Beispiel nehmen. Man beklagt sich über die Unsicherheit der Wissenschaft, daß sie heute als Gesetz verkündet, was die nächste Generation als Irrtum erkennt und durch ein neues Gesetz von ebenso kurzer Geltungsdauer ablöst. Aber das ist ungerecht und zum Teil unwahr. Die Wandlungen der wissenschaftlichen Meinungen sind Entwicklung, Fortschritt und nicht Umsturz. Ein Gesetz, das man zunächst für unbedingt giltig gehalten hat, erweist sich als Spezialfall einer umfassenderen Gesetzmäßigkeit oder wird eingeschränkt durch ein anderes Gesetz, das man erst später kennen lernt; eine rohe Annäherung an die Wahrheit wird ersetzt durch eine sorgfältiger angepaßte, die ihrerseits wieder eine weitere Vervollkommnung erwartet. Auf verschiedenen Gebieten hat man eine Phase der Forschung noch nicht überwunden, in der man Annahmen versucht, die man bald als unzulänglich verwerfen muß; auf anderen gibt es aber bereits einen gesicherten und fast unveränderlichen Kern von Erkenntnis. Man hat endlich versucht, die wissenschaftliche Bemühung radikal zu entwerten durch die Erwägung, daß sie, an die Bedingungen unserer eigenen Organisation gebunden, nichts anderes als subjektive Ergebnisse liefern kann, während ihr die wirkliche Natur der Dinge außer uns unzugänglich bleibt. Dabei setzt man sich über einige Momente hinweg, die für die Auffassung der wissenschaftlichen Arbeit entscheidend sind, daß unsere Organisation, d. h. unser seelischer Apparat, eben im Bemühen um die Erkundung der Außenwelt entwickelt worden ist, also ein Stück Zweckmäßigkeit in seiner Struktur realisiert haben muß, daß er selbst ein Bestandteil jener Welt ist, die wir erforschen sollen, und daß er solche Erforschung sehr wohl zuläßt, daß die Aufgabe der Wissenschaft voll umschrieben ist, wenn wir sie darauf einschränken zu zeigen, wie uns die Welt infolge der Eigenart unserer Organisation erscheinen muß, daß die endlichen Resultate der Wissenschaft gerade wegen der Art ihrer Erwerbung nicht nur durch unsere Organisation bedingt sind, sondern auch durch das, was auf diese Organisation gewirkt hat, und endlich, daß das Problem einer Weltbeschaffenheit ohne Rücksicht auf unseren wahrnehmenden seelischen Apparat eine leere Abstraktion ist, ohne praktisches Interesse.
 
 <!-- id: freud-14-11-0107 -->
-
-<a id="freud-14-11-0107"></a>
 
 <!-- gw-pages: 380 -->
 <!-- gw-status: collated -->

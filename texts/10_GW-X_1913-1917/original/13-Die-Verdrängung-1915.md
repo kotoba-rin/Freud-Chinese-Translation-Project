@@ -14,8 +14,6 @@ GW X, 247–261 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n25
 
 <!-- id: freud-10-13-0001 -->
 
-<a id="freud-10-13-0001"></a>
-
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 247–261 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n25
 Es kann das Schicksal einer Triebregung: werden, daß sie auf Widerstände stößt, welche sie unwirksam machen wollen. Unter Bedingungen, deren nähere Untersuchung uns bevorsteht, gelangt sie dann in den Zustand der Verdrängung. Handelte es sich um die Wirkung eines äußeren Reizes, so wäre offenbar die Flucht das geeignete Mittel. Im Falle des Triebes kann die Flucht nichts nützen, denn das Ich kann sich nicht selbst entfliehen. Später einmal wird in der Urteilsverwerfung (Verurteilung) ein gutes Mittel gegen die Triebregung gefunden werden. Eine Vorstufe der Verurteilung, ein Mittelding zwischen Flucht und Verurteilung ist die Verdrängung, deren Begriff in der Zeit vor den psychoanalytischen Studien nicht aufgestellt werden konnte.
 
 <!-- id: freud-10-13-0002 -->
-
-<a id="freud-10-13-0002"></a>
 
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Die Möglichkeit einer Verdrängung ist theoretisch nicht leicht abzuleiten. War
 
 <!-- id: freud-10-13-0003 -->
 
-<a id="freud-10-13-0003"></a>
-
 <!-- gw-pages: 248,249 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Die Möglichkeit einer Verdrängung ist theoretisch nicht leicht abzuleiten. War
 Wir können zur besseren Abgrenzung der Verdrängung einige andere Triebsituationen in Erörterung ziehen. Es kann vorkommen, daß sich ein äußerer Reiz, z. B. dadurch, daß er ein Organ anätzt und zerstört, verinnerlicht und so eine neue Quelle beständiger Erregung und Spannungsvermehrung ergibt. Er erwirbt damit eine weitgehende Ähnlichkeit mit einem Trieb. Wir wissen, daß wir diesen Fall als Schmerz empfinden. Das Ziel dieses Pseudotriebes ist aber nur das Aufhören der Organveränderung und der mit ihr verbundenen Unlust. Andere, direkte Lust kann aus dem Aufhören des Schmerzes nicht gewonnen werden. Der Schmerz ist auch imperativ; er unterliegt nur noch der Einwirkung einer toxischen Aufhebung und der Beeinflussung durch psychische Ablenkung.
 
 <!-- id: freud-10-13-0004 -->
-
-<a id="freud-10-13-0004"></a>
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Der Fall des Schmerzes ist zu wenig durchsichtig, um etwas für unsere Absicht z
 
 <!-- id: freud-10-13-0005 -->
 
-<a id="freud-10-13-0005"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Der Fall des Schmerzes ist zu wenig durchsichtig, um etwas für unsere Absicht z
 Der Fall der Verdrängung ist also gewiß nicht gegeben, wenn die Spannung infolge von Unbefriedigung einer Triebregung unerträglich groß wird. Was dem Organismus an Abwehrmitteln gegen diese Situation gegeben ist, muß in anderem Zusammenhang erörtert werden.
 
 <!-- id: freud-10-13-0006 -->
-
-<a id="freud-10-13-0006"></a>
 
 <!-- gw-pages: 249,250 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Halten wir uns lieber an die klinische Erfahrung, wie sie uns in der psychoanaly
 
 <!-- id: freud-10-13-0007 -->
 
-<a id="freud-10-13-0007"></a>
-
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Halten wir uns lieber an die klinische Erfahrung, wie sie uns in der psychoanaly
 Wir meinen jetzt auch, Verdrängung und Unbewußtes seien in so großem Ausmaße korrelativ, daß wir die Vertiefung in das Wesen der Verdrängung aufschieben müssen, bis wir mehr von dem Aufbau des psychischen Instanzenzuges und der Differenzierung von Unbewußt und Bewußt erfahren haben. Vorher können wir nur noch einige klinisch erkannte Charaktere der Verdrängung in rein deskriptiver Weise zusammenstellen, auf die Gefahr hin, vieles anderwärts Gesagte ungeändert zu wiederholen.
 
 <!-- id: freud-10-13-0008 -->
-
-<a id="freud-10-13-0008"></a>
 
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Wir haben also Grund, eine Urverdrängung anzunehmen, eine erste Phase der Verdr
 
 <!-- id: freud-10-13-0009 -->
 
-<a id="freud-10-13-0009"></a>
-
 <!-- gw-pages: 250,251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Wir haben also Grund, eine Urverdrängung anzunehmen, eine erste Phase der Verdr
 Die zweite Stufe der Verdrängung, die eigentliche Verdrängung, betrifft psychische Abkömmlinge der verdrängten Repräsentanz, oder solche Gedankenzüge, die, anderswoher stammend, in assoziative Beziehung zu ihr geraten sind. Wegen dieser Beziehung erfahren diese Vorstellungen dasselbe Schicksal wie das Urverdrängte. Die eigentliche Verdrängung ist also ein Nachdrängen. Man tut übrigens unrecht, wenn man nur die Abstoßung hervorhebt, die vom Bewußten her auf das zu Verdrängende wirkt. Es kommt ebensosehr die Anziehung in Betracht, welche das Urverdrängte auf alles ausübt, womit es sich in Verbindung setzen kann. Wahrscheinlich würde die Verdrängungstendenz ihre Absicht nicht erreichen, wenn diese Kräfte nicht zusammenwirkten, wenn es nicht ein vorher Verdrängtes gäbe, welches das vom Bewußten Abgestoßene aufzunehmen bereit wäre.
 
 <!-- id: freud-10-13-0010 -->
-
-<a id="freud-10-13-0010"></a>
 
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Unter dem Einfluß des Studiums der Psychoneurosen, welches uns die bedeutsamen 
 
 <!-- id: freud-10-13-0011 -->
 
-<a id="freud-10-13-0011"></a>
-
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Unter dem Einfluß des Studiums der Psychoneurosen, welches uns die bedeutsamen 
 Die Psychoanalyse kann uns noch anderes zeigen, was für das Verständnis der Wirkungen der Verdrängung bei den Psychoneurosen bedeutsam ist. Z. B., daß die Triebrepräsentanz sich ungestörter und reichhaltiger entwickelt, wenn sie durch die Verdrängung dem bewußten Einfluß entzogen ist. Sie wuchert dann sozusagen im Dunkeln und findet extreme Ausdrucksformen, welche, wenn sie dem Neurotiker übersetzt und vorgehalten werden, ihm nicht nur fremd erscheinen müssen, sondern ihn auch durch die Vorspiegelung einer außerordentlichen und gefährlichen Triebstärke schrecken. Diese täuschende Triebstärke ist das Ergebnis einer ungehemmten Entfaltung in der Phantasie und der Aufstauung infolge versagter Befriedigung. Daß dieser letztere Erfolg an die Verdrängung geknüpft ist, weist darauf hin, worin wir ihre eigentliche Bedeutung zu suchen haben.
 
 <!-- id: freud-10-13-0012 -->
-
-<a id="freud-10-13-0012"></a>
 
 <!-- gw-pages: 251,252 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Indem wir aber noch zur Gegenansicht zurückkehren, stellen wir fest, es sei nic
 
 <!-- id: freud-10-13-0013 -->
 
-<a id="freud-10-13-0013"></a>
-
 <!-- gw-pages: 252,253 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Indem wir aber noch zur Gegenansicht zurückkehren, stellen wir fest, es sei nic
 Wie weit die Entstellung und Entfernung vom Verdrängten gehen muß, bis der Widerstand des Bewußten aufgehoben ist, läßt sich allgemein nicht angeben. Es findet dabei eine feine Abwägung statt, deren Spiel uns verdeckt ist, deren Wirkungsweise uns aber erraten läßt, es handle sich darum, vor einer bestimmten Intensität der Besetzung des Unbewußten haltzumachen, mit deren Überschreitung es zur Befriedigung durchdringen würde. Die Verdrängung arbeitet also höchst individuell; jeder einzelne Abkömmling des Verdrängten kann sein besonderes Schicksal haben; ein wenig mehr oder weniger von Entstellung macht, daß der ganze Erfolg umschlägt. In demselben Zusammenhang ist auch zu begreifen, daß die bevorzugten Objekte der Menschen, ihre Ideale, aus denselben Wahrnehmungen und Erlebnissen stammen wie die von ihnen am meisten verabscheuten, und sich ursprünglich nur durch geringe Modifikationen voneinander unterscheiden. Ja, es kann, wie wir’s bei der Entstehung des Fetisch gefunden haben, die ursprüngliche Triebrepräsentanz in zwei Stücke zerlegt worden sein, von denen das eine der Verdrängung verfiel, während der Rest, gerade wegen dieser innigen Verknüpftheit, das Schicksal der Idealisierung erfuhr.
 
 <!-- id: freud-10-13-0014 -->
-
-<a id="freud-10-13-0014"></a>
 
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ Dasselbe, was ein Mehr oder Weniger an Entstellung leistet, kann auch sozusagen 
 
 <!-- id: freud-10-13-0015 -->
 
-<a id="freud-10-13-0015"></a>
-
 <!-- gw-pages: 253,254 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Dasselbe, was ein Mehr oder Weniger an Entstellung leistet, kann auch sozusagen 
 Erfahrungen dieser Art reichen aber hin, uns auf weitere Charaktere der Verdrängung aufmerksam zu machen. Sie ist nicht nur, wie eben ausgeführt, individuell, sondern auch im hohen Grade mobil. Man darf sich den Verdrängungsvorgang nicht wie ein einmaliges Geschehen mit Dauererfolg vorstellen, etwa wie wenn man etwas Lebendes erschlagen hat, was von da an tot ist; sondern die Verdrängung erfordert einen anhaltenden Kraftaufwand, mit dessen Unterlassung ihr Erfolg in Frage gestellt wäre, so daß ein neuerlicher Verdrängungsakt notwendig würde. Wir dürfen uns vorstellen, daß das Verdrängte einen kontinuierlichen Druck in der Richtung zum Bewußten hin ausübt, dem durch unausgesetzten Gegendruck das Gleichgewicht gehalten werden muß. Die Erhaltung einer Verdrängung setzt also eine beständige Kraftausgabe voraus und ihre Aufhebung bedeutet ökonomisch eine Ersparung. Die Mobilität der Verdrängung findet übrigens auch einen Ausdruck in den psychischen Charakteren des Schlafzustandes, welcher allein die Traumbildung ermöglicht. Mit dem Erwachen werden die eingezogenen Verdrängungsbesetzungen wieder ausgeschickt.
 
 <!-- id: freud-10-13-0016 -->
-
-<a id="freud-10-13-0016"></a>
 
 <!-- gw-pages: 254 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Wir dürfen endlich nicht vergessen, daß wir von einer Triebregung erst sehr we
 
 <!-- id: freud-10-13-0017 -->
 
-<a id="freud-10-13-0017"></a>
-
 <!-- gw-pages: 254,255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -201,8 +167,6 @@ In den bisherigen Erörterungen behandelten wir die Verdrängung einer Triebrepr
 
 <!-- id: freud-10-13-0018 -->
 
-<a id="freud-10-13-0018"></a>
-
 <!-- gw-pages: 255,256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -211,8 +175,6 @@ In den bisherigen Erörterungen behandelten wir die Verdrängung einer Triebrepr
 Gern würden wir über beiderlei Schicksale etwas allgemeines aussagen wollen. Dies wird uns auch nach einiger Orientierung möglich. Das allgemeine Schicksal der den Trieb repräsentierenden Vorstellung kann nicht leicht etwas anderes sein, als daß sie aus dem Bewußten verschwindet, wenn sie früher bewußt war, oder vom Bewußtsein abgehalten wird, wenn sie im Begriffe war, bewußt zu werden. Der Unterschied ist nicht mehr bedeutsam; er kommt etwa darauf hinaus, ob ich einen unliebsamen Gast aus meinem Salon hinausbefördere oder aus meinem Vorzimmer oder ihn, nachdem ich ihn erkannt habe, überhaupt nicht über die Schwelle der Wohnungstür treten lasse.[¹](#freud-10-13-0029) Das Schicksal des quantitativen Faktors der Triebrepräsentanz kann ein dreifaches sein, wie uns eine flüchtige Übersicht über die in der Psychoanalyse gemachten Erfahrungen lehrt: Der Trieb wird entweder ganz unterdrückt, so daß man nichts von ihm auffindet, oder er kommt als irgendwie qualitativ gefärbter Affekt zum Vorschein, oder er wird in Angst verwandelt. Die beiden letzteren Möglichkeiten stellen uns die Aufgabe, die Umsetzung der psychischen Energien der Triebe in Affekte und ganz besonders in Angst als neues Triebschicksal ins Auge zu fassen.
 
 <!-- id: freud-10-13-0029 -->
-
-<a id="freud-10-13-0029"></a>
 
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
@@ -226,8 +188,6 @@ Gern würden wir über beiderlei Schicksale etwas allgemeines aussagen wollen. D
 
 <!-- id: freud-10-13-0019 -->
 
-<a id="freud-10-13-0019"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -236,8 +196,6 @@ Gern würden wir über beiderlei Schicksale etwas allgemeines aussagen wollen. D
 Wir erinnern uns, daß Motiv und Absicht der Verdrängung nichts anderes als die Vermeidung von Unlust war. Daraus folgt, daß das Schicksal des Affektbetrags der Repräsentanz bei weitem wichtiger ist als das der Vorstellung, und daß dies über die Beurteilung des Verdrängungsvorganges entscheidet. Gelingt es einer Verdrängung nicht, die Entstehung von Unlustempfindungen oder Angst zu verhüten, so dürfen wir sagen, sie sei mißglückt, wenngleich sie ihr Ziel an dem Vorstellungsanteil erreicht haben mag. Natürlich wird die mißglückte Verdrängung mehr Anspruch auf unser Interesse erheben als die etwa geglückte, die sich zumeist unserem Studium entziehen wird.
 
 <!-- id: freud-10-13-0020 -->
-
-<a id="freud-10-13-0020"></a>
 
 <!-- gw-pages: 256,257 -->
 <!-- gw-status: collated -->
@@ -248,8 +206,6 @@ Wir wollen nun Einblick in den Mechanismus des Verdrängungsvorganges gewinnen u
 
 <!-- id: freud-10-13-0021 -->
 
-<a id="freud-10-13-0021"></a>
-
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -258,8 +214,6 @@ Wir wollen nun Einblick in den Mechanismus des Verdrängungsvorganges gewinnen u
 Es ist klar. daß die Spekulation hier weiter nichts zu suchen hat, sondern’ durch die sorgfältige Analyse der bei den einzelnen Neurosen zu beobachtenden Erfolge der Verdrängung abgelöst werden muß. Ich muß aber den Vorschlag machen, auch diese Arbeit aufzuschieben, bis wir uns verläßliche Vorstellungen über das Verhältnis des Bewußten zum Unbewußten gebildet haben. Nur um die vorliegende Erörterung nicht ganz unfruchtbar ausgehen zu lassen, will ich vorwegnehmen, daß 1. der Mechanismus der Verdrängung tatsächlich nicht mit dem oder den Mechanismen der Ersatzbildung zusammenfällt, 2. daß es sehr verschiedene Mechanismen der Ersatzbildung gibt, und 3. daß den Mechanismen der Verdrängung wenigstens eines gemeinsam ist, die Entziehung der Energiebesetzung (oder Libido, wenn wir von Sexualtrieben handeln).
 
 <!-- id: freud-10-13-0022 -->
-
-<a id="freud-10-13-0022"></a>
 
 <!-- gw-pages: 257,258 -->
 <!-- gw-status: collated -->
@@ -270,8 +224,6 @@ Ich will auch unter Einschränkung auf die drei bekanntesten Psychoneurosen an e
 
 <!-- id: freud-10-13-0023 -->
 
-<a id="freud-10-13-0023"></a>
-
 <!-- gw-pages: 258 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -280,8 +232,6 @@ Ich will auch unter Einschränkung auf die drei bekanntesten Psychoneurosen an e
 Eine solche Verdrängung wie im Falle der Tierphobie darf als eine gründlich mißglückte bezeichnet werden. Das Werk der Verdrängung besteht nur in der Beseitigung und Ersetzung der Vorstellung, die Unlustersparnis ist überhaupt nicht gelungen. Deshalb ruht die Arbeit der Neurose auch nicht, sondern setzt sich in einem zweiten Tempo fort, um ihr nächstes, wichtigeres Ziel zu erreichen. Es kommt zur Bildung eines Fluchtversuches, der eigentlichen Phobie, einer Anzahl von Vermeidungen, welche die Angstentbindung ausschließen sollen. Durch welchen Mechanismus die Phobie ans Ziel gelangt, können wir in einer spezielleren Untersuchung verstehen lernen.
 
 <!-- id: freud-10-13-0024 -->
-
-<a id="freud-10-13-0024"></a>
 
 <!-- gw-pages: 258,259 -->
 <!-- gw-status: collated -->
@@ -292,8 +242,6 @@ Zu einer ganz anderen Würdigung des Verdrängungsvorganges nötigt uns das Bild
 
 <!-- id: freud-10-13-0025 -->
 
-<a id="freud-10-13-0025"></a>
-
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -302,8 +250,6 @@ Zu einer ganz anderen Würdigung des Verdrängungsvorganges nötigt uns das Bild
 ‚Die Verdrängung der Hysterie kann als völlig mißglückt beurteilt werden, insofern sie nur durch ausgiebige Ersatzbildungen ermöglicht worden ist; mit Bezug auf die Erledigung des Affektbetrages, die eigentliche Aufgabe der Verdrängung, bedeutet sie aber in der Regel einen vollen Erfolg. Der Verdrängungsvorgang der Konversionshysterie ist dann auch mit der Symptombildung abgeschlossen und braucht sich nicht wie bei Angsthysterie zweizeitig — oder eigentlich unbegrenzt — fortzusetzen.
 
 <!-- id: freud-10-13-0026 -->
-
-<a id="freud-10-13-0026"></a>
 
 <!-- gw-pages: 259,260 -->
 <!-- gw-status: collated -->
@@ -314,8 +260,6 @@ Ein ganz anderes Ansehen zeigt die Verdrängung wieder bei der dritten Affektion
 
 <!-- id: freud-10-13-0027 -->
 
-<a id="freud-10-13-0027"></a>
-
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -324,8 +268,6 @@ Ein ganz anderes Ansehen zeigt die Verdrängung wieder bei der dritten Affektion
 Die anfänglich gute Verdrängung hält aber nicht Stand, im weiteren Verlaufe drängt sich das Mißglücken der Verdrängung immer mehr vor. Die Ambivalenz, welche die Verdrängung durch Reaktionsbildung gestattet hat, ist auch die Stelle, an welcher dem Verdrängten die Wiederkehr gelingt. Der verschwundene Affekt kommt in der Verwandlung zur sozialen Angst, Gewissensangst, Vorwurf ohne Ersparnis wieder; die abgewiesene Vorstellung ersetzt sich durch Verschiebungsersatz, oft durch Verschiebung auf Kleinstes, Indifferentes. Eine Tendenz zur intakten Herstellung der verdrängten Vorstellung ist meist unverkennbar. Das Mißglücken in der Verdrängung des quantitativen, affektiven Faktors bringt denselben Mechanismus der Flucht durch Vermeidungen und Verbote ins Spiel, den wir bei der Bildung der hysterischen Phobie kennen gelernt haben. Die Abweisung der Vorstellung vom Bewußten wird aber hartnäckig festgehalten, weil mit ihr die Abhaltung von der Aktion, die motorische Fesselung des Impulses, gegeben ist. So läuft die Verdrängungsarbeit der Zwangsneurose in ein erfolgloses und unabschließbares Ringen aus.
 
 <!-- id: freud-10-13-0028 -->
-
-<a id="freud-10-13-0028"></a>
 
 <!-- gw-pages: 260,261 -->
 <!-- gw-status: collated -->

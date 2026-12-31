@@ -14,8 +14,6 @@ GW XIV, 572 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n585/mo
 
 <!-- id: freud-14-32-0001 -->
 
-<a id="freud-14-32-0001"></a>
-
 <!-- gw-pages: 572 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ GW XIV, 572 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n585/mo
 
 <!-- id: freud-14-32-0002 -->
 
-<a id="freud-14-32-0002"></a>
-
 <!-- gw-pages: 572 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ GW XIV, 572 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n585/mo
 Die nachstehenden Blätter schildern Einrichtung und Leistung des Berliner Psychoanalytischen Instituts, dem innerhalb der psychoanalytischen Bewegung drei bedeutsame Funktionen zugefallen sind: Erstens unsere Therapie jener großen Menge von Menschen zugänglich zu machen, die unter ihren Neurosen nicht weniger leiden als die Reichen, aber nicht imstande sind, die Kosten ihrer Behandlung aufzubringen, zweitens eine Stätte herzustellen, an der die Analyse theoretisch gelehrt und die Erfahrungen älterer Analytiker auf lernbegierige Schüler übertragen werden können, und endlich, unsere Kenntnis der neurotischen Erkrankungen und unsere therapeutische Technik durch Anwendung und Erprobung unter neuen Verhältnissen zu vervollkommnen.
 
 <!-- id: freud-14-32-0003 -->
-
-<a id="freud-14-32-0003"></a>
 
 <!-- gw-pages: 572 -->
 <!-- gw-status: read -->

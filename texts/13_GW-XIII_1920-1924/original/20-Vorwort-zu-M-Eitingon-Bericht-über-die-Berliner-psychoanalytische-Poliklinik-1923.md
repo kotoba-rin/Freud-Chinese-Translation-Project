@@ -14,8 +14,6 @@ GW XIII, 441 · [Imago](https://archive.org/details/freud-1940-gw-13/page/n450/m
 
 <!-- id: freud-13-20-0001 -->
 
-<a id="freud-13-20-0001"></a>
-
 <!-- gw-pages: 441 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->

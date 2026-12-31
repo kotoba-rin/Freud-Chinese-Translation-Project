@@ -14,8 +14,6 @@ GW VIII, 213–221 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 <!-- id: freud-08-09-0001 -->
 
-<a id="freud-08-09-0001"></a>
-
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VIII, 213–221 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 In meiner „Traumdeutung“ habe ich als unverstandenes Ergebnis der analytischen Bemühung eine Behauptung aufgestellt, die ich nun zu Eingang dieses Referates wiederholen werde:[¹](#freud-08-09-0022)
 
 <!-- id: freud-08-09-0022 -->
-
-<a id="freud-08-09-0022"></a>
 
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
@@ -39,8 +35,6 @@ In meiner „Traumdeutung“ habe ich als unverstandenes Ergebnis der analytisch
 
 <!-- id: freud-08-09-0002 -->
 
-<a id="freud-08-09-0002"></a>
-
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -50,8 +44,6 @@ In meiner „Traumdeutung“ habe ich als unverstandenes Ergebnis der analytisch
 
 <!-- id: freud-08-09-0003 -->
 
-<a id="freud-08-09-0003"></a>
-
 <!-- gw-pages: 214,215 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ In meiner „Traumdeutung“ habe ich als unverstandenes Ergebnis der analytisch
 Die Traumdeuter des Altertums scheinen von der Voraussetzung, daß ein Ding im Traume sein Gegenteil bedeuten könne, den ausgiebigsten Gebrauch gemacht zu haben. Gelegentlich ist diese Möglichkeit auch von modernen Traumforschern, insofern sie dem Traume überhaupt Sinn und Deutbarkeit zugestanden haben, erkannt.[²](#freud-08-09-0023) Ich glaube auch keinen Widerspruch hervorzurufen, wenn ich annehme, daß alle diejenigen die oben zitierte Behauptung bestätigt gefunden haben, welche mir auf den Weg einer wissenschaftlichen Traumdeutung gefolgt sind.
 
 <!-- id: freud-08-09-0023 -->
-
-<a id="freud-08-09-0023"></a>
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
@@ -75,8 +65,6 @@ Die Traumdeuter des Altertums scheinen von der Voraussetzung, daß ein Ding im T
 
 <!-- id: freud-08-09-0004 -->
 
-<a id="freud-08-09-0004"></a>
-
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -85,8 +73,6 @@ Die Traumdeuter des Altertums scheinen von der Voraussetzung, daß ein Ding im T
 Zum Verständnisse der sonderbaren Neigung der Traumarbeit, von der Verneinung abzusehen und durch dasselbe Darstellungsmittel Gegensätzliches zum Ausdrucke zu bringen, bin ich erst durch die zufällige Lektüre einer Arbeit des Sprachforschers K. Abel gelangt, welche, 1884 als selbständige Broschüre veröffentlicht, im nächsten Jahre auch unter die „Sprachwissenschaftlichen Abhandlungen" des Verfassers aufgenommen worden ist. Das Interesse des Gegenstandes wird es rechtfertigen, wenn ich die entscheidenden Stellen der Abelschen Abhandlung nach ihrem vollen Wortlaute (wenn auch mit Weglassung der meisten Beispiele) hier anführe. Wir erhalten nämlich die erstaunliche Aufklärung, daß die angegebene Praxis der Traumarbeit sich mit einer Eigentümlichkeit der ältesten uns bekannten Sprachen deckt.
 
 <!-- id: freud-08-09-0005 -->
-
-<a id="freud-08-09-0005"></a>
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
@@ -97,8 +83,6 @@ Nachdem Abel das Alter der ägyptischen Sprache hervorgehoben, die lange Zeiten 
 
 <!-- id: freud-08-09-0006 -->
 
-<a id="freud-08-09-0006"></a>
-
 <!-- gw-pages: 215,216 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -107,8 +91,6 @@ Nachdem Abel das Alter der ägyptischen Sprache hervorgehoben, die lange Zeiten 
 „la der ägyptischen Sprache nun, dieser einzigen Reliquie einer primitiven Welt, findet sich eine ziemliche Anzahl von Worten mit zwei Bedeutungen, deren eine das gerade Gegenteil der andern besagt. Man denke sich, wenn man solch augenscheinlichen Unsinn zu denken vermag, daß das Wort ‚stark‘ in der deutschen Sprache sowohl ‚stark‘ als ‚schwach‘ bedeute; daß das Nomen ‚Licht‘ in Berlin gebraucht werde, um sowohl ‚Licht‘ als ‚Dunkelheit‘ zu bezeichnen; daß ein Münchener Bürger das Bier ‚Bier‘ nennte, während ein anderer dasselbe Wort anwendete, wenn er vom Wasser spräche, und man hat die erstaunliche Praxis, welcher sich die alten Ägypter in ihrer Sprache gewohnheitsmäßig hinzugeben pflegten. Wem kann man es verargen, wenn er dazu ungläubig den Kopf schüttelt? ....“ (Beispiele.)
 
 <!-- id: freud-08-09-0007 -->
-
-<a id="freud-08-09-0007"></a>
 
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
@@ -119,8 +101,6 @@ Nachdem Abel das Alter der ägyptischen Sprache hervorgehoben, die lange Zeiten 
 
 <!-- id: freud-08-09-0008 -->
 
-<a id="freud-08-09-0008"></a>
-
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -129,8 +109,6 @@ Nachdem Abel das Alter der ägyptischen Sprache hervorgehoben, die lange Zeiten 
 Der Autor weist nun die Erklärung dieses Sachverhaltes durch zufälligen Gleichlaut ab und verwahrt sich mit gleicher Entschiedenheit gegen die Zurückführung desselben auf den Tiefstand der ägyptischen Geistesentwicklung:
 
 <!-- id: freud-08-09-0009 -->
-
-<a id="freud-08-09-0009"></a>
 
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
@@ -141,8 +119,6 @@ Der Autor weist nun die Erklärung dieses Sachverhaltes durch zufälligen Gleich
 
 <!-- id: freud-08-09-0010 -->
 
-<a id="freud-08-09-0010"></a>
-
 <!-- gw-pages: 216,217 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -151,8 +127,6 @@ Der Autor weist nun die Erklärung dieses Sachverhaltes durch zufälligen Gleich
 Vor jedem Versuche einer Erklärung muß noch einer Steigerung dieses unbegreiflichen Verfahrens der ägyptischen Sprache gedacht werden. „Von allen Exzentrizitäten des ägyptischen Lexikons ist es vielleicht die außerordentlichste, daß es, außer den Worten, die entgegengesetzte Bedeutungen in sich vereinen, andere zusammengesetzte Worte besitzt, in denen zwei Vokabeln von entgegengesetzter Bedeutung zu einem Kompositum vereint werden, welches die Bedeutung nur eines von seinen beiden konstituierenden Gliedern besitzt. Es gibt also in dieser außerordentlichen Sprache nicht allein Worte, die sowohl ‚stark‘ als ‚schwach‘ oder sowohl ‚befehlen‘ als ‚gehorchen‘ besagen; es gibt auch Komposita wie ‚altjung‘, ‚fernnah‘, ‚bindentrennen‘, ‚außeninnen‘ :.. ., die trotz ihrer, das Verschiedenste einschließenden Zusammensetzung das erste nur ‚jung‘, das zweite nur ‚nah‘, das dritte nur ‚verbinden‘, das vierte nur ‚innen‘ bedeuten... Man hat also bei diesen zusammengesetzten Worten begriffliche Widersprüche geradezu absichtlich vereint, nicht um einen dritten Begriff zu schaffen, wie im Chinesischen mitunter geschieht, sondern nur, um durch das Kompositum die Bedeutung eines seiner kontradiktorischen Glieder, das allein dasselbe bedeutet haben würde, auszudrücken . . .“
 
 <!-- id: freud-08-09-0011 -->
-
-<a id="freud-08-09-0011"></a>
 
 <!-- gw-pages: 217,218 -->
 <!-- gw-status: collated -->
@@ -163,8 +137,6 @@ Indes ist das Rätsel leichter gelöst, als es scheinen will. Unsere Begriffe en
 
 <!-- id: freud-08-09-0012 -->
 
-<a id="freud-08-09-0012"></a>
-
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -173,8 +145,6 @@ Indes ist das Rätsel leichter gelöst, als es scheinen will. Unsere Begriffe en
 Da die Sprache nicht nur zum Ausdruck der eigenen Gedanken, sondern wesentlich zur Mitteilung derselben an andere dient, kann man die Frage aufwerfen, auf welche Weise hat der „Urägypter“ dem Nebenmenschen zu erkennen gegeben, „welche Seite des Zwitterbegriffes er jedesmal meinte“? In der Schrift geschah dies mit Hilfe der sogenannten „determinativen“ Bilder, welche, hinter die Buchstabenzeichen gesetzt, den Sinn derselben angeben und selbst nicht zur Aussprache bestimmt sind. (S. 18): „Wenn das ägyptische Wort ken ‚stark‘ bedeuten soll, steht hinter seinem alphabetisch geschriebenen Laut das Bild eines aufrechten, bewaffneten Mannes; wenn dasselbe Wort ‚schwach‘ auszudrücken hat, folgt den Buchstaben, die den Laut darstellen, das Bild eines hockenden, lässigen Menschen. In ähnlicher Weise werden die meisten anderen zweideutigen Worte von erklärenden Bildern begleitet.“ In der Sprache diente nach Abels Meinung die Geste dazu, dem gesprochenen Worte das gewünschte Vorzeichen zu geben.
 
 <!-- id: freud-08-09-0013 -->
-
-<a id="freud-08-09-0013"></a>
 
 <!-- gw-pages: 218,219 -->
 <!-- gw-status: collated -->
@@ -185,8 +155,6 @@ Die „ältesten Wurzeln“ sind es, nach Abel, an denen die Erscheinung des ant
 
 <!-- id: freud-08-09-0014 -->
 
-<a id="freud-08-09-0014"></a>
-
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -195,8 +163,6 @@ Die „ältesten Wurzeln“ sind es, nach Abel, an denen die Erscheinung des ant
 Der fürs Ägyptische leicht zu führende Nachweis kontradiktorischer Urbedeutungen läßt sich nach Abel auch auf die semitischen und indoeuropäischen Sprachen ausdehnen, „Wie weit dieses in anderen Sprachfamilien geschehen kann, bleibt abzuwarten; denn obschon der Gegensinn ursprünglich den Denkenden jeder Rasse gegenwärtig gewesen sein muß, so braucht derselbe nicht überall in den Bedeutungen erkennbar geworden oder erhalten zu sein.“
 
 <!-- id: freud-08-09-0015 -->
-
-<a id="freud-08-09-0015"></a>
 
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
@@ -207,8 +173,6 @@ Abel hebt ferner hervor, daß der Philosoph Bain diesen Doppelsinn der Worte, wi
 
 <!-- id: freud-08-09-0016 -->
 
-<a id="freud-08-09-0016"></a>
-
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -217,8 +181,6 @@ Abel hebt ferner hervor, daß der Philosoph Bain diesen Doppelsinn der Worte, wi
 The essential relativity of all knowledge, thought or consciousness cannot but show itself in language. If everything that we can know is viewed as a transition from something else, every experience must have two sides; and either every name must have a double meaning, or else for every meaning there must be two names.
 
 <!-- id: freud-08-09-0017 -->
-
-<a id="freud-08-09-0017"></a>
 
 <!-- gw-pages: 219,220 -->
 <!-- gw-status: collated -->
@@ -229,8 +191,6 @@ Aus dem „Anhang von Beispielen des ägyptischen, indogermanischen und arabisch
 
 <!-- id: freud-08-09-0018 -->
 
-<a id="freud-08-09-0018"></a>
-
 <!-- gw-pages: 220 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -239,8 +199,6 @@ Aus dem „Anhang von Beispielen des ägyptischen, indogermanischen und arabisch
 In seiner Abhandlung über den „Ursprung der Sprache“ (a. a. O. S. 305) macht Abel noch auf andere Spuren alter Denkmühen aufmerksam. Der Engländer sagt noch heute, um „ohne“ auszudrücken, without, also „mitohne“ und ebenso der Ostpreuße. With selbst, das heute unserem „mit“ entspricht, hat ursprünglich sowohl „mit“ als auch „ohne“ geheißen, wie noch aus withdraw (fortgehen), withhold (entziehen) zu erkennen ist. Dieselbe Wandlung erkennen wir im deutschen wider (gegen) und wieder (zusammen mit).
 
 <!-- id: freud-08-09-0019 -->
-
-<a id="freud-08-09-0019"></a>
 
 <!-- gw-pages: 220 -->
 <!-- gw-status: collated -->
@@ -251,8 +209,6 @@ Für den Vergleich mit der Traumarbeit hat noch eine andere, höchst sonderbare 
 
 <!-- id: freud-08-09-0020 -->
 
-<a id="freud-08-09-0020"></a>
-
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -261,8 +217,6 @@ Für den Vergleich mit der Traumarbeit hat noch eine andere, höchst sonderbare 
 Das Phänomen der Lautumdrehung sucht Abel aus einer Doppelung, Reduplikation der Wurzel zu erklären. Hier würden wir eine Schwierigkeit empfinden, dem Sprachforscher zu folgen. Wir erinnern uns daran, wie gerne die Kinder mit der Umkehrung des Wortlautes spielen, und wie häufig sich die Traumarbeit der Umkehrung ihres Darstellungsmaterials zu verschiedenen Zwecken bedient. (Hier sind es nicht mehr Buchstaben, sondern Bilder, deren Reihenfolge verkehrt wird.) Wir würden also eher geneigt sein, die Lautumdrehung auf ein tiefer greifendes Moment zurückzuführen.[³](#freud-08-09-0024)
 
 <!-- id: freud-08-09-0024 -->
-
-<a id="freud-08-09-0024"></a>
 
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
@@ -276,8 +230,6 @@ Das Phänomen der Lautumdrehung sucht Abel aus einer Doppelung, Reduplikation de
 
 <!-- id: freud-08-09-0021 -->
 
-<a id="freud-08-09-0021"></a>
-
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -286,8 +238,6 @@ Das Phänomen der Lautumdrehung sucht Abel aus einer Doppelung, Reduplikation de
 In der Übereinstimmung zwischen der eingangs hervorgehobenen Eigentümlichkeit der Traumarbeit und der von dem Sprachforscher aufgedeckten Praxis der ältesten Sprachen dürfen wir eine Bestätigung unserer Auffassung vom regressiven, archaischen Charakter des Gedankenausdruckes im Traume erblicken. Und als unabweisbare Vermutung drängt sich uns Psychiatern auf, daß wir die Sprache des Traumes besser verstehen und leichter übersetzen würden, wenn wir von der Entwicklung der Sprache mehr wüßten.[⁴](#freud-08-09-0025)
 
 <!-- id: freud-08-09-0025 -->
-
-<a id="freud-08-09-0025"></a>
 
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->

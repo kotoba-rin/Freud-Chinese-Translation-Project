@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-54-0001 -->
 
-<a id="freud-nb-54-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -23,8 +21,6 @@
 [↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=1)
 
 <!-- id: freud-nb-54-0002 -->
-
-<a id="freud-nb-54-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -39,8 +35,6 @@
 
 <!-- id: freud-nb-54-0003 -->
 
-<a id="freud-nb-54-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -53,8 +47,6 @@
 [↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=1) [↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=2)
 
 <!-- id: freud-nb-54-0004 -->
-
-<a id="freud-nb-54-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -69,8 +61,6 @@
 
 <!-- id: freud-nb-54-0005 -->
 
-<a id="freud-nb-54-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -82,8 +72,6 @@
 
 <!-- id: freud-nb-54-0006 -->
 
-<a id="freud-nb-54-0006"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
@@ -94,8 +82,6 @@
 [↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=2) [↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=3)
 
 <!-- id: freud-nb-54-0007 -->
-
-<a id="freud-nb-54-0007"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
@@ -110,8 +96,6 @@
 
 <!-- id: freud-nb-54-0008 -->
 
-<a id="freud-nb-54-0008"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
@@ -123,8 +107,6 @@
 
 <!-- id: freud-nb-54-0009 -->
 
-<a id="freud-nb-54-0009"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
@@ -135,8 +117,6 @@
 [↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=3)
 
 <!-- id: freud-nb-54-0010 -->
-
-<a id="freud-nb-54-0010"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
@@ -151,8 +131,6 @@
 
 <!-- id: freud-nb-54-0011 -->
 
-<a id="freud-nb-54-0011"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
@@ -163,8 +141,6 @@
 [↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=4)
 
 <!-- id: freud-nb-54-0012 -->
-
-<a id="freud-nb-54-0012"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->
@@ -178,8 +154,6 @@
 [↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=4)
 
 <!-- id: freud-nb-54-0013 -->
-
-<a id="freud-nb-54-0013"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 13 -->

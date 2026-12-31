@@ -16,8 +16,6 @@ GW XII, 159–180 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 
 <!-- id: freud-12-04-0040 -->
 
-<a id="freud-12-04-0040"></a>
-
 <!-- gw-pages: 159 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XII, 159–180 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 
 <!-- id: freud-12-04-0001 -->
 
-<a id="freud-12-04-0001"></a>
-
 <!-- gw-pages: 161 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -38,8 +34,6 @@ GW XII, 159–180 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 Wenige Einzelheiten des Sexuallebens primitiver Völker wirken so befremdend auf unser Gefühl wie deren Einschätzung der Virginität, der weiblichen Unberührtheit. Uns erscheint die Wertschätzung der Virginität von seiten des werbenden Mannes so feststehend und selbstverständlich, daß wir beinahe in Verlegenheit geraten, wenn wir dieses Urteil begründen sollen. Die Forderung, das Mädchen dürfe in die Ehe mit dem einen Manne nicht die Erinnerung an Sexualverkehr mit einem anderen mitbringen, ist ja nichts anderes als die konsequente Fortführung des ausschließlichen Besitzrechtes auf ein Weib, welches das Wesen der Monogamie ausmacht, die Erstreckung dieses Monopols auf die Vergangenheit.
 
 <!-- id: freud-12-04-0002 -->
-
-<a id="freud-12-04-0002"></a>
 
 <!-- gw-pages: 161 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ Es fällt uns dann nicht schwer, was zuerst ein Vorurteil zu sein schien, aus un
 
 <!-- id: freud-12-04-0003 -->
 
-<a id="freud-12-04-0003"></a>
-
 <!-- gw-pages: 162 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ Es fällt uns dann nicht schwer, was zuerst ein Vorurteil zu sein schien, aus un
 Den Ausdruck „geschlechtliche Hörigkeit“ hat 1892 v. Krafft-Ebing[¹](#freud-12-04-0041) zur Bezeichnung der Tatsache gewählt, daß eine Person einen ungewöhnlich hohen Grad von Abhängigkeit und Unselbständigkeit gegen eine andere Person erwerben kann, mit welcher sie im Sexualverkehr steht. Diese Hörigkeit kann gelegentlich sehr weit gehen, bis zum Verlust jedes selbständigen Willens und bis zur Erduldung der schwersten Opfer am eigenen Interesse; der Autor hat aber nicht versäumt zu bemerken, daß ein gewisses Maß solcher Abhängigkeit „durchaus notwendig ist, wenn die Verbindung einige Dauer haben soll.“ Ein solches Maß von sexueller Hörigkeit ist in der Tat unentbehrlich zur Aufrechterhaltung der kulturellen Ehe und zur Hintanhaltung der sie bedrohenden polygamen Tendenzen, und in unserer sozialen Gemeinschaft wird dieser Faktor regelmäßig in Anrechnung gebracht.
 
 <!-- id: freud-12-04-0041 -->
-
-<a id="freud-12-04-0041"></a>
 
 <!-- gw-pages: 162 -->
 <!-- gw-status: read -->
@@ -75,8 +65,6 @@ Den Ausdruck „geschlechtliche Hörigkeit“ hat 1892 v. Krafft-Ebing[¹](#freu
 
 <!-- id: freud-12-04-0004 -->
 
-<a id="freud-12-04-0004"></a>
-
 <!-- gw-pages: 162,163 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -86,8 +74,6 @@ Ein „ungewöhnlicher Grad von Verliebtheit und Charakterschwäche“ einerseit
 
 <!-- id: freud-12-04-0005 -->
 
-<a id="freud-12-04-0005"></a>
-
 <!-- gw-pages: 163 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -96,8 +82,6 @@ Ein „ungewöhnlicher Grad von Verliebtheit und Charakterschwäche“ einerseit
 Das nun zu erwähnende Verhalten primitiver Völker beschreibt man nicht richtig, wenn man aussagt, sie legten keinen Wert auf die Virginität, und zum Beweise dafür vorbringt, daß sie die Defloration der Mädchen außerhalb der Ehe und vor dem ersten ehelichen Verkehre vollziehen lassen. Es scheint im Gegenteile, daß auch für sie die Defloration ein bedeutungsvoller Akt ist, aber sie ist Gegenstand eines Tabu, eines religiös zu nennenden Verbotes, geworden. Anstatt sie dem Bräutigam und späteren Ehegatten des Mädchens vorzubehalten, fordert die Sitte, daß dieser einer solchen Leistung ausweiche.[²](#freud-12-04-0042)
 
 <!-- id: freud-12-04-0042 -->
-
-<a id="freud-12-04-0042"></a>
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: read -->
@@ -111,8 +95,6 @@ Das nun zu erwähnende Verhalten primitiver Völker beschreibt man nicht richtig
 
 <!-- id: freud-12-04-0006 -->
 
-<a id="freud-12-04-0006"></a>
-
 <!-- gw-pages: 163 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -121,8 +103,6 @@ Das nun zu erwähnende Verhalten primitiver Völker beschreibt man nicht richtig
 Es liegt nicht in meiner Absicht, die literarischen Zeugnisse für den Bestand dieses Sittenverbotes vollständig zu sammeln, die geographische Verbreitung desselben zu verfolgen und alle Formen, in denen es sich äußert, aufzuzählen. Ich begnüge mich also mit der Feststellung, daß eine solche, außerhalb der späteren Ehe fallende Beseitigung des Hymens bei den heute lebenden primitiven Völkern etwas sehr Verbreitetes ist. So äußert Crawley:[³](#freud-12-04-0043) This marriage ceremony consists in perforation of the hymen by some appointed person other than the husband; it is most common in the lowest stages of culture, especially in Australia.
 
 <!-- id: freud-12-04-0043 -->
-
-<a id="freud-12-04-0043"></a>
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: read -->
@@ -136,8 +116,6 @@ Es liegt nicht in meiner Absicht, die literarischen Zeugnisse für den Bestand d
 
 <!-- id: freud-12-04-0007 -->
 
-<a id="freud-12-04-0007"></a>
-
 <!-- gw-pages: 163 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -147,8 +125,6 @@ Wenn aber die Defloration nicht durch den ersten ehelichen Verkehr erfolgen soll
 
 <!-- id: freud-12-04-0008 -->
 
-<a id="freud-12-04-0008"></a>
-
 <!-- gw-pages: 164 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -157,8 +133,6 @@ Wenn aber die Defloration nicht durch den ersten ehelichen Verkehr erfolgen soll
 S. 191: „Bei den Dieri und einigen Nachbarstämmen (in Australien) ist es allgemeiner Brauch, das Hymen zu zerstören, wenn das Mädchen die Pubertät erreicht hat. Bei den Portland- und Glenelg-Stämmen fällt es einer alten Frau zu, dies bei der Braut zu tun, und mitunter werden auch weiße Männer in solcher Absicht aufgefordert, Mädchen zu entjungfern.[⁴](#freud-12-04-0044)
 
 <!-- id: freud-12-04-0044 -->
-
-<a id="freud-12-04-0044"></a>
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: read -->
@@ -172,8 +146,6 @@ S. 191: „Bei den Dieri und einigen Nachbarstämmen (in Australien) ist es allg
 
 <!-- id: freud-12-04-0009 -->
 
-<a id="freud-12-04-0009"></a>
-
 <!-- gw-pages: 164 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -182,8 +154,6 @@ S. 191: „Bei den Dieri und einigen Nachbarstämmen (in Australien) ist es allg
 S. 307: „Die absichtliche Zerreißung des Hymens wird manchmal in der Kindheit, gewöhnlich aber zur Zeit der Pubertät ausgeführt . . . Sie wird oft — wie in Australien — mit einem offiziellen Begattungsakte kombiniert.[⁵](#freud-12-04-0045)
 
 <!-- id: freud-12-04-0045 -->
-
-<a id="freud-12-04-0045"></a>
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: read -->
@@ -197,8 +167,6 @@ S. 307: „Die absichtliche Zerreißung des Hymens wird manchmal in der Kindheit
 
 <!-- id: freud-12-04-0010 -->
 
-<a id="freud-12-04-0010"></a>
-
 <!-- gw-pages: 164 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
@@ -207,8 +175,6 @@ S. 307: „Die absichtliche Zerreißung des Hymens wird manchmal in der Kindheit
 S. 348: (Von australischen Stämmen, bei denen die bekannten exogamischen Heiratsbeschränkungen bestehen, nach Mitteilung von Spencer und Gillen): „Das Hymen wird künstlich durchbohrt, und die Männer, die bei dieser Operation zugegen waren, führen dann in festgesetzter Reihenfolge einen (wohlgemerkt: zeremoniellen) Koitus mit dem Mädchen aus . . . Der ganze Vorgang hat sozusagen zwei Akte: Die Zerstörung des Hymens und darauf den Geschlechtsverkehr.“[⁶](#freud-12-04-0046)
 
 <!-- id: freud-12-04-0046 -->
-
-<a id="freud-12-04-0046"></a>
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: read -->
@@ -222,8 +188,6 @@ S. 348: (Von australischen Stämmen, bei denen die bekannten exogamischen Heirat
 
 <!-- id: freud-12-04-0011 -->
 
-<a id="freud-12-04-0011"></a>
-
 <!-- gw-pages: 164,165 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
@@ -232,8 +196,6 @@ S. 348: (Von australischen Stämmen, bei denen die bekannten exogamischen Heirat
 S. 349: „Bei den Masai (im äquatorialen Afrika) gehört die Vornahme dieser Operation zu den wichtigsten Vorbereitungen für die Ehe. Bei den Sakais (Malaien), den Battas (Sumatra) und den Alfoers auf Celebes wird die Defloration vom Vater der Braut ausgeführt. Auf den Philippinen gab es bestimmte Männer, die den Beruf hatten, Bräute zu deflorieren, falls das Hymen nicht schon in der Kindheit von einer dazu beauftragten alten Frau zerstört worden war. Bei einigen Eskimostämmen wurde die Entjungferung der Braut dem Angekok oder Priester überlassen.“[⁷](#freud-12-04-0047)
 
 <!-- id: freud-12-04-0047 -->
-
-<a id="freud-12-04-0047"></a>
 
 <!-- gw-pages: 165 -->
 <!-- gw-status: read -->
@@ -247,8 +209,6 @@ S. 349: „Bei den Masai (im äquatorialen Afrika) gehört die Vornahme dieser O
 
 <!-- id: freud-12-04-0012 -->
 
-<a id="freud-12-04-0012"></a>
-
 <!-- gw-pages: 165 -->
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
@@ -257,8 +217,6 @@ S. 349: „Bei den Masai (im äquatorialen Afrika) gehört die Vornahme dieser O
 Die Bemerkungen, die ich angekündigt habe, beziehen sich auf zwei Punkte. Es ist erstens zu bedauern, daß in diesen Angaben nicht sorgfältiger zwischen der bloßen Zerstörung des Hymens ohne Koitus und dem Koitus zum Zwecke solcher Zerstörung unterschieden wird. Nur an einer Stelle hörten wir ausdrücklich, daß der Vorgang sich in zwei Akte zerlegt, in die (manuelle oder instrumentale) Defloration und den darauffolgenden Geschlechtsakt. Das sonst sehr reichliche Material bei Bartels-Ploß wird für unsere Zwecke nahezu unbrauchbar, weil in dieser Darstellung die psychologische Bedeutsamkeit des Deflorationsaktes gegen dessen anatomischen Erfolg völlig verschwindet. Zweitens möchte man gerne darüber belehrt werden, wodurch sich der „zeremonielle“ (rein formale, feierliche, offizielle) Koitus bei diesen Gelegenheiten vom regelrechten Geschlechtsverkehr unterscheidet. Die Autoren, zu denen ich Zugang hatte, waren entweder zu schämig, sich darüber zu äußern, oder haben wiederum die psychologische Bedeutung solcher sexueller Details unterschätzt. Wir können hoffen, daß die Originalberichte der Reisenden und Missionäre ausführlicher und unzweideutiger sind, aber bei der heutigen Unzugänglichkeit dieser meist fremdländischen Literatur kann ich nichts Sicheres darüber sagen. Übrigens darf man sich über die Zweifel in diesem zweiten Punkte mit der Erwägung hinwegsetzen, daß ein zeremonieller Scheinkoitus doch nur den Ersatz und vielleicht die Ablösung für einen in früheren Zeiten voll ausgeführten darstellen würde.[⁸](#freud-12-04-0048)
 
 <!-- id: freud-12-04-0048 -->
-
-<a id="freud-12-04-0048"></a>
 
 <!-- gw-pages: 165,166 -->
 <!-- gw-status: read -->
@@ -272,8 +230,6 @@ Die Bemerkungen, die ich angekündigt habe, beziehen sich auf zwei Punkte. Es is
 
 <!-- id: freud-12-04-0013 -->
 
-<a id="freud-12-04-0013"></a>
-
 <!-- gw-pages: 166 -->
 <!-- gw-status: read -->
 <!-- gw-order: 22 -->
@@ -282,8 +238,6 @@ Die Bemerkungen, die ich angekündigt habe, beziehen sich auf zwei Punkte. Es is
 Zur Erklärung dieses Tabu der Virginität kann man verschiedenartige Momente heranziehen, die ich in flüchtiger Darstellung würdigen will. Bei der Defloration der Mädchen wird in der Regel Blut vergossen; der erste Erklärungsversuch beruft sich denn auch auf die Blutscheu der Primitiven, die das Blut für den Sitz des Lebens halten. Dieses Bluttabu ist durch vielfache Vorschriften, die mit der Sexualität nichts zu tun haben, erwiesen, es hängt offenbar mit dem Verbote, nicht zu morden, zusammen und bildet eine Schutzwehr gegen den ursprünglichen Blutdurst, die Mordlust des Urmenschen. Bei dieser Auffassung wird das Tabu der Virginität mit dem fast ausnahmslos eingehaltenen Tabu der Menstruation zusammengebracht. Der Primitive kann das rätselhafte Phänomen des blutigen Monatsflusses nicht von sadistischen Vorstellungen ferne halten. Die Menstruation, zumal die erste, deutet er als den Biß eines geisterhaften Tieres, vielleicht als Zeichen des sexuellen Verkehrs mit diesem Geist. Gelegentlich gestattet ein Bericht, diesen Geist als den eines Ahnen zu erkennen, und dann verstehen wir in Anlehnung an andere Einsichten,[⁹](#freud-12-04-0049) daß das menstruierende Mädchen als Eigentum dieses Ahnengeistes tabu ist.
 
 <!-- id: freud-12-04-0049 -->
-
-<a id="freud-12-04-0049"></a>
 
 <!-- gw-pages: 166 -->
 <!-- gw-status: read -->
@@ -297,8 +251,6 @@ Zur Erklärung dieses Tabu der Virginität kann man verschiedenartige Momente he
 
 <!-- id: freud-12-04-0014 -->
 
-<a id="freud-12-04-0014"></a>
-
 <!-- gw-pages: 166 -->
 <!-- gw-status: read -->
 <!-- gw-order: 24 -->
@@ -307,8 +259,6 @@ Zur Erklärung dieses Tabu der Virginität kann man verschiedenartige Momente he
 Von anderer Seite werden wir aber gewarnt, den Einfluß eines Moments wie die Blutscheu nicht zu überschätzen. Diese hat es doch nicht vermocht, Gebräuche wie die Beschneidung der Knaben und die noch grausamere der Mädchen (Exzision der Klitoris und der kleinen Labien), die zum Teile bei den nämlichen Völkern geübt werden, zu unterdrücken oder die Geltung von anderem Zeremoniell, bei dem Blut vergossen wird, aufzuheben. Es wäre also auch nicht zu verwundern, wenn sie bei der ersten Kohabitation zugunsten des Ehemannes überwunden würde.
 
 <!-- id: freud-12-04-0015 -->
-
-<a id="freud-12-04-0015"></a>
 
 <!-- gw-pages: 167 -->
 <!-- gw-status: read -->
@@ -319,8 +269,6 @@ Eine zweite Erklärung sieht gleichfalls vom Sexuellen ab, greift aber viel weit
 
 <!-- id: freud-12-04-0016 -->
 
-<a id="freud-12-04-0016"></a>
-
 <!-- gw-pages: 167,168 -->
 <!-- gw-status: read -->
 <!-- gw-order: 26 -->
@@ -329,8 +277,6 @@ Eine zweite Erklärung sieht gleichfalls vom Sexuellen ab, greift aber viel weit
 Eine dritte Erklärung — es ist die von Crawley bevorzugte — macht darauf aufmerksam, daß das Tabu der Virginität in einen großen, das ganze Sexualleben umfassenden Zusammenhang gehört. Nicht nur der erste Koitus mit dem Weibe ist tabu, sondern der Sexualverkehr überhaupt; beinahe könnte man sagen, das Weib sei im ganzen tabu. Das Weib ist nicht nur tabu in den besonderen, aus seinem Geschlechtsleben abfolgenden Situationen der Menstruation, der Schwangerschaft, der Entbindung und des Kindbettes, auch außerhalb derselben unterliegt der Verkehr mit dem Weibe so ernsthaften und so reichlichen Einschränkungen, daß wir allen Grund haben, die angebliche Sexualfreiheit der Wilden zu bezweifeln. Es ist richtig, daß die Sexualität der Primitiven bei bestimmten Anlässen sich über alle Hemmungen hinaussetzt; gewöhnlich aber scheint sie stärker durch Verbote eingeschnürt als auf höheren Kulturstufen. Sowie der Mann etwas Besonderes unternimmt, eine Expedition, eine Jagd, einen Kriegszug, muß er sich vom Weibe, zumal vom Sexualverkehr mit dem Weibe fernhalten; es würde sonst seine Kraft lähmen und ihm Mißerfolg bringen. Auch in den Gebräuchen des täglichen Lebens ist ein Streben nach dem Auseinanderhalten der Geschlechter unverkennbar. Weiber leben mit Weibern, Männer mit Männern zusammen; ein Familienleben in unserem Sinne soll es bei vielen primitiven Stämmen kaum geben. Die Trennung geht mitunter so weit, daß das eine Geschlecht die persönlichen Namen des anderen Geschlechts nicht aussprechen darf, daß die Frauen eine Sprache mit besonderem Wortschatze entwickeln. Das sexuelle Bedürfnis darf diese Trennungsschranken immer wieder von neuem durchbrechen, aber bei manchen Stämmen müssen selbst die Zusammenkünfte der Ehegatten außerhalb des Hauses und im Geheimen stattfinden.
 
 <!-- id: freud-12-04-0017 -->
-
-<a id="freud-12-04-0017"></a>
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: read -->
@@ -341,8 +287,6 @@ Wo der Primitive ein Tabu hingesetzt hat, da fürchtet er eine Gefahr, und es is
 
 <!-- id: freud-12-04-0018 -->
 
-<a id="freud-12-04-0018"></a>
-
 <!-- gw-pages: 169 -->
 <!-- gw-status: read -->
 <!-- gw-order: 28 -->
@@ -351,8 +295,6 @@ Wo der Primitive ein Tabu hingesetzt hat, da fürchtet er eine Gefahr, und es is
 Viele Beobachter der heute lebenden Primitiven haben das Urteil gefällt, daß deren Liebesstreben verhältnismäßig schwach sei und niemals die Intensitäten erreiche, die wir bei der Kulturmenschheit zu finden gewohnt sind. Andere haben dieser Schätzung widersprochen, aber jedenfalls zeugen die aufgezählten Tabugebräuche von der Existenz einer Macht, die sich der Liebe widersetzt, indem sie das Weib als fremd und feindselig ablehnt.
 
 <!-- id: freud-12-04-0019 -->
-
-<a id="freud-12-04-0019"></a>
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: read -->
@@ -363,8 +305,6 @@ In Ausdrücken, welche sich nur wenig von der gebräuchlichen Terminologie der P
 
 <!-- id: freud-12-04-0020 -->
 
-<a id="freud-12-04-0020"></a>
-
 <!-- gw-pages: 169,170 -->
 <!-- gw-status: read -->
 <!-- gw-order: 30 -->
@@ -373,8 +313,6 @@ In Ausdrücken, welche sich nur wenig von der gebräuchlichen Terminologie der P
 Wir merken indes, daß wir mit diesen letzten Erwägungen weit über unser Thema hinausgegriffen haben. Das allgemeine Tabu des Weibes wirft kein Licht auf die besonderen Vorschriften für den ersten Sexualakt mit dem jungfräulichen Individuum. Hier bleiben wir auf die beiden ersten Erklärungen der Blutscheu und der Erstlingsscheu angewiesen, und selbst von diesen müßten wir aussagen, daß sie den Kern des in Rede stehenden Tabugebotes nicht treffen. Diesem liegt ganz offenbar die Absicht zugrunde, gerade dem späteren Ehemanne etwas zu versagen oder zu ersparen, was von dem ersten Sexualakt nicht loszulösen ist, wiewohl sich nach unserer eingangs gemachten Bemerkung von dieser selben Beziehung eine besondere Bindung des Weibes an diesen einen Mann ableiten müßte.
 
 <!-- id: freud-12-04-0021 -->
-
-<a id="freud-12-04-0021"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: read -->
@@ -385,8 +323,6 @@ Es ist diesmal nicht unsere Aufgabe, die Herkunft und letzte Bedeutung der Tabuv
 
 <!-- id: freud-12-04-0022 -->
 
-<a id="freud-12-04-0022"></a>
-
 <!-- gw-pages: 170,171 -->
 <!-- gw-status: read -->
 <!-- gw-order: 32 -->
@@ -395,8 +331,6 @@ Es ist diesmal nicht unsere Aufgabe, die Herkunft und letzte Bedeutung der Tabuv
 Wir finden heute das Tabu bei den Primitiven bereits zu einem kunstvollen System ausgesponnen, ganz wie es unsere Neurotiker in ihren Phobien entwickeln, und alte Motive durch neuere, harmonisch zusammenstimmende, ersetzt. Mit Hinwegsetzung über jene genetischen Probleme wollen wir darum auf die Einsicht zurückgreifen, daß der Primitive dort ein Tabu anbringt, wo er eine Gefahr befürchtet. Diese Gefahr ist, allgemein gefaßt, eine psychische, denn der Primitive ist nicht dazu gedrängt, hier zwei Unterscheidungen vorzunehmen, die uns als unausweichlich erscheinen. Er sondert die materielle Gefahr nicht von der psychischen und die reale nicht von der imaginären. In seiner konsequent durchgeführten animistischen Weltauffassung stammt ja jede Gefahr aus der feindseligen Absicht eines gleich ihm beseelten Wesens, sowohl die Gefahr, die von einer Naturkraft droht, wie die von anderen Menschen oder Tieren. Anderseits aber ist er gewohnt, seine eigenen inneren Regungen von Feindseligkeit in die Außenwelt zu projizieren, sie also den Objekten, die er als unliebsam oder auch nur als fremd empfindet, zuzuschieben. Als Quelle solcher Gefahren wird nun auch das Weib erkannt und der erste Sexualakt mit dem Weibe als eine besonders intensive Gefahr ausgezeichnet.
 
 <!-- id: freud-12-04-0023 -->
-
-<a id="freud-12-04-0023"></a>
 
 <!-- gw-pages: 171 -->
 <!-- gw-status: read -->
@@ -407,8 +341,6 @@ Ich glaube nun, wir werden einigen Aufschluß darüber erhalten, welches diese g
 
 <!-- id: freud-12-04-0024 -->
 
-<a id="freud-12-04-0024"></a>
-
 <!-- gw-pages: 171 -->
 <!-- gw-status: read -->
 <!-- gw-order: 34 -->
@@ -417,8 +349,6 @@ Ich glaube nun, wir werden einigen Aufschluß darüber erhalten, welches diese g
 Wir schätzen es als die normale Reaktion ein, daß die Frau nach dem Koitus auf der Höhe der Befriedigung den Mann umarmend an sich preßt, sehen darin einen Ausdruck ihrer Dankbarkeit und eine Zusage dauernder Hörigkeit. Wir wissen aber, es ist keineswegs die Regel, daß auch der erste Verkehr dies Benehmen zur Folge hätte; sehr häufig bedeutet er bloß eine Enttäuschung für das Weib, das kühl und unbefriedigt bleibt, und es bedarf gewöhnlich längerer Zeit und häufigerer Wiederholung des Sexualaktes, bis sich bei diesem die Befriedigung auch für das Weib einstellt. Von diesen Fällen bloß anfänglicher und bald vorübergehender Frigidität führt eine stetige Reihe bis zu dem unerfreulichen Ergebnis einer stetig anhaltenden Frigidität, die durch keine zärtliche Bemühung des Mannes überwunden wird. Ich glaube, diese Frigidität des Weibes ist noch nicht genügend verstanden und fordert bis auf jene Fälle, die man der ungenügenden Potenz des Mannes zur Last legen muß, die Aufklärung, womöglich durch ihr nahestehende Erscheinungen, heraus.
 
 <!-- id: freud-12-04-0025 -->
-
-<a id="freud-12-04-0025"></a>
 
 <!-- gw-pages: 171,172 -->
 <!-- gw-status: read -->
@@ -429,8 +359,6 @@ Die so häufigen Versuche, vor dem ersten Sexualverkehr die Flucht zu ergreifen,
 
 <!-- id: freud-12-04-0026 -->
 
-<a id="freud-12-04-0026"></a>
-
 <!-- gw-pages: 172,173 -->
 <!-- gw-status: read -->
 <!-- gw-order: 36 -->
@@ -439,8 +367,6 @@ Die so häufigen Versuche, vor dem ersten Sexualverkehr die Flucht zu ergreifen,
 Die Analyse läßt nun ohne Schwierigkeit erraten, welche Regungen des Weibes am Zustandekommen jenes paradoxen Verhaltens beteiligt sind, in dem ich die Aufklärung der Frigidität zu finden erwarte. Der erste Koitus macht eine Reihe solcher Regungen mobil, die für die erwünschte weibliche Einstellung unverwendbar sind, von denen einige sich auch bei späterem Verkehr nicht zu wiederholen brauchen. In erster Linie wird man hier an den Schmerz denken, welcher der Jungfrau bei der Defloration zugefügt wird, ja vielleicht geneigt sein, dies Moment für entscheidend zu halten und von der Suche nach anderen abzustehen. Man kann aber eine solche Bedeutung nicht gut dem Schmerze zuschreiben, muß vielmehr an seine Stelle die narzißtische Kränkung setzen, die aus der Zerstörung eines Organs erwächst, und die in dem Wissen um die Herabsetzung des sexuellen Wertes der Deflorierten selbst eine rationelle Vertretung findet. Die Hochzeitsgebräuche der Primitiven enthalten aber eine Warnung vor solcher Überschätzung. Wir haben gehört, daß in manchen Fällen das Zeremoniell ein zweizeitiges ist; nach der (mit Hand oder Instrument) durchgeführten Zerreißung des Hymens folgt noch ein offizieller Koitus oder Scheinverkehr mit den Vertretern des Mannes, und dies beweist uns, daß der Sinn der Tabuvorschrift durch die Vermeidung der anatomischen Defloration nicht erfüllt ist, daß dem Ehemann noch etwas anderes erspart werden soll als die Reaktion der Frau auf die schmerzhafte Verletzung.
 
 <!-- id: freud-12-04-0027 -->
-
-<a id="freud-12-04-0027"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
@@ -451,8 +377,6 @@ Wir finden als weiteren Grund für die Enttäuschung durch den ersten Koitus, da
 
 <!-- id: freud-12-04-0028 -->
 
-<a id="freud-12-04-0028"></a>
-
 <!-- gw-pages: 174 -->
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
@@ -462,8 +386,6 @@ Indes, auch dieses Motiv führt nicht tief genug; außerdem läßt es, an Kultur
 
 <!-- id: freud-12-04-0029 -->
 
-<a id="freud-12-04-0029"></a>
-
 <!-- gw-pages: 174,175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 39 -->
@@ -472,8 +394,6 @@ Indes, auch dieses Motiv führt nicht tief genug; außerdem läßt es, an Kultur
 Dem Motiv des früheren Sexualwunsches scheint die Sitte der Primitiven Rechnung zu tragen, welche die Defloration einem Ältesten, Priester, heiligen Mann, also einem Vaterersatz (siehe oben), überträgt. Von hier aus scheint mir ein gerader Weg zum vielbestrittenen Ius primae noctis des mittelalterlichen Gutsherrn zu führen. A. J. Storfer[¹⁰](#freud-12-04-0050) hat dieselbe Auffassung vertreten, überdies die weitverbreitete Institution der „Tobiasehe“ (der Sitte der Enthaltsamkeit in den ersten drei Nächten) als eine Anerkennung der Vorrechte des Patriarchen gedeutet, wie vor ihm bereits C. G. Jung.[¹¹](#freud-12-04-0051) Es entspricht dann nur unserer Erwartung, wenn wir unter den mit der Defloration betrauten Vatersurrogaten auch das Götterbild finden. In manchen Gegenden von Indien mußte die Neuvermählte das Hymen dem hölzernen Lingam opfern, und nach dem Berichte des heiligen Augustinus bestand im römischen Heiratszeremoniell (seiner Zeit?) dieselbe Sitte mit der Abschwächung, daß sich die junge Frau auf den riesigen Steinphallus des Priapus nur zu setzen brauchte.[¹²](#freud-12-04-0052)
 
 <!-- id: freud-12-04-0050 -->
-
-<a id="freud-12-04-0050"></a>
 
 <!-- gw-pages: 174 -->
 <!-- gw-status: read -->
@@ -487,8 +407,6 @@ Dem Motiv des früheren Sexualwunsches scheint die Sitte der Primitiven Rechnung
 
 <!-- id: freud-12-04-0051 -->
 
-<a id="freud-12-04-0051"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 41 -->
@@ -500,8 +418,6 @@ Dem Motiv des früheren Sexualwunsches scheint die Sitte der Primitiven Rechnung
 > [11)](#freud-12-04-0029) Die Bedeutung des Vaters für das Schicksal des Einzelnen. (Jahrbuch für Psychoanalyse, I, 1909.)
 
 <!-- id: freud-12-04-0052 -->
-
-<a id="freud-12-04-0052"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
@@ -515,8 +431,6 @@ Dem Motiv des früheren Sexualwunsches scheint die Sitte der Primitiven Rechnung
 
 <!-- id: freud-12-04-0030 -->
 
-<a id="freud-12-04-0030"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 43 -->
@@ -526,8 +440,6 @@ In noch tiefere Schichten greift ein anderes Motiv zurück, welches nachweisbar 
 
 <!-- id: freud-12-04-0031 -->
 
-<a id="freud-12-04-0031"></a>
-
 <!-- gw-pages: 175,176 -->
 <!-- gw-status: read -->
 <!-- gw-order: 44 -->
@@ -536,8 +448,6 @@ In noch tiefere Schichten greift ein anderes Motiv zurück, welches nachweisbar 
 Wir wissen aus der Analyse vieler neurotischer Frauen, daß sie ein frühes Stadium durchmachen, in dem sie den Bruder um das Zeichen der Männlichkeit beneiden und sich wegen seines Fehlens (eigentlich seiner Verkleinerung) benachteiligt und zurückgesetzt fühlen. Wir ordnen diesen „Penisneid“ dem „Kastrationskomplex“ ein. Wenn man unter „männlich“ das Männlichseinwollen mitversteht, so paßt auf dieses Verhalten die Bezeichnung „männlicher Protest“, die Alf. Adler geprägt hat, um diesen Faktor zum Träger der Neurose überhaupt zu proklamieren. In dieser Phase machen die Mädchen aus ihrem Neid und der daraus abgeleiteten Feindseligkeit gegen den begünstigten Bruder oft kein Hehl: sie versuchen es auch, aufrechtstehend wie der Bruder zu urinieren, um ihre angebliche Gleichberechtigung zu vertreten. In dem bereits erwähnten Falle von uneingeschränkter Aggression gegen den sonst geliebten Mann nach dem Koitus konnte ich feststellen, daß diese Phase vor der Objektwahl bestanden hatte. Erst später wandte sich die Libido des kleinen Mädchens dem Vater zu, und dann wünschte sie sich anstatt des Penis — ein Kind.[¹³](#freud-12-04-0053)
 
 <!-- id: freud-12-04-0053 -->
-
-<a id="freud-12-04-0053"></a>
 
 <!-- gw-pages: 176 -->
 <!-- gw-status: read -->
@@ -551,8 +461,6 @@ Wir wissen aus der Analyse vieler neurotischer Frauen, daß sie ein frühes Stad
 
 <!-- id: freud-12-04-0032 -->
 
-<a id="freud-12-04-0032"></a>
-
 <!-- gw-pages: 176 -->
 <!-- gw-status: read -->
 <!-- gw-order: 46 -->
@@ -561,8 +469,6 @@ Wir wissen aus der Analyse vieler neurotischer Frauen, daß sie ein frühes Stad
 Ich würde nicht überrascht sein, wenn sich in anderen Fällen die Zeitfolge dieser Regungen umgekehrt fände und dies Stück des Kastrationskomplexes erst nach erfolgter Objektwahl zur Wirkung käme. Aber die männliche Phase des Weibes, in der es den Knaben um den Penis beneidet, ist jedenfalls die entwicklungsgeschichtlich frühere und steht dem ursprünglichen Narzißmus näher als der Objektliebe.
 
 <!-- id: freud-12-04-0033 -->
-
-<a id="freud-12-04-0033"></a>
 
 <!-- gw-pages: 176,177 -->
 <!-- gw-status: read -->
@@ -573,8 +479,6 @@ Vor einiger Zeit gab mir ein Zufall Gelegenheit, den Traum einer Neuvermählten 
 
 <!-- id: freud-12-04-0034 -->
 
-<a id="freud-12-04-0034"></a>
-
 <!-- gw-pages: 177 -->
 <!-- gw-status: read -->
 <!-- gw-order: 48 -->
@@ -584,8 +488,6 @@ Nach dieser Aufzählung der Motive für die in der Frigidität spurweise fortges
 
 <!-- id: freud-12-04-0035 -->
 
-<a id="freud-12-04-0035"></a>
-
 <!-- gw-pages: 177,178 -->
 <!-- gw-status: read -->
 <!-- gw-order: 49 -->
@@ -594,8 +496,6 @@ Nach dieser Aufzählung der Motive für die in der Frigidität spurweise fortges
 Das Tabu der Virginität ist aber auch sonst in unserem Kulturleben nicht untergegangen. Die Volksseele weiß von ihm und Dichter haben sich gelegentlich dieses Stoffes bedient. Anzengruber stellt in einer Komödie dar, wie sich ein einfältiger Bauernbursche abhalten läßt, die ihm zugedachte Braut zu heiraten, weil sie „a Dirn’ is, was ihrem ersten ’s Leben kost’“. Er willigt darum ein, daß sie einen anderen heirate, und will sie dann als Wittfrau nehmen, wo sie ungefährlich ist. Der Titel des Stückes: „Das Jungferngift“ erinnert daran, daß Schlangenbändiger die Giftschlange vorerst in ein Tüchlein beißen lassen, um sie dann ungefährdet zu handhaben.[¹⁴](#freud-12-04-0054)
 
 <!-- id: freud-12-04-0054 -->
-
-<a id="freud-12-04-0054"></a>
 
 <!-- gw-pages: 178 -->
 <!-- gw-status: read -->
@@ -609,8 +509,6 @@ Das Tabu der Virginität ist aber auch sonst in unserem Kulturleben nicht unterg
 
 <!-- id: freud-12-04-0036 -->
 
-<a id="freud-12-04-0036"></a>
-
 <!-- gw-pages: 178,179 -->
 <!-- gw-status: read -->
 <!-- gw-order: 51 -->
@@ -620,8 +518,6 @@ Das Tabu der Virginität und ein Stück seiner Motivierung hat seine mächtigste
 
 <!-- id: freud-12-04-0037 -->
 
-<a id="freud-12-04-0037"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
 <!-- gw-order: 52 -->
@@ -630,8 +526,6 @@ Das Tabu der Virginität und ein Stück seiner Motivierung hat seine mächtigste
 I. Sadger hat in einer trefflichen Analyse ausgeführt, wie Hebbel durch seinen eigenen Elternkomplex in seiner Stoffwahl bestimmt wurde, und wie er dazu kam, so regelmäßig im Kampfe der Geschlechter für das Weib Partei zu nehmen und sich in dessen verborgenste Seelenregungen einzufühlen.[¹⁵](#freud-12-04-0055) Er zitiert auch die Motivierung, die der Dichter selbst für die von ihm eingeführte Abänderung des Stoffes gegeben hat, und findet sie mit Recht gekünstelt und wie dazu bestimmt, etwas dem Dichter selbst Unbewußtes nur äußerlich zu rechtfertigen und im Grunde zu verdecken. Sadgers Erklärung, warum die nach der biblischen Erzählung verwitwete Judith zur jungfräulichen Witwe werden mußte, will ich nicht antasten. Er weist auf die Absicht der kindlichen Phantasie hin, den sexuellen Verkehr der Eltern zu verleugnen und die Mutter zur unberührten Jungfrau zu machen. Aber ich setze fort: Nachdem der Dichter die Jungfräulichkeit seiner Heldin festgelegt hatte, verweilte seine nachfühlende Phantasie bei der feindseligen Reaktion, die durch die Verletzung der Virginität ausgelöst wird.
 
 <!-- id: freud-12-04-0055 -->
-
-<a id="freud-12-04-0055"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
@@ -645,8 +539,6 @@ I. Sadger hat in einer trefflichen Analyse ausgeführt, wie Hebbel durch seinen 
 
 <!-- id: freud-12-04-0038 -->
 
-<a id="freud-12-04-0038"></a>
-
 <!-- gw-pages: 179,180 -->
 <!-- gw-status: read -->
 <!-- gw-order: 54 -->
@@ -655,8 +547,6 @@ I. Sadger hat in einer trefflichen Analyse ausgeführt, wie Hebbel durch seinen 
 Wir dürfen also abschließend sagen: Die Defloration hat nicht nur die eine kulturelle Folge, das Weib dauernd an den Mann zu fesseln; sie entfesselt auch eine archaische Reaktion von Feindseligkeit gegen den Mann, welche pathologische Formen annehmen kann, die sich häufig genug durch Hemmungserscheinungen im Liebesleben der Ehe äußern, und der man es zuschreiben darf, daß zweite Ehen so oft besser geraten als die ersten. Das befremdende Tabu der Virginität, die Scheu, mit welcher bei den Primitiven der Ehemann der Defloration aus dem Wege geht, finden in dieser feindseligen Reaktion ihre volle Rechtfertigung.
 
 <!-- id: freud-12-04-0039 -->
-
-<a id="freud-12-04-0039"></a>
 
 <!-- gw-pages: 180 -->
 <!-- gw-status: read -->

@@ -16,6 +16,7 @@
 !/.github/scripts/build_book.py
 !/.github/scripts/check_book.py
 !/.github/scripts/knowledge.py
+!/.github/scripts/lacan.py
 !/.github/scripts/navigation.py
 !/.github/scripts/parallel.py
 !/.github/scripts/prepare_print.py
@@ -111,6 +112,9 @@
 *.zip
 !/theme/vendor/mathjax-4.1.3.zip
 *.json
+!/references/
+/references/*
+!/references/lacan.json
 *.tsv
 *.csv
 *.html

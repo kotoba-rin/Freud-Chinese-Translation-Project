@@ -14,8 +14,6 @@ GW XIII, 299–314 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-08-0001 -->
 
-<a id="freud-13-08-0001"></a>
-
 <!-- gw-pages: 301 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 299–314 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 Der zufällige Umstand, daß die letzten Auflagen der „Traumdeutung“ durch Plattendruck hergestellt wurden, veranlaßt mich, nachstehende Bemerkungen selbständig zu machen, die sonst als Abänderungen oder Einschaltungen im Text untergekommen wären.
 
 <!-- id: freud-13-08-0002 -->
-
-<a id="freud-13-08-0002"></a>
 
 <!-- gw-pages: 301 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Der zufällige Umstand, daß die letzten Auflagen der „Traumdeutung“ durch P
 
 <!-- id: freud-13-08-0003 -->
 
-<a id="freud-13-08-0003"></a>
-
 <!-- gw-pages: 301 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Der zufällige Umstand, daß die letzten Auflagen der „Traumdeutung“ durch P
 Bei der Deutung eines Traumes in der Analyse hat man die Wahl zwischen verschiedenen technischen Verfahren.
 
 <!-- id: freud-13-08-0004 -->
-
-<a id="freud-13-08-0004"></a>
 
 <!-- gw-pages: 301 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Man kann a) chronologisch vorgehen und den Träumer seine Einfälle zu den Traum
 
 <!-- id: freud-13-08-0005 -->
 
-<a id="freud-13-08-0005"></a>
-
 <!-- gw-pages: 301 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Man kann a) chronologisch vorgehen und den Träumer seine Einfälle zu den Traum
 Oder man kann b) die Deutungsarbeit an einem einzelnen ausgezeichneten Element des Traumes ansetzen lassen, das man mitten aus dem Traum herausgreift, z. B. an dem auffälligsten Stück desselben oder an dem, welches die größte Deutlichkeit oder sinnliche Intensität besitzt, oder etwa an eine im Traum enthaltene Rede anknüpfen, von der man erwartet, daß sie zur Erinnerung an eine Rede aus dem Wachleben führen wird.
 
 <!-- id: freud-13-08-0006 -->
-
-<a id="freud-13-08-0006"></a>
 
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Man kann c) überhaupt zunächst vom manifesten Inhalt absehen und dafür an den
 
 <!-- id: freud-13-08-0007 -->
 
-<a id="freud-13-08-0007"></a>
-
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Man kann c) überhaupt zunächst vom manifesten Inhalt absehen und dafür an den
 Endlich kann man d), wenn der Träumer bereits mit der Technik der Deutung vertraut ist, auf jede Vorschrift verzichten und es ihm anheimstellen, mit welchen Einfällen zum Traum er beginnen will. Ich kann nicht behaupten, daß die eine oder die andere dieser Techniken die vorzüglichere ist und allgemein bessere Ergebnisse liefert.
 
 <!-- id: freud-13-08-0008 -->
-
-<a id="freud-13-08-0008"></a>
 
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Endlich kann man d), wenn der Träumer bereits mit der Technik der Deutung vertr
 
 <!-- id: freud-13-08-0009 -->
 
-<a id="freud-13-08-0009"></a>
-
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Endlich kann man d), wenn der Träumer bereits mit der Technik der Deutung vertr
 Ungleich bedeutsamer ist der Umstand, ob die Deutungsarbeit unter hohem oder niedrigem Widerstandsdruck vor sich geht, worüber. der Analytiker ja niemals lange im Zweifel bleibt. Bei hohem Druck bringt man es vielleicht dazu, zu erfahren, von welchen Dingen der Traum handelt, aber man kann nicht erraten, was er über diese Dinge aussagt. Es ist, wie wenn man einem entfernten oder leise geführten Gespräch zuhören würde. Man sagt sich dann, daß von einem Zusammenarbeiten mit dem Träumer nicht gut die Rede sein kann, beschließt, sich nicht viel zu plagen und ihm nicht viel zu helfen, und begnügt sich damit, ihm einige Symbolübersetzungen, die man für wahrscheinlich hält, vorzuschlagen.
 
 <!-- id: freud-13-08-0010 -->
-
-<a id="freud-13-08-0010"></a>
 
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Die Mehrzahl der Träume in schwierigen Analysen ist von solcher Art, so daß ma
 
 <!-- id: freud-13-08-0011 -->
 
-<a id="freud-13-08-0011"></a>
-
 <!-- gw-pages: 302,303 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Die Mehrzahl der Träume in schwierigen Analysen ist von solcher Art, so daß ma
 Bei ganz extrem hohem Widerstandsdruck ereignet sich das Phänomen, daß die Assoziation des Träumers in die Breite, anstatt in die Tiefe geht. An Stelle der gewünschten Assoziationen zu dem erzählten Traum kommen immer neue Traumstücke zum Vorschein, die selbst assoziationslos bleiben. Nur wenn sich der Widerstand in mäßigen Grenzen hält, kommt das bekannte Bild der Deutungsarbeit zustande, daß die Assoziationen des Träumers von den manifesten Elementen aus zunächst weit divergieren, so daß eine große Anzahl von Themen und Vorstellungskreisen angerührt werden, bis dann eine zweite Reihe von Assoziationen von hier aus rasch zu den gesuchten Traumgedanken konvergiert.
 
 <!-- id: freud-13-08-0012 -->
-
-<a id="freud-13-08-0012"></a>
 
 <!-- gw-pages: 303 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Dann wird auch das Zusammenarbeiten des Analytikers mit dem Träumer möglich; b
 
 <!-- id: freud-13-08-0013 -->
 
-<a id="freud-13-08-0013"></a>
-
 <!-- gw-pages: 303 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Dann wird auch das Zusammenarbeiten des Analytikers mit dem Träumer möglich; b
 Eine Anzahl von Träumen, die während der Analysen vorfallen, sind unübersetzbar, wenngleich sie nicht gerade den Widerstand zur Schau tragen. Sie stellen freie Bearbeitungen der zugrunde liegenden latenten Traumgedanken vor und sind wohlgelungenen, künstlerisch überarbeiteten Dichtwerken vergleichbar, in denen man die Grundmotive zwar noch kenntlich, aber in beliebiger Durchrüttlung und Umwandlung verwendet findet. Solche Träume dienen in der Kur als Einleitung zu Gedanken und Erinnerungen des Träumers, ohne daß ihr Inhalt selbst in Betracht käme.
 
 <!-- id: freud-13-08-0014 -->
-
-<a id="freud-13-08-0014"></a>
 
 <!-- gw-pages: 303 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ Eine Anzahl von Träumen, die während der Analysen vorfallen, sind unübersetzb
 
 <!-- id: freud-13-08-0015 -->
 
-<a id="freud-13-08-0015"></a>
-
 <!-- gw-pages: 303,304 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Eine Anzahl von Träumen, die während der Analysen vorfallen, sind unübersetzb
 Man kann Träume von oben und Träume von unten unterscheiden, wenn man diesen Unterschied nicht zu scharf fassen will. Träume von unten sind solche, die durch die Stärke eines unbewußten (verdrängten) Wunsches angeregt werden, der sich eine Vertretung in irgendwelchen Tagesresten verschafft hat. Sie entsprechen Einbrüchen des Verdrängten in das Wachleben. Träume von oben sind Tagesgedanken oder Tagesabsichten gleichzustellen, denen es gelungen ist, sich nächtlicherweile eine Verstärkung. aus dem vom Ich abgesprengten Verdrängten zu holen. Die Analyse sieht dann in der Regel von diesem unbewußten Helfer ab und vollzieht die Einreihung der latenten Traumgedanken in das Gefüge des Wachdenkens. Eine Abänderung der Theorie des Traumes wird durch diese Unterscheidung nicht erforderlich.
 
 <!-- id: freud-13-08-0016 -->
-
-<a id="freud-13-08-0016"></a>
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Man kann Träume von oben und Träume von unten unterscheiden, wenn man diesen U
 
 <!-- id: freud-13-08-0017 -->
 
-<a id="freud-13-08-0017"></a>
-
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Man kann Träume von oben und Träume von unten unterscheiden, wenn man diesen U
 In manchen Analysen oder während gewisser Strecken einer Analyse zeigt sich eine Sonderung des Traumlebens vom Wachleben, ähnlich wie die Absonderung der Phantasietätigkeit, die eine continued story (einen Tagtraumroman) unterhält, vom Wachdenken. Es knüpft dann ein Traum an den anderen an, nimmt ein Element zum Mittelpunkt, welches im vorhergehenden beiläufig gestreift wurde, u. dgl. Viel häufiger trifft aber der andere Fall zu, daß die Träume nicht aneinanderhängen, sondern sich in aufeinanderfolgende Stücke des Wachdenkens einschalten.
 
 <!-- id: freud-13-08-0018 -->
-
-<a id="freud-13-08-0018"></a>
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ In manchen Analysen oder während gewisser Strecken einer Analyse zeigt sich ein
 
 <!-- id: freud-13-08-0019 -->
 
-<a id="freud-13-08-0019"></a>
-
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ In manchen Analysen oder während gewisser Strecken einer Analyse zeigt sich ein
 Die Deutung eines Traumes zerfällt in zwei Phasen, die Übersetzung und die Beurteilung oder Verwertung desselben Während der ersten soll man sich durch keinerlei Rücksicht auf die zweite beeinflussen lassen. Es ist, wie wenn man ein Kapitel eines fremdsprachigen Autors vor sich hat, z. B. des Livius. Zuerst will man wissen, was Livius in diesem Kapitel erzählt, erst dann tritt die Diskussion ein, ob das Gelesene ein Geschichtsbericht ist oder eine Sage oder eine Abschweifung des Autors.
 
 <!-- id: freud-13-08-0020 -->
-
-<a id="freud-13-08-0020"></a>
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
@@ -234,8 +194,6 @@ Welche Schlüsse darf man aber aus einem richtig übersetzten Traum ziehen? Ich 
 
 <!-- id: freud-13-08-0021 -->
 
-<a id="freud-13-08-0021"></a>
-
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Welche Schlüsse darf man aber aus einem richtig übersetzten Traum ziehen? Ich 
 Man vergißt zu leicht daran, daß ein Traum zumeist nur ein Gedanke ist wie ein anderer, ermöglicht durch den Nachlaß der Zensur und die unbewußte Verstärkung und entstellt durch die Einwirkung der Zensur und die unbewußte Bearbeitung.
 
 <!-- id: freud-13-08-0022 -->
-
-<a id="freud-13-08-0022"></a>
 
 <!-- gw-pages: 304,305 -->
 <!-- gw-status: collated -->
@@ -256,8 +212,6 @@ Greifen wir das Beispiel der sogenannten Genesungsträume heraus. Wenn ein Patie
 
 <!-- id: freud-13-08-0023 -->
 
-<a id="freud-13-08-0023"></a>
-
 <!-- gw-pages: 305 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Greifen wir das Beispiel der sogenannten Genesungsträume heraus. Wenn ein Patie
 ## VI
 
 <!-- id: freud-13-08-0024 -->
-
-<a id="freud-13-08-0024"></a>
 
 <!-- gw-pages: 305,306 -->
 <!-- gw-status: collated -->
@@ -278,8 +230,6 @@ Es ist gar nicht so leicht, allgemeine Entscheidungen über den Wert richtig üb
 
 <!-- id: freud-13-08-0025 -->
 
-<a id="freud-13-08-0025"></a>
-
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Es ist gar nicht so leicht, allgemeine Entscheidungen über den Wert richtig üb
 ## VII
 
 <!-- id: freud-13-08-0026 -->
-
-<a id="freud-13-08-0026"></a>
 
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
@@ -300,8 +248,6 @@ Mit der Frage nach der Wertung der Träume hängt die andere nach ihrer Beeinflu
 
 <!-- id: freud-13-08-0027 -->
 
-<a id="freud-13-08-0027"></a>
-
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Mit der Frage nach der Wertung der Träume hängt die andere nach ihrer Beeinflu
 Daß der manifeste Inhalt der Träume durch die analytische Kur beeinflußt wird, braucht nicht erst bewiesen zu werden. Das folgt ja schon aus der Einsicht, daß der Traum ans Wachleben anknüpft und Anregungen desselben verarbeitet. Was in der analytischen Kur vorgeht, gehört natürlich auch zu den Eindrücken des Wachlebens und bald zu den stärksten desselben. Es ist also kein Wunder, daß der Patient von Dingen träumt, die der Arzt mit ihm besprochen und deren Erwartung er in ihm geweckt hat. Nicht mehr Wunder jedenfalls, als in der bekannten Tatsache der „experimentellen“ Träume enthalten ist.
 
 <!-- id: freud-13-08-0028 -->
-
-<a id="freud-13-08-0028"></a>
 
 <!-- gw-pages: 306,307 -->
 <!-- gw-status: collated -->
@@ -322,8 +266,6 @@ Das Interesse setzt sich nun dahin fort, ob auch die durch Deutung zu eruierende
 
 <!-- id: freud-13-08-0029 -->
 
-<a id="freud-13-08-0029"></a>
-
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Das Interesse setzt sich nun dahin fort, ob auch die durch Deutung zu eruierende
 Auf den Mechanismus der Traumbildung selbst, auf die eigentliche Traumarbeit gewinnt man nie Einfluß; daran darf man festhalten.
 
 <!-- id: freud-13-08-0030 -->
-
-<a id="freud-13-08-0030"></a>
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
@@ -344,8 +284,6 @@ Außer dem besprochenen Anteil der vorbewußten Traumgedanken enthält jeder ric
 
 <!-- id: freud-13-08-0031 -->
 
-<a id="freud-13-08-0031"></a>
-
 <!-- gw-pages: 307,308 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Außer dem besprochenen Anteil der vorbewußten Traumgedanken enthält jeder ric
 Wenn der Traum Situationen bringt, die auf Szenen aus der Vergangenheit des Träumers gedeutet werden können, scheint die Frage besonders bedeutsam, ob auch an diesen Trauminhalten der ärztliche Einfluß beteiligt sein kann. Am dringendsten wird diese Frage bei den sogenannten bestätigenden, der Analyse nachhinkenden Träumen. Bei manchen Patienten bekommt man keine anderen. Sie reproduzieren die vergessenen Erlebnisse ihrer Kindheit erst, nachdem man dieselben aus Symptomen, Einfällen und Andeutungen konstruiert und ihnen dies mitgeteilt hat. Das gibt dann die bestätigenden Träume, gegen welche aber der Zweifel sagt, sie seien ganz ohne Beweiskraft, da sie auf die Anregung des Arztes hin phantasiert sein mögen, anstatt aus dem Unbewußten des Träumers ans Licht gefördert zu sein. Ausweichen kann man in der Analyse dieser mehrdeutigen Situation nicht, denn wenn man bei diesen Patienten nicht deutet, konstruiert und mitteilt, findet man nie den Zugang zu dem bei ihnen Verdrängten.
 
 <!-- id: freud-13-08-0032 -->
-
-<a id="freud-13-08-0032"></a>
 
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
@@ -366,8 +302,6 @@ Die Sachlage gestaltet sich günstig, wenn sich an die Analyse eines solchen nac
 
 <!-- id: freud-13-08-0033 -->
 
-<a id="freud-13-08-0033"></a>
-
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ Die Sachlage gestaltet sich günstig, wenn sich an die Analyse eines solchen nac
 Der Skeptiker hat dann den Ausweg, zu sagen, es seien Erinnerungstäuschungen. Meist sind auch solche Erinnerungsgefühle nicht vorhanden. Das Verdrängte wird nur stückweise durchgelassen und jede Unvollständigkeit hemmt oder verzögert die Bildung einer Überzeugung. Auch kann es sich um die Reproduktion nicht einer wirklichen, vergessenen Begebenheit, sondern um die Förderung einer unbewußten Phantasie handeln, für welche ein Erinnerungsgefühl niemals zu erwarten ist, aber irgend einmal ein Gefühl subjektiver Überzeugung möglich bleibt.
 
 <!-- id: freud-13-08-0034 -->
-
-<a id="freud-13-08-0034"></a>
 
 <!-- gw-pages: 308,309 -->
 <!-- gw-status: collated -->
@@ -388,8 +320,6 @@ Können also die Bestätigungsträume wirklich Erfolge der Suggestion, also Gef�
 
 <!-- id: freud-13-08-0035 -->
 
-<a id="freud-13-08-0035"></a>
-
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -398,8 +328,6 @@ Können also die Bestätigungsträume wirklich Erfolge der Suggestion, also Gef�
 Ein solcher Vergleich kann natürlich dem Analysierten während der unvollendeten analytischen Arbeit nichts bedeuten. Ich erinnere mich hier an eine Diskussion, die ich mit einem Patienten zu führen hatte, dessen außerordentliche Ambivalenzeinstellung sich im stärksten zwanghaften Zweifel äußerte. Er bestritt die Deutungen seiner Träume nicht und war von deren Übereinstimmung mit den von mir geäußerten Mutmaßungen sehr ergriffen. Aber er fragte, ob diese bestätigenden Träume nicht Ausdruck seiner Gefügigkeit gegen mich sein könnten. Als ich geltend machte, daß diese Träume auch eine Summe von Einzelheiten gebracht hätten, die ich nicht ahnen konnte, und daß sein sonstiges Benehmen in der Kur gerade nicht von Gefügigkeit zeugte, wandte er sich zu einer anderen Theorie und fragte, ob nicht sein narzißtischer Wunsch, gesund zu werden, ihn veranlaßt haben könne, solche Träume zu produzieren, da ich ihm doch die Genesung in Aussicht gestellt habe wenn er meine Konstruktionen annehmen könne. Ich mußte antworten, mir sei von einem solchen Mechanismus der Traumbildung noch nichts bekannt worden, aber die Entscheidung kam auf anderem Wege. Er erinnerte sich an Träume, die er gehabt, ehe er in die Analyse eintrat, ja, ehe er etwas von ihr erfahren hatte, und die Analyse dieser vom Suggestionsverdacht freien Träume ergab dieselben Deutungen wie der späteren. Sein Zwang zum Widerspruch fand zwar noch den Ausweg, die früheren Träume seien minder deutlich gewesen als die während der Kur vorgefallenen, aber mir genügte die Übereinstimmung. Ich meine, es ist überhaupt gut, gelegentlich daran zu denken, daß die Menschen auch schon zu träumen pflegten, ehe es eine Psychoanalyse gab.
 
 <!-- id: freud-13-08-0036 -->
-
-<a id="freud-13-08-0036"></a>
 
 <!-- gw-pages: 310 -->
 <!-- gw-status: collated -->
@@ -410,8 +338,6 @@ Ein solcher Vergleich kann natürlich dem Analysierten während der unvollendete
 
 <!-- id: freud-13-08-0037 -->
 
-<a id="freud-13-08-0037"></a>
-
 <!-- gw-pages: 310 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -421,8 +347,6 @@ Es könnte wohl sein, daß es den Träumen in einer Psychoanalyse in ausgiebiger
 
 <!-- id: freud-13-08-0038 -->
 
-<a id="freud-13-08-0038"></a>
-
 <!-- gw-pages: 310,311 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -431,8 +355,6 @@ Es könnte wohl sein, daß es den Träumen in einer Psychoanalyse in ausgiebiger
 Ich habe mich in der Schrift „Jenseits des Lustprinzips“ mit dem ökonomischen Problem beschäftigt, wie es den in jeder Hinsicht peinlichen Erlebnissen der frühinfantilen Sexualperiode gelingen kann, sich zu irgendeiner Art von Reproduktion durchzuringen. Ich mußte ihnen im „Wiederholungszwang“ einen außerordentlich starken Auftrieb zugestehen, der die im Dienst des Lustprinzips auf ihnen lastende Verdrängung bewältigt, aber doch nicht eher, „als bis die entgegenkommende Arbeit der Kur die Verdrängung gelockert hat“.[¹](#freud-13-08-0047) Hier wäre einzuschalten, daß es die positive Übertragung ist, welche dem Wiederholungszwang diese Hilfe leistet. Es ist dabei zu einem Bündnis der Kur mit dem Wiederholungszwang gekommen, welches sich zunächst gegen das Lustprinzip richtet, aber in letzter Absicht die Herrschaft des Realitätsprinzips aufrichten will. Wie ich dort ausgeführt habe, ereignet es sich nur allzu häufig, daß sich der Wiederholungszwang von den Verpflichtungen dieses Bundes frei macht und sich nicht mit der Wiederkehr des Verdrängten in der Form von Traumbildern begnügt.
 
 <!-- id: freud-13-08-0047 -->
-
-<a id="freud-13-08-0047"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-status: collated -->
@@ -446,8 +368,6 @@ Ich habe mich in der Schrift „Jenseits des Lustprinzips“ mit dem ökonomisch
 
 <!-- id: freud-13-08-0039 -->
 
-<a id="freud-13-08-0039"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -456,8 +376,6 @@ Ich habe mich in der Schrift „Jenseits des Lustprinzips“ mit dem ökonomisch
 ## IX
 
 <!-- id: freud-13-08-0040 -->
-
-<a id="freud-13-08-0040"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-status: collated -->
@@ -468,8 +386,6 @@ So weit ich bis jetzt sehe, ergeben die Träume bei traumatischer Neurose die ei
 
 <!-- id: freud-13-08-0041 -->
 
-<a id="freud-13-08-0041"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
@@ -478,8 +394,6 @@ So weit ich bis jetzt sehe, ergeben die Träume bei traumatischer Neurose die ei
 So ist also z. B. für die bekannten Träume des Dichters Rosegger, die ich in der „Traumdeutung“[²](#freud-13-08-0048) erwähne, ein unterdrückter Text von hochmütigem, prahlerischem Inhalt zu vermuten, der wirkliche Traum aber hielt ihm vor: „Du bist ein unfähiger Schneidergeselle.“ Es wäre natürlich unsinnig, nach einer verdrängten Wunschregung als Triebkraft dieses manifesten Traumes zu suchen; man muß sich mit der Wunscherfüllung der Selbstkritik begnügen.
 
 <!-- id: freud-13-08-0048 -->
-
-<a id="freud-13-08-0048"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-status: collated -->
@@ -493,8 +407,6 @@ So ist also z. B. für die bekannten Träume des Dichters Rosegger, die ich in d
 
 <!-- id: freud-13-08-0042 -->
 
-<a id="freud-13-08-0042"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -503,8 +415,6 @@ So ist also z. B. für die bekannten Träume des Dichters Rosegger, die ich in d
 Das Befremden über einen derartigen Aufbau des Traumes ermäßigt sich, wenn man bedenkt, wie geläufig es der Traumentstellung im Dienste der Zensur ist, für ein einzelnes Element etwas einzusetzen, was in irgendeinem Sinne sein Gegenteil oder Gegensatz ist. Von da ab ist es nur ein kurzer Weg bis zur Ersetzung eines charakteristischen Stückes Trauminhalt durch einen abwehrenden Widerspruch, und ein Schritt weiter führt zur Ersetzung des ganzen anstößigen Trauminhaltes durch den Straftraum. Von dieser mittleren Phase der Verfälschung des manifesten Inhaltes möchte ich ein oder zwei charakteristische Beispiele mitteilen.
 
 <!-- id: freud-13-08-0043 -->
-
-<a id="freud-13-08-0043"></a>
 
 <!-- gw-pages: 312,313 -->
 <!-- gw-status: collated -->
@@ -515,8 +425,6 @@ Aus dem Traum eines Mädchens mit starker Vaterfixierung, welches sich in der An
 
 <!-- id: freud-13-08-0044 -->
 
-<a id="freud-13-08-0044"></a>
-
 <!-- gw-pages: 313 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 46 -->
@@ -526,8 +434,6 @@ Aus einer anderen Szene desselben Traumes: Sie liest ihre eigene, im Druck vorli
 
 <!-- id: freud-13-08-0045 -->
 
-<a id="freud-13-08-0045"></a>
-
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -536,8 +442,6 @@ Aus einer anderen Szene desselben Traumes: Sie liest ihre eigene, im Druck vorli
 ## X
 
 <!-- id: freud-13-08-0046 -->
-
-<a id="freud-13-08-0046"></a>
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->

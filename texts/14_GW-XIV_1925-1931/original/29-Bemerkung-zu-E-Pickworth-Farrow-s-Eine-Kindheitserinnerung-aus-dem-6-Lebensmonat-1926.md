@@ -14,8 +14,6 @@ GW XIV, 568 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n581/mo
 
 <!-- id: freud-14-29-0001 -->
 
-<a id="freud-14-29-0001"></a>
-
 <!-- gw-pages: 568 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 568 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n581/mo
 ## zu E. Pickworth Farrow’s „Eine Kindheitserinnerung aus dem 6. Lebensmonat“, veröffentlicht in „Internationale Zeitschrift für Psychoanalyse“, XII. Band, 1926.
 
 <!-- id: freud-14-29-0002 -->
-
-<a id="freud-14-29-0002"></a>
 
 <!-- gw-pages: 568 -->
 <!-- gw-status: read -->

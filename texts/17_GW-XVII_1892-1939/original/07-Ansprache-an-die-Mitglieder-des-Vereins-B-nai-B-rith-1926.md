@@ -16,8 +16,6 @@ GW XVII, 49–53 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n6
 
 <!-- id: freud-17-07-0001 -->
 
-<a id="freud-17-07-0001"></a>
-
 <!-- gw-pages: 50 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XVII, 49–53 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n6
 
 <!-- id: freud-17-07-0002 -->
 
-<a id="freud-17-07-0002"></a>
-
 <!-- gw-pages: 51 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -38,8 +34,6 @@ GW XVII, 49–53 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n6
 Hochwürdiger Grosspräsident, würdige Präsidenten, liebe Brüder!
 
 <!-- id: freud-17-07-0003 -->
-
-<a id="freud-17-07-0003"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ Dank für die Ehren, die Sie mir heute erwiesen haben! Sie wissen, warum ich nic
 
 <!-- id: freud-17-07-0004 -->
 
-<a id="freud-17-07-0004"></a>
-
 <!-- gw-pages: 51 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ Dank für die Ehren, die Sie mir heute erwiesen haben! Sie wissen, warum ich nic
 Es geschah in den Jahren nach 1895, dass zwei starke Eindrücke bei mir zur gleichen Wirkung zusammentrafen. Einerseits hatte ich die ersten Einblicke in die Tiefen des menschlichen Trieblebens gewonnen, manches gesehen, was ernüchtern, zunächst sogar erschrecken konnte, anderseits hatte die Mitteilung meiner unliebsamen Funde den Erfolg, dass ich den grössten Teil meiner damaligen menschlichen Beziehungen einbüsste; ich kam mir vor wie geächtet, von allen gemieden. In dieser Vereinsamung erwachte in mir die Sehnsucht nach einem Kreis von auserlesenen, hochgestimmten Männern, die mich ungeachtet meiner Verwegenheit freundschaftlich aufnehmen sollten. Ihre Vereinigung wurde mir als der Ort bezeichnet, wo solche Männer zu finden seien.
 
 <!-- id: freud-17-07-0005 -->
-
-<a id="freud-17-07-0005"></a>
 
 <!-- gw-pages: 51,52 -->
 <!-- gw-status: read -->
@@ -72,8 +62,6 @@ Dass Sie Juden sind, konnte mir nur erwünscht sein, denn ich war selbst Jude, u
 
 <!-- id: freud-17-07-0006 -->
 
-<a id="freud-17-07-0006"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Dass Sie Juden sind, konnte mir nur erwünscht sein, denn ich war selbst Jude, u
 So wurde ich also einer der Ihrigen, nahm Anteil an Ihren humanitären und nationalen Interessen, gewann Freunde unter Ihnen und bestimmte die wenigen Freunde, die mir geblieben waren, in unsere Vereinigung einzutreten. Es kam ja garnicht in Frage, dass ich Sie von meinen neuen Lehren überzeuge, aber zu einer Zeit, da in Europa niemand auf mich hörte und ich auch noch in Wien keine Schüler hatte, schenkten Sie mir eine wohlwollende Aufmerksamkeit. Sie waren mein erstes Auditorium.
 
 <!-- id: freud-17-07-0007 -->
-
-<a id="freud-17-07-0007"></a>
 
 <!-- gw-pages: 52,53 -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@ Etwa zwei Drittel der langen Zeit seit meinem Eintritte hielt ich gewissenhaft b
 
 <!-- id: freud-17-07-0008 -->
 
-<a id="freud-17-07-0008"></a>
-
 <!-- gw-pages: 53 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -105,8 +89,6 @@ Ob ich ein richtiger B.B. in Ihrem Sinne gewesen bin, weiss ich nicht. Fast woll
 
 <!-- id: freud-17-07-0009 -->
 
-<a id="freud-17-07-0009"></a>
-
 <!-- gw-pages: 53 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -115,8 +97,6 @@ Ob ich ein richtiger B.B. in Ihrem Sinne gewesen bin, weiss ich nicht. Fast woll
 In W. B. &amp; E.
 
 <!-- id: freud-17-07-0010 -->
-
-<a id="freud-17-07-0010"></a>
 
 <!-- gw-pages: 53 -->
 <!-- gw-status: read -->

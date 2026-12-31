@@ -14,8 +14,6 @@ GW X, 125–136 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n13
 
 <!-- id: freud-10-07-0002 -->
 
-<a id="freud-10-07-0002"></a>
-
 <!-- gw-pages: 126,127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 125–136 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n13
 Es scheint mir nicht überflüssig, den Lernenden immer wieder daran zu mahnen, welche tiefgreifenden Veränderungen die psychoanalytische Technik seit ihren ersten Anfängen erfahren hat. Zuerst, in der Phase der Breuerschen Katharsis, die direkte Einstellung des Moments der Symptombildung und das konsequent festgehaltene Bemühen, die psychischen Vorgänge jener Situation reproduzieren zu lassen, um sie zu einem Ablauf durch bewußte Tätigkeit zu leiten. Erinnern und Abreagieren waren damals die mit Hilfe des hypnotischen Zustandes zu erreichenden Ziele. Sodann, nach dem Verzicht auf die Hypnose, drängte sich die Aufgabe vor, aus den freien Einfällen des Analysierten zu erraten, was er zu erinnern versagte. Durch die Deutungsarbeit und die Mitteilung ihrer Ergebnisse an den Kranken sollte der Widerstand umgangen werden; die Einstellung auf die Situationen der Symptombildung und jene anderen, die sich hinter dem Momente der Erkrankung ergaben, blieb erhalten, das Abreagieren trat zurück und schien durch den Arbeitsaufwand ersetzt, den der Analysierte bei der ihm aufgedrängten Überwindung der Kritik gegen seine Einfälle (bei der Befolgung der ψα Grundregel) zu leisten hatte. Endlich hat sich die konsequente heutige Technik herausgebildet, bei welcher der Arzt auf die Einstellung eines bestimmten Moments oder Problems verzichtet, sich damit begnügt, die jeweilige psychische Oberfläche des Analysierten zu studieren und die Deutungskunst wesentlich dazu benützt, um die an dieser hervortretenden Widerstände zu erkennen und dem Kranken bewußt zu machen. Es stellt sich dann eine neue Art von Arbeitsteilung her: der Arzt deckt die dem Kranken unbekannten Widerstände auf; sind diese erst bewältigt, so erzählt der Kranke oft ohne alle Mühe die vergessenen Situationen und Zusammenhänge. Das Ziel dieser Techniken ist natürlich unverändert geblieben. Deskriptiv: die Ausfüllung der Lücken der Erinnerung, dynamisch: die Überwindung der Verdrängungswiderstände.
 
 <!-- id: freud-10-07-0003 -->
-
-<a id="freud-10-07-0003"></a>
 
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Man muß der alten hypnotischen Technik dankbar dafür bleiben, daß sie uns ein
 
 <!-- id: freud-10-07-0004 -->
 
-<a id="freud-10-07-0004"></a>
-
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Man muß der alten hypnotischen Technik dankbar dafür bleiben, daß sie uns ein
 Das Erinnern gestaltete sich nun in jenen hypnotischen Behandlungen sehr einfach. Der Patient versetzte sich in eine frühere Situation, die er mit der gegenwärtigen niemals zu verwechseln schien, teilte die psychischen Vorgänge derselben mit, soweit sie normal geblieben waren, und fügte daran, was sich durch die Umsetzung der damals unbewußten Vorgänge in bewußte ergeben konnte.
 
 <!-- id: freud-10-07-0005 -->
-
-<a id="freud-10-07-0005"></a>
 
 <!-- gw-pages: 127,128 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Ich schließe hier einige Bemerkungen an, die jeder Analytiker in seiner Erfahru
 
 <!-- id: freud-10-07-0006 -->
 
-<a id="freud-10-07-0006"></a>
-
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Ich schließe hier einige Bemerkungen an, die jeder Analytiker in seiner Erfahru
 Die andere Gruppe von psychischen Vorgängen, die man als rein interne Akte den Eindrücken und Erlebnissen entgegenstellen kann, Phantasien, Beziehungsvorgänge, Gefühlsregungen, Zusammenhänge, muß in ihrem Verhältnis zum Vergessen und Erinnern gesondert betrachtet werden. Hier ereignet es sich besonders häufig, daß etwas „erinnert“ wird, was nie „vergessen“ werden konnte, weil es zu keiner Zeit gemerkt wurde, niemals bewußt war, und es scheint überdies völlig gleichgültig für den psychischen Ablauf, ob ein solcher „Zusammenhang“ bewußt war und dann vergessen wurde, oder ob er es niemals zum Bewußtsein gebracht hat. Die Überzeugung, die der Kranke im Laufe der Analyse erwirbt, ist von einer solchen Erinnerung ganz unabhängig.
 
 <!-- id: freud-10-07-0007 -->
-
-<a id="freud-10-07-0007"></a>
 
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Besonders bei den mannigfachen Formen der Zwangsneurose schränkt sich das Verge
 
 <!-- id: freud-10-07-0008 -->
 
-<a id="freud-10-07-0008"></a>
-
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Besonders bei den mannigfachen Formen der Zwangsneurose schränkt sich das Verge
 Für eine besondere Art von überaus wichtigen Erlebnissen, die in sehr frühe Zeiten der Kindheit fallen und seinerzeit ohne Verständnis erlebt worden sind, nachträglich aber Verständnis und Deutung gefunden haben, läßt sich eine Erinnerung meist nicht erwecken. Man gelangt durch Träume zu ihrer Kenntnis und wird durch die zwingendsten Motive aus dem Gefüge der Neurose genötigt, an sie zu glauben, kann sich auch überzeugen, daß der Analysierte nach Überwindung seiner Widerstände das Ausbleiben des Erinnerungsgefühles (Bekanntschaftsempfindung) nicht gegen deren Annahme verwertet. Immerhin erfordert dieser Gegenstand soviel kritische Vorsicht und bringt soviel Neues und Befremdendes, daß ich ihn einer gesonderten Behandlung an geeignetem Materiale vorbehalte.
 
 <!-- id: freud-10-07-0009 -->
-
-<a id="freud-10-07-0009"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Von diesem erfreulich glatten Ablauf ist nun bei Anwendung der neuen Technik seh
 
 <!-- id: freud-10-07-0010 -->
 
-<a id="freud-10-07-0010"></a>
-
 <!-- gw-pages: 129,130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Von diesem erfreulich glatten Ablauf ist nun bei Anwendung der neuen Technik seh
 Zum Beispiel: Der Analysierte erzählt nicht, er erinnere sich, daß er trotzig und ungläubig gegen die Autorität der Eltern gewesen sei, sondern er benimmt sich in solcher Weise gegen den Arzt. Er erinnert nicht, daß er in seiner infantilen Sexualforschung rat- und hilflos stecken geblieben ist, sondern er bringt einen Haufen verworrener Träume und Einfälle vor, jammert, daß ihm nichts gelinge, und stellt es als sein Schicksal hin, niemals eine Unternehmung zu Ende zu führen. Er erinnert nicht, daß er sich gewisser Sexualbetätigungen intensiv geschämt und ihre Entdeckung gefürchtet hat, sondern er zeigt, daß er sich der Behandlung schämt, der er sich jetzt unterzogen hat, und sucht diese vor allen geheim zu halten usw.
 
 <!-- id: freud-10-07-0011 -->
-
-<a id="freud-10-07-0011"></a>
 
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Vor allem beginnt er die Kur mit einer solchen Wiederholung, Oft, wenn man einem
 
 <!-- id: freud-10-07-0012 -->
 
-<a id="freud-10-07-0012"></a>
-
 <!-- gw-pages: 130,131 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Vor allem beginnt er die Kur mit einer solchen Wiederholung, Oft, wenn man einem
 Natürlich wird uns das Verhältnis dieses Wiederholungszwanges zur Übertragung und zum Widerstande in erster Linie interessieren. Wir merken bald, die Übertragung ist selbst nur ein Stück Wiederholung und die Wiederholung ist die Übertragung der vergessenen Vergangenheit nicht nur auf den Arzt, sondern auch auf alle anderen Gebiete der gegenwärtigen Situation. Wir müssen also darauf gefaßt sein, daß der Analysierte sich dem Zwange zur Wiederholung, der nun den Impuls zur Erinnerung ersetzt, nicht nur im persönlichen Verhältnis zum Arzte hingibt, sondern auch in allen anderen gleichzeitigen Tätigkeiten und Beziehungen seines Lebens, zum Beispiel wenn er während der Kur ein Liebesobjekt wählt, eine Aufgabe auf sich nimmt, eine Unternehmung eingeht. Auch der Anteil des Widerstandes ist leicht zu erkennen. Je größer der Widerstand ist, desto ausgiebiger wird das Erinnern durch das Agieren (Wiederholen) ersetzt sein. Entspricht doch das ideale Erinnern des Vergessenen in der Hypnose einem Zustande, in welchem der Widerstand völlig bei Seite geschoben ist. Beginnt die Kur unter der Patronanz einer milden und unausgesprochenen positiven Übertragung, so gestattet sie zunächst ein Vertiefen in die Erinnerung wie bei der Hypnose, während dessen selbst die Krankheitssymptome schweigen; wird aber im weiteren Verlaufe diese Übertragung feindselig oder überstark und darum verdrängungsbedürftig, so tritt sofort das Erinnern dem Agieren den Platz ab. Von da an bestimmen dann die Widerstände die Reihenfolge des zu Wiederholenden. Der Kranke holt aus dem Arsenale der Vergangenheit die Waffen hervor, mit denen er sich der Fortsetzung der Kur erwehrt, und die wir ihm Stück für Stück entwinden müssen.
 
 <!-- id: freud-10-07-0013 -->
-
-<a id="freud-10-07-0013"></a>
 
 <!-- gw-pages: 131 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Wir haben nun gehört, der Analysierte wiederholt anstatt zu erinnern, er wieder
 
 <!-- id: freud-10-07-0014 -->
 
-<a id="freud-10-07-0014"></a>
-
 <!-- gw-pages: 131,132 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Wir haben nun gehört, der Analysierte wiederholt anstatt zu erinnern, er wieder
 Das Erinnernlassen in der Hypnose mußte den Eindruck eines Experiments im Laboratorium machen. Das Wiederholenlassen während der analytischen Behandlung nach der neueren Technik heißt ein Stück realen Lebens heraufbeschwören und kann darum nicht in allen Fällen harmlos und unbedenklich sein. Das ganze Problem der oft unausweichlichen „Verschlimmerung während der Kur“ schließt hier an.
 
 <!-- id: freud-10-07-0015 -->
-
-<a id="freud-10-07-0015"></a>
 
 <!-- gw-pages: 132,133 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ Vor allem bringt es schon die Einleitung der Behandlung mit sich, daß der Krank
 
 <!-- id: freud-10-07-0016 -->
 
-<a id="freud-10-07-0016"></a>
-
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Vor allem bringt es schon die Einleitung der Behandlung mit sich, daß der Krank
 Weitere Gefahren entstehen dadurch, daß im Fortgange der Kur auch neue, tiefer liegende Triebregungen, die sich noch nicht durchgesetzt hatten, zur Wiederholung gelangen können. Endlich können die Aktionen des Patienten außerhalb der Übertragung vorübergehende Lebensschädigungen mit sich bringen oder sogar so gewählt sein, daß sie die zu erreichende Gesundheit dauernd entwerten.
 
 <!-- id: freud-10-07-0017 -->
-
-<a id="freud-10-07-0017"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Die Taktik, welche der Arzt in dieser Situation einzuschlagen hat, ist leicht zu
 
 <!-- id: freud-10-07-0018 -->
 
-<a id="freud-10-07-0018"></a>
-
 <!-- gw-pages: 133,134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Die Taktik, welche der Arzt in dieser Situation einzuschlagen hat, ist leicht zu
 Man schont dabei gern, was von der persönlichen Freiheit des Analysierten mit diesen Vorsichten vereinbar ist, hindert ihn nicht an der Durchsetzung belangloser, wenn auch törichter Absichten, und vergißt nicht daran, daß der Mensch eigentlich nur durch Schaden und eigene Erfahrung klug werden kann. Es gibt wohl auch Fälle, die man nicht abhalten kann, sich während der Behandlung in irgend eine ganz unzweckmäßige Unternehmung einzulassen, und die erst nachher mürbe und für die analytische Bearbeitung zugänglich werden. Gelegentlich muß es auch vorkommen, daß man nicht die Zeit hat, den wilden Trieben den Zügel der Übertragung anzulegen, oder daß der Patient in einer Wiederholungsaktion das Band zerreißt, das ihn an die Behandlung knüpft. Ich kann als extremes Beispiel den Fall einer älteren Dame wählen, die wiederholt in Dämmerzuständen ihr Haus und ihren Mann verlassen hatte und irgendwohin geflüchtet war, ohne sich je eines Motives für dieses „Durchgehen“ bewußt zu werden. Sie kam mit einer gut ausgebildeten zärtlichen Übertragung in meine Behandlung, steigerte dieselbe in unheimlich: rascher Weise in den ersten Tagen und war am Ende einer Woche auch von mir „durchgegangen“, ehe ich noch Zeit gehabt hatte, ihr etwas zu sagen, was sie an dieser Wiederholung hätte hindern können.
 
 <!-- id: freud-10-07-0019 -->
-
-<a id="freud-10-07-0019"></a>
 
 <!-- gw-pages: 134,135 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ Das Hauptmittel aber, den Wiederholungszwang des Patienten zu bändigen und ihn 
 
 <!-- id: freud-10-07-0020 -->
 
-<a id="freud-10-07-0020"></a>
-
 <!-- gw-pages: 135,136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Das Hauptmittel aber, den Wiederholungszwang des Patienten zu bändigen und ihn 
 Ich könnte hier abbrechen, wenn nicht die Überschrift dieses Aufsatzes mich verpflichten würde, ein weiteres Stück der analytischen Technik in die Darstellung zu ziehen. Die Überwindung der Widerstände wird bekanntlich dadurch eingeleitet, daß der Arzt den vom Analysierten niemals erkannten Widerstand aufdeckt und ihn dem Patienten mitteilt. Es scheint nun, daß Anfänger in der Analyse geneigt sind, diese Einleitung für die ganze Arbeit zu halten. Ich bin oft in Fällen zu Rate gezogen worden, in denen der Arzt darüber klagte, er habe dem Kranken seinen Widerstand vorgestellt, und doch habe sich nichts geändert, ja der Widerstand sei erst recht erstarkt und die ganze Situation sei noch undurchsichtiger geworden. Die Kur scheine nicht weiter zu gehen Diese trübe Erwartung erwies sich dann immer als irrig. Die Kur war in der Regel im besten Fortgange; der Arzt hatte nur vergessen, daß das Benennen des Widerstandes nicht das unmittelbare Aufhören desselben zur Folge haben kann. Man muß dem Kranken die Zeit lassen, sich in den ihm unbekannten Widerstand zu vertiefen, ihn durchzuarbeiten, ihn zu überwinden, indem er ihm zum Trotze die Arbeit nach der analytischen Grundregel fortsetzt. Erst auf der Höhe desselben findet man dann in gemeinsamer Arbeit mit dem Analysierten die verdrängten Triebregungen auf, welche den Widerstand speisen und von deren Existenz und Mächtigkeit sich der Patient durch solches Erleben überzeugt. Der Arzt hat dabei nichts anderes zu tun, als zuzuwarten und einen Ablauf zuzulassen, der nicht vermieden, auch nicht immer beschleunigt werden kann. Hält er an dieser Einsicht fest, so wird er sich oftmals die Täuschung, gescheitert zu sein, ersparen, wo er doch die Behandlung längs der richtigen Linie fortführt.
 
 <!-- id: freud-10-07-0021 -->
-
-<a id="freud-10-07-0021"></a>
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->

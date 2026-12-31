@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-04-0001 -->
 
-<a id="gw-bib-04-0001"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 1 -->
 <!-- gw-type: language -->
@@ -20,8 +18,6 @@
 <em>德文</em>
 
 <!-- id: gw-bib-04-0002 -->
-
-<a id="gw-bib-04-0002"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 2 -->
@@ -31,8 +27,6 @@
 
 <!-- id: gw-bib-04-0003 -->
 
-<a id="gw-bib-04-0003"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 3 -->
 <!-- gw-type: entry -->
@@ -40,8 +34,6 @@
 1904 年　据《精神病学与神经病学月刊》第 X 卷所刊文本校订，另印成单行本，S. Karger 出版社，柏林。<a id="gw-bib-04-ref-1" href="#gw-bib-04-note-1">[注1]</a>
 
 <!-- id: gw-bib-04-0025 -->
-
-<a id="gw-bib-04-0025"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 4 -->
@@ -55,8 +47,6 @@
 
 <!-- id: gw-bib-04-0004 -->
 
-<a id="gw-bib-04-0004"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 5 -->
 <!-- gw-type: entry -->
@@ -64,8 +54,6 @@
 1907 年　第 2 版，增订本，同一出版社。
 
 <!-- id: gw-bib-04-0005 -->
-
-<a id="gw-bib-04-0005"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 6 -->
@@ -75,8 +63,6 @@
 
 <!-- id: gw-bib-04-0006 -->
 
-<a id="gw-bib-04-0006"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 7 -->
 <!-- gw-type: entry -->
@@ -84,8 +70,6 @@
 1912 年　第 4 版，增订本，同一出版社。
 
 <!-- id: gw-bib-04-0007 -->
-
-<a id="gw-bib-04-0007"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 8 -->
@@ -95,8 +79,6 @@
 
 <!-- id: gw-bib-04-0008 -->
 
-<a id="gw-bib-04-0008"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 9 -->
 <!-- gw-type: entry -->
@@ -104,8 +86,6 @@
 1919 年　第 6 版，增订本，同一出版社。
 
 <!-- id: gw-bib-04-0009 -->
-
-<a id="gw-bib-04-0009"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 10 -->
@@ -115,8 +95,6 @@
 
 <!-- id: gw-bib-04-0010 -->
 
-<a id="gw-bib-04-0010"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 11 -->
 <!-- gw-type: entry -->
@@ -124,8 +102,6 @@
 1922 年　第 8 版，同一出版社。
 
 <!-- id: gw-bib-04-0011 -->
-
-<a id="gw-bib-04-0011"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 12 -->
@@ -135,8 +111,6 @@
 
 <!-- id: gw-bib-04-0012 -->
 
-<a id="gw-bib-04-0012"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 13 -->
 <!-- gw-type: entry -->
@@ -144,8 +118,6 @@
 1924 年　第 10 版，再增订本（第 18 至 21 千册），另作为《著作集》第 IV 卷出版，同一出版社。
 
 <!-- id: gw-bib-04-0013 -->
-
-<a id="gw-bib-04-0013"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 14 -->
@@ -155,8 +127,6 @@
 
 <!-- id: gw-bib-04-0014 -->
 
-<a id="gw-bib-04-0014"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 15 -->
 <!-- gw-type: entry -->
@@ -164,8 +134,6 @@
 1914 年　第 1 版，《日常生活的精神病理学》（Psychopathology of Everyday Life），A. A. Brill 译，T. Fisher Unwin，伦敦。
 
 <!-- id: gw-bib-04-0015 -->
-
-<a id="gw-bib-04-0015"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 16 -->
@@ -175,8 +143,6 @@
 
 <!-- id: gw-bib-04-0016 -->
 
-<a id="gw-bib-04-0016"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 17 -->
 <!-- gw-type: entry -->
@@ -184,8 +150,6 @@
 1938 年和 1939 年　第 1、2 版，鹈鹕丛书，伦敦。
 
 <!-- id: gw-bib-04-0017 -->
-
-<a id="gw-bib-04-0017"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 18 -->
@@ -195,8 +159,6 @@
 
 <!-- id: gw-bib-04-0018 -->
 
-<a id="gw-bib-04-0018"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 19 -->
 <!-- gw-type: language -->
@@ -204,8 +166,6 @@
 <em>法文</em>
 
 <!-- id: gw-bib-04-0019 -->
-
-<a id="gw-bib-04-0019"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 20 -->
@@ -215,8 +175,6 @@
 
 <!-- id: gw-bib-04-0020 -->
 
-<a id="gw-bib-04-0020"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 21 -->
 <!-- gw-type: language -->
@@ -224,8 +182,6 @@
 <em>捷克文</em>
 
 <!-- id: gw-bib-04-0021 -->
-
-<a id="gw-bib-04-0021"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 22 -->
@@ -235,8 +191,6 @@
 
 <!-- id: gw-bib-04-0022 -->
 
-<a id="gw-bib-04-0022"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 23 -->
 <!-- gw-type: language -->
@@ -245,8 +199,6 @@
 
 <!-- id: gw-bib-04-0023 -->
 
-<a id="gw-bib-04-0023"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-order: 24 -->
 <!-- gw-type: entry -->
@@ -254,8 +206,6 @@
 1916 年　第 1 版，《我们的无意识对我们日常生活的影响》（De invloed van ons onbewuste in ons dagelijksch leven），A. Stärcke 译，Maatschappij voor Goede en Goedkoope Lectuur，阿姆斯特丹。
 
 <!-- id: gw-bib-04-0024 -->
-
-<a id="gw-bib-04-0024"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-order: 25 -->
@@ -267,8 +217,6 @@
 
 <!-- id: gw-bib-04-0026 -->
 
-<a id="gw-bib-04-0026"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-order: 26 -->
 <!-- gw-type: language -->
@@ -276,8 +224,6 @@
 <em>日文</em>
 
 <!-- id: gw-bib-04-0027 -->
-
-<a id="gw-bib-04-0027"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-order: 27 -->
@@ -287,8 +233,6 @@
 
 <!-- id: gw-bib-04-0028 -->
 
-<a id="gw-bib-04-0028"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-order: 28 -->
 <!-- gw-type: entry -->
@@ -296,8 +240,6 @@
 1939 年　第 4 版，同一出版社。
 
 <!-- id: gw-bib-04-0029 -->
-
-<a id="gw-bib-04-0029"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-order: 29 -->
@@ -307,8 +249,6 @@
 
 <!-- id: gw-bib-04-0030 -->
 
-<a id="gw-bib-04-0030"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-order: 30 -->
 <!-- gw-type: language -->
@@ -316,8 +256,6 @@
 <em>波兰文</em>
 
 <!-- id: gw-bib-04-0031 -->
-
-<a id="gw-bib-04-0031"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-order: 31 -->
@@ -327,8 +265,6 @@
 
 <!-- id: gw-bib-04-0032 -->
 
-<a id="gw-bib-04-0032"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-order: 32 -->
 <!-- gw-type: language -->
@@ -336,8 +272,6 @@
 <em>葡萄牙文</em>
 
 <!-- id: gw-bib-04-0033 -->
-
-<a id="gw-bib-04-0033"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-order: 33 -->
@@ -347,8 +281,6 @@
 
 <!-- id: gw-bib-04-0034 -->
 
-<a id="gw-bib-04-0034"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-order: 34 -->
 <!-- gw-type: language -->
@@ -356,8 +288,6 @@
 <em>俄文</em>
 
 <!-- id: gw-bib-04-0035 -->
-
-<a id="gw-bib-04-0035"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-order: 35 -->
@@ -367,8 +297,6 @@
 
 <!-- id: gw-bib-04-0036 -->
 
-<a id="gw-bib-04-0036"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-order: 36 -->
 <!-- gw-type: language -->
@@ -376,8 +304,6 @@
 <em>瑞典文</em>
 
 <!-- id: gw-bib-04-0037 -->
-
-<a id="gw-bib-04-0037"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-order: 37 -->
@@ -387,8 +313,6 @@
 
 <!-- id: gw-bib-04-0038 -->
 
-<a id="gw-bib-04-0038"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-order: 38 -->
 <!-- gw-type: language -->
@@ -396,8 +320,6 @@
 <em>塞尔维亚-克罗地亚文</em>
 
 <!-- id: gw-bib-04-0039 -->
-
-<a id="gw-bib-04-0039"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-order: 39 -->
@@ -407,8 +329,6 @@
 
 <!-- id: gw-bib-04-0040 -->
 
-<a id="gw-bib-04-0040"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-order: 40 -->
 <!-- gw-type: language -->
@@ -416,8 +336,6 @@
 <em>西班牙文</em>
 
 <!-- id: gw-bib-04-0041 -->
-
-<a id="gw-bib-04-0041"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-order: 41 -->
@@ -427,8 +345,6 @@
 
 <!-- id: gw-bib-04-0042 -->
 
-<a id="gw-bib-04-0042"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-order: 42 -->
 <!-- gw-type: language -->
@@ -437,8 +353,6 @@
 
 <!-- id: gw-bib-04-0043 -->
 
-<a id="gw-bib-04-0043"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-order: 43 -->
 <!-- gw-type: entry -->
@@ -446,8 +360,6 @@
 1923 年　《日常生活的精神病理学》（A Mindennapi élet pszichopathologiája），M. Takács 译，S. Ferenczi 校订（1932 年）。
 
 <!-- id: gw-bib-04-0044 -->
-
-<a id="gw-bib-04-0044"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-order: 44 -->

@@ -14,8 +14,6 @@ GW XII, 307–312 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 
 <!-- id: freud-12-10-0001 -->
 
-<a id="freud-12-10-0001"></a>
-
 <!-- gw-pages: 309 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XII, 307–312 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 In einem neuen Buche von Havelock Ellis, dem hochverdienten Sexualforscher und vornehmen Kritiker der Psychoanalyse, betitelt „The Philosophy of Conflict and other essays in war-time, second series“, London 1919, ist ein Aufsatz: „Psycho-Analysis in relation to sex“ enthalten, der sich nachzuweisen bemüht, daß das Werk des Schöpfers der Analyse nicht als ein Stück wissenschaftlicher Arbeit, sondern als eine künstlerische Leistung gewertet werden sollte. Es liegt uns nahe, in dieser Auffassung eine neue Wendung des Widerstandes und eine Ablehnung der Analyse zu sehen, wenngleich sie in liebenswürdiger, ja in allzu schmeichelhafter Weise verkleidet ist. Wir sind geneigt, ihr aufs entschiedenste zu widersprechen.
 
 <!-- id: freud-12-10-0002 -->
-
-<a id="freud-12-10-0002"></a>
 
 <!-- gw-pages: 309,310 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Doch nicht solcher Widerspruch ist das Motiv unserer Beschäftigung mit dem Essa
 
 <!-- id: freud-12-10-0003 -->
 
-<a id="freud-12-10-0003"></a>
-
 <!-- gw-pages: 310 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ Doch nicht solcher Widerspruch ist das Motiv unserer Beschäftigung mit dem Essa
 
 <!-- id: freud-12-10-0004 -->
 
-<a id="freud-12-10-0004"></a>
-
 <!-- gw-pages: 310,311 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -57,8 +49,6 @@ Doch nicht solcher Widerspruch ist das Motiv unserer Beschäftigung mit dem Essa
 Kenner der psychoanalytischen Literatur werden sich hier jener schönen Stelle im Briefwechsel Schillers mit Körner erinnern,[¹](#freud-12-10-0009) in welcher der große Dichter und Denker (1788) demjenigen, der produktiv sein möchte, die Beachtung des freien Einfalles empfiehlt. Es ist zu vermuten, daß die angeblich neue Wilkinsonsche Technik bereits vielen anderen vorgeschwebt hat, und ihre systematische Anwendung in der Psychoanalyse wird uns nicht so sehr als Beweis für die künstlerische Artung Freuds erscheinen, wie als Konsequenz seiner nach Art eines Vorurteils festgehaltenen Überzeugung von der durchgängigen Determinierung alles seelischen Geschehens. Die Zugehörigkeit des freien Einfalles zum fixierten Thema ergab sich dann als die nächste und wahrscheinlichste Möglichkeit, welche auch durch die Erfahrung in der Analyse bestätigt wird, insofern nicht übergroße Widerstände den vermuteten Zusammenhang unkenntlich machen.
 
 <!-- id: freud-12-10-0009 -->
-
-<a id="freud-12-10-0009"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-status: read -->
@@ -72,8 +62,6 @@ Kenner der psychoanalytischen Literatur werden sich hier jener schönen Stelle i
 
 <!-- id: freud-12-10-0005 -->
 
-<a id="freud-12-10-0005"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Kenner der psychoanalytischen Literatur werden sich hier jener schönen Stelle i
 Indes darf man es als sicher annehmen, daß weder Schiller noch Garth Wilkinson auf die Wahl der psychoanalytischen Technik Einfluß geübt haben. Mehr persönliche Beziehung scheint sich von einer anderen Seite her anzudeuten.
 
 <!-- id: freud-12-10-0006 -->
-
-<a id="freud-12-10-0006"></a>
 
 <!-- gw-pages: 311,312 -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@ Vor kurzem machte Dr. Hugo Dubowitz in Budapest Dr. Ferenczi auf einen kleinen, 
 
 <!-- id: freud-12-10-0007 -->
 
-<a id="freud-12-10-0007"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ Vor kurzem machte Dr. Hugo Dubowitz in Budapest Dr. Ferenczi auf einen kleinen, 
 Als Prof. Freud veranlaßt wurde, diesen Börneschen Aufsatz zu lesen, machte er eine Reihe von Angaben, die für die hier berührte Frage nach der Vorgeschichte der psychoanalytischen Einfallsverwertung bedeutungsvoll sein können. Er erzählte, daß er Börnes Werke im vierzehnten Jahr zum Geschenk bekommen habe und dieses Buch heute, fünfzig Jahre später, noch immer als das einzige aus seiner Jugendzeit besitze. Dieser Schriftsteller sei der erste gewesen, in dessen Schriften er sich vertieft habe. An den in Rede stehenden Aufsatz könne er sich nicht erinnern, aber andere, in denselben Band aufgenommene, wie die Denkrede auf Jean Paul, Der Eßkünstler, Der Narr im weißen Schwan, seien durch lange Jahre ohne ersichtlichen Grund immer wieder in seiner Erinnerung aufgetaucht. Er war besonders erstaunt, in der Anweisung zum Originalschriftsteller einige Gedanken ausgesprochen zu finden, die er selbst immer gehegt und vertreten habe, zum Beispiel: „Eine schimpfliche Feigheit zu denken, hält uns alle zurück. Drückender als die Zensur der Regierungen ist die Zensur, welche die öffentliche Meinung über unsere Geisteswerke ausübt.“ (Hier findet sich übrigens die „Zensur“ erwähnt, die in der Psychoanalyse als Traumzensur wiedergekommen ist . . .) „Nicht an Geist, an Charakter mangelt es den meisten Schriftstellern, um besser zu sein, als sie sind . . . Aufrichtigkeit ist die Quelle aller Genialität, und die Menschen wären geistreicher, wenn sie sittlicher wären . . .“
 
 <!-- id: freud-12-10-0008 -->
-
-<a id="freud-12-10-0008"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-status: read -->

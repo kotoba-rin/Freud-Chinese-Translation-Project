@@ -16,8 +16,6 @@ GW XVII, 25–44 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n4
 
 <!-- id: freud-17-05-0001 -->
 
-<a id="freud-17-05-0001"></a>
-
 <!-- gw-pages: 26 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -33,11 +31,9 @@ GW XVII, 25–44 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n4
 > <!-- gw-note-anchor: freud-17-05-title -->
 > <!-- gw-note-head: freud-17-05-0001 -->
 > <!-- gw-type: note -->
-> <a id="freud-17-05-0002"></a>Der „dritte Fall“, der in der Einleitung dieser Arbeit erwähnt wird, ist vom übrigen Manuskript als Nachtrag abgesondert. Er wurde in die „Vorlesungen“ aufgenommen und ist deshalb hier nicht abgedruckt.
+> Der „dritte Fall“, der in der Einleitung dieser Arbeit erwähnt wird, ist vom übrigen Manuskript als Nachtrag abgesondert. Er wurde in die „Vorlesungen“ aufgenommen und ist deshalb hier nicht abgedruckt.
 
 <!-- id: freud-17-05-0003 -->
-
-<a id="freud-17-05-0003"></a>
 
 <!-- gw-pages: 27 -->
 <!-- gw-status: read -->
@@ -48,8 +44,6 @@ GW XVII, 25–44 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n4
 
 <!-- id: freud-17-05-0004 -->
 
-<a id="freud-17-05-0004"></a>
-
 <!-- gw-pages: 27 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -58,8 +52,6 @@ GW XVII, 25–44 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n4
 Es scheint nicht in unserem Schicksal zu liegen, ruhig am Ausbau unserer Wissenschaft zu arbeiten. Kaum dass wir zwei Angriffe siegreich abgewiesen haben — der eine wollte neuerdings verleugnen, was wir ans Licht gebracht haben und wies uns anstatt allen Inhalts nur das Motiv der Leugnung, der andere wollte uns beschwatzen, dass wir die Natur dieses Inhalts verkennen und ihn leicht gegen einen anderen vertauschen sollten, — kaum also, dass wir uns vor diesen Feinden sicher fühlen, erhebt sich eine neue Gefahr vor uns, diesmal etwas Grossartiges, Elementares, was nicht allein uns bedroht, sondern vielleicht mehr noch unsere Gegner.
 
 <!-- id: freud-17-05-0005 -->
-
-<a id="freud-17-05-0005"></a>
 
 <!-- gw-pages: 27,28 -->
 <!-- gw-status: read -->
@@ -70,8 +62,6 @@ Es scheint nicht mehr möglich, das Studium der sogenannten okkulten Tatsachen a
 
 <!-- id: freud-17-05-0006 -->
 
-<a id="freud-17-05-0006"></a>
-
 <!-- gw-pages: 28 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -80,8 +70,6 @@ Es scheint nicht mehr möglich, das Studium der sogenannten okkulten Tatsachen a
 Es ist nicht selbstverständlich, dass das Erstarken des Interesses für den Okkultismus eine Gefahr für die Psychoanalyse bedeutet. Im Gegenteile, man sollte auf gegenseitige Sympathien zwischen den beiden gefasst sein. Sie haben die nämliche schnöde, hochmütige Behandlung von Seiten der offiziellen Wissenschaft erfahren. Die Psychoanalyse wird noch heute als der Mystik verdächtig angesehen und ihr Unbewusstes zu jenen Dingen zwischen Himmel und Erde gerechnet, von denen sich die Schulweisheit nichts träumen lassen will. Die zahlreichen Aufforderungen zur Mitarbeit, die von Seiten der Okkultisten an uns gerichtet werden, zeigen, dass sie uns als halb zugehörig behandeln wollen, auf unsere Unterstützung gegen den Druck exakter Autorität zählen. Anderseits hat die Psychoanalyse kein Interesse daran, diese Autorität aufopfernd zu verteidigen, sie ist selbst in der Opposition gegen alles konventionell Eingeschränkte, Festgelegte, allgemein Anerkannte; es wäre nicht das erste Mal, dass sie den dunkeln aber unzerstörbaren Ahnungen des Volkes gegen den Wissensdünkel der Gebildeten ihre Hilfe liehe. Eine Allianz und Arbeitsgemeinschaft zwischen Analytikern und Okkultisten erschiene ebenso naheliegend wie aussichtsvoll.
 
 <!-- id: freud-17-05-0007 -->
-
-<a id="freud-17-05-0007"></a>
 
 <!-- gw-pages: 28,29 -->
 <!-- gw-status: read -->
@@ -92,8 +80,6 @@ Doch bei näherer Betrachtung ergeben sich Schwierigkeiten. Die übergrosse Mehr
 
 <!-- id: freud-17-05-0008 -->
 
-<a id="freud-17-05-0008"></a>
-
 <!-- gw-pages: 29,30 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -102,8 +88,6 @@ Doch bei näherer Betrachtung ergeben sich Schwierigkeiten. Die übergrosse Mehr
 Bei so verschiedener Geistesverfassung bietet die Arbeitsgemeinschaft zwischen Analytikern und Okkultisten wenig Aussicht auf Gewinn. Der Analytiker hat sein Arbeitsgebiet, das er nicht verlassen soll, das Unbewusste des seelischen Lebens. Wenn er während seiner Arbeit auf okkulte Phänomene lauern wollte, würde er in die Gefahr kommen, alles, was ihm näher liegt, zu übersehen. Er würde die Unbefangenheit, Unparteilichkeit, Erwartungslosigkeit einbüssen, die ein wesentliches Stück seiner analytischen Wappnung und Ausstattung bedeutet haben. Drängen sich ihm okkulte Phänomene in ähnlicher Weise wie andere auf, so wird er ihnen sowenig wie den anderen aus dem Weg gehen. Dies scheint der einzige Vorsatz, der mit der Tätigkeit des Analytikers verträglich ist.
 
 <!-- id: freud-17-05-0009 -->
-
-<a id="freud-17-05-0009"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: read -->
@@ -114,8 +98,6 @@ Gegen die eine, die subjektive Gefahr, sein Interesse an die okkulten Phänomene
 
 <!-- id: freud-17-05-0010 -->
 
-<a id="freud-17-05-0010"></a>
-
 <!-- gw-pages: 30,31 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -124,8 +106,6 @@ Gegen die eine, die subjektive Gefahr, sein Interesse an die okkulten Phänomene
 Es ist ein vergebliches Hoffen, dass gerade die analytische Arbeit, weil sie sich auf das geheimnisvolle Unbewusste bezieht, solchem Wertsturz entgehen wird. Wenn die den Menschen wohlvertrauten Geister die letzten Erklärungen geben, kann für die mühevollen Annäherungen der analytischen Forschung an unbekannte Seelenmächte kein Interesse bleiben. Auch die Wege der analytischen Technik werden verlassen werden, wenn die Hoffnung winkt, sich durch okkulte Massnahmen in unmittelbare Verbindung mit den wirkenden Geistern zu setzen, genau so wie die Gewohnheiten geduldiger Kleinarbeit aufgegeben werden, wenn die Hoffnung winkt, durch eine gelungene Spekulation mit einem Schlage reich zu werden. Wir haben in diesem Krieg von Personen gehört, die zwischen zwei feindlichen Nationen standen, zur einen durch Geburt, zur anderen durch Wahl und Wohnort zugehörig; ihr Schicksal war, dass sie zuerst von der einen, und dann, wenn sie glücklich entkommen waren, von der anderen als Feinde behandelt wurden. Solcher Art könnte auch das Schicksal der Psychoanalyse sein.
 
 <!-- id: freud-17-05-0011 -->
-
-<a id="freud-17-05-0011"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: read -->
@@ -136,8 +116,6 @@ Indes, Schicksale muss man ertragen, wie immer sie sein mögen. Auch die Psychoa
 
 <!-- id: freud-17-05-0012 -->
 
-<a id="freud-17-05-0012"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -146,8 +124,6 @@ Indes, Schicksale muss man ertragen, wie immer sie sein mögen. Auch die Psychoa
 ## I.
 
 <!-- id: freud-17-05-0013 -->
-
-<a id="freud-17-05-0013"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: read -->
@@ -158,8 +134,6 @@ Einige Jahre vor dem Krieg kam ein junger Mann aus Deutschland zu mir in Analyse
 
 <!-- id: freud-17-05-0014 -->
 
-<a id="freud-17-05-0014"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -168,8 +142,6 @@ Einige Jahre vor dem Krieg kam ein junger Mann aus Deutschland zu mir in Analyse
 In diese Schwester hatte sich ein junger Ingenieur verliebt. Er fand Erwiderung bei ihr, aber keine Gnade vor den Augen der strengen Eltern. In seiner Not wandte sich das Paar an den Bruder um Hilfe. Dieser nahm sich der Sache der Liebenden an, vermittelte ihre Korrespondenz, ermöglichte ihre Zusammenkünfte, wenn er zuhause auf Ferien war, und beeinflusste endlich die Eltern, dass sie die Verlobung und Heirat der Liebenden genehmigten. Während der Verlobungszeit ereignete sich einmal etwas arg Verdächtiges. Der Bruder unternahm mit dem künftigen Schwager eine Tour auf die Zugspitze, bei welcher er den Führer machte, aber die beiden verirrten sich auf dem Berge, waren in Gefahr abzustürzen und retteten sich nur mit Mühe. Der Patient widersprach nicht viel, als ich dies Abenteuer auf einen Mord- und Selbstmordversuch deutete. Wenige Monate nach der Heirat der Schwester trat der junge Mann in die Analyse ein.
 
 <!-- id: freud-17-05-0015 -->
-
-<a id="freud-17-05-0015"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
@@ -180,8 +152,6 @@ Er verliess sie voll arbeitsfähig nach $1/2$ bis $3/4$ Jahren, um seine Examina
 
 <!-- id: freud-17-05-0016 -->
 
-<a id="freud-17-05-0016"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
@@ -190,8 +160,6 @@ Er verliess sie voll arbeitsfähig nach $1/2$ bis $3/4$ Jahren, um seine Examina
 In München lebt eine Wahrsagerin, die sich eines grossen Rufes erfreut. Die bayerischen Prinzen pflegen zu ihr zu kommen, wenn sie irgendeine Unternehmung vorhaben. Sie verlangt nichts anderes, als dass man ihr ein Datum angebe. (Ich unterliess es zu fragen, ob auch die Jahreszahl dabei sein müsse.) Es wird vorausgesetzt, dass sich das Datum als Geburtstag auf eine bestimmte Person bezieht, sie fragt aber nicht auf welche. Im Besitz dieses Datums schlägt sie in astrologischen Büchern nach, macht lange Berechnungen und gibt endlich eine auf diese Person bezügliche Prophezeiung von sich. Er liess sich im letzten März bestimmen, die Wahrsagerin zu besuchen und legte ihr das Geburtsdatum seines Schwagers vor, natürlich ohne dessen Namen zu nennen oder zu verraten, dass er ihn im Sinn habe. Das Orakel äusserte: diese Person wird im nächsten Juli oder August an einer Krebs- oder Austernvergiftung sterben. Nachdem er dies erzählt hatte, fügte er hinzu: Und das war grossartig!
 
 <!-- id: freud-17-05-0017 -->
-
-<a id="freud-17-05-0017"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
@@ -202,8 +170,6 @@ Ich verstand nicht und widersprach heftig: Was finden Sie da grossartig? Sie sin
 
 <!-- id: freud-17-05-0018 -->
 
-<a id="freud-17-05-0018"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
@@ -212,8 +178,6 @@ Ich verstand nicht und widersprach heftig: Was finden Sie da grossartig? Sie sin
 Er darauf: Eingetroffen ist sie allerdings nicht. Aber das Merkwürdige daran ist: Mein Schwager ist ein grosser Liebhaber von Krebsen, Austern u.dgl. und hatte wirklich im vorigen August eine Krebsvergiftung, an der er schier gestorben wäre. Mehr wurde darüber nicht gesprochen.
 
 <!-- id: freud-17-05-0019 -->
-
-<a id="freud-17-05-0019"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
@@ -224,8 +188,6 @@ Wollen Sie nun diesen Fall mit mir diskutieren.
 
 <!-- id: freud-17-05-0020 -->
 
-<a id="freud-17-05-0020"></a>
-
 <!-- gw-pages: 34 -->
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
@@ -234,8 +196,6 @@ Wollen Sie nun diesen Fall mit mir diskutieren.
 Ich glaube an die Wahrhaftigkeit des Erzählers. Er ist durchaus ernst zu nehmen, gegenwärtig als Lehrer der Philosophie in K. tätig. Ich weiss von keinem Motiv, das ihn hätte veranlassen können, mich zu mystifizieren. Die Erzählung war episodisch und nicht tendenziös, es knüpfte sich nichts weiter an sie, es wurden keine Schlüsse aus ihr gezogen. Er verfolgte nicht die Absicht, mich von der Existenz okkulter seelischer Phänomene zu überzeugen, ja ich hatte den Eindruck, als machte er sich die Bedeutung seines Erlebnisses überhaupt nicht klar. Ich selbst war so frappiert, eigentlich peinlich berührt, dass ich auf die analytische Verwertung seiner Mitteilung verzichtete.
 
 <!-- id: freud-17-05-0021 -->
-
-<a id="freud-17-05-0021"></a>
 
 <!-- gw-pages: 34 -->
 <!-- gw-status: read -->
@@ -246,8 +206,6 @@ Ebenso tadellos erscheint mir die Beobachtung nach anderer Richtung. Es steht fe
 
 <!-- id: freud-17-05-0022 -->
 
-<a id="freud-17-05-0022"></a>
-
 <!-- gw-pages: 34,35 -->
 <!-- gw-status: read -->
 <!-- gw-order: 22 -->
@@ -256,8 +214,6 @@ Ebenso tadellos erscheint mir die Beobachtung nach anderer Richtung. Es steht fe
 Geben Sie die Tatsächlichkeit und Wahrhaftigkeit dieser Beobachtung zu, so stehen wir vor ihrer Erklärung. Und da ergibt sich sofort, was für die meisten dieser Phänomene zutrifft, dass ihre Erklärung aus okkulten Annahmen in seltener Weise zureichend ist, das zu Erklärende restlos deckt, wenn es nur nicht an sich selbst so unbefriedigend wäre. Das Wissen um die stattgehabte Krebsvergiftung des am angegebenen Tag Geborenen konnte bei der Wahrsagerin nicht vorhanden gewesen sein, sie konnte es auch nicht aus ihren Tafeln und Rechnungen gewonnen haben. Beim Befragenden war es aber vorhanden. Der Vorfall erklärt sich ohne Rückstand, wenn wir annehmen wollen, dass sich dies Wissen von ihm auf sie, die angebliche Prophetin — auf unbekanntem Wege, unter Ausschluss der uns bekannten Mitteilungsweisen — übertragen hat. Das heisst, wir müssten den Schluss ziehen: Es gibt Gedankenübertragung. Der astrologischen Arbeit der Wahrsagerin fiele dabei die Rolle einer Tätigkeit zu, welche ihre eigenen psychischen Kräfte ablenkt, in harmloser Weise beschäftigt, so dass sie aufnahmsfähig und durchlässig für die auf sie wirkenden Gedanken des Anderen, ein richtiges „Medium”, werden kann. Ähnliche Veranstaltungen haben wir z.B. beim Witz kennen gelernt, wenn es sich darum handelte, einem seelischen Vorgang einen mehr automatischen Ablauf zu sichern.
 
 <!-- id: freud-17-05-0023 -->
-
-<a id="freud-17-05-0023"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: read -->
@@ -268,8 +224,6 @@ Die Heranziehung der Analyse leistet aber mehr für diesen Fall und hebt seine B
 
 <!-- id: freud-17-05-0024 -->
 
-<a id="freud-17-05-0024"></a>
-
 <!-- gw-pages: 35,36 -->
 <!-- gw-status: read -->
 <!-- gw-order: 24 -->
@@ -278,8 +232,6 @@ Die Heranziehung der Analyse leistet aber mehr für diesen Fall und hebt seine B
 Ich kann meine Aussage nicht vereinfachen, indem ich den Todeswunsch meines Patienten gegen seinen Schwager als einen unbewusst verdrängten bezeichne. Er war ja in der Kur des Vorjahrs bewusst gemacht worden, und die von seiner Verdrängung ausgehenden Folgen waren gewichen. Aber er bestand noch fort, nicht mehr pathogen, doch intensiv genug. Man könnte ihn als einen „unterdrückten“ beschreiben.
 
 <!-- id: freud-17-05-0025 -->
-
-<a id="freud-17-05-0025"></a>
 
 <!-- gw-pages: 36 -->
 <!-- gw-status: read -->
@@ -290,8 +242,6 @@ Ich kann meine Aussage nicht vereinfachen, indem ich den Todeswunsch meines Pati
 
 <!-- id: freud-17-05-0026 -->
 
-<a id="freud-17-05-0026"></a>
-
 <!-- gw-pages: 36 -->
 <!-- gw-status: read -->
 <!-- gw-order: 26 -->
@@ -300,8 +250,6 @@ Ich kann meine Aussage nicht vereinfachen, indem ich den Todeswunsch meines Pati
 In der Stadt F. wächst ein Kind heran als das älteste von 5 Geschwistern, sämtlich Mädchen. Das jüngste ist 10 Jahre jünger als sie, sie lässt es einmal als Baby aus den Armen fallen, später heisst sie es „ihr Kind”. Das ihr nächste Schwesterchen ist um den kürzesten Termin von ihr entfernt, sie sind beide in demselben Jahr geboren. Die Mutter ist älter als der Vater, nicht liebenswürdig, der Vater, nicht nur an Jahren jünger, gibt sich viel mit seinen kleinen Mädchen ab, imponiert ihnen durch seine Kunstfertigkeiten. Er ist leider sonst nicht imposant, unzulänglich als Geschäftsmann kann er die Familie nicht ohne Hilfe von Verwandten erhalten. Die Älteste wird frühzeitig die Vertraute aller Sorgen, die sich aus seiner Erwerbsschwäche ergeben.
 
 <!-- id: freud-17-05-0027 -->
-
-<a id="freud-17-05-0027"></a>
 
 <!-- gw-pages: 36 -->
 <!-- gw-status: read -->
@@ -312,8 +260,6 @@ Nach Überwindung ihres starren, leidenschaftlichen Kindescharakters wächst sie
 
 <!-- id: freud-17-05-0028 -->
 
-<a id="freud-17-05-0028"></a>
-
 <!-- gw-pages: 36,37 -->
 <!-- gw-status: read -->
 <!-- gw-order: 28 -->
@@ -322,8 +268,6 @@ Nach Überwindung ihres starren, leidenschaftlichen Kindescharakters wächst sie
 Eines Tages erscheint ein Verwandter der Mutter, reichlich älter als sie, aber, da sie selbst erst 19 Jahre zählt, noch ein jugendlicher Mann. Er ist Ausländer, lebt in Russland als Leiter eines grossen kommerziellen Unternehmens, ist sehr reich geworden. Es wird einmal nichts weniger als einen Weltkrieg und den Sturz der grössten Despotie erfordern, um auch ihn verarmen zu lassen. Er verliebt sich in die junge, strenge Kousine und will sie zur Frau haben. Die Eltern reden ihr keineswegs zu, aber sie versteht, was die Eltern wünschen. Hinter allen sittlichen Idealen winkt ihr die Erfüllung des Phantasiewunsches, dem Vater zu helfen, ihn aus seinen Nöten zu retten. Sie rechnet, er wird den Vater mit Geld unterstützen, solange er sein Geschäft führt, ihn pensionieren, wenn er es endlich aufgibt, er wird den Schwestern Mitgift und Ausstattung geben, so dass sie heiraten können. Und sie verliebt sich in ihn, heiratet bald darauf und folgt ihm nach Russland.
 
 <!-- id: freud-17-05-0029 -->
-
-<a id="freud-17-05-0029"></a>
 
 <!-- gw-pages: 37,38 -->
 <!-- gw-status: read -->
@@ -334,8 +278,6 @@ Bis auf einige kleine, nicht recht verständliche Vorkommnisse, die erst in der 
 
 <!-- id: freud-17-05-0030 -->
 
-<a id="freud-17-05-0030"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: read -->
 <!-- gw-order: 30 -->
@@ -344,8 +286,6 @@ Bis auf einige kleine, nicht recht verständliche Vorkommnisse, die erst in der 
 Diese Patientin erzählte mir einmal, sie war damals vielleicht 40 Jahre alt, ein Erlebnis aus der Zeit ihrer beginnenden Verstimmung noch vor dem Ausbruch der Zwangsneurose. Um sie abzulenken, nahm sie ihr Mann auf eine Geschäftsreise nach Paris mit. Das Paar sass mit einem Geschäftsfreund des Mannes in der Halle des Hotels, als sich eine gewisse Unruhe und Bewegung in dem Raum bemerkbar machte. Sie erkundigte sich bei einem Hotelbediensteten, was es denn gäbe, und erfuhr, dass M. le Professeur gekommen sei, um in seinem Kämmerchen nahe beim Eingang zu ordinieren. M. le Professeur sei ein grosser Wahrsager, er stelle keine Fragen, sondern lasse den Besucher seine Hand in eine Schüssel voll Sand abdrücken und verkünde die Zukunft aus dem Studium der Spur. Sie erklärte, sie wolle auch hineingehen, sich wahrsagen zu lassen, der Mann riet ab, das sei Unsinn. Aber als er mit dem Geschäftsfreund weggegangen war, zog sie den Ehering vom Finger und schlich sich in das Kabinet des Wahrsagers. Der studierte lange an dem Abdruck der Hand und sagte ihr dann: Sie werden in der nächsten Zeit grosse Kämpfe bestehen, aber es wird alles gut ausgehen, sie werden heiraten und mit 32 Jahren zwei Kinder haben. Diese Geschichte erzählte sie offenbar bewundernd und verständnislos. Meine Bemerkung, es sei doch zu bedauern, dass die Prophezeiung ihren Termin doch schon um 8 Jahre überschritten habe, machte ihr keinen Eindruck. Ich konnte mir etwa denken, sie bestaune die zuversichtliche Kühnheit dieser Vorhersage, den „Kück des Rebben“.
 
 <!-- id: freud-17-05-0031 -->
-
-<a id="freud-17-05-0031"></a>
 
 <!-- gw-pages: 38,39 -->
 <!-- gw-status: read -->
@@ -356,8 +296,6 @@ Leider ist mein sonst zuverlässiges Gedächtnis nicht sicher, ob der erste Teil
 
 <!-- id: freud-17-05-0032 -->
 
-<a id="freud-17-05-0032"></a>
-
 <!-- gw-pages: 39 -->
 <!-- gw-status: read -->
 <!-- gw-order: 32 -->
@@ -366,8 +304,6 @@ Leider ist mein sonst zuverlässiges Gedächtnis nicht sicher, ob der erste Teil
 Diese Details scheinen ja ganz willkürlich und unerklärlich. Auch der Gläubigste wird es kaum unternehmen, sie aus der Deutung der Handlinien abzuleiten. Eine unzweifelhafte Rechtfertigung hätten sie gefunden, wenn das Schicksal sie bestätigt hätte, aber das tat es nicht, sie war nun 40 Jahre alt und hatte nicht ein Kind. Was war also die Herkunft und die Bedeutung dieser Zahlen? Die Patientin selbst hatte keine Ahnung davon. Es läge am nächsten die Frage überhaupt zu streichen und das Vorkommnis als wertlos zu den vielen anderen sinnlosen, angeblich okkulten Mitteilungen zu werfen.
 
 <!-- id: freud-17-05-0033 -->
-
-<a id="freud-17-05-0033"></a>
 
 <!-- gw-pages: 39,40 -->
 <!-- gw-status: read -->
@@ -378,8 +314,6 @@ Das wäre nun recht schön, die einfachste Lösung und erwünschteste Erleichter
 
 <!-- id: freud-17-05-0034 -->
 
-<a id="freud-17-05-0034"></a>
-
 <!-- gw-pages: 40 -->
 <!-- gw-status: read -->
 <!-- gw-order: 34 -->
@@ -388,8 +322,6 @@ Das wäre nun recht schön, die einfachste Lösung und erwünschteste Erleichter
 Sie erkennen, dass die Rolle der analytischen Deutung hier noch bedeutender ist als im vorigen Falle, man kann sagen, sie hat das okkulte Faktum erst geschaffen. Dem entsprechend müsste man auch diesem Beispiel eine geradezu zwingende Beweiskraft für die Möglichkeit der Übertragung eines intensiven unbewussten Wunsches und der von ihm abhängigen Gedanken und Kenntnisse zugestehen. Ich sehe nur einen Weg, dem Zwang dieses Falles zu entgehen und werde ihn sicherlich nicht verschwiegen halten. Es ist möglich, dass die Patientin in den 12 oder 13 Jahren zwischen der Prophezeiung und deren Erzählung in der Kur eine Erinnerungstäuschung ausgebildet hatte, dass der Professor nur etwas allgemein farblos Tröstliches geäussert, was kein Erstaunen erregen könnte, und dass sie allmählich aus ihrem Unbewussten die bedeutungsvollen Zahlen einsetzte. Dann wäre der Tatbestand verflüchtigt, der uns eine so schwerwiegende Folgerung aufdrängen will. Wir wollen uns gern mit dem Skeptiker identifizieren, der eine solche Mitteilung nur würdigen will, wenn sie unmittelbar nach dem Erlebnis erfolgt ist. Vielleicht selbst dann nicht ohne Skrupel. Ich erinnere, dass ich nach meiner Ernennung zum Professor eine Dankesaudienz beim Minister nahm. Auf dem Weggang von dieser Audienz ertappte ich mich dabei, dass ich die zwischen ihm und mir gewechselten Reden verfälschen wollte, und es gelang mir nie mehr die Unterhaltung, die wirklich vorgefallen war, richtig zu erinnern. Ich muss es aber Ihnen überlassen, ob Sie diese Aufklärung für zulässig halten. Ich kann sie ebensowenig widerlegen wie beweisen. Somit wäre diese zweite Beobachtung, obwohl an sich eindrucksvoller als die erste, nicht in gleichem Mass wie diese dem Zweifel entzogen.
 
 <!-- id: freud-17-05-0035 -->
-
-<a id="freud-17-05-0035"></a>
 
 <!-- gw-pages: 40,41 -->
 <!-- gw-status: read -->
@@ -400,8 +332,6 @@ Die beiden Fälle, die ich Ihnen vorgelegt habe, betreffen beide nicht eingetrof
 
 <!-- id: freud-17-05-0036 -->
 
-<a id="freud-17-05-0036"></a>
-
 <!-- gw-pages: 41,42 -->
 <!-- gw-status: read -->
 <!-- gw-order: 36 -->
@@ -410,8 +340,6 @@ Die beiden Fälle, die ich Ihnen vorgelegt habe, betreffen beide nicht eingetrof
 Ich habe an Schermann keine direkten Beobachtungen gemacht, bin aber doch durch Vermittlung eines Patienten in eine Verbindung mit ihm geraten, von der er nichts weiss. Davon will ich Ihnen noch erzählen. Vor einigen Jahren wandte sich ein junger Mann an mich, der mir einen besonders sympathischen Eindruck machte, so dass ich ihm vor vielen anderen den Vorzug gab. Es stellte sich heraus, dass er in ein Verhältnis mit einer der bekanntesten Lebedamen verstrickt war, von dem er loskommen wollte, weil es ihn um alle Selbstbestimmung brachte, aber nicht konnte. Es ist mir gelungen, ihn frei zu machen und dabei volle Einsicht in seinen Zwang zu bekommen, er hat vor wenigen Monaten eine normale, bürgerlich befriedigende Ehe geschlossen. Es ergab sich in der Analyse bald, dass der Zwang, gegen den er sich sträubte, ihn gar nicht an die Lebedame, sondern an eine Frau aus seinen eigenen Kreisen band, mit der ihn seit seinen frühesten Jugendjahren ein Verhältnis verbunden hatte. Die Lebedame war nur als Prügelknabe aufgenommen worden, um an ihr all die Rachsucht und Eifersucht zu befriedigen, die eigentlich der Geliebten galten. Er hatte sich nach uns bekannten Mustern der Ambivalenzhemmung durch die Verschiebung auf ein neues Objekt entzogen.
 
 <!-- id: freud-17-05-0037 -->
-
-<a id="freud-17-05-0037"></a>
 
 <!-- gw-pages: 42 -->
 <!-- gw-status: read -->
@@ -422,8 +350,6 @@ Diese Lebedame, die sich selbst fast uneigennützig in ihn verliebt hatte, pfleg
 
 <!-- id: freud-17-05-0038 -->
 
-<a id="freud-17-05-0038"></a>
-
 <!-- gw-pages: 43 -->
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
@@ -433,8 +359,6 @@ Nach der Überwindung dieser vorgeschobenen Person ging mein Patient ernsthaft d
 
 <!-- id: freud-17-05-0039 -->
 
-<a id="freud-17-05-0039"></a>
-
 <!-- gw-pages: 43 -->
 <!-- gw-status: read -->
 <!-- gw-order: 39 -->
@@ -443,8 +367,6 @@ Nach der Überwindung dieser vorgeschobenen Person ging mein Patient ernsthaft d
 Um diese Zeit brach unsere Analyse ab. Der Patient war frei und fähig, sich seinen weiteren Weg selbst zu bahnen. Er wählte ein respektables, ausserhalb des Familienkreises stehendes Mädchen zur Frau, über das Schermann ein günstiges Urteil gefällt hatte. Möge er dieses Mal wieder recht behalten.
 
 <!-- id: freud-17-05-0040 -->
-
-<a id="freud-17-05-0040"></a>
 
 <!-- gw-pages: 43,44 -->
 <!-- gw-status: read -->

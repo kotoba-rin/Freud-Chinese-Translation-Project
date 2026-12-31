@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-29-0001 -->
 
-<a id="freud-nb-29-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -21,8 +19,6 @@ S. 弗洛伊德讲师。**论强迫表象和恐怖症的机制**（讲演者自�
 [↗](../../../sources/nb/29-Autoreferat-des-Vortrags-Mechanismus-der-Zwangsvorstellungen-und-Phobien-1895.pdf#page=1)
 
 <!-- id: freud-nb-29-0002 -->
-
-<a id="freud-nb-29-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ S. 弗洛伊德讲师。**论强迫表象和恐怖症的机制**（讲演者自�
 
 <!-- id: freud-nb-29-0003 -->
 
-<a id="freud-nb-29-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -47,8 +41,6 @@ S. 弗洛伊德讲师。**论强迫表象和恐怖症的机制**（讲演者自�
 [↗](../../../sources/nb/29-Autoreferat-des-Vortrags-Mechanismus-der-Zwangsvorstellungen-und-Phobien-1895.pdf#page=1)
 
 <!-- id: freud-nb-29-0004 -->
-
-<a id="freud-nb-29-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -61,8 +53,6 @@ S. 弗洛伊德讲师。**论强迫表象和恐怖症的机制**（讲演者自�
 
 <!-- id: freud-nb-29-0005 -->
 
-<a id="freud-nb-29-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -73,8 +63,6 @@ S. 弗洛伊德讲师。**论强迫表象和恐怖症的机制**（讲演者自�
 [↗](../../../sources/nb/29-Autoreferat-des-Vortrags-Mechanismus-der-Zwangsvorstellungen-und-Phobien-1895.pdf#page=2)
 
 <!-- id: freud-nb-29-0006 -->
-
-<a id="freud-nb-29-0006"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
@@ -87,8 +75,6 @@ S. 弗洛伊德讲师。**论强迫表象和恐怖症的机制**（讲演者自�
 
 <!-- id: freud-nb-29-0007 -->
 
-<a id="freud-nb-29-0007"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
@@ -100,8 +86,6 @@ S. 弗洛伊德讲师。**论强迫表象和恐怖症的机制**（讲演者自�
 
 <!-- id: freud-nb-29-0008 -->
 
-<a id="freud-nb-29-0008"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
@@ -112,8 +96,6 @@ S. 弗洛伊德讲师。**论强迫表象和恐怖症的机制**（讲演者自�
 [↗](../../../sources/nb/29-Autoreferat-des-Vortrags-Mechanismus-der-Zwangsvorstellungen-und-Phobien-1895.pdf#page=2)
 
 <!-- id: freud-nb-29-0009 -->
-
-<a id="freud-nb-29-0009"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->

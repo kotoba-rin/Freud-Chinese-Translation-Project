@@ -14,8 +14,6 @@ GW XIV, 564 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n577/mo
 
 <!-- id: freud-14-27-0001 -->
 
-<a id="freud-14-27-0001"></a>
-
 <!-- gw-pages: 564 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ Am 25. Dezember starb in Berlin Dr. K. Abraham, der Vorsitzende der von ihm gegr
 
 <!-- id: freud-14-27-0002 -->
 
-<a id="freud-14-27-0002"></a>
-
 <!-- gw-pages: 564 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ Am 25. Dezember starb in Berlin Dr. K. Abraham, der Vorsitzende der von ihm gegr
 Mit diesem Manne —<br>integer vitae scelerisque purus —<br>begraben wir eine der stärksten Hoffnungen unserer jungen, noch so angefochtenen Wissenschaft, vielleicht ein uneinbringliches Stück ihrer Zukunft. Unter allen, die mir auf die dunklen Wege der psychoanalytischen Arbeit gefolgt waren, erwarb er eine so hervorragende Stellung, daß nur noch ein Name neben seinem genannt werden konnte. Das Vertrauen der Mitarbeiter und Schüler, das er in uneingeschränktem Maße besaß, hätte ihn wahrscheinlich zur Führerschaft berufen und sicherlich wäre er ein vorbildlicher Führer zur Wahrheitsforschung geworden, unbeirrt durch Lob und Tadel der Menge, wie durch den lockenden Schein eigener Phantasiegebilde.
 
 <!-- id: freud-14-27-0003 -->
-
-<a id="freud-14-27-0003"></a>
 
 <!-- gw-pages: 564 -->
 <!-- gw-status: read -->

@@ -14,8 +14,6 @@ GW I, 529–554 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n542
 
 <!-- id: freud-01-15-0001 -->
 
-<a id="freud-01-15-0001"></a>
-
 <!-- gw-pages: 531,532 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW I, 529–554 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n542
 Im Zusammenhange meiner psychoanalytischen Behandlungen (bei Hysterie, Zwangsneurose u. a.) bin ich oftmals in die Lage gekommen, mich um die Bruchstücke von Erinnerungen zu bekümmern, die den einzelnen aus den ersten Jahren ihrer Kindheit im Gedächtnisse geblieben sind. Wie ich schon an anderer Stelle angedeutet habe, muß man für die Eindrücke dieser Lebenszeit eine große pathogene Bedeutung in Anspruch nehmen. Ein psychologisches Interesse aber ist dem Thema der Kindheitserinnerungen in allen Fällen gesichert, weil hier eine fundamentale Verschiedenheit zwischen dem psychischen Verhalten des Kindes und des Erwachsenen auffällig zutage tritt. Es bezweifelt niemand, daß die Erlebnisse unserer ersten Kinderjahre unverlöschbare Spuren in unserem Seeleninnern zurückgelassen haben; wenn wir aber unser Gedächtnis befragen, welches die Eindrücke sind, unter deren Einwirkung bis an unser Lebensende zu stehen uns bestimmt ist, so liefert es entweder nichts oder eine relativ kleine Zahl vereinzelt stehender Erinnerungen von oft fragwürdigem oder rätselhaftem Wert. Daß das Leben vom Gedächtnis als zusammenhängende Kette von Begebenheiten reproduziert wird, kommt nicht vor dem sechsten oder siebenten, bei vielen erst nach dem zehnten Lebensjahr zustande. Von da an stellt sich aber auch eine konstante Beziehung zwischen der psychischen Bedeutung eines Erlebnisses und dessen Haften im Gedächtnis her. Was vermöge seiner unmittelbaren oder bald nachher erfolgten Wirkungen wichtig erscheint, das wird gemerkt; das für unwesentlich Erachtete wird vergessen. Wenn ich mich an eine Begebenheit über lange Zeit hin erinnern kann, so finde ich in der Tatsache dieser Erhaltung im Gedächtnisse einen Beweis dafür, daß dieselbe mir damals einen tiefen Eindruck gemacht hat. Ich pflege mich zu wundern, wenn ich etwas Wichtiges vergessen, noch mehr vielleicht, wenn ich etwas scheinbar Gleichgültiges bewahrt haben sollte.
 
 <!-- id: freud-01-15-0002 -->
-
-<a id="freud-01-15-0002"></a>
 
 <!-- gw-pages: 532 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Erst in gewissen pathologischen Seelenzuständen wird die für den normalen Erwa
 
 <!-- id: freud-01-15-0003 -->
 
-<a id="freud-01-15-0003"></a>
-
 <!-- gw-pages: 532,533 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Erst in gewissen pathologischen Seelenzuständen wird die für den normalen Erwa
 Wir sind so sehr an diese Erinnerungslosigkeit der Kindereindrücke gewöhnt, daß wir das Problem zu verkennen pflegen, welches sich hinter ihr verbirgt, und geneigt sind, sie als selbstverständlich aus dem rudimentären Zustand der seelischen Tätigkeiten beim Kinde abzuleiten. In Wirklichkeit zeigt uns das normal entwickelte Kind schon im Alter von drei bis vier Jahren eine Unsumme hoch zusammengesetzter Seelenleistungen in seinen Vergleichungen, Schlußfolgerungen und im Ausdruck seiner Gefühle, und es ist nicht ohne weiteres einzusehen, daß für diese, den späteren so voll gleichwertigen, psychischen Akte Amnesie bestehen muß.
 
 <!-- id: freud-01-15-0004 -->
-
-<a id="freud-01-15-0004"></a>
 
 <!-- gw-pages: 533 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Eine unerläßliche Vorbedingung für die Bearbeitung jener psychologischen Prob
 
 <!-- id: freud-01-15-0005 -->
 
-<a id="freud-01-15-0005"></a>
-
 <!-- gw-pages: 533,534 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Eine unerläßliche Vorbedingung für die Bearbeitung jener psychologischen Prob
 Das Lebensalter, in welches der Inhalt der frühesten Kindheitserinnerung verlegt wird, ist meist die Zeit zwischen zwei und vier Jahren (so bei achtundachtzig Personen in der Beobachtungsreihe der Henri). Es gibt aber einzelne, deren Gedächtnis weiter zurückreicht, selbst bis in das Alter vor dem vollendeten ersten Jahr, und anderseits Personen, bei denen die früheste Erinnerung erst aus dem sechsten, siebenten, ja achten Jahre stammt. Womit diese individuellen Verschiedenheiten sonst zusammenhängen, läßt sich vorläufig nicht angeben; man bemerkt aber, sagen die Henri, daß eine Person, deren früheste Erinnerung in ein sehr zartes Alter fällt, etwa ins erste Lebensjahr, auch über weitere einzelne Erinnerungen aus den nächsten Jahren verfügt, und daß die Reproduktion des Erlebens als fortlaufende Erinnerungskette bei ihr von einem früheren Termin — etwa vom fünften Jahre an — anhebt als bei anderen, deren erste Erinnerung in eine spätere Zeit fällt. Es ist also nicht nur der Zeitpunkt für das Auftreten einer ersten Erinnerung, sondern die ganze Funktion des Erinnerns bei einzelnen Personen verfrüht oder verspätet.
 
 <!-- id: freud-01-15-0006 -->
-
-<a id="freud-01-15-0006"></a>
 
 <!-- gw-pages: 534 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Ein ganz besonderes Interesse wird sich der Frage zuwenden, welches der Inhalt d
 
 <!-- id: freud-01-15-0007 -->
 
-<a id="freud-01-15-0007"></a>
-
 <!-- gw-pages: 534,535 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Ein ganz besonderes Interesse wird sich der Frage zuwenden, welches der Inhalt d
 Es steht nun im schärfsten Gegensatz zu jener Erwartung und muß gerechtes Befremden hervorrufen, wenn wir hören, daß bei manchen Personen die frühesten Kindheitserinnerungen alltägliche und gleichgültige Eindrücke zum Inhalt haben, die beim Erleben eine Affektwirkung auch auf das Kind nicht entfalten konnten, und die doch mit allen Details — man möchte sagen: überscharf — gemerkt worden sind, während etwa gleichzeitige Ereignisse nicht im Gedächtnis behalten wurden, selbst wenn sie nach dem Zeugnis der Eltern seinerzeit das Kind intensiv ergriffen hatten. So erzählen Henri von einem Professor der Philologie, dessen früheste Erinnerung, in die Zeit zwischen drei und vier Jahren verlegt, ihm das Bild eines gedeckten Tisches zeigte, auf dem eine Schüssel mit Eis steht. In dieselbe Zeit fällt auch der Tod seiner Großmutter, der das Kind nach der Aussage seiner Eltern sehr erschüttert hat. Der nunmehrige Professor der Philologie weiß aber nichts von diesem Todesfall, er erinnert sich aus dieser Zeit nur an eine Schüssel mit Eis.
 
 <!-- id: freud-01-15-0008 -->
-
-<a id="freud-01-15-0008"></a>
 
 <!-- gw-pages: 535 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Ein anderer berichtet als erste Kindheitserinnerung eine Episode von einem Spazi
 
 <!-- id: freud-01-15-0009 -->
 
-<a id="freud-01-15-0009"></a>
-
 <!-- gw-pages: 535,536,537 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -113,8 +95,6 @@ Henri bezeichnen solche Fälle als selten vorkommende; nach meinen — allerding
 
 <!-- id: freud-01-15-0010 -->
 
-<a id="freud-01-15-0010"></a>
-
 <!-- gw-pages: 537,538 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -123,8 +103,6 @@ Henri bezeichnen solche Fälle als selten vorkommende; nach meinen — allerding
 Unter den vielen möglichen Fällen von Ersetzung eines psychischen Inhalts durch einen anderen, welche alle ihre Verwirklichung in verschiedenen psychologischen Konstellationen finden, ist der Fall, der bei den hier betrachteten Kindererinnerungen vorliegt, daß nämlich die unwesentlichen Bestandteile eines Erlebnisses die wesentlichen des nämlichen Erlebnisses im Gedächtnisse vertreten, offenbar einer der einfachsten. Es ist eine Verschiebung auf der Kontiguitätsassoziation, oder wenn man den ganzen Vorgang ins Auge faßt, eine Verdrängung mit Ersetzung durch etwas Benachbartes (im örtlichen und zeitlichen Zusammenhange). Ich habe einmal Anlaß gehabt, einen sehr ähnlichen Fall von Ersetzung aus der Analyse einer Paranoia mitzuteilen.[¹](#freud-01-15-0011) Ich erzählte von einer halluzinierenden Frau, der ihre Stimmen große Stücke aus der „Heiterethei“ von O. Ludwig wiederholten, und zwar gerade die belang- und beziehungslosesten Stellen der Dichtung. Die Analyse wies nach, daß es andere Stellen derselben Geschichte waren, welche die peinlichsten Gedanken in der Kranken wachgerufen hatten. Der peinliche Affekt war ein Motiv zur Abwehr, die Motive zur Fortsetzung dieser Gedanken waren nicht zu unterdrücken, und so ergab sich als Kompromiß, daß die harmlosen Stellen mit pathologischer Stärke und Deutlichkeit in der Erinnerung hervortraten. Der hier erkannte Vorgang: Konflikt, Verdrängung, Ersetzung unter Kompromißbildung kehrt bei allen psychoneurotischen Symptomen wieder, er gibt den Schlüssel für das Verständnis der Symptombildung; es ist also nicht ohne Bedeutung, wenn er sich auch im psychischen Leben der normalen Individuen nachweisen läßt; daß er bei normalen Menschen die Auswahl gerade der Kindheitserinnerungen beeinflußt, erscheint als ein neuer Hinweis auf die bereits betonten innigen Beziehungen zwischen dem Seelenleben des Kindes und dem psychischen Material der Neurosen.
 
 <!-- id: freud-01-15-0011 -->
-
-<a id="freud-01-15-0011"></a>
 
 <!-- gw-pages: 537 -->
 <!-- gw-status: read -->
@@ -138,8 +116,6 @@ Unter den vielen möglichen Fällen von Ersetzung eines psychischen Inhalts durc
 
 <!-- id: freud-01-15-0012 -->
 
-<a id="freud-01-15-0012"></a>
-
 <!-- gw-pages: 538 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -148,8 +124,6 @@ Unter den vielen möglichen Fällen von Ersetzung eines psychischen Inhalts durc
 Die offenbar sehr bedeutsamen Vorgänge der normalen und pathologischen Abwehr und die Verschiebungserfolge, zu denen sie führen, sind, soweit meine Kenntnis reicht, von den Psychologen noch gar nicht studiert worden, und es bleibt noch festzustellen, in welchen Schichten der psychischen Tätigkeit und unter welchen Bedingungen sie sich geltend machen. Der Grund für diese Vernachlässigung mag wohl sein, daß unser psychisches Leben, insofern es Objekt unserer bewußten inneren Wahrnehmung wird, von diesen Vorgängen nichts erkennen läßt, es sei denn in solchen Fällen, die wir als „Denkfehler“ klassifizieren, oder in manchen auf komischen Effekt angelegten psychischen Operationen. Die Behauptung, daß sich eine psychische Intensität von einer Vorstellung her, die dann verlassen bleibt, auf eine andere verschieben kann, welche nun die psychologische Rolle der ersteren weiterspielt, wirkt auf uns ähnlich befremdend, wie etwa gewisse Züge des griechischen Mythus, wenn z. B. Götter einen Menschen mit Schönheit wie mit einer Hülle überkleiden, wo wir nur die Verklärung durch verändertes Mienenspiel kennen.
 
 <!-- id: freud-01-15-0013 -->
-
-<a id="freud-01-15-0013"></a>
 
 <!-- gw-pages: 538 -->
 <!-- gw-status: read -->
@@ -160,8 +134,6 @@ Weitere Untersuchungen über die gleichgültigen Kindheitserinnerungen haben mic
 
 <!-- id: freud-01-15-0014 -->
 
-<a id="freud-01-15-0014"></a>
-
 <!-- gw-pages: 538,539 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -170,8 +142,6 @@ Weitere Untersuchungen über die gleichgültigen Kindheitserinnerungen haben mic
 Ein achtunddreißigjähriger akademisch gebildeter Mann, der sich trotz seines fernab liegenden Berufs ein Interesse für psychologische Fragen bewahrt hat, seitdem ich ihn durch Psychoanalyse von einer kleinen Phobie befreien konnte, lenkte im Vorjahre meine Aufmerksamkeit auf seine Kindheitserinnerungen, die schon in der Analyse eine gewisse Rolle gespielt hatten. Nachdem er mit der Untersuchung von V. und C. Henri bekannt geworden war, teilte er mir folgende zusammenfassende Darstellung mit:
 
 <!-- id: freud-01-15-0015 -->
-
-<a id="freud-01-15-0015"></a>
 
 <!-- gw-pages: 539,540 -->
 <!-- gw-status: read -->
@@ -182,8 +152,6 @@ Ein achtunddreißigjähriger akademisch gebildeter Mann, der sich trotz seines f
 
 <!-- id: freud-01-15-0016 -->
 
-<a id="freud-01-15-0016"></a>
-
 <!-- gw-pages: 540,541 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
@@ -192,8 +160,6 @@ Ein achtunddreißigjähriger akademisch gebildeter Mann, der sich trotz seines f
 „Demnach verwundere ich mich über die Bilder und Szenen der beiden ersten Gruppen nicht. Es sind allerdings verschobene Erinnerungen, in denen das Wesentliche zumeist ausgeblieben ist; aber in einigen ist es zum mindesten angedeutet, in anderen wird es mir leicht, nach gewissen Fingerzeigen die Ergänzung vorzunehmen, und wenn ich so verfahre, so stellt sich mir ein guter Zusammenhang zwischen den einzelnen Erinnerungsbrocken her, und ich ersehe klar, welches kindliche Interesse gerade diese Vorkommnisse dem Gedächtnis empfohlen hat. Anders steht es aber mit dem Inhalt der dritten Gruppe, deren Besprechung ich mir bisher aufgespart habe. Hier handelt es sich um ein Material, — eine längere Szene und mehrere kleine Bilder, — mit dem ich wirklich nichts anzufangen weiß. Die Szene erscheint mir ziemlich gleichgültig, ihre Fixierung unverständlich. Erlauben Sie, daß ich sie Ihnen schildere: Ich sehe eine viereckige, etwas abschüssige Wiese, grün und dicht bewachsen; in dem Grün sehr viele gelbe Blumen, offenbar der gemeine Löwenzahn. Oberhalb der Wiese ein Bauernhaus, vor dessen Tür zwei Frauen stehen, die miteinander angelegentlich plaudern, die Bäuerin im Kopftuch und eine Kinderfrau. Auf der Wiese spielen drei Kinder, eines davon bin ich (zwischen zwei und drei Jahren alt), die beiden anderen mein Vetter, der um ein Jahr älter ist, und meine fast genau gleichaltrige Cousine, seine Schwester. Wir pflücken die gelben Blumen ab und halten jedes eine Anzahl von bereits gepflückten in den Händen. Den schönsten Strauß hat das kleine Mädchen; wir Buben aber fallen wie auf Verabredung über sie her und entreißen ihr die Blumen. Sie läuft weinend die Wiese hinauf und bekommt zum Trost von der Bäuerin ein großes Stück Schwarzbrot. Kaum daß wir das gesehen haben, werfen wir die Blumen weg, eilen auch zum Haus und verlangen gleichfalls Brot. Wir bekommen es auch, die Bäuerin schneidet den Laib mit einem langen Messer. Dieses Brot schmeckt mir in der Erinnerung so köstlich und damit bricht die Szene ab.“
 
 <!-- id: freud-01-15-0017 -->
-
-<a id="freud-01-15-0017"></a>
 
 <!-- gw-pages: 541,542 -->
 <!-- gw-status: read -->
@@ -204,8 +170,6 @@ Ein achtunddreißigjähriger akademisch gebildeter Mann, der sich trotz seines f
 
 <!-- id: freud-01-15-0018 -->
 
-<a id="freud-01-15-0018"></a>
-
 <!-- gw-pages: 542 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
@@ -214,8 +178,6 @@ Ein achtunddreißigjähriger akademisch gebildeter Mann, der sich trotz seines f
 Ich hielt es für geraten zu fragen, seit wann ihn diese Kindheitserinnerung beschäftige, ob er meine, daß sie seit der Kindheit periodisch in seinem Gedächtnis wiederkehre, oder ob sie etwa irgendwann später nach einem zu erinnernden Anlaß aufgetaucht sei. Diese Frage war alles, was ich zur Lösung der Aufgabe beizutragen brauchte; das übrige fand mein Partner, der kein Neuling in solchen Arbeiten war, von selbst.
 
 <!-- id: freud-01-15-0019 -->
-
-<a id="freud-01-15-0019"></a>
 
 <!-- gw-pages: 542,543 -->
 <!-- gw-status: read -->
@@ -226,8 +188,6 @@ Er antwortete: „Daran habe ich noch nicht gedacht. Nachdem Sie mir diese Frage
 
 <!-- id: freud-01-15-0020 -->
 
-<a id="freud-01-15-0020"></a>
-
 <!-- gw-pages: 544 -->
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
@@ -236,8 +196,6 @@ Er antwortete: „Daran habe ich noch nicht gedacht. Nachdem Sie mir diese Frage
 Das klingt ja ganz ähnlich wie Ihre eingeschaltete Bemerkung, daß Ihnen der gemeine Löwenzahn heute nicht mehr gefällt. Vermuten Sie nicht eine Beziehung zwischen dem Gelb in der Kleidung des Mädchens und dem so überdeutlichen Gelb der Blumen in Ihrer Kinderszene?
 
 <!-- id: freud-01-15-0021 -->
-
-<a id="freud-01-15-0021"></a>
 
 <!-- gw-pages: 544 -->
 <!-- gw-status: read -->
@@ -248,8 +206,6 @@ Das klingt ja ganz ähnlich wie Ihre eingeschaltete Bemerkung, daß Ihnen der ge
 
 <!-- id: freud-01-15-0022 -->
 
-<a id="freud-01-15-0022"></a>
-
 <!-- gw-pages: 544 -->
 <!-- gw-status: read -->
 <!-- gw-order: 22 -->
@@ -258,8 +214,6 @@ Das klingt ja ganz ähnlich wie Ihre eingeschaltete Bemerkung, daß Ihnen der ge
 Und haben Sie sich da auch wieder verliebt, diesmal in die Cousine, und neue Phantasien gezimmert?
 
 <!-- id: freud-01-15-0023 -->
-
-<a id="freud-01-15-0023"></a>
 
 <!-- gw-pages: 544,545 -->
 <!-- gw-status: read -->
@@ -270,8 +224,6 @@ Und haben Sie sich da auch wieder verliebt, diesmal in die Cousine, und neue Pha
 
 <!-- id: freud-01-15-0024 -->
 
-<a id="freud-01-15-0024"></a>
-
 <!-- gw-pages: 545 -->
 <!-- gw-status: read -->
 <!-- gw-order: 24 -->
@@ -280,8 +232,6 @@ Und haben Sie sich da auch wieder verliebt, diesmal in die Cousine, und neue Pha
 In diese Zeit Ihrer schweren Kämpfe ums Brot möchte ich also das Auftauchen der in Rede stehenden Kindheitsszene verlegen, wenn Sie mir noch bestätigen, daß Sie in denselben Jahren die erste Bekanntschaft mit der Alpenwelt geschlossen haben.
 
 <!-- id: freud-01-15-0025 -->
-
-<a id="freud-01-15-0025"></a>
 
 <!-- gw-pages: 545 -->
 <!-- gw-status: read -->
@@ -292,8 +242,6 @@ In diese Zeit Ihrer schweren Kämpfe ums Brot möchte ich also das Auftauchen de
 
 <!-- id: freud-01-15-0026 -->
 
-<a id="freud-01-15-0026"></a>
-
 <!-- gw-pages: 545 -->
 <!-- gw-status: read -->
 <!-- gw-order: 26 -->
@@ -302,8 +250,6 @@ In diese Zeit Ihrer schweren Kämpfe ums Brot möchte ich also das Auftauchen de
 Sogleich. Aus Ihrer Kinderszene heben Sie als das intensivste Element hervor, daß Ihnen das Landbrot so ausgezeichnet schmeckt. Merken Sie nicht, daß diese fast halluzinatorisch empfundene Vorstellung mit der Idee Ihrer Phantasie korrespondiert, wenn Sie in der Heimat geblieben wären, jenes Mädchen geheiratet hätten, wie behaglich hätte sich Ihr Leben gestaltet, symbolisch ausgedrückt, wie gut hätte Ihnen Ihr Brot geschmeckt, um das Sie in jener späteren Zeit gekämpft haben? Und das Gelb der Blumen deutet auf dasselbe Mädchen hin. Sie haben übrigens in der Kindheitsszene Elemente, die sich nur auf die zweite Phantasie, wenn Sie die Cousine geheiratet hätten, beziehen lassen. Die Blumen wegwerfen, um ein Brot dafür einzutauschen, scheint mir keine üble Verkleidung für die Absicht, die Ihr Vater mit Ihnen hatte. Sie sollten auf Ihre unpraktischen Ideale verzichten und ein „Brotstudium“ ergreifen, nicht wahr?
 
 <!-- id: freud-01-15-0027 -->
-
-<a id="freud-01-15-0027"></a>
 
 <!-- gw-pages: 545,546 -->
 <!-- gw-status: read -->
@@ -314,8 +260,6 @@ Sogleich. Aus Ihrer Kinderszene heben Sie als das intensivste Element hervor, da
 
 <!-- id: freud-01-15-0028 -->
 
-<a id="freud-01-15-0028"></a>
-
 <!-- gw-pages: 546 -->
 <!-- gw-status: read -->
 <!-- gw-order: 28 -->
@@ -324,8 +268,6 @@ Sogleich. Aus Ihrer Kinderszene heben Sie als das intensivste Element hervor, da
 So ist es; die beiden Phantasien aufeinander projiziert und eine Kindheitserinnerung daraus gemacht. Der Zug mit den Alpenblumen ist dann gleichsam die Marke für die Zeit dieser Fabrikation. Ich kann Ihnen versichern, daß man solche Dinge sehr häufig unbewußt macht, gleichsam dichtet.
 
 <!-- id: freud-01-15-0029 -->
-
-<a id="freud-01-15-0029"></a>
 
 <!-- gw-pages: 546 -->
 <!-- gw-status: read -->
@@ -336,8 +278,6 @@ So ist es; die beiden Phantasien aufeinander projiziert und eine Kindheitserinne
 
 <!-- id: freud-01-15-0030 -->
 
-<a id="freud-01-15-0030"></a>
-
 <!-- gw-pages: 546 -->
 <!-- gw-status: read -->
 <!-- gw-order: 30 -->
@@ -346,8 +286,6 @@ So ist es; die beiden Phantasien aufeinander projiziert und eine Kindheitserinne
 Für die Angaben unseres Gedächtnisses gibt es überhaupt keine Garantie. Ich will Ihnen aber zugeben, daß die Szene echt ist; dann haben Sie sie aus unzählig viel ähnlichen oder anderen hervorgesucht, weil sie sich vermöge ihres — an sich gleichgültigen — Inhaltes zur Darstellung der beiden Phantasien eignete, die für Sie bedeutsam genug waren. Ich würde eine solche Erinnerung, deren Wert darin besteht, daß sie im Gedächtnisse Eindrücke und Gedanken späterer Zeit vertritt, deren Inhalt mit dem eigenen durch symbolische und ähnliche Beziehungen verknüpft ist, eine Deckerinnerung heißen. Jedenfalls werden Sie aufhören, sich über die häufige Wiederkehr dieser Szene in Ihrem Gedächtnis zu verwundern. Man kann sie nicht mehr eine harmlose nennen, wenn sie, wie wir gefunden haben, die wichtigsten Wendungen in Ihrer Lebensgeschichte, den Einfluß der beiden mächtigsten Triebfedern, des Hungers und der Liebe, zu illustrieren bestimmt ist.
 
 <!-- id: freud-01-15-0031 -->
-
-<a id="freud-01-15-0031"></a>
 
 <!-- gw-pages: 546 -->
 <!-- gw-status: read -->
@@ -358,8 +296,6 @@ Für die Angaben unseres Gedächtnisses gibt es überhaupt keine Garantie. Ich w
 
 <!-- id: freud-01-15-0032 -->
 
-<a id="freud-01-15-0032"></a>
-
 <!-- gw-pages: 546 -->
 <!-- gw-status: read -->
 <!-- gw-order: 32 -->
@@ -368,8 +304,6 @@ Für die Angaben unseres Gedächtnisses gibt es überhaupt keine Garantie. Ich w
 In dem Gelb der Blumen, meine ich. Ich kann übrigens nicht leugnen, daß die Darstellung der Liebe in dieser Ihrer Kindheitsszene hinter meinen sonstigen Erfahrungen weit zurück bleibt.
 
 <!-- id: freud-01-15-0033 -->
-
-<a id="freud-01-15-0033"></a>
 
 <!-- gw-pages: 546,547 -->
 <!-- gw-status: read -->
@@ -380,8 +314,6 @@ In dem Gelb der Blumen, meine ich. Ich kann übrigens nicht leugnen, daß die Da
 
 <!-- id: freud-01-15-0034 -->
 
-<a id="freud-01-15-0034"></a>
-
 <!-- gw-pages: 547 -->
 <!-- gw-status: read -->
 <!-- gw-order: 34 -->
@@ -390,8 +322,6 @@ In dem Gelb der Blumen, meine ich. Ich kann übrigens nicht leugnen, daß die Da
 Ich kann Sie versichern, daß derartige kühne Phantasien die regelmäßige Ergänzung zur juvenilen Schüchternheit bilden.
 
 <!-- id: freud-01-15-0035 -->
-
-<a id="freud-01-15-0035"></a>
 
 <!-- gw-pages: 547 -->
 <!-- gw-status: read -->
@@ -402,8 +332,6 @@ Ich kann Sie versichern, daß derartige kühne Phantasien die regelmäßige Erg�
 
 <!-- id: freud-01-15-0036 -->
 
-<a id="freud-01-15-0036"></a>
-
 <!-- gw-pages: 547 -->
 <!-- gw-status: read -->
 <!-- gw-order: 36 -->
@@ -412,8 +340,6 @@ Ich kann Sie versichern, daß derartige kühne Phantasien die regelmäßige Erg�
 Unbewußte Gedanken, welche die bewußten fortsetzen. Sie denken sich: wenn ich die oder die geheiratet hätte, und dahinter entsteht der Antrieb, sich dieses Heiraten vorzustellen.
 
 <!-- id: freud-01-15-0037 -->
-
-<a id="freud-01-15-0037"></a>
 
 <!-- gw-pages: 547 -->
 <!-- gw-status: read -->
@@ -424,8 +350,6 @@ Unbewußte Gedanken, welche die bewußten fortsetzen. Sie denken sich: wenn ich 
 
 <!-- id: freud-01-15-0038 -->
 
-<a id="freud-01-15-0038"></a>
-
 <!-- gw-pages: 547 -->
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
@@ -434,8 +358,6 @@ Unbewußte Gedanken, welche die bewußten fortsetzen. Sie denken sich: wenn ich 
 Und weicht in eine Kindheitserinnerung aus. Sie haben Recht, gerade das Grobsinnliche an der Phantasie ist der Grund, daß sie sich nicht zu einer bewußten Phantasie entwickelt, sondern zufrieden sein muß, in eine Kindheitsszene als Anspielung in verblümter Form Aufnahme zu finden.
 
 <!-- id: freud-01-15-0039 -->
-
-<a id="freud-01-15-0039"></a>
 
 <!-- gw-pages: 547 -->
 <!-- gw-status: read -->
@@ -446,8 +368,6 @@ Und weicht in eine Kindheitserinnerung aus. Sie haben Recht, gerade das Grobsinn
 
 <!-- id: freud-01-15-0040 -->
 
-<a id="freud-01-15-0040"></a>
-
 <!-- gw-pages: 547 -->
 <!-- gw-status: read -->
 <!-- gw-order: 40 -->
@@ -456,8 +376,6 @@ Und weicht in eine Kindheitserinnerung aus. Sie haben Recht, gerade das Grobsinn
 Vielleicht gerade der Harmlosigkeit zuliebe. Können Sie sich einen stärkeren Gegensatz zu so argen sexuellen Aggressionsvorsätzen denken als Kindertreiben? Übrigens sind für das Ausweichen von verdrängten Gedanken und Wünschen in die Kindheitserinnerungen allgemeinere Gründe maßgebend, denn Sie können dieses Verhalten bei hysterischen Personen ganz regelmäßig nachweisen. Auch scheint es, daß das Erinnern von Längstvergangenem an und für sich durch ein Lustmotiv erleichtert wird. „Forsan et haec olim meminisse juvabit.“
 
 <!-- id: freud-01-15-0041 -->
-
-<a id="freud-01-15-0041"></a>
 
 <!-- gw-pages: 548 -->
 <!-- gw-status: read -->
@@ -468,8 +386,6 @@ Vielleicht gerade der Harmlosigkeit zuliebe. Können Sie sich einen stärkeren G
 
 <!-- id: freud-01-15-0042 -->
 
-<a id="freud-01-15-0042"></a>
-
 <!-- gw-pages: 548,549 -->
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
@@ -478,8 +394,6 @@ Vielleicht gerade der Harmlosigkeit zuliebe. Können Sie sich einen stärkeren G
 Nun muß ich aber den Verteidiger der Echtheit spielen. Sie gehen zu weit. Sie haben sich von mir sagen lassen, daß jede solche unterdrückte Phantasie die Tendenz hat, in eine Kindheitsszene auszuweichen; nun nehmen Sie hinzu, daß dies nicht gelingt, wenn nicht eine solche Erinnerungsspur da ist, deren Inhalt mit dem der Phantasie Berührungspunkte bietet, die ihr gleichsam entgegenkommt. Ist erst ein solcher Berührungspunkt gefunden — hier ist es das Deflorieren, die Blume wegnehmen, — so wird der übrige Inhalt der Phantasie durch alle zulässigen Zwischenvorstellungen (denken Sie an das Brot!) so weit umgemodelt, bis sich neue Berührungspunkte mit dem Inhalt der Kinderszene ergeben haben. Sehr wohl möglich, daß bei diesem Prozeß auch die Kinderszene selbst Veränderungen unterliegt; ich halte es für sicher, daß auf diesem Wege auch Erinnerungsfälschungen zustande gebracht werden. In Ihrem Falle scheint die Kindheitsszene nur ziseliert worden zu sein; denken Sie an die übermäßige Hervorhebung des Gelb und an den übertriebenen Wohlgeschmack des Brotes. Das Rohmaterial war aber brauchbar. Wäre es so nicht gewesen, so hätte sich diese Erinnerung eben nicht aus allen anderen zum Bewußtsein erheben können. Sie hätten keine solche Szene als Kindheitserinnerung bekommen, oder vielleicht eine andere, denn Sie wissen ja, wie leicht es unserem Witz wird, Verbindungsbrücken von überallher überallhin zu schlagen. Für die Echtheit Ihrer Löwenzahnerinnerung spricht übrigens außer Ihren Gefühl, das ich nicht unterschätzen möchte, noch etwas anderes. Sie enthält Züge, die nicht auflösbar durch Ihre Mitteilungen sind, auch zu den aus der Phantasie stammenden Bedeutungen nicht passen. So z. B. wenn der Vetter Ihnen mithilft, die Kleine der Blumen zu berauben. Könnten Sie mit einer solchen Hilfeleistung heim Deflorieren einen Sinn verbinden?. Oder mit der Gruppe der Bäuerin und der Kinderfrau oben vor dem Haus?
 
 <!-- id: freud-01-15-0043 -->
-
-<a id="freud-01-15-0043"></a>
 
 <!-- gw-pages: 549 -->
 <!-- gw-status: read -->
@@ -490,8 +404,6 @@ Nun muß ich aber den Verteidiger der Echtheit spielen. Sie gehen zu weit. Sie h
 
 <!-- id: freud-01-15-0044 -->
 
-<a id="freud-01-15-0044"></a>
-
 <!-- gw-pages: 549 -->
 <!-- gw-status: read -->
 <!-- gw-order: 44 -->
@@ -500,8 +412,6 @@ Nun muß ich aber den Verteidiger der Echtheit spielen. Sie gehen zu weit. Sie h
 Die Phantasie deckt sich also nicht ganz mit der Kindheitsszene, sie lehnt sich nur in einigen Punkten an sie an. Das spricht für die Echtheit der Kindheitserinnerung.
 
 <!-- id: freud-01-15-0045 -->
-
-<a id="freud-01-15-0045"></a>
 
 <!-- gw-pages: 550 -->
 <!-- gw-status: read -->
@@ -512,8 +422,6 @@ Die Phantasie deckt sich also nicht ganz mit der Kindheitsszene, sie lehnt sich 
 
 <!-- id: freud-01-15-0046 -->
 
-<a id="freud-01-15-0046"></a>
-
 <!-- gw-pages: 550 -->
 <!-- gw-status: read -->
 <!-- gw-order: 46 -->
@@ -522,8 +430,6 @@ Die Phantasie deckt sich also nicht ganz mit der Kindheitsszene, sie lehnt sich 
 Nach meinen Erfahrungen sehr oft. Wollen Sie es zum Scherz versuchen, ob die beiden Beispiele, welche die Henri mitteilen, die Deutung als Deckerinnerungen für spätere Erlebnisse und Wünsche zulassen? Ich meine die Erinnerung an den gedeckten Tisch, auf dem eine Schale mit Eis steht, was mit dem Tod der Großmutter zusammenhängen soll, und die zweite von dem Ast, den sich das Kind auf einem Spaziergang abbricht, wobei ihm ein anderer Hilfe leistet?
 
 <!-- id: freud-01-15-0047 -->
-
-<a id="freud-01-15-0047"></a>
 
 <!-- gw-pages: 550 -->
 <!-- gw-status: read -->
@@ -534,8 +440,6 @@ Er besann sich eine Weile: „Mit der ersten weiß ich nichts anzufangen. Es ist
 
 <!-- id: freud-01-15-0048 -->
 
-<a id="freud-01-15-0048"></a>
-
 <!-- gw-pages: 550 -->
 <!-- gw-status: read -->
 <!-- gw-order: 48 -->
@@ -544,8 +448,6 @@ Er besann sich eine Weile: „Mit der ersten weiß ich nichts anzufangen. Es ist
 Jetzt verstehe ich Sie nicht. Was soll das ändern?
 
 <!-- id: freud-01-15-0049 -->
-
-<a id="freud-01-15-0049"></a>
 
 <!-- gw-pages: 550 -->
 <!-- gw-status: read -->
@@ -556,8 +458,6 @@ Jetzt verstehe ich Sie nicht. Was soll das ändern?
 
 <!-- id: freud-01-15-0050 -->
 
-<a id="freud-01-15-0050"></a>
-
 <!-- gw-pages: 550,551 -->
 <!-- gw-status: read -->
 <!-- gw-order: 50 -->
@@ -566,8 +466,6 @@ Jetzt verstehe ich Sie nicht. Was soll das ändern?
 Während die Verleitung zur Onanie in der Einsamkeit und im Geheimen stattgefunden haben muß. Gerade dieser Gegensatz spricht mir für Ihre Auffassung; er dient wiederum dazu, die Szene harmlos zu machen. Wissen Sie, was es bedeutet, wenn wir im Traum „viele fremde Leute“ sehen, wie es in den Nacktheitsträumen so häufig vorkommt, bei denen wir uns so entsetzlich geniert fühlen? Nichts anderes als — Geheimnis, was also durch seinen Gegensatz ausgedrückt ist. Übrigens bleibt die Deutung ein Scherz; wir wissen ja wirklich nicht, ob der Franzose in den Worten casser une branche d’un arbre oder in einer etwas rektifizierten Phrase eine Anspielung an die Onanie erkennen wird.
 
 <!-- id: freud-01-15-0051 -->
-
-<a id="freud-01-15-0051"></a>
 
 <!-- gw-pages: 551,552 -->
 <!-- gw-status: read -->
@@ -578,8 +476,6 @@ Der Begriff einer Deckerinnerung als einer solchen, die ihren Gedächtniswert ni
 
 <!-- id: freud-01-15-0052 -->
 
-<a id="freud-01-15-0052"></a>
-
 <!-- gw-pages: 552 -->
 <!-- gw-status: read -->
 <!-- gw-order: 52 -->
@@ -588,8 +484,6 @@ Der Begriff einer Deckerinnerung als einer solchen, die ihren Gedächtniswert ni
 Unsere frühesten Kindheitserinnerungen werden immer Gegenstand eines besonderen Interesses sein, weil hier das eingangs erwähnte Problem, wie es denn kommt, daß die für alle Zukunft wirksamsten Eindrücke kein Erinnerungsbild zu hinterlassen brauchen, zum Nachdenken über die Entstehung der bewußten Erinnerungen überhaupt auffordert. Man wird sicherlich zunächst geneigt sein, die eben behandelten Deckerinnerungen unter den Kindheitsgedächtnisresten als heterogene Bestandteile auszuscheiden, und sich von den übrigen Bildern die einfache Vorstellung zu machen, daß sie gleichzeitig mit dem Erleben als unmittelbare Folge der Einwirkung des Erlebten entstehen und von da an nach den bekannten Reproduktionsgesetzen zeitweise wiederkehren. Die feinere Beobachtung ergibt aber einzelne Züge, welche schlecht zu dieser Auffassung stimmen. So vor allem den folgenden: In den meisten bedeutsamen und sonst einwandfreien Kinderszenen sieht man in der Erinnerung die eigene Person als Kind, von dem man weiß, daß man selbst dieses Kind ist; man sieht dieses Kind aber, wie es ein Beobachter außerhalb der Szene sehen würde. Die Henri versäumen nicht aufmerksam zu machen, daß viele ihrer Gewährspersonen diese Eigentümlichkeit der Kinderszenen ausdrücklich hervorheben. Nun ist es klar, daß dieses Erinnerungsbild nicht die getreue Wiederholung des damals empfangenen Eindrucks sein kann. Man befand sich ja mitten in der Situation und achtete nicht auf sich, sondern auf die Außenwelt.
 
 <!-- id: freud-01-15-0053 -->
-
-<a id="freud-01-15-0053"></a>
 
 <!-- gw-pages: 552,553 -->
 <!-- gw-status: read -->
@@ -600,8 +494,6 @@ Wo immer in einer Erinnerung die eigene Person so als ein Objekt unter anderen O
 
 <!-- id: freud-01-15-0054 -->
 
-<a id="freud-01-15-0054"></a>
-
 <!-- gw-pages: 553 -->
 <!-- gw-status: read -->
 <!-- gw-order: 54 -->
@@ -610,8 +502,6 @@ Wo immer in einer Erinnerung die eigene Person so als ein Objekt unter anderen O
 Noch mehr Beweiskraft zugunsten dieser anderen Auffassung der Kindheitsszenen muß man einer zweiten Tatsache zugestehen. Unter den mit gleicher Bestimmtheit und Deutlichkeit auftretenden Infantilerinnerungen an wichtige Erlebnisse gibt es eine Anzahl von Szenen, die sich bei Anwendung von Kontrolle — etwa durch die Erinnerung Erwachsener — als gefälschte herausstellen. Nicht daß sie frei erfunden wären; sie sind insofern falsch, als sie eine Situation an einen Ort verlegen, wo sie nicht stattgefunden hat (wie auch in einem von den Henri mitgeteilten Beispiel), Personen miteinander verschmelzen oder vertauschen, oder sich überhaupt als Zusammensetzung von zwei gesonderten Erlebnissen zu erkennen geben. Einfache Untreue der Erinnerung spielt gerade hier, bei der großen sinnlichen Intensität der Bilder und bei der Leistungsfähigkeit der jugendlichen Gedächtnisfunktion, keine erhebliche Rolle; eingehende Untersuchung zeigt vielmehr, daß solche Erinnerungsfälschungen tendenziöse sind, d. h. daß sie den Zwecken der Verdrängung und Ersetzung von anstößigen oder unliebsamen Eindrücken dienen. Auch diese gefälschten Erinnerungen müssen also zu einer Lebenszeit entstanden sein, da solche Konflikte und Antriebe zur Verdrängung sich bereits im Seelenleben geltend machen konnten, also lange Zeit nach der, welche sie in ihrem Inhalt erinnern. Auch hier ist aber die gefälschte Erinnerung die erste, von der wir wissen; das Material an Erinnerungsspuren, aus dem sie geschmiedet wurde, blieb uns in seiner ursprünglichen Form unbekannt.
 
 <!-- id: freud-01-15-0055 -->
-
-<a id="freud-01-15-0055"></a>
 
 <!-- gw-pages: 553,554 -->
 <!-- gw-status: read -->

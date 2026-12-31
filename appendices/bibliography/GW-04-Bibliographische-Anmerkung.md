@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-04-0001 -->
 
-<a id="gw-bib-04-0001"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -22,8 +20,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-04-0002 -->
-
-<a id="gw-bib-04-0002"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -35,8 +31,6 @@
 
 <!-- id: gw-bib-04-0003 -->
 
-<a id="gw-bib-04-0003"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -46,8 +40,6 @@
 1904 Durchgesehener Abdruck aus der Monatsschrift für Psychiatrie und Neurologie, Bd. X, in Buchform. Verlag S. Karger, Berlin.<sup><a id="gw-bib-04-ref-1" href="#gw-bib-04-note-1">1</a></sup>
 
 <!-- id: gw-bib-04-0025 -->
-
-<a id="gw-bib-04-0025"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -62,8 +54,6 @@
 
 <!-- id: gw-bib-04-0004 -->
 
-<a id="gw-bib-04-0004"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -73,8 +63,6 @@
 1907 2. vermehrte Auflage im gleichen Verlag.
 
 <!-- id: gw-bib-04-0005 -->
-
-<a id="gw-bib-04-0005"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -86,8 +74,6 @@
 
 <!-- id: gw-bib-04-0006 -->
 
-<a id="gw-bib-04-0006"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -97,8 +83,6 @@
 1912 4. vermehrte Auflage im gleichen Verlag.
 
 <!-- id: gw-bib-04-0007 -->
-
-<a id="gw-bib-04-0007"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -110,8 +94,6 @@
 
 <!-- id: gw-bib-04-0008 -->
 
-<a id="gw-bib-04-0008"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -121,8 +103,6 @@
 1919 6. vermehrte Auflage im gleichen Verlag.
 
 <!-- id: gw-bib-04-0009 -->
-
-<a id="gw-bib-04-0009"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -134,8 +114,6 @@
 
 <!-- id: gw-bib-04-0010 -->
 
-<a id="gw-bib-04-0010"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -145,8 +123,6 @@
 1922 8. Auflage im gleichen Verlag.
 
 <!-- id: gw-bib-04-0011 -->
-
-<a id="gw-bib-04-0011"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -158,8 +134,6 @@
 
 <!-- id: gw-bib-04-0012 -->
 
-<a id="gw-bib-04-0012"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -169,8 +143,6 @@
 1924 10. weiter vermehrte Auflage (18.–21. Tausend) und als Band IV der “Gesammelten Schriften” im gleichen Verlag.
 
 <!-- id: gw-bib-04-0013 -->
-
-<a id="gw-bib-04-0013"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -182,8 +154,6 @@
 
 <!-- id: gw-bib-04-0014 -->
 
-<a id="gw-bib-04-0014"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -193,8 +163,6 @@
 1914 1. Auflage. “Psychopathology of Everyday Life.” Übersetzt v. A. A. Brill. T. Fisher Unwin, London.
 
 <!-- id: gw-bib-04-0015 -->
-
-<a id="gw-bib-04-0015"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -206,8 +174,6 @@
 
 <!-- id: gw-bib-04-0016 -->
 
-<a id="gw-bib-04-0016"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -217,8 +183,6 @@
 1938 u. 1939 1. und 2. Auflage. Pelican Books, London.
 
 <!-- id: gw-bib-04-0017 -->
-
-<a id="gw-bib-04-0017"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -230,8 +194,6 @@
 
 <!-- id: gw-bib-04-0018 -->
 
-<a id="gw-bib-04-0018"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -241,8 +203,6 @@
 *In französischer Sprache:*
 
 <!-- id: gw-bib-04-0019 -->
-
-<a id="gw-bib-04-0019"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -254,8 +214,6 @@
 
 <!-- id: gw-bib-04-0020 -->
 
-<a id="gw-bib-04-0020"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -265,8 +223,6 @@
 *In czechischer Sprache:*
 
 <!-- id: gw-bib-04-0021 -->
-
-<a id="gw-bib-04-0021"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -278,8 +234,6 @@
 
 <!-- id: gw-bib-04-0022 -->
 
-<a id="gw-bib-04-0022"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -290,8 +244,6 @@
 
 <!-- id: gw-bib-04-0023 -->
 
-<a id="gw-bib-04-0023"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -301,8 +253,6 @@
 1916 1. Auflage. “De invloed van ons onbewuste in ons dagelijksch leven.” Übersetzt v. A. Stärcke. Maatschappij voor Goede en Goedkoope Lectuur, Amsterdam.
 
 <!-- id: gw-bib-04-0024 -->
-
-<a id="gw-bib-04-0024"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -316,8 +266,6 @@
 
 <!-- id: gw-bib-04-0026 -->
 
-<a id="gw-bib-04-0026"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -327,8 +275,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-04-0027 -->
-
-<a id="gw-bib-04-0027"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -340,8 +286,6 @@
 
 <!-- id: gw-bib-04-0028 -->
 
-<a id="gw-bib-04-0028"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -351,8 +295,6 @@
 1939 4. Auflage im gleichen Verlag.
 
 <!-- id: gw-bib-04-0029 -->
-
-<a id="gw-bib-04-0029"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -364,8 +306,6 @@
 
 <!-- id: gw-bib-04-0030 -->
 
-<a id="gw-bib-04-0030"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -375,8 +315,6 @@
 *In polnischer Sprache:*
 
 <!-- id: gw-bib-04-0031 -->
-
-<a id="gw-bib-04-0031"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -388,8 +326,6 @@
 
 <!-- id: gw-bib-04-0032 -->
 
-<a id="gw-bib-04-0032"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -399,8 +335,6 @@
 *In portugiesischer Sprache:*
 
 <!-- id: gw-bib-04-0033 -->
-
-<a id="gw-bib-04-0033"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -412,8 +346,6 @@ O. J. “Psychopathologia da Vida Quotidiana.” Übers. v. Elias Davidovich. Ve
 
 <!-- id: gw-bib-04-0034 -->
 
-<a id="gw-bib-04-0034"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -423,8 +355,6 @@ O. J. “Psychopathologia da Vida Quotidiana.” Übers. v. Elias Davidovich. Ve
 *In russischer Sprache:*
 
 <!-- id: gw-bib-04-0035 -->
-
-<a id="gw-bib-04-0035"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -436,8 +366,6 @@ O. J. “Psychopathologia da Vida Quotidiana.” Übers. v. Elias Davidovich. Ve
 
 <!-- id: gw-bib-04-0036 -->
 
-<a id="gw-bib-04-0036"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -447,8 +375,6 @@ O. J. “Psychopathologia da Vida Quotidiana.” Übers. v. Elias Davidovich. Ve
 *In schwedischer Sprache:*
 
 <!-- id: gw-bib-04-0037 -->
-
-<a id="gw-bib-04-0037"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -460,8 +386,6 @@ O. J. “Vardaglivets Psykopatologi.” Übersetzt v. E. Groddeck. Albert Bonnie
 
 <!-- id: gw-bib-04-0038 -->
 
-<a id="gw-bib-04-0038"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -471,8 +395,6 @@ O. J. “Vardaglivets Psykopatologi.” Übersetzt v. E. Groddeck. Albert Bonnie
 *In serbokroatischer Sprache:*
 
 <!-- id: gw-bib-04-0039 -->
-
-<a id="gw-bib-04-0039"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -484,8 +406,6 @@ O. J. “Vardaglivets Psykopatologi.” Übersetzt v. E. Groddeck. Albert Bonnie
 
 <!-- id: gw-bib-04-0040 -->
 
-<a id="gw-bib-04-0040"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -495,8 +415,6 @@ O. J. “Vardaglivets Psykopatologi.” Übersetzt v. E. Groddeck. Albert Bonnie
 *In spanischer Sprache:*
 
 <!-- id: gw-bib-04-0041 -->
-
-<a id="gw-bib-04-0041"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
@@ -508,8 +426,6 @@ O. J. “Vardaglivets Psykopatologi.” Übersetzt v. E. Groddeck. Albert Bonnie
 
 <!-- id: gw-bib-04-0042 -->
 
-<a id="gw-bib-04-0042"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -520,8 +436,6 @@ O. J. “Vardaglivets Psykopatologi.” Übersetzt v. E. Groddeck. Albert Bonnie
 
 <!-- id: gw-bib-04-0043 -->
 
-<a id="gw-bib-04-0043"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
@@ -531,8 +445,6 @@ O. J. “Vardaglivets Psykopatologi.” Übersetzt v. E. Groddeck. Albert Bonnie
 1923 “A Mindennapi élet pszichopathologiája.” Übersetzt v. M. Takács, revidiert v. S. Ferenczi (1932).
 
 <!-- id: gw-bib-04-0044 -->
-
-<a id="gw-bib-04-0044"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-scan: GW-04.pdf -->

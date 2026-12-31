@@ -14,8 +14,6 @@ GW XVI, 276 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n285/mo
 
 <!-- id: freud-16-15-0001 -->
 
-<a id="freud-16-15-0001"></a>
-
 <!-- gw-pages: 276 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XVI, 276 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n285/mo
 ## zu „EDGAR POE, étude psychanalytique“, par MARIE BONAPARTE. Paris, Denoël et Steele, 1933. Deutsche Ausgabe: „Edgar Poe, eine psychoanalytische Studie.“ Wien, Internationaler Psychoanalytischer Verlag, 1934.
 
 <!-- id: freud-16-15-0002 -->
-
-<a id="freud-16-15-0002"></a>
 
 <!-- gw-pages: 276 -->
 <!-- gw-status: read -->

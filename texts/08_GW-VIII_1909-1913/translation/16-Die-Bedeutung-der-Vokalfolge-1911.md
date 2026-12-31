@@ -9,8 +9,6 @@
 
 <!-- id: freud-08-16-0001 -->
 
-<a id="freud-08-16-0001"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->

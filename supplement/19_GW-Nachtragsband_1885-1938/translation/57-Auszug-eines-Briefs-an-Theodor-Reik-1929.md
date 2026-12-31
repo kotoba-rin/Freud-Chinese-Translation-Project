@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-57-0001 -->
 
-<a id="freud-nb-57-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -22,8 +20,6 @@
 
 <!-- id: freud-nb-57-0002 -->
 
-<a id="freud-nb-57-0002"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
@@ -34,8 +30,6 @@
 [↗](../../../sources/nb/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.pdf#page=1)
 
 <!-- id: freud-nb-57-0003 -->
-
-<a id="freud-nb-57-0003"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
@@ -50,8 +44,6 @@
 
 <!-- id: freud-nb-57-0004 -->
 
-<a id="freud-nb-57-0004"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
@@ -63,8 +55,6 @@
 
 <!-- id: freud-nb-57-0005 -->
 
-<a id="freud-nb-57-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -75,8 +65,6 @@
 [↗](../../../sources/nb/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.pdf#page=2)
 
 <!-- id: freud-nb-57-0006 -->
-
-<a id="freud-nb-57-0006"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->

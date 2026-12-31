@@ -14,8 +14,6 @@ GW VII, 467–468 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n4
 
 <!-- id: freud-07-14-0001 -->
 
-<a id="freud-07-14-0001"></a>
-
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ GW VII, 467–468 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n4
 
 <!-- id: freud-07-14-0002 -->
 
-<a id="freud-07-14-0002"></a>
-
 <!-- gw-pages: 467 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ GW VII, 467–468 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n4
 Meine seit dem Jahre 1893 fortgesetzten Untersuchungen über die Ätiologie und den psychischen Mechanismus der neurotischen Erkrankungen, die anfänglich nur geringe Beachtung bei den Fachgenossen gefunden hatten, sind endlich zur Anerkennung von seiten einer Anzahl von ärztlichen Forschern gelangt und haben auch die Aufmerksamkeit auf das psychoanalytische Untersuchungs- und Heilverfahren gelenkt, dessen Anwendung ich meine Ergebnisse verdanke. Herr Dr. W. Stekel, einer der ersten Kollegen, die ich in die Kenntnis der Psychoanalyse einführen konnte, und gegenwärtig selbst durch vieljährige Ausübung mit deren Technik vertraut, unternimmt es nun, ein Kapitel aus der Klinik dieser Neurosen auf Grund meiner Anschauungen zu bearbeiten und seine mit der psychoanalytischen Methode gewonnenen Erfahrungen für ärztliche Leser darzustellen. Wenn ich in dem eben dargelegten Sinne bereitwillig die Verantwortung für seine Arbeit übernehme, so scheint es doch billig, daß ich ausdrücklich erkläre, mein direkter Einfluß auf das vorliegende Buch über die nervösen Angstzustände sei ein sehr geringer gewesen. Die Beobachtungen und alle Einzelheiten der Auffassung und Deutung sind sein Eigentum; nur die Bezeichnung „Angsthysterie“ geht auf meinen Vorschlag zurück.
 
 <!-- id: freud-07-14-0003 -->
-
-<a id="freud-07-14-0003"></a>
 
 <!-- gw-pages: 467,468 -->
 <!-- gw-status: read -->

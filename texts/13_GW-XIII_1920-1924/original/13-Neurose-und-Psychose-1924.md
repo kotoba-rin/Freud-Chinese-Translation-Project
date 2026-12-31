@@ -14,8 +14,6 @@ GW XIII, 385–391 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-13-0001 -->
 
-<a id="freud-13-13-0001"></a>
-
 <!-- gw-pages: 387 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 385–391 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 In meiner kürzlich erschienenen Schrift „Das Ich und das Es“ habe ich eine Gliederung des seelischen Apparates angegeben, auf deren Grund sich eine Reihe von Beziehungen in einfacher und übersichtlicher Weise darstellen läßt. In anderen Punkten, zum Beispiel was die Herkunft und Rolle des Über-Ichs betrifft, bleibt genug des Dunkeln und Unerledigten. Man darf nun fordern, daß eine solche Aufstellung sich auch für andere Dinge als brauchbar und förderlich erweise, wäre es auch nur, um bereits Bekanntes in neuer Auffassung zu sehen, es anders zu gruppieren und überzeugender zu beschreiben. Mit solcher Anwendung könnte auch eine vorteilhafte Rückkehr von der grauen Theorie zur ewig grünenden Erfahrung verbunden sein.
 
 <!-- id: freud-13-13-0002 -->
-
-<a id="freud-13-13-0002"></a>
 
 <!-- gw-pages: 387 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Am genannten Orte sind die vielfältigen Abhängigkeiten des Ichs geschildert, s
 
 <!-- id: freud-13-13-0003 -->
 
-<a id="freud-13-13-0003"></a>
-
 <!-- gw-pages: 388 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Am genannten Orte sind die vielfältigen Abhängigkeiten des Ichs geschildert, s
 Es ist sicherlich eine berechtigte Mahnung, daß man gegen so einfache Problemlösungen mißtrauisch sein soll. Auch wird unsere äußerste Erwartung nicht weiter gehen, als daß diese Formel sich im Gröbsten als richtig erweise. Aber auch das wäre schon etwas. Man besinnt sich auch sofort an eine ganze Reihe von Einsichten und Funden, welche unseren Satz zu bekräftigen scheinen. Die Übertragungsneurosen entstehen nach dem Ergebnis aller unserer Analysen dadurch, daß das Ich eine im Es mächtige Triebregung nicht aufnehmen und nicht zur motorischen Erledigung befördern will, oder ihr das Objekt bestreitet, auf das sie zielt. Das Ich erwehrt sich ihrer dann durch den Mechanismus der Verdrängung; das Verdrängte sträubt sich gegen dieses Schicksal, schafft sich auf Wegen, über die das Ich keine Macht hat, eine Ersatzvertretung, die sich dem Ich auf dem Wege des Kompromisses aufdrängt, das Symptom; das Ich findet seine Einheitlichkeit durch diesen Eindringling bedroht und geschädigt, setzt den Kampf gegen das Symptom fort, wie es sich gegen die ursprüngliche Triebregung gewehrt hatte, und dies alles ergibt das Bild der Neurose. Es ist kein Einwand, daß das Ich, wenn es die Verdrängung vornimmt, im Grunde den Geboten seines Über-Ichs folgt, die wiederum solchen Einflüssen der realen Außenwelt entstammen, welche im Über-Ich ihre Vertretung gefunden haben. Es bleibt doch dabei, daß das Ich sich auf die Seite dieser Mächte geschlagen hat, daß in ihm deren Anforderungen stärker sind als die Triebansprüche des Es, und daß das Ich die Macht ist, welche die Verdrängung gegen jenen Anteil des Es ins Werk setzt und durch die Gegenbesetzung des Widerstandes befestigt. Im Dienste des Über-Ichs und der Realität ist das Ich in Konflikt mit dem Es geraten und dies ist der Sachverhalt bei allen Übertragungsneurosen.
 
 <!-- id: freud-13-13-0004 -->
-
-<a id="freud-13-13-0004"></a>
 
 <!-- gw-pages: 388,389 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Auf der anderen Seite wird es uns ebenso leicht, aus unserer bisherigen Einsicht
 
 <!-- id: freud-13-13-0005 -->
 
-<a id="freud-13-13-0005"></a>
-
 <!-- gw-pages: 389 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Auf der anderen Seite wird es uns ebenso leicht, aus unserer bisherigen Einsicht
 Von anderen Formen von Psychose, den Schizophrenien, weiß man, daß sie zum Ausgang in affektiven Stumpfsinn, das heißt zum Verlust alles Anteiles an der Außenwelt tendieren. Über die Genese der Wahnbildungen haben uns einige Analysen gelehrt, daß der Wahn wie ein aufgesetzter Fleck dort gefunden wird, wo ursprünglich ein Einriß in der Beziehung des Ichs zur Außenwelt entstanden war. Wenn die Bedingung des Konflikts mit der Außenwelt nicht noch weit auffälliger ist, als wir sie jetzt erkennen, so hat dies seinen Grund in der Tatsache, daß im Krankheitsbild der Psychose die Erscheinungen des pathogenen Vorganges oft von denen eines Heilungs- oder Rekonstruktionsversuches überdeckt werden.
 
 <!-- id: freud-13-13-0006 -->
-
-<a id="freud-13-13-0006"></a>
 
 <!-- gw-pages: 390,391 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Die gemeinsame Ätiologie für den Ausbruch einer Psychoneurose oder Psychose bl
 
 <!-- id: freud-13-13-0007 -->
 
-<a id="freud-13-13-0007"></a>
-
 <!-- gw-pages: 391 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Die gemeinsame Ätiologie für den Ausbruch einer Psychoneurose oder Psychose bl
 Die Behauptung, daß Neurosen und Psychosen durch die Konflikte des Ichs mit seinen verschiedenen herrschenden Instanzen entstehen, also einem Fehlschlagen in der Funktion des Ichs entsprechen, das doch das Bemühen zeigt, all die verschiedenen Ansprüche miteinander zu versöhnen, fordert eine andere Erörterung zu ihrer Ergänzung heraus. Man möchte wissen, unter welchen Umständen und durch welche Mittel es dem Ich gelingt, aus solchen gewiß immer vorhandenen Konflikten ohne Erkrankung zu entkommen. Dies ist nun ein neues Forschungsgebiet, auf dem sich gewiß die verschiedensten Faktoren zur Berücksichtigung einfinden werden. Zwei Momente lassen sich aber sofort herausheben. Der Ausgang aller solchen Situationen wird unzweifelhaft von ökonomischen Verhältnissen, von den relativen Größen der miteinander ringenden Strebungen abhängen. Und ferner: es wird dem Ich möglich sein, den Bruch nach irgendeiner Seite dadurch zu vermeiden, daß es sich selbst deformiert, sich Einbußen an seiner Einheitlichkeit gefallen läßt, eventuell sogar sich zerklüftet oder zerteilt. Damit rückten die Inkonsequenzen, Verschrobenheiten und Narrheiten der Menschen in ein ähnliches Licht wie ihre sexuellen Perversionen, durch deren Annahme sie sich ja Verdrängungen ersparen.
 
 <!-- id: freud-13-13-0008 -->
-
-<a id="freud-13-13-0008"></a>
 
 <!-- gw-pages: 391 -->
 <!-- gw-status: collated -->

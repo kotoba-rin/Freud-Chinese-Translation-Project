@@ -14,8 +14,6 @@ GW VIII, 227–228 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 <!-- id: freud-08-11-0001 -->
 
-<a id="freud-08-11-0001"></a>
-
 <!-- gw-pages: 228 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VIII, 227–228 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 A) Ich sah kürzlich einen etwa zwanzigjährigen Kranken, der ein unverkennbares, auch von anderer Seite agnosziertes Bild einer Dementia praecox (Hebephrenie) bot. In den Anfangsstadien des Leidens hatte er periodischen Stimmungswechsel gezeigt, eine erhebliche Besserung erreicht und wurde in einem solchen günstigen Zustand von den Eltern aus der Anstalt geholt und durch etwa eine Woche zur Feier seiner vermeintlichen Herstellung mit allerlei Vergnügungen regaliert. An diese Festwoche schloß sich die Verschlimmerung unmittelbar an. In die Anstalt zurückgebracht, erzählte er, der konsultierende Arzt habe ihm den Rat gegeben, „mit seiner Mutter etwas zu kokettieren“. Es ist nicht zweifelhaft, daß er in dieser wahnhaften Erinnerungstäuschung der Erregung Ausdruck gegeben, welche durch das Beisammensein mit der Mutter in ihm hervorgerufen wurde, und die der nächste Anlaß seiner Verschlimmerung war.
 
 <!-- id: freud-08-11-0002 -->
-
-<a id="freud-08-11-0002"></a>
 
 <!-- gw-pages: 228 -->
 <!-- gw-status: read -->

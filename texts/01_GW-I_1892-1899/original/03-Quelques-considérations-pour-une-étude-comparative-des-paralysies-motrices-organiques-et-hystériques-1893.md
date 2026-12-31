@@ -19,8 +19,6 @@ GW I, 37–55 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n50/mo
 
 <!-- id: freud-01-03-0004 -->
 
-<a id="freud-01-03-0004"></a>
-
 <!-- gw-pages: 39 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -33,8 +31,6 @@ GW I, 37–55 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n50/mo
 
 <!-- id: freud-01-03-0001 -->
 
-<a id="freud-01-03-0001"></a>
-
 <!-- gw-pages: 39 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -43,8 +39,6 @@ GW I, 37–55 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n50/mo
 M. Charcot, dont j’ai été l’élève en 1885 et 1886, a bien voulu, à cette époque, me confier le soin de faire une étude comparative des paralysies motrices organiques et hystériques, basée sur les observations de la Salpêtrière, qui pourrait servir à saisir quelques caractères généraux de la névrose et conduire à une conception sur la nature de cette dernière. Des causes accidentelles et personnelles m’ont empêché pendant longtemps d’obéir à son inspiration; aussi je ne veux apporter maintenant que quelques résultats de mes recherches, laissant de côté les détails nécessaires pour une démonstration complète de mes opinions.
 
 <!-- id: freud-01-03-0002 -->
-
-<a id="freud-01-03-0002"></a>
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: read -->
@@ -55,8 +49,6 @@ M. Charcot, dont j’ai été l’élève en 1885 et 1886, a bien voulu, à cett
 
 <!-- id: freud-01-03-0003 -->
 
-<a id="freud-01-03-0003"></a>
-
 <!-- gw-pages: 39,40 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -65,8 +57,6 @@ M. Charcot, dont j’ai été l’élève en 1885 et 1886, a bien voulu, à cett
 Il faudra commencer par quelques remarques sur les paralysies motrices organiques, d’ailleurs généralement admises. La clinique nerveuse reconnaît deux sortes de paralysies motrices, la paralysie périphéro-spinale (ou bulbaire) et la paralysie cérébrale. Cette distinction est parfaitement en accord avec les données de l’anatomie du système nerveux qui nous montrent qu’il n’y a que deux segments sur le parcours des fibres motrices conductrices, le premier qui va de la périphérie jusqu’aux cellules des cornes antérieures dans la moelle, et le second qui va de là jusqu’à l’écorce cérébrale. La nouvelle histologie du système nerveux, fondée sur les travaux de Golgi, Ramón y Cajal, Kölliker etc., traduit ce fait par les mots: „le trajet des fibres de conduction motrices est constitué par deux neurones (unités nerveuses cellulo-fibrillaires), qui se rencontrent pour entrer en relation au niveau des cellules dites motrices des cornes antérieures.“ La différence essentielle de ces deux sortes de paralysies, en clinique, est la suivante: La paralysie périphéro-spinale est une paralysie détaillée, la paralysie cérébrale est une paralysie en masse. Le type de la première est la paralysie faciale dans la maladie de Bell, la paralysie dans la poliomyélite aiguë de l’enfance, etc. Or, dans ces affections, chaque muscle, on pourrait dire chaque fibre musculaire, peut être paralysée individuellement et isolément. Cela ne dépend que du siège et de l’étendue de la lésion nerveuse, et il n’y a pas de règle fixe pour que l’un des éléments périphériques échappe à la paralysie, tandis que l’autre en souffre d’une manière constante.
 
 <!-- id: freud-01-03-0005 -->
-
-<a id="freud-01-03-0005"></a>
 
 <!-- gw-pages: 40 -->
 <!-- gw-status: read -->
@@ -77,8 +67,6 @@ La paralysie cérébrale, au contraire, est toujours une affection qui attaque u
 
 <!-- id: freud-01-03-0006 -->
 
-<a id="freud-01-03-0006"></a>
-
 <!-- gw-pages: 40,41 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -87,8 +75,6 @@ La paralysie cérébrale, au contraire, est toujours une affection qui attaque u
 Dans les paralysies cérébrales des extrémités, on peut remarquer que les segments périphériques souffrent toujours plus que les segments rapprochés du centre; la main, par exemple, est plus paralysée que l’épaule. Il n’y a pas, que je sache, une paralysie cérébrale isolée de l’épaule, la main conservant sa motilité, tandis que le contraire est la règle dans les paralysies qui ne sont pas complètes.
 
 <!-- id: freud-01-03-0007 -->
-
-<a id="freud-01-03-0007"></a>
 
 <!-- gw-pages: 41 -->
 <!-- gw-status: read -->
@@ -99,8 +85,6 @@ Dans une étude critique sur l’aphasie, publiée en 1891, Zur Auffassung der A
 
 <!-- id: freud-01-03-0008 -->
 
-<a id="freud-01-03-0008"></a>
-
 <!-- gw-pages: 41 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -109,8 +93,6 @@ Dans une étude critique sur l’aphasie, publiée en 1891, Zur Auffassung der A
 Alors, je dis que la reproduction de la périphérie dans l’écorce n’est plus une reproduction fidèle point par point, n’est plus une projection véritable; c’est une relation par des fibres, pour ainsi dire représentatives et je propose, pour la paralysie cérébrale, le nom de paralysie de représentation.
 
 <!-- id: freud-01-03-0009 -->
-
-<a id="freud-01-03-0009"></a>
 
 <!-- gw-pages: 41 -->
 <!-- gw-status: read -->
@@ -121,8 +103,6 @@ Naturellement, quand la paralysie de projection est totale et d’une grande ét
 
 <!-- id: freud-01-03-0010 -->
 
-<a id="freud-01-03-0010"></a>
-
 <!-- gw-pages: 42 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -131,8 +111,6 @@ Naturellement, quand la paralysie de projection est totale et d’une grande ét
 Les autres différences entre les paralysies de projection et de représentation sont bien connues; je cite parmi elles l’intégrité de la nutrition et de la réaction électrique qui se rattache à la dernière. Bien que très importants dans la clinique, ces signes n’ont pas la portée théorique qu’il faut attribuer au premier caractère différentiel que nous avons relevé, à savoir: paralysie détaillée ou en masse.
 
 <!-- id: freud-01-03-0011 -->
-
-<a id="freud-01-03-0011"></a>
 
 <!-- gw-pages: 42 -->
 <!-- gw-status: read -->
@@ -143,8 +121,6 @@ On a assez souvent attribué à l’hystérie la faculté de simuler les affecti
 
 <!-- id: freud-01-03-0012 -->
 
-<a id="freud-01-03-0012"></a>
-
 <!-- gw-pages: 42 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -153,8 +129,6 @@ On a assez souvent attribué à l’hystérie la faculté de simuler les affecti
 Il est bon de faire observer ici, de manière à éviter toute confusion, que je ne traite que de la paralysie hystérique flasque et non de la contracture hystérique. Il me paraît impossible de soumettre la paralysie et la contracture hystériques aux mêmes règles. Ce n’est que des paralysies hystériques flasques qu’on peut soutenir qu’elles n’affectent jamais un seul muscle, excepté le cas où ce muscle est l’instrument unique d’une fonction, qu’elles sont toujours des paralysies en masse, et qu’elles correspondent sous ce rapport à la paralysie de représentation, ou cérébrale organique. En outre, en ce qui concerne la nutrition des parties paralysées et leurs réactions électriques, la paralysie hystérique présente les mêmes caractères que la paralysie cérébrale organique.
 
 <!-- id: freud-01-03-0013 -->
-
-<a id="freud-01-03-0013"></a>
 
 <!-- gw-pages: 42,43 -->
 <!-- gw-status: read -->
@@ -165,8 +139,6 @@ Si la paralysie hystérique se rattache ainsi à la paralysie cérébrale et par
 
 <!-- id: freud-01-03-0014 -->
 
-<a id="freud-01-03-0014"></a>
-
 <!-- gw-pages: 43 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -175,8 +147,6 @@ Si la paralysie hystérique se rattache ainsi à la paralysie cérébrale et par
 Sous ce rapport important, la paralysie hystérique est pour ainsi dire intermédiaire entre la paralysie de projection et la paralysie de représentation organique. Si elle ne possède pas tous les caractères de dissociation et d’isolement propres à la première, elle n’est pas, tant s’en faut, sujette aux strictes lois qui régissent la dernière, la paralysie cérébrale. Ces restrictions faites, on peut soutenir que la paralysie hystérique est aussi une paralysie de représentation, mais d’une représentation spéciale dont la caractéristique reste à trouver.[²](#freud-01-03-0017)
 
 <!-- id: freud-01-03-0017 -->
-
-<a id="freud-01-03-0017"></a>
 
 <!-- gw-pages: 43 -->
 <!-- gw-status: read -->
@@ -190,8 +160,6 @@ Sous ce rapport important, la paralysie hystérique est pour ainsi dire intermé
 
 <!-- id: freud-01-03-0015 -->
 
-<a id="freud-01-03-0015"></a>
-
 <!-- gw-pages: 43 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
@@ -200,8 +168,6 @@ Sous ce rapport important, la paralysie hystérique est pour ainsi dire intermé
 ## II
 
 <!-- id: freud-01-03-0016 -->
-
-<a id="freud-01-03-0016"></a>
 
 <!-- gw-pages: 43,44 -->
 <!-- gw-status: read -->
@@ -212,8 +178,6 @@ Pour avancer dans cette direction je me propose d’étudier les autres traits d
 
 <!-- id: freud-01-03-0018 -->
 
-<a id="freud-01-03-0018"></a>
-
 <!-- gw-pages: 44,45 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
@@ -222,8 +186,6 @@ Pour avancer dans cette direction je me propose d’étudier les autres traits d
 La paralysie hystérique présente de plus un autre caractère qui est comme la signature de la névrose et qui vient s’ajouter au premier. En effet, comme je l’ai entendu dire à M. Charcot, l’hystérie est une maladie à manifestations excessives, ayant une tendance à produire ses symptômes avec la plus grande intensité possible. C’est un caractère qui ne se montre pas seulement dans les paralysies, mais aussi dans les contractures et les anesthésies. On sait jusqu’à quel degré de distorsion peuvent aller les contractures hystériques, qui sont presque sans égales dans la symptomatologie organique. On sait aussi combien sont fréquentes dans l’hystérie les anesthésies absolues, profondes, dont les lésions organiques ne peuvent reproduire qu’une faible esquisse. Il en est de même pour les paralysies. Elles sont souvent on ne peut plus absolues; l’aphasique ne profère pas un mot, tandis que l’aphasique organique garde presque toujours quelques syllabes, le „oui et non“, un juron, etc.; le bras paralysé est absolument inerte, etc. Ce caractère est trop bien connu pour y persister longuement. Au contraire, on sait que, dans la paralysie organique, la parésie est toujours plus fréquente que la paralysie absolue.
 
 <!-- id: freud-01-03-0019 -->
-
-<a id="freud-01-03-0019"></a>
 
 <!-- gw-pages: 45 -->
 <!-- gw-status: read -->
@@ -234,8 +196,6 @@ La paralysie hystérique est donc d’une limitation exacte et d’une intensit�
 
 <!-- id: freud-01-03-0020 -->
 
-<a id="freud-01-03-0020"></a>
-
 <!-- gw-pages: 45,46 -->
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
@@ -244,8 +204,6 @@ La paralysie hystérique est donc d’une limitation exacte et d’une intensit�
 C’est ce que la paralysie hystérique peut, au contraire, fort bien réaliser, comme la clinique le montre chaque jour. Elle affecte par exemple le bras d’une façon exclusive, on n’en trouve pas trace dans la jambe ou la face. De plus, au niveau du bras, elle est aussi forte qu’une paralysie peut l’être, et c’est là une différence frappante avec la paralysie organique, différence qui prête grandement à penser.
 
 <!-- id: freud-01-03-0021 -->
-
-<a id="freud-01-03-0021"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: read -->
@@ -256,8 +214,6 @@ Naturellement, il y a des cas de paralysie hystérique dans lesquels l’intensi
 
 <!-- id: freud-01-03-0022 -->
 
-<a id="freud-01-03-0022"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: read -->
 <!-- gw-order: 22 -->
@@ -266,8 +222,6 @@ Naturellement, il y a des cas de paralysie hystérique dans lesquels l’intensi
 Ajoutons quelques remarques d’une importance secondaire, qui même dépassent un peu les limites de notre sujet.
 
 <!-- id: freud-01-03-0023 -->
-
-<a id="freud-01-03-0023"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: read -->
@@ -278,8 +232,6 @@ Je constaterai d’abord que les paralysies hystériques s’accompagnent beauco
 
 <!-- id: freud-01-03-0024 -->
 
-<a id="freud-01-03-0024"></a>
-
 <!-- gw-pages: 47 -->
 <!-- gw-status: read -->
 <!-- gw-order: 24 -->
@@ -288,8 +240,6 @@ Je constaterai d’abord que les paralysies hystériques s’accompagnent beauco
 Cette manière d’être de la sensibilité, différente dans les lésions organiques et dans l’hystérie, n’est guère explicable aujourd’hui. Il semble qu’il y ait là un problème dont la solution nous renseignerait peut-être sur la nature intime des choses.
 
 <!-- id: freud-01-03-0025 -->
-
-<a id="freud-01-03-0025"></a>
 
 <!-- gw-pages: 47 -->
 <!-- gw-status: read -->
@@ -300,8 +250,6 @@ Un autre point qui me paraît digne d’être relevé, c’est qu’il y a quelq
 
 <!-- id: freud-01-03-0026 -->
 
-<a id="freud-01-03-0026"></a>
-
 <!-- gw-pages: 47 -->
 <!-- gw-status: read -->
 <!-- gw-order: 26 -->
@@ -310,8 +258,6 @@ Un autre point qui me paraît digne d’être relevé, c’est qu’il y a quelq
 Maintenant, d’où vient-il que les paralysies hystériques, tout en simulant de près les paralysies corticales, s’en écartent par les traits distinctifs que j’ai tâché d’énumérer, et quel est le caractère général de la représentation spéciale auquel il faut les rattacher? La réponse à cette question contiendrait une bonne et importante partie de la théorie de la névrose.
 
 <!-- id: freud-01-03-0027 -->
-
-<a id="freud-01-03-0027"></a>
 
 <!-- gw-pages: 47 -->
 <!-- gw-status: read -->
@@ -322,8 +268,6 @@ Maintenant, d’où vient-il que les paralysies hystériques, tout en simulant d
 
 <!-- id: freud-01-03-0028 -->
 
-<a id="freud-01-03-0028"></a>
-
 <!-- gw-pages: 47,48 -->
 <!-- gw-status: read -->
 <!-- gw-order: 28 -->
@@ -332,8 +276,6 @@ Maintenant, d’où vient-il que les paralysies hystériques, tout en simulant d
 Il n’y a pas le moindre doute sur les conditions qui dominent la symptomatologie de la paralysie cérébrale. Ce sont les faits de l’anatomie, la construction du système nerveux, la distribution de ses vaisseaux et la relation entre ces deux séries de faits et les circonstances de la lésion. Nous avons dit que le nombre moindre des fibres qui vont de la moelle au cortex en comparaison avec le nombre des fibres qui vont de la périphérie à la moelle, est la base de la différence entre la paralysie de projection et celle de représentation. De même, chaque détail clinique de la paralysie de représentation peut trouver son explication dans un détail de la structure cérébrale et vice versa nous pouvons déduire la construction du cerveau des caractères cliniques des paralysies. Nous croyons à un parallélisme parfait entre ces deux séries.
 
 <!-- id: freud-01-03-0029 -->
-
-<a id="freud-01-03-0029"></a>
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: read -->
@@ -344,8 +286,6 @@ Ainsi s’il n’y a pas une grande facilité de dissociation pour la paralysie 
 
 <!-- id: freud-01-03-0030 -->
 
-<a id="freud-01-03-0030"></a>
-
 <!-- gw-pages: 48,49 -->
 <!-- gw-status: read -->
 <!-- gw-order: 30 -->
@@ -354,8 +294,6 @@ Ainsi s’il n’y a pas une grande facilité de dissociation pour la paralysie 
 De même s’il y a, dans l’aphasie organique, toujours un mélange de troubles de diverses fonctions, ça s’explique par le fait que des branches de la même artère nourrissent tous les centres du langage, ou si l’on accepte l’opinion énoncée dans mon étude critique sur l’aphasie, parce qu’il ne s’agit pas de centres séparés, mais d’un territoire continu d’association. En tout cas, il existe toujours une raison tirée de l’anatomie.
 
 <!-- id: freud-01-03-0031 -->
-
-<a id="freud-01-03-0031"></a>
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: read -->
@@ -366,8 +304,6 @@ Les associations remarquables qu’on observe si souvent dans la clinique des pa
 
 <!-- id: freud-01-03-0032 -->
 
-<a id="freud-01-03-0032"></a>
-
 <!-- gw-pages: 49 -->
 <!-- gw-status: read -->
 <!-- gw-order: 32 -->
@@ -376,8 +312,6 @@ Les associations remarquables qu’on observe si souvent dans la clinique des pa
 Comme il ne peut y avoir qu’une seule anatomie cérébrale qui soit la vraie et comme elle trouve son expression dans les caractères cliniques des paralysies cérébrales, il est évidemment impossible que cette anatomie puisse expliquer les traits distinctifs de la paralysie hystérique. Pour cette raison, il n’est pas permis de tirer au sujet de l’anatomie cérébrale des conclusions basées sur la symptomatologie de ces paralysies.
 
 <!-- id: freud-01-03-0033 -->
-
-<a id="freud-01-03-0033"></a>
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: read -->
@@ -388,8 +322,6 @@ Assurément il faut s’adresser à la nature de la lésion pour obtenir cette e
 
 <!-- id: freud-01-03-0034 -->
 
-<a id="freud-01-03-0034"></a>
-
 <!-- gw-pages: 49 -->
 <!-- gw-status: read -->
 <!-- gw-order: 34 -->
@@ -398,8 +330,6 @@ Assurément il faut s’adresser à la nature de la lésion pour obtenir cette e
 M. Charcot nous a enseigné assez souvent que c’est une lésion corticale mais purement dynamique ou fonctionnelle.
 
 <!-- id: freud-01-03-0035 -->
-
-<a id="freud-01-03-0035"></a>
 
 <!-- gw-pages: 50 -->
 <!-- gw-status: read -->
@@ -410,8 +340,6 @@ C’est une thèse dont on comprend bien le côté négatif. Cela équivaut à a
 
 <!-- id: freud-01-03-0036 -->
 
-<a id="freud-01-03-0036"></a>
-
 <!-- gw-pages: 50,51 -->
 <!-- gw-status: read -->
 <!-- gw-order: 36 -->
@@ -420,8 +348,6 @@ C’est une thèse dont on comprend bien le côté négatif. Cela équivaut à a
 Je ne crois pas que ces remarques soient tout à fait gratuites. Si on lit „qu’il doit y avoir une lésion hystérique“ dans tel ou tel centre, le même dont la lésion organique produirait le syndrome organique correspondant, si l’on se souvient qu’on s’est habitué à localiser la lésion hystérique dynamique de même manière que la lésion organique, on est porté à croire que sous l’expression „lésion dynamique“ se cache l’idée d’une lésion comme l’oedème, l’anémie, qui, en vérité, sont des affections organiques passagères. J’affirme par contre que la lésion des paralysies hystériques doit être tout à fait indépendante de l’anatomie du système nerveux, puisque l’hystérie se comporte dans ses paralysies et autres manifestations comme si l’anatomie n’existait pas, ou comme si elle n’en avait nulle connaissance.
 
 <!-- id: freud-01-03-0037 -->
-
-<a id="freud-01-03-0037"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: read -->
@@ -432,8 +358,6 @@ Un bon nombre des caractères des paralysies hystériques justifient en vérité
 
 <!-- id: freud-01-03-0038 -->
 
-<a id="freud-01-03-0038"></a>
-
 <!-- gw-pages: 51 -->
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
@@ -442,8 +366,6 @@ Un bon nombre des caractères des paralysies hystériques justifient en vérité
 ## IV
 
 <!-- id: freud-01-03-0039 -->
-
-<a id="freud-01-03-0039"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: read -->
@@ -454,8 +376,6 @@ Je tâcherai enfin de développer comment pourrait être la lésion qui est la c
 
 <!-- id: freud-01-03-0040 -->
 
-<a id="freud-01-03-0040"></a>
-
 <!-- gw-pages: 51,52 -->
 <!-- gw-status: read -->
 <!-- gw-order: 40 -->
@@ -464,8 +384,6 @@ Je tâcherai enfin de développer comment pourrait être la lésion qui est la c
 Je prendrai le mot „lésion fonctionnelle ou dynamique“ dans son sens propre: „altération de fonction ou de dynamisme“, altération d’une propriété fonctionnelle. Une telle altération serait par exemple une diminution de l’excitabilité ou d’une qualité physiologique qui dans l’état normal reste constante ou varie dans des limites déterminés.
 
 <!-- id: freud-01-03-0041 -->
-
-<a id="freud-01-03-0041"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
@@ -476,8 +394,6 @@ Mais dira-t-on, l’altération fonctionnelle n’est pas autre chose, elle n’
 
 <!-- id: freud-01-03-0042 -->
 
-<a id="freud-01-03-0042"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
@@ -486,8 +402,6 @@ Mais dira-t-on, l’altération fonctionnelle n’est pas autre chose, elle n’
 J’essaierai de montrer qu’il peut y avoir altération fonctionnelle sans lésion organique concomitante, sans lésion grossière palpable du moins, même au moyen de l’analyse la plus délicate. En d’autres termes, je donnerai un exemple approprié d’une altération de fonction primitive; je ne demande pour cela que la permission de passer sur le terrain de la psychologie, qu’on ne saurait éviter quand on traite de l’hystérie.
 
 <!-- id: freud-01-03-0043 -->
-
-<a id="freud-01-03-0043"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
@@ -498,8 +412,6 @@ Je dis, avec M. Janet, que c’est la conception banale, populaire des organes e
 
 <!-- id: freud-01-03-0044 -->
 
-<a id="freud-01-03-0044"></a>
-
 <!-- gw-pages: 52,53 -->
 <!-- gw-status: read -->
 <!-- gw-order: 44 -->
@@ -508,8 +420,6 @@ Je dis, avec M. Janet, que c’est la conception banale, populaire des organes e
 Considérée psychologiquement, la paralysie du bras consiste dans le fait que la conception du bras ne peut pas entrer en association avec les autres idées qui constituent le moi dont le corps de l’individu forme une partie importante. La lésion serait donc l’abolition de l’accessibilité associative de la conception du bras. Le bras se comporte comme s’il n’existait pas pour le jeu des associations. Assurément si les conditions matérielles, qui correspondent à la conception du bras, se trouvent profondément altérées, cette conception sera perdue aussi, mais j’ai à montrer qu’elle peut être inaccessible sans qu’elle soit détruite et sans que son substratum matériel (le tissu nerveux de la région correspondante de l’écorce) soit endommagé.
 
 <!-- id: freud-01-03-0045 -->
-
-<a id="freud-01-03-0045"></a>
 
 <!-- gw-pages: 53 -->
 <!-- gw-status: read -->
@@ -520,8 +430,6 @@ Je commencerai par des exemples tirés de la vie sociale. On raconte l’histoir
 
 <!-- id: freud-01-03-0046 -->
 
-<a id="freud-01-03-0046"></a>
-
 <!-- gw-pages: 53,54 -->
 <!-- gw-status: read -->
 <!-- gw-order: 46 -->
@@ -531,8 +439,6 @@ Ce n’est pas une simple comparaison, c’est presque la chose identique, si no
 
 <!-- id: freud-01-03-0047 -->
 
-<a id="freud-01-03-0047"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: read -->
 <!-- gw-order: 47 -->
@@ -541,8 +447,6 @@ Ce n’est pas une simple comparaison, c’est presque la chose identique, si no
 C’est M. Charcot qui nous a enseigné le premier qu’il faut s’adresser à la psychologie pour l’explication de la névrose hystérique. Nous avons suivi son exemple, Breuer et moi, dans un mémoire préliminaire (Über den psychischen Mechanismus hysterischer Phänomene, Neurolog. Zentralblatt, No. 1 und 2, 1893). Nous démontrons dans ce mémoire que les symptômes permanents de l’hystérie dite non traumatique s’expliquent (à part les stigmates) par le même mécanisme que Charcot a reconnu dans les paralysies traumatiques. Mais nous donnons aussi la raison pour laquelle ces symptômes persistent et peuvent être guéris par un procédé spécial de psychothérapie hypnotique. Chaque événement, chaque impression psychique est munie d’une certaine valeur affective (Affektbetrag), dont le moi se délivre ou par la voie de réaction motrice ou par un travail psychique associatif. Si l’individu ne peut ou ne veut s’acquitter du surcroît, le souvenir de cette impression acquiert l’importance d’un trauma et devient la cause de symptômes permanents d’hystérie. L’impossibilité de l’élimination s’impose quand l’impression reste dans le subconscient. Nous avons appelé cette théorie: Das Abreagieren der Reizzuwächse.
 
 <!-- id: freud-01-03-0048 -->
-
-<a id="freud-01-03-0048"></a>
 
 <!-- gw-pages: 54,55 -->
 <!-- gw-status: read -->

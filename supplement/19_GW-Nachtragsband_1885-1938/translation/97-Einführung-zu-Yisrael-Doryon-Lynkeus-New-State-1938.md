@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-97-0001 -->
 
-<a id="freud-nb-97-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -22,8 +20,6 @@
 
 <!-- id: freud-nb-97-0002 -->
 
-<a id="freud-nb-97-0002"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
@@ -34,8 +30,6 @@
 [↗](../../../sources/nb/97-Einf%C3%BChrung-zu-Yisrael-Doryon-Lynkeus-New-State-1938.pdf#page=1)
 
 <!-- id: freud-nb-97-0003 -->
-
-<a id="freud-nb-97-0003"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
@@ -50,8 +44,6 @@
 
 <!-- id: freud-nb-97-0004 -->
 
-<a id="freud-nb-97-0004"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
@@ -62,8 +54,6 @@
 [↗](../../../sources/nb/97-Einf%C3%BChrung-zu-Yisrael-Doryon-Lynkeus-New-State-1938.pdf#page=1)
 
 <!-- id: freud-nb-97-0005 -->
-
-<a id="freud-nb-97-0005"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->

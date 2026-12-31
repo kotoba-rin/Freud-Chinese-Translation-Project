@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-47-0001 -->
 
-<a id="freud-nb-47-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
 
 <!-- id: freud-nb-47-0002 -->
-
-<a id="freud-nb-47-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-47-0003 -->
 
-<a id="freud-nb-47-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: heading -->
@@ -47,8 +41,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
 
 <!-- id: freud-nb-47-0004 -->
-
-<a id="freud-nb-47-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -61,8 +53,6 @@
 
 <!-- id: freud-nb-47-0005 -->
 
-<a id="freud-nb-47-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -73,8 +63,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
 
 <!-- id: freud-nb-47-0006 -->
-
-<a id="freud-nb-47-0006"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
@@ -87,8 +75,6 @@
 
 <!-- id: freud-nb-47-0007 -->
 
-<a id="freud-nb-47-0007"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
 <!-- gw-type: heading -->
@@ -99,8 +85,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
 
 <!-- id: freud-nb-47-0008 -->
-
-<a id="freud-nb-47-0008"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
@@ -113,8 +97,6 @@
 
 <!-- id: freud-nb-47-0009 -->
 
-<a id="freud-nb-47-0009"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
@@ -125,8 +107,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1) [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=2)
 
 <!-- id: freud-nb-47-0010 -->
-
-<a id="freud-nb-47-0010"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
@@ -141,8 +121,6 @@
 
 <!-- id: freud-nb-47-0011 -->
 
-<a id="freud-nb-47-0011"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
@@ -153,8 +131,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=2)
 
 <!-- id: freud-nb-47-0012 -->
-
-<a id="freud-nb-47-0012"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->
@@ -167,8 +143,6 @@
 
 <!-- id: freud-nb-47-0013 -->
 
-<a id="freud-nb-47-0013"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 13 -->
 <!-- gw-type: heading -->
@@ -180,8 +154,6 @@
 
 <!-- id: freud-nb-47-0014 -->
 
-<a id="freud-nb-47-0014"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 14 -->
 <!-- gw-type: body -->
@@ -192,8 +164,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=3)
 
 <!-- id: freud-nb-47-0015 -->
-
-<a id="freud-nb-47-0015"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 15 -->
@@ -207,8 +177,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=3)
 
 <!-- id: freud-nb-47-0016 -->
-
-<a id="freud-nb-47-0016"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 16 -->
@@ -225,8 +193,6 @@
 
 <!-- id: freud-nb-47-0017 -->
 
-<a id="freud-nb-47-0017"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 17 -->
 <!-- gw-type: body -->
@@ -237,8 +203,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=4)
 
 <!-- id: freud-nb-47-0018 -->
-
-<a id="freud-nb-47-0018"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 18 -->
@@ -257,8 +221,6 @@
 
 <!-- id: freud-nb-47-0019 -->
 
-<a id="freud-nb-47-0019"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 19 -->
 <!-- gw-type: body -->
@@ -274,8 +236,6 @@
 
 <!-- id: freud-nb-47-0020 -->
 
-<a id="freud-nb-47-0020"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 20 -->
 <!-- gw-type: body -->
@@ -286,8 +246,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=5)
 
 <!-- id: freud-nb-47-0021 -->
-
-<a id="freud-nb-47-0021"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 21 -->
@@ -300,8 +258,6 @@
 
 <!-- id: freud-nb-47-0022 -->
 
-<a id="freud-nb-47-0022"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 22 -->
 <!-- gw-type: heading -->
@@ -312,8 +268,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=5)
 
 <!-- id: freud-nb-47-0023 -->
-
-<a id="freud-nb-47-0023"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 23 -->
@@ -326,8 +280,6 @@
 
 <!-- id: freud-nb-47-0024 -->
 
-<a id="freud-nb-47-0024"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 24 -->
 <!-- gw-type: body -->
@@ -338,8 +290,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=5)
 
 <!-- id: freud-nb-47-0025 -->
-
-<a id="freud-nb-47-0025"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 25 -->
@@ -354,8 +304,6 @@
 
 <!-- id: freud-nb-47-0026 -->
 
-<a id="freud-nb-47-0026"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 26 -->
 <!-- gw-type: body -->
@@ -366,8 +314,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=6)
 
 <!-- id: freud-nb-47-0027 -->
-
-<a id="freud-nb-47-0027"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 27 -->
@@ -380,8 +326,6 @@
 
 <!-- id: freud-nb-47-0028 -->
 
-<a id="freud-nb-47-0028"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
@@ -392,8 +336,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=7)
 
 <!-- id: freud-nb-47-0029 -->
-
-<a id="freud-nb-47-0029"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 29 -->
@@ -406,8 +348,6 @@
 
 <!-- id: freud-nb-47-0030 -->
 
-<a id="freud-nb-47-0030"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 30 -->
 <!-- gw-type: heading -->
@@ -418,8 +358,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=7)
 
 <!-- id: freud-nb-47-0031 -->
-
-<a id="freud-nb-47-0031"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 31 -->
@@ -432,8 +370,6 @@
 
 <!-- id: freud-nb-47-0032 -->
 
-<a id="freud-nb-47-0032"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 32 -->
 <!-- gw-type: body -->
@@ -444,8 +380,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=7)
 
 <!-- id: freud-nb-47-0033 -->
-
-<a id="freud-nb-47-0033"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 33 -->
@@ -458,8 +392,6 @@
 
 <!-- id: freud-nb-47-0034 -->
 
-<a id="freud-nb-47-0034"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 34 -->
 <!-- gw-type: body -->
@@ -470,8 +402,6 @@
 [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=8)
 
 <!-- id: freud-nb-47-0035 -->
-
-<a id="freud-nb-47-0035"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 35 -->

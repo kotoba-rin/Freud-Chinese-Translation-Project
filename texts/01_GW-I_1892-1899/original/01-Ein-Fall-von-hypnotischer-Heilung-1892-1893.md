@@ -14,8 +14,6 @@ GW I, 1–17 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n14/mod
 
 <!-- id: freud-01-01-0001 -->
 
-<a id="freud-01-01-0001"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW I, 1–17 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n14/mod
 Ich entschließe mich hier, einen einzelnen Fall von Heilung durch hypnotische Suggestion zu veröffentlichen, weil derselbe durch eine Reihe von Nebenumständen beweiskräftiger und durchsichtiger geworden ist, als die Mehrzahl unserer Heilerfolge zu sein pflegt.
 
 <!-- id: freud-01-01-0002 -->
-
-<a id="freud-01-01-0002"></a>
 
 <!-- gw-pages: 3,4 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Die Frau, welcher ich in einem für sie bedeutsamen Moment ihrer Existenz Hilfe 
 
 <!-- id: freud-01-01-0003 -->
 
-<a id="freud-01-01-0003"></a>
-
 <!-- gw-pages: 4 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Die Frau, welcher ich in einem für sie bedeutsamen Moment ihrer Existenz Hilfe 
 Es handelt sich, um nicht länger in Rätseln sprechen zu müssen, um einen Fall, in dem eine Mutter ihr Neugeborenes nicht zu nähren vermochte, ehe sich die hypnotische Suggestion eingemengt hatte, und in dem die Vorgänge bei einem früheren und einem späteren Kinde eine nur selten mögliche Kontrolle des therapeutischen Erfolges gestatteten.
 
 <!-- id: freud-01-01-0004 -->
-
-<a id="freud-01-01-0004"></a>
 
 <!-- gw-pages: 4,5 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Das Objekt der nachstehenden Krankengeschichte ist eine junge Frau zwischen zwan
 
 <!-- id: freud-01-01-0005 -->
 
-<a id="freud-01-01-0005"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Das Objekt der nachstehenden Krankengeschichte ist eine junge Frau zwischen zwan
 Die Patientin hatte, als die Geburt des ersten Kindes aus ihrer glücklichen Ehe herannahte, die Absicht, dasselbe selbst zu nähren. Der Geburtsakt verlief nicht schwieriger, als es bei älteren Erstgebärenden zu sein pflegt, wurde durch Forceps beendigt. Der Wöchnerin gelang es aber nicht, trotz ihres günstigen Körperbaues, dem Kinde eine gute Nährmutter zu sein. Die Milch kam nicht reichlich, das Anlegen verursachte Schmerzen, der Appetit mangelte, ein bedenklicher Widerwille gegen die Nahrungsaufnahme stellte sich ein, die Nächte waren erregt und schlaflos, und um Mutter und Kind nicht weiter zu gefährden, wurde der Versuch nach vierzehn Tagen als mißglückt abgebrochen und das Kind einer Amme übergeben, wonach alle Beschwerden der Mutter rasch verschwanden. Ich bemerke, daß ich von diesem ersten Laktationsversuch nicht als Arzt und Augenzeuge berichten kann.
 
 <!-- id: freud-01-01-0006 -->
-
-<a id="freud-01-01-0006"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Drei Jahre später erfolgte die Geburt eines zweiten Kindes und diesmal ließen 
 
 <!-- id: freud-01-01-0007 -->
 
-<a id="freud-01-01-0007"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Drei Jahre später erfolgte die Geburt eines zweiten Kindes und diesmal ließen 
 Ich fand sie mit hochgeröteten Wangen zu Bette liegend, wütend über ihre Unfähigkeit, das Kind zu nähren, die sich bei jedem Versuch steigerte und der sie doch mit allen Kräften widerstrebte. Um das Erbrechen zu vermeiden, hatte sie diesen Tag über nichts zu sich genommen. Das Epigastrium war vorgewölbt, auf Druck empfindlich, die aufgelegte Hand fühlte den Magen unruhig, von Zeit zu Zeit erfolgte geruchloses Aufstoßen, die Kranke klagte über beständigen üblen Geschmack im Munde. Die Ära des hochtympanitischen Magenschalles war erheblich vergrößert. Ich wurde nicht als willkommener Retter aus der Not begrüßt, sondern offenbar nur widerwillig angenommen und durfte auf nicht viel Zutrauen rechnen.
 
 <!-- id: freud-01-01-0008 -->
-
-<a id="freud-01-01-0008"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Ich versuchte sofort, die Hypnose durch Fixierenlassen bei beständigem Einreden
 
 <!-- id: freud-01-01-0009 -->
 
-<a id="freud-01-01-0009"></a>
-
 <!-- gw-pages: 6,7 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Ich versuchte sofort, die Hypnose durch Fixierenlassen bei beständigem Einreden
 Am nächsten Abend erfuhr ich, was mir als ein Unterpfand des Erfolges galt, den Angehörigen und der Kranken aber merkwürdigerweise keinen Eindruck gemacht hatte. Die Wöchnerin hatte ohne Beschwerde zu Abend gegessen, ruhig geschlafen und auch am Vormittag sich wie das Kind tadellos ernährt. Die etwas reichliche Mittagsmahlzeit war aber zuviel für sie gewesen. Kaum daß dieselbe aufgetragen war, erwachte in ihr der frühere Widerwille, es trat Erbrechen ein, noch ehe sie etwas berührt hatte, das Kind anzulegen war unmöglich geworden, und alle objektiven Zeichen waren bei meinem Erscheinen wieder wie am Vorabend. Mein Argument, daß jetzt alles gewonnen sei, nachdem sie sich überzeugt hätte, daß die Störung weichen könne und auch für einen halben Tag gewichen sei, blieb wirkungslos. Ich war nun bei der zweiten Hypnose, die ebenso rasch zum Somnambulismus führte, energischer und zuversichtlicher. Die Kranke werde fünf Minuten nach meinem Fortgehen die Ihrigen etwas unwillig anfahren: wo denn das Essen bleibe, ob man denn die Absicht habe, sie auszuhungern, woher sie denn das Kind nähren solle, wenn sie nichts bekäme u. dgl. Als ich am dritten Abend wiederkehrte, ließ die Wöchnerin keine weitere Behandlung zu. Es fehle ihr nichts mehr, sie habe ausgezeichneten Appetit und reichlich Milch für das Kind, das Anlegen des Kindes mache ihr nicht die geringsten Schwierigkeiten u. dgl. Dem Manne war es etwas unheimlich erschienen, daß sie gestern Abend bald nach meinem Fortgehen so ungestüm nach Nahrung verlangt und der Mutter Vorwürfe gemacht habe, wie es niemals ihre Art gewesen. Seither gehe aber alles gut.
 
 <!-- id: freud-01-01-0010 -->
-
-<a id="freud-01-01-0010"></a>
 
 <!-- gw-pages: 7 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Ich hatte nichts mehr dabei zu tun. Die Frau nährte das Kind acht Monate lang, 
 
 <!-- id: freud-01-01-0011 -->
 
-<a id="freud-01-01-0011"></a>
-
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Ich hatte nichts mehr dabei zu tun. Die Frau nährte das Kind acht Monate lang, 
 Indessen kam meine Zeit ein Jahr später, als ein drittes Kind dieselben Ansprüche an die Mutter stellte, welche sie ebenso wenig wie die vorigen Male zu befriedigen vermochte. Ich traf die Frau in demselben Zustande wie voriges Jahr, und geradezu erbittert gegen sich, daß sie gegen die Eßabneigung und die anderen Symptome mit ihrem Willen nichts vermochte. Die Hypnose des ersten Abends hatte auch nur den Erfolg, die Kranke noch hoffnungsloser zu machen. Nach der zweiten Hypnose war der Symptomkomplex wiederum so vollständig abgeschnitten, daß es einer dritten nicht bedurfte. Die Frau hat auch dieses Kind, das heute eineinhalb Jahre alt ist, ohne alle Beschwerde genährt und sich des ungestörtesten Wohlbefindens erfreut.
 
 <!-- id: freud-01-01-0012 -->
-
-<a id="freud-01-01-0012"></a>
 
 <!-- gw-pages: 8 -->
 <!-- gw-status: read -->
@@ -146,8 +122,6 @@ Angesichts dieser Wiederholung des Erfolges tauten nun auch die beiden Eheleute 
 
 <!-- id: freud-01-01-0013 -->
 
-<a id="freud-01-01-0013"></a>
-
 <!-- gw-pages: 8 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Angesichts dieser Wiederholung des Erfolges tauten nun auch die beiden Eheleute 
 Ich gehe nun zu der Erörterung über, welches wohl der psychische Mechanismus jener durch Suggestion behobenen Störung bei meiner Patientin war. Ich habe nicht wie in anderen Fällen, von denen ein andermal die Rede sein soll, direkte Auskunft darüber, sondern bin darauf angewiesen, ihn zu erraten.
 
 <!-- id: freud-01-01-0014 -->
-
-<a id="freud-01-01-0014"></a>
 
 <!-- gw-pages: 8,9 -->
 <!-- gw-status: read -->
@@ -168,8 +140,6 @@ Es gibt Vorstellungen, mit denen ein Erwartungsaffekt verbunden ist, und zwar si
 
 <!-- id: freud-01-01-0015 -->
 
-<a id="freud-01-01-0015"></a>
-
 <!-- gw-pages: 9,10 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Es gibt Vorstellungen, mit denen ein Erwartungsaffekt verbunden ist, und zwar si
 Diese Kräftigung der Kontrastvorstellungen zeigt sich nun beim einfachen Status nervosus auf die Erwartung bezogen als allgemein pessimistische Neigung, bei der Neurasthenie gibt sie durch Assoziation mit den zufälligsten Empfindungen Anlaß zu den mannigfachen Phobien der Neurastheniker. Auf die Vorsätze übertragen, erzeugt dieser Faktor jene Störungen, die als folie de doute zusammengefaßt werden, und die das Mißtrauen des Individuums in die eigene Leistung zum Inhalt haben. Gerade hier verhalten sich die beiden großen Neurosen, Neurasthenie und Hysterie, in einer für jede charakteristischen Weise verschieden. Bei der Neurasthenie wird die krankhaft gesteigerte Kontrastvorstellung mit der Willensvorstellung zu einem Bewußtseinsakt verknüpft, sie zieht sich von letzterer ab und erzeugt die auffällige Willensschwäche der Neurastheniker, die ihnen selbst bewußt ist. Der Vorgang bei der Hysterie hingegen weicht in zwei Punkten ab, oder vielleicht nur in einem einzigen. Wie es der Neigung der Hysterie zur Dissoziation des Bewußtseins entspricht, wird die peinliche Kontrastvorstellung, die anscheinend gehemmt ist, außer Assoziation mit dem Vorsatz gebracht und besteht, oft dem Kranken selbst unbewußt, als abgesonderte Vorstellung weiter. Exquisit hysterisch ist es nun, daß sich diese gehemmte Kontrastvorstellung, wenn es zur Ausführung des Vorsatzes kommen soll, mit derselben Leichtigkeit durch Innervation des Körpers objektiviert wie im normalen Zustande die Willensvorstellung. Die Kontrastvorstellung etabliert sich sozusagen als „Gegenwille“, während sich der Kranke mit Erstaunen eines entschiedenen aber machtlosen Willens bewußt ist. Vielleicht sind, wie gesagt, die beiden Momente im Grunde nur eines, etwa so, daß die Kontrastvorstellung nur darum den Weg zur Objektivierung findet, weil sie nicht durch die Verknüpfung mit dem Vorsatz selbst gehemmt ist, wie sie diesen hemmt.[¹](#freud-01-01-0017)
 
 <!-- id: freud-01-01-0017 -->
-
-<a id="freud-01-01-0017"></a>
 
 <!-- gw-pages: 10 -->
 <!-- gw-status: read -->
@@ -193,8 +161,6 @@ Diese Kräftigung der Kontrastvorstellungen zeigt sich nun beim einfachen Status
 
 <!-- id: freud-01-01-0016 -->
 
-<a id="freud-01-01-0016"></a>
-
 <!-- gw-pages: 10,11 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -203,8 +169,6 @@ Diese Kräftigung der Kontrastvorstellungen zeigt sich nun beim einfachen Status
 In unserem Falle einer Mutter, die durch nervöse Schwierigkeit am Säuggeschäft verhindert wird, hätte sich eine Neurasthenica etwa so benommen: Sie hätte sich mit Bewußtsein vor der ihr gestellten Aufgabe gefürchtet, sich viel mit den möglichen Zwischenfällen und Gefahren beschäftigt und nach vielem Zaudern unter Bangen und Zweifeln doch das Säugen ohne Schwierigkeit durchgeführt, oder wenn die Kontrastvorstellung die Oberhand behalten hätte, es unterlassen, weil sie sich dessen nicht getraut. Die Hysterica benimmt sich dabei anders, sie ist sich ihrer Furcht vielleicht nicht bewußt, hat den festen Vorsatz es durchzuführen und geht ohne Zögern daran. Dann aber benimmt sie sich so, als ob sie den Willen hätte, das Kind auf keinen Fall zu säugen, und dieser Wille ruft bei ihr alle jene subjektiven Symptome hervor, welche eine Simulantin angeben würde, um sich dem Säuggeschäft zu entziehen: Die Appetitlosigkeit, den Abscheu vor der Speise, die Schmerzen beim Anlegen des Kindes und außerdem, da der Gegenwille der bewußten Simulation in der Beherrschung des Körpers überlegen ist, eine Reihe von objektiven Zeichen am Verdauungstrakt, welche die Simulation nicht herzustellen vermag. Im Gegensatz zur Willensschwäche der Neurasthenie besteht hier Willensperversion, und im Gegensatz zur resignierten Unentschlossenheit dort, hier Staunen und Erbitterung über den der Kranken unverständlichen Zwiespalt.
 
 <!-- id: freud-01-01-0018 -->
-
-<a id="freud-01-01-0018"></a>
 
 <!-- gw-pages: 11 -->
 <!-- gw-status: read -->
@@ -215,8 +179,6 @@ Ich halte mich also für berechtigt, meine Kranke als eine hystérique d’occas
 
 <!-- id: freud-01-01-0019 -->
 
-<a id="freud-01-01-0019"></a>
-
 <!-- gw-pages: 11,12 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -225,8 +187,6 @@ Ich halte mich also für berechtigt, meine Kranke als eine hystérique d’occas
 Wahrscheinlich ist der Fall meiner Patientin vorbildlich und aufklärend für eine große Reihe anderer Fälle, in denen das Säuggeschäft oder ähnliche Verrichtungen durch nervöse Einflüsse verhindert werden. Da ich aber den psychischen Mechanismus des von mir beschriebenen Falles bloß erschlossen habe, beeile ich mich mit der Versicherung fortzusetzen, daß es mir durch Ausforschung der Kranken in der Hypnose wiederholt gelungen ist, einen derartigen psychischen Mechanismus für hysterische Symptome direkt nachzuweisen.[²](#freud-01-01-0021)
 
 <!-- id: freud-01-01-0021 -->
-
-<a id="freud-01-01-0021"></a>
 
 <!-- gw-pages: 12 -->
 <!-- gw-status: read -->
@@ -240,8 +200,6 @@ Wahrscheinlich ist der Fall meiner Patientin vorbildlich und aufklärend für ei
 
 <!-- id: freud-01-01-0020 -->
 
-<a id="freud-01-01-0020"></a>
-
 <!-- gw-pages: 12,13 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -250,8 +208,6 @@ Wahrscheinlich ist der Fall meiner Patientin vorbildlich und aufklärend für ei
 Ich führe nur eines der auffälligsten Beispiele hier an: Vor Jahren behandelte ich eine hysterische Dame, die ebenso willensstark in all den Stücken war, in welche sich ihre Krankheit nicht eingemengt hatte, wie anderseits schwer belastet mit mannigfaltigen und drückenden hysterischen Verhinderungen und Unfähigkeiten. Unter anderem fiel sie durch ein eigentümliches Geräusch auf, welches sie ticartig in ihre Konversation einschob, und das ich als ein besonderes Zungenschnalzen mit plötzlichem Durchbruch des krampfhaften Lippenverschlusses beschreiben möchte. Nachdem ich es wochenlang mitangehört hatte, erkundigte ich mich einmal, wann und bei welcher Gelegenheit es entstanden sei. Die Antwort war: „Ich weiß nicht wann, o schon seit langer Zeit.“ Ich hielt es darum auch für einen echten Tic, bis es mir einmal einfiel, der Kranken in tiefer Hypnose dieselbe Frage zu stellen. In der Hypnose verfügte diese Kranke — ohne daß man sie dazu suggerieren mußte — sofort über ihr ganzes Erinnerungsvermögen; ich möchte sagen über den ganzen, im Wachen eingeengten Umfang ihres Bewußtseins. Sie antwortete prompt: „Wie mein kleineres Kind so krank war, den ganzen Tag Krämpfe gehabt hatte und endlich am Abend eingeschlafen war, und wie ich dann am Bette saß und mir dachte: Jetzt mußt du aber recht ruhig sein, um sie nicht aufzuwecken, da . . . bekam ich das Schnalzen zum erstenmal. Es verging dann wieder; wie wir aber viele Jahre später einmal nachts durch den Wald bei &#42; &#42; fuhren, und ein großes Gewitter losbrach und der Blitz gerade in einen Baumstamm vor uns am Wege einschlug, so daß der Kutscher die Pferde zurückreißen mußte, und ich mir dachte: Jetzt darfst du nur ja nicht schreien, sonst werden die Pferde scheu, da — kam es wieder und ist seitdem geblieben.“ Ich konnte mich überzeugen, daß jenes Schnalzen kein echter Tic war, denn es war von dieser Zurückführung auf seinen Grund an beseitigt und blieb so durch Jahre, so lange ich die Kranke verfolgen konnte. Ich hatte aber damals zum erstenmal Gelegenheit, die Entstehung hysterischer Symptome durch die Objektivierung der peinlichen Kontrastvorstellung, durch den Gegenwillen zu erfassen. Die durch Angst und Krankenpflege erschöpfte Mutter nimmt sich vor, ja keinen Laut über ihre Lippen zu bringen, um das Kind nicht in dem so spät eingetretenen Schlaf zu stören. In ihrer Erschöpfung erweist sich die begleitende Kontrastvorstellung, sie werde es doch tun, als die stärkere, gelangt zur Innervation der Zunge, welche zu hemmen der Vorsatz lautlos zu bleiben, vielleicht vergessen hatte, durchbricht den Verschluß der Lippen und erzeugt ein Geräusch, welches sich von nun an, zumal seit einer Wiederholung desselben Vorganges, für viele Jahre fixiert.
 
 <!-- id: freud-01-01-0022 -->
-
-<a id="freud-01-01-0022"></a>
 
 <!-- gw-pages: 13 -->
 <!-- gw-status: read -->
@@ -262,8 +218,6 @@ Das Verständnis dieses Vorganges ist kein vollkommenes, so lange nicht ein best
 
 <!-- id: freud-01-01-0023 -->
 
-<a id="freud-01-01-0023"></a>
-
 <!-- gw-pages: 14 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -272,8 +226,6 @@ Das Verständnis dieses Vorganges ist kein vollkommenes, so lange nicht ein best
 Jeder Kenner der Hysterie wird aber bemerken, daß der hier geschilderte psychische Mechanismus nicht bloß vereinzelte hysterische Zufälle, sondern große Stücke des Symptombildes der Hysterie sowie einen geradezu auffälligen Charakterzug derselben aufzuklären vermag. Halten wir fest, daß es die peinlichen Kontrastvorstellungen, welche das normale Bewußtsein hemmt und zurückweist, waren, die im Momente der hysterischen Disposition hervortraten und den Weg zur Körperinnervation fanden, so haben wir den Schlüssel auch zum Verständnis der Eigentümlichkeit hysterischer Anfallsdelirien in der Hand. Es ist nicht zufällig, daß die hysterischen Delirien der Nonnen in den Epidemien des Mittelalters aus schweren Gotteslästerungen und ungezügelter Erotik bestanden, oder daß gerade bei wohlerzogenen und artigen Knaben, wie Charcot (Leçons du Mardi, vol. I.) hervorhebt, hysterische Anfälle vorkommen, in denen jeder Gassenbüberei, jeder Bubentollheit und Unart freier Lauf gelassen wird. Die unterdrückten und mühsam unterdrückten Vorstellungsreihen sind es, die hier infolge einer Art von Gegenwillen in Aktion umgesetzt werden, wenn die Person der hysterischen Erschöpfung verfallen ist. Ja der Zusammenhang ist vielleicht mitunter ein intimerer, indem gerade durch die mühevolle Unterdrückung jener hysterische Zustand erzeugt wird, — auf dessen psychologische Kennzeichnung ich hier übrigens nicht eingegangen bin. Ich habe es hier nur mit der Erklärung zu tun, warum — jenen Zustand hysterischer Disposition vorausgesetzt — die Symptome so ausfallen, wie wir sie tatsächlich beobachten.
 
 <!-- id: freud-01-01-0024 -->
-
-<a id="freud-01-01-0024"></a>
 
 <!-- gw-pages: 14,15 -->
 <!-- gw-status: read -->
@@ -284,8 +236,6 @@ Im ganzen verdankt die Hysterie diesem Hervortreten des Gegenwillens jenen dämo
 
 <!-- id: freud-01-01-0025 -->
 
-<a id="freud-01-01-0025"></a>
-
 <!-- gw-pages: 15 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -294,8 +244,6 @@ Im ganzen verdankt die Hysterie diesem Hervortreten des Gegenwillens jenen dämo
 Die Frage: Was wird aus den gehemmten Vorsätzen? scheint für das normale Vorstellungsleben sinnlos zu sein. Man möchte darauf antworten, sie kommen eben nicht zustande. Das Studium der Hysterie zeigt, daß sie dennoch zustandekommen, d. h. daß die ihnen entsprechende materielle Veränderung erhalten bleibt, und daß sie aufbewahrt werden, in einer Art von Schattenreich eine ungeahnte Existenz fristen, bis sie als Spuk hervortreten und sich des Körpers bemächtigen, der sonst dem herrschenden Ichbewußtsein gedient hat.
 
 <!-- id: freud-01-01-0026 -->
-
-<a id="freud-01-01-0026"></a>
 
 <!-- gw-pages: 15,16,17 -->
 <!-- gw-status: read -->
@@ -306,8 +254,6 @@ Ich habe vorhin gesagt, daß dieser Mechanismus ein exquisit hysterischer ist; i
 
 <!-- id: freud-01-01-0027 -->
 
-<a id="freud-01-01-0027"></a>
-
 <!-- gw-pages: 17 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -316,8 +262,6 @@ Ich habe vorhin gesagt, daß dieser Mechanismus ein exquisit hysterischer ist; i
 Ist die Erklärung dieses Beispiels richtig, so liegt die Versuchung nahe, den eigentlich koprolalischen Tic auf denselben Mechanismus zurückzuführen, denn die unflätigen Worte sind Geheimnisse, die wir alle kennen, und deren Kenntnis wir stets voreinander zu verbergen streben.[³](#freud-01-01-0028)
 
 <!-- id: freud-01-01-0028 -->
-
-<a id="freud-01-01-0028"></a>
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: read -->

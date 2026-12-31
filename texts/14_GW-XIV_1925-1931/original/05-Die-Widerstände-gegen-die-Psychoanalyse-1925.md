@@ -14,8 +14,6 @@ GW XIV, 97–110 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n1
 
 <!-- id: freud-14-05-0001 -->
 
-<a id="freud-14-05-0001"></a>
-
 <!-- gw-pages: 99 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 97–110 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n1
 Wenn sich der Säugling auf dem Arm der Pflegerin schreiend von einem fremden Gesicht abwendet, der Fromme den neuen Zeitabschnitt mit einem Gebet eröffnet, aber auch die Erstlingsfrucht des Jahres mit einem Segensspruch begrüßt, wenn der Bauer eine Sense zu kaufen verweigert, welche nicht die seinen Eltern vertraute Fabriksmarke trägt, so ist die Verschiedenheit dieser Situationen augenfällig und der Versuch scheint berechtigt, jede derselben auf ein anderes Motiv zurückzuführen.
 
 <!-- id: freud-14-05-0002 -->
-
-<a id="freud-14-05-0002"></a>
 
 <!-- gw-pages: 99 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Doch wäre es unrecht, das ihnen Gemeinsame zu verkennen. In allen Fällen hande
 
 <!-- id: freud-14-05-0003 -->
 
-<a id="freud-14-05-0003"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Doch wäre es unrecht, das ihnen Gemeinsame zu verkennen. In allen Fällen hande
 Im wissenschaftlichen Betrieb sollte für die Scheu vor dem Neuen kein Raum sein. In ihrer ewigen Unvollständigkeit und Unzulänglichkeit ist die Wissenschaft darauf angewiesen, ihr Heil von neuen Entdeckungen und neuen Auffassungen zu erhoffen. Um nicht zu leicht getäuscht zu werden, tut sie gut daran, sich mit Skepsis zu wappnen, nichts Neues anzunehmen, das nicht eine strenge Prüfung bestanden hat. Allein gelegentlich zeigt dieser Skeptizismus zwei unvermutete Charaktere. Er richtet sich scharf gegen das Neuankommende, während er das bereits Bekannte und Geglaubte respektvoll verschont und er begnügt sich damit zu verwerfen, auch ehe er untersucht hat. Dann enthüllt er sich aber als die Fortsetzung jener primitiven Reaktion gegen das Neue, als ein Deckmantel für deren Erhaltung. Es ist allgemein bekannt, wie oft es sich in der Geschichte der wissenschaftlichen Forschung zugetragen hat, daß Neuerungen von einem intensiven und hartnäckigen Widerstand empfangen wurden, wo dann der weitere Verlauf zeigte, daß der Widerstand unrecht hatte und daß die Neuheit wertvoll und bedeutsam war. In der Regel waren es gewisse inhaltliche Momente des Neuen, die den Widerstand provozierten, und auf der anderen Seite mußten mehrere Momente zusammenwirken, um den Durchbruch der primitiven Reaktion zu ermöglichen.
 
 <!-- id: freud-14-05-0004 -->
-
-<a id="freud-14-05-0004"></a>
 
 <!-- gw-pages: 100,101 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Einen besonders übeln Empfang hat die Psychoanalyse gefunden, die der Autor vor
 
 <!-- id: freud-14-05-0005 -->
 
-<a id="freud-14-05-0005"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Einen besonders übeln Empfang hat die Psychoanalyse gefunden, die der Autor vor
 In welchen Formen der Widerstand gegen die Psychoanalyse Ausdruck gefunden hat, sei hier beiseite gelassen. Es genüge die Bemerkung, daß der Kampf um diese Neuerung noch keineswegs zu Ende gekommen ist. Doch ist bereits zu erkennen, welche Richtung er nehmen wird. Es ist der Gegnerschaft nicht gelungen, die Bewegung zu unterdrücken. Die Psychoanalyse, deren einziger Vertreter ich vor zwanzig Jahren war, hat seither zahlreiche bedeutende und eifrig arbeitende Anhänger gefunden, Ärzte und Nichtärzte, die sie als Verfahren der Behandlung von nervös Kranken ausüben, als Methode der psychologischen Forschung pflegen und als Hilfsmittel der wissenschaftlichen Arbeit auf den mannigfaltigsten Gebieten des geistigen Lebens anwenden. Unser Interesse soll sich hier nur auf die Motivierung des Widerstandes gegen die Psychoanalyse richten, die Zusammengesetztheit desselben und die verschiedene Wertigkeit seiner Komponenten besonders beachten.
 
 <!-- id: freud-14-05-0006 -->
-
-<a id="freud-14-05-0006"></a>
 
 <!-- gw-pages: 101,102 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Die klinische Betrachtung muß die Neurosen in die Nähe der Intoxikationen oder
 
 <!-- id: freud-14-05-0007 -->
 
-<a id="freud-14-05-0007"></a>
-
 <!-- gw-pages: 102,103 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Die klinische Betrachtung muß die Neurosen in die Nähe der Intoxikationen oder
 Diese neue Erkenntnis griff die Psychoanalyse auf und begann damit, sich die Frage vorzulegen, welches die Natur jener psychischen Prozesse sei, die so ungewöhnliche Folgen hinterlassen. Aber diese Forschungsrichtung war nicht nach dem Sinn der lebenden Ärztegeneration. Die Mediziner waren in der alleinigen Hochschätzung anatomischer, physikalischer und chemischer Momente erzogen worden. Für die Würdigung des Psychischen waren sie nicht vorbereitet, also brachten sie diesem Gleichgültigkeit und Abneigung entgegen. Offenbar bezweifelten sie, daß psychische Dinge überhaupt eine exakte wissenschaftliche Behandlung zulassen. In übermäßiger Reaktion auf eine überwundene Phase, in der die Medizin von den Anschauungen der sogenannten Naturphilosophie beherrscht wurde, erschienen ihnen Abstraktionen, wie die, mit denen die Psychologie arbeiten muß, als nebelhaft, phantastisch, mystisch; merkwürdigen Phänomenen aber, an welche die Forschung hätte anknüpfen können, versagten sie einfach den Glauben. Die Symptome der hysterischen Neurose galten als Erfolg der Simulation, die Erscheinungen des Hypnotismus als Schwindel. Selbst die Psychiater, zu deren Beobachtung sich doch die ungewöhnlichsten und verwunderlichsten seelischen Phänomene drängten, zeigten keine Neigung, deren Details zu beachten und ihren Zusammenhängen nachzuspüren. Sie begnügten sich damit, die Buntheit der Krankheitserscheinungen zu klassifizieren und sie, wo immer es nur anging, auf somatische, anatomische oder chemische Störungsursachen zurückzuführen. In dieser materialistischen oder besser: mechanistischen Periode hat die Medizin großartige Fortschritte gemacht, aber auch das vornehmste und schwierigste unter den Problemen des Lebens in kurzsichtiger Weise verkannt.
 
 <!-- id: freud-14-05-0008 -->
-
-<a id="freud-14-05-0008"></a>
 
 <!-- gw-pages: 103 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Es ist begreiflich, daß die Mediziner bei solcher Einstellung zum Psychischen k
 
 <!-- id: freud-14-05-0009 -->
 
-<a id="freud-14-05-0009"></a>
-
 <!-- gw-pages: 103,104 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Es ist begreiflich, daß die Mediziner bei solcher Einstellung zum Psychischen k
 Was kann der Philosoph also zu einer Lehre sagen, die wie die Psychoanalyse behauptet, das Seelische sei vielmehr an sich unbewußt, die Bewußtheit nur eine Qualität, die zum einzelnen seelischen Akt hinzutreten kann oder auch nicht und die eventuell an diesem nichts anderes ändert, wenn sie ausbleibt? Er sagt natürlich, ein unbewußtes Seelisches ist ein Unding, eine contradictio in adjecto, und will nicht bemerken, daß er mit diesem Urteil nur seine eigene — vielleicht zu enge — Definition des Seelischen wiederholt. Dem Philosophen wird diese Sicherheit leicht gemacht, denn er kennt das Material nicht, dessen Studium den Analytiker genötigt hat, an unbewußte Seelenakte zu glauben. Er hat die Hypnose nicht beachtet, sich nicht um die Deutung von Träumen bemüht, — Träume hält er vielmehr ebenso wie der Arzt für sinnlose Produkte der während des Schlafes herabgesetzten Geistestätigkeit, — er ahnt kaum, daß es solche Dinge gibt wie Zwangsvorstellungen und Wahnideen, und wäre in arger Verlegenheit, wenn man ihm zumutete, sie aus seinen psychologischen Voraussetzungen zu erklären. Auch der Analytiker lehnt es ab zu sagen, was das Unbewußte ist, aber er kann auf das Erscheinungsgebiet hinweisen, dessen Beobachtung ihm die Annahme des Unbewußten aufgedrängt hat. Der Philosoph, der keine andere Art der Beobachtung kennt als die Selbstbeobachtung, vermag ihm dahin nicht zu folgen. So erwachsen der Psychoanalyse aus ihrer Mittelstellung zwischen Medizin und Philosophie nur Nachteile. Der Mediziner hält sie für ein spekulatives System und will nicht glauben, daß sie wie jede andere Naturwissenschaft auf geduldiger und mühevoller Bearbeitung von Tatsachen der Wahrnehmungswelt beruht; der Philosoph, der sie an dem Maßstab seiner eigenen kunstvoll aufgebauten Systembildungen mißt, findet, daß sie von unmöglichen Voraussetzungen ausgeht, und wirft ihr vor, daß ihre — erst in Entwicklung befindlichen — obersten Begriffe der Klarheit und Präzision entbehren.
 
 <!-- id: freud-14-05-0010 -->
-
-<a id="freud-14-05-0010"></a>
 
 <!-- gw-pages: 104 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Die erörterten Verhältnisse reichen hin, um einen unwilligen und zögernden Em
 
 <!-- id: freud-14-05-0011 -->
 
-<a id="freud-14-05-0011"></a>
-
 <!-- gw-pages: 104,105 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Die erörterten Verhältnisse reichen hin, um einen unwilligen und zögernden Em
 Da ist vor allem die große Bedeutung, welche die Psychoanalyse den sogenannten Sexualtrieben im menschlichen Seelenleben einräumt. Nach der psychoanalytischen Theorie sind die Symptome der Neurosen entstellte Ersatzbefriedigungen von sexuellen Triebkräften, denen eine direkte Befriedigung durch innere Widerstände versagt worden ist. Später, als die Analyse über ihr ursprüngliches Arbeitsgebiet hinausgriff und sich auf das normale Seelenleben anwenden ließ, versuchte sie zu zeigen, daß dieselben Sexualkomponenten, die sich von ihren nächsten Zielen ablenken und auf anderes hinleiten lassen, die wichtigsten Beiträge zu den kulturellen Leistungen des Einzelnen und der Gemeinschaft stellen. Diese Behauptungen waren nicht völlig neu. Der Philosoph Schopenhauer hatte die unvergleichliche Bedeutung des Sexuallebens in Worten von unvergeßlichem Nachdruck betont, auch deckte sich, was die Psychoanalyse Sexualität nannte, keineswegs mit dem Drang nach Vereinigung der geschiedenen Geschlechter oder nach Erzeugung von Lustempfindung an den Genitalien, sondern weit eher mit dem allumfassenden und alles erhaltenden Eros des Symposions Platos.
 
 <!-- id: freud-14-05-0012 -->
-
-<a id="freud-14-05-0012"></a>
 
 <!-- gw-pages: 105,106 -->
 <!-- gw-status: read -->
@@ -146,8 +122,6 @@ Allein die Gegner vergaßen an diese erlauchten Vorgänger; sie fielen über die
 
 <!-- id: freud-14-05-0013 -->
 
-<a id="freud-14-05-0013"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Allein die Gegner vergaßen an diese erlauchten Vorgänger; sie fielen über die
 Soviel Unlogik und Ungerechtigkeit ruft nach einer Erklärung. Ihr Ansatz ist nicht schwer zu finden. Die menschliche Kultur ruht auf zwei Stützen, die eine ist die Beherrschung der Naturkräfte, die andere die Beschränkung unserer Triebe. Gefesselte Sklaven tragen den Thron der Herrscherin. Unter den so dienstbar gemachten Triebkomponenten ragen die der Sexualtriebe — im engeren Sinne — durch Stärke und Wildheit hervor. Wehe, wenn sie befreit würden; der Thron würde umgeworfen, die Herrin mit Füßen getreten werden. Die Gesellschaft weiß dies und — will nicht, daß davon gesprochen wird.
 
 <!-- id: freud-14-05-0014 -->
-
-<a id="freud-14-05-0014"></a>
 
 <!-- gw-pages: 106,107 -->
 <!-- gw-status: read -->
@@ -168,8 +140,6 @@ Aber warum nicht? Was könnte die Erörterung schaden? Die Psychoanalyse hat ja 
 
 <!-- id: freud-14-05-0015 -->
 
-<a id="freud-14-05-0015"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Aber warum nicht? Was könnte die Erörterung schaden? Die Psychoanalyse hat ja 
 Die Psychoanalyse deckt die Schwächen dieses Systems auf und rät zur Änderung desselben. Sie schlägt vor, mit der Strenge der Triebverdrängung nachzulassen und dafür der Wahrhaftigkeit mehr Raum zu geben. Gewisse Triebregungen, in deren Unterdrückung die Gesellschaft zu weit gegangen ist, sollen zu einem größeren Maß von Befriedigung zugelassen werden, bei anderen soll die unzweckmäßige Methode der Unterdrückung auf dem Wege der Verdrängung durch ein besseres und gesicherteres Verfahren ersetzt werden. Infolge dieser Kritik ist die Psychoanalyse als „kulturfeindlich“ empfunden und als „soziale Gefahr“ in den Bann getan worden. Diesem Widerstand kann keine ewige Dauer beschieden sein; auf die Länge kann sich keine menschliche Institution der Einwirkung gerechtfertigter kritischer Einsicht entziehen, aber bis jetzt wird die Einstellung der Menschen zur Psychoanalyse noch immer durch diese Angst beherrscht, welche die Leidenschaften entfesselt und die Ansprüche an die logische Argumentation herabsetzt.
 
 <!-- id: freud-14-05-0016 -->
-
-<a id="freud-14-05-0016"></a>
 
 <!-- gw-pages: 107,108 -->
 <!-- gw-status: read -->
@@ -190,8 +158,6 @@ Durch ihre Trieblehre hatte die Psychoanalyse das Individuum beleidigt, insofern
 
 <!-- id: freud-14-05-0017 -->
 
-<a id="freud-14-05-0017"></a>
-
 <!-- gw-pages: 108,109 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Durch ihre Trieblehre hatte die Psychoanalyse das Individuum beleidigt, insofern
 Die starken Widerstände gegen die Psychoanalyse waren also nicht intellektueller Natur, sondern stammten aus affektiven Quellen. Daraus erklärten sich ihre Leidenschaftlichkeit wie ihre logische Genügsamkeit. Die Situation folgte einer einfachen Formel: die Menschen benahmen sich gegen die Psychoanalyse als Masse genau wie der einzelne Neurotiker, den man wegen seiner Beschwerden in Behandlung genommen hatte, dem man aber in geduldiger Arbeit nachweisen konnte, daß alles so vorgefallen war, wie man es behauptete. Man hatte es ja auch nicht selbst erfunden, sondern aus dem Studium anderer Neurotiker durch die Bemühung von mehreren Dezennien erfahren.
 
 <!-- id: freud-14-05-0018 -->
-
-<a id="freud-14-05-0018"></a>
 
 <!-- gw-pages: 109 -->
 <!-- gw-status: read -->
@@ -212,8 +176,6 @@ Diese Situation hatte gleichzeitig etwas Schreckhaftes und etwas Tröstliches; d
 
 <!-- id: freud-14-05-0019 -->
 
-<a id="freud-14-05-0019"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Diese Situation hatte gleichzeitig etwas Schreckhaftes und etwas Tröstliches; d
 Überschaut man nochmals die beschriebenen Widerstände gegen die Psychoanalyse, so muß man sagen, nur ihr kleinerer Anteil ist von der Art, wie er sich gegen die meisten wissenschaftlichen Neuerungen von einigem Belang zu erheben pflegt. Der größere Anteil rührt davon her, daß durch den Inhalt der Lehre starke Gefühle der Menschheit verletzt worden sind. Dasselbe erfuhr ja auch die Darwinsche Deszendenztheorie, welche die vom Hochmut geschaffene Scheidewand zwischen Mensch und Tier niederriß. Ich habe auf diese Analogie in einem früheren kurzen Aufsatz („Eine Schwierigkeit der Psychoanalyse“, Imago 1917[¹](#freud-14-05-0021)) hingewiesen. Ich betonte dort, daß die psychoanalytische Auffassung vom Verhältnis des bewußten Ichs zum übermächtigen Unbewußten eine schwere Kränkung der menschlichen Eigenliebe bedeute, die ich die psychologische nannte und an die biologische Kränkung durch die Deszendenzlehre und die frühere kosmologische durch die Entdeckung des Kopernikus anreihte.
 
 <!-- id: freud-14-05-0021 -->
-
-<a id="freud-14-05-0021"></a>
 
 <!-- gw-pages: 109 -->
 <!-- gw-status: read -->
@@ -237,8 +197,6 @@ Diese Situation hatte gleichzeitig etwas Schreckhaftes und etwas Tröstliches; d
 
 <!-- id: freud-14-05-0020 -->
 
-<a id="freud-14-05-0020"></a>
-
 <!-- gw-pages: 109,110 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -247,8 +205,6 @@ Diese Situation hatte gleichzeitig etwas Schreckhaftes und etwas Tröstliches; d
 Auch rein äußerliche Schwierigkeiten haben dazu beigetragen, den Widerstand gegen die Psychoanalyse zu verstärken. Es ist nicht leicht, ein selbständiges Urteil in Sachen der Analyse zu gewinnen, wenn man sie nicht an sich selbst erfahren oder an einem anderen ausgeübt hat. Letzteres kann man nicht, ohne eine bestimmte, recht heikle Technik erlernt zu haben, und bis vor kurzem gab es keine bequem zugängliche Gelegenheit, die Psychoanalyse und ihre Technik zu erlernen. Das hat sich jetzt durch die Gründung der Berliner Psychoanalytischen Poliklinik und Lehranstalt (1920) zum Besseren gewendet. Bald nachher (1922) ist in Wien ein ganz ähnliches Institut ins Leben gerufen worden.
 
 <!-- id: freud-14-05-0022 -->
-
-<a id="freud-14-05-0022"></a>
 
 <!-- gw-pages: 110 -->
 <!-- gw-status: read -->

@@ -14,8 +14,6 @@ GW XIII, 439–440 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-19-0001 -->
 
-<a id="freud-13-19-0001"></a>
-
 <!-- gw-pages: 439 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 439–440 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 Das vorliegende Buch des Dr. Varendonck enthält eine bedeutsame Neuheit und wird mit Recht das Interesse aller Philosophen, Psychologen und Psychoanalytiker erwecken. Es ist dem Autor in jahrelangen Bemühungen gelungen, jener Art von phantasierender Denktätigkeit habhaft zu werden, welcher man sich während der Zustände von Zerstreutheit hingibt, und in die man leicht vor dem Einschlafen oder bei unvollkommenem Erwachen verfällt. Er hat sich die Gedankenketten, die sich unter solchen Umständen ohne das Wollen der Person einstellen, zum Bewußtsein gebracht, sie niedergeschrieben, ihre Eigentümlichkeiten und Unterschiede vom absichtlichen, bewußten Denken studiert und dabei eine Reihe von wichtigen Entdeckungen gemacht, aus denen sich noch weitergehende Probleme und Fragestellungen ableiten.
 
 <!-- id: freud-13-19-0002 -->
-
-<a id="freud-13-19-0002"></a>
 
 <!-- gw-pages: 439 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Manche Punkte in der Psychologie des Traumes und der Fehlleistungen finden durch
 
 <!-- id: freud-13-19-0003 -->
 
-<a id="freud-13-19-0003"></a>
-
 <!-- gw-pages: 439 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ Manche Punkte in der Psychologie des Traumes und der Fehlleistungen finden durch
 > Die englische Ausgabe des Buches von Varendonck (The Psychology of Day-Dreams, George Allen &amp; Unwin Ltd., London, 1927) enthält noch folgenden Abschnitt:
 
 <!-- id: freud-13-19-0004 -->
-
-<a id="freud-13-19-0004"></a>
 
 <!-- gw-pages: 439,440 -->
 <!-- gw-status: read -->

@@ -14,8 +14,6 @@ GW XIII, 355–359 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-10-0001 -->
 
-<a id="freud-13-10-0001"></a>
-
 <!-- gw-pages: 357 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 355–359 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 Über den Anschein wissenschaftlicher Originalität ist viel Interessantes zu sagen. Wenn in der Wissenschaft eine neue Idee auftaucht, die zunächst als Entdeckung gewertet und in der Regel als solche auch bekämpft wird. so weist die objektive Erforschung bald nach, daß sie eigentlich doch keine Neuheit ist. In der Regel ist sie schon wiederholt gemacht und dann wieder vergessen worden, oft zu sehr weit voneinander entfernten Zeiten. Oder sie hat wenigstens Vorläufer gehabt, wurde undeutlich geahnt oder unvollkommen ausgesprochen. Das ist zu genau bekannt, als daß es einer weiteren Ausführung bedürfte.
 
 <!-- id: freud-13-10-0002 -->
-
-<a id="freud-13-10-0002"></a>
 
 <!-- gw-pages: 357 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Aber auch die subjektive Seite der Originalität ist der Verfolgung würdig. Ein
 
 <!-- id: freud-13-10-0003 -->
 
-<a id="freud-13-10-0003"></a>
-
 <!-- gw-pages: 357,358 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Aber auch die subjektive Seite der Originalität ist der Verfolgung würdig. Ein
 Sorgfältige psychologische Untersuchung schränkt diesen Anspruch dann noch weiter ein. Sie deckt verborgene, längst vergessene Quellen auf, aus denen die Anregung der anscheinend originellen Ideen erflossen ist, und setzt an Stelle der vermeintlichen Neuschöpfung eine Wiederbelebung des Vergessenen in der Anwendung auf einen neuen Stoff. Daran ist nichts zu bedauern; man hatte ja kein Recht zu erwarten, daß das „Originelle“ etwas Unableitbares, Indeterminiertes sein würde. Auf solche Weise hat sich auch für meinen Fall die Originalität vieler neuer Gedanken, die ich in der Traumdeutung und in der Psychoanalyse verwendet hatte, verflüchtigt. Nur von einem dieser Gedanken kenne ich die Herkunft nicht. Er ist geradezu der Schlüssel meiner Auffassung des Traumes geworden und hat mir dazu verholfen, seine Rätsel zu lösen, soweit sie bis heute lösbar geworden sind. Ich knüpfte an den fremdartigen, verworrenen, unsinnigen Charakter so vieler Träume an und kam auf die Idee, daß der Traum so werden müsse, weil in ihm etwas nach Ausdruck ringt, was den Widerstand anderer Mächte des Seelenlebens gegen sich hat. Im Traume rühren sich geheime Regungen, die mit dem sozusagen offiziellen ethischen und ästhetischen Bekenntnis des Träumers im Widerspruch stehen; darum schämt sich der Träumer dieser Regungen, wendet sich tagsüber von ihnen ab, will nichts von ihnen wissen, und wenn er ihnen zur Nachtzeit nicht jede Art von Ausdruck verwehren kann, zwingt er sie zur Traumentstellung, durch die der Trauminhalt verworren und unsinnig erscheint. Die seelische Macht im Menschen, die diesem inneren Widerspruch Rechnung trägt und zugunsten der konventionellen oder auch der höheren sittlichen Ansprüche die primitiven Triebregungen des Traumes entstellt, nannte ich die Traumzensur.
 
 <!-- id: freud-13-10-0004 -->
-
-<a id="freud-13-10-0004"></a>
 
 <!-- gw-pages: 358 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Gerade dieses wesentliche Stück meiner Traumtheorie hat aber Popper-Lynkeus sel
 
 <!-- id: freud-13-10-0005 -->
 
-<a id="freud-13-10-0005"></a>
-
 <!-- gw-pages: 358 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Gerade dieses wesentliche Stück meiner Traumtheorie hat aber Popper-Lynkeus sel
 „Von einem Manne, der die merkwürdige Eigenschaft hat, niemals Unsinn zu träumen“ . . . „Diese herrliche Eigenschaft, zu träumen wie zu wachen, beruht auf Deinen Tugenden, auf Deiner Güte, Deiner Gerechtigkeit, Deiner Wahrheitsliebe: es ist die moralische Klarheit Deiner Natur, die mir alles an Dir verständlich macht.“
 
 <!-- id: freud-13-10-0006 -->
-
-<a id="freud-13-10-0006"></a>
 
 <!-- gw-pages: 358,359 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Gerade dieses wesentliche Stück meiner Traumtheorie hat aber Popper-Lynkeus sel
 
 <!-- id: freud-13-10-0007 -->
 
-<a id="freud-13-10-0007"></a>
-
 <!-- gw-pages: 359 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -91,8 +77,6 @@ Gerade dieses wesentliche Stück meiner Traumtheorie hat aber Popper-Lynkeus sel
 
 <!-- id: freud-13-10-0008 -->
 
-<a id="freud-13-10-0008"></a>
-
 <!-- gw-pages: 359 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -101,8 +85,6 @@ Gerade dieses wesentliche Stück meiner Traumtheorie hat aber Popper-Lynkeus sel
 „Das ist gewiß keine leichte Aufgabe, aber es müßte bei einiger Aufmerksamkeit dem Träumenden wohl immer gelingen. Warum es meistens nicht gelingt? Es scheint bei Euch etwas Verstecktes in den Träumen zu liegen, etwas Unkeusches eigener und höherer Art, eine gewisse Heimlichkeit in Eurem Wesen, die schwer auszudenken ist; und darum scheint Euer Träumen so oft ohne Sinn, sogar ein Widersinn zu sein. Es ist aber im tiefsten Grunde nicht so; ja, es kann gar nicht anders sein, denn es ist immer derselbe Mensch, ob er wacht oder träumt.“
 
 <!-- id: freud-13-10-0009 -->
-
-<a id="freud-13-10-0009"></a>
 
 <!-- gw-pages: 359 -->
 <!-- gw-status: read -->

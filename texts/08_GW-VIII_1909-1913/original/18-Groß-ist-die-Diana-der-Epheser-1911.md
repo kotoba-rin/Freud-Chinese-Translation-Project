@@ -14,8 +14,6 @@ GW VIII, 359–361 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 <!-- id: freud-08-18-0001 -->
 
-<a id="freud-08-18-0001"></a>
-
 <!-- gw-pages: 360 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ Die alte Griechenstadt Ephesos in Kleinasien, um deren Ruinen sich gerade die ö
 
 <!-- id: freud-08-18-0002 -->
 
-<a id="freud-08-18-0002"></a>
-
 <!-- gw-pages: 360,361 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ Die alte Griechenstadt Ephesos in Kleinasien, um deren Ruinen sich gerade die ö
 Um das Jahr 54 unserer Zeitrechnung kam der Apostel Paulus zu mehrjährigem Aufenthalt nach Ephesos. Er predigte, tat Wunder und gewann einen grossen Anhang im Volke. Von den Juden verfolgt und verklagt, trennte er sich von ihnen ab und gründete eine unabhängige Christengemeinde. Unter der Ausbreitung seiner Lehre begann das Gewerbe der Goldschmiede zu leiden, die für die Gläubigen und Pilger aus aller Welt die Andenken an den Gnadenort, die kleinen Nachbildungen der Artemis und ihres Tempels fabriziert hatten.[¹](#freud-08-18-0003) Paulus war viel zu sehr starrer Jude, um die alte Gottheit unter anderem Namen neben seiner Gottheit fortbestehen zu lassen, sie umzutaufen, wie die jonischen Eroberer mit der Göttin Oupis verfahren hatten. Da musste es den frommen Handwerkern und Künstlern der Stadt um ihre Göttin wie um ihren Erwerb bange werden. Sie empörten sich und strömten unter dem unaufhörlich wiederholten Ruf „Gross ist die Diana der Epheser“ durch die Hauptstrasse Arkadiane zum Theater, wo ihr Führer Demetrios eine Brandrede gegen die Juden und gegen Paulus hielt. Mit Mühe gelang es der Behörde, den Aufruhr durch die Versicherung zu dämpfen, dass die Majestät der grossen Göttin unantastbar und über jeden Angriff erhaben sei.[²](#freud-08-18-0004)
 
 <!-- id: freud-08-18-0003 -->
-
-<a id="freud-08-18-0003"></a>
 
 <!-- gw-pages: 360 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ Um das Jahr 54 unserer Zeitrechnung kam der Apostel Paulus zu mehrjährigem Aufe
 
 <!-- id: freud-08-18-0004 -->
 
-<a id="freud-08-18-0004"></a>
-
 <!-- gw-pages: 361 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -64,8 +56,6 @@ Um das Jahr 54 unserer Zeitrechnung kam der Apostel Paulus zu mehrjährigem Aufe
 
 <!-- id: freud-08-18-0005 -->
 
-<a id="freud-08-18-0005"></a>
-
 <!-- gw-pages: 361 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -75,8 +65,6 @@ Die von Paulus gegründete Kirche von Ephesos blieb ihm nicht lange treu. Sie ge
 
 <!-- id: freud-08-18-0006 -->
 
-<a id="freud-08-18-0006"></a>
-
 <!-- gw-pages: 361 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -85,8 +73,6 @@ Die von Paulus gegründete Kirche von Ephesos blieb ihm nicht lange treu. Sie ge
 Dann kam die Eroberung der Stadt durch den Islam und endlich ihr Untergang und ihre Verödung durch die Versandung des Flusses. Aber die grosse Göttin von Ephesos hatte ihren Anspruch noch immer nicht aufgegeben. Noch in unseren Tagen erschien sie als heilige Jungfrau einem frommen deutschen Mädchen, Katharina Emmerich in Dulmen, beschrieb ihr ihre Reise nach Ephesos, die Einrichtung des Hauses, das sie dort bewohnte und in dem sie starb, die Form ihres Bettes usw. Und Haus und Bett haben sich wirklich gefunden, sowie sie die Jungfrau beschrieben hatte, und sind wiederum das Ziel von Pilgerfahrten der Gläubigen.
 
 <!-- id: freud-08-18-0007 -->
-
-<a id="freud-08-18-0007"></a>
 
 <!-- gw-pages: 361 -->
 <!-- gw-status: read -->

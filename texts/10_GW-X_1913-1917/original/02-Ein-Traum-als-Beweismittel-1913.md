@@ -14,8 +14,6 @@ GW X, 11–22 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n20/m
 
 <!-- id: freud-10-02-0001 -->
 
-<a id="freud-10-02-0001"></a>
-
 <!-- gw-pages: 12 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 11–22 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n20/m
 Eine Dame, die an Zweifelsucht und Zwangszeremoniell leidet, stellt an ihre Pflegerinnen die Anforderung, von ihnen keinen Moment aus den Augen gelassen zu werden, weil sie sonst zu grübeln beginnen würde, was sie in dem unbewachten Zeitraum Unerlaubtes getan haben mag. Wie sie nun eines Abends auf dem Diwan ausruht, glaubt sie zu bemerken, daß die diensthabende Pflegerin eingeschlafen ist. Sie fragt: Haben Sie mich gesehen?; die Pflegerin fährt auf und antwortet: Ja, gewiß. Die Kranke hat nun Grund zu einem neuen Zweifel und wiederholt nach einer Weile dieselbe Frage. Die Pflegerin beteuert es von neuem; in diesem Augenblicke bringt eine andere Dienerin das Abendessen.
 
 <!-- id: freud-10-02-0002 -->
-
-<a id="freud-10-02-0002"></a>
 
 <!-- gw-pages: 12 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Dies ereignete sich eines Freitag abends. Am nächsten Morgen erzählt die Pfleg
 
 <!-- id: freud-10-02-0003 -->
 
-<a id="freud-10-02-0003"></a>
-
 <!-- gw-pages: 12,13 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Dies ereignete sich eines Freitag abends. Am nächsten Morgen erzählt die Pfleg
 Traum: Man hat ihr ein Kind gegeben, die Mutter ist abgereist, und sie hat das Kind verloren. Sie fragt unterwegs die Leute auf der Straße, ob sie das Kind gesehen haben. Dann kommt sie an ein großes Wasser, geht über einen schmalen Steg. (Dazu später ein Nachtrag: Auf diesem Steg ist plötzlich die Person einer anderen Pflegerin wie eine Fata Morgana vor ihr aufgetaucht.) Dann ist sie in einer ihr bekannten Gegend und trifft dort eine Frau, die sie als Mädchen gekannt hat, die damals Verkäuferin in einem Eßwarengeschäft war, später aber geheiratet hat. Sie fragt die vor ihrer Tür stehende Frau: Haben Sie das Kind gesehen? Die Frau interessiert sich aber nicht für diese Frage, sondern erzählt ihr, daß sie jetzt von ihrem Manne geschieden ist, wobei sie hinzufügt, daß es auch in der Ehe nicht immer glücklich geht. Dann wacht sie beruhigt auf und denkt sich, das Kind wird sich schon bei einer Nachbarin finden.
 
 <!-- id: freud-10-02-0004 -->
-
-<a id="freud-10-02-0004"></a>
 
 <!-- gw-pages: 13 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Analyse: Von diesem Traum nahm die Patientin an, daß er sich auf das von der Pf
 
 <!-- id: freud-10-02-0005 -->
 
-<a id="freud-10-02-0005"></a>
-
 <!-- gw-pages: 13 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Analyse: Von diesem Traum nahm die Patientin an, daß er sich auf das von der Pf
 „Die Pflegerin sagt, bei dem Kind im Traume denke sie an eine Pflege, von welcher sie sich außerordentlich befriedigt gefühlt habe. Es handelte sich um ein an blennorrhoischer Augenentzündung erkranktes Kind, das nicht sehen konnte. Aber die Mutter dieses Kindes reiste nicht ab, sie nahm an der Pflege teil. Dagegen weiß ich, daß mein Mann, der viel auf diese Pflegerin hält, mich ihr beim Abschied zur Behütung übergeben hat, und daß sie ihm damals versprach, auf mich achtzugeben — wie auf ein Kind!“
 
 <!-- id: freud-10-02-0006 -->
-
-<a id="freud-10-02-0006"></a>
 
 <!-- gw-pages: 13 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Wir erraten anderseits aus der Analyse der Patientin, daß sie sich mit ihrer Fo
 
 <!-- id: freud-10-02-0007 -->
 
-<a id="freud-10-02-0007"></a>
-
 <!-- gw-pages: 13,14 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Wir erraten anderseits aus der Analyse der Patientin, daß sie sich mit ihrer Fo
 „Sie hat das Kind verloren,“ fährt die Patientin fort, „heißt, sie hat mich nicht gesehen, hat mich aus den Augen verloren. Das ist ihr Geständnis, daß sie wirklich eine Weile geschlafen und mir dann nicht die Wahrheit gesagt hat.“
 
 <!-- id: freud-10-02-0008 -->
-
-<a id="freud-10-02-0008"></a>
 
 <!-- gw-pages: 14 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Das Stückchen des Traumes, in dem die Pflegerin bei den Leuten auf der Straße 
 
 <!-- id: freud-10-02-0009 -->
 
-<a id="freud-10-02-0009"></a>
-
 <!-- gw-pages: 14 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Das Stückchen des Traumes, in dem die Pflegerin bei den Leuten auf der Straße 
 „Bei dem großen Wasser denkt sie an den Rhein, aber sie setzt hinzu, es war doch weit größer als der Rhein. Sie erinnert sich dann, daß ich ihr am Abend vorher die Geschichte von Jonas und dem Walfisch vorgelesen und erzählt habe, daß ich selbst einmal im Ärmelkanal einen Walfisch gesehen. Ich meine, das große Wasser ist das Meer, also eine Anspielung auf die Geschichte von Jonas.“
 
 <!-- id: freud-10-02-0010 -->
-
-<a id="freud-10-02-0010"></a>
 
 <!-- gw-pages: 14 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Das Stückchen des Traumes, in dem die Pflegerin bei den Leuten auf der Straße 
 
 <!-- id: freud-10-02-0011 -->
 
-<a id="freud-10-02-0011"></a>
-
 <!-- gw-pages: 14,15 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Das Stückchen des Traumes, in dem die Pflegerin bei den Leuten auf der Straße 
 „Auf diesem schmalen Steg sah sie nun die Erscheinung einer anderen ihr bekannten Pflegerin. Sie hat mir deren Geschichte erzählt, diese ist in den Rhein gegangen, weil man sie aus der Pflege, in der sie sich etwas hatte zu Schulden kommen lassen, weggeschickt hatte.[¹](#freud-10-02-0012) Sie fürchtet also auch wegen jenes Einschlafens weggeschickt zu werden. Übrigens hat sie am Tage nach dem Vorfall und der Traumerzählung heftig geweint und mir, auf meine Frage nach ihren Gründen, recht barsch geantwortet: ‚Das wissen Sie so gut wie ich, und jetzt werden Sie kein Vertrauen mehr zu mir haben.‘“
 
 <!-- id: freud-10-02-0012 -->
-
-<a id="freud-10-02-0012"></a>
 
 <!-- gw-pages: 14,15 -->
 <!-- gw-status: read -->
@@ -149,8 +125,6 @@ Das Stückchen des Traumes, in dem die Pflegerin bei den Leuten auf der Straße 
 
 <!-- id: freud-10-02-0013 -->
 
-<a id="freud-10-02-0013"></a>
-
 <!-- gw-pages: 15 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -159,8 +133,6 @@ Das Stückchen des Traumes, in dem die Pflegerin bei den Leuten auf der Straße 
 Da die Erscheinung der ertränkten Pflegerin ein Nachtrag, und zwar von besonderer Deutlichkeit war, hätten wir der Dame raten müssen, die Traumdeutung an diesem Punkte zu beginnen. Diese erste Hälfte des Traumes war nach dem Berichte der Träumerin auch von heftigster Angst erfüllt, im zweiten Teil bereitet sich die Beruhigung vor, mit welcher sie erwacht.
 
 <!-- id: freud-10-02-0014 -->
-
-<a id="freud-10-02-0014"></a>
 
 <!-- gw-pages: 15 -->
 <!-- gw-status: read -->
@@ -171,8 +143,6 @@ Da die Erscheinung der ertränkten Pflegerin ein Nachtrag, und zwar von besonder
 
 <!-- id: freud-10-02-0015 -->
 
-<a id="freud-10-02-0015"></a>
-
 <!-- gw-pages: 15,16 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -181,8 +151,6 @@ Da die Erscheinung der ertränkten Pflegerin ein Nachtrag, und zwar von besonder
 Auch im Traume wird an zwei Stellen nach dem Kinde gefragt. — Daß die Frau keine Antwort gibt, sich nicht interessiert, möchten wir als eine Herabsetzung der anderen Dienerin zugunsten der Träumerin deuten, die sich im Traume über die andere erhebt, gerade weil sie gegen Vorwürfe wegen ihrer Unachtsamkeit anzukämpfen hat.
 
 <!-- id: freud-10-02-0016 -->
-
-<a id="freud-10-02-0016"></a>
 
 <!-- gw-pages: 16 -->
 <!-- gw-status: read -->
@@ -193,8 +161,6 @@ Auch im Traume wird an zwei Stellen nach dem Kinde gefragt. — Daß die Frau ke
 
 <!-- id: freud-10-02-0017 -->
 
-<a id="freud-10-02-0017"></a>
-
 <!-- gw-pages: 16 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -204,8 +170,6 @@ Auch im Traume wird an zwei Stellen nach dem Kinde gefragt. — Daß die Frau ke
 
 <!-- id: freud-10-02-0018 -->
 
-<a id="freud-10-02-0018"></a>
-
 <!-- gw-pages: 16,17 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
@@ -214,8 +178,6 @@ Auch im Traume wird an zwei Stellen nach dem Kinde gefragt. — Daß die Frau ke
 Ich glaube, wir werden der Dame zugestehen müssen, daß sie den Traum ihrer Pflegerin richtig gedeutet und verwertet hat. Wie so oft bei der Traumdeutung in der Psychoanalyse, kommen für die Übersetzung des Traumes nicht allein die Ergebnisse der Assoziation in Betracht, sondern auch die Begleitumstände der Traumerzählung, das Benehmen des Träumers vor und nach der Traumanalyse sowie alles, was er ungefähr gleichzeitig mit dem Traume — in derselben Stunde der Behandlung — äußert und verrät. Nehmen wir die Reizbarkeit der Pflegerin, ihre Beziehung auf den unglückbringenden Freitag u. a. hinzu, so werden wir das Urteil bestätigen, der Traum enthalte das Geständnis, daß sie damals, als sie es ableugnete, wirklich eingenickt sei und darum fürchte, von ihrem Pflegekind weggeschickt zu werden.[²](#freud-10-02-0022)
 
 <!-- id: freud-10-02-0022 -->
-
-<a id="freud-10-02-0022"></a>
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: read -->
@@ -229,8 +191,6 @@ Ich glaube, wir werden der Dame zugestehen müssen, daß sie den Traum ihrer Pfl
 
 <!-- id: freud-10-02-0019 -->
 
-<a id="freud-10-02-0019"></a>
-
 <!-- gw-pages: 17 -->
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
@@ -240,8 +200,6 @@ Aber der Traum, welcher für die Dame eine praktische Bedeutung hatte, regt bei 
 
 <!-- id: freud-10-02-0020 -->
 
-<a id="freud-10-02-0020"></a>
-
 <!-- gw-pages: 17 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -250,8 +208,6 @@ Aber der Traum, welcher für die Dame eine praktische Bedeutung hatte, regt bei 
 Ich bekenne nun, daß ich noch nicht ganz verstehe, warum der Standpunkt, den meine Traumdeutung gegen solche Versuchungen einnimmt, bei so vielen und darunter namhaften Psychoanalytikern Bedenken findet. Die Unterscheidung von Wunsch-, Geständnis-, Warnungs- und Anpassungsträumen u. dgl. scheint mir nicht viel sinnreicher, als die notgedrungen zugelassene Differenzierung ärztlicher Spezialisten in Frauen-, Kinder- und Zahnärzte. Ich nehme mir die Freiheit, die Erörterungen der Traumdeutung über diesen Punkt hier in äußerster Kürze zu wiederholen.[³](#freud-10-02-0023)
 
 <!-- id: freud-10-02-0023 -->
-
-<a id="freud-10-02-0023"></a>
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: read -->
@@ -265,8 +221,6 @@ Ich bekenne nun, daß ich noch nicht ganz verstehe, warum der Standpunkt, den me
 
 <!-- id: freud-10-02-0021 -->
 
-<a id="freud-10-02-0021"></a>
-
 <!-- gw-pages: 17,18 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -275,8 +229,6 @@ Ich bekenne nun, daß ich noch nicht ganz verstehe, warum der Standpunkt, den me
 Als Schlafstörer und Traumbildner können die sogenannten „Tagesreste“ fungieren, affektbesetzte Denkvorgänge des Traumtages, welche der allgemeinen Schlaferniedrigung einigermaßen widerstanden haben. Diese Tagesreste deckt man auf, indem man den manifesten Traum auf die latenten Traumgedanken zurückführt; sie sind Stücke dieser letzteren, gehören also den — bewußt oder unbewußt gebliebenen — Tätigkeiten des Wachens an, die sich in die Zeit des Schlafens fortsetzen mögen. Entsprechend der Mannigfaltigkeit der Denkvorgänge im Bewußten und Vorbewußten haben diese Tagesreste die vielfachsten und verschiedenartigsten Bedeutungen, es können unerledigte Wünsche oder Befürchtungen sein, ebenso Vorsätze, Überlegungen, Warnungen, Anpassungsversuche an bevorstehende Aufgaben usw. Insofern muß ja die in Rede stehende Charakteristik der Träume nach ihrem durch Deutung erkannten Inhalt gerechtfertigt erscheinen. Aber diese Tagesreste sind noch nicht der Traum, vielmehr fehlt ihnen das Wesentliche, was den Traum ausmacht. Sie sind für sich allein nicht imstande, einen Traum zu bilden. Streng genommen sind sie nur psychisches Material für die Traumarbeit, wie die zufällig vorhandenen Sinnes- und Leibreize oder eingeführte experimentelle Bedingungen deren somatisches Material bilden. Ihnen die Hauptrolle bei der Traumbildung zuschreiben, heißt nichts anderes als den voranalytischen Irrtum an neuer Stelle wiederholen, Träume erklärten sich durch den Nachweis eines verdorbenen Magens oder einer gedrückten Hautstelle. So zählebig sind wissenschaftliche Irrtümer und so gern bereit, sich, wenn abgewiesen, unter neuen Masken wieder einzuschleichen.
 
 <!-- id: freud-10-02-0024 -->
-
-<a id="freud-10-02-0024"></a>
 
 <!-- gw-pages: 18,19 -->
 <!-- gw-status: read -->
@@ -287,8 +239,6 @@ Soweit wir den Sachverhalt durchschaut haben, müssen wir sagen, der wesentliche
 
 <!-- id: freud-10-02-0025 -->
 
-<a id="freud-10-02-0025"></a>
-
 <!-- gw-pages: 19 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -297,8 +247,6 @@ Soweit wir den Sachverhalt durchschaut haben, müssen wir sagen, der wesentliche
 Kehren wir nun zum Traume der Pflegerin zurück, um an ihm den Tiefencharakter der Wunscherfüllung nachzuweisen. Wir sind darauf vorbereitet, daß seine Deutung durch die Dame keine vollständige ist. Es erübrigen die Partien des Trauminhaltes, denen sie nicht gerecht werden konnte. Sie leidet überdies an einer Zwangsneurose, welche nach meinen Eindrücken das Verständnis der Traumsymbole erheblich erschwert, ähnlich wie die Dementia praecox es erleichtert.
 
 <!-- id: freud-10-02-0026 -->
-
-<a id="freud-10-02-0026"></a>
 
 <!-- gw-pages: 19,20 -->
 <!-- gw-status: read -->
@@ -309,8 +257,6 @@ Unsere Kenntnis der Traumsymbolik gestattet uns aber, ungedeutete Stellen dieses
 
 <!-- id: freud-10-02-0027 -->
 
-<a id="freud-10-02-0027"></a>
-
 <!-- gw-pages: 20 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -319,8 +265,6 @@ Unsere Kenntnis der Traumsymbolik gestattet uns aber, ungedeutete Stellen dieses
 Der Wunsch: ich will ein Kind haben, scheint also der Traumbildner aus dem Unbewußten zu sein, und kein anderer scheint besser geeignet, die Pflegerin über die peinliche Situation der Realität zu trösten. „Man wird mich wegschicken, ich werde mein Pflegekind verlieren. Was liegt daran? Ich werde mir dafür ein eigenes, leibliches verschaffen.“ Vielleicht gehört die ungedeutete Stelle, daß sie alle Leute auf der Straße nach dem Kinde fragt, in diesen Zusammenhang; sie wäre dann zu übersetzen: und müßte ich mich auf der Straße ausbieten, ich werde mir das Kind zu schaffen wissen. Ein bisher verdeckter Trotz der Träumerin wird hier plötzlich laut, und zu diesem paßt erst das Geständnis: „Also gut, ich habe die Augen zugemacht und meine Verläßlichkeit als Pflegerin kompromittiert, ich werde jetzt die Stelle verlieren. Werde ich so dumm sein, ins Wasser zu gehen wie die X? Nein, ich bleibe überhaupt nicht Pflegerin, ich will heiraten, Weib sein, ein leibliches Kind haben, daran lasse ich mich nicht hindern.“ Diese Übersetzung rechtfertigt sich durch die Erwägung, daß „Kinderhaben“ wohl der infantile Ausdruck des Wunsches nach dem Sexualverkehr ist, wie es auch vor dem Bewußtsein zum euphemistischen Ausdruck dieses anstößigen Wunsches gewählt werden kann.
 
 <!-- id: freud-10-02-0028 -->
-
-<a id="freud-10-02-0028"></a>
 
 <!-- gw-pages: 20,21 -->
 <!-- gw-status: read -->
@@ -331,8 +275,6 @@ Das für die Träumerin nachteilige Geständnis, zu dem wohl im Wachleben eine g
 
 <!-- id: freud-10-02-0029 -->
 
-<a id="freud-10-02-0029"></a>
-
 <!-- gw-pages: 21 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -342,8 +284,6 @@ Eine weitere Erkundigung bei der Dame, der ich das erste Stück dieser Traumdeut
 
 <!-- id: freud-10-02-0030 -->
 
-<a id="freud-10-02-0030"></a>
-
 <!-- gw-pages: 21,22 -->
 <!-- gw-status: read -->
 <!-- gw-order: 30 -->
@@ -352,8 +292,6 @@ Eine weitere Erkundigung bei der Dame, der ich das erste Stück dieser Traumdeut
 Das Moment dieses Kindertrotzes wird uns vielleicht einen innigeren Zusammenhang zwischen den ersten und der letzten Szene des Traumes annehmen lassen. Die ehemalige Verkäuferin von Eßwaren im Traume ist zunächst die andere Dienerin der Dame, die im Moment der Frage: „Haben Sie mich gesehen?“ mit dem Nachtmahl ins Zimmer trat. Aber es scheint, daß sie überhaupt die Stelle der feindlichen Konkurrentin zu übernehmen bestimmt ist. Sie wird als Pflegeperson herabgesetzt, indem sie sich für das verlorene Kind gar nicht interessiert, sondern von ihren eigenen Angelegenheiten Antwort gibt. Auf sie wird also die Gleichgültigkeit gegen das Pflegekind verschoben, zu der sich die Träumerin gewendet hat. Ihr wird die unglückliche Ehe und Scheidung angedichtet, welche die Träumerin in ihren geheimsten Wünschen selbst fürchten müßte. Wir wissen aber, daß es die Tante ist, welche die Träumerin von ihrem Verlobten geschieden hat. So mag die „Verkäuferin von Eßwaren“ (was einer infantilen symbolischen Bedeutung nicht zu entbehren braucht) zur Repräsentantin der, übrigens nicht viel älteren, Tante-Oberin werden, welche bei unserer Träumerin die hergebrachte Rolle der Mutter-Konkurrentin eingenommen hat. Eine gute Bestätigung dieser Deutung liegt in dem Umstand, daß der im Traume „bekannte“ Ort, an dem sie die in Rede stehende Person vor ihrer Tür findet, der Ort ist, wo eben diese Tante als Oberin lebt.
 
 <!-- id: freud-10-02-0031 -->
-
-<a id="freud-10-02-0031"></a>
 
 <!-- gw-pages: 22 -->
 <!-- gw-status: read -->

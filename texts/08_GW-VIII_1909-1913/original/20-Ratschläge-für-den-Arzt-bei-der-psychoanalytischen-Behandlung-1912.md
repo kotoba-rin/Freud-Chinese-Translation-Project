@@ -14,8 +14,6 @@ GW VIII, 375–387 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 <!-- id: freud-08-20-0001 -->
 
-<a id="freud-08-20-0001"></a>
-
 <!-- gw-pages: 376 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VIII, 375–387 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 Die technischen Regeln, die ich hier in Vorschlag bringe, haben sich mir aus der langjährigen eigenen Erfahrung ergeben, nachdem ich durch eigenen Schaden von der Verfolgung anderer Wege zurückgekommen war. Man wird leicht bemerken, daß sie sich, wenigstens viele von ihnen, zu einer einzigen Vorschrift zusammensetzen. Ich hoffe, daß ihre Berücksichtigung den analytisch tätigen Ärzten viel unnützen Aufwand ersparen und sie vor manchem Übersehen behüten wird; aber ich muß ausdrücklich sagen, diese Technik hat sich als die einzig zweckmäßige für meine Individualität ergeben; ich wage es nicht in Abrede zu stellen, daß eine ganz anders konstituierte ärztliche Persönlichkeit dazu gedrängt werden kann, eine andere Einstellung gegen den Kranken und gegen die zu lösende Aufgabe zu bevorzugen.
 
 <!-- id: freud-08-20-0002 -->
-
-<a id="freud-08-20-0002"></a>
 
 <!-- gw-pages: 376,377 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ a) Die nächste Aufgabe, vor die sich der Analytiker gestellt sieht, der mehr al
 
 <!-- id: freud-08-20-0003 -->
 
-<a id="freud-08-20-0003"></a>
-
 <!-- gw-pages: 377 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ a) Die nächste Aufgabe, vor die sich der Analytiker gestellt sieht, der mehr al
 Indes ist diese Technik eine sehr einfache. Sie lehnt alle Hilfsmittel, wie wir hören werden, selbst das Niederschreiben ab und besteht einfach darin, sich nichts besonders merken zu wollen und allem, was man zu hören bekommt, die nämliche „gleichschwebende Aufmerksamkeit“, wie ich es schon einmal genannt habe, entgegenzubringen. Man erspart sich auf diese Weise eine Anstrengung der Aufmerksamkeit, die man doch nicht durch viele Stunden täglich festhalten könnte, und vermeidet eine Gefahr, die von dem absichtlichen Aufmerken unzertrennlich ist. Sowie man nämlich seine Aufmerksamkeit absichtlich bis zu einer gewissen Höhe anspannt, beginnt man auch unter dem dargebotenen Materiale auszuwählen; man fixiert das eine Stück besonders scharf, eliminiert dafür ein anderes, und folgt bei dieser Auswahl seinen Erwartungen oder seinen Neigungen. Gerade dies darf man aber nicht; folgt man bei der Auswahl seinen Erwartungen, so ist man in Gefahr, niemals etwas anderes zu finden, als was man bereits weiß; folgt man seinen Neigungen, so wird man sicherlich die mögliche Wahrnehmung fälschen. Man darf nicht darauf vergessen, daß man ja zumeist Dinge zu hören bekommt, deren Bedeutung erst nachträglich erkannt wird.
 
 <!-- id: freud-08-20-0004 -->
-
-<a id="freud-08-20-0004"></a>
 
 <!-- gw-pages: 377,378 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Wie man sieht, ist die Vorschrift, sich alles gleichmäßig zu merken, das notwe
 
 <!-- id: freud-08-20-0005 -->
 
-<a id="freud-08-20-0005"></a>
-
 <!-- gw-pages: 378 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -69,8 +59,6 @@ Was man auf diese Weise bei sich erreicht, genügt allen Anforderungen während 
 
 <!-- id: freud-08-20-0006 -->
 
-<a id="freud-08-20-0006"></a>
-
 <!-- gw-pages: 378 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -79,8 +67,6 @@ Was man auf diese Weise bei sich erreicht, genügt allen Anforderungen während 
 Irrtümer in diesem Erinnern ereignen sich nur zu Zeiten und an Stellen, wo man durch die Eigenbeziehung gestört wird (siehe unten), hinter dem Ideale des Analytikers also in arger Weise zurückbleibt. Verwechslungen mit dem Materiale anderer Patienten kommen recht selten zustande. In einem Streite mit dem Analysierten, ob und wie er etwas einzelnes gesagt habe, bleibt der Arzt zumeist im Rechte.[¹](#freud-08-20-0022)
 
 <!-- id: freud-08-20-0022 -->
-
-<a id="freud-08-20-0022"></a>
 
 <!-- gw-pages: 378 -->
 <!-- gw-status: collated -->
@@ -94,8 +80,6 @@ Irrtümer in diesem Erinnern ereignen sich nur zu Zeiten und an Stellen, wo man 
 
 <!-- id: freud-08-20-0007 -->
 
-<a id="freud-08-20-0007"></a>
-
 <!-- gw-pages: 378,379 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ Irrtümer in diesem Erinnern ereignen sich nur zu Zeiten und an Stellen, wo man 
 b) Ich kann es nicht empfehlen, während der Sitzungen mit dem Analysierten Notizen in größerem Umfange zu machen, Protokolle anzulegen u. dgl. Abgesehen von dem ungünstigen Eindruck, den dies bei manchen Patienten hervorruft, gelten dagegen die nämlichen Gesichtspunkte, die wir beim Merken gewürdigt haben. Man trifft notgedrungen eine schädliche Auswahl aus dem Stoffe, während man nachschreibt oder stenographiert, und man bindet ein Stück seiner eigenen Geistestätigkeit, das in der Deutung des Angehörten eine bessere Verwendung finden soll. Man kann ohne Vorwurf Ausnahmen von dieser Regel zulassen für Daten, Traumtexte oder einzelne bemerkenswerte Ergebnisse, die sich leicht aus dem Zusammenhange lösen lassen und für eine selbständige Verwendung als Beispiele geeignet sind. Aber ich pflege auch dies nicht zu tun. Beispiele schreibe ich am Abend nach Abschluß der Arbeit aus dem Gedächtnis nieder; Traumtexte, an denen mir gelegen ist, lasse ich von den Patienten nach der Erzählung des Traumes fixieren.
 
 <!-- id: freud-08-20-0008 -->
-
-<a id="freud-08-20-0008"></a>
 
 <!-- gw-pages: 379,380 -->
 <!-- gw-status: collated -->
@@ -116,8 +98,6 @@ c) Die Niederschrift während der Sitzung mit dem Patienten könnte durch den Vo
 
 <!-- id: freud-08-20-0009 -->
 
-<a id="freud-08-20-0009"></a>
-
 <!-- gw-pages: 380 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -126,8 +106,6 @@ c) Die Niederschrift während der Sitzung mit dem Patienten könnte durch den Vo
 d) Es ist zwar einer der Ruhmestitel der analytischen Arbeit, daß Forschung und Behandlung bei ihr zusammenfallen, aber die Technik, die der einen dient, widersetzt sich von einem gewissen Punkte an doch der anderen. Es ist nicht gut, einen Fall wissenschaftlich zu bearbeiten, solange seine Behandlung noch nicht abgeschlossen ist, seinen Aufbau zusammenzusetzen, seinen Fortgang erraten zu wollen, von Zeit zu Zeit Aufnahmen des gegenwärtigen Status zu machen, wie das wissenschaftliche Interesse es fordern würde. Der Erfolg leidet in solchen Fällen, die man von vornherein der wissenschaftlichen Verwertung bestimmt und nach deren Bedürfnissen behandelt; dagegen gelingen jene Fälle am besten, bei denen man wie absichtslos verfährt, sich von jeder Wendung überraschen läßt, und denen man immer wieder unbefangen und voraussetzungslos entgegentritt. Das richtige Verhalten für den Analytiker wird darin bestehen, sich aus der einen psychischen Einstellung nach Bedarf in die andere zu schwingen, nicht zu spekulieren und zu grübeln, solange er analysiert, und erst dann das gewonnene Material der synthetischen Denkarbeit zu unterziehen, nachdem die Analyse abgeschlossen ist. Die Unterscheidung der beiden Einstellungen würde bedeutungslos, wenn wir bereits im Besitze aller oder doch der wesentlichen Erkenntnisse über die Psychologie des Unbewußten und über die Struktur der Neurosen wären, die wir aus der psychoanalytischen Arbeit gewinnen können. Gegenwärtig sind wir von diesem Ziele noch weit entfernt, und dürfen uns die Wege nicht verschließen, um das bisher Erkannte nachzuprüfen und Neues dazu zu finden.
 
 <!-- id: freud-08-20-0010 -->
-
-<a id="freud-08-20-0010"></a>
 
 <!-- gw-pages: 380,381 -->
 <!-- gw-status: collated -->
@@ -138,8 +116,6 @@ e) Ich kann den Kollegen nicht dringend genug empfehlen, sich während der psych
 
 <!-- id: freud-08-20-0011 -->
 
-<a id="freud-08-20-0011"></a>
-
 <!-- gw-pages: 381,382 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -148,8 +124,6 @@ e) Ich kann den Kollegen nicht dringend genug empfehlen, sich während der psych
 f) Es ist leicht zu erraten, in welchem Ziele diese einzeln vorgebrachten Regeln zusammentreffen. Sie wollen alle beim Arzte das Gegenstück zu der für den Analysierten aufgestellten „psychoanalytischen Grundregel“ schaffen. Wie der Analysierte alles mitteilen soll, was er in seiner Selbstbeobachtung erhascht, mit Hintanhaltung aller logischen und affektiven Einwendungen, die ihn bewegen wollen, eine Auswahl zu treffen, so soll sich der Arzt in den Stand setzen, alles ihm Mitgeteilte für die Zwecke der Deutung, der Erkennung des verborgenen Unbewußten zu verwerten, ohne die vom Kranken aufgegebene Auswahl durch eine eigene Zensur zu ersetzen, in eine Formel gefaßt: er soll dem gebenden Unbewußten des Kranken sein eigenes Unbewußtes als empfangendes Organ zuwenden, sich auf den Analysierten einstellen wie der Receiver des Telephons zum Teller eingestellt ist. Wie der Receiver die von Schallwellen angeregten elektrischen Schwankungen der Leitung wieder in Schallwellen verwandelt, so ist das Unbewußte des Arztes befähigt, aus den ihm mitgeteilten Abkömmlingen des Unbewußten dieses Unbewußte, welches die Einfälle des Kranken determiniert hat, wiederherzustellen.
 
 <!-- id: freud-08-20-0012 -->
-
-<a id="freud-08-20-0012"></a>
 
 <!-- gw-pages: 382 -->
 <!-- gw-status: collated -->
@@ -160,8 +134,6 @@ Wenn der Arzt aber imstande sein soll, sich seines Unbewußten in solcher Weise 
 
 <!-- id: freud-08-20-0013 -->
 
-<a id="freud-08-20-0013"></a>
-
 <!-- gw-pages: 382,383 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -170,8 +142,6 @@ Wenn der Arzt aber imstande sein soll, sich seines Unbewußten in solcher Weise 
 Vor Jahren erwiderte ich auf die Frage, wie man ein Analytiker werden könne: Durch die Analyse seiner eigenen Träume. Gewiß reicht diese Vorbereitung für viele Personen aus, aber nicht für alle, die die Analyse erlernen möchten. Auch gelingt es nicht allen, die eigenen Träume ohne fremde Hilfe zu deuten. Ich rechne es zu den vielen Verdiensten der Züricher analytischen Schule, daß sie die Bedingung verschärft und in der Forderung niedergelegt hat, es solle sich jeder, der Analysen an anderen ausführen will, vorher selbst einer Analyse bei einem Sachkundigen unterziehen. Wer es mit der Aufgabe ernst meint, sollte diesen Weg wählen, der mehr als einen Vorteil verspricht; das Opfer, sich ohne Krankheitszwang einer fremden Person eröffnet zu haben, wird reichlich gelohnt. Man wird nicht nur seine Absicht, das Verborgene der eigenen Person kennen zu lernen, in weit kürzerer Zeit und mit geringerem affektiven Aufwand verwirklichen, sondern auch Eindrücke und Überzeugungen am eigenen Leibe gewinnen, die man durch das Studium von Büchern und Anhören von Vorträgen vergeblich anstrebt. Endlich ist auch der Gewinn aus der dauernden seelischen Beziehung nicht gering anzuschlagen, die sich zwischen dem Analysierten und seinem Einführenden herzustellen pflegt.
 
 <!-- id: freud-08-20-0014 -->
-
-<a id="freud-08-20-0014"></a>
 
 <!-- gw-pages: 383 -->
 <!-- gw-status: collated -->
@@ -182,8 +152,6 @@ Eine solche Analyse eines praktisch Gesunden wird begreiflicherweise unabgeschlo
 
 <!-- id: freud-08-20-0015 -->
 
-<a id="freud-08-20-0015"></a>
-
 <!-- gw-pages: 383 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -192,8 +160,6 @@ Eine solche Analyse eines praktisch Gesunden wird begreiflicherweise unabgeschlo
 g) Ich füge noch einige andere Regeln an, in welchen der Übergang gemacht wird von der Einstellung des Arztes zur Behandlung des Analysierten.
 
 <!-- id: freud-08-20-0016 -->
-
-<a id="freud-08-20-0016"></a>
 
 <!-- gw-pages: 383,384 -->
 <!-- gw-status: collated -->
@@ -204,8 +170,6 @@ Es ist gewiß verlockend für den jungen und eifrigen Psychoanalytiker, daß er 
 
 <!-- id: freud-08-20-0017 -->
 
-<a id="freud-08-20-0017"></a>
-
 <!-- gw-pages: 384 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -214,8 +178,6 @@ Es ist gewiß verlockend für den jungen und eifrigen Psychoanalytiker, daß er 
 Allein im psychoanalytischen Verkehre läuft manches anders ab, als wir es nach den Voraussetzungen der Bewußtseinspsychologie erwarten dürfen. Die Erfahrung spricht nicht für die Vorzüglichkeit einer solchen affektiven Technik. Es ist auch nicht schwer einzusehen, daß man mit ihr den psychoanalytischen Boden verläßt und sich den Suggestionsbehandlungen annähert. Man erreicht so etwa, daß der Patient eher und leichter mitteilt, was ihm selbst bekannt ist, und was er aus konventionellen Widerständen noch eine Weile zurückgehalten hätte. Für die Aufdeckung des dem Kranken Unbewußten leistet diese Technik nichts, sie macht ihn nur noch unfähiger, tiefere Widerstände zu überwinden, und sie versagt in schwereren Fällen regelmäßig an der rege gemachten Unersättlichkeit des Kranken, der dann gerne das Verhältnis umkehren möchte und die Analyse des Arztes interessanter findet als die eigene. Auch die Lösung der Übertragung, eine der Hauptaufgaben der Kur, wird durch die intime Einstellung des Arztes erschwert, so daß der etwaige Gewinn zu Anfang schließlich mehr als wettgemacht wird. Ich stehe darum nicht an, diese Art der Technik als eine fehlerhafte zu verwerfen. Der Arzt soll undurchsichtig für den Analysierten sein und wie eine Spiegelplatte nichts anderes zeigen, als was ihm gezeigt wird. Es ist allerdings praktisch nichts dagegen zu sagen, wenn ein Psychotherapeut ein Stück Analyse mit einer Portion Suggestivbeeinflussung vermengt, um in kürzerer Zeit sichtbare Erfolge zu erzielen, wie es zum Beispiel in Anstalten notwendig wird, aber man darf verlangen, daß er selbst nicht im Zweifel darüber sei, was er vornehme, und daß er wisse, seine Methode sei nicht die der richtigen Psychoanalyse.
 
 <!-- id: freud-08-20-0018 -->
-
-<a id="freud-08-20-0018"></a>
 
 <!-- gw-pages: 385 -->
 <!-- gw-status: collated -->
@@ -226,8 +188,6 @@ h) Eine andere Versuchung ergibt sich aus der erzieherischen Tätigkeit, die dem
 
 <!-- id: freud-08-20-0019 -->
 
-<a id="freud-08-20-0019"></a>
-
 <!-- gw-pages: 385,386 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -237,8 +197,6 @@ i) In welchen Grenzen soll man die intellektuelle Mitarbeit des Analysierten bei
 
 <!-- id: freud-08-20-0020 -->
 
-<a id="freud-08-20-0020"></a>
-
 <!-- gw-pages: 386 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -247,8 +205,6 @@ i) In welchen Grenzen soll man die intellektuelle Mitarbeit des Analysierten bei
 Am dringendsten möchte ich davor warnen, um die Zustimmung und Unterstützung von Eltern oder Angehörigen zu werben, indem man ihnen ein — einführendes oder tiefer gehendes — Werk unserer Literatur zu lesen gibt. Meist reicht dieser wohlgemeinte Schritt hin, um die naturgemäße, irgendeinmal unvermeidliche Gegnerschaft der Angehörigen gegen die psychoanalytische Behandlung der Ihrigen vorzeitig losbrechen zu lassen, so daß es überhaupt nicht zum Beginne der Behandlung kommt.
 
 <!-- id: freud-08-20-0021 -->
-
-<a id="freud-08-20-0021"></a>
 
 <!-- gw-pages: 387 -->
 <!-- gw-status: collated -->

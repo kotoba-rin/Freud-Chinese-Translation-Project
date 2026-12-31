@@ -14,8 +14,6 @@ GW XIV, 573 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n586/mo
 
 <!-- id: freud-14-33-0001 -->
 
-<a id="freud-14-33-0001"></a>
-
 <!-- gw-pages: 573 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 573 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n586/mo
 ## zu „ELEMENTI DI PSICOANALISI“ von EDOARDO WEISS. Milano, Ulrico Hoepli 1931.
 
 <!-- id: freud-14-33-0002 -->
-
-<a id="freud-14-33-0002"></a>
 
 <!-- gw-pages: 573 -->
 <!-- gw-status: read -->

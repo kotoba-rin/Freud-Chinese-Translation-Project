@@ -16,8 +16,6 @@ GW XVII, 3–6 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n20/
 
 <!-- id: freud-17-01-0001 -->
 
-<a id="freud-17-01-0001"></a>
-
 <!-- gw-pages: 4 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XVII, 3–6 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n20/
 
 <!-- id: freud-17-01-0002 -->
 
-<a id="freud-17-01-0002"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -38,8 +34,6 @@ GW XVII, 3–6 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n20/
 29.6.92.
 
 <!-- id: freud-17-01-0003 -->
-
-<a id="freud-17-01-0003"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ Verehrtester
 
 <!-- id: freud-17-01-0004 -->
 
-<a id="freud-17-01-0004"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ Verehrtester
 Die Befriedigung, mit welcher ich Ihnen arglos meine paar Seiten überreichte, ist dem Unbehagen gewichen, welches sich an beständige Denkschmerzen zu knüpfen pflegt. Ich quäle mich mit dem Problem, wie man etwas so Körperhaftes wie unsere Hysterielehre flächenhaft darstellen kann. Die Hauptfrage ist wohl die, stellen wir es historisch dar, fangen mit allen oder den zwei besten Krankengeschichten an, oder vielmehr dogmatisch mit unseren zur Erklärung erfundenen Theorien. Ich neige mich der letzteren Entscheidung zu und würde so gliedern:
 
 <!-- id: freud-17-01-0005 -->
-
-<a id="freud-17-01-0005"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
@@ -72,8 +62,6 @@ Die Befriedigung, mit welcher ich Ihnen arglos meine paar Seiten überreichte, i
 
 <!-- id: freud-17-01-0006 -->
 
-<a id="freud-17-01-0006"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Die Befriedigung, mit welcher ich Ihnen arglos meine paar Seiten überreichte, i
 a) Der Satz von der Konstanz der Erregungssumme.
 
 <!-- id: freud-17-01-0007 -->
-
-<a id="freud-17-01-0007"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@ b) Die Theorie der Erinnerung.
 
 <!-- id: freud-17-01-0008 -->
 
-<a id="freud-17-01-0008"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ b) Die Theorie der Erinnerung.
 c) Der Satz, dass der Inhalt verschiedener Bewusstseinszustände nicht miteinander assoziiert wird.
 
 <!-- id: freud-17-01-0009 -->
-
-<a id="freud-17-01-0009"></a>
 
 <!-- gw-pages: 5,6 -->
 <!-- gw-status: read -->
@@ -116,8 +98,6 @@ c) Der Satz, dass der Inhalt verschiedener Bewusstseinszustände nicht miteinand
 
 <!-- id: freud-17-01-0010 -->
 
-<a id="freud-17-01-0010"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -126,8 +106,6 @@ c) Der Satz, dass der Inhalt verschiedener Bewusstseinszustände nicht miteinand
 Nebenthema: Über die Art der Verschiebung: Lokalisation der hysterischen Dauersymptome.
 
 <!-- id: freud-17-01-0011 -->
-
-<a id="freud-17-01-0011"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
@@ -138,8 +116,6 @@ Nebenthema: Über die Art der Verschiebung: Lokalisation der hysterischen Dauers
 
 <!-- id: freud-17-01-0012 -->
 
-<a id="freud-17-01-0012"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -148,8 +124,6 @@ Nebenthema: Über die Art der Verschiebung: Lokalisation der hysterischen Dauers
 4.) Die Entstehung der hysterischen Stigmata: Recht dunkel, einige Andeutungen.
 
 <!-- id: freud-17-01-0013 -->
-
-<a id="freud-17-01-0013"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->

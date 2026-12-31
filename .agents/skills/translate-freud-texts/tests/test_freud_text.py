@@ -97,7 +97,8 @@ class OriginalTests(unittest.TestCase):
                 quote = note.split("\n\n", 1)[0]
                 self.assertTrue(all(line.startswith(">") for line in quote.splitlines()))
                 for suffix in parts:
-                    self.assertIn(f'<a id="{work.prefix}-{suffix}"></a>', quote)
+                    self.assertIn(f'> <!-- id: {work.prefix}-{suffix} -->', quote)
+                    self.assertNotIn(f'<a id="{work.prefix}-{suffix}"></a>', quote)
                 if group.endswith("0187"):
                     self.assertIn("../../../assets/gw/08-141.png", quote)
                 self.assertEqual(join_notes(logical_notes(raw)), raw)
@@ -211,7 +212,7 @@ class OriginalTests(unittest.TestCase):
         samples = {
             "freud-12-07-0091": '<a href="#freud-12-07-0092">[注1]</a>',
             "freud-12-07-0098": "gw-note-head: freud-12-07-0097",
-            "freud-01-05-0409": '<a id="freud-01-05-0958"></a>',
+            "freud-01-05-0409": '<!-- gw-alias: freud-01-05-0958 -->',
             "freud-07-13-0174": "../../../assets/gw/07-440.png",
             "freud-12-07-0092": "gw-note-anchor: freud-12-07-0091",
             "freud-13-19-0004": "source-language: en",
@@ -250,6 +251,9 @@ class DraftTests(unittest.TestCase):
         self.draft.write_text(text, encoding="utf-8")
 
     def test_no_overwrite_or_false_completion(self):
+        self.assertNotIn('<a id="freud-12-07-', self.old)
+        self.assertIn('> <!-- id: freud-12-07-0098 -->', self.old)
+        self.assertIn('> <!-- gw-type: note -->\n> ' + PENDING, self.old)
         with self.assertRaises(FileExistsError):
             initialize(self.work)
         self.assertEqual(self.old, self.draft.read_text(encoding="utf-8"))

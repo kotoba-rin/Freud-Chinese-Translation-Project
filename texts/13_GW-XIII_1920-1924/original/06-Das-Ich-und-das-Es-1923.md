@@ -14,8 +14,6 @@ GW XIII, 235–289 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-06-0001 -->
 
-<a id="freud-13-06-0001"></a>
-
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 235–289 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 Nachstehende Erörterungen setzen Gedankengänge fort, die in meiner Schrift „Jenseits des Lustprinzips“ 1920[¹](#freud-13-06-0134) begonnen wurden, denen ich persönlich, wie dort erwähnt ist, mit einer gewissen wohlwollenden Neugierde gegenüber stand. Sie nehmen diese Gedanken auf, verknüpfen sie mit verschiedenen Tatsachen der analytischen Beobachtung, suchen aus dieser Vereinigung neue Schlüsse abzuleiten, machen aber keine neuen Anleihen bei der Biologie und stehen darum der Psychoanalyse näher als das „Jenseits“. Sie tragen eher den Charakter einer Synthese als einer Spekulation und scheinen sich ein hohes Ziel gesetzt zu haben. Ich weiß aber, daß sie beim Gröbsten Halt machen, und bin mit dieser Beschränkung recht einverstanden.
 
 <!-- id: freud-13-06-0134 -->
-
-<a id="freud-13-06-0134"></a>
 
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
@@ -39,8 +35,6 @@ Nachstehende Erörterungen setzen Gedankengänge fort, die in meiner Schrift „
 
 <!-- id: freud-13-06-0002 -->
 
-<a id="freud-13-06-0002"></a>
-
 <!-- gw-pages: 237,238 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -49,8 +43,6 @@ Nachstehende Erörterungen setzen Gedankengänge fort, die in meiner Schrift „
 Dabei rühren sie an Dinge, die bisher noch nicht Gegenstand der psychoanalytischen Bearbeitung gewesen sind, und können es nicht vermeiden, manche Theorien zu streifen, die von Nicht-Analytikern oder ehemaligen Analytikern auf ihrem Rückzug von der Analyse aufgestellt wurden. Ich bin sonst immer bereit gewesen, meine Verbindlichkeiten gegen andere Arbeiter anzuerkennen, fühle mich aber in diesem Falle durch keine solche Dankesschuld belastet. Wenn die Psychoanalyse gewisse Dinge bisher nicht gewürdigt hat, so geschah es nie darum, weil sie deren Leistung übersehen hatte oder deren Bedeutung verleugnen wollte, sondern weil sie einen bestimmten Weg verfolgt, der noch nicht so weit geführt hatte. Und endlich, wenn sie dahin gekommen ist, erscheinen ihr auch die Dinge anders als den anderen.
 
 <!-- id: freud-13-06-0135 -->
-
-<a id="freud-13-06-0135"></a>
 
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
@@ -61,8 +53,6 @@ Dabei rühren sie an Dinge, die bisher noch nicht Gegenstand der psychoanalytisc
 
 <!-- id: freud-13-06-0136 -->
 
-<a id="freud-13-06-0136"></a>
-
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -71,8 +61,6 @@ Dabei rühren sie an Dinge, die bisher noch nicht Gegenstand der psychoanalytisc
 ## BEWUSSTSEIN UND UNBEWUSSTES
 
 <!-- id: freud-13-06-0137 -->
-
-<a id="freud-13-06-0137"></a>
 
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
@@ -83,8 +71,6 @@ In diesem einleitenden Abschnitt ist nichts Neues zu sagen und die Wiederholung 
 
 <!-- id: freud-13-06-0004 -->
 
-<a id="freud-13-06-0004"></a>
-
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ In diesem einleitenden Abschnitt ist nichts Neues zu sagen und die Wiederholung 
 Die Unterscheidung des Psychischen in Bewußtes und Unbewußtes ist die Grundvoraussetzung der Psychoanalyse und gibt ihr allein die Möglichkeit, die ebenso häufigen als wichtigen pathologischen Vorgänge im Seelenleben zu verstehen, der Wissenschaft einzuordnen. Nochmals und anders gesagt: die Psychoanalyse kann das Wesen des Psychischen nicht ins Bewußtsein verlegen, sondern muß das Bewußtsein als eine Qualität des Psychischen ansehen, die zu anderen Qualitäten hinzukommen oder wegbleiben mag.
 
 <!-- id: freud-13-06-0005 -->
-
-<a id="freud-13-06-0005"></a>
 
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
@@ -105,8 +89,6 @@ Wenn ich mir vorstellen könnte, daß alle an der Psychologie Interessierten die
 
 <!-- id: freud-13-06-0006 -->
 
-<a id="freud-13-06-0006"></a>
-
 <!-- gw-pages: 240 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -115,8 +97,6 @@ Wenn ich mir vorstellen könnte, daß alle an der Psychologie Interessierten die
 Bewußt sein ist zunächst ein rein deskriptiver Terminus, der sich auf die unmittelbarste und sicherste Wahrnehmung beruft. Die Erfahrung zeigt uns dann, daß ein psychisches Element, zum Beispiel eine Vorstellung, gewöhnlich nicht dauernd bewußt ist. Es ist vielmehr charakteristisch, daß der Zustand des Bewußtseins rasch vorübergeht; die jetzt bewußte Vorstellung ist es im nächsten Moment nicht mehr, allein sie kann es unter gewissen leicht hergestellten Bedingungen wieder werden. Inzwischen war sie, wir wissen nicht was; wir können sagen, sie sei latent gewesen, und meinen dabei, daß sie jederzeit bewußtseinsfähig war. Auch wenn wir sagen, sie sei unbewußt gewesen, haben wir eine korrekte Beschreibung gegeben. Dieses Unbewußt fällt dann mit latent-bewußtseinsfähig zusammen. Die Philosophen würden uns zwar einwerfen: Nein, der Terminus unbewußt hat hier keine Anwendung, solange die Vorstellung im Zustand der Latenz war, war sie überhaupt nichts Psychisches. Würden wir ihnen schon an dieser Stelle widersprechen, so gerieten wir in einen Wortstreit, aus dem sich nichts gewinnen ließe.
 
 <!-- id: freud-13-06-0007 -->
-
-<a id="freud-13-06-0007"></a>
 
 <!-- gw-pages: 240,241 -->
 <!-- gw-status: collated -->
@@ -127,8 +107,6 @@ Wir sind aber zum Terminus oder Begriff des Unbewußten auf einem anderen Weg ge
 
 <!-- id: freud-13-06-0008 -->
 
-<a id="freud-13-06-0008"></a>
-
 <!-- gw-pages: 241,242 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -138,8 +116,6 @@ Unseren Begriff des Unbewußten gewinnen wir also aus der Lehre von der Verdrän
 
 <!-- id: freud-13-06-0009 -->
 
-<a id="freud-13-06-0009"></a>
-
 <!-- gw-pages: 242 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -148,8 +124,6 @@ Unseren Begriff des Unbewußten gewinnen wir also aus der Lehre von der Verdrän
 Nun können wir mit unseren drei Terminis, bw, vbw und ubw, bequem wirtschaften, wenn wir nur nicht vergessen, daß es im deskriptiven Sinne zweierlei Unbewußtes gibt, im dynamischen aber nur eines. Für manche Zwecke der Darstellung kann man diese Unterscheidung vernachlässigen, für andere ist sie natürlich unentbehrlich. Wir haben uns immerhin an diese Zweideutigkeit des Unbewußten ziemlich gewöhnt und sind gut mit ihr ausgekommen. Vermeiden läßt sie sich, soweit ich sehen kann, nicht; die Unterscheidung zwischen Bewußtem und Unbewußtem ist schließlich eine Frage der Wahrnehmung, die mit Ja oder Nein zu beantworten ist, und der Akt der Wahrnehmung selbst gibt keine Auskunft darüber, aus welchem Grund etwas wahrgenommen wird oder nicht wahrgenommen wird. Man darf sich nicht darüber beklagen, daß das Dynamische in der Erscheinung nur einen zweideutigen Ausdruck findet.[²](#freud-13-06-0012)
 
 <!-- id: freud-13-06-0012 -->
-
-<a id="freud-13-06-0012"></a>
 
 <!-- gw-pages: 242 -->
 <!-- gw-status: collated -->
@@ -168,11 +142,9 @@ Nun können wir mit unseren drei Terminis, bw, vbw und ubw, bequem wirtschaften,
 > <!-- gw-note-anchor: freud-13-06-0009 -->
 > <!-- gw-note-head: freud-13-06-0012 -->
 > <!-- gw-type: note -->
-> <a id="freud-13-06-0138"></a>Soweit die Entscheidung in einer solchen entweder von der Konvention oder von Gefühlsmomenten abhängigen Frage durch Argumente beeinflußt werden kann, läßt sich hiezu folgendes bemerken: Der Hinweis auf eine Deutlichkeitsskala der Bewußtheit hat nichts Verbindliches und nicht mehr Beweiskraft als etwa die analogen Sätze: es gibt so viel Abstufungen der Beleuchtung vom grellsten, blendenden Licht bis zum matten Lichtschimmer, folglich gibt es überhaupt keine Dunkelheit. Oder: es gibt verschiedene Grade von Vitalität, folglich gibt es keinen Tod. Diese Sätze mögen ja in einer gewissen Weise sinnreich sein, aber sie sind praktisch verwerflich, wie sich herausstellt, wenn man bestimmte Folgerungen von ihnen ableiten will, zum Beispiel: also braucht man kein Licht anzustecken, oder: also sind alle Organismen unsterblich. Ferner erreicht man durch die Subsumierung des Unmerklichen unter das Bewußte nichts anderes, als daß man sich die einzige unmittelbare Sicherheit verdirbt, die es im Psychischen überhaupt gibt. Ein Bewußtsein, von dem man nichts weiß, scheint mir doch um vieles absurder als ein unbewußtes Seelisches. Endlich ist solche Angleichung des Unbemerkten an das Unbewußte offenbar ohne Rücksicht auf die dynamischen Verhältnisse versucht worden, welche für die psychoanalytische Auffassung maßgebend waren. Denn zwei Tatsachen werden dabei vernachlässigt; erstens, daß es sehr schwierig ist, großer Anstrengung bedarf, um einem solchen Unbemerkten genug Aufmerksamkeit zuzuführen, und zweitens, daß, wenn dies gelungen ist, das vordem Unbemerkte jetzt nicht vom Bewußtsein erkannt wird, sondern oft genug ihm völlig fremd, gegensätzlich erscheint und von ihm schroff abgelehnt wird. Der Rekurs vom Unbewußten auf das wenig Bemerkte und nicht Bemerkte ist also doch nur ein Abkömmling des Vorurteils, dem die Identität des Psychischen mit dem Bewußten ein für allemal feststeht.
+> Soweit die Entscheidung in einer solchen entweder von der Konvention oder von Gefühlsmomenten abhängigen Frage durch Argumente beeinflußt werden kann, läßt sich hiezu folgendes bemerken: Der Hinweis auf eine Deutlichkeitsskala der Bewußtheit hat nichts Verbindliches und nicht mehr Beweiskraft als etwa die analogen Sätze: es gibt so viel Abstufungen der Beleuchtung vom grellsten, blendenden Licht bis zum matten Lichtschimmer, folglich gibt es überhaupt keine Dunkelheit. Oder: es gibt verschiedene Grade von Vitalität, folglich gibt es keinen Tod. Diese Sätze mögen ja in einer gewissen Weise sinnreich sein, aber sie sind praktisch verwerflich, wie sich herausstellt, wenn man bestimmte Folgerungen von ihnen ableiten will, zum Beispiel: also braucht man kein Licht anzustecken, oder: also sind alle Organismen unsterblich. Ferner erreicht man durch die Subsumierung des Unmerklichen unter das Bewußte nichts anderes, als daß man sich die einzige unmittelbare Sicherheit verdirbt, die es im Psychischen überhaupt gibt. Ein Bewußtsein, von dem man nichts weiß, scheint mir doch um vieles absurder als ein unbewußtes Seelisches. Endlich ist solche Angleichung des Unbemerkten an das Unbewußte offenbar ohne Rücksicht auf die dynamischen Verhältnisse versucht worden, welche für die psychoanalytische Auffassung maßgebend waren. Denn zwei Tatsachen werden dabei vernachlässigt; erstens, daß es sehr schwierig ist, großer Anstrengung bedarf, um einem solchen Unbemerkten genug Aufmerksamkeit zuzuführen, und zweitens, daß, wenn dies gelungen ist, das vordem Unbemerkte jetzt nicht vom Bewußtsein erkannt wird, sondern oft genug ihm völlig fremd, gegensätzlich erscheint und von ihm schroff abgelehnt wird. Der Rekurs vom Unbewußten auf das wenig Bemerkte und nicht Bemerkte ist also doch nur ein Abkömmling des Vorurteils, dem die Identität des Psychischen mit dem Bewußten ein für allemal feststeht.
 
 <!-- id: freud-13-06-0010 -->
-
-<a id="freud-13-06-0010"></a>
 
 <!-- gw-pages: 243,244 -->
 <!-- gw-status: collated -->
@@ -182,8 +154,6 @@ Nun können wir mit unseren drei Terminis, bw, vbw und ubw, bequem wirtschaften,
 Im weiteren Verlauf der psychoanalytischen Arbeit stellt sich aber heraus, daß auch diese Unterscheidungen unzulänglich, praktisch insuffizient sind. Unter den Situationen, die das zeigen, sei folgende als die entscheidende hervorgehoben. Wir haben uns die Vorstellung von einer zusammenhängenden Organisation der seelischen Vorgänge in einer Person gebildet und heißen diese das Ich derselben. An diesem Ich hängt das Bewußtsein, es beherrscht die Zugänge zur Motilität, das ist: zur Abfuhr der-Erregungen in die Außenwelt; es ist diejenige seelische Instanz, welche eine Kontrolle über all ihre Partialvorgänge ausübt, welche zur Nachtzeit schlafen geht und dann immer noch die Traumzensur handhabt. Von diesem Ich gehen auch die Verdrängungen aus, durch welche gewisse seelische Strebungen nicht nur vom Bewußtsein, sondern auch von den anderen Arten der Geltung und Betätigung ausgeschlossen werden sollen. Dies durch die Verdrängung Beseitigte stellt sich in der Analyse dem Ich gegenüber, und es wird der Analyse die Aufgabe gestellt, die Widerstände aufzuheben, die das Ich gegen die Beschäftigung mit dem Verdrängten äußert. Nun machen wir während der Analyse die Beobachtung, daß der Kranke in Schwierigkeiten gerät, wenn wir ihm gewisse Aufgaben stellen; seine Assoziationen versagen, wenn sie sich dem Verdrängten annähern sollen. Wir sagen ihm dann, er stehe unter der Herrschaft eines Widerstandes, aber er weiß nichts davon und selbst, wenn er aus seinen Unlustgefühlen erraten sollte, daß jetzt ein Widerstand in ihm wirkt, so weiß er ihn nicht zu benennen und anzugeben. Da aber dieser Widerstand sicherlich von seinem Ich ausgeht und diesem angehört, so stehen wir vor einer unvorhergesehenen Situation. Wir haben im Ich selbst etwas gefunden, was auch unbewußt ist, sich gerade so benimmt wie das Verdrängte, das heißt starke Wirkungen äußert, ohne selbst bewußt zu werden, und zu dessen Bewußtmachung es einer besonderen Arbeit bedarf. Die Folge dieser Erfahrung für die analytische Praxis ist, daß wir in unendlich viele Undeutlichkeiten und Schwierigkeiten geraten, wenn wir an unserer gewohnten Ausdrucksweise festhalten und zum Beispiel die Neurose auf einen Konflikt zwischen dem Bewußten und dem Unbewußten zurückführen wollen. Wir müssen für diesen Gegensatz aus unserer Einsicht in die strukturellen Verhältnisse des Seelenlebens einen anderen einsetzen: den zwischen dem zusammenhängenden Ich und dem von ihm abgespaltenen Verdrängten.[³](#freud-13-06-0139)
 
 <!-- id: freud-13-06-0139 -->
-
-<a id="freud-13-06-0139"></a>
 
 <!-- gw-pages: 244 -->
 <!-- gw-status: collated -->
@@ -197,8 +167,6 @@ Im weiteren Verlauf der psychoanalytischen Arbeit stellt sich aber heraus, daß 
 
 <!-- id: freud-13-06-0011 -->
 
-<a id="freud-13-06-0011"></a>
-
 <!-- gw-pages: 244,245 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -207,8 +175,6 @@ Im weiteren Verlauf der psychoanalytischen Arbeit stellt sich aber heraus, daß 
 Die Folgen für unsere Auffassung des Unbewußten sind aber noch bedeutsamer. Die dynamische Betrachtung hatte uns die erste Korrektur gebracht, die strukturelle Einsicht bringt uns die zweite. Wir erkennen, daß das Ubw nicht mit dem Verdrängten zusammenfällt; es bleibt richtig, daß alles Verdrängte ubw ist, aber nicht alles Ubw ist auch verdrängt. Auch ein Teil des Ichs, ein Gott weiß wie wichtiger Teil des Ichs, kann ubw sein, ist sicherlich ubw. Und dies Ubw des Ichs ist nicht latent im Sinne des Vbw, sonst dürfte es nicht aktiviert werden, ohne bw zu werden, und seine Bewußtmachung dürfte nicht so große Schwierigkeiten bereiten. Wenn wir uns so vor der Nötigung sehen, ein drittes, nicht verdrängtes Ubw aufzustellen, so müssen wir zugestehen, daß der Charakter des Unbewußtseins für uns an Bedeutung verliert. Er wird zu einer vieldeutigen Qualität, die nicht die weitgehenden und ausschließenden Folgerungen gestattet, für welche wir ihn gerne verwertet hätten. Doch müssen wir uns hüten, ihn zu vernachlässigen, denn schließlich ist die Eigenschaft bewußt oder nicht die einzige Leuchte im Dunkel der Tiefenpsychologie.
 
 <!-- id: freud-13-06-0140 -->
-
-<a id="freud-13-06-0140"></a>
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
@@ -219,8 +185,6 @@ Die Folgen für unsere Auffassung des Unbewußten sind aber noch bedeutsamer. Di
 
 <!-- id: freud-13-06-0015 -->
 
-<a id="freud-13-06-0015"></a>
-
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -229,8 +193,6 @@ Die Folgen für unsere Auffassung des Unbewußten sind aber noch bedeutsamer. Di
 ## DAS ICH UND DAS ES
 
 <!-- id: freud-13-06-0016 -->
-
-<a id="freud-13-06-0016"></a>
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
@@ -241,8 +203,6 @@ Die pathologische Forschung hat unser Interesse allzu ausschließlich auf das Ve
 
 <!-- id: freud-13-06-0017 -->
 
-<a id="freud-13-06-0017"></a>
-
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -252,8 +212,6 @@ Nun ist all unser Wissen immer an das Bewußtsein gebunden. Auch das Ubw können
 
 <!-- id: freud-13-06-0018 -->
 
-<a id="freud-13-06-0018"></a>
-
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -262,8 +220,6 @@ Nun ist all unser Wissen immer an das Bewußtsein gebunden. Auch das Ubw können
 Wir wissen schon, wo wir hiefür anzuknüpfen haben. Wir haben gesagt, das Bewußtsein ist die Oberfläche des seelischen Apparates, das heißt wir haben es einem System als Funktion zugeschrieben, welches räumlich das erste von der Außenwelt her ist. Räumlich übrigens nicht nur im Sinne der Funktion, sondern diesmal auch im Sinne der anatomischen Zergliederung.[⁴](#freud-13-06-0141) Auch unser Forschen muß diese wahrnehmende Oberfläche zum Ausgang nehmen.
 
 <!-- id: freud-13-06-0141 -->
-
-<a id="freud-13-06-0141"></a>
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
@@ -277,8 +233,6 @@ Wir wissen schon, wo wir hiefür anzuknüpfen haben. Wir haben gesagt, das Bewu�
 
 <!-- id: freud-13-06-0019 -->
 
-<a id="freud-13-06-0019"></a>
-
 <!-- gw-pages: 246,247 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -288,8 +242,6 @@ Von vornherein bw sind alle Wahrnehmungen, die von außen herankommen (Sinneswah
 
 <!-- id: freud-13-06-0020 -->
 
-<a id="freud-13-06-0020"></a>
-
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -298,8 +250,6 @@ Von vornherein bw sind alle Wahrnehmungen, die von außen herankommen (Sinneswah
 An einer anderen Stelle[⁵](#freud-13-06-0144) habe ich schon die Annahme gemacht, daß der wirkliche Unterschied einer ubw von einer vbw Vorstellung (einem Gedanken) darin besteht, daß die erstere sich an irgendwelchem Material, das unerkannt bleibt, vollzieht, während bei der letzteren (der vbw) die Verbindung mit Wortvorstellungen hinzukommt. Hier ist zuerst der Versuch gemacht, für die beiden Systeme Vbw und Ubw Kennzeichen anzugeben, die anders sind als die Beziehung zum Bewußtsein. Die Frage: Wie wird etwas bewußt? lautet also zweckmäßiger: Wie wird etwas vorbewußt? Und die Antwort wäre: durch Verbindung mit den entsprechenden Wortvorstellungen.
 
 <!-- id: freud-13-06-0144 -->
-
-<a id="freud-13-06-0144"></a>
 
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
@@ -313,8 +263,6 @@ An einer anderen Stelle[⁵](#freud-13-06-0144) habe ich schon die Annahme gemac
 
 <!-- id: freud-13-06-0021 -->
 
-<a id="freud-13-06-0021"></a>
-
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -323,8 +271,6 @@ An einer anderen Stelle[⁵](#freud-13-06-0144) habe ich schon die Annahme gemac
 Diese Wortvorstellungen sind Erinnerungsreste, sie waren einmal Wahrnehmungen und können wie alle Erinnerungsreste wieder bewußt werden. Ehe wir noch weiter von ihrer Natur handeln, dämmert uns wie eine neue Einsicht auf: bewußt werden kann nur das, was schon einmal bw Wahrnehmung war, und was außer Gefühlen von innen her bewußt werden will, muß versuchen, sich in äußere Wahrnehmungen umzusetzen. Dies wird mittels der Erinnerungsspuren möglich.
 
 <!-- id: freud-13-06-0022 -->
-
-<a id="freud-13-06-0022"></a>
 
 <!-- gw-pages: 247,248 -->
 <!-- gw-status: collated -->
@@ -335,8 +281,6 @@ Die Erinnerungsreste denken wir uns in Systemen enthalten, welche unmittelbar an
 
 <!-- id: freud-13-06-0145 -->
 
-<a id="freud-13-06-0145"></a>
-
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -345,8 +289,6 @@ Die Erinnerungsreste denken wir uns in Systemen enthalten, welche unmittelbar an
 Die Wortreste stammen wesentlich von akustischen Wahrnehmungen ab, so daß hiedurch gleichsam ein besonderer Sinnesursprung für das System Vbw gegeben ist. Die visuellen Bestandteile der Wortvorstellung kann man als sekundär, durch Lesen erworben, zunächst vernachlässigen und ebenso die Bewegungsbilder des Wortes, die außer bei Taubstummen die Rolle von unterstützenden Zeichen spielen. Das Wort ist doch eigentlich der Erinnerungsrest des gehörten Wortes.
 
 <!-- id: freud-13-06-0023 -->
-
-<a id="freud-13-06-0023"></a>
 
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
@@ -357,8 +299,6 @@ Es darf uns nicht beifallen, etwa der Vereinfachung zuliebe, die Bedeutung der o
 
 <!-- id: freud-13-06-0024 -->
 
-<a id="freud-13-06-0024"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -367,8 +307,6 @@ Es darf uns nicht beifallen, etwa der Vereinfachung zuliebe, die Bedeutung der o
 Wenn also, um zu unserem Argument zurückzukehren, dies der Weg ist, wie etwas an sich Unbewußtes vorbewußt wird, so ist die Frage, wie machen wir etwas Verdrängtes (vor)bewußt, zu beantworten: indem wir solche vbw Mittelglieder durch die analytische Arbeit herstellen. Das Bewußtsein verbleibt also an seiner Stelle, aber auch das Ubw ist nicht etwa zum Bw aufgestiegen.
 
 <!-- id: freud-13-06-0025 -->
-
-<a id="freud-13-06-0025"></a>
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
@@ -379,8 +317,6 @@ Während die Beziehung der äußeren Wahrnehmung zum Ich ganz offenkundig ist, f
 
 <!-- id: freud-13-06-0026 -->
 
-<a id="freud-13-06-0026"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -389,8 +325,6 @@ Während die Beziehung der äußeren Wahrnehmung zum Ich ganz offenkundig ist, f
 Die innere Wahrnehmung ergibt Empfindungen von Vorgängen aus den verschiedensten, gewiß auch tiefsten Schichten des seelischen Apparates. Sie sind schlecht gekannt, als ihr bestes Muster können noch die der Lust-Unlustreihe gelten. Sie sind ursprünglicher, elementarer als die von außen stammenden, können noch in Zuständen getrübten Bewußtseins zustande kommen. Über ihre größere ökonomische Bedeutung und deren metapsychologische Begründung habe ich mich an anderer Stelle geäußert. Diese Empfindungen sind multilokulär wie die äußeren Wahrnehmungen, können gleichzeitig von verschiedenen Stellen kommen und dabei verschiedene, auch entgegengesetzte Qualitäten haben.
 
 <!-- id: freud-13-06-0027 -->
-
-<a id="freud-13-06-0027"></a>
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
@@ -401,8 +335,6 @@ Die Empfindungen mit Lustcharakter haben nichts Drängendes an sich, dagegen im 
 
 <!-- id: freud-13-06-0028 -->
 
-<a id="freud-13-06-0028"></a>
-
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -411,8 +343,6 @@ Die Empfindungen mit Lustcharakter haben nichts Drängendes an sich, dagegen im 
 Die klinische Erfahrung entscheidet für das letztere. Sie zeigt, daß dies Andere sich verhält wie eine verdrängte Regung. Es kann treibende Kräfte entfalten, ohne daß das Ich den Zwang bemerkt. Erst Widerstand gegen den Zwang, Aufhalten der Abfuhrreaktion macht dieses Andere sofort als Unlust bewußt. Ebenso wie Bedürfnisspannungen, kann auch der Schmerz unbewußt bleiben, dies Mittelding zwischen äußerer und innerer Wahrnehmung, der sich wie eine innere Wahrnehmung verhält, auch wo er aus der Außenwelt stammt. Es bleibt also richtig, daß auch Empfindungen und Gefühle nur durch Anlangen an das System W bewußt werden; ist die Fortleitung gesperrt, so kommen sie nicht als Empfindungen zustande, obwohl das ihnen entsprechende Andere im Erregungsablauf dasselbe ist. Abgekürzter, nicht ganz korrekter Weise sprechen wir dann von unbewußten Empfindungen, halten die Analogie mit unbewußten Vorstellungen fest, die nicht ganz gerechtfertigt ist. Der Unterschied ist nämlich, daß für die ubw Vorstellung erst Verbindungsglieder geschaffen werden müssen, um sie zum Bw zu bringen, während dies für die Empfindungen, die sich direkt fortleiten, entfällt. Mit anderen Worten: die Unterscheidung von Bw und Vbw hat für die Empfindungen keinen Sinn, das Vbw fällt hier aus, Empfindungen sind entweder bewußt oder unbewußt. Auch wenn sie an Wortvorstellungen gebunden werden, danken sie nicht diesen ihr Bewußtwerden, sondern sie werden es direkt.
 
 <!-- id: freud-13-06-0029 -->
-
-<a id="freud-13-06-0029"></a>
 
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
@@ -423,8 +353,6 @@ Die Rolle der Wortvorstellungen wird nun vollends klar. Durch ihre Vermittlung w
 
 <!-- id: freud-13-06-0030 -->
 
-<a id="freud-13-06-0030"></a>
-
 <!-- gw-pages: 250,251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -434,8 +362,6 @@ Nach dieser Klärung der Beziehungen zwischen äußerer und innerer Wahrnehmung 
 
 <!-- id: freud-13-06-0031 -->
 
-<a id="freud-13-06-0031"></a>
-
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -444,8 +370,6 @@ Nach dieser Klärung der Beziehungen zwischen äußerer und innerer Wahrnehmung 
 Nun meine ich, wir werden großen Vorteil “davon haben, wenn wir der Anregung eines Autors folgen, der vergebens aus persönlichen Motiven beteuert, er habe mit der gestrengen, hohen Wissenschaft nichts zu tun. Ich meine G. Groddeck, der immer wieder betont, daß das, was wir unser Ich heißen, sich im Leben wesentlich passiv verhält, daß wir nach seinem Ausdruck „gelebt“ werden von unbekannten, unbeherrschbaren Mächten.[⁶](#freud-13-06-0149) Wir haben alle dieselben Eindrücke empfangen, wenngleich sie uns nicht bis zum Ausschluß aller anderen überwältigt haben, und verzagen nicht daran, der Einsicht Groddecks ihre Stelle in dem Gefüge der Wissenschaft anzuweisen. Ich schlage vor, ihr Rechnung zu tragen, indem wir das vom System W ausgehende Wesen, das zunächst vbw ist, das Ich heißen, das andere Psychische aber, in welches es sich fortsetzt, und das sich wie ubw verhält, nach Groddecks Gebrauch das Es.[⁷](#freud-13-06-0150)
 
 <!-- id: freud-13-06-0149 -->
-
-<a id="freud-13-06-0149"></a>
 
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
@@ -459,8 +383,6 @@ Nun meine ich, wir werden großen Vorteil “davon haben, wenn wir der Anregung 
 
 <!-- id: freud-13-06-0150 -->
 
-<a id="freud-13-06-0150"></a>
-
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -473,8 +395,6 @@ Nun meine ich, wir werden großen Vorteil “davon haben, wenn wir der Anregung 
 
 <!-- id: freud-13-06-0032 -->
 
-<a id="freud-13-06-0032"></a>
-
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -483,8 +403,6 @@ Nun meine ich, wir werden großen Vorteil “davon haben, wenn wir der Anregung 
 Wir werden bald sehen, ob wir aus dieser Auffassung Nutzen für Beschreibung und Verständnis ziehen können. Ein Individuum ist nun für uns ein psychisches Es, unerkannt und unbewußt, diesem sitzt das Ich oberflächlich auf, aus dem W-System als Kern entwickelt. Streben wir nach graphischer Darstellung, so werden wir hinzufügen, das Ich umhüllt das Es nicht ganz, sondern nur insoweit das System W dessen Oberfläche bildet, also etwa so wie die Keimscheibe dem Ei aufsitzt. Das Ich ist vom Es nicht scharf getrennt, es fließt nach unten hin mit ihm zusammen.
 
 <!-- id: freud-13-06-0033 -->
-
-<a id="freud-13-06-0033"></a>
 
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
@@ -500,8 +418,6 @@ Das Ich und das Es · GW XIII, 252
 
 <!-- id: freud-13-06-0034 -->
 
-<a id="freud-13-06-0034"></a>
-
 <!-- gw-pages: 252,253 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -510,8 +426,6 @@ Das Ich und das Es · GW XIII, 252
 Es ist leicht einzusehen, das Ich ist der durch den direkten Einfluß der Außenwelt unter Vermittlung von W-Bw veränderte Teil des Es, gewissermaßen eine Fortsetzung der Oberflächendifferenzierung. Es bemüht sich auch, den Einfluß der Außenwelt auf das Es und seine Absichten zur Geltung zu bringen, ist bestrebt, das Realitätsprinzip an die Stelle des Lustprinzips zu setzen, welches im Es uneingeschränkt regiert. Die Wahrnehmung spielt für das Ich die Rolle, welche im Es dem Trieb zufällt. Das Ich repräsentiert, was man Vernunft und Besonnenheit nennen kann, im Gegensatz zum Es, welches die Leidenschaften enthält. Dies alles deckt sich mit allbekannten populären Unterscheidungen, ist aber auch nur als durchschnittlich oder ideell richtig zu verstehen.
 
 <!-- id: freud-13-06-0035 -->
-
-<a id="freud-13-06-0035"></a>
 
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
@@ -522,8 +436,6 @@ Die funktionelle Wichtigkeit des Ichs kommt darin zum Ausdruck, daß ihm normale
 
 <!-- id: freud-13-06-0036 -->
 
-<a id="freud-13-06-0036"></a>
-
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -532,8 +444,6 @@ Die funktionelle Wichtigkeit des Ichs kommt darin zum Ausdruck, daß ihm normale
 Auf die Entstehung des Ichs und seine Absonderung vom Es scheint noch ein anderes Moment als der Einfluß des Systems W hingewirkt zu haben. Der eigene Körper und vor allem die Oberfläche desselben ist ein Ort, von dem gleichzeitig äußere und innere Wahrnehmungen ausgehen können. Er wird wie ein anderes Objekt gesehen, ergibt aber dem Getast zweierlei Empfindungen, von denen die eine einer inneren Wahrnehmung gleichkommen kann. Es ist in der Psychophysiologie hinreichend erörtert worden, auf welche Weise sich der eigene Körper aus der Wahrnehmungswelt heraushebt. Auch der Schmerz scheint dabei eine Rolle zu spielen und die Art, wie man bei schmerzhaften Erkrankungen eine neue Kenntnis seiner Organe erwirbt, ist vielleicht vorbildlich für die Art, wie man überhaupt zur Vorstellung seines eigenen Körpers kommt.
 
 <!-- id: freud-13-06-0037 -->
-
-<a id="freud-13-06-0037"></a>
 
 <!-- gw-pages: 253,254 -->
 <!-- gw-status: collated -->
@@ -544,8 +454,6 @@ Das Ich ist vor allem ein körperliches, es ist nicht nur ein Oberflächenwesen,
 
 <!-- id: freud-13-06-0038 -->
 
-<a id="freud-13-06-0038"></a>
-
 <!-- gw-pages: 254 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -554,8 +462,6 @@ Das Ich ist vor allem ein körperliches, es ist nicht nur ein Oberflächenwesen,
 Das Verhältnis des Ichs zum Bewußtsein ist wiederholt gewürdigt worden, doch sind hier einige wichtige Tatsachen neu zu beschreiben. Gewöhnt, den Gesichtspunkt einer sozialen oder ethischen Wertung überallhin mitzunehmen, sind wir nicht überrascht zu hören, daß das Treiben der niedrigen Leidenschaften im Unbewußten vor sich geht, erwarten aber, daß die seelischen Funktionen um so leichter sicheren Zugang zum Bewußtsein finden, je höher sie in dieser Wertung angesetzt sind. Hier enttäuscht uns aber die psychoanalytische Erfahrung. Wir haben einerseits Belege dafür, daß selbst feine und schwierige intellektuelle Arbeit, die sonst angestrengtes Nachdenken erfordert, auch vorbewußt geleistet werden kann, ohne zum Bewußtsein zu kommen. Diese Fälle sind ganz unzweifelhaft, sie ereignen sich zum Beispiel im Schlafzustand und äußern sich darin, daß eine Person unmittelbar nach dem Erwachen die Lösung eines schwierigen mathematischen oder anderen Problems weiß, um das sie sich am Tage vorher vergeblich bemüht hatte.[⁸](#freud-13-06-0152)
 
 <!-- id: freud-13-06-0152 -->
-
-<a id="freud-13-06-0152"></a>
 
 <!-- gw-pages: 254 -->
 <!-- gw-status: collated -->
@@ -569,8 +475,6 @@ Das Verhältnis des Ichs zum Bewußtsein ist wiederholt gewürdigt worden, doch 
 
 <!-- id: freud-13-06-0039 -->
 
-<a id="freud-13-06-0039"></a>
-
 <!-- gw-pages: 254,255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -579,8 +483,6 @@ Das Verhältnis des Ichs zum Bewußtsein ist wiederholt gewürdigt worden, doch 
 Weit befremdender ist aber eine andere Erfahrung. Wir lernen in unseren Analysen, daß es Personen gibt, bei denen die Selbstkritik und das Gewissen, also überaus hochgewertete seelische Leistungen, unbewußt sind und als unbewußt die wichtigsten Wirkungen äußern; das Unbewußtbleiben des Widerstandes in der Analyse ist also keineswegs die einzige Situation dieser Art. Die neue Erfahrung aber, die uns nötigt, trotz unserer besseren kritischen Einsicht, von einem unbewußten Schuldgefühl zu reden, verwirrt uns weit mehr und gibt uns neue Rätsel auf, besonders wenn wir allmählich erraten, daß ein solches unbewußtes Schuldgefühl bei einer großen Anzahl von Neurosen eine ökonomisch entscheidende Rolle spielt und der Heilung die stärksten Hindernisse in den Weg legt. Wollen wir zu unserer Wertskala zurückkehren, so müssen wir sagen: Nicht nur das Tiefste, auch das Höchste am Ich kann unbewußt sein. Es ist, als würde uns auf diese Weise demonstriert, was wir vorhin vom bewußten Ich ausgesagt haben, es sei vor allem ein Körper-Ich.
 
 <!-- id: freud-13-06-0153 -->
-
-<a id="freud-13-06-0153"></a>
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
@@ -591,8 +493,6 @@ Weit befremdender ist aber eine andere Erfahrung. Wir lernen in unseren Analysen
 
 <!-- id: freud-13-06-0044 -->
 
-<a id="freud-13-06-0044"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 51 -->
@@ -601,8 +501,6 @@ Weit befremdender ist aber eine andere Erfahrung. Wir lernen in unseren Analysen
 ## DAS ICH UND DAS ÜBER-ICH (ICHIDEAL)
 
 <!-- id: freud-13-06-0045 -->
-
-<a id="freud-13-06-0045"></a>
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
@@ -613,8 +511,6 @@ Wäre das Ich nur der durch den Einfluß des Wahrnehmungssystems modifizierte An
 
 <!-- id: freud-13-06-0046 -->
 
-<a id="freud-13-06-0046"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -623,8 +519,6 @@ Wäre das Ich nur der durch den Einfluß des Wahrnehmungssystems modifizierte An
 Die Motive, die uns bewogen haben, eine Stufe im Ich anzunehmen, eine Differenzierung innerhalb des Ichs, die Ich-Ideal oder Über-Ich zu nennen ist, sind an anderen Orten auseinandergesetzt worden.[⁹](#freud-13-06-0154) Sie bestehen zu Recht.[¹⁰](#freud-13-06-0155) Daß dieses Stück des Ichs eine weniger feste Beziehung zum Bewußtsein hat, ist die Neuheit, die nach Erklärung verlangt.
 
 <!-- id: freud-13-06-0154 -->
-
-<a id="freud-13-06-0154"></a>
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
@@ -638,8 +532,6 @@ Die Motive, die uns bewogen haben, eine Stufe im Ich anzunehmen, eine Differenzi
 
 <!-- id: freud-13-06-0155 -->
 
-<a id="freud-13-06-0155"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
@@ -652,8 +544,6 @@ Die Motive, die uns bewogen haben, eine Stufe im Ich anzunehmen, eine Differenzi
 
 <!-- id: freud-13-06-0047 -->
 
-<a id="freud-13-06-0047"></a>
-
 <!-- gw-pages: 256,257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
@@ -662,8 +552,6 @@ Die Motive, die uns bewogen haben, eine Stufe im Ich anzunehmen, eine Differenzi
 Wir müssen hier etwas weiter ausgreifen. Es war uns gelungen, das schmerzhafte Leiden der Melancholie durch die Annahme aufzuklären, daß ein verlorenes Objekt im Ich wieder aufgerichtet, also eine Objektbesetzung durch eine Identifizierung abgelöst wird.[¹¹](#freud-13-06-0156) Damals erkannten wir aber noch nicht die ganze Bedeutung dieses Vorganges und wußten nicht, wie häufig und typisch er ist. Wir haben seither verstanden, daß solche Ersetzung einen großen Anteil an der Gestaltung des Ichs hat und wesentlich dazu beiträgt, das herzustellen, was man seinen Charakter heißt.
 
 <!-- id: freud-13-06-0156 -->
-
-<a id="freud-13-06-0156"></a>
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
@@ -677,8 +565,6 @@ Wir müssen hier etwas weiter ausgreifen. Es war uns gelungen, das schmerzhafte 
 
 <!-- id: freud-13-06-0157 -->
 
-<a id="freud-13-06-0157"></a>
-
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
@@ -687,8 +573,6 @@ Wir müssen hier etwas weiter ausgreifen. Es war uns gelungen, das schmerzhafte 
 Uranfänglich in der primitiven oralen Phase des Individuums sind Objektbesetzung und Identifizierung wohl nicht von einander zu unterscheiden. Späterhin kann man nur annehmen, daß die Objektbesetzungen vom Es ausgehen, welches die erotischen Strebungen als Bedürfnisse empfindet. Das anfangs noch schwächliche Ich erhält von den Objektbesetzungen Kenntnis, läßt sie sich gefallen oder sucht sie durch den Prozeß der Verdrängung abzuwehren.[¹²](#freud-13-06-0158)
 
 <!-- id: freud-13-06-0158 -->
-
-<a id="freud-13-06-0158"></a>
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
@@ -702,8 +586,6 @@ Uranfänglich in der primitiven oralen Phase des Individuums sind Objektbesetzun
 
 <!-- id: freud-13-06-0048 -->
 
-<a id="freud-13-06-0048"></a>
-
 <!-- gw-pages: 257,258 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
@@ -712,8 +594,6 @@ Uranfänglich in der primitiven oralen Phase des Individuums sind Objektbesetzun
 Soll oder muß ein solches Sexualobjekt aufgegeben werden, so tritt dafür nicht selten die Ichveränderung auf, die man als Aufrichtung des Objekts im Ich wie bei der Melancholie beschreiben muß; die näheren Verhältnisse dieser Ersetzung sind uns noch nicht bekannt. Vielleicht erleichtert oder ermöglicht das Ich durch diese Introjektion, die eine Art von Regression zum Mechanismus der oralen Phase ist, das Aufgeben des Objekts. Vielleicht ist diese Identifizierung überhaupt die Bedingung, unter der das Es seine Objekte aufgibt. Jedenfalls ist der Vorgang zumal in frühen Entwicklungsphasen ein sehr häufiger und kann die Auffassung ermöglichen, daß der Charakter des Ichs ein Niederschlag der aufgegebenen Objektbesetzungen ist, die Geschichte dieser Objektwahlen enthält. Es ist natürlich von vorne herein eine Skala der Resistenzfähigkeit zuzugeben, inwieweit der Charakter einer Person diese Einflüsse aus der Geschichte der erotischen Objektwahlen abwehrt oder annimmt. Bei Frauen, die viel Liebeserfahrungen gehabt haben, glaubt man, die Rückstände ihrer Objektbesetzungen in ihren Charakterzügen leicht nachweisen zu können. Auch eine Gleichzeitigkeit von Objektbesetzung und Identifizierung, also eine Charakterveränderung, ehe das Objekt aufgegeben worden ist, kommt in Betracht. In diesem Fall könnte die Charakterveränderung die Objektbeziehung überleben und sie in gewissem Sinne konservieren.
 
 <!-- id: freud-13-06-0049 -->
-
-<a id="freud-13-06-0049"></a>
 
 <!-- gw-pages: 258 -->
 <!-- gw-status: collated -->
@@ -724,8 +604,6 @@ Ein anderer Gesichtspunkt besagt, daß diese Umsetzung einer erotischen Objektwa
 
 <!-- id: freud-13-06-0050 -->
 
-<a id="freud-13-06-0050"></a>
-
 <!-- gw-pages: 258 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
@@ -734,8 +612,6 @@ Ein anderer Gesichtspunkt besagt, daß diese Umsetzung einer erotischen Objektwa
 Die Umsetzung von Objektlibido in narzißtische Libido, die hier vor sich geht, bringt offenbar ein Aufgeben der Sexualziele, eine Desexualisierung mit sich, also eine Art von Sublimierung. Ja, es entsteht die eingehender Behandlung würdige Frage, ob dies nicht der allgemeine Weg zur Sublimierung ist, ob nicht alle Sublimierung durch die Vermittlung des Ichs vor sich geht, welches zunächst die sexuelle Objektlibido in narzißtische verwandelt, um ihr dann vielleicht ein anderes Ziel zu setzen.[¹³](#freud-13-06-0159) Ob diese Verwandlung nicht auch andere Triebschicksale zur Folge haben kann, zum Beispiel eine Entmischung der verschiedenen mit einander verschmolzenen Triebe herbeizuführen, wird uns noch später beschäftigen.
 
 <!-- id: freud-13-06-0159 -->
-
-<a id="freud-13-06-0159"></a>
 
 <!-- gw-pages: 258 -->
 <!-- gw-status: collated -->
@@ -749,8 +625,6 @@ Die Umsetzung von Objektlibido in narzißtische Libido, die hier vor sich geht, 
 
 <!-- id: freud-13-06-0051 -->
 
-<a id="freud-13-06-0051"></a>
-
 <!-- gw-pages: 258,259 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 64 -->
@@ -760,8 +634,6 @@ Es ist eine Abschweifung von unserem Ziel und doch nicht zu vermeiden, daß wir 
 
 <!-- id: freud-13-06-0052 -->
 
-<a id="freud-13-06-0052"></a>
-
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
@@ -770,8 +642,6 @@ Es ist eine Abschweifung von unserem Ziel und doch nicht zu vermeiden, daß wir 
 Wie immer sich aber die spätere Resistenz des Charakters gegen die Einflüsse aufgegebener Objektbesetzungen gestalten mag, die Wirkungen der ersten, im frühesten Alter erfolgten Identifizierungen werden allgemeine und nachhaltige sein. Dies führt uns zur Entstehung des Ichideals zurück, denn hinter ihm verbirgt sich die erste und bedeutsamste Identifizierung des Individuums, die mit dem Vater der persönlichen Vorzeit.[¹⁴](#freud-13-06-0160) Diese scheint zunächst nicht Erfolg oder Ausgang einer Objektbesetzung zu sein, sie ist eine direkte und unmittelbare und frühzeitiger als jede Objektbesetzung. Aber die Objektwahlen, die der ersten Sexualperiode angehören und Vater und Mutter betreffen, scheinen beim normalen Ablauf den Ausgang in solche Identifizierung zu nehmen und somit die primäre Identifizierung zu verstärken.
 
 <!-- id: freud-13-06-0160 -->
-
-<a id="freud-13-06-0160"></a>
 
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
@@ -785,8 +655,6 @@ Wie immer sich aber die spätere Resistenz des Charakters gegen die Einflüsse a
 
 <!-- id: freud-13-06-0053 -->
 
-<a id="freud-13-06-0053"></a>
-
 <!-- gw-pages: 259,260 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
@@ -796,8 +664,6 @@ Immerhin sind diese Beziehungen so kompliziert, daß es notwendig wird, sie eing
 
 <!-- id: freud-13-06-0054 -->
 
-<a id="freud-13-06-0054"></a>
-
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 68 -->
@@ -806,8 +672,6 @@ Immerhin sind diese Beziehungen so kompliziert, daß es notwendig wird, sie eing
 Der vereinfachte Fall gestaltet sich für das männliche Kind in folgender Weise: Ganz frühzeitig entwickelt es für die Mutter eine Objektbesetzung, die von der Mutterbrust ihren Ausgang nimmt und das vorbildliche Beispiel einer Objektwahl nach dem Anlehnungstypus zeigt; des Vaters bemächtigt sich der Knabe durch Identifizierung. Die beiden Beziehungen gehen eine Weile nebeneinander her, bis durch die Verstärkung der sexuellen Wünsche nach der Mutter und die Wahrnehmung, daß der Vater diesen Wünschen ein Hindernis ist, der Ödipuskomplex entsteht.[¹⁵](#freud-13-06-0161) Die Vateridentifizierung nimmt nun eine feindselige Tönung an, sie wendet sich zum Wunsch, den Vater zu beseitigen, um ihn bei der Mutter zu ersetzen. Von da an ist das Verhältnis zum Vater ambivalent; es scheint, als ob die in der Identifizierung von Anfang an enthaltene Ambivalenz manifest geworden wäre. Die ambivalente Einstellung zum Vater und die nur zärtliche Objektstrebung nach der Mutter beschreiben für den Knaben den Inhalt des einfachen, positiven Ödipuskomplexes.
 
 <!-- id: freud-13-06-0161 -->
-
-<a id="freud-13-06-0161"></a>
 
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
@@ -821,8 +685,6 @@ Der vereinfachte Fall gestaltet sich für das männliche Kind in folgender Weise
 
 <!-- id: freud-13-06-0055 -->
 
-<a id="freud-13-06-0055"></a>
-
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 70 -->
@@ -831,8 +693,6 @@ Der vereinfachte Fall gestaltet sich für das männliche Kind in folgender Weise
 Bei der Zertrümmerung des Ödipuskomplexes muß die Objektbesetzung der Mutter aufgegeben werden. An ihre Stelle kann zweierlei treten, entweder eine Identifizierung mit der Mutter oder eine Verstärkung der Vateridentifizierung. Den letzteren Ausgang pflegen wir als den normaleren anzusehen, er gestattet es, die zärtliche Beziehung zur Mutter in gewissem Maße festzuhalten. Durch den Untergang des Ödipuskomplexes hätte so die Männlichkeit im Charakter des Knaben eine Festigung erfahren. In ganz analoger Weise kann die Ödipuseinstellung des kleinen Mädchens in eine Verstärkung ihrer Mutteridentifizierung (oder in die Herstellung einer solchen) auslaufen, die den weiblichen Charakter des Kindes festlegt.
 
 <!-- id: freud-13-06-0056 -->
-
-<a id="freud-13-06-0056"></a>
 
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
@@ -843,8 +703,6 @@ Diese Identifizierungen entsprechen nicht unserer Erwartung, denn sie führen ni
 
 <!-- id: freud-13-06-0057 -->
 
-<a id="freud-13-06-0057"></a>
-
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 72 -->
@@ -853,8 +711,6 @@ Diese Identifizierungen entsprechen nicht unserer Erwartung, denn sie führen ni
 Der Ausgang der Ödipussituation in Vater- oder in Mutteridentifizierung scheint also bei beiden Geschlechtern von der relativen Stärke der beiden Geschlechtsanlagen abzuhängen. Dies ist die eine Art, wie sich die Bisexualität in die Schicksale des Ödipuskomplexes einmengt. Die andere ist noch bedeutsamer. Man gewinnt nämlich den Eindruck, daß der einfache Ödipuskomplex überhaupt nicht das häufigste ist, sondern einer Vereinfachung oder Schematisierung entspricht, die allerdings oft genug praktisch gerechtfertigt bleibt. Eingehendere Untersuchung deckt zumeist den vollständigeren Ödipuskomplex auf, der ein zweifacher ist, ein positiver und ein negativer, abhängig von der ursprünglichen Bisexualität des Kindes, d. h. der Knabe hat nicht nur eine ambivalente Einstellung zum Vater und eine zärtliche Objektwahl für die Mutter, sondern er benimmt sich auch gleichzeitig wie ein Mädchen, er zeigt die zärtliche feminine Einstellung zum Vater und die ihr entsprechende eifersüchtig-feindselige gegen die Mutter. Dieses Eingreifen der Bisexualität macht es so schwer, die Verhältnisse der primitiven Objektwahlen und Identifizierungen zu durchschauen und noch schwieriger, sie faßlich zu beschreiben. Es könnte auch sein, daß die im Elternverhältnis konstatierte Ambivalenz durchaus auf die Bisexualität zu beziehen wäre und nicht, wie ich es vorhin dargestellt, durch die Rivalitätseinstellung aus der Identifizierung entwickelt würde.
 
 <!-- id: freud-13-06-0058 -->
-
-<a id="freud-13-06-0058"></a>
 
 <!-- gw-pages: 262 -->
 <!-- gw-status: collated -->
@@ -865,8 +721,6 @@ Ich meine, man tut gut daran, im allgemeinen und ganz besonders bei Neurotikern 
 
 <!-- id: freud-13-06-0059 -->
 
-<a id="freud-13-06-0059"></a>
-
 <!-- gw-pages: 262 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 74 -->
@@ -875,8 +729,6 @@ Ich meine, man tut gut daran, im allgemeinen und ganz besonders bei Neurotikern 
 So kann man als allgemeinstes Ergebnis der vom Ödipuskomplex beherrschten Sexualphase einen Niederschlag im Ich annehmen, welcher in der Herstellung dieser beiden, irgendwie miteinander vereinbarten Identifizierungen besteht. Diese Ichveränderung behält ihre Sonderstellung, sie tritt dem anderen Inhalt des Ichs als Ichideal oder Über-Ich entgegen.
 
 <!-- id: freud-13-06-0060 -->
-
-<a id="freud-13-06-0060"></a>
 
 <!-- gw-pages: 262,263 -->
 <!-- gw-status: collated -->
@@ -887,8 +739,6 @@ Das Über-Ich ist aber nicht einfach ein Residuum der ersten Objektwahlen des Es
 
 <!-- id: freud-13-06-0061 -->
 
-<a id="freud-13-06-0061"></a>
-
 <!-- gw-pages: 263 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 76 -->
@@ -897,8 +747,6 @@ Das Über-Ich ist aber nicht einfach ein Residuum der ersten Objektwahlen des Es
 Fassen wir die beschriebene Entstehung des Über-Ichs nochmals ins Auge, so erkennen wir es als das Ergebnis zweier höchst bedeutsamer biologischer Faktoren, der langen kindlichen Hilflosigkeit und Abhängigkeit des Menschen und der Tatsache seines Ödipuskomplexes, den wir ja auf die Unterbrechung der Libidoentwicklung durch die Latenzzeit, somit auf den zweizeitigen Ansatz seines Sexuallebens zurückgeführt haben. Letztere, wie es scheint, spezifisch menschliche Eigentümlichkeit hat eine psychoanalytische Hypothese als Erbteil der durch die Eiszeit erzwungenen Entwicklung zur Kultur hingestellt. Somit ist die Sonderung des Über-Ichs vom Ich nichts Zufälliges, sie vertritt die bedeutsamsten Züge der individuellen und der Artentwicklung, ja, indem sie dem Elterneinfluß einen dauernden Ausdruck schafft, verewigt sie die Existenz der Momente, denen sie ihren Ursprung verdankt.
 
 <!-- id: freud-13-06-0062 -->
-
-<a id="freud-13-06-0062"></a>
 
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
@@ -909,8 +757,6 @@ Es ist der Psychoanalyse unzählige Male zum Vorwurf gemacht worden, daß sie si
 
 <!-- id: freud-13-06-0064 -->
 
-<a id="freud-13-06-0064"></a>
-
 <!-- gw-pages: 264,265 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 78 -->
@@ -919,8 +765,6 @@ Es ist der Psychoanalyse unzählige Male zum Vorwurf gemacht worden, daß sie si
 Was die Biologie und die Schicksale der Menschenart im Es geschaffen und hinterlassen haben, das wird durch die Idealbildung vom Ich übernommen und an ihm individuell wieder erlebt. Das Ichideal hat infolge seiner Bildungsgeschichte die ausgiebigste Verknüpfung mit dem phylogenetischen Erwerb, der archaischen Erbschaft, des Einzelnen. Was im einzelnen Seelenleben dem Tiefsten angehört hat, wird durch die Idealbildung zum Höchsten der Menschenseele im Sinne unserer Wertungen. Es wäre aber ein vergebliches Bemühen, das Ichideal auch nur in ähnlicher Weise wie das Ich zu lokalisieren oder es in eines der Gleichnisse einzupassen, durch welche wir die Beziehung von Ich und Es nachzubilden versuchten.
 
 <!-- id: freud-13-06-0065 -->
-
-<a id="freud-13-06-0065"></a>
 
 <!-- gw-pages: 265 -->
 <!-- gw-status: collated -->
@@ -931,8 +775,6 @@ Es ist leicht zu zeigen, daß das Ichideal allen Ansprüchen genügt, die an das
 
 <!-- id: freud-13-06-0066 -->
 
-<a id="freud-13-06-0066"></a>
-
 <!-- gw-pages: 265,266 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 80 -->
@@ -941,8 +783,6 @@ Es ist leicht zu zeigen, daß das Ichideal allen Ansprüchen genügt, die an das
 Religion, Moral und soziales Empfinden — diese Hauptinhalte des Höheren im Menschen[¹⁶](#freud-13-06-0162) — sind ursprünglich eins gewesen. Nach der Hypothese von „Totem und Tabu“ wurden sie phylogenetisch am Vaterkomplex erworben, Religion und sittliche Beschränkung durch die Bewältigung des eigentlichen Ödipuskomplexes, die sozialen Gefühle durch die Nötigung zur Überwindung der erübrigenden Rivalität unter den Mitgliedern der jungen Generation. In all diesen sittlichen Erwerbungen scheint das Geschlecht der Männer vorangegangen zu sein, gekreuzte Vererbung hat den Besitz auch den Frauen zugeführt. Die sozialen Gefühle entstehen noch heute beim Einzelnen als Überbau über die eifersüchtigen Rivalitätsregungen gegen die Geschwister. Da die Feindseligkeit nicht zu befriedigen ist, stellt sich eine Identifizierung mit dem anfänglichen Rivalen her. Beobachtungen an milden Homosexuellen stützen die Vermutung, daß auch diese Identifizierung Ersatz einer zärtlichen Objektwahl ist, welche die aggressiv-feindselige Einstellung abgelöst hat.[¹⁷](#freud-13-06-0163)
 
 <!-- id: freud-13-06-0162 -->
-
-<a id="freud-13-06-0162"></a>
 
 <!-- gw-pages: 265 -->
 <!-- gw-status: collated -->
@@ -956,8 +796,6 @@ Religion, Moral und soziales Empfinden — diese Hauptinhalte des Höheren im Me
 
 <!-- id: freud-13-06-0163 -->
 
-<a id="freud-13-06-0163"></a>
-
 <!-- gw-pages: 266 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 82 -->
@@ -970,8 +808,6 @@ Religion, Moral und soziales Empfinden — diese Hauptinhalte des Höheren im Me
 
 <!-- id: freud-13-06-0067 -->
 
-<a id="freud-13-06-0067"></a>
-
 <!-- gw-pages: 266 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -980,8 +816,6 @@ Religion, Moral und soziales Empfinden — diese Hauptinhalte des Höheren im Me
 Mit der Erwähnung der Phylogenese tauchen aber neue Probleme auf, vor deren Beantwortung man zaghaft zurückweichen möchte. Aber es hilft wohl nichts, man muß den Versuch wagen, auch wenn man fürchtet, daß er die Unzulänglichkeit unserer ganzen Bemühung bloßstellen wird. Die Frage lautet: Wer hat seinerzeit Religion und Sittlichkeit am Vaterkomplex erworben, das Ich des Primitiven oder sein Es? Wenn es das Ich war, warum sprechen wir nicht einfach von einer Vererbung im Ich? Wenn das Es, wie stimmt das zum Charakter des Es? Oder darf man die Differenzierung in Ich, Über-Ich und Es nicht in so frühe Zeiten tragen? Oder soll man nicht ehrlich eingestehen, daß die ganze Auffassung der Ichvorgänge nichts fürs Verständnis der Phylogenese leistet und auf sie nicht anwendbar ist?
 
 <!-- id: freud-13-06-0068 -->
-
-<a id="freud-13-06-0068"></a>
 
 <!-- gw-pages: 266,267 -->
 <!-- gw-status: collated -->
@@ -992,8 +826,6 @@ Beantworten wir zuerst, was sich am leichtesten beantworten läßt. Die Differen
 
 <!-- id: freud-13-06-0069 -->
 
-<a id="freud-13-06-0069"></a>
-
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
@@ -1002,8 +834,6 @@ Beantworten wir zuerst, was sich am leichtesten beantworten läßt. Die Differen
 Die Entstehungsgeschichte des Über-Ichs macht es verständlich, daß frühe Konflikte des Ichs mit den Objektbesetzungen des Es sich in Konflikte mit deren Erben, dem Über-Ich, fortsetzen können. Wenn dem Ich die Bewältigung des Ödipuskomplexes schlecht gelungen ist, wird dessen dem Es entstammende Energiebesetzung in der Reaktionsbildung des Ichideals wieder zur Wirkung kommen. Die ausgiebige Kommunikation dieses Ideals mit diesen ubw Triebregungen wird das Rätsel lösen, daß das Ideal selbst zum großen Teil unbewußt, dem Ich unzugänglich bleiben kann. Der Kampf, der in tieferen Schichten getobt hatte, durch rasche Sublimierung und Identifizierung nicht zum Abschluß gekommen war, setzt sich nun wie auf dem Kaulbachschen Gemälde der Hunnenschlacht in einer höheren Region fort.
 
 <!-- id: freud-13-06-0164 -->
-
-<a id="freud-13-06-0164"></a>
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
@@ -1014,8 +844,6 @@ Die Entstehungsgeschichte des Über-Ichs macht es verständlich, daß frühe Kon
 
 <!-- id: freud-13-06-0165 -->
 
-<a id="freud-13-06-0165"></a>
-
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
@@ -1024,8 +852,6 @@ Die Entstehungsgeschichte des Über-Ichs macht es verständlich, daß frühe Kon
 ## DIE BEIDEN TRIEBARTEN
 
 <!-- id: freud-13-06-0079 -->
-
-<a id="freud-13-06-0079"></a>
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
@@ -1036,8 +862,6 @@ Wir sagten bereits, wenn unsere Gliederung des seelischen Wesens in ein Es, ein 
 
 <!-- id: freud-13-06-0080 -->
 
-<a id="freud-13-06-0080"></a>
-
 <!-- gw-pages: 268,269 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 89 -->
@@ -1046,8 +870,6 @@ Wir sagten bereits, wenn unsere Gliederung des seelischen Wesens in ein Es, ein 
 Über die Triebe habe ich kürzlich (Jenseits des Lustprinzips) eine Anschauung entwickelt, die ich hier festhalten und den weiteren Erörterungen zugrunde legen werde. Daß man zwei Triebarten zu unterscheiden hat, von denen die eine, Sexualtriebe oder Eros die bei weitem auffälligere und der Kenntnis zugänglichere ist. Sie umfaßt nicht nur den eigentlichen ungehemmten Sexualtrieb und die von ihm abgeleiteten zielgehemmten und sublimierten Triebregungen, sondern auch den Selbsterhaltungstrieb, den wir dem Ich zuschreiben müssen und den wir zu Anfang der analytischen Arbeit mit guten Gründen den sexuellen Objekttrieben gegenübergestellt hatten. Die zweite Triebart aufzuzeigen, bereitete uns Schwierigkeiten; endlich kamen wir darauf, den Sadismus als Repräsentanten derselben anzusehen. Auf Grund theoretischer, durch die Biologie gestützter Überlegungen supponierten wir einen Todestrieb, dem die Aufgabe gestellt ist, das organische Lebende in den leblosen Zustand zurückzuführen, während der Eros das Ziel verfolgt, das Leben durch immer weitergreifende Zusammenfassung der in Partikel zersprengten lebenden Substanz zu komplizieren, natürlich es dabei zu erhalten. Beide Triebe benehmen sich dabei im strengsten Sinne konservativ, indem sie die Wiederherstellung eines durch die Entstehung des Lebens gestörten Zustandes anstreben. Die Entstehung des Lebens wäre also die Ursache des Weiterlebens und gleichzeitig auch des Strebens nach dem Tode, das Leben selbst ein Kampf und Kompromiß zwischen diesen beiden Strebungen. Die Frage nach der Herkunft des Lebens bliebe eine kosmologische, die nach Zweck und Absicht des Lebens wäre dualistisch beantwortet.
 
 <!-- id: freud-13-06-0081 -->
-
-<a id="freud-13-06-0081"></a>
 
 <!-- gw-pages: 269 -->
 <!-- gw-status: collated -->
@@ -1058,8 +880,6 @@ Jeder dieser beiden Triebarten wäre ein besonderer physiologischer Prozeß (Auf
 
 <!-- id: freud-13-06-0082 -->
 
-<a id="freud-13-06-0082"></a>
-
 <!-- gw-pages: 269 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 91 -->
@@ -1068,8 +888,6 @@ Jeder dieser beiden Triebarten wäre ein besonderer physiologischer Prozeß (Auf
 In welcher Weise sich Triebe der beiden Arten miteinander verbinden, vermischen, legieren, wäre noch ganz unvorstellbar; daß dies aber regelmäßig und in großem Ausmaß geschieht, ist eine in unserem Zusammenhang unabweisbare Annahme. Infolge der Verbindung der einzelligen Elementarorganismen zu mehrzelligen Lebewesen wäre es gelungen, den Todestrieb der Einzelzelle zu neutralisieren und die destruktiven Regungen durch Vermittlung eines besonderen Organs auf die Außenwelt abzuleiten. Dies Organ wäre die Muskulatur und der Todestrieb würde sich nun — wahrscheinlich doch nur teilweise — als Destruktionstrieb gegen die Außenwelt und andere Lebewesen äußern.
 
 <!-- id: freud-13-06-0083 -->
-
-<a id="freud-13-06-0083"></a>
 
 <!-- gw-pages: 269,270 -->
 <!-- gw-status: collated -->
@@ -1080,8 +898,6 @@ Haben wir einmal die Vorstellung von einer Mischung der beiden Triebarten angeno
 
 <!-- id: freud-13-06-0084 -->
 
-<a id="freud-13-06-0084"></a>
-
 <!-- gw-pages: 270,271 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 93 -->
@@ -1090,8 +906,6 @@ Haben wir einmal die Vorstellung von einer Mischung der beiden Triebarten angeno
 Unser Interesse wird sich natürlich den Fragen zuwenden, ob sich nicht aufschlußreiche Beziehungen zwischen den angenommenen Bildungen des Ichs, Über-Ichs und des Es einerseits, den beiden Triebarten anderseits auffinden lassen, ferner, ob wir dem die seelischen Vorgänge beherrschenden Lustprinzip eine feste Stellung zu den beiden Triebarten und den seelischen Differenzierungen zuweisen können. Ehe wir aber in diese Diskussion eintreten, haben wir einen Zweifel zu erledigen, der sich gegen die Problemstellung selbst richtet. Am Lustprinzip ist zwar kein Zweifel, die Gliederung des Ichs ruht auf klinischer Rechtfertigung, aber die Unterscheidung der beiden Triebarten scheint nicht genug gesichert und möglicherweise heben Tatsachen der klinischen Analyse ihren Anspruch auf.
 
 <!-- id: freud-13-06-0085 -->
-
-<a id="freud-13-06-0085"></a>
 
 <!-- gw-pages: 271 -->
 <!-- gw-status: collated -->
@@ -1102,8 +916,6 @@ Eine solche Tatsache scheint es zu geben. Für den Gegensatz der beiden Triebart
 
 <!-- id: freud-13-06-0086 -->
 
-<a id="freud-13-06-0086"></a>
-
 <!-- gw-pages: 271,272 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
@@ -1112,8 +924,6 @@ Eine solche Tatsache scheint es zu geben. Für den Gegensatz der beiden Triebart
 Nun der Fall, daß man dieselbe Person zuerst liebt und dann haßt, oder umgekehrt, wenn sie einem die Anlässe dazu gegeben hat, gehört offenbar nicht zu unserem Problem. Auch nicht der andere, daß eine noch nicht manifeste Verliebtheit sich zuerst durch Feindseligkeit und Aggressionsneigung äußert, denn die destruktive Komponente könnte da bei der Objektbesetzung vorangeeilt sein, bis die erotische sich zu ihr gesellt. Aber wir kennen mehrere Fälle aus der Psychologie der Neurosen, in denen die Annahme einer Verwandlung näher liegt. Bei der Paranoia persecutoria erwehrt sich der Kranke einer überstarken homosexuellen Bindung an eine bestimmte Person auf eine gewisse Weise, und das Ergebnis ist, daß diese geliebteste Person zum Verfolger wird, gegen den sich die oft gefährliche Aggression. des Kranken richtet. Wir haben das Recht, einzuschalten, daß eine Phase vorher die Liebe in Haß umgewandelt hatte. Bei der Entstehung der Homosexualität, aber auch der desexualisierten sozialen Gefühle, lehrte uns die analytische Untersuchung erst neuerdings die Existenz von heftigen, zu Aggressionsneigung führenden Gefühlen der Rivalität kennen, nach deren Überwindung erst das früher gehaßte Objekt zum geliebten oder zum Gegenstand einer Identifizierung wird. Die Frage erhebt sich, ob für diese Fälle eine direkte Umsetzung von Haß in Liebe anzunehmen ist. Hier handelt es sich ja um rein innerliche Änderungen, an denen ein geändertes Benehmen des Objekts keinen Anteil hat.
 
 <!-- id: freud-13-06-0087 -->
-
-<a id="freud-13-06-0087"></a>
 
 <!-- gw-pages: 272 -->
 <!-- gw-status: collated -->
@@ -1124,8 +934,6 @@ Die analytische Untersuchung des Vorganges bei der paranoischen Umwandlung macht
 
 <!-- id: freud-13-06-0088 -->
 
-<a id="freud-13-06-0088"></a>
-
 <!-- gw-pages: 272 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
@@ -1134,8 +942,6 @@ Die analytische Untersuchung des Vorganges bei der paranoischen Umwandlung macht
 Nicht das nämliche, aber ähnliches geschieht bei der Überwindung der feindseligen Rivalität, die zur Homosexualität führt. Die feindselige Einstellung hat keine Aussicht auf Befriedigung, daher — aus ökonomischen Motiven also — wird sie von der Liebeseinstellung abgelöst, welche mehr Aussicht auf Befriedigung, das ist Abfuhrmöglichkeit, bietet. Somit brauchen wir für keinen dieser Fälle eine direkte Verwandlung von Haß in Liebe, die mit der qualitativen Verschiedenheit der beiden Triebarten unverträglich wäre, anzunehmen.
 
 <!-- id: freud-13-06-0089 -->
-
-<a id="freud-13-06-0089"></a>
 
 <!-- gw-pages: 272,273 -->
 <!-- gw-status: collated -->
@@ -1146,8 +952,6 @@ Wir bemerken aber, daß wir bei der Inanspruchnahme dieses anderen Mechanismus d
 
 <!-- id: freud-13-06-0090 -->
 
-<a id="freud-13-06-0090"></a>
-
 <!-- gw-pages: 273 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1156,8 +960,6 @@ Wir bemerken aber, daß wir bei der Inanspruchnahme dieses anderen Mechanismus d
 Das Problem der Qualität der Triebregungen und deren Erhaltung bei den verschiedenen Triebschicksalen ist noch sehr dunkel und derzeit kaum in Angriff genommen. An den sexuellen Partialtrieben, die der Beobachtung besonders gut zugänglich sind, kann man einige Vorgänge, die in denselben Rahmen gehören, feststellen, zum Beispiel daß die Partialtriebe gewissermaßen miteinander kommunizieren, daß ein Trieb aus einer besonderen erogenen Quelle seine Intensität zur Verstärkung eines Partialtriebes aus anderer Quelle abgeben kann, daß die Befriedigung des einen Triebes einem anderen die Befriedigung ersetzt und dergleichen mehr, was einem Mut machen muß, Annahmen gewisser Art zu wagen.
 
 <!-- id: freud-13-06-0091 -->
-
-<a id="freud-13-06-0091"></a>
 
 <!-- gw-pages: 273,274 -->
 <!-- gw-status: collated -->
@@ -1168,8 +970,6 @@ Ich habe auch in der vorliegenden Diskussion nur eine Annahme, nicht einen Bewei
 
 <!-- id: freud-13-06-0092 -->
 
-<a id="freud-13-06-0092"></a>
-
 <!-- gw-pages: 274 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1178,8 +978,6 @@ Ich habe auch in der vorliegenden Diskussion nur eine Annahme, nicht einen Bewei
 Wenn diese Verschiebungsenergie desexualisierte Libido ist, so darf sie auch sublimiert heißen, denn sie würde noch immer an der Hauptabsicht des Eros, zu. vereinigen und zu binden, festhalten, indem sie zur Herstellung jener Einheitlichkeit dient, durch die — oder durch das Streben nach welcher — das Ich sich auszeichnet. Schließen wir die Denkvorgänge im weiteren Sinne unter diese Verschiebungen ein, so wird eben auch die Denkarbeit durch Sublimierung erotischer Triebkraft bestritten.
 
 <!-- id: freud-13-06-0093 -->
-
-<a id="freud-13-06-0093"></a>
 
 <!-- gw-pages: 274,275 -->
 <!-- gw-status: collated -->
@@ -1190,8 +988,6 @@ Hier stehen wir wieder vor der früher berührten Möglichkeit, daß die Sublimi
 
 <!-- id: freud-13-06-0094 -->
 
-<a id="freud-13-06-0094"></a>
-
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 103 -->
@@ -1201,8 +997,6 @@ An der Lehre vom Narzißmus wäre nun eine wichtige Ausgestaltung vorzunehmen. Z
 
 <!-- id: freud-13-06-0095 -->
 
-<a id="freud-13-06-0095"></a>
-
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 104 -->
@@ -1211,8 +1005,6 @@ An der Lehre vom Narzißmus wäre nun eine wichtige Ausgestaltung vorzunehmen. Z
 Immer wieder machen wir die Erfahrung, daß die Triebregungen, die wir verfolgen können, sich als Abkömmlinge des Eros enthüllen. Wären nicht die im „Jenseits des Lustprinzips" angestellten Erwägungen und endlich die sadistischen Beiträge zum Eros, so hätten wir es schwer, an der dualistischen Grundanschauung festzuhalten. Da wir aber dazu genötigt sind, müssen wir den Eindruck gewinnen, daß die Todestriebe im wesentlichen stumm sind und der Lärm des Lebens meist vom Eros ausgeht.[¹⁸](#freud-13-06-0166)
 
 <!-- id: freud-13-06-0166 -->
-
-<a id="freud-13-06-0166"></a>
 
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
@@ -1226,8 +1018,6 @@ Immer wieder machen wir die Erfahrung, daß die Triebregungen, die wir verfolgen
 
 <!-- id: freud-13-06-0096 -->
 
-<a id="freud-13-06-0096"></a>
-
 <!-- gw-pages: 275,276 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 106 -->
@@ -1236,8 +1026,6 @@ Immer wieder machen wir die Erfahrung, daß die Triebregungen, die wir verfolgen
 Und vom Kampf gegen den Eros! Es ist die Anschauung nicht abzuweisen, daß das Lustprinzip dem Es als ein Kompaß im Kampf gegen die Libido dient, die Störungen in den Lebensablauf einführt. Wenn das Konstanz-Prinzip im Sinne Fechners das Leben beherrscht, welches also dann ein Gleiten in den Tod sein sollte, so sind es die Ansprüche des Eros, der Sexualtriebe, welche als Triebbedürfnisse das Herabsinken des Niveaus aufhalten und neue Spannungen einführen. Das Es erwehrt sich ihrer, vom Lustprinzip, das heißt der Unlustwahrnehmung geleitet, auf verschiedenen Wegen. Zunächst durch möglichst beschleunigte Nachgiebigkeit gegen die Forderungen der nicht desexualisierten Libido, also durch Ringen nach Befriedigung der direkt sexuellen Strebungen. In weit ausgiebigerer Weise, indem es sich bei einer dieser Befriedigungen, in der alle Teilansprüche zusammentreffen, der sexuellen Substanzen entledigt, welche sozusagen gesättigte Träger der erotischen Spannungen sind. Die Abstoßung der Sexualstoffe im Sexualakt entspricht gewissermaßen der Trennung von Soma und Keimplasma. Daher die Ähnlichkeit des Zustandes nach der vollen Sexualbefriedigung mit dem Sterben, bei niederen Tieren das Zusammenfallen des Todes mit dem Zeugungsakt. Diese Wesen sterben an der Fortpflanzung, insoferne nach der Ausschaltung des Eros durch die Befriedigung der Todestrieb freie Hand bekommt, seine Absichten durchzusetzen. Endlich erleichtert, wie wir gehört haben, das Ich dem Es die Bewältigungsarbeit, indem es Anteile der Libido für sich und seine Zwecke sublimiert.
 
 <!-- id: freud-13-06-0167 -->
-
-<a id="freud-13-06-0167"></a>
 
 <!-- gw-pages: 277 -->
 <!-- gw-status: collated -->
@@ -1248,8 +1036,6 @@ Und vom Kampf gegen den Eros! Es ist die Anschauung nicht abzuweisen, daß das L
 
 <!-- id: freud-13-06-0168 -->
 
-<a id="freud-13-06-0168"></a>
-
 <!-- gw-pages: 277 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 108 -->
@@ -1258,8 +1044,6 @@ Und vom Kampf gegen den Eros! Es ist die Anschauung nicht abzuweisen, daß das L
 ## DIE ABHÄNGIGKEITEN DES ICHS
 
 <!-- id: freud-13-06-0099 -->
-
-<a id="freud-13-06-0099"></a>
 
 <!-- gw-pages: 277 -->
 <!-- gw-status: collated -->
@@ -1270,8 +1054,6 @@ Die Verschlungenheit des Stoffes mag entschuldigen, daß sich keine der Übersch
 
 <!-- id: freud-13-06-0100 -->
 
-<a id="freud-13-06-0100"></a>
-
 <!-- gw-pages: 277,278 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 110 -->
@@ -1281,8 +1063,6 @@ So haben wir wiederholt gesagt, daß das Ich sich zum guten Teil aus Identifizie
 
 <!-- id: freud-13-06-0101 -->
 
-<a id="freud-13-06-0101"></a>
-
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1291,8 +1071,6 @@ So haben wir wiederholt gesagt, daß das Ich sich zum guten Teil aus Identifizie
 Die Abkunft von den ersten Objektbesetzungen des Es, also vom Ödipuskomplex, bedeutet aber für das Über-Ich noch mehr. Sie bringt es, wie wir bereits ausgeführt haben, in Beziehung zu den phylogenetischen Erwerbungen des Es und macht es zur Reinkarnation früherer Ichbildungen, die ihre Niederschläge im Es hinterlassen haben. Somit steht das Über-Ich dem Es dauernd nahe und kann dem Ich gegenüber dessen Vertretung führen. Es taucht tief ins Es ein, ist dafür entfernter vom Bewußtsein als das Ich.[¹⁹](#freud-13-06-0169)
 
 <!-- id: freud-13-06-0169 -->
-
-<a id="freud-13-06-0169"></a>
 
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
@@ -1306,8 +1084,6 @@ Die Abkunft von den ersten Objektbesetzungen des Es, also vom Ödipuskomplex, be
 
 <!-- id: freud-13-06-0102 -->
 
-<a id="freud-13-06-0102"></a>
-
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 113 -->
@@ -1316,8 +1092,6 @@ Die Abkunft von den ersten Objektbesetzungen des Es, also vom Ödipuskomplex, be
 Diese Beziehungen würdigen wir am besten, wenn wir uns gewissen klinischen Tatsachen zuwenden, die längst keine Neuheit sind, aber ihrer theoretischen Verarbeitung noch warten.
 
 <!-- id: freud-13-06-0103 -->
-
-<a id="freud-13-06-0103"></a>
 
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
@@ -1328,8 +1102,6 @@ Es gibt Personen, die sich in der analytischen Arbeit ganz sonderbar benehmen. W
 
 <!-- id: freud-13-06-0104 -->
 
-<a id="freud-13-06-0104"></a>
-
 <!-- gw-pages: 278,279 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 115 -->
@@ -1339,8 +1111,6 @@ Kein Zweifel, daß sich bei ihnen etwas der Genesung widersetzt, daß deren Ann�
 
 <!-- id: freud-13-06-0105 -->
 
-<a id="freud-13-06-0105"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 116 -->
@@ -1349,8 +1119,6 @@ Kein Zweifel, daß sich bei ihnen etwas der Genesung widersetzt, daß deren Ann�
 Man kommt endlich zur Einsicht, daß es sich um einen sozusagen „moralischen“ Faktor handelt, um ein Schuldgefühl, welches im Kranksein seine Befriedigung findet und auf die Strafe des Leidens nicht verzichten will. An dieser wenig tröstlichen Aufklärung darf man endgültig festhalten. Aber dies Schuldgefühl ist für den Kranken stumm, es sagt ihm nicht, daß er schuldig ist, er fühlt sich nicht schuldig, sondern krank. Dies Schuldgefühl äußert sich nur als schwer reduzierbarer Widerstand gegen die Herstellung. Es ist auch besonders schwierig, den Kranken von diesem Motiv seines Krankbleibens zu überzeugen, er wird sich an die näher liegende Erklärung halten, daß die analytische Kur nicht das richtige Mittel ist, ihm zu helfen.[²⁰](#freud-13-06-0170)
 
 <!-- id: freud-13-06-0170 -->
-
-<a id="freud-13-06-0170"></a>
 
 <!-- gw-pages: 279,280 -->
 <!-- gw-status: collated -->
@@ -1364,8 +1132,6 @@ Man kommt endlich zur Einsicht, daß es sich um einen sozusagen „moralischen�
 
 <!-- id: freud-13-06-0106 -->
 
-<a id="freud-13-06-0106"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 118 -->
@@ -1374,8 +1140,6 @@ Man kommt endlich zur Einsicht, daß es sich um einen sozusagen „moralischen�
 Was hier beschrieben wurde, entspricht den extremsten Vorkommnissen, dürfte aber in geringerem Ausmaß für sehr viele vielleicht für alle schwereren Fälle von Neurose in Betracht kommen. Ja, noch mehr, vielleicht ist es gerade dieser Faktor, das Verhalten des Ichideals, der die Schwere einer neurotischen Erkrankung maßgebend bestimmt. Wir wollen darum einigen weiteren Bemerkungen über die Äußerung des Schuldgefühls unter verschiedenen Bedingungen nicht aus dem Wege gehen.
 
 <!-- id: freud-13-06-0107 -->
-
-<a id="freud-13-06-0107"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-status: collated -->
@@ -1386,8 +1150,6 @@ Das normale, bewußte Schuldgefühl (Gewissen) bietet der Deutung keine Schwieri
 
 <!-- id: freud-13-06-0108 -->
 
-<a id="freud-13-06-0108"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 120 -->
@@ -1396,8 +1158,6 @@ Das normale, bewußte Schuldgefühl (Gewissen) bietet der Deutung keine Schwieri
 Bei der Zwangsneurose (gewissen Formen derselben) ist das Schuldgefühl überlaut, kann sich aber vor dem Ich nicht rechtfertigen. Das Ich des Kranken sträubt sich daher gegen die Zumutung, schuldig zu sein, und verlangt vom Arzt, in seiner Ablehnung dieser Schuldgefühle bestärkt zu werden. Es wäre töricht, ihm nachzugeben, denn es bliebe erfolglos. Die Analyse zeigt dann, daß das Über-Ich durch Vorgänge beeinflußt wird, welche dem Ich unbekannt geblieben sind. Es lassen sich wirklich die verdrängten Impulse auffinden, welche das Schuldgefühl begründen. Das Über-Ich hat hier mehr vom unbewußten Es gewußt als das Ich.
 
 <!-- id: freud-13-06-0109 -->
-
-<a id="freud-13-06-0109"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-status: collated -->
@@ -1408,8 +1168,6 @@ Noch stärker ist der Eindruck, daß das Über-Ich das Bewußtsein an sich geris
 
 <!-- id: freud-13-06-0110 -->
 
-<a id="freud-13-06-0110"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 122 -->
@@ -1418,8 +1176,6 @@ Noch stärker ist der Eindruck, daß das Über-Ich das Bewußtsein an sich geris
 Es ist gewiß nicht selbstverständlich, daß bei diesen beiden neurotischen Affektionen das Schuldgefühl eine so außerordentliche Stärke erreicht, aber das Hauptproblem der Situation liegt doch an anderer Stelle. Wir schieben seine Erörterung auf, bis wir die anderen Fälle behandelt haben, in denen das Schuldgefühl unbewußt bleibt.
 
 <!-- id: freud-13-06-0111 -->
-
-<a id="freud-13-06-0111"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-status: collated -->
@@ -1430,8 +1186,6 @@ Dies ist doch wesentlich bei Hysterie und Zuständen vom hysterischen Typus zu f
 
 <!-- id: freud-13-06-0112 -->
 
-<a id="freud-13-06-0112"></a>
-
 <!-- gw-pages: 281,282 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 124 -->
@@ -1440,8 +1194,6 @@ Dies ist doch wesentlich bei Hysterie und Zuständen vom hysterischen Typus zu f
 Man kann weiter gehen und die Voraussetzung wagen, daß ein großes Stück des Schuldgefühls normalerweise unbewußt sein müsse, weil die Entstehung des Gewissens innig an den Ödipuskomplex geknüpft ist, welcher dem Unbewußten angehört. Würde jemand den paradoxen Satz vertreten wollen, daß der normale Mensch nicht nur viel unmoralischer ist, als er glaubt, sondern auch viel moralischer, als er weiß, so hätte die Psychoanalyse, auf deren Befunden die erste Hälfte der Behauptung ruht, auch gegen die zweite Hälfte nichts einzuwenden.[²¹](#freud-13-06-0172)
 
 <!-- id: freud-13-06-0172 -->
-
-<a id="freud-13-06-0172"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-status: collated -->
@@ -1455,8 +1207,6 @@ Man kann weiter gehen und die Voraussetzung wagen, daß ein großes Stück des S
 
 <!-- id: freud-13-06-0171 -->
 
-<a id="freud-13-06-0171"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 126 -->
@@ -1465,8 +1215,6 @@ Man kann weiter gehen und die Voraussetzung wagen, daß ein großes Stück des S
 Es war eine Überraschung, zu finden, daß eine Steigerung dieses ubw Schuldgefühls den Menschen zum Verbrecher machen kann. Aber es ist unzweifelhaft so. Es läßt sich bei vielen, besonders jugendlichen Verbrechern, ein mächtiges Schuldgefühl nachweisen, welches vor der Tat bestand, also nicht deren Folge, sondern deren Motiv ist, als ob es als Erleichterung empfunden würde, dies unbewußte Schuldgefühl an etwas Reales und Aktuelles knüpfen zu können.
 
 <!-- id: freud-13-06-0113 -->
-
-<a id="freud-13-06-0113"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-status: collated -->
@@ -1477,8 +1225,6 @@ In all diesen Verhältnissen erweist das Über-Ich seine Unabhängigkeit vom bew
 
 <!-- id: freud-13-06-0114 -->
 
-<a id="freud-13-06-0114"></a>
-
 <!-- gw-pages: 282,283 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 128 -->
@@ -1487,8 +1233,6 @@ In all diesen Verhältnissen erweist das Über-Ich seine Unabhängigkeit vom bew
 Die Frage, deren Beantwortung wir zurückgestellt hatten, lautet: wie geht es zu, daß das Über-Ich sich wesentlich als Schuldgefühl (besser: als Kritik; Schuldgefühl ist die dieser Kritik entsprechende Wahrnehmung im Ich) äußert und dabei eine so außerordentliche Härte und Strenge gegen das Ich entfaltet. Wenden wir uns zunächst zur Melancholie, so finden wir, daß das überstarke Über-Ich, welches das Bewußtsein an sich gerissen hat, gegen das Ich mit schonungsloser Heftigkeit wütet, als ob es sich des ganzen im Individuum verfügbaren Sadismus bemächtigt hätte. Nach unserer Auffassung des Sadismus würden wir sagen, die destruktive Komponente habe sich im Über-Ich abgelagert und gegen das Ich gewendet. Was nun im Über-ich herrscht, ist wie eine Reinkultur des Todestriebes, und wirklich gelingt es diesem oft genug, das Ich in den Tod zu treiben, wenn das Ich sich nicht vorher durch den Umschlag in Manie seines Tyrannen erwehrt.
 
 <!-- id: freud-13-06-0115 -->
-
-<a id="freud-13-06-0115"></a>
 
 <!-- gw-pages: 283,284 -->
 <!-- gw-status: collated -->
@@ -1499,8 +1243,6 @@ Die Frage, deren Beantwortung wir zurückgestellt hatten, lautet: wie geht es zu
 
 <!-- id: freud-13-06-0116 -->
 
-<a id="freud-13-06-0116"></a>
-
 <!-- gw-pages: 284 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 130 -->
@@ -1509,8 +1251,6 @@ Die Frage, deren Beantwortung wir zurückgestellt hatten, lautet: wie geht es zu
 Die gefährlichen Todestriebe werden im Individuum auf verschiedene Weise behandelt, teils durch Mischung mit erotischen Komponenten unschädlich gemacht, teils als Aggression nach außen abgelenkt, zum großen Teil setzen sie gewiß unbehindert ihre innere Arbeit fort. Wie kommt es nun, daß bei der Melancholie das Über-Ich zu einer Art Sammelstätte der Todestriebe werden kann?
 
 <!-- id: freud-13-06-0117 -->
-
-<a id="freud-13-06-0117"></a>
 
 <!-- gw-pages: 284 -->
 <!-- gw-status: collated -->
@@ -1521,8 +1261,6 @@ Vom Standpunkt der Triebeinschränkung, der Moralität, kann man sagen: Das Es i
 
 <!-- id: freud-13-06-0118 -->
 
-<a id="freud-13-06-0118"></a>
-
 <!-- gw-pages: 284,285 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 132 -->
@@ -1531,8 +1269,6 @@ Vom Standpunkt der Triebeinschränkung, der Moralität, kann man sagen: Das Es i
 Ich kann nun diese Verhältnisse nicht weiter erläutern, ohne eine neue Annahme einzuführen. Das Über-Ich ist ja durch eine Identifizierung mit dem Vatervorbild entstanden. Jede solche Identifizierung hat den Charakter einer Desexualisierung oder selbst Sublimierung. Es scheint nun, daß bei einer solchen Umsetzung auch eine Triebentmischung stattfindet. Die erotische Komponente hat nach der Sublimierung nicht mehr die Kraft, die ganze hinzugesetzte Destruktion zu binden, und diese wird als Aggressions- und Destruktionsneigung frei. Aus dieser Entmischung würde das Ideal überhaupt den harten, grausamen Zug des gebieterischen Sollens beziehen.
 
 <!-- id: freud-13-06-0119 -->
-
-<a id="freud-13-06-0119"></a>
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
@@ -1543,8 +1279,6 @@ Noch ein kurzes Verweilen bei der Zwangsneurose. Hier liegen die Verhältnisse a
 
 <!-- id: freud-13-06-0120 -->
 
-<a id="freud-13-06-0120"></a>
-
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 134 -->
@@ -1553,8 +1287,6 @@ Noch ein kurzes Verweilen bei der Zwangsneurose. Hier liegen die Verhältnisse a
 Unsere Vorstellungen vom Ich beginnen sich zu klären, seine verschiedenen Beziehungen an Deutlichkeit zu gewinnen. Wir sehen das Ich jetzt in seiner Stärke und in seinen Schwächen. Es ist mit wichtigen Funktionen betraut, kraft seiner Beziehung zum Wahrnehmungssystem stellt es die zeitliche Anordnung der seelischen Vorgänge her und unterzieht dieselben der Realitätsprüfung. Durch die Einschaltung der Denkvorgänge erzielt es einen Aufschub der motorischen Entladungen und beherrscht die Zugänge zur Motilität. Letztere Herrschaft ist allerdings mehr formal als faktisch, das Ich hat in der Beziehung zur Handlung etwa die Stellung eines konstitutionellen Monarchen, ohne dessen Sanktion nichts Gesetz werden kann, der es sich aber sehr überlegt, ehe er gegen einen Vorschlag des Parlaments sein Veto einlegt. Das Ich bereichert sich bei allen Lebenserfahrungen von außen; das Es aber ist seine andere Außenwelt, die es sich zu unterwerfen strebt. Es entzieht dem Es Libido, bildet die Objektbesetzungen des Es zu Ichgestaltungen um. Mit Hilfe des Über-Ichs schöpft es in einer für uns noch dunklen Weise aus den im Es angehäuften Erfahrungen der Vorzeit.
 
 <!-- id: freud-13-06-0121 -->
-
-<a id="freud-13-06-0121"></a>
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
@@ -1565,8 +1297,6 @@ Es gibt zwei Wege, auf denen der Inhalt des Es ins Ich eindringen kann. Der eine
 
 <!-- id: freud-13-06-0122 -->
 
-<a id="freud-13-06-0122"></a>
-
 <!-- gw-pages: 286,287 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 136 -->
@@ -1575,8 +1305,6 @@ Es gibt zwei Wege, auf denen der Inhalt des Es ins Ich eindringen kann. Der eine
 Aber anderseits sehen wir dasselbe Ich als armes Ding, welches unter dreierlei Dienstbarkeiten steht und demzufolge unter den Drohungen von dreierlei Gefahren leidet, von der Außenwelt her, von der Libido des Es und von der Strenge des Über-Ichs. Dreierlei Arten von Angst entsprechen diesen drei Gefahren, denn Angst ist der Ausdruck eines Rückzuges vor der Gefahr. Als Grenzwesen will das Ich zwischen der Welt und dem Es vermitteln, das Es der Welt gefügig machen und die Welt mittels seiner Muskelaktionen dem Es-Wunsch gerecht machen. Es benimmt sich eigentlich wie der Arzt in einer analytischen Kur, indem es sich selbst mit seiner Rücksichtnahme auf die reale Welt dem Es als Libidoobjekt empfiehlt und dessen Libido auf sich lenken will. Es ist nicht nur der Helfer des Es, auch sein unterwürfiger Knecht, der um die Liebe seines Herrn wirbt. Es sucht, wo möglich, im Einvernehmen mit dem Es zu bleiben, überzieht dessen ubw Gebote mit seinen vbw Rationalisierungen, spiegelt den Gehorsam des Es gegen die Mahnungen der Realität vor, auch wo das Es starr und unnachgiebig geblieben ist, vertuscht die Konflikte des Es mit der Realität und wo möglich auch die mit dem Über-Ich. In seiner Mittelstellung zwischen Es und Realität unterliegt es nur zu oft der Versuchung, liebedienerisch, opportunistisch und lügnerisch zu werden, etwa wie ein Staatsmann, der bei guter Einsicht sich doch in der Gunst der öffentlichen Meinung behaupten will.
 
 <!-- id: freud-13-06-0123 -->
-
-<a id="freud-13-06-0123"></a>
 
 <!-- gw-pages: 287 -->
 <!-- gw-status: collated -->
@@ -1587,8 +1315,6 @@ Zwischen beiden Triebarten hält es sich nicht unparteiisch. Durch seine Identif
 
 <!-- id: freud-13-06-0124 -->
 
-<a id="freud-13-06-0124"></a>
-
 <!-- gw-pages: 287 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 138 -->
@@ -1597,8 +1323,6 @@ Zwischen beiden Triebarten hält es sich nicht unparteiisch. Durch seine Identif
 Da aber seine Sublimierungsarbeit eine Triebentmischung und Freiwerden der Aggressionstriebe im Über-Ich zur Folge hat, liefert es sich durch seinen Kampf gegen die Libido der Gefahr der Mißhandlung und des Todes aus. Wenn das Ich unter der Aggression des Über-Ichs leidet oder selbst erliegt, so ist sein Schicksal ein Gegenstück zu dem der Protisten, die an den Zersetzungsprodukten zugrunde gehen, die sie selbst geschaffen haben. Als solches Zersetzungsprodukt im ökonomischen Sinne erscheint uns die im Über-Ich wirkende Moral.
 
 <!-- id: freud-13-06-0173 -->
-
-<a id="freud-13-06-0173"></a>
 
 <!-- gw-pages: 287 -->
 <!-- gw-status: collated -->
@@ -1609,8 +1333,6 @@ Unter den Abhängigkeiten des Ichs ist wohl die vom Über-Ich die interessantest
 
 <!-- id: freud-13-06-0125 -->
 
-<a id="freud-13-06-0125"></a>
-
 <!-- gw-pages: 287,288 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 140 -->
@@ -1619,8 +1341,6 @@ Unter den Abhängigkeiten des Ichs ist wohl die vom Über-Ich die interessantest
 Das Ich ist ja die eigentliche Angststätte. Von den dreierlei Gefahren bedroht, entwickelt das Ich den Fluchtreflex, indem es seine eigene Besetzung von der bedrohlichen Wahrnehmung oder dem ebenso eingeschätzten Vorgang im Es zurückzieht und als Angst ausgibt. Diese primitive Reaktion wird später durch Aufführung von Schutzbesetzungen abgelöst (Mechanismus der Phobien). Was das Ich von der äußeren und von der Libidogefahr im Es befürchtet, läßt sich nicht angeben; wir wissen, es ist Überwältigung oder Vernichtung, aber es ist analytisch nicht zu fassen. Das Ich folgt einfach der Warnung des Lustprinzips. Hingegen läßt sich sagen, was sich hinter der Angst des Ichs vor dem Über-Ich, der Gewissensangst, verbirgt. Vom höheren Wesen, welches zum Ichideal wurde, drohte einst die Kastration und diese Kastrationsangst ist wahrscheinlich der Kern, um den sich die spätere Gewissensangst ablagert, sie ist es, die sich als Gewissensangst fortsetzt.
 
 <!-- id: freud-13-06-0126 -->
-
-<a id="freud-13-06-0126"></a>
 
 <!-- gw-pages: 288 -->
 <!-- gw-status: collated -->
@@ -1631,8 +1351,6 @@ Der volltönende Satz: jede Angst sei eigentlich Todesangst, schließt kaum eine
 
 <!-- id: freud-13-06-0127 -->
 
-<a id="freud-13-06-0127"></a>
-
 <!-- gw-pages: 288 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 142 -->
@@ -1641,8 +1359,6 @@ Der volltönende Satz: jede Angst sei eigentlich Todesangst, schließt kaum eine
 Wir kennen das Auftreten von Todesangst unter zwei Bedingungen, die übrigens denen der sonstigen Angstentwicklung durchaus analog sind, als Reaktion auf eine äußere Gefahr und als inneren Vorgang, zum Beispiel bei Melancholie. Der neurotische Fall mag uns wieder einmal zum Verständnis des realen verhelfen.
 
 <!-- id: freud-13-06-0128 -->
-
-<a id="freud-13-06-0128"></a>
 
 <!-- gw-pages: 288,289 -->
 <!-- gw-status: collated -->
@@ -1653,8 +1369,6 @@ Die Todesangst der Melancholie läßt nur die eine Erklärung zu, daß das Ich s
 
 <!-- id: freud-13-06-0129 -->
 
-<a id="freud-13-06-0129"></a>
-
 <!-- gw-pages: 289 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 144 -->
@@ -1663,8 +1377,6 @@ Die Todesangst der Melancholie läßt nur die eine Erklärung zu, daß das Ich s
 Auf Grund dieser Darlegungen kann also die Todesangst wie die Gewissensangst als Verarbeitung der Kastrationsangst aufgefaßt werden. Bei der großen Bedeutung des Schuldgefühls für die Neurosen ist es auch nicht von der Hand zu weisen, daß die gemeine neurotische Angst in schweren Fällen eine Verstärkung durch die Angstentwicklung zwischen Ich und Über-Ich (Kastrations-, Gewissens-, Todesangst) erfährt.
 
 <!-- id: freud-13-06-0130 -->
-
-<a id="freud-13-06-0130"></a>
 
 <!-- gw-pages: 289 -->
 <!-- gw-status: collated -->

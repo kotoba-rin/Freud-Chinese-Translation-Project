@@ -14,8 +14,6 @@ GW XIV, 391–396 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-13-0001 -->
 
-<a id="freud-14-13-0001"></a>
-
 <!-- gw-pages: 393 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 391–396 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 Im Herbst 1927 veröffentlichte ein deutschamerikanischer Journalist, den ich gern bei mir gesehen hatte (G. S. Viereck), eine Unterhaltung mit mir, in der auch mein Mangel an religiöser Gläubigkeit und meine Gleichgiltigkeit gegen eine Fortdauer nach dem Tode berichtet wurde. Dies sogenannte Interview wurde viel gelesen und brachte mir unter anderem nachstehende Zuschrift eines amerikanischen Arztes ein:
 
 <!-- id: freud-14-13-0002 -->
-
-<a id="freud-14-13-0002"></a>
 
 <!-- gw-pages: 393 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Im Herbst 1927 veröffentlichte ein deutschamerikanischer Journalist, den ich ge
 
 <!-- id: freud-14-13-0003 -->
 
-<a id="freud-14-13-0003"></a>
-
 <!-- gw-pages: 393 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Im Herbst 1927 veröffentlichte ein deutschamerikanischer Journalist, den ich ge
 Ich schreibe Ihnen heute, um Ihnen ein Erlebnis mitzuteilen, das ich in dem Jahr hatte, als ich meine medizinischen Studien an der Universität in X. vollendete. Eines Nachmittags hielt ich mich gerade im Seziersaal auf, als die Leiche einer alten Frau hereingetragen und auf einen Seziertisch gelegt wurde. Diese Frau hatte ein so liebes, entzückendes Gesicht (this sweet faced woman), daß es mir einen großen Eindruck machte. Der Gedanke blitzte in mir auf: Nein, es gibt keinen Gott; wenn es einen Gott gäbe, würde er nie gestattet haben, daß eine so liebe alte Frau (this dear old woman) in den Seziersaal kommt.
 
 <!-- id: freud-14-13-0004 -->
-
-<a id="freud-14-13-0004"></a>
 
 <!-- gw-pages: 393 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Als ich an diesem Nachmittage nach Hause kam, hatte ich unter dem Eindruck des A
 
 <!-- id: freud-14-13-0005 -->
 
-<a id="freud-14-13-0005"></a>
-
 <!-- gw-pages: 393,394 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Als ich an diesem Nachmittage nach Hause kam, hatte ich unter dem Eindruck des A
 Aber während ich noch darüber nachsann, sprach eine Stimme in meiner Seele, ich sollte mir doch meinen Entschluß noch reiflich überlegen. Mein Geist antwortete dieser inneren Stimme: Wenn ich die Gewißheit bekomme, daß die christliche Lehre wahr und die Bibel das Wort Gottes ist, dann werde ich es annehmen.
 
 <!-- id: freud-14-13-0006 -->
-
-<a id="freud-14-13-0006"></a>
 
 <!-- gw-pages: 394 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Im Verlauf der nächsten Tage machte Gott es meiner Seele klar, daß die Bibel G
 
 <!-- id: freud-14-13-0007 -->
 
-<a id="freud-14-13-0007"></a>
-
 <!-- gw-pages: 394 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Im Verlauf der nächsten Tage machte Gott es meiner Seele klar, daß die Bibel G
 Als ein wohlwollender Kollege (brother physician) bitte ich Sie, Ihre Gedanken auf diesen wichtigen Gegenstand zu richten und versichere Ihnen, wenn Sie sich offenen Sinnes damit beschäftigen, wird Gott auch Ihrer Seele die Wahrheit offenbaren, wie mir und so vielen anderen . . .“
 
 <!-- id: freud-14-13-0008 -->
-
-<a id="freud-14-13-0008"></a>
 
 <!-- gw-pages: 394 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Ich antwortete höflich, daß ich mich freue zu hören, es sei ihm durch ein sol
 
 <!-- id: freud-14-13-0009 -->
 
-<a id="freud-14-13-0009"></a>
-
 <!-- gw-pages: 394 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Ich antwortete höflich, daß ich mich freue zu hören, es sei ihm durch ein sol
 Die liebenswürdige Entgegnung des Kollegen enthielt die Versicherung, daß das Judentum kein Hindernis auf dem Wege zur Rechtgläubigkeit sei und erwies dies an mehreren Beispielen. Sie gipfelte in der Mitteilung, daß eifrig für mich zu Gott gebetet werde, er möge mir faith to believe, den rechten Glauben, schenken.
 
 <!-- id: freud-14-13-0010 -->
-
-<a id="freud-14-13-0010"></a>
 
 <!-- gw-pages: 394,395 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Der Erfolg dieser Fürbitte steht noch aus. Unterdes gibt das religiöse Erlebni
 
 <!-- id: freud-14-13-0011 -->
 
-<a id="freud-14-13-0011"></a>
-
 <!-- gw-pages: 395 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -135,8 +113,6 @@ Die Erklärung liegt für den, der gewohnt ist, die inneren Erlebnisse und Handl
 
 <!-- id: freud-14-13-0012 -->
 
-<a id="freud-14-13-0012"></a>
-
 <!-- gw-pages: 395,396 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -145,8 +121,6 @@ Die Erklärung liegt für den, der gewohnt ist, die inneren Erlebnisse und Handl
 Man darf sich also den Hergang in folgender Art vorstellen: Der Anblick des nackten (oder zur Entblößung bestimmten) Leibes einer Frau, die den Jüngling an seine Mutter erinnert, weckt in ihm die aus dem Ödipuskomplex stammende Muttersehnsucht, die sich auch sofort durch die Empörung gegen den Vater vervollständigt. Vater und Gott sind bei ihm noch nicht weit auseinandergerückt, der Wille zur Vernichtung des Vaters kann als Zweifel an der Existenz Gottes bewußt werden und sich als Entrüstung über die Mißhandlung des Mutterobjekts vor der Vernunft legitimieren wollen. Dem Kind gilt doch in typischer Weise als Mißhandlung, was der Vater im Sexualverkehr der Mutter antut. Die neue, auf das religiöse Gebiet verschobene Regung ist nur eine Wiederholung der Ödipussituation und erfährt darum nach kurzer Zeit dasselbe Schicksal. Sie erliegt einer mächtigen Gegenströmung. Während des Konflikts wird das Verschiebungsniveau nicht eingehalten, von Argumenten zur Rechtfertigung Gottes ist nicht die Rede, es wird auch nicht gesagt, durch welche untrügliche Zeichen Gott dem Zweifler seine Existenz erwiesen hat. Der Konflikt scheint sich in der Form einer halluzinatorischen Psychose abgespielt zu haben, innere Stimmen werden laut, um vom Widerstand gegen Gott abzumahnen. Der Ausgang des Kampfes zeigt sich wiederum auf religiösem Gebiet; er ist der durch das Schicksal des Ödipuskomplexes vorherbestimmte: völlige Unterwerfung unter den Willen Gott-Vaters, der junge Mann ist gläubig geworden, er hat alles angenommen, was man ihn seit der Kindheit über Gott und Jesus Christus gelehrt hatte. Er hat ein religiöses Erlebnis gehabt, eine Bekehrung erfahren.
 
 <!-- id: freud-14-13-0013 -->
-
-<a id="freud-14-13-0013"></a>
 
 <!-- gw-pages: 396 -->
 <!-- gw-status: read -->

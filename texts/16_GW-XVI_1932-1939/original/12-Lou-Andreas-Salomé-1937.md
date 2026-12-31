@@ -14,8 +14,6 @@ GW XVI, 270 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n279/mo
 
 <!-- id: freud-16-12-0001 -->
 
-<a id="freud-16-12-0001"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XVI, 270 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n279/mo
 Am 5. Februar dieses Jahres starb eines sanften Todes in ihrem Häuschen in Göttingen Frau Lou Andreas-Salomé, nahezu 76 Jahre alt. Die letzten 25 Lebensjahre dieser außerordentlichen Frau gehörten der Psychoanalyse an, zu der sie wertvolle wissenschaftliche Arbeiten beitrug und die sie auch praktisch ausübte. Ich sage nicht zu viel, wenn ich bekenne, daß wir es alle als eine Ehre empfanden, als sie in die Reihen unserer Mitarbeiter und Mitkämpfer eintrat, und gleichzeitig als eine neue Gewähr für den Wahrheitsgehalt der analytischen Lehren.
 
 <!-- id: freud-16-12-0002 -->
-
-<a id="freud-16-12-0002"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Man wußte von ihr, daß sie als junges Mädchen eine intensive Freundschaft mit
 
 <!-- id: freud-16-12-0003 -->
 
-<a id="freud-16-12-0003"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ In Wien hatte sich dereinst das ergreifendste Stück ihrer weiblichen Schicksale
 
 <!-- id: freud-16-12-0004 -->
 
-<a id="freud-16-12-0004"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -57,8 +49,6 @@ In Wien hatte sich dereinst das ergreifendste Stück ihrer weiblichen Schicksale
 Sigm. Freud
 
 <!-- id: freud-16-12-0005 -->
-
-<a id="freud-16-12-0005"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: read -->

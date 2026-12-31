@@ -14,8 +14,6 @@ GW X, 451–452 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n46
 
 <!-- id: freud-10-25-0001 -->
 
-<a id="freud-10-25-0001"></a>
-
 <!-- gw-pages: 451 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 451–452 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n46
 ## zu DIE PSYCHISCHEN STÖRUNGEN DER MÄNNLICHEN POTENZ von Dr. MAXIM. STEINER, Verlag Franz Deuticke, Leipzig und Wien 1913.
 
 <!-- id: freud-10-25-0002 -->
-
-<a id="freud-10-25-0002"></a>
 
 <!-- gw-pages: 451 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Der Autor dieser kleinen Monographie, welche die Pathologie und Therapie der psy
 
 <!-- id: freud-10-25-0003 -->
 
-<a id="freud-10-25-0003"></a>
-
 <!-- gw-pages: 451,452 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Der Autor dieser kleinen Monographie, welche die Pathologie und Therapie der psy
 Es wird einen großen therapeutischen Fortschritt bedeuten, wenn der Spezialarzt den mit einem nervösen Organleiden Behafteten nicht mehr mit dem Bescheid entlassen wird: „Ihnen fehlt nichts; es ist bloß nervös.“ Oder mit der nicht viel besseren Fortsetzung: „Gehen Sie zum Nervenarzt, er wird Ihnen eine leichte Kaltwasserkur verordnen.“ Man wird gewiß auch eher vom Organspezialisten verlangen dürfen, daß er die nervösen Störungen seines Gebietes verstehe und behandeln könne, als vom Nervenarzt, daß er sich zum Universalspezialisten für alle Organe ausbilde, an denen die Neurosen Symptome machen. Demnach ist vorauszusehen, daß nur die Neurosen mit wesentlich psychischen Symptomen die Domäne des Nervenarztes bleiben werden.
 
 <!-- id: freud-10-25-0004 -->
-
-<a id="freud-10-25-0004"></a>
 
 <!-- gw-pages: 452 -->
 <!-- gw-status: read -->

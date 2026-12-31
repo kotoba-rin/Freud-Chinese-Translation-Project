@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-87-0001 -->
 
-<a id="freud-nb-87-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/87-Erg%C3%A4nzungen-zur-Selbstdarstellung-1935.pdf#page=1)
 
 <!-- id: freud-nb-87-0002 -->
-
-<a id="freud-nb-87-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-87-0003 -->
 
-<a id="freud-nb-87-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -47,8 +41,6 @@
 [↗](../../../sources/nb/87-Erg%C3%A4nzungen-zur-Selbstdarstellung-1935.pdf#page=1)
 
 <!-- id: freud-nb-87-0004 -->
-
-<a id="freud-nb-87-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -61,8 +53,6 @@
 
 <!-- id: freud-nb-87-0005 -->
 
-<a id="freud-nb-87-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -74,8 +64,6 @@
 
 <!-- id: freud-nb-87-0006 -->
 
-<a id="freud-nb-87-0006"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
@@ -86,8 +74,6 @@
 [↗](../../../sources/nb/87-Erg%C3%A4nzungen-zur-Selbstdarstellung-1935.pdf#page=1)
 
 <!-- id: freud-nb-87-0007 -->
-
-<a id="freud-nb-87-0007"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
@@ -102,8 +88,6 @@
 
 <!-- id: freud-nb-87-0008 -->
 
-<a id="freud-nb-87-0008"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
@@ -114,8 +98,6 @@
 [↗](../../../sources/nb/87-Erg%C3%A4nzungen-zur-Selbstdarstellung-1935.pdf#page=2)
 
 <!-- id: freud-nb-87-0009 -->
-
-<a id="freud-nb-87-0009"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
@@ -130,8 +112,6 @@
 
 <!-- id: freud-nb-87-0010 -->
 
-<a id="freud-nb-87-0010"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
@@ -142,8 +122,6 @@
 [↗](../../../sources/nb/87-Erg%C3%A4nzungen-zur-Selbstdarstellung-1935.pdf#page=2)
 
 <!-- id: freud-nb-87-0011 -->
-
-<a id="freud-nb-87-0011"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->

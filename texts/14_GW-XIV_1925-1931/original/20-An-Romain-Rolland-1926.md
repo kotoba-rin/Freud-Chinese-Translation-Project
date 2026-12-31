@@ -14,8 +14,6 @@ GW XIV, 553 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n566/mo
 
 <!-- id: freud-14-20-0001 -->
 
-<a id="freud-14-20-0001"></a>
-
 <!-- gw-pages: 553 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 553 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n566/mo
 Unvergeßlicher, durch welche Mühen und Leiden haben Sie sich wohl zu solcher Höhe der Menschlichkeit emporgerungen!
 
 <!-- id: freud-14-20-0002 -->
-
-<a id="freud-14-20-0002"></a>
 
 <!-- gw-pages: 553 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Lange Jahre, ehe ich Sie sah, hatte ich Sie als Künstler und als Apostel der Me
 
 <!-- id: freud-14-20-0003 -->
 
-<a id="freud-14-20-0003"></a>
-
 <!-- gw-pages: 553 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Lange Jahre, ehe ich Sie sah, hatte ich Sie als Künstler und als Apostel der Me
 Als ich Sie dann endlich persönlich kennen lernte, war ich überrascht zu finden, daß Sie Stärke und Energie so hoch einzuschätzen wissen und daß in Ihnen selbst so viel Willenskraft verkörpert ist.
 
 <!-- id: freud-14-20-0004 -->
-
-<a id="freud-14-20-0004"></a>
 
 <!-- gw-pages: 553 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Möge Ihnen das nächste Jahrzehnt nur Erfüllungen bringen.
 
 <!-- id: freud-14-20-0005 -->
 
-<a id="freud-14-20-0005"></a>
-
 <!-- gw-pages: 553 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Möge Ihnen das nächste Jahrzehnt nur Erfüllungen bringen.
 Herzlichst Ihr
 
 <!-- id: freud-14-20-0006 -->
-
-<a id="freud-14-20-0006"></a>
 
 <!-- gw-pages: 553 -->
 <!-- gw-status: read -->

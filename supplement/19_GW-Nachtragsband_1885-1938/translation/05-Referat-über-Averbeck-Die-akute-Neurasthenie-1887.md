@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-05-0001 -->
 
-<a id="freud-nb-05-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/05-Referat-%C3%BCber-Averbeck-Die-akute-Neurasthenie-1887.pdf#page=1)
 
 <!-- id: freud-nb-05-0002 -->
-
-<a id="freud-nb-05-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->

@@ -14,8 +14,6 @@ GW XIV, 543–550 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-19-0001 -->
 
-<a id="freud-14-19-0001"></a>
-
 <!-- gw-pages: 545 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ GW XIV, 543–550 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-19-0027 -->
 
-<a id="freud-14-19-0027"></a>
-
 <!-- gw-pages: 545 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ GW XIV, 543–550 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 Der Goethe-Preis der Stadt Frankfurt a. M. wurde dem Verfasser im Jahre 1930 verliehen. Der Sekretär des Kuratoriums des Goethe-Preises, Dr. Alfons Paquet, hat den Verfasser in einem vom 26. Juli 1930 datierten Schreiben von der Verleihung in Kenntnis gesetzt;[¹](#freud-14-19-0028) nachfolgend die Antwort des Verfassers vom 5. August 1930 sowie die Ansprache im Frankfurter Goethe-Haus, die am 28. August 1930 von Anna Freud verlesen wurde.
 
 <!-- id: freud-14-19-0028 -->
-
-<a id="freud-14-19-0028"></a>
 
 <!-- gw-pages: 545 -->
 <!-- gw-status: collated -->
@@ -55,7 +49,7 @@ Der Goethe-Preis der Stadt Frankfurt a. M. wurde dem Verfasser im Jahre 1930 ver
 > <!-- gw-note-anchor: freud-14-19-0027 -->
 > <!-- gw-note-head: freud-14-19-0028 -->
 > <!-- gw-type: note -->
-> <a id="freud-14-19-0029"></a>„. . . Nach der Ordnung für die Verleihung des Goethe-Preises soll der Preis einer mit ihrem Schaffen bereits zur Geltung gelangten Persönlichkeit zuerkannt werden, deren schöpferisches Wirken einer dem Andenken Goethes gewidmeten Ehrung würdig ist....
+> „. . . Nach der Ordnung für die Verleihung des Goethe-Preises soll der Preis einer mit ihrem Schaffen bereits zur Geltung gelangten Persönlichkeit zuerkannt werden, deren schöpferisches Wirken einer dem Andenken Goethes gewidmeten Ehrung würdig ist....
 >
 > <!-- id: freud-14-19-0030 -->
 > <!-- gw-pages: 545,546 -->
@@ -64,7 +58,7 @@ Der Goethe-Preis der Stadt Frankfurt a. M. wurde dem Verfasser im Jahre 1930 ver
 > <!-- gw-note-anchor: freud-14-19-0027 -->
 > <!-- gw-note-head: freud-14-19-0028 -->
 > <!-- gw-type: note -->
-> <a id="freud-14-19-0030"></a>Indem das Kuratorium Ihnen, sehr verehrter Herr Professor, den Preis zuerkennt, wünscht es die hohe Wertung zum Ausdruck zu bringen, die es den umwälzenden Wirkungen der von Ihnen geschaffenen neuen Forschungsformen auf die gestaltenden Kräfte unserer Zeit beimißt. In streng naturwissenschaftlicher Methode, zugleich in kühner Deutung der von Dichtern geprägten Gleichnisse hat Ihre Forschung einen Zugang zu den Triebkräften der Seele gebahnt und dadurch die Möglichkeit geschaffen, Entstehen und Aufbau vieler Kulturformen in ihrer ‚Wurzel zu verstehen und Krankheiten zu heilen, zu denen die ärztliche Kunst bisher den Schlüssel nicht besaß. Ihre Psychologie hat aber nicht nur die ärztliche Wissenschaft, sondern auch die Vorstellungswelt der Künstler und Seelsorger, der Geschichtsschreiber und Erzieher aufgewühlt und bereichert. Über die Gefahren monomanischer Selbstzergliederung und über alle Unterschiede geistiger Richtungen hinweg lieferte Ihr Werk die Grundlage eines erneuerten, besseren Verständnisses der Völker. Wie nach Ihrer eigenen Mitteilung die frühesten Anfänge Ihrer wissenschaftlichen Studien auf einen Vortrag von Goethes Aufsatz „Die Natur“ zurückgehen, so ist im Letzten auch der durch ihre Forschungsweise geförderte, gleichsam mephistophelische Zug zum schonungslosen Zerreißen aller Schleier der unzertrennliche Begleiter der Faustischen Unersättlichkeit und Ehrfurcht vor den im Unbewußten schlummernden bildnerischschöpferischen Gewalten. Die Ihnen zugedachte Ehrung gilt im gleichen Maße dem Gelehrten wie auch dem Schriftsteller und dem Kämpfer, der in unserer, von brennenden Fragen bewegten Zeit dasteht als ein Hinweis auf eine der lebendigsten Seiten des Goetheschen Wesens.
+> Indem das Kuratorium Ihnen, sehr verehrter Herr Professor, den Preis zuerkennt, wünscht es die hohe Wertung zum Ausdruck zu bringen, die es den umwälzenden Wirkungen der von Ihnen geschaffenen neuen Forschungsformen auf die gestaltenden Kräfte unserer Zeit beimißt. In streng naturwissenschaftlicher Methode, zugleich in kühner Deutung der von Dichtern geprägten Gleichnisse hat Ihre Forschung einen Zugang zu den Triebkräften der Seele gebahnt und dadurch die Möglichkeit geschaffen, Entstehen und Aufbau vieler Kulturformen in ihrer ‚Wurzel zu verstehen und Krankheiten zu heilen, zu denen die ärztliche Kunst bisher den Schlüssel nicht besaß. Ihre Psychologie hat aber nicht nur die ärztliche Wissenschaft, sondern auch die Vorstellungswelt der Künstler und Seelsorger, der Geschichtsschreiber und Erzieher aufgewühlt und bereichert. Über die Gefahren monomanischer Selbstzergliederung und über alle Unterschiede geistiger Richtungen hinweg lieferte Ihr Werk die Grundlage eines erneuerten, besseren Verständnisses der Völker. Wie nach Ihrer eigenen Mitteilung die frühesten Anfänge Ihrer wissenschaftlichen Studien auf einen Vortrag von Goethes Aufsatz „Die Natur“ zurückgehen, so ist im Letzten auch der durch ihre Forschungsweise geförderte, gleichsam mephistophelische Zug zum schonungslosen Zerreißen aller Schleier der unzertrennliche Begleiter der Faustischen Unersättlichkeit und Ehrfurcht vor den im Unbewußten schlummernden bildnerischschöpferischen Gewalten. Die Ihnen zugedachte Ehrung gilt im gleichen Maße dem Gelehrten wie auch dem Schriftsteller und dem Kämpfer, der in unserer, von brennenden Fragen bewegten Zeit dasteht als ein Hinweis auf eine der lebendigsten Seiten des Goetheschen Wesens.
 >
 > <!-- id: freud-14-19-0031 -->
 > <!-- gw-pages: 546 -->
@@ -73,11 +67,9 @@ Der Goethe-Preis der Stadt Frankfurt a. M. wurde dem Verfasser im Jahre 1930 ver
 > <!-- gw-note-anchor: freud-14-19-0027 -->
 > <!-- gw-note-head: freud-14-19-0028 -->
 > <!-- gw-type: note -->
-> <a id="freud-14-19-0031"></a>Der Punkt 4 der vom Magistrat der Stadt Frankfurt errichteten Ordnung lautet: Die festliche Verleihung des Goethe-Preises geschieht jeweils am 28. August im Goethe-Haus, und zwar im Beisein der mit dem Preis ausgezeichneten Persönlichkeit ... .&#42;
+> Der Punkt 4 der vom Magistrat der Stadt Frankfurt errichteten Ordnung lautet: Die festliche Verleihung des Goethe-Preises geschieht jeweils am 28. August im Goethe-Haus, und zwar im Beisein der mit dem Preis ausgezeichneten Persönlichkeit ... .&#42;
 
 <!-- id: freud-14-19-0002 -->
-
-<a id="freud-14-19-0002"></a>
 
 <!-- gw-pages: 545,546 -->
 <!-- gw-status: collated -->
@@ -88,8 +80,6 @@ Ich bin durch öffentliche Ehrungen nicht verwöhnt worden und habe mich darum s
 
 <!-- id: freud-14-19-0003 -->
 
-<a id="freud-14-19-0003"></a>
-
 <!-- gw-pages: 546 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -98,8 +88,6 @@ Ich bin durch öffentliche Ehrungen nicht verwöhnt worden und habe mich darum s
 Für Ihren Brief habe ich Ihnen besonderen Dank zu sagen, er hat mich ergriffen und verwundert. Von der liebenswürdigen Vertiefung in den Charakter meiner Arbeit abzusehen, habe ich doch nie zuvor die geheimen persönlichen Absichten derselben mit solcher Klarheit erkannt gefunden wie von Ihnen und hätte Sie gern gefragt, woher Sie es wissen.
 
 <!-- id: freud-14-19-0004 -->
-
-<a id="freud-14-19-0004"></a>
 
 <!-- gw-pages: 546 -->
 <!-- gw-status: collated -->
@@ -110,8 +98,6 @@ Leider erfahre ich aus Ihrem Brief an meine Tochter, daß ich Sie in nächster Z
 
 <!-- id: freud-14-19-0005 -->
 
-<a id="freud-14-19-0005"></a>
-
 <!-- gw-pages: 546 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -120,8 +106,6 @@ Leider erfahre ich aus Ihrem Brief an meine Tochter, daß ich Sie in nächster Z
 Zur Feier nach Frankfurt kann ich leider nicht kommen, ich bin zu gebrechlich für diese Unternehmung. Die Festgesellschaft wird nichts dadurch verlieren, meine Tochter Anna ist gewiß angenehmer anzusehen und anzuhören als ich. Sie soll einige Sätze vorlesen, die Goethes Beziehungen zur Psychoanalyse behandeln und die Analytiker selbst gegen den Vorwurf in Schutz nehmen, daß sie durch analytische Versuche an ihm die dem Großen schuldige Ehrfurcht verletzt haben. Ich hoffe, daß es angeht, das mir gestellte Thema: „Die inneren Beziehungen des Menschen und Forschers zu Goethe“ in solcher Weise umzubeugen, oder Sie würden noch so liebenswürdig sein, mir davon abzuraten.
 
 <!-- id: freud-14-19-0006 -->
-
-<a id="freud-14-19-0006"></a>
 
 <!-- gw-pages: 547 -->
 <!-- gw-status: collated -->
@@ -132,8 +116,6 @@ Zur Feier nach Frankfurt kann ich leider nicht kommen, ich bin zu gebrechlich f�
 
 <!-- id: freud-14-19-0007 -->
 
-<a id="freud-14-19-0007"></a>
-
 <!-- gw-pages: 547 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -142,8 +124,6 @@ Zur Feier nach Frankfurt kann ich leider nicht kommen, ich bin zu gebrechlich f�
 Meine Lebensarbeit war auf ein einziges Ziel eingestellt. Ich beobachtete die feineren Störungen der seelischen Leistung bei Gesunden und Kranken und wollte aus solchen Anzeichen erschließen, — oder, wenn Sie es lieber hören: erraten, — wie der Apparat gebaut ist, der diesen Leistungen dient, und welche Kräfte in ihm zusammen- und gegeneinanderwirken. Was wir, ich, meine Freunde und Mitarbeiter, auf diesem Wege lernen konnten, erschien uns bedeutsam für den Aufbau einer Seelenkunde, die normale wie pathologische Vorgänge als Teile des nämlichen natürlichen Geschehens verstehen läßt.
 
 <!-- id: freud-14-19-0008 -->
-
-<a id="freud-14-19-0008"></a>
 
 <!-- gw-pages: 547 -->
 <!-- gw-status: collated -->
@@ -154,8 +134,6 @@ Von solcher Einengung ruft mich Ihre mich überraschende Auszeichnung zurück. I
 
 <!-- id: freud-14-19-0009 -->
 
-<a id="freud-14-19-0009"></a>
-
 <!-- gw-pages: 547 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -164,8 +142,6 @@ Von solcher Einengung ruft mich Ihre mich überraschende Auszeichnung zurück. I
 An Vielseitigkeit kommt Goethe ja Leonardo da Vinci, dem Meister der Renaissance, nahe, der Künstler und Forscher war wie er. Aber Menschenbilder können sich nie wiederholen, es fehlt auch nicht an tiefgehenden Unterschieden zwischen den beiden Großen. In Leonardos Natur vertrug sich der Forscher nicht mit dem Künstler, er störte ihn und erdrückte ihn vielleicht am Ende. In Goethes Leben fanden beide Persönlichkeiten Raum nebeneinander, sie lösten einander zeitweise in der Vorherrschaft ab. Es liegt nahe, die Störung bei Leonardo mit jener Entwicklungshemmung zusammenzubringen, die alles Erotische und damit die Psychologie seinem Interesse entrückte. In diesem Punkt durfte Goethes Wesen sich freier entfalten.
 
 <!-- id: freud-14-19-0010 -->
-
-<a id="freud-14-19-0010"></a>
 
 <!-- gw-pages: 547 -->
 <!-- gw-status: collated -->
@@ -176,8 +152,6 @@ Ich denke, Goethe hätte nicht, wie so viele unserer Zeitgenossen, die Psychoana
 
 <!-- id: freud-14-19-0032 -->
 
-<a id="freud-14-19-0032"></a>
-
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -186,8 +160,6 @@ Ich denke, Goethe hätte nicht, wie so viele unserer Zeitgenossen, die Psychoana
 „Ihr naht euch wieder, schwankende Gestalten,
 
 <!-- id: freud-14-19-0033 -->
-
-<a id="freud-14-19-0033"></a>
 
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
@@ -198,8 +170,6 @@ Die früh sich einst dem trüben Blick gezeigt,
 
 <!-- id: freud-14-19-0034 -->
 
-<a id="freud-14-19-0034"></a>
-
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -208,8 +178,6 @@ Die früh sich einst dem trüben Blick gezeigt,
 Versuch’ ich wohl, euch diesmal festzuhalten?“<br>. . . . . . . . . . . . . . . . . .
 
 <!-- id: freud-14-19-0035 -->
-
-<a id="freud-14-19-0035"></a>
 
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
@@ -220,8 +188,6 @@ Versuch’ ich wohl, euch diesmal festzuhalten?“<br>. . . . . . . . . . . . . 
 
 <!-- id: freud-14-19-0011 -->
 
-<a id="freud-14-19-0011"></a>
-
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -230,8 +196,6 @@ Versuch’ ich wohl, euch diesmal festzuhalten?“<br>. . . . . . . . . . . . . 
 Kommt erste Lieb’ und Freundschaft mit herauf.“
 
 <!-- id: freud-14-19-0012 -->
-
-<a id="freud-14-19-0012"></a>
 
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
@@ -242,8 +206,6 @@ Von der stärksten Liebesanziehung, die er als reifer Mann erfuhr, gab er sich R
 
 <!-- id: freud-14-19-0013 -->
 
-<a id="freud-14-19-0013"></a>
-
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -252,8 +214,6 @@ Von der stärksten Liebesanziehung, die er als reifer Mann erfuhr, gab er sich R
 Er stellte somit nicht in Abrede, daß diese unvergänglichen ersten Neigungen Personen des eigenen Familienkreises zum Objekt nehmen.
 
 <!-- id: freud-14-19-0014 -->
-
-<a id="freud-14-19-0014"></a>
 
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
@@ -264,8 +224,6 @@ Den Inhalt des Traumlebens umschreibt Goethe mit den so stimmungsvollen Worten:
 
 <!-- id: freud-14-19-0015 -->
 
-<a id="freud-14-19-0015"></a>
-
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -274,8 +232,6 @@ Den Inhalt des Traumlebens umschreibt Goethe mit den so stimmungsvollen Worten:
 „Was von Menschen nicht gewußt
 
 <!-- id: freud-14-19-0036 -->
-
-<a id="freud-14-19-0036"></a>
 
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
@@ -286,8 +242,6 @@ Oder nicht bedacht,
 
 <!-- id: freud-14-19-0037 -->
 
-<a id="freud-14-19-0037"></a>
-
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -296,8 +250,6 @@ Oder nicht bedacht,
 Durch das Labyrinth der Brust
 
 <!-- id: freud-14-19-0038 -->
-
-<a id="freud-14-19-0038"></a>
 
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
@@ -308,8 +260,6 @@ Wandelt in der Nacht.“
 
 <!-- id: freud-14-19-0016 -->
 
-<a id="freud-14-19-0016"></a>
-
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -318,8 +268,6 @@ Wandelt in der Nacht.“
 Hinter diesem Zauber erkennen wir die altehrwürdige, unbestreitbar richtige Aussage des Aristoteles, das Träumen sei die Fortsetzung unserer Seelentätigkeit in den Schlafzustand, vereint mit der Anerkennung des Unbewußten, die erst die Psychoanalyse hinzugefügt hat. Nur das Rätsel der Traumentstellung findet dabei keine Auflösung.
 
 <!-- id: freud-14-19-0017 -->
-
-<a id="freud-14-19-0017"></a>
 
 <!-- gw-pages: 548 -->
 <!-- gw-status: collated -->
@@ -330,8 +278,6 @@ In seiner vielleicht erhabensten Dichtung, der „Iphigenie“, zeigt uns Goethe
 
 <!-- id: freud-14-19-0018 -->
 
-<a id="freud-14-19-0018"></a>
-
 <!-- gw-pages: 548,549 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -340,8 +286,6 @@ In seiner vielleicht erhabensten Dichtung, der „Iphigenie“, zeigt uns Goethe
 „Gestern Abend habe ich ein psychologisches Kunststück gemacht. Die Herder war immer noch auf das Hypochondrischste gespannt über alles, was ihr im Carlsbad unangenemes begegnet war. Besonders von ihrer Hausgenossin. Ich ließ mir alles erzählen und beichten, fremde Untaten und eigene Fehler mit den kleinsten Umständen und Folgen und zuletzt absolvirte ich sie und machte ihr scherzhaft unter dieser Formel begreiflich, daß diese Dinge nun abgethan und in die Tiefe des Meeres geworfen seyen. Sie ward selbst lustig darüber und ist würklich kurirt.“
 
 <!-- id: freud-14-19-0019 -->
-
-<a id="freud-14-19-0019"></a>
 
 <!-- gw-pages: 549 -->
 <!-- gw-status: collated -->
@@ -352,8 +296,6 @@ Den Eros hat Goethe immer hochgehalten, seine Macht nie zu verkleinern versucht,
 
 <!-- id: freud-14-19-0020 -->
 
-<a id="freud-14-19-0020"></a>
-
 <!-- gw-pages: 549 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -362,8 +304,6 @@ Den Eros hat Goethe immer hochgehalten, seine Macht nie zu verkleinern versucht,
 Ich bin auf den Vorwurf vorbereitet, wir Analytiker hätten das Recht verwirkt, uns unter die Patronanz Goethes zu stellen, weil wir die ihm schuldige Ehrfurcht verletzt haben, indem wir die Analyse auf ihn selbst anzuwenden versuchten, den großen Mann zum Objekt der analytischen Forschung erniedrigten. Ich aber bestreite zunächst, daß dies eine Erniedrigung beabsichtigt oder bedeutet.
 
 <!-- id: freud-14-19-0021 -->
-
-<a id="freud-14-19-0021"></a>
 
 <!-- gw-pages: 549 -->
 <!-- gw-status: collated -->
@@ -374,8 +314,6 @@ Wir alle, die wir Goethe verehren, lassen uns doch ohne viel Sträuben die Bemü
 
 <!-- id: freud-14-19-0022 -->
 
-<a id="freud-14-19-0022"></a>
-
 <!-- gw-pages: 549,550 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -384,8 +322,6 @@ Wir alle, die wir Goethe verehren, lassen uns doch ohne viel Sträuben die Bemü
 Sie würde das Rätsel der wunderbaren Begabung nicht aufklären, die den Künstler macht, und sie könnte uns nicht helfen, den Wert und die Wirkung seiner Werke besser zu erfassen. Und doch ist es unzweifelhaft, daß eine solche Biographie ein starkes Bedürfnis bei uns befriedigt. Wir verspüren dies so deutlich, wenn die Ungunst der historischen Überlieferung diesem Bedürfnis die Befriedigung versagt hat, z. B. im Falle Shakespeares. Es ist uns allen unleugbar peinlich, daß wir noch immer nicht wissen, wer die Komödien, Trauerspiele und Sonette Shakespeares verfaßt hat, ob wirklich der ungelehrte Sohn des Stratforder Kleinbürgers, der in London eine bescheidene Stellung als Schauspieler erreicht, oder doch eher der hochgeborene und feingebildete, leidenschaftlich unordentliche, einigermaßen deklassierte Aristokrat Edward de Vere, siebzehnter Earl of Oxford, erblicher Lord Great Chamberlain von England. Wie rechtfertigt sich aber ein solches Bedürfnis, von den Lebensumständen eines Mannes Kunde zu erhalten, wenn dessen Werke für uns so bedeutungsvoll geworden sind? Man sagt allgemein, es sei das Verlangen, uns einen solchen Mann auch menschlich näherzubringen. Lassen wir das gelten; es ist also das Bedürfnis, affektive Beziehungen zu solchen Menschen zu gewinnen, sie den Vätern, Lehrern, Vorbildern anzureihen, die wir gekannt oder deren Einfluß wir bereits erfahren haben, unter der Erwartung, daß ihre Persönlichkeiten ebenso großartig und bewundernswert sein werden wie die Werke, die wir von ihnen besitzen.
 
 <!-- id: freud-14-19-0023 -->
-
-<a id="freud-14-19-0023"></a>
 
 <!-- gw-pages: 550 -->
 <!-- gw-status: collated -->
@@ -396,8 +332,6 @@ Immerhin wollen wir zugestehen, daß noch ein anderes Motiv im Spiele ist. Die R
 
 <!-- id: freud-14-19-0024 -->
 
-<a id="freud-14-19-0024"></a>
-
 <!-- gw-pages: 550 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -407,8 +341,6 @@ Wenn die Psychoanalyse sich in den Dienst der Biographik begibt, hat sie natürl
 
 <!-- id: freud-14-19-0040 -->
 
-<a id="freud-14-19-0040"></a>
-
 <!-- gw-pages: 550 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -417,8 +349,6 @@ Wenn die Psychoanalyse sich in den Dienst der Biographik begibt, hat sie natürl
 „Das Beste, was du wissen kannst,
 
 <!-- id: freud-14-19-0025 -->
-
-<a id="freud-14-19-0025"></a>
 
 <!-- gw-pages: 550 -->
 <!-- gw-status: collated -->

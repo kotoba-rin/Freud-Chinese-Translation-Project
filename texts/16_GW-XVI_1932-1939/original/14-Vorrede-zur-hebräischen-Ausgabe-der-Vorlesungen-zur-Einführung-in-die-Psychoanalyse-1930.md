@@ -14,8 +14,6 @@ GW XVI, 274–275 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n
 
 <!-- id: freud-16-14-0001 -->
 
-<a id="freud-16-14-0001"></a>
-
 <!-- gw-pages: 274 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XVI, 274–275 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n
 ## zur hebräischen Ausgabe der „VORLESUNGEN ZUR EINFÜHRUNG IN DIE PSYCHOANALYSE“. Jerusalem, Verlag Stybel, 1934.
 
 <!-- id: freud-16-14-0002 -->
-
-<a id="freud-16-14-0002"></a>
 
 <!-- gw-pages: 274 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Diese Vorlesungen sind in den Jahren 1916 und 1917 gehalten worden, sie entsprac
 
 <!-- id: freud-16-14-0003 -->
 
-<a id="freud-16-14-0003"></a>
-
 <!-- gw-pages: 274,275 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Diese Vorlesungen sind in den Jahren 1916 und 1917 gehalten worden, sie entsprac
 Dem hebräisch lesenden Publikum und insbesondere der wißbegierigen Jugend wird durch dieses Buch die Psychoanalyse im Gewand jener uralten Sprache vorgestellt, die durch den Willen des jüdischen Volkes zu neuem Leben erweckt worden ist. Der Autor hat eine gute Vorstellung davon, welche Arbeit der Übersetzer dabei zu leisten hatte. Er braucht den Zweifel nicht zu unterdrücken, ob wohl Moses und die Propheten diese hebräischen Vorlesungen verständlich gefunden hätten. Ihren Nachkommen aber, — zu denen er selbst zählt, — für die dies Buch bestimmt ist, legt der Autor die Bitte vor, nicht zu rasch nach den ersten Regungen von Kritik und Mißfallen mit Ablehnung zu reagieren. Die Psychoanalyse bringt so viel Neues, darunter auch so viel, was althergebrachten Meinungen widerspricht und tiefwurzelnde Gefühle verletzt, daß sie zunächst Widerspruch hervorrufen muß. Wenn man sein Urteil zurückhält und das Ganze der Psychoanalyse auf sich einwirken läßt, wird man vielleicht der Überzeugung zugänglich werden, daß auch dies unerwünschte Neue wissenswert und unentbehrlich ist, wenn man Seele und Menschenleben verstehen will.
 
 <!-- id: freud-16-14-0004 -->
-
-<a id="freud-16-14-0004"></a>
 
 <!-- gw-pages: 275 -->
 <!-- gw-status: read -->

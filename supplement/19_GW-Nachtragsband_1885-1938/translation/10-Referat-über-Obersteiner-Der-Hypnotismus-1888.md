@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-10-0001 -->
 
-<a id="freud-nb-10-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/10-Referat-%C3%BCber-Obersteiner-Der-Hypnotismus-1888.pdf#page=1)
 
 <!-- id: freud-nb-10-0002 -->
-
-<a id="freud-nb-10-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-10-0003 -->
 
-<a id="freud-nb-10-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -47,8 +41,6 @@
 [↗](../../../sources/nb/10-Referat-%C3%BCber-Obersteiner-Der-Hypnotismus-1888.pdf#page=2)
 
 <!-- id: freud-nb-10-0004 -->
-
-<a id="freud-nb-10-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->

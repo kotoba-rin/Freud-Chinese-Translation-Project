@@ -14,8 +14,6 @@ GW X, 357–361 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n36
 
 <!-- id: freud-10-17-0001 -->
 
-<a id="freud-10-17-0001"></a>
-
 <!-- gw-pages: 358 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 357–361 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n36
 Vor einiger Zeit machte ich in Gesellschaft eines schweigsamen Freundes und eines jungen, bereits rühmlich bekannten Dichters einen Spaziergang durch eine blühende Sommerlandschaft. Der Dichter bewunderte die Schönheit der Natur um uns, aber ohne sich ihrer zu erfreuen. Ihn störte der Gedanke, daß all diese Schönheit dem Vergehen geweiht war, daß sie im Winter dahingeschwunden sein werde, aber ebenso jede menschliche Schönheit und alles Schöne und Edle, was Menschen geschaffen haben und schaffen könnten. Alles, was er sonst geliebt und bewundert hätte, schien ihm entwertet durch das Schicksal der Vergänglichkeit, zu dem es bestimmt war.
 
 <!-- id: freud-10-17-0002 -->
-
-<a id="freud-10-17-0002"></a>
 
 <!-- gw-pages: 358 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Wir wissen, daß von solcher Versenkung in die Hinfälligkeit alles Schönen und
 
 <!-- id: freud-10-17-0003 -->
 
-<a id="freud-10-17-0003"></a>
-
 <!-- gw-pages: 358,359 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Wir wissen, daß von solcher Versenkung in die Hinfälligkeit alles Schönen und
 Allein diese Ewigkeitsforderung ist zu deutlich ein Erfolg unseres Wunschlebens, als daß sie auf einen Realitätswert Anspruch erheben könnte. Auch das Schmerzliche kann wahr sein. Ich konnte mich weder entschließen, die allgemeine Vergänglichkeit zu bestreiten, noch für das Schöne und Vollkommene eine Ausnahme zu erzwingen. Aber ich bestritt dem pessimistischen Dichter, daß die Vergänglichkeit des Schönen eine Entwertung desselben mit sich bringe.
 
 <!-- id: freud-10-17-0004 -->
-
-<a id="freud-10-17-0004"></a>
 
 <!-- gw-pages: 359 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Im Gegenteil, eine Wertsteigerung! Der Vergänglichkeitswert ist ein Seltenheits
 
 <!-- id: freud-10-17-0005 -->
 
-<a id="freud-10-17-0005"></a>
-
 <!-- gw-pages: 359 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Im Gegenteil, eine Wertsteigerung! Der Vergänglichkeitswert ist ein Seltenheits
 Ich hielt diese Erwägungen für unanfechtbar, bemerkte aber, daß ich dem Dichter und dem Freunde keinen Eindruck gemacht hatte. Ich schloß aus diesem Mißerfolg auf die Einmengung eines starken affektiven Moments, welches ihr Urteil trübte, und glaubte dies auch später gefunden zu haben. Es muß die seelische Auflehnung gegen die Trauer gewesen sein, welche ihnen den Genuß des Schönen entwertete. Die Vorstellung, daß dieses Schöne vergänglich sei, gab den beiden Empfindsamen einen Vorgeschmack der Trauer um seinen Untergang, und da die Seele von allem Schmerzlichen instinktiv zurückweicht, fühlten sie ihren Genuß am Schönen durch den Gedanken an dessen Vergänglichkeit beeinträchtigt.
 
 <!-- id: freud-10-17-0006 -->
-
-<a id="freud-10-17-0006"></a>
 
 <!-- gw-pages: 359,360 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Die Trauer über den Verlust von etwas, das wir geliebt oder bewundert haben, er
 
 <!-- id: freud-10-17-0007 -->
 
-<a id="freud-10-17-0007"></a>
-
 <!-- gw-pages: 360 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Die Trauer über den Verlust von etwas, das wir geliebt oder bewundert haben, er
 Die Unterhaltung mit dem Dichter fand im Sommer vor dem Kriege statt. Ein Jahr später brach der Krieg herein und raubte der Welt ihre Schönheiten. Er zerstörte nicht nur die Schönheit der Landschaften, die er durchzog, und die Kunstwerke, an die er auf seinem Wege streifte, er brach auch unseren Stolz auf die Errungenschaften unserer Kultur, unseren Respekt vor so vielen Denkern und Künstlern, unsere Hoffnungen auf eine endliche Überwindung der Verschiedenheiten unter Völkern und Rassen. Er beschmutzte die erhabene Unparteilichkeit unserer Wissenschaft, stellte unser Triebleben in seiner Nacktheit bloß, entfesselte die bösen Geister in uns, die wir durch die Jahrhunderte währende Erziehung von seiten unserer Edelsten dauernd gebändigt glaubten. Er machte unser Vaterland wieder klein und die andere Erde wieder fern und weit. Er raubte uns so vieles, was wir geliebt hatten, und zeigte uns die Hinfälligkeit von manchem, was wir für beständig gehalten. hatten.
 
 <!-- id: freud-10-17-0008 -->
-
-<a id="freud-10-17-0008"></a>
 
 <!-- gw-pages: 360,361 -->
 <!-- gw-status: collated -->

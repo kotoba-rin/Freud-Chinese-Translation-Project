@@ -14,8 +14,6 @@ GW XII, 321–324 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 
 <!-- id: freud-12-13-0001 -->
 
-<a id="freud-12-13-0001"></a>
-
 <!-- gw-pages: 321 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XII, 321–324 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 ## zu ZUR PSYCHOANALYSE DER KRIEGSNEUROSEN. Diskussion auf dem V. Internationalen Psychoanalytischen Kongreß in Budapest, 28. und 29. September 1918. Beiträge von Freud, Ferenczi, Abraham, Simmel, Jones (Internationale Psychoanalytische Bibliothek Nr. 1). Internationaler Psychoanalytischer Verlag, Leipzig und Wien 1919.
 
 <!-- id: freud-12-13-0002 -->
-
-<a id="freud-12-13-0002"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Das Büchlein über die Kriegsneurosen, mit dem der Verlag die „Internationale
 
 <!-- id: freud-12-13-0003 -->
 
-<a id="freud-12-13-0003"></a>
-
 <!-- gw-pages: 321,322 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Das Büchlein über die Kriegsneurosen, mit dem der Verlag die „Internationale
 Diese nun abgeschlossene Episode ist aber für die Verbreitung der Psychoanalyse nicht bedeutungslos gewesen. Während der Beschäftigung mit den Kriegsneurosen, die ihnen durch die Anforderungen des Heeresdienstes auferlegt wurde, sind auch solche Ärzte psychoanalytischen Lehren näher gekommen, die sich bisher von ihnen ferngehalten hatten. Aus dem Referat von Ferenczi kann der Leser entnehmen, unter welchen Zögerungen und Verhüllungen sich diese Annäherung vollzogen hat. Einige der Momente, welche die Psychoanalyse bei den Neurosen der Friedenszeit längst erkannt und beschrieben hatte, die psychogene Herkunft der Symptome, die Bedeutung der unbewußten Triebregungen, die Rolle des primären Krankheitsgewinnes bei der Erledigung seelischer Konflikte („Flucht in die Krankheit“), wurden so auch bei den Kriegsneurosen festgestellt und fast allgemein angenommen. Die Arbeiten von E. Simmel zeigten auch, welcher Erfolg zu erzielen ist, wenn man die Kriegsneurotiker mit Hilfe der kathartischen Technik behandelt, die bekanntlich die Vorstufe der psychoanalytischen Technik gewesen ist.
 
 <!-- id: freud-12-13-0004 -->
-
-<a id="freud-12-13-0004"></a>
 
 <!-- gw-pages: 322 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Der so begonnenen Annäherung an die Psychoanalyse braucht man aber den Wert ein
 
 <!-- id: freud-12-13-0005 -->
 
-<a id="freud-12-13-0005"></a>
-
 <!-- gw-pages: 322,323 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Der so begonnenen Annäherung an die Psychoanalyse braucht man aber den Wert ein
 Dieser andere, vom Studium der Kriegsneurosen nicht berührte Anteil der psychoanalytischen Lehre geht dahin, daß es sexuelle Triebkräfte sind, welche sich in der Symptombildung zum Ausdruck bringen, und daß die Neurose aus dem Konflikt zwischen dem Ich und den von ihm verstoßenen Sexualtrieben hervorgeht. „Sexualität“ ist dabei in dem erweiterten, in der Psychoanalyse gebräuchlichen Sinne zu verstehen, und nicht mit dem engeren Begriff der „Genitalität“ zu verwechseln. Es ist nun ganz richtig, wie es E. Jones in seinem Beitrag darlegt, daß dieser Teil der Theorie an den Kriegsneurosen bisher nicht erwiesen ist. Die Arbeiten, die das erweisen könnten, sind noch nicht angestellt worden. Vielleicht sind die Kriegsneurosen ein für diesen Nachweis überhaupt ungeeignetes Material. Aber die Gegner der Psychoanalyse, bei denen sich die Abneigung gegen die Sexualität stärker gezeigt hat als die Logik, haben sich zu verkünden geeilt, daß die Untersuchung der Kriegsneurosen dieses Stück der psychoanalytischen Theorie endgiltig widerlegt habe. Sie haben sich dabei einer kleinen Vertauschung schuldig gemacht. Wenn die — noch sehr wenig eingehende — Untersuchung der Kriegsneurosen nicht erkennen läßt, daß die Sexualtheorie der Neurosen richtig ist, so ist das etwas ganz anderes, als wenn sie erkennen ließe, daß diese Theorie nicht richtig ist.
 
 <!-- id: freud-12-13-0006 -->
-
-<a id="freud-12-13-0006"></a>
 
 <!-- gw-pages: 323 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Bei unparteiischer Einstellung und einigem guten Willen fiele es nicht schwer, d
 
 <!-- id: freud-12-13-0007 -->
 
-<a id="freud-12-13-0007"></a>
-
 <!-- gw-pages: 323 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Bei unparteiischer Einstellung und einigem guten Willen fiele es nicht schwer, d
 Die Kriegsneurosen sind, soweit sie sich durch besondere Eigenheiten von den banalen Neurosen der Friedenszeit unterscheiden, aufzufassen als traumatische Neurosen, die durch einen Ichkonflikt ermöglicht oder begünstigt worden sind. Gute Hinweise auf diesen Ichkonflikt bringt der Beitrag von Abraham; auch die englischen und amerikanischen Autoren, die Jones zitiert, haben ihn erkannt. Er spielt sich zwischen dem alten friedlichen und dem neuen kriegerischen Ich des Soldaten ab, und wird akut, sobald dem Friedens-Ich vor Augen gerückt wird, wie sehr es Gefahr läuft, durch die Wagnisse seines neugebildeten parasitischen Doppelgängers ums Leben gebracht zu werden. Man kann ebensowohl sagen, das alte Ich schütze sich durch die Flucht in die traumatische Neurose gegen die Lebensgefahr, wie es erwehre sich des neuen Ichs, das es als bedrohlich für sein Leben erkennt. Das Volksheer wäre also die Bedingung, der Nährboden der Kriegsneurosen; bei Berufssoldaten, in einer Söldnerschar, wäre ihnen die Möglichkeit des Auftretens entzogen.
 
 <!-- id: freud-12-13-0008 -->
-
-<a id="freud-12-13-0008"></a>
 
 <!-- gw-pages: 323 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Das andere an den Kriegsneurosen ist die traumatische Neurose, die bekanntlich a
 
 <!-- id: freud-12-13-0009 -->
 
-<a id="freud-12-13-0009"></a>
-
 <!-- gw-pages: 323 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -113,8 +95,6 @@ Die Lehre von der sexuellen Ätiologie der Neurosen, oder wie wir lieber sagen: 
 
 <!-- id: freud-12-13-0010 -->
 
-<a id="freud-12-13-0010"></a>
-
 <!-- gw-pages: 323,324 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -123,8 +103,6 @@ Die Lehre von der sexuellen Ätiologie der Neurosen, oder wie wir lieber sagen: 
 Erst durch die Aufstellung und Handhabung des Begriffs einer „narzißtischen Libido“, d. h. eines Maßes von sexueller Energie, welches am Ich selbst hängt und sich an diesem ersättigt, wie sonst nur am Objekt, ist es gelungen, die Libidotheorie auch auf die narzißtischen Neurosen auszudehnen, und diese durchaus legitime Fortentwicklung des Begriffes der Sexualität verspricht für diese schwereren Neurosen und für die Psychosen all das zu leisten, was man von einer sich empirisch vorwärtstastenden Theorie erwarten kann. Auch die traumatische Neurose (des Friedens) wird sich in diesen Zusammenhang einfügen, wenn erst die Untersuchungen über die unzweifelhaft bestehenden Beziehungen zwischen Schreck, Angst und narzißtischer Libido zu einem Ergebnis gelangt sind.
 
 <!-- id: freud-12-13-0011 -->
-
-<a id="freud-12-13-0011"></a>
 
 <!-- gw-pages: 324 -->
 <!-- gw-status: read -->

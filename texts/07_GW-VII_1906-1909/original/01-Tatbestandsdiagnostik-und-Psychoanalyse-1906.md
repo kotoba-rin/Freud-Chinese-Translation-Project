@@ -14,8 +14,6 @@ GW VII, 1–15 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n10/m
 
 <!-- id: freud-07-01-0001 -->
 
-<a id="freud-07-01-0001"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VII, 1–15 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n10/m
 Meine Herren! Die wachsende Einsicht in die Unzuverlässigkeit der Zeugenaussage, welche doch gegenwärtig die Grundlage so vieler Verurteilungen in Streitfällen bildet, hat bei Ihnen allen, künftigen Richtern und Verteidigern, das Interesse für ein neues Untersuchungsverfahren gesteigert, welches den Angeklagten selbst nötigen soll, seine Schuld oder Unschuld durch objektive Zeichen zu erweisen. Dieses Verfahren besteht in einem psychologischen Experimente und ist auf psychologische Arbeiten begründet; es hängt innig mit gewissen Anschauungen zusammen, die in der medizinischen Psychologie erst kürzlich zur Geltung gekommen sind. Ich weiß, daß Sie damit beschäftigt sind, die Handhabung und Tragweite dieser neuen Methode zunächst in Versuchen, die man „Phantomübungen“ nennen könnte, zu prüfen, und bin bereitwillig der Aufforderung Ihres Vorsitzenden, Prof. Löffler, gefolgt, Ihnen die Beziehungen dieses Verfahrens zur Psychologie ausführlicher auseinanderzusetzen.
 
 <!-- id: freud-07-01-0002 -->
-
-<a id="freud-07-01-0002"></a>
 
 <!-- gw-pages: 3,4 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Ihnen allen ist das Gesellschafts- und Kinderspiel bekannt, in dem der eine dem 
 
 <!-- id: freud-07-01-0003 -->
 
-<a id="freud-07-01-0003"></a>
-
 <!-- gw-pages: 4,5 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Ihnen allen ist das Gesellschafts- und Kinderspiel bekannt, in dem der eine dem 
 Man hat sich gewöhnt, einen solchen Vorstellungsinhalt, der imstande ist, die Reaktion auf das Reizwort zu beeinflussen, einen „Komplex“ zu heißen. Die Beeinflussung geht entweder so vor sich, indem das Reizwort den Komplex direkt streift, oder indem es letzterem gelingt, sich durch Mittelglieder mit dem Reizwort in Verbindung zu setzen. Diese Determinierung der Reaktion ist eine sehr merkwürdige Tatsache; Sie können die Verwunderung darüber in der Literatur des Gegenstandes unverhohlen ausgedrückt finden. Aber an ihrer Richtigkeit ist nicht zu zweifeln, denn Sie können in der Regel den beeinflussenden Komplex nachweisen und die sonst unverständlichen Reaktionen aus ihm verstehen, wenn Sie die reagierende Person selbst nach den Gründen ihrer Reaktion befragen. Beispiele wie die auf Seite 6 und 8 bis 9 der Jungschen Abhandlung[¹](#freud-07-01-0005) sind sehr geeignet, uns am Zufalle und an der angeblichen Willkür im seelischen Geschehen zweifeln zu machen.
 
 <!-- id: freud-07-01-0005 -->
-
-<a id="freud-07-01-0005"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
@@ -61,8 +53,6 @@ Man hat sich gewöhnt, einen solchen Vorstellungsinhalt, der imstande ist, die R
 
 <!-- id: freud-07-01-0004 -->
 
-<a id="freud-07-01-0004"></a>
-
 <!-- gw-pages: 5,6 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -71,8 +61,6 @@ Man hat sich gewöhnt, einen solchen Vorstellungsinhalt, der imstande ist, die R
 Nun werfen Sie mit mir einen Blick auf die Vorgeschichte des Bleuler-Jungschen Gedankens von der Determinierung der Reaktion durch den Komplex bei der examinierten Person. Im Jahre 1901 habe ich in einer Abhandlung[²](#freud-07-01-0006) dargetan, daß eine ganze Reihe von Aktionen, die man für unmotiviert hielt, vielmehr strenge determiniert sind und um soviel die psychische Willkür einschränken geholfen. Ich habe die kleinen Fehlleistungen des Vergessens, Versprechens, Verschreibens, Verlegens zum Gegenstande genommen und gezeigt, daß, wenn ein Mensch sich verspricht, nicht der Zufall, auch nicht allein Artikulationsschwierigkeiten und Lautähnlichkeiten dafür verantwortlich zu machen sind, sondern daß jedesmal ein störender Vorstellungsinhalt — Komplex — nachweisbar ist, welcher die intendierte Rede in seinem Sinne, anscheinend zum Fehler, abändert. Ich habe ferner die kleinen, anscheinend absichtslosen und zufälligen Handlungen der Menschen, ihr Tändeln, Spielen usw. in Betracht gezogen und sie als „Symptomhandlungen“ entlarvt, die mit einem verborgenen Sinn in Beziehung stehen und diesem einen unauffälligen Ausdruck verschaffen sollen. Es hat sich mir ferner ergeben, daß man sich nicht einmal einen Vornamen willkürlich einfallen lassen kann, der sich nicht als durch einen mächtigen Vorstellungskomplex bestimmt erwiese; ja, daß Zahlen, die man anscheinend willkürlich wählt, sich auf einen solchen verborgenen Komplex zurückführen lassen. Ein Kollege, Dr. Alfred Adler, hat einige Jahre später diese befremdendste meiner Aufstellungen durch einige schöne Beispiele belegen können.[³](#freud-07-01-0008) Hat man sich nun an solche Auffassung der Bedingtheit im psychischen Leben gewöhnt, so ergibt sich als eine berechtigte Ableitung aus den Resultaten der Psychopathologie des Alltagslebens, daß auch die Einfälle der Person beim Assoziationsexperimente nicht willkürlich, sondern durch einen in ihr wirksamen Vorstellungsinhalt bedingt sein mögen.
 
 <!-- id: freud-07-01-0006 -->
-
-<a id="freud-07-01-0006"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
@@ -86,8 +74,6 @@ Nun werfen Sie mit mir einen Blick auf die Vorgeschichte des Bleuler-Jungschen G
 
 <!-- id: freud-07-01-0008 -->
 
-<a id="freud-07-01-0008"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -100,8 +86,6 @@ Nun werfen Sie mit mir einen Blick auf die Vorgeschichte des Bleuler-Jungschen G
 
 <!-- id: freud-07-01-0007 -->
 
-<a id="freud-07-01-0007"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -110,8 +94,6 @@ Nun werfen Sie mit mir einen Blick auf die Vorgeschichte des Bleuler-Jungschen G
 Nun, meine Herren, kehren wir zum Assoziationsexperimente zurück! In den bisher betrachteten Fällen war es die examinierte Person, die uns über die Herkunft der Reaktionen aufklärte, und diese Bedingung macht den Versuch eigentlich für die Rechtspflege uninteressant. Wie aber, wenn wir die Versuchsanordnungen abändern, etwa wie man eine Gleichung mit mehreren Größen nach der einen oder der anderen auflösen, das a oder das b in ihr zum gesuchten x machen kann? Bisher war uns Prüfern der Komplex unbekannt, wir prüften mit beliebig gewählten Reizworten, und die Versuchsperson denunzierte uns den Komplex, der durch die Reizworte zur Äußerung gebracht worden war. Machen wir es nun anders, nehmen wir einen uns bekannten Komplex her, reagieren auf ihn mit absichtlich gewählten Reizworten, wälzen das x auf die Seite der reagierenden Person, ist es dann möglich, aus dem Ausfalle der Reaktionen zu entscheiden, ob die examinierte Person den gewählten Komplex gleichfalls in sich trägt? Sie sehen ein, diese Versuchsanordnung entspricht genau dem Falle des Untersuchungsrichters, der erfahren möchte, ob ein gewisser ihm bekannter Tatbestand auch dem Angeklagten als Täter bekannt ist. Es scheint, daß Wertheimer und Klein, zwei Schüler des Strafrechtslehrers Hans Groß in Prag, zuerst diese für Sie bedeutsame Abänderung der Versuchsanordnung vorgenommen haben.[⁴](#freud-07-01-0009)
 
 <!-- id: freud-07-01-0009 -->
-
-<a id="freud-07-01-0009"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
@@ -125,8 +107,6 @@ Nun, meine Herren, kehren wir zum Assoziationsexperimente zurück! In den bisher
 
 <!-- id: freud-07-01-0010 -->
 
-<a id="freud-07-01-0010"></a>
-
 <!-- gw-pages: 7 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -135,8 +115,6 @@ Nun, meine Herren, kehren wir zum Assoziationsexperimente zurück! In den bisher
 Sie wissen bereits aus Ihren eigenen Versuchen, daß sich bei solcher Fragestellung an den Reaktionen viererlei Anhaltspunkte zur Entscheidung der Frage ergeben, ob die examinierte Person den Komplex besitzt, auf den Sie mit Reizworten reagieren. Ich will Ihnen dieselben der Reihe nach aufzählen: 1) Der ungewöhnliche Inhalt der Reaktion, der ja Aufklärung fordert. 2) Die Verlängerung der Reaktionszeit, indem es sich herausstellt, daß Reizworte, welche den Komplex getroffen haben, erst nach deutlicher Verspätung (oft das Mehrfache der sonstigen Reaktionszeit) mit der Reaktion beantwortet werden. 3) Der Irrtum bei der Reproduktion. Sie wissen, welche merkwürdige Tatsache damit gemeint ist. Wenn man eine kurze Zeit nach dem Abschlusse des Versuches mit einer längeren Reihe von Reizwörtern dieselben dem Examinierten nochmals vorlegt, so wiederholt er die nämlichen Reaktionen wie beim ersten Male. Nur bei denjenigen Reizworten, welche den Komplex direkt getroffen haben, ersetzt er die frühere Reaktion leicht durch eine andere. 4) Die Tatsache der Perseveration (vielleicht sagten wir besser: Nachwirkung). Es kommt nämlich häufig vor, daß die Wirkung der Erweckung des Komplexes durch ein ihn betreffendes („kritisches“) Reizwort, also z. B. die Verlängerung der Reaktionszeit, anhält und noch die Reaktionen auf die nächsten nicht kritischen Worte verändert. Wo nun alle oder mehrere dieser Anzeichen zusammentreffen, da hat sich der uns bekannte Komplex als beim Angerufenen störend vorhanden erwiesen. Sie verstehen diese Störung in der Weise, daß der beim Angerufenen vorhandene Komplex mit Affekt besetzt und befähigt ist, der Aufgabe des Reagierens Aufmerksamkeit zu entziehen, finden also in dieser Störung einen „psychischen Selbstverrat“.
 
 <!-- id: freud-07-01-0011 -->
-
-<a id="freud-07-01-0011"></a>
 
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: read -->
@@ -147,8 +125,6 @@ Ich weiß, daß Sie gegenwärtig mit den Chancen und Schwierigkeiten dieses Verf
 
 <!-- id: freud-07-01-0012 -->
 
-<a id="freud-07-01-0012"></a>
-
 <!-- gw-pages: 8 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -157,8 +133,6 @@ Ich weiß, daß Sie gegenwärtig mit den Chancen und Schwierigkeiten dieses Verf
 Dies Gebiet ist ein von dem Ihrigen wohl recht verschiedenes. Ich meine nämlich die Therapie gewisser „Nervenkrankheiten“, der sogenannten Psychoneurosen, für welche Sie Hysterie und Zwangsvorstellen als Muster nehmen können. Das Verfahren heißt dort Psychoanalyse und ist von mir aus dem zuerst von J. Breuer[⁵](#freud-07-01-0013) in Wien geübten „kathartischen“ Heilverfahren entwickelt worden. Um Ihrer Verwunderung zu begegnen, muß ich eine Analogie zwischen dem Verbrecher und dem Hysteriker durchführen. Bei beiden handelt es sich um ein Geheimnis, um etwas Verborgenes. Aber, um nicht paradox zu werden, muß ich auch gleich den Unterschied hervorheben. Beim Verbrecher handelt es sich um ein Geheimnis, das er weiß und vor Ihnen verbirgt, beim Hysteriker um ein Geheimnis, das auch er selbst nicht weiß, das sich vor ihm selbst verbirgt. Wie ist das möglich? Nun, wir wissen durch mühevolle Erforschungen, daß alle diese Erkrankungen darauf beruhen, daß solche Personen es zustande gebracht haben, gewisse stark affektbesetzte Vorstellungen und Erinnerungen und die auf sie gebauten Wünsche so zu verdrängen, daß sie in ihrem Denken keine Rolle spielen, in ihrem Bewußtsein nicht auftreten und somit ihnen selbst geheim bleiben. Aus diesem verdrängten psychischen Material, aus diesen „Komplexen“, rühren aber die somatischen und psychischen Symptome her, welche ganz nach Art eines bösen Gewissens die Kranken quälen. Der Unterschied zwischen dem Verbrecher und dem Hysteriker ist also in diesem einen Punkte fundamental.
 
 <!-- id: freud-07-01-0013 -->
-
-<a id="freud-07-01-0013"></a>
 
 <!-- gw-pages: 8 -->
 <!-- gw-status: read -->
@@ -172,8 +146,6 @@ Dies Gebiet ist ein von dem Ihrigen wohl recht verschiedenes. Ich meine nämlich
 
 <!-- id: freud-07-01-0014 -->
 
-<a id="freud-07-01-0014"></a>
-
 <!-- gw-pages: 9 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -182,8 +154,6 @@ Dies Gebiet ist ein von dem Ihrigen wohl recht verschiedenes. Ich meine nämlich
 Die Aufgabe des Therapeuten ist aber die nämliche wie die des Untersuchungsrichters; wir sollen das verborgene Psychische aufdecken und haben zu diesem Zwecke eine Reihe von Detektivkünsten erfunden, von denen uns also jetzt die Herren Juristen einige nachahmen werden.
 
 <!-- id: freud-07-01-0015 -->
-
-<a id="freud-07-01-0015"></a>
 
 <!-- gw-pages: 9 -->
 <!-- gw-status: read -->
@@ -194,8 +164,6 @@ Es wird Sie für Ihre Arbeit interessieren zu hören, in welcher Weise wir Ärzt
 
 <!-- id: freud-07-01-0016 -->
 
-<a id="freud-07-01-0016"></a>
-
 <!-- gw-pages: 9,10 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
@@ -204,8 +172,6 @@ Es wird Sie für Ihre Arbeit interessieren zu hören, in welcher Weise wir Ärzt
 Eine derartige Kritik der Einfälle beobachten Sie nun bei Ihren Versuchen nicht direkt; dafür sind wir bei der Psychoanalyse in der Lage, alle Ihnen auffälligen Zeichen eines Komplexes zu beobachten. Wenn der Kranke es nicht mehr wagt, die ihm gegebene Regel zu verletzen, so merken wir doch, daß er zeitweilig in der Reproduktion der Einfälle stockt, zögert, Pausen macht. Jede solche Zögerung ist uns eine Äußerung des Widerstandes und dient uns als Zeichen der Zugehörigkeit zum „Komplex“. Ja, sie ist uns das wichtigste Anzeichen solcher Bedeutung, ganz wie Ihnen die analoge Verlängerung der Reaktionszeit. Wir sind gewöhnt, die Zögerung in diesem Sinne zu deuten, auch wenn der Inhalt des zurückgehaltenen Einfalles gar keinen Anstoß zu bieten scheint, wenn der Kranke versichert, er könne sich gar nicht denken, warum er zögern sollte, ihn mitzuteilen. Die Pausen, die in der Psychoanalyse vorkommen, sind in der Regel vielmals größer als die Verspätungen, die Sie bei den Reaktionsversuchen notieren.
 
 <!-- id: freud-07-01-0017 -->
-
-<a id="freud-07-01-0017"></a>
 
 <!-- gw-pages: 10 -->
 <!-- gw-status: read -->
@@ -216,8 +182,6 @@ Auch das andere Ihrer Komplexanzeichen, die inhaltliche Veränderung der Reaktio
 
 <!-- id: freud-07-01-0018 -->
 
-<a id="freud-07-01-0018"></a>
-
 <!-- gw-pages: 11 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
@@ -226,8 +190,6 @@ Auch das andere Ihrer Komplexanzeichen, die inhaltliche Veränderung der Reaktio
 Auf einem beschränkteren Gebiet verwerten wir in der Technik der Psychoanalyse das dritte Ihrer Komplexanzeichen, den Irrtum, d. h. die Abänderung bei der Reproduktion. Eine Aufgabe, die uns häufig gestellt wird, ist die Deutung von Träumen, das ist die Übersetzung des erinnerten Trauminhaltes in dessen verborgenen Sinn. Es kommt dabei vor, daß wir unschlüssig sind, an welcher Stelle wir die Aufgabe anfassen sollen, und in diesem Falle können wir uns einer empirisch gefundenen Regel bedienen, welche uns rät, die Traumerzählung wiederholen zu lassen. Der Träumer verändert dabei gewöhnlich seine Ausdrucksweise an manchen Stellen, während er sich an anderen getreulich wiederholt. Wir aber klammern uns an die Stellen, in denen die Reproduktion durch Abänderung, oft auch durch Auslassung, fehlerhaft ist, weil uns diese Untreue die Zugehörigkeit zum Komplex verbürgt und den besten Zugang zum geheimen Sinn des Traumes verspricht.[⁶](#freud-07-01-0020)
 
 <!-- id: freud-07-01-0020 -->
-
-<a id="freud-07-01-0020"></a>
 
 <!-- gw-pages: 11 -->
 <!-- gw-status: read -->
@@ -241,8 +203,6 @@ Auf einem beschränkteren Gebiet verwerten wir in der Technik der Psychoanalyse 
 
 <!-- id: freud-07-01-0019 -->
 
-<a id="freud-07-01-0019"></a>
-
 <!-- gw-pages: 11 -->
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
@@ -251,8 +211,6 @@ Auf einem beschränkteren Gebiet verwerten wir in der Technik der Psychoanalyse 
 Sie sollen nun nicht den Eindruck empfangen, als hätte die von mir verfolgte Übereinstimmung ein Ende gefunden, wenn ich Ihnen gestehe, daß ein der „Perseveration“ ähnliches Phänomen in der Psychoanalyse nicht zum Vorschein kommt. Dieser scheinbare Unterschied rührt nur von den besonderen Bedingungen Ihrer Experimente her. Sie lassen ja der Komplexwirkung eigentlich keine Zeit sich zu entwickeln; kaum daß sie begonnen hat, rufen Sie die Aufmerksamkeit des Examinierten durch ein neues, wahrscheinlich harmloses Reizwort wieder ab und dann können Sie beobachten, daß die Versuchsperson manchmal trotz Ihrer Störungen bei der Beschäftigung mit dem Komplex verharrt. Wir aber vermeiden solche Störungen in der Psychoanalyse, wir erhalten den Kranken bei seiner Beschäftigung mit dem Komplex, und weil bei uns sozusagen alles Perseveration ist, können wir dies Phänomen nicht als vereinzeltes Vorkommnis beobachten.
 
 <!-- id: freud-07-01-0021 -->
-
-<a id="freud-07-01-0021"></a>
 
 <!-- gw-pages: 12 -->
 <!-- gw-status: read -->
@@ -263,8 +221,6 @@ Wir dürfen die Behauptung aufstellen, daß es uns durch Techniken wie die mitge
 
 <!-- id: freud-07-01-0022 -->
 
-<a id="freud-07-01-0022"></a>
-
 <!-- gw-pages: 12 -->
 <!-- gw-status: read -->
 <!-- gw-order: 22 -->
@@ -273,8 +229,6 @@ Wir dürfen die Behauptung aufstellen, daß es uns durch Techniken wie die mitge
 Den Hauptunterschied haben wir schon genannt: Beim Neurotiker Geheimnis vor seinem eigenen Bewußtsein, beim Verbrecher nur vor Ihnen; beim ersteren ein echtes Nichtwissen, obwohl nicht in jedem Sinne, beim letzteren nur Simulation des Nichtwissens. Damit ist ein anderer, praktisch wichtiger Unterschied verknüpft. In der Psychoanalyse hilft der Kranke mit seiner bewußten Bemühung gegen seinen Widerstand, denn er hat ja einen Nutzen von dem Examen zu erwarten, die Heilung; der Verbrecher hingegen arbeitet nicht mit Ihnen, er würde gegen sein ganzes Ich arbeiten. Wie zur Ausgleichung kommt es bei Ihrer Untersuchung nur darauf an, daß Sie eine objektive Überzeugung gewinnen, während bei der Therapie gefordert wird, daß der Kranke selbst sich die gleiche Überzeugung schaffe. Es bleibt aber abzuwarten, welche Erschwerungen oder Abänderungen an Ihrem Verfahren Ihnen der Wegfall der Mitarbeiterschaft des Untersuchten bereiten wird. Es ist dies auch ein Fall, den Sie sich in Ihren Seminarversuchen niemals herstellen können, denn Ihr Kollege, der sich in die Rolle des Beschuldigten fügt, bleibt doch Ihr Mitarbeiter und hilft Ihnen trotz seines bewußten Vorsatzes, sich nicht zu verraten.
 
 <!-- id: freud-07-01-0023 -->
-
-<a id="freud-07-01-0023"></a>
 
 <!-- gw-pages: 12,13 -->
 <!-- gw-status: read -->
@@ -285,8 +239,6 @@ Wenn Sie auf die Vergleichung der beiden Situationen näher eingehen, so ergibt 
 
 <!-- id: freud-07-01-0024 -->
 
-<a id="freud-07-01-0024"></a>
-
 <!-- gw-pages: 13,14 -->
 <!-- gw-status: read -->
 <!-- gw-order: 24 -->
@@ -295,8 +247,6 @@ Wenn Sie auf die Vergleichung der beiden Situationen näher eingehen, so ergibt 
 Ich möchte auch hervorheben, daß Ihr Versuch möglicherweise einer Einmengung unterliegen kann, die in der Psychoanalyse wie selbstverständlich entfällt. Sie können nämlich bei Ihrer Untersuchung vom Neurotiker irregeführt werden, der so reagiert, als ob er schuldig wäre, obwohl er unschuldig ist, weil ein in ihm bereitliegendes und lauerndes Schuldbewußtsein sich der Beschuldigung des besonderen Falles bemächtigt. Halten Sie diesen Fall nicht für eine müßige Erfindung; denken Sie an die Kinderstube, in der man ihn häufig genug beobachten kann. Es kommt vor, daß ein Kind, dem man eine Untat vorwirft, die Schuld mit Entschiedenheit leugnet, dabei aber weint wie ein überführter Sünder. Sie werden vielleicht meinen, daß das Kind lügt, während es seine Unschuld versichert, aber der Fall kann anders liegen. Das Kind hat die eine Untat, die Sie ihm zur Last legen, wirklich nicht verübt, aber dafür eine andere, ähnliche, von der Sie nichts wissen und deren Sie es nicht beschuldigen. Es leugnet also mit Recht seine Schuld — an dem einen, — und dabei verrät sich doch sein Schuldbewußtsein — wegen des anderen. Der erwachsene Neurotiker verhält sich in diesem — wie in vielen anderen Punkten — ganz so wie ein Kind; es gibt viele solcher Menschen, und es ist noch fraglich, ob es Ihrer Technik gelingen wird, solche Selbstbeschuldiger von den wirklich Schuldigen zu unterscheiden. Endlich noch eines: Sie wissen, daß Sie nach Ihrer Strafprozeßordnung den Angeklagten durch kein Verfahren überrumpeln dürfen. Er wird also wissen, daß es sich beim Experiment darum handelt, sich nicht zu verraten, und es entsteht die weitere Frage, ob man auf dieselben Reaktionen zu rechnen hat, wenn die Aufmerksamkeit dem Komplex zugewendet ist wie bei abgewendeter, und wie weit der Vorsatz zu verbergen bei verschiedenen Personen in die Reaktionsweise hineinreichen kann.
 
 <!-- id: freud-07-01-0025 -->
-
-<a id="freud-07-01-0025"></a>
 
 <!-- gw-pages: 14,15 -->
 <!-- gw-status: read -->

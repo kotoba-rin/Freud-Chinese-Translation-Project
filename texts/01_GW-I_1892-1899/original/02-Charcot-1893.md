@@ -14,8 +14,6 @@ GW I, 19–35 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n32/mo
 
 <!-- id: freud-01-02-0001 -->
 
-<a id="freud-01-02-0001"></a>
-
 <!-- gw-pages: 21 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW I, 19–35 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n32/mo
 Mit J. M. Charcot, den nach einem glücklichen und ruhmvollen Leben am 16. August d. J. ein rascher Tod ohne Leiden und Krankheit ereilte, hat die junge Wissenschaft der Neurologie ihren größten Förderer, haben die Neurologen aller Länder ihren Lehrmeister, hat Frankreich einen seiner ersten Männer allzufrüh verloren. Er war erst 68 Jahre alt, seine körperliche Kraft wie seine geistige Frische schienen ihn im Einklange mit seinen unverhohlenen Wünschen für jene Langlebigkeit zu bestimmen, die nicht wenigen Geistesarbeitern dieses Jahrhunderts zuteil geworden ist. Die stattlichen neun Bände seiner Oeuvres complètes, in denen seine Schüler seine Beiträge zur Medizin und Neuropathologie gesammelt hatten, dazu die Leçons du Mardi, die Jahresberichte seiner Klinik in der Salpêtrière u. a. m., alle diese Publikationen die der Wissenschaft und seinen Schülern teuer bleiben werden, können uns den Mann nicht ersetzen, der noch viel mehr zu geben und zu lehren hatte, dessen Person oder dessen Werken noch niemand genaht war, ohne von ihnen zu lernen.
 
 <!-- id: freud-01-02-0002 -->
-
-<a id="freud-01-02-0002"></a>
 
 <!-- gw-pages: 21,22 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Er hatte eine rechtschaffene menschliche Freude an seinem großen Erfolge und pf
 
 <!-- id: freud-01-02-0003 -->
 
-<a id="freud-01-02-0003"></a>
-
 <!-- gw-pages: 22,23 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Er hatte eine rechtschaffene menschliche Freude an seinem großen Erfolge und pf
 So war sein erster Eindruck und der Vorsatz, zu dem er geführt hatte, bestimmend für seine gesamte weitere Entwicklung geworden. Die Verfügung über ein großes Material an chronisch Nervenkranken gestattete ihm nun, seine eigentümliche Begabung zu verwerten. Er war kein Grübler, kein Denker, sondern eine künstlerisch begabte Natur, wie er es selbst nannte, ein visuel, ein Seher. Von seiner Arbeitsweise erzählte er uns selbst folgendes: Er pflegte sich die Dinge, die er nicht kannte, immer von neuem anzusehen, Tag für Tag den Eindruck zu verstärken, bis ihm dann plötzlich das Verständnis derselben aufging. Vor seinem geistigen Auge ordnete sich dann das Chaos, welches durch die Wiederkehr immer derselben Symptome vorgetäuscht wurde; es ergaben sich die neuen Krankheitsbilder, gekennzeichnet durch die konstante Verknüpfung gewisser Symptomgruppen; die vollständigen und extremen Fälle, die „Typen“, ließen sich mit Hilfe einer gewissen Art von Schematisierung hervorheben, und von den Typen aus blickte das Auge auf die lange Reihe der abgeschwächten Fälle, der formes frustes, die von dem oder jenem charakteristischen Merkmal des Typus her ins Unbestimmte ausliefen. Er nannte diese Art der Geistesarbeit, in der er keinen Gleichen hatte, „Nosographie treiben“ und war stolz auf sie. Man konnte ihn sagen hören, die größte Befriedigung, die ein Mensch erleben könne, sei, etwas Neues zu sehen, d. h. es als neu zu erkennen, und in immer wiederholten Bemerkungen kam er auf die Schwierigkeit und Verdienstlichkeit dieses „Sehens“ zurück. Woher es denn komme, daß die Menschen in der Medizin immer nur sehen, was sie zu sehen bereits gelernt haben, wie wunderbar es sei, daß man plötzlich neue Dinge — neue Krankheitszustände — sehen könne, die doch wahrscheinlich so alt seien wie das Menschengeschlecht, und wie er sich selbst sagen müsse, er sehe jetzt manches, was er durch 30 Jahre auf seinen Krankenzimmern übersehen habe. Welchen Reichtum an Formen die Neuropathologie durch ihn gewann, welche Verschärfung und Sicherheit der Diagnose durch seine Beobachtungen ermöglicht wurde, braucht man dem Arzte nur anzudeuten. Der Schüler aber, der mit ihm einen stundenlangen Gang durch die Krankenzimmer der Salpêtrière, dieses Museums von klinischen Fakten, gemacht hatte, deren Namen und Besonderheit größtenteils von ihm selbst herrührten, wurde an Cuvier erinnert, dessen Statue vor dem Jardin des plantes den großen Kenner und Beschreiber der Tierwelt, umgeben von der Fülle tierischer Gestalten, zeigt, oder er mußte an den Mythus von Adam denken, der jenen von Charcot gepriesenen intellektuellen Genuß im höchsten Ausmaß erlebt haben mochte, als ihm Gott die Lebewesen des Paradieses zur Sonderung und Benennung vorführte.
 
 <!-- id: freud-01-02-0004 -->
-
-<a id="freud-01-02-0004"></a>
 
 <!-- gw-pages: 23,24 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Charcot wurde auch niemals müde, die Rechte der rein klinischen Arbeit, die im 
 
 <!-- id: freud-01-02-0005 -->
 
-<a id="freud-01-02-0005"></a>
-
 <!-- gw-pages: 24,25 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Charcot wurde auch niemals müde, die Rechte der rein klinischen Arbeit, die im 
 Durch eine ganze Reihe von Jahren hatte Charcot die Professur für pathologische Anatomie in Paris inne, und seine neuropathologischen Arbeiten und Vorlesungen, die ihn rasch auch im Auslande berühmt machten, betrieb er ohne Auftrag als Nebenbeschäftigung; für die Neuropathologie war es aber ein Glück, daß derselbe Mann die Leistung zweier Instanzen auf sich nehmen konnte, einerseits durch klinische Beobachtung die Krankheitsbilder schuf und anderseits beim Typus wie bei der forme fruste die gleiche anatomische Veränderung als Grundlage des Leidens nachwies. Es ist allgemein bekannt, welche Erfolge diese anatomisch-klinische Methode Charcots auf dem Gebiete der organischen Nervenkrankheiten, der Tabes, multiplen Sklerose, der amyotrophischen Lateralsklerose usw. erzielte. Oft bedurfte es jahrelangen geduldigen Harrens, ehe bei diesen chronischen, nicht direkt zum Tode führenden Affektionen der Nachweis der organischen Veränderung gelang, und nur ein Siechenhaus, wie die Salpêtrière, konnte gestatten, die Kranken durch so lange Zeiträume zu verfolgen und zu erhalten. Die erste Feststellung dieser Art machte Charcot übrigens, ehe er über eine Abteilung verfügen konnte. Der Zufall führte ihm während seiner Studienzeit eine Bedienerin zu, die an einem eigentümlichen Zittern litt und wegen ihrer Ungeschicklichkeit keine Stelle bekommen konnte. Charcot erkannte ihren Zustand als die von Duchenne bereits beschriebene paralysie choréiforme, von der aber nicht bekannt war, worauf sie beruhe. Er behielt die interessante Bedienerin, obwohl sie im Laufe der Jahre ein kleines. Vermögen an Schüsseln und Tellern kostete, und als sie endlich starb, konnte er an ihr nachweisen, daß die paralysie choréiforme der klinische Ausdruck der multiplen cerebrospinalen Sklerose sei.
 
 <!-- id: freud-01-02-0006 -->
-
-<a id="freud-01-02-0006"></a>
 
 <!-- gw-pages: 25 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Die pathologische Anatomie hat für die Neuropathologie zweierlei zu leisten: ne
 
 <!-- id: freud-01-02-0007 -->
 
-<a id="freud-01-02-0007"></a>
-
 <!-- gw-pages: 26 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Die pathologische Anatomie hat für die Neuropathologie zweierlei zu leisten: ne
 Es würde nicht gelingen, die Bedeutung Charcots für die Neuropathologie durch die Aufzählung einzelner Leistungen zu erweisen, denn es hat in den letzten zwei Dezennien überhaupt nicht viele Themata von einigem Belang gegeben, an deren Aufstellung und Diskussion die Schule der Salpêtrière nicht einen hervorragenden Anteil genommen hätte. „Die Schule der Salpêtrière“, das war natürlich Charcot selbst, der mit dem Reichtume seiner Erfahrung, der durchsichtigen Klarheit seiner Diktion und der Plastik seiner Schilderungen unschwer in jeder Schülerarbeit zu erkennen war. Aus dem Kreise von jungen Männern, die er so an sich heranzog und zu Teilnehmern seiner Forschungen machte, erhoben sich dann einzelne zum Bewußtsein ihrer Individualität, gewannen für sich selbst einen glänzenden Namen, und hie und da kam es auch vor, daß einer mit einer Behauptung hervortrat, die dem Meister mehr geistreich als richtig erschien und die er in Gesprächen und Vorlesungen sarkastisch genug bekämpfte, ohne daß das Verhältnis zu dem geliebten Schüler darunter litt. Tatsächlich hinterläßt Charcot eine Schar von Schülern, deren geistige Qualität und bisherige Leistungen eine Bürgschaft bieten, daß die Pflege der Neuropathologie in Paris nicht so bald von der Höhe heruntergleiten wird, zu der Charcot sie geführt hat.
 
 <!-- id: freud-01-02-0008 -->
-
-<a id="freud-01-02-0008"></a>
 
 <!-- gw-pages: 26,27 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Wir haben in Wien wiederholt die Erfahrung machen können, daß die geistige Bed
 
 <!-- id: freud-01-02-0009 -->
 
-<a id="freud-01-02-0009"></a>
-
 <!-- gw-pages: 27,28 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Wir haben in Wien wiederholt die Erfahrung machen können, daß die geistige Bed
 Das Jahr 1882 oder 83 brachte die endgültige Gestaltung in Charcots Lebens- und Arbeitsbedingungen. Man war zur Einsicht gekommen, daß das Wirken dieses Mannes einen Teil des Besitzstandes der nationalen Glorie bilde, der nach dem unglücklichen Kriege von 1870/71 um so eifersüchtiger behütet wurde. Die Regierung, an deren Spitze Charcots alter Freund Gambetta stand, schuf für ihn einen Lehrstuhl für Neuropathologie an der Fakultät, für welchen er der pathologischen Anatomie entsagen konnte, und eine Klinik samt wissenschaftlichen Nebeninstituten in der Salpêtrière. „Le service de M. Charcot“ umfaßte jetzt nebst den früheren mit chronisch Kranken belegten Räumen mehrere klinische Zimmer, in welche auch Männer Aufnahme fanden, eine riesige Ambulanz, die Consultation externe, ein histologisches Laboratorium, ein Museum, eine elektrotherapeutische, eine Augen- und Ohrenabteilung und ein eigenes photographisches Atelier, als ebensoviel Anlässe, um ehemalige Assistenten und Schüler in festen Stellungen dauernd an die Klinik zu binden. Die zwei Stock hohen, verwittert aussehenden Gebäude mit den Höfen, die sie umschlossen, erinnerten den Fremden auffällig an unser Allgemeines Krankenhaus, aber die Ähnlichkeit ging wohl nicht weit genug. „Es ist vielleicht nicht schön hier,“ sagte Charcot, wenn er dem Besucher seinen Besitz zeigte, „aber man findet Platz für alles, was man machen will.“
 
 <!-- id: freud-01-02-0010 -->
-
-<a id="freud-01-02-0010"></a>
 
 <!-- gw-pages: 28,29 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Charcot stand auf der Höhe des Lebens, als ihm diese Fülle von Lehr- und Forsc
 
 <!-- id: freud-01-02-0011 -->
 
-<a id="freud-01-02-0011"></a>
-
 <!-- gw-pages: 29 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Charcot stand auf der Höhe des Lebens, als ihm diese Fülle von Lehr- und Forsc
 Folgte Charcot mit dieser feierlichen Vorlesung, in der alles vorbereitet war und alles eintreffen mußte, wahrscheinlich einer eingewurzelten Tradition, so empfand er doch auch das Bedürfnis, seinen Hörern ein minder verkünsteltes Bild seiner Tätigkeit zu geben. Dazu diente ihm die Ambulanz der Klinik, die er in den sogenannten Leçons du Mardi persönlich erledigte. Da nahm er ihm völlig unbekannte Fälle vor, setzte sich allen Wechselfällen des Examens, allen Irrwegen einer ersten Untersuchung aus, warf seine Autorität von sich, um gelegentlich einzugestehen, daß dieser Fall keine Diagnose zulasse, daß in jenem ihn der Anschein getäuscht habe, und niemals erschien er seinen Hörern größer, als nachdem er sich so bemüht hatte, durch die eingehendste Rechenschaft über seine Gedankengänge, durch die größte Offenheit in seinen Zweifeln und Bedenken die Kluft zwischen Lehrer und Schülern zu verringern. Die Veröffentlichung dieser improvisierten Vorträge aus den Jahren 1887 und 1888, zunächst in französischer, gegenwärtig auch in deutscher Sprache, hat auch den Kreis seiner Bewunderer ins Ungemessene erweitert, und niemals hat ein neuropathologisches Werk einen ähnlichen Erfolg im ärztlichen Publikum erzielt wie dieses.
 
 <!-- id: freud-01-02-0012 -->
-
-<a id="freud-01-02-0012"></a>
 
 <!-- gw-pages: 30,31 -->
 <!-- gw-status: read -->
@@ -146,8 +122,6 @@ Ungefähr gleichzeitig mit der Errichtung der Klinik und dem Zurücktreten der p
 
 <!-- id: freud-01-02-0013 -->
 
-<a id="freud-01-02-0013"></a>
-
 <!-- gw-pages: 31,32 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Ungefähr gleichzeitig mit der Errichtung der Klinik und dem Zurücktreten der p
 Charcot betrat nicht diesen Weg zur Aufklärung der Hysterie, obwohl er aus den erhaltenen Berichten der Hexenprozesse und der Besessenheit reichlich schöpfte, um zu erweisen, daß die Erscheinungen der Neurose damals dieselben gewesen seien wie heute. Er behandelte die Hysterie wie ein anderes Thema der Neuropathologie, gab die vollständige Beschreibung ihrer Erscheinungen, wies Gesetz und Regel in denselben nach, lehrte die Symptome kennen, welche eine Diagnose der Hysterie ermöglichen. Die sorgfältigsten Untersuchungen, die von ihm und seinen Schülern ausgingen, verbreiteten sich über die Sensibilitätsstörungen der Hysterie an der Haut und den tiefen Teilen, das Verhalten der Sinnesorgane, die Eigentümlichkeiten der hysterischen Kontrakturen und Lähmungen, der trophischen Störungen und der Veränderungen des Stoffwechsels. Die mannigfachen Formen des hysterischen: Anfalls wurden beschrieben, ein Schema aufgestellt, welches die typische Gestaltung des großen hysterischen Anfalls in vier Stadien schilderte und die Zurückführung der gemeinhin beobachteten „kleinen“ Anfälle auf den Typus gestattete, ebenso die Lage und Häufigkeit der sogenannten hysterogenen Zonen, deren Beziehung zu den Anfällen studiert usw. Mit all diesen Kenntnissen über die Erscheinung der Hysterie ausgestattet, machte man nun eine Reihe überraschender Entdeckungen; man fand die Hysterie beim männlichen Geschlechte und besonders bei den Männern der Arbeiterklasse mit einer Häufigkeit, die man nicht vermutet hatte, man überzeugte sich, daß gewisse Zufälle, die man der Alkohol-, der Blei-Intoxikation zugeschrieben hatte, der Hysterie angehörten, man war imstande, eine ganze Anzahl von bisher unverstanden und isoliert dastehenden Affektionen unter die Hysterie zu subsumieren und den Anteil der Hysterie auszuscheiden, wo sich die Neurose mit anderen Affektionen zu komplexen Bildern vereinigt hatte. Am weittragendsten waren wohl die Forschungen über die Nervenerkrankungen nach schweren Traumen, die „traumatischen Neurosen“, deren Auffassung jetzt noch in Diskussion steht, und bei welchen Charcot das Recht der Hysterie erfolgreich vertreten hat.
 
 <!-- id: freud-01-02-0014 -->
-
-<a id="freud-01-02-0014"></a>
 
 <!-- gw-pages: 32,33 -->
 <!-- gw-status: read -->
@@ -168,8 +140,6 @@ Nachdem die letzten Ausdehnungen des Begriffes der Hysterie so häufig zur Verwe
 
 <!-- id: freud-01-02-0015 -->
 
-<a id="freud-01-02-0015"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Nachdem die letzten Ausdehnungen des Begriffes der Hysterie so häufig zur Verwe
 Der Aufbau dieses großen Gebäudes fand natürlich nicht ohne heftigen Widerspruch statt, allein es war der unfruchtbare Widerspruch einer alten Generation, die ihre Anschauungen nicht verändert wissen wollte; die Jüngeren unter den Neuropathologen, auch Deutschlands, nahmen Charcots Lehren in größerem oder geringerem Ausmaße an. Charcot selbst war des Sieges seiner Lehren von der Hysterie vollkommen sicher; wollte man ihm einwenden, daß die vier Stadien des Anfalls, die Hysterie bei Männern usw., anderswo als in Frankreich nicht zu beobachten seien, so wies er darauf hin, wie lange er diese Dinge selbst übersehen habe, und wiederholte, die Hysterie sei allerorten und zu allen Zeiten die nämliche. Gegen den Vorwurf, daß die Franzosen eine weit nervösere Nation seien als andere, die Hysterie gleichsam eine nationale Unart, war er sehr empfindlich und konnte sich sehr freuen, wenn eine Publikation „über einen Fall von Reflexepilepsie“ bei einem preußischen Grenadier ihm auf Distanz die Diagnose der Hysterie ermöglichte.
 
 <!-- id: freud-01-02-0016 -->
-
-<a id="freud-01-02-0016"></a>
 
 <!-- gw-pages: 33,34 -->
 <!-- gw-status: read -->
@@ -190,8 +158,6 @@ An einer Stelle seiner Arbeit ging Charcot noch über das Niveau seiner sonstige
 
 <!-- id: freud-01-02-0017 -->
 
-<a id="freud-01-02-0017"></a>
-
 <!-- gw-pages: 34 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -201,8 +167,6 @@ Charcots Beschäftigung mit den hypnotischen Phänomenen bei Hysterischen gereic
 
 <!-- id: freud-01-02-0018 -->
 
-<a id="freud-01-02-0018"></a>
-
 <!-- gw-pages: 34,35 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
@@ -211,8 +175,6 @@ Charcots Beschäftigung mit den hypnotischen Phänomenen bei Hysterischen gereic
 Auch an den ätiologischen Theorien, die Charcot in seiner Lehre von der famille névropathique vertrat, und die er zur Grundlage seiner gesamten Auffassung der Nervenkrankheiten gemacht hatte, wird wohl bald zu rütteln und zu korrigieren sein. Charcot überschätzte die Heredität als Ursache so sehr, daß kein Raum für die Erwerbung von Neuropathien übrig blieb, er wies der Syphilis nur einen bescheidenen Platz unter den agents provocateurs an, und er trennte weder für die Ätiologie, noch sonst hinreichend scharf die organischen Nervenaffektionen von den Neurosen. Es ist unausbleiblich, daß der Fortschritt unserer Wissenschaft, indem er unsere Kenntnisse vermehrt, auch manches von dem entwertet, was uns Charcot gelehrt hat, aber kein Wechsel der Zeiten oder der Meinungen wird den Nachruhm des Mannes zu schmälern vermögen, um den wir jetzt — in Frankreich und anderwärts — alle trauern.
 
 <!-- id: freud-01-02-0019 -->
-
-<a id="freud-01-02-0019"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: read -->

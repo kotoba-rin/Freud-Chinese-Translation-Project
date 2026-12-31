@@ -14,8 +14,6 @@ GW VIII, 78–91 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n87
 
 <!-- id: freud-08-04-0029 -->
 
-<a id="freud-08-04-0029"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VIII, 78–91 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n87
 ## II
 
 <!-- id: freud-08-04-0030 -->
-
-<a id="freud-08-04-0030"></a>
 
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ GW VIII, 78–91 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n87
 
 <!-- id: freud-08-04-0001 -->
 
-<a id="freud-08-04-0001"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ GW VIII, 78–91 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n87
 ## 1
 
 <!-- id: freud-08-04-0002 -->
-
-<a id="freud-08-04-0002"></a>
 
 <!-- gw-pages: 78,79 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Wenn der psychoanalytische Praktiker sich fragt, wegen welches Leidens er am hä
 
 <!-- id: freud-08-04-0003 -->
 
-<a id="freud-08-04-0003"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Wenn der psychoanalytische Praktiker sich fragt, wegen welches Leidens er am hä
 Psychoanalytische Studien über die psychische Impotenz sind bereits von mehreren Autoren angestellt und veröffentlicht worden.[¹](#freud-08-04-0032) Jeder Analytiker kann die dort gebotenen Aufklärungen aus eigener ärztlicher Erfahrung bestätigen. Es handelt sich wirklich um die hemmende Einwirkung gewisser psychischer Komplexe, die sich der Kenntnis des Individuums entziehen. Als allgemeinster Inhalt dieses pathogenen Materials hebt sich die nicht überwundene inzestuöse Fixierung an Mutter und Schwester hervor. Außerdem ist der Einfluß von akzidentellen peinlichen Eindrücken, die sich an die infantile Sexualbetätigung knüpfen, zu berücksichtigen und jene Momente, die ganz allgemein die auf das weibliche Sexualobjekt zu richtende Libido verringern.[²](#freud-08-04-0033)
 
 <!-- id: freud-08-04-0032 -->
-
-<a id="freud-08-04-0032"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -83,8 +71,6 @@ Psychoanalytische Studien über die psychische Impotenz sind bereits von mehrere
 
 <!-- id: freud-08-04-0033 -->
 
-<a id="freud-08-04-0033"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -97,8 +83,6 @@ Psychoanalytische Studien über die psychische Impotenz sind bereits von mehrere
 
 <!-- id: freud-08-04-0004 -->
 
-<a id="freud-08-04-0004"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -107,8 +91,6 @@ Psychoanalytische Studien über die psychische Impotenz sind bereits von mehrere
 Unterzieht man Fälle von greller psychischer Impotenz einem eindringlichen Studium mittels der Psychoanalyse, so gewinnt man folgende Auskunft über die dabei wirksamen psychosexuellen Vorgänge. Die Grundlage des Leidens ist hier wiederum — wie sehr wahrscheinlich bei allen neurotischen Störungen — eine Hemmung in der Entwicklungsgeschichte der Libido bis zu ihrer normal zu nennenden Endgestaltung. Es sind hier zwei Strömungen nicht zusammengetroffen, deren Vereinigung erst ein völlig normales Liebesverhalten sichert, zwei Strömungen, die wir als die zärtliche und die sinnliche voneinander unterscheiden können.
 
 <!-- id: freud-08-04-0005 -->
-
-<a id="freud-08-04-0005"></a>
 
 <!-- gw-pages: 79,80 -->
 <!-- gw-status: collated -->
@@ -119,8 +101,6 @@ Von diesen beiden Strömungen ist die zärtliche die ältere. Sie stammt aus den
 
 <!-- id: freud-08-04-0006 -->
 
-<a id="freud-08-04-0006"></a>
-
 <!-- gw-pages: 80,81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -129,8 +109,6 @@ Von diesen beiden Strömungen ist die zärtliche die ältere. Sie stammt aus den
 Diese zärtlichen Fixierungen des Kindes setzen sich durch die Kindheit fort und nehmen immer wieder Erotik mit sich, welche. dadurch von ihren sexuellen Zielen abgelenkt wird. Im Lebensalter der Pubertät tritt nun die mächtige „sinnliche“ Strömung hinzu, die ihre Ziele nicht mehr verkennt. Sie versäumt es anscheinend niemals, die früheren Wege zu gehen und nun mit weit stärkeren Libidobeträgen die Objekte der primären infantilen Wahl zu besetzen. Aber da sie dort auf die unterdessen aufgerichteten Hindernisse der Inzestschranke stößt, wird sie das Bestreben äußern, von diesen real ungeeigneten Objekten möglichst bald den Übergang zu anderen, fremden Objekten zu finden, mit denen sich ein reales Sexualleben durchführen läßt. Diese fremden Objekte werden immer noch nach dem Vorbild (der Imago) der infantilen gewählt werden, aber sie werden mit der Zeit die Zärtlichkeit an sich ziehen, die an die früheren gekettet war. Der Mann wird Vater und Mutter verlassen — nach der biblischen Vorschrift — und seinem Weibe nachgehen, Zärtlichkeit und Sinnlichkeit sind dann beisammen. Die höchsten ‚Grade von sinnlicher Verliebtheit werden die höchste psychische Wertschätzung mit sich bringen. (Die normale Überschätzung des Sexualobjekts von seiten des Mannes.)
 
 <!-- id: freud-08-04-0007 -->
-
-<a id="freud-08-04-0007"></a>
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
@@ -141,8 +119,6 @@ Für das Mißlingen dieses Fortschrittes im Entwicklungsgang der Libido werden z
 
 <!-- id: freud-08-04-0008 -->
 
-<a id="freud-08-04-0008"></a>
-
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -151,8 +127,6 @@ Für das Mißlingen dieses Fortschrittes im Entwicklungsgang der Libido werden z
 Es kann auf diese Weise geschehen, daß die ganze Sinnlichkeit eines jungen Menschen im Unbewußten an inzestuöse Objekte gebunden oder, wie wir auch sagen können, an unbewußte inzestuöse Phantasien fixiert wird. Das Ergebnis ist dann eine absolute Impotenz, die etwa noch durch die gleichzeitig erworbene wirkliche Schwächung der den Sexualakt ausführenden Organe versichert wird.
 
 <!-- id: freud-08-04-0009 -->
-
-<a id="freud-08-04-0009"></a>
 
 <!-- gw-pages: 82,83 -->
 <!-- gw-status: collated -->
@@ -163,8 +137,6 @@ Für das Zustandekommen der eigentlich sogenannten psychischen Impotenz werden m
 
 <!-- id: freud-08-04-0010 -->
 
-<a id="freud-08-04-0010"></a>
-
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -174,8 +146,6 @@ Das Hauptschutzmittel gegen solche Störung, dessen sich der Mensch in dieser Li
 
 <!-- id: freud-08-04-0011 -->
 
-<a id="freud-08-04-0011"></a>
-
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -184,8 +154,6 @@ Das Hauptschutzmittel gegen solche Störung, dessen sich der Mensch in dieser Li
 Die in dem ersten Beitrag[³](#freud-08-04-0036) erwähnten Phantasien des Knaben, welche die Mutter zur Dirne herabsetzen, werden nun nach ihren Motiven verständlich. Es sind Bemühungen, die Kluft zwischen den beiden Strömungen des Liebeslebens wenigstens in der Phantasie zu überbrücken, die Mutter durch Erniedrigung zum Objekt für die Sinnlichkeit zu gewinnen.
 
 <!-- id: freud-08-04-0036 -->
-
-<a id="freud-08-04-0036"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
@@ -199,8 +167,6 @@ Die in dem ersten Beitrag[³](#freud-08-04-0036) erwähnten Phantasien des Knabe
 
 <!-- id: freud-08-04-0012 -->
 
-<a id="freud-08-04-0012"></a>
-
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -209,8 +175,6 @@ Die in dem ersten Beitrag[³](#freud-08-04-0036) erwähnten Phantasien des Knabe
 ## 2
 
 <!-- id: freud-08-04-0034 -->
-
-<a id="freud-08-04-0034"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
@@ -221,8 +185,6 @@ Wir haben uns bisher mit einer ärztlich-psychologischen Untersuchung der psychi
 
 <!-- id: freud-08-04-0014 -->
 
-<a id="freud-08-04-0014"></a>
-
 <!-- gw-pages: 83,84 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -231,8 +193,6 @@ Wir haben uns bisher mit einer ärztlich-psychologischen Untersuchung der psychi
 Wir haben die psychische Impotenz reduziert auf das Nichtzusammentreffen der zärtlichen und der sinnlichen Strömung im Liebesleben und diese Entwicklungshemmung selbst erklärt durch die Einflüsse der starken Kindheitsfixierungen und der späteren Versagung in der Realität bei Dazwischenkunft der Inzestschranke. Gegen diese Lehre ist vor allem eines einzuwenden: sie gibt uns zu viel, sie erklärt uns, warum gewisse Personen an psychischer Impotenz leiden, läßt uns aber rätselhaft erscheinen, daß andere diesem Leiden entgehen konnten. Da alle in Betracht kommenden ersichtlichen Momente, die starke Kindheitsfixierung, die Inzestschranke und die Versagung in den Jahren der Entwicklung nach der Pubertät bei so ziemlich allen Kulturmenschen als vorhanden anzuerkennen sind, wäre die Erwartung berechtigt, daß die psychische Impotenz ein allgemeines Kulturleiden und nicht die Krankheit einzelner sei.
 
 <!-- id: freud-08-04-0015 -->
-
-<a id="freud-08-04-0015"></a>
 
 <!-- gw-pages: 84 -->
 <!-- gw-status: collated -->
@@ -243,8 +203,6 @@ Es läge nahe, sich dieser Folgerung dadurch zu entziehen, daß man auf den quan
 
 <!-- id: freud-08-04-0016 -->
 
-<a id="freud-08-04-0016"></a>
-
 <!-- gw-pages: 84,85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -253,8 +211,6 @@ Es läge nahe, sich dieser Folgerung dadurch zu entziehen, daß man auf den quan
 Wenn man den Begriff der psychischen Impotenz weiter faßt und ihn nicht mehr auf das Versagen der Koitusaktion bei vorhandener Lustabsicht und bei intaktem Genitalapparat einschränkt, so kommen zunächst alle jene Männer hinzu, die man als Psychanästhetiker bezeichnet, denen die Aktion nie versagt, die sie aber ohne besonderen Lustgewinn vollziehen; Vorkommnisse, die häufiger sind, als man glauben möchte. Die psychoanalytische Untersuchung solcher Fälle deckt die nämlichen ätiologischen Momente auf, welche wir bei der psychischen Impotenz im engeren Sinne gefunden haben, ohne daß die symptomatischen Unterschiede zunächst eine Erklärung finden. Von den anästhetischen Männern führt eine leicht zu rechtfertigende Analogie zur ungeheuren Anzahl der frigiden Frauen, deren Liebesverhalten tatsächlich nicht besser beschrieben oder verstanden werden kann als durch die Gleichstellung mit der geräuschvolleren psychischen Impotenz des Mannes.[⁴](#freud-08-04-0037)
 
 <!-- id: freud-08-04-0037 -->
-
-<a id="freud-08-04-0037"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
@@ -268,8 +224,6 @@ Wenn man den Begriff der psychischen Impotenz weiter faßt und ihn nicht mehr au
 
 <!-- id: freud-08-04-0017 -->
 
-<a id="freud-08-04-0017"></a>
-
 <!-- gw-pages: 85,86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -278,8 +232,6 @@ Wenn man den Begriff der psychischen Impotenz weiter faßt und ihn nicht mehr au
 Wenn wir aber nicht nach einer Erweiterung des Begriffes der psychischen Impotenz, sondern nach den Abschattungen ihrer Symptomatologie ausschauen, dann können wir uns der Einsicht nicht verschließen, daß das Liebesverhalten des Mannes in unserer heutigen Kulturwelt überhaupt den Typus der psychischen Impotenz an sich trägt. Die zärtliche und die sinnliche Strömung sind bei den wenigsten unter den Gebildeten gehörig miteinander verschmolzen; fast immer fühlt sich der Mann in seiner sexuellen Betätigung durch den Respekt vor dem Weibe beengt und entwickelt seine volle Potenz erst, wenn er ein erniedrigtes Sexualobjekt vor sich hat, was wiederum durch den Umstand mitbegründet ist, daß in seine Sexualziele perverse Komponenten eingehen, die er am geachteten Weibe zu befriedigen sich nicht getraut. Einen vollen sexuellen Genuß gewährt es ihm nur, wenn er sich ohne Rücksicht der Befriedigung hingeben darf, was er zum Beispiel bei seinem gesitteten Weibe nicht wagt. Daher rührt dann sein Bedürfnis nach einem erniedrigten Sexualobjekt, einem Weibe, das ethisch minderwertig ist, dem er ästhetische Bedenken nicht zuzutrauen braucht, das ihn nicht in seinen anderen Lebensbeziehungen kennt und beurteilen kann. Einem solchen Weibe widmet er am liebsten seine sexuelle Kraft, auch wenn seine Zärtlichkeit durchaus einem höherstehenden gehört. Möglicherweise ist auch die so häufig zu beobachtende Neigung von Männern der höchsten Gesellschaftsklassen, ein Weib aus niederem Stande zur dauernden Geliebten oder selbst zur Ehefrau zu wählen, nichts anderes als die Folge des Bedürfnisses nach dem erniedrigten Sexualobjekt, mit welchem psychologisch die Möglichkeit der vollen Befriedigung verknüpft ist.
 
 <!-- id: freud-08-04-0018 -->
-
-<a id="freud-08-04-0018"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
@@ -290,8 +242,6 @@ Ich stehe nicht an, die beiden bei der echten psychischen Impotenz wirksamen Mom
 
 <!-- id: freud-08-04-0019 -->
 
-<a id="freud-08-04-0019"></a>
-
 <!-- gw-pages: 86,87 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -300,8 +250,6 @@ Ich stehe nicht an, die beiden bei der echten psychischen Impotenz wirksamen Mom
 Die Frauen stehen in unserer Kulturwelt unter einer ähnlichen Nachwirkung ihrer Erziehung und überdies unter der Rückwirkung des Verhaltens der Männer. Es ist für sie natürlich ebensowenig günstig, wenn ihnen der Mann nicht mit seiner vollen Potenz entgegentritt, wie wenn die anfängliche Überschätzung der Verliebtheit nach der Besitzergreifung von Geringschätzung abgelöst wird. Von einem Bedürfnis nach Erniedrigung des Sexualobjekts ist bei der Frau wenig zu bemerken; im Zusammenhange damit steht es gewiß, wenn sie auch etwas der Sexualüberschätzung beim Manne Ähnliches in der Regel nicht zustande bringt. Die lange Abhaltung von der Sexualität und das Verweilen der Sinnlichkeit in der Phantasie hat für sie aber eine andere bedeutsame Folge. Sie kann dann oft die Verknüpfung der sinnlichen Betätigung mit dem Verbot nicht mehr auflösen und erweist sich als psychisch impotent, d. h. frigid, wenn ihr solche Betätigung endlich gestattet wird. Daher rührt bei vielen Frauen das Bestreben, das Geheimnis noch bei erlaubten Beziehungen eine Weile festzuhalten, bei anderen die Fähigkeit normal zu empfinden, sobald die Bedingung des Verbots in einem geheimen Liebesverhältnis wiederhergestellt ist; dem Manne untreu, sind sie imstande, dem Liebhaber eine Treue zweiter Ordnung zu bewahren.
 
 <!-- id: freud-08-04-0020 -->
-
-<a id="freud-08-04-0020"></a>
 
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
@@ -312,8 +260,6 @@ Ich meine, die Bedingung des Verbotenen im weiblichen Liebesleben ist dem Bedür
 
 <!-- id: freud-08-04-0021 -->
 
-<a id="freud-08-04-0021"></a>
-
 <!-- gw-pages: 87,88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -322,8 +268,6 @@ Ich meine, die Bedingung des Verbotenen im weiblichen Liebesleben ist dem Bedür
 Angesichts der in der heutigen Kulturwelt so lebhaften Bestrebungen nach einer Reform des Sexuallebens ist es nicht überflüssig, daran zu erinnern, daß die psychoanalytische Forschung Tendenzen so wenig kennt wie irgendeine andere. Sie will nichts anderes als Zusammenhänge aufdecken, indem sie Offenkundiges auf Verborgenes zurückführt. Es soll ihr dann recht sein, wenn die Reformen sich ihrer Ermittlungen bedienen, um Vorteilhafteres an Stelle des Schädlichen zu setzen. Sie kann aber nicht vorhersagen, ob andere Institutionen nicht andere, vielleicht schwerere Opfer zur Folge haben müßten.
 
 <!-- id: freud-08-04-0022 -->
-
-<a id="freud-08-04-0022"></a>
 
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
@@ -334,8 +278,6 @@ Angesichts der in der heutigen Kulturwelt so lebhaften Bestrebungen nach einer R
 
 <!-- id: freud-08-04-0023 -->
 
-<a id="freud-08-04-0023"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -345,8 +287,6 @@ Die Tatsache, daß die kulturelle Zügelung des Liebeslebens eine allgemeinste E
 
 <!-- id: freud-08-04-0024 -->
 
-<a id="freud-08-04-0024"></a>
-
 <!-- gw-pages: 88,89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -355,8 +295,6 @@ Die Tatsache, daß die kulturelle Zügelung des Liebeslebens eine allgemeinste E
 Man ist gewiß zunächst geneigt, die Schwierigkeiten, die sich hier ergeben, auf allgemeine Eigenschaften unserer organischen Triebe zurückzuführen. Es ist gewiß auch allgemein richtig, daß die psychische Bedeutung eines Triebes mit seiner Versagung steigt. Man versuche es, eine Anzahl der allerdifferenziertesten Menschen gleichmäßig dem Hungern auszusetzen. Mit der Zunahme des gebieterischen Nahrungsbedürfnisses werden alle individuellen Differenzen sich verwischen und an ihrer Statt die uniformen Äußerungen des einen ungestillten Triebes auftreten. Aber trifft es auch zu, daß mit der Befriedigung eines Triebes sein psychischer Wert allgemein so sehr herabsinkt? Man denke z. B. an das Verhältnis des Trinkers zum Wein. Ist es nicht richtig, daß dem Trinker der Wein immer die gleiche toxische Befriedigung bietet, die man mit der erotischen so oft in der Poesie verglichen hat und auch vom Standpunkte der wissenschaftlichen Auffassung vergleichen darf? Hat man je davon gehört, daß der Trinker genötigt ist, sein Getränk beständig zu wechseln, weil ihm das gleichbleibende bald nicht mehr schmeckt? Im Gegenteil, die Gewöhnung knüpft das Band zwischen dem Manne und der Sorte Wein, die er trinkt, immer enger. Kennt man beim Trinker ein Bedürfnis in ein Land zu gehen, in dem der Wein teurer oder der Weingenuß verboten ist, um seiner sinkenden Befriedigung durch die Einschiebung solcher Erschwerungen aufzuhelfen? Nichts von alldem. Wenn man die Äußerungen unserer großen Alkoholiker, z. B. Böcklins, über ihr Verhältnis zum Wein anhört,[⁵](#freud-08-04-0038) es klingt wie die reinste Harmonie, ein Vorbild einer glücklichen Ehe. Warum ist das Verhältnis des Liebenden zu seinem Sexualobjekt so sehr anders?
 
 <!-- id: freud-08-04-0038 -->
-
-<a id="freud-08-04-0038"></a>
 
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
@@ -370,8 +308,6 @@ Man ist gewiß zunächst geneigt, die Schwierigkeiten, die sich hier ergeben, au
 
 <!-- id: freud-08-04-0025 -->
 
-<a id="freud-08-04-0025"></a>
-
 <!-- gw-pages: 89,90 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -380,8 +316,6 @@ Man ist gewiß zunächst geneigt, die Schwierigkeiten, die sich hier ergeben, au
 Ich glaube, man müßte sich, so befremdend es auch klingt, mit der Möglichkeit beschäftigen, daß etwas in der Natur des Sexualtriebes selbst dem Zustandekommen der vollen Befriedigung nicht günstig ist. Aus der langen und schwierigen Entwicklungsgeschichte des Triebes heben sich sofort zwei Momente hervor, die man für solche Schwierigkeit verantwortlich machen könnte. Erstens ist infolge des zweimaligen Ansatzes zur Objektwahl mit Dazwischenkunft der Inzestschranke das endgültige Objekt des Sexualtriebes nie mehr das ursprüngliche, sondern nur ein Surrogat dafür. Die Psychoanalyse hat uns aber gelehrt: wenn das ursprüngliche Objekt einer Wunschregung infolge von Verdrängung verloren gegangen ist, so wird es häufig durch eine unendliche Reihe von Ersatzobjekten vertreten, von denen doch keines voll genügt. Dies mag uns die Unbeständigkeit in der Objektwahl, den „Reizhunger“ erklären, der dem Liebesleben der Erwachsenen so häufig eignet.
 
 <!-- id: freud-08-04-0026 -->
-
-<a id="freud-08-04-0026"></a>
 
 <!-- gw-pages: 90,91 -->
 <!-- gw-status: collated -->
@@ -392,8 +326,6 @@ Zweitens wissen wir, daß der Sexualtrieb anfänglich in eine große Reihe von K
 
 <!-- id: freud-08-04-0027 -->
 
-<a id="freud-08-04-0027"></a>
-
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -402,8 +334,6 @@ Zweitens wissen wir, daß der Sexualtrieb anfänglich in eine große Reihe von K
 So müßte man sich denn vielleicht mit dem Gedanken befreunden, daß eine Ausgleichung der Ansprüche des Sexualtriebes mit den Anforderungen der Kultur überhaupt nicht möglich ist, daß Verzicht und Leiden sowie in weitester Ferne die Gefahr des Erlöschens des Menschengeschlechts infolge seiner Kulturentwicklung nicht abgewendet werden können. Diese trübe Prognose ruht allerdings auf der einzigen Vermutung, daß die kulturelle Unbefriedigung die notwendige Folge gewisser Besonderheiten ist, welche der Sexualtrieb unter dem Drucke der Kultur angenommen hat. Die nämliche Unfähigkeit des Sexualtriebes, volle Befriedigung zu ergeben, sobald er den ersten Anforderungen der Kultur unterlegen ist, wird aber zur Quelle der großartigsten Kulturleistungen, welche durch immer weiter gehende Sublimierung seiner Triebkomponenten bewerkstelligt werden. Denn welches Motiv hätten die Menschen, sexuelle Triebkräfte anderen Verwendungen zuzuführen, wenn sich aus denselben bei irgendeiner Verteilung volle Lustbefriedigung ergeben hätte? Sie kämen von dieser Lust nicht wieder los und brächten keinen weiteren Fortschritt zustande. So scheint es, daß sie durch die unausgleichbare Differenz zwischen den Anforderungen der beiden Triebe — des sexuellen und des egoistischen — zu immer höheren Leistungen befähigt werden, allerdings unter einer beständigen Gefährdung, welcher die Schwächeren gegenwärtig in der Form der Neurose erliegen.
 
 <!-- id: freud-08-04-0028 -->
-
-<a id="freud-08-04-0028"></a>
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->

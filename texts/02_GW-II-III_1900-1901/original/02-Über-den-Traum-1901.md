@@ -14,8 +14,6 @@ GW II-III, 643–700 · [Imago](https://archive.org/details/freud-1942-gw-2-3/pa
 
 <!-- id: freud-02-02-0001 -->
 
-<a id="freud-02-02-0001"></a>
-
 <!-- gw-pages: 645 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW II-III, 643–700 · [Imago](https://archive.org/details/freud-1942-gw-2-3/pa
 ## I
 
 <!-- id: freud-02-02-0002 -->
-
-<a id="freud-02-02-0002"></a>
 
 <!-- gw-pages: 645 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ In den Zeiten, die wir vorwissenschaftliche nennen dürfen, waren die Menschen u
 
 <!-- id: freud-02-02-0003 -->
 
-<a id="freud-02-02-0003"></a>
-
 <!-- gw-pages: 645,646 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ In den Zeiten, die wir vorwissenschaftliche nennen dürfen, waren die Menschen u
 Seit der Verwerfung der mythologischen Hypothese ist der Traum aber erklärungsbedürftig geworden. Die Bedingungen seiner Entstehung, seine Beziehung zum Seelenleben des Wachens, seine Abhängigkeit von Reizen, die sich während des Schlafzustandes zur Wahrnehmung drängen, die vielen dem wachen Denken anstößigen Eigentümlichkeiten seines Inhaltes, die Inkongruenz zwischen seinen Vorstellungsbildern und den an sie geknüpften Affekten, endlich die Flüchtigkeit des Traumes, die Art, wie das wache Denken ihn als fremdartig beiseite schiebt, in der Erinnerung verstümmelt oder auslöscht: — all diese und noch andere Probleme verlangen seit vielen hundert Jahren nach Lösungen, die bis heute nicht befriedigend gegeben werden konnten. Im Vordergrunde des Interesses steht aber die Frage nach der Bedeutung des Traumes, die einen zweifachen Sinn in sich schließt. Sie fragt erstens nach der psychischen Bedeutung des Träumens, nach der Stellung des Traumes zu anderen seelischen Vorgängen und nach einer etwaigen biologischen Funktion desselben, und zweitens möchte sie wissen, ob der Traum deutbar ist, ob der einzelne Trauminhalt einen „Sinn“ hat, wie wir ihn in anderen psychischen Kompositionen zu finden gewöhnt sind.
 
 <!-- id: freud-02-02-0004 -->
-
-<a id="freud-02-02-0004"></a>
 
 <!-- gw-pages: 646 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Drei Richtungen machen sich in der Würdigung des Traumes bemerkbar. Die eine de
 
 <!-- id: freud-02-02-0005 -->
 
-<a id="freud-02-02-0005"></a>
-
 <!-- gw-pages: 646,647 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Drei Richtungen machen sich in der Würdigung des Traumes bemerkbar. Die eine de
 Im scharfen Gegensatz hiezu vertritt die Mehrzahl ärztlicher Autoren eine Auffassung, welche dem Traum kaum noch den Wert eines psychischen Phänomens beläßt. Die Erreger des Traumes sind nach ihnen ausschließlich die Sinnes- und Leibreize, die entweder von außen den Schläfer treffen oder zufällig in seinen inneren Organen rege werden. Das Geträumte hat nicht mehr Anspruch auf Sinn und Bedeutung als etwa die Tonfolge, welche die zehn Finger eines der Musik ganz unkundjgen Menschen hervorrufen, wenn sie über die Tasten des Instruments hinlaufen. Der Traum ist geradezu als ‚ein körperlicher, in allen Fällen unnützer, in vielen Fällen krankhafter Vorgang" zu kennzeichnen (Binz). Alle Eigentümlichkeiten des Traumlebens erklären sich aus der zusammenhanglosen, durch physiologische Reize erzwungenen Arbeit einzelner Organe oder Zellgruppen des sonst in Schlaf versenkten Gehirns.
 
 <!-- id: freud-02-02-0006 -->
-
-<a id="freud-02-02-0006"></a>
 
 <!-- gw-pages: 647 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Wenig beeinflußt durch dieses Urteil der Wissenschaft und unbekümmert um die Q
 
 <!-- id: freud-02-02-0007 -->
 
-<a id="freud-02-02-0007"></a>
-
 <!-- gw-pages: 647 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Wenig beeinflußt durch dieses Urteil der Wissenschaft und unbekümmert um die Q
 ## II
 
 <!-- id: freud-02-02-0008 -->
-
-<a id="freud-02-02-0008"></a>
 
 <!-- gw-pages: 647,648 -->
 <!-- gw-status: read -->
@@ -102,8 +86,6 @@ Zu meiner großen Überraschung entdeckte ich eines Tages, daß nicht die ärztl
 
 <!-- id: freud-02-02-0009 -->
 
-<a id="freud-02-02-0009"></a>
-
 <!-- gw-pages: 648,649 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Zu meiner großen Überraschung entdeckte ich eines Tages, daß nicht die ärztl
 Dieses Verfahren ist leicht zu beschreiben, wenngleich seine Ausführung Unterweisung und Übung erfordern dürfte. Wenn man es bei einem anderen, etwa einem Kranken mit einer Angstvorstellung, in Anwendung zu bringen hat, so fordert man ihn auf, seine Aufmerksamkeit auf die betreffende Idee zu richten, aber nicht, wie er schon so oft getan, über sie nachzudenken, sondern alles ohne Ausnahme sich klar zu machen und dem Arzt mitzuteilen, was ihm zu ihr einfällt. Die dann etwa auftretende Behauptung, daß die Aufmerksamkeit nichts erfassen könne, schiebt man durch eine energische Versicherung, ein solches Ausbleiben eines Vorstellungsinhaltes sei ganz unmöglich, zur Seite. Tatsächlich ergeben sich sehr bald zahlreiche Einfälle, an die sich weitere knüpfen, die aber regelmäßig von dem Urteil des Selbstbeobachters eingeleitet werden, sie seien unsinnig oder unwichtig, gehören nicht hierher, seien ihm nur zufällig und außer Zusammenhang mit dem gegebenen Thema eingefallen. Man merkt sofort, daß es diese Kritik ist, welche all diese Einfälle von der Mitteilung, ja bereits vom Bewußtwerden, ausgeschlossen hat. Kann man die betreffende Person dazu bewegen, auf solche Kritik gegen ihre Einfälle zu verzichten und die Gedankenreihen, die sich bei festgehaltener Aufmerksamkeit ergeben, weiter zu spinnen, so gewinnt man ein psychisches Material, welches alsbald deutlich an die zum Thema genommene krankhafte Idee anknüpft, deren Verknüpfungen mit anderen Ideen bloßlegt, und in weiterer Verfolgung gestattet, die krankhafte Idee durch eine neue zu ersetzen, die sich in verständlicher Weise in den seelischen Zusammenhang einfügt.
 
 <!-- id: freud-02-02-0010 -->
-
-<a id="freud-02-02-0010"></a>
 
 <!-- gw-pages: 649 -->
 <!-- gw-status: read -->
@@ -124,8 +104,6 @@ Es ist hier nicht der Ort, die Voraussetzungen, auf denen dieser Versuch ruht, u
 
 <!-- id: freud-02-02-0011 -->
 
-<a id="freud-02-02-0011"></a>
-
 <!-- gw-pages: 649 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Es ist hier nicht der Ort, die Voraussetzungen, auf denen dieser Versuch ruht, u
 Ich will nun zeigen, wohin es führt, wenn ich diese Methode der Untersuchung auf den Traum anwende. Es müßte jedes Traumbeispiel sich in gleicher Weise dazu eignen; aus gewissen Motiven wähle ich aber einen eigenen Traum, der mir in der Erinnerung undeutlich und sinnlos erscheint, und der sich durch seine Kürze empfehlen kann. Vielleicht wird gerade der Traum der letzten Nacht diesen Ansprüchen genügen. Sein unmittelbar nach dem Erwachen fixierter Inhalt lautet folgendermaßen:
 
 <!-- id: freud-02-02-0012 -->
-
-<a id="freud-02-02-0012"></a>
 
 <!-- gw-pages: 649 -->
 <!-- gw-status: read -->
@@ -146,8 +122,6 @@ Ich will nun zeigen, wohin es führt, wenn ich diese Methode der Untersuchung au
 
 <!-- id: freud-02-02-0013 -->
 
-<a id="freud-02-02-0013"></a>
-
 <!-- gw-pages: 649,650 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Ich will nun zeigen, wohin es führt, wenn ich diese Methode der Untersuchung au
 Dies ist der ganze Traum oder wenigstens alles, was ich von ihm erinnere. Er erscheint mir dunkel und sinnlos, vor allem aber befremdlich. Frau E. L. ist eine Person, zu der ich kaum je freundschaftliche Beziehungen gepflogen, meines Wissens herzlichere nie gewünscht habe. Ich habe sie lange Zeit nicht gesehen und glaube nicht, daß in den letzten Tagen von ihr die Rede war. Irgendwelche Affekte haben den Traumvorgang nicht begleitet.
 
 <!-- id: freud-02-02-0014 -->
-
-<a id="freud-02-02-0014"></a>
 
 <!-- gw-pages: 650 -->
 <!-- gw-status: read -->
@@ -168,8 +140,6 @@ Nachdenken über diesen Traum bringt ihn meinem Verständnis nicht näher. Ich w
 
 <!-- id: freud-02-02-0015 -->
 
-<a id="freud-02-02-0015"></a>
-
 <!-- gw-pages: 650 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Nachdenken über diesen Traum bringt ihn meinem Verständnis nicht näher. Ich w
 Gesellschaft, Tisch oder Table d’hôte. Daran knüpft sich sofort die Erinnerung an das kleine Erlebnis, welches den gestrigen Abend beschloß. Ich war von einer kleinen Gesellschaft weggegangen in Begleitung eines Freundes, der sich erbot, einen Wagen zu nehmen und mich nach Hause zu führen. „Ich ziehe einen Wagen mit Taxameter vor,“ sagte er, „das beschäftigt einen so angenehm; man hat immer etwas, worauf man schauen kann.“ Als wir im Wagen saßen und der Kutscher die Scheibe einstellte, so daß die ersten sechzig Heller sichtbar wurden, setzte ich den Scherz fort. „Wir sind kaum eingestiegen und schulden ihm schon sechzig Heller. Mich erinnert der Taxameterwagen immer an die Table d’hôte. Er macht mich geizig und eigensüchtig, indem er mich unausgesetzt an meine Schuld mahnt. Es kommt mir vor, daß diese zu schnell wächst, und ich fürchte mich, zu kurz zu kommen, gerade wie ich mich auch an der Table d’hôte der komischen Besorgnis, ich bekomme zu wenig, müsse auf meinen Vorteil bedacht sein, nicht erwehren kann.“ In entfernterem Zusammenhange hiermit zitierte ich:
 
 <!-- id: freud-02-02-0016 -->
-
-<a id="freud-02-02-0016"></a>
 
 <!-- gw-pages: 650 -->
 <!-- gw-status: read -->
@@ -190,8 +158,6 @@ Gesellschaft, Tisch oder Table d’hôte. Daran knüpft sich sofort die Erinneru
 
 <!-- id: freud-02-02-0017 -->
 
-<a id="freud-02-02-0017"></a>
-
 <!-- gw-pages: 650 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Gesellschaft, Tisch oder Table d’hôte. Daran knüpft sich sofort die Erinneru
 Ihr laßt den Armen schuldig werden.“
 
 <!-- id: freud-02-02-0018 -->
-
-<a id="freud-02-02-0018"></a>
 
 <!-- gw-pages: 650,651 -->
 <!-- gw-status: read -->
@@ -212,8 +176,6 @@ Ein zweiter Einfall zur Table d’hôte: Vor einigen Wochen habe ich mich an ein
 
 <!-- id: freud-02-02-0019 -->
 
-<a id="freud-02-02-0019"></a>
-
 <!-- gw-pages: 651 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Ein zweiter Einfall zur Table d’hôte: Vor einigen Wochen habe ich mich an ein
 Weiter: Ich merke jetzt, daß der Traumvorgang die Reproduktion einer kleinen Szene ist, die sich ganz ähnlich so zwischen meiner Frau und mir zur Zeit meiner geheimen Werbung zugetragen hat. Die Liebkosung unter dem Tischtuch war die Antwort auf einen ernsthaft werbenden Brief. Im Traum ist aber meine Frau durch die mir fremde E. L. ersetzt.
 
 <!-- id: freud-02-02-0020 -->
-
-<a id="freud-02-02-0020"></a>
 
 <!-- gw-pages: 651 -->
 <!-- gw-status: read -->
@@ -234,8 +194,6 @@ Frau E. L. ist die Tochter eines Mannes, dem ich Geld geschuldet habe! Ich kann 
 
 <!-- id: freud-02-02-0021 -->
 
-<a id="freud-02-02-0021"></a>
-
 <!-- gw-pages: 651 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Frau E. L. ist die Tochter eines Mannes, dem ich Geld geschuldet habe! Ich kann 
 Pflegt man nicht, wenn jemand erwartet, daß andere für seinen Vorteil sorgen sollen, ohne eigenen Vorteil dabei zu finden, diesen Weltunkundigen höhnisch zu fragen: Glauben Sie denn, daß dies oder jenes um Ihrer schönen Augen willen geschehen wird? Dann bedeutet ja die Rede der Frau E. L. im Traume: „Sie haben immer so schöne Augen gehabt" nichts anderes als: Ihnen haben die Leute immer alles zu Liebe getan; Sie haben alles umsonst gehabt. Das Gegenteil ist natürlich wahr: Ich habe alles, was mir andere etwa Gutes erwiesen, teuer bezahlt. Es muß mir doch einen Eindruck gemacht haben, daß ich gestern den Wagen umsonst gehabt habe, in dem mich mein Freund nach Hause geführt hat.
 
 <!-- id: freud-02-02-0022 -->
-
-<a id="freud-02-02-0022"></a>
 
 <!-- gw-pages: 651,652 -->
 <!-- gw-status: read -->
@@ -256,8 +212,6 @@ Allerdings der Freund, bei dem wir gestern zu Gaste waren, hat mich oft zu seine
 
 <!-- id: freud-02-02-0023 -->
 
-<a id="freud-02-02-0023"></a>
-
 <!-- gw-pages: 652 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Allerdings der Freund, bei dem wir gestern zu Gaste waren, hat mich oft zu seine
 Wie ich bemerke, sind nun fast sämtliche Stücke des Trauminhaltes in den neuen Zusammenhang gebracht. Ich könnte aber konsequenter Weise noch fragen, warum im Traume gerade Spinat aufgetischt wird? Weil Spinat an eine kleine Szene erinnert, die kürzlich an unserem Familientische vorfiel, als ein Kind — gerade jenes, dem man die schönen Augen wirklich nachrühmen kann — sich weigerte, Spinat zu essen. Ich selbst benahm mich als Kind ebenso; Spinat war mir lange Zeit ein Abscheu, bis sich mein Geschmack später änderte und dieses Gemüse zur Lieblingsspeise erhob. Die Erwähnung dieses Gerichts stellt so eine Annäherung her zwischen meiner Jugend und der meines Kindes. „Sei froh, daß du Spinat hast‘, hatte die Mutter dem kleinen Feinschmecker zugerufen. „Es gibt Kinder, die mit Spinat sehr zufrieden wären.” Ich werde so an die Pflichten der Eltern gegen ihre Kinder erinnert. Die Goetheschen Worte:
 
 <!-- id: freud-02-02-0024 -->
-
-<a id="freud-02-02-0024"></a>
 
 <!-- gw-pages: 652 -->
 <!-- gw-status: read -->
@@ -278,8 +230,6 @@ Wie ich bemerke, sind nun fast sämtliche Stücke des Trauminhaltes in den neuen
 
 <!-- id: freud-02-02-0025 -->
 
-<a id="freud-02-02-0025"></a>
-
 <!-- gw-pages: 652 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Wie ich bemerke, sind nun fast sämtliche Stücke des Trauminhaltes in den neuen
 Ihr laßt den Armen schuldig werden“
 
 <!-- id: freud-02-02-0026 -->
-
-<a id="freud-02-02-0026"></a>
 
 <!-- gw-pages: 652 -->
 <!-- gw-status: read -->
@@ -300,8 +248,6 @@ zeigen in diesem Zusammenhange einen neuen Sinn.
 
 <!-- id: freud-02-02-0027 -->
 
-<a id="freud-02-02-0027"></a>
-
 <!-- gw-pages: 652,653 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ zeigen in diesem Zusammenhange einen neuen Sinn.
 Ich werde hier haltmachen, um die bisherigen Ergebnisse der Traumanalyse zu überblicken. Indem ich den Assoziationen folgte, welche sich an die einzelnen, aus ihrem Zusammenhang gerissenen Elemente des Traumes anknüpften, bin ich zu einer Reihe von Gedanken und Erinnerungen gelangt, in denen ich wertvolle Äußerungen meines Seelenlebens erkennen muß. Dieses durch die Analyse des Traumes gefundene Material steht in einer innigen Beziehung zum Trauminhalt, doch ist diese Beziehung von der Art, daß ich das neu Gefundene niemals aus dem Trauminhalt hätte erschließen können. Der Traum war affektlos, unzusammenhängend und unverständlich; während ich die Gedanken hinter dem Traume entwickle, verspüre ich intensive und gut begründete Affektregungen; die Gedanken selbst fügen sich ausgezeichnet zu logisch verbundenen Ketten zusammen, in denen gewisse Vorstellungen als zentrale wiederholt vorkommen. Solche im Traum selbst nicht vertretene Vorstellungen sind in unserem Beispiel die Gegensätze von eigennützig—uneigennützig, die Elemente schuldig sein und umsonst tun. Ich könnte in dem Gewebe, welches sich der Analyse enthüllt, die Fäden fester anziehen und würde dann zeigen können, daß sie zu einem einzigen Knoten zusammenlaufen, aber Rücksichten nicht wissenschaftlicher, sondern privater Natur hindern mich, diese Arbeit öffentlich zu tun. Ich müßte zu vielerlei verraten, was besser mein Geheimnis bleibt, nachdem ich auf dem Wege zu dieser Lösung mir allerlei klar gemacht, was ich mir selbst ungern eingestehe. Warum ich aber nicht lieber einen anderen Traum wählte, dessen Analyse sich zur Mitteilung besser eignet, so daß ich eine bessere Überzeugung für den Sinn und Zusammenhang des durch Analyse aufgefundenen Materials erwecken kann? Die Antwort lautet, weil jeder Traum, mit dem ich mich beschäftigen will, zu denselben schwer mitteilbaren Dingen führen und mich in die gleiche Nötigung zur Diskretion versetzen wird. Ebensowenig würde ich diese Schwierigkeit vermeiden, wenn ich den Traum eines anderen zur Analyse brächte, es sei denn, daß die Verhältnisse gestatteten, ohne Schaden für den mir Vertrauenden alle Verschleierungen fallen zu lassen.
 
 <!-- id: freud-02-02-0028 -->
-
-<a id="freud-02-02-0028"></a>
 
 <!-- gw-pages: 653 -->
 <!-- gw-status: read -->
@@ -322,8 +266,6 @@ Die Auffassung, die sich mir schon jetzt aufdrängt, geht dahin, daß der Traum 
 
 <!-- id: freud-02-02-0029 -->
 
-<a id="freud-02-02-0029"></a>
-
 <!-- gw-pages: 654 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Die Auffassung, die sich mir schon jetzt aufdrängt, geht dahin, daß der Traum 
 Zweierlei merke ich noch an: daß der Trauminhalt sehr viel kürzer ist als die Gedanken, für deren Ersatz ich ihn erkläre, und daß die Analyse eine unwichtige Begebenheit des Abends vor dem Träumen als den Traumerreger aufgedeckt hat.
 
 <!-- id: freud-02-02-0030 -->
-
-<a id="freud-02-02-0030"></a>
 
 <!-- gw-pages: 654,655 -->
 <!-- gw-status: read -->
@@ -344,8 +284,6 @@ Ich werde einen so weit reichenden Schluß natürlich nicht ziehen, wenn mir ers
 
 <!-- id: freud-02-02-0031 -->
 
-<a id="freud-02-02-0031"></a>
-
 <!-- gw-pages: 655 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Ich werde einen so weit reichenden Schluß natürlich nicht ziehen, wenn mir ers
 ## III
 
 <!-- id: freud-02-02-0032 -->
-
-<a id="freud-02-02-0032"></a>
 
 <!-- gw-pages: 655,656 -->
 <!-- gw-status: read -->
@@ -366,8 +302,6 @@ Die Verwandlung der latenten Traumgedanken in den manifesten Trauminhalt verdien
 
 <!-- id: freud-02-02-0033 -->
 
-<a id="freud-02-02-0033"></a>
-
 <!-- gw-pages: 656 -->
 <!-- gw-status: read -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ Die Verwandlung der latenten Traumgedanken in den manifesten Trauminhalt verdien
 Der Gegensatz von manifestem und latentem Trauminhalt hat offenbar nur für die Träume der zweiten, und noch eigentlicher für die der dritten Kategorie Bedeutung. Hier finden sich die Rätsel vor, die erst verschwinden, wenn man den manifesten Traum durch den latenten Gedankeninhalt ersetzt, und an einem Beispiel dieser Art, an einem verworrenen und unverständlichen Traum, haben wir auch die voranstehende Analyse ausgeführt. Wir sind aber wider unser Erwarten auf Motive gestoßen, die uns eine vollständige Kenntnisnahme der latenten Traumgedanken verwehrten, und durch die Wiederholung der gleichen Erfahrung dürften wir zur Vermutung geführt werden, daß zwischen dem unverständlichen und verworrenen Charakter des Traumes und den Schwierigkeiten bei der Mitteilung der Traumgedanken ein intimer und gesetzmäßiger Zusammenhang besteht. Ehe wir die Natur dieses Zusammenhanges erforschen, werden wir mit Vorteil unser Interesse den leichter verständlichen Träumen der ersten Kategorie zuwenden, in denen manifester und latenter Inhalt zusammenfallen, die Traumarbeit also erspart scheint.
 
 <!-- id: freud-02-02-0034 -->
-
-<a id="freud-02-02-0034"></a>
 
 <!-- gw-pages: 656,657 -->
 <!-- gw-status: read -->
@@ -388,8 +320,6 @@ Die Untersuchung dieser Träume empfiehlt sich noch von einem anderen Gesichtspu
 
 <!-- id: freud-02-02-0035 -->
 
-<a id="freud-02-02-0035"></a>
-
 <!-- gw-pages: 657,658 -->
 <!-- gw-status: read -->
 <!-- gw-order: 35 -->
@@ -398,8 +328,6 @@ Die Untersuchung dieser Träume empfiehlt sich noch von einem anderen Gesichtspu
 Ich werde also einige Beispiele von Träumen mitteilen, die ich von Kindern gesammelt habe: Ein Mädchen von 19 Monaten wird über einen Tag nüchtern erhalten, weil sie am Morgen erbrochen und sich nach der Aussage der Kinderfrau an Erdbeeren verdorben hat. In der Nacht nach diesem Hungertag hört man sie aus dem Schlafe ihren Namen nennen und dazusetzen: „Er(d)beer, Hochbeer, Eier(s)peis, Papp.“ Sie träumt also, daß sie ißt, und hebt aus ihrem Menü gerade das hervor, was ihr die nächste Zeit, wie sie vermutet, karg zugemessen bleiben wird. — Ähnlich träumt von einem versagten Genuß ein 22monatiger Knabe, der tags zuvor seinem Onkel ein Körbchen mit frischen Kirschen hatte als Geschenk anbieten müssen, von denen er natürlich nur eine Probe kosten durfte. Er erwacht mit der freudigen Mitteilung: He(r)mann alle Kirschen aufgessen. — Ein $3\frac{1}{4}$ jähriges Mädchen hatte am Tage eine Fahrt über den See gemacht, die ihr nicht lang genug gedauert hatte, denn sie weinte, als sie aussteigen sollte. Am Morgen darauf erzählte sie, daß sie in der Nacht auf dem See gefahren, die unterbrochene Fahrt also fortgesetzt habe. — Ein $5\frac{1}{4}$ jähriger Knabe schien von einer Fußpartie in der Dachsteingegend wenig befriedigt; er erkundigte sich, so oft ein neuer Berg in Sicht kam, ob das der Dachstein sei, und weigerte sich dann, den Weg zum Wasserfall mitzumachen. Sein Benehmen wurde auf Müdigkeit geschoben, erklärte sich aber besser, als er am nächsten Morgen seinen Traum erzählte, er sei auf den Dachstein gestiegen. Er hatte offenbar erwartet, die Dachsteinbesteigung werde das Ziel des Ausfluges sein, und war verstimmt worden, als er den ersehnten Berg nicht zu Gesicht bekam. Im Traum holte er nach, was der Tag ihm nicht gebracht hatte. — Ganz ähnlich benahm sich der Traum eines sechsjährigen Mädchens, dessen Vater einen Spaziergang vor dem erreichten Ziele wegen vorgerückter Stunde abgebrochen hatte. Auf dem Rückweg war ihr eine Wegtafel aufgefallen, die einen anderen Ausflugsort nannte, und der Vater hatte versprochen, sie ein andermal auch dorthin zu führen. Sie empfing den Vater am nächsten Morgen mit der Mitteilung, sie habe geträumt, der Vater sei mit ihr an dem einen wie an dem anderen Ort gewesen.
 
 <!-- id: freud-02-02-0036 -->
-
-<a id="freud-02-02-0036"></a>
 
 <!-- gw-pages: 658 -->
 <!-- gw-status: read -->
@@ -410,8 +338,6 @@ Das Gemeinsame dieser Kinderträume ist augenfällig. Sie erfüllen sämtlich W�
 
 <!-- id: freud-02-02-0037 -->
 
-<a id="freud-02-02-0037"></a>
-
 <!-- gw-pages: 658 -->
 <!-- gw-status: read -->
 <!-- gw-order: 37 -->
@@ -420,8 +346,6 @@ Das Gemeinsame dieser Kinderträume ist augenfällig. Sie erfüllen sämtlich W�
 Nichts anderes als eine Wunscherfüllung ist auch folgender, auf den ersten Eindruck nicht ganz verständlicher Kindertraum. Ein nicht vierjähriges Mädchen war einer poliomyelitischen Affektion wegen vom Lande in die Stadt gebracht worden und übernachtete bei einer kinderlosen Tante in einem großen — für sie natürlich übergroßen — Bette. Am nächsten Morgen berichtete sie, daß sie geträumt, das Bett sei ihr viel zu klein gewesen, so daß sie ihm keinen Platz gefunden. Die Lösung dieses Traumes als Wunschtraum ergibt sich leicht, wenn man sich erinnert, daß „Großsein“ ein häufig auch geäußerter Wunsch der Kinder ist. Die Größe des Bettes mahnte das kleine Gernegroß allzu nachdrücklich an seine Kleinheit; darum korrigierte es im Traume das ihm unliebsame Verhältnis und wurde nun so groß, daß ihm das große Bett noch zu klein war.
 
 <!-- id: freud-02-02-0038 -->
-
-<a id="freud-02-02-0038"></a>
 
 <!-- gw-pages: 658 -->
 <!-- gw-status: read -->
@@ -432,8 +356,6 @@ Auch wenn der Inhalt der Kinderträume sich. kompliziert und verfeinert, liegt d
 
 <!-- id: freud-02-02-0039 -->
 
-<a id="freud-02-02-0039"></a>
-
 <!-- gw-pages: 658,659 -->
 <!-- gw-status: read -->
 <!-- gw-order: 39 -->
@@ -442,8 +364,6 @@ Auch wenn der Inhalt der Kinderträume sich. kompliziert und verfeinert, liegt d
 Aus dieser kleinen Sammlung erhellt ohne weiteres ein zweiter Charakter der Kinderträume, ihr Zusammenhang mitdem Tagesleben. Die Wünsche, die sich in ihnen erfüllen, sind vom Tage, in der Regel vom Vortage, erübrigt und sind im Wachdenken mit intensiver Gefühlsbetonung ausgestattet gewesen. Unwesentliches und Gleichgültiges, oder was dem Kinde so erscheinen muß, hat im Trauminhalt keine Aufnahme gefunden.
 
 <!-- id: freud-02-02-0040 -->
-
-<a id="freud-02-02-0040"></a>
 
 <!-- gw-pages: 659,660 -->
 <!-- gw-status: read -->
@@ -454,8 +374,6 @@ Auch bei Erwachsenen kann man zahlreiche Beispiele solcher Träume von infantile
 
 <!-- id: freud-02-02-0041 -->
 
-<a id="freud-02-02-0041"></a>
-
 <!-- gw-pages: 660 -->
 <!-- gw-status: read -->
 <!-- gw-order: 41 -->
@@ -464,8 +382,6 @@ Auch bei Erwachsenen kann man zahlreiche Beispiele solcher Träume von infantile
 Gar nicht selten hebt sich aus einem längeren, komplizierten und im ganzen verworrenen Traum ein besonders klares Stück hervor, das eine unverkennbare Wunscherfüllung enthält, aber mit anderem, unverständlichem Material verlötet ist. Versucht man häufiger, auch die anscheinend undurchsichtigen Träume Erwachsener zu analysieren, so erfährt man zu seiner Verwunderung, daß diese selten so einfach sind wie die Kinderträume, und daß sie etwa hinter der einen Wunscherfüllung noch anderen Sinn verbergen.
 
 <!-- id: freud-02-02-0042 -->
-
-<a id="freud-02-02-0042"></a>
 
 <!-- gw-pages: 660 -->
 <!-- gw-status: read -->
@@ -476,8 +392,6 @@ Es wäre nun gewiß eine einfache und befriedigende Lösung der Traumrätsel, we
 
 <!-- id: freud-02-02-0043 -->
 
-<a id="freud-02-02-0043"></a>
-
 <!-- gw-pages: 660 -->
 <!-- gw-status: read -->
 <!-- gw-order: 43 -->
@@ -486,8 +400,6 @@ Es wäre nun gewiß eine einfache und befriedigende Lösung der Traumrätsel, we
 Ehe wir aber die infantilen Träume, die unverhüllte Wunscherfüllungen sind, verlassen, wollen wir nicht versäumen, einen längst bemerkten Hauptcharakter des Traumes zu erwähnen, der gerade in dieser Gruppe am reinsten hervortritt. Ich kann jeden dieser Träume durch einen Wunschsatz ersetzen: Oh, hätte die Fahrt auf dem See doch länger gedauert; — wäre ich doch schon gewaschen und angezogen; — hätte ich doch die Kirschen behalten dürfen, anstatt sie dem Onkel zu geben; aber der Traum gibt mehr als diesen Optativ. Er zeigt den Wunsch als bereits erfüllt, stellt diese Erfüllung als real und gegenwärtig dar, und das Material der Traumdarstellung besteht vorwiegend — wenn auch nicht ausschließlich — aus Situationen und meist visuellen Sinnesbildern. Auch in dieser Gruppe wird also eine Art Umwandlung — die man als Traumarbeit bezeichnen darf — nicht völlig vermißt: Ein im Optativ stehender Gedanke ist durch eine Anschauung im Präsens ersetzt.
 
 <!-- id: freud-02-02-0044 -->
-
-<a id="freud-02-02-0044"></a>
 
 <!-- gw-pages: 661 -->
 <!-- gw-status: read -->
@@ -498,8 +410,6 @@ Ehe wir aber die infantilen Träume, die unverhüllte Wunscherfüllungen sind, v
 
 <!-- id: freud-02-02-0045 -->
 
-<a id="freud-02-02-0045"></a>
-
 <!-- gw-pages: 661 -->
 <!-- gw-status: read -->
 <!-- gw-order: 45 -->
@@ -508,8 +418,6 @@ Ehe wir aber die infantilen Träume, die unverhüllte Wunscherfüllungen sind, v
 Wir werden geneigt sein anzunehmen, daß eine solche Umsetzung in eine Situation auch bei den verworrenen Träumen stattgefunden hat, wiewohl wir nicht wissen können, ob sie auch hier einen Optativ betraf. Das eingangs mitgeteilte Traumbeispiel, in dessen Analyse wir ein Stück weit eingegangen sind, gibt uns allerdings an zwei Stellen Anlaß, etwas Derartiges zu vermuten. Es kommt in der Analyse vor, daß meine Frau sich an der Tafel mit anderen beschäftigt, was ich als unangenehm empfinde; der Traum enthält davon das genaue Gegenteil, daß die Person, die meine Frau ersetzt, sich ganz mir zuwendet. Zu welchem Wunsch kann aber ein unangenehmes Erlebnis besser Anlaß geben, als zu dem, daß sich das Gegenteil davon ereignet haben sollte, wie es der Traum als vollzogen enthält? In ganz ähnlichem Verhältnis steht der bittere Gedanke in der Analyse, daß ich nichts umsonst gehabt habe, zu der Rede der Frau im Traum: Sie haben ja immer so schöne Augen gehabt. Ein Teil der Gegensätzlichkeiten zwischen manifestem und latentem Trauminhalt dürfte sich also auf Wunscherfüllung zurückführen lassen.
 
 <!-- id: freud-02-02-0046 -->
-
-<a id="freud-02-02-0046"></a>
 
 <!-- gw-pages: 661,662 -->
 <!-- gw-status: read -->
@@ -520,8 +428,6 @@ Augenfälliger ist aber eine andere Leistung der Traumarbeit, durch welche die i
 
 <!-- id: freud-02-02-0047 -->
 
-<a id="freud-02-02-0047"></a>
-
 <!-- gw-pages: 662,663 -->
 <!-- gw-status: read -->
 <!-- gw-order: 47 -->
@@ -530,8 +436,6 @@ Augenfälliger ist aber eine andere Leistung der Traumarbeit, durch welche die i
 Das Material aus den Traumgedanken, welches zur Bildung der Traumsituation zusammengeschoben wird, muß natürlich für diese Verwendung von vorneherein brauchbar sein. Es bedarf hiezu eines — oder mehrerer in allen Komponenten vorhandenen Gemeinsamen. Die Traumarbeit verfährt dann wie Francis Galton bei der Herstellung seiner Familienphotographien. Sie bringt die verschiedenen Komponenten wie übereinander gelegt zur Deckung; dann tritt das Gemeinsame im Gesamtbild deutlich hervor, die widersprechenden Details löschen einander nahezu aus. Dieser Herstellungsprozeß erklärt auch zum Teil die schwankenden Bestimmungen von eigentümlicher Verschwommenheit so vieler Elemente des Trauminhalts. Die Traumdeutung spricht, auf dieser Einsicht fußend, folgende Regel aus: Wo sich bei der Analyse eine Unbestimmtheit noch in ein entweder—oder auflösen läßt, da ersetze man dies für die Deutung durch ein „und“ und nehme jedes Glied der scheinbaren Alternative zum unabhängigen Ausgang einer Reihe von Einfällen.
 
 <!-- id: freud-02-02-0048 -->
-
-<a id="freud-02-02-0048"></a>
 
 <!-- gw-pages: 663,664 -->
 <!-- gw-status: read -->
@@ -542,8 +446,6 @@ Wo solche Gemeinsame zwischen den Traumgedanken nicht vorhanden sind, da bemüht
 
 <!-- id: freud-02-02-0049 -->
 
-<a id="freud-02-02-0049"></a>
-
 <!-- gw-pages: 664,665 -->
 <!-- gw-status: read -->
 <!-- gw-order: 49 -->
@@ -552,8 +454,6 @@ Wo solche Gemeinsame zwischen den Traumgedanken nicht vorhanden sind, da bemüht
 Durch die Verdichtungsarbeit des Traumes erklären sich auch gewisse Bestandteile seines Inhaltes, die nur ihm eigentümlich sind und im wachen Vorstellen nicht gefunden werden. Es sind dies die Sammel- und Mischpersonen und die sonderbaren Mischgebilde, Schöpfungen, den Tierkompositionen orientalischer Völkerphantasie vergleichbar, die aber in unserem Denken bereits zu Einheiten erstarrt sind, während die Traumkompositionen in unerschöpflichem Reichtum immer neu gebildet werden. Jeder kennt solche Gebilde aus seinen eigenen Träumen; die Weisen ihrer Herstellung sind sehr mannigfaltig. Ich kann eine Person zusammensetzen, indem ich ihr Züge von der einen und von der anderen verleihe, oder indem ich ihr die Gestalt der einen gebe und dabei im Traum den Namen der anderen denke, oder ich kann die eine Person visuell vorstellen, sie aber in eine Situation versetzen, die sich mit der anderen ereignet hat. In all diesen Fällen ist die Zusammenziehung verschiedener Personen zu einem einzigen Vertreter im Trauminhalt sinnvoll, sie soll ein „und“, „gleichwie", eine Gleichstellung der originalen Personen in einer gewissen Hinsicht bedeuten, die auch im Traum selbst erwähnt sein kann. In der Regel aber ist diese Gemeinsamkeit der verschmolzenen Personen erst durch die Analyse aufzusuchen und wird im Trauminhalt eben bloß durch die Bildung der Sammelperson angedeutet.
 
 <!-- id: freud-02-02-0050 -->
-
-<a id="freud-02-02-0050"></a>
 
 <!-- gw-pages: 665,666 -->
 <!-- gw-status: read -->
@@ -564,8 +464,6 @@ Dieselbe Mannigfaltigkeit der Herstellungsweise und die nämliche Regel bei der 
 
 <!-- id: freud-02-02-0051 -->
 
-<a id="freud-02-02-0051"></a>
-
 <!-- gw-pages: 666 -->
 <!-- gw-status: read -->
 <!-- gw-order: 51 -->
@@ -574,8 +472,6 @@ Dieselbe Mannigfaltigkeit der Herstellungsweise und die nämliche Regel bei der 
 Ein gutes Stück dessen, was wir über die Traumverdichtung erfahren haben, läßt sich in der Formel zusammenfassen: Jedes der Elemente des Trauminhaltes ist durch das Material der Traumgedanken überdeterminiert, führt seine Abstammung nicht auf ein einzelnes Element der Traumgedanken, sondern auf eine ganze Reihe von solchen zurück, die einander in den Traumgedanken keineswegs nahe stehen müssen, sondern den verschiedensten Bezirken des Gedankengewebes angehören können. Das Traumelement ist im richtigen Sinne die Vertretung im Trauminhalt für all dies disparate Material. Die Analyse deckt aber noch eine andere Seite der zusammengesetzten Beziehung zwischen Trauminhalt und Traumgedanken auf. So wie von jedem Traumelement Verbindungen zu mehreren Traumgedanken führen, so ist auch in der Regel ein Traumgedanke durch mehr als ein Traumelement vertreten; die Assoziationsfäden konvergieren nicht einfach von den Traumgedanken bis zum Trauminhalt, sondern überkreuzen und durchweben sich vielfach unterwegs.
 
 <!-- id: freud-02-02-0052 -->
-
-<a id="freud-02-02-0052"></a>
 
 <!-- gw-pages: 666 -->
 <!-- gw-status: read -->
@@ -586,8 +482,6 @@ Neben der Verwandlung eines Gedankens in eine Situation (der „Dramatisierung")
 
 <!-- id: freud-02-02-0053 -->
 
-<a id="freud-02-02-0053"></a>
-
 <!-- gw-pages: 666 -->
 <!-- gw-status: read -->
 <!-- gw-order: 53 -->
@@ -596,8 +490,6 @@ Neben der Verwandlung eines Gedankens in eine Situation (der „Dramatisierung")
 ## V
 
 <!-- id: freud-02-02-0054 -->
-
-<a id="freud-02-02-0054"></a>
 
 <!-- gw-pages: 666,667 -->
 <!-- gw-status: read -->
@@ -608,8 +500,6 @@ Bei den komplizierten und verworrenen Träumen, die uns jetzt beschäftigen, lä
 
 <!-- id: freud-02-02-0055 -->
 
-<a id="freud-02-02-0055"></a>
-
 <!-- gw-pages: 667 -->
 <!-- gw-status: read -->
 <!-- gw-order: 55 -->
@@ -618,8 +508,6 @@ Bei den komplizierten und verworrenen Träumen, die uns jetzt beschäftigen, lä
 Ich merke vor allem, wenn ich durch Analyse zur Kenntnis der Traumgedanken gelangt bin, daß der manifeste Trauminhalt ganz andere Stoffe behandelt als der latente. Dies ist freilich nur ein Schein, der sich bei genauerer Untersuchung verflüchtigt, denn schließlich finde ich allen Trauminhalt in den Traumgedanken ausgeführt, fast alle Traumgedanken durch den Trauminhalt vertreten wieder. Aber es bleibt von der Verschiedenheit doch etwas bestehen. Was in dem Traum breit und deutlich als der wesentliche Inhalt hingestellt war, das muß sich nach der Analyse mit einer höchst untergeordneten Rolle unter den Traumgedanken begnügen, und was nach der Aussage meiner Gefühle unter den Traumgedanken auf die größte Beachtung Anspruch hat, dessen Vorstellungsmaterial findet sich im Trauminhalt entweder gar nicht vor oder ist durch eine entfernte Anspielung in einer undeutlichen Region des Traumes vertreten. Ich kann diese Tatsache so beschreiben: Während der Traumarbeit übergeht die psyehische Intensität von den Gedanken und Vorstellungen, denen sie berechtigterweise zukommt, auf andere, die nach meinem Urteil keinen Anspruch auf solche Betonung haben. Kein anderer Vorgang trägt soviel dazu bei, um den Sinn des Traumes zu verbergen und mir den Zusammenhang von Trauminhalt und Traumgedanken unkenntlich zu machen. Während dieses Vorganges, den ich de Traumverschiebung nennen will, sehe ich auch die psychische Intensität, Bedeutsamkeit oder Affektfähigkeit von Gedanken sich in sinnliche Lebhaftigkeit umsetzen. Das Deutlichste im Trauminhalt erscheint mir ohne weiteres als das Wichtigste; gerade in einem undeutlichen Traumelement kann ich aber oft den direktesten Abkömmling des wesentlichen Traumgedankens erkennen.
 
 <!-- id: freud-02-02-0056 -->
-
-<a id="freud-02-02-0056"></a>
 
 <!-- gw-pages: 667,668 -->
 <!-- gw-status: read -->
@@ -630,8 +518,6 @@ Was ich Traumverschiebung genannt habe, könnte ich auch als Umwertung der psych
 
 <!-- id: freud-02-02-0057 -->
 
-<a id="freud-02-02-0057"></a>
-
 <!-- gw-pages: 668 -->
 <!-- gw-status: read -->
 <!-- gw-order: 57 -->
@@ -640,8 +526,6 @@ Was ich Traumverschiebung genannt habe, könnte ich auch als Umwertung der psych
 Unser zur Analyse gewähltes Beispiel zeigt wenigstens soviel von Verschiebung, daß sein Inhalt anders zentriert erscheint als die Traumgedanken. In den Vordergrund des Trauminhaltes drängt sich eine Situation, als ob eine Frau mir Avancen machen würde; das Hauptgewicht in den Traumgedanken ruht auf dem Wunsche, einmal uneigennützige Liebe, die „nichts kostet“, zu genießen, und diese Idee ist hinter der Redensart von den schönen Augen und der entlegenen Anspielung ‚Spinat‘ versteckt.
 
 <!-- id: freud-02-02-0058 -->
-
-<a id="freud-02-02-0058"></a>
 
 <!-- gw-pages: 668,669 -->
 <!-- gw-status: read -->
@@ -652,8 +536,6 @@ Wenn wir durch die Analyse die Traumverschiebung rückgängig machen, gelangen w
 
 <!-- id: freud-02-02-0059 -->
 
-<a id="freud-02-02-0059"></a>
-
 <!-- gw-pages: 669,670 -->
 <!-- gw-status: read -->
 <!-- gw-order: 59 -->
@@ -662,8 +544,6 @@ Wenn wir durch die Analyse die Traumverschiebung rückgängig machen, gelangen w
 Die Analyse zerstört den Schein, auf den sich dieses geringschätzige Urteil gründet. Wo der Trauminhalt einen indifferenten Eindruck als Traumerreger in den Vordergrund stellt, da weist die Analyse regelmäßig das bedeutsame, mit Recht aufregende Erlebnis nach, welches sich durch das gleichgültige ersetzt, mit dem es ausgiebige assoziative Verbindungen eingegangen hat. Wo der Trauminhalt bedeutungsloses und uninteressantes Vorstellungsmaterial behandelt, da deckt die Analyse die zahlreichen Verbindungswege auf, mittelst welcher dies Wertlose mit dem Wertvollsten in der psychischen Schätzung des Einzelnen zusammenhängt. Es sind nur Akte der Verschiebungsarbeit, wenn anstatt des mit Recht erregenden Eindruckes der indifferente, anstatt des mit Recht interessanten Materials das gleichgültige zur Aufnahme in den Trauminhalt gelangen. Beantwortet man die Fragen nach den Traumerregern und nach dem Zusammenhang des Träumens mit dem täglichen Treiben nach den neuen Einsichten, die man bei der Ersetzung des manifesten Trauminhaltes durch den latenten gewonnen hat, so muß man sagen: der Traum beschäftigt sich niemals mit Dingen, die uns nicht auch bei Tag zu beschäftigen würdig sind, und Kleinigkeiten, die uns bei Tag nicht anfechten, vermögen es auch nicht, uns in den Schlaf zu verfolgen.
 
 <!-- id: freud-02-02-0060 -->
-
-<a id="freud-02-02-0060"></a>
 
 <!-- gw-pages: 670 -->
 <!-- gw-status: read -->
@@ -674,8 +554,6 @@ Welches ist der Traumerreger in dem zur Analyse gewählten Beispiel? Das wirklic
 
 <!-- id: freud-02-02-0061 -->
 
-<a id="freud-02-02-0061"></a>
-
 <!-- gw-pages: 670,671 -->
 <!-- gw-status: read -->
 <!-- gw-order: 61 -->
@@ -684,8 +562,6 @@ Welches ist der Traumerreger in dem zur Analyse gewählten Beispiel? Das wirklic
 Ich kann das Thema der Traumverschiebung nicht verlassen, ohne eines merkwürdigen Vorganges bei der Traumbildung zu gedenken, bei dem Verdichtung und Verschiebung zum Effekt zusammenwirken. Wir haben schon bei der Verdichtung den Fall kennen gelernt, daß sich zwei Vorstellungen in den Traumgedanken, die etwas Gemeinsames, einen Berührungspunkt haben, im Trauminhalt durch eine Mischvorstellung ersetzen, in der ein deutlicherer Kern dem Gemeinsamen, undeutliche Nebenbestimmungen den Besonderheiten der beiden entsprechen. Tritt zu dieser Verdichtung eine Verschiebung hinzu, so kommt es nicht zur Bildung einer Mischvorstellung, sondern eines mittleren Gemeinsamen, das sich ähnlich zu den einzelnen Elementen verhält wie die Resultierende im Kräfteparallelogramm zu ihren Komponenten. Im Inhalt eines meiner Träume ist z. B. von einer Injektion mit Propylen die Rede. In der Analyse gelange ich zunächst nur zu einem indifferenten, als Traumerreger wirksamen Erlebnis, bei welchem Amylen eine Rolle spielt. Die Vertauschung von Amylen mit Propylen kann ich noch nicht rechtfertigen. Zu dem Gedankenkreis desselben Traumes gehört aber auch die Erinnerung an einen ersten Besuch in München, wo mir die Propyläen auffielen. Die näheren Umstände der Analyse legen es nahe anzunehmen, daß die Einwirkung dieses zweiten Vorstellungskreises auf den ersten die Verschiebung von Amylen auf Propylen verschuldet hat. Propylen ist sozusagen die Mittelvorstellung zwischen Amylen und Propyläen und ist darum nach Art eines Kompromisses durch gleichzeitige Verdichtung und Verschiebung in den Trauminhalt gelangt.
 
 <!-- id: freud-02-02-0062 -->
-
-<a id="freud-02-02-0062"></a>
 
 <!-- gw-pages: 671 -->
 <!-- gw-status: read -->
@@ -696,8 +572,6 @@ Dringender noch als bei der Verdichtung äußert sich hier bei der Verschiebungs
 
 <!-- id: freud-02-02-0063 -->
 
-<a id="freud-02-02-0063"></a>
-
 <!-- gw-pages: 671 -->
 <!-- gw-status: read -->
 <!-- gw-order: 63 -->
@@ -706,8 +580,6 @@ Dringender noch als bei der Verdichtung äußert sich hier bei der Verschiebungs
 ## VI
 
 <!-- id: freud-02-02-0064 -->
-
-<a id="freud-02-02-0064"></a>
 
 <!-- gw-pages: 671,672 -->
 <!-- gw-status: read -->
@@ -718,8 +590,6 @@ Ist es hauptsächlich der Verschiebungsarbeit zur Last zu legen, wenn man die Tr
 
 <!-- id: freud-02-02-0065 -->
 
-<a id="freud-02-02-0065"></a>
-
 <!-- gw-pages: 672 -->
 <!-- gw-status: read -->
 <!-- gw-order: 65 -->
@@ -728,8 +598,6 @@ Ist es hauptsächlich der Verschiebungsarbeit zur Last zu legen, wenn man die Tr
 Unter dem psychischen Material der Traumgedanken befinden sich regelmäßig Erinnerungen an eindrucksvolle Erlebnisse, — nicht selten aus früher Kindheit, — die also selbst als Situationen mit meist visuellem Inhalt erfaßt worden sind. Wo es irgend möglich ist, äußert dieser Bestandteil der Traumgedanken einen bestimmenden Einfluß auf die Gestaltung des Trauminhalts, indem er gleichsam als Kristallisationspunkt anziehend und verteilend auf das Material der Traumgedanken wirkt. Die Traumsituation ist oft nichts anderes als eine modifizierte und durch Einschaltungen komplizierte Wiederholung eines solchen eindrucksvollen Erlebnisses; getreue und unvermengte Reproduktionen realer Szenen bringt der Traum hingegen nur sehr selten.
 
 <!-- id: freud-02-02-0066 -->
-
-<a id="freud-02-02-0066"></a>
 
 <!-- gw-pages: 672 -->
 <!-- gw-status: read -->
@@ -740,8 +608,6 @@ Der Trauminhalt besteht aber nicht ausschließlich aus Situationen, sondern schl
 
 <!-- id: freud-02-02-0067 -->
 
-<a id="freud-02-02-0067"></a>
-
 <!-- gw-pages: 672,673 -->
 <!-- gw-status: read -->
 <!-- gw-order: 67 -->
@@ -750,8 +616,6 @@ Der Trauminhalt besteht aber nicht ausschließlich aus Situationen, sondern schl
 Die Traumgedanken, welche wir durch die Analyse erfahren, zeigen sich uns als ein psychischer Komplex von allerverwickeltstem Aufbau. Die Stücke desselben stehen in den mannigfaltigsten logischen Relationen zu einander; sie bilden Vorder- und Hintergrund, Bedingungen, Abschweifungen, Erläuterungen, Beweisgänge und Einsprüche. Fast regelmäßig steht neben einem Gedankengang sein kontradiktorisches Widerspiel. Diesem Material fehlt keiner der Charaktere, die uns von unserem wachen Denken her bekannt sind. Soll nun aus alledem ein Traum werden, so unterliegt dies psychische Material einer Pressung, die es ausgiebig verdichtet, einer inneren Zerbröckelung und Verschiebung, welche gleichsam neue Oberflächen schafft, und einer auswählenden Einwirkung durch die zur Situationsbildung tauglichsten Bestandteile. Mit Rücksicht auf die Genese dieses Materials verdient ein solcher Vorgang den Namen einer „Regression“. Die logischen Bande, welche das psychische Material bisher zusammengehalten hatten, gehen nun aber bei dieser Umwandlung zum Trauminhalt verloren. Die Traumarbeit übernimmt gleichsam nur den sachlichen Inhalt der Traumgedanken zur Bearbeitung. Der Analysenarbeit bleibt es überlassen, den Zusammenhang herzustellen, den die Traumarbeit vernichtet hat.
 
 <!-- id: freud-02-02-0068 -->
-
-<a id="freud-02-02-0068"></a>
 
 <!-- gw-pages: 673 -->
 <!-- gw-status: read -->
@@ -762,8 +626,6 @@ Die Ausdrucksmittel des Traumes sind also kümmerlich zu nennen im Vergleich zu 
 
 <!-- id: freud-02-02-0069 -->
 
-<a id="freud-02-02-0069"></a>
-
 <!-- gw-pages: 673,674 -->
 <!-- gw-status: read -->
 <!-- gw-order: 69 -->
@@ -772,8 +634,6 @@ Die Ausdrucksmittel des Traumes sind also kümmerlich zu nennen im Vergleich zu 
 Der Traum wird zunächst dem unleugbaren Zusammenhang zwischen allen Stücken der Traumgedanken dadurch gerecht, daß er dieses Material zu einer Situation vereinigt. Er gibt logischen Zusammenhang wieder als Annäherung in Zeit und Raum, ähnlich wie der Maler, der alle Dichter zum Bild des Parnaß zusammenstellt, die niemals auf einem Berggipfel beisammen gewesen sind, wohl aber begrifflich eine Gemeinschaft bilden. Er setzt diese Darstellungsweise ins Einzelne fort, und oft, wenn er zwei Elemente nahe bei einander im Trauminhalt zeigt, bürgt er für einen besonders innigen Zusammenhang zwischen ihren Entsprechenden in den Traumgedanken. Es ist hier übrigens zu bemerken, daß alle in derselben Nacht produzierten Träume bei der Analyse ihre Herkunft aus dem nämlichen Gedankenkreis erkennen lassen.
 
 <!-- id: freud-02-02-0070 -->
-
-<a id="freud-02-02-0070"></a>
 
 <!-- gw-pages: 674 -->
 <!-- gw-status: read -->
@@ -784,8 +644,6 @@ Die Kausalbeziehung zwischen zwei Gedanken wird entweder ohne Darstellung gelass
 
 <!-- id: freud-02-02-0071 -->
 
-<a id="freud-02-02-0071"></a>
-
 <!-- gw-pages: 674 -->
 <!-- gw-status: read -->
 <!-- gw-order: 71 -->
@@ -795,8 +653,6 @@ Die Alternative „Entweder—Oder“ drückt der Traum niemals aus, sondern nim
 
 <!-- id: freud-02-02-0072 -->
 
-<a id="freud-02-02-0072"></a>
-
 <!-- gw-pages: 674 -->
 <!-- gw-status: read -->
 <!-- gw-order: 72 -->
@@ -805,8 +661,6 @@ Die Alternative „Entweder—Oder“ drückt der Traum niemals aus, sondern nim
 Vorstellungen, die im Gegensatz zu einander stehen, werden mit Vorliebe im Traume durch das nämliche Element ausgedrückt.[¹](#freud-02-02-0074) Das „nicht“ scheint für den Traum nicht zu existieren. Opposition zwischen zwei Gedanken, die Relation der Umkehrung, findet eine höchst bemerkenswerte Darstellung in Traum. Sie wird dadurch ausgedrückt, daß ein anderes Stück des Trauminhaltes — gleichsam wie nachträglich — in sein Gegenteil verkehrt wird. Eine andere Art, Widerspruch auszudrücken, werden wir später kennen lernen. Auch die im Traum so häufige Sensation der gehemmten Bewegung dient dazu, einen Widerspruch zwischen Impulsen, einen Willenskonflikt, darzustellen.
 
 <!-- id: freud-02-02-0074 -->
-
-<a id="freud-02-02-0074"></a>
 
 <!-- gw-pages: 674 -->
 <!-- gw-status: read -->
@@ -820,8 +674,6 @@ Vorstellungen, die im Gegensatz zu einander stehen, werden mit Vorliebe im Traum
 
 <!-- id: freud-02-02-0073 -->
 
-<a id="freud-02-02-0073"></a>
-
 <!-- gw-pages: 674,675 -->
 <!-- gw-status: read -->
 <!-- gw-order: 74 -->
@@ -830,8 +682,6 @@ Vorstellungen, die im Gegensatz zu einander stehen, werden mit Vorliebe im Traum
 Einer einzigen unter den logischen Relationen, der der nlichkeit, Gemeinsamkeit, Übereinstimmung, kommt der Mechanismus der Traumbildung im höchsten Ausmaße zugute. Die Traumarbeit bedient sich dieser Fälle als Stützpunkte für die Traumverdichtung, indem sie alles, was solche Übereinstimmung zeigt, zu einer neuen Einheit zusammenzieht.
 
 <!-- id: freud-02-02-0075 -->
-
-<a id="freud-02-02-0075"></a>
 
 <!-- gw-pages: 675 -->
 <!-- gw-status: read -->
@@ -842,8 +692,6 @@ Diese kurze Reihe von groben Bemerkungen reicht natürlich nicht aus, um die gan
 
 <!-- id: freud-02-02-0076 -->
 
-<a id="freud-02-02-0076"></a>
-
 <!-- gw-pages: 675,676 -->
 <!-- gw-status: read -->
 <!-- gw-order: 76 -->
@@ -852,8 +700,6 @@ Diese kurze Reihe von groben Bemerkungen reicht natürlich nicht aus, um die gan
 Einer meiner Bekannten, Herr M., ist von keinem Geringeren als von Goethe in einem Aufsatze angegriffen worden, wie wir alle meinen, mit ungerechtfertigt großer Heftigkeit. — Herr M. ist durch diesen Angriff natürlich vernichtet. Er beklagt sich darüber bitter bei einer Tischgesellschaft; seine Verehrung für Goethe hat aber unter dieser persönlichen Erfahrung nicht gelitten. Ich suche nun die zeitlichen Verhältnisse, die mir unwahrscheinlich vorkommen, ein wenig aufzuklären. Goethe ist 1832 gestorben. Da sein Angriff auf Herrn M. natürlich früher erfolgt sein muß, so war Herr M. damals ein ganz junger Mann. Es kommt mir plausibel vor, daß er 18 Jahre alt war. Ich weiß aber nicht sicher, welches Jahr wir gegenwärtig schreiben, und so versinkt die ganze Berechnung im Dunkel. Der Angriff ist übrigens in dem bekannten Aufsatz von Goethe ‚Natur‘ enthalten.
 
 <!-- id: freud-02-02-0077 -->
-
-<a id="freud-02-02-0077"></a>
 
 <!-- gw-pages: 676 -->
 <!-- gw-status: read -->
@@ -864,8 +710,6 @@ Der Unsinn dieses Traumes tritt greller hervor, wenn ich mitteile, daß Herr M. 
 
 <!-- id: freud-02-02-0078 -->
 
-<a id="freud-02-02-0078"></a>
-
 <!-- gw-pages: 676 -->
 <!-- gw-status: read -->
 <!-- gw-order: 78 -->
@@ -874,8 +718,6 @@ Der Unsinn dieses Traumes tritt greller hervor, wenn ich mitteile, daß Herr M. 
 1&#41; Herr M., den ich bei einer Tischgesellschaft kennen lernte, bat mich eines Tages, seinen älteren Bruder zu untersuchen, der Anzeichen von gestörter geistiger Tätigkeit erkennen lasse. Bei der Unterhaltung mit dem Kranken ereignete sich das Peinliche, daß dieser ohne jeden Anlaß den Bruder durch eine Anspielung auf dessen Jugendstreiche bloßstellte. Ich hatte den Kranken um sein Geburtsjahr gefragt (Sterbejahr im Traum) und ihn zu verschiedenen Berechnungen veranlaßt, durch welche seine Gedächtnisschwäche erwiesen werden sollte.
 
 <!-- id: freud-02-02-0079 -->
-
-<a id="freud-02-02-0079"></a>
 
 <!-- gw-pages: 676 -->
 <!-- gw-status: read -->
@@ -886,8 +728,6 @@ Der Unsinn dieses Traumes tritt greller hervor, wenn ich mitteile, daß Herr M. 
 
 <!-- id: freud-02-02-0080 -->
 
-<a id="freud-02-02-0080"></a>
-
 <!-- gw-pages: 677 -->
 <!-- gw-status: read -->
 <!-- gw-order: 80 -->
@@ -896,8 +736,6 @@ Der Unsinn dieses Traumes tritt greller hervor, wenn ich mitteile, daß Herr M. 
 3&#41; Eine Patientin hatte mir kurz zuvor die Krankengeschichte ihres Bruders erzählt, der mit dem Ausrufe „Natur, Natur“ in Tobsucht verfallen war. Die Ärzte hatten gemeint, der Ausruf stamme aus der Lektüre jenes schönen Aufsatzes von Goethe und deute auf die Überarbeitung des Erkrankten bei seinen Studien hin. Ich hatte geäußert, es komme mir plausibler vor, daß der Ausruf „Natur“ in jenem sexuellen Sinn zu nehmen sei, den bei uns auch die Mindergebildeten kennen. Daß der Unglückliche sich später an den Genitalien verstümmelte, schien mir wenigstens nicht unrecht zu geben. 18 Jahre war das Alter dieses Kranken, als jener Anfall sich einstellte.
 
 <!-- id: freud-02-02-0081 -->
-
-<a id="freud-02-02-0081"></a>
 
 <!-- gw-pages: 677 -->
 <!-- gw-status: read -->
@@ -908,8 +746,6 @@ Im Trauminhalt verbirgt sich hinter dem Ich zunächst mein von der Kritik so üb
 
 <!-- id: freud-02-02-0082 -->
 
-<a id="freud-02-02-0082"></a>
-
 <!-- gw-pages: 677,678 -->
 <!-- gw-status: read -->
 <!-- gw-order: 82 -->
@@ -918,8 +754,6 @@ Im Trauminhalt verbirgt sich hinter dem Ich zunächst mein von der Kritik so üb
 Ich möchte behaupten, daß kein Traum von anderen als egoistischen Regungen eingegeben wird. Das Ich im Traum steht wirklich nicht bloß für meinen Freund, sondern auch für mich selbst. Ich identifiziere mich mit ihm, weil das Schicksal seiner Entdeckung mir vorbildlich für die Aufnahme meiner eigenen Funde erscheint. Wenn ich mit meiner Theorie hervortreten werde, welche in der Ätiologie psychoneurotischer Störungen die Sexualität hervorhebt (siehe die Anspielung auf den achtzehnjährigen Kranken „Natur, Natur“), werde ich die nämliche Kritik wiederfinden und bringe ihr schon jetzt den gleichen Spott entgegen.
 
 <!-- id: freud-02-02-0083 -->
-
-<a id="freud-02-02-0083"></a>
 
 <!-- gw-pages: 678 -->
 <!-- gw-status: read -->
@@ -930,8 +764,6 @@ Wenn ich die Traumgedanken weiter verfolge, finde ich immer nur Spott und Hohn a
 
 <!-- id: freud-02-02-0084 -->
 
-<a id="freud-02-02-0084"></a>
-
 <!-- gw-pages: 678 -->
 <!-- gw-status: read -->
 <!-- gw-order: 84 -->
@@ -940,8 +772,6 @@ Wenn ich die Traumgedanken weiter verfolge, finde ich immer nur Spott und Hohn a
 ## VII
 
 <!-- id: freud-02-02-0085 -->
-
-<a id="freud-02-02-0085"></a>
 
 <!-- gw-pages: 678,679 -->
 <!-- gw-status: read -->
@@ -952,8 +782,6 @@ Wir sind mit der Würdigung der Traumarbeit noch nicht zu Ende gekommen. Wir seh
 
 <!-- id: freud-02-02-0086 -->
 
-<a id="freud-02-02-0086"></a>
-
 <!-- gw-pages: 679,680 -->
 <!-- gw-status: read -->
 <!-- gw-order: 86 -->
@@ -962,8 +790,6 @@ Wir sind mit der Würdigung der Traumarbeit noch nicht zu Ende gekommen. Wir seh
 An diesem Stücke der Traumarbeit ist die Motivierung ganz besonders durchsichtig. Es ist de Rücksicht auf Verständlichkeit, welche diese letzte Überarbeitung des Traumes veranlaßt; hiedurch ist aber auch die Herkunft dieser Tätigkeit verraten. Sie benimmt sich gegen den ihr vorliegenden Trauminhalt, wie unsere normale psychische Tätigkeit überhaupt gegen einen beliebigen ihr dargebotenen Wahrnehmungsinhalt. Sie erfaßt ihn unter Verwendung gewisser Erwartungsvorstellungen, ordnet ihn schon bei der Wahrnehmung unter der Voraussetzung seiner Verständlichkeit, läuft dabei Gefahr, ihn zu fälschen, und verfällt in der Tat, wenn er sich an nichts Bekanntes anreihen läßt, zunächst in die seltsamsten Mißverständnisse. Es ist bekannt, daß wir nicht imstande sind, eine Reihe von fremdartigen Zeichen anzusehen oder ein Gefolge von unbekannten Worten anzuhören, ohne zunächst deren Wahrnehmung nach der Rücksicht auf Verständlichkeit, nach der Anlehnung an etwas uns Bekanntes zu verfälschen.
 
 <!-- id: freud-02-02-0087 -->
-
-<a id="freud-02-02-0087"></a>
 
 <!-- gw-pages: 680 -->
 <!-- gw-status: read -->
@@ -974,8 +800,6 @@ Träume, welche diese Bearbeitung von seiten einer dem wachen Denken völlig ana
 
 <!-- id: freud-02-02-0088 -->
 
-<a id="freud-02-02-0088"></a>
-
 <!-- gw-pages: 680 -->
 <!-- gw-status: read -->
 <!-- gw-order: 88 -->
@@ -984,8 +808,6 @@ Träume, welche diese Bearbeitung von seiten einer dem wachen Denken völlig ana
 Man würde aber irre gehen, wenn man in diesen Traumfassaden nichts anderes sehen wollte, als solche eigentlich mißverständliche und ziemlich willkürliche Bearbeitungen des Trauminhaltes durch die bewußte Instanz unseres Seelenlebens. Zur Herstellung der Traumfassade werden nicht selten Wunschphantasien verwendet, die sich in den Traumgedanken vorgebildet finden, und die von derselben Art sind wie die uns aus dem wachen Leben bekannten, mit Recht so genannten „Tagträume“. Die Wunschphantasien, welche die Analyse in den nächtlichen Träumen aufdeckt, erweisen sich ‚oft als Wiederholungen und Umarbeitungen infantiler Szenen; die Traumfassade zeigt uns so in manchen Träumen unmittelbar den durch Vermengung mit anderem Material entstellten eigentlichen Kern des Traumes.
 
 <!-- id: freud-02-02-0089 -->
-
-<a id="freud-02-02-0089"></a>
 
 <!-- gw-pages: 680,681 -->
 <!-- gw-status: read -->
@@ -996,8 +818,6 @@ Andere als die vier erwähnten Tätigkeiten sind bei der Traumarbeit nicht zu en
 
 <!-- id: freud-02-02-0090 -->
 
-<a id="freud-02-02-0090"></a>
-
 <!-- gw-pages: 681 -->
 <!-- gw-status: read -->
 <!-- gw-order: 90 -->
@@ -1006,8 +826,6 @@ Andere als die vier erwähnten Tätigkeiten sind bei der Traumarbeit nicht zu en
 Es ist vielleicht nicht überflüssig, die letzten Behauptungen durch Beispiele zu unterstützen.
 
 <!-- id: freud-02-02-0091 -->
-
-<a id="freud-02-02-0091"></a>
 
 <!-- gw-pages: 681 -->
 <!-- gw-status: read -->
@@ -1018,8 +836,6 @@ I) Ein harmlos klingender, gut komponierter Traum einer Patientin:
 
 <!-- id: freud-02-02-0092 -->
 
-<a id="freud-02-02-0092"></a>
-
 <!-- gw-pages: 681,682 -->
 <!-- gw-status: read -->
 <!-- gw-order: 92 -->
@@ -1028,8 +844,6 @@ I) Ein harmlos klingender, gut komponierter Traum einer Patientin:
 Sie geht auf den Markt mit ihrer Köchin, die den Korb trägt. Der Fleischhauer sagt ihr, nachdem sie etwas verlangt hat: Das ist nicht mehr zu haben, und will ihr etwas anderes geben mit der Bemerkung: Das ist auch gut. Sie lehnt ab und geht zur Gemüsefrau. Die will ihr ein eigentümliches Gemüse verkaufen, was in Bündeln zusammengebunden ist, aber schwarz von Farbe. Sie sagt: Das kenne ich nicht, das nehme ich nicht.
 
 <!-- id: freud-02-02-0093 -->
-
-<a id="freud-02-02-0093"></a>
 
 <!-- gw-pages: 682 -->
 <!-- gw-status: read -->
@@ -1040,8 +854,6 @@ Die Rede: das ist nicht mehr zu haben — stammt aus der Behandlung. Ich selbst 
 
 <!-- id: freud-02-02-0094 -->
 
-<a id="freud-02-02-0094"></a>
-
 <!-- gw-pages: 682 -->
 <!-- gw-status: read -->
 <!-- gw-order: 94 -->
@@ -1050,8 +862,6 @@ Die Rede: das ist nicht mehr zu haben — stammt aus der Behandlung. Ich selbst 
 Die zweite Rede: Das kenne ich nicht — ist in einem ganz anderen Zusammenhange vorgefallen. Tags vorher hatte sie selbst ihrer Köchin, die übrigens auch im Traume erscheint, tadelnd zugerufen: Benehmen Sie sich anständig; das kenne ich nicht, d. h. wohl, ein solches Benehmen anerkenne ich nicht, lasse ich nicht zu. Der harmlosere Teil dieser Rede gelangte durch eine Verschiebung in den Trauminhalt; in den Traumgedanken spielte nur der andere Teil der Rede eine Rolle, denn hier hat die Traumarbeit bis zur vollen Unkenntlichkeit und bis zur äußersten Harmlosigkeit eine Phantasiesituation verändert, in welcher ich mich gegen die Dame in einer gewissen Weise unanständig benehme. Diese in der Phantasie erwartete Situation ist aber selbst nur die Neuauflage einer einmal wirklich erlebten.
 
 <!-- id: freud-02-02-0095 -->
-
-<a id="freud-02-02-0095"></a>
 
 <!-- gw-pages: 682 -->
 <!-- gw-status: read -->
@@ -1062,8 +872,6 @@ II) Ein scheinbar ganz bedeutungsloser Traum, in dem Zahlen vorkommen. Sie will 
 
 <!-- id: freud-02-02-0096 -->
 
-<a id="freud-02-02-0096"></a>
-
 <!-- gw-pages: 682,683 -->
 <!-- gw-status: read -->
 <!-- gw-order: 96 -->
@@ -1072,8 +880,6 @@ II) Ein scheinbar ganz bedeutungsloser Traum, in dem Zahlen vorkommen. Sie will 
 Die Träumerin war eine Fremde, die ihr Kind in einem Wiener Erziehungsinstitute untergebracht hatte, und die meine Behandlung fortsetzen konnte, so lange ihre Tochter in Wien blieb. Am Tage vor dem Traume hatte ihr die Institutsvorsteherin nahegelegt, ihr das Kind noch ein weiteres Jahr zu überlassen. In diesem Falle hätte sie auch die Behandlung um ein Jahr verlängert. Die Zahlen im Traum kommen zur Bedeutung, wenn man sich erinnert, daß Zeit Geld ist. Time is money. Ein Jahr ist gleich 365 Tagen, in Kreuzern ausgedrückt 365 Kreuzer oder 3 fl. 65 kr. Die 21 Kreuzer entsprechen den drei Wochen, die damals vom Traumtage bis zum Schulschluß und damit bis zum Ende der Kur ausständig waren. Es waren offenbar Geldrücksichten, welche die Dame bewogen hatten, den Vorschlag der Vorsteherin abzulehnen, und welche für die Kleinheit der Summe im Traum verantwortlich sind.
 
 <!-- id: freud-02-02-0097 -->
-
-<a id="freud-02-02-0097"></a>
 
 <!-- gw-pages: 683 -->
 <!-- gw-status: read -->
@@ -1084,8 +890,6 @@ III. Eine junge, aber schon seit Jahren verheiratete Dame erfährt, daß eine ih
 
 <!-- id: freud-02-02-0098 -->
 
-<a id="freud-02-02-0098"></a>
-
 <!-- gw-pages: 683 -->
 <!-- gw-status: read -->
 <!-- gw-order: 98 -->
@@ -1094,8 +898,6 @@ III. Eine junge, aber schon seit Jahren verheiratete Dame erfährt, daß eine ih
 Sie sitzt mit ihrem Manne im Theater, eine Seite des Parketts ist ganz unbesetzt. Ihr Mann erzählt ihr, Elise L. und ihr Bräutigam hätten auch gehen wollen, hätten aber nur schlechte Sitze bekommen, drei für 1 fl. 50 kr., und die konnten sie ja nicht nehmen. Sie meint, es wäre auch kein Unglück gewesen.
 
 <!-- id: freud-02-02-0099 -->
-
-<a id="freud-02-02-0099"></a>
 
 <!-- gw-pages: 683 -->
 <!-- gw-status: read -->
@@ -1106,8 +908,6 @@ Hier wird uns die Herkunft der Zahlen aus dem Material der Traumgedanken und die
 
 <!-- id: freud-02-02-0100 -->
 
-<a id="freud-02-02-0100"></a>
-
 <!-- gw-pages: 683,684 -->
 <!-- gw-status: read -->
 <!-- gw-order: 100 -->
@@ -1116,8 +916,6 @@ Hier wird uns die Herkunft der Zahlen aus dem Material der Traumgedanken und die
 Nun die Traumgedanken: Ein Unsinn war es doch, so früh zu heiraten; ich hätte es nicht nötig gehabt, mich so zu beeilen. An dem Beispiel der Elise L. sehe ich, daß ich immer noch einen Mann bekommen hätte, und zwar einen hundertmal besseren (Mann, Schatz), wenn ich nur gewartet hätte. Drei solche Männer hätte ich mir für das Geld (die Mitgift) kaufen können!
 
 <!-- id: freud-02-02-0101 -->
-
-<a id="freud-02-02-0101"></a>
 
 <!-- gw-pages: 684 -->
 <!-- gw-status: read -->
@@ -1128,8 +926,6 @@ Nun die Traumgedanken: Ein Unsinn war es doch, so früh zu heiraten; ich hätte 
 
 <!-- id: freud-02-02-0102 -->
 
-<a id="freud-02-02-0102"></a>
-
 <!-- gw-pages: 684 -->
 <!-- gw-status: read -->
 <!-- gw-order: 102 -->
@@ -1138,8 +934,6 @@ Nun die Traumgedanken: Ein Unsinn war es doch, so früh zu heiraten; ich hätte 
 Nachdem wir in den vorstehenden Darlegungen die Traumarbeit kennen gelernt haben, werden wir wohl geneigt sein, sie für einen ganz besonderen psychischen Vorgang zu erklären, dessengleichen es nach unserer Kenntnis sonst nicht gibt. Es ist gleichsam auf die Traumarbeit das Befremden übergegangen, welches sonst ihr Produkt, der Traum, bei uns zu erwecken pflegte. In Wirklichkeit ist die Traumarbeit nur der zuerst erkannte unter einer ganzen Reihe von psychischen Prozessen, auf welche die Entstehung der hysterischen Symptome, der Angst-, Zwangs- und Wahnideen zurückzuführen ist. Verdichtung und vor allem Verschiebung sind niemals fehlende Charaktere auch dieser anderen Prozesse. Die Umarbeitung aufs Anschauliche bleibt hingegen der Traumarbeit eigentümlich. Wenn diese Aufklärung den Traum in eine Reihe mit den Bildungen psychischer Erkrankung bringt, so wird es uns um so wichtiger werden, die wesentlichen Bedingungen solcher Vorgänge wie der Traumbildung zu erfahren. Wir werden wahrscheinlich verwundert sein zu hören, daß weder Schlafzustand noch Krankheit zu diesen unentbehrlichen Bedingungen gehören. Eine ganze Anzahl von Phänomenen des Alltagslebens Gesunder, das Vergessen, Versprechen, Vergreifen, und eine gewisse Klasse von Irrtümern danken einem analogen psychischen Mechanismus wie der Traum und die anderen Glieder der Reihe ihre Entstehung.
 
 <!-- id: freud-02-02-0103 -->
-
-<a id="freud-02-02-0103"></a>
 
 <!-- gw-pages: 684,685 -->
 <!-- gw-status: read -->
@@ -1150,8 +944,6 @@ Der Kern des Problems liegt in der Verschiebung, der weitaus auffälligsten unte
 
 <!-- id: freud-02-02-0104 -->
 
-<a id="freud-02-02-0104"></a>
-
 <!-- gw-pages: 685,686 -->
 <!-- gw-status: read -->
 <!-- gw-order: 104 -->
@@ -1160,8 +952,6 @@ Der Kern des Problems liegt in der Verschiebung, der weitaus auffälligsten unte
 Ich will an dem zur Analyse ausgesuchten Traumbeispiel die Probe machen und mich fragen, welches denn der Gedanke ist, der sich in diesem Traum entstellt zur Geltung bringt, während er unentstellt meinen schärfsten Widerspruch herausfordern würde. Ich erinnere mich, daß die kostenlose Wagenfahrt mich an die letzten kostspieligen Wagenfahrten mit einer Person meiner Familie gemahnt hat, daß sich als die Deutung des Traumes ergab: Ich möchte einmal Liebe kennen lernen, die mich nichts kostet, und daß ich kurze Zeit vor dem Traum eine größere Geldausgabe für eben diese Person zu leisten hatte. In diesem Zusammenhang kann ich mich des Gedankens nicht erwehren, daß es mir um diese Ausgabe leid tut. Erst wenn ich diese Regung anerkenne, bekommt es einen Sinn, daß ich mir im Traum Liebe wünsche, die mir keine Ausgabe nötig macht. Und doch kann ich mir ehrlich sagen, daß ich bei der Entschließung, jene Summe aufzuwenden, nicht einen Augenblick geschwankt habe. Das Bedauern darüber, die Gegenströmung, ist mir nicht bewußt worden. Aus welchen Gründen nicht, dies ist allerdings eine andere, weitab führende Frage, deren mir bekannte Beantwortung in einen anderen Zusammenhang gehört.
 
 <!-- id: freud-02-02-0105 -->
-
-<a id="freud-02-02-0105"></a>
 
 <!-- gw-pages: 686,687 -->
 <!-- gw-status: read -->
@@ -1172,8 +962,6 @@ Wenn ich nicht einen eigenen Traum, sondern den einer fremden Person der. Analys
 
 <!-- id: freud-02-02-0106 -->
 
-<a id="freud-02-02-0106"></a>
-
 <!-- gw-pages: 687 -->
 <!-- gw-status: read -->
 <!-- gw-order: 106 -->
@@ -1182,8 +970,6 @@ Wenn ich nicht einen eigenen Traum, sondern den einer fremden Person der. Analys
 ## IX
 
 <!-- id: freud-02-02-0107 -->
-
-<a id="freud-02-02-0107"></a>
 
 <!-- gw-pages: 687 -->
 <!-- gw-status: read -->
@@ -1194,8 +980,6 @@ Nachdem wir uns den Begriff der Verdrängung fixiert und die Traumentstellung in
 
 <!-- id: freud-02-02-0108 -->
 
-<a id="freud-02-02-0108"></a>
-
 <!-- gw-pages: 688 -->
 <!-- gw-status: read -->
 <!-- gw-order: 108 -->
@@ -1204,8 +988,6 @@ Nachdem wir uns den Begriff der Verdrängung fixiert und die Traumentstellung in
 Nach ihrem Verhalten gegen die Wunscherfüllung teilen sich die Träume in drei Klassen. Erstens solche, die einen unverdrängten Wunsch unverhüllt darstellen; dies sind die Träume von infantilem Typus, die beim Erwachsenen immer seltener werden. Zweitens die Träume, die einen verdrängten Wunsch verhüllt zum Ausdruck bringen; wohl die übergroße Mehrzahl aller unserer Träume, die zum Verständnis dann der Analyse bedürfen. Drittens die Träume, die zwar einen verdrängten Wunsch darstellen, aber ohne oder in ungenügender Verhüllung. Diese letzten Träume sind regelmäßig von Angst begleitet, welche den Traum unterbricht. Die Angst ist hier der Ersatz für die Traumentstellung; sie ist nur in den Träumen der zweiten Klasse durch die Traumarbeit erspart worden. Es läßt sich ohne allzugroße Schwierigkeit nachweisen, daß derjenige Vorstellungsinhalt, der uns jetzt im Traume Angst bereitet, einstmals ein Wunsch war und seither der Verdrängung unterlegen ist.
 
 <!-- id: freud-02-02-0109 -->
-
-<a id="freud-02-02-0109"></a>
 
 <!-- gw-pages: 688 -->
 <!-- gw-status: read -->
@@ -1216,8 +998,6 @@ Es gibt auch klare Träume von peinlichem Inhalt, der aber im Traum nicht peinli
 
 <!-- id: freud-02-02-0110 -->
 
-<a id="freud-02-02-0110"></a>
-
 <!-- gw-pages: 688,689 -->
 <!-- gw-status: read -->
 <!-- gw-order: 110 -->
@@ -1226,8 +1006,6 @@ Es gibt auch klare Träume von peinlichem Inhalt, der aber im Traum nicht peinli
 Ein Mädchen träumt, daß sie das jetzt einzige Kind ihrer Schwester tot vor sich sieht in der nämlichen Umgebung, in der sie vor einigen Jahren das erste Kind als Leiche sah. Sie empfindet dabei keinen Schmerz, sträubt sich aber natürlich gegen die Auffassung, diese Situation entspreche einem Wunsche von ihr. Dies wird auch nicht erfordert; aber an der Bahre jenes Kindes hat sie vor Jahren den von ihr geliebten Mann zuletzt gesehen und gesprochen; stürbe das zweite Kind, so würde sie diesen Mann gewiß wieder im Hause der Schwester treffen. Sie sehnt sich nun nach dieser Begegnung, sträubt sich aber gegen dieses ihr Gefühl. Sie hat am Traumtage selbst eine Eintrittskarte zu einem Vortrage genommen, den der immer noch Geliebte angekündigt hat. Ihr Traum ist ein einfacher Ungeduldstraum, wie er sich gewöhnlich vor Reisen, Theaterbesuchen und ähnlichen erwarteten Genüssen einstellt. Um ihr aber diese Sehnsucht zu verbergen, ist die Situation auf die für eine freudige Empfindung unpassendste Gelegenheit verschoben worden, die sich doch einmal in der Wirklichkeit bewährt hat. Man beachte noch, daß das Affektverhalten im Traume nicht dem vorgeschobenen, sondern dem wirklichen, aber zurückgehaltenen Trauminhalt angepaßt ist. Die Traumsituation greift dem lange ersehnten Wiedersehen vor; sie bietet keine Anknüpfung für eine schmerzliche Empfindung.
 
 <!-- id: freud-02-02-0111 -->
-
-<a id="freud-02-02-0111"></a>
 
 <!-- gw-pages: 689 -->
 <!-- gw-status: read -->
@@ -1238,8 +1016,6 @@ Ein Mädchen träumt, daß sie das jetzt einzige Kind ihrer Schwester tot vor si
 
 <!-- id: freud-02-02-0112 -->
 
-<a id="freud-02-02-0112"></a>
-
 <!-- gw-pages: 689,690 -->
 <!-- gw-status: read -->
 <!-- gw-order: 112 -->
@@ -1248,8 +1024,6 @@ Ein Mädchen träumt, daß sie das jetzt einzige Kind ihrer Schwester tot vor si
 Die Philosophen haben bisher keinen Anlaß gehabt, sich mit einer Psychologie der Verdrängung zu beschäftigen. Es ist also gestattet, daß wir uns in erster Annäherung an den noch unbekannten Sachverhalt eine anschauliche Vorstellung vom Hergang der Traumbildung schaffen. Das Schema, zu welchem wir nicht allein vom Studium des Traumes her gelangen, ist zwar bereits ziemlich kompliziert; wir können aber mit einem einfacheren unser Ausreichen nicht finden. Wir nehmen an, daß es in unserem seelischen Apparat zwei gedankenbildende Instanzen gibt, deren zweite das Vorrecht besitzt, daß ihre Erzeugnisse den Zugang zum Bewußtsein offen finden, während die Tätigkeit der ersten Instanz an sich unbewußt ist und nur über die zweite zum Bewußtsein gelangen kann. An der Grenze der beiden Instanzen, am Übergang von der ersten zur zweiten, befinde sich eine Zensur, welche nur durchläßt, was ihr angenehm ist, anderes aber zurückhält. Dann befindet sich das von der Zensur Abgewiesene, nach unserer Definition, im Zustande der Verdrängung. Unter gewissen Bedingungen, deren eine der Schlafzustand ist, ändere sich das Kräfteverhältnis zwischen beiden Instanzen in solcher Weise, daß das Verdrängte nicht mehr ganz zurückgehalten werden kann. Im Schlafzustand geschehe dies etwa durch den Nachlaß der Zensur; dann wird es dem bisher Verdrängten gelingen, sich den Weg zum Bewußtsein zu bahnen. Da die Zensur aber niemals aufgehoben, sondern bloß herabgesetzt ist, so wird es sich dabei Veränderungen gefallen lassen müssen, welche seine Anstößigkeiten mildern. Was in solchem Falle bewußt wird, ist ein Kompromiß zwischen dem von der einen Instanz Beabsichtigten und dem von der anderen Geforderten. Verdrängung — Nachlaß der Zensur— Kompromißbildung, dies ist aber das Grundschema für die Entstehung sehr vieler anderer psychopathischer Bildungen in gleicher Weise wie für den Traum, und bei der Kompromißbildung werden hier wie dort die Vorgänge der Verdichtung und Verschiebung und die Inanspruchnahme oberflächlicher Assoziationen beobachtet, welche wir bei der Traumarbeit kennen gelernt haben.
 
 <!-- id: freud-02-02-0113 -->
-
-<a id="freud-02-02-0113"></a>
 
 <!-- gw-pages: 690 -->
 <!-- gw-status: read -->
@@ -1260,8 +1034,6 @@ Wir haben keinen Grund, uns das Element von Dämonismus zu verhehlen, welches be
 
 <!-- id: freud-02-02-0114 -->
 
-<a id="freud-02-02-0114"></a>
-
 <!-- gw-pages: 690,691 -->
 <!-- gw-status: read -->
 <!-- gw-order: 114 -->
@@ -1270,8 +1042,6 @@ Wir haben keinen Grund, uns das Element von Dämonismus zu verhehlen, welches be
 Wenn der Schlafzustand überwunden ist, stellt sich die Zensur rasch zur vollen Höhe wieder her und kann jetzt wieder vernichten, was ihr während der Zeit ihrer Schwäche abgerungen worden ist. Daß das Vergessen des Traumes wenigstens zum Teil diese Erklärung fordert, geht aus einer ungezählte Male bestätigten Erfahrung hervor. Während der Erzählung eines Traumes oder während der Analyse desselben geschieht es nicht selten, daß plötzlich ein vergessen geglaubtes Bruchstück des Trauminhaltes wieder auftaucht. Dies dem Vergessen entrissene Stück enthält regelmäßig den besten und nächsten Zugang zur Bedeutung des Traumes. Es sollte wahrscheinlich nur darum dem Vergessen, d. i. der neuerlichen Unterdrückung, verfallen.
 
 <!-- id: freud-02-02-0115 -->
-
-<a id="freud-02-02-0115"></a>
 
 <!-- gw-pages: 691 -->
 <!-- gw-status: read -->
@@ -1282,8 +1052,6 @@ Wenn der Schlafzustand überwunden ist, stellt sich die Zensur rasch zur vollen 
 
 <!-- id: freud-02-02-0116 -->
 
-<a id="freud-02-02-0116"></a>
-
 <!-- gw-pages: 691 -->
 <!-- gw-status: read -->
 <!-- gw-order: 116 -->
@@ -1292,8 +1060,6 @@ Wenn der Schlafzustand überwunden ist, stellt sich die Zensur rasch zur vollen 
 Wenn wir den Trauminhalt als Darstellung eines erfüllten Wunsches auffassen und seine Dunkelheit auf die Abänderungen der Zensur an verdrängtem Material zurückführen, fällt es uns auch nicht mehr schwer, die Funktion des Traumes zu erschließen. In seltsamem Gegensatz zu Redewendungen, welche den Schlaf durch Träume stören lassen, müssen wir den Traum als den Hüter des Schlafes anerkennen. Für den Kindertraum dürfte unsere Behauptung leicht Glauben finden.
 
 <!-- id: freud-02-02-0117 -->
-
-<a id="freud-02-02-0117"></a>
 
 <!-- gw-pages: 691,692 -->
 <!-- gw-status: read -->
@@ -1304,8 +1070,6 @@ Der Schlafzustand oder die psychische Schlafveränderung, worin immer sie besteh
 
 <!-- id: freud-02-02-0118 -->
 
-<a id="freud-02-02-0118"></a>
-
 <!-- gw-pages: 692 -->
 <!-- gw-status: read -->
 <!-- gw-order: 118 -->
@@ -1314,8 +1078,6 @@ Der Schlafzustand oder die psychische Schlafveränderung, worin immer sie besteh
 Der Erwachsene hat diese Unterscheidung gelernt, er hat auch die Nutzlosigkeit des Wünschens begriffen und durch fortgesetzte Übung erreicht, seine Strebungen aufzuschieben, bis sie auf langen Umwegen über die Veränderung der Außenwelt ihre Erledigung finden können. Dem entsprechend sind auch die Wunscherfüllungen auf kurzem psychischen Weg bei ihm im Schlafe selten; ja, es ist selbst möglich, daß sie überhaupt nicht vorkommen, und daß alles, was uns nach der Art eines Kindertraumes gebildet zu sein scheint, eine viel kompliziertere Auflösung erfordert. Dafür aber hat sich beim Erwachsenen — und wohl bei jedem Vollsinnigen ohne Ausnahme — eine Differenzierung des psychischen Materiales herausgebildet, die dem Kinde fehlte. Es ist eine psychische Instanz zustande gekommen, welche, durch die Lebenserfahrung belehrt, einen beherrschenden und hemmenden Einfluß auf die seelischen Regungen mit eifersüchtiger Strenge festhält, und die durch ihre Stellung zum Bewußtsein und zur willkürlichen Motilität mit den größten Mitteln psychischer Macht ausgestattet ist. Ein Teil der kindlichen Regungen aber ist als lebensunnütz von dieser Instanz unterdrückt worden, und alles Gedankenmaterial, was von diesen abstammt, befindet sich im Zustande der Verdrängung.
 
 <!-- id: freud-02-02-0119 -->
-
-<a id="freud-02-02-0119"></a>
 
 <!-- gw-pages: 693,694 -->
 <!-- gw-status: read -->
@@ -1326,8 +1088,6 @@ Während sich nun die Instanz, in welcher wir unser normales Ich erkennen, auf d
 
 <!-- id: freud-02-02-0120 -->
 
-<a id="freud-02-02-0120"></a>
-
 <!-- gw-pages: 694 -->
 <!-- gw-status: read -->
 <!-- gw-order: 120 -->
@@ -1336,8 +1096,6 @@ Während sich nun die Instanz, in welcher wir unser normales Ich erkennen, auf d
 Es ist kein Einwand gegen diese Auffassung, wenn es auch für den Traum Grenzfälle gibt, in denen er seine Funktion, den Schlaf vor Unterbrechung zu bewahren, nicht mehr festhalten kann — wie beim Angsttraum — und sie gegen die andere, ihn rechtzeitig aufzuheben, vertauscht. Er verfährt dabei auch nur wie der gewissenhafte Nachtwächter, der zunächst seine Pflicht tut, indem er Störungen zur Ruhe bringt, um die Bürgerschaft nicht zu wecken, dann aber seine Pflicht damit fortsetzt, die Bürgerschaft selbst zu wecken, wenn ihm die Ursachen der Störung bedenklich scheinen und er mit ihnen allein nicht fertig wird.
 
 <!-- id: freud-02-02-0121 -->
-
-<a id="freud-02-02-0121"></a>
 
 <!-- gw-pages: 694,695 -->
 <!-- gw-status: read -->
@@ -1348,8 +1106,6 @@ Besonders deutlich wird eine solche Funktion des Traumes, wenn an den Schlafende
 
 <!-- id: freud-02-02-0122 -->
 
-<a id="freud-02-02-0122"></a>
-
 <!-- gw-pages: 695 -->
 <!-- gw-status: read -->
 <!-- gw-order: 122 -->
@@ -1358,8 +1114,6 @@ Besonders deutlich wird eine solche Funktion des Traumes, wenn an den Schlafende
 ## XII
 
 <!-- id: freud-02-02-0123 -->
-
-<a id="freud-02-02-0123"></a>
 
 <!-- gw-pages: 695,696 -->
 <!-- gw-status: read -->
@@ -1370,8 +1124,6 @@ Wer an dem Gesichtspunkte der Zensur als dem Hauptmotiv der Traumentstellung fes
 
 <!-- id: freud-02-02-0124 -->
 
-<a id="freud-02-02-0124"></a>
-
 <!-- gw-pages: 696 -->
 <!-- gw-status: read -->
 <!-- gw-order: 124 -->
@@ -1380,8 +1132,6 @@ Wer an dem Gesichtspunkte der Zensur als dem Hauptmotiv der Traumentstellung fes
 Zur Aufklärung dieses theoretisch nicht postulierten Sachverhaltes sei darauf hingewiesen, daß keine andere Gruppe von Trieben eine so weitgehende Unterdrückung durch die Anforderung der Erziehung zur Kultur erfahren hat wie gerade die sexuellen, daß aber auch die sexuellen Triebe sich bei den meisten Menschen der Beherrschung durch die höchsten Seeleninstanzen am ehesten zu entziehen verstehen. Seitdem wir die in ihren Äußerungen oft so unscheinbare, regelmäßig übersehene und mißverstandene infantile Sexualität kennen gelernt haben, sind wir berechtigt zu sagen, daß fast jeder Kulturmensch die infantile Gestaltung des Sexuallebens in irgend einem Punkte festgehalten hat, und begreifen so, daß die verdrängten infantilen Sexualwünsche die häufigsten und stärksten Triebkräfte für die Bildung der Träume ergeben.[²](#freud-02-02-0126)
 
 <!-- id: freud-02-02-0126 -->
-
-<a id="freud-02-02-0126"></a>
 
 <!-- gw-pages: 696 -->
 <!-- gw-status: read -->
@@ -1395,8 +1145,6 @@ Zur Aufklärung dieses theoretisch nicht postulierten Sachverhaltes sei darauf h
 
 <!-- id: freud-02-02-0125 -->
 
-<a id="freud-02-02-0125"></a>
-
 <!-- gw-pages: 696,697 -->
 <!-- gw-status: read -->
 <!-- gw-order: 126 -->
@@ -1405,8 +1153,6 @@ Zur Aufklärung dieses theoretisch nicht postulierten Sachverhaltes sei darauf h
 Wenn es dem Traume, welcher erotische Wünsche zum Ausdrucke bringt, gelingen kann, in seinem manifesten Inhalt harmlos asexuell zu erscheinen, so kann dies nur auf eine Weise möglich werden. Das Material von sexuellen Vorstellungen darf nicht als solches dargestellt werden, sondern muß im Trauminhalt durch Andeutungen, Anspielungen und ähnliche Arten der indirekten Darstellung ersetzt werden, aber zum Unterschied von anderen Fällen indirekter Darstellung muß die im Traum verwendete der unmittelbaren Verständlichkeit entzogen sein. Man hat sich gewöhnt, die Darstellungsmittel, welche diesen Bedingungen entsprechen, als Symbole des durch sie Dargestellten zu bezeichnen. Ein besonderes Interesse hat sich ihnen zugewendet, seitdem man bemerkt hat, daß die Träumer derselben Sprache sich der nämlichen Symbole bedienen, ja, daß in einzelnen Fällen die Symbolgemeinschaft über die Sprachgemeinschaft hinausreicht. Da die Träumer die Bedeutung der von ihnen verwendeten Symbole selbst nicht kennen, bleibt es zunächst rätselhaft, woher deren Beziehung zu dem durch sie Ersetzten und Bezeichneten rührt. Die Tatsache selbst ist aber unzweifelhaft und wird für die Technik der Traumdeutung bedeutsam, denn mit Hilfe einer Kenntnis der Traumsymbolik ist es möglich, den Sinn einzelner Elemente des Trauminhaltes, oder einzelner Stücke des Traumes, oder mitunter selbst ganzer Träume zu verstehen, ohne den Träumer nach seinen Einfällen befragen zu müssen. Wir nähern uns so dem populären Ideal einer Traumübersetzung und greifen anderseits auf die Deutungstechnik der alten Völker zurück, denen Traumdeutung mit Deutung durch Symbolik identisch war.
 
 <!-- id: freud-02-02-0127 -->
-
-<a id="freud-02-02-0127"></a>
 
 <!-- gw-pages: 697,698 -->
 <!-- gw-status: read -->
@@ -1417,8 +1163,6 @@ Wiewohl die Studien über die Traumsymbole von einem Abschluß noch weit entfern
 
 <!-- id: freud-02-02-0128 -->
 
-<a id="freud-02-02-0128"></a>
-
 <!-- gw-pages: 698 -->
 <!-- gw-status: read -->
 <!-- gw-order: 128 -->
@@ -1427,8 +1171,6 @@ Wiewohl die Studien über die Traumsymbole von einem Abschluß noch weit entfern
 Es gibt Symbole von universeller Verbreitung, die man bei allen Träumern eines Sprach- und Bildungskreises antrifft, und andere von höchst eingeschränktem, individuellem Vorkommen, die sich ein Einzelner aus seinem Vorstellungsmaterial gebildet hat. Unter den ersteren unterscheidet man solche, deren Anspruch auf Vertretung des Sexuellen durch den Sprachgebrauch ohne weiteres gerechtfertigt wird (wie z. B. die aus dem Ackerbau stammenden, vgl. Fortpflanzung, Samen), von anderen, deren Beziehung zum Sexuellen in die ältesten Zeiten und dunkelsten Tiefen unserer Begriffsbildung hinabzureichen scheint. Die symbolbildende Kraft ist für beide oben gesonderten Arten von Symbolen in der Gegenwart nicht erloschen. Man kann beobachten, daß neu erfundene Gegenstände (wie das Luftschiff) sofort zu universell gebräuchlichen Sexualsymbolen erhoben werden.
 
 <!-- id: freud-02-02-0129 -->
-
-<a id="freud-02-02-0129"></a>
 
 <!-- gw-pages: 698 -->
 <!-- gw-status: read -->
@@ -1439,8 +1181,6 @@ Es wäre übrigens irrtümlich zu erwarten, eine noch gründlichere Kenntnis der
 
 <!-- id: freud-02-02-0130 -->
 
-<a id="freud-02-02-0130"></a>
-
 <!-- gw-pages: 699 -->
 <!-- gw-status: read -->
 <!-- gw-order: 130 -->
@@ -1449,8 +1189,6 @@ Es wäre übrigens irrtümlich zu erwarten, eine noch gründlichere Kenntnis der
 Die Traumsymbolik erweist sich als unentbehrlich auch für das Verständnis der sogenannten „typischen“ Träume der Menschen und der „wiederkehrenden‘ Träume des Einzelnen. Wenn die Würdigung der symbolischen Ausdrucksweise des Traumes in dieser kurzen Darstellung so unvollständig ausgefallen ist, so rechtfertigt sich diese Vernachlässigung durch den Hinweis auf eine Einsicht, die zu dem Wichtigsten gehört, was wir über diesen Gegenstand aussagen können. Die Traumsymbolik führt weit über den Traum hinaus; sie gehört nicht dem Traume zu eigen an, sondern beherrscht in gleicher Weise die Darstellung in den Märchen, Mythen und Sagen, in den Witzen und im Folklore. Sie gestattet uns, die innigen Beziehungen des Traumes zu diesen Produktionen zu verfolgen; wir müssen uns aber sagen, daß sie nicht von der Traumarbeit hergestellt wird, sondern eine Eigentümlichkeit — wahrscheinlich unseres unbewußten Denkens ist, welches der- Traumarbeit das Material zur Verdichtung, Verschiebung und Dramatisierung liefert.[³](#freud-02-02-0133)
 
 <!-- id: freud-02-02-0133 -->
-
-<a id="freud-02-02-0133"></a>
 
 <!-- gw-pages: 699 -->
 <!-- gw-status: read -->
@@ -1464,8 +1202,6 @@ Die Traumsymbolik erweist sich als unentbehrlich auch für das Verständnis der 
 
 <!-- id: freud-02-02-0131 -->
 
-<a id="freud-02-02-0131"></a>
-
 <!-- gw-pages: 699 -->
 <!-- gw-status: read -->
 <!-- gw-order: 132 -->
@@ -1474,8 +1210,6 @@ Die Traumsymbolik erweist sich als unentbehrlich auch für das Verständnis der 
 ## XIII
 
 <!-- id: freud-02-02-0132 -->
-
-<a id="freud-02-02-0132"></a>
 
 <!-- gw-pages: 699 -->
 <!-- gw-status: read -->
@@ -1486,8 +1220,6 @@ Ich erhebe weder den Anspruch, hier auf alle Traumprobleme Licht geworfen, noch 
 
 <!-- id: freud-02-02-0134 -->
 
-<a id="freud-02-02-0134"></a>
-
 <!-- gw-pages: 700 -->
 <!-- gw-status: read -->
 <!-- gw-order: 134 -->
@@ -1496,8 +1228,6 @@ Ich erhebe weder den Anspruch, hier auf alle Traumprobleme Licht geworfen, noch 
 Ich werde nur noch darauf hinweisen, in welcher Richtung die Fortsetzung meiner Darlegungen über die Traumarbeit zu verfolgen ist.
 
 <!-- id: freud-02-02-0135 -->
-
-<a id="freud-02-02-0135"></a>
 
 <!-- gw-pages: 700 -->
 <!-- gw-status: read -->

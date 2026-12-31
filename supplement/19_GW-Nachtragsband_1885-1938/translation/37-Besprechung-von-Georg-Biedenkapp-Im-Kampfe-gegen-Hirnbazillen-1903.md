@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-37-0001 -->
 
-<a id="freud-nb-37-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/37-Besprechung-von-Georg-Biedenkapp-Im-Kampfe-gegen-Hirnbazillen-1903.pdf#page=1)
 
 <!-- id: freud-nb-37-0002 -->
-
-<a id="freud-nb-37-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -37,8 +33,6 @@
 
 <!-- id: freud-nb-37-0003 -->
 
-<a id="freud-nb-37-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -51,8 +45,6 @@
 [↗](../../../sources/nb/37-Besprechung-von-Georg-Biedenkapp-Im-Kampfe-gegen-Hirnbazillen-1903.pdf#page=1)
 
 <!-- id: freud-nb-37-0004 -->
-
-<a id="freud-nb-37-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->

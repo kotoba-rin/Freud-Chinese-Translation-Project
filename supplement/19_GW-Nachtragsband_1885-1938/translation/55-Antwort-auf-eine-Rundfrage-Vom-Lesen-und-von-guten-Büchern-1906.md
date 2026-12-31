@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-55-0001 -->
 
-<a id="freud-nb-55-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -24,8 +22,6 @@
 
 <!-- id: freud-nb-55-0002 -->
 
-<a id="freud-nb-55-0002"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
@@ -37,8 +33,6 @@
 
 <!-- id: freud-nb-55-0003 -->
 
-<a id="freud-nb-55-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -49,8 +43,6 @@
 [↗](../../../sources/nb/55-Antwort-auf-eine-Rundfrage-Vom-Lesen-und-von-guten-B%C3%BCchern-1906.pdf#page=1)
 
 <!-- id: freud-nb-55-0004 -->
-
-<a id="freud-nb-55-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -81,8 +73,6 @@ C. F. 迈尔，《胡滕的最后几天》。
 
 <!-- id: freud-nb-55-0005 -->
 
-<a id="freud-nb-55-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -96,8 +86,6 @@ C. F. 迈尔，《胡滕的最后几天》。
 
 <!-- id: freud-nb-55-0006 -->
 
-<a id="freud-nb-55-0006"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
@@ -108,8 +96,6 @@ C. F. 迈尔，《胡滕的最后几天》。
 [↗](../../../sources/nb/55-Antwort-auf-eine-Rundfrage-Vom-Lesen-und-von-guten-B%C3%BCchern-1906.pdf#page=1)
 
 <!-- id: freud-nb-55-0007 -->
-
-<a id="freud-nb-55-0007"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->

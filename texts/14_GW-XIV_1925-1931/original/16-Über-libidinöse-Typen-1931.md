@@ -14,8 +14,6 @@ GW XIV, 507–513 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-16-0001 -->
 
-<a id="freud-14-16-0001"></a>
-
 <!-- gw-pages: 509 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 507–513 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 Unsere Beobachtung zeigt uns, daß die einzelnen menschlichen Personen das allgemeine Bild des Menschen in einer kaum übersehbaren Mannigfaltigkeit verwirklichen. Wenn man dem berechtigten Bedürfnis nachgibt, in dieser Menge einzelne Typen zu unterscheiden, so wird man von vorneherein die Wahl haben, nach welchen Merkmalen und von welchen Gesichtspunkten man diese Sonderung vornehmen soll. Körperliche Eigenschaften werden für diesen Zweck gewiß nicht weniger brauchbar sein als psychische; am wertvollsten werden solche Unterscheidungen sein, die ein regelmäßiges Beisammensein von körperlichen und seelischen Merkmalen versprechen.
 
 <!-- id: freud-14-16-0002 -->
-
-<a id="freud-14-16-0002"></a>
 
 <!-- gw-pages: 509,510 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Es ist fraglich, ob es uns bereits jetzt möglich ist, Typen von solcher Leistun
 
 <!-- id: freud-14-16-0003 -->
 
-<a id="freud-14-16-0003"></a>
-
 <!-- gw-pages: 510 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Es ist fraglich, ob es uns bereits jetzt möglich ist, Typen von solcher Leistun
 Nun lassen sich je nach der vorwiegenden Unterbringung der Libido in den Provinzen des seelischen Apparats drei libidinöse Haupttypen unterscheiden. Deren Namengebung ist nicht ganz leicht; in Anlehnung an unsere Tiefenpsychologie möchte ich sie als den erotischen, den narzißtischen und den Zwangstypus bezeichnen.
 
 <!-- id: freud-14-16-0004 -->
-
-<a id="freud-14-16-0004"></a>
 
 <!-- gw-pages: 510 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Der erotische Typus ist leicht zu charakterisieren. Die Erotiker sind Personen, 
 
 <!-- id: freud-14-16-0005 -->
 
-<a id="freud-14-16-0005"></a>
-
 <!-- gw-pages: 510,511 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Der erotische Typus ist leicht zu charakterisieren. Die Erotiker sind Personen, 
 Der zweite Typus, dem ich den zunächst befremdlichen Namen Zwangstypus gegeben habe, zeichnet sich durch die Vorherrschaft des Über-Ichs aus, das sich unter hoher Spannung vom Ich absondert. Er wird von der Gewissensangst beherrscht an Stelle der Angst vor dem Liebesverlust, zeigt eine sozusagen innere Abhängigkeit anstatt der äußeren, entfaltet ein hohes Maß von Selbständigkeit und wird sozial zum eigentlichen, vorwiegend konservativen Träger der Kultur.
 
 <!-- id: freud-14-16-0006 -->
-
-<a id="freud-14-16-0006"></a>
 
 <!-- gw-pages: 511 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Der dritte, mit gutem Recht narzißtisch geheißene Typus ist wesentlich negativ
 
 <!-- id: freud-14-16-0007 -->
 
-<a id="freud-14-16-0007"></a>
-
 <!-- gw-pages: 511,512 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Der dritte, mit gutem Recht narzißtisch geheißene Typus ist wesentlich negativ
 Diese reinen Typen werden dem Verdacht der Ableitung aus der Theorie der Libido kaum entgehen. Man fühlt sich aber auf dem sicheren Boden der Erfahrung, wenn man sich nun den gemischten Typen zuwendet, die um so viel häufiger zur Beobachtung kommen als die reinen. Diese neuen Typen, der erotisch-zwanghafte, der erotisch-narzißtische und der narzißtische Zwangstypus, scheinen in der Tat eine gute Unterbringung der individuellen psychischen Strukturen, wie wir sie durch die Analyse kennengelernt haben, zu gestatten. Es sind längst vertraute Charakterbilder, auf die man bei der Verfolgung dieser Mischtypen gerät. Beim erotischen Zwangstypus scheint die Übermacht des Trieblebens durch den Einfluß des Über-Ichs eingeschränkt; die Abhängigkeit gleichzeitig von rezenten menschlichen Objekten und von den Relikten der Eltern, Erzieher und Vorbilder erreicht bei diesem Typus den höchsten Grad. Der erotisch-narzißtische ist vielleicht jener, dem man die größte Häufigkeit zusprechen muß. Er vereinigt Gegensätze, die sich in ihm gegenseitig ermäßigen können; man kann an ihm im Vergleich mit den beiden anderen erotischen Typen lernen, daß Aggression und Aktivität mit der Vorherrschaft des Narzißmus zusammengehen. Der narzißtische Zwangstypus endlich ergibt die kulturell wertvollste Variation, indem er zur äußeren Unabhängigkeit und Beachtung der Gewissensforderung die Fähigkeit zur kraftvollen Betätigung hinzufügt und das Ich gegen das Über-Ich verstärkt.
 
 <!-- id: freud-14-16-0008 -->
-
-<a id="freud-14-16-0008"></a>
 
 <!-- gw-pages: 512 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Man könnte meinen, einen Scherz zu machen, wenn man die Frage aufwirft, warum e
 
 <!-- id: freud-14-16-0009 -->
 
-<a id="freud-14-16-0009"></a>
-
 <!-- gw-pages: 512 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -113,8 +95,6 @@ Man kann sich auch die Frage vorlegen, welches das Verhältnis dieser libidinös
 
 <!-- id: freud-14-16-0010 -->
 
-<a id="freud-14-16-0010"></a>
-
 <!-- gw-pages: 512,513 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -123,8 +103,6 @@ Man kann sich auch die Frage vorlegen, welches das Verhältnis dieser libidinös
 Daß die erotischen Typen im Falle der Erkrankung Hysterie ergeben, wie die Zwangstypen Zwangsneurose, scheint ja leicht zu erraten, ist aber auch an der zuletzt betonten Unsicherheit beteiligt. Die narzißtischen Typen, die bei ihrer sonstigen Unabhängigkeit der Versagung von seiten der Außenwelt ausgesetzt sind, enthalten eine besondere Disposition zur Psychose, wie sie auch wesentliche Bedingungen des Verbrechertums beistellen.
 
 <!-- id: freud-14-16-0011 -->
-
-<a id="freud-14-16-0011"></a>
 
 <!-- gw-pages: 513 -->
 <!-- gw-status: collated -->

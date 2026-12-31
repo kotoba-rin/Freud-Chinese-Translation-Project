@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-68-0001 -->
 
-<a id="freud-nb-68-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -22,8 +20,6 @@
 
 <!-- id: freud-nb-68-0002 -->
 
-<a id="freud-nb-68-0002"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
@@ -34,8 +30,6 @@
 [↗](../../../sources/nb/68-Preiszuteilungen-1921.pdf#page=1)
 
 <!-- id: freud-nb-68-0003 -->
-
-<a id="freud-nb-68-0003"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->

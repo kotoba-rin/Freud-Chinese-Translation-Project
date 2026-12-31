@@ -9,8 +9,6 @@
 
 <!-- id: freud-16-15-0001 -->
 
-<a id="freud-16-15-0001"></a>
-
 <!-- gw-pages: 276 -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -18,8 +16,6 @@
 ## 为玛丽·波拿巴《埃德加·坡，一项精神分析研究》（Edgar Poe, étude psychanalytique）而作。巴黎，德诺埃尔与斯蒂尔出版社，1933 年。德文版《埃德加·坡，一项精神分析研究》（Edgar Poe, eine psychoanalytische Studie）。维也纳，国际精神分析出版社，1934 年。
 
 <!-- id: freud-16-15-0002 -->
-
-<a id="freud-16-15-0002"></a>
 
 <!-- gw-pages: 276 -->
 <!-- gw-order: 2 -->

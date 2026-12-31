@@ -14,8 +14,6 @@ GW XIII, 71–161 · [Imago](https://archive.org/details/freud-1940-gw-13/page/n
 
 <!-- id: freud-13-02-0257 -->
 
-<a id="freud-13-02-0257"></a>
-
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 71–161 · [Imago](https://archive.org/details/freud-1940-gw-13/page/n
 ## I
 
 <!-- id: freud-13-02-0258 -->
-
-<a id="freud-13-02-0258"></a>
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ GW XIII, 71–161 · [Imago](https://archive.org/details/freud-1940-gw-13/page/n
 
 <!-- id: freud-13-02-0002 -->
 
-<a id="freud-13-02-0002"></a>
-
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ GW XIII, 71–161 · [Imago](https://archive.org/details/freud-1940-gw-13/page/n
 Der Gegensatz von Individual- und Sozial- oder Massenpsychologie, der uns auf den ersten Blick als sehr bedeutsam erscheinen mag, verliert bei eingehender Betrachtung sehr viel von seiner Schärfe. Die Individualpsychologie ist zwar auf den einzelnen Menschen eingestellt und verfolgt, auf welchen Wegen derselbe die Befriedigung seiner Triebregungen zu erreichen sucht, allein sie kommt dabei nur selten, unter bestimmten Ausnahmsbedingungen, in die Lage, von den Beziehungen dieses Einzelnen zu anderen Individuen abzusehen. Im Seelenleben des Einzelnen kommt ganz regelmäßig der Andere als Vorbild, als Objekt, als Helfer und als Gegner in Betracht und die Individualpsychologie ist daher von Anfang an auch gleichzeitig Sozialpsychologie in diesem erweiterten aber durchaus berechtigten Sinne.
 
 <!-- id: freud-13-02-0003 -->
-
-<a id="freud-13-02-0003"></a>
 
 <!-- gw-pages: 73,74 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Das Verhältnis des Einzelnen zu seinen Eltern und Geschwistern, zu seinem Liebe
 
 <!-- id: freud-13-02-0004 -->
 
-<a id="freud-13-02-0004"></a>
-
 <!-- gw-pages: 74 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Das Verhältnis des Einzelnen zu seinen Eltern und Geschwistern, zu seinem Liebe
 In den erwähnten Verhältnissen zu Eltern und Geschwistern, zur Geliebten, zum Freund, Lehrer und zum Arzt erfährt der Einzelne immer nur den Einfluß einer einzigen oder einer sehr geringen Anzahl von Personen, von denen eine jede eine großartige Bedeutung für ihn erworben hat. Man hat sich nun gewöhnt, wenn man von Sozial- oder Massenpsychologie spricht, von diesen Beziehungen abzusehen und die gleichzeitige Beeinflussung des Einzelnen durch eine große Anzahl von Personen, mit denen er durch irgend etwas verbunden ist, während sie ihm sonst in vielen Hinsichten fremd sein mögen, als Gegenstand der Untersuchung abzusondern. Die Massenpsychologie behandelt also den einzelnen Menschen als Mitglied eines Stammes, eines Volkes, einer Kaste, eines Standes, einer Institution oder als Bestandteil eines Menschenhaufens, der sich zu einer gewissen Zeit für einen bestimmten Zweck zur Masse organisiert. Nach dieser Zerreißung eines natürlichen Zusammenhanges lag es dann nahe, die Erscheinungen, die sich unter diesen besonderen Bedingungen zeigen, als Äußerungen eines besonderen, weiter nicht zurückführbaren Triebes anzusehen, des sozialen Triebes — herd instinct, group mind — der in anderen Situationen nicht zum Ausdruck kommt. Wir dürfen aber wohl den Einwand erheben, es falle uns schwer, dem Moment der Zahl eine so große Bedeutung einzuräumen, daß es ihm allein möglich sein sollte, im menschlichen Seelenleben einen neuen und sonst nicht betätigten Trieb zu wecken. Unsere Erwartung wird somit auf zwei andere Möglichkeiten hingelenkt: daß der soziale Trieb kein ursprünglicher und unzerlegbarer sein mag, und daß die Anfänge seiner Bildung in einem engeren Kreis, wie etwa in dem der Familie, gefunden werden können.
 
 <!-- id: freud-13-02-0005 -->
-
-<a id="freud-13-02-0005"></a>
 
 <!-- gw-pages: 75 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Die Massenpsychologie, obwohl erst in ihren Anfängen befindlich, umfaßt eine n
 
 <!-- id: freud-13-02-0259 -->
 
-<a id="freud-13-02-0259"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Die Massenpsychologie, obwohl erst in ihren Anfängen befindlich, umfaßt eine n
 ## II
 
 <!-- id: freud-13-02-0006 -->
-
-<a id="freud-13-02-0006"></a>
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Die Massenpsychologie, obwohl erst in ihren Anfängen befindlich, umfaßt eine n
 
 <!-- id: freud-13-02-0007 -->
 
-<a id="freud-13-02-0007"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Die Massenpsychologie, obwohl erst in ihren Anfängen befindlich, umfaßt eine n
 Zweckmäßiger als eine Definition voranzustellen scheint es, mit einem Hinweis auf das Erscheinungsgebiet zu beginnen und aus diesem einige besonders auffällige und charakteristische Tatsachen herauszugreifen, an welche die Untersuchung anknüpfen kann. Wir erreichen beides durch einen Auszug aus dem mit Recht berühmt gewordenen Buch von Le Bon, Psychologie der Massen.[¹](#freud-13-02-0260)
 
 <!-- id: freud-13-02-0260 -->
-
-<a id="freud-13-02-0260"></a>
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
@@ -127,8 +107,6 @@ Zweckmäßiger als eine Definition voranzustellen scheint es, mit einem Hinweis 
 
 <!-- id: freud-13-02-0008 -->
 
-<a id="freud-13-02-0008"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -137,8 +115,6 @@ Zweckmäßiger als eine Definition voranzustellen scheint es, mit einem Hinweis 
 Machen wir uns den Sachverhalt nochmals klar: Wenn die Psychologie, welche die Anlagen, Triebregungen, Motive, Absichten eines einzelnen Menschen bis zu seinen Handlungen und in die Beziehungen zu seinen Nächsten verfolgt, ihre Aufgabe restlos gelöst und alle diese Zusammenhänge durchsichtig gemacht hätte, dann fände sie sich plötzlich vor einer neuen Aufgabe, die sich ungelöst vor ihr erhebt. Sie müßte die überraschende Tatsache erklären, daß dies ihr verständlich gewordene Individuum unter einer bestimmten Bedingung ganz anders fühlt, denkt und handelt, als von ihm zu erwarten stand, und diese Bedingung ist die Einreihung in eine Menschenmenge, welche die Eigenschaft einer „psychologischen Masse“ erworben hat. Was ist nun eine „Masse“, wodurch erwirbt sie die Fähigkeit, das Seelenleben des Einzelnen so entscheidend zu beeinflussen, und worin besteht die seelische Veränderung, die sie dem Einzelnen aufnötigt?
 
 <!-- id: freud-13-02-0009 -->
-
-<a id="freud-13-02-0009"></a>
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
@@ -149,8 +125,6 @@ Diese drei Fragen zu beantworten, ist die Aufgabe einer theoretischen Massenpsyc
 
 <!-- id: freud-13-02-0010 -->
 
-<a id="freud-13-02-0010"></a>
-
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -159,8 +133,6 @@ Diese drei Fragen zu beantworten, ist die Aufgabe einer theoretischen Massenpsyc
 Ich lasse nun Le Bon zu Worte kommen. Er sagt (S. 13): „An einer psychologischen Masse ist das Sonderbarste dies: welcher Art auch die sie zusammensetzenden Individuen sein mögen, wie ähnlich oder unähnlich ihre Lebensweise, Beschäftigung, ihr Charakter oder ihre Intelligenz ist, durch den bloßen Umstand ihrer Umformung zur Masse besitzen sie eine Kollektivseele, vermöge deren sie in ganz anderer Weise fühlen, denken und handeln, als jedes von ihnen für sich fühlen, denken und handeln würde. Es gibt Ideen und Gefühle, die nur bei den zu Massen verbundenen Individuen auftreten oder sich in Handlungen umsetzen. Die psychologische Masse ist ein provisorisches Wesen, das aus heterogenen Elementen besteht, die für einen Augenblick sich miteinander verbunden haben, genau so wie die Zellen des Organismus durch ihre Vereinigung ein neues Wesen mit ganz anderen Eigenschaften als denen der einzelnen Zellen bilden.“
 
 <!-- id: freud-13-02-0011 -->
-
-<a id="freud-13-02-0011"></a>
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
@@ -171,8 +143,6 @@ Indem wir uns die Freiheit nehmen, die Darstellung Le Bons durch unsere Glossen 
 
 <!-- id: freud-13-02-0012 -->
 
-<a id="freud-13-02-0012"></a>
-
 <!-- gw-pages: 77,78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -182,8 +152,6 @@ Indem wir uns die Freiheit nehmen, die Darstellung Le Bons durch unsere Glossen 
 
 <!-- id: freud-13-02-0013 -->
 
-<a id="freud-13-02-0013"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -192,8 +160,6 @@ Indem wir uns die Freiheit nehmen, die Darstellung Le Bons durch unsere Glossen 
 Um diese Ursachen wenigstens einigermaßen zu finden, muß man sich zunächst der von der modernen Psychologie gemachten Feststellung erinnern, daß nicht bloß im organischen Leben, sondern auch in den intellektuellen Funktionen die unbewußten Phänomene eine überwiegende Rolle spielen. Das bewußte Geistesleben stellt nur einen recht geringen Teil neben dem unbewußten Seelenleben dar. Die feinste Analyse, die schärfste Beobachtung gelangt nur zu einer kleinen Anzahl bewußter[²](#freud-13-02-0350) Motive des Seelenlebens. Unsere bewußten Akte leiten sich aus einem, besonders durch Vererbungseinflüsse geschaffenen, unbewußten Substrat her. Dieses enthält die zahllosen Ahnenspuren, aus denen sich die Rassenseele konstituiert. Hinter den eingestandenen Motiven unserer Handlungen gibt es zweifellos die geheimen Gründe, die wir nicht eingestehen, hinter diesen liegen aber noch geheimere, die wir nicht einmal kennen. Die Mehrzahl unserer alltäglichen Handlungen ist nur die Wirkung verborgener, uns entgehender Motive.“
 
 <!-- id: freud-13-02-0350 -->
-
-<a id="freud-13-02-0350"></a>
 
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
@@ -207,8 +173,6 @@ Um diese Ursachen wenigstens einigermaßen zu finden, muß man sich zunächst de
 
 <!-- id: freud-13-02-0014 -->
 
-<a id="freud-13-02-0014"></a>
-
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -217,8 +181,6 @@ Um diese Ursachen wenigstens einigermaßen zu finden, muß man sich zunächst de
 In der Masse, meint Le Bon, verwischen sich die individuellen Erwerbungen der Einzelnen, und damit verschwindet deren Eigenart. Das rassenmäßige Unbewußte tritt hervor, das Heterogene versinkt im Homogenen. Wir würden sagen, der psychische Oberbau, der sich bei den Einzelnen so verschiedenartig entwickelt hat, wird abgetragen, entkräftet und das bei allen gleichartige unbewußte Fundament wird bloßgelegt (wirksam gemacht).
 
 <!-- id: freud-13-02-0015 -->
-
-<a id="freud-13-02-0015"></a>
 
 <!-- gw-pages: 78 -->
 <!-- gw-status: collated -->
@@ -229,8 +191,6 @@ Auf diese Weise käme ein durchschnittlicher Charakter der Massenindividuen zust
 
 <!-- id: freud-13-02-0016 -->
 
-<a id="freud-13-02-0016"></a>
-
 <!-- gw-pages: 78,79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -240,8 +200,6 @@ Auf diese Weise käme ein durchschnittlicher Charakter der Massenindividuen zust
 
 <!-- id: freud-13-02-0017 -->
 
-<a id="freud-13-02-0017"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -250,8 +208,6 @@ Auf diese Weise käme ein durchschnittlicher Charakter der Massenindividuen zust
 Wir brauchten von unserem Standpunkt weniger Wert auf das Auftauchen neuer Eigenschaften zu legen. Es genügte uns zu sagen, das Individuum komme in der Masse unter Bedingungen, die ihm gestatten, die Verdrängungen seiner unbewußten Triebregungen abzuwerfen. Die anscheinend neuen Eigenschaften, die es dann zeigt, sind eben die Äußerungen dieses Unbewußten, in dem ja alles Böse der Menschenseele in der Anlage enthalten ist; das Schwinden des Gewissens oder Verantwortlichkeitsgefühls unter diesen Umständen macht unserem Verständnis keine Schwierigkeit. Wir hatten längst behauptet, der Kern des sogenannten Gewissens sei „soziale Angst“.[³](#freud-13-02-0262)
 
 <!-- id: freud-13-02-0262 -->
-
-<a id="freud-13-02-0262"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -265,8 +221,6 @@ Wir brauchten von unserem Standpunkt weniger Wert auf das Auftauchen neuer Eigen
 
 <!-- id: freud-13-02-0018 -->
 
-<a id="freud-13-02-0018"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -275,8 +229,6 @@ Wir brauchten von unserem Standpunkt weniger Wert auf das Auftauchen neuer Eigen
 (S. 16.) „Eine zweite Ursache, die Ansteckung, trägt ebenso dazu bei, bei den Massen die Äußerung spezieller Merkmale und zugleich deren Richtung zu bewerkstelligen. Die Ansteckung ist ein leicht zu konstatierendes, aber unerklärliches Phänomen, das man den von uns sogleich zu studierenden Phänomenen hypnotischer Art zurechnen muß. In der Menge ist jedes Gefühl, jede Handlung ansteckend, und zwar in so hohem Grade, daß das Individuum sehr leicht sein persönliches Interesse dem Gesamtinteresse opfert. Es ist dies eine seiner Natur durchaus entgegengesetzte Fähigkeit, deren der Mensch nur als Massenbestandteil fähig ist.“
 
 <!-- id: freud-13-02-0019 -->
-
-<a id="freud-13-02-0019"></a>
 
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
@@ -287,8 +239,6 @@ Wir werden auf diesem letzten Satz später eine wichtige Vermutung begründen.
 
 <!-- id: freud-13-02-0020 -->
 
-<a id="freud-13-02-0020"></a>
-
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -297,8 +247,6 @@ Wir werden auf diesem letzten Satz später eine wichtige Vermutung begründen.
 (S. 16.) „Eine dritte, und zwar die wichtigste Ursache bedingt in den zur Masse vereinigten Individuen besondere Eigenschaften, welche denen des isolierten Individuums völlig entgegengesetzt sind. Ich rede hier von der Suggestibilität, von der die erwähnte Ansteckung übrigens nur eine Wirkung ist.
 
 <!-- id: freud-13-02-0021 -->
-
-<a id="freud-13-02-0021"></a>
 
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
@@ -309,8 +257,6 @@ Zum Verständnis dieser Erscheinung gehört die Vergegenwärtigung gewisser neue
 
 <!-- id: freud-13-02-0022 -->
 
-<a id="freud-13-02-0022"></a>
-
 <!-- gw-pages: 80,81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -319,8 +265,6 @@ Zum Verständnis dieser Erscheinung gehört die Vergegenwärtigung gewisser neue
 So ungefähr verhält sich auch der Zustand des einer psychologischen Masse angehörenden Individuums. Es ist sich seiner Handlungen nicht mehr bewußt. Wie beim Hypnotisierten können bei ihm, während zugleich gewisse Fähigkeiten aufgehoben sind, andere auf einen Grad höchster Stärke gebracht werden. Unter dem Einflusse einer Suggestion wird es sich mit einem unwiderstehlichen Triebe an die Ausführung bestimmter Handlungen machen. Und dieses Ungestüm ist bei den Massen noch unwiderstehlicher als beim Hypnotisierten, weil die für alle Individuen gleiche Suggestion durch Gegenseitigkeit anwächst.“
 
 <!-- id: freud-13-02-0023 -->
-
-<a id="freud-13-02-0023"></a>
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
@@ -331,8 +275,6 @@ So ungefähr verhält sich auch der Zustand des einer psychologischen Masse ange
 
 <!-- id: freud-13-02-0024 -->
 
-<a id="freud-13-02-0024"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -342,8 +284,6 @@ Ich habe dieses Zitat so ausführlich wiedergegeben, um zu bekräftigen, daß Le
 
 <!-- id: freud-13-02-0025 -->
 
-<a id="freud-13-02-0025"></a>
-
 <!-- gw-pages: 81,82 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -352,8 +292,6 @@ Ich habe dieses Zitat so ausführlich wiedergegeben, um zu bekräftigen, daß Le
 Noch ein wichtiger Gesichtspunkt für die Beurteilung des Massenindividuums: (S. 17.) „Ferner steigt durch die bloße Zugehörigkeit zu einer organisierten Masse der Mensch mehrere Stufen auf der Leiter der Zivilisation herab. In seiner Vereinzelung war er vielleicht ein gebildetes Individuum, in der Masse ist er ein Barbar, das heißt ein Triebwesen. Er besitzt die Spontaneität, die Heftigkeit, die Wildheit und auch den Enthusiasmus und Heroismus primitiver Wesen.“ Er verweilt dann noch besonders bei der Herabsetzung der intellektuellen Leistung, die der Einzelne durch sein Aufgehen in der Masse erfährt.[⁴](#freud-13-02-0263)
 
 <!-- id: freud-13-02-0263 -->
-
-<a id="freud-13-02-0263"></a>
 
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
@@ -372,11 +310,9 @@ Noch ein wichtiger Gesichtspunkt für die Beurteilung des Massenindividuums: (S.
 > <!-- gw-note-anchor: freud-13-02-0025 -->
 > <!-- gw-note-head: freud-13-02-0263 -->
 > <!-- gw-type: note -->
-> <a id="freud-13-02-0264"></a>Jeder, sieht man ihn einzeln, ist leidlich klug und verständig;<br>Sind sie in corpore, gleich wird euch ein Dummkopf daraus.
+> Jeder, sieht man ihn einzeln, ist leidlich klug und verständig;<br>Sind sie in corpore, gleich wird euch ein Dummkopf daraus.
 
 <!-- id: freud-13-02-0026 -->
-
-<a id="freud-13-02-0026"></a>
 
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
@@ -387,8 +323,6 @@ Verlassen wir nun den Einzelnen und wenden wir uns zur Beschreibung der Massense
 
 <!-- id: freud-13-02-0027 -->
 
-<a id="freud-13-02-0027"></a>
-
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -397,8 +331,6 @@ Verlassen wir nun den Einzelnen und wenden wir uns zur Beschreibung der Massense
 Die Masse ist impulsiv, wandelbar und reizbar. Sie wird fast ausschließlich vom Unbewußten geleitet.[⁵](#freud-13-02-0266) Die Impulse, denen die Masse gehorcht, können je nach Umständen edel oder grausam, heroisch oder feige sein, jedenfalls aber sind sie so gebieterisch, daß nicht das persönliche, nicht einmal das Interesse der Selbsterhaltung zur Geltung kommt. (S. 20.) Nichts ist bei ihr vorbedacht. Wenn sie auch die Dinge leidenschaftlich begehrt, so doch nie für lange, sie ist unfähig zu einem Dauerwillen. Sie verträgt keinen Aufschub zwischen ihrem Begehren und der Verwirklichung des Begehrten. Sie hat das Gefühl der Allmacht, für das Individuum in der Masse schwindet der Begriff des Unmöglichen.[⁶](#freud-13-02-0267)
 
 <!-- id: freud-13-02-0266 -->
-
-<a id="freud-13-02-0266"></a>
 
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
@@ -412,8 +344,6 @@ Die Masse ist impulsiv, wandelbar und reizbar. Sie wird fast ausschließlich vom
 
 <!-- id: freud-13-02-0267 -->
 
-<a id="freud-13-02-0267"></a>
-
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -426,8 +356,6 @@ Die Masse ist impulsiv, wandelbar und reizbar. Sie wird fast ausschließlich vom
 
 <!-- id: freud-13-02-0028 -->
 
-<a id="freud-13-02-0028"></a>
-
 <!-- gw-pages: 82,83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -436,8 +364,6 @@ Die Masse ist impulsiv, wandelbar und reizbar. Sie wird fast ausschließlich vom
 Die Masse ist außerordentlich beeinflußbar und leichtgläubig, sie ist kritiklos, das Unwahrscheinliche existiert für sie nicht. Sie denkt in Bildern, die einander assoziativ hervorrufen, wie sie sich beim Einzelnen in Zuständen des freien Phantasierens einstellen, und die von keiner verständigen Instanz an der Übereinstimmung mit der Wirklichkeit gemessen werden. Die Gefühle der Masse sind stets sehr einfach und sehr überschwenglich. Die Masse kennt also weder Zweifel noch Ungewißheit.[⁷](#freud-13-02-0268)
 
 <!-- id: freud-13-02-0268 -->
-
-<a id="freud-13-02-0268"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
@@ -451,8 +377,6 @@ Die Masse ist außerordentlich beeinflußbar und leichtgläubig, sie ist kritikl
 
 <!-- id: freud-13-02-0029 -->
 
-<a id="freud-13-02-0029"></a>
-
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -461,8 +385,6 @@ Die Masse ist außerordentlich beeinflußbar und leichtgläubig, sie ist kritikl
 Sie geht sofort zum Äußersten, der ausgesprochene Verdacht wandelt sich bei ihr sogleich in unumstößliche Gewißheit, ein Keim von Antipathie wird zum wilden Haß. (S. 32.)[⁸](#freud-13-02-0269)
 
 <!-- id: freud-13-02-0269 -->
-
-<a id="freud-13-02-0269"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
@@ -476,8 +398,6 @@ Sie geht sofort zum Äußersten, der ausgesprochene Verdacht wandelt sich bei ih
 
 <!-- id: freud-13-02-0030 -->
 
-<a id="freud-13-02-0030"></a>
-
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -486,8 +406,6 @@ Sie geht sofort zum Äußersten, der ausgesprochene Verdacht wandelt sich bei ih
 Selbst zu allen Extremen geneigt, wird die Masse auch nur durch übermäßige Reize erregt. Wer auf sie wirken will, bedarf keiner logischen Abmessung seiner Argumente, er muß in den kräftigsten Bildern malen, übertreiben und immer das Gleiche wiederholen.
 
 <!-- id: freud-13-02-0031 -->
-
-<a id="freud-13-02-0031"></a>
 
 <!-- gw-pages: 83,84 -->
 <!-- gw-status: collated -->
@@ -498,8 +416,6 @@ Da die Masse betreffs des Wahren oder Falschen nicht im Zweifel ist und dabei da
 
 <!-- id: freud-13-02-0032 -->
 
-<a id="freud-13-02-0032"></a>
-
 <!-- gw-pages: 84 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -509,8 +425,6 @@ Um die Sittlichkeit der Massen richtig zu beurteilen, muß man in Betracht ziehe
 
 <!-- id: freud-13-02-0033 -->
 
-<a id="freud-13-02-0033"></a>
-
 <!-- gw-pages: 84 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -519,8 +433,6 @@ Um die Sittlichkeit der Massen richtig zu beurteilen, muß man in Betracht ziehe
 Ein helles Licht auf die Berechtigung, die Massenseele mit der Seele der Primitiven zu identifizieren, werfen einige andere Züge der Le Bonschen Charakteristik. Bei den Massen können die entgegengesetztesten Ideen nebeneinander bestehen und sich miteinander vertragen, ohne daß sich aus deren logischem Widerspruch ein Konflikt ergäbe. Dasselbe ist aber im unbewußten Seelenleben der Einzelnen, der Kinder und der Neurotiker der Fall, wie die Psychoanalyse längst nachgewiesen hat.[⁹](#freud-13-02-0270)
 
 <!-- id: freud-13-02-0270 -->
-
-<a id="freud-13-02-0270"></a>
 
 <!-- gw-pages: 84,85 -->
 <!-- gw-status: collated -->
@@ -539,11 +451,9 @@ Ein helles Licht auf die Berechtigung, die Massenseele mit der Seele der Primiti
 > <!-- gw-note-anchor: freud-13-02-0033 -->
 > <!-- gw-note-head: freud-13-02-0270 -->
 > <!-- gw-type: note -->
-> <a id="freud-13-02-0271"></a>Im Fortschritt der Entwicklung vom Kinde zum reifen Erwachsenen kommt es überhaupt zu einer immer weiter greifenden Integration der Persönlichkeit, zu einer Zusammenfassung der einzelnen, unabhängig voneinander in ihr gewachsenen Triebregungen und Zielstrebungen. Der analoge Vorgang auf dem Gebiet des Sexuallebens ist uns als Zusammenfassung aller Sexualtriebe zur definitiven Genitalorganisation lange bekannt. (Drei Abhandlungen zur Sexualtheorie, 1905. Ges. Werke Bd. V.) Daß die Vereinheitlichung des Ichs übrigens dieselben Störungen erfahren kann wie die der Libido, zeigen vielfache, sehr bekannte Beispiele, wie das der Naturforscher, die bibelgläubig geblieben sind und andere. Die verschiedenen Möglichkeiten eines späteren Zerfalls des Ichs bilden ein besonderes Kapitel der Pychopathologie.
+> Im Fortschritt der Entwicklung vom Kinde zum reifen Erwachsenen kommt es überhaupt zu einer immer weiter greifenden Integration der Persönlichkeit, zu einer Zusammenfassung der einzelnen, unabhängig voneinander in ihr gewachsenen Triebregungen und Zielstrebungen. Der analoge Vorgang auf dem Gebiet des Sexuallebens ist uns als Zusammenfassung aller Sexualtriebe zur definitiven Genitalorganisation lange bekannt. (Drei Abhandlungen zur Sexualtheorie, 1905. Ges. Werke Bd. V.) Daß die Vereinheitlichung des Ichs übrigens dieselben Störungen erfahren kann wie die der Libido, zeigen vielfache, sehr bekannte Beispiele, wie das der Naturforscher, die bibelgläubig geblieben sind und andere. Die verschiedenen Möglichkeiten eines späteren Zerfalls des Ichs bilden ein besonderes Kapitel der Pychopathologie.
 
 <!-- id: freud-13-02-0034 -->
-
-<a id="freud-13-02-0034"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
@@ -553,8 +463,6 @@ Ein helles Licht auf die Berechtigung, die Massenseele mit der Seele der Primiti
 Ferner unterliegt die Masse der wahrhaft magischen Macht von Worten, die in der Massenseele die furchtbarsten Stürme hervorrufen und sie auch besänftigen können (S. 74). „Mit Vernunft und Argumenten kann man gegen gewisse Worte und Formeln nicht ankämpfen. Man spricht sie mit Andacht vor den Massen aus, und sogleich werden die Mienen respektvoll und die Köpfe neigen sich. Von vielen werden sie als Naturkräfte oder als übernatürliche Mächte betrachtet.“ (S. 75.) Man braucht sich dabei nur an die Tabu der Namen bei den Primitiven, an die magischen Kräfte, die sich ihnen an Namen und Worte knüpfen, zu erinnern.[¹⁰](#freud-13-02-0272)
 
 <!-- id: freud-13-02-0272 -->
-
-<a id="freud-13-02-0272"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
@@ -568,8 +476,6 @@ Ferner unterliegt die Masse der wahrhaft magischen Macht von Worten, die in der 
 
 <!-- id: freud-13-02-0035 -->
 
-<a id="freud-13-02-0035"></a>
-
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -578,8 +484,6 @@ Ferner unterliegt die Masse der wahrhaft magischen Macht von Worten, die in der 
 Und endlich: Die Massen haben nie den Wahrheitsdurst gekannt. Sie fordern Illusionen, auf die sie nicht verzichten können. Das Irreale hat bei ihnen stets den Vorrang vor dem Realen, das Unwirkliche beeinflußt sie fast ebenso stark wie das Wirkliche. Sie haben die sichtliche Tendenz, zwischen beiden keinen Unterschied zu machen (S. 47).
 
 <!-- id: freud-13-02-0036 -->
-
-<a id="freud-13-02-0036"></a>
 
 <!-- gw-pages: 85,86 -->
 <!-- gw-status: collated -->
@@ -590,8 +494,6 @@ Diese Vorherrschaft des Phantasielebens und der vom unerfüllten Wunsch getragen
 
 <!-- id: freud-13-02-0037 -->
 
-<a id="freud-13-02-0037"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 51 -->
@@ -600,8 +502,6 @@ Diese Vorherrschaft des Phantasielebens und der vom unerfüllten Wunsch getragen
 Was Le Bon über die Führer der Massen sagt, ist weniger erschöpfend und läßt das Gesetzmäßige nicht so deutlich durchschimmern. Er meint, sobald lebende Wesen in einer gewissen Anzahl vereinigt sind, einerlei, ob eine Herde Tiere oder eine Menschenmenge, stellen sie sich instinktiv unter die Autorität eines Oberhauptes (S. 86). Die Masse ist eine folgsame Herde, die nie ohne Herrn zu leben vermag. Sie hat einen solchen Durst zu gehorchen, daß sie sich jedem, der sich zu ihrem Herrn ernennt, instinktiv unterordnet.
 
 <!-- id: freud-13-02-0038 -->
-
-<a id="freud-13-02-0038"></a>
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
@@ -612,8 +512,6 @@ Kommt so das Bedürfnis der Masse dem Führer entgegen, so muß er ihm doch durc
 
 <!-- id: freud-13-02-0039 -->
 
-<a id="freud-13-02-0039"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -622,8 +520,6 @@ Kommt so das Bedürfnis der Masse dem Führer entgegen, so muß er ihm doch durc
 Diesen Ideen wie den Führern schreibt er überdies eine geheimnisvolle, unwiderstehliche Macht zu, die er „Prestige“ benennt. Das Prestige ist eine Art Herrschaft, die ein Individuum, ein Werk oder eine Idee über uns übt. Sie lähmt all unsere Fähigkeit zur Kritik und erfüllt uns mit Staunen und Achtung. Sie dürfte ein Gefühl hervorrufen, ähnlich wie das der Faszination der Hypnose (S. 96).
 
 <!-- id: freud-13-02-0040 -->
-
-<a id="freud-13-02-0040"></a>
 
 <!-- gw-pages: 86,87 -->
 <!-- gw-status: collated -->
@@ -634,8 +530,6 @@ Er unterscheidet erworbenes oder künstliches und persönliches Prestige. Das er
 
 <!-- id: freud-13-02-0041 -->
 
-<a id="freud-13-02-0041"></a>
-
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
@@ -644,8 +538,6 @@ Er unterscheidet erworbenes oder künstliches und persönliches Prestige. Das er
 Man gewinnt nicht den Eindruck, daß bei Le Bon die Rolle der Führer und die Betonung des Prestiges in richtigen Einklang mit der so glänzend vorgetragenen Schilderung der Massenseele gebracht worden ist.
 
 <!-- id: freud-13-02-0273 -->
-
-<a id="freud-13-02-0273"></a>
 
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
@@ -656,8 +548,6 @@ Man gewinnt nicht den Eindruck, daß bei Le Bon die Rolle der Führer und die Be
 
 <!-- id: freud-13-02-0274 -->
 
-<a id="freud-13-02-0274"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
@@ -667,8 +557,6 @@ Man gewinnt nicht den Eindruck, daß bei Le Bon die Rolle der Führer und die Be
 
 <!-- id: freud-13-02-0055 -->
 
-<a id="freud-13-02-0055"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
@@ -677,8 +565,6 @@ Man gewinnt nicht den Eindruck, daß bei Le Bon die Rolle der Führer und die Be
 Wir haben uns der Darstellung von Le Bon als Einführung bedient, weil sie in der Betonung des unbewußten Seelenlebens so sehr mit unserer eigenen Psychologie zusammentrifft. Nun müssen wir aber hinzufügen, daß eigentlich keine der Behauptungen dieses Autors etwas Neues bringt. Alles, was er Abträgliches und Herabsetzendes über die Äußerungen der Massenseele sagt, ist schon vor ihm ebenso bestimmt und ebenso feindselig von anderen gesagt worden, wird seit den ältesten Zeiten der Literatur von Denkern, Staatsmännern und Dichtern gleichlautend so wiederholt.[¹¹](#freud-13-02-0276) Die beiden Sätze, welche die wichtigsten Ansichten Le Bons enthalten, der von der kollektiven Hemmung der intellektuellen Leistung und der von der Steigerung der Affektivität in der Masse waren kurz vorher von Sighele formuliert worden.[¹²](#freud-13-02-0277) Im Grunde erübrigen als Le Bon eigentümlich nur die beiden Gesichtspunkte des Unbewußten und des Vergleiches mit dem Seelenleben der Primitiven, auch diese natürlich oftmals vor ihm berührt.
 
 <!-- id: freud-13-02-0276 -->
-
-<a id="freud-13-02-0276"></a>
 
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
@@ -692,8 +578,6 @@ Wir haben uns der Darstellung von Le Bon als Einführung bedient, weil sie in de
 
 <!-- id: freud-13-02-0277 -->
 
-<a id="freud-13-02-0277"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
@@ -706,8 +590,6 @@ Wir haben uns der Darstellung von Le Bon als Einführung bedient, weil sie in de
 
 <!-- id: freud-13-02-0056 -->
 
-<a id="freud-13-02-0056"></a>
-
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
@@ -716,8 +598,6 @@ Wir haben uns der Darstellung von Le Bon als Einführung bedient, weil sie in de
 Aber noch mehr, die Beschreibung und Würdigung der Massenseele, wie Le Bon und die anderen sie geben, ist auch keineswegs unangefochten geblieben. Kein Zweifel, daß alle die vorhin beschriebenen Phänomene der Massenseele richtig beobachtet worden sind, aber es lassen sich auch andere, geradezu entgegengesetzt wirkende Äußerungen der Massenbildung erkennen, aus denen man dann eine weit höhere Einschätzung der Massenseele ableiten muß.
 
 <!-- id: freud-13-02-0057 -->
-
-<a id="freud-13-02-0057"></a>
 
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
@@ -728,8 +608,6 @@ Auch Le Bon war bereit, zuzugestehen, daß die Sittlichkeit der Masse unter Umst
 
 <!-- id: freud-13-02-0058 -->
 
-<a id="freud-13-02-0058"></a>
-
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 63 -->
@@ -738,8 +616,6 @@ Auch Le Bon war bereit, zuzugestehen, daß die Sittlichkeit der Masse unter Umst
 (S: 38.) „Während der persönliche Vorteil beim isolierten Individuum so ziemlich die einzige Triebfeder ist, ist er bei den Massen sehr selten vorherrschend.‘
 
 <!-- id: freud-13-02-0059 -->
-
-<a id="freud-13-02-0059"></a>
 
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
@@ -750,8 +626,6 @@ Andere machen geltend, daß es überhaupt erst die Gesellschaft ist, welche dem 
 
 <!-- id: freud-13-02-0060 -->
 
-<a id="freud-13-02-0060"></a>
-
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
@@ -760,8 +634,6 @@ Andere machen geltend, daß es überhaupt erst die Gesellschaft ist, welche dem 
 In Betreff der intellektuellen Leistung bleibt zwar bestehen, daß die großen Entscheidungen der Denkarbeit, die folgenschweren Entdeckungen und Problemlösungen nur dem Einzelnen, der in der Einsamkeit arbeitet, möglich sind. Aber auch die Massenseele ist genialer geistiger Schöpfungen fähig, wie vor allem die Sprache selbst beweist, sodann das Volkslied, Folklore und anderes. Und überdies bleibt es dahingestellt, wieviel der einzelne Denker oder Dichter den Anregungen der Masse, in welcher er lebt, verdankt, ob er mehr als der Vollender einer seelischen Arbeit ist, an der gleichzeitig die anderen mitgetan haben.
 
 <!-- id: freud-13-02-0061 -->
-
-<a id="freud-13-02-0061"></a>
 
 <!-- gw-pages: 89,90 -->
 <!-- gw-status: collated -->
@@ -772,8 +644,6 @@ Angesichts dieser vollkommenen Widersprüche scheint es ja, daß die Arbeit der 
 
 <!-- id: freud-13-02-0062 -->
 
-<a id="freud-13-02-0062"></a>
-
 <!-- gw-pages: 90,91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
@@ -782,8 +652,6 @@ Angesichts dieser vollkommenen Widersprüche scheint es ja, daß die Arbeit der 
 Mc Dougall, der in seinem Buch The Group Mind[¹³](#freud-13-02-0278) von dem nämlichen, oben erwähnten Widerspruch ausgeht, findet die Lösung desselben im Moment der Organisation. Im einfachsten Falle, sagt er, besitzt die Masse (group) überhaupt keine Organisation oder eine kaum nennenswerte. Er bezeichnet eine solche Masse als einen Haufen (crowd). Doch gesteht er zu, daß ein Haufen Menschen nicht leicht zusammenkommt, ohne daß sich in ihm wenigstens die ersten Anfänge einer Organisation bildeten, und daß gerade an diesen einfachen Massen manche Grundtatsachen der Kollektivpsychologie besonders leicht zu erkennen sind (S. 22). Damit sich aus den zufällig zusammengewehten Mitgliedern eines Menschenhaufens etwas wie eine Masse im psychologischen Sinne bilde, wird als Bedingung erfordert, daß diese Einzelnen etwas miteinander gemein haben, ein gemeinsames Interesse an einem Objekt, eine gleichartige Gefühlsrichtung in einer gewissen Situation und (ich würde einsetzen: infolgedessen) ein gewisses Maß von Fähigkeit, sich untereinander zu beeinflussen. (Some degree of reciprocal influence between the members of the group.) (S. 23.) Je stärker diese Gemeinsamkeiten (this mental homogeneity.) sind, desto leichter bildet sich aus den Einzelnen eine psychologische Masse und desto auffälliger äußern sich die Kundgebungen einer „Massenseele“.
 
 <!-- id: freud-13-02-0278 -->
-
-<a id="freud-13-02-0278"></a>
 
 <!-- gw-pages: 90 -->
 <!-- gw-status: collated -->
@@ -797,8 +665,6 @@ Mc Dougall, der in seinem Buch The Group Mind[¹³](#freud-13-02-0278) von dem n
 
 <!-- id: freud-13-02-0063 -->
 
-<a id="freud-13-02-0063"></a>
-
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 69 -->
@@ -807,8 +673,6 @@ Mc Dougall, der in seinem Buch The Group Mind[¹³](#freud-13-02-0278) von dem n
 Das merkwürdigste und zugleich wichtigste Phänomen der Massenbildung ist nun die bei jedem Einzelnen hervorgerufene Steigerung der Affektivität (exaltation or intensification of emotion) (S. 24). Man kann sagen, meint Mc Dougall, daß die Affekte der Menschen kaum unter anderen Bedingungen zu solcher Höhe anwachsen, wie es in einer Masse geschehen kann, und zwar ist es eine genußreiche Empfindung für die Beteiligten, sich so schrankenlos ihren Leidenschaften hinzugeben und dabei in der Masse aufzugehen, das Gefühl ihrer individuellen Abgrenzung zu verlieren. Dies Mitfortgerissenwerden der Individuen erklärt Mc Dougall aus dem von ihm so genannten „principle of direct induction of emotion by way of the primitive sympathetic response“ (S. 25), das heißt durch die uns bereits bekannte Gefühlsansteckung. Die Tatsache ist die, daß die wahrgenommenen Zeichen eines Affektzustandes geeignet sind, bei dem Wahrnehmenden automatisch denselben Affekt hervorzurufen. Dieser automatische Zwang wird um so stärker an je mehr Personen gleichzeitig derselbe Affekt bemerkbar ist. Dann schweigt die Kritik des Einzelnen und er läßt sich in denselben Affekt gleiten. Dabei erhöht er aber die Erregung der anderen, die auf ihn gewirkt hatten, und so steigert sich die Affektladung der Einzelnen durch gegenseitige Induktion. Es ist unverkennbar etwas wie ein Zwang dabei wirksam, es den anderen gleichzutun, im Einklang mit den Vielen zu bleiben. Die gröberen und einfacheren Gefühlsregungen haben die größere Aussicht, sich auf solche Weise in einer Masse zu verbreiten (S. 39).
 
 <!-- id: freud-13-02-0064 -->
-
-<a id="freud-13-02-0064"></a>
 
 <!-- gw-pages: 91,92 -->
 <!-- gw-status: collated -->
@@ -819,8 +683,6 @@ Dieser Mechanismus der Affektsteigerung wird noch durch einige andere, von der M
 
 <!-- id: freud-13-02-0065 -->
 
-<a id="freud-13-02-0065"></a>
-
 <!-- gw-pages: 92 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
@@ -829,8 +691,6 @@ Dieser Mechanismus der Affektsteigerung wird noch durch einige andere, von der M
 Dem Satz von der kollektiven Intelligenzhemmung in der Masse widerspricht auch Mc Dougall nicht (S. 41). Er sagt, die geringeren Intelligenzen ziehen die größeren auf ihr Niveau herab. Die letzteren werden in ihrer Betätigung gehemmt, weil die Steigerung der Affektivität überhaupt ungünstige Bedingungen für korrekte geistige Arbeit schafft, ferner weil die Einzelnen durch die Masse eingeschüchtert sind und ihre Denkarbeit nicht frei ist, und weil bei jedem Einzelnen das Bewußtsein der Verantwortlichkeit für seine Leistung herabgesetzt wird.
 
 <!-- id: freud-13-02-0066 -->
-
-<a id="freud-13-02-0066"></a>
 
 <!-- gw-pages: 92,93 -->
 <!-- gw-status: collated -->
@@ -841,8 +701,6 @@ Das Gesamturteil über die psychische Leistung einer einfachen, „unorganisiert
 
 <!-- id: freud-13-02-0067 -->
 
-<a id="freud-13-02-0067"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 73 -->
@@ -851,8 +709,6 @@ Das Gesamturteil über die psychische Leistung einer einfachen, „unorganisiert
 Da Mc Dougall das Verhalten der hoch organisierten Massen in Gegensatz zu dem hier Geschilderten bringt, werden wir besonders gespannt sein zu erfahren, worin diese Organisation besteht und durch welche Momente sie hergestellt wird. Der Autor zählt fünf dieser „principal conditions“ für die Hebung des seelischen Lebens der Masse auf ein höheres Niveau auf.
 
 <!-- id: freud-13-02-0068 -->
-
-<a id="freud-13-02-0068"></a>
 
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
@@ -863,8 +719,6 @@ Die erste grundlegende Bedingung ist ein gewisses Maß von Kontinuität im Besta
 
 <!-- id: freud-13-02-0069 -->
 
-<a id="freud-13-02-0069"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 75 -->
@@ -873,8 +727,6 @@ Die erste grundlegende Bedingung ist ein gewisses Maß von Kontinuität im Besta
 Die zweite, daß sich in dem Einzelnen der Masse eine bestimmte Vorstellung von der Natur, der Funktion, den Leistungen und Ansprüchen der Masse gebildet hat, so daß sich daraus für ihn ein Gefühlsverhältnis zum Ganzen der Masse ergeben kann.
 
 <!-- id: freud-13-02-0070 -->
-
-<a id="freud-13-02-0070"></a>
 
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
@@ -885,8 +737,6 @@ Die dritte, daß die Masse in Beziehung zu anderen, ihr ähnlichen, aber doch vo
 
 <!-- id: freud-13-02-0071 -->
 
-<a id="freud-13-02-0071"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 77 -->
@@ -895,8 +745,6 @@ Die dritte, daß die Masse in Beziehung zu anderen, ihr ähnlichen, aber doch vo
 Die vierte, daß die Masse Traditionen, Gebräuche und Einrichtungen besitzt, besonders solche, die sich auf das Verhältnis ihrer Mitglieder zueinander beziehen.
 
 <!-- id: freud-13-02-0072 -->
-
-<a id="freud-13-02-0072"></a>
 
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
@@ -907,8 +755,6 @@ Die fünfte, daß es in der Masse eine Gliederung gibt, die sich in der Speziali
 
 <!-- id: freud-13-02-0073 -->
 
-<a id="freud-13-02-0073"></a>
-
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
@@ -918,8 +764,6 @@ Durch die Erfüllung dieser Bedingungen werden nach Mc Dougall die psychischen N
 
 <!-- id: freud-13-02-0074 -->
 
-<a id="freud-13-02-0074"></a>
-
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 80 -->
@@ -928,8 +772,6 @@ Durch die Erfüllung dieser Bedingungen werden nach Mc Dougall die psychischen N
 Es scheint uns, daß man die Bedingung, die Mc Dougall als „Organisation“ der Masse bezeichnet hat, mit mehr Berechtigung anders beschreiben kann. Die Aufgabe besteht darin, der Masse gerade jene Eigenschaften zu verschaffen, die für das Individuum charakteristisch waren und die bei ihm durch die Massenbildung ausgelöscht wurden. Denn das Individuum hatte — außerhalb der primitiven Masse — seine Kontinuität, sein Selbstbewußtsein, seine Traditionen und Gewohnheiten, seine besondere Arbeitsleistung und Einreihung und hielt sich von anderen gesondert, mit denen es rivalisierte. Diese Eigenart hatte es durch seinen Eintritt in die nicht „organisierte“ Masse für eine Zeit verloren. Erkennt man so als Ziel, die Masse mit den Attributen des Individuums auszustatten, so wird man an eine gehaltreiche Bemerkung von W. Trotter[¹⁴](#freud-13-02-0280) gemahnt, der in der Neigung zur Massenbildung eine biologische Fortführung der Vielzelligkeit aller höheren Organismen erblickt.[¹⁵](#freud-13-02-0281)
 
 <!-- id: freud-13-02-0280 -->
-
-<a id="freud-13-02-0280"></a>
 
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
@@ -943,8 +785,6 @@ Es scheint uns, daß man die Bedingung, die Mc Dougall als „Organisation“ de
 
 <!-- id: freud-13-02-0281 -->
 
-<a id="freud-13-02-0281"></a>
-
 <!-- gw-pages: 94 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 82 -->
@@ -957,8 +797,6 @@ Es scheint uns, daß man die Bedingung, die Mc Dougall als „Organisation“ de
 
 <!-- id: freud-13-02-0282 -->
 
-<a id="freud-13-02-0282"></a>
-
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -967,8 +805,6 @@ Es scheint uns, daß man die Bedingung, die Mc Dougall als „Organisation“ de
 ## IV
 
 <!-- id: freud-13-02-0283 -->
-
-<a id="freud-13-02-0283"></a>
 
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
@@ -979,8 +815,6 @@ Es scheint uns, daß man die Bedingung, die Mc Dougall als „Organisation“ de
 
 <!-- id: freud-13-02-0080 -->
 
-<a id="freud-13-02-0080"></a>
-
 <!-- gw-pages: 95 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
@@ -990,8 +824,6 @@ Wir sind von der Grundtatsache ausgegangen, daß ein Einzelner innerhalb einer M
 
 <!-- id: freud-13-02-0081 -->
 
-<a id="freud-13-02-0081"></a>
-
 <!-- gw-pages: 95,96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 86 -->
@@ -1000,8 +832,6 @@ Wir sind von der Grundtatsache ausgegangen, daß ein Einzelner innerhalb einer M
 Rationelle Momente, wie die vorhin erwähnte Einschüchterung des Einzelnen, also die Aktion seines Selbsterhaltungstriebes, decken offenbar die zu beobachtenden Phänomene nicht. Was uns sonst als Erklärung von den Autoren über Soziologie und Massenpsychologie geboten wird, ist immer das nämliche, wenn auch unter wechselnden Namen: das Zauberwort der Suggestion. Bei Tarde hieß sie Nachahmung, aber wir müssen einem Autor recht geben, der uns vorhält, die Nachahmung falle unter den Begriff der Suggestion, sei eben eine Folge derselben.[¹⁶](#freud-13-02-0284) Bei Le Bon wurde alles Befremdende der sozialen Erscheinungen auf zwei Faktoren zurückgeführt, auf die gegenseitige Suggestion der Einzelnen und das Prestige der Führer. Aber das Prestige äußert sich wiederum nur in der Wirkung, Suggestion hervorzurufen. Bei Mc Dougall konnten wir einen Moment lang den Eindruck empfangen, daß sein Prinzip der „primären Affektinduktion“ die Annahme der Suggestion entbehrlich mache. Aber bei weiterer Überlegung müssen wir doch einsehen, daß dies Prinzip nichts anderes aussagt als die bekannten Behauptungen der „Nachahmung“ oder „Ansteckung“, nur unter entschiedener Betonung des affektiven Moments. Daß eine derartige Tendenz in uns besteht, wenn wir ein Zeichen eines Affektzustandes bei einem anderen gewahren, in denselben Affekt zu verfallen, ist unzweifelhaft, aber wie oft widerstehen wir ihr erfolgreich, weisen den Affekt ab, reagieren oft in ganz gegensätzlicher Weise? Warum also geben wir dieser Ansteckung in der Masse regelmäßig nach? Man wird wiederum sagen müssen, es sei der suggestive Einfluß der Masse, der uns nötigt, dieser Nachahmungstendenz zu gehorchen, der den Affekt in uns induziert. Übrigens kommen wir auch sonst bei Mc Dougall nicht um die Suggestion herum; wir hören von ihm wie von anderen: die Massen zeichnen sich durch besondere Suggestibilität aus.
 
 <!-- id: freud-13-02-0284 -->
-
-<a id="freud-13-02-0284"></a>
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
@@ -1015,8 +845,6 @@ Rationelle Momente, wie die vorhin erwähnte Einschüchterung des Einzelnen, als
 
 <!-- id: freud-13-02-0082 -->
 
-<a id="freud-13-02-0082"></a>
-
 <!-- gw-pages: 96,97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 88 -->
@@ -1025,8 +853,6 @@ Rationelle Momente, wie die vorhin erwähnte Einschüchterung des Einzelnen, als
 Man wird so für die Aussage vorbereitet, die Suggestion (richtiger die Suggerierbarkeit) sei eben ein weiter nicht reduzierbares Urphänomen, eine Grundtatsache des menschlichen Seelenlebens. So hielt es auch Bernheim, von dessen erstaunlichen Künsten ich im Jahre 1889 Zeuge war. Ich weiß mich aber auch damals an eine dumpfe Gegnerschaft gegen diese Tyrannei der Suggestion zu erinnern. Wenn ein Kranker, der sich nicht gefügig zeigte, angeschrieen wurde: Was tun Sie denn? Vous vous contresuggestionnez! so sagte ich mir, das sei offenbares Unrecht und Gewalttat. Der Mann habe zu Gegensuggestionen gewiß ein Recht, wenn man ihn mit Suggestionen zu unterwerfen versuche. Mein Widerstand nahm dann später die Richtung einer Auflehnung dagegen, daß die Suggestion, die alles erklärte, selbst der Erklärung entzogen sein sollte. Ich wiederholte mit Bezug auf sie die alte Scherzfrage:[¹⁷](#freud-13-02-0286)
 
 <!-- id: freud-13-02-0286 -->
-
-<a id="freud-13-02-0286"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -1040,8 +866,6 @@ Man wird so für die Aussage vorbereitet, die Suggestion (richtiger die Suggerie
 
 <!-- id: freud-13-02-0083 -->
 
-<a id="freud-13-02-0083"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 90 -->
@@ -1050,8 +874,6 @@ Man wird so für die Aussage vorbereitet, die Suggestion (richtiger die Suggerie
 Christoph trug Christum,
 
 <!-- id: freud-13-02-0084 -->
-
-<a id="freud-13-02-0084"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -1062,8 +884,6 @@ Christus trug die ganze Welt,
 
 <!-- id: freud-13-02-0085 -->
 
-<a id="freud-13-02-0085"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 92 -->
@@ -1072,8 +892,6 @@ Christus trug die ganze Welt,
 Sag’, wo hat Christoph
 
 <!-- id: freud-13-02-0086 -->
-
-<a id="freud-13-02-0086"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -1084,8 +902,6 @@ Damals hin den Fuß gestellt?
 
 <!-- id: freud-13-02-0285 -->
 
-<a id="freud-13-02-0285"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 94 -->
@@ -1094,8 +910,6 @@ Damals hin den Fuß gestellt?
 Christophorus Christum, sed Christus sustulit orbem:
 
 <!-- id: freud-13-02-0088 -->
-
-<a id="freud-13-02-0088"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -1106,8 +920,6 @@ Constiterit pedibus dic ubi Christophorus?
 
 <!-- id: freud-13-02-0089 -->
 
-<a id="freud-13-02-0089"></a>
-
 <!-- gw-pages: 97,98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 96 -->
@@ -1116,8 +928,6 @@ Constiterit pedibus dic ubi Christophorus?
 Wenn ich nun nach etwa dreißigjähriger Fernhaltung wieder an das Rätsel der Suggestion herantrete, finde ich, daß sich nichts daran geändert hat. Von einer einzigen Ausnahme, die eben den Einfluß der Psychoanalyse bezeugt, darf ich ja bei dieser Behauptung absehen. Ich sehe, daß man sich besonders darum bemüht, den Begriff der Suggestion korrekt zu formulieren, also den Gebrauch des Namens konventionell festzulegen,[¹⁸](#freud-13-02-0287) und dies ist nicht überflüssig, denn das Wort geht einer immer weiteren Verwendung mit aufgelockerter Bedeutung entgegen und wird bald jede beliebige Beeinflussung bezeichnen wie im Englischen, wo „to suggest, suggestion“ unserem „Nahelegen“, unserer „Anregung“ entspricht. Aber über das Wesen der Suggestion, das heißt über die Bedingungen, unter denen sich Beeinflussungen ohne zureichende logische Begründung herstellen, hat sich eine Aufklärung nicht ergeben. Ich würde mich der Aufgabe nicht entziehen, diese Behauptung durch die Analyse der Literatur dieser letzten dreißig Jahre zu erhärten, allein ich unterlasse es, weil mir bekannt ist, daß in meiner Nähe eine ausführliche Untersuchung vorbereitet wird, welche sich eben diese Aufgabe gestellt hat.[¹⁹](#freud-13-02-0288)
 
 <!-- id: freud-13-02-0287 -->
-
-<a id="freud-13-02-0287"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -1131,8 +941,6 @@ Wenn ich nun nach etwa dreißigjähriger Fernhaltung wieder an das Rätsel der S
 
 <!-- id: freud-13-02-0288 -->
 
-<a id="freud-13-02-0288"></a>
-
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 98 -->
@@ -1145,8 +953,6 @@ Wenn ich nun nach etwa dreißigjähriger Fernhaltung wieder an das Rätsel der S
 
 <!-- id: freud-13-02-0090 -->
 
-<a id="freud-13-02-0090"></a>
-
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1155,8 +961,6 @@ Wenn ich nun nach etwa dreißigjähriger Fernhaltung wieder an das Rätsel der S
 Anstatt dessen werde ich den Versuch machen, zur Aufklärung der Massenpsychologie den Begriff der Libido zu verwenden, der uns im Studium der Psychoneurosen so gute Dienste geleistet hat.
 
 <!-- id: freud-13-02-0091 -->
-
-<a id="freud-13-02-0091"></a>
 
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
@@ -1167,8 +971,6 @@ Libido ist ein Ausdruck aus der Affektivitätslehre. Wir heißen so die als quan
 
 <!-- id: freud-13-02-0092 -->
 
-<a id="freud-13-02-0092"></a>
-
 <!-- gw-pages: 98,99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1177,8 +979,6 @@ Libido ist ein Ausdruck aus der Affektivitätslehre. Wir heißen so die als quan
 Wir meinen also, daß die Sprache mit dem Wort „Liebe“ in seinen vielfältigen Anwendungen eine durchaus berechtigte Zusammenfassung geschaffen hat, und daß wir nichts Besseres tun können, als dieselbe auch unseren wissenschaftlichen Erörterungen und Darstellungen zugrunde zu legen. Durch diesen Entschluß hat die Psychoanalyse einen Sturm von Entrüstung entfesselt, als ob sie sich einer frevelhaften Neuerung schuldig gemacht hätte. Und doch hat die Psychoanalyse mit dieser „erweiterten“ Auffassung der Liebe nichts. Originelles geschaffen. Der „Eros“ des Philosophen Plato zeigt in seiner Herkunft, Leistung und Beziehung zur Geschlechtsliebe eine vollkommene Deckung mit der Liebeskraft, der Libido der Psychoanalyse, wie Nachmansohn und Pfister im Einzelnen dargelegt haben,[²⁰](#freud-13-02-0289) und wenn der Apostel Paulus in dem berühmten Brief an die Korinther die Liebe über alles andere preist, hat er sie gewiß im nämlichen „erweiterten“ Sinn verstanden,[²¹](#freud-13-02-0290) woraus nur zu lernen ist, daß die Menschen ihre großen Denker nicht immer ernst nehmen, auch wenn sie sie angeblich sehr bewundern.
 
 <!-- id: freud-13-02-0289 -->
-
-<a id="freud-13-02-0289"></a>
 
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
@@ -1192,8 +992,6 @@ Wir meinen also, daß die Sprache mit dem Wort „Liebe“ in seinen vielfältig
 
 <!-- id: freud-13-02-0290 -->
 
-<a id="freud-13-02-0290"></a>
-
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 103 -->
@@ -1206,8 +1004,6 @@ Wir meinen also, daß die Sprache mit dem Wort „Liebe“ in seinen vielfältig
 
 <!-- id: freud-13-02-0093 -->
 
-<a id="freud-13-02-0093"></a>
-
 <!-- gw-pages: 99,100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 104 -->
@@ -1216,8 +1012,6 @@ Wir meinen also, daß die Sprache mit dem Wort „Liebe“ in seinen vielfältig
 Diese Liebestriebe werden nun in der Psychoanalyse a potiori und von ihrer Herkunft her Sexualtriebe geheißen. Die Mehrzahl der „Gebildeten“ hat diese Namengebung als Beleidigung empfunden und sich für sie gerächt, indem sie der Psychoanalyse den Vorwurf des „Pansexualismus“ entgegenschleuderte. Wer die Sexualität für etwas die menschliche Natur Beschämendes und Erniedrigendes hält, dem steht es ja frei, sich der vornehmeren Ausdrücke Eros und Erotik zu bedienen. Ich hätte es auch selbst von Anfang an so tun können und hätte mir dadurch viel Widerspruch erspart. Aber ich mochte es nicht, denn ich vermeide gern Konzessionen an die Schwachmütigkeit. Man kann nicht wissen, wohin man auf diesem Wege gerät; man gibt zuerst in Worten nach und dann allmählich auch in der Sache. Ich kann nicht finden, daß irgend ein Verdienst daran ist, sich der Sexualität zu schämen; das griechische Wort Eros, das den Schimpf lindern soll, ist doch schließlich nichts anderes als die Übersetzung unseres deutschen Wortes Liebe, und endlich, wer warten kann, braucht keine Konzessionen zu machen.
 
 <!-- id: freud-13-02-0094 -->
-
-<a id="freud-13-02-0094"></a>
 
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
@@ -1228,8 +1022,6 @@ Wir werden es also mit der Voraussetzung versuchen, daß Liebesbeziehungen (indi
 
 <!-- id: freud-13-02-0291 -->
 
-<a id="freud-13-02-0291"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 106 -->
@@ -1238,8 +1030,6 @@ Wir werden es also mit der Voraussetzung versuchen, daß Liebesbeziehungen (indi
 ## V
 
 <!-- id: freud-13-02-0101 -->
-
-<a id="freud-13-02-0101"></a>
 
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
@@ -1250,8 +1040,6 @@ Wir werden es also mit der Voraussetzung versuchen, daß Liebesbeziehungen (indi
 
 <!-- id: freud-13-02-0102 -->
 
-<a id="freud-13-02-0102"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 108 -->
@@ -1261,8 +1049,6 @@ Aus der Morphologie der Massen rufen wir uns ins Gedächtnis, daß man sehr vers
 
 <!-- id: freud-13-02-0103 -->
 
-<a id="freud-13-02-0103"></a>
-
 <!-- gw-pages: 101,102 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1271,8 +1057,6 @@ Aus der Morphologie der Massen rufen wir uns ins Gedächtnis, daß man sehr vers
 Kirche und Heer sind künstliche Massen, das heißt es wird ein gewisser äußerer Zwang aufgewendet, um sie vor der Auflösung zu bewahren[²²](#freud-13-02-0292) und Veränderungen in ihrer Struktur hintanzuhalten. Man wird in der Regel nicht befragt oder es wird einem nicht freigestellt, ob man in eine solche Masse eintreten will; der Versuch des Austrittes wird gewöhnlich verfolgt oder strenge bestraft oder ist an ganz bestimmte Bedingungen geknüpft. Warum diese Vergesellschaftungen so besonderer Sicherungen bedürfen, liegt unserem Interesse gegenwärtig ganz ferne. Uns zieht nur der eine Umstand an, daß man an diesen hochorganisierten, in solcher Weise vor dem Zerfall geschützten Massen mit großer Deutlichkeit gewisse Verhältnisse erkennt, die anderswo weit mehr verdeckt sind.
 
 <!-- id: freud-13-02-0292 -->
-
-<a id="freud-13-02-0292"></a>
 
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
@@ -1286,8 +1070,6 @@ Kirche und Heer sind künstliche Massen, das heißt es wird ein gewisser äußer
 
 <!-- id: freud-13-02-0104 -->
 
-<a id="freud-13-02-0104"></a>
-
 <!-- gw-pages: 102,103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1297,8 +1079,6 @@ In der Kirche — wir können mit Vorteil die katholische Kirche zum Muster nehm
 
 <!-- id: freud-13-02-0105 -->
 
-<a id="freud-13-02-0105"></a>
-
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 112 -->
@@ -1307,8 +1087,6 @@ In der Kirche — wir können mit Vorteil die katholische Kirche zum Muster nehm
 Gegen diese Auffassung der libidinösen Struktur einer Armee wird man mit Recht einwenden, daß die Ideen des Vaterlandes, des nationalen Ruhmes und andere, die für den Zusammenhalt der Armee so bedeutsam sind, hier keine Stelle gefunden haben. Die Antwort darauf lautet, dies sei ein anderer, nicht mehr so einfacher Fall von Massenbindung, und wie die Beispiele großer Heerführer, Caesar, Wallenstein, Napoleon, zeigen, sind solche Ideen für den Bestand einer Armee nicht unentbehrlich. Von dem möglichen Ersatz des Führers durch eine führende Idee und den Beziehungen zwischen beiden wird später kurz die Rede sein. Die Vernachlässigung dieses libidinösen Faktors in der Armee, auch dann, wenn er nicht der einzig wirksame ist, scheint nicht nur ein theoretischer Mangel, sondern auch eine praktische Gefahr. Der preußische Militarismus, der ebenso unpsychologisch war wie die deutsche Wissenschaft, hat dies vielleicht im großen Weltkrieg erfahren müssen. Die Kriegsneurosen, welche die deutsche Armee zersetzten, sind ja großenteils als Protest des Einzelnen gegen die ihm in der Armee zugemutete Rolle erkannt worden, und nach den Mitteilungen von E. Simmel[²³](#freud-13-02-0295) darf man behaupten, daß die lieblose Behandlung des gemeinen Mannes durch seine Vorgesetzten obenan unter den Motiven der Erkrankung stand. Bei besserer Würdigung dieses Libidoanspruches hätten wahrscheinlich die phantastischen Versprechungen der 14 Punkte des amerikanischen Präsidenten nicht so leicht Glauben gefunden und das großartige Instrument wäre den deutschen Kriegskünstlern nicht in der Hand zerbrochen.
 
 <!-- id: freud-13-02-0295 -->
-
-<a id="freud-13-02-0295"></a>
 
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
@@ -1322,8 +1100,6 @@ Gegen diese Auffassung der libidinösen Struktur einer Armee wird man mit Recht 
 
 <!-- id: freud-13-02-0106 -->
 
-<a id="freud-13-02-0106"></a>
-
 <!-- gw-pages: 104 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 114 -->
@@ -1332,8 +1108,6 @@ Gegen diese Auffassung der libidinösen Struktur einer Armee wird man mit Recht 
 Merken wir an, daß in diesen beiden künstlichen Massen jeder Einzelne einerseits an den Führer (Christus, Feldherrn), anderseits an die anderen Massenindividuen libidinös gebunden ist. Wie sich diese beiden Bindungen zueinander verhalten, ob sie gleichartig und gleichwertig sind und wie sie psychologisch zu beschreiben wären, das müssen wir einer späteren Untersuchung vorbehalten. Wir getrauen uns aber jetzt schon eines leisen Vorwurfes gegen die Autoren, daß sie die Bedeutung des Führers für die Psychologie der Masse nicht genügend gewürdigt haben, während uns die Wahl des ersten Untersuchungsobjekts in eine günstigere Lage gebracht hat. Es will uns scheinen, als befänden wir uns auf dem richtigen Weg, der die Haupterscheinung der Massenpsychologie, die Unfreiheit des Einzelnen in der Masse, aufklären kann. Wenn für jeden Einzelnen eine so ausgiebige Gefühlsbindung nach zwei Richtungen besteht, so wird es uns nicht schwer werden, aus diesem Verhältnis die beobachtete Veränderung und Einschränkung seiner Persönlichkeit abzuleiten.
 
 <!-- id: freud-13-02-0107 -->
-
-<a id="freud-13-02-0107"></a>
 
 <!-- gw-pages: 104,105 -->
 <!-- gw-status: collated -->
@@ -1344,8 +1118,6 @@ Einen Wink ebendahin, das Wesen einer Masse bestehe in den in ihr vorhandenen li
 
 <!-- id: freud-13-02-0108 -->
 
-<a id="freud-13-02-0108"></a>
-
 <!-- gw-pages: 105,106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 116 -->
@@ -1354,8 +1126,6 @@ Einen Wink ebendahin, das Wesen einer Masse bestehe in den in ihr vorhandenen li
 Mit diesen Bemerkungen wird der Behauptung, daß die Angst in der Masse durch Induktion (Ansteckung) ins Ungeheure wachse, keineswegs widersprochen. Die Mc Dou gallsche Auffassung ist durchaus zutreffend für den Fall, daß die Gefahr eine real große ist und daß in der Masse keine starken Gefühlsbindungen bestehen, Bedingungen, die verwirklicht werden, wenn zum Beispiel in einem Theater oder Vergnügungslokal Feuer ausbricht. Der lehrreiche und für unsere Zwecke verwertete Fall ist der oben erwähnte, daß ein Heereskörper in Panik gerät, wenn die Gefahr nicht über das gewohnte und oftmals gut vertragene Maß hinaus gesteigert ist. Man wird nicht erwarten dürfen, daß der Gebrauch des Wortes „Panik“ scharf und eindeutig bestimmt sei. Manchmal bezeichnet man so jede Massenangst, andere Male auch die Angst eines Einzelnen, wenn sie über jedes Maß hinausgeht, häufig scheint der Name für den Fall reserviert, daß der Angstausbruch durch den Anlaß nicht gerechtfertigt wird. Nehmen wir das Wort „Panik“ im Sinne der Massenangst, so können wir eine weitgehende Analogie behaupten. Die Angst des Individuums wird hervorgerufen entweder durch die Größe der Gefahr oder durch das Auflassen von Gefühlsbindungen (Libidobesetzungen); der letztere Fall ist der der neurotischen Angst.[²⁴](#freud-13-02-0296) Ebenso entsteht die Panik durch die Steigerung der alle betreffenden Gefahr oder durch das Aufhören der die Masse zusammenhaltenden Gefühlsbindungen, und dieser letzte Fall ist der neurotischen Angst analog. (Vgl. hiezu den gedankenreichen, etwas phantastischen Aufsatz von Bela v. Felszeghy: Panik und Pankomplex, „Imago“, VI, 1920.)
 
 <!-- id: freud-13-02-0296 -->
-
-<a id="freud-13-02-0296"></a>
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
@@ -1369,8 +1139,6 @@ Mit diesen Bemerkungen wird der Behauptung, daß die Angst in der Masse durch In
 
 <!-- id: freud-13-02-0109 -->
 
-<a id="freud-13-02-0109"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 118 -->
@@ -1379,8 +1147,6 @@ Mit diesen Bemerkungen wird der Behauptung, daß die Angst in der Masse durch In
 Wenn man die Panik wie Mc Dougall (l. c.) als eine der deutlichsten Leistungen der „group mind“ beschreibt, gelangt man zum Paradoxon, daß sich diese Massenseele in einer ihrer auffälligsten Äußerungen selbst aufhebt. Es ist kein Zweifel möglich, daß die Panik die Zersetzung der Masse bedeutet, sie hat das Aufhören aller Rücksichten zur Folge, welche sonst die Einzelnen der Masse für einander zeigen.
 
 <!-- id: freud-13-02-0110 -->
-
-<a id="freud-13-02-0110"></a>
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
@@ -1391,8 +1157,6 @@ Der typische Anlaß für den Ausbruch einer Panik ist so ähnlich, wie er in der
 
 <!-- id: freud-13-02-0111 -->
 
-<a id="freud-13-02-0111"></a>
-
 <!-- gw-pages: 106,107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 120 -->
@@ -1402,8 +1166,6 @@ Die Zersetzung einer religiösen Masse ist nicht so leicht zu beobachten. Vor ku
 
 <!-- id: freud-13-02-0112 -->
 
-<a id="freud-13-02-0112"></a>
-
 <!-- gw-pages: 107,108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 121 -->
@@ -1412,8 +1174,6 @@ Die Zersetzung einer religiösen Masse ist nicht so leicht zu beobachten. Vor ku
 Was bei der hier angenommenen Zersetzung der religiösen Masse zum Vorschein kommt, ist nicht Angst, für welche der Anlaß fehlt, sondern rücksichtslose und feindselige Impulse gegen andere Personen, die sich bis dahin dank der gleichen Liebe Christi nicht äußern konnten.[²⁵](#freud-13-02-0297) Außerhalb dieser Bindung stehen aber auch während des Reiches Christi jene Individuen, die nicht zur Glaubensgemeinschaft gehören, die ihn nicht lieben und die er nicht liebt; darum muß eine Religion, auch wenn sie sich die Religion der Liebe heißt, hart und lieblos gegen diejenigen sein, die ihr nicht angehören. Im Grunde ist ja jede Religion eine solche Religion der Liebe für alle, die sie umfaßt, und jeder liegt Grausamkeit und Intoleranz gegen die nicht dazugehörigen nahe. Man darf, so schwer es einem auch persönlich fällt, den Gläubigen daraus keinen zu argen Vorwurf machen; Ungläubige und Indifferente haben es in diesem Punkte psychologisch um so viel leichter. Wenn diese Intoleranz sich heute nicht mehr so gewalttätig und grausam kundgibt wie in früheren Jahrhunderten, so wird man daraus kaum anf eine Milderung in den Sitten der Menschen schließen dürfen. Weit eher ist die Ursache davon in der unleugbaren Abschwächung der religiösen Gefühle und der von ihnen abhängigen libidinösen Bindungen zu suchen. Wenn eine andere Massenbindung an die Stelle der religiösen tritt, wie es jetzt der sozialistischen zu gelingen scheint, so wird sich dieselbe Intoleranz gegen die Außenstehenden ergeben wie im Zeitalter der Religionskämpfe, und wenn die Differenzen wissenschaftlicher Anschauungen je eine ähnliche Bedeutung für die Massen gewinnen könnten, würde sich dasselbe Resultat auch für diese Motivierung wiederholen.
 
 <!-- id: freud-13-02-0297 -->
-
-<a id="freud-13-02-0297"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -1427,8 +1187,6 @@ Was bei der hier angenommenen Zersetzung der religiösen Masse zum Vorschein kom
 
 <!-- id: freud-13-02-0298 -->
 
-<a id="freud-13-02-0298"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 123 -->
@@ -1437,8 +1195,6 @@ Was bei der hier angenommenen Zersetzung der religiösen Masse zum Vorschein kom
 ## VI
 
 <!-- id: freud-13-02-0299 -->
-
-<a id="freud-13-02-0299"></a>
 
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
@@ -1449,8 +1205,6 @@ Was bei der hier angenommenen Zersetzung der religiösen Masse zum Vorschein kom
 
 <!-- id: freud-13-02-0117 -->
 
-<a id="freud-13-02-0117"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 125 -->
@@ -1459,8 +1213,6 @@ Was bei der hier angenommenen Zersetzung der religiösen Masse zum Vorschein kom
 Wir haben bisher zwei artifizielle Massen untersucht und gefunden, daß sie von zweierlei Gefühlsbindungen beherrscht werden, von denen die eine an den Führer — wenigstens für sie — bestimmender zu sein scheint als die andere, die der Massenindividuen aneinander.
 
 <!-- id: freud-13-02-0118 -->
-
-<a id="freud-13-02-0118"></a>
 
 <!-- gw-pages: 109,110 -->
 <!-- gw-status: collated -->
@@ -1471,8 +1223,6 @@ Nun gäbe es in der Morphologie der Massen noch viel zu untersuchen und zu besch
 
 <!-- id: freud-13-02-0119 -->
 
-<a id="freud-13-02-0119"></a>
-
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 127 -->
@@ -1482,8 +1232,6 @@ Aber all diese Fragen, die zum Teil auch in der Literatur der Massenpsychologie 
 
 <!-- id: freud-13-02-0120 -->
 
-<a id="freud-13-02-0120"></a>
-
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 128 -->
@@ -1492,8 +1240,6 @@ Aber all diese Fragen, die zum Teil auch in der Literatur der Massenpsychologie 
 Wir halten uns vor, wie sich die Menschen im allgemeinen affektiv zueinander verhalten. Nach dem berühmten Schopenhauerschen Gleichnis von den frierenden Stachelschweinen verträgt keiner eine allzu intime Annäherung des anderen.[²⁶](#freud-13-02-0300)
 
 <!-- id: freud-13-02-0300 -->
-
-<a id="freud-13-02-0300"></a>
 
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
@@ -1507,8 +1253,6 @@ Wir halten uns vor, wie sich die Menschen im allgemeinen affektiv zueinander ver
 
 <!-- id: freud-13-02-0121 -->
 
-<a id="freud-13-02-0121"></a>
-
 <!-- gw-pages: 110,111 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 130 -->
@@ -1517,8 +1261,6 @@ Wir halten uns vor, wie sich die Menschen im allgemeinen affektiv zueinander ver
 Nach dem Zeugnis der Psychoanalyse enthält fast jedes intime Gefühlsverhältnis zwischen zwei Personen von längerer Dauer — Ehebeziehung, Freundschaft, Eltern- und Kindschaft[²⁷](#freud-13-02-0301) — einen Bodensatz von ablehnenden, feindseligen Gefühlen, der nur infolge von Verdrängung der Wahrnehmung entgeht. Unverhüllter ist es, wenn jeder Kompagnon mit seinem Gesellschafter hadert, jeder Untergebene gegen seinen Vorgesetzten murrt. Dasselbe geschieht dann, wenn die Menschen zu größeren Einheiten zusammentreten. Jedesmal, wenn sich zwei Familien durch eine Eheschließung verbinden, hält sich jede von ihnen für die bessere oder vornehmere auf Kosten der anderen. Von zwei benachbarten Städten wird jede zur mißgünstigen Konkurrentin der anderen; jedes Kantönli sieht geringschätzig auf das andere herab. Nächstverwandte Völkerstämme stoßen einander ab, der Süddeutsche mag den Norddeutschen nicht leiden, der Engländer sagt dem Schotten alles Böse nach, der Spanier verachtet den Portugiesen. Daß bei größeren Differenzen sich eine schwer zu überwindende Abneigung ergibt, des Galliers gegen den Germanen, des Ariers gegen den Semiten, des Weißen gegen den Farbigen, hat aufgehört, uns zu verwundern.
 
 <!-- id: freud-13-02-0301 -->
-
-<a id="freud-13-02-0301"></a>
 
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
@@ -1532,8 +1274,6 @@ Nach dem Zeugnis der Psychoanalyse enthält fast jedes intime Gefühlsverhältni
 
 <!-- id: freud-13-02-0122 -->
 
-<a id="freud-13-02-0122"></a>
-
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 132 -->
@@ -1542,8 +1282,6 @@ Nach dem Zeugnis der Psychoanalyse enthält fast jedes intime Gefühlsverhältni
 Wenn sich die Feindseligkeit gegen sonst geliebte Personen richtet, bezeichnen wir es als Gefühlambivalenz und erklären uns diesen Fall in sicherlich allzu rationeller Weise durch die vielfachen Anlässe zu Interessenkonflikten, die sich gerade in so intimen Beziehungen ergeben. In den unverhüllt hervortretenden Abneigungen und Abstoßungen gegen nahestehende Fremde können wir den Ausdruck einer Selbstliebe, eines Narzißmus, erkennen, der seine Selbstbehauptung anstrebt und sich so benimmt, als ob das Vorkommen einer Abweichung von seinen individuellen Ausbildungen eine Kritik derselben und eine Aufforderung, sie umzugestalten, mit sich brächte. Warum sich eine so große Empfindlichkeit gerade auf diese Einzelheiten der Differenzierung geworfen haben sollte, wissen wir nicht; es ist aber unverkennbar, daß sich in diesem Verhalten der Menschen eine Haßbereitschaft, eine Aggressivität kundgibt, deren Herkunft unbekannt ist, und der man einen elementaren Charakter zusprechen möchte.[²⁸](#freud-13-02-0303)
 
 <!-- id: freud-13-02-0303 -->
-
-<a id="freud-13-02-0303"></a>
 
 <!-- gw-pages: 111,112 -->
 <!-- gw-status: collated -->
@@ -1557,8 +1295,6 @@ Wenn sich die Feindseligkeit gegen sonst geliebte Personen richtet, bezeichnen w
 
 <!-- id: freud-13-02-0123 -->
 
-<a id="freud-13-02-0123"></a>
-
 <!-- gw-pages: 112,113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 134 -->
@@ -1567,8 +1303,6 @@ Wenn sich die Feindseligkeit gegen sonst geliebte Personen richtet, bezeichnen w
 Aber all diese Intoleranz schwindet, zeitweilig oder dauernd, durch die Massenbildung und in der Masse. Solange die Massenbildung anhält oder soweit sie reicht, benehmen sich die Individuen, als wären sie gleichförmig, dulden sie die Eigenart des anderen, stellen sich ihm gleich und verspüren kein Gefühl der Abstoßung gegen ihn. Eine solche Einschränkung des Narzißmus kann nach unseren theoretischen Anschauungen nur durch ein Moment erzeugt werden, durch libidinöse Bindung an andere Personen. Die Selbstliebe findet nur an der Fremdliebe, Liebe zu Objekten, eine Schranke.[²⁹](#freud-13-02-0304) Man wird sofort die Frage aufwerfen, ob nicht die Interessengemeinschaft an und für sich und ohne jeden libidinösen Beitrag zur Duldung des anderen und zur Rücksichtnahme auf ihn führen muß. Man wird diesem Einwand mit dem Bescheid begegnen, daß auf solche Weise eine bleibende Einschränkung des Narzißmus doch nicht zustande kommt, da diese Toleranz nicht länger anhält als der unmittelbare Vorteil, den man aus der Mitarbeit des anderen zieht. Allein der praktische Wert dieser Streitfrage ist geringer, als man meinen sollte, denn die Erfahrung hat gezeigt, daß sich im Falle der Mitarbeiterschaft regelmäßig libidinöse Bindungen zwischen den Kameraden herstellen, welche die Beziehung zwischen ihnen über das Vorteilhafte hinaus verlängern und fixieren. Es geschieht in den sozialen Beziehungen der Menschen dasselbe, was der psychoanalytischen Forschung in dem Entwicklungsgang der individuellen Libido bekannt geworden ist. Die Libido lehnt sich an die Befriedigung der großen Lebensbedürfnisse an und wählt die daran beteiligten Personen zu ihren ersten Objekten. Und wie beim Einzelnen, so hat auch in der Entwicklung der ganzen Menschheit nur die Liebe als Kulturfaktor im Sinne einer Wendung vom Egoismus zum Altruismus gewirkt. Und zwar sowohl die geschlechtliche Liebe zum Weibe mit all den aus ihr fließenden Nötigungen, das zu verschonen, was dem Weibe lieb war, als auch die desexualisierte, sublimiert homosexuelle Liebe zum anderen Manne, die sich an die gemeinsame Arbeit knüpfte.
 
 <!-- id: freud-13-02-0304 -->
-
-<a id="freud-13-02-0304"></a>
 
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
@@ -1582,8 +1316,6 @@ Aber all diese Intoleranz schwindet, zeitweilig oder dauernd, durch die Massenbi
 
 <!-- id: freud-13-02-0124 -->
 
-<a id="freud-13-02-0124"></a>
-
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 136 -->
@@ -1592,8 +1324,6 @@ Aber all diese Intoleranz schwindet, zeitweilig oder dauernd, durch die Massenbi
 Wenn also in der Masse Einschränkungen der narzißtischen Eigenliebe auftreten, die außerhalb derselben nicht wirken, so ist dies ein zwingender Hinweis darauf, daß das Wesen der Massenbildung in neuartigen libidinösen Bindungen der Massenmitglieder aneinander besteht.
 
 <!-- id: freud-13-02-0125 -->
-
-<a id="freud-13-02-0125"></a>
 
 <!-- gw-pages: 113,114 -->
 <!-- gw-status: collated -->
@@ -1604,8 +1334,6 @@ Nun wird aber unser Interesse dringend fragen, welcher Art diese Bindungen in de
 
 <!-- id: freud-13-02-0305 -->
 
-<a id="freud-13-02-0305"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 138 -->
@@ -1614,8 +1342,6 @@ Nun wird aber unser Interesse dringend fragen, welcher Art diese Bindungen in de
 ## VII
 
 <!-- id: freud-13-02-0306 -->
-
-<a id="freud-13-02-0306"></a>
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
@@ -1626,8 +1352,6 @@ Nun wird aber unser Interesse dringend fragen, welcher Art diese Bindungen in de
 
 <!-- id: freud-13-02-0131 -->
 
-<a id="freud-13-02-0131"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 140 -->
@@ -1637,8 +1361,6 @@ Die Identifizierung ist der Psychoanalyse als früheste Äußerung einer Gefühl
 
 <!-- id: freud-13-02-0132 -->
 
-<a id="freud-13-02-0132"></a>
-
 <!-- gw-pages: 115,116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 141 -->
@@ -1647,8 +1369,6 @@ Die Identifizierung ist der Psychoanalyse als früheste Äußerung einer Gefühl
 Gleichzeitig mit dieser Identifizierung mit dem Vater, vielleicht sogar vorher, hat der Knabe begonnen, eine richtige Objektbesetzung der Mutter nach dem Anlehnungstypus vorzunehmen. Er zeigt also dann zwei psychologisch verschiedene Bindungen, zur Mutter eine glatt sexuelle Objektbesetzung, zum Vater eine vorbildliche Identifizierung. Die beiden bestehen eine Weile nebeneinander, ohne gegenseitige Beeinflussung oder Störung. Infolge der unaufhaltsam fortschreitenden Vereinheitlichung des Seelenlebens treffen sie sich endlich und durch dies Zusammenströmen entsteht der normale Ödipuskomplex. Der Kleine merkt, daß ihm der Vater bei der Mutter im Wege steht; seine Identifizierung mit dem Vater nimmt jetzt eine feindselige Tönung an und wird mit dem Wunsch identisch, den Vater auch bei der Mutter zu ersetzen. Die Identifizierung ist eben von Anfang an ambivalent, sie kann sich ebenso zum Ausdruck der Zärtlichkeit wie zum Wunsch der Beseitigung wenden. Sie benimmt sich wie ein Abkömmling der ersten oralen Phase der Libidoorganisation, in welcher man sich das begehrte und geschätzte Objekt durch Essen einverleibte und es dabei als solches vernichtete. Der Kannibale bleibt bekanntlich auf diesem Standpunkt stehen; er hat seine Feinde zum Fressen lieb, und er frißt die nicht, die er nicht irgendwie lieb haben kann.[³⁰](#freud-13-02-0307)
 
 <!-- id: freud-13-02-0307 -->
-
-<a id="freud-13-02-0307"></a>
 
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
@@ -1662,8 +1382,6 @@ Gleichzeitig mit dieser Identifizierung mit dem Vater, vielleicht sogar vorher, 
 
 <!-- id: freud-13-02-0133 -->
 
-<a id="freud-13-02-0133"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 143 -->
@@ -1672,8 +1390,6 @@ Gleichzeitig mit dieser Identifizierung mit dem Vater, vielleicht sogar vorher, 
 Das Schicksal dieser Vateridentifizierung verliert man später leicht aus den Augen. Es kann dann geschehen, daß der Ödipuskomplex eine Umkehrung erfährt, daß der Vater in femininer Einstellung zum Objekte genommen wird, von dem die direkten Sexualtriebe ihre Befriedigung erwarten, und dann ist die Vateridentifizierung zum Vorläufer der Objektbindung an den Vater geworden. Dasselbe gilt mit den entsprechenden Ersetzungen auch für die kleine Tochter.
 
 <!-- id: freud-13-02-0134 -->
-
-<a id="freud-13-02-0134"></a>
 
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
@@ -1684,8 +1400,6 @@ Es ist leicht, den Unterschied einer solchen Vateridentifizierung von einer Vate
 
 <!-- id: freud-13-02-0135 -->
 
-<a id="freud-13-02-0135"></a>
-
 <!-- gw-pages: 116,117 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 145 -->
@@ -1694,8 +1408,6 @@ Es ist leicht, den Unterschied einer solchen Vateridentifizierung von einer Vate
 Aus einem verwickelteren Zusammenhange lösen wir die Identifizierung bei einer neurotischen Symptombildung. Das kleine Mädchen, an das wir uns jetzt halten wollen, bekomme dasselbe Leidenssymptom wie seine Mutter, zum Beispiel denselben quälenden Husten. Das kann nun auf verschiedenen Wegen zugehen. Entweder ist die Identifizierung dieselbe aus dem Ödipuskomplex, die ein feindseliges Ersetzenwollen der Mutter bedeutet, und das Symptom drückt die Objektliebe zum Vater aus; es realisiert die Ersetzung der Mutter unter dem Einfluß des Schuldbewußtseins: Du hast die Mutter sein wollen, jetzt bist du’s wenigstens im Leiden. Das ist dann der komplette Mechanismus der hysterischen Symptombildung. Oder aber das Symptom ist dasselbe wie das der geliebten Person (so wie zum Beispiel Dora im „Bruchstück einer Hysterieanalyse“ den Husten des Vaters imitiert); dann können wir den Sachverhalt nur so beschreiben, die Identifizierung sei an Stelle der Objektwahl getreten, die Objektwahl sei zur Identifizierung regrediert. Wir haben gehört, daß die Identifizierung die früheste und ursprünglichste Form der Gefühlsbindung ist; unter den Verhältnissen der Symptombildung, also der Verdrängung, und der Herrschaft der Mechanismen des Unbewußten kommt es oft vor, daß die Objektwahl wieder zur Identifizierung wird, also das Ich die Eigenschaften des Objektes an sich nimmt. Bemerkenswert ist es, daß das Ich bei diesen Identifizierungen das eine Mal die ungeliebte, das andere Mal aber die geliebte Person kopiert. Es muß uns auch auffallen, daß beide Male die Identifizierung eine partielle, höchst beschränkte ist, nur einen einzigen Zug von der Objektperson entlehnt.
 
 <!-- id: freud-13-02-0136 -->
-
-<a id="freud-13-02-0136"></a>
 
 <!-- gw-pages: 117,118 -->
 <!-- gw-status: collated -->
@@ -1706,8 +1418,6 @@ Es ist ein dritter, besonders häufiger und bedeutsamer Fall der Symptombildung,
 
 <!-- id: freud-13-02-0137 -->
 
-<a id="freud-13-02-0137"></a>
-
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 147 -->
@@ -1716,8 +1426,6 @@ Es ist ein dritter, besonders häufiger und bedeutsamer Fall der Symptombildung,
 Das aus diesen drei Quellen Gelernte können wir dahin zusammenfassen, daß erstens die Identifizierung die ursprünglichste Form der Gefühlsbindung an ein Objekt ist, zweitens daß sie auf regressivem Wege zum Ersatz für eine libidinöse Objektbindung wird, gleichsam durch Introjektion des Objekts ins Ich, und daß sie drittens bei jeder neu wahrgenommenen Gemeinsamkeit mit einer Person, die nicht Objekt der Sexualtriebe ist, entstehen kann. Je bedeutsamer diese Gemeinsamkeit ist, desto erfolgreicher muß diese partielle Identifizierung werden können und so dem Anfang einer neuen Bindung entsprechen.
 
 <!-- id: freud-13-02-0138 -->
-
-<a id="freud-13-02-0138"></a>
 
 <!-- gw-pages: 118,119 -->
 <!-- gw-status: collated -->
@@ -1728,8 +1436,6 @@ Wir ahnen bereits, daß die gegenseitige Bindung der Massenindividuen von der Na
 
 <!-- id: freud-13-02-0139 -->
 
-<a id="freud-13-02-0139"></a>
-
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 149 -->
@@ -1739,8 +1445,6 @@ Die psychoanalytische Forschung, die gelegentlich auch schon die schwierigeren P
 
 <!-- id: freud-13-02-0140 -->
 
-<a id="freud-13-02-0140"></a>
-
 <!-- gw-pages: 119,120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 150 -->
@@ -1749,8 +1453,6 @@ Die psychoanalytische Forschung, die gelegentlich auch schon die schwierigeren P
 Die Genese der männlichen Homosexualität ist in einer großen Reihe von Fällen die folgende: Der junge Mann ist ungewöhnlich lange und intensiv im Sinne des Ödipuskomplexes an seine Mutter fixiert gewesen. Endlich kommt doch nach vollendeter Pubertät die Zeit, die Mutter gegen ein anderes Sexualobjekt zu vertauschen. Da geschieht eine plötzliche Wendung; der Jüngling verläßt nicht seine Mutter, sondern identifiziert sich mit ihr, er wandelt sich in sie um und sucht jetzt nach Objekten, die ihm sein Ich ersetzen können, die er so lieben und pflegen kann, wie er es von der Mutter erfahren hatte. Dies ist ein häufiger Vorgang, der beliebig oft bestätigt werden kann und natürlich ganz unabhängig von jeder Annahme ist, die man über die organische Triebkraft und die Motive jener plötzlichen Wandlung macht. Auffällig an dieser Identifizierung ist ihre Ausgiebigkeit, sie wandelt das Ich in einem höchst wichtigen Stück, im Sexualcharakter, nach dem Vorbild des bisherigen Objekts um. Dabei wird das Objekt selbst aufgegeben; ob durchaus oder nur in dem Sinne, daß es im Unbewußten erhalten bleibt, steht hier außer Diskussion. Die Identifizierung mit dem aufgegebenen oder verlorenen Objekt zum Ersatz desselben, die Introjektion dieses Objekts ins Ich, ist für uns allerdings keine Neuheit mehr. Ein solcher Vorgang läßt sich gelegentlich am kleinen Kind unmittelbar beobachten. Kürzlich wurde in der Internationalen Zeitschrift für Psychoanalyse eine solche Beobachtung veröffentlicht, daß ein Kind, das unglücklich über den Verlust eines Kätzchens war, frischweg erklärte, es sei jetzt selbst das Kätzchen, dementsprechend auf allen Vieren kroch, nicht am Tische essen wollte usw.[³¹](#freud-13-02-0308)
 
 <!-- id: freud-13-02-0308 -->
-
-<a id="freud-13-02-0308"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -1764,8 +1466,6 @@ Die Genese der männlichen Homosexualität ist in einer großen Reihe von Fälle
 
 <!-- id: freud-13-02-0141 -->
 
-<a id="freud-13-02-0141"></a>
-
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 152 -->
@@ -1774,8 +1474,6 @@ Die Genese der männlichen Homosexualität ist in einer großen Reihe von Fälle
 Ein anderes Beispiel von solcher Introjektion des Objekts hat uns die Analyse der Melancholie gegeben, welche Affektion ja den realen oder affektiven Verlust des geliebten Objekts unter ihre auffälligsten Veranlassungen zählt. Ein Hauptcharakter dieser Fälle ist die grausame Selbstherabsetzung des Ichs in Verbindung mit schonungsloser Selbstkritik und bitteren Selbstvorwürfen. Analysen haben ergeben, daß diese Einschätzung und diese Vorwürfe im Grunde dem Objekt gelten und die Rache des Ichs an diesem darstellen. Der Schatten des Objekts ist auf das Ich gefallen, sagte ich an anderer Stelle.[³²](#freud-13-02-0309) Die Introjektion des Objekts ist hier von unverkennbarer Deutlichkeit.
 
 <!-- id: freud-13-02-0309 -->
-
-<a id="freud-13-02-0309"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -1789,8 +1487,6 @@ Ein anderes Beispiel von solcher Introjektion des Objekts hat uns die Analyse de
 
 <!-- id: freud-13-02-0142 -->
 
-<a id="freud-13-02-0142"></a>
-
 <!-- gw-pages: 120,121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 154 -->
@@ -1799,8 +1495,6 @@ Ein anderes Beispiel von solcher Introjektion des Objekts hat uns die Analyse de
 Diese Melancholien zeigen uns aber noch etwas anderes, was für unsere späteren Betrachtungen wichtig werden kann. Sie zeigen uns das Ich geteilt, in zwei Stücke zerfällt, von denen das eine gegen das andere wütet. Dies andere Stück ist das durch Introjektion veränderte, das das verlorene Objekt einschließt. Aber auch das Stück, das sich so grausam betätigt, ist uns nicht unbekannt. Es schließt das Gewissen ein, eine kritische Instanz im Ich, die sich auch in normalen Zeiten dem Ich kritisch gegenübergestellt hat, nur niemals so unerbittlich und so ungerecht. Wir haben schon bei früheren Anlässen die Annahme machen müssen (Narzißmus, Trauer und Melancholie), daß sich in unserem Ich eine solche Instanz entwickelt, welche sich vom anderen Ich absondern und in Konflikte mit ihm geraten kann. Wir nannten sie das „Ichideal“ und schrieben ihr an Funktionen die Selbstbeobachtung, das moralische Gewissen, die Traumzensur und den Haupteinfluß bei der Verdrängung zu. Wir sagten, sie sei der Erbe des ursprünglichen Narzißmus, in dem das kindliche Ich sich selbst genügte. Allmählich nehme sie aus den Einflüssen der Umgebung die Anforderungen auf, die diese an das Ich stelle, denen das Ich nicht immer nachkommen könne, so daß der Mensch, wo er mit seinem Ich selbst nicht zufrieden sein kann, doch seine Befriedigung in dem aus dem Ich differenzierten Ichideal finden dürfe. Im Beobachtungswahn, stellten wir ferner fest, werde der Zerfall dieser Instanz offenkundig und dabei ihre Herkunft aus den Einflüssen der Autoritäten, voran der Eltern, aufgedeckt.[³³](#freud-13-02-0310) Wir haben aber nicht vergessen anzuführen, daß das Maß der Entfernung dieses Ichideals vom aktuellen Ich für das einzelne Individuum sehr variabel ist, und daß bei vielen diese Differenzierung innerhalb des Ichs nicht weiter reicht als beim Kinde.
 
 <!-- id: freud-13-02-0310 -->
-
-<a id="freud-13-02-0310"></a>
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
@@ -1814,8 +1508,6 @@ Diese Melancholien zeigen uns aber noch etwas anderes, was für unsere späteren
 
 <!-- id: freud-13-02-0143 -->
 
-<a id="freud-13-02-0143"></a>
-
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 156 -->
@@ -1824,8 +1516,6 @@ Diese Melancholien zeigen uns aber noch etwas anderes, was für unsere späteren
 Ehe wir aber diesen Stoff zum Verständnis der libidinösen Organisation einer Masse verwenden können, müssen wir einige andere Wechselbeziehungen zwischen Objekt und ich in Betracht ziehen.[³⁴](#freud-13-02-0311)
 
 <!-- id: freud-13-02-0311 -->
-
-<a id="freud-13-02-0311"></a>
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
@@ -1839,8 +1529,6 @@ Ehe wir aber diesen Stoff zum Verständnis der libidinösen Organisation einer M
 
 <!-- id: freud-13-02-0312 -->
 
-<a id="freud-13-02-0312"></a>
-
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 158 -->
@@ -1849,8 +1537,6 @@ Ehe wir aber diesen Stoff zum Verständnis der libidinösen Organisation einer M
 ## VIII
 
 <!-- id: freud-13-02-0313 -->
-
-<a id="freud-13-02-0313"></a>
 
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
@@ -1861,8 +1547,6 @@ Ehe wir aber diesen Stoff zum Verständnis der libidinösen Organisation einer M
 
 <!-- id: freud-13-02-0150 -->
 
-<a id="freud-13-02-0150"></a>
-
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 160 -->
@@ -1871,8 +1555,6 @@ Ehe wir aber diesen Stoff zum Verständnis der libidinösen Organisation einer M
 Der Sprachgebrauch bleibt selbst in seinen Launen irgend einer Wirklichkeit treu. So nennt er zwar sehr mannigfaltige Gefühlsbeziehungen „Liebe“, die auch wir theoretisch als Liebe zusammenfassen, zweifelt aber dann wieder, ob diese Liebe die eigentliche, richtige, wahre sei, und deutet so auf eine ganze Stufenleiter von Möglichkeiten innerhalb der Liebesphänomene hin. Es wird uns auch nicht schwer, dieselbe in der Beobachtung aufzufinden.
 
 <!-- id: freud-13-02-0151 -->
-
-<a id="freud-13-02-0151"></a>
 
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
@@ -1883,8 +1565,6 @@ In einer Reihe von Fällen ist die Verliebtheit nichts anderes als Objektbesetzu
 
 <!-- id: freud-13-02-0152 -->
 
-<a id="freud-13-02-0152"></a>
-
 <!-- gw-pages: 122,123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 162 -->
@@ -1893,8 +1573,6 @@ In einer Reihe von Fällen ist die Verliebtheit nichts anderes als Objektbesetzu
 Aus der sehr merkwürdigen Entwicklungsgeschichte des menschlichen Liebeslebens kommt ein zweites Moment hinzu. Das Kind hatte in der ersten, mit fünf Jahren meist schon abgeschlossenen Phase in einem Elternteil ein erstes Liebesobjekt gefunden, auf welches sich alle seine Befriedigung heischenden Sexualtriebe vereinigt hatten. Die dann eintretende Verdrängung erzwang den Verzicht auf die meisten dieser kindlichen Sexualziele und hinterließ eine tiefgreifende Modifikation des Verhältnisses zu den Eltern. Das Kind blieb fernerhin an die Eltern gebunden, aber mit Trieben, die man „zielgehemmte“ nennen muß. Die Gefühle, die es von nun an für diese geliebten Personen empfindet, werden als „zärtliche“ bezeichnet. Es ist bekannt, daß im Unbewußten die früheren „sinnlichen“ Strebungen mehr oder minder stark erhalten bleiben, so daß die ursprüngliche Vollströmung in gewissem Sinne weiterbesteht.[³⁵](#freud-13-02-0314)
 
 <!-- id: freud-13-02-0314 -->
-
-<a id="freud-13-02-0314"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
@@ -1908,8 +1586,6 @@ Aus der sehr merkwürdigen Entwicklungsgeschichte des menschlichen Liebeslebens 
 
 <!-- id: freud-13-02-0153 -->
 
-<a id="freud-13-02-0153"></a>
-
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 164 -->
@@ -1918,8 +1594,6 @@ Aus der sehr merkwürdigen Entwicklungsgeschichte des menschlichen Liebeslebens 
 Mit der Pubertät setzen bekanntlich neue, sehr intensive Strebungen nach den direkten Sexualzielen ein. In ungünstigen Fällen bleiben sie als sinnliche Strömung von den fortdauernden „zärtlichen“ Gefühlsrichtungen geschieden. Man hat dann das Bild vor sich, dessen beide Ansichten von gewissen Richtungen der Literatur so gerne idealisiert werden. Der Mann zeigt schwärmerische Neigungen zu hochgeachteten Frauen, die ihn aber zum Liebesverkehr nicht reizen, und ist nur potent gegen andere Frauen, die er nicht „liebt“, geringschätzt oder selbst verachtet.[³⁶](#freud-13-02-0315) Häufiger indes gelingt dem Heranwachsenden ein gewisses Maß von Synthese der unsinnlichen, himmlischen und der sinnlichen, irdischen Liebe, und ist sein Verhältnis zum Sexualobjekt durch das Zusammenwirken von ungehemmten mit zielgehemmten Trieben gekennzeichnet. Nach dem Beitrag der zielgehemmten Zärtlichkeitstriebe kann man die Höhe der Verliebtheit im Gegensatz zum bloß sinnlichen Begehren bemessen.
 
 <!-- id: freud-13-02-0315 -->
-
-<a id="freud-13-02-0315"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
@@ -1933,8 +1607,6 @@ Mit der Pubertät setzen bekanntlich neue, sehr intensive Strebungen nach den di
 
 <!-- id: freud-13-02-0154 -->
 
-<a id="freud-13-02-0154"></a>
-
 <!-- gw-pages: 123,124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 166 -->
@@ -1943,8 +1615,6 @@ Mit der Pubertät setzen bekanntlich neue, sehr intensive Strebungen nach den di
 Im Rahmen dieser Verliebtheit ist uns von Anfang an das Phänomen der Sexualüberschätzung aufgefallen, die Tatsache, daß das geliebte Objekt eine gewisse Freiheit von der Kritik genießt, daß alle seine Eigenschaften höher eingeschätzt werden als die ungeliebter Personen oder als zu einer Zeit, da es nicht geliebt wurde. Bei einigermaßen wirksamer Verdrängung oder Zurücksetzung der sinnlichen Strebungen kommt die Täuschung zustande, daß das Objekt seiner seelischen Vorzüge wegen auch sinnlich geliebt wird, während umgekehrt erst das sinnliche Wohlgefallen ihm diese Vorzüge verliehen haben mag.
 
 <!-- id: freud-13-02-0155 -->
-
-<a id="freud-13-02-0155"></a>
 
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
@@ -1955,8 +1625,6 @@ Das Bestreben, welches hier das Urteil fälscht, ist das der Idealisierung. Dami
 
 <!-- id: freud-13-02-0156 -->
 
-<a id="freud-13-02-0156"></a>
-
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 168 -->
@@ -1965,8 +1633,6 @@ Das Bestreben, welches hier das Urteil fälscht, ist das der Idealisierung. Dami
 Nehmen Sexualüberschätzung und Verliebtheit noch weiter zu, so wird die Deutung des Bildes immer unverkennbarer. Die auf direkte Sexualbefriedigung drängenden Strebungen können nun ganz zurückgedrängt werden, wie es zum Beispiel regelmäßig bei der schwärmerischen Liebe des Jünglings geschieht; das Ich wird immer anspruchsloser, bescheidener, das Objekt immer großartiger, wertvoller; es gelangt schließlich in den Besitz der gesamten Selbstliebe des Ichs, so daß dessen Selbstaufopferung zur natürlichen Konsequenz wird. Das Objekt hat das Ich sozusagen aufgezehrt. Züge von Demut, Einschränkung des Narzißmus, Selbstschädigung sind in jedem Falle von Verliebtheit vorhanden; im extremen Falle werden sie nur gesteigert und durch das Zurücktreten der sinnlichen Ansprüche bleiben sie allein herrschend.
 
 <!-- id: freud-13-02-0157 -->
-
-<a id="freud-13-02-0157"></a>
 
 <!-- gw-pages: 124,125 -->
 <!-- gw-status: collated -->
@@ -1977,8 +1643,6 @@ Dies ist besonders leicht bei unglücklicher, unerfüllbarer Liebe der Fall, da 
 
 <!-- id: freud-13-02-0158 -->
 
-<a id="freud-13-02-0158"></a>
-
 <!-- gw-pages: 125,126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 170 -->
@@ -1988,8 +1652,6 @@ Der Unterschied der Identifizierung von der Verliebtheit in ihren höchsten Ausb
 
 <!-- id: freud-13-02-0159 -->
 
-<a id="freud-13-02-0159"></a>
-
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 171 -->
@@ -1998,8 +1660,6 @@ Der Unterschied der Identifizierung von der Verliebtheit in ihren höchsten Ausb
 Von der Verliebtheit ist offenbar kein weiter Schritt zur Hypnose. Die Übereinstimmungen beider sind augenfällig. Dieselbe demütige Unterwerfung, Gefügigkeit, Kritiklosigkeit gegen den Hypnotiseur wie gegen das geliebte Objekt. Dieselbe Aufsaugung der eigenen Initiative; kein Zweifel, der Hypnotiseur ist an die Stelle des Ichideals getreten. Alle Verhältnisse sind in der Hypnose nur noch deutlicher und gesteigerter, so daß es zweckmäßiger wäre, die Verliebtheit durch die Hypnose zu erläutern als umgekehrt. Der Hypnotiseur ist das einzige Objekt, kein anderes wird neben ihm beachtet. Daß das Ich traumhaft erlebt, was er fordert und behauptet, mahnt uns daran, daß wir verabsäumt haben, unter den Funktionen des Ichideals auch die Ausübung der Realitätsprüfung zu erwähnen.[³⁷](#freud-13-02-0316) Kein Wunder, daß das Ich eine Wahrnehmung für real hält, wenn die sonst mit der Aufgabe der Realitätsprüfung betraute psychische Instanz sich für diese Realität einsetzt. Die völlige Abwesenheit von Strebungen mit ungehemmten Sexualzielen trägt zur extremen Reinheit der Erscheinungen weiteres bei. Die hypnotische Beziehung ist eine uneingeschränkte verliebte Hingabe bei Ausschluß sexueller Befriedigung, während eine solche bei der Verliebtheit doch nur zeitweilig zurückgeschoben ist und als spätere Zielmöglichkeit im Hintergrunde verbleibt.
 
 <!-- id: freud-13-02-0316 -->
-
-<a id="freud-13-02-0316"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
@@ -2013,8 +1673,6 @@ Von der Verliebtheit ist offenbar kein weiter Schritt zur Hypnose. Die Übereins
 
 <!-- id: freud-13-02-0160 -->
 
-<a id="freud-13-02-0160"></a>
-
 <!-- gw-pages: 126,127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 173 -->
@@ -2023,8 +1681,6 @@ Von der Verliebtheit ist offenbar kein weiter Schritt zur Hypnose. Die Übereins
 Anderseits können wir aber auch sagen, die hypnotische Beziehung sei — wenn dieser Ausdruck gestattet ist — eine Massenbildung zu zweien. Die Hypnose ist kein gutes Vergleichsobjekt mit der Massenbildung, weil sie vielmehr mit dieser identisch ist. Sie isoliert uns aus dem komplizierten Gefüge der Masse ein Element, das Verhalten des Massenindividuums zum Führer. Durch diese Einschränkung der Zahl scheidet sich die Hypnose von der Massenbildung, wie durch den Wegfall der direkt sexuellen Strebungen von der Verliebtheit. Sie hält insoferne die Mitte zwischen beiden.
 
 <!-- id: freud-13-02-0161 -->
-
-<a id="freud-13-02-0161"></a>
 
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
@@ -2035,8 +1691,6 @@ Es ist interessant zu sehen, daß gerade die zielgehemmten Sexualstrebungen so d
 
 <!-- id: freud-13-02-0162 -->
 
-<a id="freud-13-02-0162"></a>
-
 <!-- gw-pages: 127,128 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 175 -->
@@ -2045,8 +1699,6 @@ Es ist interessant zu sehen, daß gerade die zielgehemmten Sexualstrebungen so d
 Die Hypnose würde uns das Rätsel der libidinösen Konstitution einer Masse glatt lösen, wenn sie selbst nicht noch Züge enthielte, die sich der bisherigen rationellen Aufklärung — als Verliebtheit bei Ausschluß direkt sexueller Strebungen — entziehen. Es ist noch vieles an ihr als unverstanden, als mystisch anzuerkennen. Sie enthält einen Zusatz von Lähmung aus dem Verhältnis eines Übermächtigen zu einem Ohnmächtigen, Hilflosen, was etwa zur Schreckhypnose der Tiere überleitet. Die Art, wie sie erzeugt wird, ihre Beziehung zum Schlaf, sind nicht durchsichtig, und die rätselhafte Auswahl von Personen, die sich für sie eignen, während andere sie gänzlich ablehnen, weist auf ein noch unbekanntes Moment hin, welches in ihr verwirklicht wird, und das vielleicht erst die Reinheit der Libidoeinstellungen in ihr ermöglicht. Beachtenswert ist auch, daß häufig das moralische Gewissen der hypnotisierten Person sich selbst bei sonst voller suggestiver Gefügigkeit resistent zeigen kann. Aber das mag daher kommen, daß bei der Hypnose, wie sie zumeist geübt wird, ein Wissen erhalten geblieben sein kann, es handle sich nur um ein Spiel, eine unwahre Reproduktion einer anderen, weit lebenswichtigeren Situation.
 
 <!-- id: freud-13-02-0163 -->
-
-<a id="freud-13-02-0163"></a>
 
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
@@ -2062,8 +1714,6 @@ Schema · GW XIII, 128
 
 <!-- id: freud-13-02-0317 -->
 
-<a id="freud-13-02-0317"></a>
-
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 177 -->
@@ -2072,8 +1722,6 @@ Schema · GW XIII, 128
 ## IX
 
 <!-- id: freud-13-02-0318 -->
-
-<a id="freud-13-02-0318"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -2084,8 +1732,6 @@ Schema · GW XIII, 128
 
 <!-- id: freud-13-02-0168 -->
 
-<a id="freud-13-02-0168"></a>
-
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 179 -->
@@ -2094,8 +1740,6 @@ Schema · GW XIII, 128
 Wir werden uns nur kurze Zeit der Illusion freuen, durch diese Formel das Rätsel der Masse gelöst zu haben. Alsbald muß uns die Mahnung beunruhigen, daß wir ja im wesentlichen die Verweisung auf das Rätsel der Hypnose angenommen haben, an dem so vieles noch unerledigt ist. Und nun zeigt uns ein anderer Einwand den weiteren Weg.
 
 <!-- id: freud-13-02-0169 -->
-
-<a id="freud-13-02-0169"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -2106,8 +1750,6 @@ Wir dürfen uns sagen, die ausgiebigen affektiven Bindungen, die wir in der Mass
 
 <!-- id: freud-13-02-0170 -->
 
-<a id="freud-13-02-0170"></a>
-
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 181 -->
@@ -2117,8 +1759,6 @@ Wir erhalten so den Eindruck eines Zustandes, in dem die vereinzelte Gefühlsreg
 
 <!-- id: freud-13-02-0171 -->
 
-<a id="freud-13-02-0171"></a>
-
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 182 -->
@@ -2127,8 +1767,6 @@ Wir erhalten so den Eindruck eines Zustandes, in dem die vereinzelte Gefühlsreg
 Auf solche Weise zur Bescheidenheit gewiesen, werden wir geneigt sein, auf eine andere Stimme zu horchen, welche uns Erklärung auf einfacheren Grundlagen verspricht. Ich entnehme eine solche dem klugen Buch von W. Trotter über den Herdentrieb, an dem ich nur bedauere, daß es sich den durch den letzten großen Krieg entfesselten Antipathien nicht ganz entzogen hat.[³⁸](#freud-13-02-0319)
 
 <!-- id: freud-13-02-0319 -->
-
-<a id="freud-13-02-0319"></a>
 
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
@@ -2142,8 +1780,6 @@ Auf solche Weise zur Bescheidenheit gewiesen, werden wir geneigt sein, auf eine 
 
 <!-- id: freud-13-02-0172 -->
 
-<a id="freud-13-02-0172"></a>
-
 <!-- gw-pages: 130,131 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 184 -->
@@ -2152,8 +1788,6 @@ Auf solche Weise zur Bescheidenheit gewiesen, werden wir geneigt sein, auf eine 
 Trotter leitet die an der Masse beschriebenen seelischen Phänomene von einem Herdeninstinkt (gregariousness) ab, der dem Menschen wie anderen Tierarten angeboren zukommt. Diese Herdenhaftigkeit ist biologisch eine Analogie und gleichsam eine Fortführung der Vielzelligkeit, im Sinne der Libidotheorie eine weitere Äußerung der von der Libido ausgehenden Neigung aller gleichartigen Lebewesen, sich zu immer umfassenderen Einheiten zu vereinigen.[³⁹](#freud-13-02-0321) Der Einzelne fühlt sich unvollständig (incomplete), wenn er allein ist. Schon die Angst des kleinen Kindes sei eine Äußerung dieses Herdeninstinkts. Widerspruch gegen die Herde ist soviel wie Trennung von ihr und wird darum angstvoll vermieden. Die Herde lehnt aber alles Neue, Ungewohnte ab. Der Herdeninstinkt sei etwas Primäres, nicht weiter Zerlegbares (which cannot be split up).
 
 <!-- id: freud-13-02-0321 -->
-
-<a id="freud-13-02-0321"></a>
 
 <!-- gw-pages: 131 -->
 <!-- gw-status: collated -->
@@ -2167,8 +1801,6 @@ Trotter leitet die an der Masse beschriebenen seelischen Phänomene von einem He
 
 <!-- id: freud-13-02-0173 -->
 
-<a id="freud-13-02-0173"></a>
-
 <!-- gw-pages: 131 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 186 -->
@@ -2177,8 +1809,6 @@ Trotter leitet die an der Masse beschriebenen seelischen Phänomene von einem He
 Trotter gibt als die Reihe der von ihm als primär angenommenen Triebe (oder Instinkte): den Selbstbehauptungs-, Ernährungs-, Geschlechts- und Herdentrieb. Der letztere gerate oft in die Lage, sich den anderen gegenüberzustellen. Schuldbewußtsein und Pflichtgefühl seien die charakteristischen Besitztümer eines gregarious animal. Vom Herdeninstinkt läßt Trotter auch die verdrängenden Kräfte ausgehen, welche die Psychoanalyse im Ich aufgezeigt hat, und folgerichtig gleicherweise die Widerstände, auf welche der Arzt bei der psychoanalytischen Behandlung stößt. Die Sprache verdanke ihre Bedeutung ihrer Eignung zur gegenseitigen Verständigung in der Herde, auf ihr beruhe zum großen Teil die Identifizierung der Einzelnen miteinander.
 
 <!-- id: freud-13-02-0320 -->
-
-<a id="freud-13-02-0320"></a>
 
 <!-- gw-pages: 131,132 -->
 <!-- gw-status: collated -->
@@ -2189,8 +1819,6 @@ Wie Le Bon vorwiegend die charakteristischen flüchtigen Massenbildungen und Mc 
 
 <!-- id: freud-13-02-0174 -->
 
-<a id="freud-13-02-0174"></a>
-
 <!-- gw-pages: 132 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 188 -->
@@ -2200,8 +1828,6 @@ Aber gegen Trotters Darstellung läßt sich mit noch besserem Recht als gegen di
 
 <!-- id: freud-13-02-0175 -->
 
-<a id="freud-13-02-0175"></a>
-
 <!-- gw-pages: 132,133,134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 189 -->
@@ -2210,8 +1836,6 @@ Aber gegen Trotters Darstellung läßt sich mit noch besserem Recht als gegen di
 Es ist natürlich nicht leicht, die Ontogenese des Herdentriebes zu verfolgen. Die Angst des kleinen Kindes, wenn es allein gelassen wird, die Trotter bereits als Äußerung des Triebes in Anspruch nehmen will, legt doch eine andere Deutung näher. Sie gilt der Mutter, später anderen vertrauten Personen, und ist der Ausdruck einer unerfüllten Sehnsucht, mit der das Kind noch nichts anderes anzufangen weiß, als sie in Angst zu verwandeln.[⁴⁰](#freud-13-02-0322) Die Angst des einsamen kleinen Kindes wird auch nicht durch den Anblick eines beliebigen anderen „aus der Herde“ beschwichtigt, sondern im Gegenteil durch das Hinzukommen eines solchen „Fremden“ erst hervorgerufen. Dann merkt man beim Kinde lange nichts von einem Herdeninstinkt oder Massengefühl. Ein solches bildet sich zuerst in der mehrzähligen Kinderstube aus dem Verhältnis der Kinder zu den Eltern, und zwar als Reaktion auf den anfänglichen Neid, mit dem das ältere Kind das jüngere aufnimmt. Das ältere Kind möchte gewiß das nachkommende eifersüchtig verdrängen, von den Eltern fernhalten und es aller Anrechte berauben, aber angesichts der Tatsache, daß auch dieses Kind — wie alle späteren — in gleicher Weise von den Eltern geliebt wird, und infolge der Unmöglichkeit, seine feindselige Einstellung ohne eigenen Schaden festzuhalten, wird es zur Identifizierung mit den anderen Kindern gezwungen, und es bildet sich in der Kinderschar ein Massen- oder Gemeinschaftsgefühl, welches dann in der Schule seine weitere Entwicklung erfährt. Die erste Forderung dieser Reaktionsbildung ist die nach Gerechtigkeit, gleicher Behandlung für alle. Es ist bekannt, wie laut und unbestechlich sich dieser Anspruch in der Schule äußert. Wenn man schon selbst nicht der Bevorzugte sein kann, so soll doch wenigstens keiner von allen bevorzugt werden. Man könnte diese Umwandlung und Ersetzung der Eifersucht durch ein Massengefühl in Kinderstube und Schulzimmer für unwahrscheinlich halten, wenn man nicht den gleichen Vorgang später unter anderen Verhältnissen neuerlich beobachten würde. Man denke an die Schar von schwärmerisch verliebten Frauen und Mädchen, die den Sänger oder Pianisten nach seiner Produktion umdrängen. Gewiß läge es jeder von ihnen nahe, auf die andere eifersüchtig zu sein, allein angesichts ihrer Anzahl und der damit verbundenen Unmöglichkeit, das Ziel ihrer Verliebtheit zu erreichen, verzichten sie darauf, und anstatt sich gegenseitig die Haare auszuraufen, handeln sie wie eine einheitliche Masse, huldigen dem Gefeierten in gemeinsamen Aktionen und wären etwa froh, sich in seinen Lockenschmuck zu teilen. Sie haben sich, ursprünglich Rivalinnen, durch die gleiche Liebe zu dem nämlichen Objekt miteinander identifizieren können. Wenn eine Triebsituation, wie ja gewöhnlich, verschiedener Ausgänge fähig ist, so werden wir uns nicht verwundern, daß jener Ausgang zustande kommt, mit dem die Möglichkeit einer gewissen Befriedigung verbunden ist, während ein anderer, selbst ein näher liegender, unterbleibt, weil die realen Verhältnisse ihm die Erreichung dieses Zieles versagen.
 
 <!-- id: freud-13-02-0322 -->
-
-<a id="freud-13-02-0322"></a>
 
 <!-- gw-pages: 132 -->
 <!-- gw-status: collated -->
@@ -2225,8 +1849,6 @@ Es ist natürlich nicht leicht, die Ontogenese des Herdentriebes zu verfolgen. D
 
 <!-- id: freud-13-02-0176 -->
 
-<a id="freud-13-02-0176"></a>
-
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 191 -->
@@ -2235,8 +1857,6 @@ Es ist natürlich nicht leicht, die Ontogenese des Herdentriebes zu verfolgen. D
 Was man dann später in der Gesellschaft als Gemeingeist, esprit de corps usw. wirksam findet, verleugnet nicht seine Abkunft vom ursprünglichen Neid. Keiner soll sich hervortun wollen, jeder das gleiche sein und haben. Soziale Gerechtigkeit will bedeuten, daß man sich selbst vieles versagt, damit auch die anderen darauf verzichten müssen, oder was dasselbe ist, es nicht fordern können. Diese Gleichheitsforderung ist die Wurzel des sozialen Gewissens und des Pflichtgefühls. In unerwarteter Weise enthüllt sie sich in der Infektionsangst der Syphilitiker, die wir durch die Psychoanalyse verstehen gelernt haben. Die Angst dieser Armen entspricht ihrem heftigen Sträuben gegen den unbewußten Wunsch, ihre Infektion auf die anderen auszubreiten, denn warum sollten sie allein infiziert und von so vielem ausgeschlossen sein und die anderen nicht? Auch die schöne Anekdote vom Urteil Salomonis hat denselben Kern. Wenn der einen Frau das Kind gestorben ist, soll auch die andere kein lebendes haben. An diesem Wunsch wird die Verlustträgerin erkannt.
 
 <!-- id: freud-13-02-0177 -->
-
-<a id="freud-13-02-0177"></a>
 
 <!-- gw-pages: 134,135 -->
 <!-- gw-status: collated -->
@@ -2247,8 +1867,6 @@ Das soziale Gefühl ruht also auf der Umwendung eines erst feindseligen Gefühls
 
 <!-- id: freud-13-02-0323 -->
 
-<a id="freud-13-02-0323"></a>
-
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 193 -->
@@ -2257,8 +1875,6 @@ Das soziale Gefühl ruht also auf der Umwendung eines erst feindseligen Gefühls
 ## X
 
 <!-- id: freud-13-02-0180 -->
-
-<a id="freud-13-02-0180"></a>
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
@@ -2269,8 +1885,6 @@ Das soziale Gefühl ruht also auf der Umwendung eines erst feindseligen Gefühls
 
 <!-- id: freud-13-02-0181 -->
 
-<a id="freud-13-02-0181"></a>
-
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 195 -->
@@ -2279,8 +1893,6 @@ Das soziale Gefühl ruht also auf der Umwendung eines erst feindseligen Gefühls
 Im Jahre 1912 habe ich die Vermutung von Ch. Darwin aufgenommen, daß die Urform der menschlichen Gesellschaft die von einem starken Männchen unumschränkt beherrschte Horde war. Ich habe darzulegen versucht, daß die Schicksale dieser Horde unzerstörbare Spuren in der menschlichen Erbgeschichte hinterlassen haben, speziell, daß die Entwicklung des Totemismus, der die Anfänge von Religion, Sittlichkeit und sozialer Gliederung in sich faßt, mit der gewaltsamen Tötung des Oberhauptes und der Umwandlung der Vaterhorde in eine Brüdergemeinde zusammenhängt.[⁴¹](#freud-13-02-0324) Es ist dies zwar nur eine Hypothese wie so viele andere, mit denen die Prähistoriker das Dunkel der Urzeit aufzuhellen versuchen — eine „just so story“ nannte sie witzig ein nicht unliebenswürdiger englischer Kritiker — aber ich meine, es ist ehrenvoll für eine solche Hypothese, wenn sie sich geeignet zeigt, Zusammenhang und Verständnis auf immer neuen Gebieten zu schaffen.
 
 <!-- id: freud-13-02-0324 -->
-
-<a id="freud-13-02-0324"></a>
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
@@ -2294,8 +1906,6 @@ Im Jahre 1912 habe ich die Vermutung von Ch. Darwin aufgenommen, daß die Urform
 
 <!-- id: freud-13-02-0182 -->
 
-<a id="freud-13-02-0182"></a>
-
 <!-- gw-pages: 136,137 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 197 -->
@@ -2304,8 +1914,6 @@ Im Jahre 1912 habe ich die Vermutung von Ch. Darwin aufgenommen, daß die Urform
 Die menschlichen Massen zeigen uns wiederum das vertraute Bild des überstarken Einzelnen inmitten einer Schar von gleichen Genossen, das auch in unserer Vorstellung von der Urhorde enthalten ist. Die Psychologie dieser Masse, wie wir sie aus den oft erwähnten Beschreibungen kennen, — der Schwund der bewußten Einzelpersönlichkeit, die Orientierung von Gedanken und Gefühlen nach gleichen Richtungen, die Vorherrschaft der Affektivität und des unbewußten Seelischen, die Tendenz zur unverzüglichen Ausführung auftauchender Absichten, — das alles entspricht einem Zustand von Regression zu einer primitiven Seelentätigkeit, wie man sie gerade der Urhorde zuschreiben möchte.[⁴²](#freud-13-02-0325)
 
 <!-- id: freud-13-02-0325 -->
-
-<a id="freud-13-02-0325"></a>
 
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
@@ -2319,8 +1927,6 @@ Die menschlichen Massen zeigen uns wiederum das vertraute Bild des überstarken 
 
 <!-- id: freud-13-02-0183 -->
 
-<a id="freud-13-02-0183"></a>
-
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 199 -->
@@ -2329,8 +1935,6 @@ Die menschlichen Massen zeigen uns wiederum das vertraute Bild des überstarken 
 Die Masse erscheint uns so als ein Wiederaufleben der Urhorde. So wie der Urmensch in jedem Einzelnen virtuell erhalten ist, so kann sich aus einem beliebigen Menschenhaufen die Urhorde wieder herstellen; soweit die Massenbildung die Menschen habituell beherrscht, erkennen wir den Fortbestand der Urhorde in ihr. Wir müssen schließen, die Psychologie der Masse sei die älteste Menschenpsychologie; was wir unter Vernachlässigung aller Massenreste als Individualpsychologie isoliert haben, hat sich erst später, allmählich und sozusagen immer noch nur partiell aus der alten Massenpsychologie herausgehoben. Wir werden noch den Versuch wagen, den Ausgangspunkt dieser Entwicklung anzugeben.
 
 <!-- id: freud-13-02-0184 -->
-
-<a id="freud-13-02-0184"></a>
 
 <!-- gw-pages: 137,138 -->
 <!-- gw-status: collated -->
@@ -2341,8 +1945,6 @@ Eine nächste Überlegung zeigt uns, in welchem Punkt diese Behauptung einer Ber
 
 <!-- id: freud-13-02-0185 -->
 
-<a id="freud-13-02-0185"></a>
-
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 201 -->
@@ -2352,8 +1954,6 @@ Zu Eingang der Menschheitsgeschichte war er der Übermensch, den Nietzsche erst 
 
 <!-- id: freud-13-02-0186 -->
 
-<a id="freud-13-02-0186"></a>
-
 <!-- gw-pages: 138,139 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 202 -->
@@ -2362,8 +1962,6 @@ Zu Eingang der Menschheitsgeschichte war er der Übermensch, den Nietzsche erst 
 Der Urvater der Horde war noch nicht unsterblich, wie er es später durch Vergottung wurde. Wenn er starb, mußte er ersetzt werden; an seine Stelle trat wahrscheinlich ein jüngster Sohn, der bis dahin Massenindividuum gewesen war wie ein anderer. Es muß also eine Möglichkeit geben, die Psychologie der Masse in Individualpsychologie umzuwandeln, es muß eine Bedingung gefunden werden, unter der sich solche Umwandlung leicht vollzieht, ähnlich wie es den Bienen möglich ist, aus einer Larve im Bedarfsfalle eine Königin anstatt einer Arbeiterin zu ziehen. Man kann sich da nur dies eine vorstellen: Der Urvater hatte seine Söhne an der Befriedigung ihrer direkten sexuellen Strebungen verhindert; er zwang sie zur Abstinenz und infolgedessen zu den Gefühlsbindungen an ihn und aneinander, die aus den Strebungen mit gehemmtem Sexualziel hervorgehen konnten. Er zwang sie sozusagen in die Massenpsychologie. Seine sexuelle Eifersucht und Intoleranz sind in letzter Linie die Ursache der Massenpsychologie geworden.[⁴³](#freud-13-02-0326)
 
 <!-- id: freud-13-02-0326 -->
-
-<a id="freud-13-02-0326"></a>
 
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
@@ -2377,8 +1975,6 @@ Der Urvater der Horde war noch nicht unsterblich, wie er es später durch Vergot
 
 <!-- id: freud-13-02-0187 -->
 
-<a id="freud-13-02-0187"></a>
-
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 204 -->
@@ -2387,8 +1983,6 @@ Der Urvater der Horde war noch nicht unsterblich, wie er es später durch Vergot
 Für den, der sein Nachfolger wurde, war auch die Möglichkeit der sexuellen Befriedigung gegeben und damit der Austritt aus den Bedingungen der Massenpsychologie eröffnet. Die Fixierung der Libido an das Weib, die Möglichkeit der Befriedigung ohne Aufschub und Aufspeicherung machte der Bedeutung zielgehemmter Sexualstrebungen ein Ende und ließ den Narzißmus immer zur gleichen Höhe ansteigen. Auf diese Beziehung der Liebe zur Charakterbildung werden wir in einem Nachtrag zurückkommen.
 
 <!-- id: freud-13-02-0188 -->
-
-<a id="freud-13-02-0188"></a>
 
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
@@ -2399,8 +1993,6 @@ Heben wir noch als besonders lehrreich hervor, in welcher Beziehung zur Konstitu
 
 <!-- id: freud-13-02-0189 -->
 
-<a id="freud-13-02-0189"></a>
-
 <!-- gw-pages: 139,140 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 206 -->
@@ -2409,8 +2001,6 @@ Heben wir noch als besonders lehrreich hervor, in welcher Beziehung zur Konstitu
 Aber wir erwarten noch mehr von der Zurückführung der Masse auf die Urhorde. Sie soll uns auch das noch Unverstandene, Geheimnisvolle an der Massenbildung näher bringen, das sich hinter den Rätselworten Hypnose und Suggestion verbirgt. Und ich meine, sie kann es auch leisten. Erinnern wir uns daran, daß die Hypnose etwas direkt Unheimliches an sich hat; der Charakter des Unheimlichen deutet aber auf etwas der Verdrängung verfallenes Altes und Wohlvertrautes hin.[⁴⁴](#freud-13-02-0327) Denken wir daran, wie die Hypnose eingeleitet wird. Der Hypnotiseur behauptet im Besitz einer geheimnisvollen Macht zu sein, die dem Subjekt den eigenen Willen raubt, oder, was dasselbe ist, das Subjekt glaubt es von ihm. Diese geheimnisvolle Macht — populär noch oft als tierischer Magnetismus bezeichnet — muß dieselbe sein, welche den Primitiven als Quelle des Tabu gilt, dieselbe, die von Königen und Häuptlingen ausgeht und die es gefährlich macht, sich ihnen zu nähern (Mana). Im Besitz dieser Macht will nun der Hypnotiseur sein und wie bringt er sie zur Erscheinung? Indem er die Person auffordert, ihm in die Augen zu sehen; er hypnotisiert in typischer Weise durch seinen Blick. Gerade der Anblick des Häuptlings ist aber für den Primitiven gefährlich und unerträglich, wie später der der Gottheit für den Sterblichen. Noch Moses muß den Mittelsmann zwischen seinem Volke und Jehova machen, da das Volk den Anblick Gottes nicht ertrüge, und wenn er von der Gegenwart Gottes zurückkehrt, strahlt sein Antlitz, ein Teil des „Mana‘ ‘“ hat sich wie beim Mittler[⁴⁵](#freud-13-02-0328) der Primitiven auf ihn übertragen.
 
 <!-- id: freud-13-02-0327 -->
-
-<a id="freud-13-02-0327"></a>
 
 <!-- gw-pages: 140 -->
 <!-- gw-status: collated -->
@@ -2424,8 +2014,6 @@ Aber wir erwarten noch mehr von der Zurückführung der Masse auf die Urhorde. S
 
 <!-- id: freud-13-02-0328 -->
 
-<a id="freud-13-02-0328"></a>
-
 <!-- gw-pages: 140 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 208 -->
@@ -2438,8 +2026,6 @@ Aber wir erwarten noch mehr von der Zurückführung der Masse auf die Urhorde. S
 
 <!-- id: freud-13-02-0190 -->
 
-<a id="freud-13-02-0190"></a>
-
 <!-- gw-pages: 140,141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 209 -->
@@ -2448,8 +2034,6 @@ Aber wir erwarten noch mehr von der Zurückführung der Masse auf die Urhorde. S
 Man kann die Hypnose allerdings auch auf anderen Wegen hervorrufen, was irreführend ist und zu unzulänglichen physiologischen Theorien Anlaß gegeben hat, zum Beispiel durch das Fixieren eines glänzenden Gegenstandes oder durch das Horchen auf ein monotones Geräusch. In Wirklichkeit dienen diese Verfahren nur der Ablenkung und Fesselung der bewußten Aufmerksamkeit. Die Situation ist die nämliche, als ob der Hypnotiseur der Person gesagt hätte: Nun beschäftigen Sie sich ausschließlich mit meiner Person, die übrige Welt ist ganz uninteressant. Gewiß wäre es technisch unzweckmäßig, wenn der Hypnotiseur eine solche Rede hielte; das Subjekt würde durch sie aus seiner unbewußten Einstellung gerissen und zum bewußten Widerspruch aufgereizt werden. Aber während der Hypnotiseur es vermeidet, das bewußte Denken des Subjekts auf seine Absichten zu richten, und die Versuchsperson sich in eine Tätigkeit versenkt, bei der ihr die Welt uninteressant vorkommen muß, geschieht es, daß sie unbewußt wirklich ihre ganze Aufmerksamkeit auf den Hypnotiseur konzentriert, sich in die Einstellung des Rapports, der Übertragung, zum Hypnotiseur begibt. Die indirekten Methoden des Hypnotisierens haben also, ähnlich wie manche Techniken des Witzes, den Erfolg, gewisse Verteilungen der seelischen Energie, welche den Ablauf des unbewußten Vorgangs stören würden, hintanzuhalten, und sie führen schließlich zum gleichen Ziel wie die direkten Beeinflussungen durch Anstarren oder Streichen.[⁴⁶](#freud-13-02-0329)
 
 <!-- id: freud-13-02-0329 -->
-
-<a id="freud-13-02-0329"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
@@ -2463,8 +2047,6 @@ Man kann die Hypnose allerdings auch auf anderen Wegen hervorrufen, was irrefüh
 
 <!-- id: freud-13-02-0191 -->
 
-<a id="freud-13-02-0191"></a>
-
 <!-- gw-pages: 141,142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 211 -->
@@ -2473,8 +2055,6 @@ Man kann die Hypnose allerdings auch auf anderen Wegen hervorrufen, was irrefüh
 Ferenczi hat richtig herausgefunden, daß sich der Hypnotiseur mit dem Schlafgebot, welches oft zur Einleitung der Hypnose gegeben wird, an die Stelle der Eltern setzt. Er meinte zwei Arten der Hypnose unterscheiden zu sollen, eine schmeichlerisch begütigende, die er dem Muttervorbild, und eine drohende, die er dem Vater zuschrieb.[⁴⁷](#freud-13-02-0330) Nun bedeutet das Gebot zu schlafen in der Hypnose auch nichts anderes, als die Aufforderung, alles Interesse von der Welt abzuziehen und auf die Person des Hypnotiseurs zu konzentrieren; es wird auch vom Subjekt so verstanden, denn in dieser Abziehung des Interesses von der Außenwelt liegt die psychologische Charakteristik des Schlafes und auf ihr beruht die Verwandtschaft des Schlafes mit dem hypnotischen Zustand.
 
 <!-- id: freud-13-02-0330 -->
-
-<a id="freud-13-02-0330"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
@@ -2488,8 +2068,6 @@ Ferenczi hat richtig herausgefunden, daß sich der Hypnotiseur mit dem Schlafgeb
 
 <!-- id: freud-13-02-0192 -->
 
-<a id="freud-13-02-0192"></a>
-
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 213 -->
@@ -2499,8 +2077,6 @@ Durch seine Maßnahmen weckt also der Hypnotiseur beim Subjekt ein Stück von de
 
 <!-- id: freud-13-02-0193 -->
 
-<a id="freud-13-02-0193"></a>
-
 <!-- gw-pages: 142,143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 214 -->
@@ -2509,8 +2085,6 @@ Durch seine Maßnahmen weckt also der Hypnotiseur beim Subjekt ein Stück von de
 Der unheimliche, zwanghafte Charakter der Massenbildung, der sich in ihren Suggestionserscheinungen zeigt, kann also wohl mit Recht auf ihre Abkunft von der Urhorde zurückgeführt werden. Der Führer der Masse ist noch immer der gefürchtete Urvater, die Masse will immer noch von unbeschränkter Gewalt beherrscht werden, sie ist im höchsten Grade autoritätssüchtig, hat nach Le Bons Ausdruck den Durst nach Unterwerfung. Der Urvater ist das Massenideal, das an Stelle des Ichideals das Ich beherrscht. Die Hypnose hat ein gutes Anrecht auf die Bezeichnung: eine Masse zu zweit; für die Suggestion erübrigt die Definition einer Überzeugung, die nicht auf Wahrnehmung und Denkarbeit, sondern auf erotische Bindung gegründet ist.[⁴⁸](#freud-13-02-0331)
 
 <!-- id: freud-13-02-0331 -->
-
-<a id="freud-13-02-0331"></a>
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
@@ -2524,8 +2098,6 @@ Der unheimliche, zwanghafte Charakter der Massenbildung, der sich in ihren Sugge
 
 <!-- id: freud-13-02-0332 -->
 
-<a id="freud-13-02-0332"></a>
-
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 216 -->
@@ -2534,8 +2106,6 @@ Der unheimliche, zwanghafte Charakter der Massenbildung, der sich in ihren Sugge
 ## XI
 
 <!-- id: freud-13-02-0333 -->
-
-<a id="freud-13-02-0333"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -2546,8 +2116,6 @@ Der unheimliche, zwanghafte Charakter der Massenbildung, der sich in ihren Sugge
 
 <!-- id: freud-13-02-0202 -->
 
-<a id="freud-13-02-0202"></a>
-
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 218 -->
@@ -2556,8 +2124,6 @@ Der unheimliche, zwanghafte Charakter der Massenbildung, der sich in ihren Sugge
 Wenn man, eingedenk der einander ergänzenden Beschreibungen der Autoren über Massenpsychologie, das Leben der heutigen Einzelmenschen überblickt, mag man vor den Komplikationen, die sich hier zeigen, den Mut zu einer zusammenfassenden Darstellung verlieren. Jeder Einzelne ist ein Bestandteil von vielen Massen, durch Identifizierung vielseitig gebunden, und hat sein Ichideal nach den verschiedensten Vorbildern aufgebaut. Jeder Einzelne hat so Anteil an vielen Massenseelen, an der seiner Rasse, des Standes, der Glaubensgemeinschaft, der Staatlichkeit usw. und kann sich darüber hinaus zu einem Stückchen Selbständigkeit und Originalität erheben. Diese ständigen und dauerhaften Massenbildungen fallen in ihren gleichmäßig anhaltenden Wirkungen der Beobachtung weniger auf als die rasch gebildeten, vergänglichen Massen, nach denen Le Bon die glänzende psychologische Charakteristik der Massenseele entworfen hat, und in diesen lärmenden, ephemeren, den anderen gleichsam superponierten Massen begibt sich eben das Wunder, daß dasjenige, was wir eben als die individuelle Ausbildung anerkannt haben, spurlos, wenn auch nur zeitweilig, untergeht.
 
 <!-- id: freud-13-02-0203 -->
-
-<a id="freud-13-02-0203"></a>
 
 <!-- gw-pages: 144,145 -->
 <!-- gw-status: collated -->
@@ -2568,8 +2134,6 @@ Wir haben dies Wunder so verstanden, daß der Einzelne sein Ichideal aufgibt und
 
 <!-- id: freud-13-02-0204 -->
 
-<a id="freud-13-02-0204"></a>
-
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 220 -->
@@ -2578,8 +2142,6 @@ Wir haben dies Wunder so verstanden, daß der Einzelne sein Ichideal aufgibt und
 Wir erkennen, was wir zur Aufklärung der libidinösen Struktur einer Masse beitragen konnten, führt sich auf die Unterscheidung des Ichs vom Ichideal und auf die dadurch ermöglichte doppelte Art der Bindung — Identifizierung und Einsetzung des Objekts an die Stelle des Ichideals — zurück. Die Annahme einer solchen Stufe im Ich als erster Schritt einer Ichanalyse muß ihre Rechtfertigung allmählich auf den verschiedensten Gebieten der Psychologie erweisen. In meiner Schrift „Zur Einführung des Narzißmus“[⁴⁹](#freud-13-02-0334) habe ich zusammengetragen, was sich zunächst von pathologischem Material zur Stütze dieser Sonderung verwerten ließ. Aber man darf erwarten, daß sich ihre Bedeutung bei weiterer Vertiefung in die Psychologie der Psychosen als eine viel größere enthüllen wird. Denken wir daran, daß das Ich nun in die Beziehung eines Objekts zu dem aus ihm entwickelten Ichideal tritt, und daß möglicherweise alle Wechselwirkungen, die wir zwischen äußerem Objekt und Gesamt-Ich in der Neurosenlehre kennen gelernt haben, auf diesem neuen Schauplatz innerhalb des Ichs zur Wiederholung kommen.
 
 <!-- id: freud-13-02-0334 -->
-
-<a id="freud-13-02-0334"></a>
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
@@ -2593,8 +2155,6 @@ Wir erkennen, was wir zur Aufklärung der libidinösen Struktur einer Masse beit
 
 <!-- id: freud-13-02-0205 -->
 
-<a id="freud-13-02-0205"></a>
-
 <!-- gw-pages: 145,146 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 222 -->
@@ -2603,8 +2163,6 @@ Wir erkennen, was wir zur Aufklärung der libidinösen Struktur einer Masse beit
 Ich will hier nur einer der von diesem Standpunkt aus möglichen Folgerungen nachgehen und damit die Erörterung eines Problems fortsetzen, das ich an anderer Stelle ungelöst verlassen mußte.[⁵⁰](#freud-13-02-0335) Jede der seelischen Differenzierungen, die uns bekannt geworden sind, stellt eine neue Erschwerung der seelischen Funktion dar, steigert deren Labilität und kann der Ausgangspunkt eines Versagens der Funktion, einer Erkrankung werden. So haben wir mit dem Geborenwerden den Schritt vom absolut selbstgenügsamen Narzißmus zur Wahrnehmung einer veränderlichen Außenwelt und zum Beginn der Objektfindung gemacht, und damit ist verknüpft, daß wir den neuen Zustand nicht dauernd ertragen, daß wir ihn periodisch rückgängig machen und im Schlaf zum früheren Zustand der Reizlosigkeit und Objektvermeidung zurückkehren. Wir folgen dabei allerdings einem Wink der Außenwelt, die uns durch den periodischen Wechsel von Tag und Nacht zeitweilig den größten Anteil der auf uns wirkenden Reize entzieht. Keiner ähnlichen Einschränkung ist das zweite, für die Pathologie bedeutsamere Beispiel unterworfen. Im Laufe unserer Entwicklung haben wir eine Sonderung unseres seelischen Bestandes in ein kohärentes Ich und ein außerhalb dessen gelassenes, unbewußtes Verdrängtes vorgenommen, und wir wissen, daß die Stabilität dieser Neuerwerbung beständigen Erschütterungen ausgesetzt ist. Im Traum und in der Neurose pocht dieses Ausgeschlossene um Einlaß an den von Widerständen bewachten Pforten, und in wacher Gesundheit bedienen wir uns besonderer Kunstgriffe, um das Verdrängte mit Umgehung der Widerstände und unter Lustgewinn zeitweilig in unser Ich aufzunehmen. Witz und Humor, zum Teil auch das Komische überhaupt, dürfen in diesem Licht betrachtet werden. Jedem Kenner der Neurosenpsychologie werden ähnliche Beispiele von geringerer Tragweite einfallen, aber ich eile zu der beabsichtigten Anwendung.
 
 <!-- id: freud-13-02-0335 -->
-
-<a id="freud-13-02-0335"></a>
 
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
@@ -2618,8 +2176,6 @@ Ich will hier nur einer der von diesem Standpunkt aus möglichen Folgerungen nac
 
 <!-- id: freud-13-02-0206 -->
 
-<a id="freud-13-02-0206"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 224 -->
@@ -2628,8 +2184,6 @@ Ich will hier nur einer der von diesem Standpunkt aus möglichen Folgerungen nac
 .Es wäre gut denkbar, daß auch die Scheidung des Ichideals vom Ich nicht dauernd vertragen wird und sich zeitweilig zurückbilden muß. Bei allen Verzichten und Einschränkungen, die dem Ich auferlegt werden, ist der periodische Durchbruch der Verbote Regel, wie ja die Institution der Feste zeigt, die ursprünglich nichts anderes sind als vom Gesetz gebotene Exzesse und dieser Befreiung auch ihren heiteren Charakter verdanken.[⁵¹](#freud-13-02-0337) Die Saturnalien der Römer und unser heutiger Karneval treffen in diesem wesentlichen Zug mit den Festen der Primitiven zusammen, die in Ausschweifungen jeder Art mit Übertretung der sonst heiligsten Gebote auszugehen pflegen. Das Ichideal umfaßt aber die Summe aller Einschränkungen, denen das Ich sich fügen soll, und darum müßte die Einziehung des Ideals ein großartiges Fest für das Ich sein, das dann wieder einmal mit sich selbst zufrieden sein dürfte.[⁵²](#freud-13-02-0338)
 
 <!-- id: freud-13-02-0337 -->
-
-<a id="freud-13-02-0337"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -2643,8 +2197,6 @@ Ich will hier nur einer der von diesem Standpunkt aus möglichen Folgerungen nac
 
 <!-- id: freud-13-02-0338 -->
 
-<a id="freud-13-02-0338"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 226 -->
@@ -2657,8 +2209,6 @@ Ich will hier nur einer der von diesem Standpunkt aus möglichen Folgerungen nac
 
 <!-- id: freud-13-02-0336 -->
 
-<a id="freud-13-02-0336"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 227 -->
@@ -2667,8 +2217,6 @@ Ich will hier nur einer der von diesem Standpunkt aus möglichen Folgerungen nac
 Es kommt immer zu einer Empfindung von Triumph, wenn etwas im Ich mit dem Ichideal zusammenfällt. Als Ausdruck der Spannung zwischen Ich und Ideal kann auch das Schuldgefühl (und Minderwertigkeitsgefühl) verstanden werden.
 
 <!-- id: freud-13-02-0207 -->
-
-<a id="freud-13-02-0207"></a>
 
 <!-- gw-pages: 147,148 -->
 <!-- gw-status: collated -->
@@ -2679,8 +2227,6 @@ Es gibt bekanntlich Menschen, bei denen das Allgemeingefühl der Stimmung in per
 
 <!-- id: freud-13-02-0208 -->
 
-<a id="freud-13-02-0208"></a>
-
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 229 -->
@@ -2689,8 +2235,6 @@ Es gibt bekanntlich Menschen, bei denen das Allgemeingefühl der Stimmung in per
 Die Begründung dieser spontanen Stimmungsschwankungen ist also unbekannt; in den Mechanismus der Ablösung einer Melancholie durch eine Manie fehlt uns die Einsicht. Somit wären dies die Kranken, für welche unsere Vermutung Geltung haben könnte, daß ihr Ichideal zeitweilig ins Ich aufgelöst wird, nachdem es vorher besonders strenge regiert hat.
 
 <!-- id: freud-13-02-0209 -->
-
-<a id="freud-13-02-0209"></a>
 
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
@@ -2701,8 +2245,6 @@ Halten wir zur Vermeidung von Unklarheiten fest: Auf dem Boden unserer Ichanalys
 
 <!-- id: freud-13-02-0210 -->
 
-<a id="freud-13-02-0210"></a>
-
 <!-- gw-pages: 148,149 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 231 -->
@@ -2711,8 +2253,6 @@ Halten wir zur Vermeidung von Unklarheiten fest: Auf dem Boden unserer Ichanalys
 Der Umschlag in Manie ist kein notwendiger Zug im Krankheitsbild der melancholischen Depression. Es gibt einfache, einmalige und auch periodisch wiederholte Melancholien, welche niemals dieses Schicksal haben. Anderseits gibt es Melancholien, bei denen die Veranlassung offenbar eine ätiologische Rolle spielt. Es sind die nach dem Verlust eines geliebten Objekts, sei es durch den Tod desselben oder infolge von Umständen, die zum Rückzug der Libido vom Objekt genötigt haben. Eine solche psychogene Melancholie kann ebensowohl in Manie ausgehen und dieser Zyklus mehrmals wiederholt werden wie bei einer anscheinend spontanen. Die Verhältnisse sind also ziemlich undurchsichtig, zumal da bisher nur wenige Formen und Fälle von Melancholie der psychoanalytischen Untersuchung unterzogen worden sind.[⁵³](#freud-13-02-0339) Wir verstehen bis jetzt nur jene Fälle, in denen das Objekt aufgegeben wurde, weil es sich der Liebe unwürdig gezeigt hatte. Es wird dann durch Identifizierung im Ich wieder aufgerichtet und vom Ichideal streng gerichtet. Die Vorwürfe und Aggressionen gegen das Objekt kommen als melancholische Selbstvorwürfe zum Vorschein.[⁵⁴](#freud-13-02-0340)
 
 <!-- id: freud-13-02-0339 -->
-
-<a id="freud-13-02-0339"></a>
 
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
@@ -2726,8 +2266,6 @@ Der Umschlag in Manie ist kein notwendiger Zug im Krankheitsbild der melancholis
 
 <!-- id: freud-13-02-0340 -->
 
-<a id="freud-13-02-0340"></a>
-
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 233 -->
@@ -2740,8 +2278,6 @@ Der Umschlag in Manie ist kein notwendiger Zug im Krankheitsbild der melancholis
 
 <!-- id: freud-13-02-0211 -->
 
-<a id="freud-13-02-0211"></a>
-
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 234 -->
@@ -2750,8 +2286,6 @@ Der Umschlag in Manie ist kein notwendiger Zug im Krankheitsbild der melancholis
 Auch an eine solche Melancholie kann sich der Umschlag in Manie anschließen, so daß diese Möglichkeit einen von den übrigen Charakteren des Krankheitsbildes unabhängigen Zug darstellt.
 
 <!-- id: freud-13-02-0212 -->
-
-<a id="freud-13-02-0212"></a>
 
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
@@ -2762,8 +2296,6 @@ Ich sehe indes keine Schwierigkeit, das Moment der periodischen Auflehnung des I
 
 <!-- id: freud-13-02-0341 -->
 
-<a id="freud-13-02-0341"></a>
-
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 236 -->
@@ -2772,8 +2304,6 @@ Ich sehe indes keine Schwierigkeit, das Moment der periodischen Auflehnung des I
 ## XII
 
 <!-- id: freud-13-02-0342 -->
-
-<a id="freud-13-02-0342"></a>
 
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
@@ -2784,8 +2314,6 @@ Ich sehe indes keine Schwierigkeit, das Moment der periodischen Auflehnung des I
 
 <!-- id: freud-13-02-0219 -->
 
-<a id="freud-13-02-0219"></a>
-
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 238 -->
@@ -2794,8 +2322,6 @@ Ich sehe indes keine Schwierigkeit, das Moment der periodischen Auflehnung des I
 Im Laufe der Untersuchung, die jetzt zu einem vorläufigen Abschluß gekommen ist, haben sich uns verschiedene Nebenwege eröffnet, die wir zuerst vermieden haben, auf denen uns aber manche nahe Einsicht winkte. Einiges von dem so Zurückgestellten wollen wir nun nachholen.
 
 <!-- id: freud-13-02-0220 -->
-
-<a id="freud-13-02-0220"></a>
 
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
@@ -2806,8 +2332,6 @@ A) Die Unterscheidung von Ichidentifizierung und Ichidealersetzung durch das Obj
 
 <!-- id: freud-13-02-0221 -->
 
-<a id="freud-13-02-0221"></a>
-
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 240 -->
@@ -2816,8 +2340,6 @@ A) Die Unterscheidung von Ichidentifizierung und Ichidealersetzung durch das Obj
 Es ist evident, daß der Soldat seinen Vorgesetzten, also eigentlich den Armeeführer, zum Ideal nimmt, während er sich mit seinesgleichen identifiziert und aus dieser Ichgemeinsamkeit die Verpflichtungen der Kameradschaft zur gegenseitigen Hilfeleistung und Güterteilung ableitet. Aber er wird lächerlich, wenn er sich mit dem Feldherrn identifizieren will. Der Jäger in Wallensteins Lager verspottet darob den Wachtmeister:
 
 <!-- id: freud-13-02-0222 -->
-
-<a id="freud-13-02-0222"></a>
 
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
@@ -2828,8 +2350,6 @@ Wie er räuspert und wie er spuckt,
 
 <!-- id: freud-13-02-0223 -->
 
-<a id="freud-13-02-0223"></a>
-
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 242 -->
@@ -2838,8 +2358,6 @@ Wie er räuspert und wie er spuckt,
 Das habt ihr ihm glücklich abgeguckt!....
 
 <!-- id: freud-13-02-0224 -->
-
-<a id="freud-13-02-0224"></a>
 
 <!-- gw-pages: 150,151 -->
 <!-- gw-status: collated -->
@@ -2850,8 +2368,6 @@ Anders in der katholischen Kirche. Jeder Christ liebt Christus als sein Ideal un
 
 <!-- id: freud-13-02-0225 -->
 
-<a id="freud-13-02-0225"></a>
-
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 244 -->
@@ -2860,8 +2376,6 @@ Anders in der katholischen Kirche. Jeder Christ liebt Christus als sein Ideal un
 B) Wir sagten, es wäre möglich, die Stelle in der seelischen Entwicklung der Menschheit anzugeben, an der sich auch für den Einzelnen der Fortschritt von der Massen- zur Individualpsychologie vollzog.[⁵⁵](#freud-13-02-0343)
 
 <!-- id: freud-13-02-0343 -->
-
-<a id="freud-13-02-0343"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
@@ -2875,8 +2389,6 @@ B) Wir sagten, es wäre möglich, die Stelle in der seelischen Entwicklung der M
 
 <!-- id: freud-13-02-0226 -->
 
-<a id="freud-13-02-0226"></a>
-
 <!-- gw-pages: 151,152 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 246 -->
@@ -2885,8 +2397,6 @@ B) Wir sagten, es wäre möglich, die Stelle in der seelischen Entwicklung der M
 Dazu müssen wir wieder kurz auf den wissenschaftlichen Mythus vom Vater der Urhorde zurückgreifen. Er wurde später zum Weltschöpfer erhöht, mit Recht, denn er hatte alle die Söhne erzeugt, welche die erste Masse zusammensetzten. Er war das Ideal jedes einzelnen von ihnen, gleichzeitig gefürchtet und verehrt, was für später den Begriff des Tabu ergab. Diese Mehrheit faßte sich einmal zusammen, tötete und zerstückelte ihn. Keiner der Massensieger konnte sich an seine Stelle setzen, oder wenn es einer tat, erneuerten sich die Kämpfe, bis sie einsahen, daß sie alle auf die Erbschaft des Vaters verzichten mußten. Sie bildeten dann die totemistische Brüdergemeinschaft, alle mit gleichem Rechte und durch die Totemverbote gebunden, die das Andenken der Mordtat erhalten und sühnen sollten. Aber die Unzufriedenheit mit dem Erreichten blieb und wurde die Quelle neuer Entwicklungen. Allmählich näherten sich die zur Brudermasse Verbundenen einer Herstellung des alten Zustandes auf neuem Niveau, der Mann wurde wiederum Oberhaupt einer Familie und brach die Vorrechte der Frauenherrschaft, die sich in der vaterlosen Zeit festgesetzt hatte. Zur Entschädigung mag er damals die Muttergottheiten anerkannt haben, deren Priester kastriert wurden zur Sicherung der Mutter nach dem Beispiel, das der Vater der Urhorde gegeben hatte; doch war die neue Familie nur ein Schatten der alten, der Väter waren viele und jeder durch die Rechte des anderen beschränkt.
 
 <!-- id: freud-13-02-0227 -->
-
-<a id="freud-13-02-0227"></a>
 
 <!-- gw-pages: 152 -->
 <!-- gw-status: collated -->
@@ -2897,8 +2407,6 @@ Damals mag die sehnsüchtige Entbehrung einen Einzelnen bewogen haben, sich von 
 
 <!-- id: freud-13-02-0228 -->
 
-<a id="freud-13-02-0228"></a>
-
 <!-- gw-pages: 152,153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 248 -->
@@ -2908,8 +2416,6 @@ Der Heros will die Tat allein vollbracht haben, deren sich gewiß nur die Horde 
 
 <!-- id: freud-13-02-0229 -->
 
-<a id="freud-13-02-0229"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 249 -->
@@ -2918,8 +2424,6 @@ Der Heros will die Tat allein vollbracht haben, deren sich gewiß nur die Horde 
 Der Mythus ist also der Schritt, mit dem der Einzelne aus der Massenpsychologie austritt. Der erste Mythus war sicherlich der psychologische, der Heroenmythus; der erklärende Naturmythus muß weit später aufgekommen sein. Der Dichter, der diesen Schritt getan und sich so in der Phantasie von der Masse gelöst hatte, weiß nach einer weiteren Bemerkung von Rank doch in der Wirklichkeit die Rückkehr zu ihr zu finden. Denn er geht hin und erzählt dieser Masse die Taten seines Helden, die er erfunden. Dieser Held ist im Grunde kein anderer als er selbst. Er senkt sich somit zur Realität herab und hebt seine Hörer zur Phantasie empor. Die Hörer aber verstehen den Dichter, sie können sich auf Grund der nämlichen sehnsüchtigen Beziehung zum Urvater mit dem Heros identifizieren.[⁵⁶](#freud-13-02-0344)
 
 <!-- id: freud-13-02-0344 -->
-
-<a id="freud-13-02-0344"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
@@ -2933,8 +2437,6 @@ Der Mythus ist also der Schritt, mit dem der Einzelne aus der Massenpsychologie 
 
 <!-- id: freud-13-02-0230 -->
 
-<a id="freud-13-02-0230"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 251 -->
@@ -2943,8 +2445,6 @@ Der Mythus ist also der Schritt, mit dem der Einzelne aus der Massenpsychologie 
 Die Lüge des heroischen Mythus gipfelt in der Vergottung des Heros. Vielleicht war der vergottete Heros früher als der Vatergott, der Vorläufer der Wiederkehr des Urvaters als Gottheit. Die Götterreihe liefe dann chronologisch so: Muttergöttin— Heros—Vatergott. Aber erst mit der Erhöhung des nie vergessenen Urvaters erhielt die Gottheit die Züge, die wir noch heute an ihr kennen.[⁵⁷](#freud-13-02-0345)
 
 <!-- id: freud-13-02-0345 -->
-
-<a id="freud-13-02-0345"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
@@ -2958,8 +2458,6 @@ Die Lüge des heroischen Mythus gipfelt in der Vergottung des Heros. Vielleicht 
 
 <!-- id: freud-13-02-0231 -->
 
-<a id="freud-13-02-0231"></a>
-
 <!-- gw-pages: 154 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 253 -->
@@ -2968,8 +2466,6 @@ Die Lüge des heroischen Mythus gipfelt in der Vergottung des Heros. Vielleicht 
 C) Wir haben in dieser Abhandlung viel von direkten und von zielgehemmten Sexualtrieben gesprochen und dürfen hoffen, daß diese Unterscheidung nicht auf großen Widerstand stoßen wird. Doch wird eine eingehende Erörterung darüber nicht unwillkommen sein, selbst wenn sie nur wiederholt, was zum großen Teil bereits an früheren Stellen gesagt worden ist.
 
 <!-- id: freud-13-02-0232 -->
-
-<a id="freud-13-02-0232"></a>
 
 <!-- gw-pages: 154 -->
 <!-- gw-status: collated -->
@@ -2980,8 +2476,6 @@ Das erste, aber auch beste Beispiel zielgehemmter Sexualtriebe hat uns die Libid
 
 <!-- id: freud-13-02-0233 -->
 
-<a id="freud-13-02-0233"></a>
-
 <!-- gw-pages: 154,155 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 255 -->
@@ -2991,8 +2485,6 @@ Diese erste Liebesgestaltung des Kindes, die typisch dem Ödipuskomplex zugeordn
 
 <!-- id: freud-13-02-0234 -->
 
-<a id="freud-13-02-0234"></a>
-
 <!-- gw-pages: 155 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 256 -->
@@ -3001,8 +2493,6 @@ Diese erste Liebesgestaltung des Kindes, die typisch dem Ödipuskomplex zugeordn
 Der Psychologie, welche die Tiefe des Verdrängten nicht durchdringen will oder kann, stellen sich die zärtlichen Gefühlsbindungen jedenfalls als Ausdruck von Strebungen dar, die nicht nach dem Sexuellen zielen, wenngleich sie aus solchen, die danach gestrebt haben, hervorgegangen sind.[⁵⁸](#freud-13-02-0346)
 
 <!-- id: freud-13-02-0346 -->
-
-<a id="freud-13-02-0346"></a>
 
 <!-- gw-pages: 155 -->
 <!-- gw-status: collated -->
@@ -3016,8 +2506,6 @@ Der Psychologie, welche die Tiefe des Verdrängten nicht durchdringen will oder 
 
 <!-- id: freud-13-02-0235 -->
 
-<a id="freud-13-02-0235"></a>
-
 <!-- gw-pages: 155,156 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 258 -->
@@ -3026,8 +2514,6 @@ Der Psychologie, welche die Tiefe des Verdrängten nicht durchdringen will oder 
 Wir sind berechtigt zu sagen, sie sind von diesen sexuellen Zielen abgelenkt worden, wenngleich es seine Schwierigkeiten hat, in der Darstellung einer solchen Zielablenkung den Anforderungen der Metapsychologie zu entsprechen. Übrigens halten diese zielgehemmten Triebe immer noch einige der ursprünglichen Sexualziele fest; auch der zärtlich Anhängliche, auch der Freund, der Verehrer sucht die körperliche Nähe und den Anblick der nur mehr im „paulinischen“ Sinne geliebten Person. Wenn wir es wollen, können wir in dieser Zielablenkung einen Beginn von Sublimierung der Sexualtriebe anerkennen oder aber die Grenze für letztere noch ferner stecken. Die zielgehemmten Sexualtriebe haben vor den ungehemmten einen großen funktionellen Vorteil. Da sie einer eigentlich vollen Befriedigung nicht fähig sind, eignen sie sich besonders dazu, dauernde Bindungen zu schaffen, während die direkt sexuellen jedesmal durch die Befriedigung ihrer Energie verlustig werden und auf Erneuerung durch Wiederanhäufung der sexuellen Libido warten müssen, wobei inzwischen das Objekt gewechselt werden kann. Die gehemmten Triebe sind jedes Maßes von Vermengung mit den ungehemmten fähig, können sich in sie rückverwandeln, wie sie aus ihnen hervorgegangen sind. Es ist bekannt, wie leicht sich aus Gefühlsbeziehungen freundschaftlicher Art, auf Anerkennung und Bewunderung gegründet, erotische Wünsche entwickeln (das Molièresche: Embrassez-moi pour l’amour du Grec), zwischen Meister und Schülerin, Künstler und entzückter Zuhörerin, zumal bei Frauen. Ja, die Entstehung solcher zuerst absichtsloser Gefühlsbindungen gibt direkt einen viel begangenen Weg zur sexuellen Objektwahl. In der „Frömmigkeit des Grafen von Zinzendorf“ hat Pfister ein überdeutliches, gewiß nicht vereinzeltes Beispiel dafür aufgezeigt, wie nahe es liegt, daß auch intensive religiöse Bindung in brünstige sexuelle Erregung zurückschlägt. Anderseits ist auch die Umwandlung direkter, an sich kurzlebiger, sexueller Strebungen in dauernde, bloß zärtliche Bindung etwas sehr Gewöhnliches und die Konsolidierung einer aus verliebter Leidenschaft geschlossenen Ehe beruht zu einem großen Teil auf diesem Vorgang.
 
 <!-- id: freud-13-02-0236 -->
-
-<a id="freud-13-02-0236"></a>
 
 <!-- gw-pages: 156,157 -->
 <!-- gw-status: collated -->
@@ -3038,8 +2524,6 @@ Es wird uns natürlich nicht verwundern zu hören, daß die zielgehemmten Sexual
 
 <!-- id: freud-13-02-0237 -->
 
-<a id="freud-13-02-0237"></a>
-
 <!-- gw-pages: 157 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 260 -->
@@ -3048,8 +2532,6 @@ Es wird uns natürlich nicht verwundern zu hören, daß die zielgehemmten Sexual
 D) Wir sind bereits durch die beiden letzten Bemerkungen darauf vorbereitet zu finden, daß die direkten Sexualstrebungen der Massenbildung ungünstig sind. Es hat zwar auch in der Entwicklungsgeschichte der Familie Massenbeziehungen der sexuellen Liebe gegeben (die Gruppenehe), aber je bedeutungsvoller die Geschlechtsliebe für das Ich wurde, je mehr Verliebtheit sie entwickelte, desto eindringlicher forderte sie die Einschränkung auf zwei Personen — una cum uno —, die durch die Natur des Genitalzieles vorgezeichnet ist. Die polygamen Neigungen wurden darauf angewiesen, sich im Nacheinander des Objektwechsels zu befriedigen.
 
 <!-- id: freud-13-02-0238 -->
-
-<a id="freud-13-02-0238"></a>
 
 <!-- gw-pages: 157 -->
 <!-- gw-status: collated -->
@@ -3060,8 +2542,6 @@ Die beiden zum Zweck der Sexualbefriedigung aufeinander angewiesenen Personen de
 
 <!-- id: freud-13-02-0239 -->
 
-<a id="freud-13-02-0239"></a>
-
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 262 -->
@@ -3070,8 +2550,6 @@ Die beiden zum Zweck der Sexualbefriedigung aufeinander angewiesenen Personen de
 Es sind reichlich Anzeichen dafür vorhanden, daß die Verliebtheit erst spät in die Sexualbeziehungen zwischen Mann und Weib Eingang fand, so daß auch die Gegnerschaft zwischen Geschlechtsliebe und Massenbindung eine spät entwickelte ist. Nun kann es den Anschein haben, als ob diese Annahme unverträglich mit unserem Mythus von der Urfamilie wäre. Die Brüderschar soll doch durch die Liebe zu den Müttern und Schwestern zum Vatermord getrieben worden sein, und es ist schwer, sich diese Liebe anders denn als eine ungebrochene, primitive, das heißt als innige Vereinigung von zärtlicher und sinnlicher vorzustellen. Allein bei weiterer Überlegung löst sich dieser Einwand in eine Bestätigung auf. Eine der Reaktionen auf den Vatermord war doch die Einrichtung der totemistischen Exogamie, das Verbot jeder sexuellen Beziehung mit den von der Kindheit an zärtlich geliebten Frauen der Familie. Damit war der Keil zwischen die zärtlichen und sinnlichen Regungen des Mannes eingetrieben, der heute noch in seinem Liebesleben festsitzt.[⁵⁹](#freud-13-02-0347) Infolge dieser Exogamie mußten sich die sinnlichen Bedürfnisse der Männer mit fremden und ungeliebten Frauen begnügen.
 
 <!-- id: freud-13-02-0347 -->
-
-<a id="freud-13-02-0347"></a>
 
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
@@ -3085,8 +2563,6 @@ Es sind reichlich Anzeichen dafür vorhanden, daß die Verliebtheit erst spät i
 
 <!-- id: freud-13-02-0240 -->
 
-<a id="freud-13-02-0240"></a>
-
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 264 -->
@@ -3095,8 +2571,6 @@ Es sind reichlich Anzeichen dafür vorhanden, daß die Verliebtheit erst spät i
 In den großen, künstlichen Massen, Kirche und Heer, ist für das Weib als Sexualobjekt kein Platz. Die Liebesbeziehung zwischen Mann und Weib bleibt außerhalb dieser Organisationen. Auch wo sich Massen bilden, die aus Männern und Weibern gemischt sind, spielt der Geschlechtsunterschied keine Rolle. Es hat kaum einen Sinn zu fragen, ob die Libido, welche die Massen zusammenhält, homosexueller oder heterosexueller Natur ist, denn sie ist nicht nach den Geschlechtern differenziert und sieht insbesondere von den Zielen der Genitalorganisation der Libido völlig ab.
 
 <!-- id: freud-13-02-0241 -->
-
-<a id="freud-13-02-0241"></a>
 
 <!-- gw-pages: 158,159 -->
 <!-- gw-status: collated -->
@@ -3107,8 +2581,6 @@ Die direkten Sexualstrebungen erhalten auch für das sonst in der Masse aufgehen
 
 <!-- id: freud-13-02-0242 -->
 
-<a id="freud-13-02-0242"></a>
-
 <!-- gw-pages: 159,160 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 266 -->
@@ -3118,8 +2590,6 @@ Die psychoanalytische Untersuchung der Psychoneurosen hat uns gelehrt, daß dere
 
 <!-- id: freud-13-02-0243 -->
 
-<a id="freud-13-02-0243"></a>
-
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 267 -->
@@ -3128,8 +2598,6 @@ Die psychoanalytische Untersuchung der Psychoneurosen hat uns gelehrt, daß dere
 Sich selbst überlassen, ist der Neurotiker genötigt, sich die großen Massenbildungen, von denen er ausgeschlossen ist, durch seine Symptombildungen zu ersetzen. Er schafft sich seine eigene Phantasiewelt, seine Religion, sein Wahnsystem und wiederholt so die Institutionen der Menschheit in einer Verzerrung, welche deutlich den übermächtigen Beitrag der direkten Sexualstrebungen bezeugt.[⁶⁰](#freud-13-02-0348)
 
 <!-- id: freud-13-02-0348 -->
-
-<a id="freud-13-02-0348"></a>
 
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
@@ -3143,8 +2611,6 @@ Sich selbst überlassen, ist der Neurotiker genötigt, sich die großen Massenbi
 
 <!-- id: freud-13-02-0244 -->
 
-<a id="freud-13-02-0244"></a>
-
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 269 -->
@@ -3153,8 +2619,6 @@ Sich selbst überlassen, ist der Neurotiker genötigt, sich die großen Massenbi
 E) Fügen wir zum Schluß eine vergleichende Würdigung der Zustände, die uns beschäftigt haben, vom Standpunkt der Libidotheorie an, der Verliebtheit, Hypnose, Massenbildung und der Neurose.
 
 <!-- id: freud-13-02-0245 -->
-
-<a id="freud-13-02-0245"></a>
 
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
@@ -3165,8 +2629,6 @@ Die Verliebtheit beruht auf dem gleichzeitigen Vorhandensein von direkten und vo
 
 <!-- id: freud-13-02-0246 -->
 
-<a id="freud-13-02-0246"></a>
-
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 271 -->
@@ -3175,8 +2637,6 @@ Die Verliebtheit beruht auf dem gleichzeitigen Vorhandensein von direkten und vo
 Die Hypnose teilt mit der Verliebtheit die Einschränkung auf diese beiden Personen, aber sie beruht durchaus auf zielgehemmten Sexualstrebungen und setzt das Objekt an die Stelle des Ichideals.
 
 <!-- id: freud-13-02-0247 -->
-
-<a id="freud-13-02-0247"></a>
 
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
@@ -3187,8 +2647,6 @@ Die Masse vervielfältigt diesen Vorgang, sie stimmt mit der Hypnose in der Natu
 
 <!-- id: freud-13-02-0248 -->
 
-<a id="freud-13-02-0248"></a>
-
 <!-- gw-pages: 160,161 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 273 -->
@@ -3198,8 +2656,6 @@ Beide Zustände, Hypnose wie Massenbildung, sind Erbniederschläge aus der Phylo
 
 <!-- id: freud-13-02-0249 -->
 
-<a id="freud-13-02-0249"></a>
-
 <!-- gw-pages: 161 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 274 -->
@@ -3208,8 +2664,6 @@ Beide Zustände, Hypnose wie Massenbildung, sind Erbniederschläge aus der Phylo
 Die Neurose tritt aus dieser Reihe heraus. Auch sie beruht auf einer Eigentümlichkeit der menschlichen Libidoentwicklung, auf dem durch die Latenzzeit unterbrochenen, doppelten Ansatz der direkten Sexualfunktion.[⁶¹](#freud-13-02-0349) Insoferne teilt sie mit Hypnose und Massenbildung den Charakter einer Regression, welcher der Verliebtheit abgeht. Sie tritt überall dort auf, wo der Fortschritt von direkten zu zielgehemmten Sexualtrieben nicht voll geglückt ist, und entspricht einem Konflikt zwischen den ins Ich aufgenommenen Trieben, welche eine solche Entwicklung durchgemacht haben, und den Anteilen derselben Triebe, welche vom verdrängten Unbewußten her — ebenso wie andere völlig verdrängte Triebregungen — nach ihrer direkten Befriedigung streben. Sie ist inhaltlich ungemein reichhaltig, da sie alle möglichen Beziehungen zwischen Ich und Objekt umfaßt, sowohl die, in denen das Objekt beibehalten, als auch andere, in denen es aufgegeben oder im Ich selbst aufgerichtet ist, aber ebenso die Konfliktbeziehungen zwischen dem Ich und seinem Ichideal.
 
 <!-- id: freud-13-02-0349 -->
-
-<a id="freud-13-02-0349"></a>
 
 <!-- gw-pages: 161 -->
 <!-- gw-status: collated -->

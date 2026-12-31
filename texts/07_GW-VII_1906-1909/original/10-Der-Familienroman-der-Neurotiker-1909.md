@@ -14,8 +14,6 @@ GW VII, 225–231 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n2
 
 <!-- id: freud-07-10-0001 -->
 
-<a id="freud-07-10-0001"></a>
-
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VII, 225–231 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n2
 Die Ablösung des heranwachsenden Individuums von der Autorität der Eltern ist eine der notwendigsten, aber auch schmerzlichsten Leistungen der Entwicklung. Es ist durchaus notwendig, daß sie sich vollziehe, und man darf annehmen, jeder normal gewordene Mensch habe sie in einem gewissen Maß zustande gebracht. Ja, der Fortschritt der Gesellschaft beruht überhaupt auf dieser Gegensätzlichkeit der beiden Generationen. Anderseits gibt es eine Klasse von Neurotikern, in deren Zustand man die Bedingtheit erkennt, daß sie an dieser Aufgabe gescheitert sind.
 
 <!-- id: freud-07-10-0002 -->
-
-<a id="freud-07-10-0002"></a>
 
 <!-- gw-pages: 227,228 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Für das kleine Kind sind die Eltern zunächst die einzige Autorität und die Qu
 
 <!-- id: freud-07-10-0003 -->
 
-<a id="freud-07-10-0003"></a>
-
 <!-- gw-pages: 228,229 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Für das kleine Kind sind die Eltern zunächst die einzige Autorität und die Qu
 Selten bewußt erinnert, aber fast immer durch die Psychoanalyse nachzuweisen ist dann die weitere Entwicklungsstufe dieser beginnenden Entfremdung von den Eltern, die man mit dem Namen: Familienromane der Neurotiker bezeichnen kann. Es gehört nämlich durchaus zum Wesen der Neurose und auch jeder höheren Begabung eine ganz besondere Tätigkeit der Phantasie, die sich zunächst in den kindlichen Spielen offenbart und die nun, ungefähr von der Zeit der Vorpubertät angefangen, sich des Themas der Familienbeziehungen bemächtigt. Ein charakteristisches Beispiel dieser besonderen Phantasietätigkeit ist das bekannte Tagträumen,[¹](#freud-07-10-0008) das weit über die Pubertät hinaus fortgesetzt wird. Eine genaue Beobachtung dieser Tagträume lehrt, daß sie der Erfüllung von Wünschen, der Korrektur des Lebens dienen und vornehmlich zwei Ziele kennen: das erotische und das ehrgeizige (hinter dem aber meist auch das erotische steckt). Um die angegebene Zeit beschäftigt sich nun die Phantasie des Kindes mit der Aufgabe, die geringgeschätzten Eltern loszuwerden und durch in der Regel sozial höher stehende zu ersetzen. Dabei wird das zufällige Zusammentreffen mit wirklichen Erlebnissen (die Bekanntschaft des Schloßherrn oder Gutsbesitzers auf dem Lande, der Fürstlichkeit in der Stadt) ausgenützt. Solche zufällige Erlebnisse erwecken den Neid des Kindes, der dann den Ausdruck in einer Phantasie findet, welche beide Eltern durch vornehmere ersetzt. In der Technik der Ausführung solcher Phantasien, die natürlich um diese Zeit bewußt sind, kommt es auf die Geschicklichkeit und das Material an, das dem Kinde zur Verfügung steht. Auch handelt es sich darum, ob die Phantasien mit einem großen oder geringen Bemühen, die Wahrscheinlichkeit zu erreichen, ausgearbeitet sind. Dieses Stadium wird zu einer Zeit erreicht, wo dem Kinde die Kenntnis der sexuellen Bedingungen der Herkunft noch fehlt.
 
 <!-- id: freud-07-10-0008 -->
-
-<a id="freud-07-10-0008"></a>
 
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
@@ -61,8 +53,6 @@ Selten bewußt erinnert, aber fast immer durch die Psychoanalyse nachzuweisen is
 
 <!-- id: freud-07-10-0004 -->
 
-<a id="freud-07-10-0004"></a>
-
 <!-- gw-pages: 229,230 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -71,8 +61,6 @@ Selten bewußt erinnert, aber fast immer durch die Psychoanalyse nachzuweisen is
 Kommt dann die Kenntnis der verschiedenartigen sexuellen Beziehungen von Vater und Mutter dazu, begreift das Kind, daß pater semper incertus est, während die Mutter certissima ist, so erfährt der Familienroman eine eigentümliche Einschränkung: er begnügt sich nämlich damit, den Vater zu erhöhen, die Abkunft von der Mutter aber als etwas Unabänderliches nicht weiter in Zweifel zu ziehen. Dieses zweite (sexuelle) Stadium des Familienromans wird auch von einem zweiten Motiv getragen, das dem ersten (asexuellen) Stadium fehlte. Mit der Kenntnis der geschlechtlichen Vorgänge entsteht die Neigung, sich erotische Situationen und Beziehungen auszumalen, wozu als Triebkraft die Lust tritt, die Mutter, die Gegenstand der höchsten sexuellen Neugierde ist, in die Situation von geheimer Untreue und geheimen Liebesverhältnissen zu bringen. In dieser Weise werden jene ersten gleichsam asexuellen Phantasien auf die Höhe der jetzigen Erkenntnis gebracht.
 
 <!-- id: freud-07-10-0005 -->
-
-<a id="freud-07-10-0005"></a>
 
 <!-- gw-pages: 230 -->
 <!-- gw-status: collated -->
@@ -83,8 +71,6 @@ Kommt dann die Kenntnis der verschiedenartigen sexuellen Beziehungen von Vater u
 
 <!-- id: freud-07-10-0006 -->
 
-<a id="freud-07-10-0006"></a>
-
 <!-- gw-pages: 230 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -94,8 +80,6 @@ Ganz besonders sind es später geborene Kinder, die vor allem ihre Vordermänner
 
 <!-- id: freud-07-10-0007 -->
 
-<a id="freud-07-10-0007"></a>
-
 <!-- gw-pages: 230,231 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ Ganz besonders sind es später geborene Kinder, die vor allem ihre Vordermänner
 Wer sich von dieser Verderbtheit des kindlichen Gemütes mit Schaudern abwendete, ja selbst die Möglichkeit solcher Dinge bestreiten wollte, dem sei bemerkt, daß alle diese anscheinend so feindseligen Dichtungen eigentlich nicht so böse gemeint sind und unter leichter Verkleidung die erhalten gebliebene ursprüngliche Zärtlichkeit des Kindes für seine Eltern bewahren. Es ist nur scheinbare Treulosigkeit und Undankbarkeit; denn wenn man die häufigste dieser Romanphantasien, den Ersatz beider Eltern oder nur des Vaters durch großartigere Personen, im Detail durchgeht, so macht man die Entdeckung, daß diese neuen und vornehmen Eltern durchwegs mit Zügen ausgestattet sind, die von realen Erinnerungen an die wirklichen niederen Eltern herrühren, so daß das Kind den Vater eigentlich nicht beseitigt, sondern erhöht. Ja, das ganze Bestreben, den wirklichen Vater durch einen vornehmeren zu ersetzen, ist nur der Ausdruck der Sehnsucht des Kindes nach der verlorenen glücklichen Zeit, in der ihm sein Vater als der vornehmste und stärkste Mann, seine Mutter als die liebste und schönste Frau erschienen ist. Er wendet sich vom Vater, den er jetzt erkennt, zurück zu dem, an den er in früheren Kinderjahren geglaubt hat, und die Phantasie ist eigentlich nur der Ausdruck des Bedauerns, daß diese glückliche Zeit entschwunden ist. Die Überschätzung der frühesten Kindheitsjahre tritt also in diesen Phantasien wieder in ihr volles Recht. Ein interessanter Beitrag zu diesem Thema ergibt sich aus dem Studium der Träume. Die Traumdeutung lehrt nämlich, daß auch noch in späteren Jahren in Träumen vom Kaiser oder von der Kaiserin diese erlauchten Persönlichkeiten Vater und Mutter bedeuten.[²](#freud-07-10-0009) Die kindliche Überschätzung der Eltern ist also auch im Traum des normalen Erwachsenen erhalten.
 
 <!-- id: freud-07-10-0009 -->
-
-<a id="freud-07-10-0009"></a>
 
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->

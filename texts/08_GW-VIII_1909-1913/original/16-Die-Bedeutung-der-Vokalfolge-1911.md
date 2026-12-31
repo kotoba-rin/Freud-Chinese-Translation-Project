@@ -14,8 +14,6 @@ GW VIII, 347–348 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 <!-- id: freud-08-16-0001 -->
 
-<a id="freud-08-16-0001"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->

@@ -14,8 +14,6 @@ GW XIV, 397–418 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-14-0001 -->
 
-<a id="freud-14-14-0001"></a>
-
 <!-- gw-pages: 399 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 397–418 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 An der reichen Persönlichkeit Dostojewskis möchte man vier Fassaden unterscheiden: Den Dichter, den Neurotiker, den Ethiker und den Sünder. Wie soll man sich in der verwirrenden Komplikation zurechtfinden?
 
 <!-- id: freud-14-14-0002 -->
-
-<a id="freud-14-14-0002"></a>
 
 <!-- gw-pages: 399 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Am Dichter ist am wenigsten Zweifel, er hat seinen Platz nicht weit hinter Shake
 
 <!-- id: freud-14-14-0003 -->
 
-<a id="freud-14-14-0003"></a>
-
 <!-- gw-pages: 399,400 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ Am ehesten angreifbar ist der Ethiker in Dostojewski. Wenn man ihn als sittliche
 
 <!-- id: freud-14-14-0004 -->
 
-<a id="freud-14-14-0004"></a>
-
 <!-- gw-pages: 400,401 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -57,8 +49,6 @@ Am ehesten angreifbar ist der Ethiker in Dostojewski. Wenn man ihn als sittliche
 Dostojewski als Sünder oder Verbrecher zu betrachten ruft ein heftiges Sträuben hervor, das nicht in der philiströsen Einschätzung des Verbrechers begründet zu sein braucht. Man wird bald des wirklichen Motivs gewahr; für den Verbrecher sind zwei Züge wesentlich, die grenzenlose Eigensucht und die starke destruktive Tendenz; beiden gemeinsam und Voraussetzung für deren Äußerungen ist die Lieblosigkeit, der Mangel an affektiver Wertung der (menschlichen) Objekte. Man erinnert sich sofort an den Gegensatz hiezu bei Dostojewski, an seine große Liebesbedürftigkeit und seine enorme Liebesfähigkeit, die sich selbst in Erscheinungen der Übergüte äußert und ihn lieben und helfen läßt, wo er selbst das Recht zum Haß und zur Rache hatte, z. B. im Verhältnis zu seiner ersten Frau und ihrem Geliebten. Dann muß man fragen, woher überhaupt die Versuchung rührt, Dostojewski den Verbrechern zuzurechnen. Antwort: Es ist die Stoffwahl des Dichters, die gewalttätige, mörderische, eigensüchtige Charaktere vor allen anderen auszeichnet, was auf die Existenz solcher Neigungen in seinem Inneren hindeutet, ferner einiges Tatsächliche aus seinem Leben, wie seine Spielsucht, vielleicht der sexuelle Mißbrauch eines unreifen Mädchens (Geständnis).[¹](#freud-14-14-0025) Der Widerspruch löst sich durch die Einsicht, daß der sehr starke Destruktionstrieb Dostojewskis, der ihn leicht zum Verbrecher gemacht hätte, im Leben hauptsächlich gegen die eigene Person (nach innen anstatt nach außen) gerichtet ist und so als Masochismus und Schuldgefühl zum Ausdruck kommt. Seine Person behält immerhin genug sadistische Züge übrig, die sich in seiner Reizbarkeit, Quälsucht, Intoleranz, auch gegen geliebte Personen, äußern und noch in der Art, wie er als Autor seine Leser behandelt, zum Vorschein kommen, also in kleinen Dingen Sadist nach außen, in größeren Sadist nach innen, also Masochist, das heißt der weichste, gutmütigste, hilfsbereiteste Mensch.
 
 <!-- id: freud-14-14-0025 -->
-
-<a id="freud-14-14-0025"></a>
 
 <!-- gw-pages: 401 -->
 <!-- gw-status: collated -->
@@ -72,8 +62,6 @@ Dostojewski als Sünder oder Verbrecher zu betrachten ruft ein heftiges Sträube
 
 <!-- id: freud-14-14-0005 -->
 
-<a id="freud-14-14-0005"></a>
-
 <!-- gw-pages: 401,402 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Dostojewski als Sünder oder Verbrecher zu betrachten ruft ein heftiges Sträube
 Aus der Komplikation der Person Dostojewskis haben wir drei Faktoren herausgeholt, einen quantitativen und zwei qualitative: Die außerordentliche Höhe seiner Affektivität, die perverse Triebanlage, die ihn zum Sado-Masochisten oder zum Verbrecher veranlagen mußte, und die unanalysierbare, künstlerische Begabung. Dies Ensemble wäre sehr wohl ohne Neurose existenzfähig; es gibt ja nicht-neurotische Vollmasochisten. Nach dem Kräfteverhältnis zwischen den Triebansprüchen und den ihnen entgegenstehenden Hemmungen (plus der verfügbaren Sublimierungswege) wäre Dostojewski immer noch als ein sogenannter „triebhafter Charakter“ zu klassifizieren. Aber die Situation wird getrübt durch die Mitanwesenheit der Neurose, die, wie gesagt, nicht unter diesen Bedingungen unerläßlich wäre, aber doch um so eher zustande kommt, je reichhaltiger die vom Ich zu bewältigende Komplikation ist. Die Neurose ist doch nur ein Zeichen dafür, daß dem Ich eine solche Synthese nicht gelungen ist, daß es bei solchem Versuch seine Einheitlichkeit eingebüßt hat.
 
 <!-- id: freud-14-14-0006 -->
-
-<a id="freud-14-14-0006"></a>
 
 <!-- gw-pages: 402 -->
 <!-- gw-status: collated -->
@@ -94,8 +80,6 @@ Wodurch wird nun im strengen Sinne die Neurose erwiesen? Dostojewski nannte sich
 
 <!-- id: freud-14-14-0007 -->
 
-<a id="freud-14-14-0007"></a>
-
 <!-- gw-pages: 402,403,404 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ Wodurch wird nun im strengen Sinne die Neurose erwiesen? Dostojewski nannte sich
 Zunächst zum zweiten Punkt. Es ist überflüssig, die ganze Pathologie der Epilepsie hier zu wiederholen, die doch nichts Entscheidendes bringt, doch kann man sagen: Immer hebt sich noch als scheinbare klinische Einheit der alte Morbus sacer hervor, die unheimliche Krankheit mit ihren unberechenbaren, anscheinend nicht provozierten Krampfanfällen, der Charakterveränderung ins Reizbare und Aggressive und der progressiven Herabsetzung aller geistigen Leistungen. Aber an allen Enden zerflattert dies Bild ins Unbestimmte. Die Anfälle, die brutal auftreten, mit Zungenbiß und Harnentleerung, gehäuft zum lebensbedrohlichen Status epilepticus, der schwere Selbstbeschädigung herbeiführt, können sich doch ermäßigen zu kurzen Absenzen, zu bloßen rasch vorübergehenden Schwindelzuständen, können sich ersetzen durch kurze Zeiten, in denen der Kranke, wie unter der Herrschaft des Unbewußten, etwas ihm Fremdartiges tut. Sonst in unfaßbarer Weise rein körperlich bedingt, können sie doch ihre erste Entstehung einem rein seelischen Einfluß (Schreck) verdankt haben oder weiterhin auf seelische Erregungen reagieren. So charakteristisch die intellektuelle Herabsetzung für die übergroße Mehrzahl der Fälle sein mag, so ist doch wenigstens ein Fall bekannt, in dem das Leiden intellektuelle Höchstleistung nicht zu stören vermochte (Helmholtz). (Andere Fälle, von denen das gleiche behauptet wurde, sind unsicher oder unterliegen denselben Bedenken wie Dostojewski selbst.) Die Personen, die von der Epilepsie befallen sind, können den Eindruck von Stumpfheit, behinderter Entwicklung machen, wie doch das Leiden oft greifbarste Idiotie und größte Hirndefekte begleitet, wenn auch nicht als notwendiger Bestandteil des Krankheitsbildes; aber diese Anfälle finden sich mit allen ihren Variationen auch bei anderen Personen vor, die eine volle seelische Entwicklung und eher übergroße, meist ungenügend beherrschte Affektivität bekunden. Kein Wunder, daß man es unter diesen Umständen für unmöglich findet, die Einheit einer klinischen Affektion „Epilepsie“ festzuhalten. Was in der Gleichartigkeit der geäußerten Symptome zum Vorschein kommt, scheint eine funktionelle Auffassung zu fordern, als ob ein Mechanismus der abnormen Triebabfuhr organisch vorgebildet wäre, der unter ganz verschiedenen Verhältnissen in Anspruch genommen wird, sowohl bei Störungen der Gehirntätigkeit durch schwere gewebliche und toxische Erkrankung als auch bei unzulänglicher Beherrschung der seelischen Ökonomie, krisenhaftem Betrieb der in der Seele wirkenden Energie. Hinter dieser Zweiteilung ahnt man die Identität des zu Grunde liegenden Mechanismus der Triebabfuhr. Derselbe kann auch den Sexualvorgängen, die im Grunde toxisch verursacht sind, nicht ferne stehen; schon die ältesten Ärzte nannten den Koitus eine kleine Epilepsie, erkannten also im sexuellen Akt die Milderung und Adaptierung der epileptischen Reizabfuhr.
 
 <!-- id: freud-14-14-0008 -->
-
-<a id="freud-14-14-0008"></a>
 
 <!-- gw-pages: 404 -->
 <!-- gw-status: collated -->
@@ -116,8 +98,6 @@ Die „epileptische Reaktion“, wie man dies Gemeinsame nennen kann, stellt sic
 
 <!-- id: freud-14-14-0009 -->
 
-<a id="freud-14-14-0009"></a>
-
 <!-- gw-pages: 404,405 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -126,8 +106,6 @@ Die „epileptische Reaktion“, wie man dies Gemeinsame nennen kann, stellt sic
 Es ist überaus wahrscheinlich, daß Dostojewskis Epilepsie von der zweiten Art ist. Strenge erweisen kann man es nicht, man müßte denn imstande sein, das erste Auftreten und die späteren Schwankungen der Anfälle in den Zusammenhang seines seelischen Lebens einzureihen, und dafür weiß man zu wenig. Die Beschreibungen der Anfälle selbst lehren nichts, die Auskünfte über Beziehungen zwischen Anfällen und Erlebnissen sind mangelhaft und oft widersprechend. Am wahrscheinlichsten ist die Annahme, daß die Anfälle weit in Dostojewskis Kindheit zurückgehen, daß sie zuerst durch mildere Symptome vertreten waren und erst nach dem erschütternden Erlebnis im achtzehnten Jahr, nach der Ermordung des Vaters, die epileptische Form annahmen.[²](#freud-14-14-0026) Es wäre sehr passend, wenn sich bewahrheitete, daß sie während der Strafzeit in Sibirien völlig sistiert hätten, aber andere Angaben widersprechen dem.[³](#freud-14-14-0027) Die unverkennbare Beziehung zwischen der Vatertötung in den Brüdern Karamasoff und dem Schicksal von Dostojewskis Vater ist mehr als einem Biographen aufgefallen und hat sie zu einem Hinweis auf eine „gewisse moderne psychologische Richtung“ veranlaßt. Die psychoanalytische Betrachtung, denn diese ist gemeint, ist versucht, in diesem Ereignis das schwerste Trauma und in Dostojewskis Reaktion darauf den Angelpunkt seiner Neurose zu erkennen.
 
 <!-- id: freud-14-14-0026 -->
-
-<a id="freud-14-14-0026"></a>
 
 <!-- gw-pages: 404,405 -->
 <!-- gw-status: collated -->
@@ -141,8 +119,6 @@ Es ist überaus wahrscheinlich, daß Dostojewskis Epilepsie von der zweiten Art 
 
 <!-- id: freud-14-14-0027 -->
 
-<a id="freud-14-14-0027"></a>
-
 <!-- gw-pages: 405 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -155,8 +131,6 @@ Es ist überaus wahrscheinlich, daß Dostojewskis Epilepsie von der zweiten Art 
 
 <!-- id: freud-14-14-0010 -->
 
-<a id="freud-14-14-0010"></a>
-
 <!-- gw-pages: 405 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -165,8 +139,6 @@ Es ist überaus wahrscheinlich, daß Dostojewskis Epilepsie von der zweiten Art 
 Wenn ich es aber unternehme, diese Aufstellung psychoanalytisch zu begründen, muß ich befürchten, allen denen unverständlich zu bleiben, die mit den Ausdrucksweisen und Lehren der Psychoanalyse nicht vertraut sind.
 
 <!-- id: freud-14-14-0011 -->
-
-<a id="freud-14-14-0011"></a>
 
 <!-- gw-pages: 405,406 -->
 <!-- gw-status: collated -->
@@ -177,8 +149,6 @@ Wir haben einen gesicherten Ausgangspunkt. Wir kennen den Sinn der ersten Anfäl
 
 <!-- id: freud-14-14-0012 -->
 
-<a id="freud-14-14-0012"></a>
-
 <!-- gw-pages: 406 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -188,8 +158,6 @@ Wir kennen den Sinn und die Absicht solcher Todesanfälle. Sie bedeuten eine Ide
 
 <!-- id: freud-14-14-0013 -->
 
-<a id="freud-14-14-0013"></a>
-
 <!-- gw-pages: 406,407 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -198,8 +166,6 @@ Wir kennen den Sinn und die Absicht solcher Todesanfälle. Sie bedeuten eine Ide
 Der Vatermord ist nach bekannter Auffassung das Haupt- und Urverbrechen der Menschheit wie des Einzelnen.[⁴](#freud-14-14-0028) Er ist jedenfalls die Hauptquelle des Schuldgefühls, wir wissen nicht, ob die einzige; die Untersuchungen konnten den seelischen Ursprung von Schuld und Sühnebedürfnis noch nicht sicherstellen. Er braucht aber nicht die einzige zu sein. Die psychologische Situation ist kompliziert und bedarf einer Erläuterung. Das Verhältnis des Knaben zum Vater ist ein, wie wir sagen, ambivalentes. Außer dem Haß, der den Vater als Rivalen beseitigen möchte, ist regelmäßig ein Maß von Zärtlichkeit für ihn vorhanden. Beide Einstellungen treten zur Vateridentifizierung zusammen, man möchte an Stelle des Vaters sein, weil man ihn bewundert, so sein möchte wie er und weil man ihn wegschaffen will. Diese ganze Entwicklung stößt nun auf ein mächtiges Hindernis. In einem gewissen Moment lernt das Kind verstehen, daß der Versuch, den Vater als Rivalen zu beseitigen, von ihm durch die Kastration gestraft werden würde. Aus Kastrationsangst, also im Interesse der Bewahrung seiner Männlichkeit, gibt es also den Wunsch nach dem Besitz der Mutter und der Beseitigung des Vaters auf. Soweit er im Unbewußten erhalten bleibt, bildet er die Grundlage des Schuldgefühls. Wir glauben hierin normale Vorgänge beschrieben zu haben, das normale Schicksal des sogenannten Ödipuskomplexes; eine wichtige Ergänzung haben wir allerdings noch nachzutragen.
 
 <!-- id: freud-14-14-0028 -->
-
-<a id="freud-14-14-0028"></a>
 
 <!-- gw-pages: 406 -->
 <!-- gw-status: collated -->
@@ -213,8 +179,6 @@ Der Vatermord ist nach bekannter Auffassung das Haupt- und Urverbrechen der Mens
 
 <!-- id: freud-14-14-0014 -->
 
-<a id="freud-14-14-0014"></a>
-
 <!-- gw-pages: 407 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -223,8 +187,6 @@ Der Vatermord ist nach bekannter Auffassung das Haupt- und Urverbrechen der Mens
 Eine weitere Komplikation stellt sich her, wenn beim Kinde jener konstitutionelle Faktor, den wir die Bisexualität heißen, stärker ausgebildet ist. Dann wird unter der Bedrohung der Männlichkeit durch die Kastration die Neigung gekräftigt, nach der Richtung der Weiblichkeit auszuweichen, sich vielmehr an die Stelle der Mutter zu setzen und ihre Rolle als Liebesobjekt beim Vater zu übernehmen. Allein die Kastrationsangst macht auch diese Lösung unmöglich. Man versteht, daß man auch die Kastration auf sich nehmen muß, wenn man vom Vater wie ein Weib geliebt werden will. So verfallen beide Regungen, Vaterhaß wie Vaterverliebtheit, der Verdrängung. Ein gewisser psychologischer Unterschied besteht darin, daß der Vaterhaß aufgegeben wird infolge der Angst vor einer äußeren Gefahr (der Kastration); die Vaterverliebtheit aber wird als innere Triebgefahr behandelt, die doch im Grunde wieder auf die nämliche äußere Gefahr zurückgeht.
 
 <!-- id: freud-14-14-0015 -->
-
-<a id="freud-14-14-0015"></a>
 
 <!-- gw-pages: 407,408 -->
 <!-- gw-status: collated -->
@@ -235,8 +197,6 @@ Was den Vaterhaß unannehmbar macht, ist die Angst vor dem Vater; die Kastration
 
 <!-- id: freud-14-14-0016 -->
 
-<a id="freud-14-14-0016"></a>
-
 <!-- gw-pages: 408 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -245,8 +205,6 @@ Was den Vaterhaß unannehmbar macht, ist die Angst vor dem Vater; die Kastration
 Ich bedaure es, kann es aber nicht ändern, wenn diese Ausführungen über die Haß- und Liebeseinstellungen zum Vater und deren Wandlungen unter dem Einfluß der Kastrationsdrohung dem der Psychoanalyse unkundigen Leser unschmackhaft und unglaubwürdig erscheinen. Ich würde selbst erwarten, daß gerade der Kastrationskomplex der allgemeinsten Ablehnung sicher ist. Aber ich kann nur beteuern, daß die psychoanalytische Erfahrung gerade diese Verhältnisse über jeden Zweifel hinaushebt und uns in ihnen den Schlüssel zu jeder Neurose erkennen heißt. Den müssen wir also auch an der sogenannten Epilepsie unseres Dichters versuchen. So fremd sind aber unserem Bewußtsein die Dinge, von denen unser unbewußtes Seelenleben beherrscht wird. Mit dem bisher Mitgeteilten sind die Folgen der Verdrängung des Vaterhasses im Ödipuskomplex nicht erschöpft. Es kommt als neu hinzu, daß die Vateridentifizierung sich am Ende doch einen dauernden Platz im Ich erzwingt. Sie wird ins Ich aufgenommen, stellt sich aber darin als eine besondere Instanz dem anderen Inhalt des Ichs entgegen. Wir heißen sie dann das Über-Ich und schreiben ihr, der Erbin des Elterneinflusses, die wichtigsten Funktionen zu.
 
 <!-- id: freud-14-14-0017 -->
-
-<a id="freud-14-14-0017"></a>
 
 <!-- gw-pages: 408,409 -->
 <!-- gw-status: collated -->
@@ -257,8 +215,6 @@ War der Vater hart, gewalttätig, grausam, so nimmt das Über-Ich diese Eigensch
 
 <!-- id: freud-14-14-0018 -->
 
-<a id="freud-14-14-0018"></a>
-
 <!-- gw-pages: 409,410 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -267,8 +223,6 @@ War der Vater hart, gewalttätig, grausam, so nimmt das Über-Ich diese Eigensch
 Die normalen Vorgänge bei der Gewissensbildung müssen so ähnlich sein, wie die hier dargestellten abnormen. Es ist uns noch nicht gelungen, die Abgrenzung beider herzustellen. Man bemerkt, daß hier der größte Anteil am Ausgang der passiven Komponente der verdrängten Weiblichkeit zugeschrieben wird. Außerdem muß als akzidenteller Faktor bedeutsam werden, ob der in jedem Fall gefürchtete Vater auch in der Realität besonders gewalttätig ist. Dies trifft für Dostojewski zu, und die Tatsache seines außerordentlichen Schuldgefühls wie seiner masochistischen Lebensführung werden wir auf eine besonders starke feminine Komponente zurückführen. So ist die Formel für Dostojewski: ein besonders stark bisexuell Veranlagter, der sich mit besonderer Intensität gegen die Abhängigkeit von einem besonders harten Vater wehren kann. Diesen Charakter der Bisexualität fügen wir zu den früher erkannten Komponenten seines Wesens hinzu. Das frühzeitige Symptom der „Todesanfälle“ läßt sich also verstehen als eine vom Über-Ich strafweise zugelassene Vateridentifizierung des Ichs. Du hast den Vater töten wollen, um selbst der Vater zu sein. Nun bist du der Vater, aber der tote Vater; der gewöhnliche Mechanismus hysterischer Symptome. Und dabei: jetzt tötet dich der Vater. Für das Ich ist das Todessymptom Phantasiebefriedigung des männlichen Wunsches und gleichzeitig masochistische Befriedigung; für das Über-Ich Strafbefriedigung, also sadistische Befriedigung. Beide, Ich und Über-Ich, spielen die Vaterrolle weiter. — Im ganzen hat sich die Relation zwischen Person und Vaterobjekt bei Erhaltung ihres Inhalts in eine Relation zwischen Ich und Über-Ich gewandelt, eine Neuinszenierung auf einer zweiten Bühne. Solche infantile Reaktionen aus dem Ödipuskomplex mögen erlöschen, wenn die Realität ihnen keine weitere Nahrung zuführt. Aber der Charakter des Vaters bleibt derselbe, nein, er verschlechtert sich mit den Jahren und so bleibt auch der Vaterhaß Dostojewskis erhalten, sein Todeswunsch gegen diesen bösen Vater. Nun ist es gefährlich, wenn die Realität solche verdrängte Wünsche erfüllt. Die Phantasie ist Realität geworden, alle Abwehrmaßregeln werden nun verstärkt. Nun nehmen Dostojewskis Anfälle epileptischen Charakter an, sie bedeuten gewiß noch immer die strafweise Vateridentifizierung, sind aber fürchterlich geworden wie der schreckliche Tod des Vaters selbst. Welchen, insbesondere sexuellen, Inhalt sie dazu noch aufgenommen haben, entzieht sich dem Erraten.
 
 <!-- id: freud-14-14-0019 -->
-
-<a id="freud-14-14-0019"></a>
 
 <!-- gw-pages: 410 -->
 <!-- gw-status: collated -->
@@ -279,8 +233,6 @@ Eines ist merkwürdig: in der Aura des Anfalles wird ein Moment der höchsten Se
 
 <!-- id: freud-14-14-0020 -->
 
-<a id="freud-14-14-0020"></a>
-
 <!-- gw-pages: 410,411,412 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -289,8 +241,6 @@ Eines ist merkwürdig: in der Aura des Anfalles wird ein Moment der höchsten Se
 Wer den komplizierten Bedeutungswandel hysterischer Symptome kennt, wird verstehen, daß hier kein Versuch unternommen wird, den Sinn der Anfälle Dostojewskis über diesen Anfang hinaus zu ergründen.[⁵](#freud-14-14-0029) Genug, daß man annehmen darf, ihr ursprünglicher Sinn sei hinter allen späteren Überlagerungen unverändert geblieben. Man darf sagen, Dostojewski ist niemals von der Gewissensbelastung durch die Absicht des Vatermordes frei geworden. Sie hat auch sein Verhalten zu den zwei anderen Gebieten bestimmt, auf denen die Vaterrelation maßgebend ist, zur staatlichen Autorität und zum Gottesglauben. Auf ersterem landete er bei der vollen Unterwerfung unter Väterchen Zar, der in der Wirklichkeit die Komödie der Tötung mit ihm einmal aufgeführt hatte, welche ihm sein Anfall so oft vorzuspielen pflegte. Die Buße gewann hier die Oberhand. Auf religiösem Gebiet blieb ihm mehr Freiheit, nach anscheinend guten Berichten soll er bis zum letzten Augenblick seines Lebens zwischen Gläubigkeit und Atheismus geschwankt haben. Sein großer Intellekt machte es ihm unmöglich, irgendeine der Denkschwierigkeiten, zu denen die Gläubigkeit führt, zu übersehen. In individueller Wiederholung einer welthistorischen Entwicklung hoffte er im Christusideal einen Ausweg und eine Schuldbefreiung zu finden, seine Leiden selbst als Anspruch auf eine Christusrolle zu verwenden. Wenn er es im ganzen nicht zur Freiheit brachte und Reaktionär wurde, so kam es daher, daß die allgemein menschliche Sohnesschuld, auf der sich das religiöse Gefühl aufbaut, bei ihm eine überindividuelle Stärke erreicht hatte und selbst seiner großen Intelligenz unüberwindlich blieb. Wir setzen uns hier dem Vorwurf aus, daß wir die Unparteilichkeit der Analyse aufgeben und Dostojewski Wertungen unterziehen, die nur vom Parteistandpunkt einer gewissen Weltanschauung berechtigt sind. Ein Konservativer würde die Partei des Großinquisitors nehmen und anders über Dostojewski urteilen. Der Vorwurf ist berechtigt, zu seiner Milderung kann man nur sagen, daß die Entscheidung Dostojewskis durch seine Denkhemmung infolge seiner Neurose bestimmt erscheint.
 
 <!-- id: freud-14-14-0029 -->
-
-<a id="freud-14-14-0029"></a>
 
 <!-- gw-pages: 411 -->
 <!-- gw-status: collated -->
@@ -304,8 +254,6 @@ Wer den komplizierten Bedeutungswandel hysterischer Symptome kennt, wird versteh
 
 <!-- id: freud-14-14-0021 -->
 
-<a id="freud-14-14-0021"></a>
-
 <!-- gw-pages: 412,413,414 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -315,8 +263,6 @@ Es ist kaum ein Zufall, daß drei Meisterwerke der Literatur aller Zeiten das gl
 
 <!-- id: freud-14-14-0022 -->
 
-<a id="freud-14-14-0022"></a>
-
 <!-- gw-pages: 414,415 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -325,8 +271,6 @@ Es ist kaum ein Zufall, daß drei Meisterwerke der Literatur aller Zeiten das gl
 Die Veröffentlichung seines Nachlasses und der Tagebücher seiner Frau hat eine Episode seines Lebens grell beleuchtet, die Zeit, da Dostojewski in Deutschland von der Spielsucht besessen war. („Dostojewski am Roulette.“) Ein unverkennbarer Anfall von pathologischer Leidenschaft, der auch von keiner Seite anders gewertet werden konnte. Es fehlte nicht an Rationalisierungen für dies merkwürdige und unwürdige Tun. Das Schuldgefühl hatte sich, wie nicht selten bei Neurotikern, eine greifbare Vertretung durch eine Schuldenlast geschaffen und Dostojewski konnte vorschützen, daß er sich durch den Spielgewinn die Möglichkeit erwerben wolle, nach Rußland zurückzukommen, ohne von seinen Gläubigern eingesperrt zu werden. Aber das war nur Vorwand, Dostojewski war scharfsinnig genug, es zu erkennen, und ehrlich genug, es zu gestehen. Er wußte, die Hauptsache war das Spiel an und für sich, le jeu pour le jeu.[⁶](#freud-14-14-0030) Alle Einzelheiten seines triebhaft unsinnigen Benehmens beweisen dies und noch etwas anderes. Er ruhte nie, ehe er nicht alles verloren hatte. Das Spiel war ihm auch ein Weg zur Selbstbestrafung. Er hatte ungezählte Male der jungen Frau sein Wort oder sein Ehrenwort gegeben, nicht mehr zu spielen oder an diesem Tag nicht mehr zu spielen, und er brach es, wie sie sagt, fast immer. Hatte er durch Verluste sich und sie ins äußerste Elend gebracht, so zog er daraus eine zweite pathologische Befriedigung. Er konnte sich vor ihr beschimpfen, demütigen, sie auffordern, ihn zu verachten, zu bedauern, daß sie ihn alten Sünder geheiratet, und nach dieser Entlastung des Gewissens ging dies Spiel am nächsten Tag weiter. Und die junge Frau gewöhnte sich an diesen Zyklus, weil sie bemerkt hatte, daß dasjenige, von dem in Wirklichkeit allein die Rettung zu erwarten war, die literarische Produktion, nie besser vor sich ging, als nachdem sie alles verloren und ihre letzte Habe verpfändet hatten. Sie verstand den Zusammenhang natürlich nicht. Wenn sein Schuldgefühl durch die Bestrafungen befriedigt war, die er selbst über sich verhängt hatte, dann ließ seine Arbeitshemmung nach, dann gestattete er sich, einige Schritte auf dem Wege zum Erfolg zu tun.[⁷](#freud-14-14-0031)
 
 <!-- id: freud-14-14-0030 -->
-
-<a id="freud-14-14-0030"></a>
 
 <!-- gw-pages: 415 -->
 <!-- gw-status: collated -->
@@ -340,8 +284,6 @@ Die Veröffentlichung seines Nachlasses und der Tagebücher seiner Frau hat eine
 
 <!-- id: freud-14-14-0031 -->
 
-<a id="freud-14-14-0031"></a>
-
 <!-- gw-pages: 415 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -354,8 +296,6 @@ Die Veröffentlichung seines Nachlasses und der Tagebücher seiner Frau hat eine
 
 <!-- id: freud-14-14-0023 -->
 
-<a id="freud-14-14-0023"></a>
-
 <!-- gw-pages: 415,416,417 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -365,8 +305,6 @@ Welches Stück längst verschütteten Kinderlebens sich im Spielzwang Wiederholu
 
 <!-- id: freud-14-14-0024 -->
 
-<a id="freud-14-14-0024"></a>
-
 <!-- gw-pages: 417,418 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -375,8 +313,6 @@ Welches Stück längst verschütteten Kinderlebens sich im Spielzwang Wiederholu
 Diese glänzend erzählte, lückenlos motivierte Geschichte ist gewiß für sich allein existenzfähig und einer großen Wirkung auf den Leser sicher. Die Analyse lehrt aber, daß ihre Erfindung auf dem Urgrund einer Wunschphantasie der Pubertätszeit ruht, die bei manchen Personen selbst als bewußt erinnert wird. Die Phantasie lautet, die Mutter möge selbst den Jüngling ins sexuelle Leben einführen, um ihn vor den gefürchteten Schädlichkeiten der Onanie zu retten. Die so häufigen Erlösungsdichtungen haben denselben Ursprung. Das „Laster“ der Onanie ist durch das der Spielsucht ersetzt, die Betonung der leidenschaftlichen Tätigkeit der Hände ist für diese Ableitung verräterisch. Wirklich ist die Spielwut ein Äquivalent des alten Onaniezwanges, mit keinem anderen Wort als „Spielen“ ist in der Kinderstube die Betätigung der Hände am Genitale benannt worden. Die Unwiderstehlichkeit der Versuchung, die heiligen und doch nie gehaltenen Vorsätze, es nie wieder zu tun, die betäubende Lust und das böse Gewissen, man richte sich zugrunde (Selbstmord), sind bei der Ersetzung unverändert erhalten geblieben. Die Zweigsche Novelle wird zwar von der Mutter, nicht vom Sohne, erzählt. Es muß dem Sohne schmeicheln zu denken: wenn die Mutter wüßte, in welche Gefahren mich die Onanie bringt, würde sie mich gewiß durch die Gestattung aller Zärtlichkeiten an ihrem eigenen Leib vor ihnen retten. Die Gleichstellung der Mutter mit der Dirne, die der Jüngling in der Zweigschen Novelle vollzieht, gehört in den Zusammenhang derselben Phantasie. Sie macht die Unzugängliche leicht erreichbar; das böse Gewissen, das diese Phantasie begleitet, setzt den schlechten Ausgang der Dichtung durch. Es ist auch interessant zu bemerken, wie die der Novelle vom Dichter gegebene Fassade deren analytischen Sinn zu verhüllen sucht. Denn es ist sehr bestreitbar, daß das Liebesleben der Frau von plötzlichen und rätselhaften Impulsen beherrscht wird. Die Analyse deckt vielmehr eine zureichende Motivierung für das überraschende Benehmen der bis dahin von der Liebe abgewandten Frau auf. Dem Andenken ihres verlorenen Ehemannes getreu, hat sie sich gegen alle ihm ähnlichen Ansprüche gewappnet, aber — darin behält die Phantasie des Sohnes Recht — einer ihr ganz unbewußten Liebesübertragung auf den Sohn war sie als Mutter nicht entgangen, und an dieser unbewachten Stelle kann das Schicksal sie packen. Wenn die Spielsucht mit ihren erfolglosen Abgewöhnungskämpfen und ihren Gelegenheiten zur Selbstbestrafung eine Wiederholung des Onaniezwanges ist, so werden wir nicht verwundert sein, daß sie sich im Leben Dostojewskis einen so großen Raum erobert hat. Wir finden doch keinen Fall von schwerer Neurose, in dem die autoerotische Befriedigung der Frühzeit und der Pubertätszeit nicht ihre Rolle gespielt hätte, und die Beziehungen zwischen den Bemühungen, sie zu unterdrücken, und der Angst vor dem Vater sind zu sehr bekannt, um mehr als einer Erwähnung zu bedürfen.[⁸](#freud-14-14-0032)
 
 <!-- id: freud-14-14-0032 -->
-
-<a id="freud-14-14-0032"></a>
 
 <!-- gw-pages: 418 -->
 <!-- gw-status: collated -->

@@ -14,8 +14,6 @@ GW XVI, 273 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n282/mo
 
 <!-- id: freud-16-13-0001 -->
 
-<a id="freud-16-13-0001"></a>
-
 <!-- gw-pages: 273 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XVI, 273 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n282/mo
 ## zu „ALLGEMEINE NEUROSENLEHRE auf psychoanalytischer Grundlage“ von HERMANN NUNBERG. Bern, Verlag Hans Huber, 1932.
 
 <!-- id: freud-16-13-0002 -->
-
-<a id="freud-16-13-0002"></a>
 
 <!-- gw-pages: 273 -->
 <!-- gw-status: read -->

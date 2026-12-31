@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-09-0001 -->
 
-<a id="gw-bib-09-0001"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-order: 1 -->
 <!-- gw-type: language -->
@@ -20,8 +18,6 @@
 <em>德文</em>
 
 <!-- id: gw-bib-09-0002 -->
-
-<a id="gw-bib-09-0002"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-order: 2 -->
@@ -31,8 +27,6 @@
 
 <!-- id: gw-bib-09-0003 -->
 
-<a id="gw-bib-09-0003"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-order: 3 -->
 <!-- gw-type: entry -->
@@ -40,8 +34,6 @@
 1913 年　以《图腾与禁忌》为题出单行本，胡戈·赫勒公司，维也纳。
 
 <!-- id: gw-bib-09-0004 -->
-
-<a id="gw-bib-09-0004"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-order: 4 -->
@@ -51,8 +43,6 @@
 
 <!-- id: gw-bib-09-0005 -->
 
-<a id="gw-bib-09-0005"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-order: 5 -->
 <!-- gw-type: entry -->
@@ -60,8 +50,6 @@
 1922 年　第 3 版，同一出版社。
 
 <!-- id: gw-bib-09-0006 -->
-
-<a id="gw-bib-09-0006"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-order: 6 -->
@@ -71,8 +59,6 @@
 
 <!-- id: gw-bib-09-0007 -->
 
-<a id="gw-bib-09-0007"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-order: 7 -->
 <!-- gw-type: entry -->
@@ -80,8 +66,6 @@
 1934 年　第 5 版，校订本（第 12 千册），装帧同《著作集》，同一出版社。
 
 <!-- id: gw-bib-09-0008 -->
-
-<a id="gw-bib-09-0008"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-order: 8 -->
@@ -91,8 +75,6 @@
 
 <!-- id: gw-bib-09-0009 -->
 
-<a id="gw-bib-09-0009"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-order: 9 -->
 <!-- gw-type: entry -->
@@ -100,8 +82,6 @@
 1918 年　A. A. Brill 译，Moffat, Yard & Co.，纽约。
 
 <!-- id: gw-bib-09-0010 -->
-
-<a id="gw-bib-09-0010"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-order: 10 -->
@@ -111,8 +91,6 @@
 
 <!-- id: gw-bib-09-0011 -->
 
-<a id="gw-bib-09-0011"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-order: 11 -->
 <!-- gw-type: entry -->
@@ -120,8 +98,6 @@
 1938 年　列入鹈鹕丛书，企鹅出版公司，伦敦。
 
 <!-- id: gw-bib-09-0012 -->
-
-<a id="gw-bib-09-0012"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-order: 12 -->
@@ -131,8 +107,6 @@
 
 <!-- id: gw-bib-09-0013 -->
 
-<a id="gw-bib-09-0013"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-order: 13 -->
 <!-- gw-type: language -->
@@ -140,8 +114,6 @@
 <em>法文</em>
 
 <!-- id: gw-bib-09-0014 -->
-
-<a id="gw-bib-09-0014"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-order: 14 -->
@@ -151,8 +123,6 @@
 
 <!-- id: gw-bib-09-0015 -->
 
-<a id="gw-bib-09-0015"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-order: 15 -->
 <!-- gw-type: language -->
@@ -160,8 +130,6 @@
 <em>希伯来文</em>
 
 <!-- id: gw-bib-09-0016 -->
-
-<a id="gw-bib-09-0016"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-order: 16 -->
@@ -171,8 +139,6 @@
 
 <!-- id: gw-bib-09-0017 -->
 
-<a id="gw-bib-09-0017"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-order: 17 -->
 <!-- gw-type: language -->
@@ -180,8 +146,6 @@
 <em>日文</em>
 
 <!-- id: gw-bib-09-0018 -->
-
-<a id="gw-bib-09-0018"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-order: 18 -->
@@ -191,8 +155,6 @@
 
 <!-- id: gw-bib-09-0019 -->
 
-<a id="gw-bib-09-0019"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-order: 19 -->
 <!-- gw-type: entry -->
@@ -200,8 +162,6 @@
 1934 年　作为《全集》第 VII 卷出版，K. Tsusima 译，春阳堂，东京，第 1 版。
 
 <!-- id: gw-bib-09-0020 -->
-
-<a id="gw-bib-09-0020"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-order: 20 -->
@@ -211,8 +171,6 @@
 
 <!-- id: gw-bib-09-0021 -->
 
-<a id="gw-bib-09-0021"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-order: 21 -->
 <!-- gw-type: language -->
@@ -220,8 +178,6 @@
 <em>葡萄牙文</em>
 
 <!-- id: gw-bib-09-0022 -->
-
-<a id="gw-bib-09-0022"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-order: 22 -->
@@ -233,8 +189,6 @@
 
 <!-- id: gw-bib-09-0023 -->
 
-<a id="gw-bib-09-0023"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-order: 23 -->
 <!-- gw-type: language -->
@@ -242,8 +196,6 @@
 <em>西班牙文</em>
 
 <!-- id: gw-bib-09-0024 -->
-
-<a id="gw-bib-09-0024"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-order: 24 -->
@@ -253,8 +205,6 @@
 
 <!-- id: gw-bib-09-0025 -->
 
-<a id="gw-bib-09-0025"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-order: 25 -->
 <!-- gw-type: language -->
@@ -262,8 +212,6 @@
 <em>匈牙利文</em>
 
 <!-- id: gw-bib-09-0026 -->
-
-<a id="gw-bib-09-0026"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-order: 26 -->

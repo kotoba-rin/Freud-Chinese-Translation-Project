@@ -14,8 +14,6 @@ GW X, 1–9 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n10/mod
 
 <!-- id: freud-10-01-0001 -->
 
-<a id="freud-10-01-0001"></a>
-
 <!-- gw-pages: 2 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 1–9 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n10/mod
 Es ist keine Überraschung, auch aus der Psychoanalyse zu erfahren, welche Bedeutung unsere Volksmärchen für das Seelenleben unserer Kinder gewonnen haben. Bei einigen Menschen hat sich die Erinnerung an ihre Lieblingsmärchen an die Stelle eigener Kindheitserinnerungen gesetzt; sie haben die Märchen zu Deckerinnerungen erhoben.
 
 <!-- id: freud-10-01-0002 -->
-
-<a id="freud-10-01-0002"></a>
 
 <!-- gw-pages: 2 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Elemente und Situationen, die aus diesen Märchen kommen, finden sich nun auch h
 
 <!-- id: freud-10-01-0003 -->
 
-<a id="freud-10-01-0003"></a>
-
 <!-- gw-pages: 2 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Elemente und Situationen, die aus diesen Märchen kommen, finden sich nun auch h
 ## I
 
 <!-- id: freud-10-01-0004 -->
-
-<a id="freud-10-01-0004"></a>
 
 <!-- gw-pages: 2,3 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Traum einer jungen Frau, die vor wenigen Tagen den Besuch ihres Mannes empfangen
 
 <!-- id: freud-10-01-0005 -->
 
-<a id="freud-10-01-0005"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Traum einer jungen Frau, die vor wenigen Tagen den Besuch ihres Mannes empfangen
 Analyse: Die Personsbeschreibung des Männleins paßt ohne weitere Veränderung[¹](#freud-10-01-0010) auf ihren Schwiegervater. Dann fällt ihr aber sofort das Märchen von Rumpelstilzchen ein, der so komisch wie der Mann im Traume herumtanzt und dabei der Königin seinen Namen verrät. Dadurch hat er aber seinen Anspruch auf das erste Kind der Königin verloren und reißt sich in der Wut selbst mitten entzwei.
 
 <!-- id: freud-10-01-0010 -->
-
-<a id="freud-10-01-0010"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
@@ -83,8 +71,6 @@ Analyse: Die Personsbeschreibung des Männleins paßt ohne weitere Veränderung[
 
 <!-- id: freud-10-01-0006 -->
 
-<a id="freud-10-01-0006"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ Analyse: Die Personsbeschreibung des Männleins paßt ohne weitere Veränderung[
 Am Traumtag war sie selbst so wütend auf ihren Mann und äußerte: Ich könnte ihn mitten entzweireißen.
 
 <!-- id: freud-10-01-0007 -->
-
-<a id="freud-10-01-0007"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
@@ -105,8 +89,6 @@ Das braune Zimmer macht zunächst Schwierigkeiten. Es fällt ihr nur das Speisez
 
 <!-- id: freud-10-01-0008 -->
 
-<a id="freud-10-01-0008"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -115,8 +97,6 @@ Das braune Zimmer macht zunächst Schwierigkeiten. Es fällt ihr nur das Speisez
 Der Traum ist nun bereits verständlich. Das holzbraune Zimmer[²](#freud-10-01-0011) ist zunächst das Bett, durch die Beziehung auf das Speisezimmer ein Ehebett.[³](#freud-10-01-0012) Sie befindet sich also im Ehebett. Der Besucher sollte ihr junger Mann sein, der nach mehrmonatiger Abwesenheit zu ihr gekommen war, um seine Rolle im Ehebett zu spielen. Es ist aber zunächst der Vater des Mannes, der Schwiegervater.
 
 <!-- id: freud-10-01-0011 -->
-
-<a id="freud-10-01-0011"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
@@ -130,8 +110,6 @@ Der Traum ist nun bereits verständlich. Das holzbraune Zimmer[²](#freud-10-01-
 
 <!-- id: freud-10-01-0012 -->
 
-<a id="freud-10-01-0012"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -144,8 +122,6 @@ Der Traum ist nun bereits verständlich. Das holzbraune Zimmer[²](#freud-10-01-
 
 <!-- id: freud-10-01-0009 -->
 
-<a id="freud-10-01-0009"></a>
-
 <!-- gw-pages: 3,4 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -154,8 +130,6 @@ Der Traum ist nun bereits verständlich. Das holzbraune Zimmer[²](#freud-10-01-
 Hinter dieser ersten Deutung blickt man auf eine tiefer liegende rein sexuellen Inhalts. Das Zimmer ist jetzt die Vagina. (Das Zimmer ist in ihr, im Traume umgekehrt.) Der kleine Mann, der seine Grimassen macht und sich so komisch benimmt, ist der Penis; die enge Tür und die steile Treppe bestätigen die Auffassung der Situation als einer Koitusdarstellung. Wir sind sonst gewöhnt, daß das Kind den Penis symbolisiert, werden aber verstehen, daß es einen guten Sinn hat, wenn hier der Vater zur Vertretung des Penis herangezogen wird.
 
 <!-- id: freud-10-01-0013 -->
-
-<a id="freud-10-01-0013"></a>
 
 <!-- gw-pages: 4 -->
 <!-- gw-status: read -->
@@ -166,8 +140,6 @@ Die Auflösung des noch zurückgehaltenen Restes vom Traume wird uns in der Deut
 
 <!-- id: freud-10-01-0014 -->
 
-<a id="freud-10-01-0014"></a>
-
 <!-- gw-pages: 4 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -176,8 +148,6 @@ Die Auflösung des noch zurückgehaltenen Restes vom Traume wird uns in der Deut
 Der schwarze Rock: Ein solcher steht ihrem Manne ausgezeichnet. Sie will ihn beeinflussen, daß er ihn immer trage anstatt seiner gewöhnlichen Kleidung. Im schwarzen Rock ist ihr Mann also so, wie sie ihn gern sieht. Schwarzer Rock und graue Hose: das heißt aus zwei verschiedenen, einander überdeckenden Schichten: So gekleidet will ich dich haben. So gefällst du mir.
 
 <!-- id: freud-10-01-0015 -->
-
-<a id="freud-10-01-0015"></a>
 
 <!-- gw-pages: 4,5 -->
 <!-- gw-status: read -->
@@ -188,8 +158,6 @@ Rumpelstilzchen verknüpft sich mit den aktuellen Gedanken des Traumes — den T
 
 <!-- id: freud-10-01-0016 -->
 
-<a id="freud-10-01-0016"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
@@ -198,8 +166,6 @@ Rumpelstilzchen verknüpft sich mit den aktuellen Gedanken des Traumes — den T
 Wenn man in durchsichtigen Beispielen darauf achten wird, was der Träumer mit dem Märchen macht, und an welche Stelle er es setzt, so wird man dadurch vielleicht auch Winke für die noch ausstehende Deutung dieser Märchen selbst gewinnen.
 
 <!-- id: freud-10-01-0017 -->
-
-<a id="freud-10-01-0017"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
@@ -210,8 +176,6 @@ Wenn man in durchsichtigen Beispielen darauf achten wird, was der Träumer mit d
 
 <!-- id: freud-10-01-0018 -->
 
-<a id="freud-10-01-0018"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
@@ -220,8 +184,6 @@ Wenn man in durchsichtigen Beispielen darauf achten wird, was der Träumer mit d
 Ein junger Mann, der einen Anhalt für seine Kindheitserinnerungen in dem Umstande findet, daß seine Eltern ihr bisheriges Landgut gegen ein anderes vertauschten, als er noch nicht fünf Jahre war, erzählt als seinen frühesten Traum, der noch auf dem ersten Gut vorgefallen, folgendes:
 
 <!-- id: freud-10-01-0019 -->
-
-<a id="freud-10-01-0019"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
@@ -232,8 +194,6 @@ Ein junger Mann, der einen Anhalt für seine Kindheitserinnerungen in dem Umstan
 
 <!-- id: freud-10-01-0020 -->
 
-<a id="freud-10-01-0020"></a>
-
 <!-- gw-pages: 5,6 -->
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
@@ -242,8 +202,6 @@ Ein junger Mann, der einen Anhalt für seine Kindheitserinnerungen in dem Umstan
 „Die einzige Aktion im Traume war das Aufgehen des Fensters, denn die Wölfe saßen ganz ruhig ohne jede Bewegung auf den Ästen des Baumes, rechts und links vom Stamm und schauten mich an. Es sah so aus, als ob sie ihre ganze Aufmerksamkeit auf mich gerichtet hätten. — Ich glaube, dies war mein erster Angsttraum. Ich war damals drei, vier, höchstens fünf Jahre alt. Bis in mein elftes oder zwölftes Jahr hatte ich von da an immer Angst, etwas Schreckliches im Traum zu sehen.“
 
 <!-- id: freud-10-01-0021 -->
-
-<a id="freud-10-01-0021"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
@@ -254,8 +212,6 @@ Er gibt dann noch eine Zeichnung des Baumes mit den Wölfen, die seine Beschreib
 
 <!-- id: freud-10-01-0022 -->
 
-<a id="freud-10-01-0022"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
 <!-- gw-order: 22 -->
@@ -264,8 +220,6 @@ Er gibt dann noch eine Zeichnung des Baumes mit den Wölfen, die seine Beschreib
 Er hat diesen Traum immer in Beziehung zu der Erinnerung gebracht, daß er in diesen Jahren der Kindheit eine ganz ungeheuerliche Angst vor dem Bilde eines Wolfes in einem Märchenbuche zeigte. Die ältere, ihm recht überlegene Schwester pflegte ihn zu necken, indem sie ihm unter irgend einem Vorwand gerade dieses Bild vorhielt, worauf er entsetzt zu schreien begann. Auf diesem Bilde stand der Wolf aufrecht, mit einem Fuß ausschreitend, die Tatzen ausgestreckt und die Ohren aufgestellt. Er meint, dieses Bild habe als Illustration zum Märchen von Rotkäppchen gehört.
 
 <!-- id: freud-10-01-0023 -->
-
-<a id="freud-10-01-0023"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
@@ -276,8 +230,6 @@ Warum sind die Wölfe weiß? Das läßt ihn an die Schafe denken, von denen gro�
 
 <!-- id: freud-10-01-0024 -->
 
-<a id="freud-10-01-0024"></a>
-
 <!-- gw-pages: 6,7 -->
 <!-- gw-status: read -->
 <!-- gw-order: 24 -->
@@ -286,8 +238,6 @@ Warum sind die Wölfe weiß? Das läßt ihn an die Schafe denken, von denen gro�
 Wie kommen die Wölfe auf den Baum? Dazu fällt ihm eine Geschichte ein, die er den Großvater erzählen gehört. Er kann sich nicht erinnern, ob vor oder nach dem Traume, aber ihr Inhalt spricht entschieden für das erstere. Die Geschichte lautet: Ein Schneider sitzt in seinem Zimmer bei der Arbeit, da öffnet sich das Fenster und ein Wolf springt herein. Der Schneider schlägt mit der Elle nach ihm — nein, verbessert er sich, packt ihn beim Schwanz und reißt ihm diesen aus, so daß der Wolf erschreckt davonrennt. Eine Weile später geht der Schneider in den Wald und sieht plötzlich ein Rudel Wölfe herankommen, vor denen er sich auf einen Baum flüchtet. Die Wölfe sind zunächst ratlos, aber der verstümmelte, der unter ihnen ist und sich am Schneider rächen will, macht den Vorschlag, daß einer auf den anderen steigen soll, bis der letzte den Schneider erreicht hat. Er selbst — er ist ein kräftiger Alter — will die Basis dieser Pyramide machen. Die Wölfe tun so, aber der Schneider hat den gezüchtigten Besucher erkannt und ruft plötzlich wie damals: Packt den Grauen beim Schwanz. Der schwanzlose Wolf erschrickt bei dieser Erinnerung, läuft davon und die anderen purzeln alle herab.
 
 <!-- id: freud-10-01-0025 -->
-
-<a id="freud-10-01-0025"></a>
 
 <!-- gw-pages: 7 -->
 <!-- gw-status: read -->
@@ -298,8 +248,6 @@ In dieser Erzählung findet sich der Baum vor, auf dem im Traume die Wölfe sitz
 
 <!-- id: freud-10-01-0026 -->
 
-<a id="freud-10-01-0026"></a>
-
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: read -->
 <!-- gw-order: 26 -->
@@ -309,8 +257,6 @@ Warum sind es sechs oder sieben Wölfe? Diese Frage schien nicht zu beantworten,
 
 <!-- id: freud-10-01-0027 -->
 
-<a id="freud-10-01-0027"></a>
-
 <!-- gw-pages: 8 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -319,8 +265,6 @@ Warum sind es sechs oder sieben Wölfe? Diese Frage schien nicht zu beantworten,
 Ich werde mich mit diesem Traum wegen eines besonderen Umstandes noch an anderer Stelle beschäftigen müssen und ihn dann eingehender deuten und würdigen.[⁴](#freud-10-01-0029) Es ist ja ein erster aus der Kindheit erinnerter Angsttraum, dessen Inhalt im Zusammenhang mit anderen Träumen, die bald nachher erfolgten, und mit gewissen Begebenheiten in der Kinderzeit des Träumers ein Interesse von ganz besonderer Art wachruft. Hier beschränken wir uns auf die Beziehung des Traumes zu zwei Märchen, die viel Gemeinsames haben, zum „Rotkäppchen“ und zum „Wolf und die sieben Geißlein“. Der Eindruck dieser Märchen äußerte sich bei dem kindlichen Träumer in einer richtigen Tierphobie, die sich von anderen ähnlichen Fällen nur dadurch auszeichnete, daß das Angsttier nicht ein der Wahrnehmung leicht zugängliches Objekt war (wie etwa Pferd und Hund), sondern nur aus Erzählung und Bilderbuch gekannt war.
 
 <!-- id: freud-10-01-0029 -->
-
-<a id="freud-10-01-0029"></a>
 
 <!-- gw-pages: 8 -->
 <!-- gw-status: read -->
@@ -334,8 +278,6 @@ Ich werde mich mit diesem Traum wegen eines besonderen Umstandes noch an anderer
 
 <!-- id: freud-10-01-0028 -->
 
-<a id="freud-10-01-0028"></a>
-
 <!-- gw-pages: 8 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -345,8 +287,6 @@ Ich werde ein andermal auseinandersetzen, welche Erklärung diese Tierphobien ha
 
 <!-- id: freud-10-01-0030 -->
 
-<a id="freud-10-01-0030"></a>
-
 <!-- gw-pages: 9 -->
 <!-- gw-status: read -->
 <!-- gw-order: 30 -->
@@ -355,8 +295,6 @@ Ich werde ein andermal auseinandersetzen, welche Erklärung diese Tierphobien ha
 Wenn der Wolf bei meinem Patienten nur der erste Vaterersatz war, so fragt es sich, ob die Märchen vom Wolf, der die Geißlein auffrißt, und vom Rotkäppchen etwas anderes als die infantile Angst vor dem Vater zum geheimen Inhalt haben.[⁵](#freud-10-01-0031) Der Vater meines Patienten hatte übrigens die Eigentümlichkeit des „zärtlichen Schimpfens“, die so viele Personen im Umgang mit ihren Kindern zeigen, und die scherzhafte Drohung: „Ich fress’ dich auf“ mag in den ersten Jahren, als der später strenge Vater mit dem Söhnlein zu spielen und zu kosen pflegte, mehr als einmal geäußert worden sein. Eine meiner Patientinnen erzählte mir, daß ihre beiden Kinder den Großvater nie lieb gewinnen konnten, weil er sie in seinem zärtlichen Spiel zu schrecken pflegte, er werde ihnen den Bauch aufschneiden.
 
 <!-- id: freud-10-01-0031 -->
-
-<a id="freud-10-01-0031"></a>
 
 <!-- gw-pages: 9 -->
 <!-- gw-status: read -->

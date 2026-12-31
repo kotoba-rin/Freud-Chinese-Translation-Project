@@ -14,8 +14,6 @@ GW XI, 1–482 · [Imago](https://archive.org/details/freud-1940-gw-11/page/n14/
 
 <!-- id: freud-11-01-0001 -->
 
-<a id="freud-11-01-0001"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XI, 1–482 · [Imago](https://archive.org/details/freud-1940-gw-11/page/n14/
 ## VORWORT
 
 <!-- id: freud-11-01-0002 -->
-
-<a id="freud-11-01-0002"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Was ich hier als „Einführung in die Psychoanalyse“ der Öffentlichkeit übe
 
 <!-- id: freud-11-01-0003 -->
 
-<a id="freud-11-01-0003"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Was ich hier als „Einführung in die Psychoanalyse“ der Öffentlichkeit übe
 Alle Eigentümlichkeiten, durch welche diese Arbeit den Lesern des Buches auffallen wird, erklären sich aus den Bedingungen ihrer Entstehung. Es war nicht möglich, in der Darstellung die kühle Ruhe einer wissenschaftlichen Abhandlung zu wahren; vielmehr mußte sich der Redner zur Aufgabe machen, die Aufmerksamkeit der Zuhörer während eines fast zweistündigen Vortrags nicht erlahmen zu lassen. Die Rücksicht auf die momentane Wirkung machte es unvermeidlich, daß derselbe Gegenstand eine wiederholte Behandlung fand, z. B. das eine Mal im Zusammenhang der Traumdeutung und dann später in dem der Neurosenprobleme. Die Anordnung des Stoffes brachte es auch mit sich, daß manche wichtige Themen, wie z. B. das des Unbewußten, nicht an einer einzigen Stelle erschöpfend gewürdigt werden konnten, sondern zu wiederholten Malen aufgenommen und wieder fallen gelassen wurden, bis sich eine neue Gelegenheit ergab, etwas zu ihrer Kenntnis hinzuzufügen.
 
 <!-- id: freud-11-01-0004 -->
-
-<a id="freud-11-01-0004"></a>
 
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Wer mit der psychoanalytischen Literatur vertraut ist, wird in dieser „Einfüh
 
 <!-- id: freud-11-01-0005 -->
 
-<a id="freud-11-01-0005"></a>
-
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Wer mit der psychoanalytischen Literatur vertraut ist, wird in dieser „Einfüh
 Wien, im Frühjahr 1917
 
 <!-- id: freud-11-01-0006 -->
-
-<a id="freud-11-01-0006"></a>
 
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ FREUD
 
 <!-- id: freud-11-01-0007 -->
 
-<a id="freud-11-01-0007"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ FREUD
 ## ERSTER TEIL
 
 <!-- id: freud-11-01-0008 -->
-
-<a id="freud-11-01-0008"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ FREUD
 
 <!-- id: freud-11-01-0874 -->
 
-<a id="freud-11-01-0874"></a>
-
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ FREUD
 ## I. VORLESUNG
 
 <!-- id: freud-11-01-0875 -->
-
-<a id="freud-11-01-0875"></a>
 
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ FREUD
 
 <!-- id: freud-11-01-0011 -->
 
-<a id="freud-11-01-0011"></a>
-
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ FREUD
 Meine Damen und Herren! Ich weiß nicht, wieviel die einzelnen von Ihnen aus ihrer Lektüre oder vom Hörensagen über die Psychoanalyse wissen. Ich bin aber durch den Wortlaut meiner Ankündigung — Elementare Einführung in die Psychoanalyse — verpflichtet, Sie so zu behandeln, als wüßten Sie nichts und bedürften einer ersten Unterweisung.
 
 <!-- id: freud-11-01-0012 -->
-
-<a id="freud-11-01-0012"></a>
 
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Soviel darf ich allerdings voraussetzen, daß Sie wissen, die Psychoanalyse sei 
 
 <!-- id: freud-11-01-0013 -->
 
-<a id="freud-11-01-0013"></a>
-
 <!-- gw-pages: 8 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Soviel darf ich allerdings voraussetzen, daß Sie wissen, die Psychoanalyse sei 
 Seien Sie nun nicht böse, wenn ich Sie zunächst ähnlich behandle wie diese neurotischen Kranken. Ich rate Ihnen eigentlich ab, mich ein zweites Mal anzuhören. Ich werde Ihnen in dieser Absicht vorführen, welche Unvollkommenheiten notwendigerweise dem Unterricht in der Psychoanalyse anhaften, und welche Schwierigkeiten der Erwerbung eines eigenen Urteils entgegenstehen. Ich werde Ihnen zeigen, wie die ganze Richtung Ihrer Vorbildung und alle Ihre Denkgewohnheiten Sie unvermeidlich zu Gegnern der Psychoanalyse machen müßten, und wieviel Sie in sich zu überwinden hätten, um dieser instinktiven Gegnerschaft Herr zu werden. Was Sie an Verständnis für die Psychoanalyse aus meinen Mitteilungen gewinnen werden, kann ich Ihnen natürlich nicht vorhersagen, aber soviel kann ich Ihnen versprechen, daß Sie durch das Anhören derselben nicht erlernt haben werden, eine psychoanalytische Untersuchung vorzunehmen oder eine solche Behandlung durchzuführen. Sollte sich aber gar jemand unter Ihnen finden, der sich nicht durch eine flüchtige Bekanntschaft mit der Psychoanalyse befriedigt fühlte, sondern in eine dauernde Beziehung zu ihr treten möchte, so werde ich ihm nicht nur abraten, sondern ihn direkt davor warnen. Wie die Dinge derzeit stehen, würde er sich durch eine solche Berufswahl jede Möglichkeit eines Erfolges an einer Universität zerstören, und wenn er als ausübender Arzt ins Leben geht, wird er sich in einer Gesellschaft finden, welche seine Bestrebungen nicht versteht, ihn mißtrauisch und feindselig betrachtet und alle bösen, in ihr lauernden Geister gegen ihn losläßt. Vielleicht können Sie gerade aus den Begleiterscheinungen des heute in Europa wütenden Krieges eine ungefähre Schätzung ableiten, wieviele Legionen das sein mögen.
 
 <!-- id: freud-11-01-0014 -->
-
-<a id="freud-11-01-0014"></a>
 
 <!-- gw-pages: 8,9 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ Es gibt immerhin Personen genug, für welche etwas, was ein neues Stück Erkennt
 
 <!-- id: freud-11-01-0015 -->
 
-<a id="freud-11-01-0015"></a>
-
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Es gibt immerhin Personen genug, für welche etwas, was ein neues Stück Erkennt
 Zunächst die der Unterweisung, des Unterrichts in der Psychoanalyse. Sie sind im medizinischen Unterricht daran gewöhnt worden zu sehen. Sie sehen das anatomische Präparat, den Niederschlag bei der chemischen Reaktion, die Verkürzung des Muskels als Erfolg der Reizung seiner Nerven. Später zeigt man Ihren Sinnen den Kranken, die Symptome seines Leidens, die Produkte des krankhaften Prozesses, ja in zahlreichen Fällen die Erreger der Krankheit in isoliertem Zustande. In den chirurgischen Fächern werden Sie Zeugen der Eingriffe, durch welche man dem Kranken Hilfe leistet, und dürfen die Ausführung derselben selbst versuchen. Selbst in der Psychiatrie führt Ihnen die Demonstration des Kranken an seinem veränderten Mienenspiel, seiner Redeweise und seinem Benehmen eine Fülle von Beobachtungen zu, die Ihnen tiefgehende Eindrücke hinterlassen. So spielt der medizinische Lehrer vorwiegend die Rolle eines Führers und Erklärers, der Sie durch ein Museum begleitet, während Sie eine unmittelbare Beziehung zu den Objekten gewinnen und sich durch eigene Wahrnehmung von der Existenz der neuen Tatsachen überzeugt zu haben glauben.
 
 <!-- id: freud-11-01-0016 -->
-
-<a id="freud-11-01-0016"></a>
 
 <!-- gw-pages: 9,10 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Das ist leider alles anders in der Psychoanalyse. In der analytischen Behandlung
 
 <!-- id: freud-11-01-0017 -->
 
-<a id="freud-11-01-0017"></a>
-
 <!-- gw-pages: 10 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Das ist leider alles anders in der Psychoanalyse. In der analytischen Behandlung
 Aber auch das können wir nicht. Das Gespräch, in dem die psychoanalytische Behandlung besteht, verträgt keinen Zuhörer; es läßt sich nicht demonstrieren. Man kann natürlich auch einen Neurastheniker oder Hysteriker in einer psychiatrischen Vorlesung den Lernenden vorstellen. Er erzählt dann von seinen Klagen und Symptomen, aber auch von nichts anderem. Die Mitteilungen, deren die Analyse bedarf, macht er nur unter der Bedingung einer besonderen Gefühlsbindung an den Arzt; er würde verstummen, sobald er einen einzigen, ihm indifferenten Zeugen bemerkte. Denn diese Mitteilungen betreffen das Intimste seines Seelenlebens, alles was er als sozial selbständige Person vor anderen verbergen muß, und im weiteren alles, was er als einheitliche Persönlichkeit sich selbst nicht eingestehen will.
 
 <!-- id: freud-11-01-0018 -->
-
-<a id="freud-11-01-0018"></a>
 
 <!-- gw-pages: 10 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ Sie können also eine psychoanalytische Behandlung nicht mitanhören. Sie könne
 
 <!-- id: freud-11-01-0019 -->
 
-<a id="freud-11-01-0019"></a>
-
 <!-- gw-pages: 11,12 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Sie können also eine psychoanalytische Behandlung nicht mitanhören. Sie könne
 Nehmen Sie einmal an, Sie wären nicht in eine psychiatrische, sondern in eine historische Vorlesung gegangen, und der Vortragende erzählte Ihnen vom Leben und von den Kriegstaten Alexanders des Großen. Was für Motive hätten Sie, an die Wahrhaftigkeit seiner Mitteilungen zu glauben? Zunächst scheint die Sachlage noch ungünstiger zu sein als im Falle der Psychoanalyse, denn der Geschichtsprofessor war so wenig Teilnehmer an den Kriegszügen Alexanders wie Sie; der Psychoanalytiker berichtet Ihnen doch wenigstens von Dingen, bei denen er selbst eine Rolle gespielt hat. Aber dann kommt die Reihe an das, was den Historiker beglaubigt. Er kann Sie auf die Berichte von alten Schriftstellern verweisen, die entweder selbst zeitgenössisch waren oder den fraglichen Ereignissen doch näher standen, also auf die Bücher des Diodor, Plutarch, Arrian u. a.; er kann Ihnen Abbildungen der erhaltenen Münzen und Statuen des Königs vorlegen und eine Photographie des pompejanischen Mosaiks der Schlacht bei Issos durch Ihre Reihen gehen lassen. Strenge genommen beweisen alle diese Dokumente doch nur, daß schon frühere Generationen an die Existenz Alexanders und an die Realität seiner Taten geglaubt haben, und Ihre Kritik dürfte hier von neuem einsetzen. Sie wird dann finden, daß nicht alles über Alexander Berichtete glaubwürdig oder in seinen Einzelheiten sicherzustellen ist, aber ich kann doch nicht annehmen, daß Sie den Vorlesungssaal als Zweifler an der Realität Alexanders des Großen verlassen werden. Ihre Entscheidung wird hauptsächlich durch zwei Erwägungen bestimmt werden, erstens, daß der Vortragende kein denkbares Motiv hat, etwas vor Ihnen als real auszugeben, was er nicht selbst dafür hält, und zweitens, daß alle erreichbaren Geschichtsbücher die Ereignisse in ungefähr ähnlicher Art darstellen. Wenn Sie dann auf die Prüfung der älteren Quellen eingehen, werden Sie dieselben Momente berücksichtigen, die möglichen Motive der Gewährsmänner und die Übereinstimmung der Zeugnisse untereinander. Das Ergebnis der Prüfung wird im Falle Alexanders sicherlich beruhigend sein, wahrscheinlich anders ausfallen, wenn es sich um Persönlichkeiten wie Moses oder Nimrod handelt. Welche Zweifel Sie aber gegen die Glaubwürdigkeit des psychoanalytischen Berichterstatters erheben können, werden Sie bei späteren Anlässen deutlich genug erkennen.
 
 <!-- id: freud-11-01-0020 -->
-
-<a id="freud-11-01-0020"></a>
 
 <!-- gw-pages: 12 -->
 <!-- gw-status: collated -->
@@ -234,8 +194,6 @@ Nun werden Sie ein Recht zu der Frage haben: Wenn es keine objektive Beglaubigun
 
 <!-- id: freud-11-01-0021 -->
 
-<a id="freud-11-01-0021"></a>
-
 <!-- gw-pages: 12,13 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Nun werden Sie ein Recht zu der Frage haben: Wenn es keine objektive Beglaubigun
 Für eine zweite Schwierigkeit in Ihrem Verhältnis zur Psychoanalyse kann ich nicht mehr diese, muß ich Sie selbst, meine Hörer, verantwortlich machen, wenigstens insoweit Sie bisher medizinische Studien betrieben haben. Ihre Vorbildung hat Ihrer Denktätigkeit eine bestimmte Richtung gegeben, die weit von der Psychoanalyse abführt. Sie sind darin geschult worden, die Funktionen des Organismus und ihre Störungen anatomisch zu begründen, chemisch und physikalisch zu erklären und biologisch zu erfassen, aber kein Anteil Ihres Interesses ist auf das psychische Leben gelenkt worden, in dem doch die Leistung dieses wunderbar komplizierten Organismus gipfelt. Darum ist Ihnen eine psychologische Denkweise fremd geblieben, und Sie haben sich gewöhnt eine solche mißtrauisch zu betrachten, ihr den Charakter der Wissenschaftlichkeit abzusprechen und sie den Laien, Dichtern, Naturphilosophen und Mystikern zu überlassen. Diese Einschränkung ist gewiß ein Schaden für Ihre ärztliche Tätigkeit, denn der Kranke wird Ihnen, wie es bei allen menschlichen Beziehungen Regel ist, zunächst seine seelische Fassade entgegenbringen, und ich fürchte, Sie werden zur Strafe genötigt sein, einen Anteil des therapeutischen Einflusses, den sie anstreben, den von Ihnen so verachteten Laienärzten, Naturheilkünstlern und Mystikern zu überlassen.
 
 <!-- id: freud-11-01-0022 -->
-
-<a id="freud-11-01-0022"></a>
 
 <!-- gw-pages: 13,14 -->
 <!-- gw-status: collated -->
@@ -256,8 +212,6 @@ Ich verkenne nicht, welche Entschuldigung man für diesen Mangel Ihrer Vorbildun
 
 <!-- id: freud-11-01-0023 -->
 
-<a id="freud-11-01-0023"></a>
-
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Ich verkenne nicht, welche Entschuldigung man für diesen Mangel Ihrer Vorbildun
 Hier ist die Lücke, welche die Psychoanalyse auszufüllen bestrebt ist. Sie will der Psychiatrie die vermißte psychologische Grundlage geben, sie hofft, den gemeinsamen Boden aufzudecken, von dem aus das Zusammentreffen körperlicher mit seelischer Störung verständlich wird. Zu diesem Zweck muß sie sich von jeder ihr fremden Voraussetzung anatomischer, chemischer oder physiologischer Natur frei halten, durchaus mit rein psychologischen Hilfsbegriffen arbeiten, und gerade darum, fürchte ich, wird sie Ihnen zunächst fremdartig erscheinen.
 
 <!-- id: freud-11-01-0024 -->
-
-<a id="freud-11-01-0024"></a>
 
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
@@ -278,8 +230,6 @@ An der nächsten Schwierigkeit will ich Sie, Ihre Vorbildung oder Einstellung, n
 
 <!-- id: freud-11-01-0025 -->
 
-<a id="freud-11-01-0025"></a>
-
 <!-- gw-pages: 14,15 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ An der nächsten Schwierigkeit will ich Sie, Ihre Vorbildung oder Einstellung, n
 Die erste dieser unliebsamen Behauptungen der Psychoanalyse besagt, daß die seelischen Vorgänge an und für sich unbewußt sind und die bewußten bloß einzelne Akte und Anteile des ganzen Seelenlebens. Erinnern Sie sich, daß wir im Gegenteile gewöhnt sind, Psychisches und Bewußtes zu identifizieren. Das Bewußtsein gilt uns geradezu als der definierende Charakter des Psychischen, Psychologie als die Lehre von den Inhalten des Bewußtseins. Ja, so selbstverständlich erscheint uns diese Gleichstellung, daß wir einen Widerspruch gegen sie als offenkundigen Widersinn zu empfinden glauben, und doch kann die Psychoanalyse nicht umhin, diesen Widerspruch zu erheben, sie kann die Identität von Bewußtem und Seelischem nicht annehmen. Ihre Definition des Seelischen lautet, es seien Vorgänge von der Art des Fühlens, Denkens, Wollens, und sie muß vertreten, daß es unbewußtes Denken und ungewußtes Wollen gibt. Damit hat sie aber von vornherein die Sympathie aller Freunde nüchterner Wissenschaftlichkeit verscherzt und sich in den Verdacht einer phantastischen Geheimlehre gebracht, die im Dunkeln bauen, im Trüben fischen möchte. Sie aber, meine Hörer, können natürlich noch nicht verstehen, mit welchem Recht ich einen Satz von so abstrakter Natur wie: „Das Seelische ist das Bewußte“ für ein Vorurteil ausgeben kann, können auch nicht erraten, welche Entwicklung zur Verleugnung des Unbewußten geführt haben kann, wenn ein solches existieren sollte, und welcher Vorteil sich bei dieser Verleugnung ergeben haben mag. Es klingt wie ein leerer Wortstreit, ob man das Psychische mit dem Bewußten zusammenfallen lassen oder es darüber hinaus erstrecken soll, und doch kann ich Ihnen versichern, daß mit der Annahme unbewußter Seelenvorgänge eine entscheidende Neuorientierung in Welt und Wissenschaft angebahnt ist.
 
 <!-- id: freud-11-01-0026 -->
-
-<a id="freud-11-01-0026"></a>
 
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
@@ -300,8 +248,6 @@ Ebensowenig können Sie ahnen, ein wie inniger Zusammenhang diese erste Kühnhei
 
 <!-- id: freud-11-01-0027 -->
 
-<a id="freud-11-01-0027"></a>
-
 <!-- gw-pages: 15,16 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Ebensowenig können Sie ahnen, ein wie inniger Zusammenhang diese erste Kühnhei
 Nach meiner Erfahrung ist die Abneigung gegen dieses Resultat der psychoanalytischen Forschung die bedeutsamste Quelle des Widerstandes, auf den sie gestoßen ist. Wollen Sie wissen, wie wir uns das erklären? Wir glauben, die Kultur ist unter dem Antrieb der Lebensnot auf Kosten der Triebbefriedigung geschaffen worden, und sie wird zum großen Teil immer wieder von neuem erschaffen, indem der Einzelne, der neu in die menschliche Gemeinschaft eintritt, die Opfer an Triebbefriedigung zu Gunsten des Ganzen wiederholt. Unter den so verwendeten Triebkräften spielen die der Sexualregungen eine bedeutsame Rolle; sie werden dabei sublimiert, d. h. von ihren sexuellen Zielen abgelenkt und auf sozial höherstehende, nicht mehr sexuelle, gerichtet. Dieser Aufbau ist aber labil, die Sexualtriebe sind schlecht gebändigt, es besteht bei jedem Einzelnen, der sich dem Kulturwerk anschließen soll, die Gefahr, daß sich seine Sexualtriebe dieser Verwendung weigern. Die Gesellschaft glaubt an keine stärkere Bedrohung ihrer Kultur, als ihr durch die Befreiung der Sexualtriebe und deren Wiederkehr zu ihren ursprünglichen Zielen erwachsen würde. Die Gesellschaft liebt es also nicht, an dieses heikle Stück ihrer Begründung gemahnt zu werden, sie hat gar kein Interesse daran, daß die Stärke der Sexualtriebe anerkannt und die Bedeutung des Sexuallebens für den Einzelnen klargelegt werde, sie hat vielmehr in erziehlicher Absicht den Weg eingeschlagen, die Aufmerksamkeit von diesem ganzen Gebiet abzulenken. Darum verträgt sie das genannte Forschungsresultat der Psychoanalyse nicht, möchte es am liebsten als ästhetisch abstoßend, moralisch verwerflich oder als gefährlich brandmarken. Aber mit solchen Einwürfen kann man einem angeblich objektiven Ergebnis wissenschaftlicher Arbeit nichts anhaben. Der Widerspruch muß aufs intellektuelle Gebiet übersetzt werden, wenn er laut werden soll. Nun liegt es in der menschlichen Natur, daß man geneigt ist, etwas für unrichtig zu halten, wenn man es nicht mag, und dann ist es leicht, Argumente dagegen zu finden. Die Gesellschaft macht also das Unliebsame zum Unrichtigen, bestreitet die Wahrheiten der Psychoanalyse mit logischen und sachlichen Argumenten, aber aus affektiven Quellen, und hält diese Einwendungen als Vorurteile gegen alle Versuche der Widerlegung fest.
 
 <!-- id: freud-11-01-0028 -->
-
-<a id="freud-11-01-0028"></a>
 
 <!-- gw-pages: 16,17 -->
 <!-- gw-status: collated -->
@@ -322,8 +266,6 @@ Wir aber dürfen behaupten, meine Damen und Herren, daß wir bei der Aufstellung
 
 <!-- id: freud-11-01-0029 -->
 
-<a id="freud-11-01-0029"></a>
-
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Wir aber dürfen behaupten, meine Damen und Herren, daß wir bei der Aufstellung
 Das wären nun einige der Schwierigkeiten, welche Ihrer Beschäftigung mit der Psychoanalyse entgegenstehen. Es ist vielleicht mehr als genug für den Anfang. Wenn Sie deren Eindruck überwinden können, wollen wir fortsetzen.
 
 <!-- id: freud-11-01-0876 -->
-
-<a id="freud-11-01-0876"></a>
 
 <!-- gw-pages: 18 -->
 <!-- gw-status: collated -->
@@ -344,8 +284,6 @@ Das wären nun einige der Schwierigkeiten, welche Ihrer Beschäftigung mit der P
 
 <!-- id: freud-11-01-0877 -->
 
-<a id="freud-11-01-0877"></a>
-
 <!-- gw-pages: 18 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Das wären nun einige der Schwierigkeiten, welche Ihrer Beschäftigung mit der P
 ## DIE FEHLLEISTUNGEN
 
 <!-- id: freud-11-01-0031 -->
-
-<a id="freud-11-01-0031"></a>
 
 <!-- gw-pages: 18,19 -->
 <!-- gw-status: collated -->
@@ -366,8 +302,6 @@ Meine Damen und Herren! Wir beginnen nicht mit Voraussetzungen, sondern mit eine
 
 <!-- id: freud-11-01-0032 -->
 
-<a id="freud-11-01-0032"></a>
-
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ Meine Damen und Herren! Wir beginnen nicht mit Voraussetzungen, sondern mit eine
 Es sind das alles Vorfälle, deren innere Verwandtschaft durch die gleiche Bezeichnung mit der Vorsilbe „ver-“ zum Ausdruck kommt, fast alle von unwichtiger Natur, meist von sehr flüchtigem Bestand, ohne viel Bedeutung im Leben der Menschen. Nur selten erhebt sich eines davon wie das Verlieren von Gegenständen zu einer gewissen praktischen Wichtigkeit. Sie finden darum auch nicht viel Aufmerksamkeit, erregen nur schwache Affekte usw.
 
 <!-- id: freud-11-01-0033 -->
-
-<a id="freud-11-01-0033"></a>
 
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
@@ -388,8 +320,6 @@ Für diese Phänomene will ich also jetzt Ihre Aufmerksamkeit in Anspruch nehmen
 
 <!-- id: freud-11-01-0034 -->
 
-<a id="freud-11-01-0034"></a>
-
 <!-- gw-pages: 19,20,21 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -398,8 +328,6 @@ Für diese Phänomene will ich also jetzt Ihre Aufmerksamkeit in Anspruch nehmen
 Ich würde Ihnen antworten: Geduld, meine Damen und Herren! Ich meine, Ihre Kritik ist nicht auf der richtigen Spur. Es ist wahr, die Psychoanalyse kann nicht von sich rühmen, daß sie sich nie mit Kleinigkeiten abgegeben hat. Im Gegenteil, ihren Beobachtungsstoff bilden gewöhnlich jene unscheinbaren Vorkommnisse, die von den anderen Wissenschaften als allzu geringfügig bei Seite geworfen werden, sozusagen der Abhub der Erscheinungswelt. Aber verwechseln Sie in Ihrer Kritik nicht die Großartigkeit der Probleme mit der Auffälligkeit der Anzeichen? Gibt es nicht sehr bedeutungsvolle Dinge, die sich unter gewissen Bedingungen und zu gewissen Zeiten nur durch ganz schwache Anzeichen verraten können? Ich könnte Ihnen mit Leichtigkeit mehrere solche Situationen anführen. Aus welchen geringfügigen Anzeichen schließen Sie, die jungen Männer unter Ihnen, daß Sie die Neigung einer Dame gewonnen haben? Warten Sie dafür eine ausdrückliche Liebeserklärung, eine stürmische Umarmung ab, oder reicht Ihnen nicht ein von anderen kaum bemerkter Blick, eine flüchtige Bewegung, eine Verlängerung des Händedrucks um eine Sekunde aus? Und wenn Sie als Kriminalbeamter an der Untersuchung einer Mordtat beteiligt sind, erwarten Sie dann wirklich zu finden, daß der Mörder seine Photographie samt beigefügter Adresse an dem Tatorte zurückgelassen hat, oder werden Sie sich nicht notwendigerweise mit schwächeren und undeutlicheren Spuren der gesuchten Persönlichkeit begnügen? Lassen Sie uns also die kleinen Anzeichen nicht unterschätzen; vielleicht gelingt es, von ihnen aus Größerem auf die Spur zu kommen. Und dann, ich denke wie Sie, daß die großen Probleme in Welt und Wissenschaft das erste Anrecht an unser Interesse haben. Aber es nützt meistens nur sehr wenig, wenn man den lauten Vorsatz faßt, sich jetzt der Erforschung dieses oder jenes großen Problems zuzuwenden. Man weiß dann oft nicht, wohin man den nächsten Schritt richten soll. In der wissenschaftlichen Arbeit ist es aussichtsreicher, das anzugreifen, was man gerade vor sich hat und zu dessen Erforschung sich ein Weg ergibt. Macht man das recht gründlich, voraussetzungs- und erwartungslos und hat man Glück, so kann sich infolge des Zusammenhanges, der alles mit allem verknüpft, auch das Kleine mit dem Großen, auch aus so anspruchsloser Arbeit ein Zugang zum Studium der großen Probleme ergeben.
 
 <!-- id: freud-11-01-0035 -->
-
-<a id="freud-11-01-0035"></a>
 
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
@@ -410,8 +338,6 @@ So würde ich also sprechen, um Ihr Interesse bei der Behandlung der anscheinend
 
 <!-- id: freud-11-01-0036 -->
 
-<a id="freud-11-01-0036"></a>
-
 <!-- gw-pages: 21,22 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -420,8 +346,6 @@ So würde ich also sprechen, um Ihr Interesse bei der Behandlung der anscheinend
 Er wird gewiß zuerst antworten: O, das ist keiner Erklärung wert; das sind kleine Zufälligkeiten. Was meint der Mann damit? Will er behaupten, daß es noch so kleine Geschehnisse gibt, die aus der Verkettung des Weltgeschehens herausfallen, die ebensogut nicht sein könnten, wie sie sind? Wenn jemand so den natürlichen Determinismus an einer einzigen Stelle durchbricht, hat er die ganze wissenschaftliche Weltanschauung über den Haufen geworfen. Man darf ihm dann vorhalten, um wie vieles konsequenter sich selbst die religiöse Weltanschauung benimmt, wenn sie nachdrücklich versichert, es falle kein Sperling vom Dach ohne Gottes besonderen Willen. Ich meine, unser Freund wird die Konsequenz aus seiner ersten Antwort nicht ziehen wollen, er wird einlenken und sagen, wenn er diese Dinge studiere, finde er allerdings Erklärungen für sie. Es handle sich um kleine Entgleisungen der Funktion, Ungenauigkeiten der seelischen Leistung, deren Bedingungen sich angeben ließen. Ein Mensch, der sonst richtig sprechen kann, mag sich in der Rede versprechen, 1. wenn er leicht unwohl und ermüdet ist, 2. wenn er aufgeregt, 3. wenn er von anderen Dingen überstark in Anspruch genommen ist. Es ist leicht, diese Angaben zu bestätigen. Das Versprechen tritt wirklich besonders häufig auf, wenn man ermüdet ist, Kopfschmerzen hat oder vor einer Migräne steht. Unter denselben Umständen ereignet sich leicht das Vergessen von Eigennamen. Manche Personen sind daran gewöhnt, an diesem Entfallen der Eigennamen die herannahende Migräne zu erkennen. Auch in der Aufregung verwechselt man oft die Worte, aber auch die Dinge, man „vergreift sich“, und das Vergessen von Vorsätzen, sowie eine Menge von anderen unbeabsichtigten Handlungen wird auffällig, wenn man zerstreut, d. h. eigentlich auf etwas anderes konzentriert ist. Ein bekanntes Beispiel solcher Zerstreutheit ist der Professor der „Fliegenden Blätter“, der seinen Schirm stehen läßt und seinen Hut verwechselt, weil er an die Probleme denkt, die er in seinem nächsten Buch behandeln wird. Beispiele dafür, wie man Vorsätze, die man gefaßt, Versprechungen, die man gemacht hat, vergessen kann, weil man inzwischen etwas erlebt hat, wovon man stark in Anspruch genommen wurde, kennt jeder von uns aus eigener Erfahrung.
 
 <!-- id: freud-11-01-0037 -->
-
-<a id="freud-11-01-0037"></a>
 
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
@@ -432,8 +356,6 @@ Das klingt so ganz verständig und scheint auch gegen Widerspruch gefeit zu sein
 
 <!-- id: freud-11-01-0038 -->
 
-<a id="freud-11-01-0038"></a>
-
 <!-- gw-pages: 22,23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -442,8 +364,6 @@ Das klingt so ganz verständig und scheint auch gegen Widerspruch gefeit zu sein
 Dabei scheint nicht viel für unser psychoanalytisches Interesse herauszuschauen. Wir könnten uns versucht fühlen, das Thema wieder aufzugeben. Allerdings, wenn wir näher auf die Beobachtungen eingehen, stimmt nicht alles zu dieser Aufmerksamkeitstheorie der Fehlleistungen oder leitet sich wenigstens nicht natürlich aus ihr ab. Wir machen die Erfahrung, daß solche Fehlhandlungen und solches Vergessen auch bei Personen vorkommen, die nicht ermüdet, zerstreut oder aufgeregt sind, sondern sich nach jeder Richtung in ihrem Normalzustand befinden, es sei denn, man wolle den Betreffenden gerade wegen der Fehlleistung nachträglich eine Aufgeregtheit zuschreiben, zu welcher sie sich aber selbst nicht bekennen. Es kann auch nicht so einfach zugehen, daß eine Leistung durch die Steigerung der auf sie gerichteten Aufmerksamkeit garantiert, durch die Herabsetzung derselben gefährdet wird. Es gibt eine große Menge von Verrichtungen, die man rein automatisch, mit sehr geringer Aufmerksamkeit vollzieht, und dabei doch ganz sicher ausführt. Der Spaziergänger, der kaum weiß, wo er geht, hält doch den richtigen Weg ein und macht am Ziele halt, ohne sich vergangen zu haben. Wenigstens in der Regel trifft er es so. Der geübte Klavierspieler greift, ohne daran zu denken, die richtigen Tasten. Er kann sich natürlich auch einmal vergreifen, aber wenn das automatische Spielen die Gefahr des Vergreifens steigerte, müßte gerade der Virtuose, dessen Spiel durch große Übung ganz und gar automatisch geworden ist, dieser Gefahr am meisten ausgesetzt sein. Wir sehen im Gegenteil, daß viele Verrichtungen ganz besonders sicher geraten, wenn sie nicht Gegenstand einer besonders hohen Aufmerksamkeit sind, und daß das Mißgeschick der Fehlleistung gerade dann auftreten kann, wenn an der richtigen Leistung besonders viel gelegen ist, eine Ablenkung der nötigen Aufmerksamkeit also sicherlich nicht stattfindet. Man kann dann sagen, das sei der Effekt der „Aufregung“, aber wir verstehen nicht, warum die Aufregung die Zuwendung der Aufmerksamkeit zu dem mit soviel Interesse Beabsichtigten nicht vielmehr steigert. Wenn jemand in einer wichtigen Rede oder mündlichen Verhandlung durch ein Versprechen das Gegenteil von dem sagt, was er zu sagen beabsichtigt, so ist das nach der psycho-physiologischen oder Aufmerksamkeitstheorie kaum zu erklären.
 
 <!-- id: freud-11-01-0039 -->
-
-<a id="freud-11-01-0039"></a>
 
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
@@ -454,8 +374,6 @@ Es gibt auch bei den Fehlleistungen so viele kleine Nebenerscheinungen, die man 
 
 <!-- id: freud-11-01-0040 -->
 
-<a id="freud-11-01-0040"></a>
-
 <!-- gw-pages: 24,25 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -464,8 +382,6 @@ Es gibt auch bei den Fehlleistungen so viele kleine Nebenerscheinungen, die man 
 Ich weiß auch nicht, ob Ihnen bekannt ist, daß man das Versprechen provozieren, sozusagen durch Suggestion hervorrufen kann. Eine Anekdote berichtet hiezu: Als einmal ein Neuling auf der Bühne mit der wichtigen Rolle betraut war, in der „Jungfrau von Orleans“ dem König zu melden, daß der Connetable sein Schwert zurückschickt, machte sich ein Heldendarsteller den Scherz, während der Probe dem schüchternen Anfänger wiederholt anstatt dieses Textes vorzusagen: Der Komfortabel schickt sein Pferd zurück, und er erreichte seine Absicht. In der Vorstellung debütierte der Unglückliche wirklich mit dieser abgeänderten Meldung, obwohl er genug gewarnt war oder vielleicht gerade darum.
 
 <!-- id: freud-11-01-0041 -->
-
-<a id="freud-11-01-0041"></a>
 
 <!-- gw-pages: 25 -->
 <!-- gw-status: collated -->
@@ -476,8 +392,6 @@ Alle diese kleinen Züge der Fehlleistungen werden durch die Theorie der Aufmerk
 
 <!-- id: freud-11-01-0042 -->
 
-<a id="freud-11-01-0042"></a>
-
 <!-- gw-pages: 25 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -486,8 +400,6 @@ Alle diese kleinen Züge der Fehlleistungen werden durch die Theorie der Aufmerk
 Greifen wir als die für unsere Absichten geeignetste unter den Fehlleistungen das Versprechen heraus. Wir könnten ebensogut das Verschreiben oder Verlesen wählen. Da müssen wir uns denn einmal sagen, daß wir bisher nur danach gefragt haben, wann, unter welchen Bedingungen man sich verspricht, und auch nur darauf eine Antwort bekommen haben. Man kann aber auch sein Interesse anders richten und wissen wollen, warum man sich gerade in dieser Weise verspricht und in keiner anderen; man kann das in Betracht ziehen, was beim Versprechen herauskommt. Sie sehen ein, solange man nicht diese Frage beantwortet, den Effekt des Versprechens aufklärt, bleibt das Phänomen nach seiner psychologischen Seite eine Zufälligkeit, mag es auch eine physiologische Erklärung gefunden haben. Wenn sich mir ein Versprechen ereignet, könnte ich mich offenbar in unendlich vielen Weisen versprechen, für das eine richtige Wort eines von tausend anderen sagen, ungezählt viele Entstellungen an dem richtigen Wort vornehmen. Gibt es nun irgend etwas, was mir im besonderen Falle von allen möglichen gerade die eine Weise des Versprechens aufdrängt, oder bleibt das Zufall, Willkür und läßt sich zu dieser Frage vielleicht überhaupt nichts Vernünftiges vorbringen?
 
 <!-- id: freud-11-01-0043 -->
-
-<a id="freud-11-01-0043"></a>
 
 <!-- gw-pages: 25,26 -->
 <!-- gw-status: collated -->
@@ -498,8 +410,6 @@ Zwei Autoren, Meringer und Mayer (ein Philologe und ein Psychiater), haben denn 
 
 <!-- id: freud-11-01-0044 -->
 
-<a id="freud-11-01-0044"></a>
-
 <!-- gw-pages: 26,27 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -508,8 +418,6 @@ Zwei Autoren, Meringer und Mayer (ein Philologe und ein Psychiater), haben denn 
 Der Erklärungsversuch, den die beiden Autoren auf ihre Sammlung von Beispielen gründen, ist ganz besonders unzulänglich. Sie meinen, daß die Laute und Silben eines Wortes verschiedene Wertigkeit haben, und daß die Innervation des hochwertigen Elements die der minderwertigen störend beeinflussen kann. Dabei fußen sie offenbar auf den an sich gar nicht so häufigen Vor- und Nachklängen; für andere Erfolge des Versprechens kommen diese Lautbevorzugungen, wenn sie überhaupt existieren, gar nicht in Betracht. Am häufigsten verspricht man sich doch, indem man anstatt eines Wortes ein anderes, ihm sehr ähnliches sagt, und diese Ähnlichkeit genügt vielen zur Erklärung des Versprechens. Zum Beispiel ein Professor in seiner Antrittsrede: Ich bin nicht geneigt (geeignet), die Verdienste meines sehr geschätzten Vorgängers zu würdigen. Oder ein anderer Professor: Beim weiblichen Genitale hat man trotz vieler Versuchungen ... Pardon: Versuche ...
 
 <!-- id: freud-11-01-0045 -->
-
-<a id="freud-11-01-0045"></a>
 
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
@@ -520,8 +428,6 @@ Die gewöhnlichste und auch die auffälligste Art des Versprechens ist aber die 
 
 <!-- id: freud-11-01-0046 -->
 
-<a id="freud-11-01-0046"></a>
-
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -530,8 +436,6 @@ Die gewöhnlichste und auch die auffälligste Art des Versprechens ist aber die 
 Ähnlich verführerisch wie die Gegensatzbeziehung wirkt dann irgendeine andere geläufige Assoziation, die unter Umständen recht unpassend auftauchen kann. So wird z. B. erzählt, daß bei einer Festlichkeit zu Ehren der Heirat eines Kindes von H. Helmholtz mit einem Kinde des bekannten Entdeckers und Großindustriellen W. Siemens der berühmte Physiologe Dubois-Reymond die Festrede zu halten hatte. Er schloß seinen sicherlich glänzenden Toast mit den Worten: Also es lebe die neue Firma: Siemens und — Halske! Das war natürlich der Namen der alten Firma. Die Zusammenstellung der beiden Namen mußte dem Berliner ebenso geläufig sein wie etwa dem Wiener die: Riedel und Beutel.
 
 <!-- id: freud-11-01-0047 -->
-
-<a id="freud-11-01-0047"></a>
 
 <!-- gw-pages: 27,28 -->
 <!-- gw-status: collated -->
@@ -542,8 +446,6 @@ So müssen wir also zu den Lautbeziehungen und zur Wortähnlichkeit noch den Ein
 
 <!-- id: freud-11-01-0048 -->
 
-<a id="freud-11-01-0048"></a>
-
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -552,8 +454,6 @@ So müssen wir also zu den Lautbeziehungen und zur Wortähnlichkeit noch den Ein
 Indes, ich hoffe nicht irre zu gehen, wenn ich es ausspreche, daß wir alle während der eben angestellten Untersuchung einen neuen Eindruck von den Beispielen des Versprechens bekommen haben, bei dem zu verweilen sich doch lohnen könnte. Wir hatten die Bedingungen untersucht, unter denen ein Versprechen überhaupt zustande kommt, dann die Einflüsse, welche die Art der Entstellung durch das Versprechen bestimmen, aber den Effekt des Versprechens für sich allein, ohne Rücksicht auf seine Entstehung, haben wir noch gar nicht ins Auge gefaßt. Entschließen wir uns auch dazu, so müssen wir endlich den Mut finden zu sagen: In einigen der Beispiele hat ja auch das einen Sinn, was beim Versprechen zustande gekommen ist. Was heißt das, es hat einen Sinn? Nun, es will sagen, daß der Effekt des Versprechens vielleicht ein Recht darauf hat, selbst als ein vollgültiger psychischer Akt, der auch sein eigenes Ziel verfolgt, als eine Äußerung von Inhalt und Bedeutung aufgefaßt zu werden. Wir haben bisher immer von Fehlhandlungen gesprochen, aber jetzt scheint es, als ob manchmal die Fehlhandlung selbst eine ganz ordentliche Handlung wäre, die sich nur an die Stelle der anderen, erwarteten oder beabsichtigten Handlung gesetzt hat.
 
 <!-- id: freud-11-01-0049 -->
-
-<a id="freud-11-01-0049"></a>
 
 <!-- gw-pages: 28,29 -->
 <!-- gw-status: collated -->
@@ -564,8 +464,6 @@ Dieser eigene Sinn der Fehlhandlung scheint ja in einzelnen Fällen greifbar und
 
 <!-- id: freud-11-01-0050 -->
 
-<a id="freud-11-01-0050"></a>
-
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 51 -->
@@ -574,8 +472,6 @@ Dieser eigene Sinn der Fehlhandlung scheint ja in einzelnen Fällen greifbar und
 Meine Damen und Herren, wenn es sich herausstellen sollte, daß nicht nur einige wenige Fälle von Versprechen und von Fehlleistungen überhaupt einen Sinn haben, sondern eine größere Anzahl von ihnen, so wird unvermeidlich dieser Sinn der Fehlleistungen, von dem bisher noch nicht die Rede war, für uns das Interessanteste werden und alle anderen Gesichtspunkte mit Recht in den Hintergrund drängen. Wir können dann alle physiologischen oder psycho-physiologischen Momente bei Seite lassen und dürfen uns rein psychologischen Untersuchungen über den Sinn, d. i. die Bedeutung, die Absicht der Fehlleistung hingeben. Wir werden es also nicht verabsäumen, demnächst ein größeres Beobachtungsmaterial auf diese Erwartung zu prüfen.
 
 <!-- id: freud-11-01-0051 -->
-
-<a id="freud-11-01-0051"></a>
 
 <!-- gw-pages: 29,30 -->
 <!-- gw-status: collated -->
@@ -586,8 +482,6 @@ Ehe wir aber diesen Vorsatz ausführen, möchte ich Sie einladen, mit mir eine a
 
 <!-- id: freud-11-01-0052 -->
 
-<a id="freud-11-01-0052"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -596,8 +490,6 @@ Ehe wir aber diesen Vorsatz ausführen, möchte ich Sie einladen, mit mir eine a
 Ein solches Beispiel von Versprechen findet sich in Wallenstein (Piccolomini, erster Aufzug, fünfter Auftritt). Max Piccolomini hat in der vorhergehenden Szene aufs leidenschaftlichste für den Herzog Partei genommen und dabei von den Segnungen des Friedens geschwärmt, die sich ihm auf seiner Reise enthüllt, während er die Tochter Wallensteins ins Lager begleitete. Er läßt seinen Vater und den Abgesandten des Hofes, Questenberg, in voller Bestürzung zurück. Und nun geht der fünfte Auftritt weiter:
 
 <!-- id: freud-11-01-0878 -->
-
-<a id="freud-11-01-0878"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
@@ -608,8 +500,6 @@ QUESTENBERG: O weh uns! Steht es so?
 
 <!-- id: freud-11-01-0053 -->
 
-<a id="freud-11-01-0053"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
@@ -618,8 +508,6 @@ QUESTENBERG: O weh uns! Steht es so?
 Freund, und wir lassen ihn in diesem Wahn
 
 <!-- id: freud-11-01-0879 -->
-
-<a id="freud-11-01-0879"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
@@ -630,8 +518,6 @@ Dahingehn, rufen ihn nicht gleich
 
 <!-- id: freud-11-01-0880 -->
 
-<a id="freud-11-01-0880"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
@@ -640,8 +526,6 @@ Dahingehn, rufen ihn nicht gleich
 Zurück, daß wir die Augen auf der Stelle
 
 <!-- id: freud-11-01-0881 -->
-
-<a id="freud-11-01-0881"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
@@ -652,8 +536,6 @@ Ihm öffnen?
 
 <!-- id: freud-11-01-0054 -->
 
-<a id="freud-11-01-0054"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 59 -->
@@ -662,8 +544,6 @@ Ihm öffnen?
 OCTAVIO (aus einem tiefen Nachdenken zu sich kommend):
 
 <!-- id: freud-11-01-0882 -->
-
-<a id="freud-11-01-0882"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
@@ -674,8 +554,6 @@ Mir hat er sie jetzt geöffnet,
 
 <!-- id: freud-11-01-0883 -->
 
-<a id="freud-11-01-0883"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
@@ -684,8 +562,6 @@ Mir hat er sie jetzt geöffnet,
 Und mehr erblick ich, als mich freut.
 
 <!-- id: freud-11-01-0055 -->
-
-<a id="freud-11-01-0055"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
@@ -696,8 +572,6 @@ QUESTENBERG: Was ist es, Freund?
 
 <!-- id: freud-11-01-0884 -->
 
-<a id="freud-11-01-0884"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 63 -->
@@ -706,8 +580,6 @@ QUESTENBERG: Was ist es, Freund?
 OCTAVIO: Fluch über diese Reise!
 
 <!-- id: freud-11-01-0057 -->
-
-<a id="freud-11-01-0057"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
@@ -718,8 +590,6 @@ QUESTENBERG: Wieso? Was ist es?
 
 <!-- id: freud-11-01-0885 -->
 
-<a id="freud-11-01-0885"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
@@ -728,8 +598,6 @@ QUESTENBERG: Wieso? Was ist es?
 OCTAVIO: Kommen Sie — Ich muß
 
 <!-- id: freud-11-01-0058 -->
-
-<a id="freud-11-01-0058"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
@@ -740,8 +608,6 @@ Sogleich die unglückselige Spur verfolgen,
 
 <!-- id: freud-11-01-0886 -->
 
-<a id="freud-11-01-0886"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
@@ -750,8 +616,6 @@ Sogleich die unglückselige Spur verfolgen,
 Mit meinen Augen sehen — kommen Sie
 
 <!-- id: freud-11-01-0887 -->
-
-<a id="freud-11-01-0887"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
@@ -762,8 +626,6 @@ Mit meinen Augen sehen — kommen Sie
 
 <!-- id: freud-11-01-0059 -->
 
-<a id="freud-11-01-0059"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 69 -->
@@ -772,8 +634,6 @@ Mit meinen Augen sehen — kommen Sie
 QUESTENBERG: Was denn? Wohin?
 
 <!-- id: freud-11-01-0888 -->
-
-<a id="freud-11-01-0888"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
@@ -784,8 +644,6 @@ OCTAVIO (pressiert): Zu ihr!
 
 <!-- id: freud-11-01-0061 -->
 
-<a id="freud-11-01-0061"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
@@ -794,8 +652,6 @@ OCTAVIO (pressiert): Zu ihr!
 QUESTENBERG: Zu —
 
 <!-- id: freud-11-01-0062 -->
-
-<a id="freud-11-01-0062"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
@@ -806,8 +662,6 @@ OCTAVIO (korrigiert sich): Zum Herzog! Gehen wir
 
 <!-- id: freud-11-01-0063 -->
 
-<a id="freud-11-01-0063"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 73 -->
@@ -816,8 +670,6 @@ OCTAVIO (korrigiert sich): Zum Herzog! Gehen wir
 usw.
 
 <!-- id: freud-11-01-0064 -->
-
-<a id="freud-11-01-0064"></a>
 
 <!-- gw-pages: 30,31 -->
 <!-- gw-status: collated -->
@@ -828,8 +680,6 @@ Octavio wollte sagen „zu ihm“, zum Herzog, verspricht sich aber und verrät 
 
 <!-- id: freud-11-01-0065 -->
 
-<a id="freud-11-01-0065"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 75 -->
@@ -838,8 +688,6 @@ Octavio wollte sagen „zu ihm“, zum Herzog, verspricht sich aber und verrät 
 Ein noch eindrucksvolleres Beispiel hat O. Rank bei Shakespeare entdeckt. Es findet sich im „Kaufmann von Venedig“ in der berühmten Szene der Wahl des glücklichen Liebhabers zwischen den drei Kästchen, und ich kann vielleicht nichts Besseres tun, als Ihnen die kurze Darstellung von Rank hier vorlesen.
 
 <!-- id: freud-11-01-0066 -->
-
-<a id="freud-11-01-0066"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -850,8 +698,6 @@ Ein noch eindrucksvolleres Beispiel hat O. Rank bei Shakespeare entdeckt. Es fin
 
 <!-- id: freud-11-01-0889 -->
 
-<a id="freud-11-01-0889"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 77 -->
@@ -860,8 +706,6 @@ Ein noch eindrucksvolleres Beispiel hat O. Rank bei Shakespeare entdeckt. Es fin
 Ich bitt Euch, wartet; ein, zwei Tage noch,
 
 <!-- id: freud-11-01-0890 -->
-
-<a id="freud-11-01-0890"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -872,8 +716,6 @@ Bevor Ihr wagt: denn wählt Ihr falsch, so büße
 
 <!-- id: freud-11-01-0891 -->
 
-<a id="freud-11-01-0891"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
@@ -882,8 +724,6 @@ Bevor Ihr wagt: denn wählt Ihr falsch, so büße
 Ich Euern Umgang ein; darum verzieht.
 
 <!-- id: freud-11-01-0892 -->
-
-<a id="freud-11-01-0892"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -894,8 +734,6 @@ Ein Etwas sagt mir (doch es ist nicht Liebe),
 
 <!-- id: freud-11-01-0893 -->
 
-<a id="freud-11-01-0893"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 81 -->
@@ -904,8 +742,6 @@ Ein Etwas sagt mir (doch es ist nicht Liebe),
 Ich möcht Euch nicht verlieren; — — —
 
 <!-- id: freud-11-01-0894 -->
-
-<a id="freud-11-01-0894"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -916,8 +752,6 @@ Ich möcht Euch nicht verlieren; — — —
 
 <!-- id: freud-11-01-0895 -->
 
-<a id="freud-11-01-0895"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -926,8 +760,6 @@ Ich möcht Euch nicht verlieren; — — —
 Zur rechten Wahl, dann bräch ich meinen Eid;
 
 <!-- id: freud-11-01-0896 -->
-
-<a id="freud-11-01-0896"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -938,8 +770,6 @@ Das will ich nicht; so könnt Ihr mich verfehlen.
 
 <!-- id: freud-11-01-0067 -->
 
-<a id="freud-11-01-0067"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
@@ -948,8 +778,6 @@ Das will ich nicht; so könnt Ihr mich verfehlen.
 Doch wenn Ihr’s tut, macht Ihr mich sündlich wünschen,
 
 <!-- id: freud-11-01-0897 -->
-
-<a id="freud-11-01-0897"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -960,8 +788,6 @@ Ich hätt’ ihn nur gebrochen. O, der Augen,
 
 <!-- id: freud-11-01-0898 -->
 
-<a id="freud-11-01-0898"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
@@ -970,8 +796,6 @@ Ich hätt’ ihn nur gebrochen. O, der Augen,
 Die mich so übersehn und mich geteilt!
 
 <!-- id: freud-11-01-0899 -->
-
-<a id="freud-11-01-0899"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -982,8 +806,6 @@ Halb bin ich Euer, die andre Hälfte Euer —
 
 <!-- id: freud-11-01-0900 -->
 
-<a id="freud-11-01-0900"></a>
-
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 89 -->
@@ -992,8 +814,6 @@ Halb bin ich Euer, die andre Hälfte Euer —
 Mein wollt ich sagen; doch wenn mein, dann Euer,
 
 <!-- id: freud-11-01-0901 -->
-
-<a id="freud-11-01-0901"></a>
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
@@ -1004,8 +824,6 @@ Und so ganz Euer. (Nach der Übersetzung von Schlegel und Tieck.)
 
 <!-- id: freud-11-01-0068 -->
 
-<a id="freud-11-01-0068"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 91 -->
@@ -1014,8 +832,6 @@ Und so ganz Euer. (Nach der Übersetzung von Schlegel und Tieck.)
 Gerade das, was sie ihm also bloß leise andeuten möchte, weil sie es eigentlich ihm überhaupt verschweigen sollte, daß sie nämlich schon vor der Wahl ganz die Seine sei und ihn liebe, das läßt der Dichter mit bewundernswertem psychologischen Feingefühl in dem Versprechen sich offen durchdrängen und weiß durch diesen Kunstgriff die unerträgliche Ungewißheit des Liebenden sowie die gleichgestimmte Spannung des Zuhörers über den Ausgang der Wahl zu beruhigen.“
 
 <!-- id: freud-11-01-0069 -->
-
-<a id="freud-11-01-0069"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -1026,8 +842,6 @@ Wollen Sie noch bemerken, wie fein Porzia zwischen den beiden Aussagen, die in d
 
 <!-- id: freud-11-01-0070 -->
 
-<a id="freud-11-01-0070"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 93 -->
@@ -1036,8 +850,6 @@ Wollen Sie noch bemerken, wie fein Porzia zwischen den beiden Aussagen, die in d
 Doch, wenn mein, dann Euer,
 
 <!-- id: freud-11-01-0902 -->
-
-<a id="freud-11-01-0902"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -1048,8 +860,6 @@ Und so ganz Euer.
 
 <!-- id: freud-11-01-0071 -->
 
-<a id="freud-11-01-0071"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
@@ -1058,8 +868,6 @@ Und so ganz Euer.
 Gelegentlich hat auch ein der Medizin fernestehender Denker den Sinn einer Fehlleistung mit einer Bemerkung aufgedeckt und uns die Bemühung um deren Aufklärung vorweggenommen. Sie kennen alle den geistreichen Satiriker Lichtenberg (1742—1799), von dem Goethe gesagt hat: Wo er einen Spaß macht, liegt ein Problem verborgen. Nun gelegentlich kommt durch den Spaß auch die Lösung des Problems zu Tage. Lichtenberg notiert in seinen witzigen und satirischen Einfällen den Satz: Er las immer Agamemnon anstatt „angenommen“, so sehr hatte er den Homer gelesen. Das ist wirklich die Theorie des Verlesens.
 
 <!-- id: freud-11-01-0072 -->
-
-<a id="freud-11-01-0072"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -1070,8 +878,6 @@ Das nächstemal wollen wir prüfen, ob wir in der Auffassung der Fehlleistungen 
 
 <!-- id: freud-11-01-0903 -->
 
-<a id="freud-11-01-0903"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
@@ -1080,8 +886,6 @@ Das nächstemal wollen wir prüfen, ob wir in der Auffassung der Fehlleistungen 
 ## III. VORLESUNG
 
 <!-- id: freud-11-01-0904 -->
-
-<a id="freud-11-01-0904"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
@@ -1092,8 +896,6 @@ Das nächstemal wollen wir prüfen, ob wir in der Auffassung der Fehlleistungen 
 
 <!-- id: freud-11-01-0905 -->
 
-<a id="freud-11-01-0905"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1102,8 +904,6 @@ Das nächstemal wollen wir prüfen, ob wir in der Auffassung der Fehlleistungen 
 ## (Fortsetzung)
 
 <!-- id: freud-11-01-0074 -->
-
-<a id="freud-11-01-0074"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
@@ -1114,8 +914,6 @@ Meine Damen und Herren! Wir sind das vorigemal auf den Einfall gekommen, die Feh
 
 <!-- id: freud-11-01-0075 -->
 
-<a id="freud-11-01-0075"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1124,8 +922,6 @@ Meine Damen und Herren! Wir sind das vorigemal auf den Einfall gekommen, die Feh
 Einigen wir uns noch einmal darüber, was wir unter dem „Sinn“ eines psychischen Vorganges verstehen wollen. Nichts anderes als die Absicht, der er dient, und seine Stellung in einer psychischen Reihe. Für die meisten unserer Untersuchungen können wir „Sinn“ auch durch „Absicht“, „Tendenz“ ersetzen. War es also nur ein täuschender Schein oder eine poetische Erhöhung der Fehlleistung, wenn wir in ihr eine Absicht zu erkennen glaubten?
 
 <!-- id: freud-11-01-0076 -->
-
-<a id="freud-11-01-0076"></a>
 
 <!-- gw-pages: 33,34 -->
 <!-- gw-status: collated -->
@@ -1136,8 +932,6 @@ Bleiben wir den Beispielen des Versprechens treu und überblicken eine größere
 
 <!-- id: freud-11-01-0077 -->
 
-<a id="freud-11-01-0077"></a>
-
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 103 -->
@@ -1146,8 +940,6 @@ Bleiben wir den Beispielen des Versprechens treu und überblicken eine größere
 In anderen Fällen, wo man sich nicht gerade zum Gegenteil versprochen hat, kann doch durch das Versprechen ein gegensätzlicher Sinn zum Ausdruck kommen. „Ich bin nicht geneigt, die Verdienste meines Vorgängers zu würdigen.“ Geneigt ist nicht das Gegenteil von geeignet, aber es ist ein offenes Geständnis, in scharfem Gegensatz zur Situation, in welcher der Redner sprechen soll.
 
 <!-- id: freud-11-01-0078 -->
-
-<a id="freud-11-01-0078"></a>
 
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
@@ -1158,8 +950,6 @@ In noch anderen Fällen fügt das Versprechen zu dem beabsichtigten Sinne einfac
 
 <!-- id: freud-11-01-0079 -->
 
-<a id="freud-11-01-0079"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 105 -->
@@ -1168,8 +958,6 @@ In noch anderen Fällen fügt das Versprechen zu dem beabsichtigten Sinne einfac
 Diesen Gruppen von Fällen, in denen die Fehlleistung ihren Sinn selbst zum Vorschein bringt, stehen andere gegenüber, in denen das Versprechen nichts an sich Sinnreiches geliefert hat, die also unseren Erwartungen energisch widersprechen. Wenn jemand durch Versprechen einen Eigennamen verdreht oder ungebräuchliche Lautfolgen zusammenstellt, so scheint durch diese sehr häufigen Vorkommnisse die Frage, ob alle Fehlhandlungen etwas Sinnreiches leisten, bereits im ablehnenden Sinne entschieden zu sein. Allein bei näherem Eingehen auf solche Beispiele zeigt es sich, daß ein Verständnis dieser Entstellungen leicht möglich wird, ja daß der Unterschied zwischen diesen dunkleren und früheren klaren Fällen gar nicht so groß ist.
 
 <!-- id: freud-11-01-0080 -->
-
-<a id="freud-11-01-0080"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
@@ -1180,8 +968,6 @@ Ein Herr, nach dem Befinden seines Pferdes befragt, antwortet: Ja, das draut . .
 
 <!-- id: freud-11-01-0081 -->
 
-<a id="freud-11-01-0081"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1190,8 +976,6 @@ Ein Herr, nach dem Befinden seines Pferdes befragt, antwortet: Ja, das draut . .
 Ein anderer erzählt von irgendwelchen Vorgängen, die er beanständet, und setzt fort: Dann aber sind Tatsachen zum Vorschwein gekommen ... Auf Anfragen bestätigt er, daß er diese Vorgänge als Schweinereien bezeichnen wollte. „Vorschein“ und „Schweinerei“ haben mitsammen das sonderbare „Vorschwein“ entstehen lassen. (M. u. M.)
 
 <!-- id: freud-11-01-0082 -->
-
-<a id="freud-11-01-0082"></a>
 
 <!-- gw-pages: 35,36 -->
 <!-- gw-status: collated -->
@@ -1202,8 +986,6 @@ Erinnern Sie sich an den Fall des jungen Mannes, der die ihm unbekannte Dame beg
 
 <!-- id: freud-11-01-0083 -->
 
-<a id="freud-11-01-0083"></a>
-
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1212,8 +994,6 @@ Erinnern Sie sich an den Fall des jungen Mannes, der die ihm unbekannte Dame beg
 Wir glauben jetzt das Geheimnis einer großen Anzahl von Versprechen erfaßt zu haben. Halten wir an dieser Einsicht fest, so werden wir noch andere bisher rätselhafte Gruppen verstehen können. Beim Namenentstellen können wir z. B. nicht annehmen, daß es sich immer um die Konkurrenz zweier ähnlicher und doch verschiedener Namen handelt. Aber die zweite Absicht ist doch unschwer zu erraten. Die Entstellung eines Namens kommt außerhalb des Versprechens häufig genug vor; sie versucht den Namen übelklingend oder an etwas Niedriges anklingend zu machen und ist eine bekannte Art oder Unart der Schmähung, auf die der gebildete Mensch bald verzichten lernt, aber nicht gerne verzichtet. Er gestattet sich dieselbe noch oft als „Witz“ von allerdings sehr geringer Würde. Um nur ein grelles und häßliches Beispiel dieser Namensentstellung anzuführen, erwähne ich, daß man den Namen des Präsidenten der französischen Republik, Poincaré, in diesen Zeiten in „Schweinskarré“ umgewandelt hat. Es liegt also nahe, auch beim Versprechen eine solche schmähende Absicht anzunehmen, die sich in der Entstellung des Namens durchsetzt. Ähnliche Aufklärungen drängen sich uns in Fortführung unserer Auffassung für gewisse Fälle des Versprechens mit komischem oder absurdem Effekt auf. „Ich fordere Sie auf, auf das Wohl unseres Chefs aufzustoßen.“ Hier wird eine feierliche Stimmung unerwarteterweise durch das Eindringen eines Wortes gestört, das eine unappetitliche Vorstellung erweckt, und wir können nach dem Vorbild gewisser Schimpf- und Trutzreden kaum anderes vermuten, als daß sich eine Tendenz zum Ausdruck bringen will, die der vorgeschobenen Verehrung energisch widerspricht und etwa sagen will: Glaubt doch nicht daran, das ist nicht mein Ernst, ich pfeif auf den Kerl u. dgl. Ganz Ähnliches gilt für Versprechen, die aus harmlosen Worten unanständige und obszöne machen, wie Apopos für Apropos, oder Eischeißweibchen für Eiweißscheibchen. (M. u. M.)
 
 <!-- id: freud-11-01-0084 -->
-
-<a id="freud-11-01-0084"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
@@ -1224,8 +1004,6 @@ Wir kennen bei vielen Menschen eine solche Tendenz, einem gewissen Lustgewinn zu
 
 <!-- id: freud-11-01-0085 -->
 
-<a id="freud-11-01-0085"></a>
-
 <!-- gw-pages: 37 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1234,8 +1012,6 @@ Wir kennen bei vielen Menschen eine solche Tendenz, einem gewissen Lustgewinn zu
 Nun, da hätten wir ja mit verhältnismäßig geringer Mühe das Rätsel der Fehlleistungen gelöst! Sie sind nicht Zufälligkeiten, sondern ernsthafte seelische Akte, sie haben ihren Sinn, sie entstehen durch das Zusammenwirken — vielleicht besser: Gegeneinanderwirken zweier verschiedener Absichten. Aber nun kann ich auch verstehen, daß Sie mich mit einer Fülle von Fragen und Zweifeln überschütten wollen, die zu beantworten und zu erledigen sind, ehe wir uns dieses ersten Resultats unserer Arbeit freuen dürfen. Ich will Sie gewiß nicht zu voreiligen Entscheidungen antreiben. Lassen Sie uns alles der Reihe nach, eines nach dem anderen, in kühle Erwägung ziehen.
 
 <!-- id: freud-11-01-0086 -->
-
-<a id="freud-11-01-0086"></a>
 
 <!-- gw-pages: 37,38 -->
 <!-- gw-status: collated -->
@@ -1246,8 +1022,6 @@ Was wollen Sie mir wohl sagen? Ob ich meine, daß diese Aufklärung für alle F�
 
 <!-- id: freud-11-01-0087 -->
 
-<a id="freud-11-01-0087"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 113 -->
@@ -1256,8 +1030,6 @@ Was wollen Sie mir wohl sagen? Ob ich meine, daß diese Aufklärung für alle F�
 Also, ob dies die Aufklärung aller Fälle von Versprechen ist? Ich bin sehr geneigt, dies zu glauben, und zwar darum, weil sich jedesmal, so oft man einen Fall von Versprechen untersucht, eine derartige Auflösung finden läßt. Aber es läßt sich auch nicht beweisen, daß ein Versprechen ohne solchen Mechanismus nicht vorfallen kann. Es mag so sein; für uns ist es theoretisch gleichgültig, denn die Schlüsse, welche wir für die Einführung in die Psychoanalyse ziehen wollen, bleiben bestehen, wenn auch nur, was gewiß nicht der Fall ist, eine Minderzahl von Fällen des Versprechens unserer Auffassung unterliegen sollte. Die nächste Frage, ob wir auf die anderen Arten der Fehlleistungen das ausdehnen dürfen, was sich uns für das Versprechen ergeben hat, will ich vorgreifend mit ja beantworten. Sie werden sich selbst davon überzeugen, wenn wir uns dazu wenden, Beispiele des Verschreibens, Vergreifens usw. in Untersuchung zu ziehen. Ich schlage Ihnen aber aus technischen Gründen vor, diese Arbeit aufzuschieben, bis wir das Versprechen selbst noch gründlicher behandelt haben.
 
 <!-- id: freud-11-01-0088 -->
-
-<a id="freud-11-01-0088"></a>
 
 <!-- gw-pages: 38,39 -->
 <!-- gw-status: collated -->
@@ -1268,8 +1040,6 @@ Die Frage, was die von den Autoren in den Vordergrund gerückten Momente der Zir
 
 <!-- id: freud-11-01-0089 -->
 
-<a id="freud-11-01-0089"></a>
-
 <!-- gw-pages: 39,40 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 115 -->
@@ -1278,8 +1048,6 @@ Die Frage, was die von den Autoren in den Vordergrund gerückten Momente der Zir
 Die psychophysiologischen Momente wie Aufregung, Zerstreutheit, Aufmerksamkeitsstörung leisten uns offenbar sehr wenig für die Zwecke der Erklärung. Es sind nur Redensarten, spanische Wände, hinter welche zu gucken wir uns nicht abhalten lassen sollen. Es fragt sich vielmehr, was hier die Erregung, die besondere Ablenkung der Aufmerksamkeit hervorgerufen hat. Die Lauteinflüsse, Wortähnlichkeiten und die von den Worten auslaufenden gebräuchlichen Assoziationen sind wiederum als bedeutsam anzuerkennen. Sie erleichtern das Versprechen, indem sie ihm die Wege weisen, die es wandeln kann. Aber wenn ich einen Weg vor mir habe, ist damit auch wie selbstverständlich entschieden, daß ich ihn gehen werde? Es bedarf noch eines Motivs, damit ich mich zu ihm entschließe, und überdies einer Kraft, die mich auf diesem Wege vorwärts bringt. Diese Laut- und Wortbeziehungen sind also auch nur wie die körperlichen Dispositionen Begünstigungen des Versprechens und können seine eigentliche Aufklärung nicht geben. Denken Sie doch daran, in einer ungeheuern Überzahl von Fällen wird meine Rede nicht durch den Umstand gestört, daß die von mir gebrauchten Worte durch Klangähnlichkeit an andere erinnern, daß sie mit ihren Gegenteilen innig verknüpft sind, oder daß gebräuchliche Assoziationen von ihnen ausgehen. Man könnte noch mit dem Philosophen Wundt die Auskunft finden, daß das Versprechen zustande kommt, wenn infolge von körperlicher Erschöpfung die Assoziationsneigungen die Oberhand über die sonstige Redeintention gewinnen. Das ließe sich sehr gut hören, wenn dem nicht die Erfahrung widerspräche, nach deren Zeugnis in einer Reihe von Fällen die körperlichen, in einer anderen die Assoziationsbegünstigungen des Versprechens vermißt werden.
 
 <!-- id: freud-11-01-0090 -->
-
-<a id="freud-11-01-0090"></a>
 
 <!-- gw-pages: 40,41 -->
 <!-- gw-status: collated -->
@@ -1290,8 +1058,6 @@ Besonders interessant ist mir aber Ihre nächste Frage, auf welche Weise man die
 
 <!-- id: freud-11-01-0091 -->
 
-<a id="freud-11-01-0091"></a>
-
 <!-- gw-pages: 41 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 117 -->
@@ -1300,8 +1066,6 @@ Besonders interessant ist mir aber Ihre nächste Frage, auf welche Weise man die
 In einer ersten Reihe von Fällen auf sehr einfache und sichere Weise, auf dieselbe Weise nämlich, wie man die gestörte Tendenz feststellt. Diese läßt man sich ja vom Redner unmittelbar mitteilen; nach dem Versprechen stellt er den ursprünglich beabsichtigten Wortlaut sofort wieder her. „Das draut, nein, das dauert vielleicht noch einen Monat.“ Nun, die entstellende Tendenz läßt man gleichfalls von ihm aussprechen. Man fragt ihn: Ja, warum haben Sie denn zuerst „draut“ gesagt? Er antwortet: Ich wollte sagen: Das ist eine traurige Geschichte, und im anderen Falle, beim Versprechen „Vorschwein“, bestätigt er Ihnen ebenso, daß er zuerst sagen wollte: Das ist eine Schweinerei, sich aber dann mäßigte und in eine andere Aussage einlenkte. Die Feststellung der entstellenden Tendenz ist hier also ebenso sicher gelungen wie die der entstellten. Ich habe auch nicht ohne Absicht hier Beispiele herangezogen, deren Mitteilung und Auflösung weder von mir noch von einem meiner Anhänger herrühren. Doch war in diesen beiden Fällen ein gewisser Eingriff notwendig, um die Lösung zu fördern. Man mußte den Redner fragen, warum er sich so versprochen habe, was er zu dem Versprechen zu sagen wisse. Sonst wäre er vielleicht an seinem Versprechen vorbeigegangen, ohne es aufklären zu wollen. Befragt, gab er aber die Erklärung mit dem ersten Einfall, der ihm kam. Und nun sehen Sie, dieser kleine Eingriff und sein Erfolg, das ist bereits eine Psychoanalyse und das Vorbild jeder psychoanalytischen Untersuchung, die wir im weiteren anstellen werden.
 
 <!-- id: freud-11-01-0092 -->
-
-<a id="freud-11-01-0092"></a>
 
 <!-- gw-pages: 41,42 -->
 <!-- gw-status: collated -->
@@ -1312,8 +1076,6 @@ Bin ich nun zu mißtrauisch, wenn ich vermute, daß in demselben Moment, da die 
 
 <!-- id: freud-11-01-0093 -->
 
-<a id="freud-11-01-0093"></a>
-
 <!-- gw-pages: 42 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 119 -->
@@ -1322,8 +1084,6 @@ Bin ich nun zu mißtrauisch, wenn ich vermute, daß in demselben Moment, da die 
 Es ist merkwürdig, wie wenig Respekt Sie im Grunde vor einer psychischen Tatsache haben! Denken Sie sich, jemand habe die chemische Analyse einer gewissen Substanz vorgenommen und von einem Bestandteil derselben ein gewisses Gewicht, so und soviel Milligramm, gewonnen. Aus dieser Gewichtsmenge lassen sich bestimmte Schlüsse ziehen. Glauben Sie nun, daß es je einem Chemiker einfallen wird, diese Schlüsse mit der Motivierung zu bemängeln: die isolierte Substanz hätte auch ein anderes Gewicht haben können? Jeder beugt sich vor der Tatsache, daß es eben dies Gewicht und kein anderes war, und baut auf ihr zuversichtlich seine weiteren Schlüsse auf. Nur wenn die psychische Tatsache vorliegt, daß dem Befragten ein bestimmter Einfall gekommen ist, dann lassen Sie das nicht gelten und sagen, es hätte ihm auch etwas anderes einfallen können! Sie haben eben die Illusion einer psychischen Freiheit in sich und mögen auf sie nicht verzichten. Es tut mir leid, daß ich mich hierin in schärfstem Widerspruch zu Ihnen befinde.
 
 <!-- id: freud-11-01-0094 -->
-
-<a id="freud-11-01-0094"></a>
 
 <!-- gw-pages: 42,43 -->
 <!-- gw-status: collated -->
@@ -1334,8 +1094,6 @@ Nun werden Sie hier abbrechen, aber nur um den Widerstand an einer anderen Stell
 
 <!-- id: freud-11-01-0095 -->
 
-<a id="freud-11-01-0095"></a>
-
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 121 -->
@@ -1344,8 +1102,6 @@ Nun werden Sie hier abbrechen, aber nur um den Widerstand an einer anderen Stell
 Ja, diesmal haben Sie etwas Starkes herausgefunden. Ich stelle mir den unbekannten Festredner vor; er ist wahrscheinlich ein Assistent des gefeierten Chefs, vielleicht schon Privatdozent, ein junger Mann mit den besten Lebenschancen. Ich will in ihn drängen, ob er nicht doch etwas verspürt hat, was sich der Aufforderung zur Verehrung des Chefs widersetzt haben mag. Da komme ich aber schön an. Er wird ungeduldig und fährt plötzlich auf mich los: „Sie, jetzt hören’s einmal auf mit Ihrer Ausfragerei, sonst werd' ich ungemütlich. Sie verderben mir noch die ganze Karriere durch Ihre Verdächtigungen. Ich hab' einfach aufstoßen anstatt anstoßen gesagt, weil ich im selben Satz schon zweimal vorher auf ausgesprochen habe. Das ist das, was der Meringer einen Nachklang heißt, und weiter ist daran nichts zu deuteln. Verstehen Sie mich? Basta.“ Hm, das ist eine überraschende Reaktion, eine wirklich energische Ablehnung. Ich sehe, bei dem jungen Mann ist nichts auszurichten, denke mir aber auch, er verrät ein starkes persönliches Interesse daran, daß seine Fehlleistung keinen Sinn haben soll. Sie werden vielleicht auch finden, es ist nicht recht, daß er gleich so grob wird bei einer rein theoretischen Untersuchung, aber schließlich, werden Sie meinen, muß er doch eigentlich wissen, was er sagen wollte und was nicht.
 
 <!-- id: freud-11-01-0906 -->
-
-<a id="freud-11-01-0906"></a>
 
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
@@ -1356,8 +1112,6 @@ So, muß er das? Das wäre vielleicht noch die Frage.
 
 <!-- id: freud-11-01-0096 -->
 
-<a id="freud-11-01-0096"></a>
-
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 123 -->
@@ -1366,8 +1120,6 @@ So, muß er das? Das wäre vielleicht noch die Frage.
 Jetzt glauben Sie mich aber in der Hand zu haben. Das ist also Ihre Technik, höre ich Sie sagen. Wenn der Betreffende, der ein Versprechen von sich gegeben hat, etwas dazu sagt, was Ihnen paßt, dann erklären Sie ihn für die letzte entscheidende Autorität darüber. „Er sagt es ja selbst!“ Wenn Ihnen aber das, was er sagt, nicht in Ihren Kram paßt, dann behaupten Sie auf einmal, der gilt nichts, dem braucht man nicht zu glauben.
 
 <!-- id: freud-11-01-0097 -->
-
-<a id="freud-11-01-0097"></a>
 
 <!-- gw-pages: 43,44 -->
 <!-- gw-status: collated -->
@@ -1378,8 +1130,6 @@ Das stimmt allerdings. Ich kann Ihnen aber einen ähnlichen Fall vorstellen, in 
 
 <!-- id: freud-11-01-0098 -->
 
-<a id="freud-11-01-0098"></a>
-
 <!-- gw-pages: 44 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 125 -->
@@ -1388,8 +1138,6 @@ Das stimmt allerdings. Ich kann Ihnen aber einen ähnlichen Fall vorstellen, in 
 Ja, sind Sie denn der Richter, und der, welcher ein Versprechen begangen hat, ein vor Ihnen Angeklagter? Ist denn ein Versprechen ein Vergehen?
 
 <!-- id: freud-11-01-0099 -->
-
-<a id="freud-11-01-0099"></a>
 
 <!-- gw-pages: 44,45 -->
 <!-- gw-status: collated -->
@@ -1400,8 +1148,6 @@ Vielleicht brauchen wir selbst diesen Vergleich nicht abzulehnen. Aber sehen Sie
 
 <!-- id: freud-11-01-0100 -->
 
-<a id="freud-11-01-0100"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 127 -->
@@ -1410,8 +1156,6 @@ Vielleicht brauchen wir selbst diesen Vergleich nicht abzulehnen. Aber sehen Sie
 Woher nehmen wir aber die Anhaltspunkte für unsere Deutungen, die Indizien für unseren Beweis im Falle, daß die Aussage des Analysierten den Sinn der Fehlleistung nicht selbst aufklärt? Von verschiedenen Seiten her. Zunächst aus der Analogie mit Phänomenen außerhalb der Fehlleistungen, z. B. wenn wir behaupten, daß das Namenentstellen als Versprechen denselben schmähenden Sinn hat wie das absichtliche Namenverdrehen. Sodann aber aus der psychischen Situation, in welcher sich die Fehlleistung ereignet, aus unserer Kenntnis des Charakters der Person, welche die Fehlhandlung begeht, und der Eindrücke, welche diese Person vor der Fehlleistung betroffen haben, auf die sie möglicherweise mit dieser Fehlleistung reagiert. In der Regel geht es so vor sich, daß wir nach allgemeinen Grundsätzen die Deutung der Fehlleistung vollziehen, die also zunächst nur eine Vermutung, ein Vorschlag zur Deutung ist, und uns dann die Bestätigung aus der Untersuchung der psychischen Situation holen. Manchmal müssen wir auch kommende Ereignisse abwarten, welche sich durch die Fehlleistung gleichsam angekündigt haben, um unsere Vermutung bekräftigt zu finden.
 
 <!-- id: freud-11-01-0101 -->
-
-<a id="freud-11-01-0101"></a>
 
 <!-- gw-pages: 45,46 -->
 <!-- gw-status: collated -->
@@ -1422,8 +1166,6 @@ Ich kann Ihnen die Belege hiezu nicht leicht erbringen, wenn ich mich auf das Ge
 
 <!-- id: freud-11-01-0102 -->
 
-<a id="freud-11-01-0102"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 129 -->
@@ -1432,8 +1174,6 @@ Ich kann Ihnen die Belege hiezu nicht leicht erbringen, wenn ich mich auf das Ge
 Ich kann Ihnen aber eine reiche Auswahl solcher Indizienbeweise vorlegen, wenn ich auf das weite Gebiet der anderen Fehlleistungen übergreife.
 
 <!-- id: freud-11-01-0103 -->
-
-<a id="freud-11-01-0103"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1444,8 +1184,6 @@ Wenn jemand einen ihm sonst vertrauten Eigennamen vergißt oder ihn trotz aller 
 
 <!-- id: freud-11-01-0104 -->
 
-<a id="freud-11-01-0104"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 131 -->
@@ -1454,8 +1192,6 @@ Wenn jemand einen ihm sonst vertrauten Eigennamen vergißt oder ihn trotz aller 
 „Ein Herr Y verliebte sich erfolglos in eine Dame, welche bald darauf einen Herrn X heiratete. Trotzdem nun Herr Y den Herrn X schon seit geraumer Zeit kennt und sogar in geschäftlichen Verbindungen mit ihm steht, vergißt er immer und immer wieder dessen Namen, so daß er sich mehrere Male bei anderen Leuten danach erkundigen mußte, als er mit Herrn X korrespondieren wollte.“[¹](#freud-11-01-0907)
 
 <!-- id: freud-11-01-0907 -->
-
-<a id="freud-11-01-0907"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1469,8 +1205,6 @@ Wenn jemand einen ihm sonst vertrauten Eigennamen vergißt oder ihn trotz aller 
 
 <!-- id: freud-11-01-0105 -->
 
-<a id="freud-11-01-0105"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 133 -->
@@ -1480,8 +1214,6 @@ Herr Y will offenbar nichts von seinem glücklichen Rivalen wissen. „Nicht ged
 
 <!-- id: freud-11-01-0106 -->
 
-<a id="freud-11-01-0106"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 134 -->
@@ -1490,8 +1222,6 @@ Herr Y will offenbar nichts von seinem glücklichen Rivalen wissen. „Nicht ged
 Oder: Eine Dame erkundigt sich bei dem Arzt nach einer gemeinsamen Bekannten, nennt sie aber bei ihrem Mädchennamen. Den in der Heirat angenommenen Namen hat sie vergessen. Sie gesteht dann zu, daß sie mit dieser Heirat sehr unzufrieden war und den Mann dieser Freundin nicht leiden mochte.[²](#freud-11-01-0908)
 
 <!-- id: freud-11-01-0908 -->
-
-<a id="freud-11-01-0908"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
@@ -1505,8 +1235,6 @@ Oder: Eine Dame erkundigt sich bei dem Arzt nach einer gemeinsamen Bekannten, ne
 
 <!-- id: freud-11-01-0107 -->
 
-<a id="freud-11-01-0107"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 136 -->
@@ -1515,8 +1243,6 @@ Oder: Eine Dame erkundigt sich bei dem Arzt nach einer gemeinsamen Bekannten, ne
 Wir werden vom Namenvergessen noch in anderen Hinsichten manches zu sagen haben; jetzt interessiert uns vorwiegend die psychische Situation, in welche das Vergessen fällt.
 
 <!-- id: freud-11-01-0108 -->
-
-<a id="freud-11-01-0108"></a>
 
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
@@ -1527,8 +1253,6 @@ Das Vergessen von Vorsätzen läßt sich ganz allgemein auf eine gegensätzliche
 
 <!-- id: freud-11-01-0109 -->
 
-<a id="freud-11-01-0109"></a>
-
 <!-- gw-pages: 47,48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 138 -->
@@ -1538,8 +1262,6 @@ Wenn der Sinn dieses Vergessens von Vorsätzen auch den Laien so wenig zweifelha
 
 <!-- id: freud-11-01-0110 -->
 
-<a id="freud-11-01-0110"></a>
-
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 139 -->
@@ -1548,8 +1270,6 @@ Wenn der Sinn dieses Vergessens von Vorsätzen auch den Laien so wenig zweifelha
 Die Fälle des Vergessens von Vorsätzen sind im allgemeinen so klar, daß sie für unsere Absicht, Indizien für den Sinn der Fehlleistung aus der psychischen Situation abzuleiten, wenig brauchbar sind. Wenden wir uns darum zu einer besonders vieldeutigen und undurchsichtigen Fehlhandlung, zum Verlieren und Verlegen. Daß beim Verlieren, einer oft so schmerzlich empfundenen Zutälligkeit, wir selbst mit einer Absicht beteiligt sein sollten, werden Sie gewiß nicht glaubwürdig finden. Aber es gibt reichlich Beobachtungen wie diese: Ein junger Mann verliert seinen Crayon, der ihm sehr lieb gewesen war. Tags zuvor hatte er einen Brief von seinem Schwager erhalten, der mit den Worten schloß: Ich habe vorläufig weder Lust noch Zeit, Deinen Leichtsinn und Deine Faulheit zu unterstützen.[³](#freud-11-01-0909) Der Bleistift war aber gerade ein Geschenk dieses Schwagers. Ohne dieses Zusammentreffen könnten wir natürlich nicht behaupten, daß an diesem Verlieren die Absicht beteiligt war, sich der Sache zu entledigen. Ähnliche Fälle sind sehr häufig. Man verliert Gegenstände, wenn man sich mit dem Geber derselben verfeindet hat und nicht mehr an ihn erinnert werden will, oder auch, wenn man sie selbst nicht mehr mag und sich einen Vorwand schaffen will, sie durch andere und bessere zu ersetzen. Derselben Absicht gegen einen Gegenstand dient natürlich auch das Fallenlassen, Zerbrechen, Zerschlagen. Kann man es für zufällig halten, wenn ein Schulkind gerade vor seinem Geburtstag seine Gebrauchsgegenstände verliert, ruiniert, zerbricht, z. B. seine Schultasche und seine Taschenuhr?
 
 <!-- id: freud-11-01-0909 -->
-
-<a id="freud-11-01-0909"></a>
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
@@ -1563,8 +1283,6 @@ Die Fälle des Vergessens von Vorsätzen sind im allgemeinen so klar, daß sie f
 
 <!-- id: freud-11-01-0111 -->
 
-<a id="freud-11-01-0111"></a>
-
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 141 -->
@@ -1573,8 +1291,6 @@ Die Fälle des Vergessens von Vorsätzen sind im allgemeinen so klar, daß sie f
 Wer genug oft die Pein erlebt hat, etwas nicht auffinden zu können, was er selbst weggelegt hat, wird auch an die Absicht beim Verlegen nicht glauben wollen. Und doch sind die Beispiele gar nicht selten, in denen die Begleitumstände des Verlegens auf eine Tendenz hinweisen, den Gegenstand zeitweilig oder dauernd zu beseitigen. Vielleicht das schönste Beispiel dieser Art ist folgendes:
 
 <!-- id: freud-11-01-0112 -->
-
-<a id="freud-11-01-0112"></a>
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
@@ -1585,8 +1301,6 @@ Ein jüngerer Mann erzählt mir: „Es gab vor einigen Jahren Mißverständnisse
 
 <!-- id: freud-11-01-0113 -->
 
-<a id="freud-11-01-0113"></a>
-
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 143 -->
@@ -1596,8 +1310,6 @@ Mit dem Erlöschen des Motivs fand auch das Verlegtsein des Gegenstandes ein End
 
 <!-- id: freud-11-01-0114 -->
 
-<a id="freud-11-01-0114"></a>
-
 <!-- gw-pages: 49,50 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 144 -->
@@ -1606,8 +1318,6 @@ Mit dem Erlöschen des Motivs fand auch das Verlegtsein des Gegenstandes ein End
 Meine Damen und Herren! Ich könnte diese Sammlung von Beispielen ins Ungemessene vermehren. Ich will es aber hier nicht tun. In meiner „Psychopathologie des Alltagslebens“ (1901 zuerst erschienen) finden Sie ohnedies eine überreiche Kasuistik zum Studium der Fehlleistungen.[⁴](#freud-11-01-0911) Alle diese Beispiele ergeben immer wieder das nämliche; sie machen Ihnen wahrscheinlich, daß Fehlleistungen einen Sinn haben, und zeigen Ihnen, wie man diesen Sinn aus den Begleitumständen errät oder bestätigt. Ich fasse mich heute kürzer, weil wir uns ja auf die Absicht eingeschränkt haben, aus dem Studium dieser Phänomene Gewinn für eine Vorbereitung zur Psychoanalyse zu ziehen. Nur auf zwei Gruppen von Beobachtungen muß ich hier noch eingehen, auf die gehäuften und kombinierten Fehlleistungen und auf die Bestätigung unserer Deutungen durch später eintreffende Ereignisse.
 
 <!-- id: freud-11-01-0911 -->
-
-<a id="freud-11-01-0911"></a>
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
@@ -1621,8 +1331,6 @@ Meine Damen und Herren! Ich könnte diese Sammlung von Beispielen ins Ungemessen
 
 <!-- id: freud-11-01-0115 -->
 
-<a id="freud-11-01-0115"></a>
-
 <!-- gw-pages: 50 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 146 -->
@@ -1632,8 +1340,6 @@ Die gehäuften und kombinierten Fehlleistungen sind gewiß die höchste Blüte i
 
 <!-- id: freud-11-01-0116 -->
 
-<a id="freud-11-01-0116"></a>
-
 <!-- gw-pages: 50,51 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 147 -->
@@ -1642,8 +1348,6 @@ Die gehäuften und kombinierten Fehlleistungen sind gewiß die höchste Blüte i
 In einem anderen Falle kombiniert sich ein Vergreifen mit einem Verlegen. Eine Dame reist mit ihrem Schwager, einem berühmten Künstler, nach Rom. Der Besucher wird von den in Rom lebenden Deutschen sehr gefeiert und erhält unter anderem eine goldene Medaille antiker Herkunft zum Geschenk. Die Dame kränkt sich darüber, daß ihr Schwager das schöne Stück nicht genug zu schätzen weiß. Nachdem sie, von ihrer Schwester abgelöst, wieder zu Hause angelangt ist, entdeckt sie beim Auspacken, daß sie die Medaille — sie weiß nicht wie — mitgenommen hat. Sie teilt es sofort dem Schwager brieflich mit und kündigt ihm an, daß sie das Entführte am nächsten Tage nach Rom zurückschicken wird. Am nächsten Tage aber ist die Medaille so geschickt verlegt, daß sie unauffindbar und unabsendbar ist, und dann dämmert der Dame, was ihre „Zerstreutheit“ bedeute, nämlich, daß sie das Stück für sich selbst behalten wolle.[⁵](#freud-11-01-0912)
 
 <!-- id: freud-11-01-0912 -->
-
-<a id="freud-11-01-0912"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
@@ -1657,8 +1361,6 @@ In einem anderen Falle kombiniert sich ein Vergreifen mit einem Verlegen. Eine D
 
 <!-- id: freud-11-01-0117 -->
 
-<a id="freud-11-01-0117"></a>
-
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 149 -->
@@ -1667,8 +1369,6 @@ In einem anderen Falle kombiniert sich ein Vergreifen mit einem Verlegen. Eine D
 Ich habe Ihnen schon früher ein Beispiel der Kombination eines Vergessens mit einem Irrtum berichtet, wie jemand ein erstesmal ein Rendezvous vergißt und das zweitemal mit dem Vorsatz, gewiß nicht zu vergessen, zu einer anderen als der verabredeten Stunde erscheint. Einen ganz analogen Fall hat mir aus seinem eigenen Erleben ein Freund erzählt, der außer wissenschaftlichen auch literarische Interessen verfolgt. Er sagt: „Ich habe vor einigen Jahren die Wahl in den Ausschuß einer bestimmten literarischen Vereinigung angenommen, weil ich vermutete, die Gesellschaft könnte mir einmal behilflich sein, eine Aufführung meines Dramas durchzusetzen, und nahm regelmäßig, wenn auch ohne viel Interesse, an den jeden Freitag stattfindenden Sitzungen teil. Vor einigen Monaten erhielt ich nun die Zusicherung einer Aufführung am Theater in F. und seither passierte es mir regelmäßig, daß ich die Sitzungen jenes Vereins vergaß. Als ich Ihre Schrift über diese Dinge las, schämte ich mich meines Vergessens, machte mir Vorwürfe, es sei doch eine Gemeinheit, daß ich jetzt ausbleibe, nachdem ich die Leute nicht mehr brauche, und beschloß, nächsten Freitag gewiß nicht zu vergessen. Ich erinnerte mich an diesen Vorsatz immer wieder, bis ich ihn ausführte und vor der Tür des Sitzungssaales stand. Zu meinem Erstaunen war sie geschlossen, die Sitzung war schon vorüber; ich hatte mich nämlich im Tage geirrt: es war schon Samstag!“
 
 <!-- id: freud-11-01-0118 -->
-
-<a id="freud-11-01-0118"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
@@ -1679,8 +1379,6 @@ Es wäre reizvoll genug, ähnliche Beobachtungen zu sammeln, aber ich gehe weite
 
 <!-- id: freud-11-01-0119 -->
 
-<a id="freud-11-01-0119"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 151 -->
@@ -1689,8 +1387,6 @@ Es wäre reizvoll genug, ähnliche Beobachtungen zu sammeln, aber ich gehe weite
 Die Hauptbedingung dieser Fälle ist begreiflicherweise, daß die gegenwärtige psychische Situation uns unbekannt oder unserer Erkundigung unzugänglich ist. Dann hat unsere Deutung nur den Wert einer Vermutung, der wir selbst nicht zuviel Gewicht beilegen wollen. Später ereignet sich aber etwas, was uns zeigt, wie berechtigt unsere Deutung schon damals war. Einst war ich als Gast bei einem jungverheirateten Paare und hörte die junge Frau lachend ihr letztes Erlebnis erzählen, wie sie am Tage nach der Rückkehr von der Reise wieder ihre ledige Schwester aufgesucht habe, um mit ihr, wie in früheren Zeiten, Einkäufe zu machen, während der Ehemann seinen Geschäften nachging. Plötzlich sei ihr ein Herr auf der anderen Seite der Straße aufgefallen und sie habe, ihre Schwester anstoßend, gerufen: Schau, dort geht ja der Herr L. Sie hatte vergessen, daß dieser Herr seit einigen Wochen ihr Ehegemahl war. Mich schauerte bei dieser Erzählung, aber ich getraute mich der Folgerung nicht. Die kleine Geschichte fiel mir erst Jahre später wieder ein, nachdem diese Ehe den unglücklichsten Ausgang genommen hatte.
 
 <!-- id: freud-11-01-0120 -->
-
-<a id="freud-11-01-0120"></a>
 
 <!-- gw-pages: 52,53 -->
 <!-- gw-status: collated -->
@@ -1701,8 +1397,6 @@ A. Maeder erzählt von einer Dame, die am Tage vor ihrer Hochzeit ihr Hochzeitsk
 
 <!-- id: freud-11-01-0121 -->
 
-<a id="freud-11-01-0121"></a>
-
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 153 -->
@@ -1711,8 +1405,6 @@ A. Maeder erzählt von einer Dame, die am Tage vor ihrer Hochzeit ihr Hochzeitsk
 Vielleicht ist Ihnen auch der Einfall gekommen, daß in diesen Beispielen die Fehlhandlungen an die Stelle der Omina oder Vorzeichen der Alten getreten sind. Und wirklich, ein Teil der Omina waren nichts anderes als Fehlleistungen, z. B. wenn jemand stolperte oder niederfiel. Ein anderer Teil trug allerdings die Charaktere des objektiven Geschehens, nicht die des subjektiven Tuns. Aber Sie würden nicht glauben, wie schwer es manchmal wird, bei einem bestimmten Vorkommnis zu entscheiden, ob es zu der einen oder zu der anderen Gruppe gehört. Das Tun versteht es so häufig, sich als ein passives Erleben zu maskieren.
 
 <!-- id: freud-11-01-0122 -->
-
-<a id="freud-11-01-0122"></a>
 
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
@@ -1723,8 +1415,6 @@ Jeder von uns, der auf längere Lebenserfahrung zurückblicken kann, wird sich w
 
 <!-- id: freud-11-01-0913 -->
 
-<a id="freud-11-01-0913"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 155 -->
@@ -1733,8 +1423,6 @@ Jeder von uns, der auf längere Lebenserfahrung zurückblicken kann, wird sich w
 ## IV. VORLESUNG
 
 <!-- id: freud-11-01-0914 -->
-
-<a id="freud-11-01-0914"></a>
 
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
@@ -1745,8 +1433,6 @@ Jeder von uns, der auf längere Lebenserfahrung zurückblicken kann, wird sich w
 
 <!-- id: freud-11-01-0915 -->
 
-<a id="freud-11-01-0915"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 157 -->
@@ -1755,8 +1441,6 @@ Jeder von uns, der auf längere Lebenserfahrung zurückblicken kann, wird sich w
 ## (Schluß)
 
 <!-- id: freud-11-01-0124 -->
-
-<a id="freud-11-01-0124"></a>
 
 <!-- gw-pages: 54 -->
 <!-- gw-status: collated -->
@@ -1767,8 +1451,6 @@ Meine Damen und Herren! Daß die Fehlleistungen einen Sinn haben, dürfen wir do
 
 <!-- id: freud-11-01-0125 -->
 
-<a id="freud-11-01-0125"></a>
-
 <!-- gw-pages: 54,55 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 159 -->
@@ -1777,8 +1459,6 @@ Meine Damen und Herren! Daß die Fehlleistungen einen Sinn haben, dürfen wir do
 Es ist dies das erste Resultat der Psychoanalyse. Von dem Vorkommen solcher Interferenzen und der Möglichkeit, daß dieselben derartige Erscheinungen zur Folge haben, hat die Psychologie bisher nichts gewußt. Wir haben das Gebiet der psychischen Erscheinungswelt um ein ganz ansehnliches Stück erweitert und Phänomene für die Psychologie erobert, die ihr früher nicht zugerechnet wurden.
 
 <!-- id: freud-11-01-0126 -->
-
-<a id="freud-11-01-0126"></a>
 
 <!-- gw-pages: 55 -->
 <!-- gw-status: collated -->
@@ -1789,8 +1469,6 @@ Verweilen wir noch einen Moment bei der Behauptung, die Fehlleistungen seien „
 
 <!-- id: freud-11-01-0127 -->
 
-<a id="freud-11-01-0127"></a>
-
 <!-- gw-pages: 55,56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 161 -->
@@ -1799,8 +1477,6 @@ Verweilen wir noch einen Moment bei der Behauptung, die Fehlleistungen seien „
 Es gibt eine Anzahl anderer Erscheinungen, welche den Fehlleistungen sehr nahestehen, auf welche aber dieser Name nicht mehr paßt. Wir nennen sie Zufalls- und Symptomhandlungen. Sie haben gleichfalls den Charakter des Unmotivierten, Unscheinbaren und Unwichtigen, überdies aber deutlicher den des Überflüssigen. Von den Fehlhandlungen unterscheidet sie der Wegfall einer anderen Intention, mit der sie zusammenstoßen und die durch sie gestört wird. Sie übergehen andererseits ohne Grenze in die Gesten und Bewegungen, welche wir zum Ausdruck der Gemütsbewegungen rechnen. Zu diesen Zufallshandlungen gehören alle wie spielend ausgeführten, anscheinend zwecklosen Verrichtungen an unserer Kleidung, Teilen unseres Körpers, an Gegenständen, die uns erreichbar sind, sowie die Unterlassungen derselben, ferner die Melodien, die wir vor uns hinsummen. Ich vertrete vor Ihnen die Behauptung, daß alle diese Phänomene sinnreich und deutbar sind in derselben Weise wie die Fehlhandlungen, kleine Anzeichen von anderen wichtigeren seelischen Vorgängen, vollgültige psychische Akte. Aber ich gedenke bei dieser neuen Erweiterung des Gebiets seelischer Erscheinungen nicht zu verweilen, sondern zu den Fehlleistungen zurückzukehren, an denen sich die für die Psychoanalyse wichtigen Fragestellungen mit weit größerer Deutlichkeit herausarbeiten lassen.
 
 <!-- id: freud-11-01-0128 -->
-
-<a id="freud-11-01-0128"></a>
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
@@ -1811,8 +1487,6 @@ Die interessantesten Fragen, die wir bei den Fehlleistungen gestellt und noch ni
 
 <!-- id: freud-11-01-0129 -->
 
-<a id="freud-11-01-0129"></a>
-
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 163 -->
@@ -1821,8 +1495,6 @@ Die interessantesten Fragen, die wir bei den Fehlleistungen gestellt und noch ni
 Gestatten Sie, daß ich wiederum das Versprechen zum Repräsentanten der ganzen Gattung nehme, und daß ich die zweite Frage eher beantworte als die erste.
 
 <!-- id: freud-11-01-0130 -->
-
-<a id="freud-11-01-0130"></a>
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
@@ -1833,8 +1505,6 @@ Die störende Intention beim Versprechen kann in inhaltlicher Beziehung zur gest
 
 <!-- id: freud-11-01-0131 -->
 
-<a id="freud-11-01-0131"></a>
-
 <!-- gw-pages: 56,57 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 165 -->
@@ -1843,8 +1513,6 @@ Die störende Intention beim Versprechen kann in inhaltlicher Beziehung zur gest
 Belege für die erstere der beiden Beziehungen können wir in den uns bereits bekannten und in ähnlichen Beispielen mühelos finden. Fast in allen Fällen von Versprechen zum Gegenteil drückt die störende Intention den Gegensatz zur gestörten aus, ist die Fehlleistung die Darstellung des Konflikts zwischen zwei unvereinbaren Strebungen. Ich erkläre die Sitzung für eröffnet, möchte sie aber lieber schon geschlossen haben, ist der Sinn des Versprechens des Präsidenten. Eine politische Zeitung, die der Bestechlichkeit beschuldigt worden ist, verteidigt sich in einem Artikel, der in den Worten gipfeln soll: Unsere Leser werden uns das Zeugnis ausstellen, daß wir immer in uneigennützigster Weise für das Wohl der Allgemeinheit eingetreten sind. Der mit der Abfassung der Verteidigung betraute Redakteur schreibt aber: in eigennützigster Weise. Das heißt, er denkt: So muß ich zwar schreiben, aber ich weiß es anders. Ein Volksvertreter, der dazu auffordert, dem Kaiser rückhaltlos die Wahrheit zu sagen, muß eine Stimme in seinem Innern anhören, die ob seiner Kühnheit erschrickt, und durch ein Versprechen das rückhaltlos in rückgratlos verwandelt.[⁶](#freud-11-01-0916)
 
 <!-- id: freud-11-01-0916 -->
-
-<a id="freud-11-01-0916"></a>
 
 <!-- gw-pages: 57 -->
 <!-- gw-status: collated -->
@@ -1858,8 +1526,6 @@ Belege für die erstere der beiden Beziehungen können wir in den uns bereits be
 
 <!-- id: freud-11-01-0132 -->
 
-<a id="freud-11-01-0132"></a>
-
 <!-- gw-pages: 57 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 167 -->
@@ -1868,8 +1534,6 @@ Belege für die erstere der beiden Beziehungen können wir in den uns bereits be
 In den Ihnen bekannten Beispielen, die den Eindruck von Zusammenziehungen und Verkürzungen machen, handelt es sich um Berichtigungen, Zusätze oder Fortsetzungen, mit denen sich eine zweite Tendenz neben der ersten zur Geltung bringt. Es sind da Dinge zum Vorschein gekommen, aber sag' es lieber gerad' heraus, es waren Schweinereien; also: es sind Dinge zum Vorschwein gekommen. — Die Leute, die das verstehen, kann man an den Fingern einer Hand abzählen; aber nein, es gibt doch eigentlich nur einen, der das versteht, also: an einem Finger abzählen. — Oder, mein Mann kann essen und trinken, was er will. Aber Sie wissen ja, ich dulde es überhaupt nicht, daß er etwas will; also: er darf essen und trinken, was ich will. In all diesen Fällen geht also das Versprechen aus dem Inhalt der gestörten Intention selbst hervor oder es knüpft an ihn an.
 
 <!-- id: freud-11-01-0133 -->
-
-<a id="freud-11-01-0133"></a>
 
 <!-- gw-pages: 57,58 -->
 <!-- gw-status: collated -->
@@ -1880,8 +1544,6 @@ Die andere Art der Beziehung zwischen den beiden interferierenden Intentionen wi
 
 <!-- id: freud-11-01-0134 -->
 
-<a id="freud-11-01-0134"></a>
-
 <!-- gw-pages: 58 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 169 -->
@@ -1890,8 +1552,6 @@ Die andere Art der Beziehung zwischen den beiden interferierenden Intentionen wi
 Hören Sie ein einfaches Beispiel hiefür an, das ich selbst beobachtet habe. Ich treffe einmal in unseren schönen Dolomiten mit zwei Wiener Damen zusammen, die als Touristinnen verkleidet sind. Ich begleite sie ein Stück weit und wir besprechen die Genüsse, aber auch die Beschwerden der touristischen Lebensweise. Die eine der Damen gibt zu, daß diese Art den Tag zu verbringen manches Unbequeme hat. Es ist wahr, sagt sie, daß es gar nicht angenehm ist, wenn man so in der Sonne den ganzen Tag marschiert ist, und Bluse und Hemd ganz durchgeschwitzt sind. In diesem Satze hat sie einmal eine kleine Stockung zu überwinden. Dann setzt sie fort: Wenn man aber dann nach Hose kommt und sich umkleiden kann. Wir haben dies Versprechen nicht analysiert, aber ich meine, Sie können es leicht verstehen. Die Dame hatte die Absicht gehabt, die Aufzählung vollständiger zu halten und zu sagen: Bluse, Hemd und Hose. Aus Motiven der Wohlanständigkeit war die Erwähnung der Hose unterblieben, aber in dem nächsten, inhaltlich ganz unabhängigen Satz kam das nicht ausgesprochene Wort als Verunstaltung des ähnlich lautenden „nach Hause“ zum Vorschein.
 
 <!-- id: freud-11-01-0135 -->
-
-<a id="freud-11-01-0135"></a>
 
 <!-- gw-pages: 58,59 -->
 <!-- gw-status: collated -->
@@ -1902,8 +1562,6 @@ Nun können wir uns aber der lange aufgesparten Hauptfrage zuwenden, was für In
 
 <!-- id: freud-11-01-0136 -->
 
-<a id="freud-11-01-0136"></a>
-
 <!-- gw-pages: 59,60 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 171 -->
@@ -1912,8 +1570,6 @@ Nun können wir uns aber der lange aufgesparten Hauptfrage zuwenden, was für In
 Verweilen wir noch bei dem, was die drei Gruppen einigt, was den drei Mechanismen des Versprechens gemeinsam ist. Das ist zum Glück unverkennbar. In den beiden ersten Gruppen wird die störende Tendenz vom Sprecher anerkannt; in der ersten kommt noch hinzu, daß sie sich unmittelbar vor dem Versprechen gemeldet hat. In beiden Fällen ist sie aber zurückgedrängt worden. Der Sprecher hat sich entschlossen, sie nicht in Rede umzusetzen, und dann passiert ihm das Versprechen, d. h. dann setzt sich die zurückgedrängte Tendenz gegen seinen Willen in eine Äußerung um, indem sie den Ausdruck der von ihm zugelassenen Intention abändert, sich mit ihm vermengt oder sich geradezu an seine Stelle setzt. Dies ist also der Mechanismus des Versprechens.
 
 <!-- id: freud-11-01-0137 -->
-
-<a id="freud-11-01-0137"></a>
 
 <!-- gw-pages: 60 -->
 <!-- gw-status: collated -->
@@ -1924,8 +1580,6 @@ Ich kann von meinem Standpunkt auch den Vorgang in unserer dritten Gruppe in den
 
 <!-- id: freud-11-01-0138 -->
 
-<a id="freud-11-01-0138"></a>
-
 <!-- gw-pages: 61,62 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 173 -->
@@ -1934,8 +1588,6 @@ Ich kann von meinem Standpunkt auch den Vorgang in unserer dritten Gruppe in den
 Wir dürfen nun behaupten, daß wir im Verständnis der Fehlleistungen weitere Fortschritte gemacht haben. Wir wissen nicht nur, daß sie seelische Akte sind, an denen man Sinn und Absicht erkennen kann, nicht nur, daß sie durch die Interferenz von zwei verschiedenen Intentionen entstehen, sondern außerdem noch, daß die eine dieser Intentionen eine gewisse Zurückdrängung von der Ausführung erfahren haben muß, um sich durch die Störung der anderen äußern zu können. Sie muß selbst erst gestört worden sein, ehe sie zur störenden werden kann. Eine vollständige Erklärung der Phänomene, die wir Fehlleistungen nennen, ist damit natürlich noch nicht gewonnen. Wir sehen sofort weitere Fragen auftauchen und ahnen überhaupt, daß sich um so mehr Anlässe zu neuen Fragen ergeben werden, je weiter wir im Verständnis kommen. Wir können z. B. fragen, warum es nicht viel einfacher zugeht. Wenn die Absicht besteht, eine gewisse Tendenz zurückzudrängen anstatt sie auszuführen, so sollte diese Zurückdrängung so gelingen, daß eben nichts von jener zum Ausdruck kommt, oder sie könnte auch mißlingen, so daß die zurückgedrängte Tendenz sich vollen Ausdruck schafft. Die Fehlleistungen sind aber Kompromißergebnisse, sie bedeuten ein halbes Gelingen und ein halbes Mißlingen für jede der beiden Absichten, die gefährdete Intention wird weder ganz unterdrückt, noch setzt sie sich — von Einzelfällen abgesehen — ganz unversehrt durch. Wir können uns denken, daß besondere Bedingungen für das Zustandekommen solcher Interferenz- oder Kompromißergebnisse vorhanden sein müssen, aber wir können auch nicht einmal ahnen, welcher Art sie sein können. Ich glaube auch nicht, daß wir diese uns unbekannten Verhältnisse durch weitere Vertiefung in das Studium der Fehlleistungen aufdecken könnten. Es wird vielmehr notwendig sein, vorher noch andere dunkle Gebiete des Seelenlebens zu durchforschen; erst die Analogien, die uns dort begegnen, können uns den Mut geben, jene Annahmen aufzustellen, die für eine tiefer reichende Aufklärung der Fehlleistungen erforderlich sind. Und noch eines! Auch das Arbeiten mit kleinen Anzeichen, wie wir es auf diesem Gebiete beständig üben, bringt seine Gefahren mit sich. Es gibt eine seelische Erkrankung, die kombinatorische Paranoia, bei welcher die Verwertung solcher kleiner Anzeichen in uneingeschränkter Weise betrieben wird, und ich werde mich natürlich nicht dafür einsetzen, daß die auf dieser Grundlage aufgebauten Schlüsse durchwegs richtig sind. Vor solchen Gefahren kann uns nur die breite Basis unserer Beobachtungen bewahren, die Wiederholung ähnlicher Eindrücke aus den verschiedensten Gebieten des Seelenlebens.
 
 <!-- id: freud-11-01-0139 -->
-
-<a id="freud-11-01-0139"></a>
 
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
@@ -1946,8 +1598,6 @@ Wir werden also die Analyse der Fehlleistungen hier verlassen. An eines darf ich
 
 <!-- id: freud-11-01-0140 -->
 
-<a id="freud-11-01-0140"></a>
-
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 175 -->
@@ -1956,8 +1606,6 @@ Wir werden also die Analyse der Fehlleistungen hier verlassen. An eines darf ich
 Wir wollen also bei den Fehlleistungen nicht weiter in die Tiefe gehen, aber wir können noch einen Streifzug durch die Breite dieses Gebiets unternehmen, auf dem wir Bekanntes wiederfinden und einiges Neue aufspüren werden. Wir halten uns dabei an die Einteilung in die bereits eingangs aufgestellten drei Gruppen des Versprechens mit den beigeordneten Formen des Verschreibens, Verlesens, Verhörens, des Vergessens mit seinen Unterteilungen je nach dem vergessenen Objekte (Eigennamen, Fremdworten, Vorsätzen, Eindrücken) und des Vergreifens, Verlegens, Verlierens. Die Irrtümer, soweit sie für uns in Betracht kommen, schließen sich teils dem Vergessen, teils dem Vergreifen an.
 
 <!-- id: freud-11-01-0141 -->
-
-<a id="freud-11-01-0141"></a>
 
 <!-- gw-pages: 62,63,64 -->
 <!-- gw-status: collated -->
@@ -1968,8 +1616,6 @@ Vom Versprechen haben wir bereits so eingehend gehandelt und doch noch einiges h
 
 <!-- id: freud-11-01-0142 -->
 
-<a id="freud-11-01-0142"></a>
-
 <!-- gw-pages: 64 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 177 -->
@@ -1978,8 +1624,6 @@ Vom Versprechen haben wir bereits so eingehend gehandelt und doch noch einiges h
 Das Verschreiben, zu dem ich nun übergehe, stimmt mit dem Versprechen soweit überein, daß wir keine neuen Gesichtspunkte zu erwarten haben. Vielleicht wird uns eine kleine Nachlese beschieden sein. Die so verbreiteten kleinen Verschreibungen, Zusammenziehungen, Vorwegnahmen späterer, besonders der letzten Worte deuten wiederum auf eine allgemeine Schreibunlust und Ungeduld fertig zu werden; ausgeprägtere Effekte des Verschreibens lassen Natur und Absicht der störenden Tendenz erkennen. Im allgemeinen weiß man, wenn man in einem Brief ein Verschreiben findet, daß beim Schreiber nicht alles in Ordnung war; was sich bei ihm geregt hat, kann man nicht immer feststellen. Das Verschreiben wird häufig von dem, der es begeht, ebensowenig bemerkt wie das Versprechen. Auffällig ist dann folgende Beobachtung: Es gibt ja Menschen, welche die Gewohnheit üben, jeden Brief, den sie geschrieben haben, vor der Absendung nochmals durchzulesen. Andere pflegen dies nicht; wenn sie es aber ausnahmsweise einmal tun, haben sie dann immer Gelegenheit, ein auffälliges Verschreiben aufzufinden und zu korrigieren. Wie ist das zu erklären? Das sieht so aus, als wüßten diese Leute doch, daß sie sich bei der Abfassung des Briefes verschrieben haben. Sollen wir das wirklich glauben?
 
 <!-- id: freud-11-01-0143 -->
-
-<a id="freud-11-01-0143"></a>
 
 <!-- gw-pages: 64,65 -->
 <!-- gw-status: collated -->
@@ -1990,8 +1634,6 @@ An die praktische Bedeutung des Verschreibens knüpft sich ein interessantes Pro
 
 <!-- id: freud-11-01-0144 -->
 
-<a id="freud-11-01-0144"></a>
-
 <!-- gw-pages: 65,66 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 179 -->
@@ -2000,8 +1642,6 @@ An die praktische Bedeutung des Verschreibens knüpft sich ein interessantes Pro
 Beim Verlesen treffen wir auf eine psychische Situation, die sich von der des Versprechens und Verschreibens deutlich unterscheidet. Die eine der beiden miteinander konkurrierenden Tendenzen ist hier durch eine sensorische Anregung ersetzt und vielleicht darum weniger resistent. Was man zu lesen hat, ist ja nicht eine Produktion des eigenen Seelenlebens wie etwas, was man zu schreiben vorhat. In einer großen Mehrzahl besteht daher das Verlesen in einer vollen Substitution. Man ersetzt das zu lesende Wort durch ein anderes, ohne daß eine inhaltliche Beziehung zwischen dem Text und dem Effekt des Verlesens zu bestehen braucht, in der Regel in Anlehnung an eine Wortähnlichkeit. Lichtenbergs Beispiel: Agamemnon anstatt angenommen ist das beste dieser Gruppe. Will man die störende, das Verlesen erzeugende Tendenz kennenlernen, so darf man den verlesenen Text ganz beiseite lassen und kann die analytische Untersuchung mit den beiden Fragen einleiten, welcher Einfall sich als der nächste zum Effekt des Verlesens ergibt und in welcher Situation das Verlesen vorgefallen ist. Mitunter reicht die Kenntnis der letzteren für sich allein zur Aufklärung des Verlesens hin, z. B. wenn jemand in gewissen Nöten in einer ihm fremden Stadt herumwandert und auf einer großen Tafel eines ersten Stockes das Wort Klosethaus liest. Er hat gerade noch Zeit, sich darüber zu verwundern, daß die Tafel so hoch angebracht ist, ehe er entdeckt, daß dort streng genommen Korsethaus zu lesen steht. In anderen Fällen bedarf gerade das vom Inhalt des Textes unabhängige Verlesen einer eingehenden Analyse, die ohne Übung in der psychoanalytischen Technik und ohne Zutrauen zu ihr nicht durchzuführen ist. Meist ist es aber leichter, sich die Aufklärung eines Verlesens zu schaffen. Das substituierte Wort verrät nach dem Beispiel Agamemnon ohne weiteres den Gedankenkreis, aus welchem die Störung hervorgeht. In diesen Kriegszeiten ist es z. B. sehr gewöhnlich, daß man die Namen der Städte und Heerführer und die militärischen Ausdrücke, die einen beständig umschwirren, überall hineinliest, wo einem ein ähnliches Wortbild entgegenkommt. Was einen interessiert und beschäftigt, das setzt sich so an Stelle des Fremden und noch Uninteressanten. Die Nachbilder der Gedanken trüben die neue Wahrnehmung.
 
 <!-- id: freud-11-01-0145 -->
-
-<a id="freud-11-01-0145"></a>
 
 <!-- gw-pages: 66,67 -->
 <!-- gw-status: collated -->
@@ -2012,8 +1652,6 @@ Es fehlt auch beim Verlesen nicht an Fällen von anderer Art, in denen der Text 
 
 <!-- id: freud-11-01-0146 -->
 
-<a id="freud-11-01-0146"></a>
-
 <!-- gw-pages: 67 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 181 -->
@@ -2022,8 +1660,6 @@ Es fehlt auch beim Verlesen nicht an Fällen von anderer Art, in denen der Text 
 Bei den ersterwähnten häufigeren Fällen des Verlesens kommen zwei Momente zu kurz, denen wir im Mechanismus der Fehlleistungen eine wichtige Rolle zugeteilt haben: der Konflikt zweier Tendenzen und die Zurückdrängung der einen, die sich durch den Effekt der Fehlleistung entschädigt. Nicht daß beim Verlesen etwas dem Gegensätzliches aufzufinden wäre, aber die Vordringlichkeit des zum Verlesen führenden Gedankeninhalts ist doch weit auffälliger als die Zurückdrängung, die dieser vorher erfahren haben mag. Gerade diese beiden Momente treten uns bei den verschiedenen Situationen der Fehlleistung durch Vergessen am greifbarsten entgegen.
 
 <!-- id: freud-11-01-0147 -->
-
-<a id="freud-11-01-0147"></a>
 
 <!-- gw-pages: 67 -->
 <!-- gw-status: collated -->
@@ -2034,8 +1670,6 @@ Das Vergessen von Vorsätzen ist geradezu eindeutig, seine Deutung wird, wie wir
 
 <!-- id: freud-11-01-0148 -->
 
-<a id="freud-11-01-0148"></a>
-
 <!-- gw-pages: 68,69 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 183 -->
@@ -2044,8 +1678,6 @@ Das Vergessen von Vorsätzen ist geradezu eindeutig, seine Deutung wird, wie wir
 Die Fälle von Vorsatzvergessen sind im allgemeinen so einförmig und durchsichtig, daß sie eben darum für unsere Untersuchung kein Interesse haben. An zwei Stellen können wir aber doch aus dem Studium dieser Fehlleistung etwas Neues lernen. Wir haben gesagt, das Vergessen, also Nichtausführen eines Vorsatzes, weist auf einen ihm feindlichen Gegenwillen hin. Das bleibt wohl bestehen, aber der Gegenwille kann nach der Aussage unserer Untersuchungen von zweierlei Art sein, ein direkter oder ein vermittelter. Was unter dem letzteren gemeint ist, läßt sich am besten an ein oder zwei Beispielen erläutern. Wenn der Gönner vergißt, bei einer dritten Person ein Fürwort für seinen Schützling einzulegen, so kann dies geschehen, weil er sich für den Schützling eigentlich nicht sehr interessiert und darum auch zur Fürsprache keine große Lust hat. In diesem Sinne wird jedenfalls der Schützling das Vergessen des Gönners verstehen. Es kann aber auch komplizierter zugehen. Der Gegenwille gegen die Ausführung des Vorsatzes kann beim Gönner von anderer Seite kommen und an ganz anderer Stelle angreifen. Er braucht mit dem Schützling nichts zu tun zu haben, sondern richtet sich etwa gegen die dritte Person, bei welcher die Fürsprache erfolgen soll. Sie sehen also, welche Bedenken auch hier der praktischen Verwendung unserer Deutungen entgegenstehen. Der Schützling gerät trotz der richtigen Deutung des Vergessens in Gefahr, allzu mißtrauisch zu werden und seinem Gönner schweres Unrecht zu tun. Oder: wenn jemand das Rendezvous vergißt, das einzuhalten er dem anderen versprochen und sich selbst vorgenommen hat, so wird die häufigste Begründung wohl die direkte Abneigung gegen das Zusammentreffen mit dieser Person sein. Aber die Analyse könnte hier den Nachweis erbringen, daß die störende Tendenz nicht der Person gilt, sondern sich gegen den Platz richtet, an welchem das Zusammentreffen stattfinden soll, und der infolge einer an ihn geknüpften peinlichen Erinnerung gemieden wird. Oder: wenn jemand einen Brief aufzugeben vergißt, so kann sich die Gegentendenz auf den Inhalt des Briefes selbst stützen; es ist aber keineswegs ausgeschlossen, daß der Brief an sich harmlos ist und der Gegentendenz nur darum verfällt, weil irgend etwas an ihm an einen anderen, früher einmal geschriebenen Brief erinnert, der dem Gegenwillen allerdings einen direkten Angriffspunkt geboten hat. Man kann dann sagen, der Gegenwille hat sich hier von jenem früheren Brief, wo er berechtigt war, auf den gegenwärtigen übertragen, bei dem er eigentlich nichts zu wollen hat. Sie sehen also, daß man bei der Verwertung unserer berechtigten Deutungen doch Zurückhaltung und Vorsicht üben muß; was psychologisch gleichwertig ist, kann praktisch doch recht vieldeutig sein.
 
 <!-- id: freud-11-01-0149 -->
-
-<a id="freud-11-01-0149"></a>
 
 <!-- gw-pages: 69 -->
 <!-- gw-status: collated -->
@@ -2056,8 +1688,6 @@ Phänomene wie diese werden Ihnen sehr ungewöhnlich erscheinen. Vielleicht sind
 
 <!-- id: freud-11-01-0150 -->
 
-<a id="freud-11-01-0150"></a>
-
 <!-- gw-pages: 69,70 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 185 -->
@@ -2066,8 +1696,6 @@ Phänomene wie diese werden Ihnen sehr ungewöhnlich erscheinen. Vielleicht sind
 Ein zweiter Punkt ist der folgende: Wenn wir in einer Überzahl von Fällen bestätigt finden, daß das Vergessen eines Vorsatzes auf einen Gegenwillen zurückgeht, so bekommen wir Mut, diese Lösung auch auf eine andere Reihe von Fällen auszudehnen, in denen die analysierte Person den von uns erschlossenen Gegenwillen nicht bestätigt, sondern verleugnet. Nehmen Sie als Beispiele hierfür die überaus häufigen Vorkommnisse, daß man vergißt, Bücher, die man entlehnt hat, zurückzustellen, Rechnungen oder Schulden zu bezahlen. Wir werden so kühn sein, dem Betreffenden vorzuhalten, daß bei ihm die Absicht besteht, die Bücher zu behalten und die Schulden nicht zu bezahlen, während er diese Absicht leugnen, aber nicht imstande sein wird, uns für sein Benehmen eine andere Erklärung zu geben. Daraufhin setzen wir fort, er habe die Absicht, nur wisse er nichts von ihr; es genüge uns aber, daß sie sich durch den Effekt des Vergessens bei ihm verrate. Jener kann uns wiederholen, er habe eben vergessen. Sie erkennen jetzt die Situation als eine, in welcher wir uns bereits früher einmal befunden haben. Wenn wir unsere so vielfältig als berechtigt erwiesenen Deutungen der Fehlleistungen konsequent fortführen wollen, werden wir unausweichlich zu der Annahme gedrängt, daß es Tendenzen beim Menschen gibt, welche wirksam werden können, ohne daß er von ihnen weiß. Damit setzen wir uns aber in Widerspruch zu allen das Leben und die Psychologie beherrschenden Anschauungen.
 
 <!-- id: freud-11-01-0151 -->
-
-<a id="freud-11-01-0151"></a>
 
 <!-- gw-pages: 70,71 -->
 <!-- gw-status: collated -->
@@ -2078,8 +1706,6 @@ Das Vergessen von Eigen- und Fremdnamen sowie Fremdworten läßt sich in gleiche
 
 <!-- id: freud-11-01-0152 -->
 
-<a id="freud-11-01-0152"></a>
-
 <!-- gw-pages: 71 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 187 -->
@@ -2088,8 +1714,6 @@ Das Vergessen von Eigen- und Fremdnamen sowie Fremdworten läßt sich in gleiche
 Das Namenvergessen scheint aber psycho-physiologisch besonders erleichtert zu sein und stellt sich daher auch in Fällen ein, welche die Einmengung eines Unlustmotivs nicht bestätigen lassen. Wenn einer einmal zum Namenvergessen neigt, so können Sie bei ihm durch analytische Untersuchung feststellen, daß ihm nicht nur darum Namen entfallen, weil er sie selbst nicht mag oder weil sie ihn an Unliebsames mahnen, sondern auch darum, weil derselbe Name bei ihm einem anderen Assoziationskreis angehört, zu dem er innigere Beziehungen hat. Der Name wird dort gleichsam festgehalten und den anderen momentan aktivierten Assoziationen verweigert. Wenn Sie sich an die Kunststücke der Mnemotechnik erinnern, so werden Sie mit einigem Befremden feststellen, daß man Namen infolge derselben Zusammenhänge vergißt, die man sonst absichtlich herstellt, um sie vor dem Vergessen zu schützen. Das auffälligste Beispiel hierfür geben Eigennamen von Personen, die begreiflicherweise für verschiedene Leute ganz verschiedene psychische Wertigkeit besitzen müssen. Nehmen Sie z. B. einen Vornamen wie Theodor. Dem einen von Ihnen wird er nichts Besonderes bedeuten; für den anderen ist es der Name seines Vaters, Bruders, Freundes oder der eigene. Die analytische Erfahrung wird Ihnen dann zeigen, daß der erstere nicht in Gefahr ist zu vergessen, daß eine gewisse fremde Person diesen Namen führt, während die anderen beständig geneigt sein werden, dem Fremden einen Namen vorzuenthalten, der ihnen für intime Beziehungen reserviert erscheint. Nehmen Sie nun an, daß diese assoziative Hemmung mit der Wirkung des Unlustprinzips und überdies mit einem indirekten Mechanismus zusammentreffen kann, so werden Sie erst imstande sein, sich von der Komplikation der Verursachung des zeitweiligen Namenvergessens eine zutreffende Vorstellung zu machen. Eine sachgerechte Analyse deckt Ihnen aber alle diese Verwicklungen restlos auf.
 
 <!-- id: freud-11-01-0153 -->
-
-<a id="freud-11-01-0153"></a>
 
 <!-- gw-pages: 72 -->
 <!-- gw-status: collated -->
@@ -2100,8 +1724,6 @@ Das Vergessen von Eindrücken und Erlebnissen zeigt die Wirkung der Tendenz, Una
 
 <!-- id: freud-11-01-0154 -->
 
-<a id="freud-11-01-0154"></a>
-
 <!-- gw-pages: 72,73 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 189 -->
@@ -2110,8 +1732,6 @@ Das Vergessen von Eindrücken und Erlebnissen zeigt die Wirkung der Tendenz, Una
 Wer von diesem Prinzip der Abwehr gegen die Erinnerungsunlust durch das Vergessen zuerst hört, versäumt selten den Einwand zu erheben, daß er vielmehr die Erfahrung gemacht hat, daß gerade Peinliches schwer zu vergessen ist, indem es gegen den Willen der Person immer wiederkehrt, um sie zu quälen, z. B. die Erinnerung an Kränkungen und Demütigungen. Auch diese Tatsache ist richtig, aber der Einwand trifft nicht zu. Es ist wichtig, daß man rechtzeitig beginne mit der Tatsache zu rechnen, das Seelenleben sei ein Kampf- und Tummelplatz entgegengesetzter Tendenzen, oder nicht dynamisch ausgedrückt, es bestehe aus Widersprüchen und Gegensatzpaaren. Der Nachweis einer bestimmten Tendenz leistet nichts für den Ausschluß einer ihr gegensätzlichen; es ist Raum für beide vorhanden. Es kommt nur darauf an, wie sich die Gegensätze zueinander stellen, welche Wirkungen von dem einen und welche von dem anderen ausgehen.
 
 <!-- id: freud-11-01-0155 -->
-
-<a id="freud-11-01-0155"></a>
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
@@ -2122,8 +1742,6 @@ Das Verlieren und Verlegen sind uns besonders interessant durch ihre Vieldeutigk
 
 <!-- id: freud-11-01-0156 -->
 
-<a id="freud-11-01-0156"></a>
-
 <!-- gw-pages: 73 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 191 -->
@@ -2132,8 +1750,6 @@ Das Verlieren und Verlegen sind uns besonders interessant durch ihre Vieldeutigk
 Dann aber können Dinge zum Verlieren bestimmt werden, ohne daß sie etwas an ihrem Wert eingebüßt haben, wenn nämlich die Absicht besteht, etwas dem Schicksal zu opfern, um einen anderen gefürchteten Verlust abzuwehren. Solche Schicksalsbeschwörungen sind nach der Aussage der Analyse unter uns noch sehr häufig, unser Verlieren ist darum oft ein freiwilliges Opfern. Ebenso kann sich das Verlieren in den Dienst des Trotzes und der Selbstbestrafung stellen; kurz, die entfernteren Motivierungen der Tendenz, ein Ding durch Verlieren von sich zu tun, sind unübersehbar.
 
 <!-- id: freud-11-01-0157 -->
-
-<a id="freud-11-01-0157"></a>
 
 <!-- gw-pages: 73,74 -->
 <!-- gw-status: collated -->
@@ -2144,8 +1760,6 @@ Das Vergreifen wird wie andere Irrtümer häufig dazu benützt, um Wünsche zu e
 
 <!-- id: freud-11-01-0158 -->
 
-<a id="freud-11-01-0158"></a>
-
 <!-- gw-pages: 74 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 193 -->
@@ -2154,8 +1768,6 @@ Das Vergreifen wird wie andere Irrtümer häufig dazu benützt, um Wünsche zu e
 „Vor einiger Zeit arbeitete ich mit mehreren Kollegen im Laboratorium der Hochschule an einer Reihe komplizierter Elastizitätsversuche, eine Arbeit, die wir freiwillig übernommen hatten, die aber begann, mehr Zeit zu beanspruchen, als wir erwartet hatten. Als ich eines Tages wieder mit meinem Kollegen F. ins Laboratorium ging, äußerte dieser, wie unangenehm es ihm gerade heute sei, so viel Zeit zu verlieren, er hätte zu Hause so viel anderes zu tun; ich konnte ihm nur beistimmen und äußerte noch halb scherzhaft, auf einen Vorfall der vergangenen Woche anspielend: ‚Hoffentlich wird wieder die Maschine versagen, so daß wir die Arbeit abbrechen und früher weggehen können!‘
 
 <!-- id: freud-11-01-0159 -->
-
-<a id="freud-11-01-0159"></a>
 
 <!-- gw-pages: 74,75 -->
 <!-- gw-status: collated -->
@@ -2166,8 +1778,6 @@ Bei der Arbeitsteilung trifft es sich, daß Kollege F. das Ventil der Presse zu 
 
 <!-- id: freud-11-01-0160 -->
 
-<a id="freud-11-01-0160"></a>
-
 <!-- gw-pages: 75 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 195 -->
@@ -2176,8 +1786,6 @@ Bei der Arbeitsteilung trifft es sich, daß Kollege F. das Ventil der Presse zu 
 Charakteristisch ist übrigens, daß einige Zeit nachher, als wir diesen Vorfall besprachen, Freund F. sich an meine von mir mit Sicherheit erinnerte Äußerung absolut nicht erinnern wollte.“
 
 <!-- id: freud-11-01-0161 -->
-
-<a id="freud-11-01-0161"></a>
 
 <!-- gw-pages: 75 -->
 <!-- gw-status: collated -->
@@ -2188,8 +1796,6 @@ Von hier können Sie auf die Vermutung kommen, daß es nicht immer der harmlose 
 
 <!-- id: freud-11-01-0162 -->
 
-<a id="freud-11-01-0162"></a>
-
 <!-- gw-pages: 75 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 197 -->
@@ -2198,8 +1804,6 @@ Von hier können Sie auf die Vermutung kommen, daß es nicht immer der harmlose 
 Meine geehrten Zuhörer! Das ist lange nicht alles, was über die Fehlleistungen zu sagen wäre. Es gibt da noch viel zu erforschen und zu diskutieren. Aber ich bin zufrieden, wenn Sie aus unseren bisherigen Erörterungen darüber eine gewisse Erschütterung Ihrer bisherigen Anschauungen und einen Grad von Bereitschaft für die Annahme neuer gewonnen haben. Im übrigen bescheide ich mich, Sie vor einer ungeklärten Sachlage zu belassen. Wir können aus dem Studium der Fehlleistungen nicht alle unsere Lehrsätze beweisen und sind auch mit keinem Beweis auf dieses Material allein angewiesen. Der große Wert der Fehlleistungen für unsere Zwecke liegt darin, daß es sehr häufige, auch an der eigenen Person leicht zu beobachtende Erscheinungen sind, deren Zustandekommen das Kranksein durchaus nicht zur Voraussetzung hat. Nur eine Ihrer unbeantworteten Fragen möchte ich am Schlusse noch zu Worte kommen lassen: Wenn die Menschen sich, wie wir’s an vielen Beispielen gesehen haben, dem Verständnis der Fehlleistungen so sehr annähern und sich oft so benehmen, als ob sie deren Sinn durchschauen würden, wie ist es möglich, daß sie dieselben Phänomene doch ganz allgemein als zufällig, sinn- und bedeutungslos hinstellen und der psychoanalytischen Aufklärung derselben so energisch widerstreben können?
 
 <!-- id: freud-11-01-0163 -->
-
-<a id="freud-11-01-0163"></a>
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
@@ -2210,8 +1814,6 @@ Sie haben recht, das ist auffällig und fordert eine Erklärung. Aber ich werde 
 
 <!-- id: freud-11-01-0164 -->
 
-<a id="freud-11-01-0164"></a>
-
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 199 -->
@@ -2220,8 +1822,6 @@ Sie haben recht, das ist auffällig und fordert eine Erklärung. Aber ich werde 
 ## ZWEITER TEIL
 
 <!-- id: freud-11-01-0165 -->
-
-<a id="freud-11-01-0165"></a>
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
@@ -2232,8 +1832,6 @@ Sie haben recht, das ist auffällig und fordert eine Erklärung. Aber ich werde 
 
 <!-- id: freud-11-01-0919 -->
 
-<a id="freud-11-01-0919"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 201 -->
@@ -2242,8 +1840,6 @@ Sie haben recht, das ist auffällig und fordert eine Erklärung. Aber ich werde 
 ## V. VORLESUNG
 
 <!-- id: freud-11-01-0920 -->
-
-<a id="freud-11-01-0920"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -2254,8 +1850,6 @@ Sie haben recht, das ist auffällig und fordert eine Erklärung. Aber ich werde 
 
 <!-- id: freud-11-01-0168 -->
 
-<a id="freud-11-01-0168"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 203 -->
@@ -2264,8 +1858,6 @@ Sie haben recht, das ist auffällig und fordert eine Erklärung. Aber ich werde 
 Meine Damen und Herren! Eines Tages machte man die Entdeckung, daß die Leidenssymptone gewisser Nervöser einen Sinn haben.[⁷](#freud-11-01-0922) Daraufhin wurde das psychoanalytische Heilverfahren begründet. In dieser Behandlung ereignete es sich, daß die Kranken an Stelle ihrer Symptome auch Träume vorbrachten. Somit entstand die Vermutung, daß auch diese Träume einen Sinn haben.
 
 <!-- id: freud-11-01-0922 -->
-
-<a id="freud-11-01-0922"></a>
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
@@ -2279,8 +1871,6 @@ Meine Damen und Herren! Eines Tages machte man die Entdeckung, daß die Leidenss
 
 <!-- id: freud-11-01-0169 -->
 
-<a id="freud-11-01-0169"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 205 -->
@@ -2289,8 +1879,6 @@ Meine Damen und Herren! Eines Tages machte man die Entdeckung, daß die Leidenss
 Wir werden aber nicht diesen historischen Weg gehen, sondern den umgekehrten einschlagen. Wir wollen den Sinn der Träume nachweisen, als Vorbereitung zum Studium der Neurosen. Diese Verkehrung ist gerechtfertigt, denn das Studium des Traumes ist nicht nur die beste Vorbereitung für das der Neurosen, der Traum selbst ist auch ein neurotisches Symptom, und zwar eines, das den für uns unschätzbaren Vorteil hat, bei allen Gesunden vorzukommen. Ja, wenn alle Menschen gesund wären und nur träumen würden, so könnten wir aus ihren Träumen fast alle die Einsichten gewinnen, zu denen die Untersuchung der Neurosen geführt hat.
 
 <!-- id: freud-11-01-0170 -->
-
-<a id="freud-11-01-0170"></a>
 
 <!-- gw-pages: 79,80 -->
 <!-- gw-status: collated -->
@@ -2301,8 +1889,6 @@ So wird also der Traum zum Objekt der psychoanalytischen Forschung. Wieder ein g
 
 <!-- id: freud-11-01-0171 -->
 
-<a id="freud-11-01-0171"></a>
-
 <!-- gw-pages: 80 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 207 -->
@@ -2311,8 +1897,6 @@ So wird also der Traum zum Objekt der psychoanalytischen Forschung. Wieder ein g
 Noch dazu eines, dessen Beschaffenheit selbst allen Anforderungen exakter Forschung trotzt. Man ist ja in der Traumforschung nicht einmal des Objekts sicher. Eine Wahnidee z. B. tritt einem klar und bestimmt umrissen entgegen. Ich bin der Kaiser von China, sagt der Kranke laut. Aber der Traum? Er ist meist überhaupt nicht zu erzählen. Wenn jemand einen Traum erzählt, hat er eine Garantie, daß er ihn richtig erzählt hat, und nicht vielmehr während der Erzählung verändert, etwas dazu erfindet, durch die Unbestimmtheit seiner Erinnerung gezwungen? Die meisten Träume können überhaupt nicht erinnert werden, sind bis auf kleine Fragmente vergessen. Und auf die Deutung dieses Materials soll eine wissenschaftliche Psychologie oder eine Methode der Behandlung von Kranken begründet werden?
 
 <!-- id: freud-11-01-0923 -->
-
-<a id="freud-11-01-0923"></a>
 
 <!-- gw-pages: 80,81 -->
 <!-- gw-status: collated -->
@@ -2323,8 +1907,6 @@ Ein gewisses Übermaß in einer Beurteilung darf uns mißtrauisch machen. Die Ei
 
 <!-- id: freud-11-01-0172 -->
 
-<a id="freud-11-01-0172"></a>
-
 <!-- gw-pages: 81,82,83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 209 -->
@@ -2333,8 +1915,6 @@ Ein gewisses Übermaß in einer Beurteilung darf uns mißtrauisch machen. Die Ei
 Ich meine, sie ist die Reaktion auf die Überschätzung früherer Zeiten. Die Rekonstruktion der Vergangenheit ist bekanntlich nicht leicht, aber dies dürfen wir mit Sicherheit annehmen, — gestatten Sie mir den Scherz — daß bereits unsere Vorfahren vor 3000 Jahren und mehr in ähnlicher Weise wie wir geträumt haben. Soviel wir wissen, haben die alten Völker alle den Träumen große Bedeutung beigelegt und sie für praktisch verwertbar gehalten. Sie haben ihnen Anzeichen für die Zukunft entnommen, Vorbedeutungen in ihnen gesucht. Für die Griechen und andere Orientalen mag zuzeiten ein Feldzug ohne Traumdeuter so unmöglich gewesen sein wie heutzutage ohne Fliegeraufklärer. Als Alexander der Große seinen Eroberungszug unternahm, befanden sich die berühmtesten Traumdeuter in seinem Gefolge. Die Stadt Tyrus, die damals noch auf einer Insel lag, leistete dem König so heftigen Widerstand, daß er sich mit dem Gedanken trug, ihre Belagerung aufzugeben. Da träumte er eines Nachts einen wie im Triumph tanzenden Satyrn, und als er diesen Traum seinen Traumdeutern vortrug, erhielt er den Bescheid, es sei ihm der Sieg über die Stadt verkündet worden. Er befahl den Angriff und nahm Tyrus ein. Bei Etruskern und Römern waren andere Methoden zur Erkundung der Zukunft in Gebrauch, aber die Traumdeutung wurde während der ganzen hellenistisch-römischen Zeit gepflegt und hochgehalten. Von der damit beschäftigten Literatur ist uns wenigstens das Hauptwerk erhalten, das Buch des Artemidoros aus Daldis, den man in die Lebenszeit des Kaisers Hadrian versetzt. Wie es dann kam, daß die Kunst der Traumdeutung verfiel und der Traum in Mißkredit geriet, weiß ich Ihnen nicht zu sagen. Die Aufklärung kann nicht viel Anteil daran gehabt haben, denn das dunkle Mittelalter hat weit absurdere Dinge als die antike Traumdeutung getreu bewahrt. Tatsache ist es, daß das Interesse am Traum allmählich zum Aberglauben herabsank und sich nur bei den Ungebildeten behaupten konnte. Der letzte Mißbrauch der Traumdeutung noch in unseren Tagen sucht aus den Träumen die Zahlen zu erfahren, die zur Ziehung im kleinen Lotto prädestiniert sind. Dagegen hat die exakte Wissenschaft der Jetztzeit sich wiederholt mit dem Traume beschäftigt, aber immer nur in der Absicht, ihre physiologischen Theorien auf ihn anzuwenden. Den Ärzten galt der Traum natürlich als ein nicht psychischer Akt, als die Äußerung somatischer Reize im Seelenleben. Binz erklärt 1876 den Traum „für einen körperlichen, in allen Fällen unnützen, in vielen Fällen geradezu krankhaften Vorgang, über welchem Weltseele und Unsterblichkeit so hoch erhaben stehen, wie der blaue Äther über einer unkrautbewachsenen Sandfläche in tiefster Niederung“ Maury vergleicht ihn mit den ungeordneten Zuckungen des Veitstanzes im Gegensatz zu den koordinierten Bewegungen des normalen Menschen; ein alter Vergleich setzt den Inhalt des Traumes in Parallele zu den Tönen, welche „die zehn Finger eines der Musik unkundigen Menschen, die über die Tasten des Instrumentes hinlaufen“, hervorbringen würden.
 
 <!-- id: freud-11-01-0173 -->
-
-<a id="freud-11-01-0173"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
@@ -2345,8 +1925,6 @@ Deuten heißt einen verborgenen Sinn finden; davon kann bei dieser Einschätzung
 
 <!-- id: freud-11-01-0174 -->
 
-<a id="freud-11-01-0174"></a>
-
 <!-- gw-pages: 84 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 211 -->
@@ -2355,8 +1933,6 @@ Deuten heißt einen verborgenen Sinn finden; davon kann bei dieser Einschätzung
 Vor allem müssen wir uns über unsere Aufgabe orientieren, im Gebiet der Träume Umschau halten. Was ist denn ein Traum? Es ist schwer, dies in einem Satz zu sagen. Wir wollen aber doch keine Definition versuchen, wo der Hinweis auf den jedermann bekannten Stoff genügt. Aber wir sollten das Wesentliche des Traumes herausheben. Wo ist das zu finden? Es gibt so ungeheure Verschiedenheiten innerhalb des Rahmens, der unser Gebiet umschließt, Verschiedenheiten nach jeder Richtung. Wesentlich wird wohl sein, was wir als allen Träumen gemeinsam aufzeigen können.
 
 <!-- id: freud-11-01-0175 -->
-
-<a id="freud-11-01-0175"></a>
 
 <!-- gw-pages: 84 -->
 <!-- gw-status: collated -->
@@ -2367,8 +1943,6 @@ Ja, das erste allen Träumen Gemeinsame wäre, daß wir dabei schlafen. Das Trä
 
 <!-- id: freud-11-01-0176 -->
 
-<a id="freud-11-01-0176"></a>
-
 <!-- gw-pages: 84,85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 213 -->
@@ -2377,8 +1951,6 @@ Ja, das erste allen Träumen Gemeinsame wäre, daß wir dabei schlafen. Das Trä
 Das ist ein physiologisches oder biologisches Problem, an dem noch vieles strittig ist. Wir können da nichts entscheiden, aber ich meine, wir dürfen eine psychologische Charakteristik des Schlafes versuchen. Der Schlaf ist ein Zustand, in welchem ich nichts von der äußeren Welt wissen will, mein Interesse von ihr abgezogen habe. Ich versetze mich in den Schlaf, indem ich mich von ihr zurückziehe und ihre Reize von mir abhalte. Ich schlafe auch ein, wenn ich von ihr ermüdet bin. Beim Einschlafen sage ich also zur Außenwelt: Laß mich in Ruhe, denn ich will schlafen. Umgekehrt sagt das Kind: Ich geh' noch nicht schlafen, ich bin nicht müde, will noch etwas erleben. Die biologische Tendenz des Schlafes scheint also die Erholung zu sein, sein psychologischer Charakter das Aussetzen des Interesses an der Welt. Unser Verhältnis zur Welt, in die wir so ungern gekommen sind, scheint es mit sich zu bringen, daß wir sie nicht ohne Unterbrechung aushalten. Wir ziehen uns darum zeitweise in den vorweltlichen Zustand zurück, in die Mutterleibsexistenz also. Wir schaffen uns wenigstens ganz ähnliche Verhältnisse, wie sie damals bestanden: warm, dunkel und reizlos. Einige von uns rollen sich noch zu einem engen Paket zusammen und nehmen zum Schlafen eine ähnliche Körperhaltung wie im Mutterleibe ein. Es sieht so aus, als hätte die Welt auch uns Erwachsene nicht ganz, nur zu zwei Dritteilen; zu einem Drittel sind wir überhaupt noch ungeboren. Jedes Erwachen am Morgen ist dann wie eine neue Geburt. Wir sprechen auch vom Zustand nach dem Schlaf mit den Worten: wir sind wie neugeboren, wobei wir über das Allgemeingefühl des Neugeborenen eine wahrscheinlich sehr falsche Voraussetzung machen. Es ist anzunehmen, daß dieser sich vielmehr sehr unbehaglich fühlt. Wir sagen auch vom Geborenwerden: das Licht der Welt erblicken.
 
 <!-- id: freud-11-01-0177 -->
-
-<a id="freud-11-01-0177"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
@@ -2389,8 +1961,6 @@ Wenn das der Schlaf ist, so steht der Traum überhaupt nicht auf seinem Programm
 
 <!-- id: freud-11-01-0178 -->
 
-<a id="freud-11-01-0178"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 215 -->
@@ -2399,8 +1969,6 @@ Wenn das der Schlaf ist, so steht der Traum überhaupt nicht auf seinem Programm
 Indes, wenn der Traum auch überflüssig ist, er existiert doch, und wir können versuchen, uns von dieser Existenz Rechenschaft zu geben. Warum schläft das Seelenleben nicht ein? Wahrscheinlich, weil etwas der Seele keine Ruhe läßt. Es wirken Reize auf sie ein, und sie muß darauf reagieren. Der Traum ist also die Art, wie die Seele auf die im Schlafzustand einwirkenden Reize reagiert. Wir merken hier einen Zugang zum Verständnis des Traumes. Wir können nun bei verschiedenen Träumen danach suchen, welches die Reize sind, die den Schlaf stören wollen und auf die mit Träumen reagiert wird. Soweit hätten wir das erste Gemeinsame aller Träume aufgearbeitet.
 
 <!-- id: freud-11-01-0179 -->
-
-<a id="freud-11-01-0179"></a>
 
 <!-- gw-pages: 86,87 -->
 <!-- gw-status: collated -->
@@ -2411,8 +1979,6 @@ Gibt es noch ein anderes Gemeinsames? Ja, es ist unverkennbar, aber viel schwier
 
 <!-- id: freud-11-01-0180 -->
 
-<a id="freud-11-01-0180"></a>
-
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 217 -->
@@ -2421,8 +1987,6 @@ Gibt es noch ein anderes Gemeinsames? Ja, es ist unverkennbar, aber viel schwier
 Gibt es noch weitere Gemeinsamkeiten? Ich finde keine, sehe überall nur Verschiedenheiten, und zwar in allen Hinsichten. Sowohl was die scheinbare Dauer, als auch was die Deutlichkeit, die Affektbeteiligung, die Haltbarkeit u. a. betrifft. Das alles ist eigentlich nicht so, wie wir es bei der notgedrungenen, dürftigen, zuckungsartigen Abwehr eines Reizes erwarten könnten. Was die Dimension der Träume anbelangt, so gibt es sehr kurze, die nur ein Bild oder wenige, einen Gedanken, ja nur ein Wort enthalten; andere, die ungemein reich an Inhalt sind, ganze Romane aufführen und lange zu dauern scheinen. Es gibt Träume, die so deutlich sind wie das Erleben, so deutlich, daß wir sie eine Zeitlang nach dem Erwachen noch nicht als Träume erkennen; andere, die unsäglich schwach sind, schattenhaft und verschwommen; ja in einem und demselben Traum können die überstarken und die kaum faßbar undeutlichen Partien miteinander abwechseln. Träume können ganz sinnvoll sein oder wenigstens kohärent, ja sogar geistreich, phantastisch schön; andere wiederum sind verworren, wie schwachsinnig, absurd, oft geradezu toll. Es gibt Träume, die uns ganz kalt lassen, andere, in denen alle Affekte laut werden, ein Schmerz bis zum Weinen, eine Angst bis zum Erwachen, Verwunderung, Entzücken usw. Träume werden meist nach dem Erwachen rasch vergessen, oder sie halten sich einen Tag lang in der Weise, daß sie bis zum Abend immer mehr blaß und lückenhaft erinnert werden; andere erhalten sich so gut, z. B. Kindheitsträume, daß sie 30 Jahre später wie frisches Erleben vor dem Gedächtnis stehen. Träume können wie die Individuen ein einziges Mal auftreten, niemals wieder, oder sie wiederholen sich bei derselben Person unverändert oder mit kleinen Abweichungen. Kurz, dies bißchen nächtliche Seelentätigkeit verfügt über ein riesiges Repertoire, kann eigentlich noch alles, was die Seele bei Tag schafft, aber es ist doch nie dasselbe.
 
 <!-- id: freud-11-01-0181 -->
-
-<a id="freud-11-01-0181"></a>
 
 <!-- gw-pages: 87,88 -->
 <!-- gw-status: collated -->
@@ -2433,8 +1997,6 @@ Man könnte versuchen, von diesen Mannigfaltigkeiten des Traumes Rechenschaft zu
 
 <!-- id: freud-11-01-0182 -->
 
-<a id="freud-11-01-0182"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 219 -->
@@ -2443,8 +2005,6 @@ Man könnte versuchen, von diesen Mannigfaltigkeiten des Traumes Rechenschaft zu
 Wir wollen vorläufig auf den „Sinn“ des Traumes verzichten und dafür versuchen, uns von dem Gemeinsamen der Träume aus einen Weg zum besseren Verständnis derselben zu bahnen. Aus der Beziehung der Träume zum Schlafzustand haben wir geschlossen, daß der Traum die Reaktion auf einen den Schlaf störenden Reiz ist. Wie wir gehört haben, ist dies auch der einzige Punkt, an dem uns die exakte experimentelle Psychologie zu Hilfe kommen kann; sie erbringt den Nachweis, daß während des Schlafes zugeführte Reize im Traume erscheinen. Es sind viele solche Untersuchungen bis auf die des bereits genannten Mourly Vold angestellt worden; jeder von uns ist auch wohl selbst in die Lage gekommen, dies Ergebnis durch gelegentliche persönliche Beobachtung zu bestätigen. Ich will zur Mitteilung einige ältere Experimente auswählen. Maury ließ solche Versuche an seiner eigenen Person ausführen. Man ließ ihn im Traum Kölnerwasser riechen. Er träumte, daß er in Kairo im Laden von Johann Maria Farina sei, und daran schlossen sich weitere tolle Abenteuer. Oder: man kneifte ihn leicht in den Nacken; er träumte von einem aufgelegten Blasenpflaster und von einem Arzt, der ihn in seiner Kindheit behandelt hatte. Oder: man goß ihm einen Tropfen Wasser auf die Stirne. Er war dann in Italien, schwitzte heftig und trank den weißen Wein von Orvieto.
 
 <!-- id: freud-11-01-0183 -->
-
-<a id="freud-11-01-0183"></a>
 
 <!-- gw-pages: 88,89 -->
 <!-- gw-status: collated -->
@@ -2455,8 +2015,6 @@ Was uns an diesen experimentell erzeugten Träumen auffällt, werden wir viellei
 
 <!-- id: freud-11-01-0184 -->
 
-<a id="freud-11-01-0184"></a>
-
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 221 -->
@@ -2465,8 +2023,6 @@ Was uns an diesen experimentell erzeugten Träumen auffällt, werden wir viellei
 „Also ich gehe an einem Frühlingsmorgen spazieren und schlendre durch die grünenden Felder weiter bis zu einem benachbarten Dorfe, dort sehe ich die Bewohner in Feierkleidern, das Gesangbuch unter dem Arme, zahlreich der Kirche zuwandern. Richtig! es ist ja Sonntag und der Frühgottesdienst wird bald beginnen. Ich beschließe, an diesem teilzunehmen, zuvor aber, weil ich etwas echauffiert bin, auf dem die Kirche umgebenden Friedhofe mich abzukühlen. Während ich hier verschiedene Grabschriften lese, höre ich den Glöckner den Turm hinansteigen und sehe nun in der Höhe des letzteren die kleine Dorfglocke, die das Zeichen zum Beginn der Andacht geben wird. Noch eine ganze Weile hängt sie bewegungslos da, dann fängt sie an zu schwingen — und plötzlich ertönen ihre Schläge hell und durchdringend — so hell und durchdringend, daß sie meinem Schlafe ein Ende machen. Die Glockentöne aber kommen von dem Wecker.“
 
 <!-- id: freud-11-01-0185 -->
-
-<a id="freud-11-01-0185"></a>
 
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
@@ -2477,8 +2033,6 @@ Was uns an diesen experimentell erzeugten Träumen auffällt, werden wir viellei
 
 <!-- id: freud-11-01-0186 -->
 
-<a id="freud-11-01-0186"></a>
-
 <!-- gw-pages: 89,90 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 223 -->
@@ -2487,8 +2041,6 @@ Was uns an diesen experimentell erzeugten Träumen auffällt, werden wir viellei
 „Noch das dritte Beispiel! Ich sehe ein Küchenmädchen mit einigen Dutzend aufgetürmter Teller den Korridor entlang zum Speisezimmer schreiten. Die Porzellansäule in ihren Armen scheint mir in Gefahr, das Gleichgewicht zu verlieren. ‚Nimm dich in acht,‘ warne ich, ‚die ganze Ladung wird zur Erde fallen.‘ Natürlich bleibt der obligate Widerspruch nicht aus: man sei dergleichen schon gewohnt usw., währenddessen ich immer noch mit Blicken der Besorgnis die Wandelnde begleite. Richtig, an der Türschwelle erfolgt ein Straucheln — das zerbrechliche Geschirr fällt und rasselt und prasselt in hundert Scherben auf dem Fußboden umher. Aber — das endlos sich fortsetzende Getön ist doch, wie ich bald merke, kein eigentliches Rasseln, sondern ein richtiges Klingeln; — und mit diesem Klingeln hat, wie nunmehr der Erwachende erkennt, nur der Wecker seine Schuldigkeit getan.“
 
 <!-- id: freud-11-01-0187 -->
-
-<a id="freud-11-01-0187"></a>
 
 <!-- gw-pages: 90 -->
 <!-- gw-status: collated -->
@@ -2499,8 +2051,6 @@ Diese Träume sind recht hübsch, ganz sinnvoll, gar nicht so inkohärent, wie T
 
 <!-- id: freud-11-01-0188 -->
 
-<a id="freud-11-01-0188"></a>
-
 <!-- gw-pages: 90,91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 225 -->
@@ -2509,8 +2059,6 @@ Diese Träume sind recht hübsch, ganz sinnvoll, gar nicht so inkohärent, wie T
 Nun wollen Sie bedenken, daß die Weckträume noch die besten Chancen bieten, den Einfluß äußerer schlafstörender Reize festzustellen. In den meisten anderen Fällen wird es schwieriger werden. Man wacht nicht aus allen Träumen auf, und wenn man des Morgens einen Traum der Nacht erinnert, wie soll man dann einen störenden Reiz auffinden, der vielleicht zur Nachtzeit eingewirkt hat? Mir gelang es einmal, einen solchen Schallreiz nachträglich zu konstatieren, natürlich nur infolge besonderer Umstände. Ich erwachte eines Morgens in einem Tiroler Höhenort mit dem Wissen, ich habe geträumt, der Papst sei gestorben. Ich konnte mir den Traum nicht erklären, aber dann fragte mich meine Frau: Hast du heute gegen Morgen das entsetzliche Glockengeläute gehört, das von allen Kirchen und Kapellen losgelassen wurde? Nein, ich hatte nichts gehört, mein Schlaf ist resistenter, aber ich verstand dank dieser Mitteilung meinen Traum. Wie oft mögen solche Reizungen den Schläfer zum Träumen anregen, ohne daß er nachträgliche Kunde von ihnen erhält? Vielleicht sehr oft, vielleicht auch nicht. Wenn der Reiz nicht mehr nachweisbar ist, läßt sich auch keine Überzeugung davon gewinnen. Wir sind ohnedies von der Schätzung der schlafstörenden äußeren Reize zurückgekommen, seitdem wir wissen, daß sie uns nur ein Stückchen des Traumes und nicht die ganze Traumreaktion erklären können.
 
 <!-- id: freud-11-01-0189 -->
-
-<a id="freud-11-01-0189"></a>
 
 <!-- gw-pages: 91,92 -->
 <!-- gw-status: collated -->
@@ -2521,8 +2069,6 @@ Wir brauchen darum diese Theorie nicht ganz aufzugeben. Sie ist außerdem einer 
 
 <!-- id: freud-11-01-0924 -->
 
-<a id="freud-11-01-0924"></a>
-
 <!-- gw-pages: 92 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 227 -->
@@ -2531,8 +2077,6 @@ Wir brauchen darum diese Theorie nicht ganz aufzugeben. Sie ist außerdem einer 
 Wir müssen also bereit sein zuzugeben, daß innere Reize für den Traum dieselbe Rolle spielen können wie äußere. Leider unterliegt ihre Schätzung auch denselben Einwendungen. In einer großen Anzahl von Fällen bleibt die Deutung auf Leibreiz unsicher oder unbeweisbar; nicht alle Träume, sondern nur ein gewisser Anteil derselben erweckt den Verdacht, daß innere Organreize bei ihrer Entstehung beteiligt waren, und endlich wird der innere Leibreiz so wenig wie der äußere Sinnesreiz imstande sein, vom Traum mehr zu erklären, als was der direkten Reaktion auf den Reiz entspricht. Woher dann das übrige des Traumes kommt, bleibt dunkel.
 
 <!-- id: freud-11-01-0190 -->
-
-<a id="freud-11-01-0190"></a>
 
 <!-- gw-pages: 92,93 -->
 <!-- gw-status: collated -->
@@ -2543,8 +2087,6 @@ Merken wir uns aber eine Eigentümlichkeit des Traumlebens, die bei dem Studium 
 
 <!-- id: freud-11-01-0191 -->
 
-<a id="freud-11-01-0191"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 229 -->
@@ -2553,8 +2095,6 @@ Merken wir uns aber eine Eigentümlichkeit des Traumlebens, die bei dem Studium 
 Das andere Gemeinsame des Traumes, seine psychische Besonderheit, ist einerseits schwer faßbar und gibt anderseits keinen Anhaltspunkt zur weiteren Verfolgung. Im Traum erleben wir zumeist etwas in visuellen Formen. Können dafür die Reize einen Aufschluß geben? Ist es in Wirklichkeit der Reiz, den wir erleben? Warum ist dann das Erleben visuell, wenn Augenreizung nur in den seltensten Fällen den Traum angeregt hat? Oder läßt sich, wenn wir Reden träumen, nachweisen, daß während des Schlafes ein Gespräch oder ihm ähnliche Geräusche an unser Ohr gedrungen sind? Diese Möglichkeit getraue ich mich mit Entschiedenheit abzuweisen.
 
 <!-- id: freud-11-01-0192 -->
-
-<a id="freud-11-01-0192"></a>
 
 <!-- gw-pages: 93,94 -->
 <!-- gw-status: collated -->
@@ -2565,8 +2105,6 @@ Wenn wir von den Gemeinsamkeiten der Träume nicht weiter kommen, so wollen wir�
 
 <!-- id: freud-11-01-0193 -->
 
-<a id="freud-11-01-0193"></a>
-
 <!-- gw-pages: 94,95 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 231 -->
@@ -2575,8 +2113,6 @@ Wenn wir von den Gemeinsamkeiten der Träume nicht weiter kommen, so wollen wir�
 Ich glaube, Sie werden wie ich müde sein, Versuche wie unsere bisherigen fortzusetzen. Wir sehen eben, alles Interesse für ein Problem ist unzureichend, wenn man nicht auch einen Weg kennt, den man einschlagen kann, daß er zur Lösung hinführe. Wir haben diesen Weg bis jetzt nicht. Die experimentelle Psychologie hat uns nichts gebracht als einige sehr schätzbare Angaben über die Bedeutung der Reize als Traumanreger. Von der Philosophie haben wir nichts zu erwarten, als daß sie uns neuerdings hochmütig die intellektuelle Minderwertigkeit unseres Objekts vorhalte; bei den okkulten Wissenschaften wollen wir doch keine Anleihe machen. Geschichte und Volksmeinung sagen uns, der Traum sei sinnreich und bedeutungsvoll, er blicke in die Zukunft; das ist doch schwer anzunehmen und gewiß nicht beweisbar. So läuft unsere erste Bemühung in volle Ratlosigkeit aus.
 
 <!-- id: freud-11-01-0194 -->
-
-<a id="freud-11-01-0194"></a>
 
 <!-- gw-pages: 95,96 -->
 <!-- gw-status: collated -->
@@ -2587,8 +2123,6 @@ Unerwarteterweise kommt uns ein Wink von einer Seite zu, nach der wir bisher nic
 
 <!-- id: freud-11-01-0195 -->
 
-<a id="freud-11-01-0195"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 233 -->
@@ -2597,8 +2131,6 @@ Unerwarteterweise kommt uns ein Wink von einer Seite zu, nach der wir bisher nic
 Vielleicht tragen die Tagträume diesen Namen wegen der gleichen Beziehung zur Wirklichkeit, um anzudeuten, daß ihr Inhalt ebensowenig real zu nehmen sei wie der der Träume. Vielleicht aber ruht diese Namensgemeinschaft doch auf einem uns noch unbekannten psychischen Charakter des Traumes, einem der von uns gesuchten. Es ist auch möglich, daß wir überhaupt unrecht tun, wenn wir diese Gleichheit der Bezeichnung als bedeutungsvoll verwerten wollen. Das kann ja erst später geklärt werden.
 
 <!-- id: freud-11-01-0925 -->
-
-<a id="freud-11-01-0925"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -2609,8 +2141,6 @@ Vielleicht tragen die Tagträume diesen Namen wegen der gleichen Beziehung zur W
 
 <!-- id: freud-11-01-0926 -->
 
-<a id="freud-11-01-0926"></a>
-
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 235 -->
@@ -2619,8 +2149,6 @@ Vielleicht tragen die Tagträume diesen Namen wegen der gleichen Beziehung zur W
 ## VORAUSSETZUNGEN UND TECHNIK DER DEUTUNG
 
 <!-- id: freud-11-01-0197 -->
-
-<a id="freud-11-01-0197"></a>
 
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
@@ -2631,8 +2159,6 @@ Meine Damen und Herren! Also wir bedürfen eines neuen Weges, einer Methode, um 
 
 <!-- id: freud-11-01-0928 -->
 
-<a id="freud-11-01-0928"></a>
-
 <!-- gw-pages: 97,98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 237 -->
@@ -2641,8 +2167,6 @@ Meine Damen und Herren! Also wir bedürfen eines neuen Weges, einer Methode, um 
 Wir setzen also die Arbeit unter der Annahme fort, daß der Traum ein psychisches Phänomen ist. Dann ist er eine Leistung und Äußerung des Träumers, aber eine solche, die uns nichts sagt, die wir nicht verstehen. Was tun Sie nun in dem Falle, daß ich eine Ihnen unverständliche Äußerung von mir gebe? Mich fragen, nicht wahr? Warum sollen wir nicht dasselbe tun dürfen, den Träumer befragen, was sein Traum bedeutet?
 
 <!-- id: freud-11-01-0198 -->
-
-<a id="freud-11-01-0198"></a>
 
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
@@ -2653,8 +2177,6 @@ Erinnern Sie sich, wir befanden uns schon einmal in dieser Situation. Es war bei
 
 <!-- id: freud-11-01-0199 -->
 
-<a id="freud-11-01-0199"></a>
-
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 239 -->
@@ -2663,8 +2185,6 @@ Erinnern Sie sich, wir befanden uns schon einmal in dieser Situation. Es war bei
 Aber so einfach geht das bekanntlich beim Traum nicht. Bei den Fehlleistungen ging es in einer Anzahl von Fällen; dann kamen wir zu anderen, in denen der Befragte nichts sagen wollte, ja sogar die Antwort, die wir ihm nahelegten, entrüstet zurückwies. Beim Traum fehlen uns die Fälle der ersten Art völlig; der Träumer sagt immer, er weiß nichts. Zurückweisen kann er unsere Deutung nicht, da wir ihm keine vorzulegen haben. So sollten wir also unseren Versuch wieder aufgeben? Da er nichts weiß und wir nichts wissen und ein Dritter erst recht nichts wissen kann, gibt’s wohl keine Aussicht, es zu erfahren. Ja, wenn Sie wollen, geben Sie den Versuch auf. Wenn Sie aber anders wollen, so können Sie den Weg mit mir fortsetzen. Ich sage Ihnen nämlich, es ist doch sehr wohl möglich, ja sehr wahrscheinlich, daß der Träumer es doch weiß, was sein Traum bedeutet, nur weiß er nicht, daß er es weiß, und glaubt darum, daß er es nicht weiß.
 
 <!-- id: freud-11-01-0200 -->
-
-<a id="freud-11-01-0200"></a>
 
 <!-- gw-pages: 99 -->
 <!-- gw-status: collated -->
@@ -2675,8 +2195,6 @@ Sie werden mich aufmerksam machen, daß ich da wiederum eine Annahme einführe, 
 
 <!-- id: freud-11-01-0201 -->
 
-<a id="freud-11-01-0201"></a>
-
 <!-- gw-pages: 99,100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 241 -->
@@ -2685,8 +2203,6 @@ Sie werden mich aufmerksam machen, daß ich da wiederum eine Annahme einführe, 
 Ja, meine Damen und Herren, ich habe Sie nicht hieher kommen lassen, um Ihnen etwas vorzuspiegeln oder zu verhehlen. Ich habe zwar „Elementare Vorlesungen zur Einführung in die Psychoanalyse“ angekündigt, aber damit habe ich keine Darstellung in usum delphini beabsichtigt, die Ihnen einen glatten Zusammenhang zeigen soll mit sorgfältigem Verstecken aller Schwierigkeiten, Ausfüllung der Lücken, Übermalen der Zweifel, damit Sie ruhigen Gemüts glauben sollen, Sie haben etwas Neues gelernt. Nein, gerade darum, weil Sie Anfänger sind, wollte ich Ihnen unsere Wissenschaft zeigen, wie sie ist, mit ihren Unebenheiten und Härten, Anforderungen und Bedenken. Ich weiß nämlich, daß es in keiner Wissenschaft anders ist und besonders in ihren Anfängen gar nicht anders sein kann. Ich weiß auch, daß der Unterricht sich sonst bemüht, diese Schwierigkeiten und Unvollkommenheiten dem Lernenden zunächst zu verbergen. Aber das geht bei der Psychoanalyse nicht. Ich habe also wirklich zwei Voraussetzungen gemacht, die eine innerhalb der anderen, und wem das Ganze zu mühselig und zu unsicher ist, oder wer an höhere Sicherheiten und elegantere Ableitungen gewöhnt ist, der braucht nicht weiter mitzugehen. Ich meine nur, der soll psychologische Probleme überhaupt in Ruhe lassen, denn es ist zu besorgen, daß er die exakten und sicheren Wege, die er zu begehen bereit ist, hier nicht gangbar findet. Es ist auch ganz überflüssig, daß eine Wissenschaft, die etwas zu bieten hat, um Gehör und um Anhänger werbe. Ihre Ergebnisse müssen für sie Stimmung machen, und sie kann abwarten, bis diese sich Aufmerksamkeit erzwungen haben.
 
 <!-- id: freud-11-01-0202 -->
-
-<a id="freud-11-01-0202"></a>
 
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
@@ -2697,8 +2213,6 @@ Diejenigen von Ihnen aber, die bei der Sache verbleiben wollen, kann ich daran m
 
 <!-- id: freud-11-01-0203 -->
 
-<a id="freud-11-01-0203"></a>
-
 <!-- gw-pages: 100 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 243 -->
@@ -2707,8 +2221,6 @@ Diejenigen von Ihnen aber, die bei der Sache verbleiben wollen, kann ich daran m
 Wo, auf welchem Gebiet sollte der Beweis erbracht worden sein, daß es ein Wissen gibt, von dem der Mensch doch nichts weiß, wie wir es hier für den Träumer annehmen wollen? Das wäre doch eine merkwürdige, überraschende, unsere Auffassung des Seelenlebens verändernde Tatsache, die sich nicht zu verbergen brauchte. Nebenbei eine Tatsache, die sich in ihrer Benennung selbst aufhebt und doch etwas Wirkliches sein will, eine contradictio in adjecto. Nun, sie verbirgt sich auch gar nicht. Es liegt nicht an ihr, wenn man nichts von ihr weiß oder sich nicht genügend um sie kümmert. So wenig, wie es unsere Schuld ist, daß alle diese psychologischen Probleme von Personen abgeurteilt werden, die sich von all den hiefür entscheidenden Beobachtungen und Erfahrungen ferngehalten haben.
 
 <!-- id: freud-11-01-0204 -->
-
-<a id="freud-11-01-0204"></a>
 
 <!-- gw-pages: 100,101 -->
 <!-- gw-status: collated -->
@@ -2719,8 +2231,6 @@ Der Beweis ist auf dem Gebiet der hypnotischen Erscheinungen erbracht worden. Al
 
 <!-- id: freud-11-01-0205 -->
 
-<a id="freud-11-01-0205"></a>
-
 <!-- gw-pages: 101,102 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 245 -->
@@ -2729,8 +2239,6 @@ Der Beweis ist auf dem Gebiet der hypnotischen Erscheinungen erbracht worden. Al
 Ich hoffe, Sie werden von der Feststellung dieser Tatsache überrascht sein und mich fragen: Warum haben Sie sich auf diesen Beweis nicht schon früher, bei den Fehlleistungen berufen, als wir dazu kamen, dem Mann, der sich versprochen hatte, Redeabsichten zuzuschreiben, von denen er nichts wußte und die er verleugnete? Wenn jemand von Erlebnissen nichts zu wissen glaubt, deren Erinnerung er doch in sich trägt, so ist es nicht mehr so unwahrscheinlich, daß er auch von anderen seelischen Vorgängen in seinem Innern nichts weiß. Dies Argument hätte uns gewiß Eindruck gemacht und uns im Verständnis der Fehlleistungen gefördert. Gewiß hätte ich mich schon damals darauf berufen können, aber ich sparte es auf bis zu einer anderen Stelle, an der es notwendiger wäre. Die Fehlleistungen haben sich zum Teil selbst aufgeklärt, zum anderen Teil hinterließen sie uns die Mahnung, dem Zusammenhang der Erscheinungen zuliebe die Existenz solcher seelischer Vorgänge, von denen man nichts weiß, doch anzunehmen. Beim Traum sind wir gezwungen, Erklärungen von anderswoher heranzuziehen, und überdies rechne ich damit, daß Sie hier eine Übertragung von der Hypnose her leichter zulassen werden. Der Zustand, in dem wir eine Fehlleistung vollziehen, muß Ihnen als der normale erscheinen, er hat mit dem hypnotischen keine Ähnlichkeit. Dagegen besteht eine deutliche Verwandtschaft zwischen dem hypnotischen Zustand und dem Schlafzustand, welcher die Bedingung des Träumens ist. Die Hypnose heißt ja ein künstlicher Schlaf; wir sagen der Person, die wir hypnotisieren: schlafen Sie, und die Suggestionen, die wir erteilen, sind den Träumen des natürlichen Schlafes vergleichbar. Die psychischen Situationen sind in beiden Fällen wirklich analoge. Im natürlichen Schlaf ziehen wir unser Interesse von der ganzen Außenwelt zurück, im hypnotischen wiederum von der ganzen Welt, aber mit Ausnahme der einen Person, die uns hypnotisiert hat, mit welcher wir im Rapport bleiben. Übrigens ist der sogenannte Ammenschlaf, bei dem die Amme im Rapport mit dem Kind bleibt und nur von diesem zu erwecken ist, ein normales Seitenstück zum hypnotischen. Die Übertragung eines Verhältnisses von der Hypnose auf den natürlichen Schlaf scheint also kein so kühnes Wagnis. Die Annahme, daß auch beim Träumer ein Wissen um seinen Traum vorhanden ist, das ihm nur unzugänglich ist, so daß er es selbst nicht glaubt, ist nicht völlig aus der Luft gegriffen. Merken wir uns übrigens, daß sich an dieser Stelle ein dritter Zugang zum Studium des Traumes eröffnet; von den schlafstörenden Reizen aus, von den Tagträumen und jetzt noch von den suggerierten Träumen des hypnotischen Zustandes.
 
 <!-- id: freud-11-01-0206 -->
-
-<a id="freud-11-01-0206"></a>
 
 <!-- gw-pages: 102 -->
 <!-- gw-status: collated -->
@@ -2741,8 +2249,6 @@ Nun kehren wir vielleicht mit gesteigertem Zutrauen zu unserer Aufgabe zurück. 
 
 <!-- id: freud-11-01-0207 -->
 
-<a id="freud-11-01-0207"></a>
-
 <!-- gw-pages: 103 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 247 -->
@@ -2751,8 +2257,6 @@ Nun kehren wir vielleicht mit gesteigertem Zutrauen zu unserer Aufgabe zurück. 
 Diese Technik ist gewiß sehr einfach, aber ich fürchte, sie wird Ihre schärfste Opposition hervorrufen. Sie werden sagen: Eine neue Annahme, die dritte! Und die unwahrscheinlichste von allen! Wenn ich den Träumer frage, was ihm zum Traum einfällt, soll gerade sein nächster Einfall die gewünschte Aufklärung bringen? Aber es braucht ihm ja gar nichts einzufallen, oder es kann ihm Gott weiß was einfallen. Wir können nicht einsehen, worauf sich eine solche Erwartung stützt. Das heißt wirklich zuviel Gottvertrauen zeigen an einer Stelle, wo etwas mehr Kritik besser passen würde. Überdies ist ja ein Traum nicht ein einzelnes Fehlwort, sondern besteht aus vielen Elementen. An welchen Einfall soll man sich da halten?
 
 <!-- id: freud-11-01-0208 -->
-
-<a id="freud-11-01-0208"></a>
 
 <!-- gw-pages: 103,104 -->
 <!-- gw-status: collated -->
@@ -2763,8 +2267,6 @@ Sie haben in allem Nebensächlichen recht. Ein Traum unterscheidet sich von eine
 
 <!-- id: freud-11-01-0209 -->
 
-<a id="freud-11-01-0209"></a>
-
 <!-- gw-pages: 104 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 249 -->
@@ -2773,8 +2275,6 @@ Sie haben in allem Nebensächlichen recht. Ein Traum unterscheidet sich von eine
 In der Hauptsache aber haben Sie unrecht. Wenn Sie meinen, es sei willkürlich anzunehmen, daß der nächste Einfall des Träumers gerade das Gesuchte bringen oder zu ihm führen müsse, der Einfall könne vielmehr ganz beliebig und außer Zusammenhang mit dem Gesuchten sein, es sei nur eine Äußerung meines Gottvertrauens, wenn ich es anders erwarte, so irren Sie groß. Ich habe mir schon einmal die Freiheit genommen, Ihnen vorzuhalten, daß ein tief wurzelnder Glaube an psychische Freiheit und Willkürlichkeit in Ihnen steckt, der aber ganz unwissenschaftlich ist und vor der Anforderung eines auch das Seelenleben beherrschenden Determinismus die Segel streichen muß. Ich bitte Sie, es als eine Tatsache zu respektieren, daß dem Gefragten dies eingefallen ist und nichts anderes. Aber ich setze nicht dem einen Glauben einen anderen entgegen. Es läßt sich beweisen, daß der Einfall, den der Gefragte produziert, nicht willkürlich, nicht unbestimmbar ist, nicht außer Zusammenhang mit dem von uns Gesuchten steht. Ja, ich habe unlängst erfahren — ohne übrigens zuviel Wert darauf zu legen —, daß auch die experimentelle Psychologie solche Beweise vorgebracht hat.
 
 <!-- id: freud-11-01-0210 -->
-
-<a id="freud-11-01-0210"></a>
 
 <!-- gw-pages: 104,105 -->
 <!-- gw-status: collated -->
@@ -2785,8 +2285,6 @@ Bei der Bedeutung des Gegenstandes bitte ich um Ihre besondere Aufmerksamkeit. W
 
 <!-- id: freud-11-01-0211 -->
 
-<a id="freud-11-01-0211"></a>
-
 <!-- gw-pages: 105 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 251 -->
@@ -2795,8 +2293,6 @@ Bei der Bedeutung des Gegenstandes bitte ich um Ihre besondere Aufmerksamkeit. W
 Ich und viele andere nach mir haben wiederholt solche Untersuchungen für Namen und Zahlen, die man sich ohne jeden Anhalt einfallen läßt, angestellt, einige derselben auch veröffentlicht. Man verfährt dabei in der Weise, daß man zu dem aufgetauchten Namen fortlaufende Assoziationen weckt, die also nicht mehr ganz frei, sondern wie die Einfälle zu den Traumelementen einmal gebunden sind, und dies so lange, bis man den Antrieb dazu erschöpft findet. Dann hat man aber auch Motivierung und Bedeutung des freien Nameneinfalls aufgeklärt. Die Versuche ergeben immer wieder das nämliche, ihre Mitteilung erstreckt sich oft über reiches Material und macht weitläufige Ausführungen notwendig. Die Assoziationen der frei aufgetauchten Zahlen sind vielleicht die beweisendsten; sie laufen so schnell ab und gehen mit so unbegreiflicher Sicherheit auf ein verhülltes Ziel los, daß sie wirklich verblüffend wirken. Ich will Ihnen nur ein Beispiel einer solchen Namenanalyse mitteilen, weil es sich günstigerweise mit wenig Material erledigen läßt.
 
 <!-- id: freud-11-01-0212 -->
-
-<a id="freud-11-01-0212"></a>
 
 <!-- gw-pages: 105,106 -->
 <!-- gw-status: collated -->
@@ -2807,8 +2303,6 @@ Im Laufe der Behandlung eines jungen Mannes komme ich auf dieses Thema zu sprech
 
 <!-- id: freud-11-01-0213 -->
 
-<a id="freud-11-01-0213"></a>
-
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 253 -->
@@ -2817,8 +2311,6 @@ Im Laufe der Behandlung eines jungen Mannes komme ich auf dieses Thema zu sprech
 Ebenso erweisen sich Melodien, die einem unvermittelt einfallen, als bedingt durch und zugehörig zu einem Gedankenzug, der ein Recht hat, einen zu beschäftigen, ohne daß man um diese Aktivität weiß. Es ist dann leicht zu zeigen, daß die Beziehung zur Melodie an deren Text oder an ihre Herkunft anknüpft; ich muß aber so vorsichtig sein, diese Behauptung nicht auf wirklich musikalische Menschen auszudehnen, über die ich zufällig keine Erfahrung habe. Bei solchen mag der musikalische Gehalt der Melodie für ihr Auftauchen maßgebend sein. Häufiger ist gewiß der erstere Fall. So weiß ich von einem jungen Manne, der von der allerdings reizenden Melodie des Parisliedes aus der „Schönen Helena“ eine Zeitlang geradezu verfolgt wurde, bis ihn die Analyse auf die derzeitige Konkurrenz einer „Ida“ mit einer „Helene“ in seinem Interesse aufmerksam machte.
 
 <!-- id: freud-11-01-0214 -->
-
-<a id="freud-11-01-0214"></a>
 
 <!-- gw-pages: 106,107 -->
 <!-- gw-status: collated -->
@@ -2829,8 +2321,6 @@ Wenn also die ganz frei auftauchenden Einfälle in solcher Weise bedingt und in 
 
 <!-- id: freud-11-01-0215 -->
 
-<a id="freud-11-01-0215"></a>
-
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 255 -->
@@ -2839,8 +2329,6 @@ Wenn also die ganz frei auftauchenden Einfälle in solcher Weise bedingt und in 
 Einfälle von solcher Gebundenheit sind Gegenstand sehr lehrreicher experimenteller Untersuchungen gewesen, die in der Geschichte der Psychoanalyse eine bemerkenswerte Rolle gespielt haben. Die Wundtsche Schule hatte das sogenannte Assoziationsexperiment angegeben, bei welchem der Versuchsperson der Auftrag erteilt wird, auf ein ihr zugerufenes Reizwort möglichst rasch mit einer beliebigen Reaktion zu antworten. Man kann dann das Intervall studieren, das zwischen Reiz und Reaktion verläuft, die Natur der als Reaktion gegebenen Antwort, den etwaigen Irrtum bei einer späteren Wiederholung desselben Versuches und ähnliches. Die Züricher Schule unter der Führung von Bleuler und Jung hat die Erklärung der beim Assoziationsexperiment erfolgenden Reaktionen gegeben, indem sie die Versuchsperson aufforderte, die von ihr erhaltenen Reaktionen durch nachträgliche Assoziationen zu erläutern, wenn sie etwas Auffälliges an sich trugen. Es stellte sich dann heraus, daß diese auffälligen Reaktionen in der schärfsten Weise durch die Komplexe der Versuchsperson determiniert waren. Bleuler und Jung hatten damit die erste Brücke von der Experimentalpsychologie zur Psychoanalyse geschlagen.
 
 <!-- id: freud-11-01-0216 -->
-
-<a id="freud-11-01-0216"></a>
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
@@ -2851,8 +2339,6 @@ In solcher Weise belehrt, werden Sie sagen können: Wir anerkennen jetzt, daß f
 
 <!-- id: freud-11-01-0217 -->
 
-<a id="freud-11-01-0217"></a>
-
 <!-- gw-pages: 108 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 257 -->
@@ -2861,8 +2347,6 @@ In solcher Weise belehrt, werden Sie sagen können: Wir anerkennen jetzt, daß f
 Sie haben recht, aber Sie übersehen ein Moment. Übrigens gerade jenes, wegen dessen ich das Assoziationsexperiment nicht zum Ausgangspunkt für diese Darstellung gewählt habe. Bei diesem Experiment wird die eine Determinante der Reaktion, nämlich das Reizwort, von uns willkürlich gewählt. Die Reaktion ist dann eine Vermittlung zwischen diesem Reizwort und dem eben geweckten Komplex der Versuchsperson. Beim Traum ist das Reizwort ersetzt durch etwas, was selbst aus dem Seelenleben des Träumers, aus ihm unbekannten Quellen, stammt, also sehr leicht selbst ein „Komplexabkömmling“ sein könnte. Es ist darum die Erwartung nicht gerade phantastisch, daß auch die an die Traumelemente angeknüpften weiteren Einfälle durch keinen anderen Komplex als den des Elements selbst bestimmt sein und auch zu dessen Aufdeckung führen werden.
 
 <!-- id: freud-11-01-0218 -->
-
-<a id="freud-11-01-0218"></a>
 
 <!-- gw-pages: 108,109 -->
 <!-- gw-status: collated -->
@@ -2873,8 +2357,6 @@ Lassen Sie mich an einem anderen Falle zeigen, daß es tatsächlich so ist, wie 
 
 <!-- id: freud-11-01-0219 -->
 
-<a id="freud-11-01-0219"></a>
-
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 259 -->
@@ -2883,8 +2365,6 @@ Lassen Sie mich an einem anderen Falle zeigen, daß es tatsächlich so ist, wie 
 Ich will Ihnen eine Analyse dieser Art vorführen: Eines Tages bemerke ich, daß ich über den Namen jenes Ländchens an der Riviera, dessen Hauptort Monte Carlo ist, nicht verfüge. Es ist zu ärgerlich, aber es ist so. Ich versenke mich in all mein Wissen um dieses Land, denke an den Fürsten Albert aus dem Hause Lusignan, an seine Ehen, seine Vorliebe für Tiefseeforschungen, und was ich sonst zusammentragen kann, aber es hilft mir nichts. Ich gebe also das Nachdenken auf und lasse mir an Stelle des verlorenen Ersatznamen einfallen. Sie kommen rasch. Monte Carlo selbst, dann Piemont, Albanien, Montevideo, Colico. Albanien fällt mir in dieser Reihe zuerst auf, es ersetzt sich alsbald durch Montenegro, wohl nach dem Gegensatze von Weiß und Schwarz. Dann sehe ich, daß vier dieser Ersatznamen die nämliche Silbe mon enthalten; ich habe plötzlich das vergessene Wort und rufe laut: Monaco. Die Ersatznamen sind also wirklich vom vergessenen ausgegangen, die vier ersten von der ersten Silbe, der letzte bringt die Silbenfolge und die ganze Endsilbe wieder. Nebenbei kann ich auch leicht finden, was mir den Namen für eine Zeit weggenommen hat. Monaco gehört auch zu München als dessen italienischer Name; diese Stadt hat den hemmenden Einfluß ausgeübt.
 
 <!-- id: freud-11-01-0220 -->
-
-<a id="freud-11-01-0220"></a>
 
 <!-- gw-pages: 109,110 -->
 <!-- gw-status: collated -->
@@ -2895,8 +2375,6 @@ Das Beispiel ist gewiß schön, aber zu einfach. In anderen Fällen müßte man 
 
 <!-- id: freud-11-01-0221 -->
 
-<a id="freud-11-01-0221"></a>
-
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 261 -->
@@ -2905,8 +2383,6 @@ Das Beispiel ist gewiß schön, aber zu einfach. In anderen Fällen müßte man 
 Was beim Namenvergessen möglich ist, muß auch in der Traumdeutung gelingen können, vom Ersatz aus durch anknüpfende Assoziationen das verhaltene Eigentliche zugänglich zu machen. Von den Assoziationen zum Traumelement dürfen wir nach dem Beispiel des Namenvergessens annehmen, daß sie sowohl durch das Traumelement als durch das unbewußte Eigentliche desselben determiniert sein werden. Somit hätten wir einiges zur Rechtfertigung unserer Technik vorgebracht.
 
 <!-- id: freud-11-01-0930 -->
-
-<a id="freud-11-01-0930"></a>
 
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
@@ -2917,8 +2393,6 @@ Was beim Namenvergessen möglich ist, muß auch in der Traumdeutung gelingen kö
 
 <!-- id: freud-11-01-0932 -->
 
-<a id="freud-11-01-0932"></a>
-
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 263 -->
@@ -2927,8 +2401,6 @@ Was beim Namenvergessen möglich ist, muß auch in der Traumdeutung gelingen kö
 ## MANIFESTER TRAUMINHALT UND LATENTE TRAUMGEDANKEN
 
 <!-- id: freud-11-01-0223 -->
-
-<a id="freud-11-01-0223"></a>
 
 <!-- gw-pages: 111 -->
 <!-- gw-status: collated -->
@@ -2939,8 +2411,6 @@ Meine Damen und Herren! Sie sehen, wir haben die Fehlleistungen nicht ohne Nutze
 
 <!-- id: freud-11-01-0224 -->
 
-<a id="freud-11-01-0224"></a>
-
 <!-- gw-pages: 111,112 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 265 -->
@@ -2949,8 +2419,6 @@ Meine Damen und Herren! Sie sehen, wir haben die Fehlleistungen nicht ohne Nutze
 Ich schlage Ihnen jetzt vor, eine Abänderung unserer Nomenklatur eintreten zu lassen, die unsere Beweglichkeit erleichtern soll. Anstatt verborgen, unzugänglich, uneigentlich sagen wir, indem wir die richtige Beschreibung geben, dem Bewußtsein des Träumers unzugänglich oder unbewußt. Wir meinen damit nichts anderes, als was Ihnen die Beziehung auf das entfallene Wort oder auf die störende Tendenz der Fehlleistung vorhalten kann, nämlich derzeit unbewußt. Natürlich dürfen wir im Gegensatz hierzu die Traumelemente selbst und die durch Assoziation neu gewonnenen Ersatzvorstellungen bewußte heißen. Irgendeine theoretische Konstruktion ist mit dieser Namengebung noch nicht verbunden. Der Gebrauch des Wortes „unbewußt“ als einer zutreffenden und leicht verständlichen Beschreibung ist tadellos.
 
 <!-- id: freud-11-01-0225 -->
-
-<a id="freud-11-01-0225"></a>
 
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
@@ -2961,8 +2429,6 @@ Ich schlage Ihnen jetzt vor, eine Abänderung unserer Nomenklatur eintreten zu l
 
 <!-- id: freud-11-01-0226 -->
 
-<a id="freud-11-01-0226"></a>
-
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 267 -->
@@ -2971,8 +2437,6 @@ Ich schlage Ihnen jetzt vor, eine Abänderung unserer Nomenklatur eintreten zu l
 1&#41; Man kümmere sich nicht um das, was der Traum zu besagen scheint, sei er verständig oder absurd, klar oder verworren, da es doch auf keinen Fall das von uns gesuchte Unbewußte ist (eine naheliegende Einschränkung dieser Regel wird sich uns aufdrängen): 2) man beschränke die Arbeit darauf, zu jedem Element die Ersatzvorstellungen zu erwecken, denke nicht über sie nach, prüfe sie nicht, ob sie etwas Passendes enthalten, kümmere sich nicht darum, wie weit sie vom Traumelement abführen; 3) man warte ab, bis sich das verborgene, gesuchte Unbewußte von selbst einstellt, genau so wie das entfallene Wort Monaco bei dem beschriebenen Versuch.
 
 <!-- id: freud-11-01-0227 -->
-
-<a id="freud-11-01-0227"></a>
 
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
@@ -2983,8 +2447,6 @@ Wir verstehen jetzt auch, inwiefern es gleichgültig ist, wie viel, wie wenig, v
 
 <!-- id: freud-11-01-0228 -->
 
-<a id="freud-11-01-0228"></a>
-
 <!-- gw-pages: 112,113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 269 -->
@@ -2993,8 +2455,6 @@ Wir verstehen jetzt auch, inwiefern es gleichgültig ist, wie viel, wie wenig, v
 Man kann die Deutungsarbeit an eigenen Träumen wie an denen anderer vollziehen. An eigenen lernt man sogar mehr, der Vorgang fällt beweisender aus. Versucht man dies also, so bemerkt man, daß etwas sich der Arbeit widersetzt. Man bekommt zwar Einfälle, läßt sie aber nicht alle gewähren. Es machen sich prüfende und auswählende Einflüsse geltend. Bei dem einen Einfall sagt man sich: Nein, das paßt nicht dazu, gehört nicht hierher, bei einem anderen: das ist zu unsinnig, bei einem dritten: das ist ganz nebensächlich, und man kann ferner beobachten, wie man mit solchen Einwendungen die Einfälle, noch ehe sie ganz klar geworden sind, erstickt und endlich auch vertreibt. Also einerseits hängt man sich zu sehr an die Ausgangsvorstellung, ans Traumelement selbst, anderseits stört man durch eine Auswahl das Ergebnis der freien Assoziation. Ist man bei der Traumdeutung nicht allein, läßt man seinen Traum von einem anderen deuten, so wird man sehr deutlich noch ein anderes Motiv bemerken, welches man für diese unerlaubte Auswahl verwendet. Man sagt sich dann gelegentlich: Nein, dieser Einfall ist zu unangenehm, den will oder kann ich nicht mitteilen.
 
 <!-- id: freud-11-01-0229 -->
-
-<a id="freud-11-01-0229"></a>
 
 <!-- gw-pages: 113,114 -->
 <!-- gw-status: collated -->
@@ -3005,8 +2465,6 @@ Diese Einwendungen drohen offenbar den Erfolg unserer Arbeit zu stören. Man mu�
 
 <!-- id: freud-11-01-0230 -->
 
-<a id="freud-11-01-0230"></a>
-
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 271 -->
@@ -3015,8 +2473,6 @@ Diese Einwendungen drohen offenbar den Erfolg unserer Arbeit zu stören. Man mu�
 Anstatt sich über den Ungehorsam des Träumers zu ärgern, kann man diese Erfahrungen verwerten, um etwas Neues aus ihnen zu lernen, etwas, was umso wichtiger ist, je weniger man darauf vorbereitet war. Man versteht, die Arbeit der Traumdeutung vollzieht sich gegen einen Widerstand, der ihr entgegengesetzt wird, und dessen Äußerungen jene kritischen Einwendungen sind. Dieser Widerstand ist unabhängig von der theoretischen Überzeugung des Träumers. Ja, man lernt noch mehr. Man macht die Erfahrung, daß eine solche kritische Einwendung niemals recht behält. Im Gegenteile, die Einfälle, die man so unterdrücken möchte, erweisen sich ausnahmslos als die wichtigsten, für das Auffinden des Unbewußten entscheidenden. Es ist geradezu eine Auszeichnung, wenn ein Einfall von einer solchen Einwendung begleitet wird.
 
 <!-- id: freud-11-01-0231 -->
-
-<a id="freud-11-01-0231"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
@@ -3027,8 +2483,6 @@ Dieser Widerstand ist etwas völlig Neues, ein Phänomen, welches wir auf Grund 
 
 <!-- id: freud-11-01-0232 -->
 
-<a id="freud-11-01-0232"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 273 -->
@@ -3037,8 +2491,6 @@ Dieser Widerstand ist etwas völlig Neues, ein Phänomen, welches wir auf Grund 
 Im Augenblick, da wir die dynamische Vorstellung eines Widerstandes in unseren Sachverhalt einführen, müssen wir auch daran denken, daß dieses Moment etwas quantitativ Variables ist. Es kann größere und kleinere Widerstände geben, und wir sind darauf vorbereitet, daß sich diese Unterschiede auch während unserer Arbeit zeigen werden. Vielleicht bringen wir damit eine andere Erfahrung zusammen, die wir auch bei der Arbeit der Traumdeutung machen. Es bedarf nämlich manchmal nur eines einzigen oder einiger weniger Einfälle, um uns vom Traumelement zu seinem Unbewußten zu bringen, während andere Male lange Ketten von Assoziationen und die Überwindung vieler kritischer Einwendungen dazu erfordert wird. Wir werden uns sagen, diese Verschiedenheiten hängen mit den wechselnden Größen des Widerstandes zusammen, und werden wahrscheinlich recht behalten. Wenn der Widerstand gering ist, so ist auch der Ersatz vom Unbewußten nicht weit entfernt; ein großer Widerstand bringt aber große Entstellungen des Unbewußten und damit einen langen Rückzug vom Ersatz zum Unbewußten mit sich.
 
 <!-- id: freud-11-01-0234 -->
-
-<a id="freud-11-01-0234"></a>
 
 <!-- gw-pages: 115,116 -->
 <!-- gw-status: collated -->
@@ -3049,8 +2501,6 @@ Jetzt wäre es vielleicht an der Zeit, einen Traum herzunehmen und unsere Techni
 
 <!-- id: freud-11-01-0235 -->
 
-<a id="freud-11-01-0235"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 275 -->
@@ -3059,8 +2509,6 @@ Jetzt wäre es vielleicht an der Zeit, einen Traum herzunehmen und unsere Techni
 Ich weiß aber noch eine andere Erleichterung, die überdies auf unserem Wege liegt. Anstatt die Deutung ganzer Träume in Angriff zu nehmen, wollen wir uns auf einzelne Traumelemente beschränken und an einer Reihe von Beispielen verfolgen, wie diese durch die Anwendung unserer Technik Aufklärung finden.
 
 <!-- id: freud-11-01-0236 -->
-
-<a id="freud-11-01-0236"></a>
 
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
@@ -3071,8 +2519,6 @@ a) Eine Dame erzählt, sie habe als Kind sehr oft geträumt, der liebe Gott habe
 
 <!-- id: freud-11-01-0237 -->
 
-<a id="freud-11-01-0237"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 277 -->
@@ -3081,8 +2527,6 @@ a) Eine Dame erzählt, sie habe als Kind sehr oft geträumt, der liebe Gott habe
 b) Eine skeptische Patientin hat einen längeren Traum, in dem es vorkommt, daß ihr gewisse Personen von meinem Buch über den „Witz“ erzählen und es sehr loben. Dann wird etwas erwähnt von einem „Kanal“, vielleicht ein anderes Buch, in dem Kanal vorkommt, oder sonst etwas mit Kanal... sie weiß es nicht... es ist ganz unklar.
 
 <!-- id: freud-11-01-0238 -->
-
-<a id="freud-11-01-0238"></a>
 
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
@@ -3093,8 +2537,6 @@ Nun werden Sie gewiß zu glauben geneigt sein, daß das Element „Kanal“ sich
 
 <!-- id: freud-11-01-0239 -->
 
-<a id="freud-11-01-0239"></a>
-
 <!-- gw-pages: 117,118 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 279 -->
@@ -3103,8 +2545,6 @@ Nun werden Sie gewiß zu glauben geneigt sein, daß das Element „Kanal“ sich
 c) Ein Patient träumt in längerem Zusammenhange: Um einen Tisch von besonderer Form sitzen mehrere Mitglieder seiner Familie usw. Zu diesem Tisch fällt ihm ein, daß er ein solches Möbelstück bei einem Besuch bei einer bestimmten Familie gesehen hat. Dann setzen sich seine Gedanken fort: In dieser Familie hat es ein besonderes Verhältnis zwischen Vater und Sohn gegeben, und bald setzt er hinzu, daß es eigentlich zwischen ihm und seinem Vater ebenso steht. Der Tisch ist also in den Traum aufgenommen, um diese Parallele zu bezeichnen.
 
 <!-- id: freud-11-01-0240 -->
-
-<a id="freud-11-01-0240"></a>
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
@@ -3115,8 +2555,6 @@ Dieser Träumer war mit den Anforderungen der Traumdeutung längst vertraut. Ein
 
 <!-- id: freud-11-01-0241 -->
 
-<a id="freud-11-01-0241"></a>
-
 <!-- gw-pages: 118,119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 281 -->
@@ -3125,8 +2563,6 @@ Dieser Träumer war mit den Anforderungen der Traumdeutung längst vertraut. Ein
 Es scheint mir an der Zeit, zwei Termini einzuführen, die wir längst hätten verwenden können. Wir wollen das, was der Traum erzählt, den manifesten Trauminhalt nennen, das Verborgene, zu dem wir durch die Verfolgung der Einfälle kommen sollen, die latenten Traumgedanken. Wir achten dann auf die Beziehungen zwischen manifestem Trauminhalt und latenten Traumgedanken, wie sie sich in diesen Beispielen zeigen. Es können sehr verschiedene solche Beziehungen bestehen. In den Beispielen a) und b) ist das manifeste Element auch ein Bestandteil der latenten Gedanken, aber nur ein kleines Stück davon. Von einem großen zusammengesetzten psychischen Gebilde in den unbewußten Traumgedanken ist ein Stückchen auch in den manifesten Traum gelangt, wie ein Fragment davon oder in anderen Fällen wie eine Anspielung darauf, wie ein Stichwort, eine Verkürzung im Telegraphenstil. Die Deutungsarbeit hat diesen Brocken oder diese Andeutung zum Ganzen zu vervollständigen, wie es besonders schön im Beispiel b) gelungen ist. Die eine Art der Entstellung, in welcher die Traumarbeit besteht, ist also der Ersatz durch ein Bruchstück oder eine Anspielung. In c) ist überdies ein anderes Verhältnis zu erkennen, welches wir in den nachfolgenden Beispielen reiner und deutlicher ausgedrückt sehen.
 
 <!-- id: freud-11-01-0242 -->
-
-<a id="freud-11-01-0242"></a>
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
@@ -3137,8 +2573,6 @@ d) Der Träumer zieht eine (bestimmte, ihm bekannte) Dame hinter dem Bett hervor
 
 <!-- id: freud-11-01-0243 -->
 
-<a id="freud-11-01-0243"></a>
-
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 283 -->
@@ -3147,8 +2581,6 @@ d) Der Träumer zieht eine (bestimmte, ihm bekannte) Dame hinter dem Bett hervor
 e) Ein anderer träumt, sein Bruder stecke in einem Kasten. Der erste Einfall ersetzt Kasten durch Schrank, und der zweite gibt darauf die Deutung: der Bruder schränkt sich ein.
 
 <!-- id: freud-11-01-0244 -->
-
-<a id="freud-11-01-0244"></a>
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
@@ -3159,8 +2591,6 @@ f) Der Träumer steigt auf einen Berg, von dem er eine außerordentliche, weite 
 
 <!-- id: freud-11-01-0245 -->
 
-<a id="freud-11-01-0245"></a>
-
 <!-- gw-pages: 119,120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 285 -->
@@ -3169,8 +2599,6 @@ f) Der Träumer steigt auf einen Berg, von dem er eine außerordentliche, weite 
 Sie finden hier einen neuen Typus der Beziehung zwischen manifestem und latentem Traumelement. Das erstere ist nicht so sehr eine Entstellung des letzteren als eine Darstellung desselben, eine plastische, konkrete Verbildlichung, die ihren Ausgang vom Wortlaute nimmt. Allerdings gerade dadurch wieder eine Entstellung, denn wir haben beim Wort längst vergessen, aus welchem konkreten Bild es hervorgegangen ist, und erkennen es darum in seiner Ersetzung durch das Bild nicht wieder. Wenn Sie daran denken, daß der manifeste Traum vorwiegend aus visuellen Bildern, seltener aus Gedanken und Worten besteht, können Sie erraten, daß dieser Art der Beziehung eine besondere Bedeutung für die Traumbildung zukommt. Sie sehen auch, daß es auf diesem Wege möglich wird, für eine große Reihe abstrakter Gedanken Ersatzbilder im manifesten Traum zu schaffen, die doch der Absicht des Verbergens dienen. Es ist dies die Technik unseres Bilderrätsels. Woher der Anschein des Witzigen kommt, den solche Darstellungen an sich tragen, das ist eine besondere Frage, die wir hier nicht zu berühren brauchen.
 
 <!-- id: freud-11-01-0246 -->
-
-<a id="freud-11-01-0246"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -3181,8 +2609,6 @@ Eine vierte Art der Beziehung zwischen manifestem und latentem Element muß ich 
 
 <!-- id: freud-11-01-0247 -->
 
-<a id="freud-11-01-0247"></a>
-
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 287 -->
@@ -3191,8 +2617,6 @@ Eine vierte Art der Beziehung zwischen manifestem und latentem Element muß ich 
 Haben Sie nun den Mut, die Deutung eines ganzen Traumes zu wagen? Machen wir den Versuch, ob wir für diese Aufgabe gut genug ausgerüstet sind. Ich werde natürlich keinen der dunkelsten wählen, aber doch einen, der die Eigenschaften eines Traumes in guter Ausprägung zeigt.
 
 <!-- id: freud-11-01-0248 -->
-
-<a id="freud-11-01-0248"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -3203,8 +2627,6 @@ Also eine junge, aber schon seit vielen Jahren verheiratete Dame träumt: Sie si
 
 <!-- id: freud-11-01-0249 -->
 
-<a id="freud-11-01-0249"></a>
-
 <!-- gw-pages: 120,121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 289 -->
@@ -3213,8 +2635,6 @@ Also eine junge, aber schon seit vielen Jahren verheiratete Dame träumt: Sie si
 Das erste, was uns die Träumerin berichtet, ist, daß der Anlaß zum Traum im manifesten Inhalt desselben berührt wird. Ihr Mann hatte ihr wirklich erzählt, daß Elise L., eine ungefähr gleichaltrige Bekannte, sich jetzt verlobt hat. Der Traum ist die Reaktion auf diese Mitteilung. Wir wissen bereits, daß es für viele Träume leicht wird, einen solchen Anlaß vom Vortag für sie nachzuweisen, und daß diese Herleitungen vom Träumer oft ohne Schwierigkeiten angegeben werden. Auskünfte derselben Art stellt uns die Träumerin auch für andere Elemente des manifesten Traumes zur Verfügung. Woher das Detail, daß eine Seite des Parketts unbesetzt ist? Es ist eine Anspielung auf eine reale Begebenheit der vorigen Woche. Sie hatte sich vorgenommen, in eine gewisse Theatervorstellung zu gehen, und darum frühzeitig Karten genommen, so früh, daß sie Vorverkaufsgebühr zahlen mußte. Als sie ins Theater kamen, zeigte es sich, wie überflüssig ihre Sorge gewesen war, denn eine Seite des Parketts war fast leer. Es wäre Zeit gewesen, wenn sie die Karten am Tage der Vorstellung selbst gekauft hätte. Ihr Mann unterließ es auch nicht, sie wegen dieser Voreiligkeit zu necken. — Woher die 1 fl. 50 kr.? Aus einem ganz anderen Zusammenhange, der mit dem vorigen nichts zu tun hat, aber gleichfalls auf eine Nachricht vom letzten Tage anspielt. Ihre Schwägerin hatte von ihrem Mann die Summe von 150 fl. zum Geschenk bekommen und hatte nichts Eiligeres zu tun, die dumme Gans, als zum Juwelier zu laufen und das Geld gegen ein Schmuckstück einzutauschen. — Woher die 3? Dazu weiß sie nichts, wenn man nicht etwa den Einfall gelten lassen will, daß die Braut, Elise L., nur um 3 Monate jünger ist als sie, die seit fast zehn Jahren verheiratete Frau. Und der Unsinn, daß man drei Karten nimmt, wenn man nur zu zweien ist? Dazu sagt sie nichts, verweigert überhaupt alle weiteren Einfälle und Auskünfte.
 
 <!-- id: freud-11-01-0250 -->
-
-<a id="freud-11-01-0250"></a>
 
 <!-- gw-pages: 121,122 -->
 <!-- gw-status: collated -->
@@ -3225,8 +2645,6 @@ Sie hat uns aber doch soviel Material in ihren wenigen Einfällen zugetragen, da
 
 <!-- id: freud-11-01-0251 -->
 
-<a id="freud-11-01-0251"></a>
-
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 291 -->
@@ -3235,8 +2653,6 @@ Sie hat uns aber doch soviel Material in ihren wenigen Einfällen zugetragen, da
 „Es war doch ein Unsinn von mir, mich mit der Heirat so zu beeilen! An dem Beispiel der Elise sehe ich, daß ich auch noch später einen Mann bekommen hätte.“ (Die Übereilung dargestellt durch ihr Benehmen beim Kartenkauf und das der Schwägerin beim Schmuckeinkauf. Für das Heiraten tritt als Ersatz das Instheatergehen ein.) Das wäre der Hauptgedanke; vielleicht können wir fortsetzen, obwohl mit geringerer Sicherheit, weil die Analyse an diesen Stellen auf Äußerungen der Träumerin nicht hätte verzichten sollen: „Und einen 100mal besseren hätte ich für das Geld bekommen!“ (150 fl. ist 100mal mehr als 1 fl. 50.) Wenn wir für das Geld die Mitgift einsetzen dürften, so hieße es, daß man sich den Mann durch die Mitgift erkauft; sowohl der Schmuck wie auch die schlechten Karten stünden an Stelle des Mannes. Noch erwünschter wäre es, wenn gerade das Element „3 Karten“ etwas mit einem Mann zu tun hätte. Aber soweit reicht unser Verständnis noch nicht. Wir haben nur erraten, der Traum drückt die Geringschätzung ihres eigenen Mannes und das Bedauern, so früh geheiratet zu haben, aus.
 
 <!-- id: freud-11-01-0252 -->
-
-<a id="freud-11-01-0252"></a>
 
 <!-- gw-pages: 122,123 -->
 <!-- gw-status: collated -->
@@ -3247,8 +2663,6 @@ Mein Urteil ist, daß wir von dem Ergebnis dieser ersten Traumdeutung mehr über
 
 <!-- id: freud-11-01-0253 -->
 
-<a id="freud-11-01-0253"></a>
-
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 293 -->
@@ -3257,8 +2671,6 @@ Mein Urteil ist, daß wir von dem Ergebnis dieser ersten Traumdeutung mehr über
 Erstens: Es ist merkwürdig, in den latenten Gedanken fällt der Hauptakzent auf das Element der Voreiligkeit; im manifesten Traum ist gerade davon nichts zu finden. Ohne die Analyse hätten wir keine Ahnung haben können, daß dieses Moment irgendeine Rolle spielt. Es scheint also möglich, daß gerade die Hauptsache, das Zentrale der unbewußten Gedanken, im manifesten Traum ausbleibt. Dadurch muß der Eindruck des ganzen Traumes gründlich verwandelt werden. Zweitens: Im Traum findet sich eine unsinnige Zusammenstellung, 3 für 1 fl. 50; in den Traumgedanken erraten wir den Satz: Es war ein Unsinn (so früh zu heiraten). Kann man es abweisen, daß dieser Gedanke „es war ein Unsinn“ gerade durch die Aufnahme eines absurden Elements in den manifesten Traum dargestellt wird? Drittens: Ein vergleichender Blick lehrt, daß die Beziehung zwischen manifesten und latenten Elementen keine einfache ist, keinesfalls von der Art, daß immer ein manifestes Element ein latentes ersetzt. Es muß vielmehr eine Massenbeziehung zwischen beiden Lagern sein, innerhalb deren ein manifestes Element mehrere latente vertreten oder ein latentes durch mehrere manifeste ersetzt sein kann.
 
 <!-- id: freud-11-01-0254 -->
-
-<a id="freud-11-01-0254"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
@@ -3269,8 +2681,6 @@ Was den Sinn des Traumes und das Verhalten der Träumerin zu ihm betrifft, wäre
 
 <!-- id: freud-11-01-0934 -->
 
-<a id="freud-11-01-0934"></a>
-
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 295 -->
@@ -3279,8 +2689,6 @@ Was den Sinn des Traumes und das Verhalten der Träumerin zu ihm betrifft, wäre
 ## VIII. VORLESUNG
 
 <!-- id: freud-11-01-0935 -->
-
-<a id="freud-11-01-0935"></a>
 
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
@@ -3291,8 +2699,6 @@ Was den Sinn des Traumes und das Verhalten der Träumerin zu ihm betrifft, wäre
 
 <!-- id: freud-11-01-0256 -->
 
-<a id="freud-11-01-0256"></a>
-
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 297 -->
@@ -3301,8 +2707,6 @@ Was den Sinn des Traumes und das Verhalten der Träumerin zu ihm betrifft, wäre
 Meine Damen und Herren! Wir stehen unter dem Eindrucke, daß wir zu rasch vorgegangen sind. Greifen wir um ein Stück zurück. Ehe wir den letzten Versuch unternahmen, die Schwierigkeit der Traumentstellung durch unsere Technik zu bewältigen, hatten wir uns gesagt, es wäre das Beste, sie zu umgehen, indem wir uns an Träume halten, bei denen die Entstellung weggefallen oder sehr geringfügig ausgefallen ist, wenn es solche gibt. Wir weichen dabei wiederum von der Entwicklungsgeschichte unserer Erkenntnis ab, denn in Wirklichkeit ist man erst nach konsequenter Anwendung der Deutungstechnik und nach vollzogener Analyse der entstellten Träume auf die Existenz solcher von Entstellung freier aufmerksam geworden.
 
 <!-- id: freud-11-01-0257 -->
-
-<a id="freud-11-01-0257"></a>
 
 <!-- gw-pages: 124,125 -->
 <!-- gw-status: collated -->
@@ -3313,8 +2717,6 @@ Die Träume, die wir suchen, finden sich bei Kindern. Sie sind kurz, klar, kohä
 
 <!-- id: freud-11-01-0258 -->
 
-<a id="freud-11-01-0258"></a>
-
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 299 -->
@@ -3323,8 +2725,6 @@ Die Träume, die wir suchen, finden sich bei Kindern. Sie sind kurz, klar, kohä
 An diesen Kinderträumen können wir nun mit großer Leichtigkeit und Sicherheit Aufschlüsse über das Wesen des Traumes gewinnen, von denen wir hoffen wollen, daß sie sich als entscheidend und allgemein gültig erweisen werden.
 
 <!-- id: freud-11-01-0259 -->
-
-<a id="freud-11-01-0259"></a>
 
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
@@ -3335,8 +2735,6 @@ An diesen Kinderträumen können wir nun mit großer Leichtigkeit und Sicherheit
 
 <!-- id: freud-11-01-0260 -->
 
-<a id="freud-11-01-0260"></a>
-
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 301 -->
@@ -3345,8 +2743,6 @@ An diesen Kinderträumen können wir nun mit großer Leichtigkeit und Sicherheit
 Wir wollen uns einige Beispiele anhören, um unsere weiteren Schlüsse an sie anzulehnen.
 
 <!-- id: freud-11-01-0261 -->
-
-<a id="freud-11-01-0261"></a>
 
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
@@ -3357,8 +2753,6 @@ a) Ein Knabe von 22 Monaten soll als Gratulant einen Korb mit Kirschen verschenk
 
 <!-- id: freud-11-01-0262 -->
 
-<a id="freud-11-01-0262"></a>
-
 <!-- gw-pages: 125 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 303 -->
@@ -3367,8 +2761,6 @@ a) Ein Knabe von 22 Monaten soll als Gratulant einen Korb mit Kirschen verschenk
 b) Ein Mädchen von $3\frac{1}{4}$ Jahren wird zum erstenmal über den See gefahren. Beim Aussteigen will sie das Boot nicht verlassen und weint bitterlich. Die Zeit der Seefahrt scheint ihr zu rasch vergangen zu sein. Am nächsten Morgen: Heute nachts bin ich auf dem See gefahren. Wir dürfen wohl ergänzen, daß diese Fahrt länger angedauert hat.
 
 <!-- id: freud-11-01-0263 -->
-
-<a id="freud-11-01-0263"></a>
 
 <!-- gw-pages: 125,126 -->
 <!-- gw-status: collated -->
@@ -3379,8 +2771,6 @@ c) Ein $5\frac{1}{4}$jähriger Knabe wird auf einen Ausflug ins Escherntal bei H
 
 <!-- id: freud-11-01-0264 -->
 
-<a id="freud-11-01-0264"></a>
-
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 305 -->
@@ -3389,8 +2779,6 @@ c) Ein $5\frac{1}{4}$jähriger Knabe wird auf einen Ausflug ins Escherntal bei H
 Diese drei Träume werden für alle gewünschten Auskünfte hinreichen.
 
 <!-- id: freud-11-01-0265 -->
-
-<a id="freud-11-01-0265"></a>
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
@@ -3401,8 +2789,6 @@ Diese drei Träume werden für alle gewünschten Auskünfte hinreichen.
 
 <!-- id: freud-11-01-0266 -->
 
-<a id="freud-11-01-0266"></a>
-
 <!-- gw-pages: 126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 307 -->
@@ -3411,8 +2797,6 @@ Diese drei Träume werden für alle gewünschten Auskünfte hinreichen.
 3&#46; Diese Träume entbehren der Traumentstellung; bedürfen darum auch keiner Deutungsarbeit. Manifester und latenter Traum fallen hier zusammen. Die Traumentstellung gehört also nicht zum Wesen des Traumes. Ich darf annehmen, daß Ihnen damit ein Stein vom Herzen fällt. Aber ein Stückchen Traumentstellung, eine gewisse Differenz zwischen dem manifesten Trauminhalt und den latenten Traumgedanken werden wir bei näherer Überlegung auch diesen Träumen zugestehen.
 
 <!-- id: freud-11-01-0267 -->
-
-<a id="freud-11-01-0267"></a>
 
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
@@ -3423,8 +2807,6 @@ Diese drei Träume werden für alle gewünschten Auskünfte hinreichen.
 
 <!-- id: freud-11-01-0268 -->
 
-<a id="freud-11-01-0268"></a>
-
 <!-- gw-pages: 127,128 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 309 -->
@@ -3433,8 +2815,6 @@ Diese drei Träume werden für alle gewünschten Auskünfte hinreichen.
 5&#46; Von hier erhalten wir auf dem kürzesten Wege Aufschluß über die Funktion des Traumes. Der Traum als Reaktion auf den psychischen Reiz muß den Wert einer Erledigung dieses Reizes haben, so daß er beseitigt ist und der Schlaf fortgesetzt werden kann. Wie diese Erledigung durch den Traum dynamisch ermöglicht wird, wissen wir noch nicht, aber wir merken bereits, daß der Traum nicht der Schlafstörer ist, als den man ihn schilt, sondern der Schlafhüter, der Beseitiger von Schlafstörungen. Wir finden zwar, wir hätten besser geschlafen, wenn nicht der Traum gewesen wäre, aber wir haben unrecht; in Wirklichkeit hätten wir ohne die Hilfe des Traumes überhaupt nicht geschlafen. Es ist sein Verdienst, daß wir soweit gut geschlafen haben. Er konnte es nicht vermeiden, uns etwas zu stören, sowie der Nachtwächter oft nicht umhin kann, einigen Lärm zu machen, während er die Ruhestörer verjagt, die uns durch den Lärm wecken wollen.
 
 <!-- id: freud-11-01-0269 -->
-
-<a id="freud-11-01-0269"></a>
 
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
@@ -3445,8 +2825,6 @@ Diese drei Träume werden für alle gewünschten Auskünfte hinreichen.
 
 <!-- id: freud-11-01-0270 -->
 
-<a id="freud-11-01-0270"></a>
-
 <!-- gw-pages: 128,129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 311 -->
@@ -3455,8 +2833,6 @@ Diese drei Träume werden für alle gewünschten Auskünfte hinreichen.
 7&#46; In Anknüpfung an diese Charaktere des Traumes können wir auch die Vergleichung des Traumes mit der Fehlleistung wieder aufnehmen. Bei letzterer unterscheiden wir eine störende Tendenz und eine gestörte, und die Fehlleistung war ein Kompromiß zwischen beiden. In dasselbe Schema fügt sich auch der Traum. Die gestörte Tendenz kann bei ihm keine andere sein als die zu schlafen. Die störende ersetzen wir durch den psychischen Reiz, sagen wir also durch den Wunsch, der auf seine Erledigung dringt, weil wir bisher keinen anderen schlafstörenden seelischen Reiz kennen gelernt haben. Der Traum ist auch hier ein Kompromißergebnis. Man schläft, aber man erlebt doch die Aufhebung eines Wunsches; man befriedigt einen Wunsch, setzt dabei aber den Schlaf fort. Beides ist zum Teil durchgesetzt und zum Teil aufgegeben.
 
 <!-- id: freud-11-01-0271 -->
-
-<a id="freud-11-01-0271"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -3467,8 +2843,6 @@ Diese drei Träume werden für alle gewünschten Auskünfte hinreichen.
 
 <!-- id: freud-11-01-0272 -->
 
-<a id="freud-11-01-0272"></a>
-
 <!-- gw-pages: 129,130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 313 -->
@@ -3477,8 +2851,6 @@ Diese drei Träume werden für alle gewünschten Auskünfte hinreichen.
 Aber nicht nur dieser, auch anderer Sprachgebrauch äußert sich in demselben Sinne. Bekannte Sprichwörter sagen: das Schwein träumt von Eicheln, die Gans vom Mais; oder fragen: wovon träumt das Huhn? von Hirse. Das Sprichwort steigt also noch weiter hinab als wir, vom Kind zum Tier, und behauptet, der Inhalt des Traumes sei die Befriedigung eines Bedürfnisses. So viele Redewendungen scheinen dasselbe anzudeuten, wie: „traumhaft schön“, „das wäre mir im Traum nicht eingefallen“, „das habe ich mir in meinen kühnsten Träumen nicht vorgestellt“. Es liegt da eine offenbare Parteinahme des Sprachgebrauchs vor. Es gibt ja auch Angstträume und Träume mit peinlichem oder indifferentem Inhalt, aber sie haben den Sprachgebrauch nicht angeregt. Er kennt zwar „böse“ Träume, aber der Traum schlechtweg ist ihm doch nur die holde Wunscherfüllung. Es gibt auch kein Sprichwort, das uns versichern würde, das Schwein oder die Gans träumen vom Geschlachtetwerden.
 
 <!-- id: freud-11-01-0273 -->
-
-<a id="freud-11-01-0273"></a>
 
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
@@ -3489,8 +2861,6 @@ Es ist natürlich undenkbar, daß der wunscherfüllende Charakter des Traumes vo
 
 <!-- id: freud-11-01-0274 -->
 
-<a id="freud-11-01-0274"></a>
-
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 315 -->
@@ -3499,8 +2869,6 @@ Es ist natürlich undenkbar, daß der wunscherfüllende Charakter des Traumes vo
 Sehen Sie nun aber, welche Fülle von Aufklärungen wir aus der Würdigung der Kinderträume gewonnen haben, und dies fast mühelos! Die Funktion des Traumes als Hüter des Schlafes, seine Entstehung aus zwei konkurrierenden Tendenzen, von denen die eine konstant bleibt, das Schlafverlangen, die andere einen psychischen Reiz zu befriedigen strebt, der Beweis, daß der Traum ein sinnreicher, psychischer Akt ist, seine beiden Hauptcharaktere: Wunscherfüllung und halluzinatorisches Erleben. Und dabei konnten wir fast vergessen, daß wir Psychoanalyse treiben. Außer der Anknüpfung an die Fehlleistungen hatte unsere Arbeit kein spezifisches Gepräge. Jeder Psychologe, der von den Voraussetzungen der Psychoanalyse nichts weiß, hätte diese Aufklärung der Kinderträume geben können. Warum hat es keiner getan?
 
 <!-- id: freud-11-01-0275 -->
-
-<a id="freud-11-01-0275"></a>
 
 <!-- gw-pages: 130,131 -->
 <!-- gw-status: collated -->
@@ -3511,8 +2879,6 @@ Gäbe es nur solche Träume wie die infantilen, so wäre das Problem gelöst, un
 
 <!-- id: freud-11-01-0276 -->
 
-<a id="freud-11-01-0276"></a>
-
 <!-- gw-pages: 131,132,133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 317 -->
@@ -3521,8 +2887,6 @@ Gäbe es nur solche Träume wie die infantilen, so wäre das Problem gelöst, un
 Es gibt jedenfalls noch eine Klasse von Träumen, die unentstellt sind und sich wie die Kinderträume leicht als Wunscherfüllungen erkennen lassen. Es sind jene, die das ganze Leben hindurch durch die imperativen Körperbedürfnisse hervorgerufen werden, den Hunger, den Durst, das Sexualbedürfnis, also Wunscherfüllungen als Reaktionen auf innere Körperreize. So habe ich von einem 19 Monate alten Mädchen einen Traum notiert, der aus einem Menü unter Hinzufügung ihres Namens bestand (Anna F. . . ., Er(d)beer, Hochbeer, Eier(s)peis, Papp) als Reaktion auf einen Hungertag wegen gestörter Verdauung, welche Erkrankung gerade auf die im Traum zweimal auftretende Frucht zurückgeführt worden war. Gleichzeitig mußte auch die Großmutter, deren Alter das der Enkelin eben zu siebzig ergänzte, infolge der Unruhe ihrer Wanderniere einen Tag lang fasten, und sie träumte in derselben Nacht, daß sie ausgebeten (zu Gaste) sei und die besten Leckerbissen vorgesetzt erhalte. Beobachtungen an Gefangenen, die man hungern läßt, und an Personen, die auf Reisen und Expeditionen Entbehrungen zu ertragen haben, lehren, daß unter diesen Bedingungen regelmäßig von der Befriedigung dieser Bedürfnisse geträumt wird. So berichtet Otto Nordenskjöld in seinem Buche „Antarctic“ (1904) über die mit ihm überwinterte Mannschaft (Bd. I, p. 336): „Sehr bezeichnend für die Richtung unserer innersten Gedanken waren unsere Träume, die nie lebhafter und zahlreicher waren als gerade jetzt. Selbst diejenigen unserer Kameraden, die sonst nur ausnahmsweise träumten, hatten jetzt des Morgens, wenn wir unsere letzten Erfahrungen aus dieser Phantasiewelt miteinander austauschten, lange Geschichten zu erzählen. Alle handelten sie von jener äußeren Welt, die uns jetzt so fern lag, waren aber oft unseren jetzigen Verhältnissen angepaßt. Essen und Trinken waren übrigens die Mittelpunkte, um die sich unsere Träume am häufigsten drehten. Einer von uns, der nächtlicherweise darin exzellierte, auf große Mittagsgesellschaften zu gehen, war seelenfroh, wenn er des Morgens berichten konnte, ‚daß er ein Diner von drei Gängen eingenommen habe‘; ein anderer träumte von Tabak, von ganzen Bergen Tabak; wieder andere von dem Schiff, das mit vollen Segeln auf dem offenen Wasser daherkam. Noch ein anderer Traum verdient der Erwähnung: Der Briefträger kommt mit der Post und gibt eine lange Erklärung, warum diese so lange habe auf sich warten lassen, er habe sie verkehrt abgeliefert und erst nach großer Mühe sei es ihm gelungen, sie wieder zu erlangen. Natürlich beschäftigte man sich im Schlaf mit noch unmöglicheren Dingen, aber der Mangel an Phantasie in fast allen Träumen, die ich selbst träumte oder erzählen hörte, war ganz auffallend. Es würde sicher von großem psychologischen Interesse sein, wenn alle diese Träume aufgezeichnet würden. Man wird aber leicht verstehen können, wie ersehnt der Schlaf war, da er uns alles bieten konnte, was ein jeder von uns am glühendsten begehrte.“ Nach Du Prel zitiere ich noch: „Mungo Park, auf einer Reise in Afrika dem Verschmachten nahe, träumte ohne Aufhören von wasserreichen Tälern und Auen seiner Heimat. So sah sich auch der von Hunger gequälte Trenck in der Sternschanze zu Magdeburg von üppigen Mahlzeiten umgeben, und George Back, Teilnehmer der ersten Expedition Franklins, als er infolge furchtbarer Entbehrungen dem Hungertode nahe war, träumte stets und gleichmäßig von reichen Mahlzeiten.“
 
 <!-- id: freud-11-01-0277 -->
-
-<a id="freud-11-01-0277"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
@@ -3533,8 +2897,6 @@ Wer sich durch den Genuß scharf gewürzter Speisen zur Abendmahlzeit nächtlich
 
 <!-- id: freud-11-01-0278 -->
 
-<a id="freud-11-01-0278"></a>
-
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 319 -->
@@ -3543,8 +2905,6 @@ Wer sich durch den Genuß scharf gewürzter Speisen zur Abendmahlzeit nächtlich
 Ebenso schafft der Traum unter dem Einfluß der Sexualreize Befriedigungen, die aber erwähnenswerte Besonderheiten zeigen. Infolge der Eigenschaft des Sexualtriebs, von seinem Objekt um einen Grad weniger abhängig zu sein als Hunger und Durst, kann die Befriedigung im Pollutionstraum eine reale sein, und infolge gewisser später zu erwähnender Schwierigkeiten in der Beziehung zum Objekt kommt es besonders häufig vor, daß sich die reale Befriedigung doch mit einem undeutlichen oder entstellten Trauminhalt verbindet. Diese Eigentümlichkeit der Pollutionsträume macht sie, wie O. Rank bemerkt hat, zu günstigen Objekten für das Studium der Traumentstellung. Alle Bedürfnisträume Erwachsener pflegen übrigens außer der Befriedigung noch anderes zu enthalten, was rein psychischen Reizquellen entstammt und zu seinem Verständnis der Deutung bedarf.
 
 <!-- id: freud-11-01-0279 -->
-
-<a id="freud-11-01-0279"></a>
 
 <!-- gw-pages: 133,134 -->
 <!-- gw-status: collated -->
@@ -3555,8 +2915,6 @@ Wir wollen übrigens nicht behaupten, daß die nach infantiler Art gebildeten Wu
 
 <!-- id: freud-11-01-0280 -->
 
-<a id="freud-11-01-0280"></a>
-
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 321 -->
@@ -3565,8 +2923,6 @@ Wir wollen übrigens nicht behaupten, daß die nach infantiler Art gebildeten Wu
 Ich zeige Ihnen hier an der Reproduktion eines Schwindschen Bildes aus der Schackgalerie in München, wie richtig der Maler die Entstehung eines Traumes aus einer dominierenden Situation erfaßt hat.[⁸](#freud-11-01-0936) Es ist der „Traum eines Gefangenen“, der nichts anderes als seine Befreiung zum Inhalt haben kann. Es ist sehr hübsch, daß die Befreiung durch das Fenster erfolgen soll, denn durch das Fenster ist der Lichtreiz eingedrungen, der dem Schlaf des Gefangenen ein Ende macht. Die übereinander stehenden Gnomen repräsentieren wohl die eigenen sukzessiven Stellungen, die er beim Emporklettern zur Höhe des Fensters einzunehmen hätte, und irre ich nicht, lege ich dem Künstler dabei nicht zuviel Absichtlichkeit unter, so trägt der oberste der Gnomen, welcher das Gitter durchsägt, also das tut, was der Gefangene selbst möchte, die nämlichen Züge wie er selbst.
 
 <!-- id: freud-11-01-0936 -->
-
-<a id="freud-11-01-0936"></a>
 
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
@@ -3585,8 +2941,6 @@ Schwind · Der Traum der Gefangenen · GW XI, Tafel
 
 <!-- id: freud-11-01-0281 -->
 
-<a id="freud-11-01-0281"></a>
-
 <!-- gw-pages: 134,135 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 323 -->
@@ -3595,8 +2949,6 @@ Schwind · Der Traum der Gefangenen · GW XI, Tafel
 Bei allen anderen Träumen außer den Kinderträumen und denen von infantilem Typus tritt uns, wie gesagt, die Traumentstellung hindernd in den Weg. Wir können zunächst nicht sagen, ob auch sie Wunscherfüllungen sind, wie wir vermuten; wir erraten aus ihrem manifesten Inhalt nicht, welchem psychischen Reiz sie ihren Ursprung verdanken, und wir können nicht erweisen, daß sie sich gleichfalls um die Wegschaffung oder Erledigung dieses Reizes bemühen. Sie müssen wohl gedeutet, d. h. übersetzt werden, ihre Entstellung rückgängig gemacht, ihr manifester Inhalt durch den latenten ersetzt, ehe wir ein Urteil darüber fällen können, ob das an den infantilen Träumen Gefundene für alle Träume Gültigkeit beanspruchen darf.
 
 <!-- id: freud-11-01-0938 -->
-
-<a id="freud-11-01-0938"></a>
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
@@ -3607,8 +2959,6 @@ Bei allen anderen Träumen außer den Kinderträumen und denen von infantilem Ty
 
 <!-- id: freud-11-01-0939 -->
 
-<a id="freud-11-01-0939"></a>
-
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 325 -->
@@ -3617,8 +2967,6 @@ Bei allen anderen Träumen außer den Kinderträumen und denen von infantilem Ty
 ## DIE TRAUMZENSUR
 
 <!-- id: freud-11-01-0283 -->
-
-<a id="freud-11-01-0283"></a>
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
@@ -3629,8 +2977,6 @@ Meine Damen und Herren! Entstehung, Wesen und Funktion des Traumes haben wir aus
 
 <!-- id: freud-11-01-0940 -->
 
-<a id="freud-11-01-0940"></a>
-
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 327 -->
@@ -3639,8 +2985,6 @@ Meine Damen und Herren! Entstehung, Wesen und Funktion des Traumes haben wir aus
 Von einem Traum anderer Art nehmen wir auf Grund verschiedener Überlegungen und in Analogie zur Auffassung der Fehlleistungen an, daß er ein entstellter Ersatz für einen unbekannten Inhalt ist und erst auf diesen zurückgeführt werden muß. Die Untersuchung, das Verständnis dieser Traumentstellung ist nun unsere nächste Aufgabe.
 
 <!-- id: freud-11-01-0941 -->
-
-<a id="freud-11-01-0941"></a>
 
 <!-- gw-pages: 136,137 -->
 <!-- gw-status: collated -->
@@ -3651,8 +2995,6 @@ Die Traumentstellung ist dasjenige, was uns den Traum fremdartig und unverständ
 
 <!-- id: freud-11-01-0284 -->
 
-<a id="freud-11-01-0284"></a>
-
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 329 -->
@@ -3661,8 +3003,6 @@ Die Traumentstellung ist dasjenige, was uns den Traum fremdartig und unverständ
 Und nun hören Sie folgenden Traum an. Er ist von einer Dame unseres Kreises[⁹](#freud-11-01-0942) verzeichnet worden, stammt nach ihrer Auskunft von einer hochangesehenen, feingebildeten älteren Dame her. Eine Analyse dieses Traumes ist nicht angestellt worden. Unsere Referentin bemerkt, daß es für Psychoanalytiker keiner Deutung bedürfe. Die Träumerin selbst hat ihn auch nicht gedeutet, aber sie hat ihn beurteilt und so verurteilt, als ob sie ihn zu deuten verstünde. Denn sie äußerte über ihn: Und solches abscheuliche, dumme Zeug träumt einer Frau von 50 Jahren, die Tag und Nacht keinen anderen Gedanken hat als die Sorge um ihr Kind!
 
 <!-- id: freud-11-01-0942 -->
-
-<a id="freud-11-01-0942"></a>
 
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
@@ -3676,8 +3016,6 @@ Und nun hören Sie folgenden Traum an. Er ist von einer Dame unseres Kreises[⁹
 
 <!-- id: freud-11-01-0285 -->
 
-<a id="freud-11-01-0285"></a>
-
 <!-- gw-pages: 137,138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 331 -->
@@ -3686,8 +3024,6 @@ Und nun hören Sie folgenden Traum an. Er ist von einer Dame unseres Kreises[⁹
 Und nun der Traum von den „Liebesdiensten“. „Sie geht ins Garnisonsspital Nr. 1 und sagt dem Posten beim Tor, sie müsse den Oberarzt ..... (sie nennt einen ihr unbekannten Namen) sprechen, da sie im Spitale Dienst tun wolle. Dabei betont sie das Wort ‚Dienst‘ so, daß der Unteroffizier sofort merkt, es handle sich um ‚Liebes‘-dienste. Da sie eine alte Frau ist, läßt er sie nach einigem Zögern passieren. Statt aber zum Oberarzt zu kommen, gelangt sie in ein großes, düsteres Zimmer, in dem viele Offiziere und Militärärzte an einem langen Tisch stehen und sitzen. Sie wendet sich mit ihrem Antrag an einen Stabsarzt, der sie nach wenigen Worten schon versteht. Der Wortlaut ihrer Rede im Traum ist: ‚Ich und zahlreiche andere Frauen und junge Mädchen Wiens sind bereit, den Soldaten, Mannschaft und Offiziere ohne Unterschied,....‘ Hier folgt im Traum ein Gemurmel. Daß dasselbe aber von allen Anwesenden richtig verstanden wird, zeigen ihr die teils verlegenen, teils hämischen Mienen der Offiziere. Die Dame fährt fort: ‚Ich weiß, daß unser Entschluß befremdend klingt, aber es ist uns bitterernst. Der Soldat im Feld wird auch nicht gefragt, ob er sterben will oder nicht.‘ Ein minutenlanges peinliches Schweigen folgt. Der Stabsarzt legt ihr den Arm um die Mitte und sagt: ‚Gnädige Frau, nehmen Sie den Fall, es würde tatsächlich dazu kommen, ...‘ (Gemurmel). Sie entzieht sich seinem Arm mit dem Gedanken: Es ist doch einer wie der andere, und erwidert: ‚Mein Gott, ich bin eine alte Frau und werde vielleicht gar nicht in die Lage kommen. Übrigens eine Bedingung müßte eingehalten werden: die Berücksichtigung des Alters; daß nicht eine ältere Frau einem ganz jungen Burschen ... (Gemurmel); das wäre entsetzlich.‘ — Der Stabsarzt: ‚Ich verstehe vollkommen.‘ Einige Offiziere, darunter einer, der sich in jungen Jahren um sie beworben hatte, lachen hell auf, und die Dame wünscht zu dem ihr bekannten Oberarzt geführt zu werden, damit alles ins reine gebracht werde. Dabei fällt ihr zur größten Bestürzung ein, daß sie seinen Namen nicht kennt. Der Stabsarzt weist sie trotzdem sehr höflich und respektvoll an, über eine sehr schmale eiserne Wendeltreppe, die direkt von dem Zimmer aus in die oberen Stockwerke führt, in den zweiten Stock zu gehen. Im Hinaufsteigen hört sie einen Offizier sagen: ‚Das ist ein kolossaler Entschluß, gleichgültig, ob eine jung oder alt ist; alle Achtung!‘
 
 <!-- id: freud-11-01-0286 -->
-
-<a id="freud-11-01-0286"></a>
 
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
@@ -3698,8 +3034,6 @@ Mit dem Gefühle, einfach ihre Pflicht zu tun, geht sie eine endlose Treppe hina
 
 <!-- id: freud-11-01-0287 -->
 
-<a id="freud-11-01-0287"></a>
-
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 333 -->
@@ -3708,8 +3042,6 @@ Mit dem Gefühle, einfach ihre Pflicht zu tun, geht sie eine endlose Treppe hina
 Dieser Traum wiederholt sich innerhalb weniger Wochen noch zweimal mit — wie die Dame bemerkt — ganz unbedeutenden und recht sinnlosen Abänderungen.“
 
 <!-- id: freud-11-01-0288 -->
-
-<a id="freud-11-01-0288"></a>
 
 <!-- gw-pages: 138,139 -->
 <!-- gw-status: collated -->
@@ -3720,8 +3052,6 @@ Der Traum entspricht in seinem Fortlauf einer Tagesphantasie: er hat nur wenige 
 
 <!-- id: freud-11-01-0289 -->
 
-<a id="freud-11-01-0289"></a>
-
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 335 -->
@@ -3730,8 +3060,6 @@ Der Traum entspricht in seinem Fortlauf einer Tagesphantasie: er hat nur wenige 
 Ich hoffe, Sie erkennen es als naheliegend, daß eben die Anstößigkeit dieser Stellen das Motiv zu ihrer Unterdrückung war. Wo finden Sie aber eine Parallele zu diesem Vorkommnis? Sie brauchen in unseren Tagen nicht weit zu suchen. Nehmen Sie irgend eine politische Zeitung zur Hand, Sie werden finden, daß von Stelle zu Stelle der Text weggeblieben ist und an seiner Statt die Weiße des Papiers schimmert. Sie wissen, das ist das Werk der Zeitungszensur. An diesen leer gewordenen Stellen stand etwas, was der hohen Zensurbehörde mißliebig war, und darum wurde es entfernt. Sie meinen, es ist schade darum, es wird wohl das Interessanteste gewesen sein, es war „die beste Stelle“.
 
 <!-- id: freud-11-01-0290 -->
-
-<a id="freud-11-01-0290"></a>
 
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
@@ -3742,8 +3070,6 @@ Andere Male hat die Zensur nicht auf den fertigen Satz gewirkt. Der Autor hat vo
 
 <!-- id: freud-11-01-0291 -->
 
-<a id="freud-11-01-0291"></a>
-
 <!-- gw-pages: 139,140 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 337 -->
@@ -3752,8 +3078,6 @@ Andere Male hat die Zensur nicht auf den fertigen Satz gewirkt. Der Autor hat vo
 Nun, wir halten diese Parallele fest. Wir sagen, auch die ausgelassenen, durch ein Gemurmel verhüllten Traumreden sind einer Zensur zum Opfer gebracht worden. Wir sprechen direkt von einer Traumzensur, der ein Stück Anteil an der Traumentstellung zuzuschreiben ist. Überall, wo Lücken im manifesten Traum sind, hat die Traumzensur sie verschuldet. Wir sollten auch weitergehen und eine Äußerung der Zensur jedesmal dort erkennen, wo ein Traumelement besonders schwach, unbestimmt und zweifelhaft, unter anderen deutlicher ausgebildeten erinnert wird. Aber nur selten äußert sich diese Zensur so unverhohlen, so naiv, möchte man sagen, wie in dem Beispiel des Traumes von den „Liebesdiensten“. Weit öfter bringt sich die Zensur nach dem zweiten Typus zur Geltung, durch die Produktion von Abschwächungen, Annäherungen, Anspielungen an Stelle des Eigentlichen.
 
 <!-- id: freud-11-01-0292 -->
-
-<a id="freud-11-01-0292"></a>
 
 <!-- gw-pages: 140 -->
 <!-- gw-status: collated -->
@@ -3764,8 +3088,6 @@ Für eine dritte Wirkungsweise der Traumzensur weiß ich keine Parallele aus dem
 
 <!-- id: freud-11-01-1038 -->
 
-<a id="freud-11-01-1038"></a>
-
 <!-- gw-pages: 140,141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 339 -->
@@ -3774,8 +3096,6 @@ Für eine dritte Wirkungsweise der Traumzensur weiß ich keine Parallele aus dem
 Auslassung, Modifikation, Umgruppierung des Materials sind also die Wirkungen der Traumzensur und die Mittel der Traumentstellung. Die Traumzensur selbst ist der Urheber oder einer der Urheber der Traumentstellung, deren Untersuchung uns jetzt beschäftigt. Modifikation und Umordnung sind wir auch gewohnt als „Verschiebung“ zusammenzufassen.
 
 <!-- id: freud-11-01-0294 -->
-
-<a id="freud-11-01-0294"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
@@ -3786,8 +3106,6 @@ Nach diesen Bemerkungen über die Wirkungen der Traumzensur wenden wir uns nun i
 
 <!-- id: freud-11-01-0295 -->
 
-<a id="freud-11-01-0295"></a>
-
 <!-- gw-pages: 141,142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 341 -->
@@ -3796,8 +3114,6 @@ Nach diesen Bemerkungen über die Wirkungen der Traumzensur wenden wir uns nun i
 Das ist nämlich wirklich der Fall gewesen. Erinnern Sie sich, daß wir eine überraschende Erfahrung machten, als wir unsere Technik der freien Assoziation anzuwenden begannen. Wir bekamen da zu spüren, daß sich unseren Bemühungen, vom Traumelement zum unbewußten Element zu gelangen, dessen Ersatz es ist, ein Widerstand entgegenstellte. Dieser Widerstand, sagten wir, kann verschieden groß sein, das eine Mal riesig, das andere Mal recht geringfügig. Im letzteren Falle brauchen wir für unsere Deutungsarbeit nur wenige Zwischenglieder zu passieren; wenn er aber groß ist, dann haben wir lange Assoziationsketten vom Element her zu durchmessen, werden weit von diesem weggeführt und müssen unterwegs alle die Schwierigkeiten überwinden, die sich als kritische Einwendungen gegen den Einfall ausgeben. Was uns bei der Deutungsarbeit als Widerstand entgegentritt, das müssen wir nun als Traumzensur in die Traumarbeit eintragen. Der Deutungswiderstand ist nur die Objektivierung der Traumzensur. Er beweist uns auch, daß die Kraft der Zensur sich nicht damit erschöpft hat, die Traumentstellung herbeizuführen, und seither erloschen ist, sondern daß diese Zensur als dauernde Institution mit der Absicht, die Entstellung aufrecht zu halten, fortbesteht. Übrigens wie der Widerstand bei der Deutung für jedes Element in seiner Stärke wechselte, so ist auch die durch Zensur herbeigeführte Entstellung in demselben Traume für jedes Element verschieden groß ausgefallen. Vergleicht man manifesten und latenten Traum, so sieht man, einzelne latente Elemente sind völlig eliminiert worden, andere mehr oder weniger modifiziert, und noch andere sind unverändert, ja vielleicht verstärkt in den manifesten Trauminhalt hinübergenommen worden.
 
 <!-- id: freud-11-01-0296 -->
-
-<a id="freud-11-01-0296"></a>
 
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
@@ -3808,8 +3124,6 @@ Wir wollten aber untersuchen, welche Tendenzen die Zensur ausüben und gegen wel
 
 <!-- id: freud-11-01-0297 -->
 
-<a id="freud-11-01-0297"></a>
-
 <!-- gw-pages: 142,143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 343 -->
@@ -3818,8 +3132,6 @@ Wir wollten aber untersuchen, welche Tendenzen die Zensur ausüben und gegen wel
 Die Tendenzen aber, gegen welche sich die Traumzensur richtet, muß man zunächst vom Standpunkt dieser Instanz selbst beschreiben. Dann kann man nur sagen, sie seien durchaus verwerflicher Natur, anstößig in ethischer, ästhetischer, sozialer Hinsicht, Dinge, an die man gar nicht zu denken wagt oder nur mit Abscheu denkt. Vor allem sind diese zensurierten und im Traum zu einem entstellten Ausdruck gelangten Wünsche Äußerungen eines schranken- und rücksichtslosen Egoismus. Und zwar kommt das eigene Ich in jedem Traum vor und spielt in jedem die Hauptrolle, auch wenn es sich für den manifesten Inhalt gut zu verbergen weiß. Dieser „sacro egoismo“ des Traumes ist gewiß nicht außer Zusammenhang mit der Einstellung zum Schlafen; die ja in der Abziehung des Interesses von der ganzen Außenwelt besteht.
 
 <!-- id: freud-11-01-0298 -->
-
-<a id="freud-11-01-0298"></a>
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
@@ -3830,8 +3142,6 @@ Das aller ethischen Fesseln entledigte Ich weiß sich auch einig mit allen Anspr
 
 <!-- id: freud-11-01-0299 -->
 
-<a id="freud-11-01-0299"></a>
-
 <!-- gw-pages: 143,144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 345 -->
@@ -3840,8 +3150,6 @@ Das aller ethischen Fesseln entledigte Ich weiß sich auch einig mit allen Anspr
 Machen Sie aber aus diesem bösen Inhalt dem Traum selbst keinen Vorwurf. Sie vergessen doch nicht, daß er die harmlose, ja nützliche Funktion hat, den Schlaf vor Störung zu bewahren. Solche Schlechtigkeit liegt nicht im Wesen des Traumes. Sie wissen ja auch, daß es Träume gibt, die sich als Befriedigung berechtigter Wünsche und dringender körperlicher Bedürfnisse erkennen lassen. Diese haben allerdings keine Traumentstellung; sie brauchen sie aber auch nicht, sie können ihrer Funktion genügen, ohne die ethischen und ästhetischen Tendenzen des Ichs zu beleidigen. Auch halten Sie sich vor, daß die Traumentstellung zwei Faktoren proportional ist. Einerseits wird sie um so größer, je ärger der zu zensurierende Wunsch ist, anderseits aber auch, je strenger derzeit die Anforderungen der Zensur auftreten. Ein junges, strenge erzogenes und sprödes Mädchen wird darum mit unerbittlicher Zensur Traumregungen entstellen, welche wir Ärzte z. B. als gestattete, harmlos libidinöse Wünsche anerkennen müßten, und die die Träumerin selbst ein Dezennium später so beurteilen wird.
 
 <!-- id: freud-11-01-0300 -->
-
-<a id="freud-11-01-0300"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -3852,8 +3160,6 @@ Im übrigen sind wir noch lange nicht so weit, uns über dies Ergebnis unserer D
 
 <!-- id: freud-11-01-0301 -->
 
-<a id="freud-11-01-0301"></a>
-
 <!-- gw-pages: 144,145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 347 -->
@@ -3862,8 +3168,6 @@ Im übrigen sind wir noch lange nicht so weit, uns über dies Ergebnis unserer D
 Beides! Sowohl einfacher als auch befriedigender, aber darum nicht notwendig richtiger. Lassen wir uns Zeit, die Sache ist noch nicht spruchreif. Vor allem können wir die Kritik gegen unsere Traumdeutungen noch verstärken. Daß die Ergebnisse derselben so unerfreulich und unappetitlich sind, fiele vielleicht nicht so schwer ins Gewicht. Ein stärkeres Argument ist es, daß die Träumer, denen wir aus der Deutung ihrer Träume solche Wunschtendenzen zuschieben, diese aufs nachdrücklichste und mit guten Gründen von sich weisen. Was? sagt der eine, Sie wollen mir aus dem Traume nachweisen, daß es mir leid um die Summen tut, die ich für die Ausstattung meiner Schwester und die Erziehung meines Bruders aufgewendet habe? Aber das kann ja nicht sein; ich arbeite ja nur für meine Geschwister, ich habe kein anderes Interesse im Leben, als meine Pflichten gegen sie zu erfüllen, wie ich es als Ältester unserer seligen Mutter versprochen habe. Oder eine Träumerin sagt: Ich soll meinem Manne den Tod wünschen. Das ist ja ein empörender Unsinn! Nicht nur, daß wir in der glücklichsten Ehe leben — das werden Sie mir wahrscheinlich nicht glauben —, sein Tod würde mich auch um alles bringen, was ich sonst in der Welt besitze. Oder ein anderer wird uns erwidern: Ich soll sinnliche Wünsche auf meine Schwester richten? Das ist lächerlich; ich mache mir gar nichts aus ihr; wir stehen schlecht miteinander und ich habe seit Jahren kein Wort mit ihr gewechselt. Wir würden es vielleicht noch leicht nehmen, wenn diese Träumer die ihnen zugedeuteten Tendenzen nicht bestätigten oder verleugneten; wir könnten sagen, das sind eben Dinge, die sie von sich nicht wissen. Aber daß sie das genaue Gegenteil eines solchen gedeuteten Wunsches in sich verspüren und uns die Vorherrschaft dieses Gegensatzes durch ihre Lebensführung beweisen können, das muß uns doch endlich stutzig machen. Wäre es jetzt nicht an der Zeit, die ganze Arbeit an der Traumdeutung als etwas, was durch seine Resultate ad absurdum geführt ist, bei Seite zu werfen?
 
 <!-- id: freud-11-01-0944 -->
-
-<a id="freud-11-01-0944"></a>
 
 <!-- gw-pages: 145,146 -->
 <!-- gw-status: collated -->
@@ -3874,8 +3178,6 @@ Nein, noch immer nicht. Auch dieses stärkere Argument zerbricht, wenn wir es kr
 
 <!-- id: freud-11-01-0302 -->
 
-<a id="freud-11-01-0302"></a>
-
 <!-- gw-pages: 146,147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 349 -->
@@ -3884,8 +3186,6 @@ Nein, noch immer nicht. Auch dieses stärkere Argument zerbricht, wenn wir es kr
 Sie versprechen dann vielleicht, von dem abstoßenden Charakter der zensurierten Traumwünsche abzusehen, und ziehen sich auf das Argument zurück, es sei doch unwahrscheinlich, daß man dem Bösen in der Konstitution des Menschen einen so breiten Raum zugestehen solle. Aber berechtigen Sie Ihre eigenen Erfahrungen dazu, das zu sagen? Ich will nicht davon sprechen, wie Sie sich selbst erscheinen mögen, aber haben Sie so viel Wohlwollen bei Ihren Vorgesetzten und Konkurrenten gefunden, so viel Ritterlichkeit bei Ihren Feinden, und so wenig Neid in Ihrer Gesellschaft, daß Sie sich verpflichtet fühlen müssen, gegen den Anteil des egoistisch Bösen an der menschlichen Natur aufzutreten? Ist Ihnen nicht bekannt, wie unbeherrscht und unzuverlässig der Durchschnitt der Menschen in allen Angelegenheiten des Sexuallebens ist? Oder wissen Sie nicht, daß alle Übergriffe und Ausschreitungen, von denen wir nächtlich träumen, alltäglich von wachen Menschen als Verbrechen wirklich begangen werden? Was tut die Psychoanalyse hier anders als das alte Wort von Plato bestätigen, daß die Guten diejenigen sind, welche sich begnügen, von dem zu träumen, was die anderen, die Bösen wirklich tun?
 
 <!-- id: freud-11-01-0303 -->
-
-<a id="freud-11-01-0303"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -3896,8 +3196,6 @@ Und nun blicken Sie vom Individuellen weg auf den großen Krieg, der noch immer 
 
 <!-- id: freud-11-01-0304 -->
 
-<a id="freud-11-01-0304"></a>
-
 <!-- gw-pages: 147,148 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 351 -->
@@ -3906,8 +3204,6 @@ Und nun blicken Sie vom Individuellen weg auf den großen Krieg, der noch immer 
 Sie werden mir vorhalten, ich beurteile den Krieg einseitig; er habe auch das Schönste und Edelste der Menschen zum Vorschein gebracht, ihren Heldenmut, ihre Selbstaufopferung, ihr soziales Fühlen. Gewiß, aber machen Sie sich hier nicht mitschuldig an der Ungerechtigkeit, die man so oft an der Psychoanalyse begangen hat, indem man ihr vorgeworfen, das eine zu leugnen, weil sie das andere behauptet. Es ist nicht unsere Absicht, die edlen Strebungen der menschlichen Natur abzuleugnen, noch haben wir je etwas dazu getan, sie in ihrem Wert herabzusetzen. Im Gegenteile; ich zeige Ihnen nicht nur die zensurierten bösen Traumwünsche, sondern auch die Zensur, welche sie unterdrückt und unkenntlich macht. Bei dem Bösen im Menschen verweilen wir nur darum mit stärkerem Nachdruck, weil die anderen es verleugnen, wodurch das menschliche Seelenleben zwar nicht besser, aber unverständlich wird. Wenn wir dann die einseitig ethische Wertung aufgeben, werden wir für das Verhältnis des Bösen zum Guten in der menschlichen Natur gewiß die richtigere Formel finden können.
 
 <!-- id: freud-11-01-0305 -->
-
-<a id="freud-11-01-0305"></a>
 
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
@@ -3918,8 +3214,6 @@ Es bleibt also dabei. Wir brauchen die Ergebnisse unserer Arbeit an der Traumdeu
 
 <!-- id: freud-11-01-0306 -->
 
-<a id="freud-11-01-0306"></a>
-
 <!-- gw-pages: 148,149 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 353 -->
@@ -3928,8 +3222,6 @@ Es bleibt also dabei. Wir brauchen die Ergebnisse unserer Arbeit an der Traumdeu
 Es wäre aber Unrecht, wenn wir jetzt versäumten, ein anderes Ergebnis dieser Untersuchungen gebührend hervorzuheben. Die Traumwünsche, die uns im Schlafe stören wollen, sind uns unbekannt, wir erfahren von ihnen ja erst durch die Traumdeutung; sie sind also als derzeit unbewußte im besprochenen Sinne zu bezeichnen. Aber wir müssen uns sagen, sie sind auch mehr als derzeit unbewußt. Der Träumer verleugnet sie ja auch, wie wir in so vielen Fällen erfahren haben, nachdem er sie durch die Deutung des Traumes kennen gelernt hat. Es wiederholt sich dann der Fall, dem wir zuerst bei der Deutung des Versprechens „Aufstoßen“ begegnet sind, als der Toastredner empört versicherte, daß ihm weder damals noch je zuvor eine unehrerbietige Regung gegen seinen Chef bewußt geworden. Wir hatten schon damals an dem Wert einer solchen Versicherung gezweifelt und dieselbe durch die Annahme ersetzt, daß der Redner dauernd nichts von dieser in ihm vorhandenen Regung weiß. Solches wiederholt sich nun bei jeder Deutung eines stark entstellten Traumes und gewinnt somit an Bedeutung für unsere Auffassung. Wir sind nun bereit anzunehmen, daß es im Seelenleben Vorgänge, Tendenzen gibt, von denen man überhaupt nichts weiß, seit langer Zeit nichts weiß, vielleicht sogar niemals etwas gewußt hat. Das Unbewußte erhält damit für uns einen neuen Sinn; das „derzeit“ oder „zeitweilig“ schwindet aus seinem Wesen, es kann auch dauernd unbewußt bedeuten, nicht bloß „derzeit latent“. Natürlich werden wir auch darüber ein anderes Mal mehr hören müssen.
 
 <!-- id: freud-11-01-0945 -->
-
-<a id="freud-11-01-0945"></a>
 
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
@@ -3940,8 +3232,6 @@ Es wäre aber Unrecht, wenn wir jetzt versäumten, ein anderes Ergebnis dieser U
 
 <!-- id: freud-11-01-0946 -->
 
-<a id="freud-11-01-0946"></a>
-
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 355 -->
@@ -3950,8 +3240,6 @@ Es wäre aber Unrecht, wenn wir jetzt versäumten, ein anderes Ergebnis dieser U
 ## DIE SYMBOLIK IM TRAUM
 
 <!-- id: freud-11-01-0308 -->
-
-<a id="freud-11-01-0308"></a>
 
 <!-- gw-pages: 150 -->
 <!-- gw-status: collated -->
@@ -3962,8 +3250,6 @@ Meine Damen und Herren! Wir haben gefunden, daß die Traumentstellung, welche un
 
 <!-- id: freud-11-01-0309 -->
 
-<a id="freud-11-01-0309"></a>
-
 <!-- gw-pages: 150,151 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 357 -->
@@ -3972,8 +3258,6 @@ Meine Damen und Herren! Wir haben gefunden, daß die Traumentstellung, welche un
 Dieses andere Moment, das den Traum undurchsichtig macht, diesen neuen Beitrag zur Traumentstellung entdecken wir, indem wir auf eine Lücke in unserer Technik aufmerksam werden. Ich habe Ihnen schon zugestanden, daß den Analysierten zu einzelnen Elementen des Traumes mitunter wirklich nichts einfällt. Freilich geschieht dies nicht so oft, wie diese es behaupten; in sehr vielen Fällen läßt sich der Einfall doch noch durch Beharrlichkeit erzwingen. Aber es bleiben doch Fälle übrig, in denen die Assoziation versagt, oder, wenn erzwungen, nicht liefert, was wir von ihr erwarten. Geschieht dies während einer psychoanalytischen Behandlung, so kommt ihm eine besondere Bedeutung zu, mit welcher wir es hier nicht zu tun haben. Es ereignet sich aber auch bei der Traumdeutung mit normalen Personen oder bei der Deutung eigener Träume. Überzeugt man sich, daß in solchen Fällen alles Drängen nichts nützt, so macht man endlich die Entdeckung, daß der unerwünschte Zufall regelmäßig bei bestimmten Traumelementen eintrifft, und fängt an, eine neue Gesetzmäßigkeit dort zu erkennen, wo man zuerst nur ein ausnahmsweises Versagen der Technik zu erfahren glaubte.
 
 <!-- id: freud-11-01-0310 -->
-
-<a id="freud-11-01-0310"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
@@ -3984,8 +3268,6 @@ Man kommt auf solche Weise zur Versuchung, diese „stummen“ Traumelemente sel
 
 <!-- id: freud-11-01-0947 -->
 
-<a id="freud-11-01-0947"></a>
-
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 359 -->
@@ -3994,8 +3276,6 @@ Man kommt auf solche Weise zur Versuchung, diese „stummen“ Traumelemente sel
 Ich stelle das alles ein bißchen schematisch dar, aber zu Unterrichtszwecken ist es doch gestattet, und es ist auch nicht verfälscht, sondern bloß vereinfacht.
 
 <!-- id: freud-11-01-0311 -->
-
-<a id="freud-11-01-0311"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
@@ -4006,8 +3286,6 @@ Auf diese Weise erhält man für eine Reihe von Traumelementen konstante Überse
 
 <!-- id: freud-11-01-0312 -->
 
-<a id="freud-11-01-0312"></a>
-
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 361 -->
@@ -4016,8 +3294,6 @@ Auf diese Weise erhält man für eine Reihe von Traumelementen konstante Überse
 Sie werden nun sofort sagen, dieser Weg zur Deutung erscheine Ihnen noch weit unsicherer und angreifbarer als der frühere mittels der freien Einfälle. Aber es kommt doch noch etwas anderes hinzu. Wenn man nämlich durch die Erfahrung genug solcher konstanter Ersetzungen gesammelt hat, dann sagt man sich einmal, daß man diese Stücke der Traumdeutung tatsächlich aus eigener Kenntnis hätte bestreiten sollen, daß sie wirklich ohne die Einfälle des Träumers verständlich sein konnten. Woher man ihre Bedeutung kennen müßte, das wird sich in der zweiten Hälfte unserer Auseinandersetzung ergeben.
 
 <!-- id: freud-11-01-0313 -->
-
-<a id="freud-11-01-0313"></a>
 
 <!-- gw-pages: 152 -->
 <!-- gw-status: collated -->
@@ -4028,8 +3304,6 @@ Eine solche konstante Beziehung zwischen einem Traumelement und seiner Übersetz
 
 <!-- id: freud-11-01-0314 -->
 
-<a id="freud-11-01-0314"></a>
-
 <!-- gw-pages: 152,153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 363 -->
@@ -4038,8 +3312,6 @@ Eine solche konstante Beziehung zwischen einem Traumelement und seiner Übersetz
 Vor allem: Indem die Symbole feststehende Übersetzungen sind, realisieren sie im gewissen Ausmaße das Ideal der antiken wie der populären Traumdeutung, von dem wir uns durch unsere Technik weit entfernt hatten. Sie gestatten uns unter Umständen, einen Traum zu deuten, ohne den Träumer zu befragen, der ja zum Symbol ohnedies nichts zu sagen weiß. Kennt man die gebräuchlichen Traumsymbole und dazu die Person des Träumers, die Verhältnisse, unter denen er lebt, und die Eindrücke, nach welchen der Traum vorgefallen ist, so ist man oft in der Lage, einen Traum ohne weiteres zu deuten, ihn gleichsam vom Blatt weg zu übersetzen. Ein solches Kunststück schmeichelt dem Traumdeuter und imponiert dem Träumer; es sticht wohltuend von der mühseligen Arbeit beim Ausfragen des Träumers ab. Lassen Sie sich aber hierdurch nicht verführen. Es ist nicht unsere Aufgabe, Kunststücke zu machen. Die auf Symbolkenntnis beruhende Deutung ist keine Technik, welche die assoziative ersetzen oder sich mit ihr messen kann. Sie ist eine Ergänzung zu ihr und liefert nur in sie eingefügt brauchbare Resultate. Was aber die Kenntnis der psychischen Situation des Träumers betrifft, so wollen Sie erwägen, daß Sie nicht nur Träume von gut Bekannten zur Deutung bekommen, daß Sie in der Regel die Tagesereignisse, welche die Traumerreger sind, nicht kennen, und daß die Einfälle des Analysierten Ihnen gerade die Kenntnis dessen, was man die psychische Situation heißt, zutragen.
 
 <!-- id: freud-11-01-0315 -->
-
-<a id="freud-11-01-0315"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
@@ -4050,8 +3322,6 @@ Es ist ferner ganz besonders merkwürdig, auch mit Rücksicht auf später zu erw
 
 <!-- id: freud-11-01-0316 -->
 
-<a id="freud-11-01-0316"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 365 -->
@@ -4060,8 +3330,6 @@ Es ist ferner ganz besonders merkwürdig, auch mit Rücksicht auf später zu erw
 Nun werden Sie etwas vom Wesen der Traumsymbolik und Beispiele für sie hören wollen. Ich will Ihnen gerne mitteilen, was ich weiß, aber ich gestehe Ihnen, daß unser Verständnis nicht so weit reicht, wie wir gerne möchten.
 
 <!-- id: freud-11-01-0317 -->
-
-<a id="freud-11-01-0317"></a>
 
 <!-- gw-pages: 153,154 -->
 <!-- gw-status: collated -->
@@ -4072,8 +3340,6 @@ Das Wesen der Symbolbeziehung ist ein Vergleich, aber nicht ein beliebiger. Man 
 
 <!-- id: freud-11-01-0318 -->
 
-<a id="freud-11-01-0318"></a>
-
 <!-- gw-pages: 154,155 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 367 -->
@@ -4082,8 +3348,6 @@ Das Wesen der Symbolbeziehung ist ein Vergleich, aber nicht ein beliebiger. Man 
 Der Umfang der Dinge, die im Traume symbolische Darstellung finden, ist nicht groß. Der menschliche Leib als Ganzes, die Eltern, Kinder, Geschwister, Geburt, Tod, Nacktheit — und dann noch eines. Die einzig typische, d. h. regelmäßige Darstellung der menschlichen Person als Ganzes ist die als Haus, wie Scherner erkannt hat, der diesem Symbol sogar eine überragende Bedeutung, die ihm nicht zukommt, zuteilen wollte. Es kommt im Traume vor, daß man, bald lustvoll, bald ängstlich von Häuserfassaden herabklettert. Die mit ganz glatten Mauern sind Männer; die aber mit Vorsprüngen und Balkonen versehen sind, an welchen man sich anhalten kann, das sind Frauen. Die Eltern erscheinen im Traum als Kaiser und Kaiserin, König und Königin oder als andere Respektspersonen; der Traum ist also hier sehr pietätsvoll. Minder zärtlich verfährt er gegen Kinder und Geschwister; diese werden als kleine Tiere, Ungeziefer symbolisiert. Die Geburt findet fast regelmäßig eine Darstellung durch eine Beziehung zum Wasser; entweder man stürzt ins Wasser oder man steigt aus ihm heraus, man rettet eine Person aus dem Wasser oder wird von ihr gerettet, d. h. man hat eine mütterliche Beziehung zu ihr. Das Sterben wird im Traum durch Abreisen, mit der Eisenbahn Fahren ersetzt, das Totsein durch verschiedene dunkle, wie zaghafte Andeutungen, die Nacktheit durch Kleider und Uniformen. Sie sehen, wie hier die Grenzen zwischen symbolischer und anspielungsartiger Darstellung verschwimmen.
 
 <!-- id: freud-11-01-0319 -->
-
-<a id="freud-11-01-0319"></a>
 
 <!-- gw-pages: 155 -->
 <!-- gw-status: collated -->
@@ -4094,8 +3358,6 @@ Im Vergleich zur Armseligkeit dieser Aufzählung muß es auffallen, daß Objekte
 
 <!-- id: freud-11-01-0320 -->
 
-<a id="freud-11-01-0320"></a>
-
 <!-- gw-pages: 155 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 369 -->
@@ -4104,8 +3366,6 @@ Im Vergleich zur Armseligkeit dieser Aufzählung muß es auffallen, daß Objekte
 Da es das erstemal ist, daß in dieser Vorlesung von Inhalten des Sexuallebens gesprochen wird, bin ich Ihnen Rechenschaft über die Art schuldig, wie ich dieses Thema zu behandeln gedenke. Die Psychoanalyse findet keinen Anlaß zu Verhüllungen und Andeutungen, hält es nicht für nötig, sich der Beschäftigung mit diesem wichtigen Stoff zu schämen, meint, es sei korrekt und anständig, alles bei seinem richtigen Namen zu nennen, und hofft, auf solche Weise störende Nebengedanken am ehesten ferne zu halten. Daran kann der Umstand, daß man vor einem aus beiden Geschlechtern gemischten Zuhörerkreis spricht, nichts ändern. So wie es keine Wissenschaft in usum delphini gibt, so auch keine für Backfischchen, und die Damen unter Ihnen haben durch ihr Erscheinen in diesem Hörsaal zu verstehen gegeben, daß sie den Männern gleichgestellt werden wollen.
 
 <!-- id: freud-11-01-0321 -->
-
-<a id="freud-11-01-0321"></a>
 
 <!-- gw-pages: 155,156 -->
 <!-- gw-status: collated -->
@@ -4116,8 +3376,6 @@ Für das männliche Genitale also hat der Traum eine Anzahl von symbolisch zu ne
 
 <!-- id: freud-11-01-0322 -->
 
-<a id="freud-11-01-0322"></a>
-
 <!-- gw-pages: 156,157 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 371 -->
@@ -4126,8 +3384,6 @@ Für das männliche Genitale also hat der Traum eine Anzahl von symbolisch zu ne
 Die merkwürdige Eigenschaft des Gliedes, sich gegen die Schwerkraft aufrichten zu können, eine Teilerscheinung der Erektion, führt zur Symboldarstellung durch Luftballone, Flugmaschinen und neuesten Datums durch das Zeppelinsche Luftschiff. Der Traum kennt aber noch eine andere, weit ausdrucksvollere Art, die Erektion zu symbolisieren. Er macht das Geschlechtsglied zum Wesentlichen der ganzen Person und läßt diese selbst fliegen. Lassen Sie sich’s nicht nahe gehen, daß die oft so schönen Flugträume, die wir alle kennen, als Träume von allgemeiner sexueller Erregung, als Erektionsträume gedeutet werden müssen. Unter den psychoanalytischen Forschern hat P. Federn diese Deutung gegen jeden Zweifel sichergestellt, aber auch der für seine Nüchternheit vielbelobte Mourly Vold, der jene Traumexperimente mit künstlichen Stellungen der Arme und Beine durchgeführt hat, und der der Psychoanalyse wirklich ferne stand, vielleicht nichts von ihr wußte, ist durch seine Untersuchungen zu demselben Schluß gekommen. Machen Sie auch keinen Einwand daraus, daß Frauen dieselben Flugträume haben können. Erinnern Sie sich vielmehr daran, daß unsere Träume Wunscherfüllungen sein wollen, und daß der Wunsch, ein Mann zu sein, sich bei der Frau so häufig, bewußt oder unbewußt, findet. Auch daß es der Frau möglich ist, diesen Wunsch durch dieselben Sensationen wie der Mann zu realisieren, wird keinen der Anatomie Kundigen irremachen können. Das Weib besitzt in seinen Genitalien eben auch ein kleines Glied in der Ähnlichkeit des männlichen, und dieses kleine Glied, die Clitoris, spielt sogar im Kindesalter und im Alter vor dem Geschlechtsverkehr die nämliche Rolle wie das große Glied des Mannes.
 
 <!-- id: freud-11-01-0323 -->
-
-<a id="freud-11-01-0323"></a>
 
 <!-- gw-pages: 157 -->
 <!-- gw-status: collated -->
@@ -4138,8 +3394,6 @@ Zu den weniger gut verständlichen männlichen Sexualsymbolen gehören gewisse R
 
 <!-- id: freud-11-01-0324 -->
 
-<a id="freud-11-01-0324"></a>
-
 <!-- gw-pages: 157,158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 373 -->
@@ -4148,8 +3402,6 @@ Zu den weniger gut verständlichen männlichen Sexualsymbolen gehören gewisse R
 Das weibliche Genitale wird symbolisch dargestellt durch alle jene Objekte, die seine Eigenschaft teilen, einen Hohlraum einzuschließen, der etwas in sich aufnehmen kann. Also durch Schachte, Gruben und Höhlen, durch Gefäße und Flaschen, durch Schachteln, Dosen, Koffer, Büchsen, Kisten, Taschen usw. Auch das Schiff gehört in diese Reihe. Manche Symbole haben mehr Beziehung auf den Mutterleib als auf das Genitale des Weibes, so: Schränke, Öfen und vor allem das Zimmer. Die Zimmersymbolik stößt hier an die Haussymbolik, Türe und Tor werden wiederum zu Symbolen der Genitalöffnung. Aber auch Stoffe sind Symbole des Weibes, das Holz, das Papier, und Gegenstände, die aus diesen Stoffen bestehen, wie der Tisch und das Buch. Von Tieren sind wenigstens Schnecke und Muschel als unverkennbare weibliche Symbole anzuführen; von Körperteilen der Mund zur Vertretung der Genitalöffnung, von Bauwerken Kirche und Kapelle. Wie Sie sehen, sind nicht alle Symbole gleich gut verständlich.
 
 <!-- id: freud-11-01-0325 -->
-
-<a id="freud-11-01-0325"></a>
 
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
@@ -4160,8 +3412,6 @@ Zu den Genitalien müssen die Brüste gerechnet werden, die wie die größeren H
 
 <!-- id: freud-11-01-0326 -->
 
-<a id="freud-11-01-0326"></a>
-
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 375 -->
@@ -4170,8 +3420,6 @@ Zu den Genitalien müssen die Brüste gerechnet werden, die wie die größeren H
 Ein erwähnenswertes Symbol des weiblichen Genitales ist noch das Schmuckkästchen; Schmuck und Schatz sind Bezeichnungen der geliebten Person auch im Traume; Süßigkeiten eine häufige Darstellung des Geschlechtsgenusses. Die Befriedigung am eigenen Genitale wird durch jede Art von Spielen angedeutet, auch durch das Klavierspiel. Exquisit symbolische Darstellungen der Onanie sind das Gleiten und Rutschen sowie das Abreißen eines Astes. Ein besonders merkwürdiges Traumsymbol ist der Zahnausfall oder das Zahnausziehen. Es bedeutet sicherlich zunächst die Kastration als Bestrafung für die Onanie. Besondere Darstellungen für den Verkehr der Geschlechter findet man im Traume weniger zahlreich, als man nach den bisherigen Mitteilungen erwarten konnte. Rhythmische Tätigkeiten wie Tanzen, Reiten und Steigen sind hier zu nennen, auch gewaltsame Erlebnisse wie das Überfahrenwerden. Dazu gewisse Handwerkstätigkeiten und natürlich die Bedrohung mit Waffen.
 
 <!-- id: freud-11-01-0327 -->
-
-<a id="freud-11-01-0327"></a>
 
 <!-- gw-pages: 159 -->
 <!-- gw-status: collated -->
@@ -4182,8 +3430,6 @@ Sie müssen sich die Verwendung wie die Übersetzung dieser Symbole nicht ganz e
 
 <!-- id: freud-11-01-0328 -->
 
-<a id="freud-11-01-0328"></a>
-
 <!-- gw-pages: 159 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 377 -->
@@ -4192,8 +3438,6 @@ Sie müssen sich die Verwendung wie die Übersetzung dieser Symbole nicht ganz e
 Ich will nun nicht von dem Dargestellten, sondern vom Symbol ausgehen, eine Übersicht geben, aus welchen Gebieten die Sexualsymbole zumeist entnommen werden, und einige Nachträge anfügen mit besonderer Rücksicht auf die Symbole mit unverstandenem Gemeinsamen. Solch ein dunkles Symbol ist der Hut, vielleicht die Kopfbedeckung überhaupt, in der Regel mit männlicher Bedeutung, doch auch der weiblichen fähig. Ebenso bedeutet der Mantel einen Mann, vielleicht nicht immer mit Genitalbeziehung. Es steht Ihnen frei, zu fragen, warum. Die herabhängende und vom Weib nicht getragene Krawatte ist ein deutlich männliches Symbol. Weiße Wäsche, Leinen überhaupt ist weiblich; Kleider, Uniformen sind, wie wir schon gehört haben, Ersatz für Nacktheit, Körperformen; der Schuh, Pantoffel, ein weibliches Genitale, Tisch und Holz wurden als rätselhafte, aber sicherlich weibliche Symbole bereits erwähnt. Leiter, Stiege, Treppe, respektive das Gehen auf ihnen, sind sichere Symbole des Geschlechtsverkehres. Bei näherer Überlegung wird uns die Rhythmik dieses Gehens als Gemeinsames auffallen, vielleicht auch das Anwachsen der Erregung, Atemnot, je höher man steigt.
 
 <!-- id: freud-11-01-0329 -->
-
-<a id="freud-11-01-0329"></a>
 
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
@@ -4204,8 +3448,6 @@ Die Landschaft haben wir als Darstellung des weiblichen Genitales schon gewürdi
 
 <!-- id: freud-11-01-0330 -->
 
-<a id="freud-11-01-0330"></a>
-
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 379 -->
@@ -4214,8 +3456,6 @@ Die Landschaft haben wir als Darstellung des weiblichen Genitales schon gewürdi
 Das Zimmer kennen wir bereits als Symbol. Die Darstellung kann sich hier fortsetzen, indem die Fenster, Ein- und Ausgänge des Zimmers die Bedeutung der Körperöffnungen übernehmen. Auch das Offen- oder Verschlossensein des Zimmers fügt sich dieser Symbolik, und der Schlüssel, der öffnet, ist ein sicheres männliches Symbol.
 
 <!-- id: freud-11-01-0331 -->
-
-<a id="freud-11-01-0331"></a>
 
 <!-- gw-pages: 160 -->
 <!-- gw-status: collated -->
@@ -4226,8 +3466,6 @@ Das wäre nun Material zur Traumsymbolik. Es ist nicht vollständig und könnte 
 
 <!-- id: freud-11-01-0332 -->
 
-<a id="freud-11-01-0332"></a>
-
 <!-- gw-pages: 160,161 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 381 -->
@@ -4236,8 +3474,6 @@ Das wäre nun Material zur Traumsymbolik. Es ist nicht vollständig und könnte 
 Ich antworte: aus sehr verschiedenen Quellen, aus den Märchen und Mythen, Schwänken und Witzen, aus dem Folklore, d. i. der Kunde von den Sitten, Gebräuchen, Sprüchen und Liedern der Völker, aus dem poetischen und dem gemeinen Sprachgebrauch. Überall hier findet sich dieselbe Symbolik vor, und an manchen dieser Stellen verstehen wir sie ohne weitere Unterweisung. Wenn wir diesen Quellen im einzelnen nachgehen, werden wir so viele Parallelen zur Traumsymbolik finden, daß wir unserer Deutungen sicher werden müssen.
 
 <!-- id: freud-11-01-0333 -->
-
-<a id="freud-11-01-0333"></a>
 
 <!-- gw-pages: 161 -->
 <!-- gw-status: collated -->
@@ -4248,8 +3484,6 @@ Der menschliche Leib, sagten wir, findet nach Scherner im Traum häufig eine Dar
 
 <!-- id: freud-11-01-0334 -->
 
-<a id="freud-11-01-0334"></a>
-
 <!-- gw-pages: 161 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 383 -->
@@ -4258,8 +3492,6 @@ Der menschliche Leib, sagten wir, findet nach Scherner im Traum häufig eine Dar
 Daß wir die Eltern im Traume als kaiserliche und königliche Paare antreffen, ist ja zunächst überraschend. Aber es findet seine Parallele in den Märchen. Dämmert uns nicht die Einsicht, daß die vielen Märchen, die anheben: Es war einmal ein König und eine Königin, nichts anderes sagen wollen als: Es waren einmal ein Vater und eine Mutter? In der Familie heißen wir die Kinder scherzhaft Prinzen, den ältesten aber den Kronprinzen. Der König selbst nennt sich Landesvater. Kleine Kinder bezeichnen wir scherzhaft als Würmer und sagen mitleidig: das arme Wurm.
 
 <!-- id: freud-11-01-0335 -->
-
-<a id="freud-11-01-0335"></a>
 
 <!-- gw-pages: 161 -->
 <!-- gw-status: collated -->
@@ -4270,8 +3502,6 @@ Kehren wir zur Haussymbolik zurück. Wenn wir die Vorsprünge der Häuser im Tra
 
 <!-- id: freud-11-01-0336 -->
 
-<a id="freud-11-01-0336"></a>
-
 <!-- gw-pages: 161,162 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 385 -->
@@ -4280,8 +3510,6 @@ Kehren wir zur Haussymbolik zurück. Wenn wir die Vorsprünge der Häuser im Tra
 Zu Holz noch anderes. Wir werden nicht verstehen, wie dieser Stoff zur Vertretung des Mütterlichen, Weiblichen, gelangt ist. Da mag uns die Sprachvergleichung an die Hand gehen. Unser deutsches Wort Holz soll gleichen Stammes sein wie das griechische ὕλη, was Stoff, Rohstoff bedeutet. Es würde da der nicht gerade seltene Fall vorliegen, daß ein allgemeiner Stoffname schließlich für einen besonderen Stoff reserviert worden ist. Nun gibt es eine Insel im Ozean, die den Namen Madeira führt. Diesen Namen haben ihr die Portugiesen bei der Entdeckung gegeben, weil sie damals über und über bewaldet war. Madeira heißt nämlich in der Sprache der Portugiesen: Holz. Sie erkennen aber, daß madeira nichts anderes ist, als das wenig veränderte lateinische Wort materia, das wiederum Stoff im allgemeinen bedeutet. Materia ist nun von mater, Mutter, abgeleitet. Der Stoff, aus dem etwas besteht, ist gleichsam sein mütterlicher Anteil. In dem symbolischen Gebrauch von Holz für Weib, Mutter, lebt also diese alte Auffassung fort.
 
 <!-- id: freud-11-01-0337 -->
-
-<a id="freud-11-01-0337"></a>
 
 <!-- gw-pages: 162,163 -->
 <!-- gw-status: collated -->
@@ -4292,8 +3520,6 @@ Die Geburt wird im Traume regelmäßig durch eine Beziehung zum Wasser ausgedrü
 
 <!-- id: freud-11-01-0338 -->
 
-<a id="freud-11-01-0338"></a>
-
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 387 -->
@@ -4302,8 +3528,6 @@ Die Geburt wird im Traume regelmäßig durch eine Beziehung zum Wasser ausgedrü
 In den Mythen von der Geburt des Helden, die O. Rank einer vergleichenden Untersuchung unterzogen hat, — der älteste ist der des Königs Sargon von Agade, etwa 2800 v. Chr. — spielt die Aussetzung ins Wasser und die Rettung aus dem Wasser eine überwiegende Rolle. Rank hat erkannt, daß dies Darstellungen der Geburt sind, analog der im Traume üblichen. Wenn man im Traum eine Person aus dem Wasser rettet, macht man sich zu ihrer Mutter oder zur Mutter schlechtweg; im Mythus bekennt sich eine Person, die ein Kind aus dem Wasser rettet, als die richtige Mutter des Kindes. In einem bekannten Scherz wird der intelligente Judenknabe gefragt, wer denn die Mutter des Moses war. Er antwortet unbedenklich: die Prinzessin. Aber nein, wird ihm vorgehalten, die hat ihn ja nur aus dem Wasser gezogen. So sagt sie, repliziert er und beweist damit, daß er die richtige Deutung des Mythus gefunden hat.
 
 <!-- id: freud-11-01-0339 -->
-
-<a id="freud-11-01-0339"></a>
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
@@ -4314,8 +3538,6 @@ Das Abreisen bedeutet im Traum Sterben. Es ist auch der Brauch der Kinderstube, 
 
 <!-- id: freud-11-01-0340 -->
 
-<a id="freud-11-01-0340"></a>
-
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 389 -->
@@ -4324,8 +3546,6 @@ Das Abreisen bedeutet im Traum Sterben. Es ist auch der Brauch der Kinderstube, 
 Ebensowenig ist etwa die Genitalsymbolik etwas, was dem Traume allein zukommt. Jeder von Ihnen wird wohl einmal so unhöflich gewesen sein, eine Frau eine „alte Schachtel“ zu nennen, vielleicht ohne zu wissen, daß er sich dabei eines Genitalsymbols bedient. Im Neuen Testament heißt es: Das Weib ist ein schwaches Gefäß. Die heiligen Schriften der Juden sind in ihrem dem poetischen so angenäherten Stil erfüllt von sexualsymbolischen Ausdrücken, die nicht immer richtig verstanden worden sind, und deren Auslegung z. B. im Hohen Lied zu manchen Mißverständnissen geführt hat. In der späteren hebräischen Literatur ist die Darstellung des Weibes als Haus, wobei die Tür die Geschlechtsöffnung vertritt, eine sehr verbreitete. Der Mann beklagt sich z. B. im Falle der fehlenden Jungfräulichkeit, daß er die Tür geöffnet gefunden hat. Auch das Symbol Tisch für Weib ist in dieser Literatur bekannt. Die Frau sagt von ihrem Manne: Ich ordnete ihm den Tisch, er aber wendete ihn um. Lahme Kinder sollen dadurch entstehen, daß der Mann den Tisch umwendet. Ich entnehme diese Belege einer Abhandlung von L. Levy in Brünn: Die Sexualsymbolik der Bibel und des Talmuds.
 
 <!-- id: freud-11-01-0341 -->
-
-<a id="freud-11-01-0341"></a>
 
 <!-- gw-pages: 164,165 -->
 <!-- gw-status: collated -->
@@ -4336,8 +3556,6 @@ Daß auch die Schiffe des Traumes Weiber bedeuten, machen uns die Etymologen gla
 
 <!-- id: freud-11-01-0342 -->
 
-<a id="freud-11-01-0342"></a>
-
 <!-- gw-pages: 165,166 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 391 -->
@@ -4346,8 +3564,6 @@ Daß auch die Schiffe des Traumes Weiber bedeuten, machen uns die Etymologen gla
 Wenn Sie sich vielleicht darüber verwundert haben, wie häufig Landschaften im Traum zur Darstellung des weiblichen Genitales verwendet werden, so lassen Sie sich von den Mythologen belehren, welche Rolle Mutter Erde in den Vorstellungen und Kulten der alten Zeit gespielt hat, und wie die Auffassung des Ackerbaues von dieser Symbolik bestimmt wurde. Daß das Zimmer im Traum ein Frauenzimmer vorstellt, werden Sie geneigt sein aus unserem Sprachgebrauch abzuleiten, der Frauenzimmer anstatt Frau setzt, also die menschliche Person durch die für sie bestimmte Räumlichkeit vertreten werden läßt. So ähnlich sprechen wir von der „Hohen Pforte“ und meinen damit den Sultan und seine Regierung; auch der Name des altägyptischen Herrschers-Pharao bedeutete nichts anderes als „großer Hofraum“. (Im alten Orient sind die Höfe zwischen den Doppeltoren der Stadt Orte der Zusammenkunft wie in der klassischen Welt die Marktplätze.) Allein ich meine, diese Ableitung ist eine allzu oberflächliche. Es ist mir wahrscheinlicher, daß das Zimmer als der den Menschen umschließende Raum zum Symbol des Weibes geworden ist. Das Haus kennen wir ja schon in solcher Bedeutung; aus der Mythologie und aus dem poetischen Stil dürfen wir Stadt, Burg, Schloß, Festung als weitere Symbole für das Weib hinzunehmen. Die Frage wäre an Träumen solcher Personen, die nicht Deutsch sprechen, und es nicht verstehen, leicht zu entscheiden. Ich habe in den letzten Jahren vorwiegend fremdsprachige Patienten behandelt und glaube mich zu erinnern, daß in deren Träumen das Zimmer gleichfalls ein Frauenzimmer bedeutete, obwohl sie keinen analogen Sprachgebrauch in ihren Sprachen hatten. Es sind noch andere Anzeichen dafür vorhanden, daß die Symbolbeziehung über die Sprachgrenzen hinausgehen kann, was übrigens schon der alte Traumforscher Schubert (1862) behauptet hat. Indes, keiner meiner Träumer war des Deutschen völlig unkundig, so daß ich diese Unterscheidung jenen Psychoanalytikern überlassen muß, die in anderen Ländern an einsprachigen Personen Erfahrungen sammeln können.
 
 <!-- id: freud-11-01-0343 -->
-
-<a id="freud-11-01-0343"></a>
 
 <!-- gw-pages: 166,167 -->
 <!-- gw-status: collated -->
@@ -4358,8 +3574,6 @@ Unter den Symboldarstellungen des männlichen Genitales ist kaum eine, die nicht
 
 <!-- id: freud-11-01-0344 -->
 
-<a id="freud-11-01-0344"></a>
-
 <!-- gw-pages: 167 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 393 -->
@@ -4368,8 +3582,6 @@ Unter den Symboldarstellungen des männlichen Genitales ist kaum eine, die nicht
 Das Abreißen eines Astes als symbolische Darstellung der Onanie stimmt nicht nur zu vulgären Bezeichnungen des onanistischen Aktes, sondern hat auch weitgehende mythologische Parallelen. Besonders merkwürdig ist aber die Darstellung der Onanie oder besser der Strafe dafür, der Kastration, durch Zahnausfall und Zahnausreißen, weil sich dazu ein Gegenstück aus der Völkerkunde findet, das den wenigsten Träumern bekannt sein dürfte. Es scheint mir nicht zweifelhaft, daß die bei so vielen Völkern geübte Beschneidung ein Äquivalent und eine Ablösung der Kastration ist. Und nun wird uns berichtet, daß in Australien gewisse primitive Stämme die Beschneidung als Pubertätsritus ausführen (zur Mannbarkeitsfeier der Jugend), während andere, ganz nahewohnende, an Stelle dieses Aktes das Ausschlagen eines Zahnes gesetzt haben.
 
 <!-- id: freud-11-01-0345 -->
-
-<a id="freud-11-01-0345"></a>
 
 <!-- gw-pages: 167,168 -->
 <!-- gw-status: collated -->
@@ -4380,8 +3592,6 @@ Ich beende meine Darstellung mit diesen Proben. Es sind nur Proben; wir wissen m
 
 <!-- id: freud-11-01-0346 -->
 
-<a id="freud-11-01-0346"></a>
-
 <!-- gw-pages: 168 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 395 -->
@@ -4390,8 +3600,6 @@ Ich beende meine Darstellung mit diesen Proben. Es sind nur Proben; wir wissen m
 Fürs erste sind wir vor die Tatsache gestellt, daß dem Träumer die symbolische Ausdrucksweise zu Gebote steht, die er im Wachen nicht kennt und nicht wiedererkennt. Das ist so verwunderlich, wie wenn Sie die Entdeckung machen würden, daß Ihr Stubenmädchen Sanskrit versteht, obwohl Sie wissen, daß sie in einem böhmischen Dorf geboren ist und es nie gelernt hat. Es ist nicht leicht, diese Tatsache mit unseren psychologischen Anschauungen zu bewältigen. Wir können nur sagen, die Kenntnis der Symbolik ist dem Träumer unbewußt, sie gehört seinem unbewußten Geistesleben an. Wir kommen aber auch mit dieser Annahme nicht nach. Bisher hatten wir nur notwendig, unbewußte Strebungen anzunehmen, solche, von denen man zeitweilig oder dauernd nichts weiß. Jetzt aber handelt es sich um mehr, geradezu um unbewußte Kenntnisse, um Denkbeziehungen, Vergleichungen zwischen verschiedenen Objekten, die dazu führen, daß das eine konstant an Stelle des anderen gesetzt werden kann. Diese Vergleichungen werden nicht jedesmal neu angestellt, sondern sie liegen bereit, sie sind ein- für allemal fertig; das geht ja aus ihrer Übereinstimmung bei verschiedenen Personen, ja vielleicht Übereinstimmung trotz der Sprachverschiedenheit, hervor.
 
 <!-- id: freud-11-01-0347 -->
-
-<a id="freud-11-01-0347"></a>
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: collated -->
@@ -4402,8 +3610,6 @@ Woher soll die Kenntnis dieser Symbolbeziehungen kommen? Der Sprachgebrauch deck
 
 <!-- id: freud-11-01-0348 -->
 
-<a id="freud-11-01-0348"></a>
-
 <!-- gw-pages: 168,169 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 397 -->
@@ -4412,8 +3618,6 @@ Woher soll die Kenntnis dieser Symbolbeziehungen kommen? Der Sprachgebrauch deck
 Zweitens sind diese Symbolbeziehungen nichts, was dem Träumer oder der Traumarbeit, durch die sie zum Ausdruck kommen, eigentümlich wäre. Wir haben ja erfahren, derselben Symbolik bedienen sich Mythen und Märchen, das Volk in seinen Sprüchen und Liedern, der gemeine Sprachgebrauch und die dichterische Phantasie. Das Gebiet der Symbolik ist ein ungemein großes, die Traumsymbolik ist nur ein kleiner Teil davon: es ist nicht einmal zweckmäßig, das ganze Problem vom Traum aus in Angriff zu nehmen. Viele der anderswo gebräuchlichen Symbole kommen im Traum nicht oder nur sehr selten vor; manche der Traumsymbole finden sich nicht auf allen anderen Gebieten wieder, sondern, wie Sie gesehen haben, nur hier oder dort. Man bekommt den Eindruck, daß hier eine alte, aber untergegangene Ausdrucksweise vorliegt, von welcher sich auf verschiedenen Gebieten Verschiedenes erhalten hat, das eine nur hier, das andere nur dort, ein drittes vielleicht in leicht veränderten Formen auf mehreren Gebieten. Ich muß hier der Phantasie eines interessanten Geisteskranken gedenken, welcher eine „Grundsprache“ imaginiert hatte, von welcher all diese Symbolbeziehungen die Überreste wären.
 
 <!-- id: freud-11-01-0349 -->
-
-<a id="freud-11-01-0349"></a>
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
@@ -4424,8 +3628,6 @@ Drittens muß Ihnen auffallen, daß die Symbolik auf den genannten anderen Gebie
 
 <!-- id: freud-11-01-0350 -->
 
-<a id="freud-11-01-0350"></a>
-
 <!-- gw-pages: 169,170 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 399 -->
@@ -4434,8 +3636,6 @@ Drittens muß Ihnen auffallen, daß die Symbolik auf den genannten anderen Gebie
 Ein wichtiger Fingerzeig ist uns hier in den letzten Jahren gegeben worden. Ein Sprachforscher, H. Sperber (Upsala), der unabhängig von der Psychoanalyse arbeitet, hat die Behauptung aufgestellt, daß sexuelle Bedürfnisse an der Entstehung und Weiterbildung der Sprache den größten Anteil gehabt haben. Die anfänglichen Sprachlaute haben der Mitteilung gedient und den sexuellen Partner herbeigerufen: die weitere Entwicklung der Sprachwurzeln habe die Arbeitsverrichtungen der Urmenschen begleitet. Diese Arbeiten seien gemeinsame gewesen und unter rhythmisch wiederholten Sprachäußerungen vor sich gegangen. Dabei sei ein sexuelles Interesse auf die Arbeit verlegt worden. Der Urmensch habe sich gleichsam die Arbeit annehmbar gemacht, indem er sie als Äquivalent und Ersatz der Geschlechtstätigkeit behandelte. Das bei der gemeinsamen Arbeit hervorgestoßene Wort habe so zwei Bedeutungen gehabt, den Geschlechtsakt bezeichnet wie die ihm gleichgesetzte Arbeitstätigkeit. Mit der Zeit habe sich das Wort von der sexuellen Bedeutung losgelöst und an diese Arbeit fixiert. Generationen später sei es mit einem neuen Wort, das nun die Sexualbedeutung hatte und auf eine neue Art von Arbeit angewendet wurde, ebenso ergangen. Auf solche Weise hätte sich eine Anzahl von Sprachwurzeln gebildet, die alle sexueller Herkunft waren und ihre sexuelle Bedeutung abgegeben hatten. Wenn die hier skizzierte Aufstellung das Richtige trifft, eröffnet sich uns allerdings eine Möglichkeit des Verständnisses für die Traumsymbolik. Wir würden begreifen, warum es im Traum, der etwas von diesen ältesten Verhältnissen bewahrt, so außerordentlich viele Symbole für das Geschlechtliche gibt, warum allgemein Waffen und Werkzeuge immer für das Männliche, die Stoffe und das Bearbeitete fürs Weibliche stehen. Die Symbolbeziehung wäre der Überrest der alten Wortidentität; Dinge, die einmal gleich geheißen haben wie das Genitale, könnten jetzt im Traum als Symbole für dasselbe eintreten.
 
 <!-- id: freud-11-01-0351 -->
-
-<a id="freud-11-01-0351"></a>
 
 <!-- gw-pages: 170,171 -->
 <!-- gw-status: collated -->
@@ -4446,8 +3646,6 @@ Aus unseren Parallelen zur Traumsymbolik können Sie aber auch Schätzung für d
 
 <!-- id: freud-11-01-0352 -->
 
-<a id="freud-11-01-0352"></a>
-
 <!-- gw-pages: 171 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 401 -->
@@ -4456,8 +3654,6 @@ Aus unseren Parallelen zur Traumsymbolik können Sie aber auch Schätzung für d
 Übrigens habe ich Ihnen noch gar nicht gesagt, unter welchen Umständen wir die tiefste Einsicht in jene supponierte „Grundsprache“ nehmen können, auf welchem Gebiet am meisten von ihr erhalten ist. Solange Sie dies nicht wissen, können Sie auch die ganze Bedeutung des Gegenstandes nicht würdigen. Dies Gebiet ist nämlich die Neurotik, sein Material die Symptome und andere Äußerungen der Nervösen, zu deren Aufklärung und Behandlung ja die Psychoanalyse geschaffen worden ist.
 
 <!-- id: freud-11-01-0353 -->
-
-<a id="freud-11-01-0353"></a>
 
 <!-- gw-pages: 171 -->
 <!-- gw-status: collated -->
@@ -4468,8 +3664,6 @@ Mein vierter Gesichtspunkt kehrt nun wieder zu unserem Ausgang zurück und lenkt
 
 <!-- id: freud-11-01-0354 -->
 
-<a id="freud-11-01-0354"></a>
-
 <!-- gw-pages: 171,172 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 403 -->
@@ -4478,8 +3672,6 @@ Mein vierter Gesichtspunkt kehrt nun wieder zu unserem Ausgang zurück und lenkt
 Ob wir bei weiterem Studium des Traumes nicht auf ein neues Moment, welches zur Traumentstellung beiträgt, stoßen werden, muß sich ja alsbald zeigen. Das Thema der Traumsymbolik möchte ich aber nicht verlassen, ohne nochmals das Rätsel zu berühren, daß sie auf so heftigen Widerstand bei den Gebildeten stoßen konnte, wo die Verbreitung der Symbolik in Mythus, Religion, Kunst und Sprache so unzweifelhaft ist. Ob nicht wiederum die Beziehung zur Sexualität die Schuld daran trägt?
 
 <!-- id: freud-11-01-0948 -->
-
-<a id="freud-11-01-0948"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
@@ -4490,8 +3682,6 @@ Ob wir bei weiterem Studium des Traumes nicht auf ein neues Moment, welches zur 
 
 <!-- id: freud-11-01-0949 -->
 
-<a id="freud-11-01-0949"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 405 -->
@@ -4500,8 +3690,6 @@ Ob wir bei weiterem Studium des Traumes nicht auf ein neues Moment, welches zur 
 ## DIE TRAUMARBEIT
 
 <!-- id: freud-11-01-0356 -->
-
-<a id="freud-11-01-0356"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
@@ -4512,8 +3700,6 @@ Meine Damen und Herren! Wenn Sie die Traumzensur und die Symboldarstellung bewä
 
 <!-- id: freud-11-01-0357 -->
 
-<a id="freud-11-01-0357"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 407 -->
@@ -4522,8 +3708,6 @@ Meine Damen und Herren! Wenn Sie die Traumzensur und die Symboldarstellung bewä
 Wir können nun eine Arbeit wieder aufnehmen, die wir seinerzeit mit unzureichenden Mitteln versuchten, als wir die Beziehungen zwischen den Traumelementen und ihren Eigentlichen studierten und dabei vier solcher Hauptbeziehungen feststellten, die des Teils vom Ganzen, die der Annäherung oder Anspielung, die symbolische Beziehung und die plastische Wortdarstellung. Dasselbe wollen wir im größeren Maßstabe unternehmen, indem wir den manifesten Trauminhalt im ganzen mit dem durch Deutung gefundenen latenten Traum vergleichen.
 
 <!-- id: freud-11-01-0358 -->
-
-<a id="freud-11-01-0358"></a>
 
 <!-- gw-pages: 173,174 -->
 <!-- gw-status: collated -->
@@ -4534,8 +3718,6 @@ Ich hoffe, Sie werden diese beiden nie wieder miteinander verwechseln. Wenn Sie 
 
 <!-- id: freud-11-01-0950 -->
 
-<a id="freud-11-01-0950"></a>
-
 <!-- gw-pages: 174 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 409 -->
@@ -4544,8 +3726,6 @@ Ich hoffe, Sie werden diese beiden nie wieder miteinander verwechseln. Wenn Sie 
 Durch die Vergleichung vieler Traumdeutungen bin ich in die Lage versetzt, Ihnen in zusammenfassender Darstellung anzugeben, was die Traumarbeit mit dem Material der latenten Traumgedanken macht. Ich bitte Sie aber, davon nicht zuviel verstehen zu wollen. Es ist ein Stück Deskription, welches mit ruhiger Aufmerksamkeit angehört werden soll.
 
 <!-- id: freud-11-01-0359 -->
-
-<a id="freud-11-01-0359"></a>
 
 <!-- gw-pages: 174 -->
 <!-- gw-status: collated -->
@@ -4556,8 +3736,6 @@ Die erste Leistung der Traumarbeit ist die Verdichtung. Wir verstehen darunter d
 
 <!-- id: freud-11-01-0360 -->
 
-<a id="freud-11-01-0360"></a>
-
 <!-- gw-pages: 174,175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 411 -->
@@ -4566,8 +3744,6 @@ Die erste Leistung der Traumarbeit ist die Verdichtung. Wir verstehen darunter d
 Wenn Sie wollen, können Sie den Namen „Verdichtung“ für diesen letzten Vorgang allein reservieren. Seine Effekte sind besonders leicht zu demonstrieren. Aus Ihren eigenen Träumen werden Sie sich mühelos an die Verdichtung verschiedener Personen zu einer einzigen erinnern. Eine solche Mischperson sieht etwa aus wie A, ist aber gekleidet wie B, tut eine Verrichtung, wie man sie von C erinnert, und dabei ist noch ein Wissen, daß es die Person D ist. Durch diese Mischbildung wird natürlich etwas den vier Personen Gemeinsames besonders hervorgehoben. Ebenso wie aus Personen kann man aus Gegenständen oder aus Örtlichkeiten eine Mischbildung herstellen, wenn die Bedingung erfüllt ist, daß die einzelnen Gegenstände und Örtlichkeiten etwas, was der latente Traum betont, miteinander gemein haben. Es ist das wie eine neue und flüchtige Begriffsbildung mit diesem Gemeinsamen als Kern. Durch das Übereinanderfallen der miteinander verdichteten Einzelnen entsteht in der Regel ein unscharfes, verschwommenes Bild, so ähnlich, wie wenn Sie mehrere Aufnahmen auf die nämliche Platte bringen.
 
 <!-- id: freud-11-01-0361 -->
-
-<a id="freud-11-01-0361"></a>
 
 <!-- gw-pages: 175,176 -->
 <!-- gw-status: collated -->
@@ -4578,8 +3754,6 @@ Der Traumarbeit muß an der Herstellung solcher Mischbildungen viel gelegen sein
 
 <!-- id: freud-11-01-0362 -->
 
-<a id="freud-11-01-0362"></a>
-
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 413 -->
@@ -4588,8 +3762,6 @@ Der Traumarbeit muß an der Herstellung solcher Mischbildungen viel gelegen sein
 Obwohl die Verdichtung den Traum undurchsichtig macht, bekommt man doch nicht den Eindruck, daß sie eine Wirkung der Traumzensur sei. Eher möchte man sie auf mechanische oder ökonomische Momente zurückführen; aber die Zensur findet jedenfalls ihre Rechnung dabei.
 
 <!-- id: freud-11-01-0363 -->
-
-<a id="freud-11-01-0363"></a>
 
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
@@ -4600,8 +3772,6 @@ Die Leistungen der Verdichtung können ganz außerordentliche sein. Mit ihrer Hi
 
 <!-- id: freud-11-01-0364 -->
 
-<a id="freud-11-01-0364"></a>
-
 <!-- gw-pages: 176,177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 415 -->
@@ -4610,8 +3780,6 @@ Die Leistungen der Verdichtung können ganz außerordentliche sein. Mit ihrer Hi
 Die Verdichtung hat auch für das Verhältnis zwischen dem latenten und dem manifesten Traum die Folge, daß keine einfache Beziehung zwischen den Elementen hier und dort bestehen bleibt. Ein manifestes Element entspricht gleichzeitig mehreren latenten, und umgekehrt kann ein latentes Element an mehreren manifesten beteiligt sein, also nach Art einer Verschränkung. Bei der Deutung des Traumes zeigt es sich auch, daß die Einfälle zu einem einzelnen manifesten Element nicht der Reihe nach zu kommen brauchen. Man muß oft abwarten, bis der ganze Traum gedeutet ist.
 
 <!-- id: freud-11-01-0365 -->
-
-<a id="freud-11-01-0365"></a>
 
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
@@ -4622,8 +3790,6 @@ Die Traumarbeit besorgt also eine sehr ungewöhnliche Art von Transkription der 
 
 <!-- id: freud-11-01-0366 -->
 
-<a id="freud-11-01-0366"></a>
-
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 417 -->
@@ -4632,8 +3798,6 @@ Die Traumarbeit besorgt also eine sehr ungewöhnliche Art von Transkription der 
 Die zweite Leistung der Traumarbeit ist die Verschiebung. Für diese haben wir zum Glück schon vorgearbeitet; wir wissen ja, sie ist ganz das Werk der Traumzensur. Ihre beiden Äußerungen sind erstens, daß ein latentes Element nicht durch einen eigenen Bestandteil, sondern durch etwas Entfernteres, also durch eine Anspielung ersetzt wird, und zweitens, daß der psychische Akzent von einem wichtigen Element auf ein anderes, unwichtiges übergeht, so daß der Traum anders zentriert und fremdartig erscheint.
 
 <!-- id: freud-11-01-0367 -->
-
-<a id="freud-11-01-0367"></a>
 
 <!-- gw-pages: 177,178 -->
 <!-- gw-status: collated -->
@@ -4644,8 +3808,6 @@ Die Ersetzung durch eine Anspielung ist auch in unserem wachen Denken bekannt, a
 
 <!-- id: freud-11-01-0368 -->
 
-<a id="freud-11-01-0368"></a>
-
 <!-- gw-pages: 178 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 419 -->
@@ -4654,8 +3816,6 @@ Die Ersetzung durch eine Anspielung ist auch in unserem wachen Denken bekannt, a
 Die Akzentverschiebung ist als Mittel des Gedankenausdrucks unerhört. Wir lassen sie im wachen Denken manchmal zu, um einen komischen Effekt zu erzielen. Den Eindruck der Verirrung, den sie macht, kann ich etwa bei Ihnen hervorrufen, wenn ich Sie an die Anekdote erinnere, daß es in einem Dorf einen Schmied gab, der sich eines todeswürdigen Verbrechens schuldig gemacht hatte. Der Gerichtshof beschloß, daß die Schuld gesühnt werde, aber da der Schmied allein im Dorfe und unentbehrlich war, dagegen drei Schneider im Dorfe wohnten, wurde einer dieser drei an seiner Statt gehängt.
 
 <!-- id: freud-11-01-0369 -->
-
-<a id="freud-11-01-0369"></a>
 
 <!-- gw-pages: 178 -->
 <!-- gw-status: collated -->
@@ -4666,8 +3826,6 @@ Die dritte Leistung der Traumarbeit ist die psychologisch interessanteste. Sie b
 
 <!-- id: freud-11-01-0370 -->
 
-<a id="freud-11-01-0370"></a>
-
 <!-- gw-pages: 178,179,180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 421 -->
@@ -4676,8 +3834,6 @@ Die dritte Leistung der Traumarbeit ist die psychologisch interessanteste. Sie b
 Es ist klar, daß diese Leistung keine leichte ist. Um sich einen Begriff von ihren Schwierigkeiten zu machen, müssen Sie sich vorstellen, Sie hätten die Aufgabe übernommen, einen politischen Leitartikel einer Zeitung durch eine Reihe von Illustrationen zu ersetzen, Sie wären also von der Buchstabenschrift zur Bilderschrift zurückgeworfen. Was in diesem Artikel von Personen und konkreten Gegenständen genannt wird, das werden Sie leicht und vielleicht selbst mit Vorteil durch Bilder ersetzen, aber die Schwierigkeiten erwarten Sie bei der Darstellung aller abstrakten Worte und aller Redeteile, die Denkbeziehungen anzeigen wie der Partikeln, Konjunktionen u. dgl. Bei den abstrakten Worten werden Sie sich durch allerlei Kunstgriffe helfen können. Sie werden z. B. bemüht sein, den Text des Artikels in anderen Wortlaut umzusetzen, der vielleicht ungewohnter klingt, aber mehr konkrete und der Darstellung fähige Bestandteile enthält. Dann werden Sie sich erinnern, daß die meisten abstrakten Worte abgeblaßte konkrete sind, und werden darum, so oft Sie können, auf die ursprüngliche konkrete Bedeutung dieser Worte zurückgreifen. Sie werden also froh sein, daß Sie ein „Besitzen“ eines Objekts als ein wirkliches körperliches Daraufsitzen darstellen können. So macht es auch die Traumarbeit. Große Ansprüche an die Genauigkeit der Darstellung werden Sie unter solchen Umständen kaum machen können. Sie werden es also auch der Traumarbeit hingehen lassen, daß sie z. B. ein so schwer bildlich zu bewältigendes Element wie Ehebruch durch einen anderen Bruch, einen Beinbruch, ersetzt.[¹⁰](#freud-11-01-0951) Auf solche Weise werden Sie es dazu bringen, die Ungeschicklichkeiten der Bilderschrift, wenn sie die Buchstabenschrift ersetzen soll, einigermaßen auszugleichen.
 
 <!-- id: freud-11-01-0951 -->
-
-<a id="freud-11-01-0951"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
@@ -4696,7 +3852,7 @@ Es ist klar, daß diese Leistung keine leichte ist. Um sich einen Begriff von ih
 > <!-- gw-note-anchor: freud-11-01-0370 -->
 > <!-- gw-note-head: freud-11-01-0951 -->
 > <!-- gw-type: note -->
-> <a id="freud-11-01-0952"></a>„DIE STRAFE GOTTES. (Armbruch für Ehebruch.) Frau Anna M., die Gattin eines Landstürmers, verklagte Frau Klementine K. wegen Ehebruches. In der Klage heißt es, daß die K. mit Karl M. ein strafbares Verhältnis gepflogen habe, während ihr eigener Mann im Felde steht, von wo er ihr sogar siebzig Kronen monatlich schickt. Die K. habe von dem Gatten der Klägerin schon ziemlich viel Geld erhalten, während sie mit ihrem Kinde in Hunger und Elend leben müsse. Kameraden ihres Mannes hatten ihr hinterbracht, daß die K. mit M. Weinstuben besucht und dort bis in die späte Nacht hinein gezecht habe. Einmal habe die Angeklagte den Mann der Klägerin vor mehreren Infanteristen sogar gefragt, ob er sich denn nicht von seiner „Alten“ schon bald scheiden lasse, um zu ihr zu ziehen. Auch die Hausbesorgerin der K. habe den Mann der Klägerin wiederholt im tiefsten Negligee in der Wohnung der K. gesehen.
+> „DIE STRAFE GOTTES. (Armbruch für Ehebruch.) Frau Anna M., die Gattin eines Landstürmers, verklagte Frau Klementine K. wegen Ehebruches. In der Klage heißt es, daß die K. mit Karl M. ein strafbares Verhältnis gepflogen habe, während ihr eigener Mann im Felde steht, von wo er ihr sogar siebzig Kronen monatlich schickt. Die K. habe von dem Gatten der Klägerin schon ziemlich viel Geld erhalten, während sie mit ihrem Kinde in Hunger und Elend leben müsse. Kameraden ihres Mannes hatten ihr hinterbracht, daß die K. mit M. Weinstuben besucht und dort bis in die späte Nacht hinein gezecht habe. Einmal habe die Angeklagte den Mann der Klägerin vor mehreren Infanteristen sogar gefragt, ob er sich denn nicht von seiner „Alten“ schon bald scheiden lasse, um zu ihr zu ziehen. Auch die Hausbesorgerin der K. habe den Mann der Klägerin wiederholt im tiefsten Negligee in der Wohnung der K. gesehen.
 >
 > <!-- id: freud-11-01-0953 -->
 > <!-- gw-pages: 179 -->
@@ -4705,7 +3861,7 @@ Es ist klar, daß diese Leistung keine leichte ist. Um sich einen Begriff von ih
 > <!-- gw-note-anchor: freud-11-01-0370 -->
 > <!-- gw-note-head: freud-11-01-0951 -->
 > <!-- gw-type: note -->
-> <a id="freud-11-01-0953"></a>Die K. leugnete gestern vor einem Richter der Leopoldstadt, den M. zu kennen, von intimen Beziehungen könne schon gar keine Rede sein.
+> Die K. leugnete gestern vor einem Richter der Leopoldstadt, den M. zu kennen, von intimen Beziehungen könne schon gar keine Rede sein.
 >
 > <!-- id: freud-11-01-0954 -->
 > <!-- gw-pages: 179 -->
@@ -4714,7 +3870,7 @@ Es ist klar, daß diese Leistung keine leichte ist. Um sich einen Begriff von ih
 > <!-- gw-note-anchor: freud-11-01-0370 -->
 > <!-- gw-note-head: freud-11-01-0951 -->
 > <!-- gw-type: note -->
-> <a id="freud-11-01-0954"></a>Die Zeugin Albertine M. gab jedoch an, daß die K. den Gatten der Klägerin geküßt habe und dabei von ihr überrascht wurde.
+> Die Zeugin Albertine M. gab jedoch an, daß die K. den Gatten der Klägerin geküßt habe und dabei von ihr überrascht wurde.
 >
 > <!-- id: freud-11-01-0955 -->
 > <!-- gw-pages: 179 -->
@@ -4723,7 +3879,7 @@ Es ist klar, daß diese Leistung keine leichte ist. Um sich einen Begriff von ih
 > <!-- gw-note-anchor: freud-11-01-0370 -->
 > <!-- gw-note-head: freud-11-01-0951 -->
 > <!-- gw-type: note -->
-> <a id="freud-11-01-0955"></a>Der schon in einer früheren Verhandlung als Zeuge vernommene M. hatte damals die intimen Beziehungen zur Angeklagten in Abrede gestellt. Gestern lag dem Richter ein Brief vor, worin der Zeuge seine in der ersten Verhandlung gemachten Aussagen widerrief und zugibt, bis vorigen Juni mit der K. ein Liebesverhältnis unterhalten zu haben. Er habe in der früheren Verhandlung seine Beziehungen zur Beschuldigten bloß deswegen in Abrede gestellt, weil diese vor der Verhandlung bei ihm erschienen sei und ihn kniefällig gebeten habe, er möge sie doch retten und nichts aussagen. „Heute“ — schrieb der Zeuge — „fühle ich mich dazu gedrängt, dem Gerichte ein volles Geständnis abzulegen, da ich meinen linken Arm gebrochen habe und mir dies als eine Strafe Gottes für mein Vergehen erscheint.“
+> Der schon in einer früheren Verhandlung als Zeuge vernommene M. hatte damals die intimen Beziehungen zur Angeklagten in Abrede gestellt. Gestern lag dem Richter ein Brief vor, worin der Zeuge seine in der ersten Verhandlung gemachten Aussagen widerrief und zugibt, bis vorigen Juni mit der K. ein Liebesverhältnis unterhalten zu haben. Er habe in der früheren Verhandlung seine Beziehungen zur Beschuldigten bloß deswegen in Abrede gestellt, weil diese vor der Verhandlung bei ihm erschienen sei und ihn kniefällig gebeten habe, er möge sie doch retten und nichts aussagen. „Heute“ — schrieb der Zeuge — „fühle ich mich dazu gedrängt, dem Gerichte ein volles Geständnis abzulegen, da ich meinen linken Arm gebrochen habe und mir dies als eine Strafe Gottes für mein Vergehen erscheint.“
 >
 > <!-- id: freud-11-01-0956 -->
 > <!-- gw-pages: 179 -->
@@ -4732,11 +3888,9 @@ Es ist klar, daß diese Leistung keine leichte ist. Um sich einen Begriff von ih
 > <!-- gw-note-anchor: freud-11-01-0370 -->
 > <!-- gw-note-head: freud-11-01-0951 -->
 > <!-- gw-type: note -->
-> <a id="freud-11-01-0956"></a>Der Richter stellte fest, daß die strafbare Handlung bereits verjährt ist, worauf die Klägerin ihre Klage zurückzog und der Freispruch der Angeklagten erfolgte.
+> Der Richter stellte fest, daß die strafbare Handlung bereits verjährt ist, worauf die Klägerin ihre Klage zurückzog und der Freispruch der Angeklagten erfolgte.
 
 <!-- id: freud-11-01-0372 -->
-
-<a id="freud-11-01-0372"></a>
 
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
@@ -4747,8 +3901,6 @@ Bei der Darstellung der Redeteile, welche Denkrelationen anzeigen, des „weil, 
 
 <!-- id: freud-11-01-0373 -->
 
-<a id="freud-11-01-0373"></a>
-
 <!-- gw-pages: 180,181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 429 -->
@@ -4757,8 +3909,6 @@ Bei der Darstellung der Redeteile, welche Denkrelationen anzeigen, des „weil, 
 Bei fortgesetzten Vergleichungen der Traumgedanken mit den sie ersetzenden manifesten Träumen erfahren wir allerlei, worauf wir nicht vorbereitet sein konnten, z. B. daß auch der Unsinn und die Absurdität der Träume ihre Bedeutung haben. Ja, in diesem Punkte spitzt sich der Gegensatz der medizinischen und der psychoanalytischen Auffassung des Traumes zu einer sonst nicht erreichten Schärfe zu. Nach ersterer ist der Traum unsinnig, weil die träumende Seelentätigkeit jede Kritik eingebüßt hat; nach unserer dagegen wird der Traum dann unsinnig, wenn eine in den Traumgedanken enthaltene Kritik, das Urteil „es ist unsinnig“, zur Darstellung gebracht werden soll. Der Ihnen bekannte Traum vom Theaterbesuch (drei Karten für 1 fl. 50 kr.) ist ein gutes Beispiel dafür. Das so ausgedrückte Urteil lautet: Es war ein Unsinn, so früh zu heiraten.
 
 <!-- id: freud-11-01-0374 -->
-
-<a id="freud-11-01-0374"></a>
 
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
@@ -4769,8 +3919,6 @@ Ebenso erfahren wir bei der Deutungsarbeit, was den so häufig vom Träumer mitg
 
 <!-- id: freud-11-01-0375 -->
 
-<a id="freud-11-01-0375"></a>
-
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 431 -->
@@ -4779,8 +3927,6 @@ Ebenso erfahren wir bei der Deutungsarbeit, was den so häufig vom Träumer mitg
 Zu den überraschendsten Funden gehört die Art, wie die Traumarbeit Gegensätzlichkeiten des latenten Traumes behandelt. Wir wissen schon, daß Übereinstimmungen im latenten Material durch Verdichtungen im manifesten Traum ersetzt werden. Nun, Gegensätze werden ebenso behandelt wie Übereinstimmungen, mit besonderer Vorliebe durch das nämliche manifeste Element ausgedrückt. Ein Element im manifesten Traum, welches eines Gegensatzes fähig ist, kann also ebensowohl sich selbst bedeuten wie seinen Gegensatz oder beides zugleich; erst der Sinn kann darüber entscheiden, welche Übersetzung zu wählen ist. Damit hängt es dann zusammen, daß eine Darstellung des „Nein“ im Traume nicht zu finden ist, wenigstens keine unzweideutige.
 
 <!-- id: freud-11-01-0376 -->
-
-<a id="freud-11-01-0376"></a>
 
 <!-- gw-pages: 181,182 -->
 <!-- gw-status: collated -->
@@ -4791,8 +3937,6 @@ Eine willkommene Analogie für dies befremdende Benehmen der Traumarbeit hat uns
 
 <!-- id: freud-11-01-0377 -->
 
-<a id="freud-11-01-0377"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 433 -->
@@ -4801,8 +3945,6 @@ Eine willkommene Analogie für dies befremdende Benehmen der Traumarbeit hat uns
 Im Lateinischen sind solche immer noch ambivalente Worte: altus (hoch—tief) und sacer (heilig—verrucht).
 
 <!-- id: freud-11-01-0378 -->
-
-<a id="freud-11-01-0378"></a>
 
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
@@ -4813,8 +3955,6 @@ Als Beispiele für Modifikationen derselben Wurzel erwähne ich: clamare — sch
 
 <!-- id: freud-11-01-0379 -->
 
-<a id="freud-11-01-0379"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 435 -->
@@ -4823,8 +3963,6 @@ Als Beispiele für Modifikationen derselben Wurzel erwähne ich: clamare — sch
 Bezieht man verwandte Sprachen aufeinander, so ergeben sich reichliche Beispiele. Englisch lock — schließen; deutsch: Loch, Lücke. Englisch: cleave — spalten; deutsch: kleben.
 
 <!-- id: freud-11-01-0380 -->
-
-<a id="freud-11-01-0380"></a>
 
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
@@ -4835,8 +3973,6 @@ Das englische without eigentlich mit—ohne wird heute für ohne verwendet; daß
 
 <!-- id: freud-11-01-0381 -->
 
-<a id="freud-11-01-0381"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 437 -->
@@ -4845,8 +3981,6 @@ Das englische without eigentlich mit—ohne wird heute für ohne verwendet; daß
 Noch eine andere Eigentümlichkeit der Traumarbeit findet in der Sprachentwicklung ihr Gegenstück. In der altägyptischen kam es wie in anderen späteren Sprachen vor, daß die Lautfolge der Worte für denselben Sinn umgekehrt wurde. Solche Beispiele zwischen dem Englischen und dem Deutschen sind: Topf — pot; boat — tub; hurry (eilen) — Ruhe; Balken — Kloben, club; wait (warten) — täuwen.
 
 <!-- id: freud-11-01-0382 -->
-
-<a id="freud-11-01-0382"></a>
 
 <!-- gw-pages: 183 -->
 <!-- gw-status: collated -->
@@ -4857,8 +3991,6 @@ Zwischen dem Lateinischen und dem Deutschen: capere — packen; ren — Niere.
 
 <!-- id: freud-11-01-0383 -->
 
-<a id="freud-11-01-0383"></a>
-
 <!-- gw-pages: 183 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 439 -->
@@ -4867,8 +3999,6 @@ Zwischen dem Lateinischen und dem Deutschen: capere — packen; ren — Niere.
 Solche Umkehrungen, wie sie hier am einzelnen Wort genommen werden, kommen durch die Traumarbeit in verschiedener Weise zustande. Die Umkehrung des Sinnes, Ersetzung durch das Gegenteil, kennen wir bereits. Außerdem finden sich in Träumen Umkehrungen der Situation, der Beziehung zwischen zwei Personen, also wie in der „verkehrten Welt“. Im Traum schießt häufig genug der Hase auf den Jäger. Ferner Umkehrung in der Reihenfolge der Begebenheiten, so daß die kausal vorangehende der ihr nachfolgenden im Traume nachgesetzt wird. Das ist dann wie in der Aufführung eines Stückes in einer schlechten Schmiere, wo zuerst der Held hinfällt und erst nachher aus der Kulisse der Schuß abgefeuert wird, der ihn tötet. Oder es gibt Träume, in denen die ganze Ordnung der Elemente verkehrt ist, so daß man in der Deutung ihr letztes zuerst und ihr erstes zuletzt nehmen muß, um einen Sinn herauszubekommen. Sie erinnern sich auch aus unseren Studien über die Traumsymbolik, daß ins Wasser gehen oder fallen dasselbe bedeutet wie aus dem Wasser kommen, nämlich gebären oder geboren werden, und daß eine Treppe, Leiter, hinaufsteigen dasselbe ist wie sie heruntergehen. Es ist unverkennbar, welchen Vorteil die Traumentstellung aus solcher Darstellungsfreiheit ziehen kann.
 
 <!-- id: freud-11-01-0384 -->
-
-<a id="freud-11-01-0384"></a>
 
 <!-- gw-pages: 183 -->
 <!-- gw-status: collated -->
@@ -4879,8 +4009,6 @@ Diese Züge der Traumarbeit darf man als archaische bezeichnen. Sie haften ebens
 
 <!-- id: freud-11-01-0385 -->
 
-<a id="freud-11-01-0385"></a>
-
 <!-- gw-pages: 183,184 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 441 -->
@@ -4889,8 +4017,6 @@ Diese Züge der Traumarbeit darf man als archaische bezeichnen. Sie haften ebens
 Nun noch einige andere Gesichtspunkte. Bei der Traumarbeit handelt es sich offenbar darum, die in Worte gefaßten latenten Gedanken in sinnliche Bilder, meist visueller Natur, umzusetzen. Nun sind unsere Gedanken aus solchen Sinnesbildern hervorgegangen; ihr erstes Material und ihre Vorstufen waren Sinneseindrücke, richtiger gesagt, die Erinnerungsbilder von solchen. An diese wurden erst später Worte geknüpft und diese dann zu Gedanken verbunden. Die Traumarbeit läßt also die Gedanken eine regressive Behandlung erfahren, macht deren Entwicklung rückgängig, und bei dieser Regression muß all das wegfallen, was bei der Fortentwicklung der Erinnerungsbilder zu Gedanken als neuer Erwerb dazugekommen ist.
 
 <!-- id: freud-11-01-0386 -->
-
-<a id="freud-11-01-0386"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
@@ -4901,8 +4027,6 @@ Dies wäre also die Traumarbeit. Gegen die Vorgänge, die wir bei ihr kennengele
 
 <!-- id: freud-11-01-0387 -->
 
-<a id="freud-11-01-0387"></a>
-
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 443 -->
@@ -4911,8 +4035,6 @@ Dies wäre also die Traumarbeit. Gegen die Vorgänge, die wir bei ihr kennengele
 Es ist natürlich, daß der manifeste Traum für uns an Bedeutung verliert. Es muß uns gleichgültig erscheinen, ob er gut komponiert oder in eine Reihe von Einzelbildern ohne Zusammenhang aufgelöst ist. Selbst wenn er eine anscheinend sinnvolle Außenseite hat, wissen wir doch, daß diese durch Traumentstellung entstanden sein und zum inneren Gehalt des Traumes so wenig organische Beziehung haben kann wie die Fassade einer italienischen Kirche zu deren Struktur und Grundriß. Andere Male hat auch diese Fassade des Traumes ihre Bedeutung, indem sie einen wichtigen Bestandteil der latenten Traumgedanken wenig oder gar nicht entstellt wiederbringt. Aber wir können das nicht wissen, ehe wir den Traum der Deutung unterzogen und dadurch ein Urteil gewonnen haben, welches Maß von Entstellung Platz gegriffen hat. Ein ähnlicher Zweifel gilt für den Fall, daß zwei Elemente im Traum in nahe Beziehung zueinander gebracht scheinen. Es kann darin ein wertvoller Wink enthalten sein, daß man auch das diesen Elementen im latenten Traum Entsprechende zusammenfügen darf, aber andere Male kann man sich überzeugen, daß, was in Gedanken zusammengehört, im Traum auseinandergerissen worden ist.
 
 <!-- id: freud-11-01-0388 -->
-
-<a id="freud-11-01-0388"></a>
 
 <!-- gw-pages: 184,185 -->
 <!-- gw-status: collated -->
@@ -4923,8 +4045,6 @@ Im allgemeinen muß man sich dessen enthalten, einen Teil des manifesten Traumes
 
 <!-- id: freud-11-01-0389 -->
 
-<a id="freud-11-01-0389"></a>
-
 <!-- gw-pages: 185,186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 445 -->
@@ -4933,8 +4053,6 @@ Im allgemeinen muß man sich dessen enthalten, einen Teil des manifesten Traumes
 Anderseits darf man auch die Traumarbeit nicht überschätzen, ihr nicht zuviel zutrauen. Mit den aufgezählten Leistungen ist ihre Tätigkeit erschöpft; mehr als verdichten, verschieben, plastisch darstellen und das Ganze dann einer sekundären Bearbeitung unterziehen, kann sie nicht. Was sich im Traum von Urteilsäußerungen, von Kritik, Verwunderung, Folgerung findet, das sind nicht Leistungen der Traumarbeit, nur sehr selten Äußerungen des Nachdenkens über den Traum, sondern zumeist Stücke der latenten Traumgedanken, die mehr oder weniger modifiziert und dem Zusammenhange angepaßt in den manifesten Traum übergetreten sind. Auch Reden komponieren kann die Traumarbeit nicht. Bis auf wenige angebbare Ausnahmen sind die Traumreden Nachbildungen und Zusammensetzungen von Reden, die man am Traumtag gehört oder selbst gehalten hat, und die als Material oder als Traumanreger in die latenten Gedanken eingetragen worden sind. Ebensowenig kann die Traumarbeit Rechnungen anstellen; was sich davon im manifesten Traum findet, sind zumeist Zusammenstellungen von Zahlen, Scheinrechnungen, als Rechnungen ganz unsinnig und wiederum nur Kopien von Rechnungen in den latenten Traumgedanken. Bei diesen Verhältnissen ist es auch nicht zu verwundern, daß das Interesse, welches sich der Traumarbeit zugewendet hat, bald von ihr weg zu den latenten Traumgedanken strebt, die sich mehr oder weniger entstellt durch den manifesten Traum verraten. Es ist aber nicht zu rechtfertigen, wenn dieser Wandel so weit geht, daß man in der theoretischen Betrachtung die latenten Traumgedanken an Stelle des Traumes überhaupt setzt und von letzterem etwas aussagt, was nur für die ersteren gelten kann. Es ist sonderbar, daß die Ergebnisse der Psychoanalyse für eine solche Verwechslung mißbraucht werden konnten. „Traum“ kann man nichts anderes nennen als das Ergebnis der Traumarbeit, d. h. also die Form, in welche die latenten Gedanken durch die Traumarbeit überführt worden sind.
 
 <!-- id: freud-11-01-0390 -->
-
-<a id="freud-11-01-0390"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
@@ -4945,8 +4063,6 @@ Die Traumarbeit ist ein Vorgang ganz singulärer Art, dessengleichen bisher im S
 
 <!-- id: freud-11-01-0391 -->
 
-<a id="freud-11-01-0391"></a>
-
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 447 -->
@@ -4955,8 +4071,6 @@ Die Traumarbeit ist ein Vorgang ganz singulärer Art, dessengleichen bisher im S
 Ich weiß auch, daß wir den ganzen Neuerwerb, der aus diesen Arbeiten für die Psychologie resultiert, noch nicht übersehen können. Wir wollen nur darauf hinweisen, welche neuen Beweise sich für die Existenz unbewußter seelischer Akte — das sind ja die latenten Traumgedanken — ergeben haben, und wie uns die Traumdeutung einen ungeahnt breiten Zugang zur Kenntnis des unbewußten Seelenlebens verspricht.
 
 <!-- id: freud-11-01-0957 -->
-
-<a id="freud-11-01-0957"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
@@ -4967,8 +4081,6 @@ Nun wird es aber wohl an der Zeit sein, daß ich Ihnen an verschiedenen kleinen 
 
 <!-- id: freud-11-01-1039 -->
 
-<a id="freud-11-01-1039"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 449 -->
@@ -4977,8 +4089,6 @@ Nun wird es aber wohl an der Zeit sein, daß ich Ihnen an verschiedenen kleinen 
 ## XII. VORLESUNG
 
 <!-- id: freud-11-01-0958 -->
-
-<a id="freud-11-01-0958"></a>
 
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
@@ -4989,8 +4099,6 @@ Nun wird es aber wohl an der Zeit sein, daß ich Ihnen an verschiedenen kleinen 
 
 <!-- id: freud-11-01-0393 -->
 
-<a id="freud-11-01-0393"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 451 -->
@@ -4999,8 +4107,6 @@ Nun wird es aber wohl an der Zeit sein, daß ich Ihnen an verschiedenen kleinen 
 Meine Damen und Herren! Seien Sie nun nicht enttäuscht, wenn ich Ihnen wiederum Bruchstücke von Traumdeutungen vorlege, anstatt Sie zur Teilnahme an der Deutung eines schönen großen Traumes einzuladen. Sie werden sagen, nach so vielen Vorbereitungen hätten Sie ein Recht darauf, und werden Ihrer Überzeugung Ausdruck geben, daß es nach gelungener Deutung von soviel tausend Träumen längst hätte möglich werden müssen, eine Sammlung von ausgezeichneten Traumbeispielen zusammenzutragen, an welcher sich alle unsere Behauptungen über Traumarbeit und Traumgedanken demonstrieren ließen. Ja, aber der Schwierigkeiten, welche der Erfüllung Ihres Wunsches im Wege stehen, sind zu viele.
 
 <!-- id: freud-11-01-0394 -->
-
-<a id="freud-11-01-0394"></a>
 
 <!-- gw-pages: 187,188 -->
 <!-- gw-status: collated -->
@@ -5011,8 +4117,6 @@ Vor allem muß ich Ihnen gestehen, daß es niemand gibt, der die Traumdeutung al
 
 <!-- id: freud-11-01-0395 -->
 
-<a id="freud-11-01-0395"></a>
-
 <!-- gw-pages: 188,189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 453 -->
@@ -5021,8 +4125,6 @@ Vor allem muß ich Ihnen gestehen, daß es niemand gibt, der die Traumdeutung al
 Nun würden Sie gerne auf dieses Material verzichten und wollten lieber Träume von gesunden Menschen oder eigene Träume erläutert hören. Das geht aber wegen des Inhalts dieser Träume nicht an. Man kann weder sich selbst noch einen anderen, dessen Vertrauen man in Anspruch genommen hat, so rücksichtslos bloßstellen, wie es die eingehende Deutung seiner Träume mit sich brächte, die, wie Sie bereits wissen, das Intimste seiner Persönlichkeit betreffen. Außer dieser Schwierigkeit der Materialbeschaffung kommt für die Mitteilung eine andere in Betracht. Sie wissen, der Traum erscheint dem Träumer selbst fremdartig, geschweige denn einem anderen, dem die Person des Träumers unbekannt ist. Unsere Literatur ist nicht arm an guten und ausführlichen Traumanalysen; ich selbst habe einige im Rahmen von Krankengeschichten veröffentlicht; vielleicht das schönste Beispiel einer Traumdeutung ist das von O. Rank mitgeteilte, zwei aufeinander bezügliche Träume eines jungen Mädchens, die im Druck etwa zwei Seiten einnehmen; die Analyse dazu umfaßt aber 76 Seiten. Ich brauchte etwa ein ganzes Semester, um Sie durch eine solche Arbeit hindurch zu geleiten. Wenn man irgend einen längeren und stärker entstellten Traum vornimmt, so muß man soviel Aufklärungen dazugeben, soviel Material von Einfällen und Erinnerungen heranziehen, auf so viele Seitenwege eingehen, daß ein Vortrag darüber ganz unübersichtlich und unbefriedigend ausfallen würde. Ich muß Sie also bitten, sich mit dem zu begnügen, was leichter zu haben ist, mit der Mitteilung von kleinen Stücken aus Träumen von neurotischen Personen, an denen man dies oder jenes isoliert erkennen kann. Am leichtesten lassen sich die Traumsymbole demonstrieren, dann noch gewisse Eigentümlichkeiten der regressiven Traumdarstellung. Ich werde Ihnen von jedem der nun folgenden Träume angeben, weshalb ich ihn für mitteilenswert erachtet habe.
 
 <!-- id: freud-11-01-0396 -->
-
-<a id="freud-11-01-0396"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -5033,8 +4135,6 @@ Nun würden Sie gerne auf dieses Material verzichten und wollten lieber Träume 
 
 <!-- id: freud-11-01-0397 -->
 
-<a id="freud-11-01-0397"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 455 -->
@@ -5043,8 +4143,6 @@ Nun würden Sie gerne auf dieses Material verzichten und wollten lieber Träume 
 Zum ersten Bild bemerkt der Träumer (Jude), sein Onkel sei ein frommer Mann, der etwas derart Sündhaftes nie getan hat und nie tun würde. Zur Frau im zweiten Bild fällt ihm nichts anderes ein als seine Mutter. Diese beiden Bilder oder Gedanken sind offenbar in Beziehung zueinander zu setzen. Aber wie? Da er die Realität für das Tun des Onkels ausdrücklich abgestritten hat, so liegt es nahe, ein „Wenn“ einzufügen. „Wenn mein Onkel, der heilige Mann, am Samstag eine Zigarette rauchen würde, dann dürfte ich mich auch von der Mutter liebkosen lassen.“ Das heißt offenbar, das Kosen mit der Mutter sei auch etwas Unerlaubtes wie das Rauchen am Samstag für den frommen Juden. Sie erinnern sich, daß ich Ihnen sagte, bei der Traumarbeit fielen alle Relationen zwischen den Traumgedanken weg; diese werden in ihr Rohmaterial aufgelöst, und es ist Aufgabe der Deutung, die weggelassenen Beziehungen wieder einzusetzen.
 
 <!-- id: freud-11-01-0398 -->
-
-<a id="freud-11-01-0398"></a>
 
 <!-- gw-pages: 189,190 -->
 <!-- gw-status: collated -->
@@ -5055,8 +4153,6 @@ Zum ersten Bild bemerkt der Träumer (Jude), sein Onkel sei ein frommer Mann, de
 
 <!-- id: freud-11-01-0399 -->
 
-<a id="freud-11-01-0399"></a>
-
 <!-- gw-pages: 190 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 457 -->
@@ -5065,8 +4161,6 @@ Zum ersten Bild bemerkt der Träumer (Jude), sein Onkel sei ein frommer Mann, de
 13&#46; Juli 1910: Gegen Morgen träume ich: Ich fahre mit dem Rad in Tübingen die Straße herunter, als ein brauner Dachshund hinter mir dreinrast und mich an einer Ferse faßt. Ein Stück weiter steige ich ab, setze mich auf eine Staffel und fange an, auf das Vieh loszutrommeln, das sich fest verbissen hat. (Unangenehme Gefühle habe ich von dem Beißen und der ganzen Szene nicht.) Gegenüber sitzen ein paar ältere Damen, die mir grinsend zusehen. Dann wache ich auf und, wie schon öfter, ist mir in diesem Moment des Übergangs zum Wachen der ganze Traum klar.
 
 <!-- id: freud-11-01-0400 -->
-
-<a id="freud-11-01-0400"></a>
 
 <!-- gw-pages: 190 -->
 <!-- gw-status: collated -->
@@ -5077,8 +4171,6 @@ Mit Symbolen ist hier wenig auszurichten. Der Träumer berichtet uns aber: „Ic
 
 <!-- id: freud-11-01-0401 -->
 
-<a id="freud-11-01-0401"></a>
-
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 459 -->
@@ -5087,8 +4179,6 @@ Mit Symbolen ist hier wenig auszurichten. Der Träumer berichtet uns aber: „Ic
 3&#41; Wenn jemand einen seiner teueren Angehörigen verloren hat, so produziert er durch längere Zeit nachher Träume von besonderer Art, in denen das Wissen um den Tod mit dem Bedürfnis, den Toten wiederzubeleben, die merkwürdigsten Kompromisse abschließt. Bald ist der Verstorbene tot und lebt dabei doch weiter, weil er nicht weiß, daß er tot ist, und wenn er es wüßte, stürbe er erst ganz; bald ist er halb tot und halb lebendig, und jeder dieser Zustände hat seine besonderen Anzeichen. Man darf diese Träume nicht einfach unsinnige nennen, denn das Wiederbelebtwerden ist für den Traum nicht unannehmbarer als z. B. für das Märchen, in dem es als ein sehr gewöhnliches Schicksal vorkommt. Soweit ich solche Träume analysieren konnte, ergab es sich, daß sie einer vernünftigen Lösung fähig sind, aber daß der pietätvolle Wunsch, den Toten ins Leben zurückzurufen, mit den seltsamsten Mitteln zu arbeiten versteht. Ich lege Ihnen hier einen solchen Traum vor, der sonderbar und unsinnig genug klingt, und dessen Analyse Ihnen vieles von dem vorführen wird, worauf Sie durch unsere theoretischen Ausführungen vorbereitet sind. Der Traum eines Mannes, der seinen Vater vor mehreren Jahren verloren hatte:
 
 <!-- id: freud-11-01-0402 -->
-
-<a id="freud-11-01-0402"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
@@ -5099,8 +4189,6 @@ Der Vater ist gestorben, aber exhumiert worden und sieht schlecht aus. Er lebt s
 
 <!-- id: freud-11-01-0403 -->
 
-<a id="freud-11-01-0403"></a>
-
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 461 -->
@@ -5109,8 +4197,6 @@ Der Vater ist gestorben, aber exhumiert worden und sieht schlecht aus. Er lebt s
 Der Vater ist gestorben, das wissen wir. Daß er exhumiert worden, entspricht nicht der Wirklichkeit, die ja auch für alles weitere nicht in Betracht kommt. Aber der Träumer erzählt: Nachdem er vom Begräbnis des Vaters zurückgekommen war, begann ihn ein Zahn zu schmerzen. Er wollte diesen Zahn nach der Vorschrift der jüdischen Lehre behandeln: Wenn dich dein Zahn ärgert, so reiße ihn aus, und begab sich zum Zahnarzt. Der aber sagte: Einen Zahn reißt man nicht, man muß Geduld mit ihm haben. Ich werde etwas einlegen, um ihn zu töten; nach drei Tagen kommen Sie wieder, dann werde ich’s herausnehmen.
 
 <!-- id: freud-11-01-0404 -->
-
-<a id="freud-11-01-0404"></a>
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
@@ -5121,8 +4207,6 @@ Dies „Herausnehmen“, sagt der Träumer plötzlich, das ist das Exhumieren.
 
 <!-- id: freud-11-01-0405 -->
 
-<a id="freud-11-01-0405"></a>
-
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 463 -->
@@ -5131,8 +4215,6 @@ Dies „Herausnehmen“, sagt der Träumer plötzlich, das ist das Exhumieren.
 Sollte der Träumer Recht haben? Es stimmt zwar nicht ganz, nur so ungefähr, denn der Zahn wird ja nicht herausgenommen, sondern etwas, das Abgestorbene, aus ihm. Aber dergleichen Ungenauigkeiten darf man der Traumarbeit nach anderen Erfahrungen wohl zutrauen. Dann hätte der Träumer den verstorbenen Vater mit dem getöteten und doch erhaltenen Zahn verdichtet, zu einer Einheit verschmolzen. Kein Wunder dann, daß im manifesten Traum etwas Sinnloses zustande kommt, denn es kann doch nicht alles auf den Vater passen, was vom Zahn gesagt wird. Wo wäre überhaupt das Tertium comparationis zwischen Zahn und Vater, welches diese Verdichtung ermöglicht?
 
 <!-- id: freud-11-01-0406 -->
-
-<a id="freud-11-01-0406"></a>
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
@@ -5143,8 +4225,6 @@ Es muß aber doch wohl so sein, denn der Träumer fährt fort, es sei ihm bekann
 
 <!-- id: freud-11-01-0407 -->
 
-<a id="freud-11-01-0407"></a>
-
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 465 -->
@@ -5153,8 +4233,6 @@ Es muß aber doch wohl so sein, denn der Träumer fährt fort, es sei ihm bekann
 Wir wissen, daß diese populäre Deutung unrichtig oder wenigstens nur in einem skurrilen Sinne richtig ist. Umsomehr wird es uns überraschen, das so angeschlagene Thema doch hinter den anderen Stücken des Trauminhalts aufzufinden.
 
 <!-- id: freud-11-01-0408 -->
-
-<a id="freud-11-01-0408"></a>
 
 <!-- gw-pages: 192,193 -->
 <!-- gw-status: collated -->
@@ -5165,8 +4243,6 @@ Ohne weitere Aufforderung beginnt nun der Träumer von der Krankheit und dem Tod
 
 <!-- id: freud-11-01-0409 -->
 
-<a id="freud-11-01-0409"></a>
-
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 467 -->
@@ -5175,8 +4251,6 @@ Ohne weitere Aufforderung beginnt nun der Träumer von der Krankheit und dem Tod
 Ich zweifle nicht, daß dies wirklich seine Einstellung gegen den Vater während dessen langwieriger Krankheit war, und daß die prahlerischen Versicherungen seiner frommen Pietät dazu bestimmt sind, von diesen Erinnerungen abzulenken. Unter solchen Bedingungen pflegt der Todeswunsch gegen den Erzeuger rege zu werden und sich mit der Maske einer mitleidigen Erwägung wie: es wäre nur eine Erlösung für ihn, zu decken. Bemerken Sie aber wohl, daß wir hier in den latenten Traumgedanken selbst eine Schranke überschritten haben. Der erste Anteil derselben war gewiß nur zeitweilig, d. h. während der Traumbildung, unbewußt, die feindseligen Regungen gegen den Vater dürften aber dauernd unbewußt gewesen sein, vielleicht aus Kinderzeiten stammen und sich während der Krankheit des Vaters gelegentlich schüchtern und verkleidet ins Bewußtsein geschlichen haben. Mit noch größerer Sicherheit können wir dies von anderen latenten Gedanken behaupten, die unverkennbare Beiträge an den Trauminhalt abgegeben haben. Von den feindseligen Regungen gegen den Vater ist ja nichts im Traum zu entdecken. Indem wir aber der Wurzel solcher Feindseligkeit gegen den Vater im Kinderleben nachforschen, erinnern wir uns, daß sich die Furcht vor dem Vater herstellt, weil dieser sich schon in frühesten Jahren der Sexualbetätigung des Knaben entgegensetzt, wie er es in der Regel im Alter nach der Pubertät aus sozialen Motiven wiederholen muß. Diese Beziehung zum Vater trifft auch für unseren Träumer zu; seiner Liebe zu ihm war genug Respekt und Angst beigemengt gewesen, die aus der Quelle der frühzeitigen Sexualeinschüchterung geflossen waren.
 
 <!-- id: freud-11-01-0410 -->
-
-<a id="freud-11-01-0410"></a>
 
 <!-- gw-pages: 194 -->
 <!-- gw-status: collated -->
@@ -5187,8 +4261,6 @@ Aus dem Onaniekomplex erklären sich nun die weiteren Sätze des manifesten Trau
 
 <!-- id: freud-11-01-0411 -->
 
-<a id="freud-11-01-0411"></a>
-
 <!-- gw-pages: 194 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 469 -->
@@ -5197,8 +4269,6 @@ Aus dem Onaniekomplex erklären sich nun die weiteren Sätze des manifesten Trau
 Sie sehen nun, wie dieser unverständliche Traum zustande gekommen ist. Durch die Herstellung einer sonderbaren und irreführenden Verdichtung, durch die Übergehung aller Gedanken aus der Mitte des latenten Gedankenganges, und durch die Schaffung von mehrdeutigen Ersatzbildungen für die tiefsten und zeitlich entlegensten dieser Gedanken.
 
 <!-- id: freud-11-01-0412 -->
-
-<a id="freud-11-01-0412"></a>
 
 <!-- gw-pages: 194 -->
 <!-- gw-status: collated -->
@@ -5209,8 +4279,6 @@ Sie sehen nun, wie dieser unverständliche Traum zustande gekommen ist. Durch di
 
 <!-- id: freud-11-01-0413 -->
 
-<a id="freud-11-01-0413"></a>
-
 <!-- gw-pages: 194 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 471 -->
@@ -5219,8 +4287,6 @@ Sie sehen nun, wie dieser unverständliche Traum zustande gekommen ist. Durch di
 a) Sie geht durch die Halle ihres Hauses und stößt sich den Kopf blutig an dem tief herabhängenden Luster.
 
 <!-- id: freud-11-01-0414 -->
-
-<a id="freud-11-01-0414"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
@@ -5231,8 +4297,6 @@ Keine Reminiszenz, nichts, was wirklich vorgefallen ist. Ihre Auskunft dazu leit
 
 <!-- id: freud-11-01-0415 -->
 
-<a id="freud-11-01-0415"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 473 -->
@@ -5241,8 +4305,6 @@ Keine Reminiszenz, nichts, was wirklich vorgefallen ist. Ihre Auskunft dazu leit
 b) Sie sieht im Weingarten eine tiefe Grube, von der sie weiß, daß sie durch Ausreißen eines Baumes entstanden ist. Dazu ihre Bemerkung, der Baum fehle ihr dabei. Sie meint, sie habe im Traum den Baum nicht gesehen, aber derselbe Wortlaut dient dem Ausdruck eines anderen Gedankens, der nun die symbolische Deutung vollends sicherstellt. Der Traum bezieht sich auf ein anderes Stück der infantilen Sexualtheorien, auf den Glauben, daß die Mädchen ursprünglich dasselbe Genitale hatten wie die Knaben, und daß dessen spätere Gestaltung durch Kastration (Ausreißen eines Baumes) entstanden ist.
 
 <!-- id: freud-11-01-0416 -->
-
-<a id="freud-11-01-0416"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
@@ -5253,8 +4315,6 @@ c) Sie steht vor ihrer Schreibtischlade, in der sie sich so gut auskennt, daß s
 
 <!-- id: freud-11-01-0417 -->
 
-<a id="freud-11-01-0417"></a>
-
 <!-- gw-pages: 195,196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 475 -->
@@ -5263,8 +4323,6 @@ c) Sie steht vor ihrer Schreibtischlade, in der sie sich so gut auskennt, daß s
 5&#41; Wiederum ein Stückchen Symbolik. Aber diesmal muß ich die psychische Situation in einem kurzen Vorbericht voranstellen. Ein Herr, der mit einer Frau eine Liebesnacht verbracht hat, schildert seine Partnerin als eine jener mütterlichen Naturen, bei denen im Liebesverkehre mit dem Manne der Wunsch nach dem Kinde unwiderstehlich durchdringt. Die Verhältnisse jenes Zusammentreffens nötigen aber zu einer Vorsicht, durch welche der befruchtende Samenerguß vom weiblichen Schoß ferngehalten wird. Beim Erwachen aus dieser Nacht erzählt die Frau nachstehenden Traum:
 
 <!-- id: freud-11-01-0418 -->
-
-<a id="freud-11-01-0418"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
@@ -5275,8 +4333,6 @@ Ein Offizier mit einer roten Kappe läuft ihr auf der Straße nach. Sie flieht v
 
 <!-- id: freud-11-01-0419 -->
 
-<a id="freud-11-01-0419"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 477 -->
@@ -5285,8 +4341,6 @@ Ein Offizier mit einer roten Kappe läuft ihr auf der Straße nach. Sie flieht v
 Sie erkennen wohl in der Verfolgung durch den Offizier mit der roten Kappe und in dem atemlosen Steigen die Darstellung des Geschlechtsaktes. Daß die Träumerin sich vor dem Verfolger verschließt, mag Ihnen als Beispiel der im Traum so häufig angewendeten Umkehrungen gelten, denn in Wirklichkeit hatte sich ja der Mann der Beendigung des Liebesaktes entzogen. Ebenso ist ihre Trauer auf den Partner verschoben, er ist es ja, der im Traume weint, womit gleichzeitig der Samenerguß angedeutet ist.
 
 <!-- id: freud-11-01-0420 -->
-
-<a id="freud-11-01-0420"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
@@ -5297,8 +4351,6 @@ Sie werden gewiß einmal gehört haben, in der Psychoanalyse werde behauptet, da
 
 <!-- id: freud-11-01-0421 -->
 
-<a id="freud-11-01-0421"></a>
-
 <!-- gw-pages: 196,197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 479 -->
@@ -5307,8 +4359,6 @@ Sie werden gewiß einmal gehört haben, in der Psychoanalyse werde behauptet, da
 6&#41; Ich habe ein besonderes Motiv, die Beispiele für die Symbolverwendung im Traume zu häufen. Ich habe mich bei unserem ersten Zusammentreffen darüber beklagt, wie schwierig die Demonstration und damit das Erwecken von Überzeugungen in der Unterweisung der Psychoanalyse sei, und Sie haben mir seither gewiß beigestimmt. Nun hängen aber die einzelnen Behauptungen der Psychoanalyse doch so innig zusammen, daß die Überzeugung sich leicht von einem Punkt her auf einen größeren Teil des Ganzen fortsetzen kann. Man könnte von der Psychoanalyse sagen, wer ihr den kleinen Finger gibt, den hält sie schon bei der ganzen Hand. Schon wem die Aufklärung der Fehlleistungen eingeleuchtet hat, der kann sich logischerweise dem Glauben an alles andere nicht mehr entziehen. Eine zweite ebenso zugängliche Stelle ist in der Traumsymbolik gegeben. Ich werde Ihnen den bereits publizierten Traum einer Frau aus dem Volke vorlegen, deren Mann Wachmann ist und die gewiß niemals etwas von Traumsymbolik und Psychoanalyse gehört hat. Urteilen Sie dann selbst, ob dessen Auslegung mit Hilfe von Sexualsymbolen willkürlich und gezwungen genannt werden kann.
 
 <!-- id: freud-11-01-0422 -->
-
-<a id="freud-11-01-0422"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
@@ -5319,8 +4369,6 @@ Sie werden gewiß einmal gehört haben, in der Psychoanalyse werde behauptet, da
 
 <!-- id: freud-11-01-0423 -->
 
-<a id="freud-11-01-0423"></a>
-
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 481 -->
@@ -5329,8 +4377,6 @@ Sie werden gewiß einmal gehört haben, in der Psychoanalyse werde behauptet, da
 Die verwendeten Symbole erkennen Sie ohne Mühe. Das männliche Genitale ist durch eine Dreiheit von Personen dargestellt, das weibliche durch eine Landschaft mit Kapelle, Berg und Wald. Wiederum begegnen Sie den Stufen als Symbol des Sexualaktes. Was im Traume ein Berg genannt wird, heißt auch in der Anatomie so, nämlich Mons Veneris, Schamberg.
 
 <!-- id: freud-11-01-0424 -->
-
-<a id="freud-11-01-0424"></a>
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
@@ -5341,8 +4387,6 @@ Die verwendeten Symbole erkennen Sie ohne Mühe. Das männliche Genitale ist dur
 
 <!-- id: freud-11-01-0425 -->
 
-<a id="freud-11-01-0425"></a>
-
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 483 -->
@@ -5351,8 +4395,6 @@ Die verwendeten Symbole erkennen Sie ohne Mühe. Das männliche Genitale ist dur
 „Er geht mit seinem Vater an einem Ort spazieren, der gewiß der Prater ist, denn man sieht die Rotunde, vor dieser einen kleineren Vorbau, an dem ein Fesselballon angebracht ist, der aber ziemlich schlaff scheint. Sein Vater fragt ihn, wozu das alles ist; er wundert sich darüber, erklärt es ihm aber. Dann kommen sie in einen Hof, in dem eine große Platte von Blech ausgebreitet liegt. Sein Vater will sich ein großes Stück davon abreißen, sieht sich aber vorher um, ob es nicht jemand bemerken kann. Er sagt ihm, er braucht es doch nur dem Aufseher zu sagen, dann kann er sich ohne weiteres davon nehmen. Aus diesem Hof führt eine Treppe in einen Schacht herunter, dessen Wände weich ausgepolstert sind, etwa wie ein Lederfauteuil. Am Ende dieses Schachtes ist eine längere Plattform und dann beginnt ein neuer Schacht...“
 
 <!-- id: freud-11-01-0426 -->
-
-<a id="freud-11-01-0426"></a>
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
@@ -5363,8 +4405,6 @@ Der Träumer deutet selbst: Die Rotunde ist mein Genitale, der Fesselballon davo
 
 <!-- id: freud-11-01-0427 -->
 
-<a id="freud-11-01-0427"></a>
-
 <!-- gw-pages: 198,199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 485 -->
@@ -5373,8 +4413,6 @@ Der Träumer deutet selbst: Die Rotunde ist mein Genitale, der Fesselballon davo
 Der Hof, in dem das Blech ausgebreitet liegt, ist nicht in erster Linie symbolisch zu fassen, sondern stammt aus dem Geschäftslokal des Vaters. Aus Gründen der Diskretion habe ich das „Blech“ für das andere Material, mit dem der Vater handelt, eingesetzt, ohne sonst etwas am Wortlaut des Traumes zu ändern. Der Träumer ist in das Geschäft des Vaters eingetreten und hat an den eher unkorrekten Praktiken, auf denen der Gewinn zum guten Teil beruht, gewaltigen Anstoß genommen. Daher dürfte die Fortsetzung des obigen Traumgedankens lauten: („Wenn ich ihn gefragt hätte), würde er mich betrogen haben, wie er seine Kunden betrügt.“ Für das Abreißen, welches der Darstellung der geschäftlichen Unredlichkeit dient, gibt der Träumer selbst die zweite Erklärung, es bedeute die Onanie. Dies ist uns nicht nur längst bekannt, sondern stimmt auch sehr gut dazu, daß das Geheimnis der Onanie durch das Gegenteil ausgedrückt ist (man darf es ja offen tun). Es entspricht dann allen Erwartungen, daß die onanistische Tätigkeit wieder dem Vater zugeschoben wird, wie die Befragung in der ersten Traumszene. Den Schacht deutet er sofort unter Berufung auf die weiche Polsterung der Wände als Vagina. Daß das Herabsteigen wie sonst das Aufsteigen den Koitusverkehr in der Vagina beschreiben will, setze ich eigenmächtig ein.
 
 <!-- id: freud-11-01-0428 -->
-
-<a id="freud-11-01-0428"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
@@ -5385,8 +4423,6 @@ Die Einzelheiten, daß auf den ersten Schacht eine längere Plattform folgt und 
 
 <!-- id: freud-11-01-0429 -->
 
-<a id="freud-11-01-0429"></a>
-
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 487 -->
@@ -5395,8 +4431,6 @@ Die Einzelheiten, daß auf den ersten Schacht eine längere Plattform folgt und 
 8&#41; Die beiden nachstehenden Träume eines Fremden mit sehr polygamer Veranlagung teile ich Ihnen als Beleg für die Behauptung mit, daß das eigene Ich in jedem Traume vorkommt, auch wo es sich für den manifesten Inhalt verborgen hat. Die Koffer in den Träumen sind Weibsymbole.
 
 <!-- id: freud-11-01-0430 -->
-
-<a id="freud-11-01-0430"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
@@ -5407,8 +4441,6 @@ a) Er reist ab, sein Gepäck wird auf einem Wagen zur Bahn gebracht, viele Koffe
 
 <!-- id: freud-11-01-0431 -->
 
-<a id="freud-11-01-0431"></a>
-
 <!-- gw-pages: 199,200 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 489 -->
@@ -5417,8 +4449,6 @@ a) Er reist ab, sein Gepäck wird auf einem Wagen zur Bahn gebracht, viele Koffe
 Er reist in Wirklichkeit mit sehr viel Gepäck, bringt aber auch sehr viel Geschichten von Frauen mit in die Behandlung. Die zwei schwarzen Koffer entsprechen zwei schwarzen Frauen, die gegenwärtig in seinem Leben die Hauptrolle spielen. Eine von ihnen wollte ihm nach Wien nachreisen; er hatte ihr auf meinen Rat telegraphisch abgesagt.
 
 <!-- id: freud-11-01-0432 -->
-
-<a id="freud-11-01-0432"></a>
 
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
@@ -5429,8 +4459,6 @@ b) Eine Szene bei der Douane: Ein Mitreisender macht seinen Koffer auf und sagt,
 
 <!-- id: freud-11-01-1040 -->
 
-<a id="freud-11-01-1040"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 491 -->
@@ -5439,8 +4467,6 @@ b) Eine Szene bei der Douane: Ein Mitreisender macht seinen Koffer auf und sagt,
 9&#41; Hier ein Beispiel für ein Symbol, das ich noch nicht erwähnt habe:
 
 <!-- id: freud-11-01-0434 -->
-
-<a id="freud-11-01-0434"></a>
 
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
@@ -5451,8 +4477,6 @@ Er begegnet seiner Schwester in Begleitung von zwei Freundinnen, die selbst Schw
 
 <!-- id: freud-11-01-0435 -->
 
-<a id="freud-11-01-0435"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 493 -->
@@ -5461,8 +4485,6 @@ Er begegnet seiner Schwester in Begleitung von zwei Freundinnen, die selbst Schw
 Keine Anknüpfung an eine wirkliche Begebenheit. Seine Gedanken führen ihn vielmehr in eine Zeit, zu welcher ihm die Beobachtung zu denken gab, daß sich der Busen der Mädchen so spät entwickelt. Die beiden Schwestern sind also die Brüste, er möchte sie gerne mit der Hand begreifen, wenn es nur nicht seine Schwester wäre.
 
 <!-- id: freud-11-01-0436 -->
-
-<a id="freud-11-01-0436"></a>
 
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
@@ -5473,8 +4495,6 @@ Keine Anknüpfung an eine wirkliche Begebenheit. Seine Gedanken führen ihn viel
 
 <!-- id: freud-11-01-0437 -->
 
-<a id="freud-11-01-0437"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 495 -->
@@ -5483,8 +4503,6 @@ Keine Anknüpfung an eine wirkliche Begebenheit. Seine Gedanken führen ihn viel
 Er geht mit zwei Personen, deren Namen er weiß, aber beim Erwachen vergessen hat, über einen sehr hohen, steilen eisernen Steg. Plötzlich sind die beiden weg und er sieht einen gespenstischen Mann mit Kappe und im Leinenanzug. Er fragt ihn, ob er der Telegraphenbote sei... Nein. Ob er der Fuhrmann sei? Nein. Er geht dann weiter, hat noch im Traume große Angst und setzt den Traum nach dem Erwachen mit der Phantasie fort, daß die eiserne Brücke plötzlich abbricht und er in den Abgrund stürzt.
 
 <!-- id: freud-11-01-0438 -->
-
-<a id="freud-11-01-0438"></a>
 
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
@@ -5495,8 +4513,6 @@ Personen, bei denen man betont, daß sie unbekannt sind, daß man ihre Namen ver
 
 <!-- id: freud-11-01-0439 -->
 
-<a id="freud-11-01-0439"></a>
-
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 497 -->
@@ -5505,8 +4521,6 @@ Personen, bei denen man betont, daß sie unbekannt sind, daß man ihre Namen ver
 11&#41; Als anderes Beispiel der Todesdarstellung mag der Traum gelten: Ein unbekannter Herr gibt eine schwarzgeränderte Visitkarte für ihn ab.
 
 <!-- id: freud-11-01-0440 -->
-
-<a id="freud-11-01-0440"></a>
 
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
@@ -5517,8 +4531,6 @@ Personen, bei denen man betont, daß sie unbekannt sind, daß man ihre Namen ver
 
 <!-- id: freud-11-01-0441 -->
 
-<a id="freud-11-01-0441"></a>
-
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 499 -->
@@ -5527,8 +4539,6 @@ Personen, bei denen man betont, daß sie unbekannt sind, daß man ihre Namen ver
 Er fährt im Eisenbahnzug. Der Zug hält auf offenem Felde. Er meint, es steht ein Unfall bevor, man muß daran denken, sich zu flüchten, geht durch alle Abteile des Zuges und erschlägt alle, die ihm begegnen, Schaffner, Lokomotivführer usw.
 
 <!-- id: freud-11-01-0442 -->
-
-<a id="freud-11-01-0442"></a>
 
 <!-- gw-pages: 201,202 -->
 <!-- gw-status: collated -->
@@ -5539,8 +4549,6 @@ Dazu die Erinnerung an die Erzählung eines Freundes. Auf einer Strecke in Itali
 
 <!-- id: freud-11-01-0443 -->
 
-<a id="freud-11-01-0443"></a>
-
 <!-- gw-pages: 202 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 501 -->
@@ -5549,8 +4557,6 @@ Dazu die Erinnerung an die Erzählung eines Freundes. Auf einer Strecke in Itali
 Zum Halten des Zuges auf offenem Felde und zur Befürchtung eines Unfalles erzählt er: Als sich einmal auf einer Eisenbahnfahrt ein solches plötzliches Stehenbleiben außerhalb einer Station ereignete, erklärte eine mitreisende junge Dame, es stehe vielleicht ein Zusammenstoß bevor, und da sei die zweckmäßigste Vorsicht, die Beine hoch zu heben. Dieses „die Beine hoch“ hatte aber auch eine Rolle in den vielen Spaziergängen und Ausflügen in die freie Natur gespielt, die er in der glücklichen ersten Liebeszeit mit jenem Mädchen unternommen hatte. Ein neues Argument dafür, daß er verrückt sein müßte, um sie jetzt zu heiraten. Daß ein Wunsch, so verrückt zu sein, bei ihm dennoch bestand, durfte ich nach meiner Kenntnis der Situation als gesichert annehmen.
 
 <!-- id: freud-11-01-0959 -->
-
-<a id="freud-11-01-0959"></a>
 
 <!-- gw-pages: 203 -->
 <!-- gw-status: collated -->
@@ -5561,8 +4567,6 @@ Zum Halten des Zuges auf offenem Felde und zur Befürchtung eines Unfalles erzä
 
 <!-- id: freud-11-01-0961 -->
 
-<a id="freud-11-01-0961"></a>
-
 <!-- gw-pages: 203 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 503 -->
@@ -5571,8 +4575,6 @@ Zum Halten des Zuges auf offenem Felde und zur Befürchtung eines Unfalles erzä
 ## ARCHAISCHE ZÜGE UND INFANTILISMUS DES TRAUMES
 
 <!-- id: freud-11-01-0445 -->
-
-<a id="freud-11-01-0445"></a>
 
 <!-- gw-pages: 203 -->
 <!-- gw-status: collated -->
@@ -5583,8 +4585,6 @@ Meine Damen und Herren! Lassen Sie uns wieder an unser Resultat anknüpfen, daß
 
 <!-- id: freud-11-01-0446 -->
 
-<a id="freud-11-01-0446"></a>
-
 <!-- gw-pages: 203,204 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 505 -->
@@ -5593,8 +4593,6 @@ Meine Damen und Herren! Lassen Sie uns wieder an unser Resultat anknüpfen, daß
 Sie können daraus den Schluß ableiten, daß es durch das vertieftere Studium der Traumarbeit gelingen müßte, wertvolle Aufschlüsse über die nicht gut gekannten Anfänge unserer intellektuellen Entwicklung zu gewinnen. Ich hoffe, es wird so sein, aber diese Arbeit ist bisher noch nicht in Angriff genommen worden. Die Vorzeit, in welche die Traumarbeit uns zurückführt, ist eine zweifache, erstens die individuelle Vorzeit, die Kindheit, anderseits, insofern jedes Individuum in seiner Kindheit die ganze Entwicklung der Menschenart irgendwie abgekürzt wiederholt, auch diese Vorzeit, die phylogenetische. Ob es gelingen wird zu unterscheiden, welcher Anteil der latenten seelischen Vorgänge aus der individuellen, und welcher aus der phylogenetischen Urzeit stammt, — ich halte es nicht für unmöglich. So scheint mir z. B. die Symbolbeziehung, die der Einzelne niemals erlernt hat, zum Anspruch berechtigt, als phylogenetisches Erbe betrachtet zu werden.
 
 <!-- id: freud-11-01-0447 -->
-
-<a id="freud-11-01-0447"></a>
 
 <!-- gw-pages: 204 -->
 <!-- gw-status: collated -->
@@ -5605,8 +4603,6 @@ Indes ist dies nicht der einzige archaische Charakter des Traumes. Sie kennen al
 
 <!-- id: freud-11-01-0448 -->
 
-<a id="freud-11-01-0448"></a>
-
 <!-- gw-pages: 204,205 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 507 -->
@@ -5615,8 +4611,6 @@ Indes ist dies nicht der einzige archaische Charakter des Traumes. Sie kennen al
 Als zweite Merkwürdigkeit, die dieser ersten aufgesetzt ist, muß ich aber anführen, daß aus der Erinnerungsleere, welche die ersten Kindheitsjahre umfaßt, sich einzelne gut erhaltene, meist plastisch empfundene Erinnerungen herausheben, welche diese Erhaltung nicht rechtfertigen können. Mit dem Material von Eindrücken, welche uns im späteren Leben treffen, verfährt unser Gedächtnis so, daß es eine Auslese vornimmt. Es behält das irgend Wichtige und läßt Unwichtiges fallen. Mit den erhaltenen Kindheitserinnerungen ist es anders. Sie entsprechen nicht notwendig wichtigen Erlebnissen der Kinderjahre, nicht einmal solchen, die vom Standpunkt des Kindes hätten wichtig erscheinen müssen. Sie sind oft so banal und an sich bedeutungslos, daß wir uns nur verwundert fragen, warum gerade diese Einzelheit dem Vergessen entgangen ist. Ich habe seinerzeit versucht, das Rätsel der Kindheitsamnesie und der sie unterbrechenden Erinnerungsreste mit Hilfe der Analyse anzugreifen, und bin zu dem Ergebnis gekommen, daß doch auch beim Kinde nur das Wichtige in der Erinnerung übriggeblieben ist. Nur daß durch die Ihnen bereits bekannten Prozesse der Verdichtung und ganz besonders der Verschiebung dies Wichtige durch anderes, was unwichtig erscheint, in der Erinnerung vertreten ist. Ich habe diese Kindheitserinnerungen darum Deckerinnerungen genannt; man kann durch gründliche Analyse alles Vergessene aus ihnen entwickeln.
 
 <!-- id: freud-11-01-0449 -->
-
-<a id="freud-11-01-0449"></a>
 
 <!-- gw-pages: 205,206 -->
 <!-- gw-status: collated -->
@@ -5627,8 +4621,6 @@ In den psychoanalytischen Behandlungen ist ganz regelmäßig die Aufgabe gestell
 
 <!-- id: freud-11-01-0450 -->
 
-<a id="freud-11-01-0450"></a>
-
 <!-- gw-pages: 206 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 509 -->
@@ -5637,8 +4629,6 @@ In den psychoanalytischen Behandlungen ist ganz regelmäßig die Aufgabe gestell
 Dieselbe Auskunft setzt sich nun auf ein anderes der Rätsel, auf die wir bisher gestoßen sind, fort. Sie erinnern sich, mit welchem Staunen es aufgenommen wurde, als wir zur Einsicht kamen, die Erreger der Träume seien energisch böse und ausschweifend sexuelle Wünsche, welche Traumzensur und Traumentstellung notwendig gemacht haben. Wenn wir einen solchen Traum dem Träumer gedeutet haben und er im günstigsten Falle die Deutung selbst nicht angreift, so stellt er doch regelmäßig die Frage, woher ihm ein solcher Wunsch komme, da er ihn doch als fremd empfinde und sich des Gegenteils davon bewußt sei. Wir brauchen nicht zu verzagen, diese Herkunft nachzuweisen. Diese bösen Wunschregungen stammen aus der Vergangenheit, oft aus einer Vergangenheit, die nicht allzuweit zurückliegt. Es läßt sich zeigen, daß sie einmal bekannt und bewußt waren, wenn sie es auch heute nicht mehr sind. Die Frau, deren Traum bedeutet, daß sie ihre einzige, jetzt 17jährige Tochter tot vor sich sehen möchte, findet unter unserer Anleitung, daß sie diesen Todeswunsch doch zu einer Zeit genährt hat. Das Kind ist die Frucht einer verunglückten, bald getrennten Ehe. Als sie die Tochter noch im Mutterleibe trug, schlug sie einmal nach einer heftigen Szene mit ihrem Manne im Wutanfall mit den Fäusten auf ihren Leib los, um das Kind darin zu töten. Wie viele Mütter, die ihre Kinder heute zärtlich, vielleicht überzärtlich lieben, haben sie doch ungerne empfangen und damals gewünscht, das Leben in ihnen möge sich nicht weiter entwickeln; ja sie haben auch diesen Wunsch in verschiedene, zum Glück unschädliche Handlungen umgesetzt. Der später so rätselhafte Todeswunsch gegen die geliebte Person stammt also aus der Frühzeit der Beziehung zu ihr.
 
 <!-- id: freud-11-01-0451 -->
-
-<a id="freud-11-01-0451"></a>
 
 <!-- gw-pages: 206,207 -->
 <!-- gw-status: collated -->
@@ -5649,8 +4639,6 @@ Der Vater, dessen Traum zur Deutung berechtigt, er wünsche den Tod seines bevor
 
 <!-- id: freud-11-01-0452 -->
 
-<a id="freud-11-01-0452"></a>
-
 <!-- gw-pages: 207 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 511 -->
@@ -5659,8 +4647,6 @@ Der Vater, dessen Traum zur Deutung berechtigt, er wünsche den Tod seines bevor
 Derselbe Sachverhalt wird aber eine andere, weit ernsthaftere Frage bei Ihnen wecken. Sie werden sagen: Wenn dieser Todeswunsch auch einmal vorhanden war und von der Erinnerung bestätigt wird, so ist das doch keine Erklärung: Er ist doch längst überwunden, er kann heute doch nur als bloße affektlose Erinnerung im Unbewußten vorhanden sein, aber nicht als kräftige Regung. Für letzteres spricht doch nichts. Wozu wird er also überhaupt vom Traume erinnert? Diese Frage ist wirklich berechtigt; der Versuch, sie zu beantworten, würde uns zu weit führen und zur Stellungnahme in einem der bedeutsamsten Punkte der Traumlehre nötigen. Aber ich bin genötigt, im Rahmen unserer Erörterungen zu bleiben und Enthaltung zu üben. Bereiten Sie sich auf den einstweiligen Verzicht vor. Begnügen wir uns mit dem tatsächlichen Nachweis, daß dieser überwundene Wunsch als Traumerreger nachweisbar ist und setzen wir die Untersuchung fort, ob auch andere böse Wünsche dieselbe Ableitung aus der Vergangenheit zulassen.
 
 <!-- id: freud-11-01-0453 -->
-
-<a id="freud-11-01-0453"></a>
 
 <!-- gw-pages: 207,208 -->
 <!-- gw-status: collated -->
@@ -5671,8 +4657,6 @@ Bleiben wir bei den Beseitigungswünschen, die wir ja zumeist auf den uneingesch
 
 <!-- id: freud-11-01-0454 -->
 
-<a id="freud-11-01-0454"></a>
-
 <!-- gw-pages: 208,209 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 513 -->
@@ -5681,8 +4665,6 @@ Bleiben wir bei den Beseitigungswünschen, die wir ja zumeist auf den uneingesch
 Es wird in dieser Beziehung lehrreich sein, die Einstellung des Kindes gegen seine Geschwister mit der gegen seine Eltern zu vergleichen. Seine Geschwister liebt das kleine Kind nicht notwendigerweise, oft offenkundig nicht. Es ist unzweifelhaft, daß es in ihnen seine Konkurrenten haßt, und es ist bekannt, wie häufig diese Einstellung durch lange Jahre bis zur Zeit der Reife, ja noch späterhin ohne Unterbrechung anhält. Sie wird ja häufig genug durch eine zärtlichere abgelöst oder sagen wir lieber: überlagert, aber die feindselige scheint sehr regelmäßig die frühere zu sein. Am leichtesten kann man sie an Kindern von $2\frac{1}{2}$ bis 4 und 5 Jahren beobachten, wenn ein neues Geschwisterchen dazu kommt. Das hat meist einen sehr unfreundlichen Empfang. Äußerungen wie „ich mag es nicht, der Storch soll es wieder mitnehmen“ sind recht gewöhnlich. In der Folge wird jede Gelegenheit benützt, um den Ankömmling herabzusetzen, und selbst Versuche ihn zu schädigen, direkte Attentate, sind nichts Unerhörtes. Ist die Altersdifferenz geringer, so findet das Kind beim Erwachen intensiverer Seelentätigkeit den Konkurrenten bereits vor und richtet sich mit ihm ein. Ist sie größer, so kann das neue Kind von Anfang an als ein interessantes Objekt, als eine Art von lebender Puppe, gewisse Sympathien erwecken, und bei einem Altersunterschied von acht Jahren und mehr können bereits, besonders bei den Mädchen, vorsorgliche, mütterliche Regungen ins Spiel treten. Aber aufrichtig gesagt, wenn man den Wunsch nach dem Tode der Geschwister hinter einem Traume aufdeckt, braucht man ihn selten rätselhaft zu finden und weist sein Vorbild mühelos im frühen Kindesalter, oft genug auch in späteren Jahren des Beisammenseins nach.
 
 <!-- id: freud-11-01-0455 -->
-
-<a id="freud-11-01-0455"></a>
 
 <!-- gw-pages: 209 -->
 <!-- gw-status: collated -->
@@ -5693,8 +4675,6 @@ Es gibt wahrscheinlich keine Kinderstube ohne heftige Konflikte zwischen deren E
 
 <!-- id: freud-11-01-0456 -->
 
-<a id="freud-11-01-0456"></a>
-
 <!-- gw-pages: 209,210 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 515 -->
@@ -5703,8 +4683,6 @@ Es gibt wahrscheinlich keine Kinderstube ohne heftige Konflikte zwischen deren E
 Dies Verhältnis ist ohne Zweifel auch von Seite der Kinder betrachtet das günstigere. So fordert es auch unsere Erwartung; wir finden es weit anstößiger, wenn die Liebe zwischen Eltern und Kindern, als wenn sie zwischen Geschwistern mangelt. Wir haben sozusagen im ersten Falle etwas geheiligt, was wir im andern Falle profan gelassen haben. Doch kann uns die tägliche Beobachtung zeigen, wie häufig die Gefühlsbeziehungen zwischen Eltern und erwachsenen Kindern hinter dem von der Gesellschaft aufgestellten Ideal zurückbleiben, wieviel Feindseligkeit da bereitliegt und sich äußern würde, wenn nicht Zusätze von Pietät und von zärtlichen Regungen sie zurückhielten. Die Motive hierfür sind allgemein bekannt und zeigen eine Tendenz, die gleichen Geschlechter voneinander zu trennen, die Tochter von der Mutter, den Vater vom Sohn. Die Tochter findet in der Mutter die Autorität, welche ihren Willen beschränkt und mit der Aufgabe betraut ist, den von der Gesellschaft geforderten Verzicht auf Sexualfreiheit bei ihr durchzusetzen, in einzelnen Fällen auch noch die Konkurrentin, die der Verdrängung widerstrebt. Dasselbe wiederholt sich in noch grellerer Weise zwischen Sohn und Vater. Für den Sohn verkörpert sich im Vater jeder widerwillig ertragene soziale Zwang; der Vater versperrt ihm den Zugang zur Willensbetätigung, zum frühzeitigen Sexualgenuß und, wo gemeinsame Familiengüter bestehen, zum Genuß derselben. Das Lauern auf den Tod des Vaters wächst im Falle des Thronfolgers zu einer das Tragische streifenden Höhe. Minder gefährdet erscheint das Verhältnis zwischen Vater und Tochter, Mutter und Sohn. Das letztere gibt die reinsten Beispiele einer durch keinerlei egoistische Rücksicht gestörten, unwandelbaren Zärtlichkeit.
 
 <!-- id: freud-11-01-0457 -->
-
-<a id="freud-11-01-0457"></a>
 
 <!-- gw-pages: 210 -->
 <!-- gw-status: collated -->
@@ -5715,8 +4693,6 @@ Wozu ich von diesen Dingen spreche, die doch banal und allgemein bekannt sind? W
 
 <!-- id: freud-11-01-0458 -->
 
-<a id="freud-11-01-0458"></a>
-
 <!-- gw-pages: 210,211 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 517 -->
@@ -5725,8 +4701,6 @@ Wozu ich von diesen Dingen spreche, die doch banal und allgemein bekannt sind? W
 Bei einer großen Anzahl von Menschen brauchen wir uns also nicht zu verwundern, wenn der Traum ihren Wunsch nach Beseitigung der Eltern, speziell des gleichgeschlechtlichen Elternteiles, aufdeckt. Wir dürfen annehmen, er ist auch im Wachleben vorhanden und wird sogar manchmal bewußt, wenn er sich durch ein anderes Motiv maskieren kann, wie im Falle unseres Träumers im Beispiele 3 durch das Mitleid mit dem unnützen Leiden des Vaters. Selten beherrscht die Feindseligkeit das Verhältnis allein, weit häufiger tritt sie hinter zärtlicheren Regungen zurück, von denen sie unterdrückt wird, und muß warten, bis ein Traum sie gleichsam isoliert. Was uns der Traum infolge solcher Isolierung übergroß zeigt, das schrumpft dann wieder zusammen, wenn es nach der Deutung von uns in den Zusammenhang des Lebens eingereiht wird (H. Sachs). Wir finden diesen Traumwunsch aber auch dort, wo er im Leben keinen Anhalt hat, und wo der Erwachsene sich im Wachen nie zu ihm bekennen müßte. Dies hat seinen Grund darin, daß das tiefste und regelmäßigste Motiv zur Entfremdung, besonders zwischen den gleichgeschlechtlichen Personen, sich bereits im frühen Kindesalter geltend gemacht hat.
 
 <!-- id: freud-11-01-0459 -->
-
-<a id="freud-11-01-0459"></a>
 
 <!-- gw-pages: 211,212 -->
 <!-- gw-status: collated -->
@@ -5737,8 +4711,6 @@ Ich meine die Liebeskonkurrenz mit deutlicher Betonung des Geschlechtscharakters
 
 <!-- id: freud-11-01-0460 -->
 
-<a id="freud-11-01-0460"></a>
-
 <!-- gw-pages: 212 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 519 -->
@@ -5747,8 +4719,6 @@ Ich meine die Liebeskonkurrenz mit deutlicher Betonung des Geschlechtscharakters
 Man kann nicht behaupten, daß die Welt der psychoanalytischen Forschung für die Aufdeckung des Ödipuskomplexes sehr dankbar gewesen ist. Diese hat im Gegenteile das heftigste Sträuben der Erwachsenen hervorgerufen, und Personen, die es versäumt hatten, an der Ableugnung dieser verpönten oder tabuierten Gefühlsbeziehung teilzunehmen, haben ihr Verschulden später gutgemacht, indem sie dem Komplex durch Umdeutungen seinen Wert entzogen. Nach meiner unveränderten Überzeugung ist dahier nichts zu verleugnen und nichts zu beschönigen. Man befreunde sich mit der Tatsache, die von der griechischen Sage selbst als unabwendbares Verhängnis anerkannt wird. Interessant ist es wiederum, daß der aus dem Leben herausgeworfene Ödipuskomplex der Dichtung überlassen, gleichsam zur freien Verfügung abgetreten wurde. O. Rank hat in einer sorgfältigen Studie gezeigt, wie gerade der Ödipuskomplex der dramatischen Dichtung reiche Motive in unendlichen Abänderungen, Abschwächungen und Verkleidungen geliefert hat, in solchen Entstellungen also, wie wir sie bereits als Werk einer Zensur erkennen. Diesen Ödipuskomplex dürfen wir also auch jenen Träumern zuschreiben, die so glücklich waren, im späteren Leben den Konflikten mit ihren Eltern zu entgehen, und an ihn innig geknüpft finden wir, was wir den Kastrationskomplex heißen, die Reaktion auf die dem Vater zugeschriebene Sexualeinschüchterung oder Eindämmung der frühinfantilen Sexualtätigkeit.
 
 <!-- id: freud-11-01-0461 -->
-
-<a id="freud-11-01-0461"></a>
 
 <!-- gw-pages: 212,213,214 -->
 <!-- gw-status: collated -->
@@ -5759,8 +4729,6 @@ Durch die bisherigen Ermittlungen auf das Studium des kindlichen Seelenlebens ve
 
 <!-- id: freud-11-01-0462 -->
 
-<a id="freud-11-01-0462"></a>
-
 <!-- gw-pages: 214,215 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 521 -->
@@ -5769,8 +4737,6 @@ Durch die bisherigen Ermittlungen auf das Studium des kindlichen Seelenlebens ve
 Eine besondere Hervorhebung unter diesen verbotenen Wünschen verdienen noch die inzestuösen, d. h. die auf Geschlechtsverkehr mit Eltern und Geschwistern gerichteten. Sie wissen, welcher Abscheu in der menschlichen Gemeinschaft gegen solchen Verkehr verspürt oder wenigstens vorgegeben wird, und welcher Nachdruck auf den dagegen gerichteten Verboten ruht. Es sind die ungeheuerlichsten Anstrengungen gemacht worden, diese Inzestscheu zu erklären. Die einen haben angenommen, daß es Züchtungsrücksichten der Natur sind, welche sich psychisch durch dieses Verbot repräsentieren lassen, weil Inzucht die Rassencharaktere verschlechtern würde, die anderen haben behauptet, daß durch das Zusammenleben von früher Kindheit an die sexuelle Begierde von den in Betracht kommenden Personen abgelenkt wird. In beiden Fällen wäre übrigens die Inzestvermeidung automatisch gesichert, und man verstünde nicht, wozu es der strengen Verbote bedürfte, die eher auf das Vorhandensein eines starken Begehrens deuten. Die psychoanalytischen Untersuchungen haben unzweideutig ergeben, daß die inzestuöse Liebeswahl vielmehr die erste und die regelmäßige ist, und daß erst später ein Widerstand gegen sie einsetzt, dessen Herleitung aus der individuellen Psychologie wohl abzulehnen ist.
 
 <!-- id: freud-11-01-0463 -->
-
-<a id="freud-11-01-0463"></a>
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
@@ -5781,8 +4747,6 @@ Stellen wir zusammen, was uns die Vertiefung in die Kinderpsychologie für das V
 
 <!-- id: freud-11-01-0464 -->
 
-<a id="freud-11-01-0464"></a>
-
 <!-- gw-pages: 215,216 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 523 -->
@@ -5791,8 +4755,6 @@ Stellen wir zusammen, was uns die Vertiefung in die Kinderpsychologie für das V
 Wenn die bösen Regungen der Träume nur Infantilismen sind, eine Rückkehr zu den Anfängen unserer ethischen Entwicklung, indem der Traum uns einfach wieder zu Kindern im Denken und Fühlen macht, so brauchen wir uns vernünftigerweise dieser bösen Träume nicht zu schämen. Allein das Vernünftige ist nur ein Anteil des Seelenlebens, es geht außerdem in der Seele noch mancherlei vor, was nicht vernünftig ist, und so geschieht es, daß wir uns unvernünftigerweise doch solcher Träume schämen. Wir unterwerfen sie der Traumzensur, schämen und ärgern uns, wenn es einem dieser Wünsche ausnahmsweise gelungen ist, in so unentstellter Form zum Bewußtsein zu dringen, daß wir ihn erkennen müssen, ja wir schämen uns gelegentlich der entstellten Träume genau so, als ob wir sie verstehen würden. Denken Sie nur an das entrüstete Urteil jener braven alten Dame über ihren nicht gedeuteten Traum von den „Liebesdiensten“. Das Problem ist also noch nicht erledigt, und es bleibt möglich, daß wir bei weiterer Beschäftigung mit dem Bösen im Traum zu einem anderen Urteil und zu einer anderen Schätzung der menschlichen Natur gelangen.
 
 <!-- id: freud-11-01-0465 -->
-
-<a id="freud-11-01-0465"></a>
 
 <!-- gw-pages: 216,217 -->
 <!-- gw-status: collated -->
@@ -5803,8 +4765,6 @@ Als Ergebnis der ganzen Untersuchung erfassen wir zwei Einsichten, die aber nur 
 
 <!-- id: freud-11-01-0466 -->
 
-<a id="freud-11-01-0466"></a>
-
 <!-- gw-pages: 217 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 525 -->
@@ -5813,8 +4773,6 @@ Als Ergebnis der ganzen Untersuchung erfassen wir zwei Einsichten, die aber nur 
 Wir können natürlich auch die Frage aufwerfen: Was nötigt die psychische Tätigkeit während des Schlafens zu solcher Regression? Warum erledigt sie die schlafstörenden seelischen Reize nicht ohne diese? Und wenn sie aus Motiven der Traumzensur sich der Verkleidung durch die alte, jetzt unverständliche Ausdrucksform bedienen muß, wozu dient ihr die Wiederbelebung der alten, jetzt überwundenen Seelenregungen, Wünsche und Charakterzüge, also die materielle Regression, die zu der formalen hinzukommt? Die einzige Antwort, die uns befriedigen würde, wäre, daß nur auf solche Weise ein Traum gebildet werden kann, daß dynamisch die Aufhebung des Traumreizes nicht anders möglich ist. Aber wir haben vorläufig nicht das Recht, eine solche Antwort zu geben.
 
 <!-- id: freud-11-01-0962 -->
-
-<a id="freud-11-01-0962"></a>
 
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
@@ -5825,8 +4783,6 @@ Wir können natürlich auch die Frage aufwerfen: Was nötigt die psychische Tät
 
 <!-- id: freud-11-01-0963 -->
 
-<a id="freud-11-01-0963"></a>
-
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 527 -->
@@ -5835,8 +4791,6 @@ Wir können natürlich auch die Frage aufwerfen: Was nötigt die psychische Tät
 ## DIE WUNSCHERFÜLLUNG
 
 <!-- id: freud-11-01-0468 -->
-
-<a id="freud-11-01-0468"></a>
 
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
@@ -5847,8 +4801,6 @@ Meine Damen und Herren! Soll ich Ihnen nochmals vorhalten, welchen Weg wir bishe
 
 <!-- id: freud-11-01-0469 -->
 
-<a id="freud-11-01-0469"></a>
-
 <!-- gw-pages: 218,219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 529 -->
@@ -5857,8 +4809,6 @@ Meine Damen und Herren! Soll ich Ihnen nochmals vorhalten, welchen Weg wir bishe
 Von beiden Seiten her hat sich uns ergeben, die Traumarbeit bestehe wesentlich in der Umsetzung von Gedanken in ein halluzinatorisches Erleben. Wie das geschehen kann, ist rätselhaft genug, aber es ist ein Problem der allgemeinen Psychologie, das uns hier nicht beschäftigen soll. Aus den Kinderträumen haben wir erfahren, die Traumarbeit beabsichtige die Beseitigung eines den Schlaf störenden seelischen Reizes durch eine Wunscherfüllung. Von den entstellten Träumen konnten wir nichts Ähnliches aussagen, ehe wir sie zu deuten verstanden. Unsere Erwartung ging aber von Anfang an dahin, die entstellten Träume unter dieselben Gesichtspunkte bringen zu können wie die infantilen. Die erste Erfüllung dieser Erwartung brachte uns die Einsicht, daß eigentlich alle Träume — die Träume von Kindern sind, mit dem infantilen Material, den kindlichen Seelenregungen und Mechanismen arbeiten. Nachdem wir die Traumentstellung für überwunden halten, müssen wir an die Untersuchung gehen, ob die Auffassung als Wunscherfüllungen auch für die entstellten Träume Geltung hat.
 
 <!-- id: freud-11-01-0470 -->
-
-<a id="freud-11-01-0470"></a>
 
 <!-- gw-pages: 219,220 -->
 <!-- gw-status: collated -->
@@ -5869,8 +4819,6 @@ Wir haben erst kürzlich eine Reihe von Träumen der Deutung unterzogen, aber di
 
 <!-- id: freud-11-01-0471 -->
 
-<a id="freud-11-01-0471"></a>
-
 <!-- gw-pages: 220 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 531 -->
@@ -5879,8 +4827,6 @@ Wir haben erst kürzlich eine Reihe von Träumen der Deutung unterzogen, aber di
 Natürlich werden auch wir das Bedürfnis haben, uns zu erklären, daß es so viele Träume mit peinlichem Inhalt und besonders, daß es Angstträume gibt. Wir stoßen dabei zum erstenmal auf das Problem der Affekte im Traum, welches ein Studium für sich verdiente, uns aber leider nicht beschäftigen darf. Wenn der Traum eine Wunscherfüllung ist, so sollten peinliche Empfindungen im Traume unmöglich sein; darin scheinen die Laienkritiker recht zu haben. Es kommen aber dreierlei Komplikationen in Betracht, an welche diese nicht gedacht haben.
 
 <!-- id: freud-11-01-0472 -->
-
-<a id="freud-11-01-0472"></a>
 
 <!-- gw-pages: 220,221 -->
 <!-- gw-status: collated -->
@@ -5891,8 +4837,6 @@ Erstens: es kann sein, daß es der Traumarbeit nicht voll gelungen ist, eine Wun
 
 <!-- id: freud-11-01-0473 -->
 
-<a id="freud-11-01-0473"></a>
-
 <!-- gw-pages: 221,222 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 533 -->
@@ -5901,8 +4845,6 @@ Erstens: es kann sein, daß es der Traumarbeit nicht voll gelungen ist, eine Wun
 Ein zweites, weit wichtigeres und tiefer reichendes Moment, welches der Laie gleichfalls vernachlässigt, ist das folgende. Eine Wunscherfüllung müßte gewiß Lust bringen, aber es fragt sich auch, wem? Natürlich dem, der den Wunsch hat. Vom Träumer ist uns aber bekannt, daß er zu seinen Wünschen ein ganz besonderes Verhältnis unterhält. Er verwirft sie, zensuriert sie, kurz er mag sie nicht. Eine Erfüllung derselben kann ihm also keine Lust bringen, sondern nur das Gegenteil davon. Die Erfahrung zeigt dann, daß dieses Gegenteil, was noch zu erklären ist, in der Form der Angst auftritt. Der Träumer kann also in seinem Verhältnis zu seinen Traumwünschen nur einer Summation von zwei Personen gleichgestellt werden, die doch durch eine starke Gemeinsamkeit verbunden sind. Anstatt aller weiteren Ausführungen biete ich Ihnen ein bekanntes Märchen, in welchem Sie die nämlichen Beziehungen wiederfinden werden. Eine gute Fee verspricht einem armen Menschenpaar, Mann und Frau, die Erfüllung ihrer drei ersten Wünsche. Sie sind selig und nehmen sich vor, diese drei Wünsche sorgfältig auszuwählen. Die Frau läßt sich aber durch den Duft von Bratwürstchen aus der nächsten Hütte verleiten, sich ein solches Paar Würstchen herzuwünschen. Flugs sind sie auch da; das ist die erste Wunscherfüllung. Nun wird der Mann böse und wünscht in seiner Erbitterung, daß die Würste der Frau an der Nase hängen mögen. Das vollzieht sich auch, und die Würste sind von ihrem neuen Standort nicht wegzubringen, das ist nun die zweite Wunscherfüllung, aber der Wunsch ist der des Mannes; der Frau ist diese Wunscherfüllung sehr unangenehm. Sie wissen, wie es im Märchen weitergeht. Da die beiden im Grunde doch eines sind, Mann und Frau, muß der dritte Wunsch lauten, daß die Würstchen von der Nase der Frau weggehen mögen. Wir könnten dieses Märchen noch mehrmals in anderem Zusammenhange verwerten; hier diene es uns nur als Illustration der Möglichkeit, daß die Wunscherfüllung des einen zur Unlust für den anderen führen kann, wenn die beiden miteinander nicht einig sind.
 
 <!-- id: freud-11-01-0474 -->
-
-<a id="freud-11-01-0474"></a>
 
 <!-- gw-pages: 222 -->
 <!-- gw-status: collated -->
@@ -5913,8 +4855,6 @@ Es wird uns nun nicht schwer werden, zu einem noch besseren Verständnis der Ang
 
 <!-- id: freud-11-01-0475 -->
 
-<a id="freud-11-01-0475"></a>
-
 <!-- gw-pages: 222,223 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 535 -->
@@ -5923,8 +4863,6 @@ Es wird uns nun nicht schwer werden, zu einem noch besseren Verständnis der Ang
 Dasselbe, was für die unentstellten Angstträume gilt, dürfen wir auch für diejenigen annehmen, die ein Teil Entstellung erfahren haben, und für die sonstigen Unlustträume, deren peinliche Empfindungen wahrscheinlich Annäherungen an die Angst entsprechen. Der Angsttraum ist gewöhnlich auch ein Wecktraum; wir pflegen den Schlaf zu unterbrechen, ehe der verdrängte Wunsch des Traumes seine volle Erfüllung gegen die Zensur durchgesetzt hat. In diesem Falle ist die Leistung des Traumes mißglückt, aber sein Wesen ist darum nicht verändert. Wir haben den Traum mit dem Nachtwächter oder Schlafwächter verglichen, der unseren Schlaf vor Störung behüten will. Auch der Nachtwächter kommt in die Lage, die Schlafenden zu wecken, wenn er sich nämlich zu schwach fühlt, die Störung oder Gefahr allein zu verscheuchen. Dennoch gelingt es uns manchmal, den Schlaf festzuhalten, selbst wenn der Traum bedenklich zu werden und sich zur Angst zu wenden beginnt. Wir sagen uns im Schlaf: Es ist doch nur ein Traum und schlafen weiter.
 
 <!-- id: freud-11-01-0476 -->
-
-<a id="freud-11-01-0476"></a>
 
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
@@ -5935,8 +4873,6 @@ Wann sollte es geschehen, daß der Traumwunsch in die Lage kommt, die Zensur zu 
 
 <!-- id: freud-11-01-0477 -->
 
-<a id="freud-11-01-0477"></a>
-
 <!-- gw-pages: 223,224 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 537 -->
@@ -5945,8 +4881,6 @@ Wann sollte es geschehen, daß der Traumwunsch in die Lage kommt, die Zensur zu 
 Dabei fällt uns auf, daß wir ja überhaupt noch nicht wissen, warum diese bösen, verworfenen Wünsche sich gerade zur Nachtzeit regen, um uns im Schlafe zu stören. Die Antwort kann kaum anders als in einer Annahme bestehen, die auf die Natur des Schlafzustandes zurückgreift. Bei Tage lastet der schwere Druck einer Zensur auf diesen Wünschen, der es ihnen in der Regel unmöglich macht, sich durch irgendeine Wirkung zu äußern. Zur Nachtzeit wird diese Zensur wahrscheinlich wie alle anderen Interessen des seelischen Lebens zu Gunsten des einzigen Schlafwunsches eingezogen oder wenigstens stark herabgesetzt. Diese Herabsetzung der Zensur zur Nachtzeit ist es dann, der die verbotenen Wünsche es verdanken, daß sie sich wiederum regen dürfen. Es gibt schlaflose Nervöse, die uns gestehen, daß ihre Schlaflosigkeit anfänglich eine gewollte war. Sie getrauten sich nicht einzuschlafen, weil sie sich vor ihren Träumen, also vor den Folgen dieser Verminderung der Zensur fürchteten. Daß diese Einziehung der Zensur darum doch keine grobe Unvorsichtigkeit bedeutet, sehen Sie wohl mit Leichtigkeit ein. Der Schlafzustand lähmt unsere Motilität; unsere bösen Absichten können, wenn sie sich auch zu rühren beginnen, doch nichts anderes machen als eben einen Traum, der praktisch unschädlich ist, und an diesen beruhigenden Sachverhalt mahnt die höchst vernünftige, zwar der Nacht, aber doch nicht dem Traumleben angehörige Bemerkung des Schläfers: Es ist ja nur ein Traum. Also lassen wir ihn gewähren und schlafen wir weiter.
 
 <!-- id: freud-11-01-0478 -->
-
-<a id="freud-11-01-0478"></a>
 
 <!-- gw-pages: 224,225 -->
 <!-- gw-status: collated -->
@@ -5957,8 +4891,6 @@ Wenn Sie drittens sich an die Auffassung erinnern, daß der gegen seine Wünsche
 
 <!-- id: freud-11-01-0479 -->
 
-<a id="freud-11-01-0479"></a>
-
 <!-- gw-pages: 225,226 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 539 -->
@@ -5967,8 +4899,6 @@ Wenn Sie drittens sich an die Auffassung erinnern, daß der gegen seine Wünsche
 Im ganzen habe ich also Ihrem Einspruch gegen die Theorie der Wunscherfüllung keine Konzession gemacht. Wir sind aber verpflichtet, an jedem beliebigen entstellten Traum die Wunscherfüllung nachzuweisen, und wollen uns dieser Aufgabe gewiß nicht entziehen. Greifen wir auf jenen bereits gedeuteten Traum von den drei schlechten Theaterkarten für 1 fl. 50 zurück, an dem wir schon so manches gelernt haben. Ich hoffe, Sie erinnern sich noch an ihn. Eine Dame, der ihr Mann am Tage mitgeteilt, daß ihre nur um drei Monate jüngere Freundin Elise sich verlobt hat, träumt, daß sie mit ihrem Manne im Theater sitzt. Eine Seite des Parketts ist fast leer. Ihr Mann sagt ihr, die Elise und ihr Bräutigam hätten auch ins Theater gehen wollen, konnten aber nicht, da sie nur schlechte Karten bekamen, drei um einen Gulden fünfzig. Sie meint, es wäre auch kein Unglück gewesen. Wir hatten erraten, daß sich die Traumgedanken auf den Ärger, so früh geheiratet zu haben und auf die Unzufriedenheit mit ihrem Mann beziehen. Wir dürfen neugierig sein, wie diese trüben Gedanken zu einer Wunscherfüllung umgearbeitet worden sind, und wo sich deren Spur im manifesten Inhalt findet. Nun wissen wir schon, daß das Element „zu früh, voreilig“ durch die Zensur aus dem Traum eliminiert wurde. Das leere Parkett ist eine Anspielung darauf. Das rätselhafte „3 um einen Gulden fünfzig“ wird uns jetzt mit Hilfe der Symbolik, die wir seither gelernt haben, besser verständlich.[¹¹](#freud-11-01-0965) Die 3 bedeutet wirklich einen Mann und das manifeste Element ist leicht zu übersetzen: sich einen Mann für die Mitgift kaufen. („Einen zehnmal besseren hätte ich mir für meine Mitgift kaufen können.“) Das Heiraten ist offenbar ersetzt durch das Ins-Theater-Gehen. Das „zu früh Theaterkarten besorgen“ steht ja direkt an Stelle des zu früh Heiratens. Diese Ersetzung ist aber das Werk der Wunscherfüllung. Unsere Träumerin war nicht immer so unzufrieden mit ihrer frühen Heirat wie am Tage, da sie die Nachricht von der Verlobung ihrer Freundin erhielt. Sie war seinerzeit stolz darauf und fand sich vor der Freundin bevorzugt. Naive Mädchen sollen häufig nach ihrer Verlobung ihre Freude darüber verraten haben, daß sie nun bald zu allen bisher verbotenen Stücken ins Theater gehen, alles mitansehen dürfen. Das Stück Schaulust oder Neugierde, das hier zum Vorschein kommt, war gewiß anfänglich sexuelle Schaulust, dem Geschlechtsleben, besonders der Eltern, zugewendet, und wurde dann zu einem starken Motiv, das die Mädchen zum frühen Heiraten drängte. Auf solche Art wird der Theaterbesuch zu einem naheliegenden Andeutungsersatz für das Verheiratetsein. In dem gegenwärtigen Ärger über ihre frühe Heirat greift sie also auf jene Zeit zurück, in welcher ihr die frühe Heirat Wunscherfüllung war, weil sie ihre Schaulust befriedigte, und ersetzt von dieser alten Wunschregung geleitet das Heiraten durch das Ins-Theater-Gehen.
 
 <!-- id: freud-11-01-0965 -->
-
-<a id="freud-11-01-0965"></a>
 
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
@@ -5982,8 +4912,6 @@ Im ganzen habe ich also Ihrem Einspruch gegen die Theorie der Wunscherfüllung k
 
 <!-- id: freud-11-01-0480 -->
 
-<a id="freud-11-01-0480"></a>
-
 <!-- gw-pages: 226,227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 541 -->
@@ -5992,8 +4920,6 @@ Im ganzen habe ich also Ihrem Einspruch gegen die Theorie der Wunscherfüllung k
 Wir können sagen, daß wir uns für den Nachweis einer versteckten Wunscherfüllung nicht gerade das bequemste Beispiel herausgesucht haben. In analoger Weise müßten wir bei anderen entstellten Träumen verfahren. Ich kann das vor Ihnen nicht tun und will bloß die Überzeugung aussprechen, daß es überall gelingen wird. Aber ich will bei diesem Punkte der Theorie noch länger verweilen. Die Erfahrung hat mich belehrt, daß er einer der gefährdetsten der ganzen Traumlehre ist, und daß viele Widersprüche und Mißverständnisse an ihn anknüpfen. Außerdem werden Sie vielleicht noch unter dem Eindruck stehen, daß ich bereits ein Stück meiner Behauptung zurückgenommen, indem ich äußerte, der Traum sei ein erfüllter Wunsch oder das Gegenteil davon, eine verwirklichte Angst oder Bestrafung, und werden meinen, es sei die Gelegenheit, mir weitere Einschränkungen abzunötigen. Ich habe auch den Vorwurf gehört, daß ich Dinge, die mir selbst evident scheinen, zu knapp und darum nicht überzeugend genug darstelle.
 
 <!-- id: freud-11-01-0481 -->
-
-<a id="freud-11-01-0481"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
@@ -6004,8 +4930,6 @@ Wenn jemand in der Traumdeutung so weit mit uns gegangen ist und alles angenomme
 
 <!-- id: freud-11-01-0482 -->
 
-<a id="freud-11-01-0482"></a>
-
 <!-- gw-pages: 227,228 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 543 -->
@@ -6014,8 +4938,6 @@ Wenn jemand in der Traumdeutung so weit mit uns gegangen ist und alles angenomme
 Man könnte meinen, eine Differenz in diesem Punkte sei nicht wichtig, wenn man sonst einig ist. Genug, daß wir den Sinn des Traumes und die Wege, ihn zu erkennen, aufgefunden; es tritt dagegen zurück, wenn wir diesen Sinn zu enge bestimmt haben sollten; aber es ist nicht so. Ein Mißverständnis in diesem Punkte trifft das Wesen unserer Erkenntnis vom Traum und gefährdet dessen Wert für das Verständnis der Neurose. Auch ist jene Art von Entgegenkommen, die im kaufmännischen Leben als „Kulanz“ geschätzt wird, im wissenschaftlichen Betrieb nicht an ihrem Platze und eher schädlich.
 
 <!-- id: freud-11-01-0484 -->
-
-<a id="freud-11-01-0484"></a>
 
 <!-- gw-pages: 228,229 -->
 <!-- gw-status: collated -->
@@ -6026,8 +4948,6 @@ Meine erste Antwort auf die Frage, warum der Traum nicht im angegebenen Sinn vie
 
 <!-- id: freud-11-01-0485 -->
 
-<a id="freud-11-01-0485"></a>
-
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 545 -->
@@ -6036,8 +4956,6 @@ Meine erste Antwort auf die Frage, warum der Traum nicht im angegebenen Sinn vie
 So ganz nebenbei erfahren wir also aus der Würdigung der latenten Traumgedanken, daß alle die genannten, hoch komplizierten seelischen Akte unbewußt vor sich gehen können, ein ebenso großartiges wie verwirrendes Resultat!
 
 <!-- id: freud-11-01-0486 -->
-
-<a id="freud-11-01-0486"></a>
 
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
@@ -6048,8 +4966,6 @@ Aber um zurückzukehren, Sie haben nur recht, wenn Sie sich klarmachen, daß Sie
 
 <!-- id: freud-11-01-0487 -->
 
-<a id="freud-11-01-0487"></a>
-
 <!-- gw-pages: 229,230 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 547 -->
@@ -6058,8 +4974,6 @@ Aber um zurückzukehren, Sie haben nur recht, wenn Sie sich klarmachen, daß Sie
 Das einzig Wesentliche am Traum ist die Traumarbeit, die auf den Gedankenstoff eingewirkt hat. Wir haben kein Recht, uns in der Theorie über sie hinwegzusetzen, wenn wir sie auch in gewissen praktischen Situationen vernachlässigen dürfen. Die analytische Beobachtung zeigt denn auch, daß die Traumarbeit sich nie darauf beschränkt, diese Gedanken in die Ihnen bekannte archaische oder regressive Ausdrucksweise zu übersetzen. Sondern sie nimmt regelmäßig etwas hinzu, was nicht zu den latenten Gedanken des Tages gehört, was aber der eigentliche Motor der Traumbildung ist. Diese unentbehrliche Zutat ist der gleichfalls unbewußte Wunsch, zu dessen Erfüllung der Trauminhalt umgebildet wird. Der Traum mag also alles mögliche sein, insoweit Sie nur die durch ihn vertretenen Gedanken berücksichtigen, Warnung, Vorsatz, Vorbereitung usw.; er ist immer auch die Erfüllung eines unbewußten Wunsches, und er ist nur dies, wenn Sie ihn als Ergebnis der Traumarbeit betrachten. Ein Traum ist also auch nie ein Vorsatz, eine Warnung schlechtweg, sondern stets ein Vorsatz u. dgl., mit Hilfe eines unbewußten Wunsches in die archaische Ausdrucksweise übersetzt und zur Erfüllung dieser Wünsche umgestaltet. Der eine Charakter, die Wunscherfüllung, ist der konstante; der andere mag variieren; er kann seinerseits auch ein Wunsch sein, so daß der Traum einen latenten Wunsch vom Tage mit Hilfe eines unbewußten Wunsches als erfüllt darstellt.
 
 <!-- id: freud-11-01-0488 -->
-
-<a id="freud-11-01-0488"></a>
 
 <!-- gw-pages: 230 -->
 <!-- gw-status: collated -->
@@ -6070,8 +4984,6 @@ Ich verstehe das alles sehr gut, aber ich weiß nicht, ob es mir gelungen ist, e
 
 <!-- id: freud-11-01-0489 -->
 
-<a id="freud-11-01-0489"></a>
-
 <!-- gw-pages: 230,231,232 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 549 -->
@@ -6080,8 +4992,6 @@ Ich verstehe das alles sehr gut, aber ich weiß nicht, ob es mir gelungen ist, e
 Nehmen wir wieder jenen Traum vor, zu dem wir schon mehrmals zurückgekehrt sind, den Traum von den 3 Theaterkarten für 1 fl. 50. Ich kann Ihnen versichern, daß ich ihn zuerst absichtslos als Beispiel aufgegriffen habe. Die latenten Traumgedanken kennen Sie. Ärger, daß sie sich mit dem Heiraten so beeilt hatte bei der Nachricht, daß ihre Freundin sich erst jetzt verlobt hat; Geringschätzung ihres Mannes, die Idee, daß sie einen besseren bekommen, wenn sie nur gewartet hätte. Den Wunsch, der aus diesen Gedanken einen Traum gemacht hat, kennen wir auch bereits, es ist die Schaulust, ins Theater gehen zu können, sehr wahrscheinlich eine Abzweigung der alten Neugierde, endlich einmal zu erfahren, was denn vorgeht, wenn man verheiratet ist. Diese Neugierde richtet sich bei Kindern bekanntlich regelmäßig auf das Sexualleben der Eltern, ist also eine infantile, und soweit sie später noch vorhanden ist, eine mit ihren Wurzeln ins Infantile reichende Triebregung. Aber zur Erweckung dieser Schaulust gab die Nachricht vom Tage keinen Anlaß, bloß zum Ärger und zur Reue. Zu den latenten Traumgedanken gehörte diese Wunschregung zunächst nicht, und wir konnten das Ergebnis der Traumdeutung in die Analyse einreihen, ohne auf sie Rücksicht zu nehmen. Der Ärger war auch an sich nicht traumfähig; ein Traum konnte aus den Gedanken: Es war ein Unsinn, so früh zu heiraten, nicht eher werden, als bis von ihnen aus der alte Wunsch, endlich einmal zu sehen, was beim Heiraten vorgeht, erweckt worden war. Dann formte dieser Wunsch den Trauminhalt, indem er das Heiraten durch Ins-Theater-Gehen ersetzte, und gab ihm die Form einer früheren Wunscherfüllung: So, ich darf ins Theater gehen und alles Verbotene ansehen und du darfst es nicht; ich bin verheiratet und du mußt warten. Auf solche Weise wurde die gegenwärtige Situation in ihr Gegenteil verwandelt, ein alter Triumph an die Stelle der rezenten Niederlage gesetzt. Nebenbei eine Schaulustbefriedigung mit einer egoistischen Konkurrenzbefriedigung verquickt. Diese Befriedigung bestimmt nun den manifesten Trauminhalt, in dem es wirklich heißt, daß sie im Theater sitzt, während die Freundin nicht Einlaß finden konnte. Als unpassende und unverständliche Modifikation sind dieser Befriedigungssituation jene Stücke des Trauminhalts aufgesetzt, hinter welchen sich die latenten Traumgedanken noch verbergen. Die Traumdeutung hat von allem abzusehen, was zur Darstellung der Wunscherfüllung dient, und aus jenen Andeutungen die peinlichen latenten Traumgedanken wiederherzustellen.
 
 <!-- id: freud-11-01-0490 -->
-
-<a id="freud-11-01-0490"></a>
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
@@ -6092,8 +5002,6 @@ Die eine Betrachtung, die ich vorbringen will, soll Ihre Aufmerksamkeit auf die 
 
 <!-- id: freud-11-01-0491 -->
 
-<a id="freud-11-01-0491"></a>
-
 <!-- gw-pages: 232,233 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 551 -->
@@ -6102,8 +5010,6 @@ Die eine Betrachtung, die ich vorbringen will, soll Ihre Aufmerksamkeit auf die 
 Für das Verhältnis der Tagesreste zu dem unbewußten Wunsch habe ich mich eines Vergleiches bedient, den ich hier nur wiederholen kann. Bei jeder Unternehmung bedarf es eines Kapitalisten, der den Aufwand bestreitet, und eines Unternehmers, der die Idee hat und sie auszuführen versteht. Die Rolle des Kapitalisten spielt für die Traumbildung immer nur der unbewußte Wunsch; er gibt die psychische Energie für die Traumbildung ab; der Unternehmer ist der Tagesrest, der über die Verwendung dieses Aufwandes entscheidet. Nun kann der Kapitalist selbst die Idee und die Sachkenntnis haben oder der Unternehmer selbst Kapital besitzen. Das vereinfacht die praktische Situation, erschwert aber ihr theoretisches Verständnis. In der Volkswirtschaft wird man immer wieder die eine Person in ihre beiden Aspekte als Kapitalist und als Unternehmer zerlegen und somit die Grundsituation, von der unser Vergleich ausgegangen ist, wiederherstellen. Bei der Traumbildung kommen dieselben Variationen vor, deren weitere Verfolgung ich Ihnen überlasse.
 
 <!-- id: freud-11-01-0492 -->
-
-<a id="freud-11-01-0492"></a>
 
 <!-- gw-pages: 233 -->
 <!-- gw-status: collated -->
@@ -6114,8 +5020,6 @@ Weiter können wir hier nicht gehen, denn Sie sind wahrscheinlich schon längst 
 
 <!-- id: freud-11-01-0493 -->
 
-<a id="freud-11-01-0493"></a>
-
 <!-- gw-pages: 233 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 553 -->
@@ -6124,8 +5028,6 @@ Weiter können wir hier nicht gehen, denn Sie sind wahrscheinlich schon längst 
 Brechen wir hier ab. Sie haben wiederum nur Unvollständiges gehört; aber ist es nicht hoffnungsvoll zu denken, daß dieses Wissen eine Fortsetzung hat, die entweder wir selbst oder andere nach uns zutage fördern werden? Und haben wir selbst nicht Neues und Überraschendes genug erfahren?
 
 <!-- id: freud-11-01-0966 -->
-
-<a id="freud-11-01-0966"></a>
 
 <!-- gw-pages: 234 -->
 <!-- gw-status: collated -->
@@ -6136,8 +5038,6 @@ Brechen wir hier ab. Sie haben wiederum nur Unvollständiges gehört; aber ist e
 
 <!-- id: freud-11-01-0967 -->
 
-<a id="freud-11-01-0967"></a>
-
 <!-- gw-pages: 234 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 555 -->
@@ -6146,8 +5046,6 @@ Brechen wir hier ab. Sie haben wiederum nur Unvollständiges gehört; aber ist e
 ## UNSICHERHEITEN UND KRITIKEN
 
 <!-- id: freud-11-01-0495 -->
-
-<a id="freud-11-01-0495"></a>
 
 <!-- gw-pages: 234 -->
 <!-- gw-status: collated -->
@@ -6158,8 +5056,6 @@ Meine Damen und Herren! Wir wollen das Gebiet des Traumes doch nicht verlassen, 
 
 <!-- id: freud-11-01-0496 -->
 
-<a id="freud-11-01-0496"></a>
-
 <!-- gw-pages: 234,235 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 557 -->
@@ -6168,8 +5064,6 @@ Meine Damen und Herren! Wir wollen das Gebiet des Traumes doch nicht verlassen, 
 1&#46; Es mag Ihr Eindruck geworden sein, daß die Resultate unserer Deutungsarbeit am Traume trotz korrekter Einhaltung der Technik so viel Unbestimmtheiten zulassen, daß dadurch eine sichere Übersetzung des manifesten Traumes in die latenten Traumgedanken doch vereitelt wird. Sie werden dafür anführen, daß man erstens nie weiß, ob ein bestimmtes Element des Traumes im eigentlichen Sinne oder symbolisch zu verstehen ist, denn die als Symbole verwendeten Dinge hören darum doch nicht auf, sie selbst zu sein. Hat man aber keinen objektiven Anhalt, um dies zu entscheiden, so bleibt die Deutung in diesem Punkte der Willkür des Traumdeuters überlassen. Ferner ist es infolge des Zusammenfallens von Gegensätzen bei der Traumarbeit jederzeit unbestimmt gelassen, ob ein gewisses Traumelement im positiven oder im negativen Sinne, als es selbst oder als sein Gegenteil verstanden werden soll. Eine neue Gelegenheit zur Betätigung der Willkür des Deutenden. Drittens steht es dem Traumdeuter infolge der im Traume so beliebten Umkehrungen jeder Art frei, an ihm beliebigen Stellen des Traumes eine solche Umkehrung vorzunehmen. Endlich werden Sie sich darauf berufen, gehört zu haben, daß man selten sicher ist, die gefundene Deutung des Traumes sei die einzig mögliche. Man läuft Gefahr, eine durchaus zulässige Überdeutung desselben Traumes zu übersehen. Unter diesen Umständen, werden Sie schließen, bleibt der Willkür des Deuters ein Spielraum eingeräumt, dessen Weite mit der objektiven Sicherheit der Resultate unverträglich scheint. Oder Sie können auch annehmen, der Fehler liege nicht am Traume, sondern die Unzulänglichkeiten unserer Traumdeutung ließen sich auf Unrichtigkeiten unserer Auffassungen und Voraussetzungen zurückführen.
 
 <!-- id: freud-11-01-0497 -->
-
-<a id="freud-11-01-0497"></a>
 
 <!-- gw-pages: 235 -->
 <!-- gw-status: collated -->
@@ -6180,8 +5074,6 @@ All Ihr Material ist untadelig gut, aber ich glaube, es rechtfertigt nicht Ihre 
 
 <!-- id: freud-11-01-0498 -->
 
-<a id="freud-11-01-0498"></a>
-
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 559 -->
@@ -6190,8 +5082,6 @@ All Ihr Material ist untadelig gut, aber ich glaube, es rechtfertigt nicht Ihre 
 Erinnern wir uns daran, daß wir gesagt haben, die Traumarbeit nehme eine Übersetzung der Traumgedanken in eine primitive, der Bilderschrift analoge Ausdrucksweise vor. Alle diese primitiven Ausdruckssysteme sind aber mit solchen Unbestimmtheiten und Zweideutigkeiten behaftet, ohne daß wir darum ein Recht hätten, deren Gebrauchsfähigkeit anzuzweifeln. Sie wissen, das Zusammenfallen der Gegensätze bei der Traumarbeit ist analog dem sogenannten „Gegensinn der Urworte“ in den ältesten Sprachen. Der Sprachforscher K. Abel (1884), dem wir diesen Gesichtspunkt verdanken, ersucht uns, ja nicht zu glauben, daß die Mitteilung, welche eine Person der anderen mit Hilfe so ambivalenter Worte machte, darum eine zweideutige gewesen sei. Ton und Geste müssen es vielmehr im Zusammenhang der Rede ganz unzweifelhaft gemacht haben, welchen der beiden Gegensätze der Sprecher zur Mitteilung im Sinne hatte. In der Schrift, wo die Geste entfällt, wurde sie durch ein hinzugesetztes, zur Aussprache nicht bestimmtes Bildzeichen ersetzt, z. B. durch das Bild eines lässig hockenden oder eines stramm dastehenden Männchens, je nachdem das zweideutige ken der Hieroglyphenschrift „schwach“ oder „stark“ bedeuten sollte. So wurde trotz der Mehrdeutigkeit der Laute und der Zeichen das Mißverständnis vermieden.
 
 <!-- id: freud-11-01-0499 -->
-
-<a id="freud-11-01-0499"></a>
 
 <!-- gw-pages: 236,237 -->
 <!-- gw-status: collated -->
@@ -6202,8 +5092,6 @@ Die alten Ausdruckssysteme, z. B. die Schriften jener ältesten Sprachen, lassen
 
 <!-- id: freud-11-01-0500 -->
 
-<a id="freud-11-01-0500"></a>
-
 <!-- gw-pages: 237,238 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 561 -->
@@ -6212,8 +5100,6 @@ Die alten Ausdruckssysteme, z. B. die Schriften jener ältesten Sprachen, lassen
 Eine überaus alte, aber heute noch von 400 Millionen gebrauchte Sprache und Schrift ist die chinesische. Nehmen Sie nicht an, daß ich etwas von ihr verstehe; ich habe mich nur über sie instruiert, weil ich Analogien zu den Unbestimmtheiten des Traumes zu finden hoffte. Meine Erwartung ist auch nicht getäuscht worden. Die chinesische Sprache ist voll von solchen Unbestimmtheiten, die uns Schrecken einjagen können. Sie besteht bekanntlich aus einer Anzahl von Silbenlauten, die für sich allein oder zu zweien kombiniert gesprochen werden. Einer der Hauptdialekte hat etwa 400 solcher Laute. Da nun der Wortschatz dieses Dialekts auf etwa 4000 Worte berechnet wird, ergibt sich, daß jeder Laut im Durchschnitt zehn verschiedene Bedeutungen hat, einige davon weniger, aber andere dafür um so mehr. Es gibt dann eine ganze Anzahl von Mitteln, um der Vieldeutigkeit zu entgehen, da man nicht aus dem Zusammenhang allein erraten kann, welche der zehn Bedeutungen des Silbenlautes der Sprecher beim Hörer zu erwecken beabsichtigt. Darunter ist die Verbindung zweier Laute zu einem zusammengesetzten Wort und die Verwendung von vier verschiedenen „Tönen“, mit denen diese Silben gesprochen werden. Für unsere Vergleichung ist der Umstand noch interessanter, daß es in dieser Sprache so gut wie keine Grammatik gibt. Man kann von keinem der einsilbigen Worte sagen, ob es Haupt-, Zeit-, Eigenschaftswort ist, und es fehlen alle Abänderungen der Worte, durch welche man Geschlecht, Zahl, Endung, Zeit oder Modus erkennen könnte. Die Sprache besteht also sozusagen nur aus dem Rohmaterial, ähnlich wie unsere Denksprache durch die Traumarbeit in ihr Rohmaterial unter Hinweglassung des Ausdrucks der Relationen aufgelöst wird. Im Chinesischen wird in allen Fällen von Unbestimmtheit die Entscheidung dem Verständnis des Hörers überlassen, der sich dabei vom Zusammenhange leiten läßt. Ich habe mir ein Beispiel eines chinesischen Sprichwortes notiert, das wörtlich übersetzt lautet:
 
 <!-- id: freud-11-01-0501 -->
-
-<a id="freud-11-01-0501"></a>
 
 <!-- gw-pages: 238 -->
 <!-- gw-status: collated -->
@@ -6224,8 +5110,6 @@ Wenig was sehen viel was wunderbar.
 
 <!-- id: freud-11-01-0502 -->
 
-<a id="freud-11-01-0502"></a>
-
 <!-- gw-pages: 238 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 563 -->
@@ -6234,8 +5118,6 @@ Wenig was sehen viel was wunderbar.
 Das ist nicht schwer zu verstehen. Es mag heißen: Je weniger einer gesehen hat, desto mehr findet er zu bewundern, oder: Vieles gibt’s zu bewundern für den, der wenig gesehen hat. Eine Entscheidung zwischen diesen nur grammatikalisch verschiedenen Übersetzungen kommt natürlich nicht in Betracht. Trotz dieser Unbestimmtheiten, wird uns versichert, ist die chinesische Sprache ein ganz ausgezeichnetes Mittel des Gedankenausdrucks. Die Unbestimmtheit muß also nicht notwendig zur Vieldeutigkeit führen.
 
 <!-- id: freud-11-01-0503 -->
-
-<a id="freud-11-01-0503"></a>
 
 <!-- gw-pages: 238 -->
 <!-- gw-status: collated -->
@@ -6246,8 +5128,6 @@ Nun müssen wir freilich zugestehen, daß die Sachlage für das Ausdruckssystem 
 
 <!-- id: freud-11-01-0504 -->
 
-<a id="freud-11-01-0504"></a>
-
 <!-- gw-pages: 238,239 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 565 -->
@@ -6256,8 +5136,6 @@ Nun müssen wir freilich zugestehen, daß die Sachlage für das Ausdruckssystem 
 Wie weit die Verständlichkeit des Traumes in Wirklichkeit reicht, läßt sich nur durch Übung und Erfahrung feststellen. Ich meine, sehr weit, und die Vergleichung der Resultate, welche sich korrekt geschulten Analytikern ergeben, bestätigt meine Ansicht. Das Laienpublikum, auch das wissenschaftliche Laienpublikum, gefällt sich bekanntlich darin, angesichts der Schwierigkeiten und Unsicherheiten einer wissenschaftlichen Leistung mit überlegener Skepsis zu prunken. Ich meine, mit Unrecht. Es ist Ihnen vielleicht nicht allen bekannt, daß sich eine ähnliche Situation in der Geschichte der Entzifferung der babylonisch-assyrischen Inschriften ergeben hat. Da gab es eine Zeit, zu welcher die öffentliche Meinung weit darin ging, die Keilschriftentzifferer für Phantasten und diese ganze Forschung für einen „Schwindel“ zu erklären. Im Jahre 1857 machte aber die Royal Asiatic Society eine entscheidende Probe. Sie forderte vier der angesehensten Keilschriftforscher, Rawlinson, Hincks, Fox Talbot und Oppert, auf, ihr von einer neugefundenen Inschrift unabhängige Übersetzungen im versiegelten Kuvert einzusenden, und konnte nach der Vergleichung der vier Lesungen verkünden, die Übereinstimmung derselben gehe weit genug, um das Zutrauen in das bisher Erreichte und die Zuversicht auf weitere Fortschritte zu rechtfertigen. Der Spott der gelehrten Laienwelt nahm dann allmählich ein Ende, und die Sicherheit in der Lesung der Keilschriftdokumente ist seither außerordentlich gewachsen.
 
 <!-- id: freud-11-01-0505 -->
-
-<a id="freud-11-01-0505"></a>
 
 <!-- gw-pages: 239,240 -->
 <!-- gw-status: collated -->
@@ -6268,8 +5146,6 @@ Wie weit die Verständlichkeit des Traumes in Wirklichkeit reicht, läßt sich n
 
 <!-- id: freud-11-01-0506 -->
 
-<a id="freud-11-01-0506"></a>
-
 <!-- gw-pages: 240 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 567 -->
@@ -6278,8 +5154,6 @@ Wie weit die Verständlichkeit des Traumes in Wirklichkeit reicht, läßt sich n
 Es ist wahrhaft erfrischend zu sehen, wie rasch und unbeirrt jemand in einer heiklen Frage der Tiefenpsychologie nach seinen ersten Eindrücken urteilen kann. Die Deutungen erscheinen ihm gesucht und gezwungen, sie gefallen ihm nicht, also sind sie falsch und die ganze Deuterei taugt nichts; nicht einmal ein flüchtiger Gedanke streift an die andere Möglichkeit, daß diese Deutungen aus guten Gründen so erscheinen müssen, woran sich die weitere Frage knüpfen würde, welches diese guten Gründe sind.
 
 <!-- id: freud-11-01-0507 -->
-
-<a id="freud-11-01-0507"></a>
 
 <!-- gw-pages: 240,241 -->
 <!-- gw-status: collated -->
@@ -6290,8 +5164,6 @@ Der beurteilte Sachverhalt bezieht sich wesentlich auf die Ergebnisse der Versch
 
 <!-- id: freud-11-01-0508 -->
 
-<a id="freud-11-01-0508"></a>
-
 <!-- gw-pages: 241,242 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 569 -->
@@ -6300,8 +5172,6 @@ Der beurteilte Sachverhalt bezieht sich wesentlich auf die Ergebnisse der Versch
 Wenn wir die entlegensten, sonderbarsten, bald komisch, bald witzig erscheinenden Verknüpfungen zwischen einem latenten Traumelement und seinem manifesten Ersatz als möglich anerkennen, so folgen wir dabei reichlichen Erfahrungen an Beispielen, deren Auflösung wir in der Regel nicht selbst gefunden haben. Es ist oft nicht möglich, solche Deutungen aus Eigenem zu geben; kein sinniger Mensch könnte die vorliegende Verknüpfung erraten. Der Träumer gibt uns die Übersetzung entweder mit einem Schlage durch seinen direkten Einfall — er kann es ja, denn bei ihm hat sich diese Ersatzbildung hergestellt, — oder er liefert uns so viel Material, daß die Lösung keinen besonderen Scharfsinn mehr fordert, sondern sich wie notwendig aufdrängt. Hilft uns der Träumer nicht auf eine dieser beiden Weisen, so bleibt uns das betreffende manifeste Element auch ewig unverständlich. Gestatten Sie, daß ich Ihnen noch ein solches kürzlich erlebtes Beispiel nachtrage. Eine meiner Patientinnen hat während der Behandlung ihren Vater verloren. Sie bedient sich seitdem jedes Anlasses, um ihn im Traume wieder zu beleben. In einem ihrer Träume kommt der Vater in einem gewissen, weiter nicht verwertbaren Zusammenhange vor und sagt: Es ist ein Viertel zwölf, es ist halb zwölf, es ist drei Viertel zwölf. Zur Deutung dieser Sonderbarkeit stellte sich nur der Einfall ein, daß der Vater es gerne gesehen hatte, wenn die erwachsenen Kinder die gemeinschaftliche Speisestunde pünktlich einhielten. Das hing gewiß mit dem Traumelement zusammen, gestattete aber keinen Schluß auf dessen Herkunft. Es bestand ein durch die damalige Situation der Kur gerechtfertigter Verdacht, daß eine sorgfältig unterdrückte, kritische Auflehnung gegen den geliebten und verehrten Vater ihren Anteil an diesem Traum hätte. In weiterer Verfolgung ihrer Einfälle, anscheinend weit vom Traum entfernt, erzählt die Träumerin, gestern sei in ihrer Gegenwart viel Psychologisches besprochen worden, und ein Verwandter habe die Äußerung getan: Der Urmensch lebt in uns allen fort. Jetzt glauben wir zu verstehen. Das gab eine ausgezeichnete Gelegenheit für sie, den verstorbenen Vater wieder einmal fortleben zu lassen. Sie machte ihn also im Traum zum Uhrmenschen, indem sie ihn die Viertelstunden der Mittagszeit ansagen ließ.
 
 <!-- id: freud-11-01-0509 -->
-
-<a id="freud-11-01-0509"></a>
 
 <!-- gw-pages: 242,243 -->
 <!-- gw-status: collated -->
@@ -6312,8 +5182,6 @@ Sie werden an diesem Beispiel die Ähnlichkeit mit einem Witz nicht von sich wei
 
 <!-- id: freud-11-01-0510 -->
 
-<a id="freud-11-01-0510"></a>
-
 <!-- gw-pages: 243 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 571 -->
@@ -6322,8 +5190,6 @@ Sie werden an diesem Beispiel die Ähnlichkeit mit einem Witz nicht von sich wei
 Wir treten dabei aber auch in die Fußstapfen der antiken Traumdeutung, die uns neben vielem Unbrauchbaren manches gute Beispiel einer Traumdeutung hinterlassen hat, welches wir selbst nicht zu übertreffen wüßten. Ich erzähle Ihnen nun einen historisch bedeutsamen Traum, den mit gewissen Abweichungen Plutarch und Artemidorus aus Daldis von Alexander dem Großen berichten. Als der König mit der Belagerung der hartnäckig verteidigten Stadt Tyrus beschäftigt war (322 v. Chr.), träumte er einmal, er sehe einen tanzenden Satyr. Der Traumdeuter Aristandros, der sich beim Heere befand, deutete ihm diesen Traum, indem er das Wort „Satyros“ in σὰ Τύρος (dein ist Tyrus) zerlegte und ihm darum den Triumph über die Stadt versprach. Alexander ließ sich durch diese Deutung bestimmen, die Belagerung fortzusetzen, und nahm endlich Tyrus ein. Die Deutung, die gekünstelt genug aussieht, war unzweifelhaft die richtige.
 
 <!-- id: freud-11-01-0511 -->
-
-<a id="freud-11-01-0511"></a>
 
 <!-- gw-pages: 243,244 -->
 <!-- gw-status: collated -->
@@ -6334,8 +5200,6 @@ Wir treten dabei aber auch in die Fußstapfen der antiken Traumdeutung, die uns 
 
 <!-- id: freud-11-01-0512 -->
 
-<a id="freud-11-01-0512"></a>
-
 <!-- gw-pages: 244 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 573 -->
@@ -6344,8 +5208,6 @@ Wir treten dabei aber auch in die Fußstapfen der antiken Traumdeutung, die uns 
 Eine ungerechtfertigte Verallgemeinerung aus wenigen guten Beispielen liegt in dem Satze, daß jeder Traum zwei Deutungen zulasse, eine solche, wie wir sie aufgezeigt haben, die sogenannte psychoanalytische, und eine andere, die sogenannte anagogische, welche von den Triebregungen absieht und auf eine Darstellung der höheren Seelenleistungen hinzielt (H. Silberer). Es gibt solche Träume, aber Sie werden diese Auffassung vergeblich auch nur auf eine Mehrzahl der Träume auszudehnen versuchen. Ganz unbegreiflich wird Ihnen nach allem, was Sie gehört haben, die Behauptung erscheinen, daß alle Träume bisexuell zu deuten seien, als Zusammentreffen einer männlichen mit einer weiblich zu nennenden Strömung (A. Adler). Es gibt natülich auch einzelne solche Träume, und Sie könnten später erfahren, daß diese so gebaut sind wie gewisse hysterische Symptome. Ich erwähne alle diese Entdeckungen neuer allgemeiner Charaktere des Traumes, um Sie vor ihnen zu warnen oder um Sie wenigstens nicht im Zweifel zu lassen, wie ich darüber urteile.
 
 <!-- id: freud-11-01-0513 -->
-
-<a id="freud-11-01-0513"></a>
 
 <!-- gw-pages: 244,245 -->
 <!-- gw-status: collated -->
@@ -6356,8 +5218,6 @@ Eine ungerechtfertigte Verallgemeinerung aus wenigen guten Beispielen liegt in d
 
 <!-- id: freud-11-01-0969 -->
 
-<a id="freud-11-01-0969"></a>
-
 <!-- gw-pages: 245 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 575 -->
@@ -6366,8 +5226,6 @@ Eine ungerechtfertigte Verallgemeinerung aus wenigen guten Beispielen liegt in d
 Man kann oftmals den Träumer beeinflussen, worüber er träumen soll, nie aber darauf einwirken, was er träumen wird. Der Mechanismus der Traumarbeit und der unbewußte Traumwunsch sind jedem fremden Einfluß entzogen. Wir haben bereits bei der Würdigung der somatischen Reizträume erkannt, daß die Eigenart und Selbständigkeit des Traumlebens sich in der Reaktion erweist, mit welcher der Traum auf die zugeführten körperlichen oder seelischen Reize antwortet. Der hier besprochenen Behauptung, welche die Objektivität der Traumforschung in Zweifel ziehen will, liegt also wiederum eine Verwechslung, die des Traumes mit dem Traummaterial, zugrunde.
 
 <!-- id: freud-11-01-0514 -->
-
-<a id="freud-11-01-0514"></a>
 
 <!-- gw-pages: 245,246 -->
 <!-- gw-status: collated -->
@@ -6378,8 +5236,6 @@ Soviel, meine Damen und Herren, wollte ich Ihnen von den Problemen des Traumes e
 
 <!-- id: freud-11-01-0515 -->
 
-<a id="freud-11-01-0515"></a>
-
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 577 -->
@@ -6388,8 +5244,6 @@ Soviel, meine Damen und Herren, wollte ich Ihnen von den Problemen des Traumes e
 Ich weiß nicht, wie Sie darüber denken werden, aber ich muß versichern, daß ich nicht bereue, soviel von Ihrem Interesse und von der für uns verfügbaren Zeit für die Probleme des Traumes in Anspruch genommen zu haben. An keinem anderen Objekt kann man sich so rasch die Überzeugung von der Richtigkeit der Behauptungen holen, mit denen die Psychoanalyse steht und fällt. Es bedarf der angestrengten Arbeit von vielen Monaten und selbst Jahren, um zu zeigen, daß die Symptome eines Falles von neurotischer Erkrankung ihren Sinn haben, einer Absicht dienen und aus den Schicksalen der leidenden Person hervorgehen. Dagegen kann es einer Bemühung von wenigen Stunden gelingen, denselben Sachverhalt für eine zunächst unverständlich verworrene Traumleistung zu erweisen und damit alle die Voraussetzungen der Psychoanalyse zu bestätigen, die Unbewußtheit seelischer Vorgänge, die besonderen Mechanismen, denen sie gehorchen, und die Triebkräfte, die sich in ihnen äußern. Und wenn wir die durchgreifende Analogie im Aufbau von Traum und neurotischem Symptom mit der Raschheit der Verwandlung zusammenhalten, die aus dem Träumer einen wachen und vernünftigen Menschen macht, gewinnen wir die Sicherheit, daß auch die Neurose nur auf verändertem Kräftespiel zwischen den Mächten des Seelenlebens beruht.
 
 <!-- id: freud-11-01-0970 -->
-
-<a id="freud-11-01-0970"></a>
 
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
@@ -6400,8 +5254,6 @@ Ich weiß nicht, wie Sie darüber denken werden, aber ich muß versichern, daß 
 
 <!-- id: freud-11-01-0971 -->
 
-<a id="freud-11-01-0971"></a>
-
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 579 -->
@@ -6410,8 +5262,6 @@ Ich weiß nicht, wie Sie darüber denken werden, aber ich muß versichern, daß 
 ## ALLGEMEINE NEUROSENLEHRE
 
 <!-- id: freud-11-01-0972 -->
-
-<a id="freud-11-01-0972"></a>
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
@@ -6422,8 +5272,6 @@ Ich weiß nicht, wie Sie darüber denken werden, aber ich muß versichern, daß 
 
 <!-- id: freud-11-01-0973 -->
 
-<a id="freud-11-01-0973"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 581 -->
@@ -6432,8 +5280,6 @@ Ich weiß nicht, wie Sie darüber denken werden, aber ich muß versichern, daß 
 ## PSYCHOANALYSE UND PSYCHIATRIE
 
 <!-- id: freud-11-01-0518 -->
-
-<a id="freud-11-01-0518"></a>
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
@@ -6444,8 +5290,6 @@ Meine Damen und Herren! Ich freue mich, Sie nach Jahresfrist zur Fortsetzung uns
 
 <!-- id: freud-11-01-0519 -->
 
-<a id="freud-11-01-0519"></a>
-
 <!-- gw-pages: 249,250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 583 -->
@@ -6454,8 +5298,6 @@ Meine Damen und Herren! Ich freue mich, Sie nach Jahresfrist zur Fortsetzung uns
 Fassen Sie aber meine Ankündigung nicht in der Weise auf, als ob ich dogmatische Vorträge halten und Ihren unbedingten Glauben heischen würde. Das Mißverständnis täte mir grob Unrecht. Ich will keine Überzeugungen erwecken — ich will Anregungen geben und Vorurteile erschüttern. Wenn Sie infolge materieller Unkenntnis nicht in der Lage sind zu urteilen, so sollen Sie weder glauben noch verwerfen. Sie sollen anhören und auf sich wirken lassen, was ich Ihnen erzähle. Überzeugungen erwirbt man sich nicht so leicht, oder wenn man so mühelos zu ihnen gekommen ist, erweisen sie sich bald als wertlos und widerstandsunfähig. Ein Anrecht auf Überzeugung hat erst derjenige, der ähnlich wie ich viele Jahre lang an demselben Material gearbeitet und dabei dieselben neuen und überraschenden Erfahrungen selbst erlebt hat. Wozu denn überhaupt auf intellektuellem Gebiet diese raschen Überzeugungen, blitzähnlichen Bekehrungen, momentanen Abstoßungen? Merken Sie nicht, daß der „coup de foudre“, die Liebe auf den ersten Blick, von einem ganz verschiedenen, affektiven Gebiet hergenommen sind? Wir verlangen nicht einmal von unseren Patienten, daß sie eine Überzeugung oder Anhängerschaft an die Psychoanalyse mitbringen. Das macht sie uns oft verdächtig. Eine wohlwollende Skepsis ist uns die erwünschteste Einstellung bei ihnen. Versuchen Sie also auch, die psychoanalytische Auffassung neben der populären oder der psychiatrischen ruhig in sich aufwachsen zu lassen, bis sich die Gelegenheiten ergeben, bei denen die beiden sich beeinflussen, sich messen und sich zu einer Entscheidung vereinigen können.
 
 <!-- id: freud-11-01-0520 -->
-
-<a id="freud-11-01-0520"></a>
 
 <!-- gw-pages: 250,251 -->
 <!-- gw-status: collated -->
@@ -6466,8 +5308,6 @@ Anderseits sollen Sie aber auch keinen Augenblick meinen, daß das, was ich Ihne
 
 <!-- id: freud-11-01-0521 -->
 
-<a id="freud-11-01-0521"></a>
-
 <!-- gw-pages: 251,252 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 585 -->
@@ -6476,8 +5316,6 @@ Anderseits sollen Sie aber auch keinen Augenblick meinen, daß das, was ich Ihne
 Sie werden nun gewiß urteilen, daß eine solche Ablehnung literarischer Diskussion einen besonders hohen Grad von Unzugänglichkeit gegen Einwürfe, von Eigensinn, oder wie man es in der liebenswürdigen wissenschaftlichen Umgangssprache ausdrückt, von „Verranntheit“ bezeugt. Ich möchte Ihnen antworten, wenn Sie einmal eine Überzeugung mit so schwerer Arbeit erworben haben werden, wird Ihnen auch ein gewisses Recht zufallen, mit einiger Zähigkeit an dieser Überzeugung festzuhalten. Ich kann ferner geltend machen, daß ich im Laufe meiner Arbeiten meine Ansichten über einige wichtige Punkte modifiziert, geändert, durch neue ersetzt habe, wovon ich natürlich jedesmal öffentlich Mitteilung machte. Und der Erfolg dieser Aufrichtigkeit? Die einen haben von meinen Selbstkorrekturen überhaupt nicht Kenntnis genommen und kritisieren mich noch heute wegen Aufstellungen, die mir längst nicht mehr dasselbe bedeuten. Die anderen halten mir gerade diese Wandlungen vor und erklären mich darum für unzuverlässig. Nicht wahr, wer einige Male seine Ansichten geändert hat, der verdient überhaupt keinen Glauben, denn er legt es zu nahe, daß er sich auch mit seinen letzten Behauptungen geirrt haben kann? Wer aber an dem einmal Geäußerten unbeirrt festhält oder sich nicht rasch genug davon abbringen läßt, der heißt eigensinnig und verrannt. Was kann man angesichts dieser einander entgegengesetzten Einwirkungen der Kritik anderes tun als bleiben, wie man ist, und sich benehmen, wie das eigene Urteil es billigt? Dazu bin ich auch entschlossen und ich lasse mich nicht abhalten, an all meinen Lehren zu modeln und zurechtzurücken, wie es meine fortschreitende Erfahrung erfordert. An den grundlegenden Einsichten habe ich bisher nichts zu ändern gefunden und hoffe, es wird auch weiterhin so bleiben.
 
 <!-- id: freud-11-01-0522 -->
-
-<a id="freud-11-01-0522"></a>
 
 <!-- gw-pages: 252,253 -->
 <!-- gw-status: collated -->
@@ -6488,8 +5326,6 @@ Ich soll Ihnen also die psychoanalytische Auffassung der neurotischen Erscheinun
 
 <!-- id: freud-11-01-0523 -->
 
-<a id="freud-11-01-0523"></a>
-
 <!-- gw-pages: 253,254 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 587 -->
@@ -6498,8 +5334,6 @@ Ich soll Ihnen also die psychoanalytische Auffassung der neurotischen Erscheinun
 So determiniert ist das Versäumnis des Patienten weder zufällig noch sinnlos, ja nicht einmal unwichtig, denn wir werden sehen, es beleuchtet das Verhältnis des Eintretenden zum Arzt. Der Patient ist von der großen Menge jener, die weltliche Autorität verlangen, die geblendet, eingeschüchtert werden wollen. Er hat vielleicht durchs Telephon anfragen lassen, um welche Zeit er am leichtesten vorkommen kann, er hat sich auf ein Gedränge von Hilfesuchenden gefaßt gemacht, etwa wie vor einer Filiale von Julius Meinl. Nun tritt er in einen leeren, überdies höchst bescheiden ausgestatteten Warteraum und ist erschüttert. Er muß es den Arzt entgelten lassen, daß er ihm einen so überflüssigen Aufwand von Respekt entgegenbringen wollte, und da — unterläßt er es, die Türe zwischen Warte- und Ordinationszimmer zu schließen. Er will dem Arzt damit sagen: Ach, hier ist ja niemand und wahrscheinlich wird auch, so lange ich hier bin, niemand kommen. Er würde sich auch während der Besprechung ganz unmanierlich und respektlos benehmen, wenn man seine Überhebung nicht gleich anfangs durch eine scharfe Zurechtweisung eindämmen würde.
 
 <!-- id: freud-11-01-0524 -->
-
-<a id="freud-11-01-0524"></a>
 
 <!-- gw-pages: 254 -->
 <!-- gw-status: collated -->
@@ -6510,8 +5344,6 @@ Sie finden an der Analyse dieser kleinen Symptomhandlung nichts, was Ihnen nicht
 
 <!-- id: freud-11-01-0525 -->
 
-<a id="freud-11-01-0525"></a>
-
 <!-- gw-pages: 254 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 589 -->
@@ -6520,8 +5352,6 @@ Sie finden an der Analyse dieser kleinen Symptomhandlung nichts, was Ihnen nicht
 Nun wollen wir dieser kleinen Analyse einer Symptomhandlung eine Beobachtung an einer Kranken an die Seite stellen. Ich wähle eine solche, die mir in frischer Erinnerung ist, auch darum, weil sie sich verhältnismäßig kurz darstellen läßt. Ein gewisses Maß von Ausführlichkeit ist bei jeder solchen Mitteilung unerläßlich.
 
 <!-- id: freud-11-01-0526 -->
-
-<a id="freud-11-01-0526"></a>
 
 <!-- gw-pages: 254,255,256 -->
 <!-- gw-status: collated -->
@@ -6532,8 +5362,6 @@ Ein auf kurzen Urlaub heimgekehrter junger Offizier bittet mich, seine Schwieger
 
 <!-- id: freud-11-01-0527 -->
 
-<a id="freud-11-01-0527"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 591 -->
@@ -6542,8 +5370,6 @@ Ein auf kurzen Urlaub heimgekehrter junger Offizier bittet mich, seine Schwieger
 Das ist nun die Krankengeschichte dieser braven Frau. Es gehörte nicht viel psychiatrische Erfahrung dazu, um zu verstehen, daß sie im Gegensatz zu anderen Nervösen ihren Fall eher zu milde darstellte, also wie wir sagen: dissimulierte, und daß sie den Glauben an die Beschuldigung des anonymen Briefes eigentlich niemals überwunden hatte.
 
 <!-- id: freud-11-01-0528 -->
-
-<a id="freud-11-01-0528"></a>
 
 <!-- gw-pages: 256,257 -->
 <!-- gw-status: collated -->
@@ -6554,8 +5380,6 @@ Welche Stellung nimmt nun der Psychiater zu einem solchen Krankheitsfalle ein? W
 
 <!-- id: freud-11-01-0529 -->
 
-<a id="freud-11-01-0529"></a>
-
 <!-- gw-pages: 257,258 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 593 -->
@@ -6564,8 +5388,6 @@ Welche Stellung nimmt nun der Psychiater zu einem solchen Krankheitsfalle ein? W
 Nach dieser ersten Feststellung wird unser psychiatrisches Interesse sich noch lebhafter regen wollen. Wenn eine Wahnidee durch den Bezug auf die Realität nicht abzutun ist, so wird sie wohl auch nicht aus der Realität stammen. Woher stammt sie sonst? Es gibt Wahnideen des verschiedenartigsten Inhaltes; warum ist der Inhalt des Wahnes in unserem Falle gerade Eifersucht? Bei welchen Personen bilden sich Wahnideen oder besonders Wahnideen der Eifersucht? Hier möchten wir nun dem Psychiater lauschen, aber hier läßt er uns im Stiche. Er geht überhaupt nur auf eine einzige unserer Fragestellungen ein. Er wird in der Familiengeschichte dieser Frau nachforschen und uns vielleicht die Antwort bringen: Wahnideen kommen bei solchen Personen vor, in deren Familien ähnliche und andere psychische Störungen wiederholt vorgekommen sind. Mit anderen Worten, wenn diese Frau eine Wahnidee entwickelt hat, so war sie durch erbliche Übertragung dazu disponiert. Das ist gewiß etwas, aber ist das alles, was wir wissen wollen? Alles, was zur Verursachung dieses Krankheitsfalles mitgewirkt hat? Sollen wir uns damit begnügen anzunehmen, daß es gleichgültig, willkürlich oder unerklärlich ist, wenn sich ein Eifersuchtswahn entwickelt hat an Stelle irgendeines anderen? Und dürfen wir den Satz, der die Vorherrschaft des erblichen Einflusses verkündet, auch im negativen Sinne dahin verstehen, es sei gleichgültig, welche Erlebnisse an diese Seele herangetreten sind, sie war dazu bestimmt, irgendeinmal einen Wahn zu produzieren? Sie werden wissen wollen, warum uns die wissenschaftliche Psychiatrie keine weiteren Aufschlüsse geben will. Aber ich antworte Ihnen: Ein Schelm, wer mehr gibt, als er hat. Der Psychiater kennt eben keinen Weg, der in der Aufklärung eines solchen Falles weiterführt. Er muß sich mit der Diagnose und einer trotz reichlicher Erfahrung unsicheren Prognose des weiteren Verlaufes begnügen.
 
 <!-- id: freud-11-01-0530 -->
-
-<a id="freud-11-01-0530"></a>
 
 <!-- gw-pages: 258,259 -->
 <!-- gw-status: collated -->
@@ -6576,8 +5398,6 @@ Kann aber die Psychoanalyse hier mehr leisten? Ja doch; ich hoffe Ihnen zu zeige
 
 <!-- id: freud-11-01-0531 -->
 
-<a id="freud-11-01-0531"></a>
-
 <!-- gw-pages: 259,260 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 595 -->
@@ -6587,8 +5407,6 @@ Stellen wir nun zusammen, was eine kurze und erschwerte psychoanalytische Bemüh
 
 <!-- id: freud-11-01-0532 -->
 
-<a id="freud-11-01-0532"></a>
-
 <!-- gw-pages: 260,261 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 596 -->
@@ -6597,8 +5415,6 @@ Stellen wir nun zusammen, was eine kurze und erschwerte psychoanalytische Bemüh
 Natürlich sind damit nicht alle Fragen beantwortet, die wir aus Anlaß dieses Falles stellen durften. Der Krankheitsfall starrt vielmehr von weiteren Problemen, solchen, die überhaupt noch nicht lösbar geworden sind, und anderen, die sich wegen der Ungunst der besonderen Verhältnisse nicht lösen ließen. Z. B. warum erliegt diese in glücklicher Ehe lebende Frau einer Verliebtheit in ihren Schwiegersohn, und warum erfolgt die Erleichterung, die auch auf andere Weise möglich wäre, in der Form einer solchen Spiegelung, einer Projektion ihres eigenen Zustandes auf ihren Mann? Glauben Sie nicht, daß es müßig und mutwillig ist, solche Fragen aufzuwerfen. Es steht uns bereits manches Material für eine mögliche Beantwortung derselben zu Gebote. Die Frau befindet sich in dem kritischen Alter, das dem weiblichen Sexualbedürfnis eine unerwünschte plötzliche Steigerung bringt; das mag für sich allein hinreichen. Oder es mag hinzukommen, daß ihr guter und treuer Ehemann seit manchen Jahren nicht mehr im Besitze jener sexuellen Leistungsfähigkeit ist, deren die wohlerhaltene Frau zu ihrer Befriedigung bedürfte. Die Erfahrung hat uns darauf aufmerksam gemacht, daß gerade solche Männer, deren Treue dann selbstverständlich ist, sich durch besondere Zartheit in der Behandlung ihrer Frauen und durch ungewöhnliche Nachsicht mit deren nervösen Beschwerden auszeichnen. Oder es ist weiters nicht gleichgültig, daß es gerade der junge Ehemann einer Tochter ist, welcher zum Objekt dieser pathogenen Verliebtheit wurde. Eine starke erotische Bindung an die Tochter, die im letzten Grunde auf die Sexualkonstitution der Mutter zurückführt, findet oft den Weg dazu, sich in solcher Umwandlung fortzusetzen. Ich darf Sie vielleicht in diesem Zusammenhange daran erinnern, daß das Verhältnis zwischen Schwiegermutter und Schwiegersohn den Menschen von jeher als ein besonders heikles gegolten und bei den Primitiven Anlaß zu sehr mächtigen Tabuvorschriften und „Vermeidungen“ gegeben hat.[¹²](#freud-11-01-0974) Es geht häufig nach der positiven wie nach der negativen Seite über das kulturell erwünschte Maß hinaus. Welches dieser drei Momente nun in unserem Falle zur Wirkung gekommen ist, ob zwei davon, ob sie alle zusammengetroffen sind, das kann ich Ihnen freilich nicht sagen, aber nur darum nicht, weil es mir nicht gestattet war, die Analyse des Falles über die zweite Stunde hinaus fortzusetzen.
 
 <!-- id: freud-11-01-0974 -->
-
-<a id="freud-11-01-0974"></a>
 
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
@@ -6612,8 +5428,6 @@ Natürlich sind damit nicht alle Fragen beantwortet, die wir aus Anlaß dieses F
 
 <!-- id: freud-11-01-0533 -->
 
-<a id="freud-11-01-0533"></a>
-
 <!-- gw-pages: 261,262 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 598 -->
@@ -6622,8 +5436,6 @@ Natürlich sind damit nicht alle Fragen beantwortet, die wir aus Anlaß dieses F
 Ich merke jetzt, meine Herren, daß ich von lauter Dingen gesprochen habe, für die Ihr Verständnis noch nicht vorbereitet ist. Ich tat es, um die Vergleichung der Psychiatrie mit der Psychoanalyse durchzuführen. Aber eines darf ich Sie jetzt fragen: Haben Sie irgend etwas von einem Widerspruch zwischen den beiden bemerkt? Die Psychiatrie wendet die technischen Methoden der Psychoanalyse nicht an, sie unterläßt es, etwas an den Inhalt der Wahnidee anzuknüpfen, und sie gibt uns im Hinweis auf die Heredität eine sehr allgemeine und entfernte Ätiologie, anstatt zuerst die speziellere und näherliegende Verursachung aufzuzeigen. Aber liegt darin ein Widerspruch, ein Gegensatz? Ist’s nicht vielmehr eine Vervollständigung? Widerspricht denn das hereditäre Moment der Bedeutung des Erlebnisses, setzen sich nicht vielmehr beide in der wirksamsten Weise zusammen? Sie werden mir zugeben, daß im Wesen der psychiatrischen Arbeit nichts liegt, was sich gegen die psychoanalytische Forschung sträuben könnte. Die Psychiater sind’s also, die sich der Psychoanalyse widersetzen, nicht die Psychiatrie. Die Psychoanalyse verhält sich zur Psychiatrie etwa wie die Histologie zur Anatomie; die eine studiert die äußeren Formen der Organe, die andere den Aufbau derselben aus den Geweben und Elementarteilen. Ein Widerspruch zwischen diesen beiden Arten des Studiums, von denen das eine das andere fortsetzt, ist nicht gut denkbar. Sie wissen, die Anatomie gilt uns heute als die Grundlage einer wissenschaftlichen Medizin, aber es gab eine Zeit, in der es ebenso verboten war, menschliche Leichen zu zerlegen, um den inneren Bau des Körpers kennen zu lernen, wie es heute verpönt erscheint, Psychoanalyse zu üben, um das innere Getriebe des Seelenlebens zu erkunden. Und voraussichtlich bringt uns eine nicht zu ferne Zeit die Einsicht, daß eine wissenschaftlich vertiefte Psychiatrie nicht möglich ist ohne eine gute Kenntnis der tieferliegenden, der unbewußten Vorgänge im Seelenleben.
 
 <!-- id: freud-11-01-0534 -->
-
-<a id="freud-11-01-0534"></a>
 
 <!-- gw-pages: 262,263 -->
 <!-- gw-status: collated -->
@@ -6634,8 +5446,6 @@ Vielleicht hat nun die viel befehdete Psychoanalyse auch Freunde unter Ihnen, we
 
 <!-- id: freud-11-01-0975 -->
 
-<a id="freud-11-01-0975"></a>
-
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 600 -->
@@ -6644,8 +5454,6 @@ Vielleicht hat nun die viel befehdete Psychoanalyse auch Freunde unter Ihnen, we
 ## XVII. VORLESUNG
 
 <!-- id: freud-11-01-0976 -->
-
-<a id="freud-11-01-0976"></a>
 
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
@@ -6656,8 +5464,6 @@ Vielleicht hat nun die viel befehdete Psychoanalyse auch Freunde unter Ihnen, we
 
 <!-- id: freud-11-01-0536 -->
 
-<a id="freud-11-01-0536"></a>
-
 <!-- gw-pages: 264,265 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 602 -->
@@ -6666,8 +5472,6 @@ Vielleicht hat nun die viel befehdete Psychoanalyse auch Freunde unter Ihnen, we
 Meine Damen und Herren! Ich habe Ihnen im vorigen Vortrag auseinandergesetzt, daß die klinische Psychiatrie sich um die Erscheinungsform und den Inhalt des einzelnen Symptoms wenig bekümmert, daß aber die Psychoanalyse gerade hier angesetzt und zunächst festgestellt hat, das Symptom sei sinnreich und hänge mit dem Erleben des Kranken zusammen. Der Sinn der neurotischen Symptome ist zuerst von J. Breuer aufgedeckt worden durch das Studium und die glückliche Herstellung eines seither berühmt gewordenen Falles von Hysterie (1880—82). Es ist richtig, daß P. Janet unabhängig denselben Nachweis erbracht hat; dem französischen Forscher gebührt sogar die literarische Priorität, denn Breuer hat seine Beobachtung erst mehr als ein Dezennium später (1893 —95) während der Mitarbeiterschaft mit mir veröffentlicht. Es mag uns übrigens ziemlich gleichgültig sein, von wem diese Entdeckung herrührt, denn Sie wissen, jede Entdeckung wird mehr als einmal gemacht, und keine wird auf einmal gemacht, und der Erfolg geht ohnedies nicht mit dem Verdienst. Amerika heißt nicht nach Kolumbus. Vor Breuer und Janet hat der große Psychiater Leuret die Meinung ausgesprochen, selbst die Delirien der Geisteskranken müßten sich als sinnvoll erkennen lassen, wenn wir erst verstünden, sie zu übersetzen. Ich gestehe, daß ich lange Zeit bereit war, das Verdienst P. Janets an der Aufklärung der neurotischen Symptome sehr hoch anzuschlagen, weil er sie als Äußerungen von idées inconscientes auffaßte, welche die Kranken beherrschten. Aber Janet hat sich seitdem in übergroßer Zurückhaltung so geäußert, als ob er bekennen wollte, daß das Unbewußte für ihn weiter nichts gewesen sei als eine Redensart, ein Behelf, une façon de parler; er habe an nichts Reales dabei gedacht. Seither verstehe ich Janets Ausführungen nicht mehr, ich meine aber, daß er sich überflüssigerweise um viel Verdienst geschädigt hat.
 
 <!-- id: freud-11-01-0537 -->
-
-<a id="freud-11-01-0537"></a>
 
 <!-- gw-pages: 265 -->
 <!-- gw-status: collated -->
@@ -6678,8 +5482,6 @@ Die neurotischen Symptome haben also ihren Sinn wie die Fehlleistungen, wie die 
 
 <!-- id: freud-11-01-0538 -->
 
-<a id="freud-11-01-0538"></a>
-
 <!-- gw-pages: 265,266 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 604 -->
@@ -6688,8 +5490,6 @@ Die neurotischen Symptome haben also ihren Sinn wie die Fehlleistungen, wie die 
 Die Zwangsneurose äußert sich darin, daß die Kranken von Gedanken beschäftigt werden, für die sie sich eigentlich nicht interessieren, Impulse in sich verspüren, die ihnen sehr fremdartig vorkommen, und zu Handlungen veranlaßt werden, deren Ausführung ihnen zwar kein Vergnügen bereitet, deren Unterlassung ihnen aber ganz unmöglich ist. Die Gedanken (Zwangsvorstellungen) können an sich unsinnig sein oder auch nur für das Individuum gleichgültig, oft sind sie ganz und gar läppisch, in allen Fällen sind sie der Ausgang einer angestrengten Denktätigkeit, die den Kranken erschöpft, und der er sich nur sehr ungern hingibt. Er muß gegen seinen Willen grübeln und spekulieren, als ob es sich um seine wichtigsten Lebensaufgaben handelte. Die Impulse, die der Kranke in sich verspürt, können gleichfalls einen kindischen und unsinnigen Eindruck machen, meist haben sie aber den schreckhaftesten Inhalt wie Versuchungen zu schweren Verbrechen, so daß der Kranke sie nicht nur als fremd verleugnet, sondern entsetzt vor ihnen flieht und sich durch Verbote, Verzichte und Einschränkungen seiner Freiheit vor ihrer Ausführung schützt. Dabei dringen sie niemals, aber wirklich kein einziges Mal, zur Ausführung durch; der Erfolg ist immer, daß die Flucht und die Vorsicht siegen. Was der Kranke wirklich ausführt, die sogenannten Zwangshandlungen, das sind sehr harmlose, sicherlich geringfügige Dinge, meist Wiederholungen, zeremoniöse Verzierungen an Tätigkeiten des gewöhnlichen Lebens, wodurch aber diese notwendigen Verrichtungen, das Zubettegehen, das Waschen, Toilettemachen, Spazierengehen zu höchst langwierigen und kaum lösbaren Aufgaben werden. Die krankhaften Vorstellungen, Impulse und Handlungen sind in den einzelnen Formen und Fällen der Zwangsneurose keineswegs zu gleichen Anteilen vermengt; vielmehr ist es Regel, daß das eine oder das andere dieser Momente das Bild beherrscht und der Krankheit den Namen gibt, aber das Gemeinsame all dieser Formen ist unverkennbar genug.
 
 <!-- id: freud-11-01-0539 -->
-
-<a id="freud-11-01-0539"></a>
 
 <!-- gw-pages: 266,267 -->
 <!-- gw-status: collated -->
@@ -6700,8 +5500,6 @@ Das ist doch gewiß ein tolles Leiden. Ich glaube, der ausschweifendsten psychia
 
 <!-- id: freud-11-01-0540 -->
 
-<a id="freud-11-01-0540"></a>
-
 <!-- gw-pages: 267,268 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 606 -->
@@ -6710,8 +5508,6 @@ Das ist doch gewiß ein tolles Leiden. Ich glaube, der ausschweifendsten psychia
 Vielleicht wollen Sie im Hinblick auf unsere Besprechungen vorher wissen, wie sich die gegenwärtige Psychiatrie zu den Problemen der Zwangsneurose verhält. Das ist aber ein armseliges Kapitel. Die Psychiatrie gibt den verschiedenen Zwängen Namen, sagt sonst weiter nichts über sie. Dafür betont sie, daß die Träger solcher Symptome „Degenerierte“ sind. Das ist wenig Befriedigung, eigentlich ein Werturteil, eine Verurteilung anstatt einer Erklärung. Wir sollen uns etwa denken, bei Leuten, die aus der Art geschlagen sind, kämen eben alle möglichen Sonderbarkeiten vor. Nun glauben wir ja, daß Personen, die solche Symptome entwickeln, von Natur aus etwas anders sein müssen als andere Menschen. Aber wir möchten fragen: Sind sie mehr „degeneriert“ als andere Nervöse, z. B. die Hysteriker oder als die an Psychosen Erkrankenden? Die Charakteristik ist offenbar wieder zu allgemein. Ja man kann bezweifeln, ob sie auch nur berechtigt ist, wenn man erfährt, daß solche Symptome auch bei ausgezeichneten Menschen von besonders hoher und für die Allgemeinheit bedeutsamer Leistungsfähigkeit vorkommen. Für gewöhnlich erfahren wir ja, dank ihrer eigenen Diskretion und der Verlogenheit ihrer Biographen von unseren vorbildlich großen Männern wenig Intimes, aber es kommt doch vor, daß einer ein Wahrheitsfanatiker ist wie Emile Zola, und dann hören wir von ihm, an wieviel sonderbaren Zwangsgewohnheiten er sein Leben über gelitten hat.[¹³](#freud-11-01-0979)
 
 <!-- id: freud-11-01-0979 -->
-
-<a id="freud-11-01-0979"></a>
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
@@ -6725,8 +5521,6 @@ Vielleicht wollen Sie im Hinblick auf unsere Besprechungen vorher wissen, wie si
 
 <!-- id: freud-11-01-0978 -->
 
-<a id="freud-11-01-0978"></a>
-
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 608 -->
@@ -6735,8 +5529,6 @@ Vielleicht wollen Sie im Hinblick auf unsere Besprechungen vorher wissen, wie si
 Die Psychiatrie hat sich da die Auskunft geschaffen, von Dégénérés superieurs zu sprechen. Schön — aber durch die Psychoanalyse haben wir die Erfahrung gemacht, daß man diese sonderbaren Zwangssymptome wie andere Leiden und wie bei anderen nicht degenerierten Menschen dauernd beseitigen kann. Mir selbst ist solches wiederholt gelungen.
 
 <!-- id: freud-11-01-0541 -->
-
-<a id="freud-11-01-0541"></a>
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
@@ -6747,8 +5539,6 @@ Ich will Ihnen nur zwei Beispiele von Analyse eines Zwangssymptoms mitteilen, ei
 
 <!-- id: freud-11-01-0542 -->
 
-<a id="freud-11-01-0542"></a>
-
 <!-- gw-pages: 268,269,270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 610 -->
@@ -6757,8 +5547,6 @@ Ich will Ihnen nur zwei Beispiele von Analyse eines Zwangssymptoms mitteilen, ei
 Eine nahe an 30 Jahre alte Dame, die an den schwersten Zwangserscheinungen litt, und der ich vielleicht geholfen hätte, wenn ein tückischer Zufall nicht meine Arbeit zunichte gemacht hätte — vielleicht erzähle ich ihnen noch davon —, führte unter anderen folgende merkwürdige Zwangshandlung vielmals im Tage aus. Sie lief aus ihrem Zimmer in ein anderes nebenan, stellte sich dort an eine bestimmte Stelle bei dem in der Mitte stehenden Tisch hin, schellte ihrem Stubenmädchen, gab ihr einen gleichgültigen Auftrag oder entließ sie auch ohne solchen und lief dann wieder zurück. Das war nun gewiß kein schweres Leidenssymptom, aber es durfte doch die Wißbegierde reizen. Die Aufklärung ergab sich auch auf die unbedenklichste, einwandfreieste Weise unter Ausschluß jedes Beitrages von Seiten des Arztes. Ich weiß gar nicht, wie ich zu einer Vermutung über den Sinn dieser Zwangshandlung, zu einem Vorschlag ihrer Deutung hätte kommen können. So oft ich die Kranke gefragt hatte: Warum tun Sie das? Was hat das für einen Sinn? — hatte sie geantwortet: Ich weiß es nicht. Aber eines Tages, nachdem es mir gelungen war, ein großes prinzipielles Bedenken bei ihr niederzukämpfen, wurde sie plötzlich wissend und erzählte, was zur Zwangshandlung gehörte. Sie hatte vor mehr als zehn Jahren einen weitaus älteren Mann geheiratet, der sich in der Hochzeitsnacht impotent erwies. Er war ungezählte Male in dieser Nacht aus seinem Zimmer in ihres gelaufen, um den Versuch zu wiederholen, aber jedesmal erfolglos. Am Morgen sagte er ärgerlich: Da muß man sich ja vor dem Stubenmädchen schämen, wenn sie das Bett macht, ergriff eine Flasche roter Tinte, die zufällig im Zimmer war, und goß ihren Inhalt aufs Bettuch, aber nicht gerade auf eine Stelle, die ein Anrecht auf einen solchen Fleck gehabt hätte. Ich verstand anfangs nicht, was diese Erinnerung mit der fraglichen Zwangshandlung zu tun haben sollte, da ich nur in dem wiederholten Aus-einem-Zimmer-in-das-andere-Laufen eine Übereinstimmung fand und etwa noch im Auftreten des Stubenmädchens. Da führte mich die Patientin zu dem Tisch im zweiten Zimmer hin und ließ mich auf dessen Decke einen großen Fleck entdecken. Sie erklärte auch, sie stelle sich so zum Tisch hin, daß das zu ihr gerufene Mädchen den Fleck nicht übersehen könne. Nun war an der intimen Beziehung zwischen jener Szene nach der Brautnacht und ihrer heutigen Zwangshandlung nicht mehr zu zweifeln, aber auch noch allerlei daran zu lernen.
 
 <!-- id: freud-11-01-0543 -->
-
-<a id="freud-11-01-0543"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
@@ -6769,8 +5557,6 @@ Vor allem wird es klar, daß sich die Patientin mit ihrem Mann identifiziert; si
 
 <!-- id: freud-11-01-0544 -->
 
-<a id="freud-11-01-0544"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 612 -->
@@ -6779,8 +5565,6 @@ Vor allem wird es klar, daß sich die Patientin mit ihrem Mann identifiziert; si
 Der Beweis, daß die Zwangshandlung sinnreich ist, wäre bereits erbracht; sie scheint eine Darstellung, Wiederholung jener bedeutungsvollen Szene zu sein. Aber wir sind nicht genötigt, bei diesem Schein Halt zu machen; wenn wir die Beziehung zwischen den beiden eingehender untersuchen, werden wir wahrscheinlich Aufschluß über etwas Weitergehendes, über die Absicht der Zwangshandlung erhalten. Der Kern derselben ist offenbar das Herbeirufen des Stubenmädchens, dem sie den Fleck vor Augen führt, im Gegensatz zur Bemerkung ihres Mannes: Da müßte man sich vor dem Mädchen schämen. Er — dessen Rolle sie agiert — schämt sich also nicht vor dem Mädchen, der Fleck ist demnach an der richtigen Stelle. Wir sehen also, sie hat die Szene nicht einfach wiederholt, sondern sie fortgesetzt und dabei korrigiert, zum Richtigen gewendet. Damit korrigiert sie aber auch das andere, was in jener Nacht so peinlich war und jene Auskunft mit der roten Tinte notwendig machte, die Impotenz. Die Zwangshandlung sagt also: Nein, es ist nicht wahr, er hatte sich nicht vor dem Stubenmädchen zu schämen, er war nicht impotent; sie stellt diesen Wunsch nach Art eines Traumes in einer gegenwärtigen Handlung als erfüllt dar, sie dient der Tendenz, den Mann über sein damaliges Mißgeschick zu erheben.
 
 <!-- id: freud-11-01-0545 -->
-
-<a id="freud-11-01-0545"></a>
 
 <!-- gw-pages: 270,271 -->
 <!-- gw-status: collated -->
@@ -6791,8 +5575,6 @@ Dazu kommt alles andere, was ich Ihnen von dieser Frau erzählen könnte; richti
 
 <!-- id: freud-11-01-0546 -->
 
-<a id="freud-11-01-0546"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 614 -->
@@ -6801,8 +5583,6 @@ Dazu kommt alles andere, was ich Ihnen von dieser Frau erzählen könnte; richti
 Und noch eines! Ist es Ihnen nicht aufgefallen, wie uns diese unscheinbare Zwangshandlung in die Intimitäten der Patientin eingeführt hat? Eine Frau hat nicht viel Intimeres zu erzählen als die Geschichte ihrer Hochzeitsnacht, und daß wir gerade auf Intimitäten des Geschlechtslebens gekommen sind, sollte das zufällig und ohne weiteren Belang sein? Es könnte freilich die Folge der Auswahl sein, die ich diesmal getroffen habe. Urteilen wir nicht zu rasch und wenden wir uns dem zweiten Beispiel zu, welches von ganz anderer Art ist, ein Muster einer häufig vorkommenden Gattung, nämlich ein Schlafzeremoniell.
 
 <!-- id: freud-11-01-0547 -->
-
-<a id="freud-11-01-0547"></a>
 
 <!-- gw-pages: 272,273 -->
 <!-- gw-status: collated -->
@@ -6813,8 +5593,6 @@ Ein 19jähriges, üppiges, begabtes Mädchen, das einzige Kind seiner Eltern, de
 
 <!-- id: freud-11-01-0548 -->
 
-<a id="freud-11-01-0548"></a>
-
 <!-- gw-pages: 273,274 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 616 -->
@@ -6823,8 +5601,6 @@ Ein 19jähriges, üppiges, begabtes Mädchen, das einzige Kind seiner Eltern, de
 Lassen Sie mich die anderen, oft sehr kleinlichen Einzelheiten dieses Zeremoniells übergehen; sie würden uns nichts Neues lehren und zu weit von unseren Absichten abführen. Aber übersehen Sie nicht, daß dies alles sich nicht so glatt vollzieht. Es ist immer die Sorge dabei, daß nicht alles ordentlich gemacht worden ist; es muß nachgeprüft, wiederholt werden, der Zweifel zeichnet bald die eine, bald die andere der Sicherungen aus, und der Erfolg ist, daß ein bis zwei Stunden hingebracht werden, während welcher das Mädchen selbst nicht schlafen kann und die eingeschüchterten Eltern nicht schlafen läßt.
 
 <!-- id: freud-11-01-0549 -->
-
-<a id="freud-11-01-0549"></a>
 
 <!-- gw-pages: 274 -->
 <!-- gw-status: collated -->
@@ -6835,8 +5611,6 @@ Die Analyse dieser Quälereien ging nicht so einfach von statten wie die der Zwa
 
 <!-- id: freud-11-01-0550 -->
 
-<a id="freud-11-01-0550"></a>
-
 <!-- gw-pages: 274,275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 618 -->
@@ -6845,8 +5619,6 @@ Die Analyse dieser Quälereien ging nicht so einfach von statten wie die der Zwa
 Unsere Patientin lernt allmählich verstehen, daß sie die Uhr als Symbol des weiblichen Genitales aus ihren Zurüstungen für die Nacht verbannt hatte. Die Uhr, für die wir sonst auch andere Symboldeutungen kennen, gelangt zu dieser genitalen Rolle durch ihre Beziehung zu periodischen Vorgängen und gleichen Intervallen. Eine Frau kann etwa von sich rühmen, ihre Menstruation benehme sich so regelmäßig wie ein Uhrwerk. Die Angst unserer Patientin richtete sich aber besonders dagegen, durch das Ticken der Uhr im Schlaf gestört zu werden. Das Ticken der Uhr ist dem Klopfen der Klitoris bei sexueller Erregung gleichzusetzen. Durch diese ihr nun peinliche Empfindung war sie in der Tat wiederholt aus dem Schlafe geweckt worden, und jetzt äußerte sich diese Erektionsangst in dem Gebot, welches gehende Uhren zur Nachtzeit aus ihrer Nähe entfernen hieß. Blumentöpfe und Vasen sind wie alle Gefäße gleichfalls weibliche Symbole. Die Vorsicht, daß sie nicht zur Nachtzeit fallen und zerbrechen, entbehrt also nicht eines guten Sinnes. Wir kennen die vielverbreitete Sitte, daß bei Verlobungen ein Gefäß oder Teller zerschlagen wird. Jeder der Anwesenden eignet sich ein Bruchstück an, welches wir als Ablösung seiner Ansprüche an die Braut auf dem Standpunkt einer Eheordnung vor der Monogamie auffassen dürfen. Zu diesem Stück ihres Zeremoniells brachte das Mädchen auch eine Erinnerung und mehrere Einfälle. Sie war einmal als Kind mit einem Glas- oder Tongefäß hingefallen, hatte sich in die Finger geschnitten und heftig geblutet. Als sie heranwuchs und von den Tatsachen des Sexualverkehrs Kenntnis bekam, stellte sich die ängstliche Idee bei ihr ein, sie werde in der Hochzeitsnacht nicht bluten und sich nicht als Jungfrau erweisen. Ihre Vorsichten gegen das Zerbrechen der Vasen bedeuten also eine Abweisung des ganzen Komplexes, der mit der Virginität und dem Bluten beim ersten Verkehr zusammenhängt, ebensowohl eine Abweisung der Angst zu bluten wie der entgegengesetzten, nicht zu bluten. Mit der Geräuschverhütung, welcher sie diese Maßnahmen unterordnete, hatten sie nur entfernt etwas zu tun.
 
 <!-- id: freud-11-01-0551 -->
-
-<a id="freud-11-01-0551"></a>
 
 <!-- gw-pages: 275,276 -->
 <!-- gw-status: collated -->
@@ -6857,8 +5629,6 @@ Den zentralen Sinn ihres Zeremoniells erriet sie eines Tages, als sie plötzlich
 
 <!-- id: freud-11-01-0552 -->
 
-<a id="freud-11-01-0552"></a>
-
 <!-- gw-pages: 276 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 620 -->
@@ -6867,8 +5637,6 @@ Den zentralen Sinn ihres Zeremoniells erriet sie eines Tages, als sie plötzlich
 Wenn ein Polster ein Weib war, so hatte auch das Schütteln der Federdecke, bis alle Federn unten waren und dort eine Anschwellung hervorriefen, einen Sinn. Es hieß, das Weib schwanger machen; aber sie versäumte es nicht, diese Schwangerschaft wieder wegzustreichen, denn sie hatte Jahre hindurch unter der Furcht gestanden, der Verkehr der Eltern werde ein anderes Kind zur Folge haben und ihr so eine Konkurrenz bescheren. Anderseits, wenn das große Polster ein Weib, die Mutter, war, so konnte das kleine Kopfpölsterchen nur die Tochter vorstellen. Warum mußte dieses Polster als Raute gelegt werden und ihr Kopf genau in die Mittellinie derselben kommen? Sie ließ sich leicht daran erinnern, daß die Raute die an allen Mauern wiederholte Rune des offenen weiblichen Genitales sei. Sie selbst spielte dann den Mann, den Vater, und ersetzte durch ihren Kopf das männliche Glied. (Vgl. die Symbolik des Köpfens für Kastration.)
 
 <!-- id: freud-11-01-0553 -->
-
-<a id="freud-11-01-0553"></a>
 
 <!-- gw-pages: 276,277 -->
 <!-- gw-status: collated -->
@@ -6879,8 +5647,6 @@ Wüste Dinge, werden Sie sagen, die da in dem Kopf des jungfräulichen Mädchens
 
 <!-- id: freud-11-01-0554 -->
 
-<a id="freud-11-01-0554"></a>
-
 <!-- gw-pages: 277 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 622 -->
@@ -6889,8 +5655,6 @@ Wüste Dinge, werden Sie sagen, die da in dem Kopf des jungfräulichen Mädchens
 Man könnte auch aus der Analyse dieses Zeremoniells mehr machen, wenn man es in die richtige Verknüpfung mit den anderen Symptomen der Kranken brächte. Aber unser Weg führt uns nicht dahin. Lassen Sie sich die Andeutung genügen, daß dieses Mädchen einer erotischen Bindung an den Vater verfallen ist, deren Anfänge in frühe Kinderjahre zurückgehen. Vielleicht benimmt sie sich auch darum so unfreundlich gegen ihre Mutter. Wir können auch nicht übersehen, daß uns die Analyse dieses Symptoms wiederum auf das Sexualleben der Kranken hingeführt hat. Vielleicht werden wir uns darüber um so weniger verwundern, je öfter wir in den Sinn und in die Absicht neurotischer Symptome Einsicht gewinnen.
 
 <!-- id: freud-11-01-0555 -->
-
-<a id="freud-11-01-0555"></a>
 
 <!-- gw-pages: 277,278 -->
 <!-- gw-status: collated -->
@@ -6901,8 +5665,6 @@ So habe ich Ihnen denn an zwei ausgewählten Beispielen gezeigt, daß die neurot
 
 <!-- id: freud-11-01-0556 -->
 
-<a id="freud-11-01-0556"></a>
-
 <!-- gw-pages: 278,279 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 624 -->
@@ -6911,8 +5673,6 @@ So habe ich Ihnen denn an zwei ausgewählten Beispielen gezeigt, daß die neurot
 Wer von Ihnen sich einer solchen Bemühung unterzieht, der wird gewiß einen starken Eindruck von der Fülle des Beweismaterials empfangen. Aber er wird auch auf eine Schwierigkeit stoßen. Der Sinn eines Symptoms liegt, wie wir erfahren haben, in einer Beziehung zum Erleben des Kranken. Je individueller das Symptom ausgebildet ist, desto eher dürfen wir erwarten, diesen Zusammenhang herzustellen. Die Aufgabe stellt sich dann geradezu, für eine sinnlose Idee und eine zwecklose Handlung jene vergangene Situation aufzufinden, in welcher die Idee gerechtfertigt und die Handlung zweckentsprechend war. Die Zwangshandlung unserer Patientin, die zum Tisch lief und dem Stubenmädchen schellte, ist direkt vorbildlich für diese Art von Symptomen. Aber es gibt, und zwar sehr häufig, Symptome von ganz anderem Charakter. Man muß sie „typische“ Symptome der Krankheit nennen, sie sind in allen Fällen ungefähr gleich, die individuellen Unterschiede verschwinden bei ihnen oder schrumpfen wenigstens so zusammen, daß es schwer fällt, sie mit dem individuellen Erleben der Kranken zusammenzubringen und auf einzelne erlebte Situationen zu beziehen. Richten wir unseren Blick wiederum auf die Zwangsneurose. Schon das Schlafzimmerzeremoniell unserer zweiten Patientin hat viel Typisches an sich, dabei allerdings genug individuelle Züge, um die sozusagen historische Deutung zu ermöglichen. Aber alle diese Zwangskranken haben die Neigung zu wiederholen, Verrichtungen zu rhythmieren und von anderen zu isolieren. Die meisten von ihnen waschen zu viel. Die Kranken, welche an Agoraphobie (Topophobie, Raumangst) leiden, was wir nicht mehr zur Zwangsneurose rechnen, sondern als Angsthysterie bezeichnen, wiederholen in ihren Krankheitsbildern oft in ermüdender Monotonie dieselben Züge, sie fürchten geschlossene Räume, große offene Plätze, lange sich hinziehende Straßen und Alleen. Sie halten sich für geschützt, wenn Bekannte sie begleiten oder wenn ein Wagen ihnen nachfährt usw. Auf diesem gleichartigen Untergrund tragen aber doch die einzelnen Kranken ihre individuellen Bedingungen, Launen, möchte man sagen, auf, die einander in den einzelnen Fällen direkt widersprechen. Der eine scheut nur enge Straßen, der andere nur weite, der eine kann nur gehen, wenn wenig, der andere, wenn viele Menschen auf der Straße sind. Ebenso hat die Hysterie bei allem Reichtum an individuellen Zügen einen Überfluß an gemeinsamen, typischen Symptomen, die einer leichten historischen Zurückführung zu widerstreben scheinen. Vergessen wir nicht, es sind ja diese typischen Symptome, nach denen wir uns für die Stellung der Diagnose orientieren. Haben wir nun wirklich in einem Falle von Hysterie ein typisches Symptom auf ein Erlebnis oder auf eine Kette von ähnlichen Erlebnissen zurückgeführt, z. B. ein hysterisches Erbrechen auf eine Folge von Ekeleindrücken, so werden wir irre, wenn uns die Analyse in einem anderen Fall von Erbrechen eine durchaus andersartige Reihe von angeblich wirksamen Erlebnissen aufdeckt. Es sieht dann bald so aus, als müßten die Hysterischen aus unbekannten Gründen Erbrechen äußern, und die von der Analyse gelieferten historischen Anlässe seien nur Vorwände, die von dieser inneren Notwendigkeit verwendet werden, wenn sie sich zufällig ergeben.
 
 <!-- id: freud-11-01-0557 -->
-
-<a id="freud-11-01-0557"></a>
 
 <!-- gw-pages: 279,280 -->
 <!-- gw-status: collated -->
@@ -6923,8 +5683,6 @@ So kommen wir bald zur betrübenden Einsicht, daß wir zwar den Sinn der individ
 
 <!-- id: freud-11-01-0558 -->
 
-<a id="freud-11-01-0558"></a>
-
 <!-- gw-pages: 280,281 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 626 -->
@@ -6933,8 +5691,6 @@ So kommen wir bald zur betrübenden Einsicht, daß wir zwar den Sinn der individ
 Vor einer ganz ähnlichen Schwierigkeit stehen wir auch in der Traumlehre. Ich konnte sie in unseren früheren Besprechungen über den Traum nicht behandeln. Der manifeste Inhalt der Träume ist ja ein höchst mannigfaltiger und individuell verschiedener, und wir haben ausführlich gezeigt, was man aus diesem Inhalt durch die Analyse gewinnt. Aber daneben gibt es Träume, die man gleichfalls „typische“ heißt, die bei allen Menschen in gleicher Weise vorkommen, Träume von gleichförmigem Inhalt, welche der Deutung dieselben Schwierigkeiten entgegensetzen. Es sind dies die Träume vom Fallen, Fliegen, Schweben, Schwimmen, Gehemmtsein, vom Nacktsein und andere gewisse Angstträume, die uns bald diese, bald jene Deutung bei einzelnen Personen ergeben, ohne daß die Monotonie und das typische Vorkommen derselben dabei seine Aufklärung fände. Auch bei diesen Träumen beobachten wir aber, daß ein gemeinsamer Untergrund durch individuell wechselnde Zutaten belebt wird, und wahrscheinlich werden auch sie sich in das Verständnis des Traumlebens, das wir an den anderen Träumen gewonnen haben, ohne Zwang, aber unter Erweiterung unserer Einsichten einfügen lassen.
 
 <!-- id: freud-11-01-0980 -->
-
-<a id="freud-11-01-0980"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-status: collated -->
@@ -6945,8 +5701,6 @@ Vor einer ganz ähnlichen Schwierigkeit stehen wir auch in der Traumlehre. Ich k
 
 <!-- id: freud-11-01-0559 -->
 
-<a id="freud-11-01-0559"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 628 -->
@@ -6955,8 +5709,6 @@ Vor einer ganz ähnlichen Schwierigkeit stehen wir auch in der Traumlehre. Ich k
 ## DIE FIXIERUNG AN DAS TRAUMA, DAS UNBEWUSSTE
 
 <!-- id: freud-11-01-0560 -->
-
-<a id="freud-11-01-0560"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-status: collated -->
@@ -6967,8 +5719,6 @@ Meine Damen und Herren! Ich sagte das letztemal, wir wollten die Fortsetzung uns
 
 <!-- id: freud-11-01-0561 -->
 
-<a id="freud-11-01-0561"></a>
-
 <!-- gw-pages: 282,283 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 630 -->
@@ -6977,8 +5727,6 @@ Meine Damen und Herren! Ich sagte das letztemal, wir wollten die Fortsetzung uns
 Fürs erste: Beide Patienten machen uns den Eindruck, als wären sie an ein bestimmtes Stück ihrer Vergangenheit fixiert, verständen nicht davon freizukommen, und seien deshalb der Gegenwart und der Zukunft entfremdet. Sie stecken nun in ihrer Krankheit, wie man sich in früheren Zeiten in ein Kloster zurückzuziehen pflegte, um dort ein schweres Lebensschicksal auszutragen. Für unsere erste Patientin ist es die in Wirklichkeit aufgegebene Ehe mit ihrem Manne, die ihr dieses Verhängnis bereitet hat. Durch ihre Symptome setzt sie den Prozeß mit ihrem Manne fort; wir haben jene Stimmen verstehen gelernt, die für ihn plaidieren, die ihn entschuldigen, erhöhen, seinen Verlust beklagen. Obwohl sie jung und für andere Männer begehrenswert ist, hat sie alle realen und imaginären (magischen) Vorsichten ergriffen, um ihm die Treue zu bewahren. Sie zeigt sich nicht vor fremden Augen, vernachlässigt ihre Erscheinung, aber sie vermag es auch nicht, so bald von einem Sessel aufzustehen, auf dem sie gesessen ist, und sie verweigert es, ihren Namen zu unterschreiben, kann keinem ein Geschenk machen, mit der Motivierung es dürfe niemand etwas von ihr haben.
 
 <!-- id: freud-11-01-0982 -->
-
-<a id="freud-11-01-0982"></a>
 
 <!-- gw-pages: 283 -->
 <!-- gw-status: collated -->
@@ -6989,8 +5737,6 @@ Bei unserer zweiten Patientin, dem jungen Mädchen, ist es eine erotische Bindun
 
 <!-- id: freud-11-01-0562 -->
 
-<a id="freud-11-01-0562"></a>
-
 <!-- gw-pages: 283 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 632 -->
@@ -6999,8 +5745,6 @@ Bei unserer zweiten Patientin, dem jungen Mädchen, ist es eine erotische Bindun
 Wir dürfen die Frage nicht abweisen, wie, auf welchem Wege und kraft welcher Motive kommt man in eine so merkwürdige und so unvorteilhafte Einstellung zum Leben? Vorausgesetzt, daß dieses Verhalten ein allgemeiner Charakter der Neurose und nicht eine besondere Eigentümlichkeit dieser zwei Kranken ist. Es ist aber in der Tat ein allgemeiner, praktisch sehr bedeutsamer Zug einer jeden Neurose. Die erste hysterische Patientin von Breuer war in ähnlicher Weise an die Zeit fixiert, da sie ihren schwer erkrankten Vater pflegte. Sie hat trotz ihrer Herstellung seither in gewisser Hinsicht mit dem Leben abgeschlossen, sie ist zwar gesund und leistungsfähig geblieben, ist aber dem normalen Frauenschicksal ausgewichen. Bei jedem unserer Kranken können wir durch die Analyse ersehen, daß er sich in seinen Krankheitssymptomen und durch die Folgerungen aus ihnen in eine gewisse Periode seiner Vergangenheit zurückversetzt hat. In der Überzahl der Fälle hat er sogar eine sehr frühe Lebensphase dazu gewählt, eine Zeit seiner Kindheit, ja so lächerlich es klingen mag, selbst seiner Säuglingsexistenz.
 
 <!-- id: freud-11-01-0563 -->
-
-<a id="freud-11-01-0563"></a>
 
 <!-- gw-pages: 283,284 -->
 <!-- gw-status: collated -->
@@ -7011,8 +5755,6 @@ Die nächste Analogie zu diesem Verhalten unserer Nervösen bieten Erkrankungen,
 
 <!-- id: freud-11-01-0564 -->
 
-<a id="freud-11-01-0564"></a>
-
 <!-- gw-pages: 284,285 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 634 -->
@@ -7021,8 +5763,6 @@ Die nächste Analogie zu diesem Verhalten unserer Nervösen bieten Erkrankungen,
 Diese Analogie muß uns dazu verlocken, auch jene Erlebnisse, an welche unsere Nervösen fixiert erscheinen, als traumatische zu bezeichnen. Auf solch Weise würde uns eine einfache Bedingung für die neurotische Erkrankung verheißen werden. Die Neurose wäre einer traumatischen Erkrankung gleichzusetzen und entstünde durch die Unfähigkeit, ein überstark affektbetontes Erlebnis zu erledigen. So lautete auch wirklich die erste Formel, in welcher Breuer und ich 1893/95 theoretische Rechenschaft von unseren neuen Beobachtungen ablegten. Ein Fall wie der unserer ersten Patientin, der jungen, von ihrem Mann getrennten Frau, unterwirft sich dieser Auffassung sehr gut. Sie hat die Undurchführbarkeit ihrer Ehe nicht verwunden und ist an diesem Trauma hängen geblieben. Aber schon unser zweiter Fall, das an ihren Vater fixierte Mädchen, zeigt uns, daß die Formel nicht umfassend genug ist. Einerseits ist eine solche Kleinmädchenverliebtheit in den Vater etwas so Gewöhnliches und so häufig Überwundenes, daß die Bezeichnung „traumatisch“ allen Gehalt verlieren würde, anderseits lehrt uns die Geschichte der Kranken, daß diese erste erotische Fixierung zunächst anscheinend schadlos vorüberging und erst mehrere Jahre später in den Symptomen der Zwangsneurose wieder zum Vorschein kam. Wir sehen da also Komplikationen, eine größere Reichhaltigkeit der Erkrankungsbedingungen voraus, aber wir ahnen auch, der traumatische Gesichtspunkt wird nicht etwa als irrig aufzugeben sein; er wird sich anderswo einfügen und unterordnen müssen.
 
 <!-- id: freud-11-01-0565 -->
-
-<a id="freud-11-01-0565"></a>
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
@@ -7033,8 +5773,6 @@ Wir brechen hier wieder den Weg ab, den wir eingeschlagen haben. Er führt zunä
 
 <!-- id: freud-11-01-0566 -->
 
-<a id="freud-11-01-0566"></a>
-
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 636 -->
@@ -7043,8 +5781,6 @@ Wir brechen hier wieder den Weg ab, den wir eingeschlagen haben. Er führt zunä
 Es kommt auch vor, daß Menschen durch ein traumatisches, die bisherigen Grundlagen ihres Lebens erschütterndes Ereignis so zum Stillstand gebracht werden, daß sie jedes Interesse für Gegenwart und Zukunft aufgeben und dauernd in der seelischen Beschäftigung mit der Vergangenheit verharren, aber diese Unglücklichen brauchen dabei nicht neurotisch zu werden. Wir wollen also diesen einen Zug für die Charakteristik der Neurose nicht überschätzen, so regelmäßig und so bedeutsam er sonst sein mag.
 
 <!-- id: freud-11-01-0567 -->
-
-<a id="freud-11-01-0567"></a>
 
 <!-- gw-pages: 285,286 -->
 <!-- gw-status: collated -->
@@ -7055,8 +5791,6 @@ Nun aber zum zweiten Ergebnis unserer Analysen, für welches wir eine nachträgl
 
 <!-- id: freud-11-01-0568 -->
 
-<a id="freud-11-01-0568"></a>
-
 <!-- gw-pages: 286,287 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 638 -->
@@ -7065,8 +5799,6 @@ Nun aber zum zweiten Ergebnis unserer Analysen, für welches wir eine nachträgl
 Der Zusammenhang mit der Szene nach der verunglückten Hochzeitsnacht und das zärtliche Motiv der Kranken ergeben mitsammen das, was wir den „Sinn“ der Zwangshandlung genannt haben. Aber dieser Sinn war ihr nach beiden Richtungen, dem „woher“ wie dem „wozu“, unbekannt gewesen, während sie die Zwangshandlung ausführte. Es hatten also seelische Vorgänge in ihr gewirkt, die Zwangshandlung war eben deren Wirkung; sie hatte die Wirkung in normaler seelischer Verfassung wahrgenommen, aber nichts von den seelischen Vorbedingungen dieser Wirkung war zur Kenntnis ihres Bewußtseins gekommen. Sie hatte sich ganz ebenso benommen, wie ein Hypnotisierter, dem Bernheim den Auftrag erteilte, fünf Minuten nach seinem Erwachen im Krankensaal einen Regenschirm aufzuspannen, der diesen Auftrag im Wachen ausführte, aber kein Motiv für sein Tun anzugeben wußte. Einen solchen Sachverhalt haben wir im Auge, wenn wir von der Existenz unbewußter seelischer Vorgänge reden. Wir dürfen alle Welt herausfordern, von diesem Sachverhalt auf eine korrektere wissenschaftliche Art Rechenschaft zu geben, und wollen dann gern auf die Annahme unbewußter seelicher Vorgänge verzichten. Bis dahin werden wir aber an dieser Annahme festhalten und wir müssen es mit resigniertem Achselzucken als unbegreiflich abweisen, wenn uns jemand einwenden will, das Unbewußte sei hier nichts im Sinne der Wissenschaft Reales, ein Notbehelf, une façon de parler. Etwas nicht Reales, von dem so real greifbare Wirkungen ausgehen wie eine Zwangshandlung!
 
 <!-- id: freud-11-01-0569 -->
-
-<a id="freud-11-01-0569"></a>
 
 <!-- gw-pages: 287,288 -->
 <!-- gw-status: collated -->
@@ -7077,8 +5809,6 @@ Im Grunde das nämliche treffen wir bei unserer zweiten Patientin an. Sie hat ei
 
 <!-- id: freud-11-01-0570 -->
 
-<a id="freud-11-01-0570"></a>
-
 <!-- gw-pages: 288 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 640 -->
@@ -7087,8 +5817,6 @@ Im Grunde das nämliche treffen wir bei unserer zweiten Patientin an. Sie hat ei
 Nun nehmen Sie hinzu, daß dieser bei unseren beiden Fällen festgestellte Sachverhalt sich bei allen Symptomen aller neurotischen Erkrankungen bestätigt, daß immer und überall der Sinn der Symptome dem Kranken unbekannt ist, daß die Analyse regelmäßig zeigt, diese Symptome seien Abkömmlinge unbewußter Vorgänge, die sich aber unter mannigfaltigen günstigen Bedingungen bewußt machen lassen, so werden Sie verstehen, daß wir in der Psychoanalyse das unbewußte Seelische nicht entbehren können und gewohnt sind, mit ihm wie mit etwas sinnlich Greifbarem zu operieren. Sie werden aber vielleicht auch begreifen, wie wenig urteilsfähig in dieser Frage alle anderen sind, die das Unbewußte nur als Begriff kennen, die nie analysiert, nie Träume gedeutet oder neurotische Symptome in Sinn und Absicht umgesetzt haben. Um es für unsere Zwecke nochmals auszusprechen: Die Möglichkeit, den neurotischen Symptomen durch analytische Deutung einen Sinn zu geben, ist ein unerschütterlicher Beweis für die Existenz — oder, wenn Sie so lieber wollen, für die Notwendigkeit der Annahme — unbewußter seelischer Vorgänge.
 
 <!-- id: freud-11-01-0571 -->
-
-<a id="freud-11-01-0571"></a>
 
 <!-- gw-pages: 288,289 -->
 <!-- gw-status: collated -->
@@ -7099,8 +5827,6 @@ Das ist aber nicht alles. Dank einer zweiten Entdeckung von Breuer, die mir soga
 
 <!-- id: freud-11-01-0572 -->
 
-<a id="freud-11-01-0572"></a>
-
 <!-- gw-pages: 289 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 642 -->
@@ -7109,8 +5835,6 @@ Das ist aber nicht alles. Dank einer zweiten Entdeckung von Breuer, die mir soga
 Diese Entdeckung von Breuer war nicht das Ergebnis einer Spekulation, sondern einer glücklichen, durch das Entgegenkommen des Kranken ermöglichten Beobachtung. Sie sollen sich jetzt auch nicht damit quälen wollen, sie durch Zurückführung auf etwas anderes, bereits Bekanntes zu verstehen, sondern sollen eine neue fundamentale Tatsache in ihr erkennen, mit deren Hilfe vieles andere erklärlich werden wird. Gestatten Sie mir darum, daß ich Ihnen dasselbe in anderen Ausdrucksweisen wiederhole.
 
 <!-- id: freud-11-01-0573 -->
-
-<a id="freud-11-01-0573"></a>
 
 <!-- gw-pages: 289 -->
 <!-- gw-status: collated -->
@@ -7121,8 +5845,6 @@ Die Symptombildung ist ein Ersatz für etwas anderes, was unterblieben ist. Gewi
 
 <!-- id: freud-11-01-0574 -->
 
-<a id="freud-11-01-0574"></a>
-
 <!-- gw-pages: 289,290 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 644 -->
@@ -7131,8 +5853,6 @@ Die Symptombildung ist ein Ersatz für etwas anderes, was unterblieben ist. Gewi
 Der Breuersche Fund ist noch heute die Grundlage der psychoanalytischen Therapie. Der Satz, daß die Symptome verschwinden, wenn man ihre unbewußten Vorbedingungen bewußt gemacht hat, ist durch alle weitere Forschung bestätigt worden, obgleich man den merkwürdigsten und unerwartetsten Komplikationen begegnet, wenn man den Versuch seiner praktischen Durchführung unternimmt. Unsere Therapie wirkt dadurch, daß sie Unbewußtes in Bewußtes verwandelt, und wirkt nur, insoweit sie in die Lage kommt, diese Verwandlung durchzusetzen.
 
 <!-- id: freud-11-01-0575 -->
-
-<a id="freud-11-01-0575"></a>
 
 <!-- gw-pages: 290 -->
 <!-- gw-status: collated -->
@@ -7143,8 +5863,6 @@ Nun rasch eine kleine Abschweifung, damit Sie nicht in die Gefahr kommen, sich d
 
 <!-- id: freud-11-01-0576 -->
 
-<a id="freud-11-01-0576"></a>
-
 <!-- gw-pages: 290,291 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 646 -->
@@ -7153,8 +5871,6 @@ Nun rasch eine kleine Abschweifung, damit Sie nicht in die Gefahr kommen, sich d
 Ja, wenn das so ginge! Wir haben da Erfahrungen gemacht, auf welche wir anfangs nicht vorbereitet waren. Wissen und Wissen ist nicht dasselbe; es gibt verschiedene Arten von Wissen, die psychologisch gar nicht gleichwertig sind. Il y a fagots et fagots, heißt es einmal bei Molière. Das Wissen des Arztes ist nicht dasselbe wie das des Kranken und kann nicht dieselben Wirkungen äußern. Wenn der Arzt sein Wissen durch Mitteilung auf den Kranken überträgt, so hat dies keinen Erfolg. Nein, es wäre unrichtig, es so zu sagen. Es hat nicht den Erfolg, die Symptome aufzuheben, sondern den anderen, die Analyse in Gang zu bringen, wovon Äußerungen des Widerspruches häufig die ersten Anzeichen sind. Der Kranke weiß dann etwas, was er bisher nicht gewußt hat, den Sinn seines Symptoms, und er weiß ihn doch ebensowenig wie vorhin. Wir erfahren so, es gibt mehr als eine Art von Unwissenheit. Es wird eine gewisse Vertiefung unserer psychologischen Kenntnisse dazugehören, um uns zu zeigen, worin die Unterschiede bestehen. Aber unser Satz, daß die Symptome mit dem Wissen um ihren Sinn vergehen, bleibt darum doch richtig. Es kommt nur dazu, daß das Wissen auf einer inneren Veränderung im Kranken beruhen muß, wie sie nur durch eine psychische Arbeit mit bestimmtem Ziel hervorgerufen werden kann. Hier stehen wir vor Problemen, die sich uns bald zu einer Dynamik der Symptombildung zusammenfassen werden.
 
 <!-- id: freud-11-01-0577 -->
-
-<a id="freud-11-01-0577"></a>
 
 <!-- gw-pages: 291,292 -->
 <!-- gw-status: collated -->
@@ -7165,8 +5881,6 @@ Meine Herren! Ich muß jetzt die Frage aufwerfen, ist Ihnen das, was ich Ihnen s
 
 <!-- id: freud-11-01-0578 -->
 
-<a id="freud-11-01-0578"></a>
-
 <!-- gw-pages: 292,293 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 648 -->
@@ -7175,8 +5889,6 @@ Meine Herren! Ich muß jetzt die Frage aufwerfen, ist Ihnen das, was ich Ihnen s
 Ich will auch heute nicht weiter gehen, aber da unsere Zeit noch nicht um ist, gedenke ich, Ihre Aufmerksamkeit auf einen anderen Charakter unserer beiden Analysen zu lenken, dessen volle Würdigung wiederum erst später erfolgen kann, auf die Erinnerungslücken oder Amnesien. Sie haben gehört, daß man die Aufgabe der psychoanalytischen Behandlung in die Formel fassen kann, alles pathogene Unbewußte in Bewußtes umzusetzen. Nun werden Sie vielleicht erstaunt sein zu erfahren, daß man diese Formel auch durch die andere ersetzen kann, alle Erinnerungslücken der Kranken auszufüllen, seine Amnesien aufzuheben. Das käme auf dasselbe hinaus. Den Amnesien des Neurotikers wird also eine wichtige Beziehung zur Entstehung seiner Symptome zugeschrieben. Wenn Sie aber den Fall unserer ersten Analyse in Betracht ziehen, werden Sie diese Einschätzung der Amnesie nicht berechtigt finden. Die Kranke hat die Szene, an welche ihre Zwangshandlung anknüpft, nicht vergessen, im Gegenteil in lebhafter Erinnerung bewahrt, und etwas anderes Vergessenes ist bei der Entstehung dieses Symptoms auch nicht im Spiele. Minder deutlich, aber doch im ganzen analog ist die Sachlage bei unserer zweiten Patientin, dem Mädchen mit dem Zwangszeremoniell. Auch sie hat das Benehmen ihrer früheren Jahre, die Tatsachen, daß sie auf der Eröffnung der Türe zwischen dem Schlafzimmer der Eltern und ihrem eigenen bestand, und daß sie die Mutter aus ihrer Stelle im Ehebett vertrieb, eigentlich nicht vergessen; sie erinnert sich daran sehr deutlich, wenn auch zögernd und ungern. Als auffällig können wir nur betrachten, daß die erste Patientin, wenn sie ihre Zwangshandlung ungezählte Male ausführte, nicht ein Mal an deren Ähnlichkeit mit dem Erlebnis nach der Hochzeitsnacht gemahnt wurde, und daß sich diese Erinnerung auch nicht einstellte, als sie durch direkte Fragen zur Nachforschung über die Motivierung der Zwangshandlung aufgefordert wurde. Dasselbe gilt für das Mädchen, bei dem das Zeremoniell und seine Anlässe überdies auf die nämliche, allabendlich wiederholte Situation bezogen wird. In beiden Fällen besteht keine eigentliche Amnesie, kein Erinnerungsausfall, aber es ist ein Zusammenhang unterbrochen, der die Reproduktion, das Wiederauftauchen in der Erinnerung, herbeiführen sollte. Eine derartige Störung des Gedächtnisses reicht für die Zwangsneurose hin, bei der Hysterie ist es anders. Diese letztere Neurose ist meist durch ganz großartige Amnesien ausgezeichnet. In der Regel wird man bei der Analyse jedes einzelnen hysterischen Symptoms auf eine ganze Kette von Lebenseindrücken geleitet, die bei ihrer Wiederkehr ausdrücklich als bisher vergessen bezeichnet werden. Diese Kette reicht einerseits bis in die frühesten Lebensjahre zurück, so daß sich die hysterische Amnesie als unmittelbare Fortsetzung der infantilen Amnesie erkennen läßt, die uns Normalen die Anfänge unseres Seelenlebens verdeckt. Anderseits erfahren wir mit Erstaunen, daß auch die jüngsten Erlebnisse der Kranken dem Vergessen verfallen sein können, und daß insbesondere die Anlässe, bei denen die Krankheit ausgebrochen oder verstärkt worden ist, von der Amnesie angenagt, wenn nicht ganz verschlungen worden sind. Regelmäßig sind aus dem Gesamtbild einer solchen rezenten Erinnerung wichtige Einzelheiten geschwunden oder durch Erinnerungsfälschungen ersetzt worden. Ja es ereignet sich wiederum fast regelmäßig, daß erst kurz vor dem Abschluß einer Analyse gewisse Erinnerungen an frisch Erlebtes auftauchen, die so lange zurückgehalten werden konnten und fühlbare Lücken im Zusammenhange gelassen hatten.
 
 <!-- id: freud-11-01-0579 -->
-
-<a id="freud-11-01-0579"></a>
 
 <!-- gw-pages: 293,294 -->
 <!-- gw-status: collated -->
@@ -7187,8 +5899,6 @@ Solche Beeinträchtigungen des Erinnerungsvermögens sind, wie gesagt, für die 
 
 <!-- id: freud-11-01-0580 -->
 
-<a id="freud-11-01-0580"></a>
-
 <!-- gw-pages: 294,295 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 650 -->
@@ -7197,8 +5907,6 @@ Solche Beeinträchtigungen des Erinnerungsvermögens sind, wie gesagt, für die 
 Mit dieser Hervorhebung des Unbewußten im Seelenleben haben wir aber die bösesten Geister der Kritik gegen die Psychoanalyse aufgerufen. Wundern Sie sich darüber nicht und glauben Sie auch nicht, daß der Widerstand gegen uns nur an der begreiflichen Schwierigkeit des Unbewußten oder an der relativen Unzugänglichkeit der Erfahrungen gelegen ist, die es erweisen. Ich meine, er kommt von tiefer her. Zwei große Kränkungen ihrer naiven Eigenliebe hat die Menschheit im Laufe der Zeiten von der Wissenschaft erdulden müssen. Die erste, als sie erfuhr, daß unsere Erde nicht der Mittelpunkt des Weltalls ist, sondern ein winziges Teilchen eines in seiner Größe kaum vorstellbaren Weltsystems. Sie knüpft sich für uns an den Namen Kopernikus, obwohl schon die alexandrinische Wissenschaft ähnliches verkündet hatte. Die zweite dann, als die biologische Forschung das angebliche Schöpfungsvorrecht des Menschen zunichte machte, ihn auf die Abstammung aus dem Tierreich und die Unvertilgbarkeit seiner animalischen Natur verwies. Diese Umwertung hat sich in unseren Tagen unter dem Einfluß von Ch. Darwin, Wallace und ihren Vorgängern nicht ohne das heftigste Sträuben der Zeitgenossen vollzogen. Die dritte und empfindlichste Kränkung aber soll die menschliche Größensucht durch die heutige psychologische Forschung erfahren, welche dem Ich nachweisen will, daß es nicht einmal Herr ist im eigenen Hause, sondern auf kärgliche Nachrichten angewiesen bleibt von dem, was unbewußt in seinem Seelenleben vorgeht. Auch diese Mahnung zur Einkehr haben wir Psychoanalytiker nicht zuerst und nicht als die einzigen vorgetragen, aber es scheint uns beschieden, sie am eindringlichsten zu vertreten und durch Erfahrungsmaterial, das jedem einzelnen nahegeht, zu erhärten. Daher die allgemeine Auflehnung gegen unsere Wissenschaft, die Versäumnis aller Rücksichten akademischer Urbanität und die Entfesselung der Opposition von allen Zügeln unparteiischer Logik, und dazu kommt noch, daß wir den Frieden dieser Welt noch auf andere Weise stören mußten, wie Sie bald hören werden.
 
 <!-- id: freud-11-01-0986 -->
-
-<a id="freud-11-01-0986"></a>
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
@@ -7209,8 +5917,6 @@ Mit dieser Hervorhebung des Unbewußten im Seelenleben haben wir aber die böses
 
 <!-- id: freud-11-01-0987 -->
 
-<a id="freud-11-01-0987"></a>
-
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 652 -->
@@ -7219,8 +5925,6 @@ Mit dieser Hervorhebung des Unbewußten im Seelenleben haben wir aber die böses
 ## WIDERSTAND UND VERDRÄNGUNG
 
 <!-- id: freud-11-01-0582 -->
-
-<a id="freud-11-01-0582"></a>
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
@@ -7231,8 +5935,6 @@ Meine Damen und Herren! Um im Verständnis der Neurosen weiter zu kommen, bedür
 
 <!-- id: freud-11-01-0583 -->
 
-<a id="freud-11-01-0583"></a>
-
 <!-- gw-pages: 296,297 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 654 -->
@@ -7241,8 +5943,6 @@ Meine Damen und Herren! Um im Verständnis der Neurosen weiter zu kommen, bedür
 Erstens: Wenn wir es unternehmen, einen Kranken herzustellen, von seinen Leidenssymptomen zu befreien, so setzt er uns einen heftigen, zähen, über die ganze Dauer der Behandlung anhaltenden Widerstand entgegen. Das ist eine so sonderbare Tatsache, daß wir nicht viel Glauben für sie erwarten dürfen. Den Angehörigen des Kranken sagen wir am besten nichts davon, denn diese meinen nie etwas anderes, als es sei eine Ausrede von uns, um die lange Dauer oder den Mißerfolg unserer Behandlung zu entschuldigen. Auch der Kranke produziert alle Phänomene dieses Widerstandes, ohne ihn als solchen zu erkennen, und es ist bereits ein großer Erfolg, wenn wir ihn dazu gebracht haben, sich in diese Auffassung zu finden und mit ihr zu rechnen. Denken Sie doch, der Kranke, der unter seinen Symptomen so leidet und seine Nächsten dabei mitleiden läßt, der so viele Opfer an Zeit, Geld, Mühe und Selbstüberwindung auf sich nehmen will, um von ihnen befreit zu werden, der sollte sich im Interesse seines Krankseins gegen seinen Helfer sträuben. Wie unwahrscheinlich muß diese Behauptung klingen! Und doch ist es so, und wenn man uns diese Unwahrscheinlichkeit vorhält, so brauchen wir nur zu antworten, es sei nicht ohne seine Analogien, und jeder, der wegen unerträglicher Zahnschmerzen den Zahnarzt aufgesucht hat, sei diesem wohl in den Arm gefallen, wenn er sich dem kranken Zahn mit der Zange nähern wollte.
 
 <!-- id: freud-11-01-0584 -->
-
-<a id="freud-11-01-0584"></a>
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
@@ -7253,8 +5953,6 @@ Der Widerstand der Kranken ist sehr mannigfaltig, höchst raffiniert, oft schwer
 
 <!-- id: freud-11-01-0585 -->
 
-<a id="freud-11-01-0585"></a>
-
 <!-- gw-pages: 297,298 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 656 -->
@@ -7263,8 +5961,6 @@ Der Widerstand der Kranken ist sehr mannigfaltig, höchst raffiniert, oft schwer
 Durch die Aufstellung dieser technischen Grundregel erreichen wir zunächst, daß sie zum Angriffspunkt des Widerstandes wird. Der Kranke sucht sich ihren Bestimmungen auf jede Art zu entwinden. Bald behauptet er, es fiele ihm nichts ein, bald, es dränge sich ihm so vieles auf, daß er nichts zu erfassen vermöge. Dann merken wir mit mißvergnügtem Erstaunen, daß er bald dieser, bald jener kritischen Einwendung nachgegeben hat; er verrät sich uns nämlich durch die langen Pausen, die er in seinen Reden eintreten läßt. Er gesteht dann zu, das könne er wirklich nicht sagen, er schäme sich, und läßt dieses Motiv gegen sein Versprechen gelten. Oder es sei ihm etwas eingefallen, aber es betreffe eine andere Person als ihn selbst und sei darum von der Mitteilung ausgenommen. Oder, was ihm jetzt eingefallen, sei wirklich zu unwichtig, zu dumm und zu unsinnig; ich könne doch nicht gemeint haben, daß er auf solche Gedanken eingehen solle, und so geht es in unübersehbaren Variationen weiter, wogegen man zu erklären hat, daß alles sagen wirklich alles sagen bedeutet.
 
 <!-- id: freud-11-01-0586 -->
-
-<a id="freud-11-01-0586"></a>
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
@@ -7275,8 +5971,6 @@ Man trifft kaum auf einen Kranken, der nicht den Versuch machte, irgendein Gebie
 
 <!-- id: freud-11-01-0587 -->
 
-<a id="freud-11-01-0587"></a>
-
 <!-- gw-pages: 298,299,300 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 658 -->
@@ -7285,8 +5979,6 @@ Man trifft kaum auf einen Kranken, der nicht den Versuch machte, irgendein Gebie
 Zwangsneurotiker verstehen es ausgezeichnet, die technische Regel fast unbrauchbar zu machen, dadurch, daß sie ihre Übergewissenhaftigkeit und ihren Zweifel auf sie einstellen. Angsthysteriker bringen es gelegentlich zustande, sie ad absurdum zu führen, indem sie nur Einfälle produzieren, die so weit von dem Gesuchten entfernt sind, daß sie der Analyse keinen Ertrag bringen. Aber ich beabsichtige nicht, Sie in die Behandlung dieser technischen Schwierigkeiten einzuführen. Genug, es gelingt endlich, durch Entschiedenheit und Beharrung dem Widerstand ein gewisses Ausmaß von Gehorsam gegen die technische Grundregel abzuringen, und dann wirft er sich auf ein anderes Gebiet. Er tritt als intellektueller Widerstand auf, kämpft mit Argumenten, bemächtigt sich der Schwierigkeiten und Unwahrscheinlichkeiten, welche das normale, aber nicht unterrichtete Denken an den analytischen Lehren findet. Wir bekommen dann alle Kritiken und Einwendungen von dieser einzelnen Stimme zu hören, die uns in der wissenschaftlichen Literatur als Chorus umbrausen. Daher uns auch nichts unbekannt klingt, was man uns von draußen zuruft. Es ist ein richtiger Sturm im Wasserglas. Doch der Patient läßt mit sich reden; er will uns gern dazu bewegen, daß wir ihn unterrichten, belehren, widerlegen, ihn zur Literatur führen, an welcher er sich weiterbilden kann. Er ist gern bereit, ein Anhänger der Psychoanalyse zu werden, unter der Bedingung, daß die Analyse ihn persönlich verschont. Aber wir erkennen diese Wißbegierde als Widerstand, als Ablenkung von unseren speziellen Aufgaben, und weisen sie ab. Bei dem Zwangsneurotiker haben wir eine besondere Taktik des Widerstandes zu erwarten. Er läßt die Analyse oft ungehemmt ihren Weg machen, so daß sie eine immer zunehmende Helligkeit über die Rätsel des Krankheitsfalles verbreiten kann, aber wir wundern uns endlich, daß dieser Aufklärung kein praktischer Fortschritt, keine Abschwächung der Symptome entspricht. Dann können wir entdecken, daß der Widerstand sich auf den Zweifel der Zwangsneurose zurückgezogen hat und uns in dieser Position erfolgreich die Spitze bietet. Der Kranke hat sich ungefähr gesagt: Das ist ja alles recht schön und interessant. Ich will es auch gern weiter verfolgen. Es würde meine Krankheit sehr ändern, wenn es wahr wäre. Aber ich glaube ja gar nicht, daß es wahr ist, und solange ich es nicht glaube, geht es meine Krankheit nichts an. So kann es lange fortgehen, bis man endlich an diese reservierte Stellung selbst herangekommen ist, und nun der entscheidende Kampf losbricht.
 
 <!-- id: freud-11-01-0588 -->
-
-<a id="freud-11-01-0588"></a>
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
@@ -7297,8 +5989,6 @@ Die intellektuellen Widerstände sind nicht die schlimmsten; man bleibt ihnen im
 
 <!-- id: freud-11-01-0589 -->
 
-<a id="freud-11-01-0589"></a>
-
 <!-- gw-pages: 300,301 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 660 -->
@@ -7307,8 +5997,6 @@ Die intellektuellen Widerstände sind nicht die schlimmsten; man bleibt ihnen im
 Die Widerstände dieser Art dürfen nicht einseitig verurteilt werden. Sie enthalten so viel von dem wichtigsten Material aus der Vergangenheit des Kranken und bringen es in so überzeugender Art wieder, daß sie zu den besten Stützen der Analyse werden, wenn eine geschickte Technik es versteht, ihnen die richtige Wendung zu geben. Es bleibt nur bemerkenswert, daß dieses Material zunächst immer im Dienste des Widerstandes steht und seine der Behandlung feindselige Fassade voranstellt. Man kann auch sagen, es seien Charaktereigenschaften, Einstellungen des Ichs, welche zur Bekämpfung der angestrebten Veränderungen mobil gemacht werden. Man erfährt dabei, wie diese Charaktereigenschaften im Zusammenhang mit den Bedingungen der Neurose und in der Reaktion gegen deren Ansprüche gebildet worden sind, und erkennt Züge dieses Charakters, die sonst nicht, oder nicht in diesem Ausmaße, hervortreten können, die man als latent bezeichnen kann. Sie sollen auch nicht den Eindruck gewinnen, als erblickten wir in dem Auftreten dieser Widerstände eine unvorhergesehene Gefährdung der analytischen Beeinflussung. Nein, wir wissen, daß diese Widerstände zum Vorschein kommen müssen; wir sind nur unzufrieden, wenn wir sie nicht deutlich genug hervorrufen und dem Kranken nicht klarmachen können. Ja, wir verstehen endlich, daß die Überwindung dieser Widerstände die wesentliche Leistung der Analyse und jenes Stück der Arbeit ist, welches uns allein zusichert, daß wir etwas beim Kranken zustande gebracht haben.
 
 <!-- id: freud-11-01-0590 -->
-
-<a id="freud-11-01-0590"></a>
 
 <!-- gw-pages: 301,302 -->
 <!-- gw-status: collated -->
@@ -7319,8 +6007,6 @@ Nehmen Sie noch hinzu, daß der Kranke alle Zufälligkeiten, die sich während d
 
 <!-- id: freud-11-01-0591 -->
 
-<a id="freud-11-01-0591"></a>
-
 <!-- gw-pages: 302,303 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 662 -->
@@ -7329,8 +6015,6 @@ Nehmen Sie noch hinzu, daß der Kranke alle Zufälligkeiten, die sich während d
 Wenn aber die Konstatierung des Widerstandes so bedeutsam geworden ist, so dürfen wir wohl einem vorsichtigen Zweifel Raum geben, ob wir nicht allzu leichtfertig in der Annahme von Widerständen sind. Vielleicht gibt es wirklich neurotische Fälle, in denen die Assoziationen sich aus anderen Gründen versagen, vielleicht verdienen die Argumente gegen unsere Voraussetzungen wirklich eine inhaltliche Würdigung und wir tun Unrecht daran, die intellektuelle Kritik der Analysierten so bequem als Widerstand beiseite zu schieben. Ja, meine Herren, wir sind aber nicht leichthin zu diesem Urteil gekommen. Wir haben Gelegenheit gehabt, jeden solchen kritischen Patienten bei dem Auftauchen und nach dem Schwinden eines Widerstandes zu beobachten. Der Widerstand wechselt nämlich im Laufe einer Behandlung beständig seine Intensität; er steigt immer an, wenn man sich einem neuen Thema nähert, ist am stärksten auf der Höhe der Bearbeitung desselben und sinkt mit der Erledigung des Themas wieder zusammen. Wir haben es auch niemals, wenn wir nicht besondere technische Ungeschicklichkeiten begangen haben, mit dem vollen Ausmaß des Widerstandes, den ein Patient leisten kann, zu tun. Wir konnten uns also überzeugen, daß derselbe Mann ungezählte Male im Laufe der Analyse seine kritische Einstellung wegwirft und wieder aufnimmt. Stehen wir davor, ein neues und ihm besonders peinliches Stück des unbewußten Materials zum Bewußtsein zu fördern, so ist er aufs äußerste kritisch; hatte er früher vieles verstanden und angenommen, so sind diese Erwerbungen jetzt wie weggewischt; er kann in seinem Bestreben nach Opposition um jeden Preis völlig das Bild eines affektiv Schwachsinnigen ergeben. Ist es gelungen, ihm zur Überwindung dieses neuen Widerstandes zu verhelfen, so bekommt er seine Einsicht und sein Verständnis wieder. Seine Kritik ist also keine selbständige, als solche zu respektierende Funktion, sie ist der Handlanger seiner affektiven Einstellungen und wird von seinem Widerstand dirigiert. Ist ihm etwas nicht recht, so kann er sich sehr scharfsinnig dagegen wehren und sehr kritisch erscheinen; paßt ihm aber etwas in seinen Kram, so kann er sich dagegen sehr leichtgläubig zeigen. Vielleicht sind wir alle nicht viel anders; der Analysierte zeigt diese Abhängigkeit des Intellekts vom Affektleben nur darum so deutlich, weil wir ihn in der Analyse in so große Bedrängnis bringen.
 
 <!-- id: freud-11-01-0592 -->
-
-<a id="freud-11-01-0592"></a>
 
 <!-- gw-pages: 303,304 -->
 <!-- gw-status: collated -->
@@ -7341,8 +6025,6 @@ Auf welche Weise tragen wir nun der Beobachtung Rechnung, daß sich der Kranke s
 
 <!-- id: freud-11-01-0593 -->
 
-<a id="freud-11-01-0593"></a>
-
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 664 -->
@@ -7351,8 +6033,6 @@ Auf welche Weise tragen wir nun der Beobachtung Rechnung, daß sich der Kranke s
 Über diesen Prozeß der Verdrängung müssen wir uns nun bestimmtere Vorstellungen machen. Er ist die Vorbedingung der Symptombildung, aber er ist auch etwas, wozu wir nichts Ähnliches kennen. Nehmen wir einen Impuls, einen seelischen Vorgang mit dem Bestreben, sich in eine Handlung umzusetzen, als Vorbild, so wissen wir, daß er einer Abweisung unterliegen kann, die wir Verwerfung oder Verurteilung heißen. Dabei wird ihm die Energie, über die er verfügt, entzogen, er wird machtlos, aber er kann als Erinnerung bestehen bleiben. Der ganze Vorgang der Entscheidung über ihn läuft unter dem Wissen des Ichs ab. Ganz anders, wenn wir uns denken, daß derselbe Impuls der Verdrängung unterworfen würde. Dann behielte er seine Energie und es würde keine Erinnerung an ihn übrig bleiben; auch würde sich der Vorgang der Verdrängung vom Ich unbemerkt vollziehen. Durch diese Vergleichung kommen wir dem Wesen der Verdrängung also nicht näher.
 
 <!-- id: freud-11-01-0594 -->
-
-<a id="freud-11-01-0594"></a>
 
 <!-- gw-pages: 304,305 -->
 <!-- gw-status: collated -->
@@ -7363,8 +6043,6 @@ Ich will Ihnen auseinandersetzen, welche theoretischen Vorstellungen sich allein
 
 <!-- id: freud-11-01-0595 -->
 
-<a id="freud-11-01-0595"></a>
-
 <!-- gw-pages: 305,306 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 666 -->
@@ -7373,8 +6051,6 @@ Ich will Ihnen auseinandersetzen, welche theoretischen Vorstellungen sich allein
 Die roheste Vorstellung von diesen Systemen ist die für uns bequemste; es ist die räumliche. Wir setzen also das System des Unbewußten einem großen Vorraum gleich, in dem sich die seelischen Regungen wie Einzelwesen tummeln. An diesen Vorraum schließe sich ein zweiter, engerer, eine Art Salon, in welchem auch das Bewußtsein verweilt. Aber an der Schwelle zwischen beiden Räumlichkeiten walte ein Wächter seines Amtes, der die einzelnen Seelenregungen mustert, zensuriert und sie nicht in den Salon einläßt, wenn sie sein Mißfallen erregen. Sie sehen sofort ein, daß es nicht viel Unterschied macht, ob der Wächter eine einzelne Regung bereits von der Schwelle abweist, oder ob er sie wieder über sie hinausweist, nachdem sie in den Salon eingetreten ist. Es handelt sich dabei nur um den Grad seiner Wachsamkeit und um sein frühzeitiges Erkennen. Das Festhalten an diesem Bilde gestattet uns nun eine weitere Ausbildung unserer Nomenklatur. Die Regungen im Vorraum des Unbewußten sind dem Blick des Bewußtseins, das sich ja im anderen Raum befindet, entzogen; sie müssen zunächst unbewußt bleiben. Wenn sie sich bereits zur Schwelle vorgedrängt haben und vom Wächter zurückgewiesen worden sind, dann sind sie bewußtseinsunfähig; wir heißen sie verdrängt. Aber auch die Regungen, welche der Wächter über die Schwelle gelassen, sind darum nicht notwendig auch bewußt geworden; sie können es bloß werden, wenn es ihnen gelingt, die Blicke des Bewußtseins auf sich zu ziehen. Wir heißen darum diesen zweiten Raum mit gutem Recht das System des Vorbewußten. Das Bewußtwerden behält dann seinen rein deskriptiven Sinn. Das Schicksal der Verdrängung besteht aber für eine einzelne Regung darin, daß sie vom Wächter nicht aus dem System des Unbewußten in das des Vorbewußten eingelassen wird. Es ist derselbe Wächter, den wir als Widerstand kennen lernen, wenn wir durch die analytische Behandlung die Verdrängung aufzuheben versuchen.
 
 <!-- id: freud-11-01-0596 -->
-
-<a id="freud-11-01-0596"></a>
 
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
@@ -7385,8 +6061,6 @@ Nun weiß ich ja, Sie werden sagen, diese Vorstellungen sind ebenso roh wie phan
 
 <!-- id: freud-11-01-0597 -->
 
-<a id="freud-11-01-0597"></a>
-
 <!-- gw-pages: 306,307 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 668 -->
@@ -7395,8 +6069,6 @@ Nun weiß ich ja, Sie werden sagen, diese Vorstellungen sind ebenso roh wie phan
 Bedeutsamer wird es mir darum sein, wenn Sie mich daran mahnen, daß eine solche Einrichtung des seelischen Apparates, wie ich sie hier zugunsten der Erklärung neurotischer Symptome angenommen habe, nur eine allgemein gültige sein und also auch über die normale Funktion Auskunft geben müßte. Darin haben Sie natürlich recht. Wir können dieser Folgerung jetzt nicht nachgehen, aber unser Interesse für die Psychologie der Symptombildung muß eine außerordentliche Steigerung erfahren, wenn die Aussicht besteht, durch das Studium pathologischer Verhältnisse Aufschluß über das so gut verhüllte normale seelische Geschehen zu bekommen.
 
 <!-- id: freud-11-01-0598 -->
-
-<a id="freud-11-01-0598"></a>
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
@@ -7407,8 +6079,6 @@ Erkennen Sie übrigens nicht, worauf sich unsere Aufstellungen von den beiden Sy
 
 <!-- id: freud-11-01-0599 -->
 
-<a id="freud-11-01-0599"></a>
-
 <!-- gw-pages: 307,308 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 670 -->
@@ -7417,8 +6087,6 @@ Erkennen Sie übrigens nicht, worauf sich unsere Aufstellungen von den beiden Sy
 Soviel wollen wir jetzt von der Verdrängung sagen. Sie ist aber nur die Vorbedingung für die Symptombildung. Wir wissen, das Symptom ist ein Ersatz für etwas, was durch die Verdrängung verhindert wurde. Aber von der Verdrängung bis zum Verständnis dieser Ersatzbildung ist noch ein weiter Weg. Auf der anderen Seite des Problems erheben sich im Anschluß an die Konstatierung der Verdrängung die Fragen: Welche Art von seelischen Regungen unterliegt der Verdrängung, von welchen Kräften wird sie durchgesetzt, aus welchen Motiven? Dazu ist uns bisher nur eines gegeben. Wir haben bei der Untersuchung des Widerstandes gehört, daß er von Kräften des Ichs ausgeht, von bekannten und latenten Charaktereigenschaften. Diese sind es also auch, die die Verdrängung besorgt haben, oder sie sind wenigstens an ihr beteiligt gewesen. Alles weitere ist uns noch unbekannt.
 
 <!-- id: freud-11-01-0600 -->
-
-<a id="freud-11-01-0600"></a>
 
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
@@ -7429,8 +6097,6 @@ Da hilft uns nun die zweite Erfahrung, die ich angekündigt hatte, weiter. Wir k
 
 <!-- id: freud-11-01-0601 -->
 
-<a id="freud-11-01-0601"></a>
-
 <!-- gw-pages: 308,309 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 672 -->
@@ -7439,8 +6105,6 @@ Da hilft uns nun die zweite Erfahrung, die ich angekündigt hatte, weiter. Wir k
 Sie erinnern sich daran, daß in den zwei Fällen, deren Symptome wir einer eingehenden Untersuchung unterzogen, die Analyse uns in das Intimste des Sexuallebens dieser Kranken einweihte. Im ersten Falle haben wir außerdem die Absicht oder Tendenz des untersuchten Symptoms besonders deutlich erkannt; vielleicht war sie im zweiten Falle durch ein später zu erwähnendes Moment etwas verdeckt. Nun, dasselbe, was wir an diesen beiden Beispielen gesehen haben, würden uns alle anderen Fälle zeigen, welche wir der Analyse unterziehen. Jedesmal würden wir durch die Analyse in die sexuellen Erlebnisse und Wünsche des Kranken eingeführt werden, und jedesmal müßten wir feststellen, daß ihre Symptome der gleichen Absicht dienen. Als diese Absicht gibt sich uns die Befriedigung sexueller Wünsche zu erkennen; die Symptome dienen der Sexualbefriedigung der Kranken, sie sind ein Ersatz für solche Befriedigung, die sie im Leben entbehren.
 
 <!-- id: freud-11-01-0602 -->
-
-<a id="freud-11-01-0602"></a>
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
@@ -7451,8 +6115,6 @@ Denken Sie an die Zwangshandlung unserer ersten Patientin. Die Frau entbehrt ihr
 
 <!-- id: freud-11-01-0603 -->
 
-<a id="freud-11-01-0603"></a>
-
 <!-- gw-pages: 309,310 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 674 -->
@@ -7461,8 +6123,6 @@ Denken Sie an die Zwangshandlung unserer ersten Patientin. Die Frau entbehrt ihr
 Meine Herren! Ich möchte dem vorbeugen, daß ich an der Allgemeinheit dieser Behauptungen nachträglich Abzüge anzubringen habe, und mache Sie darum aufmerksam, daß alles, was ich hier über Verdrängung, Symptombildung und Symptombedeutung sage, an drei Formen von Neurosen, der Angsthysterie, der Konversionshysterie und der Zwangsneurose gewonnen worden ist und zunächst auch nur für diese Formen gilt. Diese drei Affektionen, die wir als „Übertragungsneurosen“ in einer Gruppe zu vereinigen gewohnt sind, umschreiben auch das Gebiet, auf welchem sich die psychoanalytische Therapie betätigen kann. Die anderen Neurosen sind von der Psychoanalyse weit weniger gut studiert worden; bei einer Gruppe derselben ist wohl die Unmöglichkeit einer therapeutischen Beeinflussung ein Grund für die Zurücksetzung gewesen. Vergessen Sie auch nicht, daß die Psychoanalyse eine noch sehr junge Wissenschaft ist, daß sie viel Mühe und Zeit zur Vorbereitung erfordert, und daß sie vor gar nicht langer Zeit noch auf zwei Augen gestanden ist. Doch sind wir an allen Stellen im Begriffe, in das Verständnis dieser anderen Affektionen, die nicht Übertragungsneurosen sind, einzudringen. Ich hoffe, Ihnen noch vorführen zu können, welche Erweiterungen unsere Annahmen und Ergebnisse bei der Anpassung an dieses neue Material erfahren, und Ihnen zu zeigen, daß diese weiteren Studien nicht zu Widersprüchen, sondern zur Herstellung von höheren Einheitlichkeiten geführt haben. Wenn also jetzt alles, was hier gesagt wird, für die drei Übertragungsneurosen gilt, so lassen Sie mich zunächst den Wert der Symptome durch eine neue Mitteilung steigern. Eine vergleichende Untersuchung über die Anlässe der Erkrankung ergibt nämlich ein Resultat, welches sich in die Formel fassen läßt, diese Personen erkranken an der Versagung in irgend einer Weise, wenn ihnen die Realität die Befriedigung ihrer sexuellen Wünsche vorenthält. Sie erkennen, wie vortrefflich diese beiden Ergebnisse miteinander stimmen. Die Symptome sind dann erst recht als Ersatzbefriedigung für die im Leben vermißte zu verstehen.
 
 <!-- id: freud-11-01-0604 -->
-
-<a id="freud-11-01-0604"></a>
 
 <!-- gw-pages: 310,311 -->
 <!-- gw-status: collated -->
@@ -7473,8 +6133,6 @@ Gewiß sind noch allerlei Einwendungen gegen den Satz, daß die neurotischen Sym
 
 <!-- id: freud-11-01-0605 -->
 
-<a id="freud-11-01-0605"></a>
-
 <!-- gw-pages: 311,312 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 676 -->
@@ -7483,8 +6141,6 @@ Gewiß sind noch allerlei Einwendungen gegen den Satz, daß die neurotischen Sym
 Nicht so leicht werden wir ein zweites Bedenken erledigen. Wenn Sie eine größere Reihe von Symptomdeutungen überschauen, werden Sie wahrscheinlich zunächst urteilen, daß der Begriff einer sexuellen Ersatzbefriedigung bei ihnen bis zu seinen äußersten Grenzen gedehnt worden sei. Sie werden nicht versäumen zu betonen, daß diese Symptome nichts Reales an Befriedigung bieten, daß sie sich oft genug auf die Belebung einer Sensation oder die Darstellung einer Phantasie aus einem sexuellen Komplex beschränken. Ferner, daß die angebliche Sexualbefriedigung so häufig einen kindischen und unwürdigen Charakter zeigt, sich etwa einem masturbatorischen Akt annähert, oder an die schmutzigen Unarten erinnert, die man schon den Kindern verbietet und abgewöhnt. Und darüber hinaus werden Sie auch Ihre Verwunderung äußern, daß man für eine Sexualbefriedigung ausgeben will, was vielleicht als Befriedigung von grausamen oder gräßlichen, selbst unnatürlich zu nennenden Gelüsten beschrieben werden müßte. Über diese letzteren Punkte, meine Herren, werden wir kein Einvernehmen erzielen, ehe wir nicht das menschliche Sexualleben einer gründlichen Untersuchung unterzogen und dabei festgestellt haben, was man berechtigt ist, sexuell zu nennen.
 
 <!-- id: freud-11-01-0990 -->
-
-<a id="freud-11-01-0990"></a>
 
 <!-- gw-pages: 313 -->
 <!-- gw-status: collated -->
@@ -7495,8 +6151,6 @@ Nicht so leicht werden wir ein zweites Bedenken erledigen. Wenn Sie eine größe
 
 <!-- id: freud-11-01-0991 -->
 
-<a id="freud-11-01-0991"></a>
-
 <!-- gw-pages: 313 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 678 -->
@@ -7505,8 +6159,6 @@ Nicht so leicht werden wir ein zweites Bedenken erledigen. Wenn Sie eine größe
 ## DAS MENSCHLICHE SEXUALLEBEN
 
 <!-- id: freud-11-01-0607 -->
-
-<a id="freud-11-01-0607"></a>
 
 <!-- gw-pages: 313 -->
 <!-- gw-status: collated -->
@@ -7517,8 +6169,6 @@ Meine Damen und Herren! Man sollte doch meinen, es sei nicht zweifelhaft, was ma
 
 <!-- id: freud-11-01-0608 -->
 
-<a id="freud-11-01-0608"></a>
-
 <!-- gw-pages: 313,314 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 680 -->
@@ -7527,8 +6177,6 @@ Meine Damen und Herren! Man sollte doch meinen, es sei nicht zweifelhaft, was ma
 Ich bemerke, Sie verübeln es mir, daß ich in so ernsthaften Dingen scherze. Aber es ist nicht so ganz Scherz. Im Ernst, es ist nicht leicht anzugeben, was den Inhalt des Begriffes „sexuell“ ausmacht. Alles, was mit dem Unterschied der zwei Geschlechter zusammenhängt, wäre vielleicht das einzig Treffende, aber Sie werden es farblos und zu umfassend finden. Wenn Sie die Tatsache des Sexualaktes in den Mittelpunkt stellen, werden Sie vielleicht aussagen, sexuell sei all das, was sich in der Absicht der Lustgewinnung mit dem Körper, speziell den Geschlechtsteilen des anderen Geschlechtes beschäftigt und im letzten Sinne auf die Vereinigung der Genitalien und die Ausführung des Geschlechtsaktes hinzielt. Aber dann sind Sie von der Gleichstellung, das Sexuelle sei das Unanständige, wirklich nicht weit entfernt und die Entbindung gehört wirklich nicht zum Sexuellen. Machen Sie aber die Fortpflanzungsfunktion zum Kern der Sexualität, so laufen Sie Gefahr, eine ganze Anzahl von Dingen, die nicht auf die Fortpflanzung zielen und doch sicher sexuell sind, auszuschließen, wie die Masturbation oder selbst das Küssen. Aber wir sind ja bereits darauf gefaßt, daß Definitionsversuche immer zu Schwierigkeiten führen; verzichten wir darauf, es gerade in diesem Falle besser zu machen. Wir können ahnen, daß in der Entwicklung des Begriffes „sexuell“ etwas vor sich gegangen ist, was nach einem guten Ausdruck von H. Silberer einen „Überdeckungsfehler“ zur Folge hatte. Im ganzen sind wir ja nicht ohne Orientierung darüber, was die Menschen sexuell heißen.
 
 <!-- id: freud-11-01-0609 -->
-
-<a id="freud-11-01-0609"></a>
 
 <!-- gw-pages: 314,315 -->
 <!-- gw-status: collated -->
@@ -7539,8 +6187,6 @@ Etwas, was aus der Berücksichtigung des Gegensatzes der Geschlechter, des Lustg
 
 <!-- id: freud-11-01-0610 -->
 
-<a id="freud-11-01-0610"></a>
-
 <!-- gw-pages: 315,316 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 682 -->
@@ -7549,8 +6195,6 @@ Etwas, was aus der Berücksichtigung des Gegensatzes der Geschlechter, des Lustg
 Diese Perversen nehmen mit ihrem Sexualobjekt wenigstens noch ungefähr dasselbe vor wie die Normalen mit dem ihrigen. Aber nun folgt eine lange Reihe von Abnormen, deren sexuelle Betätigung sich immer weiter von dem entfernt, was einem vernünftigen Menschen begehrenswert erscheint. In ihrer Mannigfaltigkeit und Sonderbarkeit sind sie nur vergleichbar den grotesken Mißgestalten, die P. Breughel als Versuchung des heiligen Antonius gemalt hat, oder den verschollenen Göttern und Gläubigen, die G. Flaubert in langer Prozession an seinem frommen Büßer vorbeiziehen läßt. Ihr Gewimmel ruft nach einer Art von Ordnung, wenn es unsere Sinne nicht verwirren soll. Wir scheiden sie in solche, bei denen sich, wie bei den Homosexuellen, das Sexualobjekt gewandelt hat, und in andere, bei denen in erster Linie das Sexualziel verändert worden ist. Zur ersten Gruppe gehören die, welche auf die Vereinigung der beiden Genitalien verzichtet haben und bei dem einen Partner im Sexualakt das Genitale durch einen anderen Körperteil oder Körperregion ersetzen; sie setzen sich dabei über die Mängel der organischen Einrichtung wie über die Abhaltung des Ekels hinweg. (Mund, After an Stelle der Scheide.) Dann folgen andere, die zwar noch am Genitale festhalten, aber nicht wegen seiner sexuellen, sondern wegen anderer Funktionen, an denen es aus anatomischen Gründen und Anlässen der Nachbarschaft beteiligt ist. Wir erkennen an ihnen, daß die Ausscheidungsfunktionen, die in der Erziehung des Kindes als unanständig abseits geschafft worden sind, imstande bleiben, das volle sexuelle Interesse an sich zu reißen. Dann andere, die das Genitale überhaupt als Objekt aufgegeben haben, an seiner Statt einen anderen Körperteil zum begehrten Objekt erheben, die weibliche Brust, den Fuß, den Haarzopf. In weiterer Folge die, denen auch ein Körperteil nichts bedeutet, aber ein Kleidungsstück alle Wünsche erfüllt, ein Schuh, ein Stück weißer Wäsche, die Fetischisten. Weiter im Zuge die Personen, die zwar das ganze Objekt verlangen, aber ganz bestimmte, seltsame oder gräßliche, Anforderungen an dasselbe stellen, auch die, daß es zur wehrlosen Leiche geworden sein muß, und die es in verbrecherischem Zwang dazu machen, um es genießen zu können. Genug der Greuel von dieser Seite!
 
 <!-- id: freud-11-01-0611 -->
-
-<a id="freud-11-01-0611"></a>
 
 <!-- gw-pages: 316 -->
 <!-- gw-status: collated -->
@@ -7561,8 +6205,6 @@ Die andere Schar wird von den Perversen angeführt, die sich zum Ziele der sexue
 
 <!-- id: freud-11-01-0612 -->
 
-<a id="freud-11-01-0612"></a>
-
 <!-- gw-pages: 316,317 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 684 -->
@@ -7571,8 +6213,6 @@ Die andere Schar wird von den Perversen angeführt, die sich zum Ziele der sexue
 Dabei kann es nicht den leisesten Zweifel leiden, daß in diesen Tollheiten, Sonderbarkeiten und Gräßlichkeiten wirklich die Sexualbetätigung dieser Menschen gegeben ist. Nicht nur, daß sie es selbst so auffassen und das Ersatzverhältnis verspüren, wir müssen uns auch sagen, es spielt die nämliche Rolle in ihrem Leben wie die normale Sexualbefriedigung in unserem, sie bringen dafür die nämlichen, oft übergroßen Opfer, und es läßt sich im Groben wie im feineren Detail verfolgen, wo sich diese Abnormitäten an das Normale anlehnen und wo sie davon abgehen. Auch daß Sie den Charakter des Unanständigen, welcher der Sexualbetätigung anhaftet, hier wiederfinden, kann Ihnen nicht entgehen; er ist aber zumeist zum Schändlichen gesteigert.
 
 <!-- id: freud-11-01-0613 -->
-
-<a id="freud-11-01-0613"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-status: collated -->
@@ -7583,8 +6223,6 @@ Nun, meine Damen und Herren, wie stellen wir uns zu diesen ungewöhnlichen Arten
 
 <!-- id: freud-11-01-0614 -->
 
-<a id="freud-11-01-0614"></a>
-
 <!-- gw-pages: 317,318 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 686 -->
@@ -7593,8 +6231,6 @@ Nun, meine Damen und Herren, wie stellen wir uns zu diesen ungewöhnlichen Arten
 Dazu werden uns eine Einsicht und zwei neue Erfahrungen verhelfen. Die erstere verdanken wir Iwan Bloch; sie berichtigt die Auffassung all dieser Perversionen als „Degenerationszeichen“ durch den Nachweis, daß solche Abirrungen vom Sexualziel, solche Lockerungen des Verhältnisses zum Sexualobjekt von jeher, zu allen uns bekannten Zeiten, bei allen, den primitivsten wie den höchstzivilisierten Völkern vorgekommen sind und sich gelegentlich Duldung und allgemeine Geltung errungen haben. Die beiden Erfahrungen sind bei der psychoanalytischen Untersuchung der Neurotiker gemacht worden; sie müssen unsere Auffassung der sexuellen Perversionen in entscheidender Weise beeinflussen.
 
 <!-- id: freud-11-01-0615 -->
-
-<a id="freud-11-01-0615"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
@@ -7605,8 +6241,6 @@ Wir haben gesagt, daß die neurotischen Symptome sexuelle Ersatzbefriedigungen s
 
 <!-- id: freud-11-01-0616 -->
 
-<a id="freud-11-01-0616"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 688 -->
@@ -7615,8 +6249,6 @@ Wir haben gesagt, daß die neurotischen Symptome sexuelle Ersatzbefriedigungen s
 Wie Sie wahrscheinlich wissen, kann die hysterische Neurose ihre Symptome an allen Organsystemen machen und dadurch alle Funktionen stören. Die Analyse zeigt, daß dabei alle pervers genannten Regungen zur Äußerung kommen, welche das Genitale durch andere Organe ersetzen wollen. Diese Organe benehmen sich dabei wie Ersatzgenitalien; wir sind gerade durch die Symptomatik der Hysterie zur Auffassung gelangt, daß den Körperorganen außer ihrer funktionellen Rolle eine sexuelle — erogene — Bedeutung zuzuerkennen ist, und daß sie in der Erfüllung dieser ersteren Aufgabe gestört werden, wenn die letztere sie allzusehr in Anspruch nimmt. Ungezählte Sensationen und Innervationen, welche uns als Symptome der Hysterie entgegentreten, an Organen, die anscheinend nichts mit der Sexualität zu tun haben, enthüllen uns so ihre Natur als Erfüllungen perverser Sexualregungen, bei denen andere Organe die Bedeutung der Geschlechtsteile an sich gerissen haben. Dann ersehen wir auch, in wie ausgiebiger Weise gerade die Organe der Nahrungsaufnahme und der Exkretion zu Trägern der Sexualerregung werden können. Es ist also dasselbe, was uns die Perversionen gezeigt haben, nur war es bei diesen ohne Mühe und unverkennbar zu sehen, während wir bei der Hysterie erst den Umweg über die Symptomdeutung machen müssen und dann die betreffenden perversen Sexualregungen nicht dem Bewußtsein der Individuen zuschreiben, sondern sie in das Unbewußte derselben versetzen.
 
 <!-- id: freud-11-01-0617 -->
-
-<a id="freud-11-01-0617"></a>
 
 <!-- gw-pages: 319,320 -->
 <!-- gw-status: collated -->
@@ -7627,8 +6259,6 @@ Von den vielen Symptombildern, unter denen die Zwangsneurose auftritt, erweisen 
 
 <!-- id: freud-11-01-0618 -->
 
-<a id="freud-11-01-0618"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 690 -->
@@ -7637,8 +6267,6 @@ Von den vielen Symptombildern, unter denen die Zwangsneurose auftritt, erweisen 
 Es würde mich nicht viel Mühe kosten, Ihnen die Beziehungen zwischen Perversion und Neurose noch weit inniger darzustellen, aber ich glaube, das Bisherige wird für unsere Absicht genügen. Wir müssen uns aber dagegen verwahren, daß wir nach diesen Aufklärungen über die Symptombedeutung Häufigkeit und Intensität der perversen Neigungen der Menschen überschätzen. Sie haben gehört, daß man an der Versagung der normalen Sexualbefriedigung neurotisch erkranken kann. Bei dieser realen Versagung wirft sich aber das Bedürfnis auf die abnormen Wege der Sexualerregung. Sie werden später einsehen können, wie das zugeht. Jedenfalls verstehen Sie, daß durch eine solche „kollaterale“ Rückstauung die perversen Regungen stärker erscheinen müssen, als sie ausgefallen wären, wenn sich der normalen Sexualbefriedigung kein reales Hindernis entgegengestellt hätte. Ein ähnlicher Einfluß ist übrigens auch für die manifesten Perversionen anzuerkennen. Sie werden in manchen Fällen dadurch provoziert oder aktiviert, daß einer normalen Befriedigung des Sexualtriebes allzu große Schwierigkeiten gemacht werden, infolge vorübergehender Umstände oder dauernder sozialer Einrichtungen. In anderen Fällen sind die Perversionsneigungen freilich von solchen Begünstigungen ganz unabhängig; sie sind sozusagen für dieses Individuum die normale Art des Sexuallebens.
 
 <!-- id: freud-11-01-0619 -->
-
-<a id="freud-11-01-0619"></a>
 
 <!-- gw-pages: 320,321 -->
 <!-- gw-status: collated -->
@@ -7649,8 +6277,6 @@ Vielleicht haben Sie im Augenblicke den Eindruck, als hätten wir das Verhältni
 
 <!-- id: freud-11-01-0620 -->
 
-<a id="freud-11-01-0620"></a>
-
 <!-- gw-pages: 321,322 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 692 -->
@@ -7659,8 +6285,6 @@ Vielleicht haben Sie im Augenblicke den Eindruck, als hätten wir das Verhältni
 Jetzt werden Sie die Perversionen allerdings in einem anderen Lichte sehen und deren Zusammenhang mit dem menschlichen Sexualleben nicht mehr verkennen, aber auf Kosten welcher Überraschungen und für Ihr Gefühl peinlichen Inkongruenzen! Sie werden gewiß geneigt sein, zuerst alles zu bestreiten, die Tatsache, daß die Kinder etwas haben, was man als Sexualleben bezeichnen darf, die Richtigkeit unserer Beobachtungen und die Berechtigung, an dem Benehmen der Kinder eine Verwandtschaft mit dem, was späterhin als Perversion verurteilt wird, zu finden. Gestatten Sie also, daß ich Ihnen zuerst die Motive Ihres Sträubens aufkläre und dann die Summe unserer Beobachtungen vorlege. Daß die Kinder kein Sexualleben — sexuelle Erregungen, Bedürfnisse und eine Art der Befriedigung — haben, sondern es plötzlich zwischen 12 und 14 Jahren bekommen sollten, wäre — von allen Beobachtungen abgesehen — biologisch ebenso unwahrscheinlich, ja unsinnig, wie daß sie keine Genitalien mit auf die Welt brächten und die ihnen erst um die Zeit der Pubertät wüchsen. Was um diese Zeit bei ihnen erwacht, ist die Fortpflanzungsfunktion, die sich eines bereits vorhandenen körperlichen und seelischen Materials für ihre Zwecke bedient. Sie begehen den Irrtum, Sexualität und Fortpflanzung miteinander zu verwechseln, und versperren sich durch ihn den Weg zum Verständnis der Sexualität, der Perversionen und der Neurosen. Dieser Irrtum ist aber tendenziös. Er hat seine Quelle merkwürdigerweise darin, daß Sie selbst Kinder gewesen und als Kinder dem Einfluß der Erziehung unterlegen sind. Die Gesellschaft muß es nämlich unter ihre wichtigsten Erziehungsaufgaben aufnehmen, den Sexualtrieb, wenn er als Fortpflanzungsdrang hervorbricht, zu bändigen, einzuschränken, einem individuellen Willen zu unterwerfen, der mit dem sozialen Geheiß identisch ist. Sie hat auch Interesse daran, seine volle Entwicklung aufzuschieben, bis das Kind eine gewisse Stufe der intellektuellen Reife erreicht hat, denn mit dem vollen Durchbruch des Sexualtriebes findet auch die Erziehbarkeit praktisch ein Ende. Der Trieb würde sonst über alle Dämme brechen und das mühsam errichtete Werk der Kultur hinwegschwemmen. Die Aufgabe, ihn zu bändigen, ist auch nie eine leichte, sie gelingt bald zu wenig, bald allzu gut. Das Motiv der menschlichen Gesellschaft ist im letzten Grunde ein ökonomisches; da sie nicht genug Lebensmittel hat, um ihre Mitglieder ohne deren Arbeit zu erhalten, muß sie die Anzahl ihrer Mitglieder beschränken und ihre Energien von der Sexualbetätigung weg auf die Arbeit lenken. Also die ewige, urzeitliche, bis auf die Gegenwart fortgesetzte Lebensnot.
 
 <!-- id: freud-11-01-0621 -->
-
-<a id="freud-11-01-0621"></a>
 
 <!-- gw-pages: 322,323 -->
 <!-- gw-status: collated -->
@@ -7671,8 +6295,6 @@ Die Erfahrung muß wohl den Erziehern gezeigt haben, daß die Aufgabe, den Sexua
 
 <!-- id: freud-11-01-0622 -->
 
-<a id="freud-11-01-0622"></a>
-
 <!-- gw-pages: 323 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 694 -->
@@ -7681,8 +6303,6 @@ Die Erfahrung muß wohl den Erziehern gezeigt haben, daß die Aufgabe, den Sexua
 Die Kinder sind die einzigen, die an diesen Konventionen nicht mittun, in aller Naivität ihre animalischen Rechte geltend machen und immer wieder beweisen, daß sie den Weg zur Reinheit erst zurückzulegen haben. Merkwürdig genug, daß die Leugner der kindlichen Sexualität darum in der Erziehung nicht nachlassen, sondern gerade die Äußerungen des Verleugneten unter dem Titel der „kindlichen Unarten“ aufs strengste verfolgen. Von hohem theoretischen Interesse ist es auch, daß die Lebenszeit, welche dem Vorurteil einer asexuellen Kindheit am grellsten widerspricht, die Kinderjahre bis fünf oder sechs, dann bei den meisten Personen von dem Schleier einer Amnesie verhüllt wird, den erst eine analytische Erforschung gründlich zerreißt, der aber schon vorher für einzelne Traumbildungen durchlässig gewesen ist.
 
 <!-- id: freud-11-01-0623 -->
-
-<a id="freud-11-01-0623"></a>
 
 <!-- gw-pages: 323,324 -->
 <!-- gw-status: collated -->
@@ -7693,8 +6313,6 @@ Nun will ich Ihnen vorführen, was sich vom Sexualleben des Kindes am deutlichst
 
 <!-- id: freud-11-01-0624 -->
 
-<a id="freud-11-01-0624"></a>
-
 <!-- gw-pages: 324,325 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 696 -->
@@ -7703,8 +6321,6 @@ Nun will ich Ihnen vorführen, was sich vom Sexualleben des Kindes am deutlichst
 Wenn der Säugling sich äußern könnte, würde er gewiß den Akt des Saugens an der Mutterbrust als das weitaus Wichtigste im Leben anerkennen. Er hat für sich nicht so unrecht, denn er befriedigt durch diesen Akt in einem beide großen Lebensbedürfnisse. Wir erfahren dann aus der Psychoanalyse nicht ohne Überraschung, wieviel von der psychischen Bedeutung des Aktes fürs ganze Leben erhalten bleibt. Das Saugen an der Mutterbrust wird der Ausgangspunkt des ganzen Sexuallebens, das unerreichte Vorbild jeder späteren Sexualbefriedigung, zu dem die Phantasie in Zeiten der Not oft genug zurückkehrt. Es schließt die Mutterbrust als erstes Objekt des Sexualtriebes ein; ich kann Ihnen keine Vorstellung davon vermitteln, wie bedeutsam dies erste Objekt für jede spätere Objektfindung ist, welch tiefgreifende Wirkungen es in seinen Wandlungen und Ersetzungen noch auf die entlegensten Gebiete unseres Seelenlebens äußert. Aber zunächst wird es vom Säugling in der Tätigkeit des Lutschens aufgegeben und durch einen Teil des eigenen Körpers ersetzt. Das Kind lutscht am Daumen, an der eigenen Zunge. Es macht sich dadurch für den Lustgewinn von der Zustimmung der Außenwelt unabhängig und zieht überdies die Erregung einer zweiten Körperzone zur Verstärkung heran. Die erogenen Zonen sind nicht gleich ausgiebig; es wird darum ein wichtiges Erlebnis, wenn der Säugling, wie Lindner berichtet, bei dem Herumsuchen am eigenen Körper die besonders erregbaren Stellen seiner Genitalien entdeckt und so den Weg vom Lutschen zur Onanie gefunden hat.
 
 <!-- id: freud-11-01-0625 -->
-
-<a id="freud-11-01-0625"></a>
 
 <!-- gw-pages: 325,326 -->
 <!-- gw-status: collated -->
@@ -7715,8 +6331,6 @@ Durch die Würdigung des Lutschens sind wir bereits mit zwei entscheidenden Char
 
 <!-- id: freud-11-01-0626 -->
 
-<a id="freud-11-01-0626"></a>
-
 <!-- gw-pages: 326,327 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 698 -->
@@ -7725,8 +6339,6 @@ Durch die Würdigung des Lutschens sind wir bereits mit zwei entscheidenden Char
 Ich weiß, daß Sie mich schon längst unterbrechen wollten, um mir zuzurufen: Genug der Ungeheuerlichkeiten! Die Stuhlentleerung soll eine Quelle der sexuellen Lustbefriedigung sein, die schon der Säugling ausbeutet! Der Kot eine wertvolle Substanz, der After eine Art von Genitale! Das glauben wir nicht, aber wir verstehen, warum Kinderärzte und Pädagogen die Psychoanalyse und ihre Resultate weit von sich weg gewiesen haben. Nein, meine Herren! Sie haben bloß vergessen, daß ich Ihnen die Tatsachen des infantilen Sexuallebens im Zusammenhang mit den Tatsachen der sexuellen Perversionen vorführen wollte. Warum sollen Sie nicht wissen, daß der After bei einer großen Anzahl von Erwachsenen, Homosexuellen wie Heterosexuellen, wirklich im Geschlechtsverkehr die Rolle der Scheide übernimmt? Und daß es viele Individuen gibt, welche die Wollustempfindung bei der Stuhlentleerung durch ihr ganzes Leben behalten und sie als gar nicht so gering beschreiben? Was das Interesse am Akt der Defäkation und das Vergnügen beim Zuschauen der Defäkation eines anderen betrifft, so können Sie es von den Kindern selbst bestätigt hören, wenn sie einige Jahre älter geworden sind und Mitteilung davon machen können. Natürlich dürfen Sie diese Kinder nicht vorher systematisch eingeschüchtert haben, sonst verstehen sie wohl, daß sie darüber zu schweigen haben. Und für die anderen Dinge, die Sie nicht glauben wollen, verweise ich Sie auf die Ergebnisse der Analyse und der direkten Kinderbeobachtung und sage Ihnen, es ist geradezu eine Kunst, dies alles nicht oder es anders zu sehen. Ich habe auch gar nichts dagegen, wenn Ihnen die Verwandtschaft der kindlichen Sexualtätigkeit mit den sexuellen Perversionen recht auffällig wird. Es ist eigentlich selbstverständlich; wenn das Kind überhaupt ein Sexualleben hat, so muß es von perverser Art sein, denn dem Kinde fehlt noch bis auf wenige dunkle Andeutungen, was die Sexualität zur Fortpflanzungsfunktion macht. Anderseits ist es der gemeinsame Charakter aller Perversionen, daß sie das Fortpflanzungsziel aufgegeben haben. In dem Falle heißen wir eine Sexualbetätigung eben pervers, wenn sie auf das Fortpflanzungsziel verzichtet hat und die Lustgewinnung als davon unabhängiges Ziel verfolgt. Sie verstehen also, der Bruch und Wendepunkt in der Entwicklung des Sexuallebens liegt in der Unterordnung desselben unter die Absichten der Fortpflanzung. Alles was vor dieser Wendung vorfällt, ebenso alles, was sich ihr entzogen hat, was allein dem Lustgewinn dient, wird mit dem nicht ehrenvollen Namen des „Perversen“ belegt und als solches geächtet.
 
 <!-- id: freud-11-01-0627 -->
-
-<a id="freud-11-01-0627"></a>
 
 <!-- gw-pages: 327 -->
 <!-- gw-status: collated -->
@@ -7737,8 +6349,6 @@ Lassen Sie mich darum in meiner knappen Schilderung der infantilen Sexualität f
 
 <!-- id: freud-11-01-0628 -->
 
-<a id="freud-11-01-0628"></a>
-
 <!-- gw-pages: 328 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 700 -->
@@ -7747,8 +6357,6 @@ Lassen Sie mich darum in meiner knappen Schilderung der infantilen Sexualität f
 Trotz meiner Neigung, das Thema noch weiter zu verkürzen, muß ich Ihnen doch noch einiges über die Sexualforschung der Kinder sagen. Sie ist zu charakteristisch für die kindliche Sexualität und zu bedeutsam für die Symptomatik der Neurosen. Die infantile Sexualforschung beginnt sehr früh, manchmal vor dem dritten Lebensjahr. Sie knüpft nicht an den Geschlechtsunterschied an, der dem Kinde nichts besagt, da es — wenigstens die Knaben — beiden Geschlechtern das nämliche männliche Genitale zuschreibt. Macht der Knabe dann an einer kleinen Schwester oder Gespielin die Entdeckung der Vagina, so versucht er zuerst das Zeugnis seiner Sinne zu verleugnen, denn er kann sich ein ihm ähnliches menschliches Wesen ohne den ihm so wertvollen Teil nicht vorstellen. Später erschrickt er über die ihm eröffnete Möglichkeit, und etwaige frühere Drohungen wegen zu intensiver Beschäftigung mit seinem kleinen Glied gelangen nachträglich zur Wirkung. Er gelangt unter die Herrschaft des Kastrationskomplexes, dessen Gestaltung an seiner Charakterbildung, wenn er gesund bleibt, an seiner Neurose, wenn er erkrankt, und an seinen Widerständen, wenn er in analytische Behandlung gerät, großen Anteil hat. Von dem kleinen Mädchen wissen wir, daß es sich wegen des Mangels eines großen sichtbaren Penis für schwer benachteiligt hält, dem Knaben diesen Besitz neidet und wesentlich aus diesem Motiv den Wunsch entwickelt, ein Mann zu sein, welcher Wunsch späterhin in der Neurose, die wegen Mißgeschicks in ihrer weiblichen Rolle auftritt, wieder aufgenommen wird. Die Clitoris des Mädchens spielt übrigens im Kindesalter durchaus die Rolle des Penis, sie ist der Träger einer besonderen Erregbarkeit, die Stelle, an welcher die autoerotische Befriedigung erzielt wird. Es kommt für die Weibwerdung des kleinen Mädchens viel darauf an, daß die Clitoris diese Empfindlichkeit rechtzeitig und vollständig an den Scheideneingang abgebe. In den Fällen von sogenannter sexueller Anästhesie der Frauen hat die Clitoris die Empfindlichkeit hartnäckig festgehalten.
 
 <!-- id: freud-11-01-0629 -->
-
-<a id="freud-11-01-0629"></a>
 
 <!-- gw-pages: 328,329 -->
 <!-- gw-status: collated -->
@@ -7759,8 +6367,6 @@ Das sexuelle Interesse des Kindes wendet sich vielmehr zuerst dem Problem zu, wo
 
 <!-- id: freud-11-01-0630 -->
 
-<a id="freud-11-01-0630"></a>
-
 <!-- gw-pages: 329,330 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 702 -->
@@ -7769,8 +6375,6 @@ Das sexuelle Interesse des Kindes wendet sich vielmehr zuerst dem Problem zu, wo
 Von Anfang an sind die Kinder darin einig, daß die Geburt des Kindes durch den Darm erfolgen müsse, das Kind also zum Vorschein komme wie ein Kotballen. Erst nach der Entwertung aller analen Interessen wird diese Theorie verlassen und durch die Annahme ersetzt, daß der Nabel sich öffne oder daß die Region der Brust zwischen beiden Mammae die Geburtsstätte sei. In solcher Weise nähert sich das forschende Kind der Kenntnis der sexuellen Tatsachen oder geht durch seine Unwissenheit beirrt an ihnen vorbei, bis es, meist in den Jahren der Vorpubertät, eine gewöhnlich herabsetzende und unvollständige Aufklärung erfährt, die nicht selten traumatische Wirkungen äußert.
 
 <!-- id: freud-11-01-0631 -->
-
-<a id="freud-11-01-0631"></a>
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
@@ -7781,8 +6385,6 @@ Sie werden gewiß gehört haben, meine Herren, daß der Begriff des Sexuellen in
 
 <!-- id: freud-11-01-0992 -->
 
-<a id="freud-11-01-0992"></a>
-
 <!-- gw-pages: 331 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 704 -->
@@ -7791,8 +6393,6 @@ Sie werden gewiß gehört haben, meine Herren, daß der Begriff des Sexuellen in
 ## XXI. VORLESUNG
 
 <!-- id: freud-11-01-0994 -->
-
-<a id="freud-11-01-0994"></a>
 
 <!-- gw-pages: 331 -->
 <!-- gw-status: collated -->
@@ -7803,8 +6403,6 @@ Sie werden gewiß gehört haben, meine Herren, daß der Begriff des Sexuellen in
 
 <!-- id: freud-11-01-0633 -->
 
-<a id="freud-11-01-0633"></a>
-
 <!-- gw-pages: 331 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 706 -->
@@ -7813,8 +6411,6 @@ Sie werden gewiß gehört haben, meine Herren, daß der Begriff des Sexuellen in
 Meine Herren! Ich stehe unter dem Eindruck, daß es mir nicht gelungen ist, Ihnen die Bedeutung der Perversionen für unsere Auffassung der Sexualität so recht überzeugend nahe zu bringen. Ich möchte darum bessern und nachtragen, soviel ich nur kann.
 
 <!-- id: freud-11-01-0634 -->
-
-<a id="freud-11-01-0634"></a>
 
 <!-- gw-pages: 331,332 -->
 <!-- gw-status: collated -->
@@ -7825,8 +6421,6 @@ Es verhält sich ja nicht so, daß die Perversionen allein uns zu jener Abänder
 
 <!-- id: freud-11-01-0635 -->
 
-<a id="freud-11-01-0635"></a>
-
 <!-- gw-pages: 332 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 708 -->
@@ -7835,8 +6429,6 @@ Es verhält sich ja nicht so, daß die Perversionen allein uns zu jener Abänder
 Ich sehe da eine nicht uninteressante Parallele. Während für die meisten „bewußt“ und „psychisch“ dasselbe ist, waren wir genötigt, eine Erweiterung des Begriffes „psychisch“ vorzunehmen und ein Psychisches anzuerkennen, das nicht bewußt ist. Und ganz ähnlich ist es, wenn die anderen „sexuell“ und „zur Fortpflanzung gehörig“ — oder wenn Sie es kürzer sagen wollen: „genital“ — für identisch erklären, während wir nicht umhin können, ein „sexuell“ gelten zu lassen, das nicht „genital“ ist, nichts mit der Fortpflanzung zu tun hat. Es ist nur eine formale Ähnlichkeit, aber nicht ohne tiefere Begründung.
 
 <!-- id: freud-11-01-0636 -->
-
-<a id="freud-11-01-0636"></a>
 
 <!-- gw-pages: 332 -->
 <!-- gw-status: collated -->
@@ -7847,8 +6439,6 @@ Wenn aber die Existenz der sexuellen Perversionen ein so zwingendes Argument in 
 
 <!-- id: freud-11-01-0995 -->
 
-<a id="freud-11-01-0995"></a>
-
 <!-- gw-pages: 332 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 710 -->
@@ -7857,8 +6447,6 @@ Wenn aber die Existenz der sexuellen Perversionen ein so zwingendes Argument in 
 „Im Venusberg vergaß er Ehr' und Pflicht!
 
 <!-- id: freud-11-01-0637 -->
-
-<a id="freud-11-01-0637"></a>
 
 <!-- gw-pages: 332 -->
 <!-- gw-status: collated -->
@@ -7869,8 +6457,6 @@ Wenn aber die Existenz der sexuellen Perversionen ein so zwingendes Argument in 
 
 <!-- id: freud-11-01-0638 -->
 
-<a id="freud-11-01-0638"></a>
-
 <!-- gw-pages: 333 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 712 -->
@@ -7879,8 +6465,6 @@ Wenn aber die Existenz der sexuellen Perversionen ein so zwingendes Argument in 
 In Wahrheit sind die Perversen eher arme Teufel, die außerordentlich hart für ihre schwer zu erringende Befriedigung büßen.
 
 <!-- id: freud-11-01-0639 -->
-
-<a id="freud-11-01-0639"></a>
 
 <!-- gw-pages: 333 -->
 <!-- gw-status: collated -->
@@ -7891,8 +6475,6 @@ Was die perverse Betätigung trotz aller Fremdheit des Objektes und der Ziele zu
 
 <!-- id: freud-11-01-0640 -->
 
-<a id="freud-11-01-0640"></a>
-
 <!-- gw-pages: 333,334 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 714 -->
@@ -7901,8 +6483,6 @@ Was die perverse Betätigung trotz aller Fremdheit des Objektes und der Ziele zu
 Ich muß noch etwas hinzufügen, um die Würdigung der sexuellen Perversionen zu vervollständigen. So verrufen sie auch sein mögen, so scharf man sie auch der normalen Sexualbetätigung gegenüberstellt, so zeigt doch die bequeme Beobachtung, daß dem Sexualleben der Normalen nur selten der eine oder andere perverse Zug abgeht. Schon der Kuß hat Anspruch auf den Namen eines perversen Aktes, denn er besteht in der Vereinigung zweier erogener Mundzonen an Stelle der beiderlei Genitalien. Aber niemand verwirft ihn als pervers, er wird im Gegenteil in der Bühnendarstellung als gemilderte Andeutung des Sexualaktes zugelassen. Gerade das Küssen kann aber leicht zur vollen Perversion werden, wenn es nämlich so intensiv ausfällt, daß sich Genitalentladung und Orgasmus direkt daranschließen, was gar nicht so selten vorkommt. Im übrigen kann man erfahren, daß Betasten und Beschauen des Objektes für den einen unentbehrliche Bedingungen des Sexualgenusses sind, daß ein anderer auf der Höhe der sexuellen Erregung kneift oder beißt, daß die größte Erregtheit beim Liebenden nicht immer durch das Genitale, sondern durch eine andere Körperregion des Objektes hervorgerufen wird, und ähnliches in beliebiger Auswahl mehr. Es hat gar keinen Sinn, Personen mit einzelnen solchen Zügen aus der Reihe der Normalen auszuscheiden und zu den Perversen zu stellen, vielmehr erkennt man immer deutlicher, daß das Wesentliche der Perversionen nicht in der Überschreitung des Sexualzieles, nicht in der Ersetzung der Genitalien, ja nicht einmal immer in der Variation des Objektes besteht, sondern allein in der Ausschließlichkeit, mit welcher sich diese Abweichungen vollziehen, und durch welche der der Fortpflanzung dienende Sexualakt beiseite geschoben wird. So wie sich die perversen Handlungen als vorbereitende oder als verstärkende Beiträge in die Herbeiführung des normalen Sexualaktes einfügen, sind sie eigentlich keine Perversionen mehr. Natürlich wird die Kluft zwischen der normalen und der perversen Sexualität durch Tatsachen dieser Art sehr verringert. Es ergibt sich ungezwungen, daß die normale Sexualität aus etwas hervorgeht, was vor ihr bestanden hat, indem sie einzelne Züge dieses Materials als unbrauchbar ausscheidet und die anderen zusammenfaßt, um sie einem neuen, dem Fortpflanzungsziel, unterzuordnen.
 
 <!-- id: freud-11-01-0641 -->
-
-<a id="freud-11-01-0641"></a>
 
 <!-- gw-pages: 334,335 -->
 <!-- gw-status: collated -->
@@ -7913,8 +6493,6 @@ Ehe wir unsere Vertrautheit mit den Perversionen dazu verwenden, um uns mit gekl
 
 <!-- id: freud-11-01-0642 -->
 
-<a id="freud-11-01-0642"></a>
-
 <!-- gw-pages: 335,336 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 716 -->
@@ -7923,8 +6501,6 @@ Ehe wir unsere Vertrautheit mit den Perversionen dazu verwenden, um uns mit gekl
 So vorbereitet können wir an die Erörterung eines Vorschlages gehen, der uns sicherlich nicht erspart werden wird. Man wird uns sagen: Warum steifen Sie sich darauf, die nach ihrem eigenen Zeugnis unbestimmbaren Äußerungen der Kindheit, aus denen später Sexuelles wird, auch schon Sexualität zu nennen? Warum wollen Sie sich nicht lieber mit der physiologischen Beschreibung begnügen und einfach sagen, beim Säugling beobachte man bereits Tätigkeiten, wie das Lutschen oder das Zurückhalten der Exkremente, die uns zeigen, daß er nach Organlust strebt? Dadurch würden Sie doch die jedes Gefühl beleidigende Aufstellung eines Sexuallebens für das kleinste Kind vermieden haben. — Ja, meine Herren, ich habe gar nichts gegen die Organlust einzuwenden; ich weiß, daß die höchste Lust der sexuellen Vereinigung auch nur eine an die Tätigkeit der Genitalien gebundene Organlust ist. Aber können Sie mir sagen, wann diese ursprünglich indifferente Organlust den sexuellen Charakter bekommt, den sie in späteren Phasen der Entwicklung unzweifelhaft besitzt? Wissen wir von der „Organlust“ mehr als von der Sexualität? Sie werden antworten, der sexuelle Charakter käme eben hinzu, wenn die Genitalien ihre Rolle zu spielen beginnen; sexuell deckt sich mit genital. Sie werden selbst die Einwendung der Perversionen ablehnen, indem Sie mir vorhalten, daß es bei den meisten Perversionen doch auf die Erzielung des genitalen Orgasmus ankomme, wenn auch auf einem anderen Wege als durch die Vereinigung der Genitalien. Sie schaffen sich wirklich eine weit bessere Position, wenn Sie aus der Charakteristik des Sexuellen die infolge der Perversionen unhaltbare Beziehung zur Fortpflanzung streichen und dafür die Genitaltätigkeit voranstellen. Aber dann sind wir nicht mehr weit auseinander; es stehen einfach die Genitalorgane gegen die anderen Organe. Was machen Sie nun aber gegen die vielfachen Erfahrungen, die Ihnen zeigen, daß die Genitalien für die Lustgewinnung durch andere Organe vertreten werden können, wie beim normalen Kuß, wie in den perversen Praktiken der Lebewelt, wie in der Symptomatik der Hysterie? Bei dieser Neurose ist es ganz gewöhnlich, daß Reizerscheinungen, Sensationen und Innervationen, selbst die Vorgänge der Erektion, die an den Genitalien daheim sind, auf andere entfernte Körperregionen verschoben werden (z. B. bei der Verlegung nach oben auf Kopf und Gesicht). In solcher Weise überführt, daß Sie nichts haben, was Sie zur Charakteristik Ihres Sexuellen festhalten können, werden Sie sich wohl entschließen müssen, meinem Beispiel zu folgen und die Bezeichnung „sexuell“ auch auf die nach Organlust strebenden Betätigungen der frühen Kindheit auszudehnen.
 
 <!-- id: freud-11-01-0643 -->
-
-<a id="freud-11-01-0643"></a>
 
 <!-- gw-pages: 336,337 -->
 <!-- gw-status: collated -->
@@ -7935,8 +6511,6 @@ Und nun wollen Sie zu meiner Rechtfertigung noch zwei weiteren Erwägungen Raum 
 
 <!-- id: freud-11-01-0644 -->
 
-<a id="freud-11-01-0644"></a>
-
 <!-- gw-pages: 337 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 718 -->
@@ -7945,8 +6519,6 @@ Und nun wollen Sie zu meiner Rechtfertigung noch zwei weiteren Erwägungen Raum 
 Und noch eins! Sie haben im ganzen für das, was Sie behaupten wollen, für die sexuelle Reinheit des Kindes, sehr wenig gewonnen, auch wenn Sie mich davon überzeugen können, daß die Säuglingsbetätigungen besser als nicht sexuelle eingeschätzt werden sollen. Denn schon vom dritten Lebensjahre an ist das Sexualleben des Kindes all diesen Zweifeln entzogen; um diese Zeit beginnen bereits die Genitalien sich zu regen, es ergibt sich vielleicht regelmäßig eine Periode von infantiler Masturbation, also Genitalbefriedigung. Die seelischen und sozialen Äußerungen des Sexuallebens brauchen nicht mehr vermißt zu werden; Objektwahl, zärtliche Bevorzugung einzelner Personen, ja Entscheidung für eines der beiden Geschlechter, Eifersucht, sind durch unparteiische Beobachtungen unabhängig und vor der Zeit der Psychoanalyse festgestellt worden und können von jedem Beobachter, der es sehen will, bestätigt werden. Sie werden einwenden, an dem frühen Erwachen der Zärtlichkeit haben Sie nicht gezweifelt, nur daran, daß diese Zärtlichkeit den „sexuellen“ Charakter trägt. Diesen zu verbergen haben die Kinder allerdings zwischen drei und acht Jahren bereits gelernt, aber wenn Sie aufmerksam sind, können Sie für die „sinnlichen“ Absichten dieser Zärtlichkeit immerhin genug Beweise sammeln, und was Ihnen dann noch abgeht, werden die analytischen Ausforschungen mühelos in reichem Maße ergeben. Die Sexualziele dieser Lebenszeit stehen in innigstem Zusammenhang mit der gleichzeitigen Sexualforschung, von der ich Ihnen einige Proben gegeben habe. Der perverse Charakter einiger dieser Ziele hängt natürlich von der konstitutionellen Unreife des Kindes ab, welches das Ziel des Begattungsaktes noch nicht entdeckt hat.
 
 <!-- id: freud-11-01-0645 -->
-
-<a id="freud-11-01-0645"></a>
 
 <!-- gw-pages: 337,338 -->
 <!-- gw-status: collated -->
@@ -7957,8 +6529,6 @@ Etwa vom sechsten bis achten Lebensjahr an macht sich ein Stillstand und Rückga
 
 <!-- id: freud-11-01-0646 -->
 
-<a id="freud-11-01-0646"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 720 -->
@@ -7967,8 +6537,6 @@ Etwa vom sechsten bis achten Lebensjahr an macht sich ein Stillstand und Rückga
 Das Sexualleben des Kindes zeigt vom dritten Lebensjahr an viel Übereinstimmung mit dem des Erwachsenen; es unterscheidet sich von dem letzteren, wie wir bereits wissen, durch den Mangel einer festen Organisation unter dem Primat der Genitalien, durch die unvermeidlichen Züge von Perversion und natürlich auch durch weit geringere Intensität der ganzen Strebung. Aber die für die Theorie interessantesten Phasen der Sexual-, oder wie wir sagen wollen, der Libidoentwicklung, liegen hinter diesem Zeitpunkt. Diese Entwicklung wird so rasch durchlaufen, daß es der direkten Beobachtung wahrscheinlich niemals gelungen wäre, ihre flüchtigen Bilder festzuhalten. Erst mit Hilfe der psychoanalytischen Durchforschung der Neurosen ist es möglich geworden, noch weiter zurückliegende Phasen der Libidoentwicklung zu erraten. Es sind dies gewiß nichts anderes als Konstruktionen, aber wenn Sie die Psychoanalyse praktisch betreiben, werden Sie finden, daß es notwendige und nutzbringende Konstruktionen sind. Wie es zugeht, daß die Pathologie uns hier Verhältnisse verraten kann, welche wir am normalen Objekt übersehen müssen, werden Sie bald verstehen.
 
 <!-- id: freud-11-01-0647 -->
-
-<a id="freud-11-01-0647"></a>
 
 <!-- gw-pages: 338,339 -->
 <!-- gw-status: collated -->
@@ -7979,8 +6547,6 @@ Wir können also jetzt angeben, wie sich das Sexualleben des Kindes gestaltet, e
 
 <!-- id: freud-11-01-0648 -->
 
-<a id="freud-11-01-0648"></a>
-
 <!-- gw-pages: 339,340 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 722 -->
@@ -7989,8 +6555,6 @@ Wir können also jetzt angeben, wie sich das Sexualleben des Kindes gestaltet, e
 Meine Herren! Ich kann ja vermuten, daß die letzten Mitteilungen über die Sexualorganisationen Ihnen mehr Belastung als Belehrung gebracht haben. Vielleicht bin ich auch wieder zu weit in Einzelheiten eingegangen. Aber haben Sie Geduld; was Sie da gehört haben, wird Ihnen durch spätere Verwendung wertvoller werden. Halten Sie für jetzt an dem Eindruck fest, daß das Sexualleben — wie wir sagen: die Libidofunktion — nicht als etwas Fertiges auftritt, auch nicht in seiner eigenen Ähnlichkeit weiterwächst, sondern eine Reihe von aufeinanderfolgenden Phasen durchmacht, die einander nicht gleichsehen, daß es also eine mehrmals wiederholte Entwicklung ist wie von der Raupe zum Schmetterling. Wendepunkt der Entwicklung ist die Unterordnung aller sexuellen Partialtriebe unter den Primat der Genitalien und damit die Unterwerfung der Sexualität unter die Fortpflanzungsfunktion. Vorher ein sozusagen zerfahrenes Sexualleben, selbständige Betätigung der einzelnen nach Organlust strebenden Partialtriebe. Diese Anarchie gemildert durch Ansätze zu „prägenitalen“ Organisationen, zunächst die sadistisch-anale Phase, hinter ihr die orale, vielleicht die primitivste. Dazu die verschiedenen, noch ungenau bekannten Prozesse, welche die eine Organisationsstufe in die spätere und nächsthöhere überführen. Welche Bedeutung es für die Einsicht in die Neurosen hat, daß die Libido einen so langen und absatzreichen Entwicklungsweg zurücklegt, werden wir ein nächstes Mal erfahren.
 
 <!-- id: freud-11-01-0649 -->
-
-<a id="freud-11-01-0649"></a>
 
 <!-- gw-pages: 340,341 -->
 <!-- gw-status: collated -->
@@ -8001,8 +6565,6 @@ Heute werden wir noch eine andere Seite dieser Entwicklung verfolgen, nämlich d
 
 <!-- id: freud-11-01-0650 -->
 
-<a id="freud-11-01-0650"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 724 -->
@@ -8011,8 +6573,6 @@ Heute werden wir noch eine andere Seite dieser Entwicklung verfolgen, nämlich d
 Die Prozesse der Objektfindung sind ziemlich verwickelt, haben bisher auch noch keine übersichtliche Darstellung gefunden. Heben wir für unsere Absicht hervor, daß, wenn der Prozeß in den Kinderjahren vor der Latenzzeit einen gewissen Abschluß erreicht hat, das gefundene Objekt sich als fast identisch erweist mit dem ersten, durch Anlehnung gewonnenen Objekt des oralen Lusttriebes. Es ist, wenn auch nicht die Mutterbrust, so doch die Mutter. Wir nennen die Mutter das erste Liebesobjekt. Von Liebe sprechen wir nämlich, wenn wir die seelische Seite der Sexualstrebungen in den Vordergrund rücken und die zu Grunde liegenden körperlichen oder „sinnlichen“ Triebanforderungen zurückdrängen oder für einen Moment vergessen wollen. Um die Zeit, da die Mutter Liebesobjekt wird, hat auch bereits beim Kinde die psychische Arbeit der Verdrängung begonnen, welche seinem Wissen die Kenntnis eines Teiles seiner Sexualziele entzieht. An diese Wahl der Mutter zum Liebesobjekt knüpft nun all das an, was unter dem Namen des „Ödipuskomplexes“ in der psychoanalytischen Aufklärung der Neurosen zu so großer Bedeutung gekommen ist und einen vielleicht nicht geringeren Anteil an dem Widerstand gegen die Psychoanalyse gewonnen hat.
 
 <!-- id: freud-11-01-0651 -->
-
-<a id="freud-11-01-0651"></a>
 
 <!-- gw-pages: 341,342 -->
 <!-- gw-status: collated -->
@@ -8023,8 +6583,6 @@ Hören Sie eine kleine Begebenheit an, die sich im Laufe dieses Krieges zugetrag
 
 <!-- id: freud-11-01-0652 -->
 
-<a id="freud-11-01-0652"></a>
-
 <!-- gw-pages: 342,343 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 726 -->
@@ -8033,8 +6591,6 @@ Hören Sie eine kleine Begebenheit an, die sich im Laufe dieses Krieges zugetrag
 Nun werden Sie darauf gespannt sein zu erfahren, was dieser schreckliche Ödipuskomplex enthält. Der Name sagt es Ihnen. Sie kennen alle die griechische Sage vom König Ödipus, der durch das Schicksal dazu bestimmt ist, seinen Vater zu töten und seine Mutter zum Weibe zu nehmen, der alles tut, um dem Orakelspruch zu entgehen, und sich dann durch Blendung bestraft, nachdem er erfahren, daß er diese beiden Verbrechen unwissentlich doch begangen hat. Ich hoffe, viele von Ihnen haben die erschütternde Wirkung der Tragödie, in welcher Sophokles diesen Stoff behandelt, an sich selbst erlebt. Das Werk des attischen Dichters stellt dar, wie die längst vergangene Tat des Ödipus durch eine kunstvoll verzögerte und durch immer neue Anzeichen angefachte Untersuchung allmählich enthüllt wird; es hat insofern eine gewisse Ähnlichkeit mit dem Fortgang einer Psychoanalyse. Im Verlaufe des Dialogs kommt es vor, daß die verblendete Mutter-Gattin Jokaste sich der Fortsetzung der Untersuchung widersetzt. Sie beruft sich darauf, daß vielen Menschen im Traum zuteil geworden, daß sie der Mutter beiwohnen, aber Träume dürfe man gering achten. Wir achten Träume nicht gering, am wenigsten typische Träume, solche, die sich vielen Menschen ereignen, und zweifeln nicht daran, daß der von Jokaste erwähnte Traum innig mit dem befremdenden und erschreckenden Inhalt der Sage zusammenhängt.
 
 <!-- id: freud-11-01-0653 -->
-
-<a id="freud-11-01-0653"></a>
 
 <!-- gw-pages: 343,344 -->
 <!-- gw-status: collated -->
@@ -8045,8 +6601,6 @@ Es ist zu verwundern, daß die Tragödie des Sophokles nicht vielmehr empörte A
 
 <!-- id: freud-11-01-0654 -->
 
-<a id="freud-11-01-0654"></a>
-
 <!-- gw-pages: 344 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 728 -->
@@ -8055,8 +6609,6 @@ Es ist zu verwundern, daß die Tragödie des Sophokles nicht vielmehr empörte A
 Es ist ganz unzweifelhaft, daß man in dem Ödipuskomplex eine der wichtigsten Quellen des Schuldbewußtseins sehen darf, von dem die Neurotiker so oft gepeinigt werden. Aber noch mehr: in einer Studie über die Anfänge der menschlichen Religion und Sittlichkeit, die ich 1913 unter dem Titel „Totem und Tabu“ veröffentlicht habe, ist mir die Vermutung nahe gekommen, daß vielleicht die Menschheit als Ganzes ihr Schuldbewußtsein, die letzte Quelle von Religion und Sittlichkeit, zu Beginn ihrer Geschichte am Ödipuskomplex erworben hat. Ich möchte Ihnen gerne mehr darüber sagen, aber ich unterlasse es besser. Es ist schwer, von diesem Thema abzubrechen, wenn man mit ihm begonnen hat, und wir müssen zur individuellen Psychologie zurückkehren.
 
 <!-- id: freud-11-01-0655 -->
-
-<a id="freud-11-01-0655"></a>
 
 <!-- gw-pages: 344,345 -->
 <!-- gw-status: collated -->
@@ -8067,8 +6619,6 @@ Was läßt also die direkte Beobachtung des Kindes zur Zeit der Objektwahl vor d
 
 <!-- id: freud-11-01-0656 -->
 
-<a id="freud-11-01-0656"></a>
-
 <!-- gw-pages: 345,346 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 730 -->
@@ -8077,8 +6627,6 @@ Was läßt also die direkte Beobachtung des Kindes zur Zeit der Objektwahl vor d
 Ich habe, wie Sie merken, nur das Verhältnis des Knaben zu Vater und Mutter geschildert. Für das kleine Mädchen gestaltet es sich mit den notwendigen Abänderungen ganz ähnlich. Die zärtliche Anhänglichkeit an den Vater, das Bedürfnis, die Mutter als überflüssig zu beseitigen und ihre Stelle einzunehmen, eine bereits mit den Mitteln der späteren Weiblichkeit arbeitende Koketterie ergeben gerade beim kleinen Mädchen ein reizvolles Bild, welches uns an den Ernst und die möglichen schweren Folgen hinter dieser infantilen Situation vergessen läßt. Versäumen wir nicht hinzuzufügen, daß häufig die Eltern selbst einen entscheidenden Einfluß auf die Erweckung der Ödipuseinstellung des Kindes üben, indem sie selbst der geschlechtlichen Anziehung folgen, und wo mehrere Kinder sind, in der deutlichsten Weise der Vater das Töchterchen und die Mutter den Sohn in ihrer Zärtlichkeit bevorzugen. Aber die spontane Natur des kindlichen Ödipuskomplexes kann nicht einmal durch dieses Moment ernstlich erschüttert werden. Der Ödipuskomplex erweitert sich zum Familienkomplex, wenn andere Kinder dazukommen. Er motiviert nun mit neuerlicher Anlehnung an die egoistische Schädigung, daß diese Geschwister mit Abneigung empfangen und unbedenklich durch den Wunsch beseitigt werden. Diesen Haßempfindungen geben die Kinder sogar in der Regel weit eher wörtlichen Ausdruck als den aus dem Elternkomplex entspringenden. Geht ein solcher Wunsch in Erfüllung und nimmt der Tod den unerwünschten Zuwachs binnen kurzem wieder weg, so kann man aus späterer Analyse erfahren, ein wie wichtiges Erlebnis dieser Todesfall für das Kind gewesen ist, wiewohl er im Gedächtnis desselben nicht gehaftet zu haben braucht. Das durch die Geburt eines Geschwisterchens in die zweite Linie gedrängte, für die erste Zeit von der Mutter fast isolierte Kind, vergißt ihr diese Zurückstellung nur schwer; Gefühle, die man beim Erwachsenen als schwere Erbitterung bezeichnen würde, stellen sich bei ihm ein und werden oft zur Grundlage einer dauernden Entfremdung. Daß die Sexualforschung mit all ihren Konsequenzen gewöhnlich an diese Lebenserfahrung des Kindes anknüpft, haben wir schon erwähnt. Mit dem Heranwachsen dieser Geschwister erfährt die Einstellung zu ihnen die bedeutsamsten Wandlungen. Der Knabe kann die Schwester zum Liebesobjekt nehmen als Ersatz für die treulose Mutter; zwischen mehreren Brüdern, die um ein jüngeres Schwesterchen werben, ergeben sich schon in der Kinderstube die für das spätere Leben bedeutsamen Situationen einer feindseligen Rivalität. Ein kleines Mädchen findet im älteren Bruder einen Ersatz für den Vater, der sich nicht mehr wie in den frühesten Jahren zärtlich um sie kümmert, oder sie nimmt eine jüngere Schwester zum Ersatz für das Kind, das sie sich vergeblich vom Vater gewünscht hat.
 
 <!-- id: freud-11-01-0657 -->
-
-<a id="freud-11-01-0657"></a>
 
 <!-- gw-pages: 346,347 -->
 <!-- gw-status: collated -->
@@ -8089,8 +6637,6 @@ Solches und sehr viel mehr von ähnlicher Natur zeigt Ihnen die direkte Beobacht
 
 <!-- id: freud-11-01-0658 -->
 
-<a id="freud-11-01-0658"></a>
-
 <!-- gw-pages: 347 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 732 -->
@@ -8099,8 +6645,6 @@ Solches und sehr viel mehr von ähnlicher Natur zeigt Ihnen die direkte Beobacht
 Die Mythologie belehrt Sie, daß der von den Menschen angeblich so verabscheute Inzest unbedenklich den Göttern zugestanden wird, und aus der alten Geschichte können Sie erfahren, daß die inzestuöse Schwesterehe für die Person des Herrschers geheiligte Vorschrift war (bei den alten Pharaonen, den Incas von Peru). Es handelt sich also um ein der gemeinen Menge versagtes Vorrecht.
 
 <!-- id: freud-11-01-0659 -->
-
-<a id="freud-11-01-0659"></a>
 
 <!-- gw-pages: 347,348 -->
 <!-- gw-status: collated -->
@@ -8111,8 +6655,6 @@ Der Mutterinzest ist das eine Verbrechen des Ödipus, der Vatermord das andere. 
 
 <!-- id: freud-11-01-0660 -->
 
-<a id="freud-11-01-0660"></a>
-
 <!-- gw-pages: 348,349 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 734 -->
@@ -8121,8 +6663,6 @@ Der Mutterinzest ist das eine Verbrechen des Ödipus, der Vatermord das andere. 
 Die klinische Tatsache, die uns hinter der analytisch festgestellten Form des Ödipuskomplexes entgegentritt, ist nun von der höchsten praktischen Bedeutung. Wir erfahren, daß zur Zeit der Pubertät, wenn der Sexualtrieb zuerst in voller Stärke seine Ansprüche erhebt, die alten familiären und inzestuösen Objekte wieder aufgenommen und von neuem libidinös besetzt werden. Die infantile Objektwahl war nur ein schwächliches, aber Richtung gebendes Vorspiel der Objektwahl in der Pubertät. Hier spielen sich nun sehr intensive Gefühlsvorgänge in der Richtung des Ödipuskomplexes oder in der Reaktion auf ihn ab, die aber, weil ihre Voraussetzungen unerträglich geworden sind, zum großen Teil dem Bewußtsein ferne bleiben müssen. Von dieser Zeit an muß sich das menschliche Individuum der großen Aufgabe der Ablösung von den Eltern widmen, nach deren Lösung es erst aufhören kann Kind zu sein, um ein Mitglied der sozialen Gemeinschaft zu werden. Die Aufgabe besteht für den Sohn darin, seine libidinösen Wünsche von der Mutter zu lösen, um sie für die Wahl eines realen fremden Liebesobjektes zu verwenden, und sich mit dem Vater zu versöhnen, wenn er in Gegnerschaft zu ihm verblieben ist, oder sich von seinem Druck zu befreien, wenn er in Reaktion auf die infantile Auflehnung in die Unterwürfigkeit gegen ihn geraten ist. Diese Aufgaben ergeben sich für jedermann; es ist beachtenswert, wie selten ihre Erledigung in idealer Weise, d. h. psychologisch wie sozial korrekt, gelingt. Den Neurotikern aber gelingt diese Lösung überhaupt nicht, der Sohn bleibt sein lebelang unter die Autorität des Vaters gebeugt und ist nicht imstande, seine Libido auf ein fremdes Sexualobjekt zu übertragen. Dasselbe kann mit Veränderung der Beziehung das Los der Tochter werden. In diesem Sinne gilt der Ödipuskomplex mit Recht als der Kern der Neurosen.
 
 <!-- id: freud-11-01-0661 -->
-
-<a id="freud-11-01-0661"></a>
 
 <!-- gw-pages: 349,350 -->
 <!-- gw-status: collated -->
@@ -8133,8 +6673,6 @@ Sie ahnen, meine Herren, wie flüchtig ich über eine große Anzahl von praktisc
 
 <!-- id: freud-11-01-0662 -->
 
-<a id="freud-11-01-0662"></a>
-
 <!-- gw-pages: 350 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 736 -->
@@ -8143,8 +6681,6 @@ Sie ahnen, meine Herren, wie flüchtig ich über eine große Anzahl von praktisc
 Aber etwas anderes kann ich nicht übergehen. Die Mutter-Gattin des Ödipus soll uns nicht vergeblich an den Traum gemahnt haben. Erinnern Sie sich noch des Resultates unserer Traumanalysen, daß die traumbildenden Wünsche so häufig perverser, inzestuöser Natur sind oder eine nicht geahnte Feindseligkeit gegen nächste und geliebte Angehörige verraten? Wir haben es damals unaufgeklärt gelassen, woher diese bösen Regungen stammen. Nun können Sie sich’s selbst sagen. Es sind frühinfantile, fürs bewußte Leben längst aufgegebene Unterbringungen der Libido und Objektbesetzungen, die sich nächtlicherweile noch als vorhanden und als in gewissem Sinne leistungsfähig erweisen. Da aber alle Menschen solche perverse, inzestuöse und todeswütige Träume haben, nicht bloß die Neurotiker, dürfen wir den Schluß ziehen, daß auch die heute Normalen den Entwicklungsweg über die Perversionen und die Objektbesetzungen des Ödipuskomplexes zurückgelegt haben, daß dieser Weg der der normalen Entwicklung ist, daß die Neurotiker uns nur vergrößert und vergröbert zeigen, was uns die Traumanalyse auch beim Gesunden verrät. Und dies ist eines der Motive, weshalb wir das Studium der Träume dem der neurotischen Symptome vorangeschickt haben.
 
 <!-- id: freud-11-01-0996 -->
-
-<a id="freud-11-01-0996"></a>
 
 <!-- gw-pages: 351 -->
 <!-- gw-status: collated -->
@@ -8155,8 +6691,6 @@ Aber etwas anderes kann ich nicht übergehen. Die Mutter-Gattin des Ödipus soll
 
 <!-- id: freud-11-01-0997 -->
 
-<a id="freud-11-01-0997"></a>
-
 <!-- gw-pages: 351 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 738 -->
@@ -8165,8 +6699,6 @@ Aber etwas anderes kann ich nicht übergehen. Die Mutter-Gattin des Ödipus soll
 ## GESICHTSPUNKTE DER ENTWICKLUNG UND REGRESSION. ÄTIOLOGIE
 
 <!-- id: freud-11-01-0664 -->
-
-<a id="freud-11-01-0664"></a>
 
 <!-- gw-pages: 351 -->
 <!-- gw-status: collated -->
@@ -8177,8 +6709,6 @@ Meine Damen und Herren! Wir haben gehört, daß die Libidofunktion eine weitläu
 
 <!-- id: freud-11-01-0665 -->
 
-<a id="freud-11-01-0665"></a>
-
 <!-- gw-pages: 351 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 740 -->
@@ -8187,8 +6717,6 @@ Meine Damen und Herren! Wir haben gehört, daß die Libidofunktion eine weitläu
 Ich glaube, wir befinden uns im Einklang mit den Lehren der allgemeinen Pathologie, wenn wir annehmen, daß eine solche Entwicklung zweierlei Gefahren mit sich bringt, erstens die der Hemmung und zweitens die der Regression. Das heißt, bei der allgemeinen Neigung biologischer Vorgänge zur Variation wird es sich ereignen müssen, daß nicht alle vorbereitenden Phasen gleich gut durchlaufen und vollständig überwunden werden; Anteile der Funktion werden dauernd auf diesen frühen Stufen zurückgehalten werden, und dem Gesamtbild der Entwicklung wird ein gewisses Maß von Entwicklungshemmung beigemengt sein.
 
 <!-- id: freud-11-01-0667 -->
-
-<a id="freud-11-01-0667"></a>
 
 <!-- gw-pages: 351,352,353 -->
 <!-- gw-status: collated -->
@@ -8199,8 +6727,6 @@ Suchen wir uns Analogien zu diesen Vorgängen auf anderen Gebieten. Wenn ein gan
 
 <!-- id: freud-11-01-0668 -->
 
-<a id="freud-11-01-0668"></a>
-
 <!-- gw-pages: 353 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 742 -->
@@ -8209,8 +6735,6 @@ Suchen wir uns Analogien zu diesen Vorgängen auf anderen Gebieten. Wenn ein gan
 Die zweite Gefahr einer so stufenweisen Entwicklung liegt darin, daß auch die Anteile, die es weiter gebracht haben, leicht in rückläufiger Bewegung auf eine dieser früheren Stufen zurückkehren können, was wir eine Regression nennen. Zu einer solchen Regression wird sich die Strebung veranlaßt finden, wenn die Ausübung ihrer Funktion, also die Erreichung ihres Befriedigungszieles, in der späteren oder höher entwickelten Form auf starke äußere Hindernisse stößt. Es liegt uns nahe anzunehmen, daß Fixierung und Regression nicht unabhängig voneinander sind. Je stärker die Fixierungen auf dem Entwicklungsweg, desto eher wird die Funktion den äußeren Schwierigkeiten durch Regression bis zu jenen Fixierungen ausweichen, desto widerstandsunfähiger erweist sich also die ausgebildete Funktion gegen äußere Hindernisse ihres Ablaufes. Denken Sie daran, wenn ein Volk in Bewegung starke Abteilungen an den Stationen seiner Wanderung zurückgelassen hat, so wird es den weiter Vorgerückten naheliegen, sich bis zu diesen Stationen zurückzuziehen, wenn sie geschlagen werden oder auf einen überstarken Feind stoßen. Sie werden aber auch um so eher in die Gefahr der Niederlage kommen, je mehr sie von ihrer Anzahl auf der Wanderung zurückgelassen haben.
 
 <!-- id: freud-11-01-0669 -->
-
-<a id="freud-11-01-0669"></a>
 
 <!-- gw-pages: 353 -->
 <!-- gw-status: collated -->
@@ -8221,8 +6745,6 @@ Es ist für Ihr Verständnis der Neurosen wichtig, daß Sie dies Verhältnis zwi
 
 <!-- id: freud-11-01-0670 -->
 
-<a id="freud-11-01-0670"></a>
-
 <!-- gw-pages: 353,354 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 744 -->
@@ -8231,8 +6753,6 @@ Es ist für Ihr Verständnis der Neurosen wichtig, daß Sie dies Verhältnis zwi
 Zunächst wollen wir noch bei der Regression verbleiben. Nach dem, was Ihnen von der Entwicklung der Libidofunktion bekannt geworden ist, dürfen Sie Regressionen von zweierlei Art erwarten, Rückkehr zu den ersten von der Libido besetzten Objekten, die bekanntlich inzestuöser Natur sind, und Rückkehr der gesamten Sexualorganisation zu früheren Stufen. Beide kommen bei den Übertragungsneurosen vor und spielen in deren Mechanismus eine große Rolle. Besonders die Rückkehr zu den ersten inzestuösen Objekten der Libido ist ein Zug, der sich bei den Neurotikern mit geradezu ermüdender Regelmäßigkeit findet. Weit mehr läßt sich über die Regressionen der Libido sagen, wenn man eine andere Gruppe der Neurosen, die sogenannten narzißtischen, mit heranzieht, was wir ja gegenwärtig nicht beabsichtigen. Diese Affektionen geben uns Aufschluß über noch andere, bisher nicht erwähnte Entwicklungsvorgänge der Libidofunktion und zeigen uns dementsprechend auch neue Arten der Regression. Ich glaube aber, daß ich Sie jetzt vor allem mahnen muß, Regression und Verdrängung nicht zu verwechseln, und Ihnen dazu verhelfen muß, sich die Beziehungen zwischen den beiden Prozessen zu klären. Verdrängung ist, wie Sie sich erinnern, jener Vorgang, durch welchen ein bewußtseinsfähiger Akt, also einer, der dem System Vbw. angehört, unbewußt gemacht, also in das System Ubw. zurückgeschoben wird. Und ebenso nennen wir es Verdrängung, wenn der unbewußte seelische Akt überhaupt nicht ins nächste vorbewußte System zugelassen, sondern an der Schwelle von der Zensur zurückgewiesen wird. Dem Begriff der Verdrängung haftet also keine Beziehung zur Sexualität an; bitte, bemerken Sie das wohl. Er bezeichnet einen rein psychologischen Vorgang, den wir noch besser charakterisieren können, wenn wir ihn einen topischen heißen. Wir wollen damit sagen, er habe mit den angenommenen psychischen Räumlichkeiten zu tun, oder, wenn wir diese grobe Hilfsvorstellung wieder fallen lassen, mit dem Aufbau des seelischen Apparates aus gesonderten psychischen Systemen.
 
 <!-- id: freud-11-01-0671 -->
-
-<a id="freud-11-01-0671"></a>
 
 <!-- gw-pages: 354,355 -->
 <!-- gw-status: collated -->
@@ -8243,8 +6763,6 @@ Durch die angestellte Vergleichung werden wir erst aufmerksam gemacht, daß wir 
 
 <!-- id: freud-11-01-0672 -->
 
-<a id="freud-11-01-0672"></a>
-
 <!-- gw-pages: 355,356 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 746 -->
@@ -8253,8 +6771,6 @@ Durch die angestellte Vergleichung werden wir erst aufmerksam gemacht, daß wir 
 Erörterungen wie diese, meine Herren, müssen etwas dürr geraten. Wenden wir uns an die Klinik, um etwas eindrucksvollere Anwendungen von ihnen zu machen. Sie wissen, daß Hysterie und Zwangsneurose die beiden Hauptvertreter der Gruppe der Übertragungsneurosen sind. Bei der Hysterie gibt es nun zwar eine Regression der Libido zu den primären inzestuösen Sexualobjekten, und diese ganz regelmäßig, aber so gut wie keine Regression auf eine frühere Stufe der Sexualorganisation. Dafür fällt der Verdrängung im hysterischen Mechanismus die Hauptrolle zu. Wenn ich mir gestatten darf, unsere bisherige gesicherte Kenntnis dieser Neurose durch eine Konstruktion zu vervollständigen, so könnte ich den Sachverhalt in folgender Weise beschreiben: Die Einigung der Partialtriebe unter dem Primat der Genitalien ist vollzogen, ihre Ergebnisse stoßen aber auf den Widerstand des mit dem Bewußtsein verknüpften vorbewußten Systems. Die Genitalorganisation gilt also fürs Unbewußte, nicht ebenso fürs Vorbewußte, und diese Ablehnung von seiten des Vorbewußten bringt ein Bild zustande, welches mit dem Zustand vor dem Genitalprimat gewisse Ähnlichkeiten hat. Es ist aber doch etwas ganz anderes. — Von den beiden Libidoregressionen ist die auf eine frühere Phase der Sexualorganisation die bei weitem auffälligere. Da sie bei der Hysterie fehlt und unsere ganze Auffassung der Neurosen noch viel zu sehr unter dem Einflusse des Studiums der Hysterie steht, welches zeitlich voranging, so ist die Bedeutung der Libidoregression uns auch viel später klar geworden als die der Verdrängung. Seien wir gefaßt darauf, daß unsere Gesichtspunkte noch andere Erweiterungen und Umwertungen erfahren werden, wenn wir außer Hysterie und Zwangsneurose noch die anderen, narzißtischen Neurosen in unsere Betrachtungen einbeziehen können.
 
 <!-- id: freud-11-01-0673 -->
-
-<a id="freud-11-01-0673"></a>
 
 <!-- gw-pages: 356,357 -->
 <!-- gw-status: collated -->
@@ -8265,8 +6781,6 @@ Bei der Zwangsneurose ist im Gegenteil die Regression der Libido auf die Vorstuf
 
 <!-- id: freud-11-01-0674 -->
 
-<a id="freud-11-01-0674"></a>
-
 <!-- gw-pages: 357 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 748 -->
@@ -8275,8 +6789,6 @@ Bei der Zwangsneurose ist im Gegenteil die Regression der Libido auf die Vorstuf
 Meine Herren! Ich meine, Sie werden sich mit den eben angehörten Ausführungen über Fixierung und Regression der Libido am ehesten versöhnen, wenn Sie sie als Vorbereitung für die Erforschung der Ätiologie der Neurosen gelten lassen wollen. Ich habe Ihnen hierüber erst eine einzige Mitteilung gemacht, nämlich daß die Menschen neurotisch erkranken, wenn ihnen die Möglichkeit benommen ist, ihre Libido zu befriedigen, also an der „Versagung“, wie ich mich ausdrückte, und daß ihre Symptome eben der Ersatz für die versagte Befriedigung sind. Natürlich sollte das nicht heißen, daß jede Versagung der libidinösen Befriedigung jeden, den sie trifft, neurotisch macht, sondern bloß, daß in allen untersuchten Fällen von Neurose das Moment der Versagung nachweisbar war. Der Satz ist also nicht umkehrbar. Sie werden wohl auch verstanden haben, daß jene Behauptung nicht das ganze Geheimnis der Neurosenätiologie aufdecken sollte, sondern eben nur eine wichtige und unerläßliche Bedingung hervorhob.
 
 <!-- id: freud-11-01-0675 -->
-
-<a id="freud-11-01-0675"></a>
 
 <!-- gw-pages: 357,358 -->
 <!-- gw-status: collated -->
@@ -8287,8 +6799,6 @@ Man weiß jetzt nicht, soll man sich für die weitere Diskussion dieses Satzes a
 
 <!-- id: freud-11-01-0676 -->
 
-<a id="freud-11-01-0676"></a>
-
 <!-- gw-pages: 358,359 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 750 -->
@@ -8297,8 +6807,6 @@ Man weiß jetzt nicht, soll man sich für die weitere Diskussion dieses Satzes a
 Sie werden nun den Eindruck haben, daß die Entbehrung durch alle diese Mittel, sie zu ertragen, zur Bedeutungslosigkeit herabgedrückt worden sei. Aber nein, sie behält ihre pathogene Macht. Die Gegenmittel sind allgemein nicht ausreichend. Das Maß von unbefriedigter Libido, das die Menschen im Durchschnitt auf sich nehmen können, ist begrenzt. Die Plastizität oder freie Beweglichkeit der Libido ist keineswegs bei allen voll erhalten, und die Sublimierung kann immer nur einen gewissen Bruchteil der Libido erledigen, abgesehen davon, daß die Fähigkeit zu sublimieren vielen Menschen nur in geringem Ausmaße zugeteilt ist. Die wichtigste unter diesen Einschränkungen ist offenbar die in der Beweglichkeit der Libido, da sie die Befriedigung des Individuums von der Erreichung einer sehr geringen Anzahl von Zielen und Objekten abhängig macht. Erinnern Sie sich nur daran, daß eine unvollkommene Libidoentwicklung sehr ausgiebige, eventuell auch mehrfache Libidofixierungen an frühe Phasen der Organisation und Objektfindung hinterläßt, welche einer realen Befriedigung meist nicht fähig sind, so werden Sie in der Libidofixierung den zweiten mächtigen Faktor erkennen, der mit der Versagung zur Krankheitsverursachung zusammentritt. In schematischer Verkürzung können Sie es aussprechen, daß die Libidofixierung den disponierenden, internen, die Versagung den akzidentellen, externen Faktor der Neurosenätiologie repräsentiert.
 
 <!-- id: freud-11-01-0677 -->
-
-<a id="freud-11-01-0677"></a>
 
 <!-- gw-pages: 359,360 -->
 <!-- gw-status: collated -->
@@ -8309,8 +6817,6 @@ Ich ergreife hier die Gelegenheit, Sie vor der Parteinahme in einem ganz überfl
 
 <!-- id: freud-11-01-0678 -->
 
-<a id="freud-11-01-0678"></a>
-
 <!-- gw-pages: 360 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 752 -->
@@ -8319,8 +6825,6 @@ Ich ergreife hier die Gelegenheit, Sie vor der Parteinahme in einem ganz überfl
 Meine Herren! Ich mache Ihnen den Vorschlag, Reihen wie diese als Ergänzungsreihen zu bezeichnen, und bereite Sie darauf vor, daß wir Anlaß finden werden, noch andere solche Reihen aufzustellen.
 
 <!-- id: freud-11-01-0679 -->
-
-<a id="freud-11-01-0679"></a>
 
 <!-- gw-pages: 360,361,362 -->
 <!-- gw-status: collated -->
@@ -8331,8 +6835,6 @@ Die Zähigkeit, mit welcher die Libido an bestimmten Richtungen und Objekten haf
 
 <!-- id: freud-11-01-0680 -->
 
-<a id="freud-11-01-0680"></a>
-
 <!-- gw-pages: 362 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 754 -->
@@ -8341,8 +6843,6 @@ Die Zähigkeit, mit welcher die Libido an bestimmten Richtungen und Objekten haf
 Das Problem der Verursachung der Neurosen scheint sich also zu komplizieren. In der Tat macht uns die psychoanalytische Untersuchung mit einem neuen Moment bekannt, welches in unserer ätiologischen Reihe nicht berücksichtigt ist, und das man am besten bei Fällen erkennt, deren bisheriges Wohlbefinden plötzlich durch die neurotische Erkrankung gestört wird. Man findet bei diesen Personen regelmäßig die Anzeichen eines Widerstreites von Wunschregungen oder, wie wir zu sagen gewohnt sind, eines psychischen Konfliktes. Ein Stück der Persönlichkeit vertritt gewisse Wünsche, ein anderes sträubt sich dagegen und wehrt sie ab. Ohne solchen Konflikt gibt es keine Neurose. Das schiene nun nichts Besonderes. Sie wissen, daß unser seelisches Leben unaufhörlich von Konflikten bewegt wird, deren Entscheidung wir zu treffen haben. Es müssen also wohl besondere Bedingungen erfüllt sein, wenn ein solcher Konflikt pathogen werden soll. Wir dürfen fragen, welches diese Bedingungen sind, zwischen welchen seelischen Mächten sich diese pathogenen Konflikte abspielen, welche Beziehung der Konflikt zu den anderen verursachenden Momenten hat.
 
 <!-- id: freud-11-01-0681 -->
-
-<a id="freud-11-01-0681"></a>
 
 <!-- gw-pages: 362,363 -->
 <!-- gw-status: collated -->
@@ -8353,8 +6853,6 @@ Ich hoffe, Ihnen auf diese Fragen ausreichende Antworten geben zu können, wenn 
 
 <!-- id: freud-11-01-0682 -->
 
-<a id="freud-11-01-0682"></a>
-
 <!-- gw-pages: 363 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 756 -->
@@ -8363,8 +6861,6 @@ Ich hoffe, Ihnen auf diese Fragen ausreichende Antworten geben zu können, wenn 
 Man kann der Bedeutung des psychischen Konflikts auch durch eine andere Ausdrucksweise gerecht werden, indem man sagt: zur äußeren Versagung muß, damit sie pathogen wirke, noch die innere Versagung hinzutreten. Äußere und innere Versagung beziehen sich dann natürlich auf verschiedene Wege und Objekte. Die äußere Versagung nimmt die eine Möglichkeit der Befriedigung weg, die innere Versagung möchte eine andere Möglichkeit ausschließen, um welche dann der Konflikt losbricht. Ich gebe dieser Art der Darstellung den Vorzug, weil sie einen geheimen Gehalt besitzt. Sie deutet nämlich auf die Wahrscheinlichkeit hin, daß die inneren Abhaltungen in den Vorzeiten menschlicher Entwicklung aus realen äußeren Hindernissen hervorgegangen sind.
 
 <!-- id: freud-11-01-0683 -->
-
-<a id="freud-11-01-0683"></a>
 
 <!-- gw-pages: 363 -->
 <!-- gw-status: collated -->
@@ -8375,8 +6871,6 @@ Welches sind aber die Mächte, von denen der Einspruch gegen die libidinöse Str
 
 <!-- id: freud-11-01-0684 -->
 
-<a id="freud-11-01-0684"></a>
-
 <!-- gw-pages: 363,364 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 758 -->
@@ -8385,8 +6879,6 @@ Welches sind aber die Mächte, von denen der Einspruch gegen die libidinöse Str
 Meine Herren! Oft und oft, wenn die Psychoanalyse ein seelisches Geschehen als Leistung der Sexualtriebe in Anspruch genommen hat, wurde ihr in ärgerlicher Abwehr vorgehalten, der Mensch bestehe nicht nur aus Sexualität, es gebe im Seelenleben noch andere Triebe und Interessen als die sexuellen, man dürfe nicht „alles“ von der Sexualität ableiten u. dgl. Nun, es ist hocherfreulich, sich auch einmal eines Sinnes mit seinen Gegnern zu finden. Die Psychoanalyse hat nie vergessen, daß es auch nicht sexuelle Triebkräfte gibt, sie hat sich auf der scharfen Sonderung der sexuellen Triebe von den Ichtrieben aufgebaut und vor jedem Einspruch behauptet, nicht daß die Neurosen aus der Sexualität hervorgehen, sondern daß sie dem Konflikt zwischen Ich und Sexualität ihren Ursprung danken. Sie hat auch gar kein denkbares Motiv, Existenz oder Bedeutung der Ichtriebe zu bestreiten, während sie die Rolle der sexuellen Triebe in der Krankheit und im Leben verfolgt. Nur daß es ihr Schicksal geworden ist, sich in erster Linie mit den Sexualtrieben zu beschäftigen, weil diese durch die Übertragungsneurosen der Einsicht am ehesten zugänglich geworden sind, und weil es ihr obgelegen hat, das zu studieren, was andere vernachlässigt hatten.
 
 <!-- id: freud-11-01-0685 -->
-
-<a id="freud-11-01-0685"></a>
 
 <!-- gw-pages: 364,365 -->
 <!-- gw-status: collated -->
@@ -8397,8 +6889,6 @@ Es trifft auch nicht zu, daß sich die Psychoanalyse um den nicht sexuellen Ante
 
 <!-- id: freud-11-01-0686 -->
 
-<a id="freud-11-01-0686"></a>
-
 <!-- gw-pages: 365 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 760 -->
@@ -8407,8 +6897,6 @@ Es trifft auch nicht zu, daß sich die Psychoanalyse um den nicht sexuellen Ante
 Auf diesem Wege gelangen wir zur Kenntnis, daß der dritte Faktor der Neurosenätiologie, die Konfliktneigung, von der Entwicklung des Ichs ebensosehr abhängt wie von der der Libido. Unsere Einsicht in die Verursachung der Neurosen hat sich also vervollständigt. Zuerst als allgemeinste Bedingung die Versagung, dann die Fixierung der Libido, welche sie in bestimmte Richtungen drängt, und zu dritt die Konfliktneigung aus der Ichentwicklung, die solche Libidoregungen abgelehnt hat. Der Sachverhalt ist also nicht so sehr verworren und schwer zu durchschauen, wie es Ihnen wahrscheinlich während des Fortschrittes meiner Ausführungen erschienen ist. Aber freilich, wir werden finden, daß wir noch nicht fertig sind. Wir müssen noch etwas Neues hinzufügen und etwas bereits Bekanntes weiter zerlegen.
 
 <!-- id: freud-11-01-0687 -->
-
-<a id="freud-11-01-0687"></a>
 
 <!-- gw-pages: 365,366,367 -->
 <!-- gw-status: collated -->
@@ -8419,8 +6907,6 @@ Um Ihnen den Einfluß der Ichentwicklung auf die Konfliktbildung und somit auf d
 
 <!-- id: freud-11-01-0688 -->
 
-<a id="freud-11-01-0688"></a>
-
 <!-- gw-pages: 367 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 762 -->
@@ -8429,8 +6915,6 @@ Um Ihnen den Einfluß der Ichentwicklung auf die Konfliktbildung und somit auf d
 Die Verschiedenheit der beiden Schicksale trotz gleichen Erlebens rührt daher, daß das Ich der einen eine Entwicklung erfahren hat, welche bei der anderen nicht eingetreten ist. Der Tochter des Hausbesorgers ist die Sexualbetätigung später ebenso natürlich und unbedenklich erschienen wie in der Kindheit. Die Tochter des Hausherrn hat die Einwirkung der Erziehung erfahren und deren Ansprüche angenommen. Ihr Ich hat aus den ihm dargebotenen Anregungen Ideale von weiblicher Reinheit und Unbedürftigkeit gebildet, mit denen sich die sexuelle Betätigung nicht verträgt; ihre intellektuelle Ausbildung hat ihr Interesse für die weibliche Rolle, zu der sie bestimmt ist, erniedrigt. Durch diese höhere moralische und intellektuelle Entwicklung ihres Ich ist sie in den Konflikt mit den Ansprüchen ihrer Sexualität geraten.
 
 <!-- id: freud-11-01-0689 -->
-
-<a id="freud-11-01-0689"></a>
 
 <!-- gw-pages: 367,368 -->
 <!-- gw-status: collated -->
@@ -8441,8 +6925,6 @@ Ich will heute noch bei einem zweiten Punkt in der Ichentwicklung verweilen, sow
 
 <!-- id: freud-11-01-0690 -->
 
-<a id="freud-11-01-0690"></a>
-
 <!-- gw-pages: 368,369 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 764 -->
@@ -8451,8 +6933,6 @@ Ich will heute noch bei einem zweiten Punkt in der Ichentwicklung verweilen, sow
 Nun ist es sehr beachtenswert, daß Sexualtriebe und Selbsterhaltungstriebe sich nicht in gleicher Weise gegen die reale Not benehmen. Die Selbsterhaltungstriebe und alles, was mit ihnen zusammenhängt, sind leichter zu erziehen; sie lernen es frühzeitig, sich der Not zu fügen und ihre Entwicklungen nach den Weisungen der Realität einzurichten. Das ist begreiflich, denn sie können sich die Objekte, deren sie bedürfen, auf keine andere Art verschaffen; ohne diese Objekte muß das Individuum zugrunde gehen. Die Sexualtriebe sind schwerer erziehbar, denn sie kennen zu Anfang die Objektnot nicht. Da sie sich gleichsam schmarotzend an die anderen Körperfunktionen anlehnen und am eigenen Körper autoerotisch befriedigen, sind sie dem erziehlichen Einfluß der realen Not zunächst entzogen, und sie behaupten diesen Charakter der Eigenwilligkeit, Unbeeinflußbarkeit, das, was wir „Unverständigkeit“ nennen, bei den meisten Menschen in irgend einer Hinsicht durchs ganze Leben. Auch hat die Erziehbarkeit einer jugendlichen Person in der Regel ein Ende, wenn ihre Sexualbedürfnisse in endgültiger Stärke erwachen. Das wissen die Erzieher und handeln danach; aber vielleicht lassen sie sich durch die Ergebnisse der Psychoanalyse noch dazu bewegen, den Hauptnachdruck der Erziehung auf die ersten Kinderjahre, vom Säuglingsalter an, zu verlegen. Der kleine Mensch ist oft mit dem vierten oder fünften Jahr schon fertig und bringt später nur allmählich zum Vorschein, was bereits in ihm steckt.
 
 <!-- id: freud-11-01-0691 -->
-
-<a id="freud-11-01-0691"></a>
 
 <!-- gw-pages: 369,370 -->
 <!-- gw-status: collated -->
@@ -8463,8 +6943,6 @@ Um die volle Bedeutung des angezeigten Unterschiedes zwischen beiden Triebgruppe
 
 <!-- id: freud-11-01-0692 -->
 
-<a id="freud-11-01-0692"></a>
-
 <!-- gw-pages: 370,371 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 766 -->
@@ -8473,8 +6951,6 @@ Um die volle Bedeutung des angezeigten Unterschiedes zwischen beiden Triebgruppe
 Der Übergang vom Lust- zum Realitätsprinzip ist einer der wichtigsten Fortschritte in der Entwicklung des Ichs. Wir wissen schon, daß die Sexualtriebe dieses Stück der Ichentwicklung spät und nur widerstrebend mitmachen, und werden später hören, welche Folgen es für den Menschen hat, daß seine Sexualität sich mit einem so lockeren Verhältnis zur äußeren Realität begnügt. Und nun zum Schlusse noch eine hierher gehörige Bemerkung. Wenn das Ich des Menschen seine Entwicklungsgeschichte hat wie die Libido, so werden Sie nicht überrascht sein zu hören, daß es auch „Ichregressionen“ gibt, und werden auch wissen wollen, welche Rolle diese Rückkehr des Ichs zu früheren Entwicklungsphasen bei den neurotischen Erkrankungen spielen kann.
 
 <!-- id: freud-11-01-1005 -->
-
-<a id="freud-11-01-1005"></a>
 
 <!-- gw-pages: 372 -->
 <!-- gw-status: collated -->
@@ -8485,8 +6961,6 @@ Der Übergang vom Lust- zum Realitätsprinzip ist einer der wichtigsten Fortschr
 
 <!-- id: freud-11-01-1006 -->
 
-<a id="freud-11-01-1006"></a>
-
 <!-- gw-pages: 372 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 768 -->
@@ -8495,8 +6969,6 @@ Der Übergang vom Lust- zum Realitätsprinzip ist einer der wichtigsten Fortschr
 ## DIE WEGE DER SYMPTOMBILDUNG
 
 <!-- id: freud-11-01-0694 -->
-
-<a id="freud-11-01-0694"></a>
 
 <!-- gw-pages: 372 -->
 <!-- gw-status: collated -->
@@ -8507,8 +6979,6 @@ Meine Damen und Herren! Für den Laien sind es die Symptome, die das Wesen der K
 
 <!-- id: freud-11-01-0695 -->
 
-<a id="freud-11-01-0695"></a>
-
 <!-- gw-pages: 372,373 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 770 -->
@@ -8517,8 +6987,6 @@ Meine Damen und Herren! Für den Laien sind es die Symptome, die das Wesen der K
 Die Symptome — wir handeln hier natürlich von psychischen (oder psychogenen) Symptomen und psychischem Kranksein — sind für das Gesamtleben schädliche oder wenigstens nutzlose Akte, häufig von der Person als widerwillig beklagt und mit Unlust oder Leiden für sie verbunden. Ihr Hauptschaden liegt in dem seelischen Aufwand, den sie selbst kosten, und in dem weiteren, der durch ihre Bekämpfung notwendig wird. Diese beiden Kosten können bei ausgiebiger Symptombildung eine außerordentliche Verarmung der Person an verfügbarer seelischer Energie und somit eine Lähmung derselben für alle wichtigen Lebensaufgaben zur Folge haben. Da es für diesen Erfolg hauptsächlich auf die Quantität der so in Anspruch genommenen Energie ankommt, so erkennen Sie leicht, daß „Kranksein“ ein im Wesen praktischer Begriff ist. Stellen Sie sich aber auf einen theoretischen Standpunkt und sehen von diesen Quantitäten ab, so können Sie leicht sagen, daß wir alle krank, d. i. neurotisch sind, denn die Bedingungen für die Symptombildung sind auch bei den Normalen nachzuweisen.
 
 <!-- id: freud-11-01-0696 -->
-
-<a id="freud-11-01-0696"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: collated -->
@@ -8529,8 +6997,6 @@ Von den neurotischen Symptomen wissen wir bereits, daß sie der Erfolg eines Kon
 
 <!-- id: freud-11-01-0697 -->
 
-<a id="freud-11-01-0697"></a>
-
 <!-- gw-pages: 373,374 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 772 -->
@@ -8539,8 +7005,6 @@ Von den neurotischen Symptomen wissen wir bereits, daß sie der Erfolg eines Kon
 Nun scheidet sich der Weg zur Perversion scharf von dem der Neurose. Erwecken diese Regressionen nicht den Widerspruch des Ichs, so kommt es auch nicht zur Neurose, und die Libido gelangt zu irgendeiner realen, wenn auch nicht mehr normalen Befriedigung. Wenn aber das Ich, das nicht nur über das Bewußtsein, sondern auch über die Zugänge zur motorischen Innervation und somit zur Realisierung der seelischen Strebungen verfügt, mit diesen Regressionen nicht einverstanden ist, dann ist der Konflikt gegeben. Die Libido ist wie abgeschnitten und muß versuchen irgendwohin auszuweichen, wo sie nach der Forderung des Lustprinzips einen Abfluß für ihre Energiebesetzung findet. Sie muß sich dem Ich entziehen. Ein solches Ausweichen gestatten ihr aber die Fixierungen auf ihrem jetzt regressiv beschrittenen Entwicklungsweg, gegen welche sich das Ich seinerzeit durch Verdrängungen geschützt hatte. Indem die Libido rückströmend diese verdrängten Positionen besetzt, hat sie sich dem Ich und seinen Gesetzen entzogen, dabei aber auch auf alle unter dem Einfluß dieses Ichs erworbene Erziehung verzichtet. Sie war lenksam, solange ihr Befriedigung winkte; unter dem doppelten Druck der äußern und der innern Versagung wird sie unbotmäßig und besinnt sich früherer besserer Zeiten. Das ist so ihr im Grund unveränderlicher Charakter. Die Vorstellungen, denen jetzt die Libido ihre Energie als Besetzung überträgt, gehören dem System des Unbewußten an und unterliegen den Vorgängen, die daselbst möglich sind, insbesondere der Verdichtung und Verschiebung. Hiermit sind nun Verhältnisse hergestellt, die vollkommen denen bei der Traumbildung gleichen. Wie dem im Unbewußten fertig gewordenen eigentlichen Traum, der die Erfüllung einer unbewußten Wunschphantasie ist, ein Stück (vor)bewußter Tätigkeit entgegenkommt, welches die Zensurtätigkeit ausübt und nach deren Abfindung die Bildung eines manifesten Traumes als Kompromiß gestattet, so hat auch noch die Libidovertretung im Unbewußten mit der Macht des vorbewußten Ichs zu rechnen. Der Widerspruch, der sich gegen sie im Ich erhoben hatte, geht ihr als „Gegenbesetzung“ nach und nötigt sie, jenen Ausdruck zu wählen, der gleichzeitig sein eigener Ausdruck werden kann. So entsteht denn das Symptom als vielfach entstellter Abkömmling der unbewußten libidinösen Wunscherfüllung, eine kunstvoll ausgewählte Zweideutigkeit mit zwei einander voll widersprechenden Bedeutungen. Allein in diesem letzteren Punkte ist ein Unterschied zwischen der Traum- und der Symptombildung zu erkennen, denn die vorbewußte Absicht bei der Traumbildung geht nur dahin, den Schlaf zu erhalten, nichts, was ihn stören würde, zum Bewußtsein dringen zu lassen; sie besteht aber nicht darauf, der unbewußten Wunschregung ein scharfes: Nein, im Gegenteile! entgegenzurufen. Sie darf toleranter sein, weil die Situation des Schlafenden eine minder gefährdete ist. Der Ausweg in die Realität ist durch den Schlafzustand allein gesperrt.
 
 <!-- id: freud-11-01-0698 -->
-
-<a id="freud-11-01-0698"></a>
 
 <!-- gw-pages: 375 -->
 <!-- gw-status: collated -->
@@ -8551,8 +7015,6 @@ Sie sehen, das Ausweichen der Libido unter den Bedingungen des Konflikts ist dur
 
 <!-- id: freud-11-01-0699 -->
 
-<a id="freud-11-01-0699"></a>
-
 <!-- gw-pages: 375,376 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 774 -->
@@ -8561,8 +7023,6 @@ Sie sehen, das Ausweichen der Libido unter den Bedingungen des Konflikts ist dur
 Wo findet nun die Libido die Fixierungen, deren sie zum Durchbruch der Verdrängungen bedarf? In den Betätigungen und Erlebnissen der infantilen Sexualität, in den verlassenen Partialbestrebungen und aufgegebenen Objekten der Kinderzeit. Zu ihnen kehrt die Libido also wieder zurück. Die Bedeutung dieser Kinderzeit ist eine zweifache, einerseits haben sich in ihr die Triebrichtungen zuerst gezeigt, die das Kind in seiner angeborenen Anlage mitbrachte, und zweitens sind durch äußere Einwirkungen, akzidentelle Erlebnisse, andere seiner Triebe zuerst geweckt, aktiviert worden. Ich glaube, es ist kein Zweifel daran, daß wir ein Recht haben, diese Zweiteilung aufzustellen. Die Äußerung der angeborenen Anlage unterliegt ja keinem kritischen Bedenken, aber die analytische Erfahrung nötigt uns geradezu anzunehmen, daß rein zufällige Erlebnisse der Kindheit imstande sind, Fixierungen der Libido zu hinterlassen. Ich sehe auch keine theoretische Schwierigkeit darin. Die konstitutionellen Anlagen sind sicherlich auch die Nachwirkungen der Erlebnisse früherer Vorfahren, auch sie sind einmal erworben worden; ohne solche Erwerbung gäbe es keine Heredität. Und ist es denkbar, daß solche zur Vererbung führende Erwerbung gerade bei der von uns betrachteten Generation ein Ende nimmt? Die Bedeutung der infantilen Erlebnisse sollte aber nicht, wie es mit Vorliebe geschieht, gegen die der Erlebnisse der Vorfahren und der eigenen Reife völlig vernachlässigt werden, sondern im Gegenteile eine besondere Würdigung finden. Sie sind um so folgenschwerer, weil sie in die Zeiten der unvollendeten Entwicklung fallen, und gerade durch diesen Umstand geeignet, traumatisch zu wirken. Die Arbeiten über Entwicklungsmechanik von Roux und anderen haben uns gezeigt, daß ein Nadelstich in die in Zellteilung begriffene Keimanlage eine schwere Entwicklungsstörung zur Folge hat. Dieselbe Verletzung, der Larve oder dem fertigen Tier zugefügt, würde schadlos vertragen werden.
 
 <!-- id: freud-11-01-0700 -->
-
-<a id="freud-11-01-0700"></a>
 
 <!-- gw-pages: 376 -->
 <!-- gw-status: collated -->
@@ -8583,8 +7043,6 @@ Schema · GW XI, 376
 
 <!-- id: freud-11-01-0701 -->
 
-<a id="freud-11-01-0701"></a>
-
 <!-- gw-pages: 376,377 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 776 -->
@@ -8593,8 +7051,6 @@ Schema · GW XI, 376
 Die hereditäre Sexualkonstitution bietet uns eine große Mannigfaltigkeit von Anlagen, je nachdem dieser oder jener Partialtrieb für sich allein oder im Verein mit anderen in besonderer Stärke angelegt ist. Mit dem Faktor des infantilen Erlebens bildet die Sexualkonstitution wiederum eine „Ergänzungsreihe“, ganz ähnlich der uns zuerst bekannt gewordenen zwischen Disposition und akzidentellem Erleben des Erwachsenen. Hier wie dort finden sich dieselben extremen Fälle und die nämlichen Beziehungen der Vertretung. Es liegt nahe, hier die Frage aufzuwerfen, ob die auffälligste der Libidoregressionen, die auf frühere Stufen der Sexualorganisation, nicht überwiegend durch das hereditär konstitutionelle Moment bedingt wird; aber die Beantwortung der Frage wird am besten aufgeschoben, bis man eine größere Reihe der neurotischen Erkrankungsformen in Betracht ziehen kann.
 
 <!-- id: freud-11-01-0702 -->
-
-<a id="freud-11-01-0702"></a>
 
 <!-- gw-pages: 377 -->
 <!-- gw-status: collated -->
@@ -8605,8 +7061,6 @@ Verweilen wir nun bei der Tatsache, daß die analytische Untersuchung die Libido
 
 <!-- id: freud-11-01-0703 -->
 
-<a id="freud-11-01-0703"></a>
-
 <!-- gw-pages: 377,378 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 778 -->
@@ -8615,8 +7069,6 @@ Verweilen wir nun bei der Tatsache, daß die analytische Untersuchung die Libido
 Die Entscheidung wird uns auch diesmal nicht schwer werden. Die Bemerkung, daß die Libidobesetzung — und also die pathogene Bedeutung — der Infantilerlebnisse in großem Maße durch die Libidoregression verstärkt worden ist, hat unzweifelhaft recht, aber sie würde zum Irrtum führen, wenn man sie einzig maßgebend werden ließe. Man muß noch andere Erwägungen gelten lassen. Fürs erste zeigt die Beobachtung in einer jeden Zweifel ausschließenden Weise, daß die infantilen Erlebnisse ihre eigene Bedeutung haben und sie auch bereits in den Kinderjahren beweisen. Es gibt ja auch Kinderneurosen, bei denen das Moment der zeitlichen Zurückschiebung notwendigerweise sehr herabgesetzt wird oder ganz entfällt, indem die Erkrankung als unmittelbare Folge an die traumatischen Erlebnisse anschließt. Das Studium dieser infantilen Neurosen schützt gegen manch ein gefährliches Mißverständnis der Neurosen Erwachsener, ähnlich wie uns die Träume der Kinder den Schlüssel zum Verständnis der Träume von Erwachsenen gegeben haben. Die Neurosen der Kinder sind nun sehr häufig, viel häufiger, als man glaubt. Sie werden oft übersehen, als Zeichen von Schlimmheit oder Unartigkeit beurteilt, oft auch durch die Autoritäten der Kinderstube niedergehalten, aber sie lassen sich in der Rückschau von später her immer leicht erkennen. Sie treten zumeist in der Form einer Angsthysterie auf. Was das heißt, werden wir noch bei einer anderen Gelegenheit erfahren. Wenn in späteren Lebenszeiten eine Neurose ausbricht, so enthüllt sie sich durch die Analyse regelmäßig als die direkte Fortsetzung jener vielleicht nur schleierhaften, nur andeutungsweise ausgebildeten infantilen Erkrankung. Es gibt aber, wie gesagt, Fälle, in denen sich diese kindliche Nervosität ohne jede Unterbrechung in lebenslanges Kranksein fortsetzt. Einige wenige Beispiele von Kinderneurosen haben wir noch am Kind selbst — im Zustande der Aktualität — analysieren können; weit häufiger mußte es uns genügen, daß uns der im reifen Leben Erkrankte eine nachträgliche Einsicht in seine Kinderneurose gestattete, wobei wir dann gewisse Korrekturen und Vorsichten nicht vernachlässigen durften.
 
 <!-- id: freud-11-01-0704 -->
-
-<a id="freud-11-01-0704"></a>
 
 <!-- gw-pages: 378,379 -->
 <!-- gw-status: collated -->
@@ -8627,8 +7079,6 @@ An zweiter Stelle muß man doch sagen, daß es unbegreiflich wäre, daß die Lib
 
 <!-- id: freud-11-01-0705 -->
 
-<a id="freud-11-01-0705"></a>
-
 <!-- gw-pages: 379 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 780 -->
@@ -8637,8 +7087,6 @@ An zweiter Stelle muß man doch sagen, daß es unbegreiflich wäre, daß die Lib
 Diese Verhältnisse haben ein gewisses Interesse für die Pädagogik, die sich eine Verhütung der Neurosen durch frühzeitiges Eingreifen in die Sexualentwicklung des Kindes zum Vorsatz nimmt. Solange man seine Aufmerksamkeit vorwiegend auf die infantilen Sexualerlebnisse gerichtet hält, muß man meinen, man habe alles für die Prophylaxe nervöser Erkrankungen getan, wenn man dafür sorgt, daß diese Entwicklung verzögert werde, und daß dem Kinde derartige Erlebnisse erspart bleiben. Allein wir wissen schon, daß die Bedingungen der Verursachung für die Neurosen komplizierte sind und durch die Berücksichtigung eines einzigen Faktors nicht allgemein beeinflußt werden können. Die strenge Behütung der Kindheit verliert an Wert, weil sie gegen den konstitutionellen Faktor ohnmächtig ist; sie ist überdies schwerer durchzuführen, als die Erzieher sich vorstellen, und sie bringt zwei neue Gefahren mit sich, die nicht gering zu schätzen sind: daß sie zu viel erreicht, nämlich ein für die Folge schädliches Übermaß von Sexualverdrängung begünstigt, und daß sie das Kind widerstandslos gegen den in der Pubertät zu erwartenden Ansturm der Sexualforderungen ins Leben schickt. So bleibt es durchaus zweifelhaft, wie weit die Kindheitsprophylaxe mit Vorteil gehen kann, und ob nicht eine veränderte Einstellung zur Aktualität einen besseren Angriffspunkt zur Verhütung der Neurosen verspricht.
 
 <!-- id: freud-11-01-0706 -->
-
-<a id="freud-11-01-0706"></a>
 
 <!-- gw-pages: 379,380 -->
 <!-- gw-status: collated -->
@@ -8649,8 +7097,6 @@ Kehren wir nun zu den Symptomen zurück. Sie schaffen also Ersatz für die versa
 
 <!-- id: freud-11-01-0707 -->
 
-<a id="freud-11-01-0707"></a>
-
 <!-- gw-pages: 380,381 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 782 -->
@@ -8659,8 +7105,6 @@ Kehren wir nun zu den Symptomen zurück. Sie schaffen also Ersatz für die versa
 Es ist noch etwas anderes, was uns die Symptome merkwürdig und als Mittel der libidinösen Befriedigung unverständlich erscheinen läßt. Sie erinnern uns so gar nicht an all das, wovon wir normalerweise eine Befriedigung zu erwarten pflegen. Sie sehen meist vom Objekt ab und geben damit die Beziehung zur äußeren Realität auf. Wir verstehen dies als Folge der Abwendung vom Realitäts- und der Rückkehr zum Lustprinzip. Es ist aber auch eine Rückkehr zu einer Art von erweitertem Autoerotismus, wie er dem Sexualtrieb die ersten Befriedigungen bot. Sie setzen an die Stelle einer Veränderung der Außenwelt eine Körperveränderung, also eine innere Aktion an die Stelle einer äußeren, eine Anpassung anstatt einer Handlung, was wiederum einer in phylogenetischer Hinsicht höchst bedeutsamen Regression entspricht. Wir werden das erst im Zusammenhange mit einer Neuheit verstehen, die wir noch aus den analytischen Untersuchungen über die Symptombildung zu erfahren haben. Ferner erinnern wir uns, daß bei der Symptombildung die nämlichen Prozesse des Unbewußten wie bei der Traumbildung mitgewirkt haben, die Verdichtung und Verschiebung. Das Symptom stellt wie der Traum etwas als erfüllt dar, eine Befriedigung nach Art der infantilen, aber durch äußerste Verdichtung kann diese Befriedigung in eine einzige Sensation oder Innervation gedrängt, durch extreme Verschiebung auf eine kleine Einzelheit des ganzen libidinösen Komplexes eingeschränkt sein. Es ist kein Wunder, wenn auch wir häufig Schwierigkeiten haben, in dem Symptom die vermutete und jedesmal bestätigte libidinöse Befriedigung zu erkennen.
 
 <!-- id: freud-11-01-0708 -->
-
-<a id="freud-11-01-0708"></a>
 
 <!-- gw-pages: 381,382 -->
 <!-- gw-status: collated -->
@@ -8671,8 +7115,6 @@ Ich habe Ihnen angekündigt, daß wir noch etwas Neues zu erfahren haben; es ist
 
 <!-- id: freud-11-01-0709 -->
 
-<a id="freud-11-01-0709"></a>
-
 <!-- gw-pages: 382,383 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 784 -->
@@ -8681,8 +7123,6 @@ Ich habe Ihnen angekündigt, daß wir noch etwas Neues zu erfahren haben; es ist
 Nach einiger Überlegung verstehen wir leicht, was uns an dieser Sachlage so verwirrt. Es ist die Geringschätzung der Realität, die Vernachlässigung des Unterschiedes zwischen ihr und der Phantasie. Wir sind in Versuchung beleidigt zu sein, daß uns der Kranke mit erfundenen Geschichten beschäftigt hat. Die Wirklichkeit erscheint uns als etwas von der Erfindung himmelweit Verschiedenes, und sie genießt bei uns eine ganz andere Einschätzung. Denselben Standpunkt nimmt übrigens auch der Kranke in seinem normalen Denken ein. Wenn er jenes Material vorbringt, welches hinter den Symptomen zu den Wunschsituationen führt, die den Kindererlebnissen nachgebildet sind, so sind wir allerdings anfangs im Zweifel, ob es sich um Wirklichkeit oder um Phantasien handelt. Später wird uns die Entscheidung durch gewisse Kennzeichen ermöglicht, und wir stehen vor der Aufgabe, sie auch dem Kranken bekanntzugeben. Dabei geht es nun auf keinen Fall ohne Schwierigkeiten ab. Eröffnen wir ihm gleich zu Beginn, daß er jetzt im Begriffe ist, die Phantasien zum Vorschein zu bringen, mit denen er sich seine Kindheitsgeschichte verhüllt hat, wie jedes Volk durch Sagenbildung seine vergessene Vorzeit, so bemerken wir, daß sein Interesse für die weitere Verfolgung des Themas plötzlich in unerwünschter Weise absinkt. Er will auch Wirklichkeiten erfahren und verachtet alle „Einbildungen“. Lassen wir ihn aber bis zur Erledigung dieses Stückes der Arbeit im Glauben, daß wir mit der Erforschung der realen Begebenheiten seiner Kinderjahre beschäftigt sind, so riskieren wir, daß er uns später Irrtum vorwirft und uns wegen unserer scheinbaren Leichtgläubigkeit verlacht. Für den Vorschlag, Phantasie und Wirklichkeit gleichzustellen und sich zunächst nicht darum zu kümmern, ob die zu klärenden Kindererlebnisse das eine oder das andere seien, hat er lange Zeit kein Verständnis. Und doch ist dies offenbar die einzig richtige Einstellung zu diesen seelischen Produktionen. Auch sie besitzen eine Art von Realität; es bleibt eine Tatsache, daß der Kranke sich solche Phantasien geschaffen hat, und diese Tatsache hat kaum geringere Bedeutung für seine Neurose, als wenn er den Inhalt dieser Phantasien wirklich erlebt hätte. Diese Phantasien besitzen psychische Realität im Gegensatz zur materiellen, und wir lernen allmählich verstehen, daß in der Welt der Neurosen die psychische Realität die maßgebende ist.
 
 <!-- id: freud-11-01-0710 -->
-
-<a id="freud-11-01-0710"></a>
 
 <!-- gw-pages: 383,384,385 -->
 <!-- gw-status: collated -->
@@ -8693,8 +7133,6 @@ Unter den Begebenheiten, die in der Jugendgeschichte der Neurotiker immer wieder
 
 <!-- id: freud-11-01-0711 -->
 
-<a id="freud-11-01-0711"></a>
-
 <!-- gw-pages: 385,386 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 786 -->
@@ -8703,8 +7141,6 @@ Unter den Begebenheiten, die in der Jugendgeschichte der Neurotiker immer wieder
 Man empfängt keinen anderen Eindruck, als daß solche Kinderbegebenheiten irgendwie notwendig verlangt werden, zum eisernen Bestand der Neurose gehören. Sind sie in der Realität enthalten, dann ist es gut; hat sie die Realität verweigert, so werden sie aus Andeutungen hergestellt und durch die Phantasie ergänzt. Das Ergebnis ist das gleiche, und es ist uns bis heute nicht gelungen, einen Unterschied in den Folgen nachzuweisen, wenn die Phantasie oder die Realität den größeren Anteil an diesen Kinderbegebenheiten hat. Hier besteht eben wieder nur eines der so oft erwähnten Ergänzungsverhältnisse; es ist allerdings das Befremdendste von allen, die wir kennen gelernt haben. Woher rührt das Bedürfnis nach diesen Phantasien und das Material für sie? Über die Triebquellen kann wohl kein Zweifel sein, aber es ist zu erklären, daß jedesmal die nämlichen Phantasien mit demselben Inhalt geschaffen werden. Ich habe hier eine Antwort bereit, von der ich weiß, daß sie Ihnen gewagt erscheinen wird. Ich meine, diese Urphantasien — so möchte ich sie und gewiß noch einige andere nennen — sind phylogenetischer Besitz. Das Individuum greift in ihnen über sein eigenes Erleben hinaus in das Erleben der Vorzeit, wo sein eigenes Erleben allzu rudimentär geworden ist. Es scheint mir sehr wohl möglich, daß alles, was uns heute in der Analyse als Phantasie erzählt wird, die Kinderverführung, die Entzündung der Sexualerregung an der Beobachtung des elterlichen Verkehrs, die Kastrationsdrohung — oder vielmehr die Kastration, — in den Urzeiten der menschlichen Familie einmal Realität war, und daß das phantasierende Kind einfach die Lücken der individuellen Wahrheit mit prähistorischer Wahrheit ausgefüllt hat. Wir sind wiederholt auf den Verdacht gekommen, daß uns die Neurosenpsychologie mehr von den Altertümern der menschlichen Entwicklung aufbewahrt hat als alle anderen Quellen.
 
 <!-- id: freud-11-01-0712 -->
-
-<a id="freud-11-01-0712"></a>
 
 <!-- gw-pages: 386,387 -->
 <!-- gw-status: collated -->
@@ -8715,8 +7151,6 @@ Meine Herren! Die letzterörterten Dinge nötigen uns, auf die Entstehung und Be
 
 <!-- id: freud-11-01-0713 -->
 
-<a id="freud-11-01-0713"></a>
-
 <!-- gw-pages: 387,388 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 788 -->
@@ -8725,8 +7159,6 @@ Meine Herren! Die letzterörterten Dinge nötigen uns, auf die Entstehung und Be
 Die bekanntesten Produktionen der Phantasie sind die sogenannten „Tagträume“, die wir schon kennen, vorgestellte Befriedigungen ehrgeiziger, großsüchtiger, erotischer Wünsche, die um so üppiger gedeihen, je mehr die Wirklichkeit zur Bescheidung oder zur Geduldung mahnt. Das Wesen des Phantasieglücks, die Wiederherstellung der Unabhängigkeit der Lustgewinnung von der Zustimmung der Realität, zeigt sich in ihnen unverkennbar. Wir wissen, solche Tagträume sind Kern und Vorbilder der nächtlichen Träume. Der Nachttraum ist im Grunde nichts anderes als ein durch die nächtliche Freiheit der Triebregungen verwendbar gewordener, durch die nächtliche Form der seelischen Tätigkeit entstellter Tagtraum. Wir haben uns bereits mit der Idee vertraut gemacht, daß auch ein Tagtraum nicht notwendig bewußt ist, daß es auch unbewußte Tagträume gibt. Solche unbewußte Tagträume sind also ebensowohl die Quelle der nächtlichen Träume wie — der neurotischen Symptome.
 
 <!-- id: freud-11-01-0714 -->
-
-<a id="freud-11-01-0714"></a>
 
 <!-- gw-pages: 388 -->
 <!-- gw-status: collated -->
@@ -8737,8 +7169,6 @@ Die Bedeutung der Phantasie für die Symptombildung wird Ihnen durch die folgend
 
 <!-- id: freud-11-01-0715 -->
 
-<a id="freud-11-01-0715"></a>
-
 <!-- gw-pages: 388,389 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 790 -->
@@ -8747,8 +7177,6 @@ Die Bedeutung der Phantasie für die Symptombildung wird Ihnen durch die folgend
 Der Rückgang der Libido auf die Phantasie ist eine Zwischenstufe des Weges zur Symptombildung, welche wohl eine besondere Bezeichnung verdient. C. G. Jung hat den sehr geeigneten Namen der Introversion für sie geprägt, ihn aber in unzweckmäßiger Weise auch anderes bedeuten lassen. Wir wollen daran festhalten, daß die Introversion die Abwendung der Libido von den Möglichkeiten der realen Befriedigung und die Überbesetzung der bisher als harmlos geduldeten Phantasien bezeichnet. Ein Introvertierter ist noch kein Neurotiker, aber er befindet sich in einer labilen Situation; er muß bei der nächsten Kräfteverschiebung Symptome entwickeln, wenn er nicht noch für seine gestaute Libido andere Auswege findet. Der irreale Charakter der neurotischen Befriedigung und die Vernachlässigung des Unterschiedes zwischen Phantasie und Wirklichkeit sind hingegen bereits durch das Verweilen auf der Stufe der Introversion bestimmt.
 
 <!-- id: freud-11-01-0716 -->
-
-<a id="freud-11-01-0716"></a>
 
 <!-- gw-pages: 389,390 -->
 <!-- gw-status: collated -->
@@ -8759,8 +7187,6 @@ Sie haben gewiß bemerkt, daß ich in den letzten Erörterungen einen neuen Fakt
 
 <!-- id: freud-11-01-0717 -->
 
-<a id="freud-11-01-0717"></a>
-
 <!-- gw-pages: 390 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 792 -->
@@ -8769,8 +7195,6 @@ Sie haben gewiß bemerkt, daß ich in den letzten Erörterungen einen neuen Fakt
 Soviel wollte ich Ihnen also über die Symptombildung bei den Neurosen sagen. Ja aber, daß ich nicht versäume, es nochmals ausdrücklich zu betonen: Alles hier Gesagte bezieht sich nur auf die Symptombildung bei der Hysterie. Schon bei der Zwangsneurose ist — bei Erhaltung des Grundsätzlichen — vieles anders zu finden. Die Gegenbesetzungen gegen die Triebanforderungen, von denen wir auch bei der Hysterie gesprochen haben, drängen sich bei der Zwangsneurose vor und beherrschen durch sogenannte „Reaktionsbildungen“ das klinische Bild. Ebensolche und noch weiter reichende Abweichungen entdecken wir bei den anderen Neurosen, wo die Untersuchungen über die Mechanismen der Symptombildung noch an keinem Punkte abgeschlossen sind.
 
 <!-- id: freud-11-01-0718 -->
-
-<a id="freud-11-01-0718"></a>
 
 <!-- gw-pages: 390,391 -->
 <!-- gw-status: collated -->
@@ -8781,8 +7205,6 @@ Ehe ich Sie heute entlasse, möchte ich aber Ihre Aufmerksamkeit noch eine Weile
 
 <!-- id: freud-11-01-1009 -->
 
-<a id="freud-11-01-1009"></a>
-
 <!-- gw-pages: 392 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 794 -->
@@ -8791,8 +7213,6 @@ Ehe ich Sie heute entlasse, möchte ich aber Ihre Aufmerksamkeit noch eine Weile
 ## XXIV. VORLESUNG
 
 <!-- id: freud-11-01-1010 -->
-
-<a id="freud-11-01-1010"></a>
 
 <!-- gw-pages: 392 -->
 <!-- gw-status: collated -->
@@ -8803,8 +7223,6 @@ Ehe ich Sie heute entlasse, möchte ich aber Ihre Aufmerksamkeit noch eine Weile
 
 <!-- id: freud-11-01-0720 -->
 
-<a id="freud-11-01-0720"></a>
-
 <!-- gw-pages: 392 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 796 -->
@@ -8813,8 +7231,6 @@ Ehe ich Sie heute entlasse, möchte ich aber Ihre Aufmerksamkeit noch eine Weile
 Meine Damen und Herren! Nachdem wir in den letzten Besprechungen ein so schweres Stück Arbeit hinter uns gebracht haben, verlasse ich für eine Weile den Gegenstand und wende mich zu Ihnen.
 
 <!-- id: freud-11-01-0721 -->
-
-<a id="freud-11-01-0721"></a>
 
 <!-- gw-pages: 392,393 -->
 <!-- gw-status: collated -->
@@ -8825,8 +7241,6 @@ Ich weiß nämlich, daß Sie unzufrieden sind. Sie haben sich eine „Einführun
 
 <!-- id: freud-11-01-0722 -->
 
-<a id="freud-11-01-0722"></a>
-
 <!-- gw-pages: 393 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 798 -->
@@ -8835,8 +7249,6 @@ Ich weiß nämlich, daß Sie unzufrieden sind. Sie haben sich eine „Einführun
 Warum habe ich die Einführung in die Neurosenlehre nicht mit dem begonnen, was Sie selbst von der Nervosität kennen und was längst Ihr Interesse erweckt hat? Mit dem eigentümlichen Wesen der Nervösen, ihren unverständlichen Reaktionen auf menschlichen Verkehr und äußere Einflüsse, ihrer Reizbarkeit, Unberechenbarkeit und Untauglichkeit? Warum Sie nicht schrittweise vom Verständnis der einfacheren alltäglichen Formen bis zu den Problemen der rätselhaften extremen Erscheinungen der Nervosität geführt?
 
 <!-- id: freud-11-01-0723 -->
-
-<a id="freud-11-01-0723"></a>
 
 <!-- gw-pages: 393 -->
 <!-- gw-status: collated -->
@@ -8847,8 +7259,6 @@ Ja, meine Herren, ich kann Ihnen nicht einmal Unrecht geben. Ich bin nicht so ve
 
 <!-- id: freud-11-01-0724 -->
 
-<a id="freud-11-01-0724"></a>
-
 <!-- gw-pages: 393,394 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 800 -->
@@ -8857,8 +7267,6 @@ Ja, meine Herren, ich kann Ihnen nicht einmal Unrecht geben. Ich bin nicht so ve
 Einer der Gründe ist wahrscheinlich, daß der Titel „Einführung in die Psychoanalyse“ für diesen Abschnitt, der die Neurosen behandeln soll, nicht mehr zutrifft. Die Einführung in die Psychoanalyse gibt das Studium der Fehlleistungen und des Traumes; die Neurosenlehre ist die Psychoanalyse selbst. Ich glaube nicht, daß ich vom Inhalt der Neurosenlehre in so kurzer Zeit Ihnen anders als in so konzentrierter Form hätte Kenntnis geben können. Es handelte sich darum, Ihnen Sinn und Bedeutung der Symptome, äußere und innere Bedingungen und Mechanismus der Symptombildung im Zusammenhange vorzuführen. Das habe ich zu tun versucht; es ist so ziemlich der Kern dessen, was die Psychoanalyse heute zu lehren hat. Dabei war von der Libido und ihrer Entwicklung vieles zu sagen, einiges auch von der des Ichs. Auf die Voraussetzungen unserer Technik, auf die großen Gesichtspunkte des Unbewußten und der Verdrängung (des Widerstandes) waren Sie schon durch die Einführung vorbereitet. Sie werden in einer der nächsten Vorlesungen erfahren, an welchen Stellen die psychoanalytische Arbeit ihren organischen Fortgang nimmt. Vorläufig habe ich Ihnen nicht verheimlicht, daß alle unsere Ermittlungen nur aus dem Studium einer einzigen Gruppe von nervösen Affektionen, den sogenannten Übertragungsneurosen, stammen. Den Mechanismus der Symptombildung habe ich sogar nur für die hysterische Neurose verfolgt. Wenn Sie auch kein solides Wissen erworben und nicht jede Einzelheit behalten haben sollten, so hoffe ich doch, daß Sie so ein Bild davon gewonnen haben, mit welchen Mitteln die Psychoanalyse arbeitet, welche Fragen sie angreift, und welche Ergebnisse sie geliefert hat.
 
 <!-- id: freud-11-01-0725 -->
-
-<a id="freud-11-01-0725"></a>
 
 <!-- gw-pages: 394,395 -->
 <!-- gw-status: collated -->
@@ -8869,8 +7277,6 @@ Ich habe Ihnen den Wunsch unterlegt, daß ich die Darstellung der Neurosen mit d
 
 <!-- id: freud-11-01-0726 -->
 
-<a id="freud-11-01-0726"></a>
-
 <!-- gw-pages: 395 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 802 -->
@@ -8879,8 +7285,6 @@ Ich habe Ihnen den Wunsch unterlegt, daß ich die Darstellung der Neurosen mit d
 Wer sich durch diese Mahnungen nicht abhalten läßt, die Verfälschungen des Ichs für bare Münze zu nehmen, der hat freilich dann ein leichtes Spiel und ist all den Widerständen entgangen, die sich der psychoanalytischen Betonung des Unbewußten, der Sexualität und der Passivität des Ichs entgegensetzen. Der kann wie Alfred Adler behaupten, daß der „nervöse Charakter“ die Ursache der Neurose sei, anstatt die Folge derselben, aber er wird auch nicht imstande sein, ein einziges Detail der Symptombildung oder einen einzelnen Traum zu erklären.
 
 <!-- id: freud-11-01-0727 -->
-
-<a id="freud-11-01-0727"></a>
 
 <!-- gw-pages: 395 -->
 <!-- gw-status: collated -->
@@ -8891,8 +7295,6 @@ Sie werden fragen: Sollte es denn nicht möglich sein, dem Anteil des Ichs an de
 
 <!-- id: freud-11-01-0728 -->
 
-<a id="freud-11-01-0728"></a>
-
 <!-- gw-pages: 395,396 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 804 -->
@@ -8901,8 +7303,6 @@ Sie werden fragen: Sollte es denn nicht möglich sein, dem Anteil des Ichs an de
 Eine der Beziehungen des Ichs zu seiner Neurose ist aber so augenfällig, daß sie von Anfang an Berücksichtigung finden konnte. Sie scheint in keinem Falle zu fehlen; man erkennt sie aber am deutlichsten bei einer Affektion, die unserem Verständnis heute noch fernsteht, bei der traumatischen Neurose. Sie müssen nämlich wissen, daß in der Verursachung und im Mechanismus aller möglichen Formen von Neurosen immer wieder dieselben Momente in Tätigkeit treten, nur fällt hier dem einen, dort dem anderen dieser Momente die Hauptbedeutung für die Symptombildung zu. Es ist wie mit dem Personal einer Schauspielertruppe, unter dem jeder sein festes Rollenfach hat: Held, Vertrauter, Intrigant usw.; es wird aber jeder ein anderes Stück für seine Benefizvorstellung wählen. So sind die Phantasien, die sich in die Symptome umsetzen, nirgends greifbarer als in der Hysterie; die Gegenbesetzungen oder Reaktionsbildungen des Ichs beherrschen das Bild bei der Zwangsneurose; was wir für den Traum sekundäre Bearbeitung genannt haben, steht als Wahn obenan in der Paranoia usw.
 
 <!-- id: freud-11-01-0729 -->
-
-<a id="freud-11-01-0729"></a>
 
 <!-- gw-pages: 396 -->
 <!-- gw-status: collated -->
@@ -8913,8 +7313,6 @@ So drängt sich uns bei den traumatischen Neurosen, besonders bei solchen, wie s
 
 <!-- id: freud-11-01-0730 -->
 
-<a id="freud-11-01-0730"></a>
-
 <!-- gw-pages: 396,397 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 806 -->
@@ -8923,8 +7321,6 @@ So drängt sich uns bei den traumatischen Neurosen, besonders bei solchen, wie s
 Aber ein ähnliches Interesse nimmt das Ich in allen anderen Fällen an der Entstehung und dem Fortbestand der Neurose. Wir haben schon gesagt, daß das Symptom auch vom Ich gehalten wird, weil es eine Seite hat, mit welcher es der verdrängenden Ichtendenz Befriedigung bietet. Überdies ist die Erledigung des Konflikts durch die Symptombildung die bequemste und die dem Lustprinzip genehmste Auskunft; sie erspart dem Ich unzweifelhaft eine große und peinlich empfundene innere Arbeit. Ja, es gibt Fälle, in denen selbst der Arzt zugestehen muß, daß der Ausgang eines Konflikts in Neurose die harmloseste und sozial erträglichste Lösung darstellt. Erstaunen Sie nicht, wenn Sie hören, daß also selbst der Arzt mitunter die Partei der von ihm bekämpften Krankheit nimmt. Es steht ihm ja nicht an, sich gegen alle Situationen des Lebens auf die Rolle des Gesundheitsfanatikers einzuengen, er weiß, daß es nicht nur neurotisches Elend in der Welt gibt, sondern auch reales, unabstellbares Leiden, daß die Notwendigkeit von einem Menschen auch fordern kann, daß er seine Gesundheit zum Opfer bringe, und er erfährt, daß durch ein solches Opfer eines einzelnen oft unübersehbares Unglück für viele andere hintangehalten wird. Wenn man also sagen konnte, daß der Neurotiker jedesmal vor einem Konflikt die Flucht in die Krankheit nimmt, so muß man zugeben, in manchen Fällen sei diese Flucht vollberechtigt, und der Arzt, der diesen Sachverhalt erkannt hat, wird sich schweigend und schonungsvoll zurückziehen.
 
 <!-- id: freud-11-01-0731 -->
-
-<a id="freud-11-01-0731"></a>
 
 <!-- gw-pages: 397,398 -->
 <!-- gw-status: collated -->
@@ -8935,8 +7331,6 @@ Aber sehen wir von diesen Ausnahmefällen für die weitere Erörterung ab. Unter
 
 <!-- id: freud-11-01-0732 -->
 
-<a id="freud-11-01-0732"></a>
-
 <!-- gw-pages: 398 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 808 -->
@@ -8945,8 +7339,6 @@ Aber sehen wir von diesen Ausnahmefällen für die weitere Erörterung ab. Unter
 Sie werden mir vorhalten, was ich Ihnen da vom Krankheitsgewinn erzählt habe, spricht ja durchaus zu Gunsten der von mir zurückgewiesenen Auffassung, daß das Ich selbst die Neurose will und sie schafft. Gemach, meine Herren, es bedeutet vielleicht weiter nichts, als daß das Ich sich die Neurose gefallen läßt, die es doch nicht verhindern kann, und daß es das Beste aus ihr macht, wenn sich überhaupt etwas aus ihr machen läßt. Es ist nur die eine Seite der Sache, die angenehme allerdings. Soweit die Neurose Vorteile hat, ist das Ich wohl mit ihr einverstanden, aber sie hat nicht nur Vorteile. In der Regel stellt sich bald heraus, daß das ich ein schlechtes Geschäft gemacht hat, indem es sich auf die Neurose einließ. Es hat eine Erleichterung des Konflikts zu teuer erkauft, und die Leidensempfindungen, welche an den Symptomen haften, sind vielleicht ein äquivalenter Ersatz für die Qualen des Konflikts, wahrscheinlich aber ein Mehrbetrag von Unlust. Das Ich möchte diese Unlust der Symptome loswerden, den Krankheitsgewinn aber nicht herausgeben, und das bringt es eben nicht zustande. Dabei erweist sich dann, daß es nicht so durchaus aktiv war, wie es sich geglaubt hat, und das wollen wir uns gut merken.
 
 <!-- id: freud-11-01-0733 -->
-
-<a id="freud-11-01-0733"></a>
 
 <!-- gw-pages: 398,399 -->
 <!-- gw-status: collated -->
@@ -8957,8 +7349,6 @@ Meine Herren, wenn Sie als Arzt mit Neurotikern umgehen, werden Sie bald die Erw
 
 <!-- id: freud-11-01-0734 -->
 
-<a id="freud-11-01-0734"></a>
-
 <!-- gw-pages: 399,400 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 810 -->
@@ -8967,8 +7357,6 @@ Meine Herren, wenn Sie als Arzt mit Neurotikern umgehen, werden Sie bald die Erw
 Im allgemeinen aber möchte ich Ihnen sagen, unterschätzen Sie die praktische Bedeutung des Krankheitsgewinnes nicht und lassen Sie sich in theoretischer Hinsicht nicht von ihm imponieren. Von jenen früher anerkannten Ausnahmen abgesehen, mahnt er doch immer an die Beispiele „von der Klugheit der Tiere“, die Oberländer in den „Fliegenden Blättern“ illustriert hat. Ein Araber reitet auf seinem Kamel einen schmalen Pfad, der in die steile Bergwand eingeschnitten ist. Bei einer Wendung des Weges sieht er sich plötzlich einem Löwen gegenüber, der sich sprungbereit macht. Er sieht keinen Ausweg; auf der einen Seite die senkrechte Wand, auf der anderen der Abgrund; Umkehr und Flucht sind unmöglich; er gibt sich verloren. Anders das Tier. Es macht mit seinem Reiter einen Satz in den Abgrund — und der Löwe hat das Nachsehen. Besseren Erfolg für den Kranken haben in der Regel auch die Hilfeleistungen der Neurose nicht. Es mag daher kommen, daß die Erledigung eines Konflikts durch Symptombildung doch ein automatischer Vorgang ist, der sich den Anforderungen des Lebens nicht gewachsen zeigen kann, und bei dem der Mensch auf die Verwertung seiner besten und höchsten Kräfte verzichtet hat. Wenn es eine Wahl gäbe, sollte man es vorziehen, im ehrlichen Kampf mit dem Schicksal unterzugehen.
 
 <!-- id: freud-11-01-0735 -->
-
-<a id="freud-11-01-0735"></a>
 
 <!-- gw-pages: 400,401 -->
 <!-- gw-status: collated -->
@@ -8979,8 +7367,6 @@ Meine Herren! Ich bin Ihnen aber noch die weitere Motivierung schuldig, weshalb 
 
 <!-- id: freud-11-01-0736 -->
 
-<a id="freud-11-01-0736"></a>
-
 <!-- gw-pages: 401,402 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 812 -->
@@ -8989,8 +7375,6 @@ Meine Herren! Ich bin Ihnen aber noch die weitere Motivierung schuldig, weshalb 
 Es konnte mir auch damals nicht entgehen, daß die Verursachung der Erkrankung nicht immer auf das Sexualleben hinwies. Der eine war zwar direkt an einer sexuellen Schädlichkeit erkrankt, der andere aber, weil er sein Vermögen verloren oder eine erschöpfende organische Krankheit durchgemacht hatte. Die Erklärung für diese Mannigfaltigkeit ergab sich später, als wir in die vermuteten Wechselbeziehungen zwischen dem Ich und der Libido Einsicht bekamen, und sie wurde um so befriedigender, je tiefer diese Einsicht reichte. Eine Person erkrankt nur dann neurotisch, wenn ihr Ich die Fähigkeit eingebüßt hat, die Libido irgendwie unterzubringen. Je stärker das Ich ist, desto leichter wird ihm die Erledigung dieser Aufgabe; jede Schwächung des Ichs aus irgendeiner Ursache muß dieselbe Wirkung tun wie eine übergroße Steigerung des Anspruches der Libido, also die neurotische Erkrankung ermöglichen. Es gibt noch andere und intimere Beziehungen zwischen Ich und Libido, die aber noch nicht in unseren Gesichtskreis getreten sind, und die ich darum zur Erklärung hier nicht heranziehe. Wesentlich und aufklärend für uns bleibt, daß in jedem Falle und gleichgültig, auf welchem Wege die Erkrankung hergestellt wurde, die Symptome der Neurose von der Libido bestritten werden und so eine abnorme Verwendung derselben bezeugen.
 
 <!-- id: freud-11-01-0737 -->
-
-<a id="freud-11-01-0737"></a>
 
 <!-- gw-pages: 402 -->
 <!-- gw-status: collated -->
@@ -9001,8 +7385,6 @@ Nun muß ich Sie aber auf den entscheidenden Unterschied zwischen den Symptomen 
 
 <!-- id: freud-11-01-0738 -->
 
-<a id="freud-11-01-0738"></a>
-
 <!-- gw-pages: 402,403 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 814 -->
@@ -9011,8 +7393,6 @@ Nun muß ich Sie aber auf den entscheidenden Unterschied zwischen den Symptomen 
 Für die Auffassung der letzteren gibt uns die medizinische Klinik einen wertvollen, auch von verschiedenen Forschern berücksichtigten Fingerzeig. Die Aktualneurosen bekunden in den Einzelheiten ihrer Symptomatik, aber auch in der Eigentümlichkeit, alle Organsysteme und alle Funktionen zu beeinflussen, eine unverkennbare Ähnlichkeit mit den Krankheitszuständen, die durch den chronischen Einfluß von fremden Giftstoffen und durch die akute Entziehung derselben entstehen, mit den Intoxikationen und Abstinenzzuständen. Noch enger werden die beiden Gruppen von Affektionen aneinandergerückt durch die Vermittlung von solchen Zuständen, die wir wie den M. Basedowii gleichfalls auf die Wirkung von Giftstoffen zu beziehen gelernt haben, aber von Giften, die nicht als fremd in den Körper eingeführt werden, sondern in seinem eigenen Stoffwechsel entstehen. Ich meine, wir können nach diesen Analogien nicht umhin, die Neurosen als Folgen von Störungen in einem Sexualstoffwechsel anzusehen, sei es, daß von diesen Sexualtoxinen mehr produziert wird, als die Person bewältigen kann, sei es, daß innere und selbst psychische Verhältnisse die richtige Verwendung dieser Stoffe beeinträchtigen. Die Volksseele hat von jeher solchen Annahmen für die Natur des sexuellen Verlangens gehuldigt, sie nennt die Liebe einen „Rausch“ und läßt die Verliebtheit durch Liebestränke entstehen, wobei sie das wirkende Agens gewissermaßen nach außen verlegt. Für uns wäre hier der Anlaß, der erogenen Zonen und der Behauptung zu gedenken, daß die Sexualerregung in den verschiedensten Organen entstehen kann. Im übrigen aber ist uns das Wort „Sexualstoffwechsel“ oder „Chemismus der Sexualität“ ein Fach ohne Inhalt; wir wissen nichts darüber und können uns nicht einmal entscheiden, ob wir zwei Sexualstoffe annehmen sollen, die dann „männlich“ und „weiblich“ heißen würden, oder ob wir uns mit einem Sexualtoxin bescheiden können, in dem wir den Träger aller Reizwirkungen der Libido zu erblicken haben. Das Lehrgebäude der Psychoanalyse, das wir geschaffen haben, ist in Wirklichkeit ein Überbau, der irgend einmal auf sein organisches Fundament aufgesetzt werden soll; aber wir kennen dieses noch nicht.
 
 <!-- id: freud-11-01-0739 -->
-
-<a id="freud-11-01-0739"></a>
 
 <!-- gw-pages: 403,404 -->
 <!-- gw-status: collated -->
@@ -9023,8 +7403,6 @@ Die Psychoanalyse wird als Wissenschaft nicht durch den Stoff, den sie behandelt
 
 <!-- id: freud-11-01-0740 -->
 
-<a id="freud-11-01-0740"></a>
-
 <!-- gw-pages: 404,405 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 816 -->
@@ -9033,8 +7411,6 @@ Die Psychoanalyse wird als Wissenschaft nicht durch den Stoff, den sie behandelt
 Sie werden indes mit Recht erwarten, daß wir auch für die Aktualneurosen einiges Interesse aufbringen müssen. Schon ihr intimer klinischer Zusammenhang mit den Psychoneurosen nötigt uns dazu. Ich will Ihnen also berichten, daß wir drei reine Formen der Aktualneurosen unterscheiden: die Neurasthenie, die Angstneurose und die Hypochondrie. Auch diese Aufstellung ist nicht ohne Widerspruch geblieben. Die Namen sind zwar alle im Gebrauch, aber ihr Inhalt ist unbestimmt und schwankend. Es gibt auch Ärzte, die jeder Sonderung in der wirren Welt von neurotischen Erscheinungen, jeder Heraushebung von klinischen Einheiten, Krankheitsindividuen, widerstreben und selbst die Scheidung von Aktual- und Psychoneurosen nicht anerkennen. Ich meine, sie gehen zu weit und haben nicht den Weg eingeschlagen, der zum Fortschritt führt. Die genannten Formen von Neurose kommen gelegentlich rein vor; häufiger vermengen sie sich allerdings miteinander und mit einer psychoneurotischen Affektion. Dieses Vorkommen braucht uns nicht zu bewegen, ihre Sonderung aufzugeben. Denken Sie an den Unterschied von Mineralkunde und Gesteinkunde in der Mineralogie. Die Mineralien werden als Individuen beschrieben, gewiß mit Anlehnung an den Umstand, daß sie häufig als Kristalle, von ihrer Umgebung scharf abgegrenzt, auftreten. Die Gesteine bestehen aus Gemengen von Mineralien, die sicherlich nicht zufällig, sondern infolge ihrer Entstehungsbedingungen zusammengetroffen sind. In der Neurosenlehre verstehen wir noch zu wenig von dem Hergang der Entwicklung, um etwas der Gesteinlehre Ähnliches zu schaffen. Wir tun aber gewiß das Richtige, wenn wir zunächst aus der Masse die für uns kenntlichen klinischen Individuen isolieren, die den Mineralien vergleichbar sind.
 
 <!-- id: freud-11-01-0741 -->
-
-<a id="freud-11-01-0741"></a>
 
 <!-- gw-pages: 405,406 -->
 <!-- gw-status: collated -->
@@ -9045,8 +7421,6 @@ Eine beachtenswerte Beziehung zwischen den Symptomen der Aktual- und der Psychon
 
 <!-- id: freud-11-01-0742 -->
 
-<a id="freud-11-01-0742"></a>
-
 <!-- gw-pages: 406 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 818 -->
@@ -9055,8 +7429,6 @@ Eine beachtenswerte Beziehung zwischen den Symptomen der Aktual- und der Psychon
 Ein ähnlicher Vorgang bietet ein besonderes diagnostisches und therapeutisches Interesse. Es kommt bei Personen, die zur Neurose disponiert sind, ohne gerade an einer floriden Neurose zu leiden, gar nicht selten vor, daß eine krankhafte Körperveränderung — etwa durch Entzündung oder Verletzung — die Arbeit der Symptombildung weckt, so daß diese das ihr von der Realität gegebene Symptom eiligst zum Vertreter aller jener unbewußten Phantasien macht, die nur darauf gelauert hatten, sich eines Ausdrucksmittels zu bemächtigen. Der Arzt wird in solchem Falle bald den einen, bald den anderen Weg der Therapie einschlagen, entweder die organische Grundlage wegschaffen wollen, ohne sich um deren lärmende neurotische Verarbeitung zu bekümmern, oder die zur Gelegenheit entstandene Neurose bekämpfen und deren organischen Anlaß gering achten. Der Erfolg wird bald dieser bald jener Art der Bemühung recht oder unrecht geben; allgemeine Vorschriften lassen sich für solche Mischfälle kaum aufstellen.
 
 <!-- id: freud-11-01-1011 -->
-
-<a id="freud-11-01-1011"></a>
 
 <!-- gw-pages: 407 -->
 <!-- gw-status: collated -->
@@ -9067,8 +7439,6 @@ Ein ähnlicher Vorgang bietet ein besonderes diagnostisches und therapeutisches 
 
 <!-- id: freud-11-01-1012 -->
 
-<a id="freud-11-01-1012"></a>
-
 <!-- gw-pages: 407 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 820 -->
@@ -9077,8 +7447,6 @@ Ein ähnlicher Vorgang bietet ein besonderes diagnostisches und therapeutisches 
 ## DIE ANGST
 
 <!-- id: freud-11-01-0744 -->
-
-<a id="freud-11-01-0744"></a>
 
 <!-- gw-pages: 407 -->
 <!-- gw-status: collated -->
@@ -9089,8 +7457,6 @@ Meine Damen und Herren! Was ich Ihnen in der letzten Vorlesung über die allgeme
 
 <!-- id: freud-11-01-0745 -->
 
-<a id="freud-11-01-0745"></a>
-
 <!-- gw-pages: 407,408 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 822 -->
@@ -9099,8 +7465,6 @@ Meine Damen und Herren! Was ich Ihnen in der letzten Vorlesung über die allgeme
 Die Angst selbst brauche ich Ihnen ja nicht vorzustellen; jeder von uns hat diese Empfindung, oder richtiger gesagt, diesen Affektzustand irgend einmal aus eigenem kennengelernt. Aber ich meine, man hat sich nie ernsthaft genug gefragt, warum gerade die Nervösen so viel mehr und so viel stärkere Angst haben als die anderen. Vielleicht hielt man es für selbstverständlich; man verwendet ja gewöhnlich die Worte „nervös“ und „ängstlich“ so für einander, als ob sie dasselbe bedeuten würden. Dazu hat man aber kein Recht; es gibt ängstliche Menschen, die sonst gar nicht nervös sind, und außerdem Nervöse, die an vielen Symptomen leiden, unter denen aber die Neigung zur Angst nicht aufgefunden wird.
 
 <!-- id: freud-11-01-0746 -->
-
-<a id="freud-11-01-0746"></a>
 
 <!-- gw-pages: 408 -->
 <!-- gw-status: collated -->
@@ -9111,8 +7475,6 @@ Wie immer das sein mag, es steht fest, daß das Angstproblem ein Knotenpunkt ist
 
 <!-- id: freud-11-01-0747 -->
 
-<a id="freud-11-01-0747"></a>
-
 <!-- gw-pages: 408,409 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 824 -->
@@ -9121,8 +7483,6 @@ Wie immer das sein mag, es steht fest, daß das Angstproblem ein Knotenpunkt ist
 Von der Angst kann man zunächst eine ganze Weile handeln, ohne der Nervosität überhaupt zu gedenken. Sie verstehen mich ohne weiteres, wenn ich diese Angst als Realangst bezeichne, im Gegensatz zu einer neurotischen. Die Realangst erscheint uns nun als etwas sehr Rationelles und Begreifliches. Wir werden von ihr aussagen, sie ist eine Reaktion auf die Wahrnehmung einer äußeren Gefahr, d. h. einer erwarteten, vorhergesehenen Schädigung, sie ist mit dem Fluchtreflex verbunden, und man darf sie als Äußerung des Selbsterhaltungstriebes ansehen. Bei welchen Gelegenheiten, d. h. vor welchen Objekten und in welchen Situationen die Angst auftritt, wird natürlich zum großen Teil von dem Stande unseres Wissens und von unserem Machtgefühl gegen die Außenwelt abhängen. Wir finden es ganz begreiflich, daß der Wilde sich vor einer Kanone fürchtet und bei einer Sonnenfinsternis ängstigt, während der Weiße, der das Instrument handhaben und das Ereignis vorhersagen kann, unter diesen Bedingungen angstfrei bleibt. Ein andermal ist es gerade das Mehrwissen, was die Angst befördert, weil es die Gefahr frühzeitig erkennen läßt. So wird der Wilde vor einer Fährte im Walde erschrecken, die dem Unkundigen nichts sagt, ihm aber die Nähe eines reißenden Tieres verrät, und der erfahrene Schiffer mit Entsetzen ein Wölkchen am Himmel betrachten, das dem Passagier unscheinbar dünkt, während es ihm das Herannahen des Orkans verkündet.
 
 <!-- id: freud-11-01-0748 -->
-
-<a id="freud-11-01-0748"></a>
 
 <!-- gw-pages: 409 -->
 <!-- gw-status: collated -->
@@ -9133,8 +7493,6 @@ Bei weiterer Überlegung muß man sich sagen, daß das Urteil über die Realangs
 
 <!-- id: freud-11-01-0749 -->
 
-<a id="freud-11-01-0749"></a>
-
 <!-- gw-pages: 409,410 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 826 -->
@@ -9143,8 +7501,6 @@ Bei weiterer Überlegung muß man sich sagen, daß das Urteil über die Realangs
 Man fühlt sich also versucht zu behaupten, daß die Angstentwicklung niemals etwas Zweckmäßiges ist. Vielleicht verhilft es zu besserer Einsicht, wenn man sich die Angstsituation sorgfältiger zerlegt. Das erste an ihr ist die Bereitschaft auf die Gefahr, die sich in gesteigerter sensorischer Aufmerksamkeit und motorischer Spannung äußert. Diese Erwartungsbereitschaft ist unbedenklich als vorteilhaft anzuerkennen, ja ihr Wegfall mag für ernste Folgen verantwortlich gemacht werden. Aus ihr geht nun einerseits die motorische Aktion hervor, zunächst Flucht, auf einer höheren Stufe tätige Abwehr, anderseits das, was wir als den Angstzustand empfinden. Je mehr sich die Angstentwicklung auf einen bloßen Ansatz, auf ein Signal einschränkt, desto ungestörter vollzieht sich die Umsetzung der Angstbereitschaft in Aktion, desto zweckmäßiger gestaltet sich der ganze Ablauf. Die Angstbereitschaft scheint mir also das Zweckmäßige, die Angstentwicklung das Zweckwidrige an dem, was wir Angst heißen, zu sein.
 
 <!-- id: freud-11-01-1013 -->
-
-<a id="freud-11-01-1013"></a>
 
 <!-- gw-pages: 410 -->
 <!-- gw-status: collated -->
@@ -9155,8 +7511,6 @@ Ich vermeide es, auf die Frage näher einzugehen, ob unser Sprachgebrauch mit An
 
 <!-- id: freud-11-01-0750 -->
 
-<a id="freud-11-01-0750"></a>
-
 <!-- gw-pages: 410,411 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 828 -->
@@ -9165,8 +7519,6 @@ Ich vermeide es, auf die Frage näher einzugehen, ob unser Sprachgebrauch mit An
 Die gewisse Vieldeutigkeit und Unbestimmtheit im Gebrauche des Wortes „Angst“ wird Ihnen nicht entgangen sein. Zumeist versteht man unter Angst den subjektiven Zustand, in den man durch die Wahrnehmung der „Angstentwicklung“ gerät, und heißt diesen einen Affekt. Was ist nun im dynamischen Sinne ein Affekt? Jedenfalls etwas sehr Zusammengesetztes. Ein Affekt umschließt erstens bestimmte motorische Innervationen oder Abfuhren, zweitens gewisse Empfindungen, und zwar von zweierlei Art, die Wahrnehmungen der stattgehabten motorischen Aktionen und die direkten Lust- und Unlustempfindungen, die dem Affekt, wie man sagt, den Grundton geben. Ich glaube aber nicht, daß mit dieser Aufzählung das Wesen des Affektes getroffen ist. Bei einigen Affekten glaubt man tiefer zu blicken und zu erkennen, daß der Kern, welcher das genannte Ensemble zusammenhält, die Wiederholung eines bestimmten bedeutungsvollen Erlebnisses ist. Dies Erlebnis könnte nur ein sehr frühzeitiger Eindruck von sehr allgemeiner Natur sein, der in die Vorgeschichte nicht des Individuums, sondern der Art zu verlegen ist. Um mich verständlicher zu machen, der Affektzustand wäre ebenso gebaut wie ein hysterischer Anfall, wie dieser der Niederschlag einer Reminiszenz. Der hysterische Anfall ist also vergleichbar einem neugebildeten individuellen Affekt, der normale Affekt dem Ausdruck einer generellen, zur Erbschaft gewordenen Hysterie.
 
 <!-- id: freud-11-01-0751 -->
-
-<a id="freud-11-01-0751"></a>
 
 <!-- gw-pages: 411,412 -->
 <!-- gw-status: collated -->
@@ -9177,8 +7529,6 @@ Nehmen Sie nicht an, daß dasjenige, was ich Ihnen hier über die Affekte gesagt
 
 <!-- id: freud-11-01-0752 -->
 
-<a id="freud-11-01-0752"></a>
-
 <!-- gw-pages: 412 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 830 -->
@@ -9187,8 +7537,6 @@ Nehmen Sie nicht an, daß dasjenige, was ich Ihnen hier über die Affekte gesagt
 Es wird Sie vielleicht interessieren zu hören, wie man auf eine solche Idee kommen kann, wie daß der Geburtsakt die Quelle und das Vorbild des Angstaffektes ist. Die Spekulation hat den geringsten Anteil daran; ich habe vielmehr bei dem naiven Denken des Volkes eine Anleihe gemacht. Als wir vor langen Jahren junge Spitalärzte um den Mittagstisch im Wirtshause saßen, erzählte ein Assistent der geburtshilflichen Klinik, was für lustige Geschichte sich bei der letzten Hebammenprüfung zugetragen. Eine Kandidatin wurde gefragt, was es bedeute, wenn sich bei der Geburt Mekonium (Kindspech, Exkremente) im abgehenden Wasser zeigen, und sie antwortete prompt: Daß das Kind Angst habe. Sie wurde ausgelacht und war durchgefallen. Aber ich nahm im Stillen ihre Partei und begann zu ahnen, daß das arme Weib aus dem Volke unbeirrten Sinnes einen wichtigen Zusammenhang bloßgelegt hatte.
 
 <!-- id: freud-11-01-0753 -->
-
-<a id="freud-11-01-0753"></a>
 
 <!-- gw-pages: 412 -->
 <!-- gw-status: collated -->
@@ -9199,8 +7547,6 @@ Es wird Sie vielleicht interessieren zu hören, wie man auf eine solche Idee kom
 
 <!-- id: freud-11-01-0754 -->
 
-<a id="freud-11-01-0754"></a>
-
 <!-- gw-pages: 413,414 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 832 -->
@@ -9209,8 +7555,6 @@ Es wird Sie vielleicht interessieren zu hören, wie man auf eine solche Idee kom
 Eine zweite Form der Angst ist im Gegensatze zu der eben beschriebenen vielmehr psychisch gebunden und an gewisse Objekte oder Situationen geknüpft. Es ist die Angst der überaus mannigfaltigen und oft sehr sonderbaren „Phobien“. Stanley Hall, der angesehene amerikanische Psychologe, hat sich erst kürzlich die Mühe genommen, uns die ganze Reihe dieser Phobien in prunkender griechischer Namengebung vorzuführen. Das klingt wie die Aufzählung der zehn ägyptischen Plagen, nur daß ihre Anzahl weit über die Zehn hinausgeht. Hören Sie, was alles Objekt oder Inhalt einer Phobie werden kann: Finsternis, freie Luft, offene Plätze, Katzen, Spinnen, Raupen, Schlangen, Mäuse, Gewitter, scharfe Spitzen, Blut, geschlossene Räume, Menschengedränge, Einsamkeit, Überschreiten von Brücken; See- und Eisenbahnfahrt usw. Bei einem ersten Versuch der Orientierung in diesem Gewimmel liegt es nahe, drei Gruppen zu unterscheiden. Manche der gefürchteten Objekte und Situationen haben auch für uns Normale etwas Unheimliches, eine Beziehung zur Gefahr, und diese Phobien erscheinen uns darum nicht unbegreiflich, wiewohl in ihrer Stärke sehr übertrieben. So empfinden die meisten von uns ein widerwärtiges Gefühl beim Zusammentreffen mit einer Schlange. Die Schlangenphobie, kann man sagen, ist eine allgemein menschliche, und Ch. Darwin hat sehr eindrucksvoll beschrieben, wie er sich der Angst vor einer auf ihn losfahrenden Schlange nicht erwehren konnte, wiewohl er sich durch eine dicke Glasscheibe vor ihr geschützt wußte. Zu einer zweiten Gruppe stellen wir die Fälle, in denen noch eine Beziehung zu einer Gefahr besteht, wobei wir aber gewöhnt sind, diese Gefahr geringzuschätzen und sie nicht voranzustellen. Hierher gehören die meisten Situationsphobien. Wir wissen, daß es auf der Eisenbahnfahrt eine Chance des Verunglückens mehr gibt, als wenn wir zu Hause bleiben, nämlich die des Eisenbahnzusammenstoßes, wissen auch, daß ein Schiff untergehen kann, wobei man dann in der Regel ertrinkt, aber wir denken nicht an diese Gefahren und reisen angstfrei mit Eisenbahn und Schiff. Es ist auch nicht zu leugnen, daß man in den Fluß stürzen würde, wenn die Brücke in dem Moment einstürzte, in dem man sie passiert, aber das geschieht so überaus selten, daß es als Gefahr gar nicht in Betracht kommt. Auch die Einsamkeit hat ihre Gefahren, und wir vermeiden sie auch unter gewissen Umständen; es ist aber nicht die Rede davon, daß wir sie unter irgendwelcher Bedingung auch nur einen Moment lang nicht vertragen. Ähnliches gilt für das Menschengedränge, für den geschlossenen Raum, das Gewitter u. dgl. Was uns an diesen Phobien der Neurotiker befremdet, ist überhaupt nicht so sehr der Inhalt als die Intensität derselben. Die Angst der Phobien ist geradezu inappellabel! Und manchmal bekommen wir den Eindruck, als ängstigten sich die Neurotiker gar nicht vor denselben Dingen und Situationen, die unter gewissen Umständen auch bei uns Angst hervorrufen können, und die sie mit denselben Namen belegen.
 
 <!-- id: freud-11-01-0755 -->
-
-<a id="freud-11-01-0755"></a>
 
 <!-- gw-pages: 414,415 -->
 <!-- gw-status: collated -->
@@ -9221,8 +7565,6 @@ Es erübrigt uns eine dritte Gruppe von Phobien, denen unser Verständnis überh
 
 <!-- id: freud-11-01-0756 -->
 
-<a id="freud-11-01-0756"></a>
-
 <!-- gw-pages: 415 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 834 -->
@@ -9231,8 +7573,6 @@ Es erübrigt uns eine dritte Gruppe von Phobien, denen unser Verständnis überh
 Die beiden hier beschriebenen Formen der Angst, die frei flottierende Erwartungsangst und die an Phobien gebundene, sind unabhängig voneinander. Die eine ist nicht etwa eine höhere Stufe der anderen, sie kommen auch nur ausnahmsweise und dann wie zufällig miteinander vor. Die stärkste allgemeine Ängstlichkeit braucht sich nicht in Phobien zu äußern; Personen, deren ganzes Leben durch eine Agoraphobie eingeschränkt wird, können von der pessimistischen Erwartungsangst völlig frei sein. Manche der Phobien, z. B. Platzangst, Eisenbahnangst, werden nachweisbar erst in reiferen Jahren erworben, andere, wie Angst vor Dunkelheit, Gewitter, Tieren, scheinen von Anfang an bestanden zu haben. Die der ersteren Art haben die Bedeutung von schweren Krankheiten; die letzteren erscheinen eher wie Sonderbarkeiten, Launen. Wer eine von diesen letzteren zeigt, bei dem darf man in der Regel noch andere, ähnliche vermuten. Ich muß hinzufügen, daß wir diese Phobien sämtlich zur Angsthysterie rechnen, d. h. also sie als eine der bekannten Konversionshysterie sehr verwandte Affektion betrachten.
 
 <!-- id: freud-11-01-0757 -->
-
-<a id="freud-11-01-0757"></a>
 
 <!-- gw-pages: 415,416 -->
 <!-- gw-status: collated -->
@@ -9243,8 +7583,6 @@ Die dritte der Formen neurotischer Angst stellt uns vor das Rätsel, daß wir de
 
 <!-- id: freud-11-01-0758 -->
 
-<a id="freud-11-01-0758"></a>
-
 <!-- gw-pages: 416 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 836 -->
@@ -9253,8 +7591,6 @@ Die dritte der Formen neurotischer Angst stellt uns vor das Rätsel, daß wir de
 Nun erheben sich zwei Fragen. Kann man die neurotische Angst, bei welcher die Gefahr keine oder eine so geringe Rolle spielt, in Zusammenhang mit der Realangst bringen, welche durchwegs eine Reaktion auf die Gefahr ist? Und wie läßt sich die neurotische Angst verstehen? Wir werden doch zunächst die Erwartung festhalten wollen: wo Angst ist, muß auch etwas vorhanden sein, vor dem man sich ängstigt.
 
 <!-- id: freud-11-01-0759 -->
-
-<a id="freud-11-01-0759"></a>
 
 <!-- gw-pages: 416 -->
 <!-- gw-status: collated -->
@@ -9265,8 +7601,6 @@ Für das Verständnis der neurotischen Angst ergeben sich nun aus der klinischen
 
 <!-- id: freud-11-01-0760 -->
 
-<a id="freud-11-01-0760"></a>
-
 <!-- gw-pages: 416 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 838 -->
@@ -9275,8 +7609,6 @@ Für das Verständnis der neurotischen Angst ergeben sich nun aus der klinischen
 a) Es ist nicht schwer festzustellen, daß die Erwartungsangst oder allgemeine Ängstlichkeit in enger Abhängigkeit von bestimmten Vorgängen im Sexualleben, sagen wir: von gewissen Verwendungen der Libido, steht. Der einfachste und lehrreichste Fall dieser Art ergibt sich bei Personen, die sich der sogenannten frustranen Erregung aussetzen, d. h. bei denen heftige sexuelle Erregungen keine genügende Abfuhr erfahren, nicht zu einem befriedigenden Abschluß geführt werden. Also z. B. bei Männern während des Brautstandes, und bei Frauen, deren Männer ungenügend potent sind oder die den Geschlechtsakt aus Vorsicht verkürzt oder verkümmert ausführen. Unter diesen Umständen schwindet die libidinöse Erregung und an ihrer Stelle tritt Angst auf, sowohl in der Form der Erwartungsangst als auch in Anfällen und Anfallsäquivalenten. Die vorsichtige Unterbrechung des Geschlechtsaktes wird, wenn sie als sexuelles Regime geübt wird, so regelmäßig Ursache der Angstneurose bei Männern, besonders aber bei Frauen, daß es sich in der ärztlichen Praxis empfiehlt, bei derartigen Fällen in erster Linie nach dieser Ätiologie zu forschen. Man kann dann auch ungezählte Male die Erfahrung machen, daß die Angstneurose erlischt, wenn der sexuelle Mißbrauch abgestellt wird.
 
 <!-- id: freud-11-01-0761 -->
-
-<a id="freud-11-01-0761"></a>
 
 <!-- gw-pages: 417 -->
 <!-- gw-status: collated -->
@@ -9287,8 +7619,6 @@ Die Tatsache eines Zusammenhanges zwischen sexueller Zurückhaltung und Angstzus
 
 <!-- id: freud-11-01-0762 -->
 
-<a id="freud-11-01-0762"></a>
-
 <!-- gw-pages: 417 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 840 -->
@@ -9297,8 +7627,6 @@ Die Tatsache eines Zusammenhanges zwischen sexueller Zurückhaltung und Angstzus
 Dieselbe Bedeutung für die Entstehung von Angstzuständen hat die jetzt von den Ärzten so warm empfohlene sexuelle Abstinenz natürlich nur dann, wenn die Libido, der die befriedigende Abfuhr versagt wird, entsprechend stark und nicht zum größten Teil durch Sublimierung erledigt ist. Die Entscheidung über den Krankheitserfolg liegt ja immer bei den quantitativen Faktoren. Auch wo nicht Krankheit sondern Charaktergestaltung in Betracht kommt, erkennt man leicht, daß sexuelle Einschränkung mit einer gewissen Ängstlichkeit und Bedenklichkeit Hand in Hand geht, während Unerschrockenheit und kecker Wagemut ein freies Gewährenlassen der sexuellen Bedürftigkeit mit sich bringen. So sehr sich diese Beziehungen durch mannigfache Kultureinflüsse abändern und komplizieren lassen, so bleibt es doch für den Durchschnitt der Menschen bestehen, daß die Angst mit der sexuellen Beschränkung zusammengehörig ist.
 
 <!-- id: freud-11-01-0763 -->
-
-<a id="freud-11-01-0763"></a>
 
 <!-- gw-pages: 417,418 -->
 <!-- gw-status: collated -->
@@ -9309,8 +7637,6 @@ Ich habe Ihnen noch lange nicht alle Beobachtungen mitgeteilt, die für die beha
 
 <!-- id: freud-11-01-0764 -->
 
-<a id="freud-11-01-0764"></a>
-
 <!-- gw-pages: 418,419 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 842 -->
@@ -9319,8 +7645,6 @@ Ich habe Ihnen noch lange nicht alle Beobachtungen mitgeteilt, die für die beha
 b) Einen zweiten Fingerzeig entnehmen wir aus der Analyse der Psychoneurosen, speziell der Hysterie. Wir haben gehört, daß bei dieser Affektion häufig Angst in Begleitung der Symptome auftritt, aber auch ungebundene Angst, die sich als Anfall oder als Dauerzustand äußert. Die Kranken wissen nicht zu sagen, wovor sie sich ängstigen, und verknüpfen sie durch eine unverkennbare sekundäre Bearbeitung mit den nächstliegenden Phobien, wie: Sterben, Verrücktwerden, Schlaganfall. Wenn wir die Situation, aus welcher die Angst oder von Angst begleitete Symptome hervorgegangen sind, der Analyse unterziehen, so können wir in der Regel angeben, welcher normale psychische Ablauf unterblieben ist und sich durch das Angstphänomen ersetzt hat. Drücken wir uns anders aus: Wir konstruieren den unbewußten Vorgang so, als ob er keine Verdrängung erfahren und sich ungehindert zum Bewußtsein fortgesetzt hätte. Dieser Vorgang wäre auch von einem bestimmten Affekt begleitet gewesen, und nun erfahren wir zu unserer Überraschung, daß dieser den normalen Ablauf begleitende Affekt nach der Verdrängung in jedem Falle durch Angst ersetzt wird, gleichgültig, was seine eigene Qualität ist. Wenn wir also einen hysterischen Angstzustand vor uns haben, so kann sein unbewußtes Korrelat eine Regung von ähnlichem Charakter sein, also von Angst, Scham, Verlegenheit, ebensowohl eine positiv libidinöse Erregung oder eine feindselig aggressive, wie Wut und Ärger. Die Angst ist also die allgemein gangbare Münze, gegen welche alle Affektregungen eingetauscht werden oder werden können, wenn der dazugehörige Vorstellungsinhalt der Verdrängung unterlegen ist.
 
 <!-- id: freud-11-01-0765 -->
-
-<a id="freud-11-01-0765"></a>
 
 <!-- gw-pages: 419 -->
 <!-- gw-status: collated -->
@@ -9331,8 +7655,6 @@ c) Eine dritte Erfahrung machen wir bei den Kranken mit Zwangshandlungen, die in
 
 <!-- id: freud-11-01-0766 -->
 
-<a id="freud-11-01-0766"></a>
-
 <!-- gw-pages: 419,420 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 844 -->
@@ -9341,8 +7663,6 @@ c) Eine dritte Erfahrung machen wir bei den Kranken mit Zwangshandlungen, die in
 Aus den Beobachtungen an der Angstneurose hatten wir geschlossen, daß die Ablenkung der Libido von ihrer normalen Verwendung, welche die Angst entstehen läßt, auf dem Boden der somatischen Vorgänge erfolgt. Aus den Analysen der Hysterie und der Zwangsneurose ergibt sich der Zusatz, daß die nämliche Ablenkung mit demselben Ergebnis auch die Wirkung einer Verweigerung der psychischen Instanzen sein kann. Soviel wissen wir also über die Entstehung der neurotischen Angst; es klingt noch ziemlich unbestimmt. Ich sehe aber vorläufig keinen Weg, der weiterführen würde. Die zweite Aufgabe, die wir uns gestellt haben, die Herstellung einer Verbindung zwischen der neurotischen Angst, die abnorm verwendete Libido ist, und der Realangst, welche einer Reaktion auf die Gefahr entspricht, scheint noch schwieriger lösbar. Man möchte glauben, es handle sich da um ganz disparate Dinge, und doch haben wir kein Mittel, Realangst und neurotische Angst in der Empfindung voneinander zu unterscheiden.
 
 <!-- id: freud-11-01-0767 -->
-
-<a id="freud-11-01-0767"></a>
 
 <!-- gw-pages: 420 -->
 <!-- gw-status: collated -->
@@ -9353,8 +7673,6 @@ Die gesuchte Verbindung stellt sich endlich her, wenn wir den oft behaupteten Ge
 
 <!-- id: freud-11-01-0768 -->
 
-<a id="freud-11-01-0768"></a>
-
 <!-- gw-pages: 420,421 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 846 -->
@@ -9363,8 +7681,6 @@ Die gesuchte Verbindung stellt sich endlich her, wenn wir den oft behaupteten Ge
 Die Schwierigkeit des Verständnisses liegt jetzt an anderer Stelle. Die Angst, welche eine Flucht des Ichs vor seiner Libido bedeutet, soll doch aus dieser Libido selbst hervorgegangen sein. Das ist undurchsichtig und enthält die Mahnung, nicht zu vergessen, daß die Libido einer Person doch im Grunde zu ihr gehört und sich ihr nicht wie etwas Äußerliches entgegenstellen kann. Es ist die topische Dynamik der Angstentwicklung, die uns noch dunkel ist, was für seelische Energien dabei ausgegeben werden und von welchen psychischen Systemen her. Ich kann Ihnen nicht versprechen, auch diese Frage zu beantworten, aber wir wollen es nicht unterlassen, zwei andere Spuren zu verfolgen und uns dabei wieder der direkten Beobachtung und der analytischen Forschung zu bedienen, um unserer Spekulation zu Hilfe zu kommen. Wir wenden uns zur Entstehung der Angst beim Kinde und zur Herkunft der neurotischen Angst, welche an Phobien gebunden ist.
 
 <!-- id: freud-11-01-0769 -->
-
-<a id="freud-11-01-0769"></a>
 
 <!-- gw-pages: 421 -->
 <!-- gw-status: collated -->
@@ -9375,8 +7691,6 @@ Die Ängstlichkeit der Kinder ist etwas sehr Gewöhnliches, und die Unterscheidu
 
 <!-- id: freud-11-01-0770 -->
 
-<a id="freud-11-01-0770"></a>
-
 <!-- gw-pages: 421 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 848 -->
@@ -9385,8 +7699,6 @@ Die Ängstlichkeit der Kinder ist etwas sehr Gewöhnliches, und die Unterscheidu
 Anderseits können wir nicht übersehen, daß nicht alle Kinder in gleichem Maße ängstlich sind, und daß gerade die Kinder, welche eine besondere Scheu vor allen möglichen Objekten und Situationen äußern, sich späterhin als Nervöse erweisen. Die neurotische Disposition verrät sich also auch durch eine ausgesprochene Neigung zur Realangst, die Ängstlichkeit erscheint als das Primäre, und man gelangt zum Schlusse, das Kind und später der Heranwachsende ängstigen sich vor der Höhe ihrer Libido, weil sie sich eben vor allem ängstigen. Die Entstehung der Angst aus der Libido wäre hiemit abgelehnt, und wenn man den Bedingungen der Realangst nachforschte, gelangte man konsequent zu der Auffassung, daß das Bewußtsein der eigenen Schwäche und Hilflosigkeit — Minderwertigkeit in der Terminologie von A. Adler — auch der letzte Grund der Neurose ist, wenn es sich aus der Kinderzeit ins reifere Leben fortsetzen kann.
 
 <!-- id: freud-11-01-0771 -->
-
-<a id="freud-11-01-0771"></a>
 
 <!-- gw-pages: 422 -->
 <!-- gw-status: collated -->
@@ -9397,8 +7709,6 @@ Das klingt so einfach und bestechend, daß es ein Anrecht auf unsere Aufmerksamk
 
 <!-- id: freud-11-01-0772 -->
 
-<a id="freud-11-01-0772"></a>
-
 <!-- gw-pages: 422,423 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 850 -->
@@ -9407,8 +7717,6 @@ Das klingt so einfach und bestechend, daß es ein Anrecht auf unsere Aufmerksamk
 Die ersten Situationsphobien der Kinder sind die vor der Dunkelheit und der Einsamkeit; die erstere bleibt oft durchs Leben bestehen, beiden gemeinsam ist das Vermissen der geliebten Pflegeperson, der Mutter also. Ein Kind, das sich in der Dunkelheit ängstigte, hörte ich ins Nebenzimmer rufen: „Tante, sprich doch zu mir, ich fürchte mich.“ „Aber was hast Du davon? Du siehst mich ja nicht“; darauf das Kind: „Wenn jemand spricht, wird es heller.“ Die Sehnsucht in der Dunkelheit wird also zur Angst vor der Dunkelheit umgebildet. Weit entfernt, daß die neurotische Angst nur sekundär und ein Spezialfall der Realangst wäre, sehen wir vielmehr beim kleinen Kinde, daß sich etwas als Realangst gebärdet, was mit der neurotischen Angst den wesentlichen Zug der Entstehung aus unverwendeter Libido gemein hat. Von richtiger Realangst scheint das Kind wenig mitzubringen. In all den Situationen, die später die Bedingungen von Phobien werden können, auf Höhen, schmalen Stegen über dem Wasser, auf der Eisenbahnfahrt und im Schiff, zeigt das Kind keine Angst, und zwar um so weniger, je unwissender es ist. Es wäre sehr wünschenswert, wenn es mehr von solchen lebenschützenden Instinkten zur Erbschaft bekommen hätte; die Aufgabe der Überwachung, die es daran verhindern muß, sich einer Gefahr nach der anderen auszusetzen, wäre dadurch sehr erleichtert. In Wirklichkeit aber überschätzt das Kind anfänglich seine Kräfte und benimmt sich angstfrei, weil es die Gefahren nicht kennt. Es wird an den Rand des Wassers laufen, auf die Fensterbrüstung steigen, mit scharfen Gegenständen und mit dem Feuer spielen, kurz alles tun, was ihm Schaden bringen und seinen Pflegern Sorge bereiten muß. Es ist durchaus das Werk der Erziehung, wenn endlich die Realangst bei ihm erwacht, da man ihm nicht erlauben kann, die belehrende Erfahrung selbst zu machen.
 
 <!-- id: freud-11-01-0773 -->
-
-<a id="freud-11-01-0773"></a>
 
 <!-- gw-pages: 423,424 -->
 <!-- gw-status: collated -->
@@ -9419,8 +7727,6 @@ Wenn es nun Kinder gibt, die dieser Erziehung zur Angst ein Stück weit entgegen
 
 <!-- id: freud-11-01-0774 -->
 
-<a id="freud-11-01-0774"></a>
-
 <!-- gw-pages: 424 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 852 -->
@@ -9429,8 +7735,6 @@ Wenn es nun Kinder gibt, die dieser Erziehung zur Angst ein Stück weit entgegen
 Lassen Sie uns aus den Beobachtungen über die Ängstlichkeit der Kinder die Summe ziehen: Die infantile Angst hat sehr wenig mit der Realangst zu schaffen, ist dagegen der neurotischen Angst der Erwachsenen nahe verwandt. Sie entsteht wie diese aus unverwendeter Libido und ersetzt das vermißte Liebesobjekt durch einen äußeren Gegenstand oder eine Situation.
 
 <!-- id: freud-11-01-0775 -->
-
-<a id="freud-11-01-0775"></a>
 
 <!-- gw-pages: 424,425 -->
 <!-- gw-status: collated -->
@@ -9441,8 +7745,6 @@ Nun werden Sie es gerne hören, daß uns die Analyse der Phobien nicht mehr viel
 
 <!-- id: freud-11-01-0776 -->
 
-<a id="freud-11-01-0776"></a>
-
 <!-- gw-pages: 425,426 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 854 -->
@@ -9451,8 +7753,6 @@ Nun werden Sie es gerne hören, daß uns die Analyse der Phobien nicht mehr viel
 Ich sagte, die Verwandlung in Angst, besser: die Abfuhr in der Form der Angst, sei das nächste Schicksal der von der Verdrängung betroffenen Libido. Ich muß hinzufügen: nicht das einzige oder endgültige. Es sind bei den Neurosen Prozesse im Gange, welche sich bemühen, diese Angstentwicklung zu binden, und denen dies auch auf verschiedenen Wegen gelingt. Bei den Phobien z. B. kann man deutlich zwei Phasen des neurotischen Vorganges unterscheiden. Die erste besorgt die Verdrängung und die Überführung der Libido in Angst, welche an eine äußere Gefahr gebunden wird. Die zweite besteht in dem Aufbau all jener Vorsichten und Sicherungen, durch welche eine Berührung mit dieser wie eine Äußerlichkeit behandelten Gefahr vermieden werden soll. Die Verdrängung entspricht einem Fluchtversuch des Ichs vor der als Gefahr empfundenen Libido. Die Phobie kann man einer Verschanzung gegen die äußere Gefahr vergleichen, die nun die gefürchtete Libido vertritt. Die Schwäche des Verteidigungssystems bei den Phobien liegt natürlich darin, daß die Festung, die sich nach außen hin so verstärkt hat, von innen her angreifbar geblieben ist. Die Projektion der Libidogefahr nach außen kann nie gut gelingen. Bei den anderen Neurosen sind darum andere Systeme der Verteidigung gegen die Möglichkeit der Angstentwicklung im Gebrauch. Das ist ein sehr interessantes Stück der Neurosenpsychologie, leider führt es uns zu weit und setzt gründlichere Spezialkenntnisse voraus. Ich will nur noch eines beifügen. Ich habe Ihnen doch bereits von der „Gegenbesetzung“ gesprochen, die das Ich bei einer Verdrängung aufwendet und dauernd unterhalten muß, damit die Verdrängung Bestand habe. Dieser Gegenbesetzung fällt die Aufgabe zu, die verschiedenen Formen der Verteidigung gegen die Angstentwicklung nach der Verdrängung durchzuführen.
 
 <!-- id: freud-11-01-0777 -->
-
-<a id="freud-11-01-0777"></a>
 
 <!-- gw-pages: 426 -->
 <!-- gw-status: collated -->
@@ -9463,8 +7763,6 @@ Kehren wir zu den Phobien zurück. Ich darf nun sagen, Sie sehen ein, wie unzure
 
 <!-- id: freud-11-01-0778 -->
 
-<a id="freud-11-01-0778"></a>
-
 <!-- gw-pages: 426 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 856 -->
@@ -9473,8 +7771,6 @@ Kehren wir zu den Phobien zurück. Ich darf nun sagen, Sie sehen ein, wie unzure
 Wir haben uns so überzeugt, welche geradezu zentral zu nennende Stelle das Angstproblem in den Fragen der Neurosenpsychologie einnimmt. Wir haben einen starken Eindruck davon empfangen, wie die Angstentwicklung mit den Schicksalen der Libido und dem System des Unbewußten verknüpft ist. Nur einen Punkt empfanden wir als unverbunden, als eine Lücke in unserer Auffassung, die eine doch schwer bestreitbare Tatsache, daß die Realangst als eine Äußerung der Selbsterhaltungstriebe des Ichs gewertet werden muß.
 
 <!-- id: freud-11-01-1015 -->
-
-<a id="freud-11-01-1015"></a>
 
 <!-- gw-pages: 427 -->
 <!-- gw-status: collated -->
@@ -9485,8 +7781,6 @@ Wir haben uns so überzeugt, welche geradezu zentral zu nennende Stelle das Angs
 
 <!-- id: freud-11-01-0779 -->
 
-<a id="freud-11-01-0779"></a>
-
 <!-- gw-pages: 427 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 858 -->
@@ -9495,8 +7789,6 @@ Wir haben uns so überzeugt, welche geradezu zentral zu nennende Stelle das Angs
 ## DIE LIBIDOTHEORIE UND DER NARZISSMUS
 
 <!-- id: freud-11-01-0780 -->
-
-<a id="freud-11-01-0780"></a>
 
 <!-- gw-pages: 427 -->
 <!-- gw-status: collated -->
@@ -9507,8 +7799,6 @@ Meine Damen und Herren! Wir haben wiederholt und erst vor kurzem wieder mit der 
 
 <!-- id: freud-11-01-0781 -->
 
-<a id="freud-11-01-0781"></a>
-
 <!-- gw-pages: 427,428 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 860 -->
@@ -9517,8 +7807,6 @@ Meine Damen und Herren! Wir haben wiederholt und erst vor kurzem wieder mit der 
 An unserem guten Recht, Ich- und Sexualtriebe zu sondern, kann doch wohl nicht gerüttelt werden. Es ist ja mit der Existenz des Sexuallebens als einer besonderen Betätigung des Individuums gegeben. Es kann sich nur fragen, welche Bedeutung wir dieser Sonderung beilegen, für wie tief einschneidend wir sie halten wollen. Die Beantwortung dieser Frage wird sich aber nach dem Ergebnis der Feststellung richten, inwiefern sich die Sexualtriebe in ihren somatischen und seelischen Äußerungen anders verhalten als die anderen, die wir ihnen gegenüberstellen, und wie bedeutsam die Folgen sind, die sich aus diesen Differenzen ergeben. Eine übrigens nicht recht faßbare Wesensverschiedenheit der beiden Triebgruppen zu behaupten, dazu fehlt uns natürlich jedes Motiv. Beide treten uns nur als Benennungen für Energiequellen des Individuums entgegen, und die Diskussion ob sie im Grunde eins oder wesensverschieden sind, und wenn eines, wann sie sich voneinander getrennt haben, kann nicht an den Begriffen geführt werden, sondern muß sich an die biologischen Tatsachen hinter ihnen halten. Darüber wissen wir vorläufig zu wenig, und wüßten wir selbst mehr, es käme für unsere analytische Aufgabe nicht in Betracht.
 
 <!-- id: freud-11-01-0782 -->
-
-<a id="freud-11-01-0782"></a>
 
 <!-- gw-pages: 428 -->
 <!-- gw-status: collated -->
@@ -9529,8 +7817,6 @@ Wir profitieren offenbar auch sehr wenig, wenn wir nach dem Vorgang von Jung die
 
 <!-- id: freud-11-01-0783 -->
 
-<a id="freud-11-01-0783"></a>
-
 <!-- gw-pages: 428,429 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 862 -->
@@ -9539,8 +7825,6 @@ Wir profitieren offenbar auch sehr wenig, wenn wir nach dem Vorgang von Jung die
 Ich meine also, die Frage, wie weit die unzweifelhaft berechtigte Sonderung von Sexual- und Selbsterhaltungstrieben fortzusetzen ist, hat für die Psychoanalyse nicht viel Belang; sie ist auch nicht kompetent dafür. Von seiten der Biologie ergeben sich allerdings verschiedene Anhaltspunkte dafür, daß sie etwas Wichtiges bedeutet. Die Sexualität ist ja die einzige Funktion des lebenden Organismus, welche über das Individuum hinausgeht und seine Anknüpfung an die Gattung besorgt. Es ist unverkennbar, daß ihre Ausübung dem Einzelwesen nicht immer Nutzen bringt wie seine anderen Leistungen, sondern ihn um den Preis einer ungewöhnlich hohen Lust in Gefahren bringt, die sein Leben bedrohen und es oft genug verwirken. Es werden auch wahrscheinlich ganz besondere, von allen anderen abweichende Stoffwechselvorgänge erforderlich sein, um einen Anteil des individuellen Lebens als Disposition für die Nachkommenschaft zu erhalten. Und endlich ist das Einzelwesen, das sich selbst als Hauptsache und seine Sexualität als ein Mittel zu seiner Befriedigung wie andere betrachtet, in biologischer Anschauung nur eine Episode in einer Generationsreihe, ein kurzlebiges Anhängsel an ein mit virtueller Unsterblichkeit begabtes Keimplasma, gleichsam der zeitweilige Inhaber eines ihn überdauernden Fideikommisses.
 
 <!-- id: freud-11-01-0784 -->
-
-<a id="freud-11-01-0784"></a>
 
 <!-- gw-pages: 429 -->
 <!-- gw-status: collated -->
@@ -9551,8 +7835,6 @@ Indes braucht es für die psychoanalytische Aufklärung der Neurosen nicht so we
 
 <!-- id: freud-11-01-0785 -->
 
-<a id="freud-11-01-0785"></a>
-
 <!-- gw-pages: 430 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 864 -->
@@ -9561,8 +7843,6 @@ Indes braucht es für die psychoanalytische Aufklärung der Neurosen nicht so we
 Es war bisher die Voraussetzung unserer Arbeit, daß wir Ich- und Sexualtriebe nach ihren Äußerungen voneinander unterscheiden können. Bei Übertragungsneurosen gelang dies ohne Schwierigkeit. Wir nannten die Energiebesetzungen, die das Ich den Objekten seiner Sexualstrebungen zuwendet, „Libido“, alle anderen, die von den Selbsterhaltungstrieben ausgeschickt werden, „Interesse“ und konnten uns durch die Verfolgung der Libidobesetzungen, ihrer Umwandlungen und ihrer endlichen Schicksale eine erste Einsicht in das Getriebe der seelischen Kräfte verschaffen. Die Übertragungsneurosen boten uns hierfür den günstigsten Stoff. Das Ich aber, seine Zusammensetzung aus verschiedenen Organisationen, deren Aufbau und Funktionsweise, blieb uns verhüllt, und wir durften vermuten, daß erst die Analyse anderer neurotischer Störungen uns diese Einsicht bringen könnte.
 
 <!-- id: freud-11-01-0786 -->
-
-<a id="freud-11-01-0786"></a>
 
 <!-- gw-pages: 430 -->
 <!-- gw-status: collated -->
@@ -9573,8 +7853,6 @@ Wir haben frühzeitig damit begonnen, die psychoanalytischen Anschauungen auf di
 
 <!-- id: freud-11-01-0787 -->
 
-<a id="freud-11-01-0787"></a>
-
 <!-- gw-pages: 430,431 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 866 -->
@@ -9583,8 +7861,6 @@ Wir haben frühzeitig damit begonnen, die psychoanalytischen Anschauungen auf di
 Ich sage es Ihnen gleich, diese ersten Auffassungen von Abraham haben sich in der Psychoanalyse erhalten und sind die Grundlage für unsere Stellungnahme zu den Psychosen geworden. Man machte sich also langsam mit der Vorstellung vertraut, daß die Libido, die wir an den Objekten haftend finden, die der Ausdruck eines Bestrebens ist, an diesen Objekten eine Befriedigung zu gewinnen, auch von diesen Objekten ablassen und an ihrer Statt das eigene Ich setzen kann, und man baute diese Vorstellung allmählich immer konsequenter aus. Den Namen für diese Unterbringung der Libido — Narzißmus — entlehnten wir einer von P. Näcke beschriebenen Perversion, bei welcher das erwachsene Individuum den eigenen Leib mit all den Zärtlichkeiten bedenkt, die man sonst für ein fremdes Sexualobjekt aufwendet.
 
 <!-- id: freud-11-01-0788 -->
-
-<a id="freud-11-01-0788"></a>
 
 <!-- gw-pages: 431 -->
 <!-- gw-status: collated -->
@@ -9595,8 +7871,6 @@ Man sagt sich dann alsbald, wenn es eine solche Fixierung der Libido an den eige
 
 <!-- id: freud-11-01-0789 -->
 
-<a id="freud-11-01-0789"></a>
-
 <!-- gw-pages: 431 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 868 -->
@@ -9605,8 +7879,6 @@ Man sagt sich dann alsbald, wenn es eine solche Fixierung der Libido an den eige
 Um es kurz zu fassen, wir machten uns von dem Verhältnis der Ichlibido zur Objektlibido eine Vorstellung, die ich Ihnen durch ein Gleichnis aus der Zoologie veranschaulichen kann. Denken Sie an jene einfachsten Lebewesen, die aus einem wenig differenzierten Klümpchen protoplasmatischer Substanz bestehen. Sie strecken Fortsätze aus, Pseudopodien genannt, in welche sie ihre Leibessubstanz hinüberfließen lassen. Sie können diese Fortsätze aber auch wieder einziehen und sich zum Klumpen ballen. Das Ausstrecken der Fortsätze vergleichen wir nun der Aussendung von Libido auf die Objekte, während die Hauptmenge der Libido im Ich verbleiben kann, und wir nehmen an, daß unter normalen Verhältnissen Ichlibido ungehindert in Objektlibido umgesetzt und diese wieder ins Ich aufgenommen werden kann.
 
 <!-- id: freud-11-01-0790 -->
-
-<a id="freud-11-01-0790"></a>
 
 <!-- gw-pages: 432 -->
 <!-- gw-status: collated -->
@@ -9617,8 +7889,6 @@ Mit Hilfe dieser Vorstellungen können wir nun eine ganze Anzahl von seelischen 
 
 <!-- id: freud-11-01-0791 -->
 
-<a id="freud-11-01-0791"></a>
-
 <!-- gw-pages: 432,433 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 870 -->
@@ -9627,8 +7897,6 @@ Mit Hilfe dieser Vorstellungen können wir nun eine ganze Anzahl von seelischen 
 Hier ist Raum für zwei Bemerkungen. Erstens, wie unterscheiden sich Narzißmus und Egoismus begrifflich? Nun, ich meine, Narzißmus ist die libidinöse Ergänzung zum Egoismus. Wenn man von Egoismus spricht, hat man nur den Nutzen für das Individuum ins Auge gefaßt; sagt man Narzißmus, so zieht man auch seine libidinöse Befriedigung in Betracht. Als praktische Motive lassen sich die beiden ein ganzes Stück weit gesondert verfolgen. Man kann absolut egoistisch sein und doch starke libidinöse Objektbesetzungen unterhalten, insofern die libidinöse Befriedigung am Objekt zu den Bedürnissen des Ichs gehört. Der Egoismus wird dann darauf achten, daß die Strebung nach dem Objekt dem Ich keinen Schaden bringe. Man kann egoistisch sein und dabei auch überstark narzißtisch, d. h. ein sehr geringes Objektbedürfnis haben und dies wiederum entweder in der direkten Sexualbefriedigung oder auch in jenen höheren, vom Sexualbedürfnis abgeleiteten Strebungen, die wir gelegentlich als „Liebe“ in einen Gegensatz zur „Sinnlichkeit“ zu bringen pflegen. Der Egoismus ist in all diesen Beziehungen das Selbstverständliche, Konstante, der Narzißmus das variable Element. Der Gegensatz von Egoismus, Altruismus, deckt sich begrifflich nicht mit libidinöser Objektbesetzung, er sondert sich von ihr durch den Wegfall der Strebungen nach sexueller Befriedigung. In der vollen Verliebtheit trifft aber der Altruismus mit der libidinösen Objektbesetzung zusammen. Das Sexualobjekt zieht in der Regel einen Anteil des Narzißmus des Ichs auf sich, was als die sogenannte „Sexualüberschätzung“ des Objektes bemerkbar wird. Kommt noch die altruistische Überleitung vom Egoismus auf das Sexualobjekt hinzu, so wird das Sexualobjekt übermächtig; es hat das Ich gleichsam aufgesogen.
 
 <!-- id: freud-11-01-0792 -->
-
-<a id="freud-11-01-0792"></a>
 
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
@@ -9639,8 +7907,6 @@ Ich denke, Sie werden es als Erholung empfinden, wenn ich Ihnen nach der im Grun
 
 <!-- id: freud-11-01-0794 -->
 
-<a id="freud-11-01-0794"></a>
-
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 872 -->
@@ -9649,8 +7915,6 @@ Ich denke, Sie werden es als Erholung empfinden, wenn ich Ihnen nach der im Grun
 Suleika: Volk und Knecht und Überwinder
 
 <!-- id: freud-11-01-1016 -->
-
-<a id="freud-11-01-1016"></a>
 
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
@@ -9661,8 +7925,6 @@ Sie gestehn zu jeder Zeit:
 
 <!-- id: freud-11-01-1017 -->
 
-<a id="freud-11-01-1017"></a>
-
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 874 -->
@@ -9671,8 +7933,6 @@ Sie gestehn zu jeder Zeit:
 Höchstes Glück der Erdenkinder
 
 <!-- id: freud-11-01-1018 -->
-
-<a id="freud-11-01-1018"></a>
 
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
@@ -9683,8 +7943,6 @@ Sei nur die Persönlichkeit.
 
 <!-- id: freud-11-01-0795 -->
 
-<a id="freud-11-01-0795"></a>
-
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 876 -->
@@ -9693,8 +7951,6 @@ Sei nur die Persönlichkeit.
 Jedes Leben sei zu führen,
 
 <!-- id: freud-11-01-1019 -->
-
-<a id="freud-11-01-1019"></a>
 
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
@@ -9705,8 +7961,6 @@ Wenn man sich nicht selbst vermißt;
 
 <!-- id: freud-11-01-1020 -->
 
-<a id="freud-11-01-1020"></a>
-
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 878 -->
@@ -9715,8 +7969,6 @@ Wenn man sich nicht selbst vermißt;
 Alles könne man verlieren,
 
 <!-- id: freud-11-01-1021 -->
-
-<a id="freud-11-01-1021"></a>
 
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
@@ -9727,8 +7979,6 @@ Wenn man bliebe, was man ist.
 
 <!-- id: freud-11-01-0797 -->
 
-<a id="freud-11-01-0797"></a>
-
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 880 -->
@@ -9737,8 +7987,6 @@ Wenn man bliebe, was man ist.
 Hatem: Kann wohl sein! So wird gemeinet;
 
 <!-- id: freud-11-01-1022 -->
-
-<a id="freud-11-01-1022"></a>
 
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
@@ -9749,8 +7997,6 @@ Doch ich bin auf andrer Spur:
 
 <!-- id: freud-11-01-1023 -->
 
-<a id="freud-11-01-1023"></a>
-
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 882 -->
@@ -9759,8 +8005,6 @@ Doch ich bin auf andrer Spur:
 Alles Erdenglück vereinet
 
 <!-- id: freud-11-01-1024 -->
-
-<a id="freud-11-01-1024"></a>
 
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
@@ -9771,8 +8015,6 @@ Find' ich in Suleika nur.
 
 <!-- id: freud-11-01-0798 -->
 
-<a id="freud-11-01-0798"></a>
-
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 884 -->
@@ -9781,8 +8023,6 @@ Find' ich in Suleika nur.
 Wie sie sich an mich verschwendet,
 
 <!-- id: freud-11-01-1025 -->
-
-<a id="freud-11-01-1025"></a>
 
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
@@ -9793,8 +8033,6 @@ Bin ich mir ein wertes Ich;
 
 <!-- id: freud-11-01-1026 -->
 
-<a id="freud-11-01-1026"></a>
-
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 886 -->
@@ -9803,8 +8041,6 @@ Bin ich mir ein wertes Ich;
 Hätte sie sich weggewendet,
 
 <!-- id: freud-11-01-1027 -->
-
-<a id="freud-11-01-1027"></a>
 
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
@@ -9815,8 +8051,6 @@ Augenblicks verlör' ich mich.
 
 <!-- id: freud-11-01-1028 -->
 
-<a id="freud-11-01-1028"></a>
-
 <!-- gw-pages: 434 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 888 -->
@@ -9825,8 +8059,6 @@ Augenblicks verlör' ich mich.
 Nun mit Hatem wär’s zu Ende;
 
 <!-- id: freud-11-01-0799 -->
-
-<a id="freud-11-01-0799"></a>
 
 <!-- gw-pages: 434 -->
 <!-- gw-status: collated -->
@@ -9837,8 +8069,6 @@ Doch schon hab' ich umgelost;
 
 <!-- id: freud-11-01-1029 -->
 
-<a id="freud-11-01-1029"></a>
-
 <!-- gw-pages: 434 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 890 -->
@@ -9847,8 +8077,6 @@ Doch schon hab' ich umgelost;
 Ich verkörpere mich behende
 
 <!-- id: freud-11-01-1030 -->
-
-<a id="freud-11-01-1030"></a>
 
 <!-- gw-pages: 434 -->
 <!-- gw-status: collated -->
@@ -9859,8 +8087,6 @@ In den Holden, den sie kost.
 
 <!-- id: freud-11-01-0800 -->
 
-<a id="freud-11-01-0800"></a>
-
 <!-- gw-pages: 434 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 892 -->
@@ -9869,8 +8095,6 @@ In den Holden, den sie kost.
 Die zweite Bemerkung ist eine Ergänzung zur Traumtheorie. Wir können uns die Entstehung des Traumes nicht erklären, wenn wir nicht die Annahme einfügen, daß das verdrängte Unbewußte eine gewisse Unabhängigkeit vom Ich gewonnen hat, so daß es sich dem Schlafwunsch nicht fügt und seine Besetzungen behält, auch wenn alle vom Ich abhängigen Objektbesetzungen zugunsten des Schlafes eingezogen werden. Erst dann ist zu verstehen, daß dies Unbewußte sich die nächtliche Aufhebung oder Herabsetzung der Zensur zu nutze machen kann, und daß es sich der Tagesreste zu bemächtigen weiß, um mit ihrem Stoff einen verbotenen Traumwunsch zu bilden. Anderseits mögen schon die Tagesreste ein Stück ihrer Resistenz gegen die vom Schlafwunsch verfügte Libidoeinziehung einer bereits bestehenden Verbindung mit diesem verdrängten Unbewußten verdanken. Diesen dynamisch wichtigen Zug wollen wir also in unsere Auffassung von der Traumbildung nachträglich einfügen.
 
 <!-- id: freud-11-01-0802 -->
-
-<a id="freud-11-01-0802"></a>
 
 <!-- gw-pages: 434,435 -->
 <!-- gw-status: collated -->
@@ -9881,8 +8105,6 @@ Organische Erkrankung, schmerzhafte Reizung, Entzündung von Organen schafft ein
 
 <!-- id: freud-11-01-0803 -->
 
-<a id="freud-11-01-0803"></a>
-
 <!-- gw-pages: 435,436 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 894 -->
@@ -9891,8 +8113,6 @@ Organische Erkrankung, schmerzhafte Reizung, Entzündung von Organen schafft ein
 Darauf ist zu erwidern: Ihr erster Einwand klingt gut. Die Erörterung der Zustände des Schlafes, des Krankseins, der Verliebtheit hätte uns an sich wahrscheinlich niemals zur Unterscheidung einer Ichlibido von einer Objektlibido oder der Libido vom Interesse geführt. Aber Sie vernachlässigen dabei die Untersuchungen, von denen wir ausgegangen sind, und in deren Licht wir jetzt die in Rede stehenden seelischen Situationen betrachten. Die Unterscheidung von Libido und Interesse, also von Sexual- und Selbsterhaltungstrieben, ist uns durch die Einsicht in den Konflikt aufgedrängt worden, aus welchem die Übertragungsneurosen hervorgehen. Wir können sie seitdem nicht wieder aufgeben. Die Annahme, daß sich Objektlibido in Ichlibido umsetzen kann, daß man also mit einer Ichlibido zu rechnen hat, ist uns als die einzige erschienen, welche das Rätsel der sogenannten narzißtischen Neurosen, z. B. der Dementia praecox, zu lösen vermag, von deren Ähnlichkeiten und Verschiedenheiten im Vergleich mit Hysterie und Zwang Rechenschaft geben kann. Auf Krankheit, Schlaf und Verliebtheit wenden wir nun an, was wir anderwärts als unabweisbar bewährt gefunden haben. Wir dürfen mit solchen Anwendungen fortfahren und sehen, wie weit wir damit reichen. Die einzige Behauptung, die nicht direkter Niederschlag unserer analytischen Erfahrung ist, geht dahin, daß Libido Libido bleibt, ob sie nun auf Objekte oder auf das eigene Ich gewendet wird, und sich niemals in egoistisches Interesse umsetzt und ebenso das Umgekehrte. Diese Behauptung ist aber gleichwertig mit der bereits kritisch gewürdigten Sonderung von Sexual- und Ichtrieben, an der wir bis zum möglichen Scheitern aus heuristischen Motiven festhalten wollen.
 
 <!-- id: freud-11-01-0804 -->
-
-<a id="freud-11-01-0804"></a>
 
 <!-- gw-pages: 436,437 -->
 <!-- gw-status: collated -->
@@ -9903,8 +8123,6 @@ Auch Ihre zweite Einwendung greift eine berechtigte Frage auf, aber sie zielt in
 
 <!-- id: freud-11-01-0805 -->
 
-<a id="freud-11-01-0805"></a>
-
 <!-- gw-pages: 437 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 896 -->
@@ -9913,8 +8131,6 @@ Auch Ihre zweite Einwendung greift eine berechtigte Frage auf, aber sie zielt in
 Das Symptombild der Dementia praecox, das übrigens sehr wechselvoll ist, wird nicht ausschließlich durch die Symptome bestimmt, welche aus der Abdrängung der Libido von den Objekten und deren Anhäufung als narzißtische Libido im Ich hervorgehen. Einen breiten Raum nehmen vielmehr andere Phänomene ein, die sich auf das Bestreben der Libido zurückführen, wieder zu den Objekten zu gelangen, die also einem Restitutions- oder Heilungsversuch entsprechen. Diese Symptome sind sogar die auffälligeren, die lärmenden; sie zeigen eine unzweifelhafte Ähnlichkeit mit denen der Hysterie oder seltener der Zwangsneurose, sind aber doch in jedem Punkte anders. Es scheint, daß die Libido bei der Dementia praecox in ihrem Bemühen, wieder zu den Objekten, d. h. zu den Vorstellungen der Objekte zu kommen, wirklich etwas von ihnen erhascht, aber gleichsam nur ihre Schatten, ich meine, die ihnen zugehörigen Wortvorstellungen. Ich kann hier nicht mehr darüber sagen, aber ich meine, dies Benehmen der rückstrebenden Libido hat uns gestattet, eine Einsicht in das zu gewinnen, was wirklich den Unterschied zwischen einer bewußten und einer unbewußten Vorstellung ausmacht.
 
 <!-- id: freud-11-01-0806 -->
-
-<a id="freud-11-01-0806"></a>
 
 <!-- gw-pages: 438 -->
 <!-- gw-status: collated -->
@@ -9925,8 +8141,6 @@ Ich habe Sie nun in das Gebiet geführt, auf welchem die nächsten Fortschritte 
 
 <!-- id: freud-11-01-0807 -->
 
-<a id="freud-11-01-0807"></a>
-
 <!-- gw-pages: 439 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 898 -->
@@ -9935,8 +8149,6 @@ Ich habe Sie nun in das Gebiet geführt, auf welchem die nächsten Fortschritte 
 Andere Schwierigkeiten kommen hinzu, um unseren Fortschritt aufzuhalten. Die narzißtischen Affektionen und die an sie anschließenden Psychosen können nur von Beobachtern enträtselt werden, die sich durch das analytische Studium der Übertragungsneurosen geschult haben. Aber unsere Psychiater studieren keine Psychoanalyse und wir Psychoanalytiker sehen zu wenig psychiatrische Fälle. Es muß erst ein Geschlecht von Psychiatern herangewachsen sein, welches durch die Schule der Psychoanalyse als vorbereitender Wissenschaft gegangen ist. Der Anfang dazu wird gegenwärtig in Amerika gemacht, wo sehr viele leitende Psychiater den Studenten die psychoanalytischen Lehren vortragen, und wo Anstaltsbesitzer und Irrenhausdirektoren sich bemühen, ihre Kranken im Sinne dieser Lehren zu beobachten. Immerhin ist es auch uns hier einige Male geglückt, einen Blick über die narzißtische Mauer zu werfen, und ich will Ihnen im Folgenden einiges berichten, was wir erhascht zu haben glauben.
 
 <!-- id: freud-11-01-0808 -->
-
-<a id="freud-11-01-0808"></a>
 
 <!-- gw-pages: 439,440,441 -->
 <!-- gw-status: collated -->
@@ -9947,8 +8159,6 @@ Die Krankheitsform der Paranoia, der chronischen systematischen Verrücktheit, n
 
 <!-- id: freud-11-01-0809 -->
 
-<a id="freud-11-01-0809"></a>
-
 <!-- gw-pages: 441,442 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 900 -->
@@ -9957,8 +8167,6 @@ Die Krankheitsform der Paranoia, der chronischen systematischen Verrücktheit, n
 Wie ist es nun aber mit den Fällen, bei denen der Verfolger nicht desselben Geschlechtes ist wie der Verfolgte, deren Anschein also unserer Erklärung einer Abwehr homosexueller Libido widerspricht? Ich habe vor einiger Zeit Gelegenheit gehabt, einen solchen Fall zu untersuchen, und habe aus dem scheinbaren Widerspruch eine Bestätigung entnehmen können. Das junge Mädchen, welches sich von dem Manne verfolgt glaubte, dem sie zwei zärtliche Zusammenkünfte zugestanden, hatte in der Tat zuerst eine Wahnidee gegen eine Frau gerichtet, die man als Mutterersatz auffassen kann. Erst nach der zweiten Zusammenkunft machte sie den Fortschritt, dieselbe Wahnidee von der Frau abzulösen und auf den Mann zu übertragen. Die Bedingung des gleichen Geschlechtes für den Verfolger war also ursprünglich auch in diesem Falle eingehalten worden. In ihrer Klage vor dem Rechtsfreund und dem Arzt hatte die Patientin dieses Vorstadium ihres Wahnes nicht erwähnt und so den Anschein eines Widerspruches gegen unser Verständnis der Paranoia erweckt.
 
 <!-- id: freud-11-01-0810 -->
-
-<a id="freud-11-01-0810"></a>
 
 <!-- gw-pages: 442 -->
 <!-- gw-status: collated -->
@@ -9969,8 +8177,6 @@ Die homosexuelle Objektwahl liegt dem Narzißmus ursprünglich näher als die he
 
 <!-- id: freud-11-01-0811 -->
 
-<a id="freud-11-01-0811"></a>
-
 <!-- gw-pages: 442 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 902 -->
@@ -9979,8 +8185,6 @@ Die homosexuelle Objektwahl liegt dem Narzißmus ursprünglich näher als die he
 Sie erinnern sich, daß ich Ihnen in der ersten Zusammenkunft dieses Semesters von einem Fall von Eifersuchtswahn bei einer Frau erzählt habe. Nun da wir so nahe dem Ende sind, möchten Sie gewiß gerne hören, wie wir psychoanalytisch eine Wahnidee erklären. Aber ich habe Ihnen dazu weniger zu sagen, als Sie erwarten. Die Unangreifbarkeit der Wahnidee durch logische Argumente und reale Erfahrungen erklärt sich ebenso wie die eines Zwanges durch die Beziehung zum Unbewußten, welches durch die Wahnidee oder Zwangsidee repräsentiert und niedergehalten wird. Der Unterschied zwischen beiden ist in der verschiedenen Topik und Dynamik der beiden Affektionen begründet.
 
 <!-- id: freud-11-01-0812 -->
-
-<a id="freud-11-01-0812"></a>
 
 <!-- gw-pages: 443 -->
 <!-- gw-status: collated -->
@@ -9991,8 +8195,6 @@ Wie bei der Paranoia, so haben wir auch bei der Melancholie, von der übrigens s
 
 <!-- id: freud-11-01-0813 -->
 
-<a id="freud-11-01-0813"></a>
-
 <!-- gw-pages: 443,444 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 904 -->
@@ -10001,8 +8203,6 @@ Wie bei der Paranoia, so haben wir auch bei der Melancholie, von der übrigens s
 Außer der narzißtischen Indentifizierung gibt es eine hysterische, die uns seit sehr viel längerer Zeit bekannt ist. Ich wollte, es wäre schon möglich, Ihnen die Verschiedenheiten der beiden durch einige klargestellte Bestimmungen zu erläutern. Von den periodischen und zyklischen Formen der Melancholie kann ich Ihnen etwas mitteilen, was Sie gewiß gerne hören werden. Es ist nämlich unter günstigen Umständen möglich — ich habe die Erfahrung zweimal gemacht —, durch analytische Behandlung in den freien Zwischenzeiten der Wiederkehr des Zustandes in der gleichen oder entgegengesetzten Stimmungslage vorzubeugen. Man erfährt dabei, daß es sich auch bei der Melancholie und Manie um eine besondere Art der Erledigung eines Konfliktes handelt, dessen Voraussetzungen durchaus mit denen der anderen Neurosen übereinstimmen. Sie können sich denken, wieviel es auf diesem Gebiete noch für die Psychoanalyse zu erfahren gibt.
 
 <!-- id: freud-11-01-0814 -->
-
-<a id="freud-11-01-0814"></a>
 
 <!-- gw-pages: 444 -->
 <!-- gw-status: collated -->
@@ -10013,8 +8213,6 @@ Ich sagte Ihnen auch, daß wir durch die Analyse der narzißtischen Affektionen 
 
 <!-- id: freud-11-01-0815 -->
 
-<a id="freud-11-01-0815"></a>
-
 <!-- gw-pages: 444,445,446 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 906 -->
@@ -10023,8 +8221,6 @@ Ich sagte Ihnen auch, daß wir durch die Analyse der narzißtischen Affektionen 
 Dies wären einige der Ergebnisse, welche uns die Anwendung der Psychoanalyse auf die narzißtischen Affektionen bisher geliefert hat. Es sind gewiß noch zu wenige, und sie entbehren oft noch jener Schärfe, die erst durch sichere Vertrautheit auf einem neuen Gebiete erreicht werden kann. Wir verdanken sie alle der Ausnützung des Begriffes der Ichlibido oder narzißtischen Libido, mit dessen Hilfe wir die Auffassungen, die sich bei den Übertragungsneurosen bewährt haben, auf die narzißtischen Neurosen erstrecken. Nun werden Sie aber die Frage stellen: ist es möglich, daß es uns gelingt, alle Störungen der narzißtischen Affektionen und der Psychosen der Libidotheorie unterzuordnen, daß wir überall den libidinösen Faktor des Seelenlebens als den an der Erkrankung schuldigen erkennen und niemals eine Abänderung in der Funktion der Selbsterhaltungstriebe verantwortlich zu machen brauchen? Nun, meine Damen und Herren, diese Entscheidung scheint mir nicht dringlich und vor allem nicht spruchreif zu sein. Wir können sie ruhig dem Fortschritt der wissenschaftlichen Arbeit überlassen. Ich würde mich nicht verwundern, wenn sich das Vermögen der pathogenen Wirkung wirklich als ein Vorrecht der libidinösen Triebe herausstellte, so daß die Libidotheorie auf der ganzen Linie von den einfachsten Aktualneurosen bis zur schwersten psychotischen Entfremdung des Individuums ihren Triumph feiern könnte. Kennen wir es doch als charakteristischen Zug der Libido, daß sie der Unterordnung unter die Realität der Welt, die Ananke, widerstrebt. Aber ich halte es für überaus wahrscheinlich, daß die Ichtriebe durch die pathogenen Anregungen der Libido sekundär mitgerissen und zur Funktionsstörung genötigt werden. Und ich kann kein Scheitern unserer Forschungsrichtung darin erblicken, wenn uns die Erkenntnis bevorsteht, daß bei den schweren Psychosen die Ichtriebe selbst in primärer Weise irregeführt werden; die Zukunft wird es, Sie wenigstens, lehren. Lassen Sie mich aber noch für einen Moment zur Angst zurückkehren, um eine letzte Dunkelheit, die wir dort gelassen haben, zu erleuchten. Wir sagten, es stimme uns nicht zu der sonst so gut erkannten Beziehung zwischen Angst und Libido, daß die Realangst angesichts einer Gefahr die Äußerung der Selbsterhaltungstriebe sein sollte, was sich aber doch kaum bestreiten läßt. Wie wäre es aber, wenn der Angstaffekt nicht von den egoistischen Ichtrieben, sondern von der Ichlibido bestritten würde? Der Angstzustand ist doch auf alle Fälle unzweckmäßig, und seine Unzweckmäßigkeit wird offenkundig, wenn er einen höheren Grad erreicht. Er stört dann die Aktion, sei es der Flucht oder der Abwehr, die allein zweckmäßig ist und der Selbsterhaltung dient. Wenn wir also den affektiven Anteil der Realangst der Ichlibido, die Aktion dabei dem Icherhaltungstrieb zuschreiben, haben wir jede theoretische Schwierigkeit beseitigt. Sie werden übrigens doch nicht im Ernst glauben, daß man sich flüchtet, weil man Angst verspürt? Nein, man verspürt die Angst und man ergreift die Flucht aus dem gemeinsamen Motiv, das durch die Wahrnehmung der Gefahr geweckt wird. Menschen, die große Lebensgefahren bestanden haben, erzählen, sie haben sich gar nicht geängstigt, bloß gehandelt, z. B. das Gewehr auf das Raubtier angelegt, und das war gewiß das Zweckmäßigste.
 
 <!-- id: freud-11-01-1032 -->
-
-<a id="freud-11-01-1032"></a>
 
 <!-- gw-pages: 447 -->
 <!-- gw-status: collated -->
@@ -10035,8 +8231,6 @@ Dies wären einige der Ergebnisse, welche uns die Anwendung der Psychoanalyse au
 
 <!-- id: freud-11-01-1033 -->
 
-<a id="freud-11-01-1033"></a>
-
 <!-- gw-pages: 447 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 908 -->
@@ -10045,8 +8239,6 @@ Dies wären einige der Ergebnisse, welche uns die Anwendung der Psychoanalyse au
 ## DIE ÜBERTRAGUNG
 
 <!-- id: freud-11-01-0818 -->
-
-<a id="freud-11-01-0818"></a>
 
 <!-- gw-pages: 447 -->
 <!-- gw-status: collated -->
@@ -10057,8 +8249,6 @@ Meine Damen und Herren! Da wir uns jetzt dem Abschluß unserer Besprechungen nä
 
 <!-- id: freud-11-01-0819 -->
 
-<a id="freud-11-01-0819"></a>
-
 <!-- gw-pages: 447 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 910 -->
@@ -10067,8 +8257,6 @@ Meine Damen und Herren! Da wir uns jetzt dem Abschluß unserer Besprechungen nä
 Ich weiß, Sie erwarten keine Anleitung in der Technik, wie man die Analyse zu therapeutischen Zwecken ausüben soll. Sie wollen nur im allgemeinsten wissen, auf welchem Wege die psychoanalytische Therapie wirkt und was sie ungefähr leistet. Und das zu erfahren, haben Sie ein unbestreitbares Recht. Ich will es Ihnen aber nicht mitteilen, sondern bestehe darauf, daß Sie es selbst erraten.
 
 <!-- id: freud-11-01-0820 -->
-
-<a id="freud-11-01-0820"></a>
 
 <!-- gw-pages: 447,448,449 -->
 <!-- gw-status: collated -->
@@ -10079,8 +8267,6 @@ Denken Sie nach! Sie haben alles Wesentliche von den Bedingungen der Erkrankung 
 
 <!-- id: freud-11-01-0821 -->
 
-<a id="freud-11-01-0821"></a>
-
 <!-- gw-pages: 449 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 912 -->
@@ -10089,8 +8275,6 @@ Denken Sie nach! Sie haben alles Wesentliche von den Bedingungen der Erkrankung 
 Aber, meine Damen und Herren, wer hat Sie denn so falsch berichtet? Es ist nicht die Rede davon, daß der Rat, sich sexuell auszuleben, in der analytischen Therapie eine Rolle spielen könnte. Schon darum nicht, weil wir selbst verkündet haben, bei den Kranken bestehe ein hartnäckiger Konflikt zwischen der libidinösen Regung und der Sexualverdrängung, zwischen der sinnlichen und der asketischen Richtung. Dieser Konflikt wird dadurch nicht aufgehoben, daß man einer dieser Richtungen zum Sieg über die gegnerische verhilft. Wir sehen es ja, daß beim Nervösen die Askese die Oberhand behalten hat. Die Folge davon ist gerade, daß sich die unterdrückte Sexualstrebung in Symptomen Luft schafft. Wenn wir jetzt im Gegenteil der Sinnlichkeit den Sieg verschaffen würden, so müßte sich die beiseite geschobene Sexualverdrängung durch Symptome ersetzen. Keine der beiden Entscheidungen kann den inneren Konflikt beenden, jedesmal bliebe ein Anteil unbefriedigt. Es gibt nur wenige Fälle, in denen der Konflikt so labil ist, daß ein Moment wie die Parteinahme des Arztes den Ausschlag geben kann, und diese Fälle bedürfen eigentlich keiner analytischen Behandlung. Personen, bei welchen dem Arzt ein solcher Einfluß zufallen kann, hätten denselben Weg auch ohne den Arzt gefunden. Sie wissen doch, wenn ein abstinenter junger Mann sich zum illegitimen Sexualverkehr entschließt oder eine unbefriedigte Frau bei einem anderen Manne Entschädigung sucht, so haben sie in der Regel nicht auf die Erlaubnis eines Arztes oder gar des Analytikers gewartet.
 
 <!-- id: freud-11-01-0822 -->
-
-<a id="freud-11-01-0822"></a>
 
 <!-- gw-pages: 449,450 -->
 <!-- gw-status: collated -->
@@ -10101,8 +8285,6 @@ Man übersieht an dieser Sachlage gewöhnlich den einen wesentlichen Punkt, daß
 
 <!-- id: freud-11-01-0823 -->
 
-<a id="freud-11-01-0823"></a>
-
 <!-- gw-pages: 450 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 914 -->
@@ -10111,8 +8293,6 @@ Man übersieht an dieser Sachlage gewöhnlich den einen wesentlichen Punkt, daß
 Und überdies kann ich Ihnen versichern, daß Sie falsch berichtet sind, wenn Sie annehmen, Rat und Leitung in den Angelegenheiten des Lebens sei ein integrierendes Stück der analytischen Beeinflussung. Im Gegenteil, wir lehnen eine solche Mentorrolle nach Möglichkeit ab, wollen nichts lieber erreichen, als daß der Kranke selbständig seine Entscheidungen treffe. In dieser Absicht fordern wir auch, daß er alle lebenswichtigen Entschlüsse über Berufswahl, wirtschaftliche Unternehmungen, Eheschließung oder Trennung über die Dauer der Behandlung zurückstelle und erst nach Beendigung derselben zur Ausführung bringe. Gestehen Sie nur, das ist alles anders, als Sie es sich vorgestellt haben. Nur bei gewissen sehr jugendlichen oder ganz hilf- und haltlosen Personen können wir die gewollte Beschränkung nicht durchsetzen. Bei ihnen müssen wir die Leistung des Arztes mit der des Erziehers kombinieren; wir sind uns dann unserer Verantwortung wohl bewußt und benehmen uns mit der notwendigen Vorsicht.
 
 <!-- id: freud-11-01-0824 -->
-
-<a id="freud-11-01-0824"></a>
 
 <!-- gw-pages: 450,451 -->
 <!-- gw-status: collated -->
@@ -10123,8 +8303,6 @@ Aus dem Eifer, mit dem ich mich gegen den Vorwurf verteidige, daß der Nervöse 
 
 <!-- id: freud-11-01-0825 -->
 
-<a id="freud-11-01-0825"></a>
-
 <!-- gw-pages: 451 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 916 -->
@@ -10133,8 +8311,6 @@ Aus dem Eifer, mit dem ich mich gegen den Vorwurf verteidige, daß der Nervöse 
 Durch die Gestattung des sexuellen Auslebens können Sie also die therapeutische Wirkung der Psychoanalyse nicht erklären. Sehen Sie sich nach anderem um. Ich denke, während ich diese Ihre Mutmaßung abwies, hat eine Bemerkung von mir Sie auf die richtige Spur geführt. Es muß wohl die Ersetzung des Unbewußten durch Bewußtes, die Übersetzung des Unbewußten in Bewußtes sein, wodurch wir nützen. Richtig, das ist es auch. Indem wir das Unbewußte zum Bewußten fortsetzen, heben wir die Verdrängungen auf, beseitigen wir die Bedingungen für die Symptombildung, verwandeln wir den pathogenen Konflikt in einen normalen, der irgendwie eine Entscheidung finden muß. Nichts anderes als diese eine psychische Veränderung rufen wir beim Kranken hervor: so weit diese reicht, so weit trägt unsere Hilfeleistung. Wo keine Verdrängung oder ein ihr analoger psychischer Vorgang rückgängig zu machen ist, da hat auch unsere Therapie nichts zu suchen.
 
 <!-- id: freud-11-01-0826 -->
-
-<a id="freud-11-01-0826"></a>
 
 <!-- gw-pages: 451,452 -->
 <!-- gw-status: collated -->
@@ -10145,8 +8321,6 @@ Wir können das Ziel unserer Bemühung in verschiedenen Formeln ausdrücken: Bew
 
 <!-- id: freud-11-01-0827 -->
 
-<a id="freud-11-01-0827"></a>
-
 <!-- gw-pages: 452,453 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 918 -->
@@ -10155,8 +8329,6 @@ Wir können das Ziel unserer Bemühung in verschiedenen Formeln ausdrücken: Bew
 Ich schweife für einen Augenblick ab, um zu fragen, ob Sie wissen, was man eine kausale Therapie nennt? So heißt man nämlich ein Verfahren, welches nicht die Krankheitserscheinungen zum Angriffspunkt nimmt, sondern sich die Beseitigung der Krankheitsursachen vorsetzt. Ist nun unsere psychoanalytische eine kausale Therapie oder nicht? Die Antwort ist nicht einfach, gibt aber vielleicht Gelegenheit, uns von dem Unwert einer solchen Fragestellung zu überzeugen. Insoferne die analytische Therapie sich nicht die Beseitigung der Symptome zur nächsten Aufgabe setzt, benimmt sie sich wie eine kausale. In anderer Hinsicht können Sie sagen, sie sei es nicht. Wir haben nämlich die Kausalverkettung längst über die Verdrängungen hinaus verfolgt bis zu den Triebanlagen, deren relativen Intensitäten in der Konstitution und den Abweichungen ihres Entwicklungsganges. Nehmen Sie nun an, es wäre uns etwa auf chemischem Wege möglich, in dies Getriebe einzugreifen, die Quantität der jeweils vorhandenen Libido zu erhöhen oder herabzusetzen oder den einen Trieb auf Kosten eines anderen zu verstärken, so wäre dies eine im eigentlichen Sinne kausale Therapie, für welche unsere Analyse die unentbehrliche Vorarbeit der Rekognoszierung geleistet hätte. Von solcher Beeinflussung der Libidovorgänge ist derzeit, wie Sie wissen, keine Rede; mit unserer psychischen Therapie greifen wir an einer anderen Stelle des Zusammenhanges an, nicht gerade an den uns ersichtlichen Wurzeln der Phänomene, aber doch weit genug weg von den Symptomen, an einer Stelle, die uns durch sehr merkwürdige Verhältnisse zugänglich geworden ist.
 
 <!-- id: freud-11-01-0828 -->
-
-<a id="freud-11-01-0828"></a>
 
 <!-- gw-pages: 453 -->
 <!-- gw-status: collated -->
@@ -10167,8 +8339,6 @@ Was müssen wir also tun, um das Unbewußte bei unserem Patienten durch Bewußte
 
 <!-- id: freud-11-01-0829 -->
 
-<a id="freud-11-01-0829"></a>
-
 <!-- gw-pages: 453,454 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 920 -->
@@ -10177,8 +8347,6 @@ Was müssen wir also tun, um das Unbewußte bei unserem Patienten durch Bewußte
 Wie schafft man den Widerstand weg? In der nämlichen Weise: indem man ihn errät und dem Patienten vorhält. Der Widerstand stammt ja auch aus einer Verdrängung, aus der nämlichen, die wir zu lösen suchen, oder aus einer früher vorgefallenen. Er wird ja von der Gegenbesetzung hergestellt, die sich zur Verdrängung der anstößigen Regung erhob. Wir tun also jetzt dasselbe, was wir schon anfangs tun wollten, deuten, erraten und es mitteilen; aber wir tun es jetzt an der richtigen Stelle. Die Gegenbesetzung oder der Widerstand gehört nicht dem Unbewußten, sondern dem Ich an, welches unser Mitarbeiter ist, und dies, selbst wenn sie nicht bewußt sein sollte. Wir wissen, es handelt sich hier um den Doppelsinn des Wortes „unbewußt“, einerseits als Phänomen, anderseits als System. Das scheint sehr schwierig und dunkel; aber nicht wahr, es ist doch nur Wiederholung? Wir sind längst darauf vorbereitet. — Wir erwarten, daß dieser Widerstand aufgegeben, die Gegenbesetzung eingezogen werden wird, wenn wir dem Ich die Erkenntnis desselben durch unsere Deutung ermöglicht haben. Mit welchen Triebkräften arbeiten wir denn in einem solchen Falle? Erstens mit dem Streben des Patienten gesund zu werden, das ihn bewogen hat, sich in die gemeinschaftliche Arbeit mit uns zu fügen, und zweitens mit der Hilfe seiner Intelligenz, welche wir durch unsere Deutung unterstützen. Es ist kein Zweifel, daß die Intelligenz des Kranken es leichter hat, den Widerstand zu erkennen und die dem Verdrängten entsprechende Übersetzung zu finden, wenn wir ihr die dazu passenden Erwartungsvorstellungen gegeben haben. Wenn ich Ihnen sage: schauen Sie auf den Himmel, da ist ein Luftballon zu sehen, so werden Sie ihn auch viel leichter finden, als wenn ich Sie bloß auffordere hinaufzuschauen, ob Sie irgend etwas entdecken. Auch der Student, der die ersten Male ins Mikroskop guckt, wird vom Lehrer unterrichtet, was er sehen soll, sonst sieht er es überhaupt nicht, obwohl es da und sichtbar ist.
 
 <!-- id: freud-11-01-0830 -->
-
-<a id="freud-11-01-0830"></a>
 
 <!-- gw-pages: 454,455 -->
 <!-- gw-status: collated -->
@@ -10189,8 +8357,6 @@ Und nun die Tatsache. Bei einer ganzen Anzahl von Formen nervöser Erkrankung, b
 
 <!-- id: freud-11-01-0831 -->
 
-<a id="freud-11-01-0831"></a>
-
 <!-- gw-pages: 455,456 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 922 -->
@@ -10199,8 +8365,6 @@ Und nun die Tatsache. Bei einer ganzen Anzahl von Formen nervöser Erkrankung, b
 Nun gibt es aber andere Krankheitsformen, bei denen trotz der Gleichheit der Verhältnisse unser therapeutisches Vorgehen niemals Erfolg bringt. Es hat sich auch bei ihnen um einen ursprünglichen Konflikt zwischen dem Ich und der Libido gehandelt, der zur Verdrängung geführt hat — mag diese auch topisch anders zu charakterisieren sein —, es ist auch hier möglich, die Stellen aufzuspüren, an denen im Leben des Kranken die Verdrängungen vorgefallen sind, wir wenden das nämliche Verfahren an, sind zu denselben Versprechungen bereit, leisten dieselbe Hilfe durch Mitteilung von Erwartungsvorstellungen, und wiederum läuft die Zeitdifferenz zwischen der Gegenwart und jenen Verdrängungen zu Gunsten eines anderen Ausganges des Konflikts. Und doch gelingt es uns nicht, einen Widerstand aufzuheben oder eine Verdrängung zu beseitigen. Diese Patienten, Paranoiker, Melancholiker, mit Dementia paraecox Behaftete, bleiben im ganzen ungerührt und gegen die psychoanalytische Therapie gefeit. Woher kann das kommen? Nicht von dem Mangel an Intelligenz; ein gewisses Maß von intellektueller Leistungsfähigkeit wird bei unseren Patienten natürlich erforderlich sein, aber daran fehlt es z. B. den so scharfsinnig kombinierenden Paranoikern sicherlich nicht. Auch von den anderen Triebkräften können wir keine vermissen. Die Melancholiker z. B. haben das Bewußtsein, krank zu sein und darum so schwer zu leiden, das den Paranoikern abgeht, in sehr hohem Maße, aber sie sind darum nicht zugänglicher. Wir stehen hier vor einer Tatsache, die wir nicht verstehen, und die uns darum auch zweifeln heißt, ob wir den möglichen Erfolg bei den anderen Neurosen wirklich in all seinen Bedingungen verstanden haben.
 
 <!-- id: freud-11-01-0832 -->
-
-<a id="freud-11-01-0832"></a>
 
 <!-- gw-pages: 456 -->
 <!-- gw-status: collated -->
@@ -10211,8 +8375,6 @@ Bleiben wir bei der Beschäftigung mit unseren Hysterikern und Zwangsneurotikern
 
 <!-- id: freud-11-01-0833 -->
 
-<a id="freud-11-01-0833"></a>
-
 <!-- gw-pages: 456,457 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 924 -->
@@ -10221,8 +8383,6 @@ Bleiben wir bei der Beschäftigung mit unseren Hysterikern und Zwangsneurotikern
 Wir bemerken also, daß der Patient, der nichts anderes suchen soll als einen Ausweg aus seinen Leidenskonflikten, ein besonderes Interesse für die Person des Arztes entwickelt. Alles, was mit dieser Person zusammenhängt, scheint ihm bedeutungsvoller zu sein als seine eigenen Angelegenheiten und ihn von seinem Kranksein abzulenken. Der Verkehr mit ihm gestaltet sich demnach für eine Weile sehr angenehm; er ist besonders verbindlich, sucht sich, wo er kann, dankbar zu erweisen, zeigt Feinheiten und Vorzüge seines Wesens, die wir vielleicht nicht bei ihm gesucht hätten. Der Arzt faßt dann auch eine günstige Meinung vom Patienten und preist den Zufall, der ihm gestattet hat, gerade einer besonders wertvollen Persönlichkeit Hilfe zu leisten. Hat der Arzt Gelegenheit, mit Angehörigen des Patienten zu sprechen, so hört er mit Vergnügen, daß dies Gefallen gegenseitig ist. Der Patient wird zu Hause nicht müde, den Arzt zu loben, immer neue Vorzüge an ihm zu rühmen. „Er schwärmt für Sie, er vertraut Ihnen blind; alles, was Sie sagen, ist für ihn wie eine Offenbarung,“ erzählen die Angehörigen. Hie und da sieht einer aus diesem Chorus schärfer und äußert: Es wird schon langweilig, wie er von nichts anderem spricht als von Ihnen und immer nur Sie im Munde führt.
 
 <!-- id: freud-11-01-0834 -->
-
-<a id="freud-11-01-0834"></a>
 
 <!-- gw-pages: 457 -->
 <!-- gw-status: collated -->
@@ -10233,8 +8393,6 @@ Wir wollen hoffen, daß der Arzt bescheiden genug ist, diese Schätzung seiner P
 
 <!-- id: freud-11-01-0835 -->
 
-<a id="freud-11-01-0835"></a>
-
 <!-- gw-pages: 457,458 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 926 -->
@@ -10243,8 +8401,6 @@ Wir wollen hoffen, daß der Arzt bescheiden genug ist, diese Schätzung seiner P
 So schönes Wetter kann es aber nicht immer geben. Eines Tages trübt es sich. Es stellen sich Schwierigkeiten in der Behandlung ein; der Patient behauptet, es falle ihm nichts mehr ein. Man hat den deutlichsten Eindruck, daß sein Interesse nicht mehr bei der Arbeit ist, und daß er sich leichten Sinnes über die ihm gegebene Vorschrift hinaussetzt, alles zu sagen, was ihm durch den Sinn fährt, und keiner kritischen Abhaltung dagegen nachzugeben. Er benimmt sich wie außerhalb der Kur, so als ob er jenen Vertrag mit dem Arzt nicht abgeschlossen hätte; er ist offenbar von etwas eingenommen, was er aber für sich behalten will. Das ist eine für die Behandlung gefährliche Situation. Man steht unverkennbar vor einem gewaltigen Widerstand. Aber was ist da vorgefallen?
 
 <!-- id: freud-11-01-0836 -->
-
-<a id="freud-11-01-0836"></a>
 
 <!-- gw-pages: 458,459 -->
 <!-- gw-status: collated -->
@@ -10255,8 +8411,6 @@ Wenn man imstande ist, die Situation wieder zu klären, so erkennt man als die U
 
 <!-- id: freud-11-01-0837 -->
 
-<a id="freud-11-01-0837"></a>
-
 <!-- gw-pages: 459 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 928 -->
@@ -10265,8 +8419,6 @@ Wenn man imstande ist, die Situation wieder zu klären, so erkennt man als die U
 Und wirklich, je weiter wir in der Erfahrung kommen, desto weniger können wir dieser für unsere Wissenschaftlichkeit beschämenden Korrektur widerstreben. Die ersten Male konnte man etwa glauben, die analytische Kur sei auf eine Störung durch ein zufälliges, d. h. nicht in ihrer Absicht liegendes und von ihr nicht hervorgerufenes Ereignis gestoßen. Aber wenn sich eine solche zärtliche Bindung des Patienten an den Arzt regelmäßig bei jedem neuen Falle wiederholt, wenn sie unter den ungünstigsten Bedingungen, bei geradezu grotesken Mißverhältnissen immer wieder zum Vorschein kommt, auch bei der gealterten Frau, auch gegen den graubärtigen Mann, auch dort, wo nach unserem Urteil keinerlei Verlockungen bestehen, dann müssen wir doch die Idee eines störenden Zufalles aufgeben und erkennen, daß es sich um ein Phänomen handelt, welches mit dem Wesen des Krankseins selbst im Innersten zusammenhängt.
 
 <!-- id: freud-11-01-0838 -->
-
-<a id="freud-11-01-0838"></a>
 
 <!-- gw-pages: 459,460 -->
 <!-- gw-status: collated -->
@@ -10277,8 +8429,6 @@ Die neue Tatsache, welche wir also widerstrebend anerkennen, heißen wir die Üb
 
 <!-- id: freud-11-01-0839 -->
 
-<a id="freud-11-01-0839"></a>
-
 <!-- gw-pages: 460 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 930 -->
@@ -10287,8 +8437,6 @@ Die neue Tatsache, welche wir also widerstrebend anerkennen, heißen wir die Üb
 Ehe wir uns fragen, wo wir die neue Tatsache der Übertragung unterbringen wollen, wollen wir ihre Beschreibung vervollständigen. Wie ist es denn bei männlichen Patienten? Da dürfte man doch hoffen, der lästigen Einmengung der Geschlechtsverschiedenheit und Geschlechtsanziehung zu entgehen. Nun, nicht viel anders als bei weiblichen, muß die Antwort lauten. Dieselbe Bindung an den Arzt, dieselbe Überschätzung seiner Eigenschaften, das nämliche Aufgehen in dessen Interessen, die gleiche Eifersucht gegen alle, die ihm im Leben nahestehen. Die sublimierten Formen der Übertragung sind zwischen Mann und Mann in dem Maße häufiger und die direkte Sexualforderung seltener, in welchem die manifeste Homosexualität gegen die anderen Verwendungen dieser Triebkomponente zurücktritt. Bei seinen männlichen Patienten beobachtet der Arzt auch häufiger als bei Frauen eine Erscheinungsform der Übertragung, welche auf den ersten Blick allem bisher Beschriebenen zu widersprechen scheint, die feindselige oder negative Übertragung.
 
 <!-- id: freud-11-01-0840 -->
-
-<a id="freud-11-01-0840"></a>
 
 <!-- gw-pages: 460,461 -->
 <!-- gw-status: collated -->
@@ -10299,8 +8447,6 @@ Machen wir uns zunächst klar, daß die Übertragung sich vom Anfang der Behandl
 
 <!-- id: freud-11-01-0841 -->
 
-<a id="freud-11-01-0841"></a>
-
 <!-- gw-pages: 461,462 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 932 -->
@@ -10309,8 +8455,6 @@ Machen wir uns zunächst klar, daß die Übertragung sich vom Anfang der Behandl
 Woher die Übertragung stammt, welche Schwierigkeiten sie uns bereitet, wie wir sie überwinden, und welchen Nutzen wir schließlich aus ihr ziehen, das ist ausführlich in einer technischen Unterweisung zur Analyse zu behandeln und soll heute von mir nur gestreift werden. Es ist ausgeschlossen, daß wir den aus der Übertragung folgenden Forderungen des Patienten nachgeben, es wäre widersinnig, sie unfreundlich oder gar entrüstet abzuweisen; wir überwinden die Übertragung, indem wir dem Kranken nachweisen, daß seine Gefühle nicht aus der gegenwärtigen Situation stammen und nicht der Person des Arztes gelten, sondern daß sie wiederholen, was bei ihm bereits früher einmal vorgefallen ist. Auf solche Weise nötigen wir ihn, seine Wiederholung in Erinnerung zu verwandeln. Dann wird die Übertragung, die, ob zärtlich oder feindselig, in jedem Falle die stärkste Bedrohung der Kur zu bedeuten schien, zum besten Werkzeug derselben, mit dessen Hilfe sich die verschlossensten Fächer des Seelenlebens eröffnen lassen. Ich möchte Ihnen aber einige Worte sagen, um Sie von dem Befremden über das Auftreten dieses unerwarteten Phänomens zu befreien. Wir wollen doch nicht vergessen, daß die Krankheit des Patienten, den wir zur Analyse übernehmen, nichts Abgeschlossenes, Erstarrtes ist, sondern weiterwächst und ihre Entwicklung fortsetzt wie ein lebendes Wesen. Der Beginn der Behandlung macht dieser Entwicklung kein Ende, aber wenn die Kur sich erst des Kranken bemächtigt hat, dann ergibt es sich, daß die gesamte Neuproduktion der Krankheit sich auf eine einzige Stelle wirft, nämlich auf das Verhältnis zum Arzt. Die Übertragung wird so der Cambiumschicht zwischen Holz und Rinde eines Baumes vergleichbar, von welcher Gewebsneubildung und Dickenwachstum des Stammes ausgehen. Hat sich die Übertragung erst zu dieser Bedeutung aufgeschwungen, so tritt die Arbeit an den Erinnerungen des Kranken weit zurück. Es ist dann nicht unrichtig zu sagen, daß man es nicht mehr mit der früheren Krankheit des Patienten zu tun hat, sondern mit einer neugeschaffenen und umgeschaffenen Neurose, welche die erstere ersetzt. Diese Neuauflage der alten Affektion hat man von Anfang an verfolgt, man hat sie entstehen und wachsen gesehen und findet sich in ihr besonders gut zurecht, weil man selbst als Objekt in ihrem Mittelpunkt steht. Alle Symptome des Kranken haben ihre ursprüngliche Bedeutung aufgegeben und sich auf einen neuen Sinn eingerichtet, der in einer Beziehung zur Übertragung besteht. Oder es sind nur solche Symptome bestehen geblieben, denen eine solche Umarbeitung gelingen konnte. Die Bewältigung dieser neuen künstlichen Neurose fällt aber zusammen mit der Erledigung der in die Kur mitgebrachten Krankheit, mit der Lösung unserer therapeutischen Aufgabe. Der Mensch, der im Verhältnis zum Arzt normal und frei von der Wirkung verdrängter Triebregungen geworden ist, bleibt auch so in seinem Eigenleben, wenn der Arzt sich wieder ausgeschaltet hat.
 
 <!-- id: freud-11-01-0842 -->
-
-<a id="freud-11-01-0842"></a>
 
 <!-- gw-pages: 462,463 -->
 <!-- gw-status: collated -->
@@ -10321,8 +8465,6 @@ Diese außerordentliche, für die Kur geradezu zentrale Bedeutung hat die Übert
 
 <!-- id: freud-11-01-0843 -->
 
-<a id="freud-11-01-0843"></a>
-
 <!-- gw-pages: 463 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 934 -->
@@ -10331,8 +8473,6 @@ Diese außerordentliche, für die Kur geradezu zentrale Bedeutung hat die Übert
 Nun haben wir allen Grund, unsere frühere dynamische Auffassung des Heilungsvorganges zu verbessern und sie mit der neuen Einsicht in Einklang zu bringen. Wenn der Kranke den Normalkonflikt mit den Widerständen durchzukämpfen hat, die wir ihm in der Analyse aufgedeckt haben, so bedarf er eines mächtigen Antriebes, der die Entscheidung in dem von uns gewünschten, zur Genesung führenden Sinne beeinflußt. Sonst könnte es geschehen, daß er sich für die Wiederholung des früheren Ausganges entscheidet und das ins Bewußtsein Gehobene wieder in die Verdrängung gleiten läßt. Den Ausschlag in diesem Kampfe gibt dann nicht seine intellektuelle Einsicht — die ist weder stark noch frei genug für solche Leistung —, sondern einzig sein Verhältnis zum Arzt. Soweit seine Übertragung von positivem Vorzeichen ist, bekleidet sie den Arzt mit Autorität, setzt sie sich in Glauben an seine Mitteilungen und Auffassungen um. Ohne solche Übertragung, oder wenn sie negativ ist, würde er den Arzt und dessen Argumente nicht einmal zu Gehör kommen lassen. Der Glaube wiederholt dabei seine eigene Entstehungsgeschichte; er ist ein Abkömmling der Liebe und hat zuerst der Argumente nicht bedurft. Erst später hat er ihnen so viel eingeräumt, daß er sie in prüfende Betrachtung zieht, wenn sie von einer ihm lieben Person vorgebracht werden. Argumente ohne solche Stütze haben nicht gegolten, gelten bei den meisten Menschen niemals im Leben etwas. Der Mensch ist also im allgemeinen auch von der intellektuellen Seite her nur insoweit zugänglich, als er der libidinösen Objektbesetzung fähig ist, und wir haben guten Grund, in dem Ausmaß seines Narzißmus eine Schranke für seine Beeinflußbarkeit auch für die beste analytische Technik zu erkennen und zu fürchten.
 
 <!-- id: freud-11-01-0844 -->
-
-<a id="freud-11-01-0844"></a>
 
 <!-- gw-pages: 464 -->
 <!-- gw-status: collated -->
@@ -10343,8 +8483,6 @@ Die Fähigkeit, libidinöse Objektbesetzungen auch auf Personen zu richten, muß
 
 <!-- id: freud-11-01-0845 -->
 
-<a id="freud-11-01-0845"></a>
-
 <!-- gw-pages: 464,465 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 936 -->
@@ -10353,8 +8491,6 @@ Die Fähigkeit, libidinöse Objektbesetzungen auch auf Personen zu richten, muß
 Jetzt halte ich aber ein und lasse Ihnen das Wort. Ich merke, eine Einwendung schwillt bei Ihnen so mächtig an, daß sie Ihnen die Fähigkeit rauben würde zuzuhören, würde man sie nicht zu Worte kommen lassen: „Also Sie haben endlich zugestanden, daß Sie mit der Hilfskraft der Suggestion arbeiten wie die Hypnotiker. Das haben wir uns ja schon lange gedacht. Aber dann, wozu der Umweg über die Erinnerungen der Vergangenheit, die Aufdeckung des Unbewußten, die Deutung und Rückübersetzung der Entstellungen, der ungeheure Aufwand an Mühe, Zeit und Geld, wenn das einzig Wirksame doch nur die Suggestion ist? Warum suggerieren Sie nicht direkt gegen die Symptome, wie es die anderen tun, die ehrlichen Hypnotiseure? Und ferner, wenn Sie sich entschuldigen wollen, auf dem Umweg, den Sie gehen, haben Sie zahlreiche bedeutsame psychologische Funde gemacht, die sich bei der direkten Suggestion verbergen: wer steht denn jetzt für die Sicherheit dieser Funde ein? Sind die nicht auch ein Ergebnis der Suggestion, der unbeabsichtigten nämlich; können Sie denn nicht dem Kranken auch auf diesem Gebiete aufdrängen, was Sie wollen und was Ihnen richtig scheint?“
 
 <!-- id: freud-11-01-0846 -->
-
-<a id="freud-11-01-0846"></a>
 
 <!-- gw-pages: 465 -->
 <!-- gw-status: collated -->
@@ -10365,8 +8501,6 @@ Was Sie mir da einwerfen, ist ungemein interessant und muß beantwortet werden. 
 
 <!-- id: freud-11-01-0847 -->
 
-<a id="freud-11-01-0847"></a>
-
 <!-- gw-pages: 465 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 938 -->
@@ -10375,8 +8509,6 @@ Was Sie mir da einwerfen, ist ungemein interessant und muß beantwortet werden. 
 Ich kann es mit wenigen Worten tun, und Sie werden sehen, wie einfach sich das Rätsel löst, und wie gut alles zusammenstimmt. Die Beobachtung läßt erkennen, daß die an narzißtischen Neurosen Erkrankten keine Übertragungsfähigkeit haben oder nur ungenügende Reste davon. Sie lehnen den Arzt ab, nicht in Feindseligkeit, sondern in Gleichgültigkeit. Darum sind sie auch nicht durch ihn zu beeinflussen; was er sagt, läßt sie kalt, macht ihnen keinen Eindruck, darum kann sich der Heilungsmechanismus, den wir bei den anderen durchsetzen, die Erneuerung des pathogenen Konfliktes und die Überwindung des Verdrängungswiderstandes bei ihnen nicht herstellen. Sie bleiben, wie sie sind. Sie haben häufig bereits Herstellungsversuche auf eigene Faust unternommen, die zu pathologischen Ergebnissen geführt haben; wir können nichts daran ändern.
 
 <!-- id: freud-11-01-0848 -->
-
-<a id="freud-11-01-0848"></a>
 
 <!-- gw-pages: 465 -->
 <!-- gw-status: collated -->
@@ -10387,8 +8519,6 @@ Auf Grund unserer klinischen Eindrücke von diesen Kranken hatten wir behauptet,
 
 <!-- id: freud-11-01-1036 -->
 
-<a id="freud-11-01-1036"></a>
-
 <!-- gw-pages: 466 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 940 -->
@@ -10397,8 +8527,6 @@ Auf Grund unserer klinischen Eindrücke von diesen Kranken hatten wir behauptet,
 ## XXVIII. VORLESUNG
 
 <!-- id: freud-11-01-1037 -->
-
-<a id="freud-11-01-1037"></a>
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: collated -->
@@ -10409,8 +8537,6 @@ Auf Grund unserer klinischen Eindrücke von diesen Kranken hatten wir behauptet,
 
 <!-- id: freud-11-01-0850 -->
 
-<a id="freud-11-01-0850"></a>
-
 <!-- gw-pages: 466 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 942 -->
@@ -10419,8 +8545,6 @@ Auf Grund unserer klinischen Eindrücke von diesen Kranken hatten wir behauptet,
 Meine Damen und Herren! Sie wissen, worüber wir heute sprechen werden. Sie haben mich gefragt, warum wir uns in der psychoanalytischen Therapie nicht der direkten Suggestion bedienen, wenn wir zugeben, daß unser Einfluß wesentlich auf Übertragung, d. i. auf Suggestion, beruht, und haben daran den Zweifel geknüpft, ob wir bei einer solchen Vorherrschaft der Suggestion noch für die Objektivität unserer psychologischen Funde einstehen können. Ich habe versprochen, Ihnen ausführliche Antwort zu geben.
 
 <!-- id: freud-11-01-0851 -->
-
-<a id="freud-11-01-0851"></a>
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: collated -->
@@ -10431,8 +8555,6 @@ Direkte Suggestion, das ist Suggestion gegen die Äußerung der Symptome gericht
 
 <!-- id: freud-11-01-0852 -->
 
-<a id="freud-11-01-0852"></a>
-
 <!-- gw-pages: 466 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 944 -->
@@ -10441,8 +8563,6 @@ Direkte Suggestion, das ist Suggestion gegen die Äußerung der Symptome gericht
 Was wollen Sie nun in dieser Frage zuerst anhören, die Aussagung der Erfahrung oder theoretische Überlegungen?
 
 <!-- id: freud-11-01-0853 -->
-
-<a id="freud-11-01-0853"></a>
 
 <!-- gw-pages: 467,468 -->
 <!-- gw-status: collated -->
@@ -10453,8 +8573,6 @@ Beginnen wir mit der ersteren. Ich war Schüler von Bernheim, den ich 1889 in Na
 
 <!-- id: freud-11-01-0854 -->
 
-<a id="freud-11-01-0854"></a>
-
 <!-- gw-pages: 468 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 946 -->
@@ -10463,8 +8581,6 @@ Beginnen wir mit der ersteren. Ich war Schüler von Bernheim, den ich 1889 in Na
 Soweit die Erfahrungen. Sie zeigen uns, daß wir mit dem Verzicht auf die direkte Suggestion nichts Unersetzliches aufgegeben haben. Nun lassen sie uns einige Erwägungen daran knüpfen. Die Ausübung der hypnotischen Therapie legt dem Patienten wie dem Arzt nur eine sehr geringfügige Arbeitsleistung auf. Diese Therapie ist in schönster Übereinstimmung mit einer Einschätzung der Neurosen, zu der sich noch die Mehrzahl der Ärzte bekennt. Der Arzt sagt dem Nervösen: Es fehlt Ihnen ja nichts, es ist nur nervös, und darum kann ich auch Ihre Beschwerden mit einigen Worten in wenigen Minuten wegblasen. Es widerstrebt aber unserem energetischen Denken, daß man durch eine winzige Kraftanstrengung eine große Last sollte bewegen können, wenn man sie direkt und ohne fremde Hilfe geeigneter Vorrichtungen angreift. Soweit die Verhältnisse vergleichbar sind, lehrt auch die Erfahrung, daß dieses Kunststück bei den Neurosen nicht gelingt. Ich weiß aber, dieses Argument ist nicht unangreifbar; es gibt auch „Auslösungen“.
 
 <!-- id: freud-11-01-0855 -->
-
-<a id="freud-11-01-0855"></a>
 
 <!-- gw-pages: 468,469 -->
 <!-- gw-status: collated -->
@@ -10475,8 +8591,6 @@ Im Lichte der Erkenntnis, welche wir aus der Psychoanalyse gewonnen haben, könn
 
 <!-- id: freud-11-01-0856 -->
 
-<a id="freud-11-01-0856"></a>
-
 <!-- gw-pages: 469,470 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 948 -->
@@ -10485,8 +8599,6 @@ Im Lichte der Erkenntnis, welche wir aus der Psychoanalyse gewonnen haben, könn
 Ich hoffe, Ihnen nun klargemacht zu haben, worin sich unsere Art, die Suggestion therapeutisch zu verwenden, von der bei der hypnotischen Therapie allein möglichen unterscheidet. Sie verstehen auch durch die Zurückführung der Suggestion auf die Übertragung die Launenhaftigkeit, die uns an der hypnotischen Therapie auffiel, während die analytische bis zu ihren Schranken berechenbar bleibt. Bei der Anwendung der Hypnose sind wir von dem Zustande der Übertragungsfähigkeit des Kranken abhängig, ohne daß wir auf diese selbst einen Einfluß üben könnten. Die Übertragung des zu Hypnotisierenden mag negativ oder, wie zu allermeist, ambivalent sein, er kann sich durch besondere Einstellungen gegen seine Übertragung geschützt haben; wir erfahren nichts davon. In der Psychoanalyse arbeiten wir an der Übertragung selbst, lösen auf, was ihr entgegensteht, richten uns das Instrument zu, mit dem wir einwirken wollen. So wird es uns möglich, aus der Macht der Suggestion einen ganz anderen Nutzen zu ziehen; wir bekommen sie in die Hand; nicht der Kranke suggeriert sich allein, wie es in seinem Belieben steht, sondern wir lenken seine Suggestion, soweit er ihrem Einfluß überhaupt zugänglich ist.
 
 <!-- id: freud-11-01-0857 -->
-
-<a id="freud-11-01-0857"></a>
 
 <!-- gw-pages: 470,471 -->
 <!-- gw-status: collated -->
@@ -10497,8 +8609,6 @@ Nun werden Sie sagen, gleichgültig, ob wir die treibende Kraft unserer Analyse 
 
 <!-- id: freud-11-01-0858 -->
 
-<a id="freud-11-01-0858"></a>
-
 <!-- gw-pages: 471,472 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 950 -->
@@ -10507,8 +8617,6 @@ Nun werden Sie sagen, gleichgültig, ob wir die treibende Kraft unserer Analyse 
 Der Entstehung von Einzelsuggestionen wirkt wohl entgegen, daß wir während der Kur unausgesetzt gegen Widerstände anzukämpfen haben, die sich in negative (feindselige) Übertragungen zu verwandeln wissen. Wir werden es auch nicht versäumen, uns darauf zu berufen, daß eine große Anzahl von Einzelergebnissen der Analyse, die man sonst als Produkte der Suggestion verdächtigen würde, uns von anderer einwandfreier Seite bestätigt werden. Unsere Gewährsmänner sind in diesem Falle die Dementen und Paranoiker, die über den Verdacht suggestiver Beeinflussung natürlich hoch erhaben sind. Was uns diese Kranken an Symbolübersetzungen und Phantasien erzählen, die bei ihnen zum Bewußtsein durchgedrungen sind, deckt sich getreulich mit den Ergebnissen unserer Untersuchungen an dem Unbewußten der Übertragungsneurotiker und bekräftigt so die objektive Richtigkeit unserer oft bezweifelten Deutungen. Ich glaube, Sie werden nicht irregehen, wenn Sie in diesen Punkten der Analyse Ihr Zutrauen schenken.
 
 <!-- id: freud-11-01-0859 -->
-
-<a id="freud-11-01-0859"></a>
 
 <!-- gw-pages: 472 -->
 <!-- gw-status: collated -->
@@ -10519,8 +8627,6 @@ Wir wollen jetzt unsere Darstellung vom Mechanismus der Heilung vervollständige
 
 <!-- id: freud-11-01-0860 -->
 
-<a id="freud-11-01-0860"></a>
-
 <!-- gw-pages: 473 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 952 -->
@@ -10529,8 +8635,6 @@ Wir wollen jetzt unsere Darstellung vom Mechanismus der Heilung vervollständige
 Alle Libido wie alles Widerstreben gegen sie wird auf das eine Verhältnis zum Arzt gesammelt; dabei ist es unvermeidlich, daß die Symptome von der Libido entblößt werden. An Stelle der eigenen Krankheit des Patienten tritt die künstlich hergestellte der Übertragung, die Übertragungskrankheit, an Stelle der verschiedenartigen irrealen Libidoobjekte das eine wiederum phantastische Objekt der ärztlichen Person. Der neue Kampf um dieses Objekt wird aber mit Hilfe der ärztlichen Suggestion auf die höchste psychische Stufe gehoben, er verläuft als normaler seelischer Konflikt. Durch die Vermeidung einer neuerlichen Verdrängung wird der Entfremdung zwischen Ich und Libido ein Ende gemacht, die seelische Einheit der Person wieder hergestellt. Wenn die Libido von dem zeitweiligen Objekt der ärztlichen Person wieder abgelöst wird, kann sie nicht zu ihren früheren Objekten zurückkehren, sondern steht zur Verfügung des Ichs. Die Mächte, die man während dieser therapeutischen Arbeit bekämpft hat, sind einerseits die Abneigung des Ichs gegen gewisse Richtungen der Libido, die sich als Verdrängungsneigung geäußert hat, und anderseits die Zähigkeit oder Klebrigkeit der Libido, die einmal von ihr besetzte Objekte nicht gerne verläßt.
 
 <!-- id: freud-11-01-0861 -->
-
-<a id="freud-11-01-0861"></a>
 
 <!-- gw-pages: 473,474 -->
 <!-- gw-status: collated -->
@@ -10541,8 +8645,6 @@ Die therapeutische Arbeit zerlegt sich also in zwei Phasen; in der ersten wird a
 
 <!-- id: freud-11-01-0862 -->
 
-<a id="freud-11-01-0862"></a>
-
 <!-- gw-pages: 474 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 954 -->
@@ -10551,8 +8653,6 @@ Die therapeutische Arbeit zerlegt sich also in zwei Phasen; in der ersten wird a
 Es ist auch die Mahnung nicht unangebracht, daß wir aus den Verteilungen der Libido, die sich während und durch die Behandlung herstellen, keinen direkten Schluß auf die Unterbringung der Libido während des Krankseins ziehen dürfen. Angenommen, es sei uns gelungen, den Fall durch die Herstellung und Lösung einer starken Vaterübertragung auf den Arzt glücklich zu erledigen, so ginge der Schluß fehl, daß der Kranke vorher an einer solchen unbewußten Bindung seiner Libido an den Vater gelitten hat. Die Vaterübertragung ist nur das Schlachtfeld, auf welchem wir uns der Libido bemächtigen; die Libido des Kranken ist von anderen Positionen her dorthin gelenkt worden. Dies Schlachtfeld muß nicht notwendig mit einer der wichtigen Festungen des Feindes zusammenfallen. Die Verteidigung der feindlichen Hauptstadt braucht nicht gerade vor deren Toren zu geschehen. Erst nachdem man die Übertragung wieder gelöst hat, kann man die Libidoverteilung, welche während des Krankseins bestanden hatte, in Gedanken rekonstruieren.
 
 <!-- id: freud-11-01-0863 -->
-
-<a id="freud-11-01-0863"></a>
 
 <!-- gw-pages: 474,475 -->
 <!-- gw-status: collated -->
@@ -10563,8 +8663,6 @@ Vom Standpunkt der Libidotheorie können wir auch noch ein letztes Wort über de
 
 <!-- id: freud-11-01-0864 -->
 
-<a id="freud-11-01-0864"></a>
-
 <!-- gw-pages: 475 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 956 -->
@@ -10573,8 +8671,6 @@ Vom Standpunkt der Libidotheorie können wir auch noch ein letztes Wort über de
 Die Träume der Neurotiker sind aber in keinem wesentlichen Punkte von denen der Normalen verschieden; ja sie sind von ihnen vielleicht überhaupt nicht unterscheidbar. Es wäre widersinnig, von den Träumen Nervöser auf eine Weise Rechenschaft zu geben, welche nicht auch für die Träume Normaler Geltung hätte. Wir müssen also sagen, der Unterschied zwischen Neurose und Gesundheit gilt nur für den Tag, er setzt sich nicht ins Traumleben fort. Wir sind genötigt, eine Anzahl von Annahmen, die sich beim Neurotiker infolge des Zusammenhanges zwischen seinen Träumen und seinen Symptomen ergeben, auch auf den gesunden Menschen zu übertragen. Wir können es nicht in Abrede stellen, daß auch der Gesunde in seinem Seelenleben das besitzt, was allein die Traumbildung wie die Symptombildung ermöglicht, und müssen den Schluß ziehen, daß auch er Verdrängungen vorgenommen hat, einen gewissen Aufwand treibt, um sie zu unterhalten, daß sein System des Unbewußten verdrängte und noch energiebesetzte Regungen verbirgt, und daß ein Anteil seiner Libido der Verfügung seines Ichs entzogen ist. Auch der Gesunde ist also virtuell ein Neurotiker, aber der Traum scheint das einzige Symptom zu sein, das zu bilden er fähig ist. Unterwirft man sein Wachleben einer schärferen Prüfung, so entdeckt man freilich — was diesen Anschein widerlegt —, daß dies angeblich gesunde Leben von einer Unzahl geringfügiger, praktisch nicht bedeutsamer Symptombildungen durchsetzt ist.
 
 <!-- id: freud-11-01-0865 -->
-
-<a id="freud-11-01-0865"></a>
 
 <!-- gw-pages: 476 -->
 <!-- gw-status: collated -->
@@ -10585,8 +8681,6 @@ Der Unterschied zwischen nervöser Gesundheit und Neurose schränkt sich also au
 
 <!-- id: freud-11-01-0866 -->
 
-<a id="freud-11-01-0866"></a>
-
 <!-- gw-pages: 476 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 958 -->
@@ -10595,8 +8689,6 @@ Der Unterschied zwischen nervöser Gesundheit und Neurose schränkt sich also au
 Soviel dürfen wir aus der Tatsache der Identität der Träume bei Gesunden und bei Neurotikern für die Charakteristik der Gesundheit erschließen. Für den Traum selbst ergibt sich aber die weitere Folgerung, daß wir ihn nicht aus seinen Beziehungen zu den neurotischen Symptomen lösen dürfen, daß wir nicht glauben sollen, sein Wesen sei durch die Formel einer Übersetzung von Gedanken in eine archaische Ausdrucksform erschöpft, daß wir annehmen müssen, er zeige uns wirklich vorhandene Libidounterbringungen und Objektbesetzungen.
 
 <!-- id: freud-11-01-0867 -->
-
-<a id="freud-11-01-0867"></a>
 
 <!-- gw-pages: 476,477 -->
 <!-- gw-status: collated -->
@@ -10607,8 +8699,6 @@ Wir sind nun bald zu Ende gekommen. Vielleicht sind Sie enttäuscht, daß ich Ih
 
 <!-- id: freud-11-01-0868 -->
 
-<a id="freud-11-01-0868"></a>
-
 <!-- gw-pages: 477,478 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 960 -->
@@ -10617,8 +8707,6 @@ Wir sind nun bald zu Ende gekommen. Vielleicht sind Sie enttäuscht, daß ich Ih
 Viele Behandlungsversuche mißlangen in der Frühzeit der Analyse, weil sie an Fällen unternommen waren, die sich überhaupt nicht für das Verfahren eignen, und die wir heute durch unsere Indikationsstellung ausschließen. Aber diese Indikationen konnten auch nur durch den Versuch gewonnen werden. Von vornherein wußte man seinerzeit nicht, daß Paranoia und Dementia praecox in ausgeprägten Formen unzugänglich sind, und hatte noch das Recht, die Methode an allerlei Affektionen zu erproben. Die meisten Mißerfolge jener ersten Jahre sind aber nicht durch die Schuld des Arztes oder wegen der ungeeigneten Objektwahl, sondern durch die Ungunst der äußeren Bedingungen zustande gekommen. Wir haben nur von den inneren Widerständen gehandelt, denen des Patienten, die notwendig und überwindbar sind. Die äußeren Widerstände, die der Analyse von den Verhältnissen des Kranken, von seiner Umgebung bereitet werden, haben ein geringes theoretisches Interesse, aber die größte praktische Wichtigkeit. Die psychoanalytische Behandlung ist einem chirurgischen Eingriff gleichzusetzen und hat wie dieser den Anspruch, unter den für das Gelingen günstigsten Veranstaltungen vorgenommen zu werden. Sie wissen, welche Vorkehrungen der Chirurg dabei zu treffen pflegt: geeigneter Raum, gutes Licht, Assistenz, Ausschließung der Angehörigen usw. Nun fragen Sie sich selbst, wie viele dieser Operationen gut ausgehen würden, wenn sie im Beisein aller Familienmitglieder stattfinden müßten, die ihre Nasen in das Operationsfeld stecken und bei jedem Messerschnitt laut aufschreien würden. Bei den psychoanalytischen Behandlungen ist die Dazwischenkunft der Angehörigen geradezu eine Gefahr, und zwar eine solche, der man nicht zu begegnen weiß. Man ist gegen die inneren Widerstände des Patienten, die man als notwendig erkennt, gerüstet, aber wie soll man sich gegen jene äußeren Widerstände wehren? Den Angehörigen des Patienten kann man durch keinerlei Aufklärung beikommen, man kann sie nicht dazu bewegen, sich von der ganzen Angelegenheit fernzuhalten, und man darf nie gemeinsame Sache mit ihnen machen, weil man dann Gefahr läuft, das Vertrauen des Kranken zu verlieren, der — übrigens mit Recht — fordert, daß sein Vertrauensmann auch seine Partei nehme. Wer überhaupt weiß, von welchen Spaltungen oft eine Familie zerklüftet wird, der kann auch als Analytiker nicht von der Wahrnehmung überrascht werden, daß die dem Kranken Nächsten mitunter weniger Interesse daran verraten, daß er gesund werde, als daß er so bleibe, wie er ist. Wo, wie so häufig, die Neurose mit Konflikten zwischen Familienmitgliedern zusammenhängt, da bedenkt sich der Gesunde nicht lange bei der Wahl zwischen seinem Interesse und dem der Wiederherstellung des Kranken. Es ist ja nicht zu verwundern, wenn der Ehemann eine Behandlung nicht gerne sieht, in welcher, wie er mit Recht vermuten darf, sein Sündenregister aufgerollt werden wird; wir verwundern uns auch nicht darüber, aber wir können uns dann keinen Vorwurf machen, wenn unsere Bemühung erfolglos bleibt und vorzeitig abgebrochen wird, weil sich der Widerstand des Mannes zu dem der kranken Frau hinzuaddiert hat. Wir hatten eben etwas unternommen, was unter den bestehenden Verhältnissen undurchführbar war.
 
 <!-- id: freud-11-01-0869 -->
-
-<a id="freud-11-01-0869"></a>
 
 <!-- gw-pages: 479,480 -->
 <!-- gw-status: collated -->
@@ -10629,8 +8717,6 @@ Ich will Ihnen anstatt vieler Fälle nur einen einzigen erzählen, in dem ich du
 
 <!-- id: freud-11-01-0870 -->
 
-<a id="freud-11-01-0870"></a>
-
 <!-- gw-pages: 480 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 962 -->
@@ -10639,8 +8725,6 @@ Ich will Ihnen anstatt vieler Fälle nur einen einzigen erzählen, in dem ich du
 In den Jahren vor dem Kriege, als der Zulauf aus vieler Herren Ländern mich von der Gunst oder Mißgunst der Vaterstadt unabhängig machte, befolgte ich die Regel, keinen Kranken in Behandlung zu nehmen, der nicht sui juris, in seinen wesentlichen Lebensbeziehungen von anderen unabhängig wäre. Das kann sich nun nicht jeder Psychoanalytiker gestatten. Vielleicht ziehen Sie aus meiner Warnung vor den Angehörigen den Schluß, man solle die Kranken zum Zwecke der Psychoanalyse aus ihren Familien nehmen, diese Therapie also auf die Insassen von Nervenheilanstalten beschränken. Allein ich könnte Ihnen hierin nicht beistimmen; es ist weit vorteilhafter, wenn die Kranken — insoferne sie nicht in einer Phase schwerer Erschöpfung sind — während der Behandlung in jenen Verhältnissen bleiben, in denen sie mit den ihnen gestellten Aufgaben zu kämpfen haben. Nur sollten die Angehörigen diesen Vorteil nicht durch ihr Benehmen wettmachen und sich überhaupt nicht der ärztlichen Bemühung feindselig widersetzen. Aber wie wollen Sie diese für uns unzugänglichen Faktoren dazu bewegen! Sie werden natürlich auch erraten, wieviel von den Aussichten einer Behandlung durch das soziale Milieu und den kulturellen Zustand einer Familie bestimmt wird.
 
 <!-- id: freud-11-01-0871 -->
-
-<a id="freud-11-01-0871"></a>
 
 <!-- gw-pages: 480,481 -->
 <!-- gw-status: collated -->
@@ -10651,8 +8735,6 @@ Nicht wahr, das gibt für die Wirksamkeit der Psychoanalyse als Therapie einen t
 
 <!-- id: freud-11-01-0872 -->
 
-<a id="freud-11-01-0872"></a>
-
 <!-- gw-pages: 481,482 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 964 -->
@@ -10661,8 +8743,6 @@ Nicht wahr, das gibt für die Wirksamkeit der Psychoanalyse als Therapie einen t
 Möglicherweise ist das Vorurteil gegen die analytische Therapie schon jetzt in Abnahme begriffen. Die stete Ausbreitung der analytischen Lehren, die Zunahme analytisch behandelnder Ärzte in manchen Ländern scheint es zu verbürgen. Als ich ein junger Arzt war, geriet ich in einen ebensolchen Entrüstungssturm der Ärzte gegen die hypnotische Suggestivbehandlung, die heute von den „Nüchternen“ der Psychoanalyse entgegengehalten wird. Der Hypnotismus hat aber als therapeutisches Agens nicht gehalten, was er anfangs versprach; wir Psychoanalytiker dürfen uns für seine rechtmäßigen Erben ausgeben und vergessen nicht, wie viel Aufmunterung und theoretische Aufklärung wir ihm verdanken. Die der Psychoanalyse nachgesagten Schädigungen schränken sich im wesentlichen auf vorübergehende Erscheinungen von Konfliktsteigerung ein, wenn die Analyse ungeschickt gemacht, oder wenn sie mittendrin abgebrochen wird. Sie haben ja Rechenschaft darüber gehört, was wir mit den Kranken anstellen, und können sich ein eigenes Urteil darüber bilden, ob unsere Bemühungen geeignet sind, zu einer dauernden Schädigung zu führen. Mißbrauch der Analyse ist nach verschiedenen Richtungen möglich; zumal die Übertragung ist ein gefährliches Mittel in den Händen eines nicht gewissenhaften Arztes. Aber vor Mißbrauch ist kein ärztliches Mittel oder Verfahren geschützt; wenn ein Messer nicht schneidet, kann es auch nicht zur Heilung dienen.
 
 <!-- id: freud-11-01-0873 -->
-
-<a id="freud-11-01-0873"></a>
 
 <!-- gw-pages: 482 -->
 <!-- gw-status: collated -->

@@ -16,8 +16,6 @@ GW XVII, 19–23 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n3
 
 <!-- id: freud-17-04-0001 -->
 
-<a id="freud-17-04-0001"></a>
-
 <!-- gw-pages: 20 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XVII, 19–23 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n3
 
 <!-- id: freud-17-04-0002 -->
 
-<a id="freud-17-04-0002"></a>
-
 <!-- gw-pages: 21 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -38,8 +34,6 @@ GW XVII, 19–23 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n3
 Frau B., eine ausgezeichnete, auch kritische Person erzählt in anderem Zusammenhange, keineswegs tendenziös, dass sie einmal vor Jahren geträumt, sie treffe ihren früheren Hausarzt und Freund, Dr. K., in der Kärntnerstrasse vor dem Laden von Hies. Am nächsten Vormittag geht sie durch diese Strasse und trifft die bezeichnete Person wirklich an der geträumten Stelle. Soweit das Argument. Ich bemerke noch, dass dieses wunderbare Zusammentreffen seine Bedeutung durch kein nachfolgendes Ereignis erwies, also aus dem Zukünftigen nicht zu rechtfertigen ist.
 
 <!-- id: freud-17-04-0003 -->
-
-<a id="freud-17-04-0003"></a>
 
 <!-- gw-pages: 21 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ Zur Analyse dient das Examen, welches feststellt, dass der Beweis nicht zu führ
 
 <!-- id: freud-17-04-0004 -->
 
-<a id="freud-17-04-0004"></a>
-
 <!-- gw-pages: 21,22 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ Zur Analyse dient das Examen, welches feststellt, dass der Beweis nicht zu führ
 Die Vergangenheit der Frau B. enthält folgende Geschichte, zu der Dr. K. in Beziehung steht. Sie wurde jung, ohne volle Einwilligung, an einen älteren aber vermögenden Mann verheiratet, der einige Jahre nachher sein Vermögen verlor, an Tuberkulose erkrankte und starb. Die junge Frau erhielt sich und den Kranken mehrere Jahre lang durch Musikunterricht. Sie fand Freunde im Unglück, einer derselben war der Hausarzt Dr. K., der dem Mann seine Pflege widmete und ihr den Weg zu den ersten Lektionen ebnete. Ein anderer war ein Advokat, auch ein Dr. K., der die desolaten Verhältnisse des ruinierten Kaufmannes in Ordnung brachte, dabei aber um die Liebe der jungen Frau sich bewarb und auch — zum ersten und einzigen Mal — die Leidenschaft in ihr entflammte. Aus dieser Liebesbeziehung wurde kein rechtes Glück, die Bedenken ihrer Erziehung und Denkungsart verdarben der Frau und später der Witwe die Hingebung. In demselben Zusammenhange, der obigen Traum einschliesst, erzählt Frau B. von einer wirklichen Begebenheit jener unglücklichen Zeit, in der sie nach ihrer Schätzung ein merkwürdiges Zusammentreffen sieht. Sie befand sich in ihrem Zimmer, auf dem Boden knieend, den Kopf auf einen Sessel gelegt und schluchzte in leidenschaftlicher Sehnsucht nach ihrem Freund und Helfer, dem Advokaten, als dieser im nämlichen Moment die Türe öffnete, um sie zu besuchen. Wir werden nichts Merkwürdiges in diesem Zusammentreffen finden, wenn wir überlegen, wie oft sie seiner so gedacht und wie oft er sie besucht haben mag. Auch finden sich solche wie verabredete Zufälligkeiten in allen Liebesgeschichten. Doch ist dieses Zusammentreffen wahrscheinlich der eigentliche Inhalt ihres Traumes und die einzige Begründung ihrer Überzeugung, dass jener Traum eingetroffen sei.
 
 <!-- id: freud-17-04-0005 -->
-
-<a id="freud-17-04-0005"></a>
 
 <!-- gw-pages: 22,23 -->
 <!-- gw-status: read -->
@@ -72,8 +62,6 @@ Zwischen jener Szene vom Eintreffen des Wunsches und jenem Traum liegen mehr als
 
 <!-- id: freud-17-04-0006 -->
 
-<a id="freud-17-04-0006"></a>
-
 <!-- gw-pages: 23 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Zwischen jener Szene vom Eintreffen des Wunsches und jenem Traum liegen mehr als
 So ist die nachträgliche Traumschöpfung, die allein die prophetischen Träume ermöglicht, auch nichts anderes als eine Form der Zensurierung, die dem Traum das Durchdringen zum Bewusstsein ermöglicht.
 
 <!-- id: freud-17-04-0007 -->
-
-<a id="freud-17-04-0007"></a>
 
 <!-- gw-pages: 23 -->
 <!-- gw-status: read -->

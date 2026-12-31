@@ -16,8 +16,6 @@ GW XIV, 561 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n574/mo
 
 <!-- id: freud-14-25-0001 -->
 
-<a id="freud-14-25-0001"></a>
-
 <!-- gw-pages: 561 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XIV, 561 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n574/mo
 
 <!-- id: freud-14-25-0002 -->
 
-<a id="freud-14-25-0002"></a>
-
 <!-- gw-pages: 561 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -38,8 +34,6 @@ GW XIV, 561 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n574/mo
 Ich danke dem Herrn Bürgermeister der Stadt Přibor-Freiberg, den Veranstaltern dieser Feier und allen Anwesenden für die Ehre, die sie mir erweisen, indem sie mein Geburtshaus durch diese Gedenktafel aus Künstlerhand auszeichnen. Und dies schon zu meinen Lebzeiten und während die Mitwelt in der Würdigung meiner Leistung noch nicht einig ist.
 
 <!-- id: freud-14-25-0003 -->
-
-<a id="freud-14-25-0003"></a>
 
 <!-- gw-pages: 561 -->
 <!-- gw-status: read -->

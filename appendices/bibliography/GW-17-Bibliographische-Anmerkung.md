@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-17-0001 -->
 
-<a id="gw-bib-17-0001"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->
 <!-- gw-status: read -->
@@ -22,8 +20,6 @@
 ## PSYCHOANALYSE UND TELEPATHIE
 
 <!-- id: gw-bib-17-0002 -->
-
-<a id="gw-bib-17-0002"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->
@@ -35,8 +31,6 @@
 
 <!-- id: gw-bib-17-0003 -->
 
-<a id="gw-bib-17-0003"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->
 <!-- gw-status: read -->
@@ -46,8 +40,6 @@
 1953 Übersetzt von George Devereux. In “Psychoanalysis and the Occult”. International Universities Press, New York.
 
 <!-- id: gw-bib-17-0004 -->
-
-<a id="gw-bib-17-0004"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->
@@ -59,8 +51,6 @@
 
 <!-- id: gw-bib-17-0005 -->
 
-<a id="gw-bib-17-0005"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->
 <!-- gw-status: read -->
@@ -70,8 +60,6 @@
 *In deutscher Sprache:*
 
 <!-- id: gw-bib-17-0006 -->
-
-<a id="gw-bib-17-0006"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->
@@ -83,8 +71,6 @@
 
 <!-- id: gw-bib-17-0007 -->
 
-<a id="gw-bib-17-0007"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@
 *In englischer Sprache:*
 
 <!-- id: gw-bib-17-0008 -->
-
-<a id="gw-bib-17-0008"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->
@@ -107,8 +91,6 @@
 
 <!-- id: gw-bib-17-0009 -->
 
-<a id="gw-bib-17-0009"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->
 <!-- gw-status: read -->
@@ -118,8 +100,6 @@
 *In französischer Sprache:*
 
 <!-- id: gw-bib-17-0010 -->
-
-<a id="gw-bib-17-0010"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->
@@ -131,8 +111,6 @@
 
 <!-- id: gw-bib-17-0011 -->
 
-<a id="gw-bib-17-0011"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->
 <!-- gw-status: read -->
@@ -142,8 +120,6 @@
 *In italienischer Sprache:*
 
 <!-- id: gw-bib-17-0012 -->
-
-<a id="gw-bib-17-0012"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-scan: GW-17.pdf -->

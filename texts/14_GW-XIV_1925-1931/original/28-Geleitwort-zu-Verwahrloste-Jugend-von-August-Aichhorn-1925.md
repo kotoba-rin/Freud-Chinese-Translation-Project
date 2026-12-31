@@ -14,8 +14,6 @@ GW XIV, 565–567 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-28-0001 -->
 
-<a id="freud-14-28-0001"></a>
-
 <!-- gw-pages: 565 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 565–567 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 ## zu VERWAHRLOSTE JUGEND, Die Psychoanalyse in der Fürsorgeerziehung, Zehn Vorträge zur ersten Einführung von AUGUST AICHHORN (Internationale Psychoanalytische Bibliothek, Nr. XIX). Internationaler Psychoanalytischer Verlag, Leipzig - Wien - Zürich 1925.
 
 <!-- id: freud-14-28-0002 -->
-
-<a id="freud-14-28-0002"></a>
 
 <!-- gw-pages: 565 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Von allen Anwendungen der Psychoanalyse hat keine so viel Interesse gefunden, so
 
 <!-- id: freud-14-28-0003 -->
 
-<a id="freud-14-28-0003"></a>
-
 <!-- gw-pages: 565 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Von allen Anwendungen der Psychoanalyse hat keine so viel Interesse gefunden, so
 Mein persönlicher Anteil an dieser Anwendung der Psychoanalyse ist sehr geringfügig gewesen. Ich hatte mir frühzeitig das Scherzwort von den drei unmöglichen Berufen — als da sind: Erziehen, Kurieren, Regieren — zu eigen gemacht, war auch von der mittleren dieser Aufgaben hinreichend in Anspruch genommen. Darum verkenne ich aber nicht den hohen sozialen Wert, den die Arbeit meiner pädagogischen Freunde beanspruchen darf.
 
 <!-- id: freud-14-28-0004 -->
-
-<a id="freud-14-28-0004"></a>
 
 <!-- gw-pages: 565,566 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Das vorliegende Buch des Vorstandes A. Aichhorn beschäftigt sich mit einem Teil
 
 <!-- id: freud-14-28-0005 -->
 
-<a id="freud-14-28-0005"></a>
-
 <!-- gw-pages: 566 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -69,8 +59,6 @@ Man kann diese Gabe des intuitiven Verständnisses nicht bei jedem Erzieher vora
 
 <!-- id: freud-14-28-0006 -->
 
-<a id="freud-14-28-0006"></a>
-
 <!-- gw-pages: 566,567 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -79,8 +67,6 @@ Man kann diese Gabe des intuitiven Verständnisses nicht bei jedem Erzieher vora
 Die zweite Mahnung klingt eher konservativ, sie besagt, daß die Erziehungsarbeit etwas sui generis ist, das nicht mit psychoanalytischer Beeinflussung verwechselt und nicht durch sie ersetzt werden kann. Die Psychoanalyse des Kindes kann von der Erziehung als Hilfsmittel herangezogen werden. Aber sie ist nicht dazu geeignet, an ihre Stelle zu treten. Nicht nur praktische Gründe verbieten es, sondern auch theoretische Überlegungen widerraten es. Das Verhältnis zwischen Erziehung und psychoanalytischer Bemühung wird voraussichtlich in nicht ferner Zeit einer gründlichen Untersuchung unterzogen werden. Ich will hier nur Weniges andeuten. Man darf sich nicht durch die übrigens vollberechtigte Aussage irreleiten lassen, die Psychoanalyse des erwachsenen Neurotikers sei einer Nacherziehung desselben gleichzustellen. Ein Kind, auch ein entgleistes und verwahrlostes Kind, ist eben noch kein Neurotiker und Nacherziehung etwas ganz anderes als Erziehung des Unfertigen. Die Möglichkeit der analytischen Beeinflussung ruht auf ganz bestimmten Voraussetzungen, die man als „analytische Situation“ zusammenfassen kann, erfordert die Ausbildung gewisser psychischer Strukturen, eine besondere Einstellung zum Analytiker. Wo diese fehlen, wie beim Kind, beim jugendlichen Verwahrlosten, in der Regel auch beim triebhaften Verbrecher, muß man etwas anderes machen als Analyse, was dann in der Absicht wieder mit ihr zusammentrifft. Die theoretischen Kapitel des vorliegenden Buches werden dem Leser eine erste Orientierung in der Mannigfaltigkeit dieser Entscheidungen bringen.
 
 <!-- id: freud-14-28-0007 -->
-
-<a id="freud-14-28-0007"></a>
 
 <!-- gw-pages: 567 -->
 <!-- gw-status: read -->

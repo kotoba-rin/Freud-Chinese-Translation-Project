@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-11-0001 -->
 
-<a id="gw-bib-11-0001"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -22,8 +20,6 @@
 *Deutsche Ausgaben:*
 
 <!-- id: gw-bib-11-0002 -->
-
-<a id="gw-bib-11-0002"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -35,8 +31,6 @@
 
 <!-- id: gw-bib-11-0003 -->
 
-<a id="gw-bib-11-0003"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -46,8 +40,6 @@
 1918 Die vorige Ausgabe in einem Band im gleichen Verlag.
 
 <!-- id: gw-bib-11-0004 -->
-
-<a id="gw-bib-11-0004"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -59,8 +51,6 @@
 
 <!-- id: gw-bib-11-0005 -->
 
-<a id="gw-bib-11-0005"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -70,8 +60,6 @@
 1922 4. Auflage. Oktav. (5.-11. Tausend, mit Sachregister.) Im gleichen Verlag. (Der 2. und 3. Teil, “Vorlesungen über den Traum” und “Allgemeine Neurosenlehre” auch separat.)
 
 <!-- id: gw-bib-11-0006 -->
-
-<a id="gw-bib-11-0006"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -83,8 +71,6 @@
 
 <!-- id: gw-bib-11-0007 -->
 
-<a id="gw-bib-11-0007"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@
 1922 Taschenausgabe, 2. durchgesehene Auflage (3.–7. Tausend der Taschenausgabe, mit Sachregister).
 
 <!-- id: gw-bib-11-0008 -->
-
-<a id="gw-bib-11-0008"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -107,8 +91,6 @@
 
 <!-- id: gw-bib-11-0009 -->
 
-<a id="gw-bib-11-0009"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -118,8 +100,6 @@
 1926 5. durchgesehene Auflage (12.–15. Tausend). Lexikonoktav. In der gleichen Ausstattung wie die vorige. Int. Psa. Verlag, Leipzig, Wien, Zürich.
 
 <!-- id: gw-bib-11-0010 -->
-
-<a id="gw-bib-11-0010"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -131,8 +111,6 @@
 
 <!-- id: gw-bib-11-0011 -->
 
-<a id="gw-bib-11-0011"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -142,8 +120,6 @@
 1933 Kleinoktav. Verlag Gustav Kiepenheuer, Berlin: 1.–40. Tausend der Lizenzausgabe; 46.–48. Tausend der Gesamtauflage.
 
 <!-- id: gw-bib-11-0012 -->
-
-<a id="gw-bib-11-0012"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -155,8 +131,6 @@
 
 <!-- id: gw-bib-11-0013 -->
 
-<a id="gw-bib-11-0013"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -166,8 +140,6 @@
 1920 “A General Introduction to Psychoanalysis.” Vorw. v. Stanley Hall. Boni & Liveright, New York.
 
 <!-- id: gw-bib-11-0014 -->
-
-<a id="gw-bib-11-0014"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -179,8 +151,6 @@
 
 <!-- id: gw-bib-11-0015 -->
 
-<a id="gw-bib-11-0015"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -190,8 +160,6 @@
 1923 Second impression.
 
 <!-- id: gw-bib-11-0016 -->
-
-<a id="gw-bib-11-0016"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -203,8 +171,6 @@
 
 <!-- id: gw-bib-11-0017 -->
 
-<a id="gw-bib-11-0017"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -214,8 +180,6 @@
 1933 Fourth impression.
 
 <!-- id: gw-bib-11-0018 -->
-
-<a id="gw-bib-11-0018"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -227,8 +191,6 @@
 
 <!-- id: gw-bib-11-0019 -->
 
-<a id="gw-bib-11-0019"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -238,8 +200,6 @@
 1935 “A General Introduction to Psycho-Analysis.” Liveright Publishing Corporation, New York.
 
 <!-- id: gw-bib-11-0020 -->
-
-<a id="gw-bib-11-0020"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -251,8 +211,6 @@
 
 <!-- id: gw-bib-11-0021 -->
 
-<a id="gw-bib-11-0021"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -262,8 +220,6 @@
 1922 “Introduction a la Psychanalyse.” Übers. v. Dr. S. Jankélévitch. Payot & Cie., Paris.
 
 <!-- id: gw-bib-11-0022 -->
-
-<a id="gw-bib-11-0022"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -275,8 +231,6 @@
 
 <!-- id: gw-bib-11-0023 -->
 
-<a id="gw-bib-11-0023"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -287,8 +241,6 @@
 
 <!-- id: gw-bib-11-0024 -->
 
-<a id="gw-bib-11-0024"></a>
-
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -298,8 +250,6 @@
 *In spanischer Sprache:*
 
 <!-- id: gw-bib-11-0025 -->
-
-<a id="gw-bib-11-0025"></a>
 
 <!-- gw-pages: o. S. 1 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -313,8 +263,6 @@
 
 <!-- id: gw-bib-11-0026 -->
 
-<a id="gw-bib-11-0026"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -324,8 +272,6 @@
 *In russischer Sprache:*
 
 <!-- id: gw-bib-11-0027 -->
-
-<a id="gw-bib-11-0027"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -337,8 +283,6 @@
 
 <!-- id: gw-bib-11-0028 -->
 
-<a id="gw-bib-11-0028"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -348,8 +292,6 @@
 *In holländischer Sprache:*
 
 <!-- id: gw-bib-11-0029 -->
-
-<a id="gw-bib-11-0029"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -361,8 +303,6 @@
 
 <!-- id: gw-bib-11-0030 -->
 
-<a id="gw-bib-11-0030"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -372,8 +312,6 @@
 1933 2. Auflage.
 
 <!-- id: gw-bib-11-0031 -->
-
-<a id="gw-bib-11-0031"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -385,8 +323,6 @@
 
 <!-- id: gw-bib-11-0032 -->
 
-<a id="gw-bib-11-0032"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -396,8 +332,6 @@
 1929 “Forelaesninger til indførelse i psykoanalysen.” Übers. v. K. Schjelderup. Gyldendal Norsk Forlag, Oslo.
 
 <!-- id: gw-bib-11-0033 -->
-
-<a id="gw-bib-11-0033"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -409,8 +343,6 @@
 
 <!-- id: gw-bib-11-0034 -->
 
-<a id="gw-bib-11-0034"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -420,8 +352,6 @@
 *In ungarischer Sprache:*
 
 <!-- id: gw-bib-11-0035 -->
-
-<a id="gw-bib-11-0035"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -433,8 +363,6 @@
 
 <!-- id: gw-bib-11-0036 -->
 
-<a id="gw-bib-11-0036"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -444,8 +372,6 @@
 *In czechischer Sprache:*
 
 <!-- id: gw-bib-11-0037 -->
-
-<a id="gw-bib-11-0037"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -457,8 +383,6 @@
 
 <!-- id: gw-bib-11-0038 -->
 
-<a id="gw-bib-11-0038"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -468,8 +392,6 @@
 *In polnischer Sprache:*
 
 <!-- id: gw-bib-11-0039 -->
-
-<a id="gw-bib-11-0039"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -481,8 +403,6 @@
 
 <!-- id: gw-bib-11-0040 -->
 
-<a id="gw-bib-11-0040"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -492,8 +412,6 @@
 *In serbo-kroatischer Sprache:*
 
 <!-- id: gw-bib-11-0041 -->
-
-<a id="gw-bib-11-0041"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -505,8 +423,6 @@
 
 <!-- id: gw-bib-11-0042 -->
 
-<a id="gw-bib-11-0042"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -516,8 +432,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-11-0043 -->
-
-<a id="gw-bib-11-0043"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -529,8 +443,6 @@
 
 <!-- id: gw-bib-11-0044 -->
 
-<a id="gw-bib-11-0044"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -540,8 +452,6 @@
 1929 2. Auflage.
 
 <!-- id: gw-bib-11-0045 -->
-
-<a id="gw-bib-11-0045"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -553,8 +463,6 @@
 
 <!-- id: gw-bib-11-0046 -->
 
-<a id="gw-bib-11-0046"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -564,8 +472,6 @@
 1930 Autorisierte Übers. v. J. Debutis (?). Verlag J. Stiebel (?).
 
 <!-- id: gw-bib-11-0047 -->
-
-<a id="gw-bib-11-0047"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -577,8 +483,6 @@
 
 <!-- id: gw-bib-11-0048 -->
 
-<a id="gw-bib-11-0048"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -588,8 +492,6 @@
 1936–1938 “Arainfir in Psychoanalys.” Übers. v. M. Weinreich. Verlag d. Jüd. Wissensch. Instituts, Wilna. Teil I und II der Vorlesungen in drei Heften.
 
 <!-- id: gw-bib-11-0049 -->
-
-<a id="gw-bib-11-0049"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
@@ -601,8 +503,6 @@
 
 <!-- id: gw-bib-11-0050 -->
 
-<a id="gw-bib-11-0050"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -613,8 +513,6 @@
 
 <!-- id: gw-bib-11-0051 -->
 
-<a id="gw-bib-11-0051"></a>
-
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->
 <!-- gw-status: read -->
@@ -624,8 +522,6 @@
 *In Blindenpunktdruck:*
 
 <!-- id: gw-bib-11-0052 -->
-
-<a id="gw-bib-11-0052"></a>
 
 <!-- gw-pages: o. S. 2 -->
 <!-- gw-scan: GW-11-Bibliographie.pdf -->

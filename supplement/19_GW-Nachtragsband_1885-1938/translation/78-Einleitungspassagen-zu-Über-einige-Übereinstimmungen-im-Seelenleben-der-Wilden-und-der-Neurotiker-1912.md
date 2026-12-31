@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-78-0001 -->
 
-<a id="freud-nb-78-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/78-Einleitungspassagen-zu-%C3%9Cber-einige-%C3%9Cbereinstimmungen-im-Seelenleben-der-Wilden-und-der-Neurotiker-1912.pdf#page=1)
 
 <!-- id: freud-nb-78-0002 -->
-
-<a id="freud-nb-78-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-78-0003 -->
 
-<a id="freud-nb-78-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: heading -->
@@ -47,8 +41,6 @@
 [↗](../../../sources/nb/78-Einleitungspassagen-zu-%C3%9Cber-einige-%C3%9Cbereinstimmungen-im-Seelenleben-der-Wilden-und-der-Neurotiker-1912.pdf#page=1)
 
 <!-- id: freud-nb-78-0004 -->
-
-<a id="freud-nb-78-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -61,8 +53,6 @@
 
 <!-- id: freud-nb-78-0005 -->
 
-<a id="freud-nb-78-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: heading -->
@@ -74,8 +64,6 @@
 
 <!-- id: freud-nb-78-0006 -->
 
-<a id="freud-nb-78-0006"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
@@ -86,8 +74,6 @@
 [↗](../../../sources/nb/78-Einleitungspassagen-zu-%C3%9Cber-einige-%C3%9Cbereinstimmungen-im-Seelenleben-der-Wilden-und-der-Neurotiker-1912.pdf#page=1)
 
 <!-- id: freud-nb-78-0007 -->
-
-<a id="freud-nb-78-0007"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
@@ -102,8 +88,6 @@
 
 <!-- id: freud-nb-78-0008 -->
 
-<a id="freud-nb-78-0008"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
@@ -117,8 +101,6 @@
 
 <!-- id: freud-nb-78-0009 -->
 
-<a id="freud-nb-78-0009"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
@@ -129,8 +111,6 @@
 [↗](../../../sources/nb/78-Einleitungspassagen-zu-%C3%9Cber-einige-%C3%9Cbereinstimmungen-im-Seelenleben-der-Wilden-und-der-Neurotiker-1912.pdf#page=2)
 
 <!-- id: freud-nb-78-0010 -->
-
-<a id="freud-nb-78-0010"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
@@ -143,8 +123,6 @@
 
 <!-- id: freud-nb-78-0011 -->
 
-<a id="freud-nb-78-0011"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
@@ -155,8 +133,6 @@ C. G. 荣格有一次在一个不公开的学术集会上，托他的一个学�
 [↗](../../../sources/nb/78-Einleitungspassagen-zu-%C3%9Cber-einige-%C3%9Cbereinstimmungen-im-Seelenleben-der-Wilden-und-der-Neurotiker-1912.pdf#page=2)
 
 <!-- id: freud-nb-78-0012 -->
-
-<a id="freud-nb-78-0012"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->

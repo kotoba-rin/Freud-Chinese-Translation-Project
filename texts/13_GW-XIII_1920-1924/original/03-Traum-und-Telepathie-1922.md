@@ -14,8 +14,6 @@ GW XIII, 163–191 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-03-0001 -->
 
-<a id="freud-13-03-0001"></a>
-
 <!-- gw-pages: 165 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 163–191 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 Eine Ankündigung wie die meinige muß in diesen Zeiten, die so voll sind von Interesse für die sogenannt okkulten Phänomene, ganz bestimmte Erwartungen erwecken. Ich beeile mich also, diesen zu widersprechen. Sie werden aus meinem Vortrag nichts über das Rätsel der Telepathie erfahren, nicht einmal Aufschluß darüber erhalten, ob ich an die Existenz einer „Telepathie“ glaube oder nicht. Ich habe mir hier die sehr bescheidene Aufgabe gestellt, das Verhältnis der telepathischen Vorkommnisse, welcher Herkunft immer sie sein mögen, zum Traum, genauer: zu unserer Theorie des Traumes, zu untersuchen. Es ist Ihnen bekannt, daß man die Beziehung zwischen Traum und Telepathie gemeinhin für eine sehr innige hält; ich werde vor Ihnen die Ansicht vertreten, daß die beiden wenig miteinander zu tun haben, und daß, wenn die Existenz telepathischer Träume sichergestellt würde, dies an unserer Auffassung des Traumes nichts zu ändern brauchte.
 
 <!-- id: freud-13-03-0002 -->
-
-<a id="freud-13-03-0002"></a>
 
 <!-- gw-pages: 165,166 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Das Material, das dieser Mitteilung zugrunde liegt, ist sehr klein. Ich muß vor
 
 <!-- id: freud-13-03-0003 -->
 
-<a id="freud-13-03-0003"></a>
-
 <!-- gw-pages: 166 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Das Material, das dieser Mitteilung zugrunde liegt, ist sehr klein. Ich muß vor
 Ich habe z. B. einmal während des Krieges geträumt, daß einer meiner an der Front befindlichen Söhne gefallen sei. Der Traum sagte dies nicht direkt, aber doch unverkennbar, er drückte es mit den Mitteln der bekannten, zuerst von W. Stekel angegebenen Todessymbolik aus. (Versäumen wir nicht, hier die oft unbequeme Pflicht literarischer Gewissenhaftigkeit zu erfüllen!) Ich sah den jungen Krieger an einem Landungssteg stehen, an der Grenze von Land und Wasser; er kam mir sehr bleich vor, ich sprach ihn an, er aber antwortete nicht. Dazu kamen andere nicht mißverständliche Anspielungen. Er trug nicht militärische Uniform, sondern ein Skifahrerkostüm, wie er es bei seinem schweren Skiunfall mehrere Jahre vor dem Kriege getragen hatte. Er stand auf einer schemelartigen Erhöhung vor einem Kasten, welche Situation mir die Deutung des „Fallens“ mit Hinsicht auf eine eigene Kindheitserinnerung nahe legen mußte, denn ich selbst war als Kind von wenig mehr als zwei Jahren auf einen solchen Schemel gestiegen, um etwas von einem Kasten herunterzuholen, — wahrscheinlich etwas Gutes, — bin dabei umgefallen und habe mir eine Wunde geschlagen, deren Spur ich noch heute zeigen kann. Mein Sohn aber, den jener Traum totsagte, ist heil aus den Gefahren des Krieges zurückgekehrt.
 
 <!-- id: freud-13-03-0004 -->
-
-<a id="freud-13-03-0004"></a>
 
 <!-- gw-pages: 166,167 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Vor kurzem erst habe ich einen anderen Unheil verkündenden Traum gehabt, ich gl
 
 <!-- id: freud-13-03-0005 -->
 
-<a id="freud-13-03-0005"></a>
-
 <!-- gw-pages: 167 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Vor kurzem erst habe ich einen anderen Unheil verkündenden Traum gehabt, ich gl
 Es gab natürlich eine Zeit peinlicher Erwartung bei mir; das plötzliche Ableben einer so alten Frau wäre ja nichts Überraschendes und es wäre doch so unerwünscht, wenn mein Traum gerade mit diesem Ereignis zusammenträfe. Aber der nächste Brief aus England zerstreute diese Befürchtung. Für alle diejenigen, welche um die Wunschtheorie des Traumes besorgt sind, will ich die beruhigende Versicherung einschalten, daß es der Analyse nicht schwer geworden ist, auch für diese Todesträume die zu vermutenden unbewußten Motive aufzudecken.
 
 <!-- id: freud-13-03-0006 -->
-
-<a id="freud-13-03-0006"></a>
 
 <!-- gw-pages: 167 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Unterbrechen Sie mich jetzt nicht mit dem Einwand, daß solche Mitteilungen wert
 
 <!-- id: freud-13-03-0007 -->
 
-<a id="freud-13-03-0007"></a>
-
 <!-- gw-pages: 167,168 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -91,8 +77,6 @@ Bedeutsamer erscheint mir allerdings eine andere Tatsache, daß ich nämlich wä
 
 <!-- id: freud-13-03-0008 -->
 
-<a id="freud-13-03-0008"></a>
-
 <!-- gw-pages: 168 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -101,8 +85,6 @@ Bedeutsamer erscheint mir allerdings eine andere Tatsache, daß ich nämlich wä
 Ebensowenig kann mich die Frage in Verlegenheit bringen, warum ich nicht aus der reichen Fülle der in der Literatur niedergelegten telepathischen Träume geschöpft habe. Ich hätte nicht lange zu suchen gehabt, da mir die Veröffentlichungen der englischen wie der amerikanischen Society for Psychical Research als deren Mitglied zu Gebote stehen. In all diesen Mitteilungen wird eine analytische Würdigung der Träume, wie sie uns in erster Linie interessieren muß, niemals versucht.[¹](#freud-13-03-0011) Anderseits werden Sie bald einsehen, daß den Absichten dieser Mitteilung auch durch ein einziges Traumbeispiel Genüge geleistet wird.
 
 <!-- id: freud-13-03-0011 -->
-
-<a id="freud-13-03-0011"></a>
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: read -->
@@ -116,8 +98,6 @@ Ebensowenig kann mich die Frage in Verlegenheit bringen, warum ich nicht aus der
 
 <!-- id: freud-13-03-0009 -->
 
-<a id="freud-13-03-0009"></a>
-
 <!-- gw-pages: 168 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -126,8 +106,6 @@ Ebensowenig kann mich die Frage in Verlegenheit bringen, warum ich nicht aus der
 Mein Material besteht also einzig und allein aus zwei Berichten, die ich von Korrespondenten aus Deutschland erhalten habe. Die Betreffenden sind mir persönlich nicht bekannt, sie geben aber Namen und Wohnort an; ich habe nicht den mindesten Grund an eine irreführende Absicht der Schreiber zu glauben.
 
 <!-- id: freud-13-03-0010 -->
-
-<a id="freud-13-03-0010"></a>
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: read -->
@@ -138,8 +116,6 @@ I. Mit dem einen der beiden stand ich schon früher in Briefverkehr; er war so l
 
 <!-- id: freud-13-03-0012 -->
 
-<a id="freud-13-03-0012"></a>
-
 <!-- gw-pages: 169 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -148,8 +124,6 @@ I. Mit dem einen der beiden stand ich schon früher in Briefverkehr; er war so l
 Sein Brief lautet:
 
 <!-- id: freud-13-03-0013 -->
-
-<a id="freud-13-03-0013"></a>
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: read -->
@@ -160,8 +134,6 @@ Sein Brief lautet:
 
 <!-- id: freud-13-03-0014 -->
 
-<a id="freud-13-03-0014"></a>
-
 <!-- gw-pages: 169 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -170,8 +142,6 @@ Sein Brief lautet:
 Vorausschicken muß ich: Meine Tochter, die in Berlin verheiratet ist, erwartet Mitte Dezember d. J. ihre erste Niederkunft. Ich beabsichtige, mit meiner (zweiten) Frau, der Stiefmutter meiner Tochter, um diese Zeit nach Berlin zu fahren. In der Nacht vom 16. auf den 17. November träume ich, und zwar so lebhaft und anschaulich wie sonst nie, daß meine Frau Zwillinge geboren hat. Ich sehe die beiden prächtig ausschauenden Kinder mit ihren roten Pausbacken deutlich nebeneinander in ihrem Bettchen liegen, das Geschlecht stelle ich nicht fest, das eine mit semmelblondem Haar trägt deutlich meine Züge, gemischt mit Zügen meiner Frau, das andere mit kastanienbraunem Haar trägt deutlich die Züge meiner Frau, gemischt mit Zügen von mir. Ich sage zu meiner Frau, die rotblondes Haar hat, wahrscheinlich wird das kastanienbraune Haar ‚deines‘ Kindes später auch rot werden. Meine Frau gibt den Kindern die Brust. Sie hatte in einer Waschschüssel Marmelade gekocht (auch Traum) und beide Kinder klettern auf allen vieren in der Schüssel herum und lecken sie aus.
 
 <!-- id: freud-13-03-0015 -->
-
-<a id="freud-13-03-0015"></a>
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: read -->
@@ -182,8 +152,6 @@ Dies ist der Traum. Vier- oder fünfmal bin ich dabei halb erwacht, frage mich, 
 
 <!-- id: freud-13-03-0016 -->
 
-<a id="freud-13-03-0016"></a>
-
 <!-- gw-pages: 169 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
@@ -192,8 +160,6 @@ Dies ist der Traum. Vier- oder fünfmal bin ich dabei halb erwacht, frage mich, 
 Und nun weiter: In der nächsten Nacht träume ich, meine verstorbene Frau, die Mutter meiner Tochter, habe achtundvierzig neugeborene Kinder in Pflege genommen. Als das erste Dutzend eingeliefert wird, protestiere ich. Damit endet der Traum.
 
 <!-- id: freud-13-03-0017 -->
-
-<a id="freud-13-03-0017"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: read -->
@@ -204,8 +170,6 @@ Meine verstorbene Frau war sehr kinderlieb. Oft sprach sie davon, daß sie eine 
 
 <!-- id: freud-13-03-0018 -->
 
-<a id="freud-13-03-0018"></a>
-
 <!-- gw-pages: 170 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
@@ -214,8 +178,6 @@ Meine verstorbene Frau war sehr kinderlieb. Oft sprach sie davon, daß sie eine 
 Halten Sie das Zusammentreffen von Traum und Ereignis in beiden Fällen für Zufall? Meine Tochter, die sehr an mir hängt, hat in ihrer schweren Stunde sicher besonders an mich gedacht, wohl auch, weil ich oft mit ihr über Verhalten in der Schwangerschaft korrespondiert und ihr immer wieder Ratschläge gegeben habe.“
 
 <!-- id: freud-13-03-0019 -->
-
-<a id="freud-13-03-0019"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: read -->
@@ -226,8 +188,6 @@ Es ist leicht zu erraten, was ich auf diesen Brief antwortete. Es tat mir leid, 
 
 <!-- id: freud-13-03-0020 -->
 
-<a id="freud-13-03-0020"></a>
-
 <!-- gw-pages: 170 -->
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
@@ -236,8 +196,6 @@ Es ist leicht zu erraten, was ich auf diesen Brief antwortete. Es tat mir leid, 
 Daraufhin erhielt ich den nachstehenden zweiten Brief, der meine Wünsche freilich nicht ganz befriedigte:
 
 <!-- id: freud-13-03-0021 -->
-
-<a id="freud-13-03-0021"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: read -->
@@ -248,8 +206,6 @@ Daraufhin erhielt ich den nachstehenden zweiten Brief, der meine Wünsche freili
 
 <!-- id: freud-13-03-0022 -->
 
-<a id="freud-13-03-0022"></a>
-
 <!-- gw-pages: 170,171 -->
 <!-- gw-status: read -->
 <!-- gw-order: 22 -->
@@ -258,8 +214,6 @@ Daraufhin erhielt ich den nachstehenden zweiten Brief, der meine Wünsche freili
 Also! Meine Frau und ich wünschen uns keine Kinder mehr. Wir verkehren auch so gut wie gar nicht geschlechtlich miteinander, wenigstens lag zur Zeit des Traumes keinerlei ‚Gefahr‘ vor. Die Niederkunft meiner Tochter, die Mitte Dezember erwartet wurde, war natürlich öfter Gegenstand unserer Unterhaltung. Meine Tochter war im Sommer untersucht und geröntgt worden, dabei stellte der Untersuchende fest, daß es ein Junge werde. Meine Frau äußerte gelegentlich: ‚Ich würde lachen, wenn es nun doch ein Mädchen würde.‘ Sie meinte auch gelegentlich, es wäre besser, wenn es ein H. als ein G. (Name meines Schwiegersohnes) würde, meine Tochter ist hübscher und stattlicher in der Figur als mein Schwiegersohn, obgleich er Marineoffizier war. Ich beschäftigte mich mit Vererbungsfragen und habe die Gewohnheit, mir kleine Kinder darauf anzusehen, wem sie gleichen. Noch eins! Wir haben ein kleines Hündchen, das abends mit am Tisch sitzt, sein Futter bekommt und Teller und Schüsseln ausleckt. All dieses Material kehrt im Traum wieder.
 
 <!-- id: freud-13-03-0023 -->
-
-<a id="freud-13-03-0023"></a>
 
 <!-- gw-pages: 171 -->
 <!-- gw-status: read -->
@@ -270,8 +224,6 @@ Ich habe kleine Kinder gern und schon oft gesagt, ich möchte noch einmal so ein
 
 <!-- id: freud-13-03-0024 -->
 
-<a id="freud-13-03-0024"></a>
-
 <!-- gw-pages: 171,172 -->
 <!-- gw-status: read -->
 <!-- gw-order: 24 -->
@@ -280,8 +232,6 @@ Ich habe kleine Kinder gern und schon oft gesagt, ich möchte noch einmal so ein
 Es ist nicht das erstemal, daß Ereignisse in der Ferne sich mir bewußt machen, ehe ich die Nachricht erhalte. Eines unter zahlreichen! Im Oktober besuchten mich meine drei Brüder. Wir haben uns seit dreißig Jahren nicht wieder zusammen (der eine den anderen natürlich öfter) gesehen, nur einmal ganz kurz beim Begräbnis meines Vaters und dem meiner Mutter. Beider Tod war zu erwarten, in keinem Falle habe ich ‚vorgefühlt‘. Aber als vor zirka fünfundzwanzig Jahren mein jüngster Bruder im zehnten Lebensjahr plötzlich und unerwartet starb, kam mir, als mir der Briefbote die Postkarte mit der Nachricht von seinem Tode übergab, ohne daß ich einen Blick darauf geworfen hatte, sofort der Gedanke: Da steht darauf, daß dein Bruder gestorben ist. Er war doch allein im Elternhaus, ein kräftiger gesunder Bub, während wir vier älteren Brüder alle vom Elternhaus schon flügge geworden und abwesend waren. Zufällig kam das Gespräch beim Besuch meiner Brüder jetzt auf dieses mein Erlebnis damals, und alle drei Brüder kamen nun wie auf Kommando mit der Erklärung heraus, daß ihnen damals genau dasselbe passiert sei wie mir. Ob auf dieselbe Weise, kann ich nicht mehr sagen, jedenfalls erklärte jeder, den Tod vorher als Gewißheit im Gefühl gehabt zu haben, ehe die bald darauf eintreffende und gar nicht zu erwartende Nachricht ihn angezeigt hatte. Wir sind alle vier von Mutters Seite her sensible Naturen, große, kräftige Menschen dabei, aber keiner etwa spiritistisch oder okkultistisch angehaucht, im Gegenteil, wir lehnen beides entschieden ab. Meine Brüder sind alle drei Akademiker, zwei Gymnasiallehrer, einer Oberlandmesser, eher Pedanten als Phantasten. — Das ist alles, was ich Ihnen zum Traum zu sagen weiß. Wenn Sie ihn etwa literarisch verwerten wollen, stelle ich ihn gern zur Verfügung.“
 
 <!-- id: freud-13-03-0025 -->
-
-<a id="freud-13-03-0025"></a>
 
 <!-- gw-pages: 172,173 -->
 <!-- gw-status: read -->
@@ -292,8 +242,6 @@ Ich muß befürchten, daß Sie sich ähnlich verhalten werden wie der Schreiber 
 
 <!-- id: freud-13-03-0026 -->
 
-<a id="freud-13-03-0026"></a>
-
 <!-- gw-pages: 173,174 -->
 <!-- gw-status: read -->
 <!-- gw-order: 26 -->
@@ -302,8 +250,6 @@ Ich muß befürchten, daß Sie sich ähnlich verhalten werden wie der Schreiber 
 Denken Sie an einen anderen, ähnlichen Fall, an dem das störende okkultistische Interesse gar keinen Anteil hat. Wie oft sind Sie in die Lage gekommen, die Anamnese und den Krankheitsbericht, den Ihnen ein beliebiger Neurotiker in der ersten Besprechung gab, mit dem zu vergleichen, was Sie nach einigen Monaten Psychoanalyse von ihm erfahren haben. Von der begreiflichen Verkürzung abgesehen, wieviel wesentliche Mitteilungen hat er ausgelassen oder unterdrückt, wieviel Beziehungen verschoben, im Grunde: wieviel Unrichtiges und Unwahres hat er Ihnen das erstemal erzählt! Ich glaube, Sie werden mich nicht für überbedenklich erklären, wenn ich unter den uns vorliegenden Verhältnissen es ablehne, darüber zu urteilen, ob der uns mitgeteilte Traum einer telepathischen Tatsache entspricht oder einer besonders feinen unbewußten Leistung des Träumers oder einfach als ein zufälliges Zusammentreffen hingenommen werden muß. Unsere Wißbegierde werden wir auf eine spätere Gelegenheit vertrösten, in der uns eine eingehende, mündliche Ausforschung des Träumers vergönnt sein mag. Sie können aber nicht sagen, daß dieser Ausgang unserer Untersuchung Sie enttäuscht hat, denn ich hatte Sie darauf vorbereitet, Sie würden nichts erfahren, was auf das Problem der Telepathie Licht wirft.
 
 <!-- id: freud-13-03-0027 -->
-
-<a id="freud-13-03-0027"></a>
 
 <!-- gw-pages: 174 -->
 <!-- gw-status: read -->
@@ -314,8 +260,6 @@ Wenn wir jetzt zur analytischen Behandlung dieses Traumes übergehen, so müssen
 
 <!-- id: freud-13-03-0028 -->
 
-<a id="freud-13-03-0028"></a>
-
 <!-- gw-pages: 174,175,176 -->
 <!-- gw-status: read -->
 <!-- gw-order: 28 -->
@@ -324,8 +268,6 @@ Wenn wir jetzt zur analytischen Behandlung dieses Traumes übergehen, so müssen
 Wenn Sie es recht ansehen, so hat ja dieser Traum auf den Namen eines „telepathischen“ gar kein Anrecht. Er teilt dem Träumer nichts mit, was sich — seinem sonstigen Wissen entzogen — gleichzeitig an einem anderen Orte vollzieht, sondern was der Traum erzählt, ist etwas ganz anderes als das Ereignis, von dem ein Telegramm am zweiten Tag nach der Traumnacht berichtet. Traum und Ereignis weichen in einem ganz besonders wichtigen Punkt voneinander ab, nur stimmen sie, von der Gleichzeitigkeit abgesehen, in einem anderen, sehr interessanten Element zusammen. Im Traum hat die Frau des Träumers Zwillinge bekommen. Das Ergebnis besteht aber darin, daß seine entfernt lebende Tochter Zwillinge geboren hat. Der Träumer übersieht diesen Unterschied nicht, er scheint keinen Weg zu kennen, über ihn hinwegzukommen, und da er nach seiner eigenen Angabe keine okkultistische Vorliebe hat, fragt er nur ganz schüchtern an, ob das Zusammentreffen von Traum und Ereignis im Punkte der Zwillingsgeburt mehr als ein Zufall sein kann. Die psychoanalytische Traumdeutung hebt aber diesen Unterschied zwischen Traum und Ereignis auf und gibt beiden den nämlichen Inhalt. Ziehen wir das Assoziationsmaterial zu diesem Traum zu Rate, so zeigt es uns trotz seiner Spärlichkeit, daß hier eine innige Gefühlsbindung zwischen Vater und Tochter besteht, eine Gefühlsbindung, die so gewöhnlich und natürlich ist, daß man aufhören sollte, sich ihrer zu schämen, die im Leben gewiß nur als zärtliches Interesse zum Ausdruck kommt und ihre letzten Konsequenzen erst im Traume zieht. Der Vater weiß, daß die Tochter sehr an ihm hängt, er ist überzeugt, daß sie in ihrer schweren Stunde viel an ihn gedacht hat; ich meine, im Grunde gönnt er sie dem Schwiegersohn nicht, den er im Briefe mit einigen abschätzigen Bemerkungen streift. Beim Anlaß ihrer (erwarteten oder telepathisch vernommenen) Niederkunft wird im Verdrängten der unbewußte Wunsch rege: Sie sollte lieber meine (zweite) Frau sein, und dieser Wunsch ist es, der den Traumgedanken entstellt und den Unterschied zwischen dem manifesten Trauminhalt und dem Ereignis verschuldet. Wir haben das Recht, für die zweite Frau im Traume die Tochter einzusetzen. Besäßen wir mehr Material zum Traum, so würden wir diese Deutung gewiß versichern und vertiefen können.
 
 <!-- id: freud-13-03-0029 -->
-
-<a id="freud-13-03-0029"></a>
 
 <!-- gw-pages: 176 -->
 <!-- gw-status: read -->
@@ -336,8 +278,6 @@ Und nun bin ich bei dem, was ich Ihnen zeigen wollte. Wir haben uns der strengst
 
 <!-- id: freud-13-03-0030 -->
 
-<a id="freud-13-03-0030"></a>
-
 <!-- gw-pages: 176,177 -->
 <!-- gw-status: read -->
 <!-- gw-order: 30 -->
@@ -346,8 +286,6 @@ Und nun bin ich bei dem, was ich Ihnen zeigen wollte. Wir haben uns der strengst
 Wollen Sie aber lieber annehmen, daß die telepathische Botschaft von der Entbindung der Tochter an den Schlafenden herangetreten ist, so erheben sich neue Fragen nach der Beziehung einer solchen Botschaft zum Traum und nach ihrem Einfluß auf die Traumbildung. Die Antwort liegt dann sehr nahe und ist ganz eindeutig zu geben. Die telepathische Botschaft wird behandelt wie ein Stück des Materials zur Traumbildung, wie ein anderer Reiz von außen oder innen, wie ein störendes Geräusch von der Straße, wie eine aufdringliche Sensation von einem Organ des Schlafenden. In unserem Beispiel ist es ersichtlich, wie sie mit Hilfe eines lauernden, verdrängten Wunsches zur Wunscherfüllung umgearbeitet wird, und leider weniger deutlich zu zeigen, daß sie mit anderem gleichzeitig rege gewordenem Material zu einem Traum verschmilzt. Die telepathische Botschaft — wenn eine solche wirklich anzuerkennen ist — kann also an der Traumbildung nichts ändern, die Telepathie hat mit dem Wesen des Traumes nichts zu tun. Und um den Eindruck zu vermeiden, daß ich hinter einem abstrakten und vornehm klingenden Wort eine Unklarheit verbergen möchte, bin ich bereit zu wiederholen: Das Wesen des Traumes besteht in dem eigentümlichen Prozeß der Traumarbeit, welcher vorbewußte Gedanken (Tagesreste) mit Hilfe einer unbewußten Wunschregung in den manifesten Trauminhalt überführt. Das Problem der Telepathie geht aber den Traum so wenig an wie das Problem der Angst.
 
 <!-- id: freud-13-03-0031 -->
-
-<a id="freud-13-03-0031"></a>
 
 <!-- gw-pages: 177,178 -->
 <!-- gw-status: read -->
@@ -358,8 +296,6 @@ Ich hoffe, Sie werden das zugeben, mir aber bald einwenden, es gibt doch auch an
 
 <!-- id: freud-13-03-0032 -->
 
-<a id="freud-13-03-0032"></a>
-
 <!-- gw-pages: 178 -->
 <!-- gw-status: read -->
 <!-- gw-order: 32 -->
@@ -368,8 +304,6 @@ Ich hoffe, Sie werden das zugeben, mir aber bald einwenden, es gibt doch auch an
 II. Der zweite Fall, von dem ich Ihnen berichten will, liegt eigentlich auf einer anderen Linie. Er bringt uns keinen telepathischen Traum, sondern einen seit Kindheitsjahren rekurrierenden Traum bei einer Person, die viel telepathische Erlebnisse gehabt hat. Ihr Brief, den ich nachstehend wiedergebe, enthält manches Merkwürdige, worüber uns zu urteilen versagt ist. Einiges davon kann für das Verhältnis der Telepathie zum Traum verwertet werden.
 
 <!-- id: freud-13-03-0033 -->
-
-<a id="freud-13-03-0033"></a>
 
 <!-- gw-pages: 178 -->
 <!-- gw-status: read -->
@@ -380,8 +314,6 @@ II. Der zweite Fall, von dem ich Ihnen berichten will, liegt eigentlich auf eine
 
 <!-- id: freud-13-03-0034 -->
 
-<a id="freud-13-03-0034"></a>
-
 <!-- gw-pages: 178 -->
 <!-- gw-status: read -->
 <!-- gw-order: 34 -->
@@ -390,8 +322,6 @@ II. Der zweite Fall, von dem ich Ihnen berichten will, liegt eigentlich auf eine
 „. . . Mein Arzt, Herr Doktor N., riet mir, Ihnen einen Traum zu erzählen, der mich seit ungefähr dreißig bis zweiunddreißig Jahren verfolgt.
 
 <!-- id: freud-13-03-0035 -->
-
-<a id="freud-13-03-0035"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
@@ -402,8 +332,6 @@ Ich folgte seinem Rate, vielleicht hat der Traum in wissenschaftlicher Beziehung
 
 <!-- id: freud-13-03-0036 -->
 
-<a id="freud-13-03-0036"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
 <!-- gw-order: 36 -->
@@ -412,8 +340,6 @@ Ich folgte seinem Rate, vielleicht hat der Traum in wissenschaftlicher Beziehung
 Darf ich Sie bitten, mir nach Kenntnisnahme vielleicht mitzuteilen, in welcher Weise Sie sich diesen Traum erklären, und ob es nicht möglich ist, ihn aus meinem Leben verschwinden zu lassen, da er mich wie ein Gespenst verfolgt und durch die Umstände, von denen er begleitet ist, — ich falle stets aus dem Bette und habe mir schon nicht unerhebliche Verletzungen zugezogen — sehr unangenehm und peinlich für mich ist.
 
 <!-- id: freud-13-03-0037 -->
-
-<a id="freud-13-03-0037"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
@@ -424,8 +350,6 @@ Darf ich Sie bitten, mir nach Kenntnisnahme vielleicht mitzuteilen, in welcher W
 
 <!-- id: freud-13-03-0038 -->
 
-<a id="freud-13-03-0038"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
@@ -434,8 +358,6 @@ Darf ich Sie bitten, mir nach Kenntnisnahme vielleicht mitzuteilen, in welcher W
 Ich bin siebenunddreißig Jahre alt, sehr kräftig und körperlich gesund, habe außer Masern und Scharlach in der Kindheit eine Nierenentzündung durchgemacht. Im fünften Jahre hatte ich eine sehr schwere Augenentzündung, nach der ein Doppeltsehen zurückblieb. Die Bilder stehen schräg zueinander, die Umrisse des Bildes sind verwischt, weil Narben von Geschwüren die Klarheit beeinträchtigen. Nach fachärztlichem Urteil ist am Auge aber nichts mehr zu ändern oder zu bessern. Durch das Zukneifen des linken Auges, um klarer zu sehen, hat sich die linke Gesichtshälfte nach oben verzerrt. Ich vermag durch Übung und Wille die feinsten Handarbeiten zu machen; ebenso habe ich mir als sechsjähriges Kind das schiefe Sehen vor dem Spiegel weggelernt, so daß heute von dem Augenfehler äußerlich nichts zu sehen ist.
 
 <!-- id: freud-13-03-0039 -->
-
-<a id="freud-13-03-0039"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
@@ -446,8 +368,6 @@ In den frühesten Kinderjahren schon bin ich immer einsam gewesen, habe mich von
 
 <!-- id: freud-13-03-0040 -->
 
-<a id="freud-13-03-0040"></a>
-
 <!-- gw-pages: 179,180 -->
 <!-- gw-status: read -->
 <!-- gw-order: 40 -->
@@ -456,8 +376,6 @@ In den frühesten Kinderjahren schon bin ich immer einsam gewesen, habe mich von
 Von sechs bis zehn Jahren besuchte ich die Gemeindeschule und dann bis sechzehn Jahre die höhere Schule der Ursulinerinnen in B. Mit zehn Jahren habe ich innerhalb vier Wochen, es waren acht Nachhilfestunden, soviel Französisch nachgeholt, als andere Kinder in zwei Jahren lernen. Ich hatte nur zu repetieren, es war, als ob ich es schon gelernt und nur vergessen hätte. Überhaupt habe ich auch später Französisch nie zu lernen brauchen, im Gegensatz zu Englisch, das mir zwar keine Mühe machte, das mir aber unbekannt war. Ähnlich wie mit Französisch ging es mir mit Latein, das ich eigentlich nie richtig gelernt habe, sondern nur vom Kirchenlatein her kenne, das mir aber vollkommen vertraut ist. Lese ich heute ein französisches Werk, dann denke ich auch sofort in Französisch, während mir das bei Englisch nie passiert, trotzdem ich Englisch besser beherrsche. — Meine Eltern sind Bauersleute, die durch Generationen nie andere Sprachen als Deutsch und Polnisch gesprochen haben.
 
 <!-- id: freud-13-03-0041 -->
-
-<a id="freud-13-03-0041"></a>
 
 <!-- gw-pages: 180 -->
 <!-- gw-status: read -->
@@ -468,8 +386,6 @@ Gesichte: Zuweilen verschwindet für Augenblicke die Wirklichkeit und ich sehe e
 
 <!-- id: freud-13-03-0042 -->
 
-<a id="freud-13-03-0042"></a>
-
 <!-- gw-pages: 180 -->
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
@@ -478,8 +394,6 @@ Gesichte: Zuweilen verschwindet für Augenblicke die Wirklichkeit und ich sehe e
 Im Jahre 1914 war mein Bruder im Felde, ich nicht bei den Eltern in B., sondern in Ch. Es war vormittags 10 Uhr, 22. August, da hörte ich „Mutter, Mutter“ von der Stimme meines Bruders rufen. Nach zehn Minuten nochmals, habe aber nichts gesehen. Am 24. August kam ich heim, fand Mutter bedrückt und auf Befragen erklärte sie, der Junge hätte sich am 22. August angemeldet. Sie sei vormittags im Garten gewesen, da hätte sie den Jungen ‚Mutter, Mutter‘ rufen hören. Ich tröstete sie und sagte ihr nichts von mir. Drei Wochen darauf kam eine Karte meines Bruders an, die er am 22. August zwischen 9 und 10 Uhr vormittags geschrieben hatte, kurz darauf starb er.
 
 <!-- id: freud-13-03-0043 -->
-
-<a id="freud-13-03-0043"></a>
 
 <!-- gw-pages: 180 -->
 <!-- gw-status: read -->
@@ -490,8 +404,6 @@ Am 27. September 1921 meldete sich mir etwas in der Heilanstalt an. Es wurde zwe
 
 <!-- id: freud-13-03-0044 -->
 
-<a id="freud-13-03-0044"></a>
-
 <!-- gw-pages: 180,181 -->
 <!-- gw-status: read -->
 <!-- gw-order: 44 -->
@@ -500,8 +412,6 @@ Am 27. September 1921 meldete sich mir etwas in der Heilanstalt an. Es wurde zwe
 Nun etwas, was Sinnestäuschung sein soll, Ansichtssache! Ich habe eine Freundin, die sich einen Witwer mit fünf Kindern geheiratet hat, den Mann lernte ich erst durch meine Freundin kennen. In deren Wohnung sehe ich fast jedesmal, wenn ich bei ihr bin, eine Dame aus- und eingehen. Die Annahme lag nahe, daß das die erste Frau des Mannes sei. Ich fragte gelegentlich nach einem Bilde, konnte aber nach der Photographie die Erscheinung nicht identifizieren. Nach sieben Jahren sehe ich bei einem der Kinder ein Bild mit den Zügen der Dame. Es war doch die erste Frau. Auf dem Bilde sah sie bedeutend besser aus, sie hatte gerade eine Mastkur durchgemacht und daher das für eine Lungenkranke veränderte Aussehen. — Das sind nur Beispiele von vielen.
 
 <!-- id: freud-13-03-0045 -->
-
-<a id="freud-13-03-0045"></a>
 
 <!-- gw-pages: 181 -->
 <!-- gw-status: read -->
@@ -512,8 +422,6 @@ Der Traum: Ich sehe eine Landzunge, von Wasser umgeben. Die Wellen werden von de
 
 <!-- id: freud-13-03-0046 -->
 
-<a id="freud-13-03-0046"></a>
-
 <!-- gw-pages: 181 -->
 <!-- gw-status: read -->
 <!-- gw-order: 46 -->
@@ -522,8 +430,6 @@ Der Traum: Ich sehe eine Landzunge, von Wasser umgeben. Die Wellen werden von de
 Erinnerungen: $\frac{1}{2}$ bis $\frac{3}{4}$ Jahr alt. Ich im Kinderwagen, rechts mir zur Seite zwei Pferde, das eine, ein Brauner, sieht mich groß und eindrucksvoll an. Das ist das stärkste Erlebnis, ich hatte das Gefühl, es sei ein Mensch.
 
 <!-- id: freud-13-03-0047 -->
-
-<a id="freud-13-03-0047"></a>
 
 <!-- gw-pages: 181 -->
 <!-- gw-status: read -->
@@ -534,8 +440,6 @@ Ein Jahr alt. Vater und ich im Stadtpark, wo mir ein Parkwärter ein Vögelchen 
 
 <!-- id: freud-13-03-0048 -->
 
-<a id="freud-13-03-0048"></a>
-
 <!-- gw-pages: 181 -->
 <!-- gw-status: read -->
 <!-- gw-order: 48 -->
@@ -544,8 +448,6 @@ Ein Jahr alt. Vater und ich im Stadtpark, wo mir ein Parkwärter ein Vögelchen 
 Hausschlachtungen. Beim Quieken der Schweine habe ich stets um Hilfe geschrien und immer gerufen: Ihr schlagt ja einen Menschen tot (vier Jahre alt). Ich habe Fleisch als Nahrungsmittel stets abgelehnt. Schweinefleisch hat mir stets Erbrechen verursacht. Erst im Kriege habe ich Fleisch essen gelernt, aber nur mit Widerwillen, jetzt entwöhne ich mich dessen wieder.
 
 <!-- id: freud-13-03-0049 -->
-
-<a id="freud-13-03-0049"></a>
 
 <!-- gw-pages: 182 -->
 <!-- gw-status: read -->
@@ -556,8 +458,6 @@ Fünf Jahre alt. Mutter kam nieder und ich hörte sie schreien. Ich hatte die Em
 
 <!-- id: freud-13-03-0050 -->
 
-<a id="freud-13-03-0050"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: read -->
 <!-- gw-order: 50 -->
@@ -566,8 +466,6 @@ Fünf Jahre alt. Mutter kam nieder und ich hörte sie schreien. Ich hatte die Em
 In sexueller Beziehung bin ich als Kind ganz indifferent gewesen, mit zehn Jahren gingen Sünden wider die Keuschheit noch nicht in mein Begriffsvermögen. Mit zwölf Jahren wurde ich menstruiert. Mit sechsundzwanzig Jahren, nachdem ich einem Kinde das Leben gegeben hatte, erwachte erst das Weib in mir, bis dahin (ein halbes Jahr) hatte ich beim Koitus stets heftiges Erbrechen. Auch später trat Erbrechen ein, wenn die kleinste Verstimmung mich bedrückte.
 
 <!-- id: freud-13-03-0051 -->
-
-<a id="freud-13-03-0051"></a>
 
 <!-- gw-pages: 182 -->
 <!-- gw-status: read -->
@@ -578,8 +476,6 @@ Ich habe eine außerordentlich scharfe Beobachtungsgabe und ein ganz ausnahmswei
 
 <!-- id: freud-13-03-0052 -->
 
-<a id="freud-13-03-0052"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: read -->
 <!-- gw-order: 52 -->
@@ -588,8 +484,6 @@ Ich habe eine außerordentlich scharfe Beobachtungsgabe und ein ganz ausnahmswei
 Ich führe mein Mehrsehen und Hören nicht auf krankhaftes Wesen, sondern auf feineres Empfinden und schnelleres Kombinationsvermögen zurück, habe aber darüber nur mit meinem Religionslehrer und Herrn Dr. . . . gesprochen, zu letzterem auch nur sehr widerwillig, weil ich mich davor scheute zu hören, daß ich Minuseigenschaften habe, die ich persönlich als Pluseigenschaften ansehe, und weil ich durch Mißverständnis in meiner Jugend sehr scheu geworden bin.“
 
 <!-- id: freud-13-03-0053 -->
-
-<a id="freud-13-03-0053"></a>
 
 <!-- gw-pages: 182,183 -->
 <!-- gw-status: read -->
@@ -600,8 +494,6 @@ Der Traum, dessen Deutung uns die Schreiberin auferlegt, ist nicht schwer zu ver
 
 <!-- id: freud-13-03-0054 -->
 
-<a id="freud-13-03-0054"></a>
-
 <!-- gw-pages: 183 -->
 <!-- gw-status: read -->
 <!-- gw-order: 54 -->
@@ -610,8 +502,6 @@ Der Traum, dessen Deutung uns die Schreiberin auferlegt, ist nicht schwer zu ver
 Am Ende dieses offenbar angstvollen Traumes fällt die Träumerin aus dem Bett. Das ist eine neuerliche Darstellung der Niederkunft. Die analytische Erforschung der Höhenphobien, der Angst vor dem Impuls, sich aus dem Fenster zu stürzen, hat Ihnen gewiß allen das nämliche Ergebnis geliefert.
 
 <!-- id: freud-13-03-0055 -->
-
-<a id="freud-13-03-0055"></a>
 
 <!-- gw-pages: 183,184 -->
 <!-- gw-status: read -->
@@ -622,8 +512,6 @@ Wer ist nun der Mann, von dem sich die Träumerin ein Kind wünscht oder zu dess
 
 <!-- id: freud-13-03-0056 -->
 
-<a id="freud-13-03-0056"></a>
-
 <!-- gw-pages: 184 -->
 <!-- gw-status: read -->
 <!-- gw-order: 56 -->
@@ -632,8 +520,6 @@ Wer ist nun der Mann, von dem sich die Träumerin ein Kind wünscht oder zu dess
 Ganz richtig hat unsere Träumerin verstanden, daß ihre ersten Kindheitserinnerungen für die Deutung ihres frühen und seither wiederkehrenden Traumes wertvoll sein würden. In der ersten Szene vor einem Jahr sitzt sie im Kinderwagen, neben ihr zwei Pferde, von denen eines sie groß und eindrucksvoll ansieht. Sie bezeichnet das als ihr stärkstes Erlebnis, sie hatte das Gefühl, es sei ein Mensch. Wir aber können uns in diese Wertung nur einfühlen, wenn wir annehmen, zwei Pferde ständen hier, wie so oft, für ein Ehepaar, für Vater und Mutter. Es ist dann wie ein Aufblitzen des infantilen Totemismus. Könnten wir die Schreiberin sprechen, so würden wir die Frage an sie richten, ob nicht der Vater seiner Farbe nach in dem braunen Pferd, das sie so menschlich ansieht, erkannt werden darf. Die zweite Erinnerung ist mit der ersten durch das gleiche „verständnisvolle Ansehen“ assoziativ verknüpft. Aber das In-die-Hand-Nehmen des Vögelchens mahnt den Analytiker, der nun einmal seine Vorurteile hat, an einen Zug des Traumes, der die Hand der Frau in Beziehung zu einem anderen Phallussymbol bringt.
 
 <!-- id: freud-13-03-0057 -->
-
-<a id="freud-13-03-0057"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: read -->
@@ -644,8 +530,6 @@ Die nächsten beiden Erinnerungen gehören zusammen, sie bieten der Deutung noch
 
 <!-- id: freud-13-03-0058 -->
 
-<a id="freud-13-03-0058"></a>
-
 <!-- gw-pages: 184,185 -->
 <!-- gw-status: read -->
 <!-- gw-order: 58 -->
@@ -654,8 +538,6 @@ Die nächsten beiden Erinnerungen gehören zusammen, sie bieten der Deutung noch
 Mit diesen Andeutungen der Zärtlichkeit für den Vater, der genitalen Berührungen mit ihm und der Todeswünsche gegen die Mutter ist der Umriß des weiblichen Ödipuskomplexes gezogen. Die lang bewahrte sexuelle Unwissenheit und spätere Frigidität entsprechen diesen Voraussetzungen. Unsere Schreiberin ist virtuell — und zeitweise gewiß auch faktisch — eine hysterische Neurotika geworden. Die Mächte des Lebens haben sie zu ihrem Glück mit sich fortgerissen, ihr weibliches Sexualempfinden, Mutterglück und mannigfache Erwerbsleistung möglich gemacht, aber ein Anteil ihrer Libido haftet noch immer an den Fixierungsstellen ihrer Kindheit, sie träumt noch immer jenen Traum, der sie aus dem Bette wirft und für die inzestuöse Objektwahl mit „nicht unerheblichen Verletzungen“ bestraft.
 
 <!-- id: freud-13-03-0059 -->
-
-<a id="freud-13-03-0059"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: read -->
@@ -666,8 +548,6 @@ Was die stärksten Einflüsse späteren Erlebens nicht zustande brachten, soll j
 
 <!-- id: freud-13-03-0060 -->
 
-<a id="freud-13-03-0060"></a>
-
 <!-- gw-pages: 185,186,187 -->
 <!-- gw-status: read -->
 <!-- gw-order: 60 -->
@@ -676,8 +556,6 @@ Was die stärksten Einflüsse späteren Erlebens nicht zustande brachten, soll j
 Die kleine Erinnerungsreihe soll unsere Aufmerksamkeit noch ein wenig festhalten. Ich habe einmal behauptet, daß solche Kindheitsszenen „Deckerinnerungen“ sind, die zu einer späteren Zeit herausgesucht, zusammengestellt und dabei nicht selten verfälscht werden. Mitunter läßt sich erraten, welcher Tendenz diese späte Umarbeitung dient. In unserem Falle hört man geradezu das Ich der Schreiberin sich mittels dieser Erinnerungsreihe rühmen oder beschwichtigen: Ich war von klein auf ein besonders edles und mitleidiges Menschenkind. Ich habe frühzeitig erkannt, daß die Tiere ebenso eine Seele haben wie wir, und habe Grausamkeit gegen Tiere nicht vertragen. Die Sünden des Fleisches sind mir fern geblieben und meine Keuschheit habe ich bis in späte Jahre bewahrt. Mit solcher Erklärung widerspricht sie laut den Annahmen, die wir auf Grund unserer analytischen Erfahrung über ihre frühe Kindheit machen müssen, daß sie voll war von vorzeitigen Sexualregungen und heftigen Haßregungen gegen die Mutter und die jüngeren Geschwister. (Das kleine Vögelchen kann, außer der ihm zugewiesenen genitalen Bedeutung, auch die eines Symbols für ein kleines Kind haben, wie alle kleinen Tiere, und die Erinnerung betont so sehr aufdringlich die Gleichberechtigung dieses kleinen Wesens mit ihr selbst.) Die kurze Erinnerungsreihe gibt so ein hübsches Beispiel für eine psychische Bildung mit zweifachem Aspekt. Oberflächlich betrachtet, gibt sie einem abstrakten Gedanken Ausdruck, der hier, wie meistens, sich auf Ethisches bezieht, sie hat nach H. Silberers Bezeichnung anagogischen Inhalt; bei tiefer eindringender Untersuchung erweist sie sich als eine Kette von Tatsachen aus dem Gebiet des verdrängten Trieblebens, sie offenbart ihren psychoanalytischen Gehalt. Wie Sie wissen, hat Silberer, der als einer der ersten die Warnung an uns ergehen ließ, ja nicht an den edleren Anteil der menschlichen Seele zu vergessen, die Behauptung aufgestellt, daß alle oder die meisten Träume eine solche doppelte Deutung, eine reinere, anagogische, über der gemeinen, psychoanalytischen, zulassen. Dies ist nun leider nicht der Fall; im Gegenteil, eine solche Überdeutung gelingt recht selten; es ist auch meines Wissens bisher nicht ein brauchbares Beispiel einer solchen doppeldeutigen Traumanalyse veröffentlicht worden. Aber an den Assoziationsreihen, welche unsere Patienten in der analytischen Kur vorbringen, können Sie solche Beobachtungen relativ häufig machen. Die aufeinander folgenden Einfälle verknüpfen sich einerseits durch eine klar zutage liegende, durchlaufende Assoziation, andererseits werden Sie auf ein tiefer liegendes, geheim gehaltenes Thema aufmerksam, welches gleichzeitig an all diesen Einfällen beteiligt ist. Der Gegensatz zwischen beiden in derselben Einfallsreihe dominierenden Themen ist nicht immer der von hoch-anagogisch und gemein-analytisch, eher der von anstößig und anständig oder indifferent, was Sie dann das Motiv für die Entstehung einer solchen Assoziationskette mit doppelter Determinierung leicht verstehen läßt. In unserem Beispiel ist es natürlich kein Zufall, daß Anagogie und psychoanalytische Deutung in so scharfem Gegensatze stehen; beide beziehen sich auf das nämliche Material und die spätere Tendenz ist gerade die der Reaktionsbildungen, die sich gegen die verleugneten Triebregungen erhoben hatten.
 
 <!-- id: freud-13-03-0061 -->
-
-<a id="freud-13-03-0061"></a>
 
 <!-- gw-pages: 187 -->
 <!-- gw-status: read -->
@@ -688,8 +566,6 @@ Warum wir aber überhaupt nach einer psychoanalytischen Deutung suchen und uns n
 
 <!-- id: freud-13-03-0062 -->
 
-<a id="freud-13-03-0062"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: read -->
 <!-- gw-order: 62 -->
@@ -698,8 +574,6 @@ Warum wir aber überhaupt nach einer psychoanalytischen Deutung suchen und uns n
 Wir haben aber bisher die Telepathie, die andere Determinante unseres Interesses an diesem Fall, ganz beiseite gelassen. Es ist Zeit, zu ihr zurückzukehren. Wir haben es hier in gewissem Sinne leichter als im Falle des Herrn G. Bei einer Person, der so leicht und schon in früher Jugend die Wirklichkeit entschwindet, um einer Phantasiewelt Platz zu machen, wird die Versuchung überstark, ihre telepathischen Erlebnisse und „Gesichte“ mit ihrer Neurose zusammenzubringen und aus dieser abzuleiten, wenngleich wir uns auch hier über die zwingende Kraft unserer Aufstellungen nicht täuschen dürfen. Wir setzen nur verständliche Möglichkeiten an die Stelle des Unbekannten und Unverständlichen.
 
 <!-- id: freud-13-03-0063 -->
-
-<a id="freud-13-03-0063"></a>
 
 <!-- gw-pages: 187,188 -->
 <!-- gw-status: read -->
@@ -710,8 +584,6 @@ Am 22. August 1914, vormittags zehn Uhr, unterliegt die Schreiberin der telepath
 
 <!-- id: freud-13-03-0064 -->
 
-<a id="freud-13-03-0064"></a>
-
 <!-- gw-pages: 188 -->
 <!-- gw-status: read -->
 <!-- gw-order: 64 -->
@@ -720,8 +592,6 @@ Am 22. August 1914, vormittags zehn Uhr, unterliegt die Schreiberin der telepath
 Es ist nicht zu beweisen, aber auch nicht abzuweisen, daß der Vorgang vielmehr der folgende war: Die Mutter macht ihr eines Tages die Mitteilung, daß sich der Sohn telepathisch bei ihr angezeigt. Sofort entsteht bei ihr die Überzeugung, sie habe um dieselbe Zeit das gleiche Erlebnis gehabt. Solche Erinnerungstäuschungen treten mit zwanghafter Stärke auf, die sie aus realer Quelle beziehen; sie setzen aber psychische Realität in materielle um. Das Starke an der Erinnerungstäuschung ist, daß sie ein guter Ausdruck für die in der Schwester vorhandene Tendenz zur Identifizierung mit der Mutter werden kann. „Du sorgst dich um den Jungen, aber ich bin ja eigentlich seine Mutter. Also hat sein Ausruf mich gemeint, ich habe jene telepathische Botschaft empfangen.“ Die Schwester würde natürlich unseren Erklärungsversuch entschieden ablehnen und ihren Glauben an das eigene Erlebnis festhalten. Allein sie kann gar nicht anders; sie muß an die Realität des pathologischen Erfolges glauben, solange ihr die Realität der unbewußten Voraussetzung unbekannt ist. Die Stärke und Unangreifbarkeit eines jeden Wahns führt sich ja auf seine Abstammung von einer unbewußten psychischen Realität zurück. Ich bemerke noch, das Erlebnis der Mutter haben wir hier nicht zu erklären und dessen Tatsächlichkeit nicht zu untersuchen.
 
 <!-- id: freud-13-03-0065 -->
-
-<a id="freud-13-03-0065"></a>
 
 <!-- gw-pages: 188,189 -->
 <!-- gw-status: read -->
@@ -732,8 +602,6 @@ Der verstorbene Bruder ist aber nicht nur das imaginäre Kind unserer Schreiberi
 
 <!-- id: freud-13-03-0066 -->
 
-<a id="freud-13-03-0066"></a>
-
 <!-- gw-pages: 189,190 -->
 <!-- gw-status: read -->
 <!-- gw-order: 66 -->
@@ -742,8 +610,6 @@ Der verstorbene Bruder ist aber nicht nur das imaginäre Kind unserer Schreiberi
 Ein anderes „Gesicht“ unserer Träumerin, dessen Verständnis vielleicht durch analytische Einsicht erleichtert wird! Freundinnen haben offenbar eine große Bedeutung für ihr Gefühlsleben. Der Tod einer derselben zeigte sich ihr kürzlich durch nächtliches Klopfen an das Bett einer Zimmerkollegin in der Heilanstalt an. Eine andere Freundin hatte vor vielen Jahren einen Witwer mit vielen (fünf) Kindern geheiratet. In deren Wohnung sah sie regelmäßig bei ihren Besuchen die Erscheinung einer Dame, in der sie die verstorbene erste Frau vermuten mußte, was sich zunächst nicht bestätigen ließ und ihr erst nach sieben Jahren durch die Auffindung einer neuen Photographie der Verstorbenen zur Gewißheit wurde. Diese visionäre Leistung steht in der nämlichen innigen Abhängigkeit von den uns bekannten Familienkomplexen der Schreiberin, wie ihre Ahnung vom Tode des Bruders. Wenn sie sich mit der Freundin identifizierte, konnte sie in deren Person ihre Wunscherfüllung finden, denn alle ältesten Töchter kinderreicher Familien schaffen im Unbewußten die Phantasie, durch den Tod der Mutter die zweite Frau des Vaters zu werden. Wenn die Mutter krank ist oder stirbt, rückt die älteste Tochter wie selbstverständlich an ihre Stelle im Verhältnis zu den Geschwistern und darf auch beim Vater einen Teil der Funktionen der Frau übernehmen. Der unbewußte Wunsch ergänzt hiezu den anderen Teil.
 
 <!-- id: freud-13-03-0067 -->
-
-<a id="freud-13-03-0067"></a>
 
 <!-- gw-pages: 190 -->
 <!-- gw-status: read -->
@@ -754,8 +620,6 @@ Das ist nun bald alles, was ich Ihnen erzählen wollte. Ich könnte noch die Bem
 
 <!-- id: freud-13-03-0068 -->
 
-<a id="freud-13-03-0068"></a>
-
 <!-- gw-pages: 190,191 -->
 <!-- gw-status: read -->
 <!-- gw-order: 68 -->
@@ -764,8 +628,6 @@ Das ist nun bald alles, was ich Ihnen erzählen wollte. Ich könnte noch die Bem
 Was von dem Anschein einer innigen Beziehung zwischen Telepathie und Traum übrig bleibt, ist die unbestrittene Begünstigung der Telepathie durch den Schlafzustand. Dieser ist zwar keine unumgängliche Bedingung für das Zustandekommen telepathischer Vorgänge, — beruhen sie nun auf Botschaften oder auf unbewußter Leistung. Wenn Sie dies noch nicht wissen sollten, so muß das Beispiel unseres zweiten Falles, in dem der Junge sich zwischen neun und zehn Uhr vormittags anmeldet, es Sie lehren. Aber wir müssen doch sagen, man hat kein Recht, telepathische Beobachtungen darum zu beanständen, weil Ereignis und Ahnung (oder Botschaft) nicht zur gleichen astronomischen Zeit vorgefallen sind. Von der telepathischen Botschaft ist es sehr wohl denkbar, daß sie gleichzeitig mit dem Ereignis eintrifft und doch erst während des Schlafzustandes der nächsten Nacht — oder selbst im Wachleben erst nach einer Weile, während einer Pause der aktiven Geistestätigkeit — vom Bewußtsein wahrgenommen wird. Wir sind ja auch der Meinung, daß die Traumbildung nicht notwendigerweise erst mit dem Einsetzen des Schlafzustandes beginnt. Die latenten Traumgedanken mögen oft den ganzen Tag über vorbereitet worden sein, bis sie zur Nachtzeit den Anschluß an den unbewußten Wunsch finden, der sie zum Traum umbildet. Wenn das telepathische Phänomen aber nur eine Leistung des Unbewußten ist, dann liegt ja kein neues Problem vor. Die Anwendung der Gesetze des unbewußten Seelenlebens verstünde sich dann für die Telepathie von selbst.
 
 <!-- id: freud-13-03-0069 -->
-
-<a id="freud-13-03-0069"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->

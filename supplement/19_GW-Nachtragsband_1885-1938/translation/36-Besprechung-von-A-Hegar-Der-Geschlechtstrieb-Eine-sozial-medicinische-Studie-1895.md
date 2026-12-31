@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-36-0001 -->
 
-<a id="freud-nb-36-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/36-Besprechung-von-A-Hegar-Der-Geschlechtstrieb-Eine-sozial-medicinische-Studie-1895.pdf#page=1)
 
 <!-- id: freud-nb-36-0002 -->
-
-<a id="freud-nb-36-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-36-0003 -->
 
-<a id="freud-nb-36-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -48,8 +42,6 @@
 
 <!-- id: freud-nb-36-0004 -->
 
-<a id="freud-nb-36-0004"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
@@ -60,8 +52,6 @@
 [↗](../../../sources/nb/36-Besprechung-von-A-Hegar-Der-Geschlechtstrieb-Eine-sozial-medicinische-Studie-1895.pdf#page=1)
 
 <!-- id: freud-nb-36-0005 -->
-
-<a id="freud-nb-36-0005"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
@@ -76,8 +66,6 @@
 
 <!-- id: freud-nb-36-0006 -->
 
-<a id="freud-nb-36-0006"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
@@ -88,8 +76,6 @@
 [↗](../../../sources/nb/36-Besprechung-von-A-Hegar-Der-Geschlechtstrieb-Eine-sozial-medicinische-Studie-1895.pdf#page=1)
 
 <!-- id: freud-nb-36-0007 -->
-
-<a id="freud-nb-36-0007"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->

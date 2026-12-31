@@ -14,8 +14,6 @@ GW XIV, 31–96 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n40
 
 <!-- id: freud-14-04-0001 -->
 
-<a id="freud-14-04-0001"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 31–96 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n40
 ## I
 
 <!-- id: freud-14-04-0002 -->
-
-<a id="freud-14-04-0002"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Mehrere der Mitarbeiter an dieser Sammlung von „Selbstdarstellungen“ leiten 
 
 <!-- id: freud-14-04-0003 -->
 
-<a id="freud-14-04-0003"></a>
-
 <!-- gw-pages: 33,34 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Mehrere der Mitarbeiter an dieser Sammlung von „Selbstdarstellungen“ leiten 
 Die erste Darstellung der Entwicklung und des Inhalts der Psychoanalyse gab ich 1909 in fünf Vorlesungen an der Clark University in Worcester, Mass., wohin ich zur zwanzigjährigen Gründungsfeier der Institution berufen worden war.[¹](#freud-14-04-0004) Vor kurzem erst gab ich der Versuchung nach, einem amerikanischen Sammelwerk einen Beitrag ähnlichen Inhalts zu leisten, weil diese Publikation „Über die Anfänge des zwanzigsten Jahrhunderts“ die Bedeutung der Psychoanalyse durch das Zugeständnis eines besonderen Kapitels anerkannt hatte.[²](#freud-14-04-0005) Zwischen beiden liegt eine Schrift „Zur Geschichte der psychoanalytischen Bewegung“, 1914,[³](#freud-14-04-0008) welche eigentlich alles Wesentliche bringt, das ich an gegenwärtiger Stelle mitzuteilen hätte. Da ich mir nicht widersprechen darf und mich nicht ohne Abänderung wiederholen möchte, muß ich versuchen, nun ein neues Mengungsverhältnis zwischen subjektiver und objektiver Darstellung, zwischen biographischem und historischem Interesse zu finden.
 
 <!-- id: freud-14-04-0004 -->
-
-<a id="freud-14-04-0004"></a>
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
@@ -61,8 +53,6 @@ Die erste Darstellung der Entwicklung und des Inhalts der Psychoanalyse gab ich 
 
 <!-- id: freud-14-04-0005 -->
 
-<a id="freud-14-04-0005"></a>
-
 <!-- gw-pages: 33 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -74,8 +64,6 @@ Die erste Darstellung der Entwicklung und des Inhalts der Psychoanalyse gab ich 
 > [2)](#freud-14-04-0003) These eventful years. The twentieth Century in the making as told by many of its makers. Two volumes. London and New York, The Encyclopaedia Britannica Company. Mein Aufsatz, übersetzt von Dr. A. A. Brill, bildet Cap. LXXIII des zweiten Bandes. &#91;Deutsch in Ges. Werke, Bd. XIII, S. 403 ff.&#93;
 
 <!-- id: freud-14-04-0008 -->
-
-<a id="freud-14-04-0008"></a>
 
 <!-- gw-pages: 34 -->
 <!-- gw-status: read -->
@@ -89,8 +77,6 @@ Die erste Darstellung der Entwicklung und des Inhalts der Psychoanalyse gab ich 
 
 <!-- id: freud-14-04-0006 -->
 
-<a id="freud-14-04-0006"></a>
-
 <!-- gw-pages: 34 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -99,8 +85,6 @@ Die erste Darstellung der Entwicklung und des Inhalts der Psychoanalyse gab ich 
 Ich bin am 6. Mai 1856 zu Freiberg in Mähren geboren, einem kleinen Städtchen der heutigen Tschechoslowakei. Meine Eltern waren Juden, auch ich bin Jude geblieben. Von meiner väterlichen Familie glaube ich zu wissen, daß sie lange Zeiten am Rhein (in Köln) gelebt hat, aus Anlaß einer Judenverfolgung im vierzehnten oder fünfzehnten Jahrhundert nach dem Osten floh und im Laufe des neunzehnten Jahrhunderts die Rückwanderung von Litauen über Galizien nach dem deutschen Österreich antrat. Als Kind von vier Jahren kam ich nach Wien, wo ich alle Schulen durchmachte. Auf dem Gymnasium war ich durch sieben Jahre Primus, hatte eine bevorzugte Stellung, wurde kaum je geprüft. Obwohl wir in sehr beengten Verhältnissen lebten, verlangte mein Vater, daß ich in der Berufswahl nur meinen Neigungen folgen sollte. Eine besondere Vorliebe für die Stellung und Tätigkeit des Arztes habe ich in jenen Jugendjahren nicht verspürt, übrigens auch später nicht. Eher bewegte mich eine Art von Wißbegierde, die sich aber mehr auf menschliche Verhältnisse als auf natürliche Objekte bezog und auch den Wert der Beobachtung als eines Hauptmittels zu ihrer Befriedigung nicht erkannt hatte. Indes, die damals aktuelle Lehre Darwins zog mich mächtig an, weil sie eine außerordentliche Förderung des Weltverständnisses versprach, und ich weiß, daß der Vortrag von Goethes schönem Aufsatz „Die Natur“ in einer populären Vorlesung kurz vor der Reifeprüfung die Entscheidung gab, daß ich Medizin inskribierte.
 
 <!-- id: freud-14-04-0007 -->
-
-<a id="freud-14-04-0007"></a>
 
 <!-- gw-pages: 34,35 -->
 <!-- gw-status: read -->
@@ -111,8 +95,6 @@ Die Universität, die ich 1873 bezog, brachte mir zunächst einige fühlbare Ent
 
 <!-- id: freud-14-04-0009 -->
 
-<a id="freud-14-04-0009"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -121,8 +103,6 @@ Die Universität, die ich 1873 bezog, brachte mir zunächst einige fühlbare Ent
 Außerdem mußte ich in den ersten Universitätsjahren die Erfahrung machen, daß Eigenheit und Enge meiner Begabungen mir in mehreren wissenschaftlichen Fächern, auf die ich mich in jugendlichem Übereifer gestürzt hatte, jeden Erfolg versagten. Ich lernte so die Wahrheit der Mahnung Mephistos erkennen:
 
 <!-- id: freud-14-04-0010 -->
-
-<a id="freud-14-04-0010"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: read -->
@@ -133,8 +113,6 @@ Vergebens, daß ihr ringsum wissenschaftlich schweift,
 
 <!-- id: freud-14-04-0011 -->
 
-<a id="freud-14-04-0011"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -143,8 +121,6 @@ Vergebens, daß ihr ringsum wissenschaftlich schweift,
 Ein jeder lernt nur, was er lernen kann.
 
 <!-- id: freud-14-04-0012 -->
-
-<a id="freud-14-04-0012"></a>
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: read -->
@@ -155,8 +131,6 @@ Im physiologischen Laboratorium von Ernst Brücke fand ich endlich Ruhe und voll
 
 <!-- id: freud-14-04-0013 -->
 
-<a id="freud-14-04-0013"></a>
-
 <!-- gw-pages: 35 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -165,8 +139,6 @@ Im physiologischen Laboratorium von Ernst Brücke fand ich endlich Ruhe und voll
 Die Wendung kam 1882, als mein über alles verehrter Lehrer den großmütigen Leichtsinn meines Vaters korrigierte, indem er mich mit Rücksicht auf meine schlechte materielle Lage dringend mahnte, die theoretische Laufbahn aufzugeben. Ich folgte seinem Rate, verließ das physiologische Laboratorium und trat als Aspirant in das Allgemeine Krankenhaus ein. Dort wurde ich nach einiger Zeit zum Sekundararzt (Interne) befördert und diente an verschiedenen Abteilungen, auch länger als ein halbes Jahr bei Meynert, dessen Werk und Persönlichkeit mich schon als Studenten gefesselt hatten.
 
 <!-- id: freud-14-04-0014 -->
-
-<a id="freud-14-04-0014"></a>
 
 <!-- gw-pages: 35,36 -->
 <!-- gw-status: read -->
@@ -177,8 +149,6 @@ In gewissem Sinne blieb ich doch der zuerst eingeschlagenen Arbeitsrichtung treu
 
 <!-- id: freud-14-04-0015 -->
 
-<a id="freud-14-04-0015"></a>
-
 <!-- gw-pages: 36 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -187,8 +157,6 @@ In gewissem Sinne blieb ich doch der zuerst eingeschlagenen Arbeitsrichtung treu
 Ich war nun ein ebenso eifriger Arbeiter im gehirnanatomischen Institut wie früher im physiologischen. Kleine Arbeiten über Faserverlauf und Kernursprünge in der Oblongata sind in diesen Spitalsjahren entstanden und immerhin von Edinger vermerkt worden. Eines Tages machte mir Meynert, der mir das Laboratorium eröffnet hatte, auch als ich nicht bei ihm diente, den Vorschlag, ich solle mich endgiltig der Gehirnanatomie zuwenden, er verspreche, mir seine Vorlesung abzutreten, denn er fühle sich zu alt, um die neueren Methoden zu handhaben. Ich lehnte, erschreckt durch die Größe der Aufgabe, ab; auch mochte ich damals schon erraten haben, daß der geniale Mann mir keineswegs wohlwollend gesinnt sei.
 
 <!-- id: freud-14-04-0016 -->
-
-<a id="freud-14-04-0016"></a>
 
 <!-- gw-pages: 36 -->
 <!-- gw-status: read -->
@@ -199,8 +167,6 @@ Die Gehirnanatomie war in praktischer Hinsicht gewiß kein Fortschritt gegen die
 
 <!-- id: freud-14-04-0017 -->
 
-<a id="freud-14-04-0017"></a>
-
 <!-- gw-pages: 36,37 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -209,8 +175,6 @@ Die Gehirnanatomie war in praktischer Hinsicht gewiß kein Fortschritt gegen die
 In den nun folgenden Jahren sekundarärztlichen Dienstes veröffentlichte ich mehrere kasuistische Beobachtungen über organische Krankheiten des Nervensystems. Ich wurde allmählich mit dem Gebiet vertraut; ich verstand es, einen Herd in der Oblongata so genau zu lokalisieren, daß der pathologische Anatom nichts hinzuzusetzen hatte, ich war der erste in Wien, der einen Fall mit der Diagnose Polyneuritis acuta zur Sektion schickte. Der Ruf meiner durch die Autopsie bestätigten Diagnosen trug mir den Zulauf amerikanischer Ärzte ein, denen ich in einer Art von Pidgin-English Kurse an den Kranken meiner Abteilung las. Von den Neurosen verstand ich nichts. Als ich einmal meinen Hörern einen Neurotiker mit fixiertem Kopfschmerz als Fall von chronischer zirkumskripter Meningitis vorstellte, fielen sie alle in berechtigter kritischer Auflehnung von mir ab und meine vorzeitige Lehrtätigkeit hatte ein Ende. Zu meiner Entschuldigung sei bemerkt, es war die Zeit, da auch größere Autoritäten in Wien die Neurasthenie als Hirntumor zu diagnostizieren pflegten.
 
 <!-- id: freud-14-04-0018 -->
-
-<a id="freud-14-04-0018"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: read -->
@@ -221,8 +185,6 @@ Im Frühjahr 1885 erhielt ich die Dozentur für Neuropathologie auf Grund meiner
 
 <!-- id: freud-14-04-0019 -->
 
-<a id="freud-14-04-0019"></a>
-
 <!-- gw-pages: 37 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -231,8 +193,6 @@ Im Frühjahr 1885 erhielt ich die Dozentur für Neuropathologie auf Grund meiner
 Ich trat als Eleve in die Salpêtrière ein, fand aber anfangs als einer der vielen Mitläufer aus der Fremde wenig Beachtung. Eines Tages hörte ich Charcot sein Bedauern darüber äußern, daß der deutsche Übersetzer seiner Vorlesungen seit dem Kriege nichts von sich habe hören lassen. Es wäre ihm lieb, wenn jemand die deutsche Übersetzung seiner „Neuen Vorlesungen“ übernehmen würde. Ich bot mich schriftlich dazu an; ich weiß noch, daß der Brief die Wendung enthielt, ich sei bloß mit der Aphasie motrice, aber nicht mit der Aphasie sensorielle du français behaftet. Charcot akzeptierte mich, zog mich in seinen Privatverkehr und von da an hatte ich meinen vollen Anteil an allem, was auf der Klinik vorging.
 
 <!-- id: freud-14-04-0020 -->
-
-<a id="freud-14-04-0020"></a>
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: read -->
@@ -243,8 +203,6 @@ Während ich dies schreibe, erhalte ich zahlreiche Aufsätze und Zeitungsartikel
 
 <!-- id: freud-14-04-0021 -->
 
-<a id="freud-14-04-0021"></a>
-
 <!-- gw-pages: 37,38 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -253,8 +211,6 @@ Während ich dies schreibe, erhalte ich zahlreiche Aufsätze und Zeitungsartikel
 Von allem, was ich bei Charcot sah, machten mir den größten Eindruck seine letzten Untersuchungen über die Hysterie, die zum Teil noch unter meinen Augen ausgeführt wurden. Also der Nachweis der Echtheit und Gesetzmäßigkeit der hysterischen Phänomene („Introite et hic dii sunt“), des häufigen Vorkommens der Hysterie bei Männern, die Erzeugung hysterischer Lähmungen und Kontrakturen durch hypnotische Suggestion, das Ergebnis, daß diese Kunstprodukte dieselben Charaktere bis ins einzelnste zeigen wie die spontanen, oft durch Trauma hervorgerufenen Zufälle. Manche von Charcots Demonstrationen hatten bei mir wie bei anderen Gästen zunächst Befremden und Neigung zum Widerspruch erzeugt, den wir durch Berufung auf eine der herrschenden Theorien zu stützen versuchten. Er erledigte solche Bedenken immer freundlich und geduldig, aber auch sehr bestimmt; in einer dieser Diskussionen fiel das Wort: Ça n’empêche pas d’exister, das sich mir unvergeßlich eingeprägt hat.
 
 <!-- id: freud-14-04-0022 -->
-
-<a id="freud-14-04-0022"></a>
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: read -->
@@ -265,8 +221,6 @@ Bekanntlich ist heute nicht mehr alles aufrecht geblieben, was uns Charcot damal
 
 <!-- id: freud-14-04-0023 -->
 
-<a id="freud-14-04-0023"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -275,8 +229,6 @@ Bekanntlich ist heute nicht mehr alles aufrecht geblieben, was uns Charcot damal
 Ehe ich nach Wien zurückkehrte, hielt ich mich einige Wochen in Berlin auf, um mir einige Kenntnisse über die allgemeinen Erkrankungen des Kindesalters zu holen. Kassowitz in Wien, der ein öffentliches Kinderkrankeninstitut leitete, hatte versprochen, mir dort eine Abteilung für Nervenkrankheiten der Kinder einzurichten. Ich fand in Berlin bei Ad. Baginsky freundliche Aufnahme und Förderung. Aus dem Kassowitzschen Institut habe ich im Laufe der nächsten Jahre mehrere größere Arbeiten über die einseitigen und doppelseitigen Gehirnlähmungen der Kinder veröffentlicht. Demzufolge übertrug mir auch später 1897 Nothnagel die Bearbeitung des entsprechenden Stoffes in seinem großen „Handbuch der allgemeinen und speziellen Therapie“.
 
 <!-- id: freud-14-04-0024 -->
-
-<a id="freud-14-04-0024"></a>
 
 <!-- gw-pages: 38,39 -->
 <!-- gw-status: read -->
@@ -287,8 +239,6 @@ Im Herbst 1886 ließ ich mich in Wien als Arzt nieder und heiratete das Mädchen
 
 <!-- id: freud-14-04-0025 -->
 
-<a id="freud-14-04-0025"></a>
-
 <!-- gw-pages: 39 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -297,8 +247,6 @@ Im Herbst 1886 ließ ich mich in Wien als Arzt nieder und heiratete das Mädchen
 Ich wende mich nun wieder zu meiner Niederlassung als Nervenarzt in Wien 1886. Es lag mir die Verpflichtung ob, in der „Gesellschaft der Ärzte“ Bericht über das zu erstatten, was ich bei Charcot gesehen und gelernt hatte. Allein ich fand eine üble Aufnahme. Maßgebende Personen wie der Vorsitzende, der Internist Bamberger, erklärten das, was ich erzählte, für unglaubwürdig. Meynert forderte mich auf, Fälle, wie die von mir geschilderten, doch in Wien aufzusuchen und der Gesellschaft vorzustellen. Dies versuchte ich auch, aber die Primarärzte, auf deren Abteilung ich solche Fälle fand, verweigerten es mir, sie zu beobachten oder zu bearbeiten. Einer von ihnen, ein alter Chirurg, brach direkt in den Ausruf aus: „Aber Herr Kollege, wie können Sie solchen Unsinn reden! Hysteron (sic!) heißt doch der Uterus. Wie kann denn ein Mann hysterisch sein?“ Ich wendete vergebens ein, daß ich nur die Verfügung über den Krankheitsfall brauchte und nicht die Genehmigung meiner Diagnose. Endlich trieb ich außerhalb des Spitals einen Fall von klassischer hysterischer Hemianästhesie bei einem Manne auf, den ich in der „Gesellschaft der Ärzte“ demonstrierte. Diesmal klatschte man mir Beifall, nahm aber weiter kein Interesse an mir. Der Eindruck, daß die großen Autoritäten meine Neuigkeiten abgelehnt hätten, blieb unerschüttert; ich fand mich mit der männlichen Hysterie und der suggestiven Erzeugung hysterischer Lähmungen in die Opposition gedrängt. Als mir bald darauf das hirnanatomische Laboratorium versperrt wurde und ich durch Semester kein Lokal hatte, in dem ich meine Vorlesung abhalten konnte, zog ich mich aus dem akademischen und Vereinsleben zurück. Ich habe die „Gesellschaft der Ärzte“ seit einem Menschenalter nicht mehr besucht.
 
 <!-- id: freud-14-04-0026 -->
-
-<a id="freud-14-04-0026"></a>
 
 <!-- gw-pages: 39,40 -->
 <!-- gw-status: read -->
@@ -309,8 +257,6 @@ Wenn man von der Behandlung Nervenkranker leben wollte, mußte man offenbar ihne
 
 <!-- id: freud-14-04-0027 -->
 
-<a id="freud-14-04-0027"></a>
-
 <!-- gw-pages: 40 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -319,8 +265,6 @@ Wenn man von der Behandlung Nervenkranker leben wollte, mußte man offenbar ihne
 Mit der Hypnose stand es besser. Noch als Student hatte ich einer öffentlichen Vorstellung des „Magnetiseurs“ Hansen beigewohnt und bemerkt, daß eine der Versuchspersonen totenbleich wurde, als sie in kataleptische Starre geriet und während der ganzen Dauer des Zustandes so verharrte. Damit war meine Überzeugung von der Echtheit der hypnotischen Phänomene fest begründet. Bald nachher fand diese Auffassung in Heidenhain ihren wissenschaftlichen Vertreter, was aber die Professoren der Psychiatrie nicht abhielt, noch auf lange hinaus die Hypnose für etwas Schwindelhaftes und überdies Gefährliches zu erklären und auf die Hypnotiseure geringschätzig herabzuschauen. In Paris hatte ich gesehen, daß man sich der Hypnose unbedenklich als Methode bediente, um bei den Kranken Symptome zu schaffen und wieder aufzuheben. Dann drang die Kunde zu uns, daß in Nancy eine Schule entstanden war, welche die Suggestion mit oder ohne Hypnose im großen Ausmaße und mit besonderem Erfolg zu therapeutischen Zwecken verwendete. Es machte sich so ganz natürlich, daß in den ersten Jahren meiner ärztlichen Tätigkeit, von den mehr zufälligen und nicht systematischen psychotherapeutischen Methoden abgesehen, die hypnotische Suggestion mein hauptsächliches Arbeitsmittel wurde.
 
 <!-- id: freud-14-04-0028 -->
-
-<a id="freud-14-04-0028"></a>
 
 <!-- gw-pages: 40,41 -->
 <!-- gw-status: read -->
@@ -331,8 +275,6 @@ Damit war zwar der Verzicht auf die Behandlung der organischen Nervenkrankheiten
 
 <!-- id: freud-14-04-0029 -->
 
-<a id="freud-14-04-0029"></a>
-
 <!-- gw-pages: 41,42 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -341,8 +283,6 @@ Damit war zwar der Verzicht auf die Behandlung der organischen Nervenkrankheiten
 Im Zeitraum von 1886—1891 habe ich wenig wissenschaftlich gearbeitet und kaum etwas publiziert. Ich war davon in Anspruch genommen, mich in den neuen Beruf zu finden und meine materielle Existenz sowie die meiner rasch anwachsenden Familie zu sichern. 1891 erschien die erste der Arbeiten über die Gehirnlähmungen der Kinder, in Gemeinschaft mit meinem Freunde und Assistenten Dr. Oskar Rie abgefaßt. In demselben Jahre veranlaßte mich ein Auftrag der Mitarbeiterschaft an einem Handwörterbuch der Medizin, die Lehre von der Aphasie zu erörtern, die damals von den rein lokalisatorischen Gesichtspunkten Wernicke-Lichtheims beherrscht war. Ein kleines kritisch-spekulatives Buch „Zur Auffassung der Aphasien“ war die Frucht dieser Bemühung. Ich habe nun aber zu verfolgen, wie es kam, daß die wissenschaftliche Forschung wieder zum Hauptinteresse meines Lebens wurde.
 
 <!-- id: freud-14-04-0030 -->
-
-<a id="freud-14-04-0030"></a>
 
 <!-- gw-pages: 43 -->
 <!-- gw-status: read -->
@@ -353,8 +293,6 @@ Im Zeitraum von 1886—1891 habe ich wenig wissenschaftlich gearbeitet und kaum 
 
 <!-- id: freud-14-04-0031 -->
 
-<a id="freud-14-04-0031"></a>
-
 <!-- gw-pages: 43 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -363,8 +301,6 @@ Im Zeitraum von 1886—1891 habe ich wenig wissenschaftlich gearbeitet und kaum 
 Meine frühere Darstellung ergänzend, muß ich angeben, daß ich von Anfang an außer der hypnotischen Suggestion eine andere Verwendung der Hypnose übte. Ich bediente mich ihrer zur Ausforschung des Kranken über die Entstehungsgeschichte seines Symptoms, die er im Wachzustand oft gar nicht oder nur sehr unvollkommen mitteilen konnte. Dies Verfahren schien nicht nur wirksamer als das bloß suggestive Gebot oder Verbot, es befriedigte auch die Wißbegierde des Arztes, der doch ein Recht hatte, etwas von der Herkunft des Phänomens zu erfahren, das er durch die monotone suggestive Prozedur aufzuheben strebte.
 
 <!-- id: freud-14-04-0032 -->
-
-<a id="freud-14-04-0032"></a>
 
 <!-- gw-pages: 43,44 -->
 <!-- gw-status: read -->
@@ -375,8 +311,6 @@ Zu diesem anderen Verfahren war ich aber auf folgende Weise gekommen. Noch im Br
 
 <!-- id: freud-14-04-0033 -->
 
-<a id="freud-14-04-0033"></a>
-
 <!-- gw-pages: 44 -->
 <!-- gw-status: read -->
 <!-- gw-order: 33 -->
@@ -385,8 +319,6 @@ Zu diesem anderen Verfahren war ich aber auf folgende Weise gekommen. Noch im Br
 Breuer hatte mir, schon ehe ich nach Paris ging, Mitteilungen über einen Fall von Hysterie gemacht, den er in den Jahren 1880 bis 1882 auf eine besondere Art behandelt, wobei er tiefe Einblicke in die Verursachung und Bedeutung der hysterischen Symptome gewinnen konnte. Das war also zu einer Zeit geschehen, als die Arbeiten Janets noch der Zukunft angehörten. Er las mir wiederholt Stücke der Krankengeschichte vor, von denen ich den Eindruck empfing, hier sei mehr für das Verständnis der Neurose geleistet worden als je zuvor. Ich beschloß bei mir, Charcot von diesen Funden Kunde zu geben, wenn ich nach Paris käme, und tat dies dann auch. Aber der Meister zeigte für meine ersten Andeutungen kein Interesse, so daß ich nicht mehr auf die Sache zurückkam und sie auch bei mir fallen ließ.
 
 <!-- id: freud-14-04-0034 -->
-
-<a id="freud-14-04-0034"></a>
 
 <!-- gw-pages: 44,45 -->
 <!-- gw-status: read -->
@@ -397,8 +329,6 @@ Nach Wien zurückgekehrt, wandte ich mich wieder der Breuerschen Beobachtung zu 
 
 <!-- id: freud-14-04-0035 -->
 
-<a id="freud-14-04-0035"></a>
-
 <!-- gw-pages: 45,46 -->
 <!-- gw-status: read -->
 <!-- gw-order: 35 -->
@@ -407,8 +337,6 @@ Nach Wien zurückgekehrt, wandte ich mich wieder der Breuerschen Beobachtung zu 
 Die Kranke war genesen und seither gesund geblieben, ja bedeutsamer Leistungen fähig geworden. Aber über dem Ausgang der hypnotischen Behandlung lastete ein Dunkel, das Breuer mir niemals aufhellte; auch konnte ich nicht verstehen, warum er seine, wie mir schien, unschätzbare Erkenntnis so lange geheim gehalten hatte, anstatt die Wissenschaft durch sie zu bereichern. Die nächste Frage aber war, ob man verallgemeinern dürfe, was er an einem einzigen Krankheitsfalle gefunden. Die von ihm aufgedeckten Verhältnisse erschienen mir so fundamentaler Natur, daß ich nicht glauben konnte, sie würden bei irgendeinem Falle von Hysterie vermißt werden können, wenn sie einmal bei einem einzigen nachgewiesen waren. Doch konnte nur die Erfahrung darüber entscheiden. Ich begann also die Breuerschen Untersuchungen an meinen Kranken zu wiederholen und tat, besonders nachdem mir der Besuch bei Bernheim 1889 die Begrenzung in der Leistungsfähigkeit der hypnotischen Suggestion gezeigt hatte, überhaupt nichts anderes mehr. Als ich mehrere Jahre hindurch immer nur Bestätigungen gefunden hatte, bei jedem Falle von Hysterie, der solcher Behandlung zugänglich war, auch bereits über ein stattliches Material von Beobachtungen verfügte, die der seinigen analog waren, schlug ich ihm eine gemeinsame Publikation vor, gegen die er sich anfangs heftig sträubte. Er gab endlich nach, zumal da unterdes Janets Arbeiten einen Teil seiner Ergebnisse, die Zurückführung hysterischer Symptome auf Lebenseindrücke und deren Aufhebung durch hypnotische Reproduktion in statu nascendi vorweggenommen hatten. Wir ließen 1893 eine vorläufige Mitteilung erscheinen: „Über den psychischen Mechanismus hysterischer Phänomene.“ 1895 folgte unser Buch „Studien über Hysterie“.
 
 <!-- id: freud-14-04-0036 -->
-
-<a id="freud-14-04-0036"></a>
 
 <!-- gw-pages: 46,47 -->
 <!-- gw-status: read -->
@@ -419,8 +347,6 @@ Wenn die bisherige Darstellung beim Leser die Erwartung erweckt hat, die „Stud
 
 <!-- id: freud-14-04-0037 -->
 
-<a id="freud-14-04-0037"></a>
-
 <!-- gw-pages: 47,48 -->
 <!-- gw-status: read -->
 <!-- gw-order: 37 -->
@@ -429,8 +355,6 @@ Wenn die bisherige Darstellung beim Leser die Erwartung erweckt hat, die „Stud
 Das nun folgende Stück der Entwicklung, den Übergang von der Katharsis zur eigentlichen Psychoanalyse, habe ich bereits mehrmals so eingehend beschrieben, daß es mir schwer fallen wird, hier etwas Neues vorzubringen. Das Ereignis, welches diese Zeit einleitete, war der Rücktritt Breuers von unserer Arbeitsgemeinschaft, so daß ich sein Erbe allein zu verwalten hatte. Es hatte schon frühzeitig Meinungsverschiedenheiten zwischen uns gegeben, die aber keine Entzweiung begründeten. In der Frage, wann ein seelischer Ablauf pathogen, d. h. von der normalen Erledigung ausgeschlossen werde, bevorzugte Breuer eine sozusagen physiologische Theorie; er meinte, solche Vorgänge entzögen sich dem normalen Schicksal, die in außergewöhnlichen — hypnoiden — Seelenzuständen entstanden seien. Damit war eine neue Frage, die nach der Herkunft solcher Hypnoide, aufgeworfen. Ich hingegen vermutete eher ein Kräftespiel, die Wirkung von Absichten und Tendenzen, wie sie im normalen Leben zu beobachten sind. So stand „Hypnoidhysterie“ gegen „Abwehrneurose“. Aber dieser und ähnliche Gegensätze hätten ihn wohl der Sache nicht abwendig gemacht, wenn nicht andere Momente hinzugetreten wären. Das eine derselben war gewiß, daß er als Internist und Familienarzt stark in Anspruch genommen war und nicht wie ich seine ganze Kraft der kathartischen Arbeit widmen konnte. Ferner wurde er durch die Aufnahme beeinflußt, welche unser Buch in Wien wie im Reiche draußen gefunden hatte. Sein Selbstvertrauen und seine Widerstandsfähigkeit standen nicht auf der Höhe seiner sonstigen geistigen Organisation. Als z. B. die „Studien“ von Strümpell eine harte Abweisung erfuhren, konnte ich über die verständnislose Kritik lachen, er aber kränkte sich und wurde entmutigt. Am meisten trug aber zu seinem Entschluß bei, daß meine eigenen weiteren Arbeiten eine Richtung einschlugen, mit der er sich vergeblich zu befreunden versuchte.
 
 <!-- id: freud-14-04-0038 -->
-
-<a id="freud-14-04-0038"></a>
 
 <!-- gw-pages: 48,49 -->
 <!-- gw-status: read -->
@@ -441,8 +365,6 @@ Die Theorie, die wir in den „Studien“ aufzubauen versucht hatten, war ja noc
 
 <!-- id: freud-14-04-0039 -->
 
-<a id="freud-14-04-0039"></a>
-
 <!-- gw-pages: 49,50 -->
 <!-- gw-status: read -->
 <!-- gw-order: 39 -->
@@ -451,8 +373,6 @@ Die Theorie, die wir in den „Studien“ aufzubauen versucht hatten, war ja noc
 Unter dem Einfluß meines überraschenden Fundes machte ich nun einen folgenschweren Schritt. Ich ging über die Hysterie hinaus und begann, das Sexualleben der sogenannten Neurastheniker zu erforschen, die sich zahlreich in meiner Sprechstunde einzufinden pflegten. Dieses Experiment kostete mich zwar meine Beliebtheit als Arzt, aber es trug mir Überzeugungen ein, die sich heute, fast dreißig Jahre später, noch nicht abgeschwächt haben. Man hatte viel Verlogenheit und Geheimtuerei zu überwinden, aber wenn das gelungen war, fand man, daß bei all diesen Kranken schwere Mißbräuche der Sexualfunktion bestanden. Bei der großen Häufigkeit solcher Mißbräuche einerseits, der Neurasthenie anderseits, hatte ein häufiges Zusammentreffen beider natürlich nicht viel Beweiskraft, aber es blieb auch nicht bei dieser einen groben Tatsache. Schärfere Beobachtung legte mir nahe, aus dem bunten Gewirre von Krankheitsbildern, die man mit dem Namen Neurasthenie deckte, zwei grundverschiedene Typen herauszugreifen, die in beliebiger Vermengung vorkommen konnten, aber doch in reiner Ausprägung zu beobachten waren. Bei dem einen Typus war der Angstanfall das zentrale Phänomen mit seinen Äquivalenten, rudimentären Formen und chronischen Ersatzsymptomen; ich hieß ihn darum auch Angstneurose. Auf den anderen Typus beschränkte ich die Bezeichnung Neurasthenie. Nun war es leicht festzustellen, daß jedem dieser Typen eine andere Abnormität des Sexuallebens als ätiologisches Moment entsprach (Coitus interruptus, frustrane Erregung, sexuelle Enthaltung hier, exzessive Masturbation, gehäufte Pollutionen dort). Für einige besonders instruktive Fälle, in denen eine überraschende Wendung des Krankheitsbildes von dem einen Typus zum anderen stattgefunden hatte, gelang es auch nachzuweisen, daß ein entsprechender Wechsel des sexuellen Regimes zugrunde lag. Konnte man den Mißbrauch abstellen und durch normale Sexualtätigkeit ersetzen, so lohnte sich dies durch eine auffällige Besserung des Zustandes.
 
 <!-- id: freud-14-04-0040 -->
-
-<a id="freud-14-04-0040"></a>
 
 <!-- gw-pages: 50 -->
 <!-- gw-status: read -->
@@ -463,8 +383,6 @@ So wurde ich dazu geführt, die Neurosen ganz allgemein als Störungen der Sexua
 
 <!-- id: freud-14-04-0041 -->
 
-<a id="freud-14-04-0041"></a>
-
 <!-- gw-pages: 50,51 -->
 <!-- gw-status: read -->
 <!-- gw-order: 41 -->
@@ -473,8 +391,6 @@ So wurde ich dazu geführt, die Neurosen ganz allgemein als Störungen der Sexua
 Ich habe später keine Gelegenheit mehr gehabt, auf die Untersuchungen über die Aktualneurosen zurückzukommen. Auch von anderen ist dieses Stück meiner Arbeit nicht fortgesetzt worden. Blicke ich heute auf meine damaligen Ergebnisse zurück, so kann ich sie als erste, rohe Schematisierungen erkennen an einem wahrscheinlich weit komplizierteren Sachverhalt. Aber sie scheinen mir im ganzen heute noch richtig zu sein. Gern hätte ich später noch Fälle von reiner juveniler Neurasthenie dem psychoanalytischen Examen unterzogen; es hat sich leider nicht gefügt. Um mißverständlichen Auffassungen zu begegnen, will ich betonen, daß es mir ferne liegt, die Existenz des psychischen Konflikts und der neurotischen Komplexe bei der Neurasthenie zu leugnen. Die Behauptung geht nur dahin, daß die Symptome dieser Kranken nicht psychisch determiniert und analytisch auflösbar sind, sondern als direkte toxische Folgen des gestörten Sexualchemismus aufgefaßt werden müssen.
 
 <!-- id: freud-14-04-0042 -->
-
-<a id="freud-14-04-0042"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: read -->
@@ -485,8 +401,6 @@ Als ich in den nächsten Jahren nach den „Studien“ diese Ansichten über die
 
 <!-- id: freud-14-04-0043 -->
 
-<a id="freud-14-04-0043"></a>
-
 <!-- gw-pages: 51,52 -->
 <!-- gw-status: read -->
 <!-- gw-order: 43 -->
@@ -495,8 +409,6 @@ Als ich in den nächsten Jahren nach den „Studien“ diese Ansichten über die
 Nun hatte meine Beschäftigung mit den Formen allgemeiner Nervosität die weitere Folge, daß ich die Technik der Katharsis abänderte. Ich gab die Hypnose auf und suchte sie durch eine andere Methode zu ersetzen, weil ich die Einschränkung der Behandlung auf hysteriforme Zustände überwinden wollte. Auch hatten sich mir mit zunehmender Erfahrung zwei schwere Bedenken gegen die Anwendung der Hypnose selbst im Dienste der Katharsis ergeben. Das erste war, daß selbst die schönsten Resultate plötzlich wie weggewischt waren, wenn sich das persönliche Verhältnis zum Patienten getrübt hatte. Sie stellten sich zwar wieder her, wenn man den Weg zur Versöhnung fand, aber man wurde belehrt, daß die persönliche affektive Beziehung doch mächtiger war als alle kathartische Arbeit, und gerade dieses Moment entzog sich der Beherrschung. Sodann machte ich eines Tages eine Erfahrung, die mir in grellem Lichte zeigte, was ich längst vermutet hatte. Als ich einmal eine meiner gefügigsten Patientinnen, bei der die Hypnose die merkwürdigsten Kunststücke ermöglicht hatte, durch die Zurückführung ihres Schmerzanfalls auf seine Veranlassung von ihrem Leiden befreite, schlug sie beim Erwachen ihre Arme um meinen Hals. Der unvermutete Eintritt einer dienenden Person enthob uns einer peinlichen Auseinandersetzung, aber wir verzichteten von da an in stillschweigender Übereinkunft auf die Fortsetzung der hypnotischen Behandlung. Ich war nüchtern genug, diesen Zufall nicht auf die Rechnung meiner persönlichen Unwiderstehlichkeit zu setzen und meinte, jetzt die Natur des mystischen Elements, welches hinter der Hypnose wirkte, erfaßt zu haben. Um es auszuschalten oder wenigstens zu isolieren, mußte ich die Hypnose aufgeben.
 
 <!-- id: freud-14-04-0044 -->
-
-<a id="freud-14-04-0044"></a>
 
 <!-- gw-pages: 52,53 -->
 <!-- gw-status: read -->
@@ -507,8 +419,6 @@ Die Hypnose hatte aber der kathartischen Behandlung außerordentliche Dienste ge
 
 <!-- id: freud-14-04-0045 -->
 
-<a id="freud-14-04-0045"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: read -->
 <!-- gw-order: 45 -->
@@ -517,8 +427,6 @@ Die Hypnose hatte aber der kathartischen Behandlung außerordentliche Dienste ge
 ## III
 
 <!-- id: freud-14-04-0046 -->
-
-<a id="freud-14-04-0046"></a>
 
 <!-- gw-pages: 54 -->
 <!-- gw-status: read -->
@@ -529,8 +437,6 @@ Meine Erwartung erfüllte sich, ich wurde von der Hypnose frei, aber mit dem Wec
 
 <!-- id: freud-14-04-0047 -->
 
-<a id="freud-14-04-0047"></a>
-
 <!-- gw-pages: 54 -->
 <!-- gw-status: read -->
 <!-- gw-order: 47 -->
@@ -539,8 +445,6 @@ Meine Erwartung erfüllte sich, ich wurde von der Hypnose frei, aber mit dem Wec
 Woher kam es nur, daß die Kranken so viel Tatsachen des äußeren und inneren Erlebens vergessen hatten, und diese doch erinnern konnten, wenn man die beschriebene Technik auf sie anwendete? Auf diese Fragen erteilte die Beobachtung erschöpfende Antwort. All das Vergessene war irgendwie peinlich gewesen, entweder schreckhaft oder schmerzlich oder beschämend für die Ansprüche der Persönlichkeit. Es drängte sich von selbst der Gedanke auf: gerade darum sei es vergessen worden, d. h. nicht bewußt geblieben. Um es doch wieder bewußt zu machen, mußte man etwas in dem Kranken überwinden, was sich sträubte, mußte man eigene Anstrengung aufwenden, um ihn zu drängen und zu nötigen. Die vom Arzt erforderte Anstrengung war verschieden groß für verschiedene Fälle, sie wuchs im geraden Verhältnis zur Schwere des zu Erinnernden. Der Kraftaufwand des Arztes war offenbar das Maß für einen Widerstand des Kranken. Man brauchte jetzt nur in Worte zu übersetzen, was man selbst verspürt hatte, und man war im Besitz der Theorie der Verdrängung.
 
 <!-- id: freud-14-04-0048 -->
-
-<a id="freud-14-04-0048"></a>
 
 <!-- gw-pages: 55 -->
 <!-- gw-status: read -->
@@ -551,8 +455,6 @@ Der pathogene Vorgang ließ sich jetzt leicht rekonstruieren. Um beim einfachste
 
 <!-- id: freud-14-04-0049 -->
 
-<a id="freud-14-04-0049"></a>
-
 <!-- gw-pages: 55,56 -->
 <!-- gw-status: read -->
 <!-- gw-order: 49 -->
@@ -561,8 +463,6 @@ Der pathogene Vorgang ließ sich jetzt leicht rekonstruieren. Um beim einfachste
 Die Lehre von der Verdrängung wurde zum Grundpfeiler des Verständnisses der Neurosen. Die therapeutische Aufgabe mußte nun anders gefaßt werden, ihr Ziel war nicht mehr das „Abreagieren“ des auf falsche Bahnen geratenen Affekts, sondern die Aufdeckung der Verdrängungen und deren Ablösung durch Urteilsleistungen, die in Annahme oder Verwerfung des damals Abgewiesenen ausgehen konnten. Ich trug der neuen Sachlage Rechnung, indem ich das Verfahren zur Untersuchung und Heilung nicht mehr Katharsis, sondern Psychoanalyse benannte.
 
 <!-- id: freud-14-04-0050 -->
-
-<a id="freud-14-04-0050"></a>
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: read -->
@@ -573,8 +473,6 @@ Man kann von der Verdrängung wie von einem Zentrum ausgehen und alle Stücke de
 
 <!-- id: freud-14-04-0051 -->
 
-<a id="freud-14-04-0051"></a>
-
 <!-- gw-pages: 56,57 -->
 <!-- gw-status: read -->
 <!-- gw-order: 51 -->
@@ -584,8 +482,6 @@ Die Psychoanalyse wurde aber durch das Studium der pathogenen Verdrängungen und
 
 <!-- id: freud-14-04-0052 -->
 
-<a id="freud-14-04-0052"></a>
-
 <!-- gw-pages: 57,58 -->
 <!-- gw-status: read -->
 <!-- gw-order: 52 -->
@@ -594,8 +490,6 @@ Die Psychoanalyse wurde aber durch das Studium der pathogenen Verdrängungen und
 Schwieriger wäre es, in kurzem darzustellen, wie die Psychoanalyse dazu gekommen ist, das von ihr anerkannte Unbewußte noch zu gliedern, es in ein Vorbewußtes und in ein eigentlich Unbewußtes zu zerlegen. Es mag die Bemerkung genügen, daß es legitim erschien, die Theorien, welche direkter Ausdruck der Erfahrung sind, durch Hypothesen zu ergänzen, welche zur Bewältigung des Stoffes zweckdienlich sind und sich auf Verhältnisse beziehen, die nicht Gegenstand unmittelbarer Beobachtung werden können. Man pflegt auch in älteren Wissenschaften nicht anders zu verfahren. Die Gliederung des Unbewußten hängt mit dem Versuch zusammen, sich den seelischen Apparat aus einer Anzahl von Instanzen oder Systemen aufgebaut zu denken, von deren Beziehung zueinander man in räumlicher Ausdrucksweise spricht, wobei aber ein Anschluß an die reale Hirnanatomie nicht gesucht wird. (Der sogenannte topische Gesichtspunkt.) Solche und ähnliche Vorstellungen gehören zu einem spekulativen Überbau der Psychoanalyse, von dem jedes Stück ohne Schaden und Bedauern geopfert oder ausgetauscht werden kann, sobald eine Unzulänglichkeit erwiesen ist. Es bleibt genug zu berichten übrig, was der Beobachtung näher steht.
 
 <!-- id: freud-14-04-0053 -->
-
-<a id="freud-14-04-0053"></a>
 
 <!-- gw-pages: 58,59 -->
 <!-- gw-status: read -->
@@ -611,8 +505,6 @@ Sigm. Freud · Medaille von C. M. Schwerdtner jun. · GW XIV, Tafel
 
 <!-- id: freud-14-04-0054 -->
 
-<a id="freud-14-04-0054"></a>
-
 <!-- gw-pages: 59,60 -->
 <!-- gw-status: read -->
 <!-- gw-order: 54 -->
@@ -621,8 +513,6 @@ Sigm. Freud · Medaille von C. M. Schwerdtner jun. · GW XIV, Tafel
 Ehe ich weiter in die Würdigung der infantilen Sexualität eingehe, muß ich eines Irrtums gedenken, dem ich eine Weile verfallen war und der bald für meine ganze Arbeit verhängnisvoll geworden wäre. Unter dem Drängen meines damaligen technischen Verfahrens reproduzierten die meisten meiner Patienten Szenen aus ihrer Kindheit, deren Inhalt die sexuelle Verführung durch einen Erwachsenen war. Bei den weiblichen Personen war die Rolle des Verführers fast immer dem Vater zugeteilt. Ich schenkte diesen Mitteilungen Glauben und nahm also an, daß ich in diesen Erlebnissen sexueller Verführung in der Kindheit die Quellen der späteren Neurose aufgefunden hatte. Einige Fälle, in denen sich solche Beziehungen zum Vater, Oheim oder älteren Bruder bis in die Jahre sicherer Erinnerung fortgesetzt hatten, bestärkten mich in meinem Zutrauen. Wenn jemand über meine Leichtgläubigkeit mißtrauisch den Kopf schütteln wollte, so kann ich ihm nicht ganz unrecht geben, will aber vorbringen, daß es die Zeit war, wo ich meiner Kritik absichtlich Zwang antat, um unparteiisch und aufnahmsfähig für die vielen Neuheiten zu bleiben, die mir täglich entgegentraten. Als ich dann doch erkennen mußte, diese Verführungsszenen seien niemals vorgefallen, seien nur Phantasien, die meine Patienten erdichtet, die ich ihnen vielleicht selbst aufgedrängt hatte, war ich eine Zeitlang ratlos. Mein Vertrauen in meine Technik wie in ihre Ergebnisse erlitt einen harten Stoß; ich hatte doch diese Szenen auf einem technischen Wege, den ich für korrekt hielt, gewonnen und ihr Inhalt stand in unverkennbarer Beziehung zu den Symptomen, von denen meine Untersuchung ausgegangen war. Als ich mich gefaßt hatte, zog ich aus meiner Erfahrung die richtigen Schlüsse, daß die neurotischen Symptome nicht direkt an wirkliche Erlebnisse anknüpften, sondern an Wunschphantasien, und daß für die Neurose die psychische Realität mehr bedeute als die materielle. Ich glaube auch heute nicht, daß ich meinen Patienten jene Verführungsphantasien aufgedrängt, „suggeriert“ habe. Ich war da zum erstenmal mit dem Ödipus-Komplex zusammengetroffen, der späterhin eine so überragende Bedeutung gewinnen sollte, den ich aber in solch phantastischer Verkleidung noch nicht erkannte. Auch blieb der Verführung im Kindesalter ihr Anteil an der Ätiologie, wenngleich in bescheidenerem Ausmaß, gewahrt. Die Verführer waren aber zumeist ältere Kinder gewesen.
 
 <!-- id: freud-14-04-0055 -->
-
-<a id="freud-14-04-0055"></a>
 
 <!-- gw-pages: 60 -->
 <!-- gw-status: read -->
@@ -633,8 +523,6 @@ Mein Irrtum war also der nämliche gewesen, wie wenn jemand die Sagengeschichte 
 
 <!-- id: freud-14-04-0056 -->
 
-<a id="freud-14-04-0056"></a>
-
 <!-- gw-pages: 60,61 -->
 <!-- gw-status: read -->
 <!-- gw-order: 56 -->
@@ -644,8 +532,6 @@ Die Sexualfunktion war von Anfang an vorhanden, lehnte sich zunächst an die and
 
 <!-- id: freud-14-04-0057 -->
 
-<a id="freud-14-04-0057"></a>
-
 <!-- gw-pages: 61,62,63 -->
 <!-- gw-status: read -->
 <!-- gw-order: 57 -->
@@ -654,8 +540,6 @@ Die Sexualfunktion war von Anfang an vorhanden, lehnte sich zunächst an die and
 Neben der Organisation der Libido geht der Prozeß der Objektfindung einher, dem eine große Rolle im Seelenleben vorbehalten ist. Das erste Liebesobjekt nach dem Stadium des Autoerotismus wird für beide Geschlechter die Mutter, deren nährendes Organ wahrscheinlich anfänglich vom eigenen Körper nicht unterschieden wurde. Später, aber noch in den ersten Kinderjahren, stellt sich die Relation des Ödipus-Komplexes her, in welcher der Knabe seine sexuellen Wünsche auf die Person der Mutter konzentriert und feindselige Regungen gegen den Vater als Rivalen entwickelt. In analoger Weise stellt sich das kleine Mädchen ein,[⁴](#freud-14-04-0063) alle Variationen und Abfolgen des Ödipus-Komplexes werden bedeutungsvoll, die angeborene bisexuelle Konstitution macht sich geltend und vermehrt die Anzahl der gleichzeitig vorhandenen Strebungen. Es dauert eine ganze Weile, bis das Kind über die Unterschiede der Geschlechter Klarheit gewinnt; in dieser Zeit der Sexualforschung schafft es sich typische Sexualtheorien, die, abhängig von der Unvollkommenheit der eigenen körperlichen Organisation, Richtiges und Falsches vermengen und die Probleme des Geschlechtslebens (das Rätsel der Sphinx: woher die Kinder kommen) nicht lösen können. Die erste Objektwahl des Kindes ist also eine inzestuöse. Die ganze hier beschriebene Entwicklung wird rasch durchlaufen. Der merkwürdigste Charakter des menschlichen Sexuallebens ist sein zweizeitiger Ansatz mit dazwischenliegender Pause. Im vierten und fünften Lebensjahr erreicht es einen ersten Höhepunkt, dann aber vergeht diese Frühblüte der Sexualität, die bisher lebhaften Strebungen verfallen der Verdrängung und es tritt die bis zur Pubertät dauernde Latenzzeit ein, während welcher die Reaktionsbildungen der Moral, der Scham, des Ekels aufgerichtet weden.[⁵](#freud-14-04-0064) Die Zweizeitigkeit der Sexualentwicklung scheint von allen Lebewesen allein dem Menschen zuzukommen, sie ist vielleicht die biologische Bedingung seiner Disposition zur Neurose. Mit der Pubertät werden die Strebungen und Objektbesetzungen der Frühzeit wieder belebt, auch die Gefühlsbindungen des Ödipus-Komplexes. Im Sexualleben der Pubertät ringen miteinander die Anregungen der Frühzeit und die Hemmungen der Latenzperiode. Noch auf der Höhe der infantilen Sexualentwicklung hatte sich eine Art von genitaler Organisation hergestellt, in der aber nur das männliche Genitale eine Rolle spielte, das weibliche unentdeckt geblieben war (der sogenannte phallische Primat). Der Gegensatz der Geschlechter hieß damals noch nicht männlich oder weiblich, sondern: im Besitze eines Penis oder kastriert. Der hier anschließende Kastrationskomplex wird überaus bedeutsam für die Bildung von Charakter und Neurose.
 
 <!-- id: freud-14-04-0058 -->
-
-<a id="freud-14-04-0058"></a>
 
 <!-- gw-pages: 62 -->
 <!-- gw-status: read -->
@@ -667,8 +551,6 @@ Neben der Organisation der Libido geht der Prozeß der Objektfindung einher, dem
 
 <!-- id: freud-14-04-0062 -->
 
-<a id="freud-14-04-0062"></a>
-
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
 <!-- gw-order: 59 -->
@@ -678,8 +560,6 @@ Neben der Organisation der Libido geht der Prozeß der Objektfindung einher, dem
 > Fußnoten zu Seite 62:
 
 <!-- id: freud-14-04-0063 -->
-
-<a id="freud-14-04-0063"></a>
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
@@ -693,8 +573,6 @@ Neben der Organisation der Libido geht der Prozeß der Objektfindung einher, dem
 
 <!-- id: freud-14-04-0064 -->
 
-<a id="freud-14-04-0064"></a>
-
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
 <!-- gw-order: 61 -->
@@ -707,8 +585,6 @@ Neben der Organisation der Libido geht der Prozeß der Objektfindung einher, dem
 
 <!-- id: freud-14-04-0059 -->
 
-<a id="freud-14-04-0059"></a>
-
 <!-- gw-pages: 63,64 -->
 <!-- gw-status: read -->
 <!-- gw-order: 62 -->
@@ -717,8 +593,6 @@ Neben der Organisation der Libido geht der Prozeß der Objektfindung einher, dem
 In dieser verkürzten Darstellung meiner Befunde über das menschliche Sexualleben habe ich dem Verständnis zuliebe vielfach zusammengetragen, was zu verschiedenen Zeiten entstand und als Ergänzung oder Berichtigung in die aufeinanderfolgenden Auflagen meiner „Drei Abhandlungen zur Sexualtheorie“ Aufnahme fand. Ich hoffe, es läßt sich aus ihr leicht entnehmen, worin die oft betonte und beanstandete Erweiterung des Begriffes Sexualität besteht. Diese Erweiterung ist eine zweifache. Erstens wird die Sexualität aus ihren allzu engen Beziehungen zu den Genitalien gelöst und als eine umfassendere, nach Lust strebende Körperfunktion hingestellt, welche erst sekundär in den Dienst der Fortpflanzung tritt; zweitens werden zu den sexuellen Regungen alle die bloß zärtlichen und freundschaftlichen gerechnet, für welche unser Sprachgebrauch das vieldeutige Wort „Liebe“ verwendet. Allein ich meine, diese Erweiterungen sind nicht Neuerungen, sondern Wiederherstellungen, sie bedeuten die Aufhebung von unzweckmäßigen Einengungen des Begriffes, zu denen wir uns haben bewegen lassen. Die Loslösung der Sexualität von den Genitalien hat den Vorteil, daß sie uns gestattet, die Sexualbetätigung der Kinder und der Perversen unter dieselben Gesichtspunkte zu bringen wie die der normalen Erwachsenen, während die erstere bisher völlig vernachlässigt, die andere zwar mit moralischer Entrüstung, aber ohne Verständnis aufgenommen wurde. Der psychoanalytischen Auffassung erklären sich auch die absonderlichsten und abstoßendsten Perversionen als Äußerung von sexuellen Partialtrieben, die sich dem Genitalprimat entzogen haben und wie in den Urzeiten der Libidoentwicklung selbständig dem Lusterwerb nachgehen. Die wichtigste dieser Perversionen, die Homosexualität, verdient kaum diesen Namen. Sie führt sich auf die konstitutionelle Bisexualität und auf die Nachwirkung des phallischen Primats zurück; durch Psychoanalyse kann man bei jedermann ein Stück homosexueller Objektwahl nachweisen. Wenn man die Kinder „polymorph pervers“ genannt hat, so war das nur eine Beschreibung in allgemein gebräuchlichen Ausdrücken; eine moralische Wertung sollte damit nicht ausgesprochen werden. Solche Werturteile liegen der Psychoanalyse überhaupt fern.
 
 <!-- id: freud-14-04-0060 -->
-
-<a id="freud-14-04-0060"></a>
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
@@ -729,8 +603,6 @@ Die andere der angeblichen Erweiterungen rechtfertigt sich durch den Hinweis auf
 
 <!-- id: freud-14-04-0061 -->
 
-<a id="freud-14-04-0061"></a>
-
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
 <!-- gw-order: 64 -->
@@ -739,8 +611,6 @@ Die andere der angeblichen Erweiterungen rechtfertigt sich durch den Hinweis auf
 Die überraschenden Ermittlungen über die Sexualität des Kindes wurden zunächst durch die Analyse Erwachsener gewonnen, konnten aber später, etwa von 1908 an, durch direkte Beobachtungen an Kindern bis in alle Einzelheiten und in beliebigem Ausmaße bestätigt werden. Es ist wirklich so leicht, sich von den regulären sexuellen Betätigungen der Kinder zu überzeugen, daß man sich verwundert fragen muß, wie es die Menschen zustande gebracht haben, diese Tatsachen zu übersehen und die Wunschlegende von der asexuellen Kindheit solange aufrecht zu halten. Dies muß mit der Amnesie der meisten Erwachsenen für ihre eigene Kindheit zusammenhängen.
 
 <!-- id: freud-14-04-0065 -->
-
-<a id="freud-14-04-0065"></a>
 
 <!-- gw-pages: 65 -->
 <!-- gw-status: read -->
@@ -751,8 +621,6 @@ Die überraschenden Ermittlungen über die Sexualität des Kindes wurden zunäch
 
 <!-- id: freud-14-04-0066 -->
 
-<a id="freud-14-04-0066"></a>
-
 <!-- gw-pages: 65 -->
 <!-- gw-status: read -->
 <!-- gw-order: 66 -->
@@ -761,8 +629,6 @@ Die überraschenden Ermittlungen über die Sexualität des Kindes wurden zunäch
 Die Lehren vom Widerstand und von der Verdrängung, vom Unbewußten, von der ätiologischen Bedeutung des Sexuallebens und der Wichtigkeit der Kindheitserlebnisse sind die Hauptbestandteile des psychoanalytischen Lehrgebäudes. Ich bedauere, daß ich hier nur die einzelnen Stücke beschreiben konnte und nicht auch, wie sie sich zusammensetzen und ineinander greifen. Es ist jetzt an der Zeit, sich zu den Veränderungen zu wenden, die sich allmählich an der Technik des analytischen Verfahrens vollzogen.
 
 <!-- id: freud-14-04-0067 -->
-
-<a id="freud-14-04-0067"></a>
 
 <!-- gw-pages: 65,66 -->
 <!-- gw-status: read -->
@@ -773,8 +639,6 @@ Die zuerst geübte Überwindung des Widerstandes durch Drängen und Versichern w
 
 <!-- id: freud-14-04-0068 -->
 
-<a id="freud-14-04-0068"></a>
-
 <!-- gw-pages: 66,67 -->
 <!-- gw-status: read -->
 <!-- gw-order: 68 -->
@@ -783,8 +647,6 @@ Die zuerst geübte Überwindung des Widerstandes durch Drängen und Versichern w
 Daß dies Verfahren der freien Assoziation unter Einhaltung der psychoanalytischen Grundregel leisten sollte, was man von ihm erwartete, nämlich das verdrängte und durch Widerstände ferngehaltene Material dem Bewußtsein zuzuführen, mag befremdend erscheinen. Allein man muß bedenken, daß die freie Assoziation nicht wirklich frei ist. Der Patient bleibt unter dem Einfluß der analytischen Situation, auch wenn er seine Denktätigkeit nicht auf ein bestimmtes Thema richtet. Man hat das Recht anzunehmen, daß ihm nichts anderes einfallen wird, als was zu dieser Situation in Beziehung steht. Sein Widerstand gegen die Reproduktion des Verdrängten wird sich jetzt auf zweierlei Weise äußern. Erstens durch jene kritischen Einwendungen, auf welche die psychoanalytische Grundregel gemünzt ist. Überwindet er aber in Befolgung der Regel diese Abhaltungen, so findet der Widerstand einen anderen Ausdruck. Er wird es durchsetzen, daß dem Analysierten niemals das Verdrängte selbst einfällt, sondern nur etwas, was diesem nach Art einer Anspielung nahe kommt, und je größer der Widerstand ist, desto weiter wird sich der mitzuteilende Ersatzeinfall von dem Eigentlichen, das man sucht, entfernen. Der Analytiker, der in Sammlung, aber ohne Anstrengung zuhört und der durch seine Erfahrung im allgemeinen auf das Kommende vorbereitet ist, kann nun das Material, das der Patient zutage fördert, nach zwei Möglichkeiten verwerten. Entweder gelingt es ihm, bei geringem Widerstand, aus den Andeutungen das Verdrängte selbst zu erraten, oder er kann, bei stärkerem Widerstand, an den Einfällen, die sich vom Thema zu entfernen scheinen, die Beschaffenheit dieses Widerstandes erkennen, den er dann dem Patienten mitteilt. Die Aufdeckung des Widerstandes ist aber der erste Schritt zu seiner Überwindung. So ergibt sich im Rahmen der analytischen Arbeit eine Deutungskunst, deren erfolgreiche Handhabung zwar Takt und Übung erfordert, die aber unschwer zu erlernen ist. Die Methode der freien Assoziation hat große Vorzüge vor der früheren, nicht nur den der Ersparung an Mühe. Sie setzt den Analysierten dem geringsten Maß von Zwang aus, verliert nie den Kontakt mit der realen Gegenwart, gewährt weitgehende Garantien dafür, daß man kein Moment in der Struktur der Neurose übersieht und nichts aus eigener Erwartung in sie einträgt. Man überläßt es bei ihr wesentlich dem Patienten, den Gang der Analyse und die Anordnung des Stoffes zu bestimmen, daher wird die systematische Bearbeitung der einzelnen Symptome und Komplexe unmöglich. Recht im Gegensatz zum Hergang beim hypnotischen oder antreibenden Verfahren erfährt man das Zusammengehörige zu verschiedenen Zeiten und an verschiedenen Stellen der Behandlung. Für einen Zuhörer — den es in Wirklichkeit nicht geben darf — würde die analytische Kur daher ganz undurchsichtig sein.
 
 <!-- id: freud-14-04-0069 -->
-
-<a id="freud-14-04-0069"></a>
 
 <!-- gw-pages: 67 -->
 <!-- gw-status: read -->
@@ -795,8 +657,6 @@ Ein anderer Vorteil der Methode ist, daß sie eigentlich nie zu versagen braucht
 
 <!-- id: freud-14-04-0070 -->
 
-<a id="freud-14-04-0070"></a>
-
 <!-- gw-pages: 67,68 -->
 <!-- gw-status: read -->
 <!-- gw-order: 70 -->
@@ -805,8 +665,6 @@ Ein anderer Vorteil der Methode ist, daß sie eigentlich nie zu versagen braucht
 Ich nähere mich nun der Beschreibung eines Moments, welches einen wesentlichen Zug zum Bilde der Analyse hinzufügt und technisch wie theoretisch die größte Bedeutung beanspruchen darf. In jeder analytischen Behandlung stellt sich ohne Dazutun des Arztes eine intensive Gefühlsbeziehung des Patienten zur Person des Analytikers her, die in den realen Verhältnissen keine Erklärung finden kann. Sie ist positiver oder negativer Natur, variiert von leidenschaftlicher, vollsinnlicher Verliebtheit bis zum extremen Ausdruck von Auflehnung, Erbitterung und Haß. Diese abkürzend sogenannte „Übertragung“ setzt sich beim Patienten bald an die Stelle des Wunsches nach Genesung und wird, solange sie zärtlich und gemäßigt ist, zum Träger des ärztlichen Einflusses und zur eigentlichen Triebfeder der gemeinsamen analytischen Arbeit. Später, wenn sie leidenschaftlich geworden ist oder ins Feindselige umgeschlagen hat, wird sie das Hauptwerkzeug des Widerstandes. Dann geschieht es auch, daß sie die Einfallstätigkeit des Patienten lahm legt und den Erfolg der Behandlung gefährdet. Es wäre aber unsinnig, ihr ausweichen zu wollen; eine Analyse ohne Übertragung ist eine Unmöglichkeit. Man darf nicht glauben, daß die Analyse die Übertragung schafft und daß diese nur bei ihr vorkommt. Die Übertragung wird von der Analyse nur aufgedeckt und isoliert. Sie ist ein allgemein menschliches Phänomen, entscheidet über den Erfolg bei jeder ärztlichen Beeinflussung, ja sie beherrscht überhaupt die Beziehungen einer Person zu ihrer menschlichen Umwelt. Unschwer erkennt man in ihr denselben dynamischen Faktor, den die Hypnotiker Suggerierbarkeit genannt haben, der der Träger des hypnotischen Rapports ist, über dessen Unberechenbarkeit auch die kathartische Methode zu klagen hatte. Wo diese Neigung zur Gefühlsübertragung fehlt oder durchaus negativ geworden ist, wie bei der Dementia praecox und der Paranoia, da entfällt auch die Möglichkeit einer psychischen Beeinflussung des Kranken.
 
 <!-- id: freud-14-04-0071 -->
-
-<a id="freud-14-04-0071"></a>
 
 <!-- gw-pages: 68,69 -->
 <!-- gw-status: read -->
@@ -817,8 +675,6 @@ Es ist ganz richtig, daß auch die Psychoanalyse mit dem Mittel der Suggestion a
 
 <!-- id: freud-14-04-0072 -->
 
-<a id="freud-14-04-0072"></a>
-
 <!-- gw-pages: 69 -->
 <!-- gw-status: read -->
 <!-- gw-order: 72 -->
@@ -827,8 +683,6 @@ Es ist ganz richtig, daß auch die Psychoanalyse mit dem Mittel der Suggestion a
 Mit Hilfe des Verfahrens der freien Assoziation und der an sie anschließenden Deutungskunst gelang der Psychoanalyse eine Leistung, die anscheinend nicht praktisch bedeutsam war, aber in Wirklichkeit zu einer völlig neuen Stellung und Geltung im wissenschaftlichen Betrieb führen mußte. Es wurde möglich nachzuweisen, daß Träume sinnvoll sind, und den Sinn derselben zu erraten. Träume waren noch im klassischen Altertum als Verkündigungen der Zukunft hochgeschätzt worden; die moderne Wissenschaft wollte vom Traum nichts wissen, überließ ihn dem Aberglauben, erklärte ihn für einen bloß „körperlichen“ Akt, für eine Art Zuckung des sonst schlafenden Seelenlebens. Daß jemand, der ernste wissenschaftliche Arbeit geleistet hatte, als „Traumdeuter“ auftreten könnte, schien doch ausgeschlossen. Wenn man sich aber um eine solche Verdammung des Traumes nicht kümmerte, ihn behandelte wie ein unverstandenes neurotisches Symptom, eine Wahn- oder Zwangsidee, von seinem scheinbaren Inhalt absah und seine einzelnen Bilder zu Objekten der freien Assoziation machte, so kam man zu einem anderen Ergebnis. Man gewann durch die zahlreichen Einfälle des Träumers Kenntnis von einem Gedankengebilde, das nicht mehr absurd oder verworren genannt werden konnte, das einer vollwertigen psychischen Leistung entsprach und von dem der manifeste Traum nur eine entstellte, verkürzte und mißverstandene Übersetzung war, zumeist eine Übersetzung in visuelle Bilder. Diese latenten Traumgedanken enthielten den Sinn des Traumes, der manifeste Trauminhalt war nur eine Täuschung, eine Fassade, an welche zwar die Assoziation anknüpfen konnte, aber nicht die Deutung.
 
 <!-- id: freud-14-04-0073 -->
-
-<a id="freud-14-04-0073"></a>
 
 <!-- gw-pages: 69,70,71 -->
 <!-- gw-status: read -->
@@ -839,8 +693,6 @@ Man stand nun vor der Beantwortung einer ganzen Reihe von Fragen, die wichtigste
 
 <!-- id: freud-14-04-0074 -->
 
-<a id="freud-14-04-0074"></a>
-
 <!-- gw-pages: 71 -->
 <!-- gw-status: read -->
 <!-- gw-order: 74 -->
@@ -849,8 +701,6 @@ Man stand nun vor der Beantwortung einer ganzen Reihe von Fragen, die wichtigste
 Die allgemeine Funktion des Träumens ist leicht aufzufinden. Es dient dazu, um äußere oder innere Reize, welche zum Erwachen auffordern würden, durch eine Art von Beschwichtigung abzuwehren und so den Schlaf gegen Störung zu versichern. Der äußere Reiz wird abgewehrt, indem er umgedeutet und in irgendeine harmlose Situation verwoben wird; den inneren Reiz des Triebanspruchs läßt der Schläfer gewähren und gestattet ihm die Befriedigung durch die Traumbildung, solange sich die latenten Traumgedanken der Bändigung durch die Zensur nicht entziehen. Droht aber diese Gefahr und wird der Traum allzu deutlich, so bricht der Schläfer den Traum ab und wacht erschreckt auf (Angsttraum). Dasselbe Versagen der Traumfunktion tritt ein, wenn der äußere Reiz so stark wird, daß er sich nicht mehr abweisen läßt (Wecktraum). Den Prozeß, welcher unter Mitwirkung der Traumzensur die latenten Gedanken in den manifesten Trauminhalt überführt, habe ich die Traumarbeit genannt. Er besteht in einer eigenartigen Behandlung des vorbewußten Gedankenmaterials, bei welcher dessen Bestandteile verdichtet, seine psychischen Akzente verschoben, das Ganze dann in visuelle Bilder umgesetzt, dramatisiert, und durch eine mißverständliche sekundäre Bearbeitung ergänzt wird. Die Traumarbeit ist ein ausgezeichnetes Muster der Vorgänge in den tieferen, unbewußten Schichten des Seelenlebens, welche sich von den uns bekannten normalen Denkvorgängen erheblich unterscheiden. Sie bringt auch eine Anzahl archaischer Züge zum Vorschein, z. B. die Verwendung einer hier vorwiegend sexuellen Symbolik, die man dann auf anderen Gebieten geistiger Tätigkeit wiedergefunden hat.
 
 <!-- id: freud-14-04-0075 -->
-
-<a id="freud-14-04-0075"></a>
 
 <!-- gw-pages: 72 -->
 <!-- gw-status: read -->
@@ -861,8 +711,6 @@ Indem sich die unbewußte Triebregung des Traumes mit einem Tagesrest, einem une
 
 <!-- id: freud-14-04-0077 -->
 
-<a id="freud-14-04-0077"></a>
-
 <!-- gw-pages: 72 -->
 <!-- gw-status: read -->
 <!-- gw-order: 76 -->
@@ -872,8 +720,6 @@ Indem sich die unbewußte Triebregung des Traumes mit einem Tagesrest, einem une
 > [6)](#freud-14-04-0078) Siehe Fußnote Seite 73.
 
 <!-- id: freud-14-04-0078 -->
-
-<a id="freud-14-04-0078"></a>
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: read -->
@@ -887,8 +733,6 @@ Indem sich die unbewußte Triebregung des Traumes mit einem Tagesrest, einem une
 
 <!-- id: freud-14-04-0076 -->
 
-<a id="freud-14-04-0076"></a>
-
 <!-- gw-pages: 72,73 -->
 <!-- gw-status: read -->
 <!-- gw-order: 78 -->
@@ -897,8 +741,6 @@ Indem sich die unbewußte Triebregung des Traumes mit einem Tagesrest, einem une
 In ähnlicher Weise wie der Traumdeutung bedient sich die Analyse des Studiums der so häufigen kleinen Fehlleistungen und Symptomhandlungen der Menschen, denen ich eine 1904 zuerst als Buch veröffentlichte Untersuchung „Zur Psychopathologie des Alltagslebens“ gewidmet habe. Den Inhalt dieses vielgelesenen Werkes bildet der Nachweis, daß diese Phänomene nichts Zufälliges sind, daß sie über physiologische Erklärungen hinausgehen, sinnvoll und deutbar sind und zum Schluß auf zurückgehaltene oder verdrängte Regungen und Intentionen berechtigen. Der überragende Wert der Traumdeutung wie dieser Studie liegt aber nicht in der Unterstützung, die sie der analytischen Arbeit leihen, sondern in einer anderen Eigenschaft derselben. Bisher hatte die Psychoanalyse sich nur mit der Auflösung pathologischer Phänomene beschäftigt und zu deren Erklärung oft Annahmen machen müssen, deren Tragweite außer Verhältnis zur Wichtigkeit des behandelten Stoffes stand. Der Traum aber, den sie dann in Angriff nahm, war kein krankhaftes Symptom, er war ein Phänomen des normalen Seelenlebens, konnte sich bei jedem gesunden Menschen ereignen. Wenn der Traum so gebaut ist wie ein Symptom, wenn seine Erklärung die nämlichen Annahmen erfordert, die der Verdrängung von Triebregungen, der Ersatz- und Kompromißbildung, der verschiedenen psychischen Systeme zur Unterbringung des Bewußten und Unbewußten, dann ist die Psychoanalyse nicht mehr eine Hilfswissenschaft der Psychopathologie, dann ist sie vielmehr der Ansatz zu einer neuen und gründlicheren Seelenkunde, die auch für das Verständnis des Normalen unentbehrlich wird. Man darf ihre Voraussetzungen und Ergebnisse auf andere Gebiete des seelischen und geistigen Geschehens übertragen; der Weg ins Weite, zum Weltinteresse, ist ihr eröffnet.
 
 <!-- id: freud-14-04-0079 -->
-
-<a id="freud-14-04-0079"></a>
 
 <!-- gw-pages: 74 -->
 <!-- gw-status: read -->
@@ -909,8 +751,6 @@ In ähnlicher Weise wie der Traumdeutung bedient sich die Analyse des Studiums d
 
 <!-- id: freud-14-04-0080 -->
 
-<a id="freud-14-04-0080"></a>
-
 <!-- gw-pages: 74 -->
 <!-- gw-status: read -->
 <!-- gw-order: 80 -->
@@ -919,8 +759,6 @@ In ähnlicher Weise wie der Traumdeutung bedient sich die Analyse des Studiums d
 Ich unterbreche die Darstellung vom inneren Wachstum der Psychoanalyse und wende mich ihren äußeren Schicksalen zu. Was ich von ihrem Erwerb bisher mitgeteilt habe, war in großen Zügen der Erfolg meiner Arbeit, ich habe aber in den Zusammenhang auch spätere Ergebnisse eingetragen und die Beiträge meiner Schüler und Anhänger nicht von den eigenen gesondert.
 
 <!-- id: freud-14-04-0081 -->
-
-<a id="freud-14-04-0081"></a>
 
 <!-- gw-pages: 74 -->
 <!-- gw-status: read -->
@@ -931,8 +769,6 @@ Durch mehr als ein Jahrzehnt nach der Trennung von Breuer hatte ich keine Anhän
 
 <!-- id: freud-14-04-0082 -->
 
-<a id="freud-14-04-0082"></a>
-
 <!-- gw-pages: 74,75 -->
 <!-- gw-status: read -->
 <!-- gw-order: 82 -->
@@ -941,8 +777,6 @@ Durch mehr als ein Jahrzehnt nach der Trennung von Breuer hatte ich keine Anhän
 Als ich verstanden hatte, mit welchen Notwendigkeiten ich zusammengestoßen war, ließ meine Empfindlichkeit sehr nach. Allmählich fand auch die Isolierung ein Ende. Zuerst sammelte sich in Wien ein kleiner Kreis von Schülern um mich; nach 1906 erfuhr man, daß sich die Psychiater in Zürich, E. Bleuler, sein Assistent C. G. Jung und andere lebhaft für die Psychoanalyse interessierten. Persönliche Beziehungen knüpften sich an, zu Ostern 1908 trafen sich die Freunde der jungen Wissenschaft in Salzburg, verabredeten die regelmäßige Wiederholung solcher Privatkongresse und die Herausgabe einer Zeitschrift, die unter dem Titel „Jahrbuch für psychoanalytische und psychopathologische Forschungen“ von Jung redigiert wurde. Herausgeber waren Bleuler und ich; sie wurde dann mit Beginn des Weltkrieges eingestellt. Gleichzeitig mit dem Anschluß der Schweizer war auch überall in Deutschland das Interesse für die Psychoanalyse erwacht, sie wurde der Gegenstand zahlreicher literarischer Äußerungen und lebhafter Diskussion auf wissenschaftlichen Kongressen. Die Aufnahme war nirgends eine freundliche oder wohlwollend zuwartende. Nach kürzester Bekanntschaft mit der Psychoanalyse war die deutsche Wissenschaft in ihrer Verwerfung einig.
 
 <!-- id: freud-14-04-0083 -->
-
-<a id="freud-14-04-0083"></a>
 
 <!-- gw-pages: 75,76 -->
 <!-- gw-status: read -->
@@ -953,8 +787,6 @@ Ich kann natürlich auch heute nicht wissen, welches das endgültige Urteil der 
 
 <!-- id: freud-14-04-0084 -->
 
-<a id="freud-14-04-0084"></a>
-
 <!-- gw-pages: 76 -->
 <!-- gw-status: read -->
 <!-- gw-order: 84 -->
@@ -963,8 +795,6 @@ Ich kann natürlich auch heute nicht wissen, welches das endgültige Urteil der 
 Einer der Gegner rühmte sich laut, daß er seinen Patienten den Mund verbiete, wenn sie von sexuellen Dingen zu sprechen beginnen, und leitete aus dieser Technik offenbar ein Recht ab, über die ätiologische Rolle der Sexualität bei den Neurosen zu urteilen. Abgesehen von den affektiven Widerständen, die sich nach der psychoanalytischen Theorie so leicht erklärten, daß sie uns nicht irre machen konnten, schien mir das Haupthindernis der Verständigung in dem Umstand zu liegen, daß die Gegner in der Psychoanalyse ein Produkt meiner spekulativen Phantasie sahen und nicht an die lange, geduldige, voraussetzungslose Arbeit glauben wollten, die zu ihrem Aufbau aufgewendet worden war. Da nach ihrer Meinung die Analyse nichts mit Beobachtung und Erfahrung zu tun hatte, hielten sie sich auch für berechtigt, sie ohne eigene Erfahrung zu verwerfen. Andere, die sich solcher Überzeugung nicht so sicher fühlten, wiederholten das klassische Widerstandsmanöver, nicht ins Mikroskop zu gucken, um das nicht zu sehen, was sie bestritten hatten. Es ist überhaupt merkwürdig, wie inkorrekt sich die meisten Menschen benehmen, wenn sie in einer neuen Sache auf ihr eigenes Urteil gestellt sind. Durch viele Jahre und auch heute noch bekam ich von „wohlwollenden“ Kritikern zu hören, so und so weit habe die Psychoanalyse Recht, aber an dem Punkte beginne ihr Übermaß, ihre unberechtigte Verallgemeinerung. Dabei weiß ich, daß nichts schwieriger ist als über eine solche Abgrenzung zu entscheiden, und daß die Kritiker selbst bis vor wenigen Tagen oder Wochen in voller Unkenntnis der Sache gewesen waren.
 
 <!-- id: freud-14-04-0085 -->
-
-<a id="freud-14-04-0085"></a>
 
 <!-- gw-pages: 76,77 -->
 <!-- gw-status: read -->
@@ -975,8 +805,6 @@ Das offizielle Anathema gegen die Psychoanalyse hatte zur Folge, daß sich die A
 
 <!-- id: freud-14-04-0086 -->
 
-<a id="freud-14-04-0086"></a>
-
 <!-- gw-pages: 77,78 -->
 <!-- gw-status: read -->
 <!-- gw-order: 86 -->
@@ -985,8 +813,6 @@ Das offizielle Anathema gegen die Psychoanalyse hatte zur Folge, daß sich die A
 Der offizielle Widerspruch konnte die Ausbreitung der Psychoanalyse weder in Deutschland noch in den anderen Ländern aufhalten. Ich habe an anderer Stelle („Zur Geschichte der psychoanalytischen Bewegung“) die Etappen ihres Fortschrittes verfolgt und dort auch die Männer genannt, die sich als ihre Vertreter hervortaten. Im Jahre 1909 waren Jung und ich von G. Stanley Hall nach Amerika berufen worden, um dort an der Clark University, Worcester, Mass., deren Präsident er war, zur zwanzigjährigen Gründungsfeier des Instituts eine Woche lang Vorlesungen (in deutscher Sprache) zu halten. Hall war ein mit Recht angesehener Psycholog und Pädagog, der die Psychoanalyse schon seit Jahren in seinen Unterricht einbezogen hatte; es war etwas vom „Königsmacher“ in ihm, dem es gefiel, Autoritäten ein- und wieder abzusetzen. Wir trafen dort auch James J. Putnam, den Neurologen von Harvard, der sich trotz seines Alters für die Psychoanalyse begeisterte und mit dem ganzen Gewicht seiner allgemein respektierten Persönlichkeit für ihren kulturellen Wert und die Reinheit ihrer Absichten eintrat. An dem ausgezeichneten Manne, der in Reaktion auf eine zwangsneurotische Anlage vorwiegend ethisch orientiert war, störte uns nur die Zumutung, die Psychoanalyse an ein bestimmtes philosophisches System anzuschließen und in den Dienst moralischer Bestrebungen zu stellen. Auch eine Zusammenkunft mit dem Philosophen William James hinterließ mir einen bleibenden Eindruck. Ich kann nicht die kleine Szene vergessen, wie er auf einem Spaziergang plötzlich stehen blieb, mir seine Handtasche übergab und mich bat vorauszugehen, er werde nachkommen, sobald er den herannahenden Anfall von Angina pectoris abgemacht habe. Er starb ein Jahr später am Herzen; ich habe mir seither immer eine ähnliche Furchtlosigkeit angesichts des nahen Lebensendes gewünscht.
 
 <!-- id: freud-14-04-0087 -->
-
-<a id="freud-14-04-0087"></a>
 
 <!-- gw-pages: 78,79 -->
 <!-- gw-status: read -->
@@ -997,8 +823,6 @@ Damals war ich erst 53 Jahre alt, fühlte mich jugendlich und gesund, der kurze 
 
 <!-- id: freud-14-04-0088 -->
 
-<a id="freud-14-04-0088"></a>
-
 <!-- gw-pages: 79 -->
 <!-- gw-status: read -->
 <!-- gw-order: 88 -->
@@ -1007,8 +831,6 @@ Damals war ich erst 53 Jahre alt, fühlte mich jugendlich und gesund, der kurze 
 In Europa vollzogen sich in den Jahren 1911—1913 zwei Abfallsbewegungen von der Psychoanalyse, eingeleitet von Personen, die bisher eine ansehnliche Rolle in der jungen Wissenschaft gespielt hatten, die von Alfred Adler und von C. G. Jung. Beide sahen recht gefährlich aus und gewannen rasch eine große Anhängerschaft. Ihre Stärke dankten sie aber nicht dem eigenen Gehalt, sondern der Verlockung, von den anstößig empfundenen Resultaten der Psychoanalyse frei zu kommen, auch wenn man ihr tatsächliches Material nicht mehr verleugnete. Jung versuchte eine Umdeutung der analytischen Tatsachen ins Abstrakte, Unpersönliche und Unhistorische, wodurch er sich die Würdigung der infantilen Sexualität und des Ödipus-Komplexes sowie die Notwendigkeit der Kindheitsanalyse zu ersparen hoffte. Adler schien sich noch weiter von der Psychoanalyse zu entfernen, er verwarf die Bedeutung der Sexualität überhaupt, führte Charakter- wie Neurosenbildung ausschließlich auf das Machtstreben der Menschen und ihr Bedürfnis nach Kompensation ihrer konstitutionellen Minderwertigkeiten zurück und schlug alle psychologischen Neuerwerbungen der Psychoanalyse in den Wind. Doch hat das von ihm Verworfene sich unter geändertem Namen die Aufnahme in sein geschlossenes System erzwungen; sein „männlicher Protest“ ist nichts anderes als die zu Unrecht sexualisierte Verdrängung. Die Kritik begegnete beiden Häretikern mit großer Milde; ich konnte nur erreichen, daß Adler wie Jung darauf verzichteten, ihre Lehren „Psychoanalyse“ zu heißen. Man kann heute, nach einem Jahrzehnt, feststellen, daß beide Versuche an der Psychoanalyse schadlos vorübergegangen sind.
 
 <!-- id: freud-14-04-0089 -->
-
-<a id="freud-14-04-0089"></a>
 
 <!-- gw-pages: 79,80 -->
 <!-- gw-status: read -->
@@ -1019,8 +841,6 @@ Wenn eine Gemeinschaft auf Übereinstimmung in einigen kardinalen Punkten begrü
 
 <!-- id: freud-14-04-0090 -->
 
-<a id="freud-14-04-0090"></a>
-
 <!-- gw-pages: 80,81 -->
 <!-- gw-status: read -->
 <!-- gw-order: 90 -->
@@ -1029,8 +849,6 @@ Wenn eine Gemeinschaft auf Übereinstimmung in einigen kardinalen Punkten begrü
 Der Weltkrieg, der so viel andere Organisationen zerstört hat, konnte unserer „Internationalen“ nichts anhaben. Die erste Zusammenkunft nach dem Kriege fand 1920 im Haag statt, auf neutralem Boden. Es war rührend, wie holländische Gastfreundschaft sich der verhungerten und verarmten Mitteleuropäer annahm, es geschah auch meines Wissens damals zum ersten Male in einer zerstörten Welt, daß Engländer und Deutsche sich wegen wissenschaftlicher Interessen freundschaftlich an denselben Tisch setzten. Der Krieg hatte sogar in Deutschland wie in den westlichen Ländern das Interesse an der Psychoanalyse gesteigert. Die Beobachtung der Kriegsneurotiker hatte den Ärzten endlich die Augen über die Bedeutung der Psychogenese für neurotische Störungen geöffnet, einige unserer psychologischen Konzeptionen, der „Krankheitsgewinn“, die „Flucht in die Krankheit“ wurden rasch populär. Zum letzten Kongreß vor dem Zusammenbruch, Budapest 1918, hatten die verbündeten Regierungen der Mittelmächte offizielle Vertreter geschickt, welche die Einrichtung psychoanalytischer Stationen zur Behandlung der Kriegsneurotiker zusagten. Es kam nicht mehr dazu. Auch weitausgreifende Pläne eines unserer besten Mitglieder, des Dr. Anton von Freund, welche in Budapest eine Zentrale für analytische Lehre und Therapie schaffen wollten, scheiterten an den bald darauf erfolgenden politischen Umwälzungen und dem frühen Tod des unersetzlichen Mannes. Einen Teil seiner Anregungen verwirklichte später Max Eitingon, indem er 1920 in Berlin eine psychoanalytische Poliklinik schuf. Während der kurzen Dauer der bolschewistischen Herrschaft in Ungarn konnte Ferenczi noch eine erfolgreiche Lehrtätigkeit als offizieller Vertreter der Psychoanalyse an der Universität entfalten. Nach dem Kriege gefiel es unseren Gegnern zu verkünden, daß die Erfahrung ein schlagendes Argument gegen die Richtigkeit der analytischen Behauptungen ergeben habe. Die Kriegsneurosen hätten den Beweis für die Überflüssigkeit sexueller Momente in der Ätiologie neurotischer Affektionen geliefert. Allein das war ein leichtfertiger und voreiliger Triumph. Denn einerseits hatte niemand die gründliche Analyse eines Falles von Kriegsneurose durchführen können, man wußte also einfach nichts Sicheres über deren Motivierung und durfte doch aus solcher Unwissenheit keinen Schluß ziehen. Anderseits aber hatte die Psychoanalyse längst den Begriff des Narzißmus und der narzißtischen Neurose gewonnen, der die Anheftung der Libido an das eigene Ich, an Stelle eines Objekts, zum Inhalt hatte. Das heißt also, man machte sonst der Psychoanalyse zum Vorwurf, daß sie den Begriff der Sexualität ungebührlich erweitert habe; wenn man es aber in der Polemik bequem fand, vergaß man an dieses ihr Vergehen und hielt ihr wiederum die Sexualität im engsten Sinne vor.
 
 <!-- id: freud-14-04-0091 -->
-
-<a id="freud-14-04-0091"></a>
 
 <!-- gw-pages: 81,82 -->
 <!-- gw-status: read -->
@@ -1041,8 +859,6 @@ Die Geschichte der Psychoanalyse zerfällt für mich in zwei Abschnitte, von der
 
 <!-- id: freud-14-04-0092 -->
 
-<a id="freud-14-04-0092"></a>
-
 <!-- gw-pages: 82 -->
 <!-- gw-status: read -->
 <!-- gw-order: 92 -->
@@ -1051,8 +867,6 @@ Die Geschichte der Psychoanalyse zerfällt für mich in zwei Abschnitte, von der
 Ich habe nachzutragen, daß mit zunehmender Erfahrung der Ödipus-Komplex sich immer deutlicher als der Kern der Neurose herausstellte. Er war sowohl der Höhepunkt des infantilen Sexuallebens wie auch der Knotenpunkt, von dem alle späteren Entwicklungen ausgingen. Damit schwand aber die Erwartung, durch die Analyse ein für die Neurose spezifisches Moment aufzudecken. Man mußte sich sagen, wie es Jung in seiner analytischen Frühzeit treffend auszudrücken verstand, daß die Neurose keinen besonderen, ihr ausschließlich eigenen Inhalt habe, und daß die Neurotiker an den nämlichen Dingen scheitern, welche von den Normalen glücklich bewältigt werden. Diese Einsicht bedeutete durchaus keine Enttäuschung. Sie stand im besten Einklang mit jener anderen, daß die durch die Psychoanalyse gefundene Tiefenpsychologie eben die Psychologie des normalen Seelenlebens war. Es war uns ebenso ergangen wie den Chemikern; die großen qualitativen Verschiedenheiten der Produkte führten sich auf quantitative Abänderungen in den Kombinationsverhältnissen der nämlichen Elemente zurück.
 
 <!-- id: freud-14-04-0093 -->
-
-<a id="freud-14-04-0093"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: read -->
@@ -1063,8 +877,6 @@ Im Ödipus-Komplex zeigte sich die Libido an die Vorstellung der elterlichen Per
 
 <!-- id: freud-14-04-0094 -->
 
-<a id="freud-14-04-0094"></a>
-
 <!-- gw-pages: 83,84 -->
 <!-- gw-status: read -->
 <!-- gw-order: 94 -->
@@ -1073,8 +885,6 @@ Im Ödipus-Komplex zeigte sich die Libido an die Vorstellung der elterlichen Per
 Kein Bedürfnis wird in der Psychologie dringender empfunden, als nach einer tragfähigen Trieblehre, auf welcher man weiterbauen kann. Allein nichts dergleichen ist vorhanden, die Psychoanalyse muß sich in tastenden Versuchen um eine Trieblehre bemühen. Sie stellte zuerst den Gegensatz von Ichtrieben (Selbsterhaltung, Hunger) und von libidinösen Trieben (Liebe) auf, ersetzte ihn dann durch den neuen von narzißtischer und Objektlibido. Damit war offenbar das letzte Wort nicht gesprochen; biologische Erwägungen schienen zu verbieten, daß man sich mit der Annahme einer einzigen Art von Trieben begnüge.
 
 <!-- id: freud-14-04-0095 -->
-
-<a id="freud-14-04-0095"></a>
 
 <!-- gw-pages: 84 -->
 <!-- gw-status: read -->
@@ -1085,8 +895,6 @@ In den Arbeiten meiner letzten Jahre („Jenseits des Lustprinzips“, „Massen
 
 <!-- id: freud-14-04-0096 -->
 
-<a id="freud-14-04-0096"></a>
-
 <!-- gw-pages: 84,85 -->
 <!-- gw-status: read -->
 <!-- gw-order: 96 -->
@@ -1095,8 +903,6 @@ In den Arbeiten meiner letzten Jahre („Jenseits des Lustprinzips“, „Massen
 Es steht dahin, ob sich diese Konstruktion als brauchbar erproben wird. Sie ist zwar von dem Bestreben geleitet worden, einige der wichtigsten theoretischen Vorstellungen der Psychoanalyse zu fixieren, aber sie geht weit über die Psychoanalyse hinaus. Ich habe wiederholt die geringschätzige Äußerung gehört, man könne nichts von einer Wissenschaft halten, deren oberste Begriffe so unscharf wären wie die der Libido und des Triebes in der Psychoanalyse. Aber diesem Vorwurf liegt eine völlige Verkennung des Sachverhalts zugrunde. Klare Grundbegriffe und scharf umrissene Definitionen sind nur in den Geisteswissenschaften möglich, soweit diese ein Tatsachengebiet in den Rahmen einer intellektuellen Systembildung fassen wollen. In den Naturwissenschaften, zu denen die Psychologie gehört, ist solche Klarheit der Oberbegriffe überflüssig, ja unmöglich. Zoologie und Botanik haben nicht mit korrekten und zureichenden Definitionen von Tier und Pflanze begonnen, die Biologie weiß noch heute den Begriff des Lebenden nicht mit sicherem Inhalt zu erfüllen. Ja, selbst die Physik hätte ihre ganze Entwicklung versäumt, wenn sie hätte abwarten müssen, bis ihre Begriffe von Stoff, Kraft, Gravitation und andere die wünschenswerte Klarheit und Präzision erreichten. Die Grundvorstellungen oder obersten Begriffe der naturwissenschaftlichen Disziplinen werden immer zunächst unbestimmt gelassen, vorläufig nur durch den Hinweis auf das Erscheinungsgebiet erläutert, dem sie entstammen, und können erst durch die fortschreitende Analyse des Beobachtungsmaterials klar, inhaltsreich und widerspruchsfrei werden.
 
 <!-- id: freud-14-04-0097 -->
-
-<a id="freud-14-04-0097"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: read -->
@@ -1107,8 +913,6 @@ Ich habe schon in früheren Phasen meiner Produktion den Versuch gemacht, von de
 
 <!-- id: freud-14-04-0098 -->
 
-<a id="freud-14-04-0098"></a>
-
 <!-- gw-pages: 85,86 -->
 <!-- gw-status: read -->
 <!-- gw-order: 98 -->
@@ -1117,8 +921,6 @@ Ich habe schon in früheren Phasen meiner Produktion den Versuch gemacht, von de
 Es soll nicht der Eindruck erweckt werden, als hätte ich in dieser letzten Periode meiner Arbeit der geduldigen Beobachtung den Rücken gewendet und mich durchaus der Spekulation überlassen. Ich bin vielmehr immer in inniger Berührung mit dem analytischen Material geblieben und habe die Bearbeitung spezieller, klinischer oder technischer Themata nie eingestellt. Auch wo ich mich von der Beobachtung entfernte, habe ich die Annäherung an die eigentliche Philosophie sorgfältig vermieden. Konstitutionelle Unfähigkeit hat mir solche Enthaltung sehr erleichtert. Ich war immer für die Ideen G. Th. Fechners zugänglich und habe mich auch in wichtigen Punkten an diesen Denker angelehnt. Die weitgehenden Übereinstimmungen der Psychoanalyse mit der Philosophie Schopenhauers — er hat nicht nur den Primat der Affektivität und die überragende Bedeutung der Sexualität vertreten, sondern selbst den Mechanismus der Verdrängung gekannt — lassen sich nicht auf meine Bekanntschaft mit seiner Lehre zurückführen. Ich habe Schopenhauer sehr spät im Leben gelesen. Nietzsche, den anderen Philosophen, dessen Ahnungen und Einsichten sich oft in der erstaunlichsten Weise mit den mühsamen Ergebnissen der Psychoanalyse decken, habe ich gerade darum lange gemieden; an der Priorität lag mir ja weniger als an der Erhaltung meiner Unbefangenheit.
 
 <!-- id: freud-14-04-0099 -->
-
-<a id="freud-14-04-0099"></a>
 
 <!-- gw-pages: 86,87 -->
 <!-- gw-status: read -->
@@ -1129,8 +931,6 @@ Die Neurosen waren das erste, lange Zeit auch das einzige, Objekt der Analyse ge
 
 <!-- id: freud-14-04-0100 -->
 
-<a id="freud-14-04-0100"></a>
-
 <!-- gw-pages: 88 -->
 <!-- gw-status: read -->
 <!-- gw-order: 100 -->
@@ -1139,8 +939,6 @@ Die Neurosen waren das erste, lange Zeit auch das einzige, Objekt der Analyse ge
 ## VI
 
 <!-- id: freud-14-04-0101 -->
-
-<a id="freud-14-04-0101"></a>
 
 <!-- gw-pages: 88 -->
 <!-- gw-status: read -->
@@ -1151,8 +949,6 @@ Ich verfolge jetzt aus der Ferne, unter welchen Reaktionssymptomen sich der Einz
 
 <!-- id: freud-14-04-0102 -->
 
-<a id="freud-14-04-0102"></a>
-
 <!-- gw-pages: 88,89 -->
 <!-- gw-status: read -->
 <!-- gw-order: 102 -->
@@ -1162,8 +958,6 @@ In Frankreich ist das Interesse an der Psychoanalyse von den Männern der schön
 
 <!-- id: freud-14-04-0103 -->
 
-<a id="freud-14-04-0103"></a>
-
 <!-- gw-pages: 89,90 -->
 <!-- gw-status: read -->
 <!-- gw-order: 103 -->
@@ -1172,8 +966,6 @@ In Frankreich ist das Interesse an der Psychoanalyse von den Männern der schön
 Eine Reihe von Anregungen ging für mich vom Ödipus-Komplex aus, dessen Ubiquität ich allmählich erkannte. War schon immer die Wahl, ja die Schöpfung des grauenhaften Stoffes rätselhaft gewesen, die erschütternde Wirkung seiner poetischen Darstellung und das Wesen der Schicksalstragödie überhaupt, so erklärte sich dies alles durch die Einsicht, daß hier eine Gesetzmäßigkeit des seelischen Geschehens in ihrer vollen affektiven Bedeutung erfaßt worden war. Verhängnis und Orakel waren nur die Materialisationen der inneren Notwendigkeit; daß der Held ohne sein Wissen und gegen seine Absicht sündigte, verstand sich als der richtige Ausdruck der unbewußten Natur seiner verbrecherischen Strebungen. Vom Verständnis dieser Schicksalstragödie war dann nur ein Schritt bis zur Aufhellung der Charaktertragödie des Hamlet, die man seit dreihundert Jahren bewunderte, ohne ihren Sinn angeben und die Motive des Dichters erraten zu können. Es war doch merkwürdig, daß dieser vom Dichter erschaffene Neurotiker am Ödipus-Komplex scheitert wie seine zahlreichen Gefährten in der realen Welt, denn Hamlet ist vor die Aufgabe gestellt, an einem anderen die beiden Taten zu rächen, die den Inhalt des Ödipusstrebens bilden, wobei ihm sein eigenes dunkles Schuldgefühl lähmend in den Arm fallen darf. Der Hamlet ist von Shakespeare sehr bald nach dem Tode seines Vaters geschrieben worden.[⁷](#freud-14-04-0119) Meine Andeutungen zur Analyse dieses Trauerspiels haben später durch Ernest Jones eine gründliche Ausarbeitung erfahren. Dasselbe Beispiel nahm dann Otto Rank zum Ausgangspunkt seiner Untersuchungen über die Stoffwahl der dramatischen Dichter. In seinem großen Buche über das „Inzest-Motiv“ konnte er zeigen, wie häufig die Dichter gerade die Motive der Ödipussituation zur Darstellung wählen und die Wandlungen, Abänderungen und Milderungen des Stoffes durch die Weltliteratur verfolgen.
 
 <!-- id: freud-14-04-0105 -->
-
-<a id="freud-14-04-0105"></a>
 
 <!-- gw-pages: 90 -->
 <!-- gw-status: read -->
@@ -1190,8 +982,6 @@ Sigm. Freud · Nach einer Zeichnung von Prof. Ferdinand Schmutzer · Imago 1948 
 
 <!-- id: freud-14-04-0119 -->
 
-<a id="freud-14-04-0119"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: read -->
 <!-- gw-order: 105 -->
@@ -1204,8 +994,6 @@ Sigm. Freud · Nach einer Zeichnung von Prof. Ferdinand Schmutzer · Imago 1948 
 
 <!-- id: freud-14-04-0104 -->
 
-<a id="freud-14-04-0104"></a>
-
 <!-- gw-pages: 90,91 -->
 <!-- gw-status: read -->
 <!-- gw-order: 106 -->
@@ -1214,8 +1002,6 @@ Sigm. Freud · Nach einer Zeichnung von Prof. Ferdinand Schmutzer · Imago 1948 
 Es lag nahe, von da aus die Analyse des dichterischen und künstlerischen Schaffens überhaupt in Angriff zu nehmen. Man erkannte, daß das Reich der Phantasie eine „Schonung“ war, die beim schmerzlich empfundenen Übergang vom Lust- zum Realitätsprinzip eingerichtet wurde, um einen Ersatz für Triebbefriedigung zu gestatten, auf die man im wirklichen Leben hatte verzichten müssen. Der Künstler hatte sich wie der Neurotiker von der unbefriedigenden Wirklichkeit in diese Phantasiewelt zurückgezogen, aber anders als der Neurotiker verstand er den Rückweg aus ihr zu finden und in der Wirklichkeit wieder festen Fuß zu fassen. Seine Schöpfungen, die Kunstwerke, waren Phantasiebefriedigungen unbewußter Wünsche, ganz wie die Träume, mit denen sie auch den Charakter des Kompromisses gemein hatten, denn auch sie mußten den offenen Konflikt mit den Mächten der Verdrängung vermeiden. Aber zum Unterschied von den asozialen, narzißtischen Traumproduktionen waren sie auf die Anteilnahme anderer Menschen berechnet, konnten bei diesen die nämlichen unbewußten Wunschregungen beleben und befriedigen. Überdies bedienten sie sich der Wahrnehmungslust der Formschönheit als „Verlockungsprämie“. Was die Psychoanalyse leisten konnte, war, aus der Aufeinanderbeziehung der Lebenseindrücke, zufälligen Schicksale, und der Werke des Künstlers seine Konstitution und die in ihr wirksamen Triebregungen, also das allgemein Menschliche an ihm, zu konstruieren. In solcher Absicht habe ich z. B. Leonardo da Vinci zum Gegenstand einer Studie genommen, die auf einer einzigen, von ihm mitgeteilten Kindheitserinnerung ruht und im wesentlichen auf die Erklärung seines Bildes „Die heilige Anna selbdritt“ hinzielt. Meine Freunde und Schüler haben dann zahlreiche ähnliche Analysen an Künstlern und ihren Werken unternommen. Es ist nicht eingetroffen, daß der Genuß am Kunstwerk durch das so gewonnene analytische Verständnis geschädigt wird. Dem Laien, der aber hier vielleicht von der Analyse zu viel erwartet, muß eingestanden werden, daß sie auf zwei Probleme kein Licht wirft, die ihn wahrscheinlich am meisten interessieren. Die Analyse kann nichts zur Aufklärung der künstlerischen Begabung sagen und auch die Aufdeckung der Mittel, mit denen der Künstler arbeitet, der künstlerischen Technik, fällt ihr nicht zu.
 
 <!-- id: freud-14-04-0106 -->
-
-<a id="freud-14-04-0106"></a>
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: read -->
@@ -1226,8 +1012,6 @@ An einer kleinen, an sich nicht besonders wertvollen Novelle, der „Gradiva“ 
 
 <!-- id: freud-14-04-0107 -->
 
-<a id="freud-14-04-0107"></a>
-
 <!-- gw-pages: 91,92 -->
 <!-- gw-status: read -->
 <!-- gw-order: 108 -->
@@ -1236,8 +1020,6 @@ An einer kleinen, an sich nicht besonders wertvollen Novelle, der „Gradiva“ 
 Mein Buch über den „Witz und seine Beziehung zum Unbewußten“ ist direkt ein Seitensprung von der „Traumdeutung“ her. Der einzige Freund, der damals an meinen Arbeiten Anteil nahm, hatte mir bemerkt, daß meine Traumdeutungen häufig einen „witzigen“ Eindruck machten. Um diesen Eindruck aufzuklären, nahm ich die Untersuchung der Witze vor und fand, das Wesen des Witzes liege in seinen technischen Mitteln, diese seien aber dieselben wie die Arbeitsweisen der „Traumarbeit“, also Verdichtung, Verschiebung, Darstellung durch das Gegenteil, durch ein Kleinstes usw. Daran schloß sich die ökonomische Untersuchung, wie der hohe Lustgewinn beim Hörer des Witzes zustande komme. Die Antwort war: durch momentane Aufhebung von Verdrängungsaufwand nach der Verlockung durch eine dargebotene Lustprämie (Vorlust).
 
 <!-- id: freud-14-04-0108 -->
-
-<a id="freud-14-04-0108"></a>
 
 <!-- gw-pages: 92 -->
 <!-- gw-status: read -->
@@ -1248,8 +1030,6 @@ Höher schätze ich selbst meine Beiträge zur Religionspsychologie ein, die 190
 
 <!-- id: freud-14-04-0109 -->
 
-<a id="freud-14-04-0109"></a>
-
 <!-- gw-pages: 93 -->
 <!-- gw-status: read -->
 <!-- gw-order: 110 -->
@@ -1258,8 +1038,6 @@ Höher schätze ich selbst meine Beiträge zur Religionspsychologie ein, die 190
 Meine literarische Hauptquelle für die Arbeiten auf diesem Gebiete waren die bekannten Werke von J. G. Frazer („Totemism and Exogamy“, „The Golden Bough“), eine Fundgrube wertvoller Tatsachen und Gesichtspunkte. Aber zur Aufklärung der Probleme des Totemismus leistete Frazer wenig; er hatte seine Ansicht über diesen Gegenstand mehrmals grundstürzend verändert und die anderen Ethnologen und Prähistoriker schienen ebenso unsicher als uneinig in diesen Dingen. Mein Ausgangspunkt war die auffällige Übereinstimmung der beiden Tabusatzungen des Totemismus, den Totem nicht zu töten und kein Weib des gleichen Totemclans geschlechtlich zu gebrauchen, mit den beiden Inhalten des Ödipus-Komplexes, den Vater zu beseitigen und die Mutter zum Weibe zu nehmen. Es ergab sich so die Versuchung, das Totemtier dem Vater gleichzustellen, wie es die Primitiven ohnedies ausdrücklich taten, indem sie es als den Ahnherrn des Clans verehrten. Von psychoanalytischer Seite kamen mir dann zwei Tatsachen zu Hilfe, eine glückliche Beobachtung Ferenczis am Kinde, welche gestattete, von einer infantilen Wiederkehr des Totemismus zu sprechen, und die Analyse der frühen Tierphobien der Kinder, welche so oft zeigte, daß dies Tier ein Vaterersatz war, auf welchen die im Ödipus-Komplex begründete Furcht vor dem Vater verschoben wurde. Es fehlte nun nicht mehr viel, um die Vatertötung als Kern des Totemismus und als Ausgangspunkt der Religionsbildung zu erkennen.
 
 <!-- id: freud-14-04-0110 -->
-
-<a id="freud-14-04-0110"></a>
 
 <!-- gw-pages: 93,94 -->
 <!-- gw-status: read -->
@@ -1270,8 +1048,6 @@ Dies fehlende Stück kam durch die Kenntnisnahme von W. Robertson Smith’s Werk
 
 <!-- id: freud-14-04-0111 -->
 
-<a id="freud-14-04-0111"></a>
-
 <!-- gw-pages: 94 -->
 <!-- gw-status: read -->
 <!-- gw-order: 112 -->
@@ -1280,8 +1056,6 @@ Dies fehlende Stück kam durch die Kenntnisnahme von W. Robertson Smith’s Werk
 Ob nun eine solche Möglichkeit als historisch anzunehmen ist oder nicht, die Religionsbildung war hiemit auf den Boden des Vaterkomplexes gestellt und über der Ambivalenz aufgebaut, welche diesen beherrscht. Nachdem der Vaterersatz durch das Totemtier verlassen war, wurde der gefürchtete und gehaßte, verehrte und beneidete Urvater selbst das Vorbild Gottes. Der Sohnestrotz und seine Vatersehnsucht rangen miteinander in immer neuen Kompromißbildungen, durch welche einerseits die Tat des Vatermordes gesühnt, anderseits deren Gewinn behauptet werden sollte. Ein besonders helles Licht wirft diese Auffassung der Religion auf die psychologische Fundierung des Christentums, in dem ja die Zeremonie der Totemmahlzeit noch wenig entstellt als Kommunion fortlebt. Ich will ausdrücklich bemerken, daß diese letztere Agnoszierung nicht von mir herrührt, sondern sich bereits bei Robertson Smith und Frazer findet.
 
 <!-- id: freud-14-04-0112 -->
-
-<a id="freud-14-04-0112"></a>
 
 <!-- gw-pages: 94,95 -->
 <!-- gw-status: read -->
@@ -1292,8 +1066,6 @@ Th. Reik und der Ethnologe G. Róheim haben in zahlreichen beachtenswerten Arbei
 
 <!-- id: freud-14-04-0113 -->
 
-<a id="freud-14-04-0113"></a>
-
 <!-- gw-pages: 95 -->
 <!-- gw-status: read -->
 <!-- gw-order: 114 -->
@@ -1302,8 +1074,6 @@ Th. Reik und der Ethnologe G. Róheim haben in zahlreichen beachtenswerten Arbei
 Gering ist mein direkter Anteil an anderen Anwendungen der Psychoanalyse, die doch des allgemeinsten Interesses würdig sind. Von den Phantasien des einzelnen Neurotikers führt ein breiter Weg zu den Phantasieschöpfungen der Massen und Völker, wie sie in den Mythen, Sagen und Märchen zutage liegen. Die Mythologie ist das Arbeitsgebiet von Otto Rank geworden, die Deutung der Mythen, ihre Zurückführung auf die bekannten unbewußten Kindheitskomplexe, der Ersatz astraler Erklärungen durch menschliche Motivierung war in vielen Fällen der Erfolg seiner analytischen Bemühung. Auch das Thema der Symbolik hat zahlreiche Bearbeiter in meinen Kreisen gefunden. Die Symbolik hat der Psychoanalyse viel Feindschaften eingetragen; manche allzu nüchterne Forscher haben ihr die Anerkennung der Symbolik, wie sie sich aus der Deutung der Träume ergab, niemals verzeihen können. Aber die Analyse ist an der Entdeckung der Symbolik unschuldig, sie war auf anderen Gebieten längst bekannt und spielt dort (Folklore, Sage, Mythus) selbst eine größere Rolle als in der „Sprache des Traumes“.
 
 <!-- id: freud-14-04-0114 -->
-
-<a id="freud-14-04-0114"></a>
 
 <!-- gw-pages: 95,96 -->
 <!-- gw-status: read -->
@@ -1314,8 +1084,6 @@ Zur Anwendung der Analyse auf die Pädagogik habe ich persönlich nichts beigetr
 
 <!-- id: freud-14-04-0115 -->
 
-<a id="freud-14-04-0115"></a>
-
 <!-- gw-pages: 95 -->
 <!-- gw-status: read -->
 <!-- gw-order: 116 -->
@@ -1325,8 +1093,6 @@ Zur Anwendung der Analyse auf die Pädagogik habe ich persönlich nichts beigetr
 > [8)](#freud-14-04-0120) Siehe Fußnote Seite 96.
 
 <!-- id: freud-14-04-0120 -->
-
-<a id="freud-14-04-0120"></a>
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: read -->
@@ -1340,8 +1106,6 @@ Zur Anwendung der Analyse auf die Pädagogik habe ich persönlich nichts beigetr
 
 <!-- id: freud-14-04-0116 -->
 
-<a id="freud-14-04-0116"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: read -->
 <!-- gw-order: 118 -->
@@ -1351,8 +1115,6 @@ Durch eine jener Entwicklungen, gegen deren Erfolg man sich vergebens sträuben 
 
 <!-- id: freud-14-04-0117 -->
 
-<a id="freud-14-04-0117"></a>
-
 <!-- gw-pages: 96 -->
 <!-- gw-status: read -->
 <!-- gw-order: 119 -->
@@ -1361,8 +1123,6 @@ Durch eine jener Entwicklungen, gegen deren Erfolg man sich vergebens sträuben 
 So kann ich denn, rückschauend auf das Stückwerk meiner Lebensarbeit, sagen, daß ich vielerlei Anfänge gemacht und manche Anregungen ausgeteilt habe, woraus dann in der Zukunft etwas werden soll. Ich kann selbst nicht wissen, ob es viel sein wird oder wenig. Aber ich darf die Hoffnung aussprechen, daß ich für einen wichtigen Fortschritt in unserer Erkenntnis den Weg eröffnet habe.
 
 <!-- id: freud-14-04-0118 -->
-
-<a id="freud-14-04-0118"></a>
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: read -->

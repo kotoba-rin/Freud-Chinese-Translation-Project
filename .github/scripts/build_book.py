@@ -7,8 +7,9 @@ from html import escape
 from pathlib import Path
 
 from knowledge import INDEX, KB, SEARCH, prepare_knowledge
+from lacan import read_lacan
 from navigation import write_index
-from parallel import article, title
+from parallel import article, source_ids, title
 from reader_assets import install as install_reader_assets
 
 BUILD = Path("build")
@@ -62,7 +63,7 @@ def prepare(path):
     return text
 
 
-def make_summary(pages, knowledge, backlinks):
+def make_summary(pages, knowledge, backlinks, seminars=None):
     summary = ["# 目录", ""]
     listed = set()
 
@@ -77,12 +78,23 @@ def make_summary(pages, knowledge, backlinks):
     def pair(zh, original, depth):
         chapter(zh, title(pages[zh]), depth)
         chapter(original, "原文 · " + title(pages[original]), depth + 1)
-        pages[zh], pages[original] = (article(pages, zh, original, backlinks),
-                                      article(pages, original, zh, backlinks))
+        pages[zh], pages[original] = (article(pages, zh, original, backlinks, seminars),
+                                      article(pages, original, zh, backlinks, seminars))
 
     chapter("index.md", "项目首页")
     chapter("texts/index.md", "作品目录")
     translations = sorted(p for p in pages if p.parent.name == "translation")
+    destinations = set()
+    for zh in translations:
+        ids = source_ids(pages[zh])
+        duplicates = destinations.intersection(ids)
+        if duplicates:
+            raise ValueError(f"Duplicate paragraph IDs across chapters: {zh}: {sorted(duplicates)}")
+        destinations.update(ids)
+    if seminars:
+        missing = seminars.keys() - destinations
+        if missing:
+            raise ValueError(f"Unknown Freud paragraphs in Lacan index: {sorted(missing)}")
     # Reuse each volume's editorial notes, page numbers and table from the catalogue.
     catalogue = pages[Path("texts/index.md")]
     sections = re.findall(r'^<a id="gw-(\d+)"></a>\s*## ([^\n]+)\n(.*?)(?=^<a id="gw-|\Z)',
@@ -99,7 +111,7 @@ def make_summary(pages, knowledge, backlinks):
     for zh in translations:
         if zh.parts[0] == "supplement":
             chapter(zh, f"{zh.name[:2]} · {title(pages[zh])}", 1)
-            pages[zh] = article(pages, zh, backlinks=backlinks)
+            pages[zh] = article(pages, zh, backlinks=backlinks, seminars=seminars)
 
     for folder, label in (("appendices", "卷首与附录"), ("appendices/bibliography", "分卷书目")):
         chapter(Path(folder) / "index.md", label)
@@ -139,7 +151,7 @@ def main():
             assets.append(path)
 
     knowledge, backlinks, search = prepare_knowledge(kb_files, pages)
-    summary = make_summary(pages, knowledge, backlinks)
+    summary = make_summary(pages, knowledge, backlinks, read_lacan())
     if BUILD.exists():
         if not (BUILD / "SUMMARY.md").is_file():
             raise SystemExit("Refusing to overwrite an unfamiliar build/ directory")

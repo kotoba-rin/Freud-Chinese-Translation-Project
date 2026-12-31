@@ -14,8 +14,6 @@ GW V, 1–10 · [Imago](https://archive.org/details/freud-1942-gw-5/page/n10/mod
 
 <!-- id: freud-05-01-0001 -->
 
-<a id="freud-05-01-0001"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW V, 1–10 · [Imago](https://archive.org/details/freud-1942-gw-5/page/n10/mod
 „Die eigentümliche Methode der Psychotherapie, die Freud ausübt und als Psychoanalyse bezeichnet, ist aus dem sogenannten kathartischen Verfahren hervorgegangen, über welches er seinerzeit in den „Studien über Hysterie“ 1895 in Gemeinschaft mit J. Breuer berichtet hat. Die kathartische Therapie war eine Erfindung Breuers, der mit ihrer Hilfe zuerst etwa ein Dezennium vorher eine hysterische Kranke hergestellt und dabei Einsicht in die Pathogenese ihrer Symptome gewonnen hatte. Infolge einer persönlichen Anregung Breuers nahm dann Freud das Verfahren wieder auf und erprobte es an einer größeren Anzahl von Kranken.
 
 <!-- id: freud-05-01-0002 -->
-
-<a id="freud-05-01-0002"></a>
 
 <!-- gw-pages: 3,4 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Das kathartische Verfahren setzte voraus, daß der Patient hypnotisierbar sei, u
 
 <!-- id: freud-05-01-0003 -->
 
-<a id="freud-05-01-0003"></a>
-
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Das kathartische Verfahren setzte voraus, daß der Patient hypnotisierbar sei, u
 Der Hauptcharakter der kathartischen Methode, der sie in Gegensatz zu allen anderen Verfahren der Psychotherapie setzt, liegt also darin, daß bei ihr die therapeutische Wirksamkeit nicht einem suggestiven Verbot des Arztes übertragen wird. Sie erwartet vielmehr, daß die Symptome von selbst verschwinden werden, wenn es dem Eingriff, der sich auf gewisse Voraussetzungen über den psychischen Mechanismus beruft, gelungen ist, seelische Vorgänge zu einem andern als dem bisherigen Verlaufe zu bringen, der in die Symptombildung eingemündet hat.
 
 <!-- id: freud-05-01-0004 -->
-
-<a id="freud-05-01-0004"></a>
 
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Die Abänderungen, welche Freud an dem kathartischen Verfahren Breuers vornahm, 
 
 <!-- id: freud-05-01-0005 -->
 
-<a id="freud-05-01-0005"></a>
-
 <!-- gw-pages: 4,5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Die Abänderungen, welche Freud an dem kathartischen Verfahren Breuers vornahm, 
 Hatte die kathartische Methode bereits auf die Suggestion verzichtet, so unternahm Freud den weiteren Schritt, auch die Hypnose aufzugeben. Er behandelt gegenwärtig seine Kranken, indem er sie ohne andersartige Beeinflussung eine bequeme Rückenlage auf einem Ruhebett einnehmen läßt, während er selbst, ihrem Anblick entzogen, auf einem Stuhle hinter ihnen sitzt. Auch den Verschluß der Augen fordert er von ihnen nicht und vermeidet jede Berührung sowie jede andere Prozedur, die an Hypnose mahnen könnte. Eine solche Sitzung verläuft also wie ein Gespräch zwischen zwei gleich wachen Personen, von denen die eine sich jede Muskelanstrengung und jeden ablenkenden Sinneseindruck erspart, die sie in der Konzentration ihrer Aufmerksamkeit auf ihre eigene seelische Tätigkeit stören könnten.
 
 <!-- id: freud-05-01-0006 -->
-
-<a id="freud-05-01-0006"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Da das Hypnotisiertwerden, trotz aller Geschicklichkeit des Arztes, bekanntlich 
 
 <!-- id: freud-05-01-0007 -->
 
-<a id="freud-05-01-0007"></a>
-
 <!-- gw-pages: 5,6 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Da das Hypnotisiertwerden, trotz aller Geschicklichkeit des Arztes, bekanntlich 
 Einen solchen völlig ausreichenden Ersatz fand nun Freud in den Einfällen der Kranken, das heißt in den ungewollten, meist als störend empfundenen und darum unter gewöhnlichen Verhältnissen beseitigten Gedanken, die den Zusammenhang einer beabsichtigten Darstellung zu durchkreuzen pflegen. Um sich dieser Einfälle zu bemächtigen, fordert er die Kranken auf, sich in ihren Mitteilungen gehen zu lassen, „wie man es etwa in einem Gespräche tut, bei welchem man aus dem Hundertsten in das Tausendste gerät.“ Er schärft ihnen, ehe er sie zur detaillierten Erzählung ihrer Krankengeschichte auffordert, ein, alles mit zu sagen, was ihnen dabei durch den Kopf geht, auch wenn sie meinen, es sei unwichtig; oder es gehöre nicht dazu, oder es sei unsinnig Mit besonderem Nachdrucke aber wird von ihnen verlangt, daß sie keinen Gedanken oder Einfall darum von der Mitteilung ausschließen, weil ihnen diese Mitteilung beschämend oder peinlich ist. Bei den Bemühungen, dieses Material an sonst vernachlässigten Einfällen zu sammeln, machte nun Freud die Beobachtungen, die für seine ganze Auffassung bestimmend geworden sind. Schon bei der Erzählung der Krankengeschichte stellen sich bei den Kranken Lücken der Erinnerung heraus, sei es, daß tatsächliche Vorgänge vergessen worden, sei es, daß zeitliche Beziehungen verwirrt oder Kausalzusammenhänge zerrissen worden sind, so daß sich unbegreifliche Effekte ergeben. Ohne Amnesie irgend einer Art gibt es keine neurotische Krankengeschichte. Drängt man den Erzählenden, diese Lücken seines Gedächtnisses durch angestrengte Arbeit der Aufmerksamkeit auszufüllen, so merkt man, daß die hiezu sich einstellenden Einfälle von ihm mit allen Mitteln der Kritik zurückgedrängt werden, bis er endlich das direkte Unbehagen verspürt, wenn sich die Erinnerung wirklich eingestellt hat. Aus dieser Erfahrung schließt Freud, daß die Amnesien das Ergebnis eines Vorganges sind, den er Verdrängung heißt, und als dessen Motiv er Unlustgefühle erkennt. Die psychischen Kräfte, welche diese Verdrängung herbeigeführt haben, meint er in dem Widerstand, der sich gegen die Wiederherstellung erhebt, zu verspüren.
 
 <!-- id: freud-05-01-0008 -->
-
-<a id="freud-05-01-0008"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Das Moment des Widerstandes ist eines der Fundamente seiner Theorie geworden. Di
 
 <!-- id: freud-05-01-0009 -->
 
-<a id="freud-05-01-0009"></a>
-
 <!-- gw-pages: 6,7 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Das Moment des Widerstandes ist eines der Fundamente seiner Theorie geworden. Di
 Je größer der Widerstand, desto ausgiebiger diese Entstellung In dieser Beziehung der unbeabsichtigten Einfälle zum verdrängten psychischen Material ruht nun ihr Wert für die therapeutische Technik. Wenn man ein Verfahren besitzt, welches ermöglicht, von den Einfällen aus zu dem Verdrängten, von den Entstellungen zum Entstellten zu gelangen, so kann man auch ohne Hypnose das früher Unbewußte im Seelenleben dem Bewußtsein zugänglich machen.
 
 <!-- id: freud-05-01-0010 -->
-
-<a id="freud-05-01-0010"></a>
 
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Freud hat darauf eine Deutungskunst ausgebildet, welcher diese Leistung zufällt
 
 <!-- id: freud-05-01-0011 -->
 
-<a id="freud-05-01-0011"></a>
-
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Freud hat darauf eine Deutungskunst ausgebildet, welcher diese Leistung zufällt
 Man könnte aus diesen Andeutungen über die Technik der psychoanalytischen Methode schließen, daß deren Erfinder sich überflüssige Mühe verursacht und Unrecht getan hat, das wenig komplizierte hypnotische Verfahren zu verlassen. Aber einerseits ist die Technik der Psychoanalyse viel leichter auszuüben, wenn man sie einmal erlernt hat, als es bei einer Beschreibung den Anschein hat, anderseits führt kein anderer Weg zum Ziele, und darum ist der mühselige Weg noch der kürzeste. Der Hypnose ist vorzuwerfen, daß sie den Widerstand verdeckt und dadurch dem Arzt den Einblick in das Spiel der psychischen Kräfte verwehrt hat. Sie räumt aber mit dem Widerstande nicht auf, sondern weicht ihm nur aus und ergibt darum nur unvollständige Auskünfte und nur vorübergehende Erfolge.
 
 <!-- id: freud-05-01-0012 -->
-
-<a id="freud-05-01-0012"></a>
 
 <!-- gw-pages: 8 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Die Aufgabe, welche die psychoanalytische Methode zu lösen bestrebt ist, läßt
 
 <!-- id: freud-05-01-0013 -->
 
-<a id="freud-05-01-0013"></a>
-
 <!-- gw-pages: 8,9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -157,8 +131,6 @@ Das therapeutische Verfahren bleibt, von geringen Modifikationen abgesehen, das 
 
 <!-- id: freud-05-01-0014 -->
 
-<a id="freud-05-01-0014"></a>
-
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -167,8 +139,6 @@ Das therapeutische Verfahren bleibt, von geringen Modifikationen abgesehen, das 
 An die Person, die man mit Vorteil der Psychoanalyse unterziehen soll, sind mehrfache Forderungen zu stellen. Sie muß erstens eines psychischen Normalzustandes fähig sein; in Zeiten der Verworrenheit oder melancholischer Depression ist auch bei einer Hysterie nichts auszurichten. Man darf ferner ein gewisses Maß natürlicher Intelligenz und ethischer Entwicklung fordern; bei wertlosen Personen läßt den Arzt bald das Interesse im Stiche, welches ihn zur Vertiefung in das Seelenleben des Kranken befähigt. Ausgeprägte Charakterverbildungen, Züge von wirklich degenerativer Konstitution äußern sich bei der Kur als Quelle von kaum zu überwindenden Widerständen. Insoweit setzt überhaupt die Konstitution eine Grenze für die Heilbarkeit durch Psychotherapie. Auch eine Altersstufe in der Nähe des fünften Dezenniums schafft ungünstige Bedingungen für die Psychoanalyse. Die Masse des psychischen Materials ist dann nicht mehr zu bewältigen, die zur Herstellung erforderliche Zeit wird zu lang, und die Fähigkeit, psychische Vorgänge rückgängig zu machen, beginnt zu erlahmen.
 
 <!-- id: freud-05-01-0015 -->
-
-<a id="freud-05-01-0015"></a>
 
 <!-- gw-pages: 10 -->
 <!-- gw-status: collated -->

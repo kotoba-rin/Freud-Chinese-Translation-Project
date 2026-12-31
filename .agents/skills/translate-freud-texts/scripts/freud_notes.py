@@ -109,16 +109,15 @@ def join_notes(text):
             out.append(block)
             continue
         key = block.split()[2]
-        anchor = f'<a id="{key}"></a>'
-        start, actual, meta, body = block.split("\n\n", 3)
-        if (actual != anchor or not body.startswith("> ")
+        start, meta, body = block.split("\n\n", 2)
+        if (not body.startswith("> ")
                 or not out[-1].startswith(f"<!-- id: {head[1]} -->")
                 or not out[-1].endswith("\n\n")):
             raise ValueError(f"{key} 续段没有紧接所属原注 {head[1]}")
         # Keep scans, translator notes and personal notes outside the source note.
         end = AFTER_NOTE.search(body)
         content = body[:end.start()] if end else body.rstrip("\n")
-        lines = [start, *meta.splitlines(), *(anchor + content[2:]).splitlines()]
+        lines = [start, *meta.splitlines(), *content[2:].splitlines()]
         quoted = "\n".join("> " + line if line else ">" for line in lines)
         out[-1] = out[-1][:-1] + ">\n" + quoted + body[len(content):]
     return "".join(out)
@@ -144,16 +143,16 @@ def logical_notes(text):
             raise ValueError(f"{parent} 注首格式错误")
         for part in parts:
             key = part.split()[0]
-            anchor = f'<a id="{key}"></a>'
-            header, sep, body = part.partition("\n> " + anchor)
+            # The last metadata line separates a continuation from its text.
+            header, sep, body = part.partition("\n> <!-- gw-type: note -->\n> ")
             head = HEAD.search(header)
-            if not sep or not head or head[1] != parent or not header.endswith("<!-- gw-type: note -->"):
-                raise ValueError(f"{key} 续段锚点或注释归属错误")
+            if not sep or not head or head[1] != parent:
+                raise ValueError(f"{key} 续段格式或注释归属错误")
             tag, meta = header.split("\n> ", 1)
-            meta = meta.replace("\n> ", "\n")
+            meta = meta.replace("\n> ", "\n") + "\n<!-- gw-type: note -->"
             quoted, gap, after = body.partition("\n\n")
             body = re.sub(r"(?m)^> ?", "", quoted) + gap + after
-            out.append(f"\n\n<!-- id: {tag}\n\n{anchor}\n\n{meta}\n\n> {body}")
+            out.append(f"\n\n<!-- id: {tag}\n\n{meta}\n\n> {body}")
     logical = "".join(out)
     if join_notes(logical) != text:
         raise ValueError("续段须与所属注释排在同一个引用块内")

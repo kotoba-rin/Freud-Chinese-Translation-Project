@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-04-0001 -->
 
-<a id="freud-nb-04-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=1)
 
 <!-- id: freud-nb-04-0002 -->
-
-<a id="freud-nb-04-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-04-0003 -->
 
-<a id="freud-nb-04-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: heading -->
@@ -48,8 +42,6 @@
 
 <!-- id: freud-nb-04-0004 -->
 
-<a id="freud-nb-04-0004"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
 <!-- gw-type: heading -->
@@ -60,8 +52,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=1)
 
 <!-- id: freud-nb-04-0011 -->
-
-<a id="freud-nb-04-0011"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
@@ -77,8 +67,6 @@
 
 <!-- id: freud-nb-04-0005 -->
 
-<a id="freud-nb-04-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
@@ -89,8 +77,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=1)
 
 <!-- id: freud-nb-04-0006 -->
-
-<a id="freud-nb-04-0006"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
@@ -103,8 +89,6 @@
 
 <!-- id: freud-nb-04-0007 -->
 
-<a id="freud-nb-04-0007"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
@@ -115,8 +99,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=1)
 
 <!-- id: freud-nb-04-0008 -->
-
-<a id="freud-nb-04-0008"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
@@ -129,8 +111,6 @@
 
 <!-- id: freud-nb-04-0009 -->
 
-<a id="freud-nb-04-0009"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
@@ -141,8 +121,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=1)
 
 <!-- id: freud-nb-04-0010 -->
-
-<a id="freud-nb-04-0010"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
@@ -155,8 +133,6 @@
 
 <!-- id: freud-nb-04-0012 -->
 
-<a id="freud-nb-04-0012"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
@@ -167,8 +143,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=2)
 
 <!-- id: freud-nb-04-0013 -->
-
-<a id="freud-nb-04-0013"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 13 -->
@@ -181,8 +155,6 @@
 
 <!-- id: freud-nb-04-0014 -->
 
-<a id="freud-nb-04-0014"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 14 -->
 <!-- gw-type: body -->
@@ -193,8 +165,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=2)
 
 <!-- id: freud-nb-04-0015 -->
-
-<a id="freud-nb-04-0015"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 15 -->
@@ -207,8 +177,6 @@
 
 <!-- id: freud-nb-04-0016 -->
 
-<a id="freud-nb-04-0016"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 16 -->
 <!-- gw-type: body -->
@@ -219,8 +187,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=2)
 
 <!-- id: freud-nb-04-0017 -->
-
-<a id="freud-nb-04-0017"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 17 -->
@@ -233,8 +199,6 @@
 
 <!-- id: freud-nb-04-0018 -->
 
-<a id="freud-nb-04-0018"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
@@ -245,8 +209,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=2)
 
 <!-- id: freud-nb-04-0019 -->
-
-<a id="freud-nb-04-0019"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 19 -->
@@ -259,8 +221,6 @@
 
 <!-- id: freud-nb-04-0020 -->
 
-<a id="freud-nb-04-0020"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 20 -->
 <!-- gw-type: body -->
@@ -271,8 +231,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=2)
 
 <!-- id: freud-nb-04-0021 -->
-
-<a id="freud-nb-04-0021"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 21 -->
@@ -285,8 +243,6 @@
 
 <!-- id: freud-nb-04-0022 -->
 
-<a id="freud-nb-04-0022"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 22 -->
 <!-- gw-type: body -->
@@ -297,8 +253,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=2) [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=3)
 
 <!-- id: freud-nb-04-0028 -->
-
-<a id="freud-nb-04-0028"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 23 -->
@@ -314,8 +268,6 @@
 
 <!-- id: freud-nb-04-0023 -->
 
-<a id="freud-nb-04-0023"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 24 -->
 <!-- gw-type: body -->
@@ -326,8 +278,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=3)
 
 <!-- id: freud-nb-04-0024 -->
-
-<a id="freud-nb-04-0024"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 25 -->
@@ -340,8 +290,6 @@
 
 <!-- id: freud-nb-04-0025 -->
 
-<a id="freud-nb-04-0025"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 26 -->
 <!-- gw-type: body -->
@@ -353,8 +301,6 @@
 
 <!-- id: freud-nb-04-0026 -->
 
-<a id="freud-nb-04-0026"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 27 -->
 <!-- gw-type: body -->
@@ -365,8 +311,6 @@
 [↗](../../../sources/nb/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.pdf#page=3)
 
 <!-- id: freud-nb-04-0027 -->
-
-<a id="freud-nb-04-0027"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 28 -->

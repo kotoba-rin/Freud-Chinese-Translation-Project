@@ -14,8 +14,6 @@ GW X, 262–303 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n27
 
 <!-- id: freud-10-14-0001 -->
 
-<a id="freud-10-14-0001"></a>
-
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 262–303 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n27
 Wir haben aus der Psychoanalyse erfahren, das Wesen des Prozesses der Verdrängung bestehe nicht darin, eine den Trieb repräsentierende Vorstellung aufzuheben, zu vernichten, sondern sie vom Bewußtwerden abzuhalten. Wir sagen dann, sie befinde sich im Zustande des „Unbewußten“, und haben gute Beweise dafür vorzubringen, daß sie auch unbewußt Wirkungen äußern kann, auch solche, die endlich das Bewußtsein erreichen. Alles Verdrängte muß unbewußt bleiben, aber wir wollen gleich eingangs feststellen, daß das Verdrängte nicht alles Unbewußte deckt. Das Unbewußte hat den weiteren Umfang; das Verdrängte ist ein Teil des Unbewußten.
 
 <!-- id: freud-10-14-0002 -->
-
-<a id="freud-10-14-0002"></a>
 
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Wie sollen wir zur Kenntnis des Unbewußten kommen? Wir kennen es natürlich nur
 
 <!-- id: freud-10-14-0124 -->
 
-<a id="freud-10-14-0124"></a>
-
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Wie sollen wir zur Kenntnis des Unbewußten kommen? Wir kennen es natürlich nur
 ## I
 
 <!-- id: freud-10-14-0125 -->
-
-<a id="freud-10-14-0125"></a>
 
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Wie sollen wir zur Kenntnis des Unbewußten kommen? Wir kennen es natürlich nur
 
 <!-- id: freud-10-14-0005 -->
 
-<a id="freud-10-14-0005"></a>
-
 <!-- gw-pages: 264,265 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Wie sollen wir zur Kenntnis des Unbewußten kommen? Wir kennen es natürlich nur
 Die Berechtigung, ein unbewußtes Seelisches anzunehmen und mit dieser Annahme wissenschaftlich zu arbeiten, wird uns von vielen Seiten bestritten. Wir können dagegen anführen, daß die Annahme des Unbewußten notwendig und legitim ist, und daß wir für die Existenz des Unbewußten mehrfache Beweise besitzen. Sie ist notwendig, weil die Daten des Bewußtseins in hohem Grade lückenhaft sind; sowohl bei Gesunden als bei Kranken kommen häufig psychische Akte vor, welche zu ihrer Erklärung andere Akte voraussetzen, für die aber das Bewußtsein nicht zeugt. Solche Akte sind nicht nur die Fehlhandlungen und die Träume bei Gesunden, alles, was man psychische Symptome und Zwangserscheinungen heißt, bei Kranken — unsere persönlichste tägliche Erfahrung macht uns mit Einfällen bekannt, deren Herkunft wir nicht kennen, und mit Denkresultaten, deren Ausarbeitung uns verborgen geblieben ist. Alle diese bewußten Akte blieben zusammenhanglos und unverständlich, wenn wir den Anspruch festhalten wollen, daß wir auch alles durchs Bewußtsein erfahren müssen, was an seelischen Akten in uns vorgeht, und ordnen sich in einen aufzeigbaren Zusammenhang ein, wenn wir die erschlossenen unbewußten Akte interpolieren. Gewinn an Sinn und Zusammenhang ist aber ein vollberechtigtes Motiv, das uns über die unmittelbare Erfahrung hinaus führen darf. Zeigt es sich dann noch, daß wir auf die Annahme des Unbewußten ein erfolgreiches Handeln aufbauen können, durch welches wir den Ablauf der bewußten Vorgänge zweckdienlich beeinflussen, so haben wir in diesem Erfolg einen unanfechtbaren Beweis für die Existenz des Angenommenen gewonnen. Man muß sich dann auf den Standpunkt stellen, es sei nichts anderes als eine unhaltbare Anmaßung, zu fordern, daß alles, was im Seelischen vorgeht, auch dem Bewußtsein bekannt werden müsse.
 
 <!-- id: freud-10-14-0006 -->
-
-<a id="freud-10-14-0006"></a>
 
 <!-- gw-pages: 265,266 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Man kann weiter gehen und zur Unterstützung eines unbewußten psychischen Zusta
 
 <!-- id: freud-10-14-0007 -->
 
-<a id="freud-10-14-0007"></a>
-
 <!-- gw-pages: 266,267 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Man kann weiter gehen und zur Unterstützung eines unbewußten psychischen Zusta
 Immerhin ist es klar, daß die Frage, ob man die unabweisbaren latenten Zustände des Seelenlebens als unbewußte seelische oder als physische auffassen soll, auf einen Wortstreit hinauszulaufen droht. Es ist darum ratsam, das in den Vordergrund zu rücken, was uns von der Natur dieser fraglichen Zustände mit Sicherheit bekannt ist. Nun sind sie uns nach ihren physischen Charakteren vollkommen unzugänglich; keine physiologische Vorstellung, kein chemischer Prozeß kann uns eine Ahnung von ihrem Wesen vermitteln. Auf der anderen Seite steht fest, daß sie mit den bewußten seelischen Vorgängen die ausgiebigste Berührung haben; sie lassen sich mit einer gewissen Arbeitsleistung in sie umsetzen, durch sie ersetzen, und sie können mit all den Kategorien beschrieben werden, die wir auf die bewußten Seelenakte anwenden, als Vorstellungen, Strebungen, Entschließungen u. dgl. Ja, von manchen dieser latenten Zustände müssen wir aussagen, sie unterscheiden sich von den bewußten eben nur durch den Wegfall des Bewußtseins. Wir werden also nicht zögern, sie als Objekte psychologischer Forschung und in innigstem Zusammenhang mit den bewußten seelischen Akten zu behandeln.
 
 <!-- id: freud-10-14-0008 -->
-
-<a id="freud-10-14-0008"></a>
 
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Die hartnäckige Ablehnung des psychischen Charakters der latenten seelischen Ak
 
 <!-- id: freud-10-14-0009 -->
 
-<a id="freud-10-14-0009"></a>
-
 <!-- gw-pages: 267,268 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Die hartnäckige Ablehnung des psychischen Charakters der latenten seelischen Ak
 Die Annahme des Unbewußten ist aber auch eine völlig legitime, insofern wir bei ihrer Aufstellung keinen Schritt von unserer gewohnten, für korrekt gehaltenen Denkweise abweichen. Das Bewußtsein vermittelt jedem einzelnen von uns nur die Kenntnis von eigenen Seelenzuständen; daß auch ein anderer Mensch ein Bewußtsein hat, ist ein Schluß, der per analogiam auf Grund der wahrnehmbaren Äußerungen und Handlungen dieses anderen gezogen wird, um uns dieses Benehmen des anderen verständlich zu machen. (Psychologisch richtiger ist wohl die Beschreibung, daß wir ohne besondere Überlegung jedem anderen außer uns unsere eigene Konstitution, und also auch unser Bewußtsein, beilegen, und daß diese Identifizierung die Voraussetzung unseres Verständnisses ist.) Dieser Schluß — oder diese Identifizierung — wurde einst vom Ich auf andere Menschen, Tiere, Pflanzen, Unbelebtes und auf das Ganze der Welt ausgedehnt und erwies sich als brauchbar, solange die Ähnlichkeit mit dem Einzel-Ich eine überwältigend große war, wurde aber in dem Maße unverläßlicher, als sich das Andere vom Ich entfernte. Unsere heutige Kritik wird bereits beim Bewußtsein der Tiere unsicher, verweigert sich dem Bewußtsein der Pflanzen und weist die Annahme eines Bewußtseins des Unbelebten der Mystik zu. Aber auch, wo die ursprüngliche Identifizierungsneigung die kritische Prüfung bestanden hat, bei dem uns nächsten menschlichen Anderen, ruht die Annahme eines Bewußtseins auf einem Schluß und kann nicht die unmittelbare Sicherheit unseres eigenen Bewußtseins teilen.
 
 <!-- id: freud-10-14-0010 -->
-
-<a id="freud-10-14-0010"></a>
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Die Psychoanalyse fordert nun nichts anderes, als daß dieses Schlußverfahren a
 
 <!-- id: freud-10-14-0011 -->
 
-<a id="freud-10-14-0011"></a>
-
 <!-- gw-pages: 268,269 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Die Psychoanalyse fordert nun nichts anderes, als daß dieses Schlußverfahren a
 Dies trotz inneren Widerstrebens gegen die eigene Person gewendete Schlußverfahren führt nun nicht zur Aufdeckung eines Unbewußten, sondern korrekterweise zur Annahme eines anderen, zweiten Bewußtseins, welches mit dem mir bekannten in meiner Person vereinigt ist. Allein hier findet die Kritik berechtigten Anlaß, einiges einzuwerfen. Erstens ist ein Bewußtsein, von dem der eigene Träger nichts weiß, noch etwas anderes als ein fremdes Bewußtsein, und es wird fraglich, ob ein solches Bewußtsein, dem der wichtigste Charakter abgeht, überhaupt noch Diskussion verdient. Wer sich gegen die Annahme eines unbewußten Psychischen gesträubt hat, der wird nicht zufrieden sein können, dafür ein unbewußtes Bewußtsein einzutauschen. Zweitens weist die Analyse darauf hin, daß die einzelnen latenten Seelenvorgänge, die wir erschließen, sich eines hohen Grades von gegenseitiger Unabhängigkeit erfreuen, so als ob sie miteinander nicht in Verbindung stünden und nichts voneinander wüßten. Wir müssen also bereit sein, nicht nur ein zweites Bewußtsein in uns anzunehmen, sondern auch ein drittes, viertes, vielleicht eine unabschließbare Reihe von Bewußtseinszuständen, die sämtlich uns und miteinander unbekannt sind. Drittens kommt als schwerstes Argument in Betracht, daß wir durch die analytische Untersuchung erfahren, ein Teil dieser latenten Vorgänge besitze Charaktere und Eigentümlichkeiten, welche uns fremd, selbst unglaublich erscheinen und den uns bekannten Eigenschaften des Bewußtseins direkt zuwiderlaufen. Somit werden wir Grund haben, den gegen die eigene Person gewendeten Schluß dahin abzuändern, er beweise uns nicht ein zweites Bewußtsein in uns, sondern die Existenz von psychischen Akten, welche des Bewußtseins entbehren. Wir werden auch die Bezeichnung eines „Unterbewußtseins“ als inkorrekt und irreführend ablehnen dürfen. Die bekannten Fälle von „double conscience“ (Bewußtseinsspaltung) beweisen nichts gegen unsere Auffassung. Sie lassen sich am zutreffendsten beschreiben als Fälle von Spaltung der seelischen Tätigkeiten in zwei Gruppen, wobei sich dann das nämliche Bewußtsein alternierend dem einen oder dem anderen Lager zuwendet.
 
 <!-- id: freud-10-14-0012 -->
-
-<a id="freud-10-14-0012"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Es bleibt uns in der Psychoanalyse gar nichts anderes übrig, als die seelischen
 
 <!-- id: freud-10-14-0126 -->
 
-<a id="freud-10-14-0126"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Es bleibt uns in der Psychoanalyse gar nichts anderes übrig, als die seelischen
 ## II
 
 <!-- id: freud-10-14-0127 -->
-
-<a id="freud-10-14-0127"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ Es bleibt uns in der Psychoanalyse gar nichts anderes übrig, als die seelischen
 
 <!-- id: freud-10-14-0014 -->
 
-<a id="freud-10-14-0014"></a>
-
 <!-- gw-pages: 270,271 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Es bleibt uns in der Psychoanalyse gar nichts anderes übrig, als die seelischen
 Ehe wir weitergehen, wollen wir die wichtige, aber auch beschwerliche Tatsache feststellen, daß die Unbewußtheit nur ein Merkmal des Psychischen ist, welches für dessen Charakteristik keineswegs ausreicht. Es gibt psychische Akte von sehr verschiedener Dignität, die doch in dem Charakter, unbewußt zu sein, übereinstimmen. Das Unbewußte umfaßt einerseits Akte, die bloß latent, zeitweilig unbewußt sind, sich aber sonst von den bewußten in nichts unterscheiden, und anderseits Vorgänge wie die verdrängten, die, wenn sie bewußt würden, sich von den übrigen bewußten aufs grellste abheben müßten. Es würde allen Mißverständnissen ein Ende machen, wenn wir von nun an bei der Beschreibung der verschiedenartigen psychischen Akte ganz davon absehen würden, ob sie bewußt oder unbewußt sind, und sie bloß nach ihrer Beziehung zu den Trieben und Zielen, nach ihrer Zusammensetzung und Angehörigkeit zu den einander übergeordneten psychischen Systemen klassifizieren und in Zusammenhang bringen würden. Dies ist aber aus verschiedenen Gründen undurchführbar, und somit können wir der Zweideutigkeit nicht entgehen, daß wir die Worte bewußt und unbewußt bald im deskriptiven Sinne gebrauchen, bald im systematischen, wo sie dann Zugehörigkeit zu bestimmten Systemen und Begabung mit gewissen Eigenschaften bedeuten. Man könnte noch den Versuch machen, die Verwirrung dadurch zu vermeiden, daß man die erkannten psychischen Systeme mit willkürlich gewählten Namen bezeichnet, in denen die Bewußtheit nicht gestreift wird. Allein man müßte vorher Rechenschaft ablegen, worauf man die Unterscheidung der Systeme gründet, und könnte dabei die Bewußtheit nicht umgehen, da sie den Ausgangspunkt aller unserer Untersuchungen bildet. Wir können vielleicht einige Abhilfe von dem Vorschlag erwarten, wenigstens in der Schrift Bewußtsein durch die Darstellung Bw und Unbewußtes durch die entsprechende Abkürzung Ubw zu ersetzen, wenn wir die beiden Worte im systematischen Sinne gebrauchen.
 
 <!-- id: freud-10-14-0015 -->
-
-<a id="freud-10-14-0015"></a>
 
 <!-- gw-pages: 271,272 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ In positiver Darstellung sagen wir nun als Ergebnis der Psychoanalyse aus, daß 
 
 <!-- id: freud-10-14-0016 -->
 
-<a id="freud-10-14-0016"></a>
-
 <!-- gw-pages: 272 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ In positiver Darstellung sagen wir nun als Ergebnis der Psychoanalyse aus, daß 
 Mit der Aufnahme dieser (zwei oder drei) psychischen Systeme hat sich die Psychoanalyse einen Schritt weiter von der deskriptiven Bewußtseinspsychologie entfernt, sich eine neue Fragestellung und einen neuen Inhalt beigelegt. Sie unterschied sich von der Psychologie bisher hauptsächlich durch die dynamische Auffassung der seelischen Vorgänge; nun kommt hinzu, daß sie auch die psychische Topik berücksichtigen und von einem beliebigen seelischen Akt angeben will, innerhalb welchen Systems oder zwischen welchen Systemen er sich abspielt. Wegen dieses Bestrebens hat sie auch den Namen einer Tiefenpsychologie erhalten. Wir werden hören, daß sie auch noch um einen anderen Gesichtspunkt bereichert werden kann.
 
 <!-- id: freud-10-14-0018 -->
-
-<a id="freud-10-14-0018"></a>
 
 <!-- gw-pages: 272,273 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ Wollen wir mit einer Topik der seelischen Akte Ernst machen, so müssen wir unse
 
 <!-- id: freud-10-14-0019 -->
 
-<a id="freud-10-14-0019"></a>
-
 <!-- gw-pages: 274 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Wollen wir mit einer Topik der seelischen Akte Ernst machen, so müssen wir unse
 Unsere Arbeit ist also in dieser Hinsicht frei und darf nach ihren eigenen Bedürfnissen vorgehen. Es wird auch förderlich sein, wenn wir uns daran mahnen, daß unsere Annahmen zunächst nur den Wert von Veranschaulichungen beanspruchen. Die erstere der beiden in Betracht gezogenen Möglichkeiten, nämlich daß die bw Phase der Vorstellung eine neue, an anderem Orte befindliche Niederschrift derselben bedeute, ist unzweifelhaft die gröbere, aber auch die bequemere. Die zweite Annahme, die einer bloß funktionellen Zustandsänderung, ist die von vornherein wahrscheinlichere, aber sie ist minder plastisch, weniger leicht zu handhaben. Mit der ersten, der topischen Annahme ist die einer topischen Trennung der Systeme Ubw und Bw und die Möglichkeit verknüpft, daß eine Vorstellung gleichzeitig an zwei Stellen des psychischen Apparats vorhanden sei, ja, daß sie, wenn durch die Zensur ungehemmt, regelmäßig von dem einen Ort an den anderen vorrücke, eventuell ohne ihre erste Niederlassung oder Niederschrift zu verlieren. Das mag befremdlich aussehen, kann sich aber an Eindrücke aus der psychoanalytischen Praxis anlehnen.
 
 <!-- id: freud-10-14-0020 -->
-
-<a id="freud-10-14-0020"></a>
 
 <!-- gw-pages: 274,275 -->
 <!-- gw-status: collated -->
@@ -234,8 +194,6 @@ Wenn man einem Patienten eine seinerzeit von ihm verdrängte Vorstellung, die ma
 
 <!-- id: freud-10-14-0021 -->
 
-<a id="freud-10-14-0021"></a>
-
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Wenn man einem Patienten eine seinerzeit von ihm verdrängte Vorstellung, die ma
 Wir sind also zunächst nicht imstande, zwischen den beiden erörterten Möglichkeiten zu entscheiden. Vielleicht treffen wir späterhin auf Momente, welche für eine von beiden den Ausschlag geben können. Vielleicht steht uns die Entdeckung bevor, daß unsere Fragestellung unzureichend war, und daß die Unterscheidung der unbewußten Vorstellung von der bewußten noch ganz anders zu bestimmen ist.
 
 <!-- id: freud-10-14-0128 -->
-
-<a id="freud-10-14-0128"></a>
 
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
@@ -256,8 +212,6 @@ Wir sind also zunächst nicht imstande, zwischen den beiden erörterten Möglich
 
 <!-- id: freud-10-14-0129 -->
 
-<a id="freud-10-14-0129"></a>
-
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Wir sind also zunächst nicht imstande, zwischen den beiden erörterten Möglich
 ## Unbewußte Gefühle
 
 <!-- id: freud-10-14-0023 -->
-
-<a id="freud-10-14-0023"></a>
 
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
@@ -278,8 +230,6 @@ Wir haben die vorstehende Diskussion auf Vorstellungen eingeschränkt und könne
 
 <!-- id: freud-10-14-0024 -->
 
-<a id="freud-10-14-0024"></a>
-
 <!-- gw-pages: 275,276 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Wir haben die vorstehende Diskussion auf Vorstellungen eingeschränkt und könne
 Ich meine wirklich, der Gegensatz von Bewußt und Unbewußt hat auf den Trieb keine Anwendung. Ein Trieb kann nie Objekt des Bewußtseins werden, nur die Vorstellung, die ihn repräsentiert. Er kann aber auch im Unbewußten nicht anders als durch die Vorstellung repräsentiert sein. Würde der Trieb sich nicht an eine Vorstellung heften oder nicht als ein Affektzustand zum Vorschein kommen, so könnten wir nichts von ihm wissen. Wenn wir aber doch von einer unbewußten Triebregung oder einer verdrängten Triebregung reden, so ist dies eine harmlose Nachlässigkeit des Ausdrucks. Wir können nichts anderes meinen als eine Triebregung, deren Vorstellungsrepräsentanz unbewußt ist, denn etwas anderes kommt nicht in Betracht.
 
 <!-- id: freud-10-14-0025 -->
-
-<a id="freud-10-14-0025"></a>
 
 <!-- gw-pages: 276 -->
 <!-- gw-status: collated -->
@@ -300,8 +248,6 @@ Man sollte meinen, die Antwort auf die Frage nach den unbewußten Empfindungen, 
 
 <!-- id: freud-10-14-0026 -->
 
-<a id="freud-10-14-0026"></a>
-
 <!-- gw-pages: 276,277 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -311,8 +257,6 @@ Der Sachverhalt ist hier wirklich ein anderer. Es kann zunächst vorkommen, daß
 
 <!-- id: freud-10-14-0027 -->
 
-<a id="freud-10-14-0027"></a>
-
 <!-- gw-pages: 277,278 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -321,8 +265,6 @@ Der Sachverhalt ist hier wirklich ein anderer. Es kann zunächst vorkommen, daß
 Die Feststellung, daß es der Verdrängung gelingen kann, die Umsetzung der Triebregung in Affektäußerung zu hemmen, ist für uns von besonderem Interesse. Sie zeigt uns, daß das System Bw normalerweise die Affektivität wie den Zugang zur Motilität beherrscht, und hebt den Wert der Verdrängung, indem sie als deren Folgen nicht nur die Abhaltung vom Bewußtsein, sondern. auch von der Affektentwicklung und von der Motivierung der Muskeltätigkeit aufzeigt. Wir können auch in umgekehrter Darstellung sagen: Solange das System Bw Affektivität und Motilität beherrscht, heißen wir den psychischen Zustand des Individuums normal. Indes ist ein Unterschied in der Beziehung des herrschenden Systems zu den beiden einander nahe stehenden Abfuhraktionen unverkennbar.[¹](#freud-10-14-0130) Während die Herrschaft des Bw über die willkürliche Motilität fest gegründet ist, dem Ansturm der Neurose regelmäßig widersteht und erst in der Psychose zusammenbricht, ist die Beherrschung der Affektentwicklung durch Bw minder gefestigt. Noch innerhalb des normalen Lebens läßt sich ein beständiges Ringen der beiden Systeme Bw und Ubw um den Primat in der Affektivität erkennen, grenzen sich gewisse Einflußsphären voneinauder ab und stellen sich Vermengungen der wirksamen Kräfte her.
 
 <!-- id: freud-10-14-0130 -->
-
-<a id="freud-10-14-0130"></a>
 
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
@@ -336,8 +278,6 @@ Die Feststellung, daß es der Verdrängung gelingen kann, die Umsetzung der Trie
 
 <!-- id: freud-10-14-0028 -->
 
-<a id="freud-10-14-0028"></a>
-
 <!-- gw-pages: 278,279 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -346,8 +286,6 @@ Die Feststellung, daß es der Verdrängung gelingen kann, die Umsetzung der Trie
 Die Bedeutung des Systems Bw (Vbw) für die Zugänge zur Affektentbindung und Aktion macht uns auch die Rolle verständlich, welche in der Krankheitsgestaltung der Ersatzvorstellung zufällt. Es ist möglich, daß die Affektentwicklung direkt vom System Ubw ausgeht, in diesem Falle hat sie immer den Charakter der Angst, gegen welche alle „verdrängten“ Affekte eingetauscht werden. Häufig aber muß die Triebregung warten, bis sie eine Ersatzvorstellung im System Bw gefunden hat. Dann ist die Affektentwicklung von diesem bewußten Ersatz her ermöglicht und der qualitative Charakter des Affekts durch dessen Natur bestimmt. Wir haben behauptet, daß bei der Verdrängung eine Trennung des Affekts von seiner Vorstellung stattfindet, worauf beide ihren gesonderten Schicksalen entgegengehen. Das ist deskriptiv unbestreitbar; der wirkliche Vorgang aber ist in der Regel, daß ein Affekt so lange nicht zu stande kommt, bis nicht der Durchbruch zu einer neuen Vertretung im System Bw gelungen ist.
 
 <!-- id: freud-10-14-0131 -->
-
-<a id="freud-10-14-0131"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-status: collated -->
@@ -358,8 +296,6 @@ Die Bedeutung des Systems Bw (Vbw) für die Zugänge zur Affektentbindung und Ak
 
 <!-- id: freud-10-14-0030 -->
 
-<a id="freud-10-14-0030"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -368,8 +304,6 @@ Die Bedeutung des Systems Bw (Vbw) für die Zugänge zur Affektentbindung und Ak
 ## Topik und Dynamik der Verdrängung
 
 <!-- id: freud-10-14-0031 -->
-
-<a id="freud-10-14-0031"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-status: collated -->
@@ -380,8 +314,6 @@ Wir haben das Resultat erhalten, daß die Verdrängung im wesentlichen ein Vorga
 
 <!-- id: freud-10-14-0032 -->
 
-<a id="freud-10-14-0032"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -390,8 +322,6 @@ Wir haben das Resultat erhalten, daß die Verdrängung im wesentlichen ein Vorga
 Die verdrängte Vorstellung bleibt im Ubw aktionsfähig; sie muß also ihre Besetzung behalten haben. Das Entzogene muß etwas anderes sein. Nehmen wir den Fall der eigentlichen Verdrängung vor (des Nachdrängens), wie sie sich an der vorbewußten oder selbst bereits bewußten Vorstellung abspielt, dann kann die Verdrängung nur darin bestehen, daß der Vorstellung die (vor)bewußte Besetzung entzogen wird, die dem System Vbw angehört. Die Vorstellung bleibt dann unbesetzt oder sie erhält Besetzung vom Ubw her, oder sie behält die ubw Besetzung, die sie schon früher hatte. Also Entziehung der vorbewußten, Erhaltung der unbewußten Besetzung oder Ersatz der vorbewußten Besetzung durch eine unbewußte. Wir bemerken übrigens, daß wir dieser Betrachtung wie unabsichtlich die Annahme zu Grunde gelegt haben, der Übergang aus dem System Ubw in ein nächstes geschehe nicht durch eine neue Niederschrift, sondern durch eine Zustandsänderung, einen Wandel in der Besetzung. Die funktionale Annahme hat hier die topische mit leichter Mühe aus dem Felde geschlagen.
 
 <!-- id: freud-10-14-0033 -->
-
-<a id="freud-10-14-0033"></a>
 
 <!-- gw-pages: 279,280 -->
 <!-- gw-status: collated -->
@@ -402,8 +332,6 @@ Dieser Vorgang der Libidoentziehung reicht aber nicht aus, um einen anderen Char
 
 <!-- id: freud-10-14-0034 -->
 
-<a id="freud-10-14-0034"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -412,8 +340,6 @@ Dieser Vorgang der Libidoentziehung reicht aber nicht aus, um einen anderen Char
 Wir bedürfen also hier eines anderen Vorganges, welcher im ersten Falle die Verdrängung unterhält, im zweiten ihre Herstellung und Fortdauer besorgt, und können diesen nur in der Annahme einer Gegenbesetzung finden, durch welche sich das System Vbw gegen das Andrängen der unbewußten Vorstellung schützt. Wie sich eine solche Gegenbesetzung, die im System Vbw vor sich geht, äußert, werden wir an klinischen Beispielen sehen. Sie ist es, welche den Daueraufwand einer Urverdrängung repräsentiert, aber auch deren Dauerhaftigkeit verbürgt. Die Gegenbesetzung ist der alleinige Mechanismus der Urverdrängung; bei der eigentlichen Verdrängung (dem Nachdrängen) kommt die Entziehung der vbw Besetzung hinzu. Es ist sehr wohl möglich, daß gerade die der Vorstellung entzogene Besetzung zur Gegenbesetzung verwendet wird.
 
 <!-- id: freud-10-14-0035 -->
-
-<a id="freud-10-14-0035"></a>
 
 <!-- gw-pages: 280,281 -->
 <!-- gw-status: collated -->
@@ -424,8 +350,6 @@ Wir merken, wie wir allmählich -dazu gekommen sind, in der Darstellung psychisc
 
 <!-- id: freud-10-14-0036 -->
 
-<a id="freud-10-14-0036"></a>
-
 <!-- gw-pages: 281 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -434,8 +358,6 @@ Wir merken, wie wir allmählich -dazu gekommen sind, in der Darstellung psychisc
 Machen wir einen zaghaften Versuch, eine metapsychologische Beschreibung des Verdrängungsvorganges bei den drei bekannten Übertragungsneurosen zu geben. Wir dürfen dabei „Besetzung“ durch „Libido“ ersetzen, weil es sich ja, wie wir wissen, um die Schicksale von Sexualtrieben handelt.
 
 <!-- id: freud-10-14-0037 -->
-
-<a id="freud-10-14-0037"></a>
 
 <!-- gw-pages: 281,282 -->
 <!-- gw-status: collated -->
@@ -446,8 +368,6 @@ Eine erste Phase des Vorganges bei der Angsthysterie wird häufig übersehen, vi
 
 <!-- id: freud-10-14-0038 -->
 
-<a id="freud-10-14-0038"></a>
-
 <!-- gw-pages: 282,283,284 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -456,8 +376,6 @@ Eine erste Phase des Vorganges bei der Angsthysterie wird häufig übersehen, vi
 Die Gegenbesetzung aus dem System Bw hat also in der zweiten Phase der Angsthysterie zur Ersatzbildung geführt. Derselbe Mechanismus findet bald eine neuerliche Anwendung. Der Verdrängungsvorgang ist, wie wir wissen, noch nicht abgeschlossen und findet ein weiteres Ziel in der Aufgabe, die vom Ersatz ausgehende Angstentwicklung zu hemmen. Dies geschieht in der Weise, daß die gesamte assoziierte Umgebung der Ersatzvorstellung mit besonderer Intensität besetzt wird, so daß sie eine hohe Empfindlichkeit gegen Erregung bezeigen kann. Eine Erregung irgend einer Stelle dieses Vorbaues muß zufolge der Verknüpfung mit der Ersatzvorstellung den Anstoß zu einer geringen Angstentwicklung geben, welche nun als Signal benützt wird, um durch neuerliche Flucht der Besetzung den weiteren Fortgang der Angstentwicklung zu hemmen. Je weiter weg vom gefürchteten Ersatz die empfindlichen und wachsamen Gegenbesetzungen angebracht sind, desto präziser kann der Mechanismus funktionieren, der die Ersatzvorstellung isolieren und neue Erregungen von ihr abhalten soll. Diese Vorsichten schützen natürlich nur gegen Erregungen, die von außen, durch die Wahrnehmung an die Ersatzvorstellung herantreten, aber niemals gegen die Trieberregung, die von der Verbindung mit der verdrängten Vorstellung her die Ersatzvorstellung trifft. Sie beginnen also erst zu wirken, wenn der Ersatz die Vertretung des Verdrängten gut übernommen hat, und können niemals ganz verläßlich wirken. Bei jedem Ansteigen der Trieberregung muß der schützende Wall um die Ersatzvorstellung um ein Stück-weiter hinaus verlegt werden. Die ganze Konstruktion, die in analoger Weise bei den anderen Neurosen hergestellt wird, trägt den Namen einer Phobie. Der Ausdruck der Flucht vor bewußter Besetzung der Ersatzvorstellung sind die Vermeidungen, Verzichte und Verbote, an denen man die Angsthysterie erkennt. Überschaut man den ganzen Vorgang, so kann man sagen, die dritte Phase hat die Arbeit der zweiten in größerem Ausmaß wiederholt. Das System Bw schützt sich jetzt gegen die Aktivierung der Ersatzvorstellung durch die Gegenbesetzung der Umgebung, wie es sich vorhin durch die Besetzung der Ersatzvorstellung gegen das Auftauchen der verdrängten Vorstellung gesichert hatte. Die Ersatzbildung durch Verschiebung hat sich in solcher Weise fortgesetzt. Man muß auch hinzufügen, daß das System Bw früher nur eine kleine Stelle besaß, die eine Einbruchspforte der verdrängten Triebregung war, die Ersatzvorstellung nämlich, daß aber am Ende der ganze phobische Vorbau einer solchen Enklave des unbewußten Einflusses entspricht. Man kann ferner den interessanten ‚Gesichtspunkt hervorheben, daß durch den ganzen ins Werk gesetzten Abwehrmechanismus eine Projektion der Triebgefahr nach außen erreicht worden ist. Das Ich benimmt sich so, als ob ihm die Gefahr der Angstentwicklung nicht von einer Triebregung, sondern von einer Wahrnehmung her drohte, und darf darum gegen diese äußere Gefahr mit den Fluchtversuchen der phobischen Vermeidungen reagieren. Eines gelingt bei diesem Vorgang der Verdrängung: die Entbindung von Angst läßt sich einigermaßen eindämmen, aber nur unter schweren Opfern an persönlicher Freiheit. Fluchtversuche vor Triebansprüchen sind aber im allgemeinen nutzlos, und das Ergebnis der phobischen Flucht bleibt doch unbefriedigend.
 
 <!-- id: freud-10-14-0039 -->
-
-<a id="freud-10-14-0039"></a>
 
 <!-- gw-pages: 284 -->
 <!-- gw-status: collated -->
@@ -468,8 +386,6 @@ Von den Verhältnissen, die wir bei der Angsthysterie erkannt haben, gilt ein gr
 
 <!-- id: freud-10-14-0040 -->
 
-<a id="freud-10-14-0040"></a>
-
 <!-- gw-pages: 284,285 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
@@ -478,8 +394,6 @@ Von den Verhältnissen, die wir bei der Angsthysterie erkannt haben, gilt ein gr
 Für die Zwangsneurose hätten wir den in der vorigen Abhandlung enthaltenen Bemerkungen nur hinzuzufügen, daß hier die Gegenbesetzung des Systems Bw am sinnfälligsten in den Vordergrund tritt. Sie ist es, die als Reaktionsbildung organisiert die erste Verdrängung besorgt, und an welcher später der Durchbruch der verdrängten Vorstellung erfolgt. Man darf der Vermutung Raum geben, daß es an dem Vorwiegen der Gegenbesetzung und Ausfallen einer Abfuhr liegt, wenn das Werk der Verdrängung bei Angsthysterie und Zwangsneurose weit weniger geglückt erscheint als bei der Konversionshysterie.
 
 <!-- id: freud-10-14-0133 -->
-
-<a id="freud-10-14-0133"></a>
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
@@ -490,8 +404,6 @@ Für die Zwangsneurose hätten wir den in der vorigen Abhandlung enthaltenen Bem
 
 <!-- id: freud-10-14-0041 -->
 
-<a id="freud-10-14-0041"></a>
-
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -500,8 +412,6 @@ Für die Zwangsneurose hätten wir den in der vorigen Abhandlung enthaltenen Bem
 ## Die besonderen Eigenschaften des Systems Ubw
 
 <!-- id: freud-10-14-0042 -->
-
-<a id="freud-10-14-0042"></a>
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
@@ -512,8 +422,6 @@ Eine neue Bedeutung erhält die Unterscheidung der beiden psychischen Systeme, w
 
 <!-- id: freud-10-14-0043 -->
 
-<a id="freud-10-14-0043"></a>
-
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 46 -->
@@ -522,8 +430,6 @@ Eine neue Bedeutung erhält die Unterscheidung der beiden psychischen Systeme, w
 Der Kern des Ubw besteht aus Triebrepräsentanzen, die ihre Besetzung abführen wollen, also aus Wunschregungen. Diese Triebregungen sind einander koordiniert, bestehen unbeeinflußt nebeneinander, widersprechen einander nicht. Wenn zwei Wunschregungen gleichzeitig aktiviert werden, deren Ziele uns unvereinbar erscheinen müssen, so ziehen sich die beiden Regungen nicht etwa voneinander ab oder heben einander auf, sondern sie treten zur Bildung eines mittleren Zieles, eines Kompromisses, zusammen.)
 
 <!-- id: freud-10-14-0044 -->
-
-<a id="freud-10-14-0044"></a>
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
@@ -534,8 +440,6 @@ Es gibt in diesem System keine Negation, keinen Zweifel, keine Grade von Sicherh
 
 <!-- id: freud-10-14-0045 -->
 
-<a id="freud-10-14-0045"></a>
-
 <!-- gw-pages: 285,286 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 48 -->
@@ -544,8 +448,6 @@ Es gibt in diesem System keine Negation, keinen Zweifel, keine Grade von Sicherh
 Es herrscht eine weit größere Beweglichkeit der Besetzungsintensitäten. Durch den Prozeß der Verschiebung kann eine Vorstellung den ganzen Betrag ihrer Besetzung an eine andere abgeben, durch den der Verdichtung die ganze Besetzung mehrerer anderer an sich nehmen. Ich habe vorgeschlagen, diese beiden Prozesse als Anzeichen des sogenannten psychischen Primärvorganges anzusehen. Im System Vbw herrscht der Sekundärvorgang;[²](#freud-10-14-0135) wo ein solcher Primärvorgang sich an Elementen des Systems Vbw abspielen darf, erscheint er „komisch“ und erregt Lachen.
 
 <!-- id: freud-10-14-0135 -->
-
-<a id="freud-10-14-0135"></a>
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
@@ -559,8 +461,6 @@ Es herrscht eine weit größere Beweglichkeit der Besetzungsintensitäten. Durch
 
 <!-- id: freud-10-14-0046 -->
 
-<a id="freud-10-14-0046"></a>
-
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 50 -->
@@ -569,8 +469,6 @@ Es herrscht eine weit größere Beweglichkeit der Besetzungsintensitäten. Durch
 Die Vorgänge des Systems Ubw sind zeitlos, d. h. sie sind nicht zeitlich geordnet, werden durch die verlaufende Zeit nicht abgeändert, haben überhaupt keine Beziehung zur Zeit. Auch die Zeitbeziehung ist an die Arbeit des Bw-Systems geknüpft.
 
 <!-- id: freud-10-14-0047 -->
-
-<a id="freud-10-14-0047"></a>
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
@@ -581,8 +479,6 @@ Die Vorgänge des Systems Ubw sind zeitlos, d. h. sie sind nicht zeitlich geordn
 
 <!-- id: freud-10-14-0048 -->
 
-<a id="freud-10-14-0048"></a>
-
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 52 -->
@@ -591,8 +487,6 @@ Die Vorgänge des Systems Ubw sind zeitlos, d. h. sie sind nicht zeitlich geordn
 Fassen wir zusammen: Widerspruchslosigkeit, Primärvorgang (Beweglichkeit der Besetzungen), Zeitlosigkeit und Ersetzung der äußeren Realität durch die psychische sind die Charaktere, die wir an zum System Ubw gehörigen Vorgängen zu finden erwarten dürfen.[³](#freud-10-14-0136)
 
 <!-- id: freud-10-14-0136 -->
-
-<a id="freud-10-14-0136"></a>
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
@@ -606,8 +500,6 @@ Fassen wir zusammen: Widerspruchslosigkeit, Primärvorgang (Beweglichkeit der Be
 
 <!-- id: freud-10-14-0049 -->
 
-<a id="freud-10-14-0049"></a>
-
 <!-- gw-pages: 286,287 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 54 -->
@@ -616,8 +508,6 @@ Fassen wir zusammen: Widerspruchslosigkeit, Primärvorgang (Beweglichkeit der Be
 Die unbewußten Vorgänge werden für uns nur unter den Bedingungen des Träumens und der Neurosen erkennbar, also dann, wenn Vorgänge des höheren Vbw-Systems durch eine Erniedrigung (Regression) auf eine frühere Stufe zurückversetzt werden. An und für sich sind sie unerkennbar, auch existenzunfähig, weil das System Ubw sehr frühzeitig von dem Vbw überlagert wird, welches den Zugang zum Bewußtsein und zur Motilität an sich gerissen hat. Die Abfuhr des Systems Ubw geht in die Körperinnervation zur Affektentwicklung, aber auch dieser Entladungsweg wird ihm, wie wir gehört haben, vom Vbw streitig gemacht. Für sich allein könnte das Ubw-System unter normalen Verhältnissen keine zweckmäßige Muskelaktion zu stande bringen, mit Ausnahme jener, die als Reflexe bereits organisiert sind.
 
 <!-- id: freud-10-14-0050 -->
-
-<a id="freud-10-14-0050"></a>
 
 <!-- gw-pages: 287 -->
 <!-- gw-status: collated -->
@@ -628,8 +518,6 @@ Die volle Bedeutung der beschriebenen Charaktere des Systems Ubw könnte uns ers
 
 <!-- id: freud-10-14-0051 -->
 
-<a id="freud-10-14-0051"></a>
-
 <!-- gw-pages: 287 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
@@ -638,8 +526,6 @@ Die volle Bedeutung der beschriebenen Charaktere des Systems Ubw könnte uns ers
 Die Vorgänge des Systems Vbw zeigen — und zwar gleichgültig, ob sie bereits bewußt oder nur bewußtseinsfähig sind — eine Hemmung der Abfuhrneigung von den besetzten Vorstellungen. Wenn der Vorgang von einer Vorstellung auf eine andere übergeht, so hält die erstere einen Teil ihrer Besetzung fest und nur ein kleiner Anteil erfährt die Verschiebung. Verschiebungen und Verdichtungen wie beim Primärvorgang sind ausgeschlossen oder sehr eingeschränkt. Dieses Verhältnis hat J. Breuer veranlaßt, zwei verschiedene Zustände der Besetzungsenergie im Seelenleben anzunehmen, einen tonisch gebundenen und einen frei beweglichen, der Abfuhr zustrebenden. Ich glaube, daß diese Unterscheidung bis jetzt unsere tiefste Einsicht in das Wesen der nervösen Energie darstellt, und sehe nicht, wie man um sie herumkommen soll. Es wäre ein dringendes Bedürfnis der metapsychologischen Darstellung — vielleicht aber noch ein allzu gewagtes Unternehmen — an dieser Stelle die Diskussion fortzuführen.
 
 <!-- id: freud-10-14-0052 -->
-
-<a id="freud-10-14-0052"></a>
 
 <!-- gw-pages: 287,288 -->
 <!-- gw-status: collated -->
@@ -650,8 +536,6 @@ Dem System Vbw fallen ferner zu die Herstellung einer Verkehrsfähigkeit unter d
 
 <!-- id: freud-10-14-0053 -->
 
-<a id="freud-10-14-0053"></a>
-
 <!-- gw-pages: 288 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
@@ -660,8 +544,6 @@ Dem System Vbw fallen ferner zu die Herstellung einer Verkehrsfähigkeit unter d
 Es wird auch die Warnung am Platze sein, nicht voreilig zu verallgemeinern, was wir hier über die Verteilung der seelischen Leistungen an die beiden Systeme zu Tage gefördert haben. Wir beschreiben die Verhältnisse, wie sie sich beim reifen Menschen zeigen, bei dem das System Ubw streng genommen nur als Vorstufe der höheren Organisation funktioniert. Welchen Inhalt und welche Beziehungen dies System während der individuellen Entwicklung hat, und welche Bedeutung ihm beim Tiere zukommt, das soll nicht aus unserer Beschreibung abgeleitet, sondern selbständig erforscht werden. Wir müssen auch beim Menschen darauf gefaßt sein, etwa krankhafte Bedingungen zu finden, unter denen die beiden Systeme Inhalt wie Charaktere ändern oder selbst miteinander tauschen.
 
 <!-- id: freud-10-14-0137 -->
-
-<a id="freud-10-14-0137"></a>
 
 <!-- gw-pages: 288 -->
 <!-- gw-status: collated -->
@@ -672,8 +554,6 @@ Es wird auch die Warnung am Platze sein, nicht voreilig zu verallgemeinern, was 
 
 <!-- id: freud-10-14-0056 -->
 
-<a id="freud-10-14-0056"></a>
-
 <!-- gw-pages: 288 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
@@ -682,8 +562,6 @@ Es wird auch die Warnung am Platze sein, nicht voreilig zu verallgemeinern, was 
 ## Der Verkehr der beiden Systeme
 
 <!-- id: freud-10-14-0057 -->
-
-<a id="freud-10-14-0057"></a>
 
 <!-- gw-pages: 288,289 -->
 <!-- gw-status: collated -->
@@ -694,8 +572,6 @@ Es wäre doch unrecht sich vorzustellen, daß das Ubw in Ruhe verbleibt, währen
 
 <!-- id: freud-10-14-0058 -->
 
-<a id="freud-10-14-0058"></a>
-
 <!-- gw-pages: 289 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
@@ -704,8 +580,6 @@ Es wäre doch unrecht sich vorzustellen, daß das Ubw in Ruhe verbleibt, währen
 Das Studium der Abkömmlinge des Ubw wird unseren Erwartungen einer schematisch reinlichen Scheidung zwischen den beiden psychischen Systemen eine gründliche Enttäuschung bereiten. Das wird gewiß Unzufriedenheit mit unseren Ergebnissen erwecken und wahrscheinlich dazu benützt werden, den Wert unserer Art der Trennung der psychischen Vorgänge in Zweifel zu ziehen. Allein wir werden geltend machen, daß wir keine andere Aufgabe haben, als die Ergebnisse der Beobachtung in Theorie umzusetzen, und die Verpflichtung von uns weisen, auf den ersten Anlauf eine glatte und durch Einfachheit sich empfehlende Theorie zu erreichen. Wir vertreten deren Komplikationen, solange sie sich der Beobachtung adäquat erweisen, und geben die Erwartung nicht auf, gerade durch sie zur endlichen Erkenntnis eines Sachverhaltes geleitet zu werden, der, an sich einfach, den Komplikationen der Realität gerecht werden kann.
 
 <!-- id: freud-10-14-0059 -->
-
-<a id="freud-10-14-0059"></a>
 
 <!-- gw-pages: 289,290 -->
 <!-- gw-status: collated -->
@@ -716,8 +590,6 @@ Unter den Abkömmlingen der ubw Triebregungen vom beschriebenen Charakter gibt e
 
 <!-- id: freud-10-14-0060 -->
 
-<a id="freud-10-14-0060"></a>
-
 <!-- gw-pages: 290,291 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 64 -->
@@ -726,8 +598,6 @@ Unter den Abkömmlingen der ubw Triebregungen vom beschriebenen Charakter gibt e
 Wenn wir an anderer Stelle die Bedingungen des Bewußtwerdens eingehender untersuchen, wird uns ein Teil der hier auftauchenden Schwierigkeiten lösbar werden. Hier mag es uns vorteilhaft erscheinen, der bisherigen vom Ubw her aufsteigenden Betrachtung eine von Bewußtsein ausgehende gegenüberzustellen. Dem Bewußtsein tritt die ganze Summe der psychischen Vorgänge als das Reich des Vorbewußten entgegen. Ein sehr großer Anteil dieses Vorbewußten stammt aus dem Unbewußten, hat den Charakter der Abkömmlinge desselben und unterliegt einer Zensur, ehe er bewußt werden kann. Ein anderer Anteil des Vbw ist ohne Zensur bewußtseinsfähig. Wir gelangen hier zu einem Widerspruch gegen eine frühere Annahme. In der Betrachtung der Verdrängung wurden wir genötigt, die für das Bewußtwerden entscheidende Zensur zwischen die Systeme Ubw und Vbw zu verlegen. Jetzt wird uns eine Zensur zwischen Vbw und Bw nahegelegt. Wir tun aber gut daran, in dieser Komplikation keine Schwierigkeit zu erblicken, sondern anzunehmen, daß jedem Übergang von einem System zum nächst höheren, also jedem Fortschritt zu einer höheren Stufe psychischer Organisation eine neue Zensur, entspreche. Die Annahme einer fortlaufenden Erneuerung der Niederschriften ist damit allerdings abgetan.
 
 <!-- id: freud-10-14-0061 -->
-
-<a id="freud-10-14-0061"></a>
 
 <!-- gw-pages: 291 -->
 <!-- gw-status: collated -->
@@ -738,8 +608,6 @@ Der Grund all dieser Schwierigkeiten ist darin zu suchen, daß die Bewußtheit, 
 
 <!-- id: freud-10-14-0062 -->
 
-<a id="freud-10-14-0062"></a>
-
 <!-- gw-pages: 291,292 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 66 -->
@@ -748,8 +616,6 @@ Der Grund all dieser Schwierigkeiten ist darin zu suchen, daß die Bewußtheit, 
 Solange wir noch an diesem haften, sehen wir unsere Allgemeinheiten regelmäßig durch Ausnahmen durchbrochen. Wir sehen, daß Abkömmlinge des Vbw als Ersatzbildungen und als Symptome bewußt werden, in der Regel nach großen Entstellungen gegen das Unbewußte, aber oft mit Erhaltung vieler zur Verdrängung auffordernden Charaktere. Wir finden, daß viele vorbewußte Bildungen unbewußt bleiben, die, sollten wir meinen, ihrer Natur nach sehr wohl bewußt werden dürften. Wahrscheinlich macht sich bei ihnen die stärkere Anziehung des Ubw geltend. Wir werden darauf hingewiesen, die bedeutsamere Differenz nicht zwischen dem Bewußten und dem Vorbewußten, sondern zwischen dem Vorbewußten und dem Unbewußten zu suchen. Das Ubw wird an der Grenze des Vbw durch die Zensur zurückgewiesen, Abkömmlinge desselben können diese Zensur umgehen, sich hoch organisieren, im Vbw bis zu einer gewissen Intensität der Besetzung heranwachsen, werden aber dann, wenn sie diese überschritten haben und sich dem Bewußtsein aufdrängen wollen, als Abkömmlinge des Ubw erkannt und an der neuen Zensurgrenze zwischen Vbw und Bw neuerlich verdrängt. Die erstere Zensur funktioniert so gegen das Ubw selbst, die letztere gegen die vbw Abkömmlinge desselben. Man könnte meinen, die Zensur habe sich im Laufe der individuellen Entwicklung um ein Stück vorgeschoben.
 
 <!-- id: freud-10-14-0063 -->
-
-<a id="freud-10-14-0063"></a>
 
 <!-- gw-pages: 292 -->
 <!-- gw-status: collated -->
@@ -760,8 +626,6 @@ In der psychoanalytischen Kur erbringen wir den unanfechtbaren Beweis für die E
 
 <!-- id: freud-10-14-0064 -->
 
-<a id="freud-10-14-0064"></a>
-
 <!-- gw-pages: 292 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 68 -->
@@ -770,8 +634,6 @@ In der psychoanalytischen Kur erbringen wir den unanfechtbaren Beweis für die E
 Wenden wir uns zum Verkehr des Ubw mit den anderen Systemen, weniger um Neues festzustellen, als um nicht das Sinnfälligste zu übergehen. An den Wurzeln der Triebtätigkeit kommunizieren die Systeme aufs ausgiebigste miteinander. Ein Anteil der hier erregten Vorgänge geht durch das Ubw wie durch eine Vorbereitungsstufe durch und erreicht die höchste psychische Ausbildung im Bw, ein anderer wird als Ubw zurückgehalten. Das Ubw wird aber auch von den aus der äußeren Wahrnehmung stammenden Erlebnissen getroffen. Alle Wege von der Wahrnehmung zum Ubw bleiben in der Norm frei; erst die vom Ubw weiter führenden Wege unterliegen der Sperrung durch die Verdrängung.
 
 <!-- id: freud-10-14-0065 -->
-
-<a id="freud-10-14-0065"></a>
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
@@ -782,8 +644,6 @@ Es ist sehr bemerkenswert, daß das Ubw eines Menschen mit Umgehung des Bw auf d
 
 <!-- id: freud-10-14-0066 -->
 
-<a id="freud-10-14-0066"></a>
-
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 70 -->
@@ -792,8 +652,6 @@ Es ist sehr bemerkenswert, daß das Ubw eines Menschen mit Umgehung des Bw auf d
 Der Inhalt des Systems Vbw (oder Bw) entstammt zu einem Teile dem Triebleben (durch Vermittlung des Ubw), zum anderen Teile der Wahrnehmung. Es ist zweifelhaft, inwieweit die Vorgänge dieses Systems eine direkte Einwirkung auf das Ubw äußern können; die Erforschung pathologischer Fälle zeigt oft eine kaum glaubliche Selbständigkeit und Unbeeinflußbarkeit des Ubw. Ein völliges Auseinandergehen der Strebungen, ein absoluter Zerfall der beiden Systeme ist überhaupt die Charakteristik des Krankseins. Allein die psychoanalytische Kur ist auf die Beeinflussung des Ubw vom Bw her gebaut und zeigt jedenfalls, daß solche, wiewohl mühsam, nicht unmöglich ist. Die zwischen beiden Systemen vermittelnden Abkömmlinge des Ubw bahnen uns, wie schon erwähnt, den Weg zu dieser Leistung. Wir dürfen aber wohl annehmen, daß die spontan erfolgende Veränderung des Ubw von seiten des Bw ein schwieriger und langsam verlaufender Prozeß ist.
 
 <!-- id: freud-10-14-0067 -->
-
-<a id="freud-10-14-0067"></a>
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
@@ -804,8 +662,6 @@ Eine Kooperation zwischen einer vorbewußten und einer unbewußten, selbst inten
 
 <!-- id: freud-10-14-0068 -->
 
-<a id="freud-10-14-0068"></a>
-
 <!-- gw-pages: 294 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 72 -->
@@ -814,8 +670,6 @@ Eine Kooperation zwischen einer vorbewußten und einer unbewußten, selbst inten
 Den Inhalt des Ubw kann man einer psychischen Urbevölkerung vergleichen: Wenn es beim Menschen ererbte psychische Bildungen, etwas dem Instinkt der Tiere Analoges gibt, so macht dies den Kern des Ubw aus. Dazu kommt später das während der Kindheitsentwicklung als unbrauchbar Beseitigte hinzu, was seiner Natur nach von dem Ererbten nicht verschieden zu sein braucht. Eine scharfe und endgültige Scheidung des Inhaltes der beiden Systeme stellt sich in der Regel erst mit dem Zeitpunkte der Pubertät her.
 
 <!-- id: freud-10-14-0138 -->
-
-<a id="freud-10-14-0138"></a>
 
 <!-- gw-pages: 294 -->
 <!-- gw-status: collated -->
@@ -826,8 +680,6 @@ Den Inhalt des Ubw kann man einer psychischen Urbevölkerung vergleichen: Wenn e
 
 <!-- id: freud-10-14-0139 -->
 
-<a id="freud-10-14-0139"></a>
-
 <!-- gw-pages: 294 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 74 -->
@@ -836,8 +688,6 @@ Den Inhalt des Ubw kann man einer psychischen Urbevölkerung vergleichen: Wenn e
 ## Die Agnoszierung des Unbewußten
 
 <!-- id: freud-10-14-0070 -->
-
-<a id="freud-10-14-0070"></a>
 
 <!-- gw-pages: 294 -->
 <!-- gw-status: collated -->
@@ -848,8 +698,6 @@ Soviel, als wir in den vorstehenden Erörterungen zusammengetragen haben, läßt
 
 <!-- id: freud-10-14-0071 -->
 
-<a id="freud-10-14-0071"></a>
-
 <!-- gw-pages: 294,295 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 76 -->
@@ -858,8 +706,6 @@ Soviel, als wir in den vorstehenden Erörterungen zusammengetragen haben, läßt
 Seit einer Arbeit von Abraham (1908), welche der gewissenhafte Autor auf meine Anregung zurückgeführt hat, versuchen wir die Dementia praecox Kraepelins (Schizophrenie Bleulers) durch ihr Verhalten zum Gegensatz von Ich und Objekt zu charakterisieren. Bei den Übertragungsneurosen (Angst- und Konversionshysterie, Zwangsneurose) lag nichts vor, was diesen Gegensatz in den Vordergrund gerückt hätte. Man wußte zwar, daß die Versagung des Objekts den Ausbruch der Neurose herbeiführt, und daß die Neurose den Verzicht auf das reale Objekt involviert, auch daß die dem realen Objekt entzogene Libido auf ein phantasiertes Objekt und von da aus auf ein verdrängtes zurückgeht (Introversion). Aber die Objektbesetzung überhaupt wird bei ihnen mit großer Energie festgehalten, und die feinere Untersuchung des Verdrängungsvorganges hat uns anzunehmen genötigt, daß die Objektbesetzung im System Ubw trotz der Verdrängung — vielmehr infolge derselben — fortbesteht. Die Fähigkeit zur Übertragung, welche wir bei diesen Affektionen therapeutisch ausnützen, setzt ja die ungestörte Objektbesetzung voraus.
 
 <!-- id: freud-10-14-0074 -->
-
-<a id="freud-10-14-0074"></a>
 
 <!-- gw-pages: 295 -->
 <!-- gw-status: collated -->
@@ -870,8 +716,6 @@ Bei der Schizophrenie hat sich uns dagegen die Annahme aufgedrängt, daß nach d
 
 <!-- id: freud-10-14-0075 -->
 
-<a id="freud-10-14-0075"></a>
-
 <!-- gw-pages: 295,296 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 78 -->
@@ -880,8 +724,6 @@ Bei der Schizophrenie hat sich uns dagegen die Annahme aufgedrängt, daß nach d
 Das Gesuchte scheint sich auf folgendem unvermuteten Wege zu ergeben. Bei den Schizophrenen beobachtet man, zumal in den so lehrreichen Anfangsstadien, eine Anzahl von Veränderungen der Sprache, von denen einige es verdienen, unter einem bestimmten Gesichtspunkt betrachtet zu werden. Die Ausdrucksweise wird oft Gegenstand einer besonderen Sorgfalt, sie wird „gewählt“, „geziert“. Die Sätze erfahren eine besondere Desorganisation des Aufbaues, durch welche sie uns unverständlich werden, so daß wir die Äußerungen der Kranken für unsinnig halten. Im Inhalt dieser Äußerungen wird oft eine Beziehung zu Körperorganen oder Körperinnervationen in den Vordergrund gerückt. Dem kann man anreihen, daß in solchen Symptomen der Schizophrenie, welche hysterischen oder zwangsneurotischen Ersatzbildungen gleichen, doch die Beziehung zwischen dem Ersatz und dem Verdrängten Eigentümlichkeiten zeigt, welche uns bei den beiden genannten Neurosen befremden würden.
 
 <!-- id: freud-10-14-0076 -->
-
-<a id="freud-10-14-0076"></a>
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
@@ -892,8 +734,6 @@ Herr Dr. V. Tausk (Wien) hat mir einige seiner Beobachtungen bei beginnender Sch
 
 <!-- id: freud-10-14-0077 -->
 
-<a id="freud-10-14-0077"></a>
-
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 80 -->
@@ -902,8 +742,6 @@ Herr Dr. V. Tausk (Wien) hat mir einige seiner Beobachtungen bei beginnender Sch
 Eine der Kranken Tausks, ein Mädchen, das nach einem Zwist mit ihrem Geliebten auf die Klinik gebracht wurde, klagt:
 
 <!-- id: freud-10-14-0078 -->
-
-<a id="freud-10-14-0078"></a>
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
@@ -914,8 +752,6 @@ Die Augen sind nicht richtig, sie sind verdreht. Das erläutert sie selbst, inde
 
 <!-- id: freud-10-14-0080 -->
 
-<a id="freud-10-14-0080"></a>
-
 <!-- gw-pages: 296,297 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 82 -->
@@ -924,8 +760,6 @@ Die Augen sind nicht richtig, sie sind verdreht. Das erläutert sie selbst, inde
 Die Äußerungen der Kranken zu ihrer unverständlichen Rede haben den Wert einer Analyse, da sie deren Äquivalent in allgemein verständlicher Ausdrucksweise enthalten; sie geben gleichzeitig Aufschluß über Bedeutung und über Genese der schizophrenen Wortbildung. In Übereinstimmung mit Tausk hebe ich aus diesem Beispiel hervor, daß die Beziehung zum Organ (zum Auge) sich zur Vertretung des ganzen Inhaltes aufgeworfen hat. Die schizophrene Rede hat hier einen hypochondrischen Zug, sie ist Organsprache geworden.
 
 <!-- id: freud-10-14-0140 -->
-
-<a id="freud-10-14-0140"></a>
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
@@ -936,8 +770,6 @@ Eine zweite Mitteilung derselben Kranken: „Sie steht in der Kirche, plötzlich
 
 <!-- id: freud-10-14-0141 -->
 
-<a id="freud-10-14-0141"></a>
-
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 84 -->
@@ -946,8 +778,6 @@ Eine zweite Mitteilung derselben Kranken: „Sie steht in der Kirche, plötzlich
 Dazu die Analyse durch eine neue Reihe von Vorwürfen gegen den Geliebten, „der ordinär ist, der sie, die vom Hause aus fein war, auch ordinär gemacht hat.. Er hat sie sich ähnlich gemacht, indem er sie glauben machte, er sei ihr überlegen; nun sei sie so geworden, wie er ist, weil sie glaubte, sie werde besser sein, wenn sie ihm gleich werde. Er hat sich verstellt, sie ist jetzt so wie er (Identifizierung!), er hat sie verstellt.“
 
 <!-- id: freud-10-14-0081 -->
-
-<a id="freud-10-14-0081"></a>
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
@@ -958,8 +788,6 @@ Die Bewegung „des sich anders Stellen“, bemerkt Tausk, ist eine Darstellung 
 
 <!-- id: freud-10-14-0142 -->
 
-<a id="freud-10-14-0142"></a>
-
 <!-- gw-pages: 297,298 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 86 -->
@@ -968,8 +796,6 @@ Die Bewegung „des sich anders Stellen“, bemerkt Tausk, ist eine Darstellung 
 Soweit zeugen diese beiden Beobachtungen für das, was wir hypochondrische oder Organsprache genannt haben. Sie mahnen aber auch, was uns wichtiger erscheint, an einen anderen Sachverhalt, der sich beliebig oft z. B. an den in Bleulers Monographie gesammelten Beispielen nachweisen und in eine bestimmte Formel fassen läßt. Bei der Schizophrenie werden die Worte demselben Prozeß unterworfen; der aus den latenten Traumgedanken die Traumbilder macht, den wir den psychischen Primärvorgang geheißen haben. Sie werden verdichtet und übertragen einander ihre Besetzungen restlos durch Verschiebung; der Prozeß kann so weit gehen, daß ein einziges, durch mehrfache Beziehungen dazu geeignetes Wort die Vertretung einer ganzen Gedankenkette übernimmt. Die Arbeiten von Bleuler, Jung und ihren Schülern haben gerade für diese Behauptung reichliches Material ergeben.[⁴](#freud-10-14-0143)
 
 <!-- id: freud-10-14-0143 -->
-
-<a id="freud-10-14-0143"></a>
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
@@ -983,8 +809,6 @@ Soweit zeugen diese beiden Beobachtungen für das, was wir hypochondrische oder 
 
 <!-- id: freud-10-14-0082 -->
 
-<a id="freud-10-14-0082"></a>
-
 <!-- gw-pages: 298,299 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 88 -->
@@ -993,8 +817,6 @@ Soweit zeugen diese beiden Beobachtungen für das, was wir hypochondrische oder 
 Ehe wir aus solchen Eindrücken einen Schluß ziehen, wollen wir noch der feinen, aber doch befremdlich wirkenden Unterschiede zwischen der schizophrenen und der hysterischen und zwangsneurotischen Ersatzbildung gedenken. Ein Patient, den ich gegenwärtig beobachte, läßt sich durch den schlechten Zustand seiner Gesichtshaut von allen Interessen des Lebens abziehen. Er behauptet, Mitesser zu haben und tiefe Löcher im Gesicht, die ihm jedermann ansieht. Die Analyse weist nach, daß er seinen Kastrationskomplex an seiner Haut abspielt. Er beschäftigte sich zunächst reuelos mit seinen Mitessern, deren Ausdrücken ihm große Befriedigung bereitete, weil dabei etwas herausspritzte, wie er sagt. Dann begann er zu glauben, daß überall dort, wo er einen Comedo beseitigt hatte, eine tiefe Grube entstanden sei, und er machte sich die heftigsten Vorwürfe, durch sein „beständiges Herumarbeiten mit der Hand“ seine Haut für alle Zeiten verdorben zu haben. Es ist evident, daß ihm das Auspressen des Inhaltes der Mitesser ein Ersatz für die Onanie ist. Die Grube, die darauf durch seine Schuld entsteht, ist das weibliche Genitale, d. h. die Erfüllung der durch die Onanie provozierten Kastrationsdrohung (resp. der sie vertretenden Phantasie). Diese Ersatzbildung hat trotz ihres hypochondrischen Charakters viel Ähnlichkeit mit einer hysterischen Konversion, und doch wird man das Gefühl haben, daß hier etwas anderes vorgehen müsse, daß man solche Ersatzbildung einer Hysterie nicht zutrauen dürfe, noch ehe man sagen kann, worin die Verschiedenheit begründet ist. Ein winziges Grübchen wie eine Hautpore wird ein Hysteriker kaum zum Symbol der Vagina nehmen, die er sonst mit allen möglichen Gegenständen vergleicht, welche einen Hohlraum umschließen. Auch meinen wir, daß die Vielheit der Grübchen ihn abhalten wird, sie als Ersatz für das weibliche Genitale zu verwenden. Ähnliches gilt für einen jugendlichen Patienten, über den Tausk vor Jahren der Wiener Psychoanalytischen Gesellschaft berichtet hat. Er benahm sich sonst ganz wie ein Zwangsneurotiker, verbrauchte Stunden für seine Toilette u. dgl. Es war aber an ihm auffällig, daß er widerstandslos die Bedeutung seiner Hemmungen mitteilen konnte. Beim Anziehen der Strümpfe störte ihn z. B. die Idee, daß er die Maschen des Gewebes, also Löcher, auseinanderziehen müsse, und jedes Loch war ihm Symbol der weiblichen Geschlechtsöffnung. Auch dies ist einem Zwangsneurotiker nicht zuzutrauen; ein solcher, aus der Beobachtung von R. Reitler, der am gleichen Verweilen beim Strumpfanziehen litt, fand nach Überwindung der Widerstände die Erklärung, daß der Fuß ein Penissymbol sei, das Überziehen des Strumpfes ein onanistischer Akt, und er mußte den Strumpf fortgesetzt an- und ausziehen, zum Teil, um das Bild der Onanie zu vervollkommnen, zum Teil, um sie ungeschehen zu machen.
 
 <!-- id: freud-10-14-0083 -->
-
-<a id="freud-10-14-0083"></a>
 
 <!-- gw-pages: 299,300 -->
 <!-- gw-status: collated -->
@@ -1005,8 +827,6 @@ Fragen wir uns, was der schizophrenen Ersatzbildung und dem Symptom den befremdl
 
 <!-- id: freud-10-14-0084 -->
 
-<a id="freud-10-14-0084"></a>
-
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 90 -->
@@ -1015,8 +835,6 @@ Fragen wir uns, was der schizophrenen Ersatzbildung und dem Symptom den befremdl
 Setzen wir diese Einsicht mit der Annahme zusammen, daß bei der Schizophrenie die Objektbesetzungen aufgegeben werden. Wir müssen dann modifizieren: die Besetzung der Wortvorstellungen der Objekte wird festgehalten. Was wir die bewußte Objektvorstellung heißen durften, zerlegt sich uns jetzt in die Wortvorstellung und in die Sachvorstellung, die in der Besetzung, wenn nicht der direkten Sacherinnerungsbilder, doch entfernterer und von ihnen abgeleiteter Erinnerungsspuren besteht. Mit einem Male glauben wir nun zu wissen, wodurch sich eine bewußte Vorstellung von einer unbewußten unterscheidet. Die beiden sind nicht, wie wir gemeint haben, verschiedene Niederschriften desselben Inhaltes an verschiedenen psychischen Orten, auch nicht verschiedene funktionelle Besetzungszustände an demselben Orte, sondern die bewußte Vorstellung umfaßt die Sachvorstellung plus der zugehörigen Wortvorstellung, die unbewußte ist die Sachvorstellung allein. Das System Ubw enthält die Sachbesetzungen der Objekte, die ersten und eigentlichen Objektbesetzungen; das System Vbw entsteht, indem diese Sachvorstellung durch die Verknüpfung mit den ihr entsprechenden Wortvorstellungen überbesetzt wird. Solche Überbesetzungen, können wir vermuten, sind es, welche eine höhere psychische Organisation herbeiführen und die Ablösung des Primärvorganges durch den im Vbw herrschenden Sekundärvorgang ermöglichen. Wir können jetzt auch präzise ausdrücken, was die Verdrängung bei den Übertragungsneurosen der zurückgewiesenen Vorstellung verweigert: Die Übersetzung in Worte, welche mit dem Objekt verknüpft bleiben sollen. Die nicht in Worte gefaßte Vorstellung oder der nicht überbesetzte psychische Akt bleibt dann im Ubw als verdrängt zurück.
 
 <!-- id: freud-10-14-0086 -->
-
-<a id="freud-10-14-0086"></a>
 
 <!-- gw-pages: 300,301 -->
 <!-- gw-status: collated -->
@@ -1027,8 +845,6 @@ Ich darf darauf aufmerksam machen, wie frühzeitig wir bereits die Einsicht bese
 
 <!-- id: freud-10-14-0087 -->
 
-<a id="freud-10-14-0087"></a>
-
 <!-- gw-pages: 301,302 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 92 -->
@@ -1038,8 +854,6 @@ Bei der Schizophrenie, die wir ja hier auch nur so weit berühren, als uns zur a
 
 <!-- id: freud-10-14-0091 -->
 
-<a id="freud-10-14-0091"></a>
-
 <!-- gw-pages: 302,303 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 93 -->
@@ -1048,8 +862,6 @@ Bei der Schizophrenie, die wir ja hier auch nur so weit berühren, als uns zur a
 Wenn diese Flucht bei der Schizophrenie in der Einziehung der Triebbesetzung von den Stellen besteht, welche die unbewußte Objektvorstellung repräsentieren, so mag es befremdlich erscheinen, daß der dem System Vbw angehörige Teil derselben Objektvorstellung — die ihr entsprechenden Wortvorstellungen — vielmehr eine intensivere Besetzung erfahren sollen. Man könnte eher erwarten, daß die Wortvorstellung als der vorbewußte Anteil den ersten Stoß der Verdrängung auszuhalten hat, und daß sie ganz und gar unbesetzbar wird, nachdem sich die Verdrängung bis zu den unbewußten Sachvorstellungen fortgesetzt hat. Dies ist allerdings eine Schwierigkeit des Verständnisses. Es ergibt sich die Auskunft, daß die Besetzung der Wortvorstellung nicht zum Verdrängungsakt gehört, sondern den ersten der Herstellungs- oder Heilungsversuche darstellt, welche das klinische Bild der Schizophrenie so auffällig beherrschen. Diese Bemühungen wollen die verlorenen Objekte wieder gewinnen, und es mag wohl sein, daß sie in dieser Absicht den Weg zum Objekt über den Wortanteil desselben einschlagen, wobei sie sich aber dann mit den Worten an Stelle der Dinge begnügen müssen. Unsere seelische Tätigkeit bewegt sich ja ganz allgemein in zwei entgegengesetzten Verlaufsrichtungen, entweder von den Trieben her durch das System Ubw zur bewußten Denkarbeit, oder auf Anregung von außen durch das System des Bw und Vbw. bis zu den ubw Besetzungen des Ichs und der Objekte. Dieser zweite Weg muß trotz der vorgefallenen Verdrängung passierbar bleiben und steht den Bemühungen der Neurose, ihre Objekte wieder zu gewinnen, ein Stück weit offen. Wenn wir abstrakt denken, sind wir in Gefahr, die Beziehungen der Worte zu den unbewußten Sachvorstellungen zu vernachlässigen, und es ist nicht zu leugnen, daß unser Philosophieren dann eine unerwünschte Ähnlichkeit in Ausdruck und Inhalt mit der Arbeitsweise der Schizophrenen gewinnt. Anderseits kann man von der Denkweise der Schizophrenen die Charakteristik versuchen, sie behandeln konkrete Dinge, als ob sie abstrakte wären.
 
 <!-- id: freud-10-14-0092 -->
-
-<a id="freud-10-14-0092"></a>
 
 <!-- gw-pages: 303 -->
 <!-- gw-status: collated -->

@@ -14,8 +14,6 @@ GW X, 397–400 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n40
 
 <!-- id: freud-10-20-0001 -->
 
-<a id="freud-10-20-0001"></a>
-
 <!-- gw-pages: 398 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 397–400 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n40
 Bei einem etwa 21jährigen Kranken werden die Produkte der unbewußten Geistesarbeit nicht nur als Zwangsgedanken, sondern auch als Zwangsbilder bewußt. Die beiden können einander begleiten oder unabhängig voneinander auftreten. Zu einer gewissen Zeit traten bei ihm innig verknüpft ein Zwangswort und ein Zwangsbild auf, wenn er seinen Vater ins Zimmer kommen sah. Das. Wort lautete: „Vaterarsch“, das begleitende Bild stellte den Vater als einen nackten, mit Armen und Beinen versehenen Unterkörper dar, dem Kopf und Oberkörper fehlten. Die Genitalien waren nicht angezeigt, die Gesichtszüge auf dem Bauch aufgemalt.
 
 <!-- id: freud-10-20-0002 -->
-
-<a id="freud-10-20-0002"></a>
 
 <!-- gw-pages: 398,399 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Zur Erläuterung dieser mehr als gewöhnlich tollen Symptombildung ist zu bemerk
 
 <!-- id: freud-10-20-0003 -->
 
-<a id="freud-10-20-0003"></a>
-
 <!-- gw-pages: 399 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ Zur Erläuterung dieser mehr als gewöhnlich tollen Symptombildung ist zu bemerk
 
 <!-- id: freud-10-20-0004 -->
 
-<a id="freud-10-20-0004"></a>
-
 <!-- gw-pages: 399 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -57,8 +49,6 @@ Zur Erläuterung dieser mehr als gewöhnlich tollen Symptombildung ist zu bemerk
 Die Anbringung der Gesichtszüge auf dem Bauche der Spottfigur erschien mir zunächst sehr sonderbar. Ich erinnerte mich aber bald, ähnliches an französischen Karikaturen gesehen zu haben.[¹](#freud-10-20-0007) Der Zufall hat mich dann mit einer antiken Darstellung bekannt gemacht, die volle Übereinstimmung mit dem Zwangsbild meines Patienten zeigt.
 
 <!-- id: freud-10-20-0007 -->
-
-<a id="freud-10-20-0007"></a>
 
 <!-- gw-pages: 399 -->
 <!-- gw-status: collated -->
@@ -71,8 +61,6 @@ Die Anbringung der Gesichtszüge auf dem Bauche der Spottfigur erschien mir zun�
 > [1)](#freud-10-20-0004) Vgl.: Das unanständige Albion, Karikatur von Jean Veber aus dem Jahre 1901 auf England in Eduard Fuchs: Das erotische Element in der Karikatur, 1904.
 
 <!-- id: freud-10-20-0005 -->
-
-<a id="freud-10-20-0005"></a>
 
 <!-- gw-pages: 399,400 -->
 <!-- gw-status: collated -->

@@ -14,8 +14,6 @@ GW XIII, 291–298 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-07-0001 -->
 
-<a id="freud-13-07-0001"></a>
-
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 291–298 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 ## (Eine Einschaltung in die Sexualtheorie)
 
 <!-- id: freud-13-07-0002 -->
-
-<a id="freud-13-07-0002"></a>
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Es ist recht bezeichnend für die Schwierigkeit der Forschungsarbeit in der Psyc
 
 <!-- id: freud-13-07-0003 -->
 
-<a id="freud-13-07-0003"></a>
-
 <!-- gw-pages: 293,294 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ Den Lesern meiner „Drei Abhandlungen zur Sexualtheorie“ (1905) wird es bekan
 
 <!-- id: freud-13-07-0004 -->
 
-<a id="freud-13-07-0004"></a>
-
 <!-- gw-pages: 294 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -57,8 +49,6 @@ Den Lesern meiner „Drei Abhandlungen zur Sexualtheorie“ (1905) wird es bekan
 Auf Seite 63 derselben[¹](#freud-13-07-0011) erwähne ich, daß „häufig oder regelmäßig bereits in den Kinderjahren eine Objektwahl vollzogen wird, wie wir sie als charakteristisch für die Entwicklungsphase der Pubertät hingestellt haben, in der Weise, daß sämtliche Sexualstrebungen die Richtung auf eine einzige Person nehmen, an der sie ihre Ziele erreichen wollen. Dies ist dann die größte Annäherung an die definitive Gestaltung des Sexuallebens nach der Pubertät, die in den Kinderjahren möglich ist. Der Unterschied von letzterer liegt nur noch darin, daß die Zusammenfassung der Partialtriebe und deren Unterordnung unter das Primat der Genitalien. in der Kindheit nicht oder nur sehr unvollkommen durchgesetzt wird. Die Herstellung dieses Primats im Dienste der Fortpflanzung ist also die letzte Phase, welche die Sexualorganisation durchläuft.“
 
 <!-- id: freud-13-07-0011 -->
-
-<a id="freud-13-07-0011"></a>
 
 <!-- gw-pages: 294 -->
 <!-- gw-status: collated -->
@@ -72,8 +62,6 @@ Auf Seite 63 derselben[¹](#freud-13-07-0011) erwähne ich, daß „häufig oder
 
 <!-- id: freud-13-07-0005 -->
 
-<a id="freud-13-07-0005"></a>
-
 <!-- gw-pages: 294,295 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -83,8 +71,6 @@ Mit dem Satz, das Primat der Genitalien sei in der frühinfantilen Periode nicht
 
 <!-- id: freud-13-07-0006 -->
 
-<a id="freud-13-07-0006"></a>
-
 <!-- gw-pages: 295 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ Mit dem Satz, das Primat der Genitalien sei in der frühinfantilen Periode nicht
 Leider können wir diese Verhältnisse nur für das männliche Kind beschreiben, in die entsprechenden Vorgänge beim kleinen Mädchen fehlt uns die Einsicht. Der kleine Knabe nimmt sicherlich den Unterschied von Männern und Frauen wahr, aber er hat zunächst keinen Anlaß, ihn mit einer Verschiedenheit ihrer Genitalien zusammenzubringen. Es ist ihm natürlich, ein ähnliches Genitale, wie er es selbst besitzt, bei allen anderen Lebewesen, Menschen und Tieren, vorauszusetzen, ja wir wissen, daß er auch an unbelebten Dingen nach einem seinem Gliede analogen Gebilde forscht.[²](#freud-13-07-0012) Dieser leicht erregte, veränderliche, an Empfindungen so reiche Körperteil beschäftigt das Interesse des Knaben in hohem Grade und stellt seinem Forschertrieb unausgesetzt neue Aufgaben. Er möchte ihn auch bei anderen Personen sehen, um ihn mit seinem eigenen zu vergleichen, er benimmt sich, als ob ihm vorschwebte, daß dieses Glied größer sein könnte und sollte; die treibende Kraft, welche dieser männliche Teil später in der Pubertät entfalten wird, äußert sich um diese Lebenszeit wesentlich als Forschungsdrang, als sexuelle Neugierde. Viele der Exhibitionen und Aggressionen, welche das Kind vornimmt und die man im späteren Alter unbedenklich als Äußerungen von Lüsternheit beurteilen würde, erweisen sich der Analyse als Experimente im Dienste der Sexualforschung angestellt.
 
 <!-- id: freud-13-07-0012 -->
-
-<a id="freud-13-07-0012"></a>
 
 <!-- gw-pages: 295 -->
 <!-- gw-status: collated -->
@@ -108,8 +92,6 @@ Leider können wir diese Verhältnisse nur für das männliche Kind beschreiben,
 
 <!-- id: freud-13-07-0007 -->
 
-<a id="freud-13-07-0007"></a>
-
 <!-- gw-pages: 295,296 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -118,8 +100,6 @@ Leider können wir diese Verhältnisse nur für das männliche Kind beschreiben,
 Im Laufe dieser Untersuchungen gelangt das Kind zur Entdeckung, daß der Penis nicht ein Gemeingut aller ihm ähnlichen Wesen sei. Der zufällige Anblick der Genitalien einer kleinen Schwester oder Gespielin gibt hiezu den Anstoß; scharfsinnige Kinder haben schon vorher aus ihren Wahrnehmungen beim Urinieren der Mädchen, weil sie eine andere Stellung sehen und ein anderes Geräusch hören, den Verdacht geschöpft, daß hier etwas anders sei, und dann versucht, solche Beobachtungen in aufklärender Weise zu wiederholen. Es ist bekannt, wie sie auf die ersten Eindrücke des Penismangels reagieren. Sie leugnen diesen Mangel, glauben doch ein Glied zu sehen, beschönigen den Widerspruch zwischen Beobachtung und Vorurteil durch die Auskunft, es sei noch klein und werde erst wachsen, und kommen dann langsam zu dem affektiv bedeutsamen Schluß, es sei doch wenigstens vorhanden gewesen und dann weggenommen worden. Der Penismangel wird als Ergebnis einer Kastration erfaßt und das Kind steht nun vor der Aufgabe, sich mit der Beziehung der Kastration zu seiner eigenen Person auseinanderzusetzen. Die weiteren Entwicklungen sind zu sehr allgemein bekannt, als daß es notwendig wäre, sie hier zu wiederholen. Es scheint mir nur, daß man die Bedeutung des Kastrationskomplexes erst richtig würdigen kann, wenn man seine Entstehung in der Phase des Phallusprimats mitberücksichtigt.[³](#freud-13-07-0013)
 
 <!-- id: freud-13-07-0013 -->
-
-<a id="freud-13-07-0013"></a>
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
@@ -133,8 +113,6 @@ Im Laufe dieser Untersuchungen gelangt das Kind zur Entdeckung, daß der Penis n
 
 <!-- id: freud-13-07-0008 -->
 
-<a id="freud-13-07-0008"></a>
-
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -143,8 +121,6 @@ Im Laufe dieser Untersuchungen gelangt das Kind zur Entdeckung, daß der Penis n
 Es ist auch bekannt, wie viel Herabwürdigung des Weibes, Grauen vor dem Weib, Disposition zur Homosexualität sich aus der endlichen Überzeugung von der Penislosigkeit des Weibes ableitet. Ferenczi hat kürzlich mit vollem Recht das mythologische Symbol des Grausens, das Medusenhaupt, auf den Eindruck des penislosen weiblichen Genitales zurückgeführt.[⁴](#freud-13-07-0014)
 
 <!-- id: freud-13-07-0014 -->
-
-<a id="freud-13-07-0014"></a>
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
@@ -158,8 +134,6 @@ Es ist auch bekannt, wie viel Herabwürdigung des Weibes, Grauen vor dem Weib, D
 
 <!-- id: freud-13-07-0009 -->
 
-<a id="freud-13-07-0009"></a>
-
 <!-- gw-pages: 296,297 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -168,8 +142,6 @@ Es ist auch bekannt, wie viel Herabwürdigung des Weibes, Grauen vor dem Weib, D
 Doch darf man nicht glauben, daß das Kind seine Beobachtung, manche weibliche Personen besitzen keinen Penis, so rasch und bereitwillig verallgemeinert; dem steht schon die Annahme, daß die Penislosigkeit die Folge der Kastration als einer Strafe sei, im Wege. Im Gegenteile, das Kind meint, nur unwürdige weibliche Personen, die sich wahrscheinlich ähnlicher unerlaubter Regungen schuldig gemacht haben wie es selbst, hätten das Genitale eingebüßt. Respektierte Frauen aber wie die Mutter behalten den Penis noch lange. Weibsein fällt eben für das Kind noch nicht mit Penismangel zusammen.[⁵](#freud-13-07-0015) Erst später, wenn das Kind die Probleme der Entstehung und Geburt der Kinder angreift und errät, daß nur Frauen Kinder gebären können, wird auch die Mutter des Penis verlustig und mitunter werden ganz komplizierte Theorien aufgebaut, die den Umtausch des Penis gegen ein Kind erklären sollen. Das weibliche Genitale scheint dabei niemals entdeckt zu werden. Wie wir wissen, lebt das Kind im Leib (Darm) der Mutter und wird durch den Darmausgang geboren. Mit diesen letzten Theorien greifen wir über die Zeitdauer der infantilen Sexualperiode hinaus.
 
 <!-- id: freud-13-07-0015 -->
-
-<a id="freud-13-07-0015"></a>
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
@@ -183,8 +155,6 @@ Doch darf man nicht glauben, daß das Kind seine Beobachtung, manche weibliche P
 
 <!-- id: freud-13-07-0010 -->
 
-<a id="freud-13-07-0010"></a>
-
 <!-- gw-pages: 297,298 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -193,8 +163,6 @@ Doch darf man nicht glauben, daß das Kind seine Beobachtung, manche weibliche P
 Es ist nicht unwichtig, sich vorzuhalten, welche Wandlungen die uns geläufige geschlechtliche Polarität während der kindlichen Sexualentwicklung durchmacht. Ein erster Gegensatz wird mit der Objektwahl, die ja Subjekt und Objekt voraussetzt, eingeführt. Auf der Stufe der prägenitalen sadistisch-analen Organisation ist von männlich und weiblich noch nicht zu reden, der Gegensatz von aktiv und passiv ist der herrschende.[⁶](#freud-13-07-0016) Auf der nun folgenden Stufe der infantilen Genitalorganisation gibt es zwar ein männlich, aber kein weiblich; der Gegensatz lautet hier: männliches Genitale oder kastriert. Erst mit der Vollendung der Entwicklung zur Zeit der Pubertät fällt die sexuelle Polarität mit männlich und weiblich zusammen. Das Männliche faßt das Subjekt, die Aktivität und den Besitz des Penis zusammen, das Weibliche setzt das Objekt und die Passivität fort. Die Vagina wird nun als Herberge des Penis geschätzt, sie tritt das Erbe des Mutterleibes an.
 
 <!-- id: freud-13-07-0016 -->
-
-<a id="freud-13-07-0016"></a>
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->

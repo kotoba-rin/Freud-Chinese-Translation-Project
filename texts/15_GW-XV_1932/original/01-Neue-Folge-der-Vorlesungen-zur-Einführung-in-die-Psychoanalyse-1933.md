@@ -14,8 +14,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 
 <!-- id: freud-15-01-0267 -->
 
-<a id="freud-15-01-0267"></a>
-
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 ## BIBLIOGRAPHISCHE ANMERKUNG
 
 <!-- id: freud-15-01-0268 -->
-
-<a id="freud-15-01-0268"></a>
 
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 
 <!-- id: freud-15-01-0270 -->
 
-<a id="freud-15-01-0270"></a>
-
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 1&#46; 1933 Neue Folge der Vorlesungen zur Einführung in die Psychoanalyse. Kleinoktavausgabe (1.-10. Tausend). Int. Psa. Verl. Leipzig, Wien, Zürich.
 
 <!-- id: freud-15-01-0274 -->
-
-<a id="freud-15-01-0274"></a>
 
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 
 <!-- id: freud-15-01-0277 -->
 
-<a id="freud-15-01-0277"></a>
-
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 ## In englischer Sprache:
 
 <!-- id: freud-15-01-0279 -->
-
-<a id="freud-15-01-0279"></a>
 
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 
 <!-- id: freud-15-01-0283 -->
 
-<a id="freud-15-01-0283"></a>
-
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 2&#46; 1933 “New Introductory Lectures on Psycho-Analysis.” Übers. v. W. J. H. Spratt. Herausgegeben von Leonard and Virginia Woolf at the Hogarth Press, London, and the Institute of Psycho-Analysis, London. (Index)
 
 <!-- id: freud-15-01-0285 -->
-
-<a id="freud-15-01-0285"></a>
 
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 
 <!-- id: freud-15-01-0286 -->
 
-<a id="freud-15-01-0286"></a>
-
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 1936 “Nouvelles Conférences sur la Psychanalyse.” Übers. v. Anne Berman. Editions Nouvelle Revue Française, Gallimard, Paris.
 
 <!-- id: freud-15-01-0289 -->
-
-<a id="freud-15-01-0289"></a>
 
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 
 <!-- id: freud-15-01-0290 -->
 
-<a id="freud-15-01-0290"></a>
-
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 1934 “Introduzione alla Psicoanalisi, Nuove Lezioni.” Übers. v. Edoardo Weiss. Ed. Dott. Paolo Cremonese, Rom.
 
 <!-- id: freud-15-01-0292 -->
-
-<a id="freud-15-01-0292"></a>
 
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 
 <!-- id: freud-15-01-0294 -->
 
-<a id="freud-15-01-0294"></a>
-
 <!-- gw-pages: 2 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 1934 “Nytt i Psykoanalysen, Nye forelesingen til innfoerelse i psykoanalysen.” Übers. v. Kristian Schjelderup. Gyldendal Norsk Forlag, Oslo.
 
 <!-- id: freud-15-01-0001 -->
-
-<a id="freud-15-01-0001"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 
 <!-- id: freud-15-01-0002 -->
 
-<a id="freud-15-01-0002"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ GW XV, 1–197 · [Imago](https://archive.org/details/freud-1940-gw-15/page/n12/
 Die „Vorlesungen zur Einführung in die Psychoanalyse“ wurden in den beiden Wintersemestern 1915/16 und 1916/17 in einem Hörsaal der Wiener psychiatrischen Klinik vor einem aus Hörern aller Fakultäten gemischten Auditorium gehalten. Die Vorlesungen der ersten Hälfte wurden improvisiert und unmittelbar nachher niedergeschrieben, die der zweiten während eines dazwischenliegenden Sommeraufenthalts in Salzburg entworfen und im folgenden Winter wortgetreu vorgetragen. Ich besaß damals noch die Gabe eines phonographischen Gedächtnisses.
 
 <!-- id: freud-15-01-0003 -->
-
-<a id="freud-15-01-0003"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Zum Unterschied hievon sind diese neuen Vorlesungen niemals gehalten worden. Mei
 
 <!-- id: freud-15-01-0004 -->
 
-<a id="freud-15-01-0004"></a>
-
 <!-- gw-pages: 3,4 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Zum Unterschied hievon sind diese neuen Vorlesungen niemals gehalten worden. Mei
 Diese neuen Vorlesungen wollen keineswegs an die Stelle der früheren treten. Sie sind überhaupt nichts Selbständiges, das erwarten kann, sich einen eigenen Leserkreis zu finden, sondern sie sind Fortsetzungen und Ergänzungen, die in ihrer Beziehung zu den früheren in drei Gruppen zerfallen. In eine erste Gruppe gehören Neubearbeitungen von Themen, die schon vor fünfzehn Jahren behandelt worden sind, aber infolge der Vertiefung unserer Einsichten und der Veränderung unserer Anschauungen heute eine andere Darstellung verlangen, also kritische Revisionen. Die beiden anderen Gruppen umfassen die eigentlichen Erweiterungen, indem sie Dinge behandeln, die es entweder in der Zeit der ersten Vorlesungen in der Psychoanalyse noch nicht gab, oder von denen damals zu wenig vorhanden war, um eine besondere Kapitelüberschrift zu rechtfertigen. Es ist nicht zu vermeiden, aber auch nicht zu bedauern, daß einzelne der neuen Vorlesungen die Charaktere dieser und jener Gruppe in sich vereinigen.
 
 <!-- id: freud-15-01-0005 -->
-
-<a id="freud-15-01-0005"></a>
 
 <!-- gw-pages: 4,5 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ Die Abhängigkeit dieser neuen Vorlesungen von den „Vorlesungen zur Einführun
 
 <!-- id: freud-15-01-0006 -->
 
-<a id="freud-15-01-0006"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Die Abhängigkeit dieser neuen Vorlesungen von den „Vorlesungen zur Einführun
 Wer die Wissenschaft vom Seelenleben liebt, wird auch diese Unbilde hinnehmen müssen.
 
 <!-- id: freud-15-01-0007 -->
-
-<a id="freud-15-01-0007"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
@@ -234,8 +194,6 @@ Wien, im Sommer 1932.
 
 <!-- id: freud-15-01-0008 -->
 
-<a id="freud-15-01-0008"></a>
-
 <!-- gw-pages: 5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ Wien, im Sommer 1932.
 Freud.
 
 <!-- id: freud-15-01-0296 -->
-
-<a id="freud-15-01-0296"></a>
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
@@ -256,8 +212,6 @@ Freud.
 
 <!-- id: freud-15-01-0297 -->
 
-<a id="freud-15-01-0297"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Freud.
 ## REVISION DER TRAUMLEHRE
 
 <!-- id: freud-15-01-0010 -->
-
-<a id="freud-15-01-0010"></a>
 
 <!-- gw-pages: 6,7 -->
 <!-- gw-status: collated -->
@@ -278,8 +230,6 @@ Meine Damen und Herren! Wenn ich Sie nach länger als fünfzehnjähriger Pause w
 
 <!-- id: freud-15-01-0011 -->
 
-<a id="freud-15-01-0011"></a>
-
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Meine Damen und Herren! Wenn ich Sie nach länger als fünfzehnjähriger Pause w
 Es hat also für uns ein besonderes Interesse, gerade am Fall der Traumlehre zu verfolgen, einerseits welche Wandlungen die Psychoanalyse in diesem Intervall erfahren, anderseits welche Fortschritte sie unterdes im Verständnis und in der Schätzung der Mitwelt gemacht hat. Ich sage es Ihnen gleich heraus, Sie werden nach beiden Richtungen enttäuscht werden.
 
 <!-- id: freud-15-01-0012 -->
-
-<a id="freud-15-01-0012"></a>
 
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: collated -->
@@ -300,8 +248,6 @@ Durchblättern Sie mit mir die Jahrgänge der „Internationalen Zeitschrift fü
 
 <!-- id: freud-15-01-0013 -->
 
-<a id="freud-15-01-0013"></a>
-
 <!-- gw-pages: 8,9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Durchblättern Sie mit mir die Jahrgänge der „Internationalen Zeitschrift fü
 Wenn uns also jemand, z. B. ein Patient in der Analyse, einen seiner Träume berichtet, so nehmen wir an, er habe uns hiemit eine der Mitteilungen gemacht, zu denen er sich durch den Eintritt in die analytische Behandlung verpflichtet hatte. Eine Mitteilung freilich mit ungeeigneten Mitteln, denn der Traum ist an sich keine soziale Äußerung, kein Mittel der Verständigung. Wir verstehen ja auch nicht, was uns der Träumer sagen wollte, und er selbst weiß es auch nicht besser. Nun haben wir rasch eine Entscheidung zu treffen: Entweder der Traum ist, wie uns die nichtanalytischen Ärzte versichern, ein Anzeichen dafür, daß der Träumer schlecht geschlafen hat, daß nicht alle seine Hirnpartien gleichmäßig zur Ruhe gekommen sind, daß einzelne Stellen unter dem Einfluß unbekannter Reize weiterarbeiten wollten und es nur in sehr unvollkommener Weise konnten. Wenn dem so ist, dann tuen wir Recht daran, uns mit dem psychisch wertlosen Produkt der nächtlichen Störung nicht weiter zu beschäftigen. Denn was sollten wir von dessen Untersuchung für unsere Absichten Brauchbares erwarten? Oder aber — doch wir merken, wir haben uns von vornherein anders entschieden. Wir haben — zugegeben, recht willkürlich — die Voraussetzung gemacht, das Postulat aufgestellt, daß auch dieser unverständliche Traum ein vollgültiger, sinn- und wertvoller psychischer Akt sein müsse, den wir in der Analyse wie eine andere Mitteilung verwenden können. Ob wir recht haben, kann nur der Erfolg des Versuchs zeigen. Gelingt es uns, den Traum in eine solche wertvolle Äußerung umzuwandeln, so haben wir offenbar Aussicht, Neues zu erfahren, Mitteilungen von einer Art zu erhalten, wie sie uns sonst unzugänglich geblieben wären.
 
 <!-- id: freud-15-01-0014 -->
-
-<a id="freud-15-01-0014"></a>
 
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
@@ -322,8 +266,6 @@ Nun aber erheben sich vor uns die Schwierigkeiten unserer Aufgabe und die Rätse
 
 <!-- id: freud-15-01-0015 -->
 
-<a id="freud-15-01-0015"></a>
-
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Nun aber erheben sich vor uns die Schwierigkeiten unserer Aufgabe und die Rätse
 Sie sehen, meine Damen und Herren, daß ich dieses Mal nicht den Weg einer genetischen, sondern den einer dogmatischen Darstellung gehe. Unser erster Schritt ist, unsere neue Einstellung zum Problem des Traums durch die Einführung zweier neuer Begriffe, Namen, festzulegen. Wir heißen, was man den Traum genannt hat, den Traumtext oder den manifesten Traum, und das, was wir suchen, sozusagen hinter dem Traum vermuten, die latenten Traumgedanken. Dann können wir unsere beiden Aufgaben in folgender Art aussprechen: Wir haben den manifesten in den latenten Traum umzuwandeln und anzugeben, wie im Seelenleben des Träumers der letztere zum ersteren geworden ist. Das erste Stück ist eine praktische Aufgabe, es fällt der Traumdeutung zu, braucht eine Technik; das zweite eine theoretische, es soll den angenommenen Prozeß der Traumarbeit erklären und kann nur eine Theorie sein. Beide, Technik der Traumdeutung und Theorie der Traumarbeit, sind neu zu schaffen.
 
 <!-- id: freud-15-01-0016 -->
-
-<a id="freud-15-01-0016"></a>
 
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
@@ -344,8 +284,6 @@ Mit welchem Stück sollen wir nun anfangen? Ich meine, mit der Technik der Traum
 
 <!-- id: freud-15-01-0017 -->
 
-<a id="freud-15-01-0017"></a>
-
 <!-- gw-pages: 9,10 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Mit welchem Stück sollen wir nun anfangen? Ich meine, mit der Technik der Traum
 Also der Patient habe einen Traum erzählt, den wir deuten sollen. Wir haben gelassen zugehört, ohne dabei unser Nachdenken in Bewegung zu setzen. Was tun wir zunächst? Wir beschließen, uns um das, was wir gehört haben, um den manifesten Traum, möglichst wenig zu kümmern. Natürlich zeigt dieser manifeste Traum allerlei Charaktere, die uns nicht ganz gleichgültig sind. Er kann zusammenhängend sein, glatt komponiert wie eine Dichtung, oder unverständlich verworren, fast wie ein Delirium, kann absurde Elemente enthalten oder Witze und anscheinend geistreiche Schlüsse, er kann dem Träumer klar und scharf erscheinen oder trüb und verschwommen, seine Bilder mögen die volle sinnliche Stärke von Wahrnehmungen zeigen oder schattenhaft sein wie ein undeutlicher Hauch, die verschiedensten Charaktere mögen sich in demselben Traum zusammenfinden, auf verschiedene Stellen verteilt; der Traum mag endlich einen indifferenten Gefühlston zeigen oder von den stärksten freudigen oder peinlichen Erregungen begleitet werden — glauben Sie nicht, daß wir diese unendliche Mannigfaltigkeit im manifesten Traum für nichts achten, wir werden später auf sie zurückkommen und sehr vieles an ihr für die Deutung verwertbar finden, aber zunächst sehen wir von ihr ab und schlagen den Hauptweg ein, der zur Traumdeutung führt. Das heißt, wir fordern den Träumer auf, sich gleichfalls vom Eindruck des manifesten Traums frei zu machen, seine Aufmerksamkeit vom Ganzen weg auf die einzelnen Teile des Trauminhalts zu richten und uns der Reihe nach mitzuteilen, was ihm zu jedem dieser Teilstücke einfällt, welche Assoziationen sich ihm ergeben, wenn er sie einzeln ins Auge faßt.
 
 <!-- id: freud-15-01-0018 -->
-
-<a id="freud-15-01-0018"></a>
 
 <!-- gw-pages: 10,11 -->
 <!-- gw-status: collated -->
@@ -366,8 +302,6 @@ Nicht wahr, das ist eine besondere Technik, nicht die gewöhnliche Art, eine Mit
 
 <!-- id: freud-15-01-0019 -->
 
-<a id="freud-15-01-0019"></a>
-
 <!-- gw-pages: 11 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ Nicht wahr, das ist eine besondere Technik, nicht die gewöhnliche Art, eine Mit
 Und dann erhalten wir diese Assoziationen. Sie bringen das Verschiedenartigste, Erinnerungen an den gestrigen Tag, den Traumtag, und an längst vergangene Zeiten, Überlegungen, Diskussionen mit einem Für und Wider, Bekenntnisse und Anfragen. Manche von ihnen sprudelt der Patient heraus, vor anderen stockt er eine Weile. Die meisten zeigen eine deutliche Beziehung zu einem Element des Traums; kein Wunder, denn sie gehen ja von diesen Elementen aus, aber es kommt auch vor, daß der Patient sie mit den Worten einleitet: Das scheint gar nichts mit dem Traum zu tun zu haben; ich sage es, weil es mir einfällt.
 
 <!-- id: freud-15-01-0020 -->
-
-<a id="freud-15-01-0020"></a>
 
 <!-- gw-pages: 11,12 -->
 <!-- gw-status: collated -->
@@ -388,8 +320,6 @@ Hört man sich diese Fülle von Einfällen an, so merkt man bald, daß sie mit d
 
 <!-- id: freud-15-01-0021 -->
 
-<a id="freud-15-01-0021"></a>
-
 <!-- gw-pages: 12 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -398,8 +328,6 @@ Hört man sich diese Fülle von Einfällen an, so merkt man bald, daß sie mit d
 Aber kein Mißverständnis! Die Assoziationen zum Traum sind noch nicht die latenten Traumgedanken. Diese sind in den Assoziationen wie in einer Mutterlauge enthalten — aber doch nicht ganz vollständig enthalten. Die Assoziationen bringen einerseits viel mehr, als wir für die Formulierung der latenten Traumgedanken brauchen, nämlich alle die Ausführungen, Übergänge, Verbindungen, die der Intellekt des Patienten auf dem Wege der Annäherung an die Traumgedanken produzieren mußte. Anderseits hat die Assoziation oft gerade vor den eigentlichen Traumgedanken haltgemacht, ist ihnen nur nahegekommen, hat sie nur in den Anspielungen berührt. Wir greifen da selbsttätig ein, vervollständigen die Andeutungen, ziehen unabweisbare Schlüsse, sprechen das aus, woran der Patient in seinen Assoziationen nur gestreift hat. Das klingt dann so, als ließen wir unseren Witz und unsere Willkür mit dem Material spielen, das uns der Träumer zur Verfügung stellt, und mißbrauchten es dazu, in seine Äußerungen hineinzudeuten, was sich aus ihnen nicht herausdeuten läßt; auch ist es nicht leicht, die Rechtmäßigkeit unseres Vorgehens in einer abstrakten Darstellung zu erweisen. Aber machen Sie nur selbst eine Traumanalyse oder vertiefen Sie sich in ein gut beschriebenes Beispiel in unserer Literatur und Sie werden sich überzeugen, wie zwingend eine solche Deutungsarbeit abläuft.
 
 <!-- id: freud-15-01-0022 -->
-
-<a id="freud-15-01-0022"></a>
 
 <!-- gw-pages: 12,13 -->
 <!-- gw-status: collated -->
@@ -410,8 +338,6 @@ Wenn wir bei der Traumdeutung im allgemeinen und in erster Linie von den Assozia
 
 <!-- id: freud-15-01-0023 -->
 
-<a id="freud-15-01-0023"></a>
-
 <!-- gw-pages: 13,14 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -420,8 +346,6 @@ Wenn wir bei der Traumdeutung im allgemeinen und in erster Linie von den Assozia
 Das ist also unsere Methode der Traumdeutung. Die nächste, wohlberechtigte Frage lautet: Kann man mit ihrer Hilfe alle Träume deuten? Und die Antwort ist: Nein, nicht alle, aber doch so viele, daß man der Brauchbarkeit und Berechtigung des Verfahrens sicher ist. Aber warum nicht alle? Die neuerliche Antwort hat uns etwas Wichtiges zu lehren, was bereits in die psychischen Bedingungen der Traumbildung einführt: Weil sich die Arbeit der Traumdeutung gegen einen Widerstand vollzieht, der von unscheinbaren Größen bis zur Unüberwindlichkeit — wenigstens für unsere jeweiligen Machtmittel — variiert. Die Äußerungen dieses Widerstandes kann man während der Arbeit nicht übersehen. An manchen Stellen werden die Assoziationen ohne Zögern gegeben, und schon der erste oder zweite Einfall bringt die Aufklärung. An anderen stockt und zaudert der Patient, ehe er eine Assoziation ausspricht, und dann hat man oft eine lange Kette von Einfällen anzuhören, bevor man etwas für das Verständnis des Traumes Brauchbares erhält. Je länger und umwegiger die Assoziationskette, desto stärker ist der Widerstand, meinen wir gewiß mit Recht. Auch im Vergessen der Träume verspüren wir denselben Einfluß. Es kommt oft genug vor, daß der Patient sich trotz aller Bemühung an einen seiner Träume nicht mehr besinnen kann. Nachdem wir aber in einem Stück analytischer Arbeit eine Schwierigkeit beseitigt haben, die den Patienten in seinem Verhältnis zur Analyse gestört hatte, stellt sich der vergessene Traum plötzlich wieder ein. Auch zwei andere Beobachtungen gehören hierher. Es ereignet sich sehr oft, daß von einem Traum zunächst ein Stück wegbleibt, das dann als Nachtrag angefügt wird. Das ist als ein Versuch aufzufassen, dieses Stück zu vergessen. Die Erfahrung zeigt, daß gerade dieses Stück, das bedeutungsvollste ist; wir nehmen an, seiner Mitteilung stand ein stärkerer Widerstand im Wege als bei den anderen. Ferner, wir sehen oft, daß der Träumer dem Vergessen seiner Träume entgegenarbeitet, indem er den Traum unmittelbar nach dem Erwachen schriftlich fixiert. Wir können ihm sagen, das ist nutzlos, denn der Widerstand, dem er die Erhaltung des Traumtextes abgewonnen hat, verschiebt sich dann auf die Assoziation und macht den manifesten Traum für die Deutung unzugänglich. Unter diesen Verhältnissen brauchen wir uns nicht zu verwundern, wenn ein weiteres Ansteigen des Widerstands überhaupt die Assoziationen unterdrückt und dadurch die Traumdeutung vereitelt.
 
 <!-- id: freud-15-01-0024 -->
-
-<a id="freud-15-01-0024"></a>
 
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
@@ -432,8 +356,6 @@ Wir ziehen aus alledem den Schluß, daß der Widerstand, den wir bei der Arbeit 
 
 <!-- id: freud-15-01-0025 -->
 
-<a id="freud-15-01-0025"></a>
-
 <!-- gw-pages: 14,15 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -442,8 +364,6 @@ Wir ziehen aus alledem den Schluß, daß der Widerstand, den wir bei der Arbeit 
 Aber was leistet da Widerstand und gegen was? Nun, der Widerstand ist uns das sichere Anzeichen eines Konflikts. Es muß eine Kraft da sein, die etwas ausdrücken will, und eine andere, die sich sträubt, diese Äußerung zuzulassen. Was dann als manifester Traum zustande kommt, mag alle die Entscheidungen zusammenfassen, zu denen sich dieser Kampf der zwei Strebungen verdichtet hat. An der einen Stelle mag es der einen Kraft gelungen sein, durchzusetzen, was sie sagen wollte, an anderen ist es der widerstrebenden Instanz geglückt, die beabsichtigte Mitteilung vollkommen auszulöschen oder durch etwas, was keine Spur von ihr verrät, zu ersetzen. Am häufigsten und für die Traumbildung am meisten charakteristisch sind die Fälle, in denen der Konflikt in ein Kompromiß ausgegangen ist, so daß die mitteilsame Instanz zwar sagen konnte, was sie wollte, aber nicht so, wie sie es wollte, sondern nur gemildert, entstellt und unkenntlich gemacht. Wenn also der Traum die Traumgedanken nicht getreu wiedergibt, wenn es einer Deutungsarbeit bedarf, um die Kluft zwischen beiden zu überbrücken, so ist das ein Erfolg der widerstrebenden, hemmenden und einschränkenden Instanz, die wir aus der Wahrnehmung des Widerstands bei der Traumdeutung erschlossen haben. Solange wir den Traum als isoliertes Phänomen unabhängig von ihm verwandten psychischen Bildungen studierten, haben wir diese Instanz den Traumzensor geheißen.
 
 <!-- id: freud-15-01-0026 -->
-
-<a id="freud-15-01-0026"></a>
 
 <!-- gw-pages: 15,16 -->
 <!-- gw-status: collated -->
@@ -454,8 +374,6 @@ Sie wissen längst, daß diese Zensur keine dem Traumleben besondere Einrichtung
 
 <!-- id: freud-15-01-0027 -->
 
-<a id="freud-15-01-0027"></a>
-
 <!-- gw-pages: 16,17 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -464,8 +382,6 @@ Sie wissen längst, daß diese Zensur keine dem Traumleben besondere Einrichtung
 Hier eröffnet sich uns ein Weg zur Beantwortung der Frage, ob der Traum auch eine Funktion hat, ob er mit einer nützlichen Leistung betraut ist. Die reizlose Ruhe, welche der Schlafzustand herstellen möchte, wird von drei Seiten bedroht, in mehr zufälliger Weise von äußeren Reizen während des Schlafs und von Tagesinteressen, die sich nicht abbrechen lassen, in unvermeidlicher Weise von den ungesättigten verdrängten Triebregungen, die auf die Gelegenheit zur Äußerung lauern. Infolge der nächtlichen Herabsetzung der Verdrängungen bestünde die Gefahr, daß die Ruhe des Schlafs jedesmal gestört wird, so oft die äußere oder innere Anregung eine Verknüpfung mit einer der unbewußten Triebquellen erreichen kann. Der Traumvorgang läßt das Produkt eines solchen Zusammenwirkens in ein unschädliches halluzinatorisches Erlebnis einmünden und versichert so die Fortdauer des Schlafs. Es ist kein Widerspruch gegen diese Funktion, wenn der Traum zeitweilig den Schläfer unter Angstentwicklung weckt, wohl aber ein Signal, daß der Wächter die Situation für zu gefährlich hält und nicht mehr glaubt, sie bewältigen zu können. Nicht selten vernehmen wir dann noch im Schlaf die Beschwichtigung, die das Aufwachen verhüten will: Aber es ist ja nur ein Traum!
 
 <!-- id: freud-15-01-0028 -->
-
-<a id="freud-15-01-0028"></a>
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
@@ -476,8 +392,6 @@ Soviel, meine Damen und Herren, wollte ich Ihnen über die Traumdeutung sagen, d
 
 <!-- id: freud-15-01-0029 -->
 
-<a id="freud-15-01-0029"></a>
-
 <!-- gw-pages: 17,18 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -486,8 +400,6 @@ Soviel, meine Damen und Herren, wollte ich Ihnen über die Traumdeutung sagen, d
 Der Prozeß der Traumarbeit ist also etwas ganz Neues und Fremdartiges, dessengleichen vorher nicht bekannt worden war. Er hat uns den ersten Einblick in die Vorgänge gegeben, die sich im unbewußten System abspielen, und uns gezeigt, daß sie ganz andere sind, als was wir von unserem bewußten Denken kennen, daß sie diesem letzteren als unerhört und fehlerhaft erscheinen müßten. Die Bedeutung dieser Funde ist dann durch die Entdeckung erhöht worden, daß bei der Bildung der neurotischen Symptome dieselben Mechanismen — wir getrauen uns nicht zu sagen: Denkvorgänge — wirksam sind, die die latenten Traumgedanken in den manifesten Traum verwandelt haben.
 
 <!-- id: freud-15-01-0030 -->
-
-<a id="freud-15-01-0030"></a>
 
 <!-- gw-pages: 18,19 -->
 <!-- gw-status: collated -->
@@ -498,8 +410,6 @@ Im folgenden werde ich eine schematisierende Darstellungsweise nicht vermeiden k
 
 <!-- id: freud-15-01-0031 -->
 
-<a id="freud-15-01-0031"></a>
-
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -508,8 +418,6 @@ Im folgenden werde ich eine schematisierende Darstellungsweise nicht vermeiden k
 Aus diesem Stück der Traumarbeit erhalten wir Auskunft über einige der auffälligsten und besondersten Charaktere des Traums. Ich wiederhole den Hergang der Traumbildung. Die Einleitung: der Wunsch zu schlafen, die absichtliche Abwendung von der Außenwelt. Zwei Folgen derselben für den seelischen Apparat, erstens die Möglichkeit, daß ältere und primitivere Arbeitsweisen in ihm hervortreten können, die Regression, zweitens die Herabsetzung des Verdrängungswiderstandes, der auf dem Unbewußten lastet. Als Folge dieses letzteren Moments ergibt sich die Möglichkeit zur Traumbildung, die von den Anlässen, den rege gewordenen inneren und äußeren Reizen, ausgenutzt wird. Der Traum, der so entsteht, ist bereits eine Kompromißbildung; er hat eine doppelte Funktion, er ist einerseits ichgerecht, indem er durch die Erledigung der schlafstörenden Reize dem Schlafwunsch dient, anderseits gestattet er einer verdrängten Triebregung die unter diesen Verhältnissen mögliche Befriedigung in der Form einer halluzinierten Wunscherfüllung. Der ganze vom schlafenden Ich zugelassene Prozeß der Traumbildung steht aber unter der Bedingung der Zensur, die von dem Rest der aufrechterhaltenen Verdrängung ausgeübt wird. Einfacher kann ich den Vorgang nicht darstellen, er ist nicht einfacher. Aber ich kann nun in der Beschreibung der Traumarbeit fortfahren.
 
 <!-- id: freud-15-01-0032 -->
-
-<a id="freud-15-01-0032"></a>
 
 <!-- gw-pages: 20,21 -->
 <!-- gw-status: collated -->
@@ -520,8 +428,6 @@ Nochmals zurück zu den latenten Traumgedanken! Ihr stärkstes Element ist die v
 
 <!-- id: freud-15-01-0033 -->
 
-<a id="freud-15-01-0033"></a>
-
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -530,8 +436,6 @@ Nochmals zurück zu den latenten Traumgedanken! Ihr stärkstes Element ist die v
 Noch merkwürdiger ist der andere Vorgang der Verschiebung oder Akzentübertragung, der im bewußten Denken nur als Denkfehler oder als Mittel des Witzes bekannt ist. Die einzelnen Vorstellungen der Traumgedanken sind ja nicht gleichwertig, sie sind mit verschieden großen Affektbeträgen besetzt und dementsprechend vom Urteil als mehr oder minder wichtig, des Interesses würdig eingeschätzt. In der Traumarbeit werden diese Vorstellungen von den an ihnen haftenden Affekten getrennt; die Affekte werden für sich erledigt, sie können auf anderes verschoben werden, erhalten bleiben, Verwandlungen erfahren, überhaupt nicht im Traum erscheinen. Die Wichtigkeit der vom Affekt entblößten Vorstellungen kehrt im Traum als sinnliche Stärke der Traumbilder wieder, aber wir bemerken, daß dieser Akzent von bedeutsamen Elementen auf indifferente übergegangen ist, so daß im Traum als Hauptsache in den Vordergrund gerückt scheint, was in den Traumgedanken nur eine Nebenrolle spielte, und umgekehrt das Wesentliche der Traumgedanken im Traum nur eine beiläufige, wenig deutliche Darstellung findet. Kein anderes Stück der Traumarbeit trägt soviel dazu bei, den Traum für den Träumer fremdartig und unbegreiflich zu machen. Die Verschiebung ist das Hauptmittel der Traumentstellung, welche sich die Traumgedanken unter dem Einfluß der Zensur gefallen lassen müssen.
 
 <!-- id: freud-15-01-0034 -->
-
-<a id="freud-15-01-0034"></a>
 
 <!-- gw-pages: 21,22 -->
 <!-- gw-status: collated -->
@@ -542,8 +446,6 @@ Nach diesen Einwirkungen auf die Traumgedanken ist der Traum fast fertiggemacht.
 
 <!-- id: freud-15-01-0035 -->
 
-<a id="freud-15-01-0035"></a>
-
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -552,8 +454,6 @@ Nach diesen Einwirkungen auf die Traumgedanken ist der Traum fast fertiggemacht.
 Das alles hätte ich Ihnen schon vor fünfzehn Jahren sagen können, ja ich glaube, ich habe es Ihnen damals auch wirklich gesagt. Nun wollen wir zusammentragen, was etwa in dieser Zwischenzeit an Abänderungen und neuen Einsichten hinzugekommen ist.
 
 <!-- id: freud-15-01-0036 -->
-
-<a id="freud-15-01-0036"></a>
 
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
@@ -564,8 +464,6 @@ Ich sagte Ihnen schon, ich fürchte, Sie werden finden, es ist recht wenig, und 
 
 <!-- id: freud-15-01-0037 -->
 
-<a id="freud-15-01-0037"></a>
-
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 51 -->
@@ -574,8 +472,6 @@ Ich sagte Ihnen schon, ich fürchte, Sie werden finden, es ist recht wenig, und 
 Sie finden in der Literatur dieser Zeit natürlich eine große Anzahl von Bestätigungen und Detailausführungen, von denen ich Ihnen nur Proben zu geben vorhabe. Auch kann ich dabei einiges, was schon früher bekannt wurde, nachholen. Es bezieht sich zumeist auf die Symbolik im Traum und die sonstigen Darstellungsweisen des Traumes. Nun hören Sie, erst ganz kürzlich haben die Mediziner an einer amerikanischen Universität sich geweigert, der Psychoanalyse den Charakter einer Wissenschaft zuzugestehen, mit der Begründung, daß sie keine experimentellen Beweise zulasse. Sie hätten denselben Einwand auch gegen die Astronomie erheben können; das Experimentieren mit den Himmelskörpern ist ja besonders schwierig. Man bleibt da auf die Beobachtung angewiesen. Immerhin haben gerade Wiener Forscher den Anfang gemacht, unsere Traumsymbolik experimentell zu bestätigen. Ein Dr. Schrötter hat schon 1912 gefunden, wenn man tief hypnotisierten Personen den Auftrag gibt, von sexuellen Vorgängen zu träumen, erscheint in dem so provozierten Traum das sexuelle Material durch die uns bekannten Symbole ersetzt. Zum Beispiel: einer Frau wird aufgegeben, vom Geschlechtsverkehr mit einer Freundin zu träumen. In ihrem Traum erscheint diese Freundin mit einer Reisetasche, die mit einem Zettel beklebt ist: Nur für Damen. Noch eindrucksvoller sind Versuche von Betlheim und Hartmann 1924, die an Kranken mit sogenannter Korsakoffscher Verworrenheit arbeiteten. Sie erzählten ihnen Geschichten mit grob sexuellem Inhalt und achteten auf die Entstellungen, die bei der geforderten Reproduktion des Erzählten auftraten. Dabei kamen wiederum die uns vertrauten Symbole für Geschlechtsorgane und Geschlechtsverkehr zum Vorschein, unter anderem das Symbol der Stiege, von dem die Autoren mit Recht sagen, daß es einem bewußten Entstellungswunsch unerreichbar gewesen wäre.
 
 <!-- id: freud-15-01-0038 -->
-
-<a id="freud-15-01-0038"></a>
 
 <!-- gw-pages: 23,24 -->
 <!-- gw-status: collated -->
@@ -586,8 +482,6 @@ H. Silberer hat in einer sehr interessanten Versuchsreihe gezeigt, daß man die 
 
 <!-- id: freud-15-01-0039 -->
 
-<a id="freud-15-01-0039"></a>
-
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -596,8 +490,6 @@ H. Silberer hat in einer sehr interessanten Versuchsreihe gezeigt, daß man die 
 Ein einfaches Beispiel dafür: Ich denke daran, sagt Silberer, daß ich vorhabe, in einem Aufsatz eine holprige Stelle auszubessern. Vision: Ich sehe mich ein Stück Holz glatthobeln. Bei diesen Versuchen ereignete es sich häufig, daß nicht der einer Bearbeitung harrende Gedanke, sondern sein eigener subjektiver Zustand während der Bemühung zum Inhalt der Vision wurde, das Zuständliche anstatt des Gegenständlichen, was Silberer als „funktionales Phänomen“ bezeichnet hat. Ein Beispiel wird Ihnen gleich zeigen, was gemeint ist. Der Autor bemüht sich, die Ansichten zweier Philosophen über ein gewisses Problem miteinander zu vergleichen. Aber in seiner Schläfrigkeit entschlüpft ihm die eine davon immer wieder und endlich hat er die Vision, daß er eine Auskunft von einem mürrischen Sekretär verlangt, der, über einen Schreibtisch gebeugt, ihn zuerst nicht beachtet und dann ihn unwillig und abweisend ansieht. Wahrscheinlich erklärt es sich aus den Versuchsbedingungen selbst, daß die so erzwungene Vision so häufig ein Ergebnis der Selbstbeobachtung darstellt.
 
 <!-- id: freud-15-01-0040 -->
-
-<a id="freud-15-01-0040"></a>
 
 <!-- gw-pages: 24,25 -->
 <!-- gw-status: collated -->
@@ -609,8 +501,6 @@ Bleiben wir noch bei den Symbolen. Es gab solche, die wir erkannt zu haben glaub
 
 <!-- id: freud-15-01-0041 -->
 
-<a id="freud-15-01-0041"></a>
-
 <!-- gw-pages: 25,26 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
@@ -619,8 +509,6 @@ Bleiben wir noch bei den Symbolen. Es gab solche, die wir erkannt zu haben glaub
 Im manifesten Inhalt der Träume kommen recht häufig Bilder und Situationen vor, die an bekannte Motive aus Märchen, Sagen und Mythen erinnern. Die Deutung solcher Träume wirft dann ein Licht auf die ursprünglichen Interessen, die diese Motive geschaffen haben, wobei wir aber natürlich nicht an den Bedeutungswandel vergessen dürfen, der im Laufe der Zeiten dieses Material betroffen hat. Unsere Deutungsarbeit deckt sozusagen den Rohstoff auf, der häufig genug im weitesten Sinne sexuell zu nennen ist, aber in späterer Bearbeitung die verschiedenartigste Verwendung fand. Solche Zurückführungen pflegen uns den Zorn aller nicht analytisch gerichteten Forscher einzutragen, als ob wir alles, was sich an späteren Entwicklungen darüber aufgebaut, leugnen oder geringschätzen wollten. Nichtsdestoweniger sind solche Einsichten lehrreich und interessant. Das gleiche gilt für die Ableitung gewisser Motive der bildenden Kunst, wenn z. B. J. Eisler (1919) nach der Anleitung von Träumen seiner Patienten den mit einem Knäblein spielenden Jüngling, der im Hermes des Praxiteles dargestellt ist, analytisch deutet. Nur noch ein Wort, aber ich kann es mir nicht versagen zu erwähnen, wie häufig gerade mythologische Themen durch die Traumdeutung Aufklärung finden. So läßt sich z. B. die Labyrinthsage als Darstellung einer analen Geburt erkennen; die verschlungenen Gänge sind der Darm, der Ariadnefaden die Nabelschnur.
 
 <!-- id: freud-15-01-0042 -->
-
-<a id="freud-15-01-0042"></a>
 
 <!-- gw-pages: 26,27,28 -->
 <!-- gw-status: collated -->
@@ -631,8 +519,6 @@ Die Darstellungsweisen der Traumarbeit, ein reizvoller und kaum zu erschöpfende
 
 <!-- id: freud-15-01-0043 -->
 
-<a id="freud-15-01-0043"></a>
-
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
@@ -641,8 +527,6 @@ Die Darstellungsweisen der Traumarbeit, ein reizvoller und kaum zu erschöpfende
 Ich kann Sie nicht länger bei ähnlichen Kleinfunden aufhalten, auch nicht bei den Diskussionen, die sich auf die Verwertung der Traumdeutung in der analytischen Arbeit beziehen. Ich kann annehmen, daß Sie ungeduldig sind zu hören, welche Änderungen sich in den Grundanschauungen über Wesen und Bedeutung des Traumes vollzogen haben. Sie sind bereits darauf vorbereitet, daß gerade darüber wenig zu berichten ist. Der bestrittenste Punkt der ganzen Lehre war wohl die Behauptung, daß alle Träume Wunscherfüllungen sind. Den unvermeidlichen, immer wiederkehrenden Einwand der Laien, daß es doch so viele Angstträume gibt, haben wir bereits in den früheren Vorlesungen, ich darf es sagen, voll erledigt. Mit der Einteilung in Wunsch-, Angst- und Strafträume haben wir unsere Lehre aufrechterhalten.
 
 <!-- id: freud-15-01-0044 -->
-
-<a id="freud-15-01-0044"></a>
 
 <!-- gw-pages: 28,29 -->
 <!-- gw-status: collated -->
@@ -653,8 +537,6 @@ Auch die Strafträume sind Wunscherfüllungen, aber nicht solche der Triebregung
 
 <!-- id: freud-15-01-0045 -->
 
-<a id="freud-15-01-0045"></a>
-
 <!-- gw-pages: 29,30,31 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 59 -->
@@ -663,8 +545,6 @@ Auch die Strafträume sind Wunscherfüllungen, aber nicht solche der Triebregung
 Gegen die Wunscherfüllungstheorie des Traumes haben sich nur zwei ernsthafte Schwierigkeiten erhoben, deren Erörterung weitab führt, allerdings noch keine voll befriedigende Erledigung gefunden hat. Die erste ist durch die Tatsache gegeben, daß Personen, die ein Schockerlebnis, ein schweres psychisches Trauma durchgemacht haben, wie es so oft im Krieg der Fall war und sich auch als Begründung einer traumatischen Hysterie findet, vom Traum so regelmäßig in die traumatische Situation zurückversetzt werden. Das sollte nach unseren Annahmen über die Funktion des Traumes nicht der Fall sein. Welche Wunschregung könnte durch dieses Rückgreifen auf das höchst peinliche traumatische Erlebnis befriedigt werden? Das ist schwer zu erraten. Mit der zweiten Tatsache treffen wir in der analytischen Arbeit fast täglich zusammen; sie bedeutet auch keinen so gewichtigen Einwand wie die andere. Sie wissen, es ist eine der Aufgaben der Psychoanalyse, den Schleier der Amnesie zu lüften, der die ersten Kinderjahre verhüllt und die in ihnen enthaltenen Äußerungen des frühkindlichen Sexuallebens zur bewußten Erinnerung zu bringen. Nun sind diese ersten Sexualerlebnisse des Kindes mit schmerzlichen Eindrücken von Angst, Verbot, Enttäuschung und Bestrafung verknüpft; man versteht, daß sie verdrängt worden sind, aber dann versteht man nicht, daß sie einen so breiten Zugang zum Traumleben haben, daß sie die Muster für so viele Traumphantasien hergeben, daß die Träume von Reproduktionen dieser Infantilszenen und von Anspielungen an sie erfüllt sind. Ihr Unlustcharakter und die Wunscherfüllungstendenz der Traumarbeit scheinen sich doch schlecht miteinander zu vertragen. Aber vielleicht sehen wir in diesem Fall die Schwierigkeit zu groß. An denselben Kindheitserlebnissen haften ja alle die unvergänglichen, unerfüllten Triebwünsche, die durchs ganze Leben die Energie für die Traumbildung abgeben, denen man es wohl zutrauen kann, daß sie in ihrem gewaltigen Auftrieb auch das Material peinlich empfundener Begebenheiten an die Oberfläche drängen können. Und anderseits ist in der Art und Weise, wie dieses Material reproduziert wird, die Bemühung der Traumarbeit unverkennbar, die die Unlust durch Entstellung verleugnen, Enttäuschung in Gewährung verwandeln will. Bei den traumatischen Neurosen ist es anders, hier laufen die Träume regelmäßig in Angstentwicklung aus. Ich meine, wir sollen uns nicht scheuen zuzugestehen, daß in diesem Falle die Funktion des Traumes versagt. Ich will mich nicht auf den Satz berufen, daß die Ausnahme die Regel bestätigt; seine Weisheit erscheint mir recht zweifelhaft. Aber wohl hebt die Ausnahme die Regel nicht auf. Wenn man eine einzelne psychische Leistung wie das Träumen zum Zweck des Studiums aus dem ganzen Getriebe isoliert, hat man es sich möglich gemacht, die ihr eigenen Gesetzmäßigkeiten aufzudecken; wenn man sie wiederum ins Gefüge einsetzt, muß man gefaßt sein zu finden, daß diese Ergebnisse durch den Zusammenstoß mit anderen Mächten verdunkelt oder beeinträchtigt werden. Wir sagen, der Traum ist eine Wunscherfüllung; wenn Sie den letzten Einwänden Rechnung tragen wollen, so sagen Sie immerhin, der Traum ist der Versuch einer Wunscherfüllung. Für keinen, der sich in die psychische Dynamik hineinversetzen kann, haben Sie dann etwas anderes gesagt. Unter bestimmten Verhältnissen kann der Traum seine Absicht nur sehr unvollkommen durchsetzen oder muß sie überhaupt aufgeben; die unbewußte Fixierung an ein Trauma scheint unter diesen Verhinderungen der Traumfunktion obenan zu stehen. Während der Schläfer träumen muß, weil der nächtliche Nachlaß der Verdrängung den Auftrieb der traumatischen Fixierung aktiv werden läßt, versagt die Leistung seiner Traumarbeit, die die Erinnerungsspuren der traumatischen Begebenheit in eine Wunscherfüllung umwandeln möchte. Unter diesen Verhältnissen ereignet es sich, daß man schlaflos wird, aus Angst vor dem Mißglücken der Traumfunktion auf den Schlaf verzichtet. Die traumatische Neurose zeigt uns da einen extremen Fall, aber man muß auch den Kindheitserlebnissen den traumatischen Charakter zugestehen und braucht sich nicht zu verwundern, wenn sich geringfügigere Störungen der Traumleistung auch unter anderen Bedingungen ergeben.
 
 <!-- id: freud-15-01-0299 -->
-
-<a id="freud-15-01-0299"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -675,8 +555,6 @@ Gegen die Wunscherfüllungstheorie des Traumes haben sich nur zwei ernsthafte Sc
 
 <!-- id: freud-15-01-0300 -->
 
-<a id="freud-15-01-0300"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
@@ -685,8 +563,6 @@ Gegen die Wunscherfüllungstheorie des Traumes haben sich nur zwei ernsthafte Sc
 ## TRAUM UND OKKULTISMUS
 
 <!-- id: freud-15-01-0047 -->
-
-<a id="freud-15-01-0047"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -697,8 +573,6 @@ Meine Damen und Herren! Wir werden heute einen schmalen Weg gehen, aber der kann
 
 <!-- id: freud-15-01-0048 -->
 
-<a id="freud-15-01-0048"></a>
-
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 63 -->
@@ -707,8 +581,6 @@ Meine Damen und Herren! Wir werden heute einen schmalen Weg gehen, aber der kann
 Die Ankündigung, daß ich über die Beziehung des Traums zum Okkultismus sprechen werde, kann Sie kaum überraschen. Der Traum ist ja oft als die Pforte zur Welt der Mystik betrachtet worden, gilt heute noch vielen selbst als ein okkultes Phänomen. Auch wir, die ihn zum Objekt wissenschaftlicher Untersuchung gemacht haben, bestreiten nicht, daß ihn ein oder mehrere Fäden mit jenen dunklen Dingen verknüpfen. Mystik, Okkultismus, was ist mit diesen Namen gemeint? Erwarten Sie keinen Versuch von mir, diese schlecht umgrenzten Gebiete durch Definitionen zu umfassen. In einer allgemeinen und unbestimmten Weise wissen wir alle, woran wir dabei zu denken haben. Es ist eine Art von Jenseits der hellen, von unerbittlichen Gesetzen beherrschten Welt, welche die Wissenschaft für uns aufgebaut hat.
 
 <!-- id: freud-15-01-0049 -->
-
-<a id="freud-15-01-0049"></a>
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
@@ -719,8 +591,6 @@ Der Okkultismus behauptet die reale Existenz jener „Dinge zwischen Himmel und 
 
 <!-- id: freud-15-01-0050 -->
 
-<a id="freud-15-01-0050"></a>
-
 <!-- gw-pages: 32,33 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
@@ -729,8 +599,6 @@ Der Okkultismus behauptet die reale Existenz jener „Dinge zwischen Himmel und 
 Wir gedenken mit diesen Dingen zu verfahren wie mit allem anderen Material der Wissenschaft, zunächst festzustellen, ob solche Vorgänge wirklich nachweisbar sind, und dann, aber erst dann, wenn sich ihre Tatsächlichkeit nicht bezweifeln läßt, uns um ihre Erklärung zu bemühen. Aber es ist nicht zu leugnen, daß schon dieser Entschluß uns schwer gemacht wird durch intellektuelle, psychologische und historische Momente. Es ist nicht derselbe Fall, wie wenn wir an andere Untersuchungen herangehen.
 
 <!-- id: freud-15-01-0051 -->
-
-<a id="freud-15-01-0051"></a>
 
 <!-- gw-pages: 33,34 -->
 <!-- gw-status: collated -->
@@ -741,8 +609,6 @@ Die intellektuelle Schwierigkeit zuerst! Gestatten Sie mir grobe, handgreifliche
 
 <!-- id: freud-15-01-0052 -->
 
-<a id="freud-15-01-0052"></a>
-
 <!-- gw-pages: 34 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
@@ -751,8 +617,6 @@ Die intellektuelle Schwierigkeit zuerst! Gestatten Sie mir grobe, handgreifliche
 Eine ganze Anzahl der okkultistischen Behauptungen wirkt auf uns ähnlich wie die Marmeladehypothese, so daß wir uns berechtigt glauben, sie ohne Nachprüfung von vornherein abzuweisen. Aber es ist doch nicht so einfach. Ein Vergleich wie der von mir gewählte beweist nichts, beweist so wenig wie überhaupt Vergleiche. Es bleibt ja fraglich, ob er paßt, und man versteht, daß die Einstellung der verächtlichen Verwerfung bereits seine Auswahl bestimmt hat. Vorurteile sind manchmal zweckmäßig und berechtigt, andere Male aber irrtümlich und schädlich, und man weiß nie, wann sie das eine, wann sie das andere sind. Die Geschichte der Wissenschaften selbst ist überreich an Vorfällen, die vor einer voreiligen Verdammung warnen können. Lange Zeit galt es auch als eine unsinnige Annahme, daß die Steine, die wir heute Meteoriten heißen, aus dem Himmelsraum auf die Erde gelangt sein sollten, oder daß das Gestein der Berge, das Muschelreste einschließt, einst den Meeresgrund gebildet hätte. Übrigens ist es auch unserer Psychoanalyse nicht viel anders ergangen, als sie mit der Erschließung des Unbewußten hervortrat. Also haben wir Analytiker besonderen Grund, mit der Verwendung des intellektuellen Motivs zur Ablehnung neuer Aufstellungen vorsichtig zu sein, und müssen zugestehen, daß es uns nicht über Abneigung, Zweifel und Unsicherheit hinaus fördert.
 
 <!-- id: freud-15-01-0053 -->
-
-<a id="freud-15-01-0053"></a>
 
 <!-- gw-pages: 34,35 -->
 <!-- gw-status: collated -->
@@ -763,8 +627,6 @@ Das zweite Moment habe ich das psychologische genannt. Ich meine damit die allge
 
 <!-- id: freud-15-01-0054 -->
 
-<a id="freud-15-01-0054"></a>
-
 <!-- gw-pages: 35,36 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 69 -->
@@ -773,8 +635,6 @@ Das zweite Moment habe ich das psychologische genannt. Ich meine damit die allge
 Das dritte Bedenken nannte ich das historische und will damit aufmerksam machen, daß in der Welt des Okkultismus eigentlich nichts Neues vorgeht, daß aber in ihr alle die Zeichen, Wunder, Prophezeiungen und Geistererscheinungen neuerdings auftreten, die uns aus alten Zeiten und in alten Büchern berichtet werden und die wir längst als Ausgeburten ungezügelter Phantasie oder tendenziösen Trugs erledigt zu haben glaubten, als Produkte einer Zeit, in der die Unwissenheit der Menschheit sehr groß war und der wissenschaftliche Geist noch in seinen Kinderschuhen stak. Wenn wir als wahr annehmen, was sich nach den Mitteilungen der Okkultisten noch heute ereignet, so müssen wir auch jene Nachrichten aus dem Altertum als glaubwürdig anerkennen. Und nun besinnen wir uns, daß die Traditionen und heiligen Bücher der Völker von solchen Wundergeschichten übervoll sind und daß die Religionen ihren Anspruch auf Glaubwürdigkeit gerade auf solche außerordentliche und wunderbare Begebenheiten stützen und in ihnen die Beweise für das Wirken übermenschlicher Mächte finden. Dann wird es uns schwer, den Verdacht zu vermeiden, daß das okkultistische Interesse eigentlich ein religiöses ist, daß es zu den geheimen Motiven der okkultistischen Bewegung gehört, der durch den Fortschritt des wissenschaftlichen Denkens bedrohten Religion zu Hilfe zu kommen. Und mit der Erkenntnis eines solchen Motivs muß unser Mißtrauen wachsen und unsere Abneigung, uns in die Untersuchung der angeblichen okkulten Phänomene einzulassen.
 
 <!-- id: freud-15-01-0055 -->
-
-<a id="freud-15-01-0055"></a>
 
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
@@ -785,8 +645,6 @@ Aber endlich muß diese Abneigung doch überwunden werden. Es handelt sich um ei
 
 <!-- id: freud-15-01-0056 -->
 
-<a id="freud-15-01-0056"></a>
-
 <!-- gw-pages: 36,37,38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
@@ -795,8 +653,6 @@ Aber endlich muß diese Abneigung doch überwunden werden. Es handelt sich um ei
 Zum Unglück treffen wir dann auf Verhältnisse, die unserer redlichen Absicht äußerst ungünstig sind. Die Beobachtungen, von denen unser Urteil abhängen soll, werden unter Bedingungen angestellt, die unsere Sinneswahrnehmungen unsicher machen, unsere Aufmerksamkeit abstumpfen, in der Dunkelheit oder in spärlichem rotem Licht, nach langen Zeiten leerer Erwartung. Es wird uns gesagt, daß schon unsere ungläubige, also kritische Einstellung das Zustandekommen der erwarteten Phänomene zu hindern vermag. Die so hergestellte Situation ist ein wahres Zerrbild der Umstände, unter denen wir sonst wissenschaftliche Untersuchungen durchzuführen pflegen. Die Beobachtungen werden an sogenannten Medien gemacht, Personen, denen man besondere „sensitive“ Fähigkeiten zuschreibt, die sich aber keineswegs durch hervorragende Eigenschaften des Geistes oder des Charakters auszeichnen, nicht von einer großen Idee oder einer ernsthaften Absicht getragen werden wie die alten Wundertäter. Im Gegenteil, sie gelten selbst bei denen, die an ihre geheimen Kräfte glauben, als besonders unzuverlässig; die meisten von ihnen sind bereits als Betrüger entlarvt worden, es liegt uns nahe zu erwarten, daß den übrigen dasselbe bevorsteht. Was sie leisten, macht den Eindruck von mutwilligen Kinderstreichen oder Taschenspielerkunststücken. Noch niemals ist in den Sitzungen mit diesen Medien etwas Brauchbares herausgekommen, etwa .eine neue Kraftquelle zugänglich gemacht worden. Freilich erwartet man auch keine Förderung der Taubenzucht von dem Kunststück des Taschenspielers, der Tauben aus seinem leeren Zylinderhut zaubert. Ich kann mich leicht in die Lage eines Menschen versetzen, der die Anforderung der Objektivität erfüllen will und darum an den okkultistischen Sitzungen teilnimmt, aber nach einer Weile ermüdet und von den an ihn gestellten Zumutungen abgestoßen sich abwendet und unbelehrt zu seinen früheren Vorurteilen zurückkehrt. Man kann einem solchen vorhalten, das. sei auch nicht das richtige Benehmen, Phänomenen, die man studieren wolle, dürfe man nicht vorschreiben, wie sie sein und unter welchen Bedingungen sie auftreten sollen. Es sei vielmehr geboten auszuharren und die Vorsichts- und Kontrollmaßregeln zu würdigen, durch die man sich neuerdings gegen die Unzuverlässigkeit der Medien zu schützen bemüht ist. Leider macht diese moderne Sicherungstechnik der leichten Zugänglichkeit okkultistischer Beobachtungen ein Ende. Das Studium des Okkultismus wird ein besonderer, schwieriger Beruf, eine Tätigkeit, die man nicht neben seinen sonstigen Interessen betreiben kann. Und bis die damit beschäftigten Forscher zu Entscheidungen gekommen sind, bleibt man dem Zweifel und seinen eigenen Vermutungen überlassen.
 
 <!-- id: freud-15-01-0057 -->
-
-<a id="freud-15-01-0057"></a>
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
@@ -807,8 +663,6 @@ Unter diesen Vermutungen die wahrscheinlichste ist wohl die, daß es sich beim O
 
 <!-- id: freud-15-01-0058 -->
 
-<a id="freud-15-01-0058"></a>
-
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 73 -->
@@ -817,8 +671,6 @@ Unter diesen Vermutungen die wahrscheinlichste ist wohl die, daß es sich beim O
 Sie wissen, Telepathie nennen wir die angebliche Tatsache, daß ein Ereignis, welches zu einer bestimmten Zeit vorfällt, etwa gleichzeitig einer räumlich entfernten Person zum Bewußtsein kommt, ohne daß die uns bekannten Wege der Mitteilung dabei in Betracht kämen. Stillschweigende Voraussetzung ist, daß dies Ereignis eine Person betrifft, an welcher die andere, der Empfänger der Nachricht, ein starkes emotionelles Interesse hat. Also z. B. die Person A erleidet einen Unfall, oder sie stirbt, und die Person B, eine ihr nahe verbundene, die Mutter, Tochter oder Geliebte, erfährt es ungefähr zur gleichen Zeit durch eine Gesichts- oder Gehörswahrnehmung; im letzteren Falle also so, als ob sie telephonisch verständigt worden wäre, was aber nicht der Fall gewesen ist, gewissermaßen ein psychisches Gegenstück zur drahtlosen Telegraphie. Ich brauche vor Ihnen nicht zu betonen, wie unwahrscheinlich solche Vorgänge sind. Auch darf man die meisten dieser Berichte mit guten Gründen ablehnen; einige bleiben übrig, bei denen dies nicht so leicht ist. Gestatten Sie mir nun, daß ich, für den Zweck meiner beabsichtigten Mitteilung, das vorsichtige Wörtchen „angeblich“ weglasse und so fortsetze, als glaubte ich an die objektive Realität des telepathischen Phänomens. Aber halten Sie daran fest, daß dies nicht der Fall ist, daß ich mich auf keine Überzeugung festgelegt habe.
 
 <!-- id: freud-15-01-0059 -->
-
-<a id="freud-15-01-0059"></a>
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
@@ -829,8 +681,6 @@ Ich habe Ihnen eigentlich wenig mitzuteilen, nur eine unscheinbare Tatsache. Ich
 
 <!-- id: freud-15-01-0060 -->
 
-<a id="freud-15-01-0060"></a>
-
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 75 -->
@@ -839,8 +689,6 @@ Ich habe Ihnen eigentlich wenig mitzuteilen, nur eine unscheinbare Tatsache. Ich
 In der Analyse eines solchen telepathischen Traums ereignet sich nun das, was mir interessant genug schien, um es trotz seiner Geringfügigkeit zum Ausgangspunkt für diese Vorlesung zu wählen. Als ich im Jahre 1922 die erste Mitteilung über diesen Gegenstand machte, stand mir erst nur eine Beobachtung zur Verfügung. Seither habe ich manche ähnliche gemacht, aber ich bleibe beim ersten Beispiel, weil es sich am leichtesten darstellen läßt, und werde Sie sogleich in medias res einführen.
 
 <!-- id: freud-15-01-0061 -->
-
-<a id="freud-15-01-0061"></a>
 
 <!-- gw-pages: 39,40 -->
 <!-- gw-status: collated -->
@@ -851,8 +699,6 @@ Ein offenbar intelligenter, nach seiner Behauptung keineswegs „okkultistisch a
 
 <!-- id: freud-15-01-0062 -->
 
-<a id="freud-15-01-0062"></a>
-
 <!-- gw-pages: 40,41 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 77 -->
@@ -861,8 +707,6 @@ Ein offenbar intelligenter, nach seiner Behauptung keineswegs „okkultistisch a
 Meine Damen und Herren! Ich bin sicher, Sie können sich diesen Traum bereits erklären und verstehen auch, warum ich ihn Ihnen erzählt habe. Da ist ein Mann, mit seiner zweiten Frau unzufrieden, er möchte lieber eine Frau haben wie seine Tochter aus erster Ehe. Fürs Unbewußte entfällt natürlich dieses: wie. Nun trifft ihn nächtlicherweile die telepathische Botschaft, die Tochter hat Zwillinge geboren. Die Traumarbeit bemächtigt sich dieser Nachricht, läßt den unbewußten Wunsch auf sie einwirken, der die Tochter an die Stelle der zweiten Frau setzen möchte, und so entsteht der befremdende manifeste Traum, der den Wunsch verhüllt und die Botschaft entstellt. Wir müssen sagen, erst die Traumdeutung hat uns gezeigt, daß es ein telepathischer Traum ist, die Psychoanalyse hat einen telepathischen Tatbestand aufgedeckt, den wir sonst nicht erkannt hätten.
 
 <!-- id: freud-15-01-0063 -->
-
-<a id="freud-15-01-0063"></a>
 
 <!-- gw-pages: 41 -->
 <!-- gw-status: collated -->
@@ -873,8 +717,6 @@ Aber lassen Sie sich ja nicht irreführen! Trotzdem hat die Traumdeutung nichts 
 
 <!-- id: freud-15-01-0064 -->
 
-<a id="freud-15-01-0064"></a>
-
 <!-- gw-pages: 41,42 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
@@ -883,8 +725,6 @@ Aber lassen Sie sich ja nicht irreführen! Trotzdem hat die Traumdeutung nichts 
 Das Thema: Traum und Telepathie können wir jetzt verlassen, ich habe Ihnen nichts mehr darüber zu sagen. Aber beachten Sie wohl, nicht der Traum schien uns etwas über die Telepathie zu lehren, sondern die Deutung des Traumes, die psychoanalytische Bearbeitung. Somit können wir im folgenden vom Traum ganz absehen und wollen der Erwartung nachgehen, daß die Anwendung der Psychoanalyse einiges Licht auf andere, okkult geheißene Tatbestände werfen kann. Da ist z. B. das Phänomen der Induktion oder Gedankenübertragung, das der Telepathie sehr nahe steht, eigentlich ohne viel Zwang mit ihr vereinigt werden kann. Es besagt, daß seelische Vorgänge in einer Person, Vorstellungen, Erregungszustände, Willensimpulse sich durch den freien Raum auf eine andere Person übertragen können, ohne die bekannten Wege der Mitteilung durch Worte und Zeichen zu gebrauchen. Sie verstehen, wie merkwürdig, vielleicht auch praktisch bedeutsam es wäre, wenn dergleichen wirklich vorkäme. Nebenbei gesagt, es ist verwunderlich, daß gerade von diesem Phänomen in den alten Wunderberichten am wenigsten die Rede ist.
 
 <!-- id: freud-15-01-0065 -->
-
-<a id="freud-15-01-0065"></a>
 
 <!-- gw-pages: 42,43 -->
 <!-- gw-status: collated -->
@@ -895,8 +735,6 @@ Während der psychoanalytischen Behandlung von Patienten habe ich den Eindruck b
 
 <!-- id: freud-15-01-0066 -->
 
-<a id="freud-15-01-0066"></a>
-
 <!-- gw-pages: 43,44 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 81 -->
@@ -905,8 +743,6 @@ Während der psychoanalytischen Behandlung von Patienten habe ich den Eindruck b
 Sie war die älteste einer Reihe von Geschwistern gewesen, in einer außerordentlich starken Vaterbindung aufgewachsen, hatte jung geheiratet, in der Ehe volle Befriedigung gefunden. Zu ihrem Glück fehlte nur eines, daß sie kinderlos geblieben war, ihren geliebten Mann also nicht völlig an die Stelle des Vaters rücken konnte. Als sie nach langen Jahren der Enttäuschung sich zu einer gynäkologischen Operation entschließen wollte, machte ihr der Mann die Eröffnung, daß die Schuld an ihm liege, er sei durch eine Erkrankung vor der Ehe unfähig zur Kinderzeugung geworden. Diese Enttäuschung vertrug sie schlecht, wurde neurotisch, litt offenbar an Versuchungsängsten. Um sie aufzuheitern, nahm sie der Mann auf eine Geschäftsreise nach Paris mit. Dort saßen sie eines Tages in der Halle des Hotels, als ihr eine gewisse Geschäftigkeit unter den Angestellten auffiel. Sie fragte, was es gäbe, und erfuhr, Monsieur le professeur sei gekommen und erteile Konsultationen in jenem Kabinett. Sie äußerte ihren Wunsch, auch einen Versuch zu machen. Der Mann schlug es ab, aber in einem unbewachten Moment war sie in den Konsultationsraum geschlüpft und stand vor dem Wahrsager. Sie war 27 Jahre alt, sah viel jünger aus, hatte den Ehering abgelegt. Monsieur le professeur ließ sie die Hand auf eine Tasse legen, die mit Asche gefüllt war, studierte sorgfältig den Abdruck, erzählte ihr dann allerlei von schweren Kämpfen, die ihr bevorstünden, und schloß mit der tröstlichen Versicherung, sie werde doch noch heiraten und mit 32 Jahren zwei Kinder haben. Als sie mir diese Geschichte erzählte, war sie 43 Jahre alt, schwer krank und ohne jede Aussicht jemals ein Kind zu bekommen. Die Prophezeiung war also nicht eingetroffen, doch sprach sie von ihr keineswegs mit Bitterkeit, sondern mit dem unverkennbaren Ausdruck der Befriedigung, als ob sie ein erfreuliches Erlebnis erinnern würde. Es war leicht festzustellen, daß sie nicht die leiseste Ahnung hatte, was die beiden Zahlen der Prophezeiung bedeuten könnten und ob sie überhaupt etwas bedeuteten.
 
 <!-- id: freud-15-01-0067 -->
-
-<a id="freud-15-01-0067"></a>
 
 <!-- gw-pages: 44,45 -->
 <!-- gw-status: collated -->
@@ -917,8 +753,6 @@ Sie werden sagen, das ist eine dumme und unverständliche Geschichte, und fragen
 
 <!-- id: freud-15-01-0068 -->
 
-<a id="freud-15-01-0068"></a>
-
 <!-- gw-pages: 45 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -927,8 +761,6 @@ Sie werden sagen, das ist eine dumme und unverständliche Geschichte, und fragen
 Handelte es sich nur um einen solchen Fall wie der meiner Patientin, so würde man achselzuckend über ihn hinweggehen. Niemand fällt es ein, einen Glauben, der eine so entscheidende Wendung bedeutet, auf einer vereinzelten Beobachtung aufzubauen. Aber glauben Sie meiner Versicherung, es ist nicht der einzige Fall in meiner Erfahrung. Ich habe eine ganze Reihe von solchen Prophezeiungen gesammelt und von allen den Eindruck gewonnen, daß der Wahrsager nur die Gedanken der ihn befragenden Personen und ganz besonders ihre geheimen Wünsche zum Ausdruck gebracht hatte, daß man also berechtigt war, solche Prophezeiungen zu analysieren, als wären es subjektive Produktionen, Phanasien oder Träume der Betreffenden. Natürlich sind nicht alle Fälle gleich beweiskräftig und nicht in allen ist es gleich möglich, ‚rationellere Erklärungen auszuschließen, aber es bleibt doch vom Ganzen ein starker Überschuß von Wahrscheinlichkeit zu Gunsten einer tatsächlichen Gedankenübertragung übrig. Die Wichtigkeit des Gegenstandes würde es rechtfertigen, daß ich Ihnen alle meine Fälle vorführe, aber das kann ich nicht, wegen der Weitläufigkeit der dazu nötigen Darstellung und der dabei unvermeidlichen Verletzung der schuldigen Diskretion. Ich versuche es, mein Gewissen möglichst zu beschwichtigen, wenn ich Ihnen noch einige Beispiele gebe.
 
 <!-- id: freud-15-01-0069 -->
-
-<a id="freud-15-01-0069"></a>
 
 <!-- gw-pages: 45,46 -->
 <!-- gw-status: collated -->
@@ -939,8 +771,6 @@ Eines Tages sucht mich ein hochintelligenter junger Mann auf, ein Student vor se
 
 <!-- id: freud-15-01-0070 -->
 
-<a id="freud-15-01-0070"></a>
-
 <!-- gw-pages: 46,47 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
@@ -949,8 +779,6 @@ Eines Tages sucht mich ein hochintelligenter junger Mann auf, ein Student vor se
 Durch den Einfluß der Psychoanalyse arbeitsfähig geworden, verließ er mich, um seine Prüfungen zu machen, kam aber nach deren glücklicher Erledigung im Herbst desselben Jahres für kurze Zeit zu mir zurück. Er berichtete mir dann über ein merkwürdiges Erlebnis, das er vor dem Sommer gehabt hatte. In seiner Universitätsstadt gab es eine Wahrsagerin, die sich eines großen Zulaufs erfreute. Auch die Prinzen des Herrscherhauses pflegten sie vor wichtigen Unternehmungen regelmäßig zu konsultieren. Die Art, wie sie arbeitete, war sehr einfach. Sie ließ sich die Geburtsdaten einer bestimmten Person geben, verlangte nichts anderes von ihr zu wissen, auch nicht den Namen, dann schlug sie in astrologischen Büchern nach, machte lange Berechnungen und am Ende gab sie eine Prophezeiung über die betreffende Person von sich. Mein Patient beschloß, ihre Geheimkunst für seinen Schwager in Anspruch zu nehmen. Er besuchte sie und nannte ihr die verlangten Daten von seinem Schwager. Nachdem sie ihre Rechnungen angestellt hatte, tat sie die Prophezeiung: Diese Person wird im Juli oder August dieses Jahres an einer Krebs- oder Austernvergiftung sterben. Mein Patient schloß dann seine Erzählung mit den Worten: „Und das war ganz großartig!“
 
 <!-- id: freud-15-01-0071 -->
-
-<a id="freud-15-01-0071"></a>
 
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
@@ -961,8 +789,6 @@ Ich hatte von Anfang an unwillig zugehört. Nach diesem Ausruf gestattete ich mi
 
 <!-- id: freud-15-01-0072 -->
 
-<a id="freud-15-01-0072"></a>
-
 <!-- gw-pages: 47,48 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
@@ -971,8 +797,6 @@ Ich hatte von Anfang an unwillig zugehört. Nach diesem Ausruf gestattete ich mi
 Ein anderer Fall. Ein junger Mann in angesehener Stellung unterhält ein Verhältnis mit einer Lebedame, in dem sich ein merkwürdiger Zwang durchsetzt. Von Zeit zu Zeit muß er die Geliebte durch spottende und höhnende Reden kränken, bis sie in helle Verzweiflung gerät. Hat er sie so weit gebracht, so ist er erleichtert, er versöhnt sich mit ihr und beschenkt sie. Aber er möchte jetzt frei von ihr werden, der Zwang ist ihm unheimlich, er merkt, daß sein eigener Ruf unter diesem Verhältnis leidet, er will eine eigene Frau haben, eine Familie gründen. Nur daß er mit eigener Kraft nicht von der Lebedame loskommt, er nimmt dazu die Hilfe der Analyse in Anspruch. Nach einer solchen Beschimpfungsszene, schon während der Analyse, läßt er sich von ihr ein Kärtchen schreiben, das er einem Schriftkundigen vorlegt. Die Auskunft, die er von ihm erhält, lautet: Das ist die Schrift eines Menschen in äußerster Verzweiflung, die Person wird sich gewiß in den allernächsten Tagen umbringen. Das geschieht zwar nicht, die Dame bleibt am Leben, aber der Analyse gelingt es, seine Fesseln zu lockern; er verläßt die Dame und wendet sich einem jungen Mädchen zu, von dem er erwartet, daß es eine brave Frau für ihn werden kann. Bald nachher erscheint ein Traum, der nur auf einen beginnenden Zweifel an dem Wert dieses Mädchens gedeutet werden kann. Er nimmt auch von ihr eine Schriftprobe, die er derselben Autorität vorlegt, und hört ‘ein Urteil über ihre Schrift, das seine Besorgnisse bestätigt. Er gibt also die Absicht, sie zu seiner Frau zu machen, auf.
 
 <!-- id: freud-15-01-0073 -->
-
-<a id="freud-15-01-0073"></a>
 
 <!-- gw-pages: 48,49,50 -->
 <!-- gw-status: collated -->
@@ -983,8 +807,6 @@ Um die Gutachten des Schriftkundigen, zumal das erste, zu würdigen, muß man et
 
 <!-- id: freud-15-01-0074 -->
 
-<a id="freud-15-01-0074"></a>
-
 <!-- gw-pages: 50,51 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 89 -->
@@ -993,8 +815,6 @@ Um die Gutachten des Schriftkundigen, zumal das erste, zu würdigen, muß man et
 Meine Damen und Herren! Sie haben nun gehört, was die Traumdeutung und die Psychoanalyse überhaupt für den Okkultismus leistet. Sie haben an Beispielen gesehen, daß durch ihre Anwendung okkulte Tatbestände klargemacht werden, die sonst unkenntlich geblieben wären. Die Frage, die Sie gewiß am meisten interessiert, ob man an die objektive Realität dieser Befunde glauben darf, kann die Psychoanalyse nicht direkt beantworten, aber das mit ihrer Hilfe zu Tage geförderte Material macht wenigstens einen der Bejahung günstigen Eindruck. Dabei wird Ihr Interesse nicht haltmachen. Sie werden wissen wollen, zu welchen Schlüssen jenes ungleich reichere Material berechtigt, an dem die Psychoanalyse keinen Anteil hat. Dahin kann ich Ihnen aber nicht folgen, es ist nicht mehr mein Gebiet. Das einzige, was ich noch tun kann, wäre, daß ich Ihnen von Beobachtungen erzähle, die wenigstens die eine Beziehung zur Analyse haben, daß sie während der analytischen Behandlung gemacht, vielleicht auch durch ihren Einfluß ermöglicht wurden. Ich werde Ihnen ein solches Beispiel mitteilen, dasjenige, welches mir den stärksten Eindruck hinterlassen hat, werde sehr ausführlich sein, Ihre Aufmerksamkeit für eine Menge von Einzelheiten in Anspruch nehmen und dabei doch vieles unterdrücken müssen, was die überzeugende Kraft der Beobachtung sehr gesteigert hätte. Es ist ein Beispiel, in dem der Tatbestand klar zu Tage tritt und nicht durch die Analyse entwickelt zu werden braucht. Bei seiner Diskussion werden wir die Hilfe der Analyse aber nicht entbehren können. Ich sage es Ihnen aber vorher, auch dieses Beispiel von anscheinender Gedankenübertragung in der analytischen Situation ist nicht gegen alle Bedenken gefeit, gestattet keine unbedingte Parteinahme für die Realität des okkulten Phänomens.
 
 <!-- id: freud-15-01-0075 -->
-
-<a id="freud-15-01-0075"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
@@ -1005,8 +825,6 @@ Also hören Sie: An einem Herbsttag des Jahres 1919, etwa um $\frac{3}{4}11$ Uhr
 
 <!-- id: freud-15-01-0076 -->
 
-<a id="freud-15-01-0076"></a>
-
 <!-- gw-pages: 51,52 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 91 -->
@@ -1015,8 +833,6 @@ Also hören Sie: An einem Herbsttag des Jahres 1919, etwa um $\frac{3}{4}11$ Uhr
 An diesem Tag kam P. auf seine Versuche zurück, die Liebesbeziehungen zu Frauen aufzunehmen, und erwähnte wieder einmal das schöne, pikante, arme Mädchen, bei dem er Erfolg haben könnte, wenn nicht schon die Tatsache ihrer Virginität ihn von jedem ernsthaften Unternehmen abschrecken würde. Er hatte schon oft von ihr gesprochen, heute erzählte er zum ersten Mal, daß sie, die natürlich von den wirklichen Gründen seiner Verhinderung keine Ahnung hat, ihn den Herrn von Vorsicht zu nennen pflegt. Diese Mitteilung frappiert mich, die Karte des Dr. Forsyth ist mir zur Hand, ich zeige sie ihm.
 
 <!-- id: freud-15-01-0077 -->
-
-<a id="freud-15-01-0077"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
@@ -1027,8 +843,6 @@ Dies der Tatbestand. Ich erwarte, er wird Ihnen armselig erscheinen, aber hören
 
 <!-- id: freud-15-01-0078 -->
 
-<a id="freud-15-01-0078"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 93 -->
@@ -1037,8 +851,6 @@ Dies der Tatbestand. Ich erwarte, er wird Ihnen armselig erscheinen, aber hören
 P. hatte einige seiner jungen Jahre in England verlebt und daher ein dauerndes Interesse für englische Literatur bewahrt. Er besitzt eine reiche englische Bibliothek, pflegte mir Bücher aus ihr zu bringen, und ich verdanke ihm die Bekanntschaft mit Autoren wie Bennett und Galsworthy, von denen ich bis dahin wenig gelesen hatte. Eines Tages lieh er mir einen Roman von Galsworthy mit dem Titel „The man of property“, der im Schoß einer vom Dichter erfundenen Familie Forsyte spielt. Galsworthy ist offenbar von dieser seiner Schöpfung selbst gefangengenommen worden, denn er hat in späteren Erzählungen wiederholt auf Personen dieser Familie zurückgegriffen und endlich alle auf sie bezüglichen Erdichtungen unter dem Namen „The Forsyte Saga“ gesammelt. Erst wenige Tage vor der Begebenheit, die ich erzähle, hatte mir P. einen neuen Band aus dieser Reihe gebracht. Der Name Forsyte und alles Typische, was der Dichter in ihm verkörpern wollte, hatte auch in meinen Unterhaltungen mit P. eine Rolle gespielt, er war zu einem Stück der Geheimsprache geworden, die sich bei regelmäßigem Verkehr so leicht zwischen zwei Personen ausbildet. Nun ist der Name Forsyte in jenen Romanen von dem meines Besuchers Forsyth wenig verschieden, für deutsche Aussprache kaum zu unterscheiden, und das sinnvolle englische Wort, das wir eben so aussprechen würden, wäre foresight, zu übersetzen: Voraussicht oder Vorsicht. P. hatte also tatsächlich aus seinen persönlichen Beziehungen den gleichen Namen herausgeholt, der zur selben Zeit infolge eines ihm unbekannten Ereignisses mich beschäftigte.
 
 <!-- id: freud-15-01-0079 -->
-
-<a id="freud-15-01-0079"></a>
 
 <!-- gw-pages: 52,53 -->
 <!-- gw-status: collated -->
@@ -1049,8 +861,6 @@ Nicht wahr, das sieht schon besser aus. Aber ich meine, wir werden einen stärke
 
 <!-- id: freud-15-01-0080 -->
 
-<a id="freud-15-01-0080"></a>
-
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
@@ -1059,8 +869,6 @@ Nicht wahr, das sieht schon besser aus. Aber ich meine, wir werden einen stärke
 Erstens: An einem Tag der vorigen Woche hatte ich Herrn P. um 11 Uhr vergeblich erwartet und war dann ausgegangen, um Dr. Anton von Freund in seiner Pension zu besuchen. Ich war überrascht zu finden, daß Herr P. in einem anderen Stockwerk des Hauses wohnte, das die Pension beherbergte. Mit Beziehung darauf hatte ich P. später erzählt, daß ich ihm sozusagen einen Besuch in seinem Hause gemacht hatte; ich weiß aber mit Bestimmtheit, daß ich den Namen der Person, die ich in der Pension besuchte, nicht genannt habe. Und nun stellt er bald nach der Erwähnung des Herrn v. Vorsicht an mich die Frage: Ist die Freud-Ottorego, die an der Volksuniversität englische Kurse abhält, vielleicht Ihre Tochter? Und zum ersten Male in unserem langen Verkehr läßt er meinem Namen die Entstellung widerfahren, an die mich Behörden, Ämter und Schriftsetzer allerdings gewöhnt haben; er sagt anstatt Freud — Freund.
 
 <!-- id: freud-15-01-0081 -->
-
-<a id="freud-15-01-0081"></a>
 
 <!-- gw-pages: 53,54 -->
 <!-- gw-status: collated -->
@@ -1071,8 +879,6 @@ Zweitens: Am Ende derselben Stunde erzählt er einen Traum, aus dem er mit Angst
 
 <!-- id: freud-15-01-0082 -->
 
-<a id="freud-15-01-0082"></a>
-
 <!-- gw-pages: 54,55 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
@@ -1081,8 +887,6 @@ Zweitens: Am Ende derselben Stunde erzählt er einen Traum, aus dem er mit Angst
 Ich möchte vor Ihnen zunächst untersuchen, welches analytische Verständnis sich für den Zusammenhang von P.’s Einfällen und für ihre Motivierung gewinnen läßt. P. war auf den Namen Forsyte oder Forsyth ähnlich wie ich eingestellt, er bedeutete ihm dasselbe, ich verdankte ihm überhaupt die Bekanntschaft mit diesem Namen. Der merkwürdige Tatbestand war, daß er diesen Namen unvermittelt in die Analyse brachte, die kürzeste Zeit, nachdem er mir durch ein neues Ereignis, die Ankunft des Londoner Arztes, in einem anderen Sinne bedeutungsvoll geworden war. Aber vielleicht nicht minder interessant als die Tatsache selbst ist die Art, wie der Name in seiner Analysenstunde auftrat. Er sagte nicht etwa: Jetzt fällt mir der Name Forsyte aus den Ihnen bekannten Romanen ein, sondern er wußte ihn ohne jede bewußte Beziehung zu dieser Quelle mit seinen eigenen Erlebnissen zu verflechten und brachte ihn von daher zum Vorschein, was längst hätte geschehen können und bisher nicht geschehen war. Dann aber sagte er: Ich bin auch ein Forsyth, das Mädchen nennt mich ja so. Es ist schwer, die Mischung von eifersüchtigem Anspruch und wehmütiger Selbstherabsetzung zu verkennen, die sich in dieser Äußerung Ausdruck schafft. Man wird nicht irregehen, wenn man sie etwa so vervollständigt: Es kränkt mich, daß Ihre Gedanken sich so intensiv mit dem Ankömmling beschäftigen. Kehren Sie doch zu mir zurück, ich bin ja auch ein Forsyth, — allerdings nur ein Herr von Vorsicht, wie das Mädchen sagt. Und nun greift sein Gedankengang am Assoziationsfaden des Elements: englisch auf zwei frühere Gelegenheiten zurück, die die gleiche Eifersucht rege machen konnten. „Vor einigen Tagen haben Sie einen Besuch in meinem Haus gemacht, aber leider nicht bei mir, bei einem Herrn v. Freund.“ Dieser Gedanke läßt ihn den Namen Freud in Freund verfälschen. Die Freud-Ottorego im Vorlesungsverzeichnis muß herhalten, weil sie als Lehrerin des Englischen die manifeste Assoziation vermittelt. Und dann schließt sich die Erinnerung an einen anderen Besucher einige Wochen vorher an, auf den er gewiß ebenso eifersüchtig war, dem er sich aber gleichfalls nicht gewachsen fühlen konnte, denn der Dr. Jones verstand es, eine Abhandlung über den Alptraum zu schreiben, während er solche Träume höchstens selbst produzierte. Auch die Erwähnung seines Irrtums in der Bedeutung von „a mare’s nest“ gehört in denselben Zusammenhang, sie kann nur sagen wollen: Ich bin ja doch kein richtiger Engländer, so wenig wie ich ein richtiger Forsyth bin.
 
 <!-- id: freud-15-01-0083 -->
-
-<a id="freud-15-01-0083"></a>
 
 <!-- gw-pages: 55,56 -->
 <!-- gw-status: collated -->
@@ -1093,8 +897,6 @@ Ich kann nun seine Eifersuchtsregungen weder als unangemessen noch als unverstä
 
 <!-- id: freud-15-01-0084 -->
 
-<a id="freud-15-01-0084"></a>
-
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1103,8 +905,6 @@ Ich kann nun seine Eifersuchtsregungen weder als unangemessen noch als unverstä
 Auch der Eindruck des dritten Einfalles verflüchtigt sich bald. Konnte P. wissen, daß Jones eine Abhandlung über den Alptraum veröffentlicht hat, da er nie analytische Literatur las? Ja, er konnte es wissen. Er besaß Bücher aus unserem Verlag, konnte immerhin die Titel der auf den Umschlägen angekündigten Neuerscheinungen gesehen haben. Es ist nicht zu erweisen, aber auch nicht abzuweisen. Auf diesem Weg werden wir also zu keiner Entscheidung kommen. Ich muß bedauern, daß meine Beobachtung an dem nämlichen Fehler leidet wie so viele ähnliche. Sie ist zu spät niedergeschrieben und ist diskutiert worden zu einer Zeit, da ich Herrn P. nicht mehr sah und ihn nicht weiter befragen konnte.
 
 <!-- id: freud-15-01-0085 -->
-
-<a id="freud-15-01-0085"></a>
 
 <!-- gw-pages: 56,57 -->
 <!-- gw-status: collated -->
@@ -1115,8 +915,6 @@ Kehren wir also zum ersten Vorfall zurück, der den scheinbaren Tatbestand der G
 
 <!-- id: freud-15-01-0086 -->
 
-<a id="freud-15-01-0086"></a>
-
 <!-- gw-pages: 57,58 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1125,8 +923,6 @@ Kehren wir also zum ersten Vorfall zurück, der den scheinbaren Tatbestand der G
 Ist so ein Stück des Wunderbaren aus dem Weg geräumt, so harrt unser noch ein anderes Stück, das schwierigste von allen. Angenommen, Herr P. habe gewußt, es gebe einen Dr. Forsyth und er werde im Herbst in Wien erwartet, wie erklärt es sich, daß er für ihn gerade am Tage seiner Ankunft und unmittelbar nach seinem ersten Besuch empfänglich wird? Man kann sagen, das ist Zufall, d. h. man läßt es unerklärt — aber ich habe jene zwei anderen Einfälle von P. gerade darum erörtert, um den Zufall auszuschließen, um Ihnen zu zeigen, daß er wirklich mit eifersüchtigen Gedanken über Leute, die mich besuchen und die ich besuche, beschäftigt war; oder man kann, um das Äußerste des Möglichen nicht zu vernachlässigen, die Annahme versuchen, P habe eine besondere Erregung an mir gemerkt, von der ich freilich nichts weiß, und aus ihr seinen Schluß gezogen. Oder Herr P., der ja nur eine Viertelstunde nach dem Engländer ankam, sei ihm auf dem kleinen Stück des beiden gemeinsamen Weges begegnet, habe ihn nach seinem charakteristisch englischen Aussehen erkannt und, beständig auf seine eifersüchtige Erwartung eingestellt, gedacht: Also das ist der Dr. Forsyth, mit dessen Ankunft meine Analyse zu Ende kommen soll. Und wahrscheinlich kommt er gerade jetzt vom Professor. Weiter kann ich mit diesen rationalistischen Mutmaßungen nicht gehen. Es bleibt wiederum bei einem non liquet, aber ich muß es bekennen, nach meiner Empfindung neigt sich die Waagschale auch hier zu Gunsten der Gedankenübertragung. Übrigens bin ich gewiß nicht der Einzige, der in die Lage gekommen ist, solche „okkulte“ Vorkommnisse in der analytischen Situation zu erleben. Helene Deutsch hat 1926 ähnliche Beobachtungen bekannt gemacht und deren Bedingtheit durch die Beziehungen der Übertragung zwischen Patienten und Analytiker studiert.
 
 <!-- id: freud-15-01-0087 -->
-
-<a id="freud-15-01-0087"></a>
 
 <!-- gw-pages: 58 -->
 <!-- gw-status: collated -->
@@ -1137,8 +933,6 @@ Ich bin überzeugt, Sie werden mit meiner Einstellung zu diesem Problem: nicht v
 
 <!-- id: freud-15-01-0088 -->
 
-<a id="freud-15-01-0088"></a>
-
 <!-- gw-pages: 58,59,60 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 103 -->
@@ -1147,8 +941,6 @@ Ich bin überzeugt, Sie werden mit meiner Einstellung zu diesem Problem: nicht v
 Sie vergessen nicht, daß ich diese Probleme hier nur insoweit behandelt habe, als man sich ihnen von der Psychoanalyse her annähern kann. Als sie vor länger als zehn Jahren zuerst in meinen Gesichtskreis traten, verspürte auch ich die Angst vor einer Bedrohung unserer wissenschaftlichen Weltanschauung, die im Falle, als sich Stücke des Okkultismus bewahrheiten, dem Spiritismus oder der Mystik den Platz räumen müßte. Ich denke heute anders; ich meine, es zeugt von keiner großen Zuversicht zur Wissenschaft, wenn man ihr nicht zutraut, daß sie auch aufnehmen und verarbeiten kann, was sich etwa an den okkulten Behauptungen als wahr herausstellt. Und was besonders die Gedankenübertragung betrifft, so scheint sie die Ausdehnung der wissenschaftlichen — Gegner sagen: mechanistischen — Denkweise auf das so schwer faßbare Geistige geradezu zu begünstigen. Der telepathische Vorgang soll ja darin bestehen, daß ein seelischer Akt der einen Person den nämlichen seelischen Akt bei einer anderen Person anregt. Was zwischen den beiden seelischen Akten liegt, kann leicht ein physikalischer Vorgang sein, in den sich das Psychische an einem Ende umsetzt und der sich am anderen Ende wieder in das gleiche Psychische umsetzt. Die Analogie mit anderen Umsetzungen wie beim Sprechen und Hören am Telephon wäre dann unverkennbar. Und denken Sie, wenn man dieses physikalischen Äquivalents des psychischen Akts habhaft werden könnte! Ich möchte sagen, durch die Einschiebung des Unbewußten zwischen das Physikalische und das bis dahin „psychisch“ Genannte hat uns die Psychoanalyse für die Annahme solcher Vorgänge wie die Telepathie vorbereitet. Gewöhnt man sich erst an die Vorstellung der Telepathie, so kann man mit ihr viel ausrichten, allerdings vorläufig nur in der Phantasie. Man weiß bekanntlich nicht, wie der Gesamtwille in den großen Insektenstaaten zustande kommt. Möglicherweise geschieht es auf dem Wege solch direkter psychischer Übertragung. Man wird auf die Vermutung geführt, daß dies der ursprüngliche, archaische Weg der Verständigung unter den Einzelwesen ist, der im Lauf der phylogenetischen Entwicklung durch die bessere Methode der Mitteilung mit Hilfe von Zeichen zurückgedrängt wird, die man mit den Sinnesorganen aufnimmt. Aber die ältere Methode könnte im Hintergrund erhalten bleiben und sich unter gewissen Bedingungen noch durchsetzen, z. B. auch in leidenschaftlich erregten Massen. Das ist alles noch unsicher und voll von ungelösten Rätseln, aber es ist kein Grund zum Erschrecken.
 
 <!-- id: freud-15-01-0089 -->
-
-<a id="freud-15-01-0089"></a>
 
 <!-- gw-pages: 60,61 -->
 <!-- gw-status: collated -->
@@ -1159,8 +951,6 @@ Wenn es eine Telepathie als realen Vorgang gibt, so kann man trotz ihrer schwere
 
 <!-- id: freud-15-01-0090 -->
 
-<a id="freud-15-01-0090"></a>
-
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 105 -->
@@ -1169,8 +959,6 @@ Wenn es eine Telepathie als realen Vorgang gibt, so kann man trotz ihrer schwere
 Und damit wären wir zur Psychoanalyse zurückgekommen, von der wir ausgegangen sind.
 
 <!-- id: freud-15-01-0301 -->
-
-<a id="freud-15-01-0301"></a>
 
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
@@ -1181,8 +969,6 @@ Und damit wären wir zur Psychoanalyse zurückgekommen, von der wir ausgegangen 
 
 <!-- id: freud-15-01-0303 -->
 
-<a id="freud-15-01-0303"></a>
-
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1191,8 +977,6 @@ Und damit wären wir zur Psychoanalyse zurückgekommen, von der wir ausgegangen 
 ## DIE ZERLEGUNG DER PSYCHISCHEN PERSÖNLICHKEIT
 
 <!-- id: freud-15-01-0092 -->
-
-<a id="freud-15-01-0092"></a>
 
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
@@ -1203,8 +987,6 @@ Meine Damen und Herren! Ich weiß, Sie kennen für Ihre eigenen Beziehungen, ob 
 
 <!-- id: freud-15-01-0093 -->
 
-<a id="freud-15-01-0093"></a>
-
 <!-- gw-pages: 62,63 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1213,8 +995,6 @@ Meine Damen und Herren! Ich weiß, Sie kennen für Ihre eigenen Beziehungen, ob 
 Sie wissen es besser, es hat von allem Anfang an bei uns geheißen, der Mensch erkranke an dem Konflikt zwischen den Ansprüchen des Trieblebens und dem Widerstand, der sich in ihm dagegen erhebt, und wir hatten keinen Augenblick an diese widerstehende, abweisende, verdrängende Instanz vergessen, die wir uns mit ihren besonderen Kräften, den Ichtrieben, ausgestattet dachten und die eben mit dem Ich der populären Psychologie zusammenfällt. Nur daß es bei dem mühsamen Fortschreiten der wissenschaftlichen Arbeit auch der Psychoanalyse nicht möglich war, alle Gebiete gleichzeitig zu studieren und sich über alle Probleme in einem Atem zu äußern. Endlich war man so weit gekommen, daß man seine Aufmerksamkeit vom Verdrängten weg auf das Verdrängende richten konnte, und stand vor diesem Ich, das so selbstverständlich zu sein schien, mit der sicheren Erwartung, auch hier Dinge zu finden, auf die man nicht vorbereitet sein konnte; aber es war nicht leicht, einen ersten Zugang zu finden. Das ist es, worüber ich Ihnen heute berichten will!
 
 <!-- id: freud-15-01-0094 -->
-
-<a id="freud-15-01-0094"></a>
 
 <!-- gw-pages: 63 -->
 <!-- gw-status: collated -->
@@ -1225,8 +1005,6 @@ Ich muß aber doch meiner Vermutung Ausdruck geben, daß diese meine Darstellung
 
 <!-- id: freud-15-01-0095 -->
 
-<a id="freud-15-01-0095"></a>
-
 <!-- gw-pages: 63,64,65 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1235,8 +1013,6 @@ Ich muß aber doch meiner Vermutung Ausdruck geben, daß diese meine Darstellung
 Die Situation, in der wir uns zu Beginn unserer Untersuchung befinden, soll uns selbst den Weg weisen. Wir wollen das Ich zum Gegenstand dieser Untersuchung machen, unser eigenstes Ich. Aber kann man das? Das Ich ist ja doch das eigentlichste Subjekt, wie soll es zum Objekt werden? Nun, es ist kein Zweifel, daß man dies kann. Das Ich kann sich selbst zum Objekt nehmen, sich behandeln wie andere Objekte, sich beobachten, kritisieren, Gott weiß was noch alles mit sich selbst anstellen. Dabei stellt sich ein Teil des Ichs dem übrigen gegenüber. Das Ich ist also spaltbar, es spaltet sich während mancher seiner Funktionen, wenigstens vorübergehend. Die Teilstücke können sich nachher wieder vereinigen. Das ist gerade keine Neuigkeit, vielleicht eine ungewohnte Betonung allgemein bekannter Dinge. Anderseits sind wir mit der Auffassung vertraut, daß die Pathologie uns durch ihre Vergrößerungen und Vergröberungen auf normale Verhältnisse aufmerksam machen kann, die uns sonst entgangen wären. Wo sie uns einen Bruch oder Riß zeigt, kann normalerweise eine Gliederung vorhanden sein. Wenn wir einen Kristall zu Boden werfen, zerbricht er, aber nicht willkürlich, er zerfällt dabei nach seinen Spaltrichtungen in Stücke, deren Abgrenzung, obwohl unsichtbar, doch durch die Struktur des Kristalls vorher bestimmt war. Solche rissige und gesprungene Strukturen sind auch die Geisteskranken. Etwas von der ehrfürchtigen Scheu, die alte Völker den Wahnsinnigen bezeugten, können auch wir ihnen nicht versagen. Sie haben sich von der äußeren Realität abgewendet, aber eben darum wissen sie mehr von der inneren, psychischen Realität und können uns manches verraten, was uns sonst unzugänglich wäre. Von einer Gruppe dieser Kranken sagen wir, sie leiden an Beobachtungswahn. Sie klagen uns, daß sie unausgesetzt und bis in ihr intimstes Tun von der Beobachtung unbekannter Mächte, wahrscheinlich doch Personen, belästigt werden, und hören halluzinatorisch, wie diese Personen die Ergebnisse ihrer Beobachtung verkünden: Jetzt will er das sagen, jetzt kleidet er sich an um auszugehen usw. Diese Beobachtung ist noch nicht dasselbe wie eine Verfolgung, aber sie ist nicht weit davon, sie setzt voraus, daß man ihnen mißtraut, daß man erwartet, sie bei verbotenen Handlungen zu ertappen, für die sie gestraft werden sollen. Wie wäre es, wenn diese Wahnsinnigen Recht hätten, wenn bei uns allen eine solche beobachtende und strafandrohende Instanz im Ich vorhanden wäre, die sich bei ihnen nur scharf vom Ich gesondert hätte und irrtümlicherweise in die äußere Realität verschoben worden wäre?
 
 <!-- id: freud-15-01-0096 -->
-
-<a id="freud-15-01-0096"></a>
 
 <!-- gw-pages: 65,66 -->
 <!-- gw-status: collated -->
@@ -1247,8 +1023,6 @@ Ich weiß nicht, ob es Ihnen ebenso ergehen wird wie mir. Seitdem ich unter dem 
 
 <!-- id: freud-15-01-0097 -->
 
-<a id="freud-15-01-0097"></a>
-
 <!-- gw-pages: 66,67 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 113 -->
@@ -1257,8 +1031,6 @@ Ich weiß nicht, ob es Ihnen ebenso ergehen wird wie mir. Seitdem ich unter dem 
 Jetzt bin ich darauf gefaßt, daß Sie mich höhnisch fragen, ob unsere Ichpsychologie überhaupt darauf hinausläuft, gebräuchliche Abstraktionen wörtlich zu nehmen und zu vergröbern, sie aus Begriffen in Dinge zu verwandeln, womit nicht viel gewonnen wäre. Ich antworte, es wird schwer halten, in der Ichpsychologie dem Allbekannten auszuweichen, es wird mehr auf neue Auffassungen und Anordnungen ankommen als auf Neuentdeckungen. Bleiben Sie also vorläufig bei Ihrer herabsetzenden Kritik und warten Sie die weiteren Ausführungen ab. Die Tatsachen der Pathologie geben unseren Bemühungen einen Hintergrund, den Sie für die Populärpsychologie vergebens suchen würden. Ich setze fort. Kaum daß wir uns mit der Idee eines solchen Über-Ichs befreundet haben, das eine gewisse Selbständigkeit genießt, seine eigenen Absichten verfolgt und in seinem Energiebesitz vom Ich unabhängig ist, drängt sich uns ein Krankheitsbild auf, das die Strenge, ja die Grausamkeit dieser Instanz und die Wandlungen in ihrer Beziehung zum Ich auffällig verdeutlicht. Ich meine den Zustand der Melancholie, genauer des melancholischen Anfalls, von dem ja auch Sie genug gehört haben, auch wenn Sie nicht Psychiater sind. An diesem Leiden, von dessen Verursachung und Mechanismus wir viel zu wenig wissen, ist der auffälligste Zug die Art, wie das Über-Ich — sagen Sie nur im stillen: das Gewissen — das Ich behandelt. Während der Melancholiker in gesunden Zeiten mehr oder weniger streng gegen sich sein kann, wie ein anderer, wird im melancholischen Anfall das Über-Ich überstreng, beschimpft, erniedrigt, mißhandelt das arme Ich, läßt es die schwersten Strafen erwarten, macht ihm Vorwürfe wegen längst vergangener Handlungen, die zu ihrer Zeit leicht genommen wurden, als hätte es das ganze Intervall über Anklagen gesammelt und nur seine gegenwärtige Erstarkung abgewartet, um mit ihnen hervorzutreten und auf Grund dieser Anklagen zu verurteilen. Das Über-Ich legt den strengsten moralischen Maßstab an das ihm hilflos preisgegebene Ich an, es vertritt ja überhaupt den Anspruch der Moralität, und wir erfassen mit einem Blick, daß unser moralisches Schuldgefühl der Ausdruck der Spannung zwischen Ich und Über-Ich ist. Es ist eine sehr merkwürdige Erfahrung, die Moralität, die uns angeblich von Gott verliehen und so tief eingepflanzt wurde, als periodisches Phänomen zu sehen. Denn nach einer gewissen Anzahl von Monaten ist der ganze moralische Spuk vorüber, die Kritik des Über-Ichs schweigt, das Ich ist rehabilitiert und genießt wieder alle Menschenrechte bis zum nächsten Anfall. Ja bei manchen Formen der Erkrankung findet in den Zwischenzeiten etwas Gegenteiliges statt; das Ich befindet sich in einem seligen Rauschzustand, es triumphiert, als hätte das Über-Ich alle Kraft verloren oder wäre mit dem Ich zusammengeflossen, und dieses freigewordene, manische Ich gestattet sich wirklich hemmungslos die Befriedigung aller seiner Gelüste. Vorgänge, reich an ungelösten Rätseln!
 
 <!-- id: freud-15-01-0098 -->
-
-<a id="freud-15-01-0098"></a>
 
 <!-- gw-pages: 67,68 -->
 <!-- gw-status: collated -->
@@ -1269,8 +1041,6 @@ Sie werden gewiß mehr als eine bloße Illustration erwarten, wenn ich Ihnen ank
 
 <!-- id: freud-15-01-0099 -->
 
-<a id="freud-15-01-0099"></a>
-
 <!-- gw-pages: 68 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 115 -->
@@ -1279,8 +1049,6 @@ Sie werden gewiß mehr als eine bloße Illustration erwarten, wenn ich Ihnen ank
 Das Über-Ich, das solcherart die Macht, die Leistung und selbst die Methoden der Elterninstanz übernimmt, ist aber nicht nur der Rechtsnachfolger, sondern wirklich der legitime Leibeserbe derselben. Es geht direkt aus ihr hervor, wir werden bald erfahren, durch welchen Vorgang. Zunächst müssen wir jedoch bei einer Unstimmigkeit zwischen beiden verweilen. Das Über-Ich scheint in einseitiger Auswahl nur die Härte und Strenge der Eltern, ihre verbietende und strafende Funktion aufgegriffen zu haben, während deren liebevolle Fürsorge keine Aufnahme und Fortsetzung findet. Haben die Eltern wirklich ein strenges Regiment geführt, so glauben wir es leicht begreiflich zu finden, wenn sich auch beim Kind ein strenges Über-Ich entwickelt, aber die Erfahrung zeigt, gegen unsere Erwartung, daß das Über-Ich denselben Charakter unerbittlicher Härte erwerben kann, auch wenn die Erziehung milde und gütig war, Drohungen und Strafen möglichst vermieden hat. Wir werden auf diesen Widerspruch später zurückkommen, wenn wir die Triebumsetzungen bei der Bildung des Über-Ichs behandeln.
 
 <!-- id: freud-15-01-0100 -->
-
-<a id="freud-15-01-0100"></a>
 
 <!-- gw-pages: 69 -->
 <!-- gw-status: collated -->
@@ -1291,8 +1059,6 @@ Von der Umwandlung der Elternbeziehung in das Über-Ich kann ich Ihnen nicht sov
 
 <!-- id: freud-15-01-0101 -->
 
-<a id="freud-15-01-0101"></a>
-
 <!-- gw-pages: 70 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 117 -->
@@ -1301,8 +1067,6 @@ Von der Umwandlung der Elternbeziehung in das Über-Ich kann ich Ihnen nicht sov
 Ich bin von diesen Ausführungen über die Identifizierung selbst durchaus nicht befriedigt, aber genug, wenn Sie mir zugeben können, daß die Einsetzung des Über-Ichs als ein gelungener Fall von Identifizierung mit der Elterninstanz beschrieben werden kann. Die für diese Auffassung entscheidende Tatsache ist nun, daß diese Neuschöpfung einer überlegenen Instanz im Ich aufs innigste mit dem Schicksal des Ödipuskomplexes verknüpft ist, so daß das Über-Ich als der Erbe dieser für die Kindheit so bedeutungsvollen Gefühlsbindung erscheint. Wir verstehen, mit dem Auflassen des Ödipuskomplexes mußte das Kind auf die intensiven Objektbesetzungen verzichten, die es bei den Eltern untergebracht hatte, und zur Entschädigung für diesen Objektverlust werden die wahrscheinlich längst vorhandenen Identifizierungen mit den Eltern in seinem Ich so sehr verstärkt. Solche Identifizierungen als Niederschläge aufgegebener Objektbesetzungen werden sich später im Leben des Kindes oft genug wiederholen, aber es entspricht durchaus dem Gefühlswert dieses ersten Falles einer solchen Umsetzung, daß deren Ergebnis eine Sonderstellung im Ich eingeräumt wird. Eingehende Untersuchung belehrt uns auch, daß das Über-Ich in seiner Stärke und Ausbildung verkümmert, wenn die Überwindung des Ödipuskomplexes nur unvollkommen gelingt. Im Laufe der Entwicklung nimmt das Über-Ich auch die Einflüsse jener Personen an, die an die Stelle der Eltern getreten sind, also von Erziehern, Lehrern, idealen Vorbildern. Es entfernt sich normalerweise immer mehr von den ursprünglichen Elternindividuen, es wird sozusagen unpersönlicher. Wir wollen auch nicht daran vergessen, daß das Kind seine Eltern in verschiedenen Lebenszeiten verschieden einschätzt. Zur Zeit, da der Ödipuskomplex dem Über-Ich den Platz räumt, sind sie etwas ganz Großartiges, später büßen sie sehr viel ein. Es kommen dann auch Identifizierungen mit diesen späteren Eltern zustande, sie liefern sogar regelmäßig wichtige Beiträge zur Charakterbildung, aber sie betreffen dann nur das Ich, beeinflussen nicht mehr das Über-Ich, das durch die frühesten Elternimagines bestimmt worden ist.
 
 <!-- id: freud-15-01-0103 -->
-
-<a id="freud-15-01-0103"></a>
 
 <!-- gw-pages: 71,72 -->
 <!-- gw-status: collated -->
@@ -1313,8 +1077,6 @@ Ich hoffe, Sie haben bereits den Eindruck empfangen, daß die Aufstellung des Ü
 
 <!-- id: freud-15-01-0104 -->
 
-<a id="freud-15-01-0104"></a>
-
 <!-- gw-pages: 72 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 119 -->
@@ -1323,8 +1085,6 @@ Ich hoffe, Sie haben bereits den Eindruck empfangen, daß die Aufstellung des Ü
 Gerade weil der Minderwertigkeitskomplex so populär geworden ist, gestatte ich mir, Sie hier mit einer kleinen Abschweifung zu unterhalten. Eine historische Persönlichkeit unserer Zeit, die noch lebt, aber gegenwärtig in den Hintergrund gerückt ist, hat von einer Schädigung während der Geburt eine gewisse Verkümmerung eines Gliedes behalten. Ein sehr bekannter Schriftsteller unserer Tage, der am liebsten Biographien hervorragender Personen bearbeitet, hat auch das Leben dieses von mir bezeichneten Mannes behandelt. Nun mag es ja schwer sein, das Bedürfnis nach psychologischer Vertiefung zu unterdrücken, wenn man eine Biographie schreibt. Unser Autor hat darum den Versuch gewagt, die ganze Charakterentwicklung des Helden über dem Minderwertigkeitsgefühl, das jener körperliche Defekt wachrufen mußte, aufzubauen. Er hat dabei eine kleine, aber nicht unwichtige Tatsache übersehen. Es ist gewöhnlich, daß Mütter, denen das Schicksal ein krankes oder sonst benachteiligtes Kind geschenkt hat, es für diese ungerechte Zurücksetzung durch ein Übermaß von Liebe zu entschädigen suchen. In dem zur Rede stehenden Falle benahm sich die stolze Mutter anders, sie entzog dem Kind ihre Liebe wegen seines Gebrechens. Als aus dem Kinde ein großmächtiger Mann geworden war, bewies dieser durch seine Handlungen unzweideutig, daß er der Mutter nie verziehen hatte. Wenn Sie sich auf die Bedeutung der Mutterliebe für das kindliche Seelenleben besinnen, werden Sie die Minderwertigkeitstheorie des Biographen wohl in Ihren Gedanken korrigieren.
 
 <!-- id: freud-15-01-0105 -->
-
-<a id="freud-15-01-0105"></a>
 
 <!-- gw-pages: 72,73,74 -->
 <!-- gw-status: collated -->
@@ -1335,8 +1095,6 @@ Kehren wir zum Über-Ich zurück! Wir haben ihm die Selbstbeobachtung, das Gewis
 
 <!-- id: freud-15-01-0106 -->
 
-<a id="freud-15-01-0106"></a>
-
 <!-- gw-pages: 74 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 121 -->
@@ -1345,8 +1103,6 @@ Kehren wir zum Über-Ich zurück! Wir haben ihm die Selbstbeobachtung, das Gewis
 Im Jahre 1921 habe ich versucht, die Differenzierung von Ich und Über-Ich beim Studium der Massenpsychologie zu verwenden. Ich gelangte zu einer Formel wie: Eine psychologische Masse ist eine Vereinigung von Einzelnen, die die nämliche Person in ihr Über-Ich eingeführt und sich auf Grund dieser Gemeinsamkeit in ihrem Ich miteinander identifiziert haben. Sie gilt natürlich nur für Massen, die einen Führer haben. Besäßen wir mehr Anwendungen dieser Art, so würde die Annahme des Über-Ichs das letzte Stück Befremden für uns verlieren und wir würden von jener Befangenheit gänzlich frei werden, die uns doch noch befällt, wenn wir uns, an die Unterweltatmosphäre gewöhnt, in den oberflächlicheren, höheren Schichten des seelischen Apparats bewegen. Wir glauben selbstverständlich nicht, daß wir mit der Sonderung des Über-Ichs das letzte Wort zur Ichpsychologie gesprochen haben. Es ist eher ein erster Anfang, aber in diesem Falle ist nicht nur der Anfang schwer.
 
 <!-- id: freud-15-01-0107 -->
-
-<a id="freud-15-01-0107"></a>
 
 <!-- gw-pages: 74,75 -->
 <!-- gw-status: collated -->
@@ -1357,8 +1113,6 @@ Aber nun wartet unser eine andere Aufgabe, am sozusagen entgegengesetzten Ende d
 
 <!-- id: freud-15-01-0108 -->
 
-<a id="freud-15-01-0108"></a>
-
 <!-- gw-pages: 75,76 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 123 -->
@@ -1367,8 +1121,6 @@ Aber nun wartet unser eine andere Aufgabe, am sozusagen entgegengesetzten Ende d
 Meine Damen und Herren! Ich empfinde das Bedürfnis, eine Atempause zu machen, die auch Sie als wohltuend begrüßen werden, und mich, ehe ich fortsetze, bei Ihnen zu entschuldigen. Ich will Ihnen Nachträge zu einer Einführung in die Psychoanalyse geben, die ich vor fünfzehn Jahren begonnen habe, und muß mich benehmen, als hätten auch Sie in dieser Zwischenzeit nichts anderes als Psychoanalyse getrieben. Ich weiß, das ist eine ungehörige Zumutung, aber ich bin hilflos, ich kann es nicht anders machen. Es hängt wohl daran, daß es überhaupt so schwer ist, dem, der nicht selbst Psychoanalytiker ist, einen Einblick in die Psychoanalyse zu geben. Sie können mir glauben, daß wir nicht gern den Anschein erwecken, als seien wir Geheimbündler und betreiben eine Geheimwissenschaft. Und doch mußten wir erkennen und als unsere Überzeugung verkünden, das niemand das Recht hat, in die Psychoanalyse dreinzureden, wenn er sich nicht bestimmte Erfahrungen erworben hat, die man nur durch eine Analyse an seiner eigenen Person erwerben kann. Als ich Ihnen vor fünfzehn Jahren meine Vorlesungen gab, suchte ich Sie mit gewissen spekulativen Stücken unserer Theorie zu verschonen, aber gerade an die knüpfen die Neuerwerbungen an, von denen ich heute zu sprechen habe.
 
 <!-- id: freud-15-01-0109 -->
-
-<a id="freud-15-01-0109"></a>
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
@@ -1379,8 +1131,6 @@ Ich kehre zum Thema zurück. In dem Zweifel, ob Ich und Über-Ich selbst unbewu�
 
 <!-- id: freud-15-01-0110 -->
 
-<a id="freud-15-01-0110"></a>
-
 <!-- gw-pages: 76,77,78 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 125 -->
@@ -1389,8 +1139,6 @@ Ich kehre zum Thema zurück. In dem Zweifel, ob Ich und Über-Ich selbst unbewu�
 Was man bewußt heißen soll, brauchen wir nicht zu erörtern, es ist jedem Zweifel entzogen. Die älteste und beste Bedeutung des Wortes „unbewußt“ ist die deskriptive; wir nennen unbewußt einen psychischen Vorgang, dessen Existenz wir annehmen müssen, etwa weil wir ihn aus seinen Wirkungen erschließen, von dem wir aber nichts wissen. Wir haben dann zu ihm dieselbe Beziehung wie zu einem psychischen Vorgang bei einem anderen Menschen, nur daß er eben einer unserer eigenen ist. Wenn wir noch korrekter sein wollen, werden wir den Satz dahin modifizieren, daß wir einen Vorgang unbewußt heißen, wenn wir annehmen müssen, er sei derzeit aktiviert, obwohl wir derzeit nichts von ihm wissen. Diese Einschränkung läßt uns daran denken, daß die meisten bewußten Vorgänge nur kurze Zeit bewußt sind; sehr bald werden sie latent, können aber leicht wiederum bewußt werden. Wir könnten auch sagen, sie seien unbewußt geworden, wenn es überhaupt sicher wäre, daß sie im Zustand der Latenz noch etwas Psychisches sind. Soweit hätten wir nichts Neues erfahren, auch nicht das Recht erworben, den Begriff eines Unbewußten in die Psychologie einzuführen. Dann kommt aber die neue Erfahrung, die wir schon an den Fehlleistungen machen können. Wir sehen uns z. B. zur Erklärung eines Versprechens genötigt anzunehmen, daß sich bei dem Betreffenden eine bestimmte Redeabsicht gebildet hatte. Wir erraten sie mit Sicherheit aus der vorgefallenen Störung der Rede, aber sie hatte sich nicht durchgesetzt, sie war also unbewußt. Wenn wir sie nachträglich dem Redner vorführen, kann er sie als eine ihm vertraute anerkennen, dann war sie nur zeitweilig unbewußt, oder sie als ihm fremd verleugnen, dann war sie dauernd unbewußt. Aus dieser Erfahrung schöpfen wir rückgreifend das Recht, auch das als latent Bezeichnete für ein Unbewußtes zu erklären. Die Berücksichtigung dieser dynamischen Verhältnisse gestattet uns jetzt, zweierlei Unbewußtes zu unterscheiden, eines, das leicht, unter häufig hergestellten Bedingungen, sich in Bewußtes umwandelt, ein anderes, bei dem diese Umsetzung schwer, nur unter erheblichem Müheaufwand, möglicherweise niemals erfolgt. Um der Zweideutigkeit zu entgehen, ob wir das eine oder das andere Unbewußte meinen, das Wort im deskriptiven oder im dynamischen Sinn gebrauchen, wenden wir ein erlaubtes, einfaches Auskunftsmittel an. Wir heißen jenes Unbewußte, das nur latent ist und so leicht bewußt wird, das Vorbewußte, behalten die Bezeichnung „unbewußt“ dem anderen vor. Wir haben nun drei Termini: bewußt, vorbewußt, unbewußt, mit denen wir in der Beschreibung der seelischen Phänomene unser Auskommen finden. Nochmals, rein deskriptiv ist auch das Vorbewußte unbewußt, aber wir bezeichnen es nicht so, außer in lockerer Darstellung oder wenn wir die Existenz unbewußter Vorgänge überhaupt im Seelenleben zu verteidigen haben.
 
 <!-- id: freud-15-01-0111 -->
-
-<a id="freud-15-01-0111"></a>
 
 <!-- gw-pages: 78,79 -->
 <!-- gw-status: collated -->
@@ -1401,8 +1149,6 @@ Sie werden mir hoffentlich zugeben, das sei so weit nicht gar arg und erlaube ei
 
 <!-- id: freud-15-01-0112 -->
 
-<a id="freud-15-01-0112"></a>
-
 <!-- gw-pages: 79,80 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 127 -->
@@ -1411,8 +1157,6 @@ Sie werden mir hoffentlich zugeben, das sei so weit nicht gar arg und erlaube ei
 Vorher nur eine kurze Einschaltung. Ich vermute, Sie sind unzufrieden damit, daß die drei Qualitäten der Bewußtheit und die drei Provinzen des seelischen Apparats sich nicht zu drei friedlichen Paaren zusammengefunden haben, und sehen darin etwas wie eine Trübung unserer Resultate. Ich meine aber, wir sollten es nicht bedauern und sollten uns sagen, daß wir kein Recht hatten, eine so glatte Anordnung zu erwarten. Lassen Sie mich eine Vergleichung bringen; Vergleiche entscheiden nichts, das ist wahr, aber sie können machen, daß man sich heimischer fühlt. Ich imaginiere ein Land mit mannigfaltiger Bodengestaltung, Hügelland, Ebene und Seenketten, mit gemischter Bevölkerung — es wohnen darin Deutsche, Magyaren und Slowaken, die auch verschiedene Tätigkeiten betreiben. Nun könnte die Verteilung so sein, daß im Hügelland die Deutschen wohnen, die Viehzüchter sind, im Flachland die Magyaren, die Getreide und Wein bauen, an den Seen die Slowaken, die Fische fangen und Schilf flechten. Wenn diese Verteilung glatt und reinlich wäre, würde ein Wilson seine Freude an ihr haben; es wäre auch bequem für den Vortrag in der Geographiestunde. Es ist aber wahrscheinlich, daß Sie weniger Ordnung und mehr Vermengung finden, wenn Sie die Gegend bereisen. Deutsche, Magyaren und Slowaken leben überall durcheinander, im Hügelland gibt es auch Äcker, in der Ebene wird auch Vieh gehalten. Einiges ist natürlich so, wie Sie es erwartet haben, denn auf Bergen kann man keine Fische fangen, im Wasser wächst kein Wein. Ja, das Bild der Gegend, das Sie mitgebracht haben, mag im großen und ganzen zutreffend sein; im einzelnen werden Sie sich Abweichungen gefallen lassen.
 
 <!-- id: freud-15-01-0113 -->
-
-<a id="freud-15-01-0113"></a>
 
 <!-- gw-pages: 80,81 -->
 <!-- gw-status: collated -->
@@ -1423,8 +1167,6 @@ Sie erwarten nicht, daß ich Ihnen vom Es außer dem neuen Namen viel Neues mitz
 
 <!-- id: freud-15-01-0114 -->
 
-<a id="freud-15-01-0114"></a>
-
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 129 -->
@@ -1433,8 +1175,6 @@ Sie erwarten nicht, daß ich Ihnen vom Es außer dem neuen Namen viel Neues mitz
 Ich habe immer wieder den Eindruck, daß wir aus dieser über jedem Zweifel feststehenden Tatsache der Unveränderlichkeit des Verdrängten durch die Zeit viel zu wenig für unsere Theorie gemacht haben. Da scheint sich doch ein Zugang zu den tiefsten Einsichten zu eröffnen. Leider bin auch ich da nicht weiter gekommen.
 
 <!-- id: freud-15-01-0115 -->
-
-<a id="freud-15-01-0115"></a>
 
 <!-- gw-pages: 81,82 -->
 <!-- gw-status: collated -->
@@ -1445,8 +1185,6 @@ Selbstverständlich kennt das Es keine Wertungen, kein Gut und Böse, keine Mora
 
 <!-- id: freud-15-01-0116 -->
 
-<a id="freud-15-01-0116"></a>
-
 <!-- gw-pages: 82,83 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 131 -->
@@ -1455,8 +1193,6 @@ Selbstverständlich kennt das Es keine Wertungen, kein Gut und Böse, keine Mora
 Auch die so schwer zu beschreibende Beziehung zur Zeit wird dem Ich durch das Wahrnehmungssystem vermittelt; es ist kaum zweifelhaft, daß die Arbeitsweise dieses Systems der Zeitvorstellung den Ursprung gibt. Was das Ich zum Unterschied vom Es aber ganz besonders auszeichnet, ist ein Zug zur Synthese seiner Inhalte, zur Zusammenfassung und Vereinheitlichung seiner seelischen Vorgänge, der dem Es völlig abgeht. Wenn wir nächstens einmal von den Trieben im Seelenleben handeln, wird es uns hoffentlich gelingen, diesen wesentlichen Charakter des Ichs auf seine Quelle zurückzuführen. Er allein stellt jenen hohen Grad von Organisation her, dessen das Ich bei seinen besten Leistungen bedarf. Es entwickelt sich von der Triebwahrnehmung zur Triebbeherrschung, aber die letztere wird nur dadurch erreicht, daß die Triebrepräsentanz in einen größeren Verband eingeordnet, in einen Zusammenhang aufgenommen wird. Wenn wir uns populären Redeweisen anpassen, dürfen wir sagen, daß das Ich im Seelenleben Vernunft und Besonnenheit vertritt, das Es aber die ungezähmten Leidenschaften.
 
 <!-- id: freud-15-01-0117 -->
-
-<a id="freud-15-01-0117"></a>
 
 <!-- gw-pages: 83 -->
 <!-- gw-status: collated -->
@@ -1467,8 +1203,6 @@ Wir haben uns bisher durch die Aufzählung der Vorzüge und Fähigkeiten des Ich
 
 <!-- id: freud-15-01-0118 -->
 
-<a id="freud-15-01-0118"></a>
-
 <!-- gw-pages: 84 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 133 -->
@@ -1478,8 +1212,6 @@ Von einem Teil des Es hat sich das Ich durch Verdrängungswiderstände geschiede
 
 <!-- id: freud-15-01-0119 -->
 
-<a id="freud-15-01-0119"></a>
-
 <!-- gw-pages: 84,85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 134 -->
@@ -1488,8 +1220,6 @@ Von einem Teil des Es hat sich das Ich durch Verdrängungswiderstände geschiede
 Ein Sprichwort warnt davor, gleichzeitig zwei Herren zu dienen. Das arme Ich hat es noch schwerer, es dient drei gestrengen Herren, ist bemüht, deren Ansprüche und Forderungen in Einklang miteinander zu bringen. Diese Ansprüche gehen immer auseinander, scheinen oft unvereinbar zu sein; kein Wunder, wenn das Ich so oft an seiner Aufgabe scheitert. Die drei Zwingherren sind die Außenwelt, das Über-Ich und das Es. Wenn man die Anstrengungen des Ichs verfolgt, ihnen gleichzeitig gerecht zu werden, besser gesagt: ihnen gleichzeitig zu gehorchen, kann man nicht bereuen, dieses Ich personifiziert, es als ein besonderes Wesen hingestellt zu haben. Es fühlt sich von drei Seiten her eingeengt, von dreierlei Gefahren bedroht, auf die es im Falle der Bedrängnis mit Angstentwicklung reagiert. Durch seine Herkunft aus den Erfahrungen des Wahrnehmungssystems ist es dazu bestimmt, die Anforderungen der Außenwelt zu vertreten, aber es will auch der getreue Diener des Es sein, im Einvernehmen mit ihm bleiben, sich ihm als Objekt empfehlen, seine Libido auf sich ziehen. In seinem Vermittlungsbestreben zwischen Es und Realität ist es oft genötigt, die ubw Gebote des Es mit seinen vbw Rationalisierungen zu bekleiden, die Konflikte des Es mit der Realität zu vertuschen, mit diplomatischer Unaufrichtigkeit eine Rücksichtnahme auf die Realität vorzuspiegeln, auch wenn das Es starr und unnachgiebig geblieben ist. Anderseits wird es auf Schritt und Tritt von dem gestrengen Über-Ich beobachtet, das ihm bestimmte Normen seines Verhaltens vorhält, ohne Rücksicht auf die Schwierigkeiten von Seiten des Es und der Außenwelt zu nehmen, und es im Falle der Nichteinhaltung mit den Spannungsgefühlen der Minderwertigkeit und des Schuldbewußtseins bestraft. So vom Es getrieben, vom Über-Ich eingeengt, von der Realität zurückgestoßen, ringt das Ich um die Bewältigung seiner ökonomischen Aufgabe, die Harmonie unter den Kräften und Einflüssen herzustellen, die in ihm und auf es wirken, und wir verstehen, warum wir so oft den Ausruf nicht unterdrücken können: Das Leben ist nicht leicht! Wenn das Ich seine Schwäche einbekennen muß, bricht es in Angst aus, Realangst vor der Außenwelt, Gewissensangst vor dem Über-Ich, neurotische Angst vor der Stärke der Leidenschaften im Es.
 
 <!-- id: freud-15-01-0120 -->
-
-<a id="freud-15-01-0120"></a>
 
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
@@ -1505,8 +1235,6 @@ Schema · GW XV, 85
 
 <!-- id: freud-15-01-0121 -->
 
-<a id="freud-15-01-0121"></a>
-
 <!-- gw-pages: 85 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 136 -->
@@ -1515,8 +1243,6 @@ Schema · GW XV, 85
 Sie sehen hier, das Über-Ich taucht in das Es ein; als Erbe des Ödipuskomplexes hat es ja intime Zusammenhänge mit ihm; es liegt weiter ab vom Wahrnehmungssystem als das Ich. Das Es verkehrt mit der Außenwelt nur über das Ich, wenigstens in diesem Schema. Es ist gewiß heute schwer zu sagen, inwieweit die Zeichnung richtig ist; in einem Punkt ist sie es gewiß nicht. Der Raum, den das unbewußte Es einnimmt, müßte unvergleichlich größer sein als der des Ichs oder des Vorbewußten. Ich bitte, verbessern Sie das in Ihren Gedanken.
 
 <!-- id: freud-15-01-0122 -->
-
-<a id="freud-15-01-0122"></a>
 
 <!-- gw-pages: 85,86 -->
 <!-- gw-status: collated -->
@@ -1527,8 +1253,6 @@ Und nun zum Abschluß dieser gewiß anstrengenden und vielleicht nicht einleucht
 
 <!-- id: freud-15-01-0123 -->
 
-<a id="freud-15-01-0123"></a>
-
 <!-- gw-pages: 86 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 138 -->
@@ -1537,8 +1261,6 @@ Und nun zum Abschluß dieser gewiß anstrengenden und vielleicht nicht einleucht
 Es ist Kulturarbeit etwa wie die Trockenlegung der Zuydersee.
 
 <!-- id: freud-15-01-0305 -->
-
-<a id="freud-15-01-0305"></a>
 
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
@@ -1549,8 +1271,6 @@ Es ist Kulturarbeit etwa wie die Trockenlegung der Zuydersee.
 
 <!-- id: freud-15-01-0306 -->
 
-<a id="freud-15-01-0306"></a>
-
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 140 -->
@@ -1559,8 +1279,6 @@ Es ist Kulturarbeit etwa wie die Trockenlegung der Zuydersee.
 ## ANGST UND TRIEBLEBEN
 
 <!-- id: freud-15-01-0125 -->
-
-<a id="freud-15-01-0125"></a>
 
 <!-- gw-pages: 87 -->
 <!-- gw-status: collated -->
@@ -1571,8 +1289,6 @@ Meine Damen und Herren! Sie werden nicht überrascht sein zu hören, daß ich Ih
 
 <!-- id: freud-15-01-0126 -->
 
-<a id="freud-15-01-0126"></a>
-
 <!-- gw-pages: 87,88 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 142 -->
@@ -1581,8 +1297,6 @@ Meine Damen und Herren! Sie werden nicht überrascht sein zu hören, daß ich Ih
 Der Angst habe ich bereits eine Vorlesung der früheren Reihe, die fünfundzwanzigste, gewidmet. Ich muß deren Inhalt in Verkürzung wiederholen. Wir haben gesagt, Angst sei ein Affektzustand, also eine Vereinigung von bestimmten Empfindungen der Lust-Unlust-Reihe mit den ihnen entsprechenden Abfuhrinnervationen und deren Wahrnehmung, wahrscheinlich aber der Niederschlag eines gewissen bedeutungsvollen Ereignisses, durch Vererbung einverleibt, also vergleichbar dem individuell erworbenen hysterischen Anfall. Als jenes Ereignis, das eine solche Affektspur hinterlassen, haben wir den Vorgang der Geburt in Anspruch genommen, bei dem die der Angst eigenen Beeinflussungen von Herztätigkeit und Atmung zweckmäßig waren. Die allererste Angst wäre also eine toxische gewesen. Wir sind dann von der Unterscheidung zwischen Realangst und neurotischer Angst ausgegangen, die erstere eine uns begreiflich scheinende Reaktion auf die Gefahr, d. h. auf erwartete Schädigung von außen, die andere durchaus rätselhaft, wie zwecklos. In einer Analyse der Realangst haben wir sie auf einen Zustand gesteigerter sensorischer Aufmerksamkeit und motorischer Spannung reduziert, den wir Angstbereitschaft heißen. Aus dieser entwickle sich die Angstreaktion. In der seien zwei Ausgänge möglich. Entweder die Angstentwicklung, die Wiederholung des alten traumatischen Erlebnisses, beschränkt sich auf ein Signal, dann kann die übrige Reaktion sich der neuen Gefahrlage anpassen, in Flucht oder Verteidigung ausgehen, oder das Alte behält die Oberhand, die gesamte Reaktion erschöpft sich in der Angstentwicklung und dann wird der Affektzustand lähmend und für die Gegenwart unzweckmäßig.
 
 <!-- id: freud-15-01-0127 -->
-
-<a id="freud-15-01-0127"></a>
 
 <!-- gw-pages: 88,89 -->
 <!-- gw-status: collated -->
@@ -1593,8 +1307,6 @@ Wir haben uns dann zur neurotischen Angst gewendet und gesagt, daß wir sie unte
 
 <!-- id: freud-15-01-0128 -->
 
-<a id="freud-15-01-0128"></a>
-
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 144 -->
@@ -1603,8 +1315,6 @@ Wir haben uns dann zur neurotischen Angst gewendet und gesagt, daß wir sie unte
 Unsere Untersuchungen sind keineswegs erfolglos geblieben, wir haben einige wichtige Aufschlüsse gewonnen. In Bezug auf die ängstliche Erwartung hat uns die klinische Erfahrung einen regelmäßigen Zusammenhang mit dem Libidohaushalt im Sexualleben kennen gelehrt. Die gewöhnlichste Ursache der Angstneurose ist die frustrane Erregung. Es wird eine libidinöse Erregung hervorgerufen, aber nicht befriedigt, nicht verwendet; an Stelle dieser von ihrer Verwendung abgelenkten Libido tritt dann die Ängstlichkeit auf. Ich glaubte mich sogar berechtigt zu sagen, diese unbefriedigte Libido verwandle sich direkt in Angst. Diese Auffassung fand eine Unterstützung in gewissen ganz regelmäßigen Phobien der kleinen Kinder. Viele dieser Phobien sind uns durchaus rätselhaft, andere aber, wie die Angst im Alleinsein und die vor fremden Personen, lassen eine sichere Erklärung zu. Die Einsamkeit sowie das fremde Gesicht erwecken die Sehnsucht nach der vertrauten Mutter; das Kind kann diese libidinöse Erregung nicht beherrschen, nicht in Schwebe erhalten, sondern verwandelt sie in Angst. Diese Kinderangst ist also nicht der Realangst, sondern der neurotischen zuzurechnen. Die Kinderphobien und die Angsterwartung der Angstneurose geben uns zwei Beispiele für die eine Art, wie neurotische Angst entsteht: Durch direkte Umwandlung der Libido. Einen zweiten Mechanismus werden wir sofort kennenlernen; es wird sich zeigen, daß er vom ersten nicht sehr verschieden ist.
 
 <!-- id: freud-15-01-0129 -->
-
-<a id="freud-15-01-0129"></a>
 
 <!-- gw-pages: 89,90 -->
 <!-- gw-status: collated -->
@@ -1615,8 +1325,6 @@ Für die Angst bei der Hysterie und anderen Neurosen machen wir nämlich den Vor
 
 <!-- id: freud-15-01-0130 -->
 
-<a id="freud-15-01-0130"></a>
-
 <!-- gw-pages: 90,91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 146 -->
@@ -1625,8 +1333,6 @@ Für die Angst bei der Hysterie und anderen Neurosen machen wir nämlich den Vor
 Während dieser Untersuchungen sind wir auf eine höchst bedeutsame Beziehung zwischen Angstentwicklung und Symptombildung aufmerksam geworden, nämlich, daß die beiden einander vertreten und ablösen. Der Agoraphobe z. B. beginnt seine Leidensgeschichte mit einem Angstanfall auf der Straße. Dieser würde sich jedesmal wiederholen, wenn er wieder auf die Straße ginge. Er schafft nun das Symptom der Straßenangst, das man auch eine Hemmung, Funktionseinschränkung des Ichs heißen kann, und erspart sich dadurch den Angstanfall. Das Umgekehrte sieht man, wenn man sich, wie es z. B. bei Zwangshandlungen möglich ist, in die Symptombildung einmengt. Hindert man den Kranken, sein Waschzeremoniell auszuführen, so gerät er in einen schwer erträglichen Angstzustand, gegen den ihn offenbar sein Symptom geschützt hatte. Und zwar scheint es, daß die Angstentwicklung das Frühere, die Symptombildung das Spätere ist, als ob die Symptome geschaffen würden, um den Ausbruch des Angstzustandes zu vermeiden. Und dazu stimmt es auch, daß die ersten Neurosen des Kindesalters Phobien sind, Zustände, an denen man so deutlich erkennt, wie eine anfängliche Angstentwicklung durch die spätere Symptombildung abgelöst wird: man empfängt den Eindruck, daß man von diesen Beziehungen her den besten Zugang zum Verständnis der neurotischen Angst finden wird. Gleichzeitig ist es uns auch gelungen, die Frage zu beantworten, wovor man sich bei neurotischer Angst fürchtet, und so die Verbindung zwischen neurotischer und Realangst herzustellen. Das, wovor man sich fürchtet, ist offenbar die eigene Libido. Der Unterschied von der Situation der Realangst liegt in zwei Punkten, daß die Gefahr eine innerliche ist anstatt einer äußeren und daß sie nicht bewußt erkannt wird.
 
 <!-- id: freud-15-01-0131 -->
-
-<a id="freud-15-01-0131"></a>
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
@@ -1637,8 +1343,6 @@ Bei den Phobien kann man sehr deutlich erkennen, wie diese innerliche Gefahr in 
 
 <!-- id: freud-15-01-0132 -->
 
-<a id="freud-15-01-0132"></a>
-
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 148 -->
@@ -1647,8 +1351,6 @@ Bei den Phobien kann man sehr deutlich erkennen, wie diese innerliche Gefahr in 
 Am Schlusse meiner damaligen Vorlesung über die Angst habe ich selbst dem Urteil Ausdruck gegeben, daß diese verschiedenen Ergebnisse unserer Untersuchung nicht etwa einander widersprechen, aber doch irgendwie nicht zusammenstimmen. Die Angst ist als Affektzustand die Reproduktion eines alten gefahrdrohenden Ereignisses, die Angst steht im Dienst der Selbsterhaltung und ist ein Signal einer neuen Gefahr, sie entsteht aus irgendwie unverwendbar gewordener Libido, auch bei dem Prozeß der Verdrängung, sie wird durch die Symptombildung abgelöst, gleichsam psychisch gebunden — man verspürt, daß hier etwas fehlt, was aus Stücken eine Einheit macht.
 
 <!-- id: freud-15-01-0133 -->
-
-<a id="freud-15-01-0133"></a>
 
 <!-- gw-pages: 91,92 -->
 <!-- gw-status: collated -->
@@ -1659,8 +1361,6 @@ Meine Damen und Herren! Jene Zerlegung der seelischen Persönlichkeit in ein Üb
 
 <!-- id: freud-15-01-0134 -->
 
-<a id="freud-15-01-0134"></a>
-
 <!-- gw-pages: 92,93 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 150 -->
@@ -1669,8 +1369,6 @@ Meine Damen und Herren! Jene Zerlegung der seelischen Persönlichkeit in ein Üb
 Wir haben nämlich neuerlich untersucht, wie die Angst bei gewissen Phobien entsteht, die wir der Angsthysterie zurechnen, und Fälle gewählt, bei denen es sich um die typische Verdrängung der Wunschregungen aus dem Ödipuskomplex handelte. Unserer Erwartung nach hätten wir finden sollen, daß es die libidinöse Besetzung des Mutterobjekts ist, die sich infolge der Verdrängung in Angst verwandelt und nun im symptomatischen Ausdruck als an den Vaterersatz geknüpft auftritt. Ich kann Ihnen die einzelnen Schritte einer solchen Untersuchung nicht vorführen, genug, das überraschende Resultat war das Gegenteil unserer Erwartung. Nicht die Verdrängung schafft die Angst, sondern die Angst ist früher da, die Angst macht die Verdrängung! Aber was für Angst kann es sein? Nur die Angst vor einer drohenden äußeren Gefahr, also eine Realangst. Es ist richtig, der Knabe bekommt Angst vor einem Anspruch seiner Libido, in diesem Fall vor der Liebe zu seiner Mutter, es ist also wirklich ein Fall von neurotischer Angst. Aber diese Verliebtheit erscheint ihm nur darum als eine innere Gefahr, der er sich durch den Verzicht auf dieses Objekt entziehen muß, weil sie eine äußere Gefahrsituation heraufbeschwört. Und in allen Fällen, die wir untersuchen, erhalten wir dasselbe Resultat. Bekennen wir es nur, wir waren nicht darauf gefaßt, daß sich die innere Triebgefahr als eine Bedingung und Vorbereitung einer äußeren, realen Gefahrsituation herausstellen würde.
 
 <!-- id: freud-15-01-0135 -->
-
-<a id="freud-15-01-0135"></a>
 
 <!-- gw-pages: 93,94 -->
 <!-- gw-status: collated -->
@@ -1681,8 +1379,6 @@ Wir haben aber noch gar nicht gesagt, was die reale Gefahr ist, die das Kind als
 
 <!-- id: freud-15-01-0136 -->
 
-<a id="freud-15-01-0136"></a>
-
 <!-- gw-pages: 94,95 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 152 -->
@@ -1691,8 +1387,6 @@ Wir haben aber noch gar nicht gesagt, was die reale Gefahr ist, die das Kind als
 Otto Rank, dem die Psychoanalyse viele schöne Beiträge verdankt, hat auch das Verdienst, die Bedeutung des Geburtsakts und der Trennung von der Mutter nachdrücklich betont zu haben. Allerdings fanden wir es alle unmöglich, die extremen Folgerungen anzunehmen, die er aus diesem Moment für die Theorie der Neurosen und sogar für die analytische Therapie gezogen hat. Den Kern seiner Lehre, daß das Angsterlebnis der Geburt das Vorbild aller späteren Gefahrsituationen ist, hatte er bereits vorgefunden. Wenn wir bei diesen verweilen, werden wir sagen können, daß eigentlich jedem Entwicklungsalter eine bestimmte Angstbedingung, also Gefahrsituation, als ihm adäquat zugeteilt ist. Die Gefahr der psychischen Hilflosigkeit paßt zum Stadium der frühen Unreife des Ichs, die Gefahr des Objekt- (Liebes-) verlusts zur Unselbständigkeit der ersten Kinderjahre, die Kastrationsgefahr zur phallischen Phase, endlich die Angst vor dem Über-Ich, die eine besondere Stellung einnimmt, zur Latenzzeit. Mit dem Lauf der Entwicklung sollen die alten Angstbedingungen fallen gelassen werden, da die ihnen entsprechenden Gefahrsituationen durch die Erstarkung des Ichs entwertet werden. Aber das ist nur in sehr unvollkommener Weise der Fall. Viele Menschen können die Angst vor dem Liebesverlust nicht überwinden, sie werden nie unabhängig genug von der Liebe anderer und setzen in diesem Punkt ihr infantiles Verhalten fort. Die Angst vor dem Über-Ich soll normalerweise kein Ende finden, da sie als Gewissensangst in den sozialen Beziehungen unentbehrlich ist, und der Einzelne nur in den seltensten Fällen von der menschlichen Gemeinschaft unabhängig werden kann. Einige der alten Gefahrsituationen verstehen es auch, sich in späte Zeiten hinüberzuretten, indem sie ihre Angstbedingungen zeitgemäß modifizieren. So erhält sich z. B. die Kastrationsgefahr unter der Maske der Syphilophobie. Man weiß zwar als Erwachsener, daß die Kastration nicht mehr als Strafe für das Gewährenlassen sexueller Gelüste üblich ist, aber man hat dafür erfahren, daß solche Triebfreiheit mit schweren Erkrankungen bedroht ist. Es ist kein Zweifel, daß die Personen, die wir Neurotiker heißen, in ihrem Verhalten zur Gefahr infantil bleiben und verjährte Angstbedingungen nicht überwunden haben. Nehmen wir dies als tatsächlichen Beitrag zur Charakteristik der Neurotiker an; warum es so ist, kann man nicht so schnell sagen.
 
 <!-- id: freud-15-01-0137 -->
-
-<a id="freud-15-01-0137"></a>
 
 <!-- gw-pages: 95,96 -->
 <!-- gw-status: collated -->
@@ -1703,8 +1397,6 @@ Ich hoffe, Sie haben nicht die Übersicht verloren und wissen noch, daß wir dab
 
 <!-- id: freud-15-01-0138 -->
 
-<a id="freud-15-01-0138"></a>
-
 <!-- gw-pages: 96,97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 154 -->
@@ -1713,8 +1405,6 @@ Ich hoffe, Sie haben nicht die Übersicht verloren und wissen noch, daß wir dab
 Halt! werden Sie mir zurufen; da können wir nicht weiter mitgehen! Sie haben Recht, ich muß noch einiges dazu tun, bevor es Ihnen annehmbar erscheinen kann. Zunächst das Zugeständnis, daß ich versucht habe, in die Sprache unseres normalen Denkens zu übersetzen, was in Wirklichkeit ein gewiß nicht bewußter oder vorbewußter Vorgang zwischen Energiebeträgen an einem unvorstellbaren Substrat sein muß. Aber das ist kein starker Einwand; man kann es ja nicht anders machen. Wichtiger ist, daß wir klar unterscheiden, was bei der Verdrängung im Ich und was im Es vorgeht. Was das Ich tut, haben wir eben gesagt. Es wendet eine Probebesetzung an und weckt den Lust-Unlust-Automatismus durch das Angstsignal. Dann sind mehrere Reaktionen möglich oder eine Vermengung von ihnen in wechselnden Beträgen. Entweder der Angstanfall wird voll entwickelt und das Ich zieht sich gänzlich von der anstößigen Erregung zurück; oder es setzt ihr an Stelle der Probebesetzung eine Gegenbesetzung entgegen und diese tritt mit der Energie der verdrängten Regung zur Symptombildung zusammen oder wird als Reaktionsbildung, als Verstärkung bestimmter Dispositionen, als bleibende Veränderung ins Ich aufgenommen. Je mehr die Angstentwicklung auf ein bloßes Signal beschränkt werden kann, desto mehr verwendet das Ich auf die Abwehraktionen, die einer psychischen Bindung des Verdrängten gleich kommen, desto eher nähert sich auch der Vorgang einer normalen Verarbeitung an, gewiß ohne sie zu erreichen. Nebenbei, wir wollen hier einen Augenblick verweilen. Sie haben gewiß schon selbst angenommen, daß jenes schwer Definierbare, das man Charakter heißt, durchaus dem Ich zuzuteilen ist. Einiges, was diesen Charakter schafft, haben wir schon erhascht. Vor allem die Einverleibung der früheren Elterninstanz als Über-Ich, wohl das wichtigste, entscheidende Stück, sodann die Identifizierungen mit beiden Eltern der späteren Zeit und anderen einflußreichen Personen und die gleichen Identifizierungen als Niederschläge aufgelassener Objektbeziehungen. Fügen wir jetzt als nie fehlende Beiträge zur Charakterbildung die Reaktionsbildungen hinzu, die das Ich zuerst in seinen Verdrängungen, später, bei den Zurückweisungen unerwünschter Triebregungen, durch normalere Mittel erwirbt.
 
 <!-- id: freud-15-01-0139 -->
-
-<a id="freud-15-01-0139"></a>
 
 <!-- gw-pages: 97,98 -->
 <!-- gw-status: collated -->
@@ -1725,8 +1415,6 @@ Nun kehren wir zurück und wenden uns zum Es. Was bei der Verdrängung an der be
 
 <!-- id: freud-15-01-0140 -->
 
-<a id="freud-15-01-0140"></a>
-
 <!-- gw-pages: 98,99 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 156 -->
@@ -1735,8 +1423,6 @@ Nun kehren wir zurück und wenden uns zum Es. Was bei der Verdrängung an der be
 Meine Damen und Herren! Ich besorge, diese Ausführungen werden Ihnen schwer faßbar erscheinen, und Sie werden erraten, daß sie nicht erschöpfend dargestellt sind. Ich bedauere, Ihr Mißvergnügen erregen zu müssen. Ich kann mir aber kein anderes Ziel setzen, als daß Sie einen Eindruck empfangen von der Art unserer Ergebnisse und den Schwierigkeiten ihrer Erarbeitung. Je tiefer wir in das Studium der seelischen Vorgänge eindringen, desto mehr erkennen wir deren Reichhaltigkeit und Verwicklung. Manche einfache Formel, die uns anfangs zu entsprechen schien, hat sich später als unzureichend herausgestellt. Wir werden nicht müde, sie abzuändern und zu verbessern. In der Vorlesung über Traumtheorie habe ich Sie in ein Gebiet geführt, auf dem sich in fünfzehn Jahren kaum ein neuer Fund ergeben hatte; hier, wo wir von der Angst handeln, sehen Sie alles in Fluß und Wandlung begriffen. Diese neuen Dinge sind auch noch nicht gründlich durchgearbeitet worden, vielleicht macht ihre Darstellung auch darum Schwierigkeiten. Halten Sie aus, wir werden das Thema der Angst bald verlassen können; ich behaupte nicht, daß es dann zu unserer Befriedigung erledigt sein wird. Hoffentlich sind wir doch um ein Stückchen weiter gekommen. Und unterwegs haben wir allerlei neue Einsichten erworben. So werden wir auch jetzt durch das Studium der Angst veranlaßt, unserer Schilderung des Ichs einen neuen Zug hinzuzufügen. Wir haben gesagt, das Ich sei schwach gegen das Es, sei sein getreuer Diener, bemüht, dessen Befehle durchzuführen, dessen Forderungen zu erfüllen. Wir denken nicht daran, diesen Satz zurückzunehmen. Aber anderseits ist dies Ich doch der besser organisierte, gegen die Realität orientierte Teil des Es. Wir dürfen die Sonderung beider nicht zu sehr übertreiben, auch nicht überrascht sein, wenn dem Ich seinerseits ein Einfluß auf die Vorgänge im Es zustünde. Ich meine, diesen Einfluß übt das Ich aus, indem es mittels des Angstsignals das fast allmächtige Lust-Unlust-Prinzip in Tätigkeit bringt. Allerdings unmittelbar darauf zeigt es wieder seine Schwäche, denn durch den Akt der Verdrängung verzichtet es auf ein Stück seiner Organisation, muß zulassen, daß die verdrängte Triebregung dauernd seinem Einfluß entzogen bleibt.
 
 <!-- id: freud-15-01-0141 -->
-
-<a id="freud-15-01-0141"></a>
 
 <!-- gw-pages: 99,100,101 -->
 <!-- gw-status: collated -->
@@ -1747,8 +1433,6 @@ Und jetzt nur noch eine Bemerkung zum Angstproblem! Die neurotische Angst hat si
 
 <!-- id: freud-15-01-0142 -->
 
-<a id="freud-15-01-0142"></a>
-
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 158 -->
@@ -1757,8 +1441,6 @@ Und jetzt nur noch eine Bemerkung zum Angstproblem! Die neurotische Angst hat si
 Meine Damen und Herren! Nun sind Sie gewiß froh, daß Sie nichts mehr über die Angst anzuhören brauchen. Aber Sie haben nichts davon, es kommt nichts Besseres nach. Ich habe den Vorsatz, Sie noch heute auf das Gebiet der Libidotheorie oder Trieblehre zu führen, wo sich gleichfalls manches neu gestaltet hat. Ich will nicht sagen, daß wir hierin große Fortschritte gemacht haben, so daß es Ihnen jede Mühe lohnen würde, davon Kenntnis zu nehmen. Nein, es ist ein Feld, auf dem wir mühsam nach Orientierung und Einsichten ringen; Sie sollen nur Zeugen unserer Bemühung werden. Auch hier muß ich auf manches zurückgreifen, was ich Ihnen früher vorgetragen habe.
 
 <!-- id: freud-15-01-0143 -->
-
-<a id="freud-15-01-0143"></a>
 
 <!-- gw-pages: 101,102 -->
 <!-- gw-status: collated -->
@@ -1769,8 +1451,6 @@ Die Trieblehre ist sozusagen unsere Mythologie. Die Triebe sind mythische Wesen,
 
 <!-- id: freud-15-01-0144 -->
 
-<a id="freud-15-01-0144"></a>
-
 <!-- gw-pages: 102,103,104 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 160 -->
@@ -1779,8 +1459,6 @@ Die Trieblehre ist sozusagen unsere Mythologie. Die Triebe sind mythische Wesen,
 Ein Trieb unterscheidet sich also von einem Reiz darin, daß er aus Reizquellen im Körperinnern stammt, wie eine konstante Kraft wirkt und daß die Person sich ihm nicht durch die Flucht entziehen kann, wie es beim äußeren Reiz möglich ist. Man kann am Trieb Quelle, Objekt und Ziel unterscheiden. Die Quelle ist ein Erregungszustand im Körperlichen, das Ziel die Aufhebung dieser Erregung, auf dem Wege von der Quelle zum Ziel wird der Trieb psychisch wirksam. Wir stellen ihn vor als einen gewissen Energiebetrag, der nach einer bestimmten Richtung drängt. Von diesem Drängen hat er den Namen: Trieb. Man spricht von aktiven und passiven Trieben, sollte richtiger sagen: aktiven und passiven Triebzielen; auch zur Erreichung eines passiven Zieles bedarf es eines Aufwands von Aktivität. Das Ziel kann am eigenen Körper erreicht werden, in der Regel ist ein äußeres Objekt eingeschoben, an dem der Trieb sein äußeres Ziel erreicht; sein inneres bleibt jedesmal die als Befriedigung empfundene Körperveränderung. Ob die Beziehung zur somatischen Quelle dem Trieb eine Spezifität verleiht und welche, ist uns nicht klargeworden. Daß Triebregungen aus einer Quelle sich solchen aus anderen Quellen anschließen und deren weiteres Schicksal teilen, daß überhaupt eine Triebbefriedigung durch eine andere ersetzt werden kann, sind nach dem Zeugnis der analytischen Erfahrung unzweifelhafte Tatsachen. Gestehen wir nur, daß wir sie nicht besonders gut verstehen. Auch die Beziehung des Triebs zu Ziel und Objekt läßt Abänderungen zu, beide können gegen andere vertauscht werden, die Beziehung zum Objekt ist immerhin leichter zu lockern. Eine gewisse Art von Modifikation des Ziels und Wechsel des Objekts, bei der unsere soziale Wertung in Betracht kommt, zeichnen wir als Sublimierung aus. Wir haben außerdem noch Grund, zielgehemmte Triebe zu unterscheiden, Triebregungen aus gut bekannten Quellen mit unzweideutigem Ziel, die aber auf dem Weg zur Befriedigung haltmachen, so daß eine dauernde Objektbesetzung und eine anhaltende Strebung zustande kommt. Solcher Art ist z. B. die Zärtlichkeitsbeziehung, die unzweifelhaft aus den Quellen sexueller Bedürftigkeit herrührt und regelmäßig auf deren Befriedigung verzichtet. Sie sehen, wieviel von den Eigenschaften und Schicksalen der Triebe sich noch unserem Verständnis entzieht; wir sollten hier auch eines Unterschieds gedenken, der sich zwischen Sexualtrieben und Selbsterhaltungstrieben zeigt und der theoretisch höchst bedeutsam wäre, wenn er die ganze Gruppe beträfe. Die Sexualtriebe fallen uns auf durch ihre Plastizität, die Fähigkeit, ihre Ziele zu wechseln, durch ihre Vertretbarkeit, indem sich eine Triebbefriedigung durch eine andere ersetzen läßt, und durch ihre Aufschiebbarkeit, von der uns eben die zielgehemmten Triebe ein gutes Beispiel gegeben haben. Diese Eigenschaften möchten wir den Selbsterhaltungstrieben absprechen und von ihnen aussagen, daß sie unbeugsam, unaufschiebbar, in ganz anderer Weise imperativ sind und zur Verdrängung wie zur Angst ein ganz anderes Verhältnis haben. Allein die nächste Überlegung sagt uns, daß diese Ausnahmsstellung nicht allen Ichtrieben, nur dem Hunger und dem Durst zukommt und offenbar durch eine Besonderheit der Triebquellen begründet ist. Ein gutes Stück des verwirrenden Eindrucks kommt noch daher, daß wir nicht gesondert betrachtet haben, welche Veränderungen die ursprünglich dem Es angehörigen Triebregungen unter dem Einfluß des organisierten Ichs erfahren.
 
 <!-- id: freud-15-01-0145 -->
-
-<a id="freud-15-01-0145"></a>
 
 <!-- gw-pages: 104,105 -->
 <!-- gw-status: collated -->
@@ -1791,8 +1469,6 @@ Auf festerem Boden bewegen wir uns, wenn wir untersuchen, auf welche Weise das T
 
 <!-- id: freud-15-01-0146 -->
 
-<a id="freud-15-01-0146"></a>
-
 <!-- gw-pages: 105,106 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 162 -->
@@ -1801,8 +1477,6 @@ Auf festerem Boden bewegen wir uns, wenn wir untersuchen, auf welche Weise das T
 Soweit ist das alles abgeblaßte Wiederholung. Und glauben Sie nicht, daß all das, was ich diesmal nicht erwähnt habe, auch nicht mehr gilt. Es bedurfte dieser Wiederholung, um den Bericht über Fortschritte in unseren Einsichten daran anzuknüpfen. Wir können uns rühmen, daß wir gerade über die frühen Organisationen der Libido viel Neues erfahren und die Bedeutung des Alten klarer erfaßt haben, was ich Ihnen wenigstens an einzelnen Proben zeigen will. Abraham hat 1924 dargetan, daß man an der sadistischanalen Phase zwei Stufen unterscheiden kann. Auf der früheren dieser beiden walten die destruktiven Tendenzen des Vernichtens und Verlierens vor, auf der späteren die objektfreundlichen des Festhaltens und Besitzens. In der Mitte dieser Phase tritt also zuerst die Rücksicht auf das Objekt auf als Vorläufer einer späteren Liebesbesetzung. Ebenso berechtigt ist es, eine solche Unterteilung auch für die erste orale Phase anzunehmen. Auf der ersten Unterstufe handelt es sich nur um die orale Einverleibung, es fehlt auch jede Ambivalenz in der Beziehung zum Objekt der Mutterbrust. Die zweite Stufe, durch das Auftreten der Beißtätigkeit ausgezeichnet, kann als die oralsadistische bezeichnet werden; sie zeigt zum erstenmal die Erscheinungen der Ambivalenz, die dann in der nächsten, der sadistisch-analen Phase so viel deutlicher werden. Der Wert dieser neuen Unterscheidungen zeigt sich besonders, wenn man bei bestimmten Neurosen — Zwangsneurose, Melancholie — nach den Dispositionsstellen in der Libidoentwicklung sucht. Rufen Sie sich hier ins Gedächtnis zurück, was wir über den Zusammenhang von Libidofixierung, Disposition und Regression erfahren haben.
 
 <!-- id: freud-15-01-0147 -->
-
-<a id="freud-15-01-0147"></a>
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
@@ -1813,8 +1487,6 @@ Unsere Einstellung zu den Phasen der Libidoorganisation hat sich überhaupt ein 
 
 <!-- id: freud-15-01-0148 -->
 
-<a id="freud-15-01-0148"></a>
-
 <!-- gw-pages: 106,107 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 164 -->
@@ -1823,8 +1495,6 @@ Unsere Einstellung zu den Phasen der Libidoorganisation hat sich überhaupt ein 
 Triebumsetzungen und ähnliche Vorgänge haben wir besonders an der Analerotik, den Erregungen aus den Quellen der erogenen Analzone, studieren können und waren überrascht, wie vielfältigen Verwendungen diese Triebregungen zugeführt werden. Es ist vielleicht nicht leicht, sich von der Geringschätzung frei zu machen, die im Laufe der Entwicklung gerade diese Zone betroffen hat. Lassen wir uns darum von Abraham daran mahnen, daß der Anus embryologisch dem Urmund entspricht, welcher bis zum Darmende herabgewandert ist. Wir erfahren dann, daß mit der Entwertung des eigenen Kots, der Exkremente, dieses Triebinteresse aus analer Quelle auf Objekte übergeht, die als Geschenk gegeben werden können. Und dies mit Recht, denn der Kot war das erste Geschenk, das der Säugling machen konnte, dessen er sich aus Liebe zu seiner Pflegerin entäußerte. Im weiteren, durchaus analog dem Bedeutungswandel in der Sprachentwicklung, setzt sich dies alte Kotinteresse in die Wertschätzung von Gold und Geld um, gibt aber auch seinen Beitrag zur affektiven Besetzung von Kind und von Penis. Nach der Überzeugung aller Kinder, die ja lange Zeit an der Kloakentheorie festhalten, wird das Kind wie ein Stück Kot aus dem Darm geboren; die Defäkation ist das Vorbild des Geburtsaktes. Aber auch der Penis hat seinen Vorläufer in der Kotsäule, die das Schleimhautrohr des Darmes ausfüllt und reizt. Wenn das Kind, widerwillig genug, zur Kenntnis genommen hat, daß es menschliche Wesen gibt, die dieses Glied nicht besitzen, erscheint ihm der Penis als etwas vom Körper Ablösbares und rückt in unverkennbare Analogie zum Exkrement, das ja das erste Stück Leiblichkeit war, auf das man verzichten mußte. Ein großes Stück Analerotik wird so in Penisbesetzung überführt, aber das Interesse an diesem Körperteil hat außer der analerotischen eine vielleicht noch mächtigere orale Wurzel, denn nach der Einstellung des Säugens erbt der Penis auch von der Brustwarze des mütterlichen Organs.
 
 <!-- id: freud-15-01-0149 -->
-
-<a id="freud-15-01-0149"></a>
 
 <!-- gw-pages: 107,108 -->
 <!-- gw-status: collated -->
@@ -1835,8 +1505,6 @@ Es ist unmöglich, sich in den Phantasien, den vom Unbewußten beeinflußten Ein
 
 <!-- id: freud-15-01-0150 -->
 
-<a id="freud-15-01-0150"></a>
-
 <!-- gw-pages: 108,109 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 166 -->
@@ -1845,8 +1513,6 @@ Es ist unmöglich, sich in den Phantasien, den vom Unbewußten beeinflußten Ein
 Während solcher Studien an den prägenitalen Phasen der Libido haben sich uns auch einige neue Einblicke in die Charakterbildung ergeben. Wir sind auf eine Trias von Eigenschaften aufmerksam geworden, die ziemlich regelmäßig beisammen sind: Ordentlichkeit, Sparsamkeit und Eigensinn, und haben aus der Analyse solcher Personen erschlossen, daß diese Eigenschaften aus der Aufzehrung und andersartigen Verwendung ihrer Analerotik hervorgegangen sind. Wir sprechen also von einem Analcharakter, wo wir diese auffällige Vereinigung finden, und bringen den Analcharakter in einen gewissen Gegensatz zur unaufgearbeiteten Analerotik. Eine ähnliche, vielleicht noch festere Beziehung fanden wir zwischen dem Ehrgeiz und der Urethralerotik. Eine merkwürdige Anspielung auf diesen Zusammenhang entnahmen wir der Sage, daß Alexander der Große in derselben Nacht geboren wurde, in der ein gewisser Herostrat aus eitler Ruhmsucht den viel bewunderten Tempel der Artemis zu Ephesos in Brand steckte. Als ob den Alten ein solcher Zusammenhang nicht unbekannt gewesen wäre! Wie viel das Urinieren mit Feuer und Feuerlöschen zu tun hat, wissen Sie ja. Natürlich erwarten wir, daß auch andere Charaktereigenschaften sich in ähnlicher Weise als Niederschläge oder Reaktionsbildungen bestimmter prägenitaler Libidoformationen ergeben werden, können es aber noch nicht aufzeigen.
 
 <!-- id: freud-15-01-0151 -->
-
-<a id="freud-15-01-0151"></a>
 
 <!-- gw-pages: 109 -->
 <!-- gw-status: collated -->
@@ -1857,8 +1523,6 @@ Nun ist es aber an der Zeit, daß ich in der Geschichte wie im Thema zurückgrei
 
 <!-- id: freud-15-01-0152 -->
 
-<a id="freud-15-01-0152"></a>
-
 <!-- gw-pages: 109,110 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 168 -->
@@ -1867,8 +1531,6 @@ Nun ist es aber an der Zeit, daß ich in der Geschichte wie im Thema zurückgrei
 Wir sind nicht lange auf diesem Standpunkt verblieben. Die Ahnung von einer Gegensätzlichkeit innerhalb des Trieblebens hat sich bald einen anderen, noch schärferen Ausdruck verschafft. Diese Neuheit in der Trieblehre möchte ich aber nicht vor Ihnen ableiten; auch sie ruht im wesentlichen auf biologischen Erwägungen; ich werde sie Ihnen als fertiges Produkt vorführen. Wir nehmen an, daß es zwei wesensverschiedene Arten von Trieben gibt, die Sexualtriebe, im weitesten Sinne verstanden, den Eros, wenn Sie diese Benennung vorziehen, und die Aggressionstriebe, deren Ziel die Destruktion ist. Wenn Sie es so hören, werden Sie es kaum als Neuheit gelten lassen; es scheint ein Versuch zur theoretischen Verklärung des banalen Gegensatzes zwischen Lieben und Hassen, der vielleicht mit jener anderen Polarität von Anziehung und Abstoßung zusammenfällt, welche die Physik für die anorganische Welt annimmt. Aber es ist merkwürdig, daß diese Aufstellung doch von vielen als Neuerung empfunden wird, und zwar als eine sehr unerwünschte, die möglichst bald wieder beseitigt werden sollte. Ich nehme an, daß ein starkes affektives Moment sich in dieser Ablehnung durchsetzt. Warum haben wir selbst so lange Zeit gebraucht, ehe wir uns zur Anerkennung eines Aggressionstriebs entschlossen, warum nicht Tatsachen, die offen zu Tage liegen und jedermann bekannt sind, ohne Zögern für die Theorie verwertet? Wahrscheinlich würde es auf geringen Widerstand stoßen, wenn man den Tieren einen Trieb mit solchem Ziel zuschreiben wollte. Aber ihn in die menschliche Konstitution aufzunehmen, erscheint frevelhaft; es widerspricht zu vielen religiösen Voraussetzungen und sozialen Konventionen. Nein, der Mensch muß von Natur aus gut oder wenigstens gutmütig sein. Wenn er sich gelegentlich brutal, gewalttätig, grausam zeigt, so sind das vorübergehende Trübungen seines Gefühlslebens, meist provoziert, vielleicht nur Folge der unzweckmäßigen Gesellschaftsordnungen, die er sich bisher gegeben hat.
 
 <!-- id: freud-15-01-0153 -->
-
-<a id="freud-15-01-0153"></a>
 
 <!-- gw-pages: 110,111 -->
 <!-- gw-status: collated -->
@@ -1879,8 +1541,6 @@ Leider spricht, was uns die Geschichte berichtet und was wir selbst erlebt haben
 
 <!-- id: freud-15-01-0154 -->
 
-<a id="freud-15-01-0154"></a>
-
 <!-- gw-pages: 111,112 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 170 -->
@@ -1889,8 +1549,6 @@ Leider spricht, was uns die Geschichte berichtet und was wir selbst erlebt haben
 Wir meinen also, daß wir im Sadismus und im Masochismus zwei ausgezeichnete Beispiele von der Vermischung beider Triebarten, des Eros mit der Aggression, vor uns haben, und machen nun die Annahme, daß dies Verhältnis vorbildlich ist, daß alle Triebregungen, die wir studieren können, aus solchen Mischungen oder Legierungen der beiden Triebarten bestehen. Natürlich in den verschiedenartigsten Mischungsverhältnissen. Dabei würden die erotischen Triebe die Mannigfaltigkeit ihrer Sexualziele in die Mischung einführen, während die anderen nur Milderungen und Abstufungen ihrer eintönigen Tendenz zuließen. Durch diese Annahme haben wir uns die Aussicht auf Untersuchungen eröffnet, die einmal eine große Bedeutung für das Verständnis pathologischer Vorgänge bekommen können. Denn Mischungen mögen auch zerfallen und solchen Triebentmischungen darf man die schwersten Folgen für die Funktion zutrauen. Aber diese Gesichtspunkte sind noch zu neu; niemand hat bisher versucht, sie in der Arbeit zu verwerten.
 
 <!-- id: freud-15-01-0155 -->
-
-<a id="freud-15-01-0155"></a>
 
 <!-- gw-pages: 112 -->
 <!-- gw-status: collated -->
@@ -1901,8 +1559,6 @@ Wir kehren zu dem besonderen Problem zurück, das uns der Masochismus aufgibt. S
 
 <!-- id: freud-15-01-0156 -->
 
-<a id="freud-15-01-0156"></a>
-
 <!-- gw-pages: 113,114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 172 -->
@@ -1911,8 +1567,6 @@ Wir kehren zu dem besonderen Problem zurück, das uns der Masochismus aufgibt. S
 Aber der Ethiker wird sich noch auf lange hinaus mit der Unwahrscheinlichkeit unserer Spekulationen trösten. Ein sonderbarer Trieb, der sich mit der Zerstörung seines eigenen organischen Heims befaßt! Die Dichter sprechen zwar von solchen Dingen, aber Dichter sind unverantwortlich, sie genießen das Vorrecht der poetischen Lizenz. Allerdings sind ähnliche Vorstellungen auch der Physiologie nicht fremd, z. B. die der Magenschleimhaut, die sich selbst verdaut. Aber es ist zuzugeben, daß unser Selbstzerstörungstrieb einer breiteren Unterstützung bedarf. Eine Annahme von solcher Tragweite kann man doch nicht bloß darum wagen, weil einige arme Narren ihre Sexualbefriedigung an eine sonderbare Bedingung geknüpft haben. Ich meine, ein vertieftes Studium der Triebe wird uns geben, was wir brauchen. Die Triebe regieren nicht allein das seelische, sondern auch das vegetative Leben, und diese organischen Triebe zeigen einen Charakterzug, der unser stärkstes Interesse verdient. Ob es ein allgemeiner Charakter der Triebe ist, werden wir erst später beurteilen können. Sie enthüllen sich nämlich als Bestreben, einen früheren Zustand wiederherzustellen. Wir können annehmen, vom Moment an, da ein solcher einmal erreichter Zustand gestört worden, entsteht ein Trieb, ihn neu zu schaffen, und bringt Phänomene hervor, die wir als Wiederholungszwang bezeichnen können. So ist die Embryologie ein einziges Stück Wiederholungszwang; weit hinauf in die Tierreihe erstreckt sich ein Vermögen, verlorene Organe neu zu bilden, und der Heiltrieb, dem wir, neben den therapeutischen Hilfeleistungen, unsere Genesungen verdanken, dürfte der Rest dieser bei niederen Tieren so großartig entwickelten Fähigkeit sein. Die Laichwanderungen der Fische, vielleicht die Vögelflüge, möglicherweise alles, was wir bei den Tieren als Instinktäußerung bezeichnen, erfolgt unter dem Gebot des Wiederholungszwangs, der die konservative Natur der Triebe zum Ausdruck bringt. Auch auf seelischem Gebiet brauchen wir nicht lange nach Äußerungen desselben zu suchen. Es ist uns aufgefallen, daß die vergessenen und verdrängten Erlebnisse der früheren Kindheit sich während der analytischen Arbeit in Träumen und Reaktionen, besonders in denen der Übertragung reproduzieren, obwohl ihre Wiedererweckung dem Interesse des Lustprinzips zuwiderläuft, und wir haben uns die Erklärung gegeben, daß in diesen Fällen ein Wiederholungszwang sich selbst über das Lustprinzip hinaussetzt. Auch außerhalb der Analyse kann man Ähnliches beobachten. Es gibt Menschen, die in ihrem Leben ohne Korrektur immer die nämlichen Reaktionen zu ihrem Schaden wiederholen, oder die selbst von einem unerbittlichen Schicksal verfolgt scheinen, während doch eine genauere Untersuchung lehrt, daß sie sich dieses Schicksal unwissentlich selbst bereiten. Wir schreiben dann dem Wiederholungszwang den dämonischen Charakter zu.
 
 <!-- id: freud-15-01-0157 -->
-
-<a id="freud-15-01-0157"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
@@ -1923,8 +1577,6 @@ Was kann aber dieser konservative Zug der Triebe für das Verständnis unserer S
 
 <!-- id: freud-15-01-0158 -->
 
-<a id="freud-15-01-0158"></a>
-
 <!-- gw-pages: 114,115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 174 -->
@@ -1933,8 +1585,6 @@ Was kann aber dieser konservative Zug der Triebe für das Verständnis unserer S
 Sie werden vielleicht achselzuckend sagen: Das ist nicht Naturwissenschaft, das ist Schopenhauersche Philosophie. Aber warum, meine Damen und Herren, sollte nicht ein kühner Denker erraten haben, was dann nüchterne und mühselige Detailforschung bestätigt? Und dann, alles ist schon einmal gesagt worden und vor Schopenhauer haben viele Ähnliches gesagt. Und weiter, was wir sagen, ist nicht einmal richtiger Schopenhauer. Wir behaupten nicht, der Tod sei das einzige Ziel des Lebens; wir übersehen nicht neben dem Tod das Leben. Wir anerkennen zwei Grundtriebe und lassen jedem sein eigenes Ziel. Wie sich die beiden im Lebensprozeß vermengen, wie der Todestrieb den Absichten des Eros dienstbar gemacht wird, zumal in seiner Wendung nach außen als Aggression, das sind Aufgaben, die der Forschung der Zukunft überlassen bleiben. Wir kommen nicht weiter als bis zur Stelle, wo sich eine solche Aussicht vor uns auftut. Auch die Frage, ob der konservative Charakter nicht allen Trieben ausnahmslos eignet, ob nicht auch die erotischen Triebe einen früheren Zustand wiederbringen wollen, wenn sie die Synthese des Lebenden zu größeren Einheiten anstreben, auch diese Frage werden wir unbeantwortet lassen müssen.
 
 <!-- id: freud-15-01-0159 -->
-
-<a id="freud-15-01-0159"></a>
 
 <!-- gw-pages: 115,116 -->
 <!-- gw-status: collated -->
@@ -1945,8 +1595,6 @@ Wir haben uns ein wenig weit von unserer Basis. entfernt. Ich will Ihnen nachtr�
 
 <!-- id: freud-15-01-0160 -->
 
-<a id="freud-15-01-0160"></a>
-
 <!-- gw-pages: 116,117 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 176 -->
@@ -1955,8 +1603,6 @@ Wir haben uns ein wenig weit von unserer Basis. entfernt. Ich will Ihnen nachtr�
 Über die Herkunft dieses unbewußten Strafbedürfnisses, meinen wir, ist kein Zweifel. Es benimmt sich wie ein Stück des Gewissens, wie die Fortsetzung unseres Gewissens ins Unbewußte, es wird auch dieselbe Herkunft haben wie das Gewissen, also einem Stück Aggression entsprechen, das verinnerlicht und vom Über-Ich übernommen wurde. Würden die Worte nur besser zusammenpassen, so wäre es für alle praktischen Belange nur gerechtfertigt, es „unbewußtes Schuldgefühl“ zu heißen. Theoretisch sind wir eigentlich im Zweifel, ob wir annehmen sollen, daß alle aus der Außenwelt zurückgekehrte Aggression vom Über-Ich gebunden und somit gegen das Ich gewendet werde, oder daß ein Teil von ihr seine stumme und unheimliche Tätigkeit als freier Destruktionstrieb im Ich und Es ausübe. Wahrscheinlicher ist eine solche Verteilung, doch wissen wir nichts weiter darüber. Bei der ersten Einsetzung des Über-Ichs ist gewiß zur Ausstattung dieser Instanz jenes Stück Aggression gegen die Eltern verwendet worden, dem das Kind infolge seiner Liebesfixierung wie der äußeren Schwierigkeiten keine Abfuhr nach außen schaffen konnte, und darum braucht die Strenge des Über-Ichs nicht einfach der Härte der Erziehung zu entsprechen. Es ist sehr wohl möglich, daß bei späteren Anlässen zur Unterdrückung der Aggression der Trieb denselben Weg nimmt, der ihm in jenem entscheidenden Zeitpunkte eröffnet wurde.
 
 <!-- id: freud-15-01-0162 -->
-
-<a id="freud-15-01-0162"></a>
 
 <!-- gw-pages: 117,118 -->
 <!-- gw-status: collated -->
@@ -1967,8 +1613,6 @@ Personen, bei denen dies unbewußte Schuldgefühl übermächtig ist, verraten si
 
 <!-- id: freud-15-01-0307 -->
 
-<a id="freud-15-01-0307"></a>
-
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 178 -->
@@ -1977,8 +1621,6 @@ Personen, bei denen dies unbewußte Schuldgefühl übermächtig ist, verraten si
 ## XXXIII. VORLESUNG
 
 <!-- id: freud-15-01-0308 -->
-
-<a id="freud-15-01-0308"></a>
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
@@ -1989,8 +1631,6 @@ Personen, bei denen dies unbewußte Schuldgefühl übermächtig ist, verraten si
 
 <!-- id: freud-15-01-0164 -->
 
-<a id="freud-15-01-0164"></a>
-
 <!-- gw-pages: 119,120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 180 -->
@@ -1999,8 +1639,6 @@ Personen, bei denen dies unbewußte Schuldgefühl übermächtig ist, verraten si
 Meine Damen und Herren! Die ganze Zeit über, während ich mich vorbereite, mit Ihnen zu sprechen, ringe ich mit einer inneren Schwierigkeit. Ich fühle mich sozusagen meiner Lizenz nicht sicher. Es ist ja richtig, daß die Psychoanalyse sich in fünfzehn Arbeitsjahren verändert und bereichert hat, aber darum könnte doch eine Einführung in die Psychoanalyse unverändert und unergänzt bleiben. Immer schwebt es mir vor, daß diesen Vorträgen die Daseinsberechtigung fehlt. Den Analytikern sage ich zu wenig und überhaupt nichts Neues, Ihnen aber zu viel und solche Dinge, für deren Verständnis Sie nicht ausgerüstet sind, die nicht für Sie gehören. Ich habe nach Entschuldigungen ausgeschaut und jede einzelne Vorlesung durch eine andere Begründung rechtfertigen wollen. Die erste, über die Traumtheorie, sollte Sie mit einem Schlage wieder mitten in die analytische Atmosphäre versetzen und Ihnen zeigen, wie haltbar sich unsere Anschauungen erwiesen haben. An der zweiten, die die Wege vom Traum zum sogenannten Okkultismus verfolgt, reizte mich die Gelegenheit, ein freies Wort über ein Arbeitsgebiet zu sagen, auf dem heute vorurteilsvolle Erwartungen gegen leidenschaftliche Widerstände kämpfen, und ich durfte hoffen, Ihr am Beispiel der Psychoanalyse zur Toleranz erzogenes Urteil werde mir die Begleitung auf diesen Ausflug nicht verweigern. Die dritte Vorlesung, die über die Zerlegung der Persönlichkeit, stellte gewiß die härtesten Zumutungen an Sie, so fremdartig war ihr Inhalt, aber ich konnte diesen ersten Ansatz einer Ichpsychologie Ihnen unmöglich vorenthalten, und wenn wir ihn vor fünfzehn Jahren besessen hätten, hätte ich ihn schon damals erwähnen müssen. Die letzte Vorlesung endlich, der Sie wahrscheinlich nur unter großer Anspannung gefolgt sind, brachte notwendige Berichtigungen, neue Lösungsversuche der wichtigsten Rätselfragen, und meine Einführung wäre zu einer Irreführung geworden, wenn ich darüber geschwiegen hätte. Sie sehen, wenn man es unternimmt, sich zu entschuldigen, kommt es am Ende darauf hinaus, daß alles unvermeidlich war, alles Verhängnis. Ich unterwerfe mich; ich bitte Sie, tun Sie es auch.
 
 <!-- id: freud-15-01-0165 -->
-
-<a id="freud-15-01-0165"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -2011,8 +1649,6 @@ Auch die heutige Vorlesung sollte keine Aufnahme in eine Einführung finden, abe
 
 <!-- id: freud-15-01-0309 -->
 
-<a id="freud-15-01-0309"></a>
-
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 182 -->
@@ -2021,8 +1657,6 @@ Auch die heutige Vorlesung sollte keine Aufnahme in eine Einführung finden, abe
 „Häupter in Hieroglyphenmützen,
 
 <!-- id: freud-15-01-0166 -->
-
-<a id="freud-15-01-0166"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -2033,8 +1667,6 @@ Häupter in Turban und schwarzem Barett,
 
 <!-- id: freud-15-01-0310 -->
 
-<a id="freud-15-01-0310"></a>
-
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 184 -->
@@ -2043,8 +1675,6 @@ Häupter in Turban und schwarzem Barett,
 Perückenhäupter und tausend andere
 
 <!-- id: freud-15-01-0311 -->
-
-<a id="freud-15-01-0311"></a>
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
@@ -2055,8 +1685,6 @@ Arme, schwitzende Menschenhäupter — — —“
 
 <!-- id: freud-15-01-0312 -->
 
-<a id="freud-15-01-0312"></a>
-
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 186 -->
@@ -2065,8 +1693,6 @@ Arme, schwitzende Menschenhäupter — — —“
 (Heine, Nordsee.)
 
 <!-- id: freud-15-01-0167 -->
-
-<a id="freud-15-01-0167"></a>
 
 <!-- gw-pages: 120,121 -->
 <!-- gw-status: collated -->
@@ -2077,8 +1703,6 @@ Auch Sie werden sich von diesem Grübeln nicht ausgeschlossen haben, insoferne S
 
 <!-- id: freud-15-01-0168 -->
 
-<a id="freud-15-01-0168"></a>
-
 <!-- gw-pages: 121,122,123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 188 -->
@@ -2087,8 +1711,6 @@ Auch Sie werden sich von diesem Grübeln nicht ausgeschlossen haben, insoferne S
 Kann es vielleicht die Psychologie? Wir sind gewohnt, männlich und weiblich auch als seelische Qualitäten zu gebrauchen, und haben ebenso den Gesichtspunkt der Bisexualität auf das Seelenleben übertragen. Wir sprechen also davon, daß ein Mensch, ob Männchen oder Weibchen, sich in diesem Punkt männlich, in jenem weiblich benehme. Aber Sie werden bald einsehen, das ist bloß Gefügigkeit gegen die Anatomie und gegen die Konvention. Sie können den Begriffen männlich und weiblich keinen neuen Inhalt geben. Die Unterscheidung ist keine psychologische; wenn Sie männlich sagen, meinen Sie in der Regel „aktiv“, und wenn Sie weiblich sagen, „passiv“. Nun ist es richtig, daß eine solche Beziehung besteht. Die männliche Geschlechtszelle ist aktiv beweglich, sucht die weibliche auf und diese, das Ei, ist unbeweglich, passiv erwartend. Dies Verhalten der geschlechtlichen Elementarorganismen ist sogar vorbildlich für das Benehmen der Geschlechtsindividuen beim Sexualverkehr. Das Männchen verfolgt das Weibchen zum Zweck der sexuellen Vereinigung, greift es an, dringt in dasselbe ein. Aber damit haben Sie eben für die Psychologie den Charakter des Männlichen auf das Moment der Aggression reduziert. Sie werden zweifeln, ob Sie damit etwas Wesentliches getroffen haben, wenn Sie erwägen, daß in manchen Tierklassen die Weibchen die stärkeren und aggressiven sind, die Männchen nur aktiv bei dem einen Akt der geschlechtlichen Vereinigung. So ist es z. B. bei den Spinnen. Auch die Funktionen der Brutpflege und Aufzucht, die uns als so exquisit weiblich erscheinen, sind bei Tieren nicht regelmäßig an das weibliche Geschlecht geknüpft. Bei recht hochstehenden Arten beobachtet man, daß die Geschlechter sich in die Aufgabe der Brutpflege teilen oder selbst, daß das Männchen sich allein ihr widmet. Selbst auf dem Gebiet des menschlichen Sexuallebens merken Sie bald, wie unzureichend es ist, das männliche Benehmen durch Aktivität, das weibliche durch Passivität zu decken. Die Mutter ist in jedem Sinn aktiv gegen das Kind, selbst vom Saugakt können Sie ebensowohl sagen, sie säugt das Kind als sie läßt sich vom Kinde säugen. Je weiter Sie sich dann vom engeren sexuellen Gebiet entfernen, desto deutlicher wird jener „Überdeckungsfehler“. Frauen können große Aktivität nach verschiedenen Richtungen entfalten, Männer können nicht mit ihresgleichen zusammenleben, wenn sie nicht ein hohes Maß von passiver Gefügigkeit entwickeln. Wenn Sie jetzt sagen, diese Tatsachen enthielten eben den Beweis, daß Männer wie Weiber im psychologischen Sinn bisexuell sind, so entnehme ich daraus, daß Sie bei sich beschlossen haben, „aktiv“ mit „männlich“, „passiv“ mit „weiblich“ zusammenfallen zu lassen. Aber ich rate Ihnen davon ab. Es erscheint mir unzweckmäßig und es bringt keine neue Erkenntnis.
 
 <!-- id: freud-15-01-0169 -->
-
-<a id="freud-15-01-0169"></a>
 
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
@@ -2099,8 +1721,6 @@ Man könnte daran denken, die Weiblichkeit psychologisch durch die Bevorzugung p
 
 <!-- id: freud-15-01-0170 -->
 
-<a id="freud-15-01-0170"></a>
-
 <!-- gw-pages: 123,124 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 190 -->
@@ -2109,8 +1729,6 @@ Man könnte daran denken, die Weiblichkeit psychologisch durch die Bevorzugung p
 Nun sind Sie bereits vorbereitet darauf, daß auch die Psychologie das Rätsel der Weiblichkeit nicht lösen wird. Diese Aufklärung muß wohl anderswoher kommen und kann nicht kommen, ehe wir erfahren haben, wie die Differenzierung der lebenden Wesen in zwei Geschlechter überhaupt entstanden ist. Nichts wissen wir darüber und die Zweigeschlechtlichkeit ist doch ein so auffälliger Charakter des organischen Lebens, durch den es sich scharf von der unbelebten Natur scheidet. Unterdes finden wir an jenen menschlichen Individuen, die durch den Besitz von weiblichen Genitalien als manifest oder vorwiegend weiblich charakterisiert sind, genug zu studieren. Der Eigenart der Psychoanalyse entspricht es dann, daß sie nicht beschreiben will, was das Weib ist, — das wäre eine für sie kaum lösbare Aufgabe, — sondern untersucht, wie es wird, wie sich das Weib aus dem bisexuell veranlagten Kind entwickelt. Wir haben darüber einiges in letzter Zeit erfahren, dank dem Umstande, daß mehrere unserer trefflichen Kolleginnen in der Analyse begonnen haben, diese Frage zu bearbeiten. Die Diskussion darüber hat aus dem Unterschied der Geschlechter einen besonderen Reiz bezogen, denn jedesmal, wenn eine Vergleichung zu Ungunsten ihres Geschlechts auszufallen schien, konnten unsere Damen den Verdacht äußern, daß wir, die männlichen Analytiker, gewisse tief eingewurzelte Vorurteile gegen die Weiblichkeit nicht überwunden hätten, was sich nun durch die Parteilichkeit unserer Forschung strafte. Wir hatten es dagegen auf dem Boden der Bisexualität leicht, jede Unhöflichkeit zu vermeiden. Wir brauchten nur zu sagen: Das gilt nicht für Sie. Sie sind eine Ausnahme, in diesem Punkt mehr männlich als weiblich.
 
 <!-- id: freud-15-01-0171 -->
-
-<a id="freud-15-01-0171"></a>
 
 <!-- gw-pages: 124,125 -->
 <!-- gw-status: collated -->
@@ -2121,8 +1739,6 @@ Mit zwei Erwartungen treten wir auch an die Untersuchung der weiblichen Sexualen
 
 <!-- id: freud-15-01-0172 -->
 
-<a id="freud-15-01-0172"></a>
-
 <!-- gw-pages: 125,126 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 192 -->
@@ -2131,8 +1747,6 @@ Mit zwei Erwartungen treten wir auch an die Untersuchung der weiblichen Sexualen
 Die frühen Phasen der Libidoentwicklung scheinen beide Geschlechter in gleicher Weise durchzumachen. Man hätte erwarten können, daß sich beim Mädchen bereits in der sadistisch-analen Phase ein Zurückbleiben der Aggression äußert, aber das trifft nicht ein. Die Analyse des Kinderspiels hat unseren weiblichen Analytikern gezeigt, daß die aggressiven Impulse der kleinen Mädchen an Reichlichkeit und Heftigkeit nichts zu wünschen übrig lassen. Mit dem Eintritt in die phallische Phase treten die Unterschiede der Geschlechter vollends gegen die Übereinstimmungen zurück. Wir müssen nun anerkennen, das kleine Mädchen sei ein kleiner Mann. Diese Phase ist beim Knaben bekanntlich dadurch ausgezeichnet, daß er sich von seinem kleinen Penis lustvolle Sensationen zu verschaffen weiß und dessen erregten Zustand mit seinen Vorstellungen von sexuellem Verkehr zusammenbringt. Das nämliche tut das Mädchen mit ihrer noch kleineren Klitoris. Es scheint, daß sich bei ihr alle onanistischen Akte an diesem Penisäquivalent abspielen, daß die eigentlich weibliche Vagina noch für beide Geschlechter unentdeckt ist. Vereinzelte Stimmen berichten zwar auch von frühzeitigen vaginalen Sensationen, aber es dürfte nicht leicht sein, solche von analen oder Vorhofsensationen zu unterscheiden; auf keinen Fall können sie eine große Rolle spielen. Wir dürfen daran festhalten, daß in der phallischen Phase des Mädchens die Klitoris die leitende erogene Zone ist. Aber so soll es ja nicht bleiben, mit der Wendung zur Weiblichkeit soll die Klitoris ihre Empfindlichkeit und damit ihre Bedeutung ganz oder teilweise an die Vagina abtreten, und dies wäre die eine der beiden Aufgaben, die von der Entwicklung des Weibes zu lösen sind, während der glücklichere Mann zur Zeit der Geschlechtsreife nur fortzusetzen braucht, was er in der Periode der sexuellen Frühblüte vorgeübt hatte.
 
 <!-- id: freud-15-01-0173 -->
-
-<a id="freud-15-01-0173"></a>
 
 <!-- gw-pages: 126,127 -->
 <!-- gw-status: collated -->
@@ -2143,8 +1757,6 @@ Wir werden auf die Rolle der Klitoris noch zurückkommen, wenden uns jetzt zur z
 
 <!-- id: freud-15-01-0174 -->
 
-<a id="freud-15-01-0174"></a>
-
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 194 -->
@@ -2153,8 +1765,6 @@ Wir werden auf die Rolle der Klitoris noch zurückkommen, wenden uns jetzt zur z
 Nun wäre es eine Lösung von idealer Einfachheit, wenn wir annehmen dürften, von einem bestimmten Alter an mache sich der elementare Einfluß der gegengeschlechtlichen Anziehung geltend und dränge das kleine Weib zum Mann, während dasselbe Gesetz dem Knaben das Beharren bei der Mutter gestatte. Ja man könnte hinzunehmen, daß die Kinder dabei den Winken folgen, die ihnen die geschlechtliche Bevorzugung der Eltern gibt. Aber so gut sollen wir es nicht haben, wir wissen kaum, ob wir an jene geheimnisvolle, analytisch nicht weiter zersetzbare Macht, von der die Dichter soviel schwärmen, im Ernst glauben dürfen. Wir haben eine Auskunft ganz anderer Art aus mühevollen Untersuchungen gewonnen, für welche wenigstens das Material leicht zu beschaffen war. Sie müssen nämlich wissen, daß die Zahl der Frauen, die bis in späte Zeiten in der zärtlichen Abhängigkeit vom Vaterobjekt, ja noch vom realen Vater verbleiben, eine sehr große ist. An solchen Frauen mit intensiver und lang andauernder Vaterbindung haben wir überraschende Feststellungen gemacht. Wir wußten natürlich, daß es ein Vorstadium von Mutterbindung gegeben hatte, aber wir wußten nicht, daß es so inhaltsreich sein, so lang anhalten, so viel Anlässe zu Fixierungen und Dispositionen hinterlassen könne. Während dieser Zeit ist der Vater nur ein lästiger Rivale; in manchen Fällen überdauert die Mutterbindung das vierte Jahr. Fast alles, was wir später in der Vaterbeziehung finden, war schon in ihr vorhanden und ist nachher auf den Vater übertragen worden. Kurz, wir gewinnen die Überzeugung, daß man das Weib nicht verstehen kann, wenn man nicht diese Phase der präödipalen Mutterbindung würdigt.
 
 <!-- id: freud-15-01-0175 -->
-
-<a id="freud-15-01-0175"></a>
 
 <!-- gw-pages: 128,129 -->
 <!-- gw-status: collated -->
@@ -2165,8 +1775,6 @@ Nun wäre es eine Lösung von idealer Einfachheit, wenn wir annehmen dürften, v
 
 <!-- id: freud-15-01-0176 -->
 
-<a id="freud-15-01-0176"></a>
-
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 196 -->
@@ -2175,8 +1783,6 @@ Nun wäre es eine Lösung von idealer Einfachheit, wenn wir annehmen dürften, v
 Ich erwarte, daß Sie zu dem Verdacht bereit seien, diese Schilderung von der Reichhaltigkeit und der Stärke der sexuellen Beziehungen des kleinen Mädchens zu seiner Mutter sei sehr überzeichnet. Man hat doch Gelegenheit, kleine Mädchen zu sehen, und merkt ihnen nichts dergleichen an. Aber der Einwand trifft nicht zu; man kann genug an den Kindern sehen, wenn man zu beobachten versteht, und überdies wollen Sie bedenken, wie wenig von seinen sexuellen Wünschen das Kind zu vorbewußtem Ausdruck bringen oder gar mitteilen kann. Wir bedienen uns dann nur eines guten Rechts, wenn wir nachträglich die Residuen und Konsequenzen dieser Gefühlswelt an Personen studieren, bei denen diese Entwicklungsvorgänge eine besonders deutliche oder selbst eine übermäßige Ausbildung erreicht hatten. Die Pathologie hat uns ja immer den Dienst geleistet, durch Isolierung und Übertreibung Verhältnisse kenntlich zu machen, die in der Normalität verdeckt geblieben wären. Und da unsere Untersuchungen keineswegs an schwer abnormen Menschen ausgeführt worden sind, meine ich, wir dürfen ihre Ergebnisse für glaubwürdig halten.
 
 <!-- id: freud-15-01-0177 -->
-
-<a id="freud-15-01-0177"></a>
 
 <!-- gw-pages: 129,130 -->
 <!-- gw-status: collated -->
@@ -2187,8 +1793,6 @@ Wir werden jetzt unser Interesse auf die eine Frage richten, woran denn diese m�
 
 <!-- id: freud-15-01-0178 -->
 
-<a id="freud-15-01-0178"></a>
-
 <!-- gw-pages: 130,131 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 198 -->
@@ -2197,8 +1801,6 @@ Wir werden jetzt unser Interesse auf die eine Frage richten, woran denn diese m�
 Der Vorwurf gegen die Mutter, der am weitesten zurückgreift, lautet, daß sie dem Kind zu wenig Milch gespendet hat, was ihr als Mangel an Liebe ausgelegt wird. Nun hat dieser Vorwurf in unseren Familien eine gewisse Berechtigung. Die Mütter haben oft nicht genug Nahrung für das Kind und begnügen sich damit, es einige Monate, ein halbes oder dreiviertel Jahre zu säugen. Bei primitiven Völkern werden die Kinder bis zu zwei und drei Jahren an der Mutterbrust genährt. Die Gestalt der nährenden Amme wird in der Regel mit der Mutter verschmolzen; wo dies nicht geschehen ist, wandelt sich der Vorwurf in den anderen, daß sie die Amme, die das Kind so bereitwillig nährte, zu früh weggeschickt hat. Aber was immer der wirkliche Sachverhalt gewesen sein mag, es ist unmöglich, daß der Vorwurf des Kindes so oft berechtigt ist, als man ihm begegnet. Es scheint vielmehr, daß die Gier des Kindes nach seiner ersten Nahrung überhaupt unstillbar ist daß es den Verlust der Mutterbrust niemals verschmerzt. Ich wäre gar nicht überrascht, wenn die Analyse eines Primitiven, der noch an der Mutterbrust saugen durfte, als er schon laufen und sprechen konnte, denselben Vorwurf zu Tage fördern würde. Mit der Entziehung der Brust hängt wahrscheinlich auch die Angst vor Vergiftung zusammen. Gift ist die Nahrung, die einen krank macht. Vielleicht führt das Kind auch seine frühen Erkrankungen auf diese Versagung zurück. Es gehört bereits ein gut Stück intellektueller Schulung dazu, um an Zufall zu glauben; der Primitive, der Ungebildete, gewiß auch das Kind, wissen für alles, was geschieht, einen Grund anzugeben. Vielleicht war es ursprünglich ein Motiv im Sinne des Animismus. In manchen Schichten unserer Bevölkerung kann noch heute niemand sterben, der nicht von einem anderen umgebracht worden wäre, am besten vom Doktor. Und die regelmäßige neurotische Reaktion auf den Tod einer nahestehenden Person ist doch die Selbstbeschuldigung, daß man selbst diesen Tod verursacht hat.
 
 <!-- id: freud-15-01-0179 -->
-
-<a id="freud-15-01-0179"></a>
 
 <!-- gw-pages: 131,132 -->
 <!-- gw-status: collated -->
@@ -2209,8 +1811,6 @@ Die nächste Anklage gegen die Mutter flammt auf, wenn das nächste Kind in der 
 
 <!-- id: freud-15-01-0180 -->
 
-<a id="freud-15-01-0180"></a>
-
 <!-- gw-pages: 132,133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 200 -->
@@ -2219,8 +1819,6 @@ Die nächste Anklage gegen die Mutter flammt auf, wenn das nächste Kind in der 
 Eine reichliche Quelle für die Feindseligkeit des Kindes gegen die Mutter ergeben seine mannigfachen, je nach der Libidophase wechselnden Sexualwünsche, die meist nicht befriedigt werden können. Die stärkste dieser Versagungen ereignet sich in der phallischen Zeit, wenn die Mutter die lustvolle Betätigung am Genitale verbietet, — oft unter harten Drohungen und mit allen Zeichen des Unwillens, — zu der sie doch das Kind selbst angeleitet hatte. Man sollte meinen, das wären Motive genug, die Abwendung des Mädchens von der Mutter zu begründen. Man würde dann urteilen, diese Entzweiung folge unvermeidlicherweise aus der Natur der kindlichen Sexualität, aus der Unmäßigkeit der Liebesansprüche und der Unerfüllbarkeit der Sexualwünsche. Ja vielleicht denkt man, diese erste Liebesbeziehung des Kindes sei zum Untergang verurteilt, eben darum, weil sie die erste ist, denn diese frühzeitigen Objektbesetzungen sind regelmäßig im hohen Grade ambivalent; neben der starken Liebe ist immer eine starke Aggressionsneigung vorhanden, und je leidenschaftlicher das Kind sein Objekt liebt, desto empfindlicher wird es gegen Enttäuschungen und Versagungen von dessen Seite. Endlich muß die Liebe der angehäuften Feindseligkeit erliegen. Oder man kann eine solche ursprüngliche Ambivalenz der Liebesbesetzungen ablehnen und darauf hinweisen, daß es die besondere Natur des Mutter-Kind-Verhältnisses ist, die mit der gleichen Unvermeidlichkeit zur Störung der kindlichen Liebe führt, denn auch die mildeste Erziehung kann nicht anders als Zwang ausüben und Einschränkungen einführen, und jeder solche Eingriff in seine Freiheit muß beim Kind als Reaktion die Neigung zur Auflehnung und Aggression hervorrufen. Ich meine, die Diskussion dieser Möglichkeiten könnte sehr interessant werden, aber da stellt sich plötzlich ein Einwand ein, der unser Interesse in eine andere Richtung drängt. Alle diese Momente, die Zurücksetzungen, Liebesenttäuschungen, die Eifersucht, die Verführung mit nachfolgendem Verbot, kommen doch auch im Verhältnis des Knaben zur Mutter zur Wirksamkeit und sind doch nicht imstande, ihn dem Mutterobjekt zu entfremden. Wenn wir nicht etwas finden, was für das Mädchen spezifisch ist, beim Knaben nicht oder nicht so vorkommt, haben wir den Ausgang der Mutterbindung beim Mädchen nicht erklärt.
 
 <!-- id: freud-15-01-0181 -->
-
-<a id="freud-15-01-0181"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
@@ -2231,8 +1829,6 @@ Ich meine, wir haben dies spezifische Moment gefunden, und zwar an erwarteter St
 
 <!-- id: freud-15-01-0182 -->
 
-<a id="freud-15-01-0182"></a>
-
 <!-- gw-pages: 133,134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 202 -->
@@ -2241,8 +1837,6 @@ Ich meine, wir haben dies spezifische Moment gefunden, und zwar an erwarteter St
 Sie hören, wir schreiben auch dem Weib einen Kastrationskomplex zu. Mit gutem Grund, aber er kann nicht denselben Inhalt haben wie beim Knaben. Bei diesem entsteht der Kastrationskomplex, nachdem er durch den Anblick eines weiblichen Genitales erfahren hat, daß das von ihm so hoch geschätzte Glied nicht notwendig mit dem Körper beisammen sein muß. Er entsinnt sich dann der Drohungen, die er sich durch seine Beschäftigung mit dem Glied zugezogen, fängt an, ihnen Glauben zu schenken, und gerät von da an unter den Einfluß der Kastrationsangst, die der mächtigste Motor seiner weiteren Entwicklung wird. Auch der Kastrationskomplex des Mädchens wird durch den Anblick des anderen Genitales eröffnet. Es merkt sofort den Unterschied und — man muß es zugestehen — auch seine Bedeutung. Es fühlt sich schwer beeinträchtigt, äußert oft, es möchte „auch so etwas haben“ und verfällt nun dem Penisneid, der unvertilgbare Spuren in seiner Entwicklung und Charakterbildung hinterlassen, auch im günstigsten Fall nicht ohne schweren psychischen Aufwand überwunden werden wird. Daß das Mädchen die Tatsache ihres Penismangels anerkennt, will nicht etwa besagen, daß sie sich ihr leichthin unterwirft. Im Gegenteil, sie hält noch lange an dem Wunsch fest, auch so etwas zu bekommen, glaubt an diese Möglichkeit bis in unwahrscheinlich weite Jahre, und noch zu Zeiten, wenn das Wissen um die Realität die Erfüllung dieses Wunsches längst als unerreichbar beiseite geworfen hat, kann die Analyse nachweisen, daß er im Unbewußten erhalten geblieben ist und eine ansehnliche Energiebesetzung bewahrt hat. Der Wunsch, den ersehnten Penis endlich doch zu bekommen, kann noch seinen Beitrag zu den Motiven leisten, die das gereifte Weib in die Analyse drängen, und was sie verständigerweise von der Analyse erwarten kann, etwa die Fähigkeit, einen intellektuellen Beruf auszuüben, läßt sich oft als eine sublimierte Abwandlung dieses verdrängten Wunsches erkennen.
 
 <!-- id: freud-15-01-0183 -->
-
-<a id="freud-15-01-0183"></a>
 
 <!-- gw-pages: 134,135 -->
 <!-- gw-status: collated -->
@@ -2253,8 +1847,6 @@ An der Bedeutsamkeit des Penisneides kann man nicht gut zweifeln. Hören Sie sic
 
 <!-- id: freud-15-01-0184 -->
 
-<a id="freud-15-01-0184"></a>
-
 <!-- gw-pages: 135,136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 204 -->
@@ -2263,8 +1855,6 @@ An der Bedeutsamkeit des Penisneides kann man nicht gut zweifeln. Hören Sie sic
 Die Entdeckung seiner Kastration ist ein Wendepunkt in der Entwicklung des Mädchens. Drei Entwicklungsrichtungen gehen von ihr aus; die eine führt zur Sexualhemmung oder zur Neurose, die nächste zur Charakterveränderung im Sinne eines Männlichkeitskomplexes, die letzte endlich zur normalen Weiblichkeit. Über alle drei haben wir ziemlich viel, wenn auch nicht alles erfahren. Der wesentliche Inhalt der ersten ist, daß das kleine Mädchen, welches bisher männlich gelebt hatte, sich durch Erregung seiner Klitoris Lust zu verschaffen wußte und diese Betätigung mit seinen oft aktiven Sexualwünschen, die der Mutter galten, in Beziehung brachte, sich durch den Einfluß des Penisneides den Genuß seiner phallischen Sexualität verderben läßt. Durch den Vergleich mit dem so viel besser ausgestatteten Knaben in seiner Selbstliebe gekränkt, verzichtet es auf die masturbatorische Befriedigung an der Klitoris, verwirft seine Liebe zur Mutter und verdrängt dabei nicht selten ein gutes Stück seiner Sexualstrebungen überhaupt. Die Abwendung von der Mutter erfolgt wohl nicht mit einem Schlag, denn das Mädchen hält seine Kastration zuerst für ein individuelles Unglück, erst allmählich dehnt sie dieselbe auf andere weibliche Wesen, endlich auch auf die Mutter aus. Ihre Liebe hatte der phallischen Mutter gegolten; mit der Entdeckung, daß die Mutter kastriert ist, wird es möglich, sie als Liebesobjekt fallen zu lassen, so daß die lange angesammelten Motive zur Feindseligkeit die Oberhand gewinnen. Das heißt also, daß durch die Entdeckung der Penislosigkeit das Weib dem Mädchen ebenso entwertet wird wie dem Knaben und später vielleicht dem Manne.
 
 <!-- id: freud-15-01-0185 -->
-
-<a id="freud-15-01-0185"></a>
 
 <!-- gw-pages: 136,137 -->
 <!-- gw-status: collated -->
@@ -2275,8 +1865,6 @@ Sie wissen alle, welche überragende ätiologische Bedeutung unsere Neurotiker i
 
 <!-- id: freud-15-01-0186 -->
 
-<a id="freud-15-01-0186"></a>
-
 <!-- gw-pages: 137,138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 206 -->
@@ -2285,8 +1873,6 @@ Sie wissen alle, welche überragende ätiologische Bedeutung unsere Neurotiker i
 Mit dem Aufgeben der klitoridischen Masturbation wird auf ein Stück Aktivität verzichtet. Die Passivität hat nun die Oberhand, die Wendung zum Vater wird vorwiegend mit Hilfe passiver Triebregungen vollzogen. Sie erkennen, daß ein solcher Entwicklungsschub, der die phallische Aktivität aus dem Weg räumt, der Weiblichkeit den Boden ebnet. Wenn dabei nicht zuviel durch Verdrängung verloren geht, kann diese Weiblichkeit normal ausfallen. Der Wunsch, mit dem sich das Mädchen an den Vater wendet, ist wohl ursprünglich der Wunsch nach dem Penis, den ihr die Mutter versagt hat und den sie nun vom Vater erwartet. Die weibliche Situation ist aber erst hergestellt, wenn sich der Wunsch nach dem Penis durch den nach dem Kind ersetzt, das Kind also nach alter symbolischer Äquivalenz an die Stelle des Penis tritt. Es entgeht uns nicht, daß sich das Mädchen schon früher, in der ungestörten phallischen Phase, ein Kind gewünscht hatte; das war ja der Sinn ihres Spieles mit Puppen. Aber dies Spiel war nicht eigentlich der Ausdruck ihrer Weiblichkeit, es diente der Mutteridentifizierung in der Absicht der Ersetzung der Passivität durch Aktivität. Sie spielte die Mutter und die Puppe war sie selbst; nun konnte sie an dem Kind all das tun, was die Mutter an ihr zu tun pflegte. Erst mit dem Einmünden des Peniswunsches wird das Puppenkind ein Kind vom Vater und von da an das stärkste weibliche Wunschziel. Das Glück ist groß, wenn dieser Kinderwunsch später einmal seine reale Erfüllung findet, ganz besonders aber, wenn das Kind ein Knäblein ist, das den ersehnten Penis mitbringt. In der Zusammenstellung „Ein Kind vom Vater“ ruht der Akzent häufig genug auf dem Kind und läßt den Vater unbetont. So schimmert der alte männliche Wunsch nach dem Besitz des Penis noch durch die vollendete Weiblichkeit durch. Aber vielleicht sollten wir diesen Peniswunsch eher als einen exquisit weiblichen anerkennen.
 
 <!-- id: freud-15-01-0187 -->
-
-<a id="freud-15-01-0187"></a>
 
 <!-- gw-pages: 138,139 -->
 <!-- gw-status: collated -->
@@ -2297,8 +1883,6 @@ Mit der Übertragung des Kind-Penis-Wunsches auf den Vater ist das Mädchen in d
 
 <!-- id: freud-15-01-0188 -->
 
-<a id="freud-15-01-0188"></a>
-
 <!-- gw-pages: 139,140 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 208 -->
@@ -2307,8 +1891,6 @@ Mit der Übertragung des Kind-Penis-Wunsches auf den Vater ist das Mädchen in d
 Um nun zurückzugreifen: als die zweite der möglichen Reaktionen nach der Entdeckung der weiblichen Kastration haben wir die Entwicklung eines starken Männlichkeitskomplexes erwähnt. Damit ist gemeint, daß das Mädchen sich gleichsam weigert, die unliebsame Tatsache anzuerkennen, in trotziger Auflehnung seine bisherige Männlichkeit noch übertreibt, an seiner klitoridischen Betätigung festhält und seine Zuflucht zu einer Identifizierung mit der phallischen Mutter oder dem Vater nimmt. Was kann für diesen Ausgang entscheidend sein? Wir können uns nichts anderes vorstellen als einen konstitutionellen Faktor, ein größeres Ausmaß von Aktivität, wie es sonst für das Männchen charakteristisch ist. Das Wesentliche des Vorganges ist doch, daß an dieser Stelle der Entwicklung der Passivitätsschub vermieden wird, der die Wendung zur Weiblichkeit eröffnet. Als die äußerste Leistung dieses Männlichkeitskomplexes erscheint uns die Beeinflussung der Objektwahl im Sinne einer manifesten Homosexualität. Die analytische Erfahrung lehrt uns zwar, daß die weibliche Homosexualität selten oder nie die infantile Männlichkeit gradlinig fortsetzt. Es scheint dazuzugehören, daß auch solche Mädchen für eine Weile den Vater zum Objekt nehmen und sich in die Ödipussituation begeben. Dann aber werden sie durch die unausbleiblichen Enttäuschungen am Vater zur Regression auf ihren frühen Männlichkeitskomplex gedrängt. Man darf die Bedeutung dieser Enttäuschungen nicht überschätzen; sie bleiben auch dem zur Weiblichkeit bestimmten Mädchen nicht erspart, ohne den gleichen Erfolg zu haben. Die Übermacht des konstitutionellen Moments scheint unbestreitbar, aber die zwei Phasen in der Entwicklung der weiblichen Homosexualität spiegeln sich sehr schön in den Praktiken der Homosexuellen, die ebenso oft und ebenso deutlich Mutter und Kind miteinander spielen wie Mann und Weib.
 
 <!-- id: freud-15-01-0189 -->
-
-<a id="freud-15-01-0189"></a>
 
 <!-- gw-pages: 140 -->
 <!-- gw-status: collated -->
@@ -2319,8 +1901,6 @@ Was ich Ihnen da erzählt habe, ist sozusagen die Vorgeschichte des Weibes. Es i
 
 <!-- id: freud-15-01-0190 -->
 
-<a id="freud-15-01-0190"></a>
-
 <!-- gw-pages: 140,141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 210 -->
@@ -2329,8 +1909,6 @@ Was ich Ihnen da erzählt habe, ist sozusagen die Vorgeschichte des Weibes. Es i
 Das weitere Verhalten der Weiblichkeit durch die Pubertät bis in die Zeit der Reife zu verfolgen, liegt nicht in meiner Absicht. Unsere Einsichten wären auch unzureichend dafür. Einige Züge werde ich im nachfolgenden zusammenstellen. An die Vorgeschichte anknüpfend, will ich hier nur hervorheben, daß die Entfaltung der Weiblichkeit der Störung durch die Resterscheinungen der männlichen Vorzeit ausgesetzt bleibt. Regressionen zu den Fixierungen jener präödipalen Phasen ereignen sich sehr häufig; in manchen Lebensläufen kommt es zu einem wiederholten Alternieren von Zeiten, in denen die Männlichkeit oder die Weiblichkeit die Oberhand gewonnen hat. Ein Stück dessen, was wir Männer das „Rätsel des Weibes“ heißen, leitet sich vielleicht von diesem Ausdruck der Bisexualität im weiblichen Leben ab. Aber eine andere Frage scheint während dieser Untersuchungen spruchreif geworden zu sein. Wir haben die Triebkraft des Sexuallebens Libido genannt. Das Sexualleben wird von der Polarität Männlich-Weiblich beherrscht; also liegt es nahe, das Verhältnis der Libido zu diesem Gegensatz ins Auge zu fassen. Es wäre nicht überraschend, wenn sich herausstellte, daß jeder Sexualität ihre besondere Libido zugeordnet wäre, so daß eine Art von Libido die Ziele des männlichen, eine andere die des weiblichen Sexuallebens verfolgen würde. Aber nichts dergleichen ist der Fall. Es gibt nur eine Libido, die in den Dienst der männlichen wie der weiblichen Sexualfunktion gestellt wird. Wir können ihr selbst kein Geschlecht geben; wenn wir sie nach der konventionellen Gleichstellung von Aktivität und Männlichkeit selbst männlich heißen wollen, dürfen wir nicht vergessen, daß sie auch Strebungen mit passiven Zielen vertritt. Immerhin, die Zusammenstellung „weibliche Libido“ läßt jede Rechtfertigung vermissen. Es ist dann unser Eindruck, daß der Libido mehr Zwang angetan wurde, wenn sie in den Dienst der weiblichen Funktion gepreßt ist, und daß — um teleologisch zu reden — die Natur ihren Ansprüchen weniger sorgfältig Rechnung trägt als im Falle der Männlichkeit. Und das mag — wiederum teleologisch gedacht — seinen Grund darin haben, daß die Durchsetzung des biologischen Ziels der Aggression des Mannes anvertraut und von der Zustimmung des Weibes einigermaßen unabhängig gemacht worden ist:
 
 <!-- id: freud-15-01-0191 -->
-
-<a id="freud-15-01-0191"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
@@ -2341,8 +1919,6 @@ Die sexuelle Frigidität des Weibes, deren Häufigkeit diese Zurücksetzung zu b
 
 <!-- id: freud-15-01-0192 -->
 
-<a id="freud-15-01-0192"></a>
-
 <!-- gw-pages: 141,142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 212 -->
@@ -2351,8 +1927,6 @@ Die sexuelle Frigidität des Weibes, deren Häufigkeit diese Zurücksetzung zu b
 Ich habe versprochen, Ihnen noch einige psychische Besonderheiten der reifen Weiblichkeit vorzuführen, wie sie uns in der analytischen Beobachtung entgegentreten. Mehr als durchschnittlichen Wahrheitswert nehmen wir für diese Behauptungen nicht in Anspruch; auch ist es nicht immer leicht auseinanderzuhalten, was dem Einfluß der Sexualfunktion und was der sozialen Züchtung zuzuschreiben ist. Wir schreiben also der Weiblichkeit ein höheres Maß von Narzißmus zu, das noch ihre Objektwahl beeinflußt, so daß geliebt zu werden dem Weib ein stärkeres Bedürfnis ist als zu lieben. An der körperlichen Eitelkeit des Weibes ist noch die Wirkung des Penisneides mitbeteiligt, da sie ihre Reize als späte Entschädigung für die ursprüngliche sexuelle Minderwertigkeit um so höher einschätzen muß. Der Scham, die als eine exquisit weibliche Eigenschaft gilt, aber weit mehr konventionell ist, als man denken sollte, schreiben wir die ursprüngliche Absicht zu, den Defekt des Genitales zu verdecken. Wir vergessen nicht, daß sie späterhin andere Funktionen übernommen hat. Man meint, daß die Frauen zu den Entdeckungen und Erfindungen der Kulturgeschichte wenig Beiträge geleistet haben, aber vielleicht haben sie doch eine Technik erfunden, die des Flechtens und Webens. Wenn dem so ist, so wäre man versucht, das unbewußte Motiv dieser Leistung zu erraten. Die Natur selbst hätte das Vorbild für diese Nachahmung gegeben, indem sie mit der Geschlechtsreife die Genitalbehaarung wachsen ließ, die das Genitale verhüllt. Der Schritt, der dann noch zu tun war, bestand darin, die Fasern aneinander haften zu machen, die am Körper in der Haut staken und nur miteinander verfilzt waren. Wenn Sie diesen Einfall als phantastisch zurückweisen und mir den Einfluß des Penismangels auf die Gestaltung der Weiblichkeit als eine fixe Idee anrechnen, bin ich natürlich wehrlos.
 
 <!-- id: freud-15-01-0193 -->
-
-<a id="freud-15-01-0193"></a>
 
 <!-- gw-pages: 142,143 -->
 <!-- gw-status: collated -->
@@ -2363,8 +1937,6 @@ Die Bedingungen der Objektwahl des Weibes sind häufig genug durch soziale Verh�
 
 <!-- id: freud-15-01-0194 -->
 
-<a id="freud-15-01-0194"></a>
-
 <!-- gw-pages: 143,144 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 214 -->
@@ -2373,8 +1945,6 @@ Die Bedingungen der Objektwahl des Weibes sind häufig genug durch soziale Verh�
 Die Mutteridentifizierung des Weibes läßt zwei Schichten erkennen, die präödipale, die auf der zärtlichen Bindung an die Mutter beruht und sie zum Vorbild nimmt, und die spätere aus dem Ödipuskomplex, die die Mutter beseitigen und beim Vater ersetzen will. Von beiden bleibt viel für die Zukunft übrig, man hat wohl ein Recht zu sagen, keine wird im Laufe der Entwicklung in ausreichendem Maße überwunden. Aber die Phase der zärtlichen präödipalen Bindung ist die für die Zukunft des Weibes entscheidende; in ihr bereitet sich die Erwerbung. jener Eigenschaften vor, mit denen sie später ihrer Rolle in der Sexualfunktion genügen und ihre unschätzbaren sozialen Leistungen bestreiten wird. In dieser Identifizierung gewinnt sie auch die Anziehung für den Mann, die dessen ödipale Mutterbindung zur Verliebtheit entfacht. Nur daß dann so häufig erst der Sohn das erhält, um was er für sich geworben hatte. Man hat den Eindruck, die Liebe des Mannes und die der Frau sind um eine psychologische Phasendifferenz auseinander.
 
 <!-- id: freud-15-01-0195 -->
-
-<a id="freud-15-01-0195"></a>
 
 <!-- gw-pages: 144,145 -->
 <!-- gw-status: collated -->
@@ -2385,8 +1955,6 @@ Daß man dem Weib wenig Sinn für Gerechtigkeit zuerkennen muß, hängt wohl mit
 
 <!-- id: freud-15-01-0196 -->
 
-<a id="freud-15-01-0196"></a>
-
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 216 -->
@@ -2395,8 +1963,6 @@ Daß man dem Weib wenig Sinn für Gerechtigkeit zuerkennen muß, hängt wohl mit
 Das ist alles, was ich Ihnen über die Weiblichkeit zu sagen hatte. Es ist gewiß unvollständig und fragmentarisch, klingt auch nicht immer freundlich. Vergessen Sie aber nicht, daß wir das Weib nur insofern beschrieben haben, als sein Wesen durch seine Sexualfunktion bestimmt wird. Dieser Einfluß geht freilich sehr weit, aber wir behalten im Auge, daß die einzelne Frau auch sonst ein menschliches Wesen sein mag. Wollen Sie mehr über die Weiblichkeit wissen, so befragen Sie Ihre eigenen Lebenserfahrungen, oder Sie wenden sich an die Dichter, oder Sie warten, bis die Wissenschaft Ihnen tiefere und besser zusammenhängende Auskünfte geben kann.
 
 <!-- id: freud-15-01-0314 -->
-
-<a id="freud-15-01-0314"></a>
 
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
@@ -2407,8 +1973,6 @@ Das ist alles, was ich Ihnen über die Weiblichkeit zu sagen hatte. Es ist gewi�
 
 <!-- id: freud-15-01-0315 -->
 
-<a id="freud-15-01-0315"></a>
-
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 218 -->
@@ -2417,8 +1981,6 @@ Das ist alles, was ich Ihnen über die Weiblichkeit zu sagen hatte. Es ist gewi�
 ## AUFKLÄRUNGEN, ANWENDUNGEN, ORIENTIERUNGEN
 
 <!-- id: freud-15-01-0198 -->
-
-<a id="freud-15-01-0198"></a>
 
 <!-- gw-pages: 146,147 -->
 <!-- gw-status: collated -->
@@ -2429,8 +1991,6 @@ Meine Damen und Herren! Darf ich einmal, sozusagen des trockenen Tones satt, üb
 
 <!-- id: freud-15-01-0199 -->
 
-<a id="freud-15-01-0199"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 220 -->
@@ -2439,8 +1999,6 @@ Meine Damen und Herren! Darf ich einmal, sozusagen des trockenen Tones satt, üb
 Von einer Einführung in die Psychoanalyse erwarten Sie vielleicht auch eine Anweisung, welche Argumente man zur Richtigstellung der offenkundigen Irrtümer über die Analyse verwenden, welche Bücher man zur besseren Information empfehlen, oder selbst, welche Beispiele aus Ihrer Lektüre oder Erfahrung Sie in der Diskussion anrufen sollen, um die Einstellung der Gesellschaft zu ändern. Ich bitte Sie, tun Sie nichts von alledem. Es wäre unnütz; am besten Sie verbergen überhaupt Ihr besseres Wissen. Wenn das nicht mehr möglich ist, so beschränken Sie sich darauf zu sagen, Sie meinen, soweit Sie orientiert sind, daß die Psychoanalyse ein besonderer Wissenszweig sei, recht schwer zu verstehen und zu beurteilen, daß sie sich mit sehr ernsthaften Dingen beschäftige, so daß man ihr mit ein paar Scherzen nicht nahekomme, und daß man sich für gesellschaftliche Unterhaltungen lieber ein anderes Spielzeug aussuchen solle. Natürlich beteiligen Sie sich auch nicht an Deutungsversuchen, wenn unvorsichtige Leute ihre Träume erzählen, und widerstehen auch der Versuchung, durch Berichte von Heilungen um Gunst für die Analyse zu werben.
 
 <!-- id: freud-15-01-0200 -->
-
-<a id="freud-15-01-0200"></a>
 
 <!-- gw-pages: 147,148 -->
 <!-- gw-status: collated -->
@@ -2451,8 +2009,6 @@ Sie können aber die Frage aufwerfen, warum diese Leute, sowohl die Bücher schr
 
 <!-- id: freud-15-01-0201 -->
 
-<a id="freud-15-01-0201"></a>
-
 <!-- gw-pages: 149,150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 222 -->
@@ -2461,8 +2017,6 @@ Sie können aber die Frage aufwerfen, warum diese Leute, sowohl die Bücher schr
 Nun erwarten Sie aber nicht, die frohe Botschaft zu hören, der Kampf um die Analyse sei zu Ende und habe mit ihrer Anerkennung als Wissenschaft, ihrer Zulassung als Lehrstoff zur Universität geendet. Es ist keine Rede davon, er setzt sich fort, nur in mehr gesitteten Formen. Neu ist auch, daß sich in der wissenschaftlichen Gesellschaft eine Art von Pufferschicht zwischen der Analyse und ihren Gegnern gebildet hat, Leute, die etwas an der Analyse gelten lassen, es auch unter ergötzlichen Verklausulierungen bekennen, dafür anderes ablehnen, wie sie nicht laut genug verkünden können. Was sie bei dieser Auswahl bestimmt, ist nicht leicht zu erraten. Es scheinen persönliche Sympathien zu sein. Der eine nimmt Anstoß an der Sexualität, der andere am Unbewußten; besonders unbeliebt scheint die Tatsache der Symbolik zu sein. Daß das Gebäude der Psychoanalyse, obwohl unfertig, doch schon heute eine Einheit darstellt, aus der nicht jeder nach seiner Willkür Elemente herausbrechen kann, scheint für diese Eklektiker nicht in Betracht zu kommen. Von keinem dieser Halb- oder Viertelanhänger konnte ich den Eindruck bekommen, daß ihre Ablehnung auf Nachprüfung begründet war. Auch manche. hervorragende Männer gehören zu dieser Kategorie. Sie sind freilich entschuldigt durch die Tatsache, daß ihre Zeit wie ihr Interesse anderen Dingen gehören, nämlich jenen, in deren Bewältigung sie so Bedeutendes geleistet haben. Aber sollten sie dann nicht lieber mit ihrem Urteil zurückhalten, anstatt so, entschieden Partei zu nehmen? Bei einem dieser Großen gelang mir einmal eine rasche Bekehrung. Es war ein weltberühmter Kritiker, der den geistigen Strömungen der Zeit mit wohlwollendem Verständnis und prophetischem Scharfblick gefolgt war. Ich lernte ihn erst kennen, als er das achtzigste Jahr überschritten hatte, aber er war noch immer bezaubernd im Gespräch. Sie werden leicht erraten, wen ich meine. Ich war es auch nicht, der auf die Psychoanalyse zu reden kam. Er tat es, indem er sich auf die bescheidenste Weise an mir maß. „Ich bin nur ein Literat“, sagte er, „aber Sie sind ein Naturforscher und Entdecker. Aber das eine muß ich Ihnen sagen: ich habe nie sexuelle Gefühle für meine Mutter gehabt.“ „Aber das brauchen Sie ja gar nicht gewußt zu haben“, war meine Erwiderung, „das sind ja für den Erwachsenen unbewußte Vorgänge.“ „Ach, so meinen Sie das“, sagte er erleichtert und drückte meine Hand. Wir plauderten noch einige Stunden im besten Einvernehmen. Ich hörte später, daß er in dem kurzen Lebensrest, der ihm noch vergönnt war, sich wiederholt freundlich über die Analyse äußerte und gerne das ihm neue Wort „Verdrängung“ gebrauchte.
 
 <!-- id: freud-15-01-0202 -->
-
-<a id="freud-15-01-0202"></a>
 
 <!-- gw-pages: 150,151 -->
 <!-- gw-status: collated -->
@@ -2473,8 +2027,6 @@ Ein bekannter Spruch mahnt, man soll von seinen Feinden lernen. Ich gestehe, da�
 
 <!-- id: freud-15-01-0203 -->
 
-<a id="freud-15-01-0203"></a>
-
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 224 -->
@@ -2483,8 +2035,6 @@ Ein bekannter Spruch mahnt, man soll von seinen Feinden lernen. Ich gestehe, da�
 Ja, ich will es versuchen; in Kürze zwar, denn es kommt dabei weniger für das Verständnis der Analyse heraus, als Sie erwarten mögen. Ich weiß, Sie denken in erster Linie an die Adlersche Individualpsychologie, die z. B. in Amerika als eine gleichberechtigte Nebenlinie unserer Psychoanalyse betrachtet und regelmäßig mit ihr zusammen genannt wird. In Wirklichkeit hat sie sehr wenig mit ihr zu tun, führt aber infolge gewisser historischer Umstände eine Art von parasitärer Existenz auf ihre Kosten. Auf ihren Gründer treffen die Bedingungen, die wir für die Gegner dieser Gruppe angenommen haben, nur in geringem Ausmaß zu. Der Name selbst ist unpassend, scheint ein Produkt der Verlegenheit; wir können uns seine berechtigte Verwendung als Gegensatz zu Massenpsychologie nicht stören lassen; auch was wir treiben ist zumeist und vor allem Psychologie des menschlichen Individuums. In eine objektive Kritik der Adlerschen Individualpsychologie werde ich heute nicht eingehen, sie liegt nicht im Plan dieser Einführung, auch habe ich sie schon einmal versucht und habe wenig Anlaß, etwas an ihr zu ändern. Den Eindruck, den sie hervorruft, will ich aber durch eine kleine Begebenheit in den Jahren vor der Analyse illustrieren.
 
 <!-- id: freud-15-01-0204 -->
-
-<a id="freud-15-01-0204"></a>
 
 <!-- gw-pages: 151,152 -->
 <!-- gw-status: collated -->
@@ -2495,8 +2045,6 @@ In der Nähe der mährischen Kleinstadt, in der ich geboren bin und die ich als 
 
 <!-- id: freud-15-01-0205 -->
 
-<a id="freud-15-01-0205"></a>
-
 <!-- gw-pages: 152,153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 226 -->
@@ -2505,8 +2053,6 @@ In der Nähe der mährischen Kleinstadt, in der ich geboren bin und die ich als 
 Ob nämlich einer ein Homosexueller ist oder ein Nekrophile, ein verängstigter Hysteriker, ein abgesperrter Zwangsneurotiker oder ein tobender Wahnsinniger, in jedem Fall wird der Individualpsychologe Adlerscher Richtung als das treibende Motiv seines Zustandes angeben, daß er sich zur Geltung bringen, seine Minderwertigkeit überkompensieren, oben bleiben, von der weiblichen auf die männliche Linie gelangen will. Etwas ganz Ähnliches hatten wir als junge Studenten auf der Klinik gehört, wenn einmal ein Fall von Hysterie vorgestellt wurde: Die Hysterischen erzeugen ihre Symptome, um sich interessant zu machen, die Aufmerksamkeit auf sich zu ziehen. Wie doch alte Weisheiten immer wiederkehren! Aber dieses Stückchen Psychologie schien uns schon damals die Rätsel der Hysterie nicht zu decken, es ließ z. B. unerklärt, warum die Kranken sich keiner anderen Mittel zur Erreichung ihrer Absicht bedienen. Etwas an dieser Lehre der Individualpsychologen muß natürlich richtig sein, ein Partikelchen für das Ganze. Der Selbsterhaltungstrieb wird versuchen, sich jede Situation zunutze zu machen, das Ich wird auch das Kranksein zum Vorteil wenden wollen. Man nennt das in der Psychoanalyse den „sekundären Krankheitsgewinn“. Freilich, wenn man an die Tatsachen des Masochismus denkt, des unbewußten Strafbedürfnisses und der neurotischen Selbstschädigung, die die Annahme von Triebregungen nahelegen, welche der Selbsterhaltung zuwiderlaufen, wird man auch an der Allgemeingültigkeit jener banalen Wahrheit irre, auf der das Lehrgebäude der Individualpsychologie erbaut ist. Aber der großen Menge muß eine solche Lehre hoch willkommen sein, die keine Komplikationen anerkennt, keine neuen, schwer faßbaren Begriffe einführt, vom Unbewußten nichts weiß, das auf Allen lastende Problem der Sexualität mit einem Hieb beseitigt, sich auf die Aufdeckung der Schliche beschränkt, mit denen man sich das Leben bequem machen will. Denn die Menge ist selbst bequem, verlangt zur Erklärung nicht mehr als einen Grund, dankt der Wissenschaft nicht für ihre Weitläufigkeiten, will einfache Lösungen haben und Probleme erledigt wissen. Erwägt man, wie sehr die Individualpsychologie diesen Anforderungen entgegenkommt, so kann man die Erinnerung an einen Satz im Wallenstein nicht zurückdrängen:
 
 <!-- id: freud-15-01-0206 -->
-
-<a id="freud-15-01-0206"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
@@ -2517,8 +2063,6 @@ Ob nämlich einer ein Homosexueller ist oder ein Nekrophile, ein verängstigter 
 
 <!-- id: freud-15-01-0317 -->
 
-<a id="freud-15-01-0317"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 228 -->
@@ -2527,8 +2071,6 @@ Ob nämlich einer ein Homosexueller ist oder ein Nekrophile, ein verängstigter 
 Man wär’ versucht, ihn herzlich dumm zu nennen.“
 
 <!-- id: freud-15-01-0207 -->
-
-<a id="freud-15-01-0207"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
@@ -2539,8 +2081,6 @@ Die Kritik der Fachkreise, so unerbittlich gegen die Psychoanalyse, hat die Indi
 
 <!-- id: freud-15-01-0208 -->
 
-<a id="freud-15-01-0208"></a>
-
 <!-- gw-pages: 153,154,155 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 230 -->
@@ -2549,8 +2089,6 @@ Die Kritik der Fachkreise, so unerbittlich gegen die Psychoanalyse, hat die Indi
 Über andere Schulen, die von unserer Psychoanalyse abgezweigt haben, brauche ich nicht viel zu sagen. Daß es geschehen ist, läßt sich weder für noch gegen den Wahrheitsgehalt der Psychoanalyse verwerten. Denken Sie an die starken affektiven Momente, die es Vielen schwer machen, sich einzuordnen oder unterzuordnen, und an die noch größere Schwierigkeit, die der Spruch quot capita tot sensus mit Recht betont. Wenn die Meinungsverschiedenheiten ein gewisses Maß überschritten hatten, wurde es das Zweckmäßigste, sich zu trennen und von da an verschiedene Wege zu gehen, besonders wenn die theoretische Differenz eine Änderung des praktischen Handelns zur Folge hatte. Nehmen Sie z. B. an, daß ein Analytiker den Einfluß der persönlichen Vergangenheit geringschätzt und die Verursachung der Neurosen ausschließlich in gegenwärtigen Motiven und auf die Zukunft gerichteten Erwartungen sucht. Dann wird er auch die Analyse der Kindheit vernachlässigen, überhaupt eine andere Technik einschlagen und den Ausfall der Ergebnisse aus der Kindheitsanalyse durch Steigerung seines lehrhaften Einflusses und durch direkte Hinweise auf bestimmte Lebensziele wettmachen müssen. Wir anderen werden dann sagen: Das mag eine Schule der Weisheit sein, ist aber keine Analyse mehr. Oder ein anderer mag zur Einsicht gekommen sein, daß das Angsterlebnis der Geburt den Keim zu allen späteren neurotischen Störungen legt; dann mag es ihm rechtmäßig erscheinen, die Analyse auf die Wirkungen dieses einen Eindrucks einzuschränken und therapeutischen Erfolg von einer drei- bis viermonatigen Behandlung zu versprechen. Sie merken, ich habe zwei Beispiele gewählt, die von diametral entgegengesetzten Voraussetzungen ausgehen. Es ist ein fast allgemeiner Charakter dieser „Abfallsbewegungen“, daß eine jede sich eines Stücks aus dem Motivenreichtum der Psychoanalyse bemächtigt und sich auf Grund dieser Besitzergreifung selbständig macht, etwa des Machttriebs, des ethischen Konflikts, der Mutter, der Genitalität usw. Wenn es Ihnen scheint, daß solche Sezessionen in der Geschichte der Psychoanalyse heute schon häufiger sind als bei anderen geistigen Bewegungen, so weiß ich nicht, ob ich Ihnen Recht geben soll. Wenn es so ist, so muß man die innigen Beziehungen zwischen theoretischen Ansichten und therapeutischem Handeln dafür verantwortlich machen, die in der Psychoanalyse bestehen. Meinungsverschiedenheiten allein würden weit länger ertragen werden. Man liebt es, uns Psychoanalytikern Intoleranz vorzuwerfen. Die einzige Äußerung dieser häßlichen Eigenschaft war eben die Trennung von den anders Denkenden. Sonst wurde ihnen nichts angetan; im Gegenteile, sie sind auf die Butterseite gefallen, haben es seither besser als vorhin, denn bei ihrem Ausscheiden haben sie sich gewöhnlich von einer der. Belastungen frei gemacht, unter denen wir keuchen — vom Odium der kindlichen Sexualität etwa oder von der Lächerlichkeit der Symbolik — und gelten jetzt der Umwelt als halbswegs ehrlich, was wir, die Zurückgebliebenen, noch immer nicht sind. Auch haben sie sich — bis auf eine bemerkenswerte Ausnahme — selbst ausgeschlossen.
 
 <!-- id: freud-15-01-0209 -->
-
-<a id="freud-15-01-0209"></a>
 
 <!-- gw-pages: 155,156 -->
 <!-- gw-status: collated -->
@@ -2561,8 +2099,6 @@ Was für Ansprüche erheben Sie noch im Namen der Toleranz? Daß, wenn jemand ei
 
 <!-- id: freud-15-01-0210 -->
 
-<a id="freud-15-01-0210"></a>
-
 <!-- gw-pages: 156,157 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 232 -->
@@ -2571,8 +2107,6 @@ Was für Ansprüche erheben Sie noch im Namen der Toleranz? Daß, wenn jemand ei
 Es war eine der ersten Anwendungen der Psychoanalyse, daß sie uns die Gegnerschaft verstehen lehrte, die uns die Mitwelt bewies, weil wir Psychoanalyse trieben. Andere Anwendungen, von objektiver Natur, können ein allgemeineres Interesse beanspruchen. Unsere erste Absicht war ja, die Störungen des menschlichen Seelenlebens zu verstehen, weil eine merkwürdige Erfahrung gezeigt hatte, daß hier Verständnis und Heilung beinahe zusammenfallen, daß ein gangbarer Weg von dem einen zum anderen führt. Es war auch lange Zeit die einzige Absicht. Aber dann erkannten wir die nahen Beziehungen, ja die innere Identität zwischen den pathologischen und den sogenannt normalen Vorgängen, die Psychoanalyse wurde zur Tiefenpsychologie, und da nichts, was Menschen schaffen oder treiben, ohne Mithilfe der Psychologie verständlich ist, ergaben sich die Anwendungen der Psychoanalyse auf zahlreiche Wissensgebiete, besonders geisteswissenschaftliche, von selbst, drängten sich auf und forderten Bearbeitung. Leider stießen diese Aufgaben auf Hindernisse, die, in der Sachlage begründet, auch heute noch nicht überwunden sind. Eine solche Anwendung setzt fachliche Kenntnisse voraus, die der Analytiker nicht besitzt, während diejenigen, die sie besitzen, die Fachleute, von Analyse nichts wissen und vielleicht nichts wissen wollen. Es hat sich also ergeben, daß die Analytiker als Dilettanten mit mehr oder weniger zureichender Ausrüstung, oft in Eile zusammengerafft, Einfälle in jene Wissensgebiete unternommen haben, wie Mythologie, Kulturgeschichte, Ethnologie, Religionswissenschaft usw. Sie wurden von den dort ansässigen Forschern nicht besser behandelt als Eindringlinge überhaupt, ihre Methoden wie ihre Resultate, soweit sie Aufmerksamkeit fanden, zunächst abgelehnt. Aber diese Verhältnisse sind in stetiger Besserung, auf allen Gebieten wächst die Anzahl der Personen, die Psychoanalyse studieren, um sie in ihrem Spezialfach zu verwerten, als Kolonisten die Pioniere abzulösen. Wir dürfen hier eine reiche Ernte an neuen Einsichten erwarten. Anwendungen der Analyse sind auch immer Bestätigungen derselben. Dort, wo die wissenschaftliche Arbeit von einer praktischen Betätigung weiter entfernt ist, werden wohl auch die unvermeidlichen Meinungskämpfe weniger erbittert ausfallen.
 
 <!-- id: freud-15-01-0211 -->
-
-<a id="freud-15-01-0211"></a>
 
 <!-- gw-pages: 157 -->
 <!-- gw-status: collated -->
@@ -2583,8 +2117,6 @@ Ich empfinde es als eine starke Versuchung, Sie durch all die Anwendungen der Ps
 
 <!-- id: freud-15-01-0212 -->
 
-<a id="freud-15-01-0212"></a>
-
 <!-- gw-pages: 157,158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 234 -->
@@ -2593,8 +2125,6 @@ Ich empfinde es als eine starke Versuchung, Sie durch all die Anwendungen der Ps
 Nur an einem Thema kann ich nicht so leicht vorbeigehen, nicht weil ich besonders viel davon verstehe oder selbst soviel dazugetan habe. Ganz im Gegenteil, ich habe mich kaum je damit beschäftigt. Aber es ist so überaus wichtig, so reich an Hoffnungen für die Zukunft, vielleicht das Wichtigste von allem, was die Analyse betreibt. Ich meine die Anwendung der Psychoanalyse auf die Pädagogik, die Erziehung der nächsten Generation. Ich freue mich wenigstens sagen zu können, daß meine Tochter Anna Freud sich diese Arbeit zur Lebensaufgabe gesetzt hat, mein Versäumnis auf solche Art wieder gutmacht. Der Weg, der zu dieser Anwendung geführt hat, ist leicht zu übersehen. Wenn wir in der Behandlung eines erwachsenen Neurotikers der Determinierung seiner Symptome nachspürten, wurden wir regelmäßig bis in seine frühe Kindheit zurückgeleitet. Die Kenntnis der späteren Ätiologien reichte weder für das Verständnis noch für die therapeutische Wirkung aus. So wurden wir genötigt, uns mit den psychischen Besonderheiten des Kindesalters bekanntzumachen, und erfuhren eine Menge von Dingen, die anders als durch Analyse nicht zu erfahren waren, konnten auch viele allgemein geglaubte Meinungen über die Kindheit richtigstellen. Wir erkannten, daß den ersten Kinderjahren (etwa bis fünf) aus mehreren Gründen eine besondere Bedeutung zukommt. Erstens, weil sie die Frühblüte der Sexualität enthalten, die für das Sexualleben der Reifezeit entscheidende Anregungen hinterläßt. Zweitens, weil die Eindrücke dieser Zeit auf ein unfertiges und schwaches Ich treffen, auf das sie wie Traumen wirken. Das Ich kann sich der Affektstürme, die sie hervorrufen, nicht anders als durch Verdrängung erwehren und erwirbt solcherart im Kindesalter alle Dispositionen zu späteren Erkrankungen und Funktionsstörungen. Wir haben verstanden, die Schwierigkeit der Kindheit liegt darin, daß das Kind in einer kurzen Spanne Zeit sich die Resultate einer Kulturentwicklung aneignen soll, die sich über Jahrzehntausende erstreckt, Triebbeherrschung und soziale Anpassung, wenigstens die ersten Stücke von beiden. Nur einen Teil dieser Veränderung kann es durch seine eigene Entwicklung erreichen, vieles muß ihm von der Erziehung aufgedrängt werden. Wir verwundern uns nicht, wenn das Kind diese Aufgabe oft nur unvollkommen bewältigt. Viele Kinder machen in diesen frühen Zeiten Zustände durch, die man den Neurosen gleichstellen darf, gewiß alle, die späterhin manifest erkranken. Bei manchen Kindern wartet die neurotische Erkrankung nicht die Zeit der Reife ab, sie bricht schon in der Kinderzeit aus und macht Eltern und Ärzten zu schaffen.
 
 <!-- id: freud-15-01-0213 -->
-
-<a id="freud-15-01-0213"></a>
 
 <!-- gw-pages: 158,159 -->
 <!-- gw-status: collated -->
@@ -2605,8 +2135,6 @@ Wir haben kein Bedenken getragen, die analytische Therapie bei solchen Kindern a
 
 <!-- id: freud-15-01-0214 -->
 
-<a id="freud-15-01-0214"></a>
-
 <!-- gw-pages: 159,160,161 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 236 -->
@@ -2615,8 +2143,6 @@ Wir haben kein Bedenken getragen, die analytische Therapie bei solchen Kindern a
 Die Einsicht, daß die meisten unserer Kinder in ihrer Entwicklung eine neurotische Phase durchmachen, trägt den Keim einer hygienischen Forderung in sich. Man kann die Frage aufwerfen, ob es nicht zweckmäßig wäre, dem Kind mit einer Analyse zu Hilfe zu kommen, auch wenn es keine Anzeichen von Störung zeigt, als eine Maßregel der Fürsorge für seine Gesundheit, so wie man heute gesunde Kinder gegen Diphtherie impft, ohne abzuwarten, ob sie an Diphtherie erkranken. Die Diskussion dieser Frage hat heute nur ein akademisches Interesse; ich kann mir gestatten, sie vor Ihnen zu erörtern; der großen Menge unserer Zeitgenossen würde schon das Projekt als ein ungeheurer Frevel erscheinen, und bei der Stellung der meisten Elternpersonen zur Analyse muß man derzeit jede Hoffnung auf dessen Durchführung aufgeben. Eine solche Prophylaxe der Nervosität, die wahrscheinlich sehr wirksam sein würde, setzt auch eine ganz andere Verfassung der Gesellschaft voraus. Das Stichwort für die Anwendung der Psychoanalyse auf die Erziehung fällt heute an anderer Stelle. Machen wir uns klar, was die nächste Aufgabe der Erziehung ist. Das Kind soll Triebbeherrschung lernen. Ihm die Freiheit geben, daß es uneingeschränkt allen seinen Impulsen folgt, ist unmöglich. Es wäre ein sehr lehrreiches Experiment für Kinderpsychologen, aber die Eltern könnten dabei nicht leben und die Kinder selbst würden zu großem Schaden kommen, wie es sich zum Teil sofort, zum anderen Teil in späteren Jahren zeigen würde. Die Erziehung muß also hemmen, verbieten, unterdrücken und hat dies auch zu allen Zeiten reichlich besorgt. Aber aus der Analyse haben wir erfahren, daß gerade diese Triebunterdrückung die Gefahr der neurotischen Erkrankung mit sich bringt. Sie erinnern sich, wir haben eingehend untersucht, auf welchen Wegen dies geschieht. Die Erziehung hat also ihren Weg zu suchen zwischen der Scylla des Gewährenlassens und der Charybdis des Versagens. Wenn die Aufgabe nicht überhaupt unlösbar ist, muß ein Optimum für die Erziehung aufzufinden sein, wie sie am meisten leisten und am wenigsten schaden kann. Es wird sich darum handeln zu entscheiden, wieviel man verbieten darf, zu welchen Zeiten und mit welchen Mitteln. Und dann hat man noch in Rechnung zu setzen, daß die Objekte der erziehlichen Beeinflussung sehr verschiedene konstitutionelle Veranlagungen mitbringen, so daß das nämliche Vorgehen des Erziehers unmöglich für alle Kinder gleich gut sein kann. Die nächste Erwägung lehrt, daß die Erziehung bisher ihre Aufgabe sehr schlecht erfüllt und den Kindern großen Schaden zugefügt hat. Wenn sie das Optimum findet und ihre Aufgabe in idealer Weise löst, dann kann sie hoffen, den einen Faktor in der Ätiologie der Erkrankung, den Einfluß der akzidentellen Kindheitstraumen, auszulöschen. Den anderen, die Macht einer unbotmäßigen Triebkonstitution, kann sie auf keinen Fall beseitigen. Überlegt man nun die schwierigen Aufgaben, die dem Erzieher gestellt sind, die konstitutionelle Eigenart des Kindes zu erkennen, aus kleinen Anzeichen zu erraten, was sich in seinem unfertigen Seelenleben abspielt, ihm das richtige Maß von Liebe zuzuteilen und doch ein wirksames Stück Autorität aufrechtzuhalten, so sagt man sich, die einzig zweckmäßige Vorbereitung für den Beruf des Erziehers ist eine gründliche psychoanalytische Schulung. Am besten ist es, wenn er selbst analysiert worden ist, denn ohne Erfahrung an der eigenen Person kann man sich die Analyse doch nicht zu eigen machen. Die Analyse der Lehrer und Erzieher scheint eine wirksamere prophylaktische Maßregel als die der Kinder selbst, auch setzen sich ihrer Durchführung geringere Schwierigkeiten entgegen.
 
 <!-- id: freud-15-01-0215 -->
-
-<a id="freud-15-01-0215"></a>
 
 <!-- gw-pages: 161,162 -->
 <!-- gw-status: collated -->
@@ -2627,8 +2153,6 @@ Nur nebenbei sei einer indirekten Förderung der Kindererziehung durch die Analy
 
 <!-- id: freud-15-01-0216 -->
 
-<a id="freud-15-01-0216"></a>
-
 <!-- gw-pages: 162,163 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 238 -->
@@ -2637,8 +2161,6 @@ Nur nebenbei sei einer indirekten Förderung der Kindererziehung durch die Analy
 Meine Damen und Herren! Ich habe noch vor, Ihnen einige Worte über die Psychoanalyse als Therapie zu sagen. Das Theoretische darüber habe ich schon vor 15 Jahren besprochen und kann es heute auch nicht anders formulieren; die Erfahrung dieser Zwischenzeit soll nun auch zu Worte kommen. Sie wissen, die Psychoanalyse ist als Therapie entstanden, sie ist weit darüber hinausgewachsen, hat aber ihren Mutterboden nicht aufgegeben und ist für ihre Vertiefung und Weiterentwicklung immer noch an den Umgang mit Kranken gebunden. Die gehäuften Eindrücke, aus denen wir unsere Theorien entwickeln, können auf andere Weise nicht gewonnen werden. Die Mißerfolge, die wir als Therapeuten erfahren, stellen uns immer wieder neue Aufgaben, die Anforderungen des realen Lebens sind ein wirksamer Schutz gegen das Überwuchern der Spekulation, die wir in unserer Arbeit doch auch nicht entbehren können. Mit welchen Mitteln die Psychoanalyse den Kranken hilft, wenn sie hilft, und auf welchen Wegen, das haben wir schon vor Zeiten erörtert; heute wollen wir fragen, wieviel sie leistet.
 
 <!-- id: freud-15-01-0217 -->
-
-<a id="freud-15-01-0217"></a>
 
 <!-- gw-pages: 163,164,165 -->
 <!-- gw-status: collated -->
@@ -2649,8 +2171,6 @@ Sie wissen vielleicht, ich war nie ein therapeutischer Enthusiast; es ist keine 
 
 <!-- id: freud-15-01-0218 -->
 
-<a id="freud-15-01-0218"></a>
-
 <!-- gw-pages: 165,166,167 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 240 -->
@@ -2659,8 +2179,6 @@ Sie wissen vielleicht, ich war nie ein therapeutischer Enthusiast; es ist keine 
 Mit den anderen Verfahren der Psychotherapie verglichen, ist die Psychoanalyse das über jeden Zweifel mächtigste. Es ist auch recht und billig so, sie ist auch das mühevollste und zeitraubendste, man wird sie in leichten Fällen nicht anwenden; man kann mit ihr in geeigneten Fällen Störungen beseitigen, Änderungen hervorrufen, auf die man in voranalytischen Zeiten nicht zu hoffen wagte. Aber sie hat auch ihre sehr fühlbaren Schranken. Der therapeutische Ehrgeiz mancher meiner Anhänger hat sich die größte Mühe gegeben, über diese Hindernisse hinwegzukommen, so daß alle neurotischen Störungen durch die Psychoanalyse heilbar würden. Sie haben versucht, die analytische Arbeit in eine verkürzte Dauer zu zwängen, die Übertragung so zu steigern, daß sie allen Widerständen überlegen wird, andere Arten der Beeinflussung mit ihr zu vereinigen, um die Heilung zu erzwingen. Diese Bemühungen sind gewiß lobenswert, aber ich meine, sie sind vergeblich. Sie bringen auch die Gefahr mit sich, daß man selbst aus der Analyse hinausgedrängt wird und in ein uferloses Experimentieren gerät. Die Erwartung, alles Neurotische heilen zu können, ist mir der Abkunft verdächtig von jenem Laienglauben, daß die Neurosen etwas ganz Überflüssiges sind, was überhaupt kein Recht hat zu existieren. In Wahrheit sind sie schwere, konstitutionell fixierte Affektionen, die sich selten auf einige Ausbrüche beschränken, meist über lange Lebensperioden oder das ganze Leben anhalten. Die analytische Erfahrung, daß man sie weitgehend beeinflussen kann, wenn man sich der historischen Krankheitsanlässe und der akzidentellen Hilfsmomente bemächtigt, hat uns veranlaßt, den konstitutionellen Faktor in der therapeutischen Praxis zu vernachlässigen; wir können ihm ja auch nichts anhaben; in der Theorie sollten wir seiner immer gedenken. Schon die durchgängige Unzugänglichkeit der Psychosen für die analytische Therapie sollte bei deren naher Verwandtschaft mit den Neurosen unsere Ansprüche bei diesen letzteren einschränken. Die therapeutische Wirksamkeit der Psychoanalyse bleibt durch eine Reihe von bedeutsamen und kaum angreifbaren Momenten beengt. Beim Kind, wo man auf die größten Erfolge rechnen könnte, sind es die äußerlichen Schwierigkeiten der Elternsituation, die aber doch zum Kindsein gehören. Beim Erwachsenen sind es in erster Linie zwei Momente, das Maß von psychischer Erstarrung und die Krankheitsform mit allem, was sie an tieferen Bestimmungen deckt. Das erste Moment wird mit Unrecht oft übersehen. So groß die Plastizität des seelischen Lebens und die Möglichkeit der Auffrischung alter Zustände auch ist, es läßt sich nicht alles wieder beleben. Manche Veränderungen scheinen endgültig, entsprechen Narbenbildungen nach abgelaufenen Prozessen. Andere Male empfängt man den Eindruck einer allgemeinen Erstarrung des Seelenlebens; die psychischen Vorgänge, die man sehr wohl auf andere Wege weisen könnte, scheinen unfähig, die alten Wege zu verlassen. Aber vielleicht ist das dasselbe wie vorhin, nur anders gesehen. Gar zu häufig glaubt man zu verspüren, daß es der Therapie nur an der erforderlichen Triebkraft fehlt, um die Änderung durchzusetzen. Eine bestimmte Abhängigkeit, eine gewisse Triebkomponente ist zu stark im Vergleich mit den Gegenkräften, die wir mobil machen können. Ganz allgemein ist es so bei den Psychosen. Wir verstehen sie soweit, daß wir wohl wüßten, wo die Hebel anzusetzen wären, aber sie könnten die Last nicht bewegen. Hier knüpft sogar die Zukunftshoffnung an, daß die Kenntnis der Hormonwirkungen — Sie wissen, was das ist — uns die Mittel leiht, mit den quantitativen Faktoren der Erkrankungen erfolgreich zu ringen, aber heute sind wir davon weit entfernt. Ich verstehe, daß die Unsicherheit in all diesen Verhältnissen einen ständigen Antrieb gibt, die Technik der Analyse und besonders der Übertragung zu vervollkommnen. Besonders der Anfänger in der Analyse wird bei einem Mißerfolg im Zweifel bleiben, ob er die Eigenheiten des Falles oder seine ungeschickte Handhabung des therapeutischen Verfahrens beschuldigen soll. Aber ich sagte schon, ich glaube nicht, daß man durch die Bemühungen nach dieser Richtung viel erreichen kann.
 
 <!-- id: freud-15-01-0219 -->
-
-<a id="freud-15-01-0219"></a>
 
 <!-- gw-pages: 167,168 -->
 <!-- gw-status: collated -->
@@ -2671,8 +2189,6 @@ Die andere Einschränkung der analytischen Erfolge wird durch die Krankheitsform
 
 <!-- id: freud-15-01-0220 -->
 
-<a id="freud-15-01-0220"></a>
-
 <!-- gw-pages: 168,169 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 242 -->
@@ -2681,8 +2197,6 @@ Die andere Einschränkung der analytischen Erfolge wird durch die Krankheitsform
 Ich besorge, diese detaillierten Ausführungen gehen über Ihr Interesse hinaus. Aber noch mehr müßte es mir leid tun, wenn Sie meinen sollten, es sei meine Absicht, Ihre Achtung vor der Psychoanalyse als Therapie herabzusetzen. Vielleicht habe ich es wirklich ungeschickt angefangen; ich wollte nämlich das Gegenteil, die therapeutischen Beschränkungen der Analyse durch den Hinweis auf deren Unvermeidlichkeit entschuldigen. In derselben Absicht wende ich mich zu einem anderen Punkt, zum Vorwurf, daß die analytische Behandlung unverhältnismäßig lange Zeiten in Anspruch nimmt. Darauf ist zu sagen, psychische Veränderungen vollziehen sich eben nur langsam; wenn sie rasch, plötzlich, eintreten, ist es ein übles Zeichen. Es ist wahr, die Behandlung einer schwereren Neurose zieht sich leicht über mehrere Jahre, aber legen Sie sich im Fall des Erfolgs die Frage vor, wie lange das Leiden gedauert hätte. Wahrscheinlich ein Dezennium für jedes Jahr Behandlung, das heißt das Kranksein wäre, wie wir es so oft an unbehandelten Kranken sehen, überhaupt nie erloschen. In manchen Fällen haben wir Grund, eine Analyse nach vielen Jahren wieder aufzunehmen, das Leben hatte auf neue Anlässe neue krankhafte Reaktionen entwickelt, in der Zwischenzeit war unser Patient gesund gewesen. Die erste Analyse hatte eben nicht alle seine pathologischen Dispositionen zum Vorschein gebracht, und es war natürlich, daß die Analyse eingestellt wurde, nachdem der Erfolg erreicht war. Es gibt auch schwer benachteiligte Menschen, die man ihr ganzes Leben über in analytischer Obhut hält und von Zeit zu Zeit wieder in Analyse nimmt, aber diese Personen wären sonst überhaupt nicht existenzfähig, und man muß froh sein, daß man sie mit dieser fraktionierten und rekurrierenden Behandlung aufrecht halten kann. Auch die Analyse von Charakterstörungen nimmt lange Behandlungszeiten in Anspruch, aber sie ist oft erfolgreich, und kennen Sie eine andere Therapie, mit der man diese Aufgabe auch nur in Angriff nehmen könnte? Therapeutischer Ehrgeiz mag sich durch diese Angaben unbefriedigt fühlen, allein wir haben am Beispiel der Tuberkulose und des Lupus gelernt, daß man Erfolg erst haben kann, wenn man die Therapie den Charakteren des Leidens angepaßt hat.
 
 <!-- id: freud-15-01-0221 -->
-
-<a id="freud-15-01-0221"></a>
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
@@ -2693,8 +2207,6 @@ Ich sagte Ihnen, die Psychoanalyse begann als eine Therapie, aber nicht als Ther
 
 <!-- id: freud-15-01-0318 -->
 
-<a id="freud-15-01-0318"></a>
-
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 244 -->
@@ -2703,8 +2215,6 @@ Ich sagte Ihnen, die Psychoanalyse begann als eine Therapie, aber nicht als Ther
 ## XXXV. VORLESUNG
 
 <!-- id: freud-15-01-0319 -->
-
-<a id="freud-15-01-0319"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
@@ -2715,8 +2225,6 @@ Ich sagte Ihnen, die Psychoanalyse begann als eine Therapie, aber nicht als Ther
 
 <!-- id: freud-15-01-0223 -->
 
-<a id="freud-15-01-0223"></a>
-
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 246 -->
@@ -2725,8 +2233,6 @@ Ich sagte Ihnen, die Psychoanalyse begann als eine Therapie, aber nicht als Ther
 Meine Damen und Herren! Bei unserem letzten Beisammensein haben wir uns mit kleinen Alltagssorgen beschäftigt, gleichsam unser bescheidenes eigenes Haus bestellt. Nun wollen wir einen kühnen Anlauf nehmen und uns an die Beantwortung einer Frage wagen, die wiederholt von anderer Seite gestellt worden ist, ob die Psychoanalyse zu einer bestimmten Weltanschauung führt und zu welcher.
 
 <!-- id: freud-15-01-0224 -->
-
-<a id="freud-15-01-0224"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
@@ -2737,8 +2243,6 @@ Weltanschauung ist, besorge ich, ein spezifisch deutscher Begriff, dessen Übers
 
 <!-- id: freud-15-01-0225 -->
 
-<a id="freud-15-01-0225"></a>
-
 <!-- gw-pages: 170,171 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 248 -->
@@ -2747,8 +2251,6 @@ Weltanschauung ist, besorge ich, ein spezifisch deutscher Begriff, dessen Übers
 Wenn das der Charakter einer Weltanschauung ist, so wird die Antwort für die Psychoanalyse leicht. Als eine Spezialwissenschaft, ein Zweig der Psychologie, — Tiefenpsychologie oder Psychologie des Unbewußten, — ist sie ganz ungeeignet, eine eigene Weltanschauung zu bilden, sie muß die der Wissenschaft annehmen. Die wissenschaftliche Weltanschauung entfernt sich aber bereits merklich von unserer Definition. Die Einheitlichkeit der Welterklärung wird zwar auch von ihr angenommen, aber nur als ein Programm, dessen Erfüllung in die Zukunft verschoben ist. Sonst ist sie durch negative Charaktere ausgezeichnet, durch die Einschränkung auf das derzeit Wißbare und die scharfe Ablehnung gewisser, ihr fremder Elemente. Sie behauptet, daß es keine andere Quelle der Weltkenntnis gibt als die intellektuelle Bearbeitung sorgfältig überprüfter Beobachtungen, also was man Forschung heißt, daneben keine Kenntnis aus Offenbarung, Intuition oder Divination. Es scheint, daß diese Auffassung in den letztvergangenen Jahrhunderten der allgemeinen Anerkennung sehr nahe war. Unserem Jahrhundert blieb es vorbehalten, den überheblichen Einwand zu finden, eine solche Weltanschauung sei ebenso armselig wie trostlos, übersehe die Ansprüche des Menschengeistes und die Bedürfnisse der menschlichen Seele.
 
 <!-- id: freud-15-01-0226 -->
-
-<a id="freud-15-01-0226"></a>
 
 <!-- gw-pages: 171,172 -->
 <!-- gw-status: collated -->
@@ -2759,8 +2261,6 @@ Man kann diesen Einwand nicht energisch genug zurückweisen. Er ist ganz haltlos
 
 <!-- id: freud-15-01-0227 -->
 
-<a id="freud-15-01-0227"></a>
-
 <!-- gw-pages: 172 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 250 -->
@@ -2769,8 +2269,6 @@ Man kann diesen Einwand nicht energisch genug zurückweisen. Er ist ganz haltlos
 Das bedeutet keineswegs, diese Wünsche verächtlich bei Seite zu schieben oder ihren Wert fürs Menschenleben zu unterschätzen. Man ist bereit zu verfolgen, welche Erfüllungen dieselben sich in den Leistungen der Kunst, in den Systemen der Religion und der Philosophie geschaffen haben, aber man kann doch nicht übersehen, daß es unrechtmäßig und in hohem Grade unzweckmäßig wäre, die Übertragung dieser Ansprüche auf das Gebiet der Erkenntnis zuzulassen. Denn damit öffnet man die Wege, die ins Reich der Psychose, sei es der individuellen oder der Massenpsychose, führen, und entzieht jenen Strebungen wertvolle Energien, die sich der Wirklichkeit zuwenden, um, soweit es möglich ist, Wünsche und Bedürfnisse in ihr zu befriedigen.
 
 <!-- id: freud-15-01-0228 -->
-
-<a id="freud-15-01-0228"></a>
 
 <!-- gw-pages: 172,173 -->
 <!-- gw-status: collated -->
@@ -2781,8 +2279,6 @@ Vom Standpunkt der Wissenschaft aus ist es unvermeidlich, hier Kritik zu üben u
 
 <!-- id: freud-15-01-0229 -->
 
-<a id="freud-15-01-0229"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 252 -->
@@ -2791,8 +2287,6 @@ Vom Standpunkt der Wissenschaft aus ist es unvermeidlich, hier Kritik zu üben u
 Von den drei Mächten, die der Wissenschaft Grund und Boden bestreiten können, ist die Religion allein der ernsthafte Feind. Die Kunst ist fast immer harmlos und wohltätig, sie will nichts anderes sein als Illusion. Außer bei wenigen Personen, die, wie man sagt, von der Kunst besessen sind, wagt sie keine Übergriffe ins Reich der Realität. Die Philosophie ist der Wissenschaft nicht gegensätzlich, sie gebärdet sich selbst wie eine Wissenschaft, arbeitet zum Teil mit den gleichen Methoden, entfernt sich aber von ihr, indem sie an der Illusion festhält, ein lückenloses und zusammenhängendes Weltbild liefern zu können, das doch bei jedem neuen Fortschritt unseres Wissens zusammenbrechen muß. Methodisch geht sie darin irre, daß sie den Erkenntniswert unserer logischen Operationen überschätzt und etwa noch andere Wissensquellen wie die Intuition anerkennt. Und oft genug meint man, der Spott des Dichters (H. Heine) sei nicht unberechtigt, wenn er vom Philosophen sagt:
 
 <!-- id: freud-15-01-0230 -->
-
-<a id="freud-15-01-0230"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
@@ -2803,8 +2297,6 @@ Von den drei Mächten, die der Wissenschaft Grund und Boden bestreiten können, 
 
 <!-- id: freud-15-01-0320 -->
 
-<a id="freud-15-01-0320"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 254 -->
@@ -2813,8 +2305,6 @@ Von den drei Mächten, die der Wissenschaft Grund und Boden bestreiten können, 
 Stopft er die Lücken des Weltenbaus.“
 
 <!-- id: freud-15-01-0231 -->
-
-<a id="freud-15-01-0231"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
@@ -2825,8 +2315,6 @@ Aber die Philosophie hat keinen unmittelbaren Einfluß auf die große Menge von 
 
 <!-- id: freud-15-01-0232 -->
 
-<a id="freud-15-01-0232"></a>
-
 <!-- gw-pages: 174 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 256 -->
@@ -2835,8 +2323,6 @@ Aber die Philosophie hat keinen unmittelbaren Einfluß auf die große Menge von 
 Will man sich vom großartigen Wesen der Religion Rechenschaft geben, so muß man sich vorhalten, was sie den Menschen zu leisten unternimmt. Sie gibt ihnen Aufschluß über Herkunft und Entstehung der Welt, sie versichert ihnen Schutz und endliches Glück in den Wechselfällen des Lebens und sie lenkt ihre Gesinnungen und Handlungen durch Vorschriften, die sie mit ihrer ganzen Autorität vertritt. Sie erfüllt also drei Funktionen. In der ersten befriedigt sie die menschliche Wißbegierde, tut dasselbe, was mit ihren Mitteln die Wissenschaft versucht, und tritt hier in Rivalität mit ihr. Ihrer zweiten Funktion verdankt sie wohl den größten Anteil ihres Einflusses. Wenn sie die Angst der Menschen vor den Gefahren und Wechselfällen des Lebens beschwichtigt, sie des guten Ausganges versichert, ihnen Trost im Unglück spendet, kann die Wissenschaft es nicht mit ihr aufnehmen. Diese lehrt zwar, wie man gewisse Gefahren vermeiden, manche Leiden erfolgreich bekämpfen kann; es wäre sehr unrecht zu bestreiten, daß sie den Menschen eine mächtige Helferin ist, aber in vielen Lagen muß sie den Menschen seinem Leid überlassen und weiß ihm nur zur Unterwerfung zu raten. In ihrer dritten Funktion, wenn sie Vorschriften gibt, Verbote und Einschränkungen erläßt, entfernt sie sich von der Wissenschaft am meisten. Denn diese begnügt sich damit, zu untersuchen und festzustellen. Aus ihren Anwendungen leiten sich allerdings Regeln und Ratschläge für das Verhalten im Leben ab. Unter Umständen sind es dieselben, die von der Religion geboten werden, aber dann mit anderer Begründung.
 
 <!-- id: freud-15-01-0233 -->
-
-<a id="freud-15-01-0233"></a>
 
 <!-- gw-pages: 174,175 -->
 <!-- gw-status: collated -->
@@ -2847,8 +2333,6 @@ Das Zusammentreffen dieser drei Inhalte der Religion ist nicht ganz durchsichtig
 
 <!-- id: freud-15-01-0234 -->
 
-<a id="freud-15-01-0234"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 258 -->
@@ -2857,8 +2341,6 @@ Das Zusammentreffen dieser drei Inhalte der Religion ist nicht ganz durchsichtig
 Man versteht das merkwürdige Zusammensein von Belehrung, Tröstung und Anforderung in der Religion erst, wenn man diese einer genetischen Analyse unterzieht. Diese darf von dem auffälligsten Punkt des Ensembles, von der Belehrung über die Weltentstehung ausgehen, denn warum sollte eine Kosmogonie ein regelmäßiger Bestandteil des religiösen Systems sein? Die Lehre ist also, daß die Welt von einem menschenähnlichen, aber in allen Stücken, Macht, Weisheit, Stärke der Leidenschaft vergrößerten Wesen, einem idealisierten Übermenschen geschaffen wurde. Tiere als Weltschöpfer weisen auf den Einfluß des Totemismus hin, den wir später wenigstens mit einer Bemerkung streifen werden. Es ist interessant, daß dieser Weltschöpfer immer nur einer ist, auch wo an viele Götter geglaubt wird. Ebenso, daß es zumeist ein Mann ist, obwohl es keineswegs an Andeutungen weiblicher Gottheiten fehlt und manche Mythologien die Weltschöpfung gerade damit beginnen lassen, daß ein Manngott eine weibliche Gottheit, die zum Ungeheuer erniedrigt ist, beseitigt. Die interessantesten Einzelprobleme schließen hier an, aber wir müssen eilen. Der weitere Weg ist uns leicht kenntlich gemacht, indem dieser Gott-Schöpfer direkt Vater geheißen wird. Die Psychoanalyse schließt, es ist wirklich der Vater, so großartig, wie er einmal dem kleinen Kind erschienen war. Der religiöse Mensch stellt sich die Schöpfung der Welt so vor wie seine eigene Entstehung.
 
 <!-- id: freud-15-01-0235 -->
-
-<a id="freud-15-01-0235"></a>
 
 <!-- gw-pages: 175,176 -->
 <!-- gw-status: collated -->
@@ -2869,8 +2351,6 @@ Dann erklärt sich leicht, wie die tröstlichen Versicherungen und die strengen 
 
 <!-- id: freud-15-01-0236 -->
 
-<a id="freud-15-01-0236"></a>
-
 <!-- gw-pages: 176,177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 260 -->
@@ -2879,8 +2359,6 @@ Dann erklärt sich leicht, wie die tröstlichen Versicherungen und die strengen 
 Auch der dritte Hauptpunkt des religiösen Programms, die ethische Forderung, fügt sich ungezwungen in diese Kindheitssituation ein. Ich erinnere Sie an den berühmten Ausspruch Kant’s, der den gestirnten Himmel und das Sittengesetz in unserer Brust in einem Atem nennt. So befremdend diese Zusammenstellung klingt, — denn was mögen die Himmelskörper mit der Frage zu tun haben, ob ein Menschenkind ein anderes liebt oder totschlägt? — so streift sie doch an eine große psychologische Wahrheit. Derselbe Vater (die Elterninstanz), der dem Kind das Leben gegeben und es vor den Gefahren desselben behütet hat, belehrte es auch, was es tun darf und was es unterlassen soll, wies es an, sich bestimmte Einschränkungen seiner Triebwünsche gefallen zu lassen, ließ es wissen, welche Rücksichten auf Eltern und Geschwister von ihm erwartet werden, wenn es ein geduldetes und gern gesehenes Mitglied des Familienkreises und später größerer Verbände werden will. Durch ein System von Liebesprämien und Strafen wird das Kind zur Kenntnis seiner sozialen Pflichten erzogen, wird es belehrt, daß seine Lebenssicherheit davon abhängt, daß die Eltern und dann auch die Anderen es lieben und an seine Liebe zu ihnen glauben können. Alle diese Verhältnisse trägt dann der Mensch unverändert in die Religion ein. Die Verbote und Forderungen der Eltern leben als sittliches Gewissen in seiner Brust weiter; mit Hilfe desselben Systems von Lohn und Strafe regiert Gott die Menschenwelt, von der Erfüllung der ethischen Forderungen hängt es ab, welches Maß von Schutz und Glücksbefriedigung dem Einzelnen zugewiesen wird; in der Liebe zu Gott und im Bewußtsein, von ihm geliebt zu werden, ist die Sicherheit begründet, mit der man sich gegen die Gefahren der Außenwelt wie der menschlichen Mitwelt wappnet. Endlich hat man sich im Gebet einen direkten Einfluß auf den göttlichen Willen und damit einen Anteil an der göttlichen Allmacht gesichert.
 
 <!-- id: freud-15-01-0237 -->
-
-<a id="freud-15-01-0237"></a>
 
 <!-- gw-pages: 177,178 -->
 <!-- gw-status: collated -->
@@ -2891,8 +2369,6 @@ Ich weiß, während Sie mir zuhörten, haben sich Ihnen zahlreiche Fragestellung
 
 <!-- id: freud-15-01-0238 -->
 
-<a id="freud-15-01-0238"></a>
-
 <!-- gw-pages: 178,179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 262 -->
@@ -2901,8 +2377,6 @@ Ich weiß, während Sie mir zuhörten, haben sich Ihnen zahlreiche Fragestellung
 Sie wissen, wie schwer etwas untergeht, was sich einmal psychischen Ausdruck verschafft hat. Sie werden also nicht überrascht sein zu hören, daß viele Äußerungen des Animismus sich bis auf den heutigen Tag erhalten haben, meist als sogenannter Aberglaube, neben und hinter der Religion. Aber mehr noch, Sie werden das Urteil kaum abweisen können, daß unsere Philosophie wesentliche Züge der animistischen Denkweise bewahrt hat, die Überschätzung des Wortzaubers, den Glauben, daß die realen Vorgänge in der Welt die Wege gehen, die unser Denken ihnen anweisen will. Es wäre freilich ein Animismus ohne magische Handlungen. Anderseits dürfen wir erwarten, daß es schon in jenem Zeitalter irgendeine Art von Ethik gegeben hat, Vorschriften für den Verkehr der Menschen untereinander, aber nichts spricht dafür, daß sie inniger an den animistischen Glauben geknüpft waren. Wahrscheinlich waren sie der unmittelbare Ausdruck der Machtverhältnisse und praktischen Bedürfnisse.
 
 <!-- id: freud-15-01-0239 -->
-
-<a id="freud-15-01-0239"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
@@ -2913,8 +2387,6 @@ Was den Übergang vom Animismus zur Religion erzwungen hat, wäre sehr wissenswe
 
 <!-- id: freud-15-01-0240 -->
 
-<a id="freud-15-01-0240"></a>
-
 <!-- gw-pages: 179,180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 264 -->
@@ -2923,8 +2395,6 @@ Was den Übergang vom Animismus zur Religion erzwungen hat, wäre sehr wissenswe
 Ist dies die Vorgeschichte der religiösen Weltanschauung, so wenden wir uns jetzt zu dem, was seither geschehen und noch unter unseren Augen vor sich geht. Der wissenschaftliche Geist, an der Beobachtung der Naturvorgänge erstarkt, hat im Laufe der Zeiten begonnen, die Religion wie eine menschliche Angelegenheit zu behandeln und sie einer kritischen Prüfung zu unterziehen. Der konnte sie nicht standhalten. Es waren zunächst ihre Wunderberichte, die Befremden und Unglauben hervorriefen, weil sie allem widersprachen, was die nüchterne Beobachtung ‚gelehrt hatte, und überdeutlich den Einfluß menschlicher Phantasietätigkeit verrieten. Dann mußten ihre Lehren zur Erklärung der bestehenden Welt Ablehnung finden, denn sie zeugten von einer Unwissenheit, die den Stempel alter Zeiten an sich trug und der man sich dank gesteigerter Vertrautheit mit den Naturgesetzen überlegen wußte. Daß die Welt durch Zeugungs- oder Schöpfungsakte entstanden sein sollte, analog der Entstehung des einzelnen Menschen, erschien nicht mehr als die nächste, selbstverständliche Annahme, seitdem sich dem Denken die Unterscheidung von belebten und seelenvollen Wesen und einer unbelebten Natur aufgedrängt hatte, mit der das Festhalten am ursprünglichen Animismus unmöglich wurde. Nicht zu übersehen ist auch der Einfluß des vergleichenden Studiums verschiedener religiöser Systeme und der Eindruck ihrer gegenseitigen Ausschließung und ihrer Intoleranz gegen einander.
 
 <!-- id: freud-15-01-0241 -->
-
-<a id="freud-15-01-0241"></a>
 
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
@@ -2935,8 +2405,6 @@ An diesen Vorübungen erstarkt, hat der wissenschaftliche Geist endlich den Mut 
 
 <!-- id: freud-15-01-0242 -->
 
-<a id="freud-15-01-0242"></a>
-
 <!-- gw-pages: 180,181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 266 -->
@@ -2945,8 +2413,6 @@ An diesen Vorübungen erstarkt, hat der wissenschaftliche Geist endlich den Mut 
 Den letzten Beitrag zur Kritik der religiösen Weltanschauung hat die Psychoanalyse geleistet, indem sie auf den Ursprung der Religion aus der kindlichen Hilflosigkeit hinwies und ihre Inhalte aus den ins reife Leben fortgesetzten Wünschen und Bedürfnissen der Kinderzeit ableitete. Das bedeutete nicht gerade eine Widerlegung der Religion, aber es war doch eine notwendige Abrundung unseres Wissens um sie und wenigstens in einem Punkt ein Widerspruch, da sie selbst göttliche Abkunft für sich in Anspruch nimmt. Freilich hat sie damit nicht unrecht, wenn man unsere Deutung Gottes annimmt.
 
 <!-- id: freud-15-01-0243 -->
-
-<a id="freud-15-01-0243"></a>
 
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
@@ -2957,8 +2423,6 @@ Das zusammenfassende Urteil der Wissenschaft über die religiöse Weltanschauung
 
 <!-- id: freud-15-01-0244 -->
 
-<a id="freud-15-01-0244"></a>
-
 <!-- gw-pages: 181,182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 268 -->
@@ -2967,8 +2431,6 @@ Das zusammenfassende Urteil der Wissenschaft über die religiöse Weltanschauung
 Es steht Ihnen natürlich frei, an dieser meiner Darstellung Kritik zu üben; ich werde Ihnen dabei selbst entgegenkommen. Was ich Ihnen über die allmähliche Abbröckelung der religiösen Weltanschauung gesagt habe, war gewiß in seiner Verkürzung unvollständig; die Reihenfolge der einzelnen Vorgänge war nicht ganz richtig angegeben, das Zusammenwirken verschiedener Kräfte beim Erwachen des wissenschaftlichen Geistes wurde nicht verfolgt. Ich habe auch die Veränderungen außeracht gelassen, die sich in der religiösen Weltanschauung selbst während der Zeit ihrer unbestrittenen Herrschaft und dann unter dem Einfluß der erwachenden Kritik vollzogen haben. Endlich habe ich meine Erörterung streng genommen auf eine einzige Gestaltung der Religion, die der abendländischen Völker, eingeschränkt. Ich habe mir sozusagen ein Phantom geschaffen zum Zweck einer beschleunigten, möglichst eindrucksvollen Demonstration. Lassen wir die Frage beiseite, ob mein Wissen überhaupt hingereicht hätte, es besser und vollständiger zu machen. Ich weiß, alles, was ich Ihnen gesagt habe, können Sie anderswo finden, besser finden, nichts davon ist neu. Lassen Sie mich die Überzeugung aussprechen, daß die sorgfältigste Bearbeitung des Stoffs der Religionsprobleme unser Ergebnis nicht erschüttern würde.
 
 <!-- id: freud-15-01-0245 -->
-
-<a id="freud-15-01-0245"></a>
 
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
@@ -2979,8 +2441,6 @@ Sie wissen, daß der Kampf des wissenschaftlichen Geistes gegen die religiöse W
 
 <!-- id: freud-15-01-0246 -->
 
-<a id="freud-15-01-0246"></a>
-
 <!-- gw-pages: 182,183 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 270 -->
@@ -2989,8 +2449,6 @@ Sie wissen, daß der Kampf des wissenschaftlichen Geistes gegen die religiöse W
 Die erste Einwendung, die man hört, lautet, es sei eine Vermessenheit der Wissenschaft, die Religion zum Gegenstand ihrer Untersuchungen zu nehmen, denn diese sei etwas Souveränes, jeder menschlichen Verstandestätigkeit Überlegenes, dem man mit klügelnder Kritik nicht nahekommen darf. Mit anderen Worten, die Wissenschaft ist zur Beurteilung der Religion nicht zuständig. Sie sei sonst ganz brauchbar und schätzenswert, solange sie sich auf ihr Gebiet beschränkt, aber die Religion sei nicht ihr Gebiet, da habe sie nichts zu suchen. Läßt man sich durch diese barsche Abweisung nicht abhalten und fragt weiter, worauf sich dieser Anspruch auf eine Ausnahmsstellung unter allen menschlichen Angelegenheiten gründet, so erhält man zur Antwort, wenn man überhaupt einer Antwort gewürdigt wird, die Religion darf nicht mit menschlichem Maß gemessen werden, denn sie ist göttlicher Herkunft, uns durch Offenbarung von einem Geist gegeben, den der Menschengeist nicht zu begreifen vermag. Man sollte meinen, nichts sei leichter abzuweisen als dieses Argument, es ist doch eine offenkundige petitio principii, ein begging the question, ich weiß keinen guten Ausdruck dafür im Deutschen. Es wird eben in Frage gestellt, ob es einen göttlichen Geist und seine Offenbarung gibt, und da ist es sicherlich keine Entscheidung, wenn gesagt wird, das könne man nicht fragen, denn die Gottheit darf nicht in Frage gestellt werden. Es ist hier wie gelegentlich in der analytischen Arbeit. Wenn ein sonst verständiger Patient eine bestimmte Zumutung mit einer besonders dummen Begründung zurückweist, so verbürgt diese logische Schwäche die Existenz eines besonders starken Motivs zum Widerspruch, das nur affektiver Natur, eine Gefühlsbindung sein kann.
 
 <!-- id: freud-15-01-0247 -->
-
-<a id="freud-15-01-0247"></a>
 
 <!-- gw-pages: 183,184 -->
 <!-- gw-status: collated -->
@@ -3001,8 +2459,6 @@ Man kann auch eine andere Antwort erhalten, in der ein solches Motiv offen einge
 
 <!-- id: freud-15-01-0248 -->
 
-<a id="freud-15-01-0248"></a>
-
 <!-- gw-pages: 184,185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 272 -->
@@ -3011,8 +2467,6 @@ Man kann auch eine andere Antwort erhalten, in der ein solches Motiv offen einge
 Das wissenschaftliche Denken ist in seinem Wesen nicht verschieden von der normalen Denktätigkeit, die wir alle, Gläubige wie Ungläubige, bei der Besorgung unserer Angelegenheiten im Leben verwenden. Es hat sich nur in einigen Zügen besonders gestaltet, es interessiert sich auch für Dinge, die keinen unmittelbaren, greifbaren Nutzen haben, es bemüht sich, individuelle Faktoren und affektive Beeinflussungen sorgfältig fernzuhalten, prüft die Sinneswahrnehmungen, auf die es seine Schlüsse baut, strenger auf ihre Zuverlässigkeit, schafft sich neue Wahrnehmungen, die mit den Mitteln des Alltags nicht zu erreichen sind, und isoliert die Bedingungen dieser Neuerfahrungen in absichtlich variierten Versuchen. Sein Bestreben ist, die Übereinstimmung mit der Realität zu erreichen, d. h. mit dem, was außerhalb von uns, unabhängig von uns besteht und, wie uns die Erfahrung gelehrt hat, für die Erfüllung oder Vereitelung unserer Wünsche maßgebend ist. Diese Übereinstimmung mit der realen Außenwelt heißen wir Wahrheit. Sie bleibt das Ziel der wissenschaftlichen Arbeit, auch wenn wir deren praktischen Wert außer Augen lassen. Wenn also die Religion behauptet, daß sie die Wissenschaft ersetzen kann, daß sie darum, weil sie wohltuend und erhebend ist, auch wahr sein muß, so ist das in der Tat ein Übergriff, den man im allgemeinsten Interesse zurückweisen sollte. Es ist eine starke Zumutung an den Menschen, der gelernt hat, seine gewöhnlichen Geschäfte nach den Regeln der Erfahrung und unter Rücksicht auf die Realität zu führen, daß er die Besorgung gerade seiner intimsten Interessen einer Instanz übertragen sollte, die die Befreiung von den Vorschriften des rationellen Denkens als ihr Vorrecht in Anspruch nimmt. Und was den Schutz betrifft, den die Religion ihren Gläubigen verspricht, so meine ich, niemand von uns würde auch nur in ein Automobil einsteigen wollen, dessen Lenker erklärt, er fahre unbeirrt durch die Regeln des Straßenverkehrs nach den Impulsen seiner von hohem Schwung getragenen Phantasie.
 
 <!-- id: freud-15-01-0249 -->
-
-<a id="freud-15-01-0249"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -3023,8 +2477,6 @@ Das Denkverbot, das die Religion im Dienste ihrer Selbsterhaltung ausgehen läß
 
 <!-- id: freud-15-01-0250 -->
 
-<a id="freud-15-01-0250"></a>
-
 <!-- gw-pages: 185,186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 274 -->
@@ -3033,8 +2485,6 @@ Das Denkverbot, das die Religion im Dienste ihrer Selbsterhaltung ausgehen läß
 Man kann nun fragen: Warum macht die Religion diesem für sie aussichtslosen Streit nicht ein Ende, indem sie frei heraus erklärt: „Es ist richtig, daß ich Euch das nicht geben kann, was man gemeinhin Wahrheit nennt; dafür müßt Ihr Euch an die Wissenschaft halten. Aber was ich zu geben habe, ist ungleich schöner, trostreicher und erhebender als alles, was Ihr von der Wissenschaft bekommen könnt. Und darum sage ich Euch, es ist wahr in einem anderen, höheren Sinn.“ Die Antwort ist leicht zu finden. Die Religion kann dieses Zugeständnis nicht machen, weil sie damit jeden Einfluß auf die Menge einbüßen würde. Der gemeine Mann kennt nur eine Wahrheit im gemeinen Sinn des Wortes. Was eine höhere oder höchste Wahrheit sein soll, kann er sich nicht vorstellen. Die Wahrheit erscheint ihm so wenig der Steigerung fähig wie der Tod, und den Sprung vom Schönen zum Wahren kann er nicht mitmachen. Vielleicht denken Sie mit mir, er tut recht daran.
 
 <!-- id: freud-15-01-0251 -->
-
-<a id="freud-15-01-0251"></a>
 
 <!-- gw-pages: 186,187 -->
 <!-- gw-status: collated -->
@@ -3045,8 +2495,6 @@ Der Kampf ist also nicht zu Ende. Die Anhänger der religiösen Weltanschauung h
 
 <!-- id: freud-15-01-0252 -->
 
-<a id="freud-15-01-0252"></a>
-
 <!-- gw-pages: 187,188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 276 -->
@@ -3055,8 +2503,6 @@ Der Kampf ist also nicht zu Ende. Die Anhänger der religiösen Weltanschauung h
 Meine Damen und Herren! Ich denke, insofern Sie selbst der hier angegriffenen wissenschaftlichen Weltanschauung anhängen, werden Sie durch diese Kritik nicht allzutief erschüttert worden sein. Im kaiserlichen Österreich fiel einst ein Wort, an das ich hier erinnern möchte. Der alte Herr schrie einmal die Abordnung einer ihm unbequemen Partei an: Das ist keine gewöhnliche Opposition mehr, das ist faktiöse Opposition. So ähnlich werden Sie finden, die Vorwürfe gegen die Wissenschaft, daß sie die Welträtsel noch nicht gelöst, sind in ungerechter und gehässiger Weise übertrieben; für diese großen Leistungen hat sie bisher wirklich zu wenig Zeit gehabt. Die Wissenschaft ist sehr jung, eine spät entwickelte menschliche Tätigkeit. Halten wir uns vor, um nur einige Daten auszuwählen, es sind etwa 300 Jahre vergangen, seit Kepler die Gesetze der Planetenbewegung fand, die Lebenszeit Newtons, der das Licht in seine Farben zerlegte und die Lehre von der Schwerkraft aufstellte, ging 1727 zu Ende, also vor wenig mehr als 200 Jahren, kurz vor der französischen Revolution erkannte Lavoisier den Sauerstoff. Ein Menschendasein ist sehr kurz im Vergleich zur Dauer der Menschheitsentwicklung, ich mag heute ein sehr alter Mann sein, aber immerhin, ich war schon am Leben, als Ch. Darwin sein Werk über die Entstehung der Arten der Öffentlichkeit übergab. In dem gleichen Jahr 1859 wurde der Entdecker des Radiums, Pierre Curie, geboren. Und wenn Sie weiter zurückgehen, zu den Anfängen der exakten Naturwissenschaft bei den Griechen, zu Archimedes, Aristarch von Samos (um 250 v. Chr.), dem Vorläufer des Kopernikus, oder selbst zu den ersten Ansätzen der Astronomie bei den Babyloniern, so decken Sie damit nur einen kleinen Bruchteil des Zeitraums, den die Anthropologie für die Entwicklung des Menschen von seiner affenähnlichen Urform aus in Anspruch nimmt, und der gewiß mehr als ein Jahrhunderttausend umfaßt. Und vergessen wir nicht, das letzte Jahrhundert hat eine solche Fülle von neuen Entdeckungen, eine so große Beschleunigung des wissenschaftlichen Fortschritts gebracht, daß wir allen Grund haben, der Zukunft der Wissenschaft mit Zuversicht entgegenzusehen.
 
 <!-- id: freud-15-01-0253 -->
-
-<a id="freud-15-01-0253"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -3067,8 +2513,6 @@ Den anderen Ausstellungen müssen wir in gewissem Umfang recht geben. So ist ebe
 
 <!-- id: freud-15-01-0254 -->
 
-<a id="freud-15-01-0254"></a>
-
 <!-- gw-pages: 188,189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 278 -->
@@ -3077,8 +2521,6 @@ Den anderen Ausstellungen müssen wir in gewissem Umfang recht geben. So ist ebe
 An jener Kritik der Wissenschaft ist auch ein gutes Stück Übertreibung. Es ist nicht wahr, daß sie blind von einem Versuch zum andern torkelt, einen Irrtum mit einem anderen vertauscht. In der Regel arbeitet sie wie der Künstler am Tonmodell, wenn er am rohen Entwurf unermüdlich ändert, aufträgt und wegnimmt, bis er einen ihn befriedigenden Grad von Ähnlichkeit mit dem gesehenen oder vorgestellten Objekt erreicht hat. Auch gibt es, wenigstens in den älteren und reiferen Wissenschaften, schon heute einen soliden Grundstock, der nur modifiziert und ausgebaut, aber nicht mehr abgetragen wird. Es sieht nicht so arg aus im wissenschaftlichen Betrieb.
 
 <!-- id: freud-15-01-0255 -->
-
-<a id="freud-15-01-0255"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -3089,8 +2531,6 @@ Und endlich, was wollen diese leidenschaftlichen Verunglimpfungen der Wissenscha
 
 <!-- id: freud-15-01-0256 -->
 
-<a id="freud-15-01-0256"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 280 -->
@@ -3099,8 +2539,6 @@ Und endlich, was wollen diese leidenschaftlichen Verunglimpfungen der Wissenscha
 Ich habe die Verpflichtung, noch anderer Weltanschauungen zu gedenken, die sich im Gegensatz zur wissenschaftlichen befinden; ich tue es aber ungern, da ich weiß, daß mir die richtige Kompetenz zu deren Beurteilung abgeht. Nehmen Sie also die folgenden Bemerkungen unter dem Eindruck dieses Bekenntnisses auf, und wenn Ihr Interesse geweckt worden ist; suchen Sie bessere Belehrung von anderer Seite.
 
 <!-- id: freud-15-01-0257 -->
-
-<a id="freud-15-01-0257"></a>
 
 <!-- gw-pages: 189,190 -->
 <!-- gw-status: collated -->
@@ -3111,8 +2549,6 @@ An erster Stelle wären hier die verschiedenen philosophischen Systeme zu nennen
 
 <!-- id: freud-15-01-0258 -->
 
-<a id="freud-15-01-0258"></a>
-
 <!-- gw-pages: 190 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 282 -->
@@ -3121,8 +2557,6 @@ An erster Stelle wären hier die verschiedenen philosophischen Systeme zu nennen
 Die eine dieser Weltanschauungen ist gleichsam ein Gegenstück zum politischen Anarchismus, vielleicht eine Ausstrahlung von ihm. Es hat solche intellektuelle Nihilisten gewiß schon früher gegeben, aber gegenwärtig scheint ihnen die Relativitätstheorie der modernen Physik zu Kopf gestiegen zu sein. Sie gehen zwar von der Wissenschaft aus, aber sie verstehen es, sie zur Selbstaufhebung, zum Selbstmord zu drängen, tragen ihr die Aufgabe auf, sich selbst durch Widerlegung ihrer Ansprüche aus dem Weg zu räumen. Oft gewinnt man dabei den Eindruck, dieser Nihilismus sei nur eine zeitweilige Einstellung, die bis zur Erledigung jener Aufgabe festgehalten wird. Hat man die Wissenschaft beseitigt, so mag auf dem freigewordenen Raum sich irgend ein Mystizismus oder doch wieder die alte religiöse Weltanschauung ausbreiten. Nach der anarchistischen Lehre gibt es überhaupt keine Wahrheit, keine gesicherte Erkenntnis der Außenwelt.. Was wir für wissenschaftliche Wahrheit ausgeben, ist doch nur das Produkt unserer eigenen Bedürfnisse, wie sie sich unter den wechselnden äußeren Bedingungen äußern müssen, also wiederum Illusion. Im Grunde finden wir doch nur, was wir brauchen, sehen nur, was wir sehen wollen. Wir können nicht anders. Da das Kriterium der Wahrheit, die Übereinstimmung mit der Außenwelt, entfällt, ist es recht gleichgültig, welchen Meinungen wir anhängen. Alle sind gleich wahr und gleich falsch. Und niemand hat das Recht, den Andern des Irrtums zu zeihen.
 
 <!-- id: freud-15-01-0259 -->
-
-<a id="freud-15-01-0259"></a>
 
 <!-- gw-pages: 190,191 -->
 <!-- gw-status: collated -->
@@ -3133,8 +2567,6 @@ Für einen erkenntnistheoretisch gerichteten Geist könnte es eine Verlockung se
 
 <!-- id: freud-15-01-0260 -->
 
-<a id="freud-15-01-0260"></a>
-
 <!-- gw-pages: 191,192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 284 -->
@@ -3144,8 +2576,6 @@ Die andere Gegnerschaft ist weit ernster zu nehmen, auch bedaure ich in diesem F
 
 <!-- id: freud-15-01-0261 -->
 
-<a id="freud-15-01-0261"></a>
-
 <!-- gw-pages: 192,193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 285 -->
@@ -3154,8 +2584,6 @@ Die andere Gegnerschaft ist weit ernster zu nehmen, auch bedaure ich in diesem F
 Ja, vielleicht zahlen wir mit der gegenwärtigen, an den Weltkrieg anschließenden Wirtschaftskrise auch nur den Preis für den letzten großartigen Sieg über die Natur, die Eroberung des Luftraums. Das klingt nicht sehr einleuchtend, aber wenigstens die ersten Glieder des Zusammenhangs sind klar zu erkennen. Die Politik Englands fußte auf der Sicherheit, die ihm das seine Küsten umspülende Meer verbürgte. Im Moment, da Blériot den Kanal im Aeroplan überflogen hatte, war diese schützende Isolierung durchbrochen, und in jener Nacht, als in Friedenszeiten und zu Übungszwecken ein deutscher Zeppelin über London kreiste, war wohl der Krieg gegen Deutschland beschlossene Sache.[¹](#freud-15-01-0321) Auch die Drohung des Unterseeboots ist dabei nicht zu vergessen.
 
 <!-- id: freud-15-01-0321 -->
-
-<a id="freud-15-01-0321"></a>
 
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
@@ -3169,8 +2597,6 @@ Ja, vielleicht zahlen wir mit der gegenwärtigen, an den Weltkrieg anschließend
 
 <!-- id: freud-15-01-0262 -->
 
-<a id="freud-15-01-0262"></a>
-
 <!-- gw-pages: 193,194 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 287 -->
@@ -3179,8 +2605,6 @@ Ja, vielleicht zahlen wir mit der gegenwärtigen, an den Weltkrieg anschließend
 Ich schäme mich beinahe, ein Thema von solcher Wichtigkeit und Kompliziertheit vor Ihnen mit so wenigen unzureichenden Bemerkungen zu behandeln, weiß auch, daß ich Ihnen nichts gesagt habe, was Ihnen neu ist. Es liegt mir nur daran, Sie aufmerksam zu machen, daß das Verhältnis des Menschen zur Beherrschung der Natur, der er seine Waffen zum Kampf gegen seinesgleichen entnimmt, notwendigerweise auch seine ökonomischen Einrichtungen beeinflussen muß. Wir scheinen uns weit von den Problemen der Weltanschauung entfernt zu haben, aber wir werden bald wieder zur Stelle sein. Die Stärke des Marxismus liegt offenbar nicht in seiner Auffassung der Geschichte und der darauf gegründeten Vorhersage der Zukunft, sondern in dem scharfsinnigen Nachweis des zwingenden Einflusses, den die ökonomischen Verhältnisse der Menschen auf ihre intellektuellen, ethischen und künstlerischen Einstellungen haben. Eine Reihe von Zusammenhängen und Abhängigkeiten wurden damit aufgedeckt, die bis dahin fast völlig verkannt worden waren. Aber man kann nicht annehmen, daß die ökonomischen Motive die einzigen sind, die das Verhalten der Menschen in der Gesellschaft bestimmen. Schon die unzweifelhafte Tatsache, daß verschiedene Personen, Rassen, Völker unter den nämlichen Wirtschaftsbedingungen sich verschieden benehmen, schließt die Alleinherrschaft der ökonomischen Momente aus. Man versteht überhaupt nicht, wie man psychologische Faktoren übergehen kann, wo es sich um die Reaktionen lebender Menschenwesen handelt, denn nicht nur, daß solche bereits an der Herstellung jener ökonomischen Verhältnisse beteiligt waren, auch unter deren Herrschaft können Menschen nicht anders als ihre ursprünglichen Triebregungen ins Spiel bringen, ihren Selbsterhaltungstrieb, ihre Aggressionslust, ihr Liebesbedürfnis, ihren Drang nach Lusterwerb und Unlustvermeidung. In einer früheren Untersuchung haben wir auch den bedeutsamen Anspruch des Über-Ichs geltend gemacht, das Tradition und Idealbildungen der Vergangenheit vertritt und den Antrieben aus einer neuen ökonomischen Situation eine Zeit lang Widerstand leisten wird. Endlich wollen wir nicht vergessen, daß über die Menschenmasse, die den ökonomischen Notwendigkeiten unterworfen ist, auch der Prozeß der Kulturentwicklung — Zivilisation sagen andere — abläuft, der gewiß von allen anderen Faktoren beeinflußt wird, aber sicherlich in seinem Ursprung von ihnen unabhängig ist, einem organischen Vorgang vergleichbar, und sehr wohl imstande, seinerseits auf die anderen Momente einzuwirken. Er verschiebt die Triebziele und macht, daß die Menschen sich gegen das sträuben, was ihnen bisher erträglich war; auch scheint die fortschreitende Erstarkung des wissenschaftlichen Geistes ein wesentliches Stück von ihm zu sein. Wenn jemand imstande wäre, im einzelnen nachzuweisen, wie sich diese verschiedenen Momente, die allgemeine menschliche Triebanlage, ihre rassenhaften Variationen und ihre kulturellen Umbildungen unter den Bedingungen der sozialen Einordnung, der Berufstätigkeit und Erwerbsmöglichkeiten gebärden, einander hemmen und fördern, wenn jemand das leisten könnte, dann würde er die Ergänzung des Marxismus zu einer wirklichen Gesellschaftskunde gegeben haben. Denn auch die Soziologie, die vom Verhalten der Menschen in der Gesellschaft handelt, kann nichts anderes sein als angewandte Psychologie. Streng genommen gibt es ja nur zwei Wissenschaften, Psychologie, reine und angewandte, und Naturkunde.
 
 <!-- id: freud-15-01-0263 -->
-
-<a id="freud-15-01-0263"></a>
 
 <!-- gw-pages: 194,195 -->
 <!-- gw-status: collated -->
@@ -3191,8 +2615,6 @@ Mit der neugewonnenen Einsicht in die weitreichende Bedeutung ökonomischer Verh
 
 <!-- id: freud-15-01-0264 -->
 
-<a id="freud-15-01-0264"></a>
-
 <!-- gw-pages: 195,196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 289 -->
@@ -3202,8 +2624,6 @@ Und obwohl der praktische Marxismus mit allen idealistischen Systemen und Illusi
 
 <!-- id: freud-15-01-0265 -->
 
-<a id="freud-15-01-0265"></a>
-
 <!-- gw-pages: 196,197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 290 -->
@@ -3212,8 +2632,6 @@ Und obwohl der praktische Marxismus mit allen idealistischen Systemen und Illusi
 Es ist nicht zweifelhaft, wie die Antwort des Bolschewismus auf diese Vorhalte lauten wird. Er wird sagen: Solange die Menschen in ihrer Natur noch nicht umgewandelt sind, muß man sich der Mittel bedienen, die heute auf sie wirken. Man kann den Zwang in ihrer Erziehung nicht entbehren, das Denkverbot, die Anwendung der Gewalt bis zum Blutvergießen, und wenn man nicht jene Illusionen in ihnen erweckte, würde man sie nicht dazu bringen, sich diesem Zwang zu fügen. Und er könnte höflich ersuchen, ihm doch zu sagen, wie man es anders machen könnte. Damit wären wir geschlagen. Ich wüßte keinen Rat zu geben. Ich würde gestehen, daß die Bedingungen dieses Experiments mich und meinesgleichen abgehalten hätten, es zu unternehmen, aber wir sind nicht die einzigen, auf die es ankommt. Es gibt auch Männer der Tat, unerschütterlich in ihren Überzeugungen, unzugänglich dem Zweifel, unempfindlich für die Leiden Anderer, wenn sie ihren Absichten im Wege sind. Solchen Männern verdanken wir es, daß der großartige Versuch einer solchen Neuordnung jetzt in Rußland wirklich durchgeführt wird. In einer Zeit, da große Nationen verkünden, sie erwarten ihr Heil nur vom Festhalten an der christlichen Frömmigkeit, wirkt die Umwälzung in Rußland — trotz aller unerfreulichen Einzelzüge — doch wie die Botschaft einer besseren Zukunft. Leider ergibt sich weder aus unserem Zweifel noch aus dem fanatischen Glauben. der Anderen ein Wink, wie der Versuch ausgehen wird. Die Zukunft wird es lehren, vielleicht wird sie zeigen, daß der Versuch vorzeitig unternommen wurde, daß eine durchgreifende Änderung der sozialen Ordnung wenig Aussicht auf Erfolg hat, solange nicht neue Entdeckungen unsere Beherrschung der Naturkräfte gesteigert und damit die Befriedigung unserer Bedürfnisse erleichtert haben. Erst dann mag es möglich werden, daß eine neue Gesellschaftsordnung nicht nur die materielle Not der Massen verbannt, sondern auch die kulturellen Ansprüche des Einzelnen erhört. Mit den Schwierigkeiten, welche die Unbändigkeit der menschlichen Natur jeder Art von sozialer Gemeinschaft bereitet, werden wir freilich auch dann noch unabsehbar lange zu ringen haben.
 
 <!-- id: freud-15-01-0266 -->
-
-<a id="freud-15-01-0266"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->

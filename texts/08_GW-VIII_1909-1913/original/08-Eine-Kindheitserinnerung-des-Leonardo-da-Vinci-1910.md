@@ -14,8 +14,6 @@ GW VIII, 127–211 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 <!-- id: freud-08-08-0170 -->
 
-<a id="freud-08-08-0170"></a>
-
 <!-- gw-pages: 128 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VIII, 127–211 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 ## I
 
 <!-- id: freud-08-08-0002 -->
-
-<a id="freud-08-08-0002"></a>
 
 <!-- gw-pages: 128 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Wenn die seelenärztliche Forschung, die sich sonst mit schwächlichem Menschenm
 
 <!-- id: freud-08-08-0003 -->
 
-<a id="freud-08-08-0003"></a>
-
 <!-- gw-pages: 128,129 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Wenn die seelenärztliche Forschung, die sich sonst mit schwächlichem Menschenm
 Als einer der größten Männer der italienischen Renaissance ist Leonardo da Vinci (1452—1519) schon von den Zeitgenossen bewundert worden und doch bereits ihnen rätselhaft erschienen, wie auch jetzt noch uns. Ein allseitiges Genie, „dessen Umrisse man nur ahnen kann, — nie ergründen“,[¹](#freud-08-08-0171) übte er den maßgebendsten Einfluß auf seine Zeit als Maler aus; erst uns blieb es vorbehalten, die Größe des Naturforschers (und Technikers) zu erkennen, der sich in ihm mit dem Künstler verband. Wenngleich er Meisterwerke der Malerei hinterlassen, während seine wissenschaftlichen Entdeckungen unveröffentlicht und unverwertet blieben, hat doch in seiner Entwicklung der Forscher den Künstler nie ganz freigelassen, ihn oftmals schwer beeinträchtigt und ihn vielleicht am Ende unterdrückt. Vasari legt ihm in seiner letzten Lebensstunde den Selbstvorwurf in den Mund, daß er Gott und die Menschen beleidigt, indem er in seiner Kunst nicht seine Pflicht getan.[²](#freud-08-08-0172) Und wenn auch diese Erzählung Vasaris weder die äußere noch viel innere Wahrscheinlichkeit für sich hat, sondern der Legende angehört, die sich um den geheimnisvollen Meister schon zu seinen Lebzeiten zu bilden begann, so verbleibt ihr doch als Zeugnis für das Urteil jener Menschen und jener Zeiten ein unbestreitbarer Wert.
 
 <!-- id: freud-08-08-0171 -->
-
-<a id="freud-08-08-0171"></a>
 
 <!-- gw-pages: 128 -->
 <!-- gw-status: read -->
@@ -61,8 +53,6 @@ Als einer der größten Männer der italienischen Renaissance ist Leonardo da Vi
 
 <!-- id: freud-08-08-0172 -->
 
-<a id="freud-08-08-0172"></a>
-
 <!-- gw-pages: 129 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -75,8 +65,6 @@ Als einer der größten Männer der italienischen Renaissance ist Leonardo da Vi
 
 <!-- id: freud-08-08-0004 -->
 
-<a id="freud-08-08-0004"></a>
-
 <!-- gw-pages: 129,130 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -85,8 +73,6 @@ Als einer der größten Männer der italienischen Renaissance ist Leonardo da Vi
 Was war es, was die Persönlichkeit Leonardos dem Verständnis seiner Zeitgenossen entrückte? Gewiß nicht die Vielseitigkeit seiner Anlagen und Kenntnisse, die ihm gestattete, sich am Hofe des Lodovico Sforza, zubenannt il Moro, Herzogs von Mailand, als Lautenspieler auf einem von ihm neugeformten Instrumente einzuführen, oder ihn jenen merkwürdigen Brief an eben denselben schreiben ließ, in dem er sich seiner Leistungen als Bau- und Kriegsingenieur berühmte. Denn an solche Vereinigung vielfältigen Könnens in einer Person waren die Zeiten der Renaissance wohl gewöhnt; allerdings war Leonardo selbst eines der glänzendsten Beispiele dafür. Auch gehörte er nicht jenem Typus genialer Menschen an, die, von der Natur äußerlich karg bedacht, ihrerseits keinen Wert auf die äußerlichen Formen des Lebens legen und in der schmerzlichen Verdüsterung ihrer Stimmung den Verkehr der Menschen fliehen. Er war vielmehr groß und ebenmäßig gewachsen, von vollendeter Schönheit des Gesichts und von ungewöhnlicher Körperkraft, bezaubernd in den Formen seines Umgangs, ein Meister der Rede, heiter und liebenswürdig gegen alle; er liebte die Schönheit auch an den Dingen, die ihn umgaben, trug gern prunkvolle Gewänder und schätzte jede Verfeinerung der Lebensführung. In einer für seine heitere Genußfähigkeit bedeutsamen Stelle des Traktats über Malerei[³](#freud-08-08-0173) hat er die Malerei mit ihren Schwesterkünsten verglichen und die Beschwerden der Arbeit des Bildhauers geschildert: „Da hat er das Gesicht ganz beschmiert und mit Marmorstaub eingepudert, so daß er wie ein Bäcker ausschaut, und ist mit kleinen Marmorsplittern über und über bedeckt, daß es aussieht, als hätte es ihm auf den Buckel geschneit, und seine Behausung, die ist voll Steinsplitter und Staub. Ganz das Gegenteil von alle diesem ist beim Maler der Fall, — . . . . denn der Maler sitzt mit großer Bequemlichkeit vor seinem Werke, wohlgekleidet, und regt den ganz leichten Pinsel mit den anmutigen Farben. Mit Kleidern ist er geschmückt, wie es ihm gefällt. Und seine Behausung, die ist voll heiterer Malereien und glänzend reinlich. Oft hat er Gesellschaft, von Musik, oder von Vorlesern verschiedener schöner Werke, und das wird ohne Hammergedröhn oder sonstigen Lärm mit großem Vergnügen angehört.“
 
 <!-- id: freud-08-08-0173 -->
-
-<a id="freud-08-08-0173"></a>
 
 <!-- gw-pages: 130 -->
 <!-- gw-status: read -->
@@ -100,8 +86,6 @@ Was war es, was die Persönlichkeit Leonardos dem Verständnis seiner Zeitgenoss
 
 <!-- id: freud-08-08-0005 -->
 
-<a id="freud-08-08-0005"></a>
-
 <!-- gw-pages: 130,131 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -110,8 +94,6 @@ Was war es, was die Persönlichkeit Leonardos dem Verständnis seiner Zeitgenoss
 Es ist ja sehr wohl möglich, daß die Vorstellung eines strahlend heiteren und genußfrohen Leonardo nur für die erste, längere Lebensperiode des Meisters recht hat. Von da an, als der Niedergang der Herrschaft des Lodovico Moro ihn zwang, Mailand, seinen Wirkungskreis und seine gesicherte Stellung zu verlassen, um ein unstetes, an äußeren Erfolgen wenig reiches Leben bis zum letzten Asyl in Frankreich zu führen, mag der Glanz seiner Stimmung verblichen und mancher befremdliche Zug seines Wesens stärker hervorgetreten sein. Auch die mit den Jahren zunehmende Wendung seiner Interessen von seiner Kunst zur Wissenschaft mußte dazu beitragen, die Kluft zwischen seiner Person und seinen Zeitgenossen zu erweitern. Alle die Versuche, mit denen er nach ihrer Meinung seine Zeit vertrödelte, anstatt emsig auf Bestellung zu malen und sich zu bereichern, wie etwa sein ehemaliger Mitschüler Perugino, erschienen ihnen als grillenhafte Spielereien oder brachten ihn selbst in den Verdacht, der „schwarzen Kunst“ zu dienen. Wir verstehen ihn hierin besser, die wir aus seinen Aufzeichnungen wissen, welche Künste er übte. In einer Zeit, welche die Autorität der Kirche mit der der Antike zu vertauschen begann und voraussetzungslose Forschung noch nicht kannte, war er, der Vorläufer, ja ein nicht unwürdiger Mitbewerber von Bacon und Kopernikus, notwendig vereinsamt. Wenn er Pferde- und Menschenleichen zerlegte, Flugapparate baute, die Ernährung der Pflanzen und ihr Verhalten gegen Gifte studierte, rückte er allerdings weit ab von den Kommentatoren des Aristoteles und kam in die Nähe der verachteten Alchymisten, in deren Laboratorien die experimentelle Forschung wenigstens eine Zuflucht während dieser ungünstigen Zeiten gefunden hatte.
 
 <!-- id: freud-08-08-0006 -->
-
-<a id="freud-08-08-0006"></a>
 
 <!-- gw-pages: 131 -->
 <!-- gw-status: read -->
@@ -122,8 +104,6 @@ Für seine Malerei hatte dies die Folge, daß er ungern den Pinsel zur Hand nahm
 
 <!-- id: freud-08-08-0007 -->
 
-<a id="freud-08-08-0007"></a>
-
 <!-- gw-pages: 131,132 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -133,8 +113,6 @@ Mehrere der späteren Bewunderer Leonardos haben es versucht, den Makel der Unst
 
 <!-- id: freud-08-08-0008 -->
 
-<a id="freud-08-08-0008"></a>
-
 <!-- gw-pages: 132 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -143,8 +121,6 @@ Mehrere der späteren Bewunderer Leonardos haben es versucht, den Makel der Unst
 So stichhaltig manche dieser Entschuldigungen auch sein mögen, so decken sie doch nicht den ganzen Sachverhalt, der uns bei Leonardo begegnet. Das peinliche Ringen mit dem Werke, die endliche Flucht vor ihm und die Gleichgültigkeit gegen sein weiteres Schicksal mag bei vielen anderen Künstlern wiederkehren; gewiß aber zeigte Leonardo dies Benehmen im höchsten Grade. Edm. Solmi[⁴](#freud-08-08-0176) zitiert (p. 12) die Äußerung eines seiner Schüler: „Pareva, che ad ogni ora tremasse, quando si poneva a dipingere, e però non diede mai fine ad alcuna cosa cominciata, considerando la grandezza dell’ arte, tal che egli scorgeva errori in quelle cose, che ad altri parevano miracoli.“ Seine letzten Bilder, die Leda, die Madonna di Sant’ Onofrio, der Bacchus und der San Giovanni Battista giovane seien unvollendet geblieben „come quasi intervenne di tutte le cose sue . . .“ Lomazzo,[⁵](#freud-08-08-0177) der eine Kopie des Abendmahls anfertigte, berief sich auf die bekannte Unfähigkeit Leonardos, etwas fertig zu malen, in einem Sonett:
 
 <!-- id: freud-08-08-0176 -->
-
-<a id="freud-08-08-0176"></a>
 
 <!-- gw-pages: 132 -->
 <!-- gw-status: read -->
@@ -158,8 +134,6 @@ So stichhaltig manche dieser Entschuldigungen auch sein mögen, so decken sie do
 
 <!-- id: freud-08-08-0177 -->
 
-<a id="freud-08-08-0177"></a>
-
 <!-- gw-pages: 132 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -172,8 +146,6 @@ So stichhaltig manche dieser Entschuldigungen auch sein mögen, so decken sie do
 
 <!-- id: freud-08-08-0009 -->
 
-<a id="freud-08-08-0009"></a>
-
 <!-- gw-pages: 132 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -182,8 +154,6 @@ So stichhaltig manche dieser Entschuldigungen auch sein mögen, so decken sie do
 „Protogen che il penel di sue pitture
 
 <!-- id: freud-08-08-0174 -->
-
-<a id="freud-08-08-0174"></a>
 
 <!-- gw-pages: 132 -->
 <!-- gw-status: read -->
@@ -194,8 +164,6 @@ Non levava, agguaglio il Vinci Divo,
 
 <!-- id: freud-08-08-0175 -->
 
-<a id="freud-08-08-0175"></a>
-
 <!-- gw-pages: 132 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
@@ -205,8 +173,6 @@ Di cui opra non è finita pure.“
 
 <!-- id: freud-08-08-0010 -->
 
-<a id="freud-08-08-0010"></a>
-
 <!-- gw-pages: 132,133 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -215,8 +181,6 @@ Di cui opra non è finita pure.“
 Die Langsamkeit, mit welcher Leonardo arbeitete, war sprichwörtlich. Am Abendmahl im Kloster zu Santa Maria delle Grazie zu Mailand malte er nach den gründlichsten Vorstudien drei Jahre lang. Ein Zeitgenosse, der Novellenschreiber Matteo Bandelli, der damals als junger Mönch dem Kloster angehörte, erzählt, daß Leonardo häufig schon früh am Morgen das Gerüst bestiegen habe, um bis zur Dämmerung den Pinsel nicht aus der Hand zu legen, ohne an Essen und Trinken zu denken. Dann seien Tage verstrichen, ohne daß er Hand daran anlegte, bisweilen habe er stundenlang vor dem Gemälde verweilt und sich damit begnügt, es innerlich zu prüfen. Andere Male sei er aus dem Hofe des Mailänder Schlosses, wo er das Modell des Reiterstandbildes für Francesco Sforza formte, geradewegs ins Kloster gekommen, um ein paar Pinselstriche an einer Gestalt zu machen, dann aber unverzüglich aufgebrochen.[⁶](#freud-08-08-0178) An dem Porträt der Monna Lisa, Gemahlin des Florentiners Francesco del Giocondo, malte er nach Vasaris Angabe vier Jahre lang, ohne es zur letzten Vollendung bringen zu können, wozu auch der Umstand stimmen mag, daß das Bild nicht dem Besteller abgeliefert wurde, sondern bei Leonardo verblieb, der es nach Frankreich mitnahm.[⁷](#freud-08-08-0179) Von König Franz I. angekauft, bildet es heute einen der größten Schätze des Louvre.
 
 <!-- id: freud-08-08-0178 -->
-
-<a id="freud-08-08-0178"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: read -->
@@ -230,8 +194,6 @@ Die Langsamkeit, mit welcher Leonardo arbeitete, war sprichwörtlich. Am Abendma
 
 <!-- id: freud-08-08-0179 -->
 
-<a id="freud-08-08-0179"></a>
-
 <!-- gw-pages: 133 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -244,8 +206,6 @@ Die Langsamkeit, mit welcher Leonardo arbeitete, war sprichwörtlich. Am Abendma
 
 <!-- id: freud-08-08-0011 -->
 
-<a id="freud-08-08-0011"></a>
-
 <!-- gw-pages: 133,134 -->
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
@@ -254,8 +214,6 @@ Die Langsamkeit, mit welcher Leonardo arbeitete, war sprichwörtlich. Am Abendma
 Wenn man diese Berichte über die Arbeitsweise Leonardos mit dem Zeugnis der außerordentlich zahlreich von ihm erhaltenen Skizzen und Studienblätter zusammenhält, die jedes in seinen Bildern vorkommende Motiv auf das Vielfältigste variieren, so muß man die Auffassung weit von sich weisen, als hätten Züge von Flüchtigkeit und Unbeständigkeit den mindesten Einfluß auf Leonardos Verhältnis zu seiner Kunst gewonnen. Man merkt im Gegenteile eine ganz außerordentliche Vertiefung, einen Reichtum an Möglichkeiten, zwischen denen die Entscheidung nur zögernd gefällt wird, Ansprüche, denen kaum zu genügen ist, und eine Hemmung in der Ausführung, die sich eigentlich auch durch das notwendige Zurückbleiben des Künstlers hinter seinem idealen Vorsatz nicht erklärt. Die Langsamkeit, die an Leonardos Arbeiten von jeher auffiel, erweist sich als ein Symptom dieser Hemmung, als der Vorbote der Abwendung von der Malerei, die später eintrat.[⁸](#freud-08-08-0180) Sie war es auch, die das nicht unverschuldete Schicksal des Abendmahls bestimmte. Leonardo konnte sich nicht mit der Malerei al fresko befreunden, die ein rasches Arbeiten, solange der Malgrund noch feucht ist, erfordert; darum wählte er Ölfarben, deren Eintrocknen ihm gestattete, die Vollendung des Bildes nach Stimmung und Muße hinauszuziehen. Diese Farben lösten sich aber von dem Grunde, auf dem sie aufgetragen wurden, und der sie von der Mauer isolierte; die Fehler dieser Mauer und die Schicksale des Raumes kamen hinzu, um die, wie es scheint, unabwendbare Verderbnis des Bildes zu entscheiden.[⁹](#freud-08-08-0181)
 
 <!-- id: freud-08-08-0180 -->
-
-<a id="freud-08-08-0180"></a>
 
 <!-- gw-pages: 134 -->
 <!-- gw-status: read -->
@@ -269,8 +227,6 @@ Wenn man diese Berichte über die Arbeitsweise Leonardos mit dem Zeugnis der au�
 
 <!-- id: freud-08-08-0181 -->
 
-<a id="freud-08-08-0181"></a>
-
 <!-- gw-pages: 134 -->
 <!-- gw-status: read -->
 <!-- gw-order: 22 -->
@@ -283,8 +239,6 @@ Wenn man diese Berichte über die Arbeitsweise Leonardos mit dem Zeugnis der au�
 
 <!-- id: freud-08-08-0012 -->
 
-<a id="freud-08-08-0012"></a>
-
 <!-- gw-pages: 134 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -294,8 +248,6 @@ Durch das Mißglücken eines ähnlichen technischen Versuchs scheint das Bild de
 
 <!-- id: freud-08-08-0013 -->
 
-<a id="freud-08-08-0013"></a>
-
 <!-- gw-pages: 134,135 -->
 <!-- gw-status: read -->
 <!-- gw-order: 24 -->
@@ -304,8 +256,6 @@ Durch das Mißglücken eines ähnlichen technischen Versuchs scheint das Bild de
 Der Charakter des Mannes Leonardo zeigte noch manche andere ungewöhnliche Züge und anscheinende Widersprüche. Eine gewisse Inaktivität und Indifferenz schien an ihm unverkennbar. Zu einer Zeit, da jedes Individuum den breitesten Raum für seine Betätigung zu gewinnen suchte, was nicht ohne Entfaltung energischer Aggression gegen andere abgehen kann, fiel er durch ruhige Friedfertigkeit, durch Vermeidung aller Gegnerschaften und Streitigkeiten auf. Er war mild und gütig gegen alle, lehnte angeblich die Fleischnahrung ab, weil er es nicht für gerechtfertigt hielt, Tieren das Leben zu rauben, und machte sich einen besonderen Genuß daraus, Vögeln, die er auf dem Markte kaufte, die Freiheit zu schenken.[¹⁰](#freud-08-08-0182) Er verurteilte Krieg und Blutvergießen und hieß den Menschen nicht so sehr den König der Tierwelt als vielmehr die ärgste der wilden Bestien.[¹¹](#freud-08-08-0183) Aber diese weibliche Zartheit des Empfindens hielt ihn nicht ab, verurteilte Verbrecher auf ihrem Wege zur Hinrichtung zu begleiten, um deren von Angst verzerrte Mienen zu studieren und in seinem Taschenbuche abzuzeichnen, hinderte ihn nicht, die grausamsten Angriffswaffen zu entwerfen und als oberster Kriegsingenieur in die Dienste des Cesare Borgia zu treten. Er erschien oft wie indifferent gegen Gut und Böse, oder er verlangte mit einem besonderen Maße gemessen zu werden. In einer maßgebenden Stellung machte er den Feldzug des Cesare mit, der diesen rücksichtslosesten und treulosesten aller Gegner in den Besitz der Romagna brachte. Nicht eine Zeile der Aufzeichnungen Leonardos verrät eine Kritik oder Anteilnahme an den Vorgängen jener Tage. Der Vergleich mit Goethe während der Campagne in Frankreich ist hier nicht ganz abzuweisen.
 
 <!-- id: freud-08-08-0182 -->
-
-<a id="freud-08-08-0182"></a>
 
 <!-- gw-pages: 135 -->
 <!-- gw-status: read -->
@@ -319,8 +269,6 @@ Der Charakter des Mannes Leonardo zeigte noch manche andere ungewöhnliche Züge
 
 <!-- id: freud-08-08-0183 -->
 
-<a id="freud-08-08-0183"></a>
-
 <!-- gw-pages: 135 -->
 <!-- gw-status: read -->
 <!-- gw-order: 26 -->
@@ -333,8 +281,6 @@ Der Charakter des Mannes Leonardo zeigte noch manche andere ungewöhnliche Züge
 
 <!-- id: freud-08-08-0014 -->
 
-<a id="freud-08-08-0014"></a>
-
 <!-- gw-pages: 135,136 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -343,8 +289,6 @@ Der Charakter des Mannes Leonardo zeigte noch manche andere ungewöhnliche Züge
 Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seines Helden durchdringen will, darf er nicht, wie dies in den meisten Biographien aus Diskretion oder aus Prüderie geschieht, die sexuelle Betätigung, die geschlechtliche Eigenart des Untersuchten mit Stillschweigen übergehen. Was hierüber bei Leonardo bekannt ist, ist wenig, aber dieses wenige bedeutungsvoll. In einer Zeit, die schrankenlose Sinnlichkeit mit düsterer Askese ringen sah, war Leonardo ein Beispiel von kühler Sexualablehnung, die man beim Künstler und Darsteller der Frauenschönheit nicht erwarten würde. Solmi[¹²](#freud-08-08-0184) zitiert von ihm folgenden Satz, der seine Frigidität kennzeichnet: „Der Zeugungsakt und alles, was damit in Verbindung steht, ist so abscheulich, daß die Menschen bald aussterben würden, wäre es nicht eine althergebrachte Sitte und gäbe es nicht noch hübsche Gesichter und sinnliche Veranlagungen.“ Seine hinterlassenen Schriften, die ja nicht nur die höchsten wissenschaftlichen Probleme behandeln, sondern auch Harmlosigkeiten enthalten, welche uns eines so großen Geistes kaum würdig erscheinen (eine allegorische Naturgeschichte, Tierfabeln, Schwänke, Prophezeiungen[¹³](#freud-08-08-0185)) sind in einem Grade keusch, — man möchte sagen: abstinent, — der in einem Werke der schönen Literatur auch heute Wunder nehmen würde. Sie weichen allem Sexuellen so entschieden aus, als wäre allein der Eros, der alles Lebende erhält, kein würdiger Stoff für den Wissensdrang des Forschers.[¹⁴](#freud-08-08-0186) Es ist bekannt, wie häufig große Künstler sich darin gefallen, ihre Phantasie in erotischen und selbst derb obszönen Darstellungen auszutoben; von Leonardo besitzen wir zum Gegensatze nur einige anatomische Zeichnungen über die inneren Genitalien des Weibes, die Lage der Frucht im Mutterleibe u. dgl.[¹⁵](#freud-08-08-0187)
 
 <!-- id: freud-08-08-0184 -->
-
-<a id="freud-08-08-0184"></a>
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: read -->
@@ -358,8 +302,6 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 
 <!-- id: freud-08-08-0185 -->
 
-<a id="freud-08-08-0185"></a>
-
 <!-- gw-pages: 136 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -372,8 +314,6 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 
 <!-- id: freud-08-08-0186 -->
 
-<a id="freud-08-08-0186"></a>
-
 <!-- gw-pages: 136 -->
 <!-- gw-status: read -->
 <!-- gw-order: 30 -->
@@ -385,8 +325,6 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 > [14)](#freud-08-08-0014) Vielleicht machen hier die von ihm gesammelten Schwänke, — belle facezie, — die nicht übersetzt vorliegen, eine, übrigens belanglose Ausnahme. Vgl. Herzfeld, L. d. V., p. CLI.
 
 <!-- id: freud-08-08-0187 -->
-
-<a id="freud-08-08-0187"></a>
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: read -->
@@ -405,7 +343,7 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 > <!-- gw-note-anchor: freud-08-08-0014 -->
 > <!-- gw-note-head: freud-08-08-0187 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0188"></a>„Und dieser übergroße Forschertrieb hat gerade bei der Darstellung des Zeugungsaktes — selbstverständlich nur infolge seiner noch größeren Sexualverdrängung — ganz und gar versagt. Der männliche Körper ist in ganzer Figur, der weibliche nur zum Teile gezeichnet. Wenn man einem unbefangenen Beschauer die hier wiedergegebene Zeichnung in der Weise zeigt, daß man mit Ausnahme des Kopfes alle unterhalb befindlichen Partien zudeckt, so kann mit Sicherheit erwartet werden, daß der Kopf für weiblich gehalten wird. Die welligen Locken sowohl am Vorderhaupte als auch die, welche den Rücken entlang beiläufig bis zum 4. oder 5. Dorsalwirbel herabwallen, kennzeichnen den Kopf entschieden als einen mehr femininen als virilen.
+> „Und dieser übergroße Forschertrieb hat gerade bei der Darstellung des Zeugungsaktes — selbstverständlich nur infolge seiner noch größeren Sexualverdrängung — ganz und gar versagt. Der männliche Körper ist in ganzer Figur, der weibliche nur zum Teile gezeichnet. Wenn man einem unbefangenen Beschauer die hier wiedergegebene Zeichnung in der Weise zeigt, daß man mit Ausnahme des Kopfes alle unterhalb befindlichen Partien zudeckt, so kann mit Sicherheit erwartet werden, daß der Kopf für weiblich gehalten wird. Die welligen Locken sowohl am Vorderhaupte als auch die, welche den Rücken entlang beiläufig bis zum 4. oder 5. Dorsalwirbel herabwallen, kennzeichnen den Kopf entschieden als einen mehr femininen als virilen.
 >
 > <!-- id: freud-08-08-0189 -->
 > <!-- gw-pages: 137,138 -->
@@ -414,7 +352,7 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 > <!-- gw-note-anchor: freud-08-08-0014 -->
 > <!-- gw-note-head: freud-08-08-0187 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0189"></a>Die weibliche Brust zeigt zwei Mängel, und zwar erstens in künstlerischer Beziehung, denn ihr Umriß bietet den Anblick einer unschön herabhängenden Schlappbrust, und zweitens auch in anatomischer Hinsicht, denn der Forscher Leonardo war offenbar durch seine Sexualabwehr verhindert worden, sich nur einmal die Brustwarze eines säugenden Weibes genau anzusehen. Hätte er das getan, so müßte er bemerkt haben, daß die Milch aus verschiedenen, voneinander getrennten Ausführungsgängen herausströmt. Leonardo aber zeichnete nur einen einzigen Kanal, der weit in den Bauchraum hinunterreicht und wahrscheinlich nach Leonardos Meinung die Milch aus der Cysterna chyli bezieht, vielleicht auch mit den Sexualorganen in irgend einer Verbindung steht. Allerdings muß in Betracht gezogen werden, daß das Studium der inneren Organe des menschlichen Körpers in damaliger Zeit äußerst erschwert war, weil das Sezieren von Verstorbenen als Leichenschändung angesehen und strengstens bestraft wurde. Ob Leonardo, dem ja nur ein sehr kleines Sektionsmaterial zur Verfügung stand, von der Existenz eines Lymphreservoirs im Bauchraum überhaupt etwas gewußt hat, ist somit eigentlich recht fraglich, obzwar er in seiner Zeichnung zweifellos einen derart zu deutenden Hohlraum darstellte. Daß er aber den Milchkanal noch tiefer nach abwärts bis zu den inneren Sexualorganen reichend zeichnete, läßt vermuten, daß er das zeitliche Zusammenfallen des Beginnes der Milchabsonderung mit dem Ende der Schwangerschaft auch durch sinnfällige anatomische Zusammenhänge darzustellen suchte. Wenn wir nun auch des Künstlers mangelhafte Kenntnisse der Anatomie mit Rücksicht auf die Verhältnisse seiner Zeit gerne entschuldigen wollen, so ist es doch auffallend, daß Leonardo gerade das weibliche Genitale so vernachlässigt behandelt hat. Man kann wohl die Vagina und eine Andeutung der Portio uteri erkennen, die Gebärmutter selbst ist aber in ganz verworrenen Linien gezeichnet.
+> Die weibliche Brust zeigt zwei Mängel, und zwar erstens in künstlerischer Beziehung, denn ihr Umriß bietet den Anblick einer unschön herabhängenden Schlappbrust, und zweitens auch in anatomischer Hinsicht, denn der Forscher Leonardo war offenbar durch seine Sexualabwehr verhindert worden, sich nur einmal die Brustwarze eines säugenden Weibes genau anzusehen. Hätte er das getan, so müßte er bemerkt haben, daß die Milch aus verschiedenen, voneinander getrennten Ausführungsgängen herausströmt. Leonardo aber zeichnete nur einen einzigen Kanal, der weit in den Bauchraum hinunterreicht und wahrscheinlich nach Leonardos Meinung die Milch aus der Cysterna chyli bezieht, vielleicht auch mit den Sexualorganen in irgend einer Verbindung steht. Allerdings muß in Betracht gezogen werden, daß das Studium der inneren Organe des menschlichen Körpers in damaliger Zeit äußerst erschwert war, weil das Sezieren von Verstorbenen als Leichenschändung angesehen und strengstens bestraft wurde. Ob Leonardo, dem ja nur ein sehr kleines Sektionsmaterial zur Verfügung stand, von der Existenz eines Lymphreservoirs im Bauchraum überhaupt etwas gewußt hat, ist somit eigentlich recht fraglich, obzwar er in seiner Zeichnung zweifellos einen derart zu deutenden Hohlraum darstellte. Daß er aber den Milchkanal noch tiefer nach abwärts bis zu den inneren Sexualorganen reichend zeichnete, läßt vermuten, daß er das zeitliche Zusammenfallen des Beginnes der Milchabsonderung mit dem Ende der Schwangerschaft auch durch sinnfällige anatomische Zusammenhänge darzustellen suchte. Wenn wir nun auch des Künstlers mangelhafte Kenntnisse der Anatomie mit Rücksicht auf die Verhältnisse seiner Zeit gerne entschuldigen wollen, so ist es doch auffallend, daß Leonardo gerade das weibliche Genitale so vernachlässigt behandelt hat. Man kann wohl die Vagina und eine Andeutung der Portio uteri erkennen, die Gebärmutter selbst ist aber in ganz verworrenen Linien gezeichnet.
 >
 > <!-- gw-figure -->
 > ![Leonardo da Vinci](../../../assets/gw/08-141.png)
@@ -428,7 +366,7 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 > <!-- gw-note-anchor: freud-08-08-0014 -->
 > <!-- gw-note-head: freud-08-08-0187 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0190"></a>Das männliche Genitale hingegen hat Leonardo viel korrekter dargestellt. So zum Beispiel hat er sich nicht begnügt, den Testikel zu zeichnen, sondern hat auch ganz richtig die Epididymis in die Skizze aufgenommen.
+> Das männliche Genitale hingegen hat Leonardo viel korrekter dargestellt. So zum Beispiel hat er sich nicht begnügt, den Testikel zu zeichnen, sondern hat auch ganz richtig die Epididymis in die Skizze aufgenommen.
 >
 > <!-- id: freud-08-08-0191 -->
 > <!-- gw-pages: 138 -->
@@ -437,7 +375,7 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 > <!-- gw-note-anchor: freud-08-08-0014 -->
 > <!-- gw-note-head: freud-08-08-0187 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0191"></a>Äußerst merkwürdig ist die Stellung, in welcher Leonardo den Koitus vollziehen läßt. Es gibt Bilder und Zeichnungen hervorragender Künstler, die den coitus a tergo, a latere usw. darstellen, aber einen Geschlechtsakt im Stehen zu zeichnen, da muß wohl eine ganz besonders starke Sexualverdrängung als Ursache dieser solitären, beinahe grotesken Darstellung vermutet werden. Wenn man genießen will, so pflegt man es sich so bequem als möglich zu machen. Das gilt natürlich für beide Urtriebe, für Hunger und Liebe. Die meisten Völker des Altertums nahmen beim Mahle eine liegende Stellung ein, und beim Koitus liegt man normalerweise heutzutage gerade so bequem, wie unsere Vorfahren es taten. Durch das Liegen wird gewissermaßen das Wollen ausgedrückt, in der erwünschten Situation längere Zeit hindurch zu verweilen.
+> Äußerst merkwürdig ist die Stellung, in welcher Leonardo den Koitus vollziehen läßt. Es gibt Bilder und Zeichnungen hervorragender Künstler, die den coitus a tergo, a latere usw. darstellen, aber einen Geschlechtsakt im Stehen zu zeichnen, da muß wohl eine ganz besonders starke Sexualverdrängung als Ursache dieser solitären, beinahe grotesken Darstellung vermutet werden. Wenn man genießen will, so pflegt man es sich so bequem als möglich zu machen. Das gilt natürlich für beide Urtriebe, für Hunger und Liebe. Die meisten Völker des Altertums nahmen beim Mahle eine liegende Stellung ein, und beim Koitus liegt man normalerweise heutzutage gerade so bequem, wie unsere Vorfahren es taten. Durch das Liegen wird gewissermaßen das Wollen ausgedrückt, in der erwünschten Situation längere Zeit hindurch zu verweilen.
 >
 > <!-- id: freud-08-08-0192 -->
 > <!-- gw-pages: 138 -->
@@ -446,7 +384,7 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 > <!-- gw-note-anchor: freud-08-08-0014 -->
 > <!-- gw-note-head: freud-08-08-0187 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0192"></a>Auch die Gesichtszüge des femininen Männerkopfes zeigen eine geradezu unwillige Abwehr. Die Brauen sind gerunzelt, der Blick ist mit einem Ausdrucke von Scheu seitwärts gerichtet, die Lippen sind zusammengepreßt und ihre Winkel nach unten verzogen. Dieses Gesicht läßt wahrlich weder die Lust des Liebespendens, noch die Seligkeit des Gewährens erkennen; es drückt nur Unwillen und Abscheu aus.
+> Auch die Gesichtszüge des femininen Männerkopfes zeigen eine geradezu unwillige Abwehr. Die Brauen sind gerunzelt, der Blick ist mit einem Ausdrucke von Scheu seitwärts gerichtet, die Lippen sind zusammengepreßt und ihre Winkel nach unten verzogen. Dieses Gesicht läßt wahrlich weder die Lust des Liebespendens, noch die Seligkeit des Gewährens erkennen; es drückt nur Unwillen und Abscheu aus.
 >
 > <!-- id: freud-08-08-0193 -->
 > <!-- gw-pages: 138 -->
@@ -455,7 +393,7 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 > <!-- gw-note-anchor: freud-08-08-0014 -->
 > <!-- gw-note-head: freud-08-08-0187 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0193"></a>Die gröbste Fehlleistung hat aber Leonardo bei der Zeichnung der beiden unteren Extremitäten begangen. Der Fuß des Mannes sollte nämlich der rechte sein; denn da Leonardo den Zeugungsakt in Form eines anatomischen Sagittaldurchschnittes darstellte, so müßte ja der linke männliche Fuß oberhalb der Bildfläche gedacht werden, und umgekehrt sollte aus demselben Grunde der weibliche Fuß der linken Seite angehören. Tatsächlich aber hat Leonardo weiblich und männlich vertauscht. Die Figur des Mannes besitzt einen linken, die des Weibes einen rechten Fuß. Bezüglich dieser Vertauschung orientiert man sich am leichtesten, wenn man bedenkt, daß die großen Zehen der Innenseite der Füße angehören.
+> Die gröbste Fehlleistung hat aber Leonardo bei der Zeichnung der beiden unteren Extremitäten begangen. Der Fuß des Mannes sollte nämlich der rechte sein; denn da Leonardo den Zeugungsakt in Form eines anatomischen Sagittaldurchschnittes darstellte, so müßte ja der linke männliche Fuß oberhalb der Bildfläche gedacht werden, und umgekehrt sollte aus demselben Grunde der weibliche Fuß der linken Seite angehören. Tatsächlich aber hat Leonardo weiblich und männlich vertauscht. Die Figur des Mannes besitzt einen linken, die des Weibes einen rechten Fuß. Bezüglich dieser Vertauschung orientiert man sich am leichtesten, wenn man bedenkt, daß die großen Zehen der Innenseite der Füße angehören.
 >
 > <!-- id: freud-08-08-0194 -->
 > <!-- gw-pages: 138 -->
@@ -464,7 +402,7 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 > <!-- gw-note-anchor: freud-08-08-0014 -->
 > <!-- gw-note-head: freud-08-08-0187 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0194"></a>Aus dieser anatomischen Zeichnung allein hätte man die den großen Künstler und Forscher beinahe verwirrende Libidoverdrängung erschließen können.“
+> Aus dieser anatomischen Zeichnung allein hätte man die den großen Künstler und Forscher beinahe verwirrende Libidoverdrängung erschließen können.“
 >
 > <!-- id: freud-08-08-0195 -->
 > <!-- gw-pages: 138 -->
@@ -473,11 +411,9 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 > <!-- gw-note-anchor: freud-08-08-0014 -->
 > <!-- gw-note-head: freud-08-08-0187 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0195"></a>Diese Darstellung Reitlers hat allerdings die Kritik gefunden, es sei nicht zulässig, aus einer flüchtigen Zeichnung so ernste Schlüsse zu ziehen, und es stehe nicht einmal fest, ob die Stücke der Zeichnung wirklich zusammen gehören.
+> Diese Darstellung Reitlers hat allerdings die Kritik gefunden, es sei nicht zulässig, aus einer flüchtigen Zeichnung so ernste Schlüsse zu ziehen, und es stehe nicht einmal fest, ob die Stücke der Zeichnung wirklich zusammen gehören.
 
 <!-- id: freud-08-08-0023 -->
-
-<a id="freud-08-08-0023"></a>
 
 <!-- gw-pages: 137,138,139 -->
 <!-- gw-status: read -->
@@ -487,8 +423,6 @@ Wenn ein biographischer Versuch wirklich zum Verständnis des Seelenlebens seine
 Es ist zweifelhaft, ob Leonardo jemals ein Weib in Liebe umarmt hat; auch von einer intimen seelischen Beziehung zu einer Frau, wie die Michel Angelos zur Vittoria Colonna, ist nichts bekannt. Als er noch als Lehrling im Hause seines Meisters Verrocchio lebte, traf ihn mit anderen jungen Leuten eine Anzeige wegen verbotenen homosexuellen Umganges, die mit seinem Freispruch endete. Es scheint, daß er in diesen Verdacht geriet, weil er sich eines übel beleumundeten Knaben als Modells bediente.[¹⁶](#freud-08-08-0196) Als Meister umgab er sich mit schönen Knaben und Jünglingen, die er zu Schülern annahm. Der letzte dieser Schüler, Francesco Melzi, begleitete ihn nach Frankreich, blieb bis zu seinem Tode bei ihm und wurde von ihm zum Erben eingesetzt. Ohne die Sicherheit seiner modernen Biographen zu teilen, die die Möglichkeit eines sexuellen Verkehrs zwischen ihm und seinen Schülern natürlich als eine grundlose Beschimpfung des großen Mannes verwerfen, mag man es für weitaus wahrscheinlicher halten, daß die zärtlichen Beziehungen Leonardos zu den jungen Leuten, die nach damaliger Schülerart sein Leben teilten, nicht in geschlechtliche Betätigung ausliefen. Man wird ihm auch von sexueller Aktivität kein hohes Maß zumuten dürfen.
 
 <!-- id: freud-08-08-0196 -->
-
-<a id="freud-08-08-0196"></a>
 
 <!-- gw-pages: 139 -->
 <!-- gw-status: read -->
@@ -502,8 +436,6 @@ Es ist zweifelhaft, ob Leonardo jemals ein Weib in Liebe umarmt hat; auch von ei
 
 <!-- id: freud-08-08-0024 -->
 
-<a id="freud-08-08-0024"></a>
-
 <!-- gw-pages: 139,140 -->
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
@@ -512,8 +444,6 @@ Es ist zweifelhaft, ob Leonardo jemals ein Weib in Liebe umarmt hat; auch von ei
 Die Eigenart dieses Gefühls- und Geschlechtslebens läßt sich im Zusammenhalt mit Leonardos Doppelnatur als Künstler und Forscher nur in einer Weise begreifen. Von den Biographen, denen psychologische Gesichtspunkte oft sehr ferne liegen, hat meines Wissens nur einer, Edm. Solmi, sich der Lösung des Rätsels genähert; ein Dichter aber, der Leonardo zum Helden eines großen historischen Romans gewählt hat, Dmitry Sergewitsch Mereschkowski, hat seine Darstellung auf solches Verständnis des ungewöhnlichen Mannes gegründet und seine Auffassung, wenn auch nicht in dürren Worten, so doch nach der Weise des Dichters in plastischem Ausdruck unverkennbar geäußert.[¹⁷](#freud-08-08-0197) Solmi urteilt über Leonardo: „Aber das unstillbare Verlangen, alles ihn Umgebende zu erkennen und mit kalter Überlegenheit das tiefste Geheimnis alles Vollkommenen zu ergründen, hatte Leonardos Werke dazu verdammt, stets unfertig zu bleiben.“[¹⁸](#freud-08-08-0198) In einem Aufsatze der Conferenze Fiorentine wird die Äußerung Leonardos zitiert, die sein Glaubensbekenntnis und den Schlüssel zu seinem Wesen ausliefert:
 
 <!-- id: freud-08-08-0197 -->
-
-<a id="freud-08-08-0197"></a>
 
 <!-- gw-pages: 139 -->
 <!-- gw-status: read -->
@@ -527,8 +457,6 @@ Die Eigenart dieses Gefühls- und Geschlechtslebens läßt sich im Zusammenhalt 
 
 <!-- id: freud-08-08-0198 -->
 
-<a id="freud-08-08-0198"></a>
-
 <!-- gw-pages: 140 -->
 <!-- gw-status: read -->
 <!-- gw-order: 44 -->
@@ -541,8 +469,6 @@ Die Eigenart dieses Gefühls- und Geschlechtslebens läßt sich im Zusammenhalt 
 
 <!-- id: freud-08-08-0025 -->
 
-<a id="freud-08-08-0025"></a>
-
 <!-- gw-pages: 140 -->
 <!-- gw-status: read -->
 <!-- gw-order: 45 -->
@@ -551,8 +477,6 @@ Die Eigenart dieses Gefühls- und Geschlechtslebens läßt sich im Zusammenhalt 
 „Nessuna cosa si può amare nè odiare, se prima non si ha cognition di quella.“[¹⁹](#freud-08-08-0199)
 
 <!-- id: freud-08-08-0199 -->
-
-<a id="freud-08-08-0199"></a>
 
 <!-- gw-pages: 140 -->
 <!-- gw-status: read -->
@@ -566,8 +490,6 @@ Die Eigenart dieses Gefühls- und Geschlechtslebens läßt sich im Zusammenhalt 
 
 <!-- id: freud-08-08-0026 -->
 
-<a id="freud-08-08-0026"></a>
-
 <!-- gw-pages: 140 -->
 <!-- gw-status: read -->
 <!-- gw-order: 47 -->
@@ -577,8 +499,6 @@ Also: Man hat kein Recht, etwas zu lieben oder zu hassen, wenn man sich nicht ei
 
 <!-- id: freud-08-08-0027 -->
 
-<a id="freud-08-08-0027"></a>
-
 <!-- gw-pages: 140 -->
 <!-- gw-status: read -->
 <!-- gw-order: 48 -->
@@ -587,8 +507,6 @@ Also: Man hat kein Recht, etwas zu lieben oder zu hassen, wenn man sich nicht ei
 „Solche Tadler mögen aber stillschweigen. Denn jenes (Tun) ist die Weise, den Werkmeister so vieler bewundernswerter Dinge kennenzulernen, und dies der Weg, einen so großen Erfinder zu lieben. Denn wahrlich, große Liebe entspringt aus großer Erkenntnis des geliebten Gegenstandes, und wenn du diesen wenig kennst, so wirst du ihn nur wenig oder gar nicht lieben können . . .“[²⁰](#freud-08-08-0200)
 
 <!-- id: freud-08-08-0200 -->
-
-<a id="freud-08-08-0200"></a>
 
 <!-- gw-pages: 140 -->
 <!-- gw-status: read -->
@@ -607,8 +525,6 @@ Leonardo da Vinci · Heilige Anna Selbdritt · GW VIII, Tafel
 
 <!-- id: freud-08-08-0028 -->
 
-<a id="freud-08-08-0028"></a>
-
 <!-- gw-pages: 140,141 -->
 <!-- gw-status: read -->
 <!-- gw-order: 50 -->
@@ -618,8 +534,6 @@ Der Wert dieser Äußerungen Leonardos kann nicht darin gesucht werden, daß sie
 
 <!-- id: freud-08-08-0029 -->
 
-<a id="freud-08-08-0029"></a>
-
 <!-- gw-pages: 141,142 -->
 <!-- gw-status: read -->
 <!-- gw-order: 51 -->
@@ -628,8 +542,6 @@ Der Wert dieser Äußerungen Leonardos kann nicht darin gesucht werden, daß sie
 Und bei ihm scheint es wirklich so gewesen zu sein. Seine Affekte waren gebändigt, dem Forschertrieb unterworfen; er liebte und haßte nicht, sondern fragte sich, woher das komme, was er lieben oder hassen solle, und was es bedeute, und so mußte er zunächst indifferent erscheinen gegen Gut und Böse, gegen Schönes und Häßliches. Während dieser Forscherarbeit warfen Liebe und Haß ihre Vorzeichen ab und wandelten sich gleichmäßig in Denkinteresse um. In Wirklichkeit war Leonardo nicht leidenschaftslos, er entbehrte nicht des göttlichen Funkens, der mittelbar oder unmittelbar die Triebkraft — il primo motore — alles menschlichen Tuns ist. Er hatte die Leidenschaft nur in Wissensdrang verwandelt; er ergab sich nun der Forschung mit jener Ausdauer, Stetigkeit, Vertiefung, die sich aus der Leidenschaft ableiten, und auf der Höhe der geistigen Arbeit, nach gewonnener Erkenntnis, läßt er den lange zurückgehaltenen Affekt losbrechen, frei abströmen wie einen vom Strome abgeleiteten Wasserarm, nachdem er das Werk getrieben hat. Auf der Höhe einer Erkenntnis, wenn er ein großes Stück des Zusammenhanges überschauen kann, dann erfaßt ihn das Pathos und er preist in schwärmerischen Worten die Großartigkeit jenes Stückes der Schöpfung, das er studiert hat, oder — in religiöser Einkleidung — die Größe seines Schöpfers. Solmi hat diesen Prozeß der Umwandlung bei Leonardo richtig erfaßt. Nach dem Zitat einer solchen Stelle, in der Leonardo den hehren Zwang der Natur („O mirabile necessità . . .“) gefeiert hat, sagt er: Tale trasfigurazione della scienza della natura in emozione, quasi direi, religiosa, è uno dei tratti caratteristici de’ manoscritti vinciani, e si trova cento volte espressa . . .[²¹](#freud-08-08-0201)
 
 <!-- id: freud-08-08-0201 -->
-
-<a id="freud-08-08-0201"></a>
 
 <!-- gw-pages: 142 -->
 <!-- gw-status: read -->
@@ -643,8 +555,6 @@ Und bei ihm scheint es wirklich so gewesen zu sein. Seine Affekte waren gebändi
 
 <!-- id: freud-08-08-0030 -->
 
-<a id="freud-08-08-0030"></a>
-
 <!-- gw-pages: 142 -->
 <!-- gw-status: read -->
 <!-- gw-order: 53 -->
@@ -653,8 +563,6 @@ Und bei ihm scheint es wirklich so gewesen zu sein. Seine Affekte waren gebändi
 Man hat Leonardo wegen seines unersättlichen und unermüdlichen Forscherdranges den italienischen Faust geheißen. Aber von allen Bedenken gegen die mögliche Rückverwandlung des Forschertriebs in Lebenslust abgesehen, die wir als die Voraussetzung der Fausttragödie annehmen müssen, möchte man die Bemerkung wagen, daß die Entwicklung Leonardos an spinozistische Denkweise streift.
 
 <!-- id: freud-08-08-0031 -->
-
-<a id="freud-08-08-0031"></a>
 
 <!-- gw-pages: 142 -->
 <!-- gw-status: read -->
@@ -665,8 +573,6 @@ Die Umsetzungen der psychischen Triebkraft in verschiedene Formen der Betätigun
 
 <!-- id: freud-08-08-0032 -->
 
-<a id="freud-08-08-0032"></a>
-
 <!-- gw-pages: 142,143 -->
 <!-- gw-status: read -->
 <!-- gw-order: 55 -->
@@ -676,8 +582,6 @@ Und noch andere Folgen. Man hat auch geforscht, anstatt zu handeln, zu schaffen.
 
 <!-- id: freud-08-08-0033 -->
 
-<a id="freud-08-08-0033"></a>
-
 <!-- gw-pages: 143 -->
 <!-- gw-status: read -->
 <!-- gw-order: 56 -->
@@ -686,8 +590,6 @@ Und noch andere Folgen. Man hat auch geforscht, anstatt zu handeln, zu schaffen.
 Leonardo hatte vielleicht, wie Solmi meint, im Dienste seiner Kunst zu forschen begonnen,[²²](#freud-08-08-0202) er bemühte sich um die Eigenschaften und Gesetze des Lichts, der Farben, Schatten, der Perspektive, um sich die Meisterschaft in der Nachahmung der Natur zu sichern und anderen den gleichen Weg zu weisen. Wahrscheinlich überschätzte er schon damals den Wert dieser Kenntnisse für den Künstler. Dann trieb es ihn, noch immer am Leitseil des malerischen Bedürfnisses, zur Erforschung der Objekte der Malerei, der Tiere und Pflanzen, der Proportionen des menschlichen Körpers, vom Äußeren derselben weg zur Kenntnis ihres inneren Baues und ihrer Lebensfunktionen, die sich ja auch in ihrer Erscheinung ausdrücken und von der Kunst Darstellung verlangen. Und endlich riß ihn der übermächtig gewordene Trieb fort, bis der Zusammenhang mit den Anforderungen seiner Kunst zerriß, so daß er die allgemeinen Gesetze der Mechanik auffand, daß er die Geschichte der Ablagerungen und Versteinerungen im Arnotal erriet, und bis daß er in sein Buch mit großen Buchstaben die Erkenntnis eintragen konnte: Il sole non si move. Auf so ziemlich alle Gebiete der Naturwissenschaft dehnte er seine Forschungen aus, auf jedem einzelnen ein Entdecker oder wenigstens Vorhersager und Pfadfinder.[²³](#freud-08-08-0203) Doch blieb sein Wissensdrang auf die Außenwelt gerichtet, von der Erforschung des Seelenlebens der Menschen hielt ihn etwas fern; in der „Academia Vinciana“, für die er kunstvoll verschlungene Embleme zeichnete, war für die Psychologie wenig Raum.
 
 <!-- id: freud-08-08-0202 -->
-
-<a id="freud-08-08-0202"></a>
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: read -->
@@ -701,8 +603,6 @@ Leonardo hatte vielleicht, wie Solmi meint, im Dienste seiner Kunst zu forschen 
 
 <!-- id: freud-08-08-0203 -->
 
-<a id="freud-08-08-0203"></a>
-
 <!-- gw-pages: 143 -->
 <!-- gw-status: read -->
 <!-- gw-order: 58 -->
@@ -715,8 +615,6 @@ Leonardo hatte vielleicht, wie Solmi meint, im Dienste seiner Kunst zu forschen 
 
 <!-- id: freud-08-08-0034 -->
 
-<a id="freud-08-08-0034"></a>
-
 <!-- gw-pages: 144 -->
 <!-- gw-status: read -->
 <!-- gw-order: 59 -->
@@ -725,8 +623,6 @@ Leonardo hatte vielleicht, wie Solmi meint, im Dienste seiner Kunst zu forschen 
 Versuchte er dann von der Forschung zur Kunstübung zurückzukehren, von der er ausgegangen war, so erfuhr er an sich die Störung durch die neue Einstellung seiner Interessen und die veränderte Natur seiner psychischen Arbeit. Am Bild interessierte ihn vor allem ein Problem, und hinter diesem einen sah er ungezählte andere Probleme auftauchen, wie er es in der endlosen und unabschließbaren Naturforschung gewohnt war. Er brachte sich nicht mehr dazu, seinen Anspruch zu beschränken, das Kunstwerk zu isolieren, es aus dem großen Zusammenhang zu reißen, in den er es gehörig wußte. Nach den erschöpfendsten Bemühungen, alles in ihm zum Ausdruck zu bringen, was sich in seinen Gedanken daran knüpfte, mußte er es unfertig im Stiche lassen oder es für unvollendet erklären.
 
 <!-- id: freud-08-08-0035 -->
-
-<a id="freud-08-08-0035"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: read -->
@@ -737,8 +633,6 @@ Der Künstler hatte einst den Forscher als Handlanger in seinen Dienst genommen,
 
 <!-- id: freud-08-08-0036 -->
 
-<a id="freud-08-08-0036"></a>
-
 <!-- gw-pages: 144,145 -->
 <!-- gw-status: read -->
 <!-- gw-order: 61 -->
@@ -747,8 +641,6 @@ Der Künstler hatte einst den Forscher als Handlanger in seinen Dienst genommen,
 Wenn wir im Charakterbilde einer Person einen einzigen Trieb überstark ausgebildet finden, wie bei Leonardo die Wißbegierde, so berufen wir uns zur Erklärung auf eine besondere Anlage, über deren wahrscheinlich organische Bedingtheit meist noch nichts Näheres bekannt ist. Durch unsere psychoanalytischen Studien an Nervösen werden wir aber zwei weiteren Erwartungen geneigt, die wir gern in jedem einzelnen Falle bestätigt finden möchten. Wir halten es für wahrscheinlich, daß jener überstarke Trieb sich bereits in der frühesten Kindheit der Person betätigt hat, und daß seine Oberherrschaft durch Eindrücke des Kinderlebens festgelegt wurde, und wir nehmen ferner an, daß er ursprünglich sexuelle Triebkräfte zu seiner Verstärkung herangezogen hat, so daß er späterhin ein Stück des Sexuallebens vertreten kann. Ein solcher Mensch würde also zum Beispiel forschen mit jener leidenschaftlichen Hingabe, mit der ein anderer seine Liebe ausstattet, und er könnte forschen anstatt zu lieben. Nicht nur beim Forschertrieb, sondern auch in den meisten anderen Fällen von besonderer Intensität eines Triebes würden wir den Schluß auf eine sexuelle Verstärkung desselben wagen.
 
 <!-- id: freud-08-08-0037 -->
-
-<a id="freud-08-08-0037"></a>
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: read -->
@@ -759,8 +651,6 @@ Die Beobachtung des täglichen Lebens der Menschen zeigt uns, daß es den meiste
 
 <!-- id: freud-08-08-0038 -->
 
-<a id="freud-08-08-0038"></a>
-
 <!-- gw-pages: 145,146 -->
 <!-- gw-status: read -->
 <!-- gw-order: 63 -->
@@ -769,8 +659,6 @@ Die Beobachtung des täglichen Lebens der Menschen zeigt uns, daß es den meiste
 Die Anwendung dieser Erwartungen auf den Fall des übermächtigen Forschertriebes scheint besonderen Schwierigkeiten zu unterliegen, da man gerade den Kindern weder diesen ernsthaften Trieb noch bemerkenswerte sexuelle Interessen zutrauen möchte. Indes sind diese Schwierigkeiten leicht zu beheben. Von der Wißbegierde der kleinen Kinder zeugt deren unermüdliche Fragelust, die dem Erwachsenen rätselhaft ist, solange er nicht versteht, daß alle diese Fragen nur Umschweife sind, und daß sie kein Ende nehmen können, weil das Kind durch sie nur eine Frage ersetzen will, die es doch nicht stellt. Ist das Kind größer und einsichtsvoller geworden, so bricht diese Äußerung der Wißbegierde oft plötzlich ab. Eine volle Aufklärung gibt uns aber die psychoanalytische Untersuchung, indem sie uns lehrt, daß viele, vielleicht die meisten, jedenfalls die bestbegabten Kinder etwa vom dritten Lebensjahr an eine Periode durchmachen, die man als die der infantilen Sexualforschung bezeichnen darf. Die Wißbegierde erwacht bei den Kindern dieses Alters, soviel wir wissen, nicht spontan, sondern wird durch den Eindruck eines wichtigen Erlebnisses geweckt, durch die erfolgte oder nach auswärtigen Erfahrungen gefürchtete Geburt eines Geschwisterchens, in der das Kind eine Bedrohung seiner egoistischen Interessen erblickt. Die Forschung richtet sich auf die Frage, woher die Kinder kommen geradeso, als ob das Kind nach Mitteln und Wegen suchte, ein so unerwünschtes Ereignis zu verhüten. Wir haben so mit Erstaunen erfahren, daß das Kind den ihm gegebenen Auskünften den Glauben verweigert, zum Beispiel die mythologisch so sinnreiche Storchfabel energisch abweist, daß es von diesem Akte des Unglaubens an seine geistige Selbständigkeit datiert, sich oft in ernstem Gegensatze zu den Erwachsenen fühlt und diesen eigentlich niemals mehr verzeiht, daß es bei diesem Anlasse um die Wahrheit betrogen wurde. Es forscht auf eigenen Wegen, errät den Aufenthalt des Kindes im Mutterleibe und schafft sich, von den Regungen der eigenen Sexualität geleitet, Ansichten über die Herkunft des Kindes vom Essen, über sein Geborenwerden durch den Darm, über die schwer zu ergründende Rolle des Vaters, und es ahnt bereits damals die Existenz des sexuellen Aktes, der ihm als etwas Feindseliges und Gewalttätiges erscheint. Aber wie seine eigene Sexualkonstitution der Aufgabe der Kinderzeugung noch nicht gewachsen ist, so muß auch seine Forschung, woher die Kinder kommen, im Sande verlaufen und als unvollendbar im Stiche gelassen werden. Der Eindruck dieses Mißglückens bei der ersten Probe intellektueller Selbständigkeit scheint ein nachhaltiger und tief deprimierender zu sein.[²⁴](#freud-08-08-0204)
 
 <!-- id: freud-08-08-0204 -->
-
-<a id="freud-08-08-0204"></a>
 
 <!-- gw-pages: 146 -->
 <!-- gw-status: read -->
@@ -784,8 +672,6 @@ Die Anwendung dieser Erwartungen auf den Fall des übermächtigen Forschertriebe
 
 <!-- id: freud-08-08-0039 -->
 
-<a id="freud-08-08-0039"></a>
-
 <!-- gw-pages: 146,147 -->
 <!-- gw-status: read -->
 <!-- gw-order: 65 -->
@@ -794,8 +680,6 @@ Die Anwendung dieser Erwartungen auf den Fall des übermächtigen Forschertriebe
 Wenn die Periode der infantilen Sexualforschung durch einen Schub energischer Sexualverdrängung abgeschlossen worden ist, leiten sich für das weitere Schicksal des Forschertriebes drei verschiedene Möglichkeiten aus seiner frühzeitlichen Verknüpfung mit sexuellen Interessen ab. Entweder die Forschung teilt das Schicksal der Sexualität, die Wißbegierde bleibt von da an gehemmt und die freie Betätigung der Intelligenz vielleicht für Lebenszeit eingeschränkt, besonders da kurze Zeit nachher durch die Erziehung die mächtige religiöse Denkhemmung zur Geltung gebracht wird. Dies ist der Typus der neurotischen Hemmung. Wir verstehen sehr wohl, daß die so erworbene Denkschwäche dem Ausbruch einer neurotischen Erkrankung wirksamen Vorschub leistet. In einem zweiten Typus ist die intellektuelle Entwicklung kräftig genug, um der an ihr zerrenden Sexualverdrängung zu widerstehen. Einige Zeit nach dem Untergang der infantilen Sexualforschung, wenn die Intelligenz erstarkt ist, bietet sie eingedenk der alten Verbindung ihre Hilfe zur Umgehung der Sexualverdrängung, und die unterdrückte Sexualforschung kehrt als Grübelzwang aus dem Unbewußten zurück, allerdings entstellt und unfrei, aber mächtig genug, um das Denken selbst zu sexualisieren und die intellektuellen Operationen mit der Lust und der Angst der eigentlichen Sexualvorgänge zu betonen. Das Forschen wird hier zur Sexualbetätigung, oft zur ausschließlichen, das Gefühl der Erledigung in Gedanken, der Klärung, wird an die Stelle der sexuellen Befriedigung gesetzt; aber der unabschließbare Charakter der Kinderforschung wiederholt sich auch darin, daß dies Grübeln nie ein Ende findet, und daß das gesuchte intellektuelle Gefühl der Lösung immer weiter in die Ferne rückt.
 
 <!-- id: freud-08-08-0040 -->
-
-<a id="freud-08-08-0040"></a>
 
 <!-- gw-pages: 147,148 -->
 <!-- gw-status: read -->
@@ -806,8 +690,6 @@ Der dritte, seltenste und vollkommenste, Typus entgeht kraft besonderer Anlage d
 
 <!-- id: freud-08-08-0041 -->
 
-<a id="freud-08-08-0041"></a>
-
 <!-- gw-pages: 148 -->
 <!-- gw-status: read -->
 <!-- gw-order: 67 -->
@@ -817,8 +699,6 @@ Wenn wir das Zusammentreffen des übermächtigen Forschertriebes bei Leonardo mi
 
 <!-- id: freud-08-08-0042 -->
 
-<a id="freud-08-08-0042"></a>
-
 <!-- gw-pages: 148,149 -->
 <!-- gw-status: read -->
 <!-- gw-order: 68 -->
@@ -827,8 +707,6 @@ Wenn wir das Zusammentreffen des übermächtigen Forschertriebes bei Leonardo mi
 Wir wissen sehr wenig von der Jugend Leonardos. Er wurde 1452 in dem kleinen Städtchen Vinci zwischen Florenz und Empoli geboren; er war ein uneheliches Kind, was in jener Zeit gewiß nicht als schwerer bürgerlicher Makel betrachtet wurde; sein Vater war Ser Piero da Vinci, ein Notar und Abkömmling einer Familie von Notaren und Landbebauern, die ihren Namen nach dem Orte Vinci führten; seine Mutter eine Catarina, wahrscheinlich ein Bauernmädchen, die später mit einem anderen Einwohner von Vinci verheiratet war. Diese Mutter kommt in der Lebensgeschichte Leonardos nicht mehr vor, nur der Dichter Mereschkowski glaubt ihre Spur nachweisen zu können. Die einzige sichere Auskunft über Leonardos Kindheit gibt ein amtliches Dokument aus dem Jahre 1457, ein Florentiner Steuerkataster, in welchem unter den Hausgenossen der Familie Vinci Leonardo als fünfjähriges illegitimes Kind des Ser Piero angeführt wird.[²⁵](#freud-08-08-0205) Die Ehe Ser Pieros mit einer Donna Albiera blieb kinderlos, darum konnte der kleine Leonardo im Hause seines Vaters aufgezogen werden. Dies Vaterhaus verließ er erst, als er, unbekannt in welchem Alter, als Lehrling in die Werkstatt des Andrea del Verrocchio eintrat. Im Jahre 1472 findet sich Leonardos Name bereits im Verzeichnis der Mitglieder der „Compagnia dei Pittori“. Das ist alles.
 
 <!-- id: freud-08-08-0205 -->
-
-<a id="freud-08-08-0205"></a>
 
 <!-- gw-pages: 149 -->
 <!-- gw-status: read -->
@@ -842,8 +720,6 @@ Wir wissen sehr wenig von der Jugend Leonardos. Er wurde 1452 in dem kleinen St�
 
 <!-- id: freud-08-08-0206 -->
 
-<a id="freud-08-08-0206"></a>
-
 <!-- gw-pages: 150 -->
 <!-- gw-status: read -->
 <!-- gw-order: 70 -->
@@ -852,8 +728,6 @@ Wir wissen sehr wenig von der Jugend Leonardos. Er wurde 1452 in dem kleinen St�
 ## II
 
 <!-- id: freud-08-08-0044 -->
-
-<a id="freud-08-08-0044"></a>
 
 <!-- gw-pages: 150 -->
 <!-- gw-status: read -->
@@ -864,8 +738,6 @@ Ein einziges Mal, soviel mir bekannt ist, hat Leonardo in eine seiner wissenscha
 
 <!-- id: freud-08-08-0045 -->
 
-<a id="freud-08-08-0045"></a>
-
 <!-- gw-pages: 150 -->
 <!-- gw-status: read -->
 <!-- gw-order: 72 -->
@@ -874,8 +746,6 @@ Ein einziges Mal, soviel mir bekannt ist, hat Leonardo in eine seiner wissenscha
 „Es scheint, daß es mir schon vorher bestimmt war, mich so gründlich mit dem Geier zu befassen, denn es kommt mir als eine ganz frühe Erinnerung in den Sinn, als ich noch in der Wiege lag, ist ein Geier zu mir herabgekommen, hat mir den Mund mit seinem Schwanz geöffnet und viele Male mit diesem seinen Schwanz gegen meine Lippen gestoßen.“[²⁶](#freud-08-08-0207)
 
 <!-- id: freud-08-08-0207 -->
-
-<a id="freud-08-08-0207"></a>
 
 <!-- gw-pages: 150 -->
 <!-- gw-status: read -->
@@ -889,8 +759,6 @@ Ein einziges Mal, soviel mir bekannt ist, hat Leonardo in eine seiner wissenscha
 
 <!-- id: freud-08-08-0046 -->
 
-<a id="freud-08-08-0046"></a>
-
 <!-- gw-pages: 150,151,152 -->
 <!-- gw-status: read -->
 <!-- gw-order: 74 -->
@@ -899,8 +767,6 @@ Ein einziges Mal, soviel mir bekannt ist, hat Leonardo in eine seiner wissenscha
 Eine Kindheitserinnerung also, und zwar höchst befremdender Art. Befremdend wegen ihres Inhaltes und wegen der Lebenszeit, in die sie verlegt wird. Daß ein Mensch eine Erinnerung an seine Säuglingszeit bewahren könne, ist vielleicht nicht unmöglich, kann aber keineswegs als gesichert gelten. Was jedoch diese Erinnerung Leonardos behauptet, daß ein Geier dem Kinde mit seinem Schwanz den Mund geöffnet, das klingt so unwahrscheinlich, so märchenhaft, daß eine andere Auffassung, die beiden Schwierigkeiten mit einem Schlage ein Ende macht, sich unserem Urteile besser empfiehlt. Jene Szene mit dem Geier wird nicht eine Erinnerung Leonardos sein, sondern eine Phantasie, die er sich später gebildet und in seine Kindheit versetzt hat.[²⁷](#freud-08-08-0208) Die Kindheitserinnerungen der Menschen haben oft keine andere Herkunft; sie werden überhaupt nicht, wie die bewußten Erinnerungen aus der Zeit der Reife, vom Erlebnis an fixiert und wiederholt, sondern erst in späterer Zeit, wenn die Kindheit schon vorüber ist, hervorgeholt, dabei verändert, verfälscht, in den Dienst späterer Tendenzen gestellt, so daß sie sich ganz allgemein von Phantasien nicht strenge scheiden lassen. Vielleicht kann man sich ihre Natur nicht besser klar machen, als indem man an die Art und Weise denkt, wie bei den alten Völkern die Geschichtsschreibung entstanden ist. Solange das Volk klein und schwach war, dachte es nicht daran, seine Geschichte zu schreiben; man bearbeitete den Boden des Landes, wehrte sich seiner Existenz gegen die Nachbarn, suchte ihnen Land abzugewinnen und zu Reichtum zu kommen. Es war eine heroische und unhistorische Zeit. Dann brach eine andere Zeit an, in der man zur Besinnung kam, sich reich und mächtig fühlte, und nun entstand das Bedürfnis zu erfahren, woher man gekommen und wie man geworden war. Die Geschichtsschreibung, welche begonnen hatte, die Erlebnisse der Jetztzeit fortlaufend zu verzeichnen, warf den Blick auch nach rückwärts in die Vergangenheit, sammelte Traditionen und Sagen, deutete die Überlebsel alter Zeiten in Sitten und Gebräuchen und schuf so eine Geschichte der Vorzeit. Es war unvermeidlich, daß diese Vorgeschichte eher ein Ausdruck der Meinungen und Wünsche der Gegenwart als ein Abbild der Vergangenheit wurde, denn vieles war von dem Gedächtnis des Volkes beseitigt, anderes entstellt worden, manche Spur der Vergangenheit wurde mißverständlich im Sinne der Gegenwart gedeutet, und überdies schrieb man ja nicht Geschichte aus den Motiven objektiver Wißbegierde, sondern weil man auf seine Zeitgenossen wirken, sie aneifern, erheben oder ihnen einen Spiegel vorhalten wollte. Das bewußte Gedächtnis eines Menschen von den Erlebnissen seiner Reifezeit ist nun durchaus jener Geschichtsschreibung zu vergleichen, und seine Kindheitserinnerungen entsprechen nach ihrer Entstehung und Verläßlichkeit wirklich der spät und tendenziös zurechtgemachten Geschichte der Urzeit eines Volkes.
 
 <!-- id: freud-08-08-0208 -->
-
-<a id="freud-08-08-0208"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: read -->
@@ -914,8 +780,6 @@ Eine Kindheitserinnerung also, und zwar höchst befremdender Art. Befremdend weg
 
 <!-- id: freud-08-08-0047 -->
 
-<a id="freud-08-08-0047"></a>
-
 <!-- gw-pages: 152,153 -->
 <!-- gw-status: read -->
 <!-- gw-order: 76 -->
@@ -924,8 +788,6 @@ Eine Kindheitserinnerung also, und zwar höchst befremdender Art. Befremdend weg
 Wenn die Erzählung Leonardos vom Geier, der ihn in der Wiege besucht, also nur eine spätgeborene Phantasie ist, so sollte man meinen, es könne sich kaum verlohnen, länger bei ihr zu verweilen. Zu ihrer Erklärung könnte man sich ja mit der offen kundgegebenen Tendenz begnügen, seiner Beschäftigung mit dem Problem des Vogelfluges die Weihe einer Schicksalsbestimmung zu leihen. Allein mit dieser Geringschätzung beginge man ein ähnliches Unrecht, wie wenn man das Material von Sagen, Traditionen und Deutungen in der Vorgeschichte eines Volkes leichthin verwerfen würde. Allen Entstellungen und Mißverständnissen zum Trotze ist die Realität der Vergangenheit doch durch sie repräsentiert; sie sind das, was das Volk aus den Erlebnissen seiner Urzeit gestaltet hat, unter der Herrschaft einstens mächtiger und heute noch wirksamer Motive, und könnte man nur durch die Kenntnis aller wirkenden Kräfte diese Entstellungen rückgängig machen, so müßte man hinter diesem sagenhaften Material die historische Wahrheit aufdecken können. Gleiches gilt für die Kindheitserinnerungen oder Phantasien der einzelnen. Es ist nicht gleichgültig, was ein Mensch aus seiner Kindheit zu erinnern glaubt; in der Regel sind hinter den von ihm selbst nicht verstandenen Erinnerungsresten unschätzbare Zeugnisse für die bedeutsamsten Züge seiner seelischen Entwicklung verborgen.[²⁸](#freud-08-08-0209) Da wir nun in den psychoanalytischen Techniken vortreffliche Hilfsmittel besitzen, um dies Verborgene ans Licht zu ziehen, wird uns der Versuch gestattet sein, die Lücke in Leonardos Lebensgeschichte durch die Analyse seiner Kindheitsphantasie auszufüllen. Erreichen wir dabei keinen befriedigenden Grad von Sicherheit, so müssen wir uns damit trösten, daß so vielen anderen Untersuchungen über den großen und rätselhaften Mann kein besseres Schicksal beschieden war.
 
 <!-- id: freud-08-08-0209 -->
-
-<a id="freud-08-08-0209"></a>
 
 <!-- gw-pages: 153 -->
 <!-- gw-status: read -->
@@ -939,8 +801,6 @@ Wenn die Erzählung Leonardos vom Geier, der ihn in der Wiege besucht, also nur 
 
 <!-- id: freud-08-08-0048 -->
 
-<a id="freud-08-08-0048"></a>
-
 <!-- gw-pages: 154 -->
 <!-- gw-status: read -->
 <!-- gw-order: 78 -->
@@ -949,8 +809,6 @@ Wenn die Erzählung Leonardos vom Geier, der ihn in der Wiege besucht, also nur 
 Wenn wir aber die Geierphantasie Leonardos mit dem Auge des Psychoanalytikers betrachten, so erscheint sie uns nicht lange fremdartig; wir glauben uns zu erinnern, daß wir oftmals, zum Beispiel in Träumen, ähnliches gefunden haben, so daß wir uns getrauen können, diese Phantasie aus der ihr eigentümlichen Sprache in gemeinverständliche Worte zu übersetzen. Die Übersetzung zielt dann aufs Erotische. Schwanz, „coda“, ist eines der bekanntesten Symbole und Ersatzbezeichnungen des männlichen Gliedes, im Italienischen nicht minder als in anderen Sprachen; die in der Phantasie enthaltene Situation, daß ein Geier den Mund des Kindes öffnet und mit dem Schwanz tüchtig darin herumarbeitet, entspricht der Vorstellung einer Fellatio, eines sexuellen Aktes, bei dem das Glied in den Mund der gebrauchten Person eingeführt wird. Sonderbar genug, daß diese Phantasie so durchwegs passiven Charakter an sich trägt; sie ähnelt auch gewissen Träumen und Phantasien von Frauen oder passiven Homosexuellen (die im Sexualverkehr die weibliche Rolle spielen).
 
 <!-- id: freud-08-08-0049 -->
-
-<a id="freud-08-08-0049"></a>
 
 <!-- gw-pages: 154 -->
 <!-- gw-status: read -->
@@ -961,8 +819,6 @@ Möge der Leser nun an sich halten und nicht in aufflammender Entrüstung der Ps
 
 <!-- id: freud-08-08-0050 -->
 
-<a id="freud-08-08-0050"></a>
-
 <!-- gw-pages: 154,155 -->
 <!-- gw-status: read -->
 <!-- gw-order: 80 -->
@@ -971,8 +827,6 @@ Möge der Leser nun an sich halten und nicht in aufflammender Entrüstung der Ps
 Die Neigung, das Glied des Mannes in den Mund zu nehmen, um daran zu saugen, die in der bürgerlichen Gesellschaft zu den abscheulichen sexuellen Perversionen gerechnet wird, kommt doch bei den Frauen unserer Zeit — und, wie alte Bildwerke beweisen, auch früherer Zeiten — sehr häufig vor und scheint im Zustande der Verliebtheit ihren anstößigen Charakter völlig abzustreifen. Der Arzt begegnet Phantasien, die sich auf diese Neigung gründen, auch bei weiblichen Personen, die nicht durch die Lektüre der „Psychopathia sexualis“ von v. Krafft-Ebing oder durch sonstige Mitteilung zur Kenntnis von der Möglichkeit einer derartigen Sexualbefriedigung gelangt sind. Es scheint, daß es den Frauen leicht wird, aus Eigenem solche Wunschphantasien zu schaffen.[²⁹](#freud-08-08-0210) Die Nachforschung lehrt uns denn auch, daß diese von der Sitte so schwer geächtete Situation die harmloseste Ableitung zuläßt. Sie ist nichts anderes als die Umarbeitung einer anderen Situation, in welcher wir uns einst alle behaglich fühlten, als wir im Säuglingsalter („essendo io in culla“) die Brustwarze der Mutter oder Amme in den Mund nahmen, um an ihr zu saugen. Der organische Eindruck dieses unseres ersten Lebensgenusses ist wohl unzerstörbar eingeprägt geblieben; wenn das Kind später das Euter der Kuh kennenlernt, das seiner Funktion nach einer Brustwarze, seiner Gestalt und Lage am Unterleib nach aber einem Penis gleichkommt, hat es die Vorstufe für die spätere Bildung jener anstößigen sexuellen Phantasie gewonnen.
 
 <!-- id: freud-08-08-0210 -->
-
-<a id="freud-08-08-0210"></a>
 
 <!-- gw-pages: 155 -->
 <!-- gw-status: read -->
@@ -986,8 +840,6 @@ Die Neigung, das Glied des Mannes in den Mund zu nehmen, um daran zu saugen, die
 
 <!-- id: freud-08-08-0051 -->
 
-<a id="freud-08-08-0051"></a>
-
 <!-- gw-pages: 155,156 -->
 <!-- gw-status: read -->
 <!-- gw-order: 82 -->
@@ -996,8 +848,6 @@ Die Neigung, das Glied des Mannes in den Mund zu nehmen, um daran zu saugen, die
 Wir verstehen jetzt, warum Leonardo die Erinnerung an das angebliche Erlebnis mit dem Geier in seine Säuglingszeit verlegt. Hinter dieser Phantasie verbirgt sich doch nichts anderes als eine Reminiszenz an das Saugen — oder Gesäugtwerden — an der Mutterbrust, welche menschlich schöne Szene er wie so viele andere Künstler an der Mutter Gottes und ihrem Kinde mit dem Pinsel darzustellen unternommen hat. Allerdings wollen wir auch festhalten, was wir noch nicht verstehen, daß diese für beide Geschlechter gleich bedeutsame Reminiszenz von dem Manne Leonardo zu einer passiven homosexuellen Phantasie umgearbeitet worden ist. Wir werden die Frage vorläufig bei Seite lassen, welcher Zusammenhang etwa die Homosexualität mit dem Saugen an der Mutterbrust verbindet, und uns bloß daran erinnern, daß die Tradition Leonardo wirklich als einen homosexuell Fühlenden bezeichnet. Dabei gilt es uns gleich, ob jene Anklage gegen den Jüngling Leonardo berechtigt war oder nicht; nicht die reale Betätigung, sondern die Einstellung des Gefühls entscheidet für uns darüber, ob wir irgend jemand die Eigentümlichkeit der Inversion zuerkennen sollen.
 
 <!-- id: freud-08-08-0052 -->
-
-<a id="freud-08-08-0052"></a>
 
 <!-- gw-pages: 156 -->
 <!-- gw-status: read -->
@@ -1008,8 +858,6 @@ Ein anderer unverstandener Zug der Kindheitsphantasie Leonardos nimmt unser Inte
 
 <!-- id: freud-08-08-0053 -->
 
-<a id="freud-08-08-0053"></a>
-
 <!-- gw-pages: 156 -->
 <!-- gw-status: read -->
 <!-- gw-order: 84 -->
@@ -1018,8 +866,6 @@ Ein anderer unverstandener Zug der Kindheitsphantasie Leonardos nimmt unser Inte
 Ein Einfall bietet sich da, so fernab liegend, daß man versucht wäre, auf ihn zu verzichten. In der heiligen Bilderschrift der alten Ägypter wird die Mutter allerdings mit dem Bilde des Geiers geschrieben.[³⁰](#freud-08-08-0211) Diese Ägypter verehrten auch eine mütterliche Gottheit, die geierköpfig gebildet wurde oder mit mehreren Köpfen, von denen wenigstens einer der eines Geiers war.[³¹](#freud-08-08-0212) Der Name dieser Göttin wurde Mut ausgesprochen; ob die Lautähnlichkeit mit unserem Worte „Mutter“ nur eine zufällige ist? So steht der Geier wirklich in Beziehung zur Mutter, aber was kann uns das helfen? Dürfen wir Leonardo denn diese Kenntnis zumuten, wenn die Lesung der Hieroglyphen erst François Champollion (1790—1832) gelungen ist?[³²](#freud-08-08-0213)
 
 <!-- id: freud-08-08-0211 -->
-
-<a id="freud-08-08-0211"></a>
 
 <!-- gw-pages: 156 -->
 <!-- gw-status: read -->
@@ -1033,8 +879,6 @@ Ein Einfall bietet sich da, so fernab liegend, daß man versucht wäre, auf ihn 
 
 <!-- id: freud-08-08-0212 -->
 
-<a id="freud-08-08-0212"></a>
-
 <!-- gw-pages: 156 -->
 <!-- gw-status: read -->
 <!-- gw-order: 86 -->
@@ -1046,8 +890,6 @@ Ein Einfall bietet sich da, so fernab liegend, daß man versucht wäre, auf ihn 
 > [31)](#freud-08-08-0053) Roscher, Ausf. Lexikon der griechischen und römischen Mythologie. Artikel „Mut“, II. Bd., 1894—1897. — Lanzone, Dizionario di mitologia egizia. Torino 1882.
 
 <!-- id: freud-08-08-0213 -->
-
-<a id="freud-08-08-0213"></a>
 
 <!-- gw-pages: 156 -->
 <!-- gw-status: read -->
@@ -1061,8 +903,6 @@ Ein Einfall bietet sich da, so fernab liegend, daß man versucht wäre, auf ihn 
 
 <!-- id: freud-08-08-0054 -->
 
-<a id="freud-08-08-0054"></a>
-
 <!-- gw-pages: 156,157 -->
 <!-- gw-status: read -->
 <!-- gw-order: 88 -->
@@ -1071,8 +911,6 @@ Ein Einfall bietet sich da, so fernab liegend, daß man versucht wäre, auf ihn 
 Man möchte sich dafür interessieren, auf welchem Wege auch nur die alten Ägypter dazu gekommen sind, den Geier zum Symbol der Mütterlichkeit zu wählen. Nun war die Religion und Kultur der Ägypter bereits den Griechen und Römern Gegenstand wissenschaftlicher Neugierde, und lange, ehe wir selbst die Denkmäler Ägyptens lesen konnten, standen uns einzelne Mitteilungen darüber aus erhaltenen Schriften des klassischen Altertums zu Gebote, Schriften, die teils von bekannten Autoren herrühren, wie Strabo, Plutarch, Aminianus Marcellus, teils unbekannte Namen tragen und unsicher in ihrer Herkunft und Abfassungszeit sind wie die Hieroglyphica des Horapollo Nilus und das unter dem Götternamen des Hermes Trismegistos überlieferte Buch orientalischer Priesterweisheit. Aus diesen Quellen erfahren wir, daß der Geier als Symbol der Mütterlichkeit galt, weil man glaubte, es gäbe nur weibliche Geier und keine männlichen von dieser Vogelart.[³³](#freud-08-08-0214) Die Naturgeschichte der Alten kannte auch ein Gegenstück zu dieser Einschränkung; bei den Skarabäen, den von den Ägyptern als göttlich verehrten Käfern, meinten sie, gebe es nur Männchen.[³⁴](#freud-08-08-0215)
 
 <!-- id: freud-08-08-0214 -->
-
-<a id="freud-08-08-0214"></a>
 
 <!-- gw-pages: 157 -->
 <!-- gw-status: read -->
@@ -1086,8 +924,6 @@ Man möchte sich dafür interessieren, auf welchem Wege auch nur die alten Ägyp
 
 <!-- id: freud-08-08-0215 -->
 
-<a id="freud-08-08-0215"></a>
-
 <!-- gw-pages: 157 -->
 <!-- gw-status: read -->
 <!-- gw-order: 90 -->
@@ -1100,8 +936,6 @@ Man möchte sich dafür interessieren, auf welchem Wege auch nur die alten Ägyp
 
 <!-- id: freud-08-08-0055 -->
 
-<a id="freud-08-08-0055"></a>
-
 <!-- gw-pages: 157 -->
 <!-- gw-status: read -->
 <!-- gw-order: 91 -->
@@ -1110,8 +944,6 @@ Man möchte sich dafür interessieren, auf welchem Wege auch nur die alten Ägyp
 Wie sollte nun die Befruchtung der Geier vor sich gehen, wenn sie alle nur Weibchen waren? Darüber gibt eine Stelle des Horapollo[³⁵](#freud-08-08-0216) guten Aufschluß. Zu einer gewissen Zeit halten diese Vögel im Fluge inne, öffnen ihre Scheide und empfangen vom Winde.
 
 <!-- id: freud-08-08-0216 -->
-
-<a id="freud-08-08-0216"></a>
 
 <!-- gw-pages: 157 -->
 <!-- gw-status: read -->
@@ -1125,8 +957,6 @@ Wie sollte nun die Befruchtung der Geier vor sich gehen, wenn sie alle nur Weibc
 
 <!-- id: freud-08-08-0056 -->
 
-<a id="freud-08-08-0056"></a>
-
 <!-- gw-pages: 157,158 -->
 <!-- gw-status: read -->
 <!-- gw-order: 93 -->
@@ -1135,8 +965,6 @@ Wie sollte nun die Befruchtung der Geier vor sich gehen, wenn sie alle nur Weibc
 Wir sind jetzt unerwarteterweise dazu gelangt, etwas für recht wahrscheinlich zu halten, was wir vor kurzem noch als absurd zurückweisen mußten. Leonardo kann das wissenschaftliche Märchen, dem es der Geier verdankt, daß die Ägypter mit seinem Bilde den Begriff der Mutter schrieben, sehr wohl gekannt haben. Er war ein Vielleser, dessen Interesse alle Gebiete der Literatur und des Wissens umfaßte. Wir besitzen im Codex atlanticus ein Verzeichnis aller Bücher, die er zu einer gewissen Zeit besaß,[³⁶](#freud-08-08-0217) dazu zahlreiche Notizen über andere Bücher, die er von Freunden entlehnt hatte, und nach den Exzerpten, die Fr. Richter[³⁷](#freud-08-08-0218) aus seinen Aufzeichnungen zusammengestellt hat, können wir den Umfang seiner Lektüre kaum überschätzen. Unter dieser Zahl fehlen auch ältere wie gleichzeitige Werke von naturwissenschaftlichem Inhalte nicht. Alle diese Bücher waren zu jener Zeit schon im Drucke vorhanden, und gerade Mailand war für Italien die Hauptstätte der jungen Buchdruckerkunst.
 
 <!-- id: freud-08-08-0217 -->
-
-<a id="freud-08-08-0217"></a>
 
 <!-- gw-pages: 158 -->
 <!-- gw-status: read -->
@@ -1150,8 +978,6 @@ Wir sind jetzt unerwarteterweise dazu gelangt, etwas für recht wahrscheinlich z
 
 <!-- id: freud-08-08-0218 -->
 
-<a id="freud-08-08-0218"></a>
-
 <!-- gw-pages: 158 -->
 <!-- gw-status: read -->
 <!-- gw-order: 95 -->
@@ -1164,8 +990,6 @@ Wir sind jetzt unerwarteterweise dazu gelangt, etwas für recht wahrscheinlich z
 
 <!-- id: freud-08-08-0057 -->
 
-<a id="freud-08-08-0057"></a>
-
 <!-- gw-pages: 158 -->
 <!-- gw-status: read -->
 <!-- gw-order: 96 -->
@@ -1174,8 +998,6 @@ Wir sind jetzt unerwarteterweise dazu gelangt, etwas für recht wahrscheinlich z
 Wenn wir nun weitergehen, stoßen wir auf eine Nachricht, welche die Wahrscheinlichkeit, Leonardo habe das Geiermärchen gekannt, zur Sicherheit steigern kann. Der gelehrte Herausgeber und Kommentator des Horapollo bemerkt zu dem bereits zitierten Text (p. 172): Caeterum hanc fabulam de vulturibus cupide amplexi sunt Patres Ecclesiastici, ut ita argumento ex rerum natura petito refutarent eos, qui Virginis partum negabant; itaque apud omnes fere hujus rei mentio occurrit.
 
 <!-- id: freud-08-08-0058 -->
-
-<a id="freud-08-08-0058"></a>
 
 <!-- gw-pages: 158,159 -->
 <!-- gw-status: read -->
@@ -1186,8 +1008,6 @@ Also die Fabel von der Eingeschlechtigkeit und der Empfängnis der Geier war kei
 
 <!-- id: freud-08-08-0059 -->
 
-<a id="freud-08-08-0059"></a>
-
 <!-- gw-pages: 159 -->
 <!-- gw-status: read -->
 <!-- gw-order: 98 -->
@@ -1196,8 +1016,6 @@ Also die Fabel von der Eingeschlechtigkeit und der Empfängnis der Geier war kei
 Die Entstehung der Geierphantasie Leonardos können wir uns nun in folgender Weise vorstellen. Als er einmal bei einem Kirchenvater oder in einem naturwissenschaftlichen Buche davon las, die Geier seien alle Weibchen und wüßten sich ohne Mithilfe von Männchen fortzupflanzen, da tauchte in ihm eine Erinnerung auf, die sich zu jener Phantasie umgestaltete, die aber besagen wollte, er sei ja auch so ein Geierkind gewesen, das eine Mutter, aber keinen Vater gehabt habe, und dazu gesellte sich in der Art, wie so alte Eindrücke sich allein äußern können, ein Nachhall des Genusses, der ihm an der Mutterbrust zuteil geworden war. Die von den Autoren hergestellte Anspielung auf die jedem Künstler teure Vorstellung der heiligen Jungfrau mit dem Kinde mußte dazu beitragen, ihm diese Phantasie wertvoll und bedeutsam erscheinen zu lassen. Kam er doch so dazu, sich mit dem Christusknaben, dem Tröster und Erlöser nicht nur des einen Weibes, zu identifizieren.
 
 <!-- id: freud-08-08-0060 -->
-
-<a id="freud-08-08-0060"></a>
 
 <!-- gw-pages: 159,160 -->
 <!-- gw-status: read -->
@@ -1208,8 +1026,6 @@ Wenn wir eine Kindheitsphantasie zersetzen, streben wir danach, deren realen Eri
 
 <!-- id: freud-08-08-0061 -->
 
-<a id="freud-08-08-0061"></a>
-
 <!-- gw-pages: 160,161 -->
 <!-- gw-status: read -->
 <!-- gw-order: 100 -->
@@ -1218,8 +1034,6 @@ Wenn wir eine Kindheitsphantasie zersetzen, streben wir danach, deren realen Eri
 Wenn es richtig ist, daß die unverständlichen Kindheitserinnerungen und die auf sie gebauten Phantasien eines Menschen stets das Wichtigste aus seiner seelischen Entwicklung herausheben, so muß die durch die Geierphantasie erhärtete Tatsache, daß Leonardo seine ersten Lebensjahre allein mit der Mutter verbracht hat, von entscheidendstem Einfluß auf die Gestaltung seines inneren Lebens gewesen sein. Unter den Wirkungen dieser Konstellation kann es nicht gefehlt haben, daß das Kind, welches in seinem jungen Leben ein Problem mehr vorfand als andere Kinder, mit besonderer Leidenschaft über diese Rätsel zu grübeln begann und so frühzeitig ein Forscher wurde, den die großen Fragen quälten, woher die Kinder kommen und was der Vater mit ihrer Entstehung zu tun habe. Die Ahnung dieses Zusammenhanges zwischen seiner Forschung und seiner Kindheitsgeschichte hat ihm dann später den Ausruf entlockt, ihm sei es wohl von jeher bestimmt gewesen, sich in das Problem des Vogelfluges zu vertiefen, da er schon in der Wiege von einem Geier heimgesucht worden war. Die Wißbegierde, die sich auf den Vogelflug richtete, von der infantilen Sexualforschung abzuleiten, wird eine spätere, unschwer zu erledigende Aufgabe sein.
 
 <!-- id: freud-08-08-0219 -->
-
-<a id="freud-08-08-0219"></a>
 
 <!-- gw-pages: 162 -->
 <!-- gw-status: read -->
@@ -1230,8 +1044,6 @@ Wenn es richtig ist, daß die unverständlichen Kindheitserinnerungen und die au
 
 <!-- id: freud-08-08-0063 -->
 
-<a id="freud-08-08-0063"></a>
-
 <!-- gw-pages: 162 -->
 <!-- gw-status: read -->
 <!-- gw-order: 102 -->
@@ -1240,8 +1052,6 @@ Wenn es richtig ist, daß die unverständlichen Kindheitserinnerungen und die au
 In der Kindheitsphantasie Leonardos repräsentierte uns das Element des Geiers den realen Erinnerungsinhalt; der Zusammenhang, in den Leonardo selbst seine Phantasie gestellt hatte, warf ein helles Licht auf die Bedeutung dieses Inhalts für sein späteres Leben. Bei fortschreitender Deutungsarbeit stoßen wir nun auf das befremdliche Problem, warum dieser Erinnerungsinhalt in eine homosexuelle Situation umgearbeitet worden ist. Die Mutter, die das Kind säugt, — besser: an der das Kind saugt, — ist in einen Geiervogel verwandelt, der dem Kinde seinen Schwanz in den Mund steckt. Wir behaupten, daß die „Coda“ des Geiers nach gemeinem substituierenden Sprachgebrauch gar nichts anderes als ein männliches Genitale, einen Penis, bedeuten kann. Aber wir verstehen nicht, wie die Phantasietätigkeit dazu gelangen kann, gerade den mütterlichen Vogel mit dem Abzeichen der Männlichkeit auszustatten, und werden angesichts dieser Absurdität an der Möglichkeit irre, dieses Phantasiegebilde auf einen vernünftigen Sinn zu reduzieren.
 
 <!-- id: freud-08-08-0064 -->
-
-<a id="freud-08-08-0064"></a>
 
 <!-- gw-pages: 162 -->
 <!-- gw-status: read -->
@@ -1252,8 +1062,6 @@ Indes wir dürfen nicht verzagen. Wieviel scheinbar absurde Träume haben wir ni
 
 <!-- id: freud-08-08-0065 -->
 
-<a id="freud-08-08-0065"></a>
-
 <!-- gw-pages: 162,163 -->
 <!-- gw-status: read -->
 <!-- gw-order: 104 -->
@@ -1263,8 +1071,6 @@ Erinnern wir uns daran, daß es nicht gut ist, wenn sich eine Sonderbarkeit vere
 
 <!-- id: freud-08-08-0066 -->
 
-<a id="freud-08-08-0066"></a>
-
 <!-- gw-pages: 163 -->
 <!-- gw-status: read -->
 <!-- gw-order: 105 -->
@@ -1273,8 +1079,6 @@ Erinnern wir uns daran, daß es nicht gut ist, wenn sich eine Sonderbarkeit vere
 Die geierköpfig gebildete Göttin Mut der Ägypter, eine Gestalt von ganz unpersönlichem Charakter, wie Drexler in Roschers Lexikon urteilt, wurde häufig mit anderen mütterlichen Gottheiten von lebendigerer Individualität wie Isis und Hathor verschmolzen, behielt aber daneben ihre gesonderte Existenz und Verehrung. Es war eine besondere Eigentümlichkeit des ägyptischen Pantheons, daß die einzelnen Götter nicht im Synkretismus untergingen. Neben der Götterkomposition blieb die einfache Göttergestalt in ihrer Selbständigkeit bestehen. Diese geierköpfige mütterliche Gottheit wurde nun von den Ägyptern in den meisten Darstellungen phallisch gebildet;[³⁸](#freud-08-08-0220) ihr durch die Brüste als weiblich gekennzeichneter Körper trug auch ein männliches Glied im Zustande der Erektion.
 
 <!-- id: freud-08-08-0220 -->
-
-<a id="freud-08-08-0220"></a>
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: read -->
@@ -1288,8 +1092,6 @@ Die geierköpfig gebildete Göttin Mut der Ägypter, eine Gestalt von ganz unper
 
 <!-- id: freud-08-08-0067 -->
 
-<a id="freud-08-08-0067"></a>
-
 <!-- gw-pages: 163 -->
 <!-- gw-status: read -->
 <!-- gw-order: 107 -->
@@ -1299,8 +1101,6 @@ Bei der Göttin Mut also dieselbe Vereinigung mütterlicher und männlicher Char
 
 <!-- id: freud-08-08-0068 -->
 
-<a id="freud-08-08-0068"></a>
-
 <!-- gw-pages: 163,164 -->
 <!-- gw-status: read -->
 <!-- gw-order: 108 -->
@@ -1309,8 +1109,6 @@ Bei der Göttin Mut also dieselbe Vereinigung mütterlicher und männlicher Char
 Die Mythologie kann uns berichten, daß die androgyne Bildung, die Vereinigung männlicher und weiblicher Geschlechtscharaktere, nicht nur der Mut zukam, sondern auch anderen Gottheiten wie der Isis und Hathor, aber diesen vielleicht nur, insofern sie auch mütterliche Natur hatten und mit der Mut verschmolzen wurden.[³⁹](#freud-08-08-0221) Sie lehrt uns ferner, daß andere Gottheiten der Ägypter, wie die Neith von Sais, aus der später die griechische Athene wurde, ursprünglich androgyn, d. i. hermaphroditisch aufgefaßt wurden, und daß das gleiche für viele der griechischen Götter besonders aus dem Kreise des Dionysos, aber auch für die später zur weiblichen Liebesgöttin eingeschränkte Aphrodite galt. Sie mag dann die Erklärung versuchen, daß der dem weiblichen Körper angefügte Phallus die schöpferische Urkraft der Natur bedeuten solle, und daß alle diese hermaphroditischen Götterbildungen die Idee ausdrücken, erst die Vereinigung von Männlichem und Weiblichem könne eine würdige Darstellung der göttlichen Vollkommenheit ergeben. Aber keine dieser Bemerkungen klärt uns das psychologische Rätsel, daß die Phantasie der Menschen keinen Anstoß daran nimmt, eine Gestalt, die ihr das Wesen der Mutter verkörpern soll, mit dem zur Mütterlichkeit gegensätzlichen Zeichen der männlichen Kraft zu versehen.
 
 <!-- id: freud-08-08-0221 -->
-
-<a id="freud-08-08-0221"></a>
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: read -->
@@ -1324,8 +1122,6 @@ Die Mythologie kann uns berichten, daß die androgyne Bildung, die Vereinigung m
 
 <!-- id: freud-08-08-0069 -->
 
-<a id="freud-08-08-0069"></a>
-
 <!-- gw-pages: 164,165 -->
 <!-- gw-status: read -->
 <!-- gw-order: 110 -->
@@ -1334,8 +1130,6 @@ Die Mythologie kann uns berichten, daß die androgyne Bildung, die Vereinigung m
 Die Aufklärung kommt von seiten der infantilen Sexualtheorien. Es hatte allerdings eine Zeit gegeben, in der das männliche Genitale mit der Darstellung der Mutter vereinbar gefunden wurde. Wenn das männliche Kind seine Wißbegierde zuerst auf die Rätsel des Geschlechtslebens richtet, wird es von dem Interesse für sein eigenes Genitale beherrscht. Es findet diesen Teil seines Körpers zu wertvoll und zu wichtig, als daß es glauben könnte, er würde anderen Personen fehlen, denen es sich so ähnlich fühlt. Da es nicht erraten kann, daß es noch einen anderen, gleichwertigen Typus von Genitalbildung gibt, muß es zur Annahme greifen, daß alle Menschen, auch die Frauen, ein solches Glied wie er besitzen. Dieses Vorurteil setzt sich bei dem jugendlichen Forscher so fest, daß es auch durch die ersten Beobachtungen an den Genitalien kleiner Mädchen nicht zerstört wird. Die Wahrnehmung sagt ihm allerdings, daß da etwas anders ist als bei ihm, aber er ist nicht imstande, sich als Inhalt dieser Wahrnehmung einzugestehen, daß er beim Mädchen das Glied nicht finden könne. Daß das Glied fehlen könne, ist ihm eine unheimliche, unerträgliche Vorstellung, er versucht darum eine vermittelnde Entscheidung: das Glied sei auch beim Mädchen vorhanden, aber es sei noch sehr klein; es werde später wachsen.[⁴⁰](#freud-08-08-0222) Scheint sich diese Erwartung bei späteren Beobachtungen nicht zu erfüllen, so bietet sich ihm ein anderer Ausweg. Das Glied war auch beim kleinen Mädchen da, aber es ist abgeschnitten worden, an seiner Stelle ist eine Wunde geblieben. Dieser Fortschritt der Theorie verwertet bereits eigene Erfahrungen von peinlichem Charakter; er hat unterdes die Drohung gehört, daß man ihm das teure Organ wegnehmen wird, wenn er sein Interesse dafür allzu deutlich betätigt. Unter dem Einfluß dieser Kastrationsandrohung deutet er jetzt seine Auffassung des weiblichen Genitales um; er wird von nun an für seine Männlichkeit zittern, dabei aber die unglücklichen Geschöpfe verachten, an denen nach seiner Meinung die grausame Bestrafung bereits vollzogen worden ist.[⁴¹](#freud-08-08-0223)
 
 <!-- id: freud-08-08-0222 -->
-
-<a id="freud-08-08-0222"></a>
 
 <!-- gw-pages: 165 -->
 <!-- gw-status: read -->
@@ -1349,8 +1143,6 @@ Die Aufklärung kommt von seiten der infantilen Sexualtheorien. Es hatte allerdi
 
 <!-- id: freud-08-08-0223 -->
 
-<a id="freud-08-08-0223"></a>
-
 <!-- gw-pages: 165 -->
 <!-- gw-status: read -->
 <!-- gw-order: 112 -->
@@ -1363,8 +1155,6 @@ Die Aufklärung kommt von seiten der infantilen Sexualtheorien. Es hatte allerdi
 
 <!-- id: freud-08-08-0070 -->
 
-<a id="freud-08-08-0070"></a>
-
 <!-- gw-pages: 165,166 -->
 <!-- gw-status: read -->
 <!-- gw-order: 113 -->
@@ -1374,8 +1164,6 @@ Ehe das Kind unter die Herrschaft des Kastrationskomplexes geriet, zur Zeit, als
 
 <!-- id: freud-08-08-0071 -->
 
-<a id="freud-08-08-0071"></a>
-
 <!-- gw-pages: 166,167 -->
 <!-- gw-status: read -->
 <!-- gw-order: 114 -->
@@ -1384,8 +1172,6 @@ Ehe das Kind unter die Herrschaft des Kastrationskomplexes geriet, zur Zeit, als
 Man wird zu den Betätigungen der kindlichen Sexualität kein richtiges Verhältnis gewinnen und wahrscheinlich zur Auskunft greifen, diese Mitteilungen für unglaubwürdig zu erklären, solange man den Standpunkt unserer kulturellen Geringschätzung der Genitalien und der Geschlechtsfunktionen überhaupt nicht verläßt. Zum Verständnis des kindlichen Seelenlebens bedarf es urzeitlicher Analogien. Für uns sind die Genitalien schon seit einer langen Reihe von Generationen die Pudenda, Gegenstände der Scham, und bei weiter gediehener Sexualverdrängung sogar des Ekels. Wirft man einen umfassenden Blick auf das Sexualleben unserer Zeit, besonders das der die menschliche Kultur tragenden Schichten, so ist man versucht zu sagen: Widerwillig nur fügen sich die heute Lebenden in ihrer Mehrheit den Geboten der Fortpflanzung und fühlen sich dabei in ihrer menschlichen Würde gekränkt und herabgesetzt. Was an anderer Auffassung des Geschlechtslebens unter uns vorhanden ist, hat sich auf die roh gebliebenen, niedrigen Volksschichten zurückgezogen, versteckt sich bei den höheren und verfeinerten als kulturell minderwertig und wagt seine Betätigung nur unter den verbitternden Mahnungen eines schlechten Gewissens. Anders war es in den Urzeiten des Menschengeschlechts. Aus den mühseligen Sammlungen der Kulturforscher kann man sich die Überzeugung holen, daß die Genitalien ursprünglich der Stolz und die Hoffnung der Lebenden waren, göttliche Verehrung genossen und die Göttlichkeit ihrer Funktionen auf alle neu erlernten Tätigkeiten der Menschen übertrugen. Ungezählte Göttergestalten erhoben sich durch Sublimierung aus ihrem Wesen, und zur Zeit, da der Zusammenhang der offiziellen Religionen mit der Geschlechtstätigkeit bereits dem allgemeinen Bewußtsein verhüllt war, bemühten sich Geheimkulte, ihn bei einer Anzahl von Eingeweihten lebend zu erhalten. Endlich geschah es im Laufe der Kulturentwicklung, daß so viel Göttliches und Heiliges aus der Geschlechtlichkeit extrahiert war, bis der erschöpfte Rest der Verachtung verfiel. Aber bei der Unvertilgbarkeit, die in der Natur aller seelischen Spuren liegt, darf man sich nicht verwundern, daß selbst die primitivsten Formen von Anbetung der Genitalien bis in ganz rezente Zeiten nachzuweisen sind, und daß Sprachgebrauch, Sitten und Aberglauben der heutigen Menschheit die Überlebsel von allen Phasen dieses Entwicklungsganges enthalten.[⁴²](#freud-08-08-0224)
 
 <!-- id: freud-08-08-0224 -->
-
-<a id="freud-08-08-0224"></a>
 
 <!-- gw-pages: 167 -->
 <!-- gw-status: read -->
@@ -1399,8 +1185,6 @@ Man wird zu den Betätigungen der kindlichen Sexualität kein richtiges Verhält
 
 <!-- id: freud-08-08-0072 -->
 
-<a id="freud-08-08-0072"></a>
-
 <!-- gw-pages: 167,168 -->
 <!-- gw-status: read -->
 <!-- gw-order: 116 -->
@@ -1409,8 +1193,6 @@ Man wird zu den Betätigungen der kindlichen Sexualität kein richtiges Verhält
 Wir sind durch gewichtige biologische Analogien darauf vorbereitet, daß die seelische Entwicklung des Einzelnen den Lauf der Menschheitsentwicklung abgekürzt wiederhole, und werden darum nicht unwahrscheinlich finden, was die psychoanalytische Erforschung der Kinderseele über die infantile Schätzung der Genitalien ergeben hat. Die kindliche Annahme des mütterlichen Penis ist nun die gemeinsame Quelle, aus der sich die androgyne Bildung der mütterlichen Gottheiten wie der ägyptischen Mut und die „Coda“ des Geiers in Leonardos Kindheitsphantasie ableiten. Wir heißen ja diese Götterdarstellungen nur mißverständlich hermaphroditisch im ärztlichen Sinne des Wortes. Keine von ihnen vereinigt die wirklichen Genitalien beider Geschlechter, wie sie in manchen Mißbildungen vereinigt sind zum Abscheu jedes menschlichen Auges; sie fügen bloß den Brüsten als Abzeichen der Mütterlichkeit das männliche Glied hinzu, wie es in der ersten Vorstellung des Kindes vom Leibe der Mutter vorhanden war. Die Mythologie hat diese ehrwürdige, uranfänglich phantasierte Körperbildung der Mutter für die Gläubigen erhalten. Die Hervorhebung des Geierschwanzes in der Phantasie Leonardos können wir nun so übersetzen: Damals, als sich meine zärtliche Neugierde auf die Mutter richtete und ich ihr noch ein Genitale wie mein eigenes zuschrieb. Ein weiteres Zeugnis für die frühzeitige Sexualforschung Leonardos, die nach unserer Meinung ausschlaggebend für sein ganzes späteres Leben wurde.
 
 <!-- id: freud-08-08-0073 -->
-
-<a id="freud-08-08-0073"></a>
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: read -->
@@ -1421,8 +1203,6 @@ Eine kurze Überlegung mahnt uns jetzt, daß wir uns mit der Aufklärung des Gei
 
 <!-- id: freud-08-08-0074 -->
 
-<a id="freud-08-08-0074"></a>
-
 <!-- gw-pages: 168,169 -->
 <!-- gw-status: read -->
 <!-- gw-order: 118 -->
@@ -1431,8 +1211,6 @@ Eine kurze Überlegung mahnt uns jetzt, daß wir uns mit der Aufklärung des Gei
 Die homosexuellen Männer, die in unseren Tagen eine energische Aktion gegen die gesetzliche Einschränkung ihrer Sexualbetätigung unternommen haben, lieben es, sich durch ihre theoretischen Wortführer als eine von Anfang an gesonderte geschlechtliche Abart, als sexuelle Zwischenstufen, als ein „drittes Geschlecht“ hinstellen zu lassen. Sie seien Männer, denen organische Bedingungen vom Keime an das Wohlgefallen am Mann aufgenötigt, das am Weibe versagt hätten. So gerne man nun aus humanen Rücksichten ihre Forderungen unterschreibt, so zurückhaltend darf man gegen ihre Theorien sein, die ohne Berücksichtigung der psychischen Genese der Homosexualität aufgestellt worden sind. Die Psychoanalyse bietet die Mittel, diese Lücke auszufüllen und die Behauptungen der Homosexuellen der Probe zu unterziehen. Sie hat dieser Aufgabe erst bei einer geringen Zahl von Personen genügen können, aber alle bisher vorgenommenen Untersuchungen brachten das nämliche überraschende Ergebnis.[⁴³](#freud-08-08-0225) Bei allen unseren homosexuellen Männern gab es in der ersten, vom Individuum später vergessenen Kindheit eine sehr intensive erotische Bindung an eine weibliche Person, in der Regel an die Mutter, hervorgerufen oder begünstigt durch die Überzärtlichkeit der Mutter selbst, ferner unterstützt durch ein Zurücktreten des Vaters im kindlichen Leben. Sadger hebt hervor, daß die Mütter seiner homosexuellen Patienten häufig Mannweiber waren, Frauen mit energischen Charakterzügen, die den Vater aus der ihm gebührenden Stellung drängen konnten; ich habe gelegentlich das gleiche gesehen, aber stärkeren Eindruck von jenen Fällen empfangen, in denen der Vater von Anfang an fehlte oder frühzeitig wegfiel, so daß der Knabe dem weiblichen Einfluß preisgegeben war. Sieht es doch fast so aus, als ob das Vorhandensein eines starken Vaters dem Sohne die richtige Entscheidung in der Objektwahl für das entgegengesetzte Geschlecht versichern würde.[⁴⁴](#freud-08-08-0226)
 
 <!-- id: freud-08-08-0225 -->
-
-<a id="freud-08-08-0225"></a>
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: read -->
@@ -1446,8 +1224,6 @@ Die homosexuellen Männer, die in unseren Tagen eine energische Aktion gegen die
 
 <!-- id: freud-08-08-0226 -->
 
-<a id="freud-08-08-0226"></a>
-
 <!-- gw-pages: 169,170 -->
 <!-- gw-status: read -->
 <!-- gw-order: 120 -->
@@ -1460,8 +1236,6 @@ Die homosexuellen Männer, die in unseren Tagen eine energische Aktion gegen die
 
 <!-- id: freud-08-08-0075 -->
 
-<a id="freud-08-08-0075"></a>
-
 <!-- gw-pages: 170 -->
 <!-- gw-status: read -->
 <!-- gw-order: 121 -->
@@ -1470,8 +1244,6 @@ Die homosexuellen Männer, die in unseren Tagen eine energische Aktion gegen die
 Nach diesem Vorstadium tritt eine Umwandlung ein, deren Mechanismus uns bekannt ist, deren treibende Kräfte wir noch nicht erfassen. Die Liebe zur Mutter kann die weitere bewußte Entwicklung nicht mitmachen, sie verfällt der Verdrängung. Der Knabe verdrängt die Liebe zur Mutter, indem er sich selbst an deren Stelle setzt, sich mit der Mutter identifiziert und seine eigene Person zum Vorbild nimmt, in dessen Ähnlichkeit er seine neuen Liebesobjekte auswählt. Er ist so homosexuell geworden; eigentlich ist er in den Autoerotismus zurückgeglitten, da die Knaben, die der Heranwachsende jetzt liebt, doch nur Ersatzpersonen und Erneuerungen seiner eigenen kindlichen Person sind, die er so liebt, wie die Mutter ihn als Kind geliebt hat. Wir sagen, er findet seine Liebesobjekte auf dem Wege des Narzißmus, da die griechische Sage einen Jüngling Narzissus nennt, dem nichts so wohl gefiel wie das eigene Spiegelbild, und der in die schöne Blume dieses Namens verwandelt wurde.
 
 <!-- id: freud-08-08-0076 -->
-
-<a id="freud-08-08-0076"></a>
 
 <!-- gw-pages: 170,171 -->
 <!-- gw-status: read -->
@@ -1482,8 +1254,6 @@ Tiefer reichende psychologische Erwägungen rechtfertigen die Behauptung, daß d
 
 <!-- id: freud-08-08-0077 -->
 
-<a id="freud-08-08-0077"></a>
-
 <!-- gw-pages: 171 -->
 <!-- gw-status: read -->
 <!-- gw-order: 123 -->
@@ -1492,8 +1262,6 @@ Tiefer reichende psychologische Erwägungen rechtfertigen die Behauptung, daß d
 Es liegt uns ferne, die Bedeutung dieser Aufklärungen über die psychische Genese der Homosexualität zu übertreiben. Es ist ganz unverkennbar, daß sie den offiziellen Theorien der homosexuellen Wortführer grell widersprechen, aber wir wissen, daß sie nicht umfassend genug sind, um eine endgültige Klärung des Problems zu ermöglichen. Was man aus praktischen Gründen Homosexualität heißt, mag aus mannigfaltigen psychosexuellen Hemmungsprozessen hervorgehen, und der von uns erkannte Vorgang ist vielleicht nur einer unter vielen und bezieht sich nur auf einen Typus von „Homosexualität“. Wir müssen auch zugestehen, daß bei unserem homosexuellen Typus die Anzahl der Fälle, in denen die von uns geforderten Bedingungen aufzeigbar sind, weitaus die jener Fälle übersteigt, in denen der abgeleitete Effekt wirklich eintritt, so daß auch wir die Mitwirkung unbekannter konstitutioneller Faktoren nicht abweisen können, von denen man sonst das Ganze der Homosexualität abzuleiten pflegt. Wir hätten überhaupt keinen Anlaß gehabt, auf die psychische Genese der von uns studierten Form von Homosexualität einzugehen, wenn nicht eine starke Vermutung dafür spräche, daß gerade Leonardo, von dessen Geierphantasie wir ausgegangen sind, diesem einen Typus der Homosexuellen angehört.
 
 <!-- id: freud-08-08-0078 -->
-
-<a id="freud-08-08-0078"></a>
 
 <!-- gw-pages: 171,172 -->
 <!-- gw-status: read -->
@@ -1504,8 +1272,6 @@ So wenig Näheres über das geschlechtliche Verhalten des großen Künstlers und
 
 <!-- id: freud-08-08-0079 -->
 
-<a id="freud-08-08-0079"></a>
-
 <!-- gw-pages: 172 -->
 <!-- gw-status: read -->
 <!-- gw-order: 125 -->
@@ -1515,8 +1281,6 @@ Anderes als Spuren von unverwandelter sexueller Neigung werden wir bei Leonardo 
 
 <!-- id: freud-08-08-0080 -->
 
-<a id="freud-08-08-0080"></a>
-
 <!-- gw-pages: 172,173 -->
 <!-- gw-status: read -->
 <!-- gw-order: 126 -->
@@ -1525,8 +1289,6 @@ Anderes als Spuren von unverwandelter sexueller Neigung werden wir bei Leonardo 
 Wir wissen, daß wir der Einwendung zu begegnen haben, das Verhalten Leonardos gegen seine Schüler habe mit geschlechtlichen Motiven überhaupt nichts zu tun und gestatte keinen Schluß auf seine sexuelle Eigenart. Dagegen wollen wir mit aller Vorsicht geltend machen, daß unsere Auffassung einige sonderbare Züge im Benehmen des Meisters aufklärt, die sonst rätselhaft bleiben müßten. Leonardo führte ein Tagebuch; er machte in seiner kleinen, von rechts nach links geführten Schrift Aufzeichnungen, die nur für ihn bestimmt waren. In diesem Tagebuch redete er sich bemerkenswerterweise mit „du“ an: „Lerne bei Meister Luca die Multiplikation der Wurzeln.“[⁴⁵](#freud-08-08-0231)
 
 <!-- id: freud-08-08-0231 -->
-
-<a id="freud-08-08-0231"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
@@ -1540,8 +1302,6 @@ Wir wissen, daß wir der Einwendung zu begegnen haben, das Verhalten Leonardos g
 
 <!-- id: freud-08-08-0227 -->
 
-<a id="freud-08-08-0227"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
 <!-- gw-order: 128 -->
@@ -1550,8 +1310,6 @@ Wir wissen, daß wir der Einwendung zu begegnen haben, das Verhalten Leonardos g
 „Laß dir vom Meister d’Abacco die Quadratur des Zirkels zeigen.“[⁴⁶](#freud-08-08-0232) — Oder bei Anlaß einer Reise:[⁴⁷](#freud-08-08-0233) „Ich gehe meiner Gartenangelegenheit wegen nach Mailand . . . Lasse zwei Tragsäcke machen. Lasse dir die Drechselbank von Boltraffio zeigen und einen Stein darauf bearbeiten. — Lasse das Buch dem Meister Andrea il Todesco.“[⁴⁸](#freud-08-08-0234) Oder, ein Vorsatz von ganz anderer Bedeutung: „Du hast in deiner Abhandlung zu zeigen, daß die Erde ein Stern ist, wie der Mond oder ungefähr, und so den Adel unserer Welt zu erweisen.“[⁴⁹](#freud-08-08-0235)
 
 <!-- id: freud-08-08-0232 -->
-
-<a id="freud-08-08-0232"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
@@ -1565,8 +1323,6 @@ Wir wissen, daß wir der Einwendung zu begegnen haben, das Verhalten Leonardos g
 
 <!-- id: freud-08-08-0233 -->
 
-<a id="freud-08-08-0233"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
 <!-- gw-order: 130 -->
@@ -1578,8 +1334,6 @@ Wir wissen, daß wir der Einwendung zu begegnen haben, das Verhalten Leonardos g
 > [47)](#freud-08-08-0227) Solmi, Leonardo da Vinci, p. 203.
 
 <!-- id: freud-08-08-0234 -->
-
-<a id="freud-08-08-0234"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
@@ -1593,8 +1347,6 @@ Wir wissen, daß wir der Einwendung zu begegnen haben, das Verhalten Leonardos g
 
 <!-- id: freud-08-08-0235 -->
 
-<a id="freud-08-08-0235"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
 <!-- gw-order: 132 -->
@@ -1607,8 +1359,6 @@ Wir wissen, daß wir der Einwendung zu begegnen haben, das Verhalten Leonardos g
 
 <!-- id: freud-08-08-0081 -->
 
-<a id="freud-08-08-0081"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
 <!-- gw-order: 133 -->
@@ -1617,8 +1367,6 @@ Wir wissen, daß wir der Einwendung zu begegnen haben, das Verhalten Leonardos g
 In diesem Tagebuch, welches übrigens — wie die Tagebücher anderer Sterblicher — oft die bedeutsamsten Begebenheiten des Tages nur mit wenigen Worten streift oder völlig verschweigt, finden sich einige Eintragungen, die ihrer Sonderbarkeit wegen von allen Biographen Leonardos zitiert werden. Es sind Aufzeichnungen über kleine Ausgaben des Meisters von einer peinlichen Exaktheit, als sollten sie von einem philiströs gestrengen und sparsamen Hausvater herrühren, während die Nachweise über die Verwendung größerer Summen fehlen und nichts sonst dafür spricht, daß der Künstler sich auf Wirtschaft verstanden habe. Eine dieser Aufschreibungen betrifft einen neuen Mantel, den er dem Schüler Andrea Salaino gekauft:[⁵⁰](#freud-08-08-0236)
 
 <!-- id: freud-08-08-0236 -->
-
-<a id="freud-08-08-0236"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
@@ -1632,8 +1380,6 @@ In diesem Tagebuch, welches übrigens — wie die Tagebücher anderer Sterbliche
 
 <!-- id: freud-08-08-0083 -->
 
-<a id="freud-08-08-0083"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
 <!-- gw-order: 135 -->
@@ -1642,8 +1388,6 @@ In diesem Tagebuch, welches übrigens — wie die Tagebücher anderer Sterbliche
 Silberbrokat . . . 15 Lire 4 Soldi
 
 <!-- id: freud-08-08-0228 -->
-
-<a id="freud-08-08-0228"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
@@ -1654,8 +1398,6 @@ Roten Samt zum Besatz 9 „ — „
 
 <!-- id: freud-08-08-0229 -->
 
-<a id="freud-08-08-0229"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
 <!-- gw-order: 137 -->
@@ -1664,8 +1406,6 @@ Roten Samt zum Besatz 9 „ — „
 Schnüre . . . — „ 9 „
 
 <!-- id: freud-08-08-0230 -->
-
-<a id="freud-08-08-0230"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: read -->
@@ -1686,8 +1426,6 @@ Silberbrokat · Lire und Soldi · GW VIII, 173
 
 <!-- id: freud-08-08-0084 -->
 
-<a id="freud-08-08-0084"></a>
-
 <!-- gw-pages: 174 -->
 <!-- gw-status: read -->
 <!-- gw-order: 139 -->
@@ -1696,8 +1434,6 @@ Silberbrokat · Lire und Soldi · GW VIII, 173
 Eine andere sehr ausführliche Notiz stellt alle die Ausgaben zusammen, die ihm ein anderer Schüler[⁵¹](#freud-08-08-0237) durch seine schlechten Eigenschaften und seine Neigung zum Diebstahl verursacht: „Am Tage 21 des April 1490 begann ich dieses Buch und begann wieder das Pferd.[⁵²](#freud-08-08-0238) Jacomo kam zu mir am Magdalenentage tausend 490, im Alter von 10 Jahren. (Randbemerkung: diebisch, lügnerisch, eigensinnig, gefräßig.) Am zweiten Tage ließ ich ihm zwei Hemden schneiden, ein Paar Hosen und einen Wams, und als ich mir das Geld beiseite legte, um genannte Sachen zu bezahlen, stahl er mir das Geld aus der Geldtasche, und war es nie möglich, ihn das beichten zu machen, obwohl ich davon eine wahre Sicherheit hatte (Randnote: 4 Lire . . .).“ So geht der Bericht über die Missetaten des Kleinen weiter und schließt mit der Kostenrechnung: „Im ersten Jahr, ein Mantel, Lire 2; 6 Hemden, Lire 4; 3 Wämser, Lire 6; 4 Paar Strümpfe, Lire 7 usw.“[⁵³](#freud-08-08-0239)
 
 <!-- id: freud-08-08-0237 -->
-
-<a id="freud-08-08-0237"></a>
 
 <!-- gw-pages: 174 -->
 <!-- gw-status: read -->
@@ -1711,8 +1447,6 @@ Eine andere sehr ausführliche Notiz stellt alle die Ausgaben zusammen, die ihm 
 
 <!-- id: freud-08-08-0238 -->
 
-<a id="freud-08-08-0238"></a>
-
 <!-- gw-pages: 174 -->
 <!-- gw-status: read -->
 <!-- gw-order: 141 -->
@@ -1724,8 +1458,6 @@ Eine andere sehr ausführliche Notiz stellt alle die Ausgaben zusammen, die ihm 
 > [52)](#freud-08-08-0084) Vom Reiterdenkmal des Francesco Sforza.
 
 <!-- id: freud-08-08-0239 -->
-
-<a id="freud-08-08-0239"></a>
 
 <!-- gw-pages: 174 -->
 <!-- gw-status: read -->
@@ -1739,8 +1471,6 @@ Eine andere sehr ausführliche Notiz stellt alle die Ausgaben zusammen, die ihm 
 
 <!-- id: freud-08-08-0085 -->
 
-<a id="freud-08-08-0085"></a>
-
 <!-- gw-pages: 174 -->
 <!-- gw-status: read -->
 <!-- gw-order: 143 -->
@@ -1749,8 +1479,6 @@ Eine andere sehr ausführliche Notiz stellt alle die Ausgaben zusammen, die ihm 
 Die Biographen Leonardos, denen nichts ferner liegt, als die Rätsel im Seelenleben ihres Helden aus seinen kleinen Schwächen und Eigenheiten ergründen zu wollen, pflegen an diese sonderbaren Verrechnungen eine Bemerkung anzuknüpfen, welche die Güte und Nachsicht des Meisters gegen seine Schüler betont. Sie vergessen daran, daß nicht Leonardos Benehmen, sondern die Tatsache, daß er uns diese Zeugnisse desselben hinterließ, einer Erklärung bedarf. Da man ihm unmöglich das Motiv zuschreiben kann, uns Belege für seine Gutmütigkeit in die Hände zu spielen, müssen wir die Annahme machen, daß ein anderes, affektives Motiv ihn zu diesen Niederschriften veranlaßt hat. Es ist nicht leicht zu erraten, welches, und wir würden keines anzugeben wissen, wenn nicht eine andere unter Leonardos Papieren gefundene Rechnung ein helles Licht auf diese seltsam kleinlichen Notizen über Schülerkleidungen u. dgl. würfe:
 
 <!-- id: freud-08-08-0086 -->
-
-<a id="freud-08-08-0086"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
@@ -1761,8 +1489,6 @@ Die Biographen Leonardos, denen nichts ferner liegt, als die Rätsel im Seelenle
 
 <!-- id: freud-08-08-0240 -->
 
-<a id="freud-08-08-0240"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 145 -->
@@ -1771,8 +1497,6 @@ Die Biographen Leonardos, denen nichts ferner liegt, als die Rätsel im Seelenle
 2 Pfund Wachs . . . 18 „
 
 <!-- id: freud-08-08-0241 -->
-
-<a id="freud-08-08-0241"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
@@ -1783,8 +1507,6 @@ Für das Tragen und Aufrichten des Kreuzes . . . 12 „
 
 <!-- id: freud-08-08-0242 -->
 
-<a id="freud-08-08-0242"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 147 -->
@@ -1793,8 +1515,6 @@ Für das Tragen und Aufrichten des Kreuzes . . . 12 „
 Katafalk . . . 4 „
 
 <!-- id: freud-08-08-0243 -->
-
-<a id="freud-08-08-0243"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
@@ -1805,8 +1525,6 @@ Leichenträger . . . 8 „
 
 <!-- id: freud-08-08-0244 -->
 
-<a id="freud-08-08-0244"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 149 -->
@@ -1815,8 +1533,6 @@ Leichenträger . . . 8 „
 An 4 Geistliche und 4 Kleriker . . . 20 „
 
 <!-- id: freud-08-08-0245 -->
-
-<a id="freud-08-08-0245"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
@@ -1827,8 +1543,6 @@ Glockenläuten . . . 2 „
 
 <!-- id: freud-08-08-0246 -->
 
-<a id="freud-08-08-0246"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 151 -->
@@ -1837,8 +1551,6 @@ Glockenläuten . . . 2 „
 Den Totengräbern . . . 16 „
 
 <!-- id: freud-08-08-0247 -->
-
-<a id="freud-08-08-0247"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
@@ -1849,8 +1561,6 @@ Für die Genehmigung — den Beamten . . . 1 „
 
 <!-- id: freud-08-08-0248 -->
 
-<a id="freud-08-08-0248"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 153 -->
@@ -1859,8 +1569,6 @@ Für die Genehmigung — den Beamten . . . 1 „
 Summa . . . 108 florins
 
 <!-- id: freud-08-08-0249 -->
-
-<a id="freud-08-08-0249"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
@@ -1871,8 +1579,6 @@ Frühere Auslagen:
 
 <!-- id: freud-08-08-0250 -->
 
-<a id="freud-08-08-0250"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 155 -->
@@ -1882,8 +1588,6 @@ Dem Arzt . . . 4 florins
 
 <!-- id: freud-08-08-0251 -->
 
-<a id="freud-08-08-0251"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 156 -->
@@ -1892,8 +1596,6 @@ Dem Arzt . . . 4 florins
 Für Zucker und Lichte . . . 12 „ 16 „
 
 <!-- id: freud-08-08-0252 -->
-
-<a id="freud-08-08-0252"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
@@ -1914,8 +1616,6 @@ Auslagen · Summa Summarum · GW VIII, 175
 
 <!-- id: freud-08-08-0253 -->
 
-<a id="freud-08-08-0253"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 158 -->
@@ -1928,8 +1628,6 @@ Auslagen · Summa Summarum · GW VIII, 175
 
 <!-- id: freud-08-08-0088 -->
 
-<a id="freud-08-08-0088"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
 <!-- gw-order: 159 -->
@@ -1938,8 +1636,6 @@ Auslagen · Summa Summarum · GW VIII, 175
 Der Dichter Mereschkowski ist der einzige, der uns zu sagen weiß, wer diese Katharina war. Aus zwei anderen kurzen Notizen erschließt er, daß die Mutter Leonardos, die arme Bäuerin aus Vinci, im Jahre 1493 nach Mailand gekommen war, um ihren damals 41 jährigen Sohn zu besuchen, daß sie dort erkrankte, von Leonardo im Spital untergebracht, und als sie starb, von ihm unter so ehrenvollem Aufwand zu Grabe gebracht worden sei.[⁵⁵](#freud-08-08-0254)
 
 <!-- id: freud-08-08-0254 -->
-
-<a id="freud-08-08-0254"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: read -->
@@ -1953,8 +1649,6 @@ Der Dichter Mereschkowski ist der einzige, der uns zu sagen weiß, wer diese Kat
 
 <!-- id: freud-08-08-0089 -->
 
-<a id="freud-08-08-0089"></a>
-
 <!-- gw-pages: 175,176 -->
 <!-- gw-status: read -->
 <!-- gw-order: 161 -->
@@ -1964,8 +1658,6 @@ Erweisbar ist diese Deutung des seelenkundigen Romanschreibers nicht, aber sie k
 
 <!-- id: freud-08-08-0090 -->
 
-<a id="freud-08-08-0090"></a>
-
 <!-- gw-pages: 176,177 -->
 <!-- gw-status: read -->
 <!-- gw-order: 162 -->
@@ -1974,8 +1666,6 @@ Erweisbar ist diese Deutung des seelenkundigen Romanschreibers nicht, aber sie k
 Es scheint kein Wagnis, die an der Leichenrechnung gewonnene Einsicht auf die Schülerkostenrechnungen zu übertragen. Demnach wäre auch dies ein Fall, in dem sich bei Leonardo die spärlichen Reste libidinöser Regungen zwangsartig einen entstellten Ausdruck schufen. Die Mutter und die Schüler, die Ebenbilder seiner eigenen knabenhaften Schönheit, wären seine Sexualobjekte gewesen — soweit die sein Wesen beherrschende Sexualverdrängung eine solche Kennzeichnung zuläßt, — und der Zwang, die für sie gemachten Ausgaben mit peinlicher Ausführlichkeit zu notieren, wäre der befremdliche Verrat dieser rudimentären Konflikte. Es würde sich so ergeben, daß Leonardos Liebesleben wirklich dem Typus von Homosexualität angehört, dessen psychische Entwicklung wir aufdecken konnten, und das Auftreten der homosexuellen Situation in seiner Geierphantasie würde uns verständlich, denn es besagte nichts anderes, als was wir vorhin von jenem Typus behauptet haben. Es erforderte die Übersetzung: Durch diese erotische Beziehung zur Mutter bin ich ein Homosexueller geworden.[⁵⁶](#freud-08-08-0255)
 
 <!-- id: freud-08-08-0255 -->
-
-<a id="freud-08-08-0255"></a>
 
 <!-- gw-pages: 177 -->
 <!-- gw-status: read -->
@@ -1989,8 +1679,6 @@ Es scheint kein Wagnis, die an der Leichenrechnung gewonnene Einsicht auf die Sc
 
 <!-- id: freud-08-08-0256 -->
 
-<a id="freud-08-08-0256"></a>
-
 <!-- gw-pages: 178 -->
 <!-- gw-status: read -->
 <!-- gw-order: 164 -->
@@ -1999,8 +1687,6 @@ Es scheint kein Wagnis, die an der Leichenrechnung gewonnene Einsicht auf die Sc
 ## IV
 
 <!-- id: freud-08-08-0092 -->
-
-<a id="freud-08-08-0092"></a>
 
 <!-- gw-pages: 178 -->
 <!-- gw-status: read -->
@@ -2011,8 +1697,6 @@ Die Geierphantasie Leonardos hält uns noch immer fest. In Worten, welche nur al
 
 <!-- id: freud-08-08-0093 -->
 
-<a id="freud-08-08-0093"></a>
-
 <!-- gw-pages: 178,179 -->
 <!-- gw-status: read -->
 <!-- gw-order: 166 -->
@@ -2022,8 +1706,6 @@ Dem Künstler hat eine gütige Natur gegeben, seine geheimsten, ihm selbst verbo
 
 <!-- id: freud-08-08-0257 -->
 
-<a id="freud-08-08-0257"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
 <!-- gw-order: 167 -->
@@ -2032,8 +1714,6 @@ Dem Künstler hat eine gütige Natur gegeben, seine geheimsten, ihm selbst verbo
 Wer an Leonardos Bilder denkt, den wird die Erinnerung an ein merkwürdiges, berückendes und rätselhaftes Lächeln mahnen, das er auf die Lippen seiner weiblichen Figuren gezaubert hat. Ein stehendes Lächeln auf langgezogenen, geschwungenen Lippen; es ist für ihn charakteristisch geworden und wird vorzugsweise „leonardesk“ genannt.[⁵⁷](#freud-08-08-0258) In dem fremdartig schönen Antlitz der Florentinerin Monna Lisa del Giocondo hat es die Beschauer am stärksten ergriffen und in Verwirrung gebracht. Dies Lächeln verlangte nach einer Deutung und fand die verschiedenartigsten, von denen keine befriedigte. „Voilà quatre siècles bientôt que Monna Lisa fait perdre la tête à tous ceux qui parlent d’elle, après l’avoir longtemps regardée.“[⁵⁸](#freud-08-08-0259)
 
 <!-- id: freud-08-08-0258 -->
-
-<a id="freud-08-08-0258"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
@@ -2047,8 +1727,6 @@ Wer an Leonardos Bilder denkt, den wird die Erinnerung an ein merkwürdiges, ber
 
 <!-- id: freud-08-08-0259 -->
 
-<a id="freud-08-08-0259"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
 <!-- gw-order: 169 -->
@@ -2061,8 +1739,6 @@ Wer an Leonardos Bilder denkt, den wird die Erinnerung an ein merkwürdiges, ber
 
 <!-- id: freud-08-08-0095 -->
 
-<a id="freud-08-08-0095"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
 <!-- gw-order: 170 -->
@@ -2071,8 +1747,6 @@ Wer an Leonardos Bilder denkt, den wird die Erinnerung an ein merkwürdiges, ber
 Muther:[⁵⁹](#freud-08-08-0260) „Was den Betrachter namentlich bannt, ist der dämonische Zauber dieses Lächelns. Hunderte von Dichtern und Schriftstellern haben über dieses Weib geschrieben, das bald verführerisch uns anzulächeln, bald kalt und seelenlos ins Leere zu starren scheint, und niemand hat ihr Lächeln enträtselt, niemand ihre Gedanken gedeutet. Alles, auch die Landschaft ist geheimnisvoll traumhaft, wie in gewitterschwüler Sinnlichkeit zitternd.“
 
 <!-- id: freud-08-08-0260 -->
-
-<a id="freud-08-08-0260"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: read -->
@@ -2086,8 +1760,6 @@ Muther:[⁵⁹](#freud-08-08-0260) „Was den Betrachter namentlich bannt, ist d
 
 <!-- id: freud-08-08-0096 -->
 
-<a id="freud-08-08-0096"></a>
-
 <!-- gw-pages: 179,180 -->
 <!-- gw-status: read -->
 <!-- gw-order: 172 -->
@@ -2096,8 +1768,6 @@ Muther:[⁵⁹](#freud-08-08-0260) „Was den Betrachter namentlich bannt, ist d
 Die Ahnung, daß sich in dem Lächeln der Monna Lisa zwei verschiedene Elemente vereinigen, hat sich bei mehreren Beurteilern geregt. Sie erblicken darum in dem Mienenspiel der schönen Florentinerin die vollkommenste Darstellung der Gegensätze, die das Liebesleben des Weibes beherrschen, der Reserve und der Verführung, der hingebungsvollen Zärtlichkeit und der rücksichtslos heischenden, den Mann wie etwas Fremdes verzehrenden Sinnlichkeit. So äußert Müntz:[⁶⁰](#freud-08-08-0261) „On sait quelle énigme indéchiffrable et passionnante Monna Lisa Gioconda ne cesse depuis bientôt quatre siècles, de proposer aux admirateurs pressés devant elle. Jamais artiste (j’emprunte la plume du délicat écrivain qui se cache sous le pseudonyme de Pierre de Corlay) a-t-il traduit ainsi l’essence même de la féminité: tendresse et coquetterie, pudeur et sourde volupté, tout le mystère d’un cœur qui se réserve, d’un cerveau qui réfléchit, d’une personnalité qui se garde et ne livre d’elle-même que son rayonnement . . .“ Der Italiener Angelo Conti[⁶¹](#freud-08-08-0262) sieht das Bild im Louvre von einem Sonnenstrahl belebt. „La donna sorrideva in una calma regale: i suoi instinti di conquista, di ferocia, tutta l’eredità della specie, la volontà della seduzione e dell’ agguato, la grazia del inganno, la bontà che cela un proposito crudele, tutto ciò appariva alternativamente e scompariva dietro il velo ridente e si fondeva nel poema del suo sorriso . . . Buona e malvaggia, crudele e compassionevole, graziosa e felina, ella rideva . . .“
 
 <!-- id: freud-08-08-0261 -->
-
-<a id="freud-08-08-0261"></a>
 
 <!-- gw-pages: 180 -->
 <!-- gw-status: read -->
@@ -2111,8 +1781,6 @@ Die Ahnung, daß sich in dem Lächeln der Monna Lisa zwei verschiedene Elemente 
 
 <!-- id: freud-08-08-0262 -->
 
-<a id="freud-08-08-0262"></a>
-
 <!-- gw-pages: 180 -->
 <!-- gw-status: read -->
 <!-- gw-order: 174 -->
@@ -2125,8 +1793,6 @@ Die Ahnung, daß sich in dem Lächeln der Monna Lisa zwei verschiedene Elemente 
 
 <!-- id: freud-08-08-0097 -->
 
-<a id="freud-08-08-0097"></a>
-
 <!-- gw-pages: 180 -->
 <!-- gw-status: read -->
 <!-- gw-order: 175 -->
@@ -2136,8 +1802,6 @@ Leonardo malte vier Jahre an diesem Bilde, vielleicht von 1503 bis 1507, währen
 
 <!-- id: freud-08-08-0098 -->
 
-<a id="freud-08-08-0098"></a>
-
 <!-- gw-pages: 180,181 -->
 <!-- gw-status: read -->
 <!-- gw-order: 176 -->
@@ -2146,8 +1810,6 @@ Leonardo malte vier Jahre an diesem Bilde, vielleicht von 1503 bis 1507, währen
 Lassen wir das physiognomische Rätsel der Monna Lisa ungelöst und verzeichnen wir die unzweifelhafte Tatsache, daß ihr Lächeln den Künstler nicht minder stark fasziniert hat, als alle die Beschauer seit 400 Jahren. Dies berückende Lächeln kehrt seitdem auf allen seinen Bildern und denen seiner Schüler wieder. Da die Monna Lisa Leonardos ein Porträt ist, können wir nicht annehmen, er habe ihrem Angesicht aus eigenem einen so ausdrucksschweren Zug geliehen, den sie selbst nicht besaß. Es scheint, wir können kaum anders als glauben, daß er dies Lächeln bei seinem Modell fand und so sehr unter dessen Zauber geriet, daß er von da an die freien Schöpfungen seiner Phantasie mit ihm ausstattete. Dieser naheliegenden Auffassung gibt zum Beispiel A. Konstantinowa[⁶²](#freud-08-08-0263) Ausdruck:
 
 <!-- id: freud-08-08-0263 -->
-
-<a id="freud-08-08-0263"></a>
 
 <!-- gw-pages: 181 -->
 <!-- gw-status: read -->
@@ -2161,8 +1823,6 @@ Lassen wir das physiognomische Rätsel der Monna Lisa ungelöst und verzeichnen 
 
 <!-- id: freud-08-08-0099 -->
 
-<a id="freud-08-08-0099"></a>
-
 <!-- gw-pages: 181 -->
 <!-- gw-status: read -->
 <!-- gw-order: 178 -->
@@ -2172,8 +1832,6 @@ Lassen wir das physiognomische Rätsel der Monna Lisa ungelöst und verzeichnen 
 
 <!-- id: freud-08-08-0101 -->
 
-<a id="freud-08-08-0101"></a>
-
 <!-- gw-pages: 181 -->
 <!-- gw-status: read -->
 <!-- gw-order: 179 -->
@@ -2182,8 +1840,6 @@ Lassen wir das physiognomische Rätsel der Monna Lisa ungelöst und verzeichnen 
 Allein es kann auch anders zugegangen sein. Das Bedürfnis nach einer tieferen Begründung jener Anziehung, mit welcher das Lächeln der Gioconda den Künstler ergriff, um ihn nicht mehr freizulassen, hat sich bei mehr als einem seiner Biographen geregt. W. Pater, der in dem Bilde der Monna Lisa die „Verkörperung aller Liebeserfahrung der Kulturmenschheit“ sieht, und sehr fein „jenes unergründliche Lächeln, welches bei Leonardo stets wie mit etwas Unheilverkündendem verbunden scheint“, behandelt, führt uns auf eine andere Spur, wenn er äußert:[⁶³](#freud-08-08-0264)
 
 <!-- id: freud-08-08-0264 -->
-
-<a id="freud-08-08-0264"></a>
 
 <!-- gw-pages: 181 -->
 <!-- gw-status: read -->
@@ -2197,8 +1853,6 @@ Allein es kann auch anders zugegangen sein. Das Bedürfnis nach einer tieferen B
 
 <!-- id: freud-08-08-0102 -->
 
-<a id="freud-08-08-0102"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: read -->
 <!-- gw-order: 181 -->
@@ -2208,8 +1862,6 @@ Allein es kann auch anders zugegangen sein. Das Bedürfnis nach einer tieferen B
 
 <!-- id: freud-08-08-0103 -->
 
-<a id="freud-08-08-0103"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: read -->
 <!-- gw-order: 182 -->
@@ -2218,8 +1870,6 @@ Allein es kann auch anders zugegangen sein. Das Bedürfnis nach einer tieferen B
 Etwas ganz Ähnliches hat wohl M. Herzfeld im Sinne, wenn sie ausspricht, in der Monna Lisa habe Leonardo sich selbst begegnet, darum sei es ihm möglich geworden, soviel von seinem eigenen Wesen in das Bild einzutragen, „dessen Züge von jeher in rätselhafter Sympathie in Leonardos Seele gelegen haben“.[⁶⁴](#freud-08-08-0265)
 
 <!-- id: freud-08-08-0265 -->
-
-<a id="freud-08-08-0265"></a>
 
 <!-- gw-pages: 182 -->
 <!-- gw-status: read -->
@@ -2233,8 +1883,6 @@ Etwas ganz Ähnliches hat wohl M. Herzfeld im Sinne, wenn sie ausspricht, in der
 
 <!-- id: freud-08-08-0104 -->
 
-<a id="freud-08-08-0104"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: read -->
 <!-- gw-order: 184 -->
@@ -2244,8 +1892,6 @@ Versuchen wir diese Andeutungen zur Klarheit zu entwickeln. Es mag also so gewes
 
 <!-- id: freud-08-08-0105 -->
 
-<a id="freud-08-08-0105"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: read -->
 <!-- gw-order: 185 -->
@@ -2254,8 +1900,6 @@ Versuchen wir diese Andeutungen zur Klarheit zu entwickeln. Es mag also so gewes
 Vasari erwähnt als seine ersten künstlerischen Versuche „teste di femmine, che ridono“.[⁶⁵](#freud-08-08-0266) Die Stelle, die ganz unverdächtig ist, weil sie nichts erweisen will, lautet vollständiger in deutscher Übersetzung:[⁶⁶](#freud-08-08-0267) „indem er in seiner Jugend einige lachende weibliche Köpfe aus Erde formte, die in Gips vervielfältigt wurden, und einige Kinderköpfe, so schön, als ob sie von Meisterhand gebildet wären . . .“
 
 <!-- id: freud-08-08-0266 -->
-
-<a id="freud-08-08-0266"></a>
 
 <!-- gw-pages: 182 -->
 <!-- gw-status: read -->
@@ -2269,8 +1913,6 @@ Vasari erwähnt als seine ersten künstlerischen Versuche „teste di femmine, c
 
 <!-- id: freud-08-08-0267 -->
 
-<a id="freud-08-08-0267"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: read -->
 <!-- gw-order: 187 -->
@@ -2283,8 +1925,6 @@ Vasari erwähnt als seine ersten künstlerischen Versuche „teste di femmine, c
 
 <!-- id: freud-08-08-0106 -->
 
-<a id="freud-08-08-0106"></a>
-
 <!-- gw-pages: 182,183 -->
 <!-- gw-status: read -->
 <!-- gw-order: 188 -->
@@ -2293,8 +1933,6 @@ Vasari erwähnt als seine ersten künstlerischen Versuche „teste di femmine, c
 Wir erfahren also, daß seine Kunstübung mit der Darstellung von zweierlei Objekten begann, die uns an die zweierlei Sexualobjekte mahnen müssen, welche wir aus der Analyse seiner Geierphantasie erschlossen haben. Waren die schönen Kinderköpfe Vervielfältigungen seiner eigenen kindlichen Person, so sind die lächelnden Frauen nichts anderes als Wiederholungen der Catarina, seiner Mutter, und wir beginnen die Möglichkeit zu ahnen, daß seine Mutter das geheimnisvolle Lächeln besessen, das er verloren hatte, und das ihn so fesselte, als er es bei der Florentiner Dame wiederfand.[⁶⁷](#freud-08-08-0268)
 
 <!-- id: freud-08-08-0268 -->
-
-<a id="freud-08-08-0268"></a>
 
 <!-- gw-pages: 183 -->
 <!-- gw-status: read -->
@@ -2308,8 +1946,6 @@ Wir erfahren also, daß seine Kunstübung mit der Darstellung von zweierlei Obje
 
 <!-- id: freud-08-08-0107 -->
 
-<a id="freud-08-08-0107"></a>
-
 <!-- gw-pages: 183 -->
 <!-- gw-status: read -->
 <!-- gw-order: 190 -->
@@ -2319,8 +1955,6 @@ Das Gemälde Leonardos, welches der Monna Lisa zeitlich am nächsten steht, ist 
 
 <!-- id: freud-08-08-0108 -->
 
-<a id="freud-08-08-0108"></a>
-
 <!-- gw-pages: 183,184 -->
 <!-- gw-status: read -->
 <!-- gw-order: 191 -->
@@ -2329,8 +1963,6 @@ Das Gemälde Leonardos, welches der Monna Lisa zeitlich am nächsten steht, ist 
 Die heilige Anna mit Tochter und Enkelkind ist ein in der italienischen Malerei selten behandelter Gegenstand; die Darstellung Leonardos weicht jedenfalls weit von allen sonst bekannten ab. Muther sagt:[⁶⁸](#freud-08-08-0269)
 
 <!-- id: freud-08-08-0269 -->
-
-<a id="freud-08-08-0269"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: read -->
@@ -2344,8 +1976,6 @@ Die heilige Anna mit Tochter und Enkelkind ist ein in der italienischen Malerei 
 
 <!-- id: freud-08-08-0109 -->
 
-<a id="freud-08-08-0109"></a>
-
 <!-- gw-pages: 184 -->
 <!-- gw-status: read -->
 <!-- gw-order: 193 -->
@@ -2354,8 +1984,6 @@ Die heilige Anna mit Tochter und Enkelkind ist ein in der italienischen Malerei 
 „Einige Meister, wie Hans Fries, der ältere Holbein und Girolamo dai Libri, ließen Anna neben Maria sitzen und stellten zwischen beide das Kind. Andere, wie Jakob Cornelisz in seinem Berliner Bilde, zeigten im eigentlichen Wortsinn die ‚heilige Anna selbdritt‘, das heißt, sie stellten sie dar, wie sie im Arme das kleine Figürchen Marias hält, auf dem das noch kleinere des Christkindes sitzt.“ Bei Leonardo sitzt Maria auf dem Schoße ihrer Mutter vorgeneigt und greift mit beiden Armen nach dem Knaben, der mit einem Lämmchen spielt, es wohl ein wenig mißhandelt. Die Großmutter hat den einen unverdeckten Arm in die Hüfte gestemmt und blickt mit seligem Lächeln auf die beiden herab. Die Gruppierung ist gewiß nicht ganz ungezwungen. Aber das Lächeln, welches auf den Lippen beider Frauen spielt, hat, obwohl unverkennbar dasselbe wie im Bilde der Monna Lisa, seinen unheimlichen und rätselhaften Charakter verloren; es drückt Innigkeit und stille Seligkeit aus.[⁶⁹](#freud-08-08-0270)
 
 <!-- id: freud-08-08-0270 -->
-
-<a id="freud-08-08-0270"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: read -->
@@ -2369,8 +1997,6 @@ Die heilige Anna mit Tochter und Enkelkind ist ein in der italienischen Malerei 
 
 <!-- id: freud-08-08-0110 -->
 
-<a id="freud-08-08-0110"></a>
-
 <!-- gw-pages: 184,185 -->
 <!-- gw-status: read -->
 <!-- gw-order: 195 -->
@@ -2379,8 +2005,6 @@ Die heilige Anna mit Tochter und Enkelkind ist ein in der italienischen Malerei 
 Bei einer gewissen Vertiefung in dieses Bild kommt es wie ein plötzliches Verständnis über den Beschauer: Nur Leonardo konnte dieses Bild malen, wie nur er die Geierphantasie dichten konnte. In dieses Bild ist die Synthese seiner Kindheitsgeschichte eingetragen; die Einzelheiten desselben sind aus den allerpersönlichsten Lebenseindrücken Leonardos erklärlich. Im Hause seines Vaters fand er nicht nur die gute Stiefmutter Donna Albiera, sondern auch die Großmutter, Mutter seines Vaters, Monna Lucia, die, wir wollen es annehmen, nicht unzärtlicher gegen ihn war, als Großmütter zu sein pflegen. Dieser Umstand mochte ihm die Darstellung der von Mutter und Großmutter behüteten Kindheit nahebringen. Ein anderer auffälliger Zug des Bildes gewinnt eine noch größere Bedeutung. Die heilige Anna, die Mutter der Maria und Großmutter des Knaben, die eine Matrone sein müßte, ist hier vielleicht etwas reifer und ernster als die heilige Maria, aber noch als junge Frau von unverwelkter Schönheit gebildet. Leonardo hat in Wirklichkeit dem Knaben zwei Mütter gegeben, eine, die die Arme nach ihm ausstreckt, und eine andere im Hintergrunde, und beide mit dem seligen Lächeln des Mutterglückes ausgestattet. Diese Eigentümlichkeit des Bildes hat nicht verfehlt, die Verwunderung der Autoren zu erregen; Muther meint zum Beispiel, daß Leonardo sich nicht entschließen konnte, Alter, Falten und Runzeln zu malen und darum auch Anna zu einer Frau von strahlender Schönheit machte. Ob man sich mit dieser Erklärung zufrieden geben kann? Andere haben zur Auskunft gegriffen, die „Gleichaltrigkeit von Mutter und Tochter“ überhaupt in Abrede zu stellen.[⁷⁰](#freud-08-08-0271) Aber der Muthersche Erklärungsversuch genügt wohl für den Beweis, daß der Eindruck von der Verjüngung der heiligen Anna dem Bilde entnommen und nicht durch eine Tendenz vorgetäuscht ist.
 
 <!-- id: freud-08-08-0271 -->
-
-<a id="freud-08-08-0271"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: read -->
@@ -2394,8 +2018,6 @@ Bei einer gewissen Vertiefung in dieses Bild kommt es wie ein plötzliches Verst
 
 <!-- id: freud-08-08-0111 -->
 
-<a id="freud-08-08-0111"></a>
-
 <!-- gw-pages: 185,186 -->
 <!-- gw-status: read -->
 <!-- gw-order: 197 -->
@@ -2404,8 +2026,6 @@ Bei einer gewissen Vertiefung in dieses Bild kommt es wie ein plötzliches Verst
 Leonardos Kindheit war gerade so merkwürdig gewesen wie dieses Bild. Er hatte zwei Mütter gehabt, die erste seine wahre Mutter, die Catarina, der er im Alter zwischen drei und fünf Jahren entrissen wurde, und eine junge und zärtliche Stiefmutter, die Frau seines Vaters, Donna Albiera. Indem er diese Tatsache seiner Kindheit mit der ersterwähnten, der Anwesenheit von Mutter und Großmutter, zusammenzog, sie zu einer Mischeinheit verdichtete, gestaltete sich ihm die Komposition der heiligen Anna selbdritt. Die mütterliche Gestalt weiter weg vom Knaben, die Großmutter heißt, entspricht nach ihrer Erscheinung und ihrem räumlichen Verhältnis zum Knaben der echten früheren Mutter Catarina. Mit dem seligen Lächeln der heiligen Anna hat der Künstler wohl den Neid verleugnet und überdeckt, den die Unglückliche verspürte, als sie der vornehmeren Rivalin wie früher den Mann, so auch den Sohn abtreten mußte.[⁷¹](#freud-08-08-0272)
 
 <!-- id: freud-08-08-0272 -->
-
-<a id="freud-08-08-0272"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: read -->
@@ -2424,7 +2044,7 @@ Leonardos Kindheit war gerade so merkwürdig gewesen wie dieses Bild. Er hatte z
 > <!-- gw-note-anchor: freud-08-08-0111 -->
 > <!-- gw-note-head: freud-08-08-0272 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0273"></a>Es ist dann besonders reizvoll, mit der hl. Anna Selbdritt des Louvre den berühmten Londoner Karton zu vergleichen, der eine andere Komposition desselben Stoffes zeigt. Hier sind die beiden Muttergestalten noch inniger miteinander verschmolzen, ihre Abgrenzungen noch unsicherer, so daß Beurteiler, denen jede Bemühung einer Deutung ferne lag, sagen mußten, es scheine, „als wüchsen beide Köpfe aus einem Rumpf hervor.“
+> Es ist dann besonders reizvoll, mit der hl. Anna Selbdritt des Louvre den berühmten Londoner Karton zu vergleichen, der eine andere Komposition desselben Stoffes zeigt. Hier sind die beiden Muttergestalten noch inniger miteinander verschmolzen, ihre Abgrenzungen noch unsicherer, so daß Beurteiler, denen jede Bemühung einer Deutung ferne lag, sagen mußten, es scheine, „als wüchsen beide Köpfe aus einem Rumpf hervor.“
 >
 > <!-- id: freud-08-08-0274 -->
 > <!-- gw-pages: 186,187 -->
@@ -2433,7 +2053,7 @@ Leonardos Kindheit war gerade so merkwürdig gewesen wie dieses Bild. Er hatte z
 > <!-- gw-note-anchor: freud-08-08-0111 -->
 > <!-- gw-note-head: freud-08-08-0272 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0274"></a>Die meisten Autoren stimmen darin überein, diesen Londoner Karton für die frühere Arbeit zu erklären und verlegen seine Entstehung in die erste Mailänder Zeit Leonardos (vor 1500). Adolf Rosenberg (Monographie 1898) sieht hingegen in der Komposition des Kartons eine spätere — und glücklichere — Gestaltung desselben Vorwurfs und läßt ihn in Anlehnung an Anton Springer selbst nach der Monna Lisa entstanden sein. Zu unseren Erörterungen paßt es durchaus, daß der Karton die weit ältere Schöpfung sein sollte. Es ist auch nicht schwierig sich vorzustellen, wie das Louvrebild aus dem Karton hervorgegangen wäre, während sich für die gegenteilige Wandlung kein Verständnis ergibt. Gehen wir von der Komposition des Kartons aus, so hat Leonardo etwa das Bedürfnis empfunden, die traumhafte Verschmelzung der beiden Frauen, die seiner Kindheitserinnerung entsprach, aufzuheben und die beiden Köpfe voneinander räumlich zu trennen. Dies geschah, indem er Kopf und Oberleib der Maria von der Muttergestalt ablöste und nach abwärts bog. Zur Motivierung dieser Verschiebung mußte das Christuskind vom Schoß weg auf den Boden rücken und dann blieb kein Platz für den kleinen Johannes, der durch das Lamm ersetzt wurde. —
+> Die meisten Autoren stimmen darin überein, diesen Londoner Karton für die frühere Arbeit zu erklären und verlegen seine Entstehung in die erste Mailänder Zeit Leonardos (vor 1500). Adolf Rosenberg (Monographie 1898) sieht hingegen in der Komposition des Kartons eine spätere — und glücklichere — Gestaltung desselben Vorwurfs und läßt ihn in Anlehnung an Anton Springer selbst nach der Monna Lisa entstanden sein. Zu unseren Erörterungen paßt es durchaus, daß der Karton die weit ältere Schöpfung sein sollte. Es ist auch nicht schwierig sich vorzustellen, wie das Louvrebild aus dem Karton hervorgegangen wäre, während sich für die gegenteilige Wandlung kein Verständnis ergibt. Gehen wir von der Komposition des Kartons aus, so hat Leonardo etwa das Bedürfnis empfunden, die traumhafte Verschmelzung der beiden Frauen, die seiner Kindheitserinnerung entsprach, aufzuheben und die beiden Köpfe voneinander räumlich zu trennen. Dies geschah, indem er Kopf und Oberleib der Maria von der Muttergestalt ablöste und nach abwärts bog. Zur Motivierung dieser Verschiebung mußte das Christuskind vom Schoß weg auf den Boden rücken und dann blieb kein Platz für den kleinen Johannes, der durch das Lamm ersetzt wurde. —
 >
 > <!-- id: freud-08-08-0275 -->
 > <!-- gw-pages: 187 -->
@@ -2442,7 +2062,7 @@ Leonardos Kindheit war gerade so merkwürdig gewesen wie dieses Bild. Er hatte z
 > <!-- gw-note-anchor: freud-08-08-0111 -->
 > <!-- gw-note-head: freud-08-08-0272 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0275"></a>An dem Louvrebilde hat Oskar Pfister eine merkwürdige Entdeckung gemacht, der man auf keinen Fall sein Interesse versagen wird, auch wenn man sich ihrer unbedingten Anerkennung nicht geneigt fühlen sollte. Er hat in der eigentümlich gestalteten und nicht leicht verständlichen Gewandung der Maria die Kontur des Geiers aufgefunden und deutet sie als unbewußtes Vexierbild.
+> An dem Louvrebilde hat Oskar Pfister eine merkwürdige Entdeckung gemacht, der man auf keinen Fall sein Interesse versagen wird, auch wenn man sich ihrer unbedingten Anerkennung nicht geneigt fühlen sollte. Er hat in der eigentümlich gestalteten und nicht leicht verständlichen Gewandung der Maria die Kontur des Geiers aufgefunden und deutet sie als unbewußtes Vexierbild.
 >
 > <!-- id: freud-08-08-0276 -->
 > <!-- gw-pages: 187 -->
@@ -2451,7 +2071,7 @@ Leonardos Kindheit war gerade so merkwürdig gewesen wie dieses Bild. Er hatte z
 > <!-- gw-note-anchor: freud-08-08-0111 -->
 > <!-- gw-note-head: freud-08-08-0272 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0276"></a>„Auf dem Bilde, das die Mutter des Künstlers darstellt, findet sich nämlich in voller Deutlichkeit der Geier, das Symbol der Mütterlichkeit.
+> „Auf dem Bilde, das die Mutter des Künstlers darstellt, findet sich nämlich in voller Deutlichkeit der Geier, das Symbol der Mütterlichkeit.
 >
 > <!-- id: freud-08-08-0277 -->
 > <!-- gw-pages: 187,188 -->
@@ -2460,7 +2080,7 @@ Leonardos Kindheit war gerade so merkwürdig gewesen wie dieses Bild. Er hatte z
 > <!-- gw-note-anchor: freud-08-08-0111 -->
 > <!-- gw-note-head: freud-08-08-0272 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0277"></a>Man sieht den äußerst charakteristischen Geierkopf, den Hals, den scharfbogigen Ansatz des Rumpfes in dem blauen Tuche, das bei der Hüfte des vorderen Weibes sichtbar wird und sich in der Richtung gegen Schoß und rechtes Knie erstreckt. Fast kein Beobachter, dem ich den kleinen Fund vorlegte, konnte sich der Evidenz dieses Vexierbildes entziehen.“ (Kryptolalie, Kryptographie und unbewußtes Vexierbild bei Normalen. Jahrb. f. psychoanalyt. u. psychopath. Forschungen. V, 1913.)
+> Man sieht den äußerst charakteristischen Geierkopf, den Hals, den scharfbogigen Ansatz des Rumpfes in dem blauen Tuche, das bei der Hüfte des vorderen Weibes sichtbar wird und sich in der Richtung gegen Schoß und rechtes Knie erstreckt. Fast kein Beobachter, dem ich den kleinen Fund vorlegte, konnte sich der Evidenz dieses Vexierbildes entziehen.“ (Kryptolalie, Kryptographie und unbewußtes Vexierbild bei Normalen. Jahrb. f. psychoanalyt. u. psychopath. Forschungen. V, 1913.)
 >
 > <!-- gw-figure -->
 > ![Geier-Gestalt der Mutter](../../../assets/full/08-193.png)
@@ -2474,7 +2094,7 @@ Leonardos Kindheit war gerade so merkwürdig gewesen wie dieses Bild. Er hatte z
 > <!-- gw-note-anchor: freud-08-08-0111 -->
 > <!-- gw-note-head: freud-08-08-0272 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0278"></a>An dieser Stelle wird der Leser gewiß die Mühe nicht scheuen, die dieser Schrift beigegebene Bildbeilage anzuschauen, um die Umrisse des von Pfister gesehenen Geiers in ihm zu suchen. Das blaue Tuch, dessen Ränder das Vexierbild zeichnen, hebt sich in der Reproduktion als lichtgraues Feld vom dunkleren Grund der übrigen Gewandung ab.
+> An dieser Stelle wird der Leser gewiß die Mühe nicht scheuen, die dieser Schrift beigegebene Bildbeilage anzuschauen, um die Umrisse des von Pfister gesehenen Geiers in ihm zu suchen. Das blaue Tuch, dessen Ränder das Vexierbild zeichnen, hebt sich in der Reproduktion als lichtgraues Feld vom dunkleren Grund der übrigen Gewandung ab.
 >
 > <!-- gw-figure -->
 > ![Geier-Gestalt](../../../assets/full/08-194.png)
@@ -2488,7 +2108,7 @@ Leonardos Kindheit war gerade so merkwürdig gewesen wie dieses Bild. Er hatte z
 > <!-- gw-note-anchor: freud-08-08-0111 -->
 > <!-- gw-note-head: freud-08-08-0272 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0279"></a>Pfister setzt (l. c., p. 147) fort:
+> Pfister setzt (l. c., p. 147) fort:
 >
 > <!-- id: freud-08-08-0280 -->
 > <!-- gw-pages: 188 -->
@@ -2497,7 +2117,7 @@ Leonardos Kindheit war gerade so merkwürdig gewesen wie dieses Bild. Er hatte z
 > <!-- gw-note-anchor: freud-08-08-0111 -->
 > <!-- gw-note-head: freud-08-08-0272 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0280"></a>„Die wichtige Frage ist aber nun: Wie weit reicht das Vexierbild? Verfolgen wir das Tuch, das sich so scharf von seiner Umgebung abhebt, von der Mitte des Flügels aus weiter, so bemerken wir, daß es sich einerseits zum Fuß des Weibes senkt, anderseits aber gegen ihre Schulter und das Kind erhebt. Die erstere Partie ergäbe ungefähr Flügel und natürlichen Schweif des Geiers, die letztere einen spitzen Bauch und, besonders wenn wir die strahlenförmigen, den Konturen von Federn ähnlichen Linien beachten, einen ausgebreiteten Vogelschwanz, dessen rechtes Ende genau wie in Leonardos schicksalbedeutendem Kindheitstraum nach dem Munde des Kindes, also eben Leonardos, führt.“
+> „Die wichtige Frage ist aber nun: Wie weit reicht das Vexierbild? Verfolgen wir das Tuch, das sich so scharf von seiner Umgebung abhebt, von der Mitte des Flügels aus weiter, so bemerken wir, daß es sich einerseits zum Fuß des Weibes senkt, anderseits aber gegen ihre Schulter und das Kind erhebt. Die erstere Partie ergäbe ungefähr Flügel und natürlichen Schweif des Geiers, die letztere einen spitzen Bauch und, besonders wenn wir die strahlenförmigen, den Konturen von Federn ähnlichen Linien beachten, einen ausgebreiteten Vogelschwanz, dessen rechtes Ende genau wie in Leonardos schicksalbedeutendem Kindheitstraum nach dem Munde des Kindes, also eben Leonardos, führt.“
 >
 > <!-- id: freud-08-08-0281 -->
 > <!-- gw-pages: 188 -->
@@ -2506,11 +2126,9 @@ Leonardos Kindheit war gerade so merkwürdig gewesen wie dieses Bild. Er hatte z
 > <!-- gw-note-anchor: freud-08-08-0111 -->
 > <!-- gw-note-head: freud-08-08-0272 -->
 > <!-- gw-type: note -->
-> <a id="freud-08-08-0281"></a>Der Autor unternimmt es dann, die Deutung noch weiter ins Einzelne durchzuführen und behandelt die Schwierigkeiten, die sich dabei ergeben.
+> Der Autor unternimmt es dann, die Deutung noch weiter ins Einzelne durchzuführen und behandelt die Schwierigkeiten, die sich dabei ergeben.
 
 <!-- id: freud-08-08-0121 -->
-
-<a id="freud-08-08-0121"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: read -->
@@ -2521,8 +2139,6 @@ So wären wir von einem anderen Werke Leonardos her zur Bestätigung der Ahnung 
 
 <!-- id: freud-08-08-0122 -->
 
-<a id="freud-08-08-0122"></a>
-
 <!-- gw-pages: 186,187,188,189 -->
 <!-- gw-status: read -->
 <!-- gw-order: 209 -->
@@ -2531,8 +2147,6 @@ So wären wir von einem anderen Werke Leonardos her zur Bestätigung der Ahnung 
 Wenn es Leonardo gelang, im Angesicht der Monna Lisa den doppelten Sinn wiederzugeben, den dies Lächeln hatte, das Versprechen schrankenloser Zärtlichkeit wie die unheilverkündende Drohung (nach Paters Worten), so war er auch darin dem Inhalte seiner frühesten Erinnerung treu geblieben. Denn die Zärtlichkeit der Mutter wurde ihm zum Verhängnis, bestimmte sein Schicksal und die Entbehrungen, die seiner warteten. Die Heftigkeit der Liebkosungen, auf die seine Geierphantasie deutet, war nur allzu natürlich; die arme verlassene Mutter mußte all ihre Erinnerungen an genossene Zärtlichkeiten wie ihre Sehnsucht nach neuen in die Mutterliebe einfließen lassen; sie war dazu gedrängt, nicht nur sich dafür zu entschädigen, daß sie keinen Mann, sondern auch das Kind, daß es keinen Vater hatte, der es liebkosen wollte. So nahm sie nach der Art aller unbefriedigten Mütter den kleinen Sohn an Stelle ihres Mannes an und raubte ihm durch die allzu frühe Reifung seiner Erotik ein Stück seiner Männlichkeit. Die Liebe der Mutter zum Säugling, den sie nährt und pflegt, ist etwas weit tiefgreifenderes als ihre spätere Affektion für das heranwachsende Kind. Sie ist von der Natur eines vollbefriedigenden Liebesverhältnisses, das nicht nur alle seelischen Wünsche, sondern auch alle körperlichen Bedürfnisse erfüllt, und wenn sie eine der Formen des dem Menschen erreichbaren Glückes darstellt, so rührt dies nicht zum mindesten von der Möglichkeit her, auch längst verdrängte und pervers zu nennende Wunschregungen ohne Vorwurf zu befriedigen.[⁷²](#freud-08-08-0282) In der glücklichsten jungen Ehe verspürt es der Vater, daß das Kind, besonders der kleine Sohn, sein Nebenbuhler geworden ist, und eine tief im Unbewußten wurzelnde Gegnerschaft gegen den Bevorzugten nimmt von daher ihren Ausgang.
 
 <!-- id: freud-08-08-0282 -->
-
-<a id="freud-08-08-0282"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: read -->
@@ -2546,8 +2160,6 @@ Wenn es Leonardo gelang, im Angesicht der Monna Lisa den doppelten Sinn wiederzu
 
 <!-- id: freud-08-08-0123 -->
 
-<a id="freud-08-08-0123"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: read -->
 <!-- gw-order: 211 -->
@@ -2556,8 +2168,6 @@ Wenn es Leonardo gelang, im Angesicht der Monna Lisa den doppelten Sinn wiederzu
 Als Leonardo auf der Höhe seines Lebens jenem selig verzückten Lächeln wieder begegnete, wie es einst den Mund seiner Mutter bei ihren Liebkosungen umspielt hatte, stand er längst unter der Herrschaft einer Hemmung, die ihm verbot, je wieder solche Zärtlichkeiten von Frauenlippen zu begehren. Aber er war Maler geworden und so bemühte er sich, dieses Lächeln mit dem Pinsel wieder zu erschaffen, und er gab es allen seinen Bildern, ob er sie nun selbst ausführte oder unter seiner Leitung von seinen Schülern ausführen ließ, der Leda, dem Johannes und dem Bacchus. Die beiden letzten sind Abänderungen desselben Typus. Muther sagt: „Aus dem Heuschreckenesser der Bibel hat Leonardo einen Bacchus, einen Apollino gemacht, der, ein rätselhaftes Lächeln auf den Lippen, die weichen Schenkel übereinander geschlagen, uns mit sinnbetörendem Auge anblickt.“ Diese Bilder atmen eine Mystik, in deren Geheimnis einzudringen man nicht wagt; man kann es höchstens versuchen, den Anschluß an die früheren Schöpfungen Leonardos herzustellen. Die Gestalten sind wieder mannweiblich, aber nicht mehr im Sinne der Geierphantasie, es sind schöne Jünglinge von weiblicher Zartheit mit weibischen Formen; sie schlagen die Augen nicht nieder, sondern blicken geheimnisvoll triumphierend, als wüßten sie von einem großen Glückserfolg, von dem man schweigen muß; das bekannte berückende Lächeln läßt ahnen, daß es ein Liebesgeheimnis ist. Möglich, daß Leonardo in diesen Gestalten das Unglück seines Liebeslebens verleugnet und künstlerisch überwunden hat, indem er die Wunscherfüllung des von der Mutter betörten Knaben in solch seliger Vereinigung von männlichem und weiblichem Wesen darstellte.
 
 <!-- id: freud-08-08-0283 -->
-
-<a id="freud-08-08-0283"></a>
 
 <!-- gw-pages: 190 -->
 <!-- gw-status: read -->
@@ -2568,8 +2178,6 @@ Als Leonardo auf der Höhe seines Lebens jenem selig verzückten Lächeln wieder
 
 <!-- id: freud-08-08-0125 -->
 
-<a id="freud-08-08-0125"></a>
-
 <!-- gw-pages: 190 -->
 <!-- gw-status: read -->
 <!-- gw-order: 213 -->
@@ -2578,8 +2186,6 @@ Als Leonardo auf der Höhe seines Lebens jenem selig verzückten Lächeln wieder
 Unter den Eintragungen in den Tagebüchern Leonardos findet sich eine, die durch ihren bedeutsamen Inhalt und wegen eines winzigen formalen Fehlers die Aufmerksamkeit des Lesers festhält:
 
 <!-- id: freud-08-08-0126 -->
-
-<a id="freud-08-08-0126"></a>
 
 <!-- gw-pages: 190 -->
 <!-- gw-status: read -->
@@ -2590,8 +2196,6 @@ Er schreibt im Juli 1504:
 
 <!-- id: freud-08-08-0127 -->
 
-<a id="freud-08-08-0127"></a>
-
 <!-- gw-pages: 190 -->
 <!-- gw-status: read -->
 <!-- gw-order: 215 -->
@@ -2600,8 +2204,6 @@ Er schreibt im Juli 1504:
 „Adi 9 di Luglio 1504 mercoledi a ore 7 mori Ser Piero da Vinci, notalio al palazzo del Potestà, mio padre, a ore 7. Era d’età d’anni 80, lasciò 10 figlioli maschi e 2 femmine.“[⁷³](#freud-08-08-0284)
 
 <!-- id: freud-08-08-0284 -->
-
-<a id="freud-08-08-0284"></a>
 
 <!-- gw-pages: 190 -->
 <!-- gw-status: read -->
@@ -2615,8 +2217,6 @@ Er schreibt im Juli 1504:
 
 <!-- id: freud-08-08-0128 -->
 
-<a id="freud-08-08-0128"></a>
-
 <!-- gw-pages: 190 -->
 <!-- gw-status: read -->
 <!-- gw-order: 217 -->
@@ -2625,8 +2225,6 @@ Er schreibt im Juli 1504:
 Die Notiz handelt also vom Tode des Vaters Leonardos. Die kleine Irrung in ihrer Form besteht darin, daß die Zeitbestimmung „a ore 7“ zweimal wiederholt wird, als hätte Leonardo am Ende des Satzes vergessen, daß er sie zu Anfang bereits hingeschrieben. Es ist nur eine Kleinigkeit, aus der ein anderer als ein Psychoanalytiker nichts machen würde. Vielleicht würde er sie nicht bemerken, und auf sie aufmerksam gemacht, würde er sagen: Das kann in der Zerstreutheit oder im Affekt jedem passieren und hat weiter keine Bedeutung.
 
 <!-- id: freud-08-08-0129 -->
-
-<a id="freud-08-08-0129"></a>
 
 <!-- gw-pages: 190 -->
 <!-- gw-status: read -->
@@ -2637,8 +2235,6 @@ Der Psychoanalytiker denkt anders; ihm ist nichts zu klein als Äußerung verbor
 
 <!-- id: freud-08-08-0130 -->
 
-<a id="freud-08-08-0130"></a>
-
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
 <!-- gw-order: 219 -->
@@ -2647,8 +2243,6 @@ Der Psychoanalytiker denkt anders; ihm ist nichts zu klein als Äußerung verbor
 Wir werden sagen, auch diese Notiz entspricht, wie die Leichenrechnung der Catarina, die Kostenrechnungen der Schüler, einem Falle, in dem Leonardo die Unterdrückung seiner Affekte mißglückte und das lange Verhohlene sich einen entstellten Ausdruck erzwang. Auch die Form ist eine ähnliche, dieselbe pedantische Genauigkeit, die gleiche Vordringlichkeit der Zahlen.[⁷⁴](#freud-08-08-0287)
 
 <!-- id: freud-08-08-0287 -->
-
-<a id="freud-08-08-0287"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
@@ -2662,8 +2256,6 @@ Wir werden sagen, auch diese Notiz entspricht, wie die Leichenrechnung der Catar
 
 <!-- id: freud-08-08-0131 -->
 
-<a id="freud-08-08-0131"></a>
-
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
 <!-- gw-order: 221 -->
@@ -2672,8 +2264,6 @@ Wir werden sagen, auch diese Notiz entspricht, wie die Leichenrechnung der Catar
 Wir heißen eine solche Wiederholung eine Perseveration. Sie ist ein ausgezeichnetes Hilfsmittel, um die affektive Betonung anzuzeigen. Man denke zum Beispiel an die Zornesrede des heiligen Petrus gegen seinen unwürdigen Stellvertreter auf Erden in Dantes „Paradiso“:[⁷⁵](#freud-08-08-0288)
 
 <!-- id: freud-08-08-0288 -->
-
-<a id="freud-08-08-0288"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
@@ -2687,8 +2277,6 @@ Wir heißen eine solche Wiederholung eine Perseveration. Sie ist ein ausgezeichn
 
 <!-- id: freud-08-08-0132 -->
 
-<a id="freud-08-08-0132"></a>
-
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
 <!-- gw-order: 223 -->
@@ -2697,8 +2285,6 @@ Wir heißen eine solche Wiederholung eine Perseveration. Sie ist ein ausgezeichn
 „Quegli ch’usurpa in terra il luogo mio,
 
 <!-- id: freud-08-08-0285 -->
-
-<a id="freud-08-08-0285"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
@@ -2709,8 +2295,6 @@ Il luogo mio, il luogo mio, che vaca
 
 <!-- id: freud-08-08-0286 -->
 
-<a id="freud-08-08-0286"></a>
-
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
 <!-- gw-order: 225 -->
@@ -2719,8 +2303,6 @@ Il luogo mio, il luogo mio, che vaca
 Nella presenza del Figliuol di Dio,
 
 <!-- id: freud-08-08-0133 -->
-
-<a id="freud-08-08-0133"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
@@ -2731,8 +2313,6 @@ Fatto ha del cimiterio mio cloaca.“
 
 <!-- id: freud-08-08-0134 -->
 
-<a id="freud-08-08-0134"></a>
-
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
 <!-- gw-order: 227 -->
@@ -2742,8 +2322,6 @@ Ohne Leonardos Affekthemmung hätte die Eintragung im Tagebuch etwa lauten könn
 
 <!-- id: freud-08-08-0135 -->
 
-<a id="freud-08-08-0135"></a>
-
 <!-- gw-pages: 191,192 -->
 <!-- gw-status: read -->
 <!-- gw-order: 228 -->
@@ -2752,8 +2330,6 @@ Ohne Leonardos Affekthemmung hätte die Eintragung im Tagebuch etwa lauten könn
 Ser Piero da Vinci, Notar und Abkömmling von Notaren, war ein Mann von großer Lebenskraft, der es zu Ansehen und Wohlstand brachte. Er war viermal verheiratet, die beiden ersten Frauen starben ihm kinderlos weg, erst von der dritten erzielte er 1476 den ersten legitimen Sohn, als Leonardo bereits 24 Jahre alt war und das Vaterhaus längst gegen das Atelier seines Meisters Verrocchio vertauscht hatte; mit der vierten und letzten Frau, die er bereits als Fünfziger geheiratet hatte, zeugte er noch neun Söhne und zwei Töchter.[⁷⁶](#freud-08-08-0289)
 
 <!-- id: freud-08-08-0289 -->
-
-<a id="freud-08-08-0289"></a>
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: read -->
@@ -2767,8 +2343,6 @@ Ser Piero da Vinci, Notar und Abkömmling von Notaren, war ein Mann von großer 
 
 <!-- id: freud-08-08-0136 -->
 
-<a id="freud-08-08-0136"></a>
-
 <!-- gw-pages: 192 -->
 <!-- gw-status: read -->
 <!-- gw-order: 230 -->
@@ -2777,8 +2351,6 @@ Ser Piero da Vinci, Notar und Abkömmling von Notaren, war ein Mann von großer 
 Gewiß ist auch dieser Vater für die psychosexuelle Entwicklung Leonardos bedeutsam geworden, und zwar nicht nur negativ, durch seinen Wegfall in den ersten Kinderjahren des Knaben, sondern auch unmittelbar durch seine Gegenwart in dessen späterer Kindheit. Wer als Kind die Mutter begehrt, der kann es nicht vermeiden, sich an die Stelle des Vaters setzen zu wollen, sich in seiner Phantasie mit ihm zu identifizieren und später seine Überwindung zur Lebensaufgabe zu machen. Als Leonardo, noch nicht fünf Jahre alt, ins großväterliche Haus aufgenommen wurde, trat gewiß die junge Stiefmutter Albiera an die Stelle seiner Mutter in seinem Fühlen, und er kam in jenes normal zu nennende Rivalitätsverhältnis zum Vater. Die Entscheidung zur Homosexualität tritt bekanntlich erst in der Nähe der Pubertätsjahre auf. Als diese für Leonardo gefallen war, verlor die Identifizierung mit dem Vater jede Bedeutung für sein Sexualleben, setzte sich aber auf anderen Gebieten von nicht erotischer Betätigung fort. Wir hören, daß er Prunk und schöne Kleider liebte, sich Diener und Pferde hielt, obwohl er nach Vasaris Worten „fast nichts besaß und wenig arbeitete“; wir werden nicht allein seinen Schönheitssinn für diese Vorlieben verantwortlich machen, wir erkennen in ihnen auch den Zwang, den Vater zu kopieren und zu übertreffen. Der Vater war gegen das arme Bauernmädchen der vornehme Herr gewesen, daher verblieb in dem Sohne der Stachel, auch den vornehmen Herrn zu spielen, der Drang „to out-herod Herod“, dem Vater vorzuhalten, wie erst die richtige Vornehmheit aussehe.
 
 <!-- id: freud-08-08-0137 -->
-
-<a id="freud-08-08-0137"></a>
 
 <!-- gw-pages: 192,193 -->
 <!-- gw-status: read -->
@@ -2789,8 +2361,6 @@ Wer als Künstler schafft, der fühlt sich gegen seine Werke gewiß auch als Vat
 
 <!-- id: freud-08-08-0138 -->
 
-<a id="freud-08-08-0138"></a>
-
 <!-- gw-pages: 193 -->
 <!-- gw-status: read -->
 <!-- gw-order: 232 -->
@@ -2799,8 +2369,6 @@ Wer als Künstler schafft, der fühlt sich gegen seine Werke gewiß auch als Vat
 Zur Zeit der Renaissance bedurfte jeder Künstler — wie auch noch viel später — eines hohen Herrn und Gönners, eines Padrone, der ihm Aufträge gab, in dessen Händen sein Schicksal ruhte. Leonardo fand seinen Padrone in dem hochstrebenden, prachtliebenden, diplomatisch verschlagenen, aber unsteten und unverläßlichen Lodovico Sforza, zubenannt: il Moro. An seinem Hofe in Mailand verbrachte er die glänzendste Zeit seines Lebens, in seinen Diensten entfaltete er am ungehemmtesten die Schaffenskraft, von der das Abendmahl und das Reiterstandbild des Francesco Sforza Zeugnis ablegten. Er verließ Mailand, ehe die Katastrophe über Lodovico Moro hereinbrach, der als Gefangener in einem französischen Kerker starb. Als die Nachricht vom Schicksal seines Gönners Leonardo erreichte, schrieb er in sein Tagebuch: „Der Herzog verlor sein Land, seinen Besitz, seine Freiheit, und keines der Werke, die er unternommen, wurde zu Ende geführt.“[⁷⁷](#freud-08-08-0290) Es ist merkwürdig und gewiß nicht bedeutungslos, daß er hier gegen seinen Padrone den nämlichen Vorwurf erhob, den die Nachwelt gegen ihn wenden sollte, als wollte er eine Person aus der Vaterreihe dafür verantwortlich machen, daß er selbst seine Werke unvollendet ließ. In Wirklichkeit hatte er auch gegen den Herzog nicht Unrecht.
 
 <!-- id: freud-08-08-0290 -->
-
-<a id="freud-08-08-0290"></a>
 
 <!-- gw-pages: 193 -->
 <!-- gw-status: read -->
@@ -2814,8 +2382,6 @@ Zur Zeit der Renaissance bedurfte jeder Künstler — wie auch noch viel später
 
 <!-- id: freud-08-08-0139 -->
 
-<a id="freud-08-08-0139"></a>
-
 <!-- gw-pages: 193,194 -->
 <!-- gw-status: read -->
 <!-- gw-order: 234 -->
@@ -2824,8 +2390,6 @@ Zur Zeit der Renaissance bedurfte jeder Künstler — wie auch noch viel später
 Aber wenn die Nachahmung des Vaters ihn als Künstler schädigte, so war die Auflehnung gegen den Vater die infantile Bedingung seiner vielleicht ebenso großartigen Leistung als Forscher. Er glich, nach dem schönen Gleichnis Mereschkowskis, einem Menschen, der in der Finsternis zu früh erwacht war, während die anderen noch alle schliefen.[⁷⁸](#freud-08-08-0291) Er wagte es, den kühnen Satz auszusprechen, der doch die Rechtfertigung jeder freien Forschung enthält: Wer im Streite der Meinungen sich auf die Autorität beruft, der arbeitet mit seinem Gedächtnis, anstatt mit seinem Verstand.[⁷⁹](#freud-08-08-0292) So wurde er der erste moderne Naturforscher, und eine Fülle von Erkenntnissen und Ahnungen belohnte seinen Mut, seit den Zeiten der Griechen als der erste, nur auf Beobachtung und eigenes Urteil gestützt, an die Geheimnisse der Natur zu rühren. Aber wenn er die Autorität geringschätzen und die Nachahmung der „Alten“ verwerfen lehrte und immer wieder auf das Studium der Natur als auf die Quelle aller Wahrheit hinwies, so wiederholte er nur in der höchsten, dem Menschen erreichbaren Sublimierung die Parteinahme, die sich bereits dem kleinen, verwundert in die Welt blickenden Knaben aufgedrängt hatte. Aus der wissenschaftlichen Abstraktion in die konkrete individuelle Erfahrung rückübersetzt, entsprachen die Alten und die Autorität doch nur dem Vater, und die Natur wurde wieder die zärtliche, gütige Mutter, die ihn genährt hatte. Während bei den meisten anderen Menschenkindern — auch noch heute wie in Urzeiten — das Bedürfnis nach dem Anhalt an irgend eine Autorität so gebieterisch ist, daß ihnen die Welt ins Wanken gerät, wenn diese Autorität bedroht wird, konnte Leonardo allein dieser Stütze entbehren; er hätte es nicht können, wenn er nicht in den ersten Lebensjahren gelernt hätte, auf den Vater zu verzichten. Die Kühnheit und Unabhängigkeit seiner späteren wissenschaftlichen Forschung setzt die vom Vater ungehemmte infantile Sexualforschung voraus und setzt sie unter Abwendung vom Sexuellen fort.
 
 <!-- id: freud-08-08-0291 -->
-
-<a id="freud-08-08-0291"></a>
 
 <!-- gw-pages: 194 -->
 <!-- gw-status: read -->
@@ -2839,8 +2403,6 @@ Aber wenn die Nachahmung des Vaters ihn als Künstler schädigte, so war die Auf
 
 <!-- id: freud-08-08-0292 -->
 
-<a id="freud-08-08-0292"></a>
-
 <!-- gw-pages: 194 -->
 <!-- gw-status: read -->
 <!-- gw-order: 236 -->
@@ -2853,8 +2415,6 @@ Aber wenn die Nachahmung des Vaters ihn als Künstler schädigte, so war die Auf
 
 <!-- id: freud-08-08-0140 -->
 
-<a id="freud-08-08-0140"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-status: read -->
 <!-- gw-order: 237 -->
@@ -2864,8 +2424,6 @@ Wenn jemand wie Leonardo in seiner ersten Kindheit der Einschüchterung durch de
 
 <!-- id: freud-08-08-0141 -->
 
-<a id="freud-08-08-0141"></a>
-
 <!-- gw-pages: 195,196 -->
 <!-- gw-status: read -->
 <!-- gw-order: 238 -->
@@ -2874,8 +2432,6 @@ Wenn jemand wie Leonardo in seiner ersten Kindheit der Einschüchterung durch de
 Es scheint nicht, daß das Beispiel Leonardos diese Auffassung der religiösen Gläubigkeit des Irrtums überführen könnte. Anklagen, die ihn des Unglaubens, oder, was jener Zeit ebensoviel hieß, des Abfalles vom Christenglauben beschuldigten, regten sich bereits zu seinen Lebzeiten und haben in der ersten Lebensbeschreibung, die Vasari von ihm gab, einen bestimmten Ausdruck gefunden.[⁸⁰](#freud-08-08-0293) In der zweiten Ausgabe seiner Vite 1568 hat Vasari diese Bemerkungen weggelassen. Uns ist es vollkommen begreiflich, wenn Leonardo angesichts der außerordentlichen Empfindlichkeit seines Zeitalters in religiösen Dingen sich direkter Äußerungen über seine Stellung zum Christentum auch in seinen Aufzeichnungen enthielt. Als Forscher ließ er sich durch die Schöpfungsberichte der Heiligen Schrift nicht im mindesten beirren; er bestritt zum Beispiel die Möglichkeit einer universellen Sündflut und rechnete in der Geologie ebenso unbedenklich wie die Modernen mit Jahrhunderttausenden.
 
 <!-- id: freud-08-08-0293 -->
-
-<a id="freud-08-08-0293"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: read -->
@@ -2889,8 +2445,6 @@ Es scheint nicht, daß das Beispiel Leonardos diese Auffassung der religiösen G
 
 <!-- id: freud-08-08-0142 -->
 
-<a id="freud-08-08-0142"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: read -->
 <!-- gw-order: 240 -->
@@ -2899,8 +2453,6 @@ Es scheint nicht, daß das Beispiel Leonardos diese Auffassung der religiösen G
 Unter seinen „Prophezeiungen“ finden sich so manche, die das Feingefühl eines gläubigen Christen beleidigen müßten, zum Beispiel:[⁸¹](#freud-08-08-0294)
 
 <!-- id: freud-08-08-0294 -->
-
-<a id="freud-08-08-0294"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: read -->
@@ -2914,8 +2466,6 @@ Unter seinen „Prophezeiungen“ finden sich so manche, die das Feingefühl ein
 
 <!-- id: freud-08-08-0143 -->
 
-<a id="freud-08-08-0143"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: read -->
 <!-- gw-order: 242 -->
@@ -2924,8 +2474,6 @@ Unter seinen „Prophezeiungen“ finden sich so manche, die das Feingefühl ein
 ## Die Bilder der Heiligen angebetet.
 
 <!-- id: freud-08-08-0144 -->
-
-<a id="freud-08-08-0144"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: read -->
@@ -2936,8 +2484,6 @@ Unter seinen „Prophezeiungen“ finden sich so manche, die das Feingefühl ein
 
 <!-- id: freud-08-08-0145 -->
 
-<a id="freud-08-08-0145"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: read -->
 <!-- gw-order: 244 -->
@@ -2946,8 +2492,6 @@ Unter seinen „Prophezeiungen“ finden sich so manche, die das Feingefühl ein
 ## Oder: Vom Klagen am Karfreitag (p. 297).
 
 <!-- id: freud-08-08-0146 -->
-
-<a id="freud-08-08-0146"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: read -->
@@ -2958,8 +2502,6 @@ Unter seinen „Prophezeiungen“ finden sich so manche, die das Feingefühl ein
 
 <!-- id: freud-08-08-0147 -->
 
-<a id="freud-08-08-0147"></a>
-
 <!-- gw-pages: 196,197 -->
 <!-- gw-status: read -->
 <!-- gw-order: 246 -->
@@ -2969,8 +2511,6 @@ Von Leonardos Kunst hat man geurteilt, daß er den heiligen Gestalten den letzte
 
 <!-- id: freud-08-08-0148 -->
 
-<a id="freud-08-08-0148"></a>
-
 <!-- gw-pages: 197 -->
 <!-- gw-status: read -->
 <!-- gw-order: 247 -->
@@ -2979,8 +2519,6 @@ Von Leonardos Kunst hat man geurteilt, daß er den heiligen Gestalten den letzte
 Aus unseren vorhin erwähnten Einsichten in die Entwicklung des kindlichen Seelenlebens wird uns die Annahme nahe gelegt, daß auch Leonardos erste Forschungen im Kindesalter sich mit den Problemen der Sexualität beschäftigten. Er verrät es uns aber selbst in durchsichtiger Verhüllung, indem er seinen Forscherdrang an die Geierphantasie knüpft und das Problem des Vogelfluges als eines hervorhebt, das ihm durch besondere Schicksalsverkettung zur Bearbeitung zugefallen sei. Eine recht dunkle, wie eine Prophezeiung klingende Stelle in seinen Aufzeichnungen, die den Vogelflug behandeln, bezeugt aufs schönste, mit wie viel Affektinteresse er an dem Wunsche hing, die Kunst des Fliegens selbst nachahmen zu können: „Es wird seinen ersten Flug nehmen der große Vogel, vom Rücken seines großen Schwanes aus, das Universum mit Verblüffung, alle Schriften mit seinem Ruhme füllen und ewige Glorie sein dem Neste, wo er geboren ward.“[⁸²](#freud-08-08-0295) Er hoffte wahrscheinlich, selbst einmal fliegen zu können, und wir wissen aus den wunscherfüllenden Träumen der Menschen, welche Seligkeit man sich von der Erfüllung dieser Hoffnung erwartet.
 
 <!-- id: freud-08-08-0295 -->
-
-<a id="freud-08-08-0295"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: read -->
@@ -2994,8 +2532,6 @@ Aus unseren vorhin erwähnten Einsichten in die Entwicklung des kindlichen Seele
 
 <!-- id: freud-08-08-0149 -->
 
-<a id="freud-08-08-0149"></a>
-
 <!-- gw-pages: 197,198 -->
 <!-- gw-status: read -->
 <!-- gw-order: 249 -->
@@ -3004,8 +2540,6 @@ Aus unseren vorhin erwähnten Einsichten in die Entwicklung des kindlichen Seele
 Warum träumen aber so viele Menschen vom Fliegenkönnen? Die Psychoanalyse gibt hierauf die Antwort, weil das Fliegen oder Vogel sein nur die Verhüllung eines anderen Wunsches ist, zu dessen Erkennung mehr als eine sprachliche und sachliche Brücke führt. Wenn man der wißbegierigen Jugend erzählt, ein großer Vogel, wie der Storch, bringe die kleinen Kinder, wenn die Alten den Phallus geflügelt gebildet haben, wenn die gebräuchlichste Bezeichnung der Geschlechtstätigkeit des Mannes im Deutschen „vögeln“ lautet, das Glied des Mannes bei den Italienern direkt l’uccello (Vogel) heißt, so sind das nur kleine Bruchstücke aus einem großen Zusammenhange, der uns lehrt, daß der Wunsch, fliegen zu können, im Traume nichts anderes bedeutet als die Sehnsucht, geschlechtlicher Leistungen fähig zu sein.[⁸³](#freud-08-08-0296) Es ist dies ein frühinfantiler Wunsch. Wenn der Erwachsene seiner Kindheit gedenkt, so erscheint sie ihm als eine glückliche Zeit, in der man sich des Augenblicks freute und wunschlos der Zukunft entgegenging, und darum beneidet er die Kinder. Aber die Kinder selbst, wenn sie früher Auskunft geben könnten, würden wahrscheinlich anderes berichten. Es scheint, daß die Kindheit nicht jenes selige Idyll ist, zu dem wir es nachträglich entstellen, daß die Kinder vielmehr von dem einen Wunsch, groß zu werden, es den Erwachsenen gleich zu tun, durch die Jahre der Kindheit gepeitscht werden. Dieser Wunsch treibt alle ihre Spiele. Ahnen die Kinder im Verlaufe ihrer Sexualforschung, daß der Erwachsene auf dem einen rätselvollen und doch so wichtigen Gebiete etwas Großartiges kann, was ihnen zu wissen und zu tun versagt ist, so regt sich in ihnen ein ungestümer Wunsch, dasselbe zu können, und sie träumen davon in der Form des Fliegens oder bereiten diese Einkleidung des Wunsches für ihre späteren Flugträume vor. So hat also auch die Aviatik, die in unseren Zeiten endlich ihr Ziel erreicht, ihre infantile erotische Wurzel.
 
 <!-- id: freud-08-08-0296 -->
-
-<a id="freud-08-08-0296"></a>
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: read -->
@@ -3019,8 +2553,6 @@ Warum träumen aber so viele Menschen vom Fliegenkönnen? Die Psychoanalyse gibt
 
 <!-- id: freud-08-08-0150 -->
 
-<a id="freud-08-08-0150"></a>
-
 <!-- gw-pages: 198,199 -->
 <!-- gw-status: read -->
 <!-- gw-order: 251 -->
@@ -3030,8 +2562,6 @@ Indem uns Leonardo eingesteht, daß er zu dem Problem des Fliegens von Kindheit 
 
 <!-- id: freud-08-08-0151 -->
 
-<a id="freud-08-08-0151"></a>
-
 <!-- gw-pages: 199,200 -->
 <!-- gw-status: read -->
 <!-- gw-order: 252 -->
@@ -3040,8 +2570,6 @@ Indem uns Leonardo eingesteht, daß er zu dem Problem des Fliegens von Kindheit 
 Der große Leonardo blieb überhaupt sein ganzes Leben über in manchen Stücken kindlich; man sagt, daß alle großen Männer etwas Infantiles bewahren müssen. Er spielte auch als Erwachsener weiter und wurde auch dadurch manchmal seinen Zeitgenossen unheimlich und unbegreiflich. Wenn er zu höfischen Festlichkeiten und feierlichen Empfängen die kunstvollsten mechanischen Spielereien verfertigte, so sind nur wir damit unzufrieden, die den Meister nicht gern seine Kraft an solchen Tand wenden sehen; er selbst scheint sich nicht ungern mit diesen Dingen abgegeben zu haben, denn Vasari berichtet, daß er ähnliches machte, wo kein Auftrag ihn dazu nötigte: „Dort (in Rom) verfertigte er einen Teig von Wachs und formte daraus, wenn er fließend war, sehr zarte Tiere, mit Luft gefüllt; blies er hinein, so flogen sie, war die Luft heraus, so fielen sie zur Erde. Einer seltsamen Eidechse, welche der Winzer von Belvedere fand, machte er Flügel aus der abgezogenen Haut anderer Eidechsen, welche er mit Quecksilber füllte, so daß sie sich bewegten und zitterten, wenn sie ging; sodann machte er ihr Augen, Bart und Hörner, zähmte sie, tat sie in eine Schachtel und jagte alle seine Freunde damit in Furcht.“[⁸⁴](#freud-08-08-0297) Oft dienten ihm solche Spielereien zum Ausdruck inhaltschwerer Gedanken: „Oftmals ließ er die Därme eines Hammels so fein ausputzen, daß man sie in der hohlen Hand hätte halten können; diese trug er in ein großes Zimmer, brachte in eine anstoßende Stube ein paar Schmiedeblasebälge, befestigte daran die Därme und blies sie auf, bis sie das ganze Zimmer einnahmen und man in eine Ecke flüchten mußte. So zeigte er, wie sie allmählich durchsichtig und von Luft erfüllt wurden, und indem sie, anfangs auf einen kleinen Platz beschränkt, sich mehr und mehr in den weiten Raum ausbreiteten, verglich er sie dem Genie.“[⁸⁵](#freud-08-08-0298) Dieselbe spielerische Lust am harmlosen Verbergen und kunstvollen Einkleiden bezeugen seine Fabeln und Rätsel, letztere in die Form von „Prophezeiungen“ gebracht, fast alle gedankenreich und in bemerkenswertem Maße des Witzes entbehrend.
 
 <!-- id: freud-08-08-0297 -->
-
-<a id="freud-08-08-0297"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: read -->
@@ -3055,8 +2583,6 @@ Der große Leonardo blieb überhaupt sein ganzes Leben über in manchen Stücken
 
 <!-- id: freud-08-08-0298 -->
 
-<a id="freud-08-08-0298"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: read -->
 <!-- gw-order: 254 -->
@@ -3069,8 +2595,6 @@ Der große Leonardo blieb überhaupt sein ganzes Leben über in manchen Stücken
 
 <!-- id: freud-08-08-0152 -->
 
-<a id="freud-08-08-0152"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: read -->
 <!-- gw-order: 255 -->
@@ -3079,8 +2603,6 @@ Der große Leonardo blieb überhaupt sein ganzes Leben über in manchen Stücken
 Die Spiele und Sprünge, die Leonardo seiner Phantasie gestattete, haben in einigen Fällen seine Biographen, die diesen Charakter verkannten, in argen Irrtum gebracht. In den Mailänder Manuskripten Leonardos finden sich zum Beispiel Entwürfe zu Briefen an den „Diodario von Sorio (Syrien), Statthalter des heiligen Sultan von Babylonia“, in denen Leonardo sich als Ingenieur einführt, der in diese Gegenden des Orients geschickt wurde, um gewisse Arbeiten auszuführen, sich gegen den Vorwurf der Trägheit verteidigt, geographische Beschreibungen von Städten und Bergen liefert und endlich ein großes Elementarereignis schildert, das dort in Leonardos Anwesenheit vorgefallen ist.[⁸⁶](#freud-08-08-0299)
 
 <!-- id: freud-08-08-0299 -->
-
-<a id="freud-08-08-0299"></a>
 
 <!-- gw-pages: 200 -->
 <!-- gw-status: read -->
@@ -3094,8 +2616,6 @@ Die Spiele und Sprünge, die Leonardo seiner Phantasie gestattete, haben in eini
 
 <!-- id: freud-08-08-0153 -->
 
-<a id="freud-08-08-0153"></a>
-
 <!-- gw-pages: 200,201 -->
 <!-- gw-status: read -->
 <!-- gw-order: 257 -->
@@ -3105,8 +2625,6 @@ J. P. Richter hat im Jahre 1881 aus diesen Schriftstücken zu beweisen gesucht, 
 
 <!-- id: freud-08-08-0154 -->
 
-<a id="freud-08-08-0154"></a>
-
 <!-- gw-pages: 201 -->
 <!-- gw-status: read -->
 <!-- gw-order: 258 -->
@@ -3115,8 +2633,6 @@ J. P. Richter hat im Jahre 1881 aus diesen Schriftstücken zu beweisen gesucht, 
 Ein Phantasiegebilde ist wahrscheinlich auch die „Academia Vinciana“, deren Annahme auf dem Vorhandensein von fünf oder sechs höchst künstlich verschlungenen Emblemen mit der Inschrift der Akademie beruht. Vasari erwähnt diese Zeichnungen, aber nicht die Akademie.[⁸⁷](#freud-08-08-0300) Müntz, der ein solches Ornament auf den Deckel seines großen Leonardowerkes gesetzt hat, gehört zu den wenigen, die an die Realität einer „Academia Vinciana“ glauben.
 
 <!-- id: freud-08-08-0300 -->
-
-<a id="freud-08-08-0300"></a>
 
 <!-- gw-pages: 201 -->
 <!-- gw-status: read -->
@@ -3130,8 +2646,6 @@ Ein Phantasiegebilde ist wahrscheinlich auch die „Academia Vinciana“, deren 
 
 <!-- id: freud-08-08-0155 -->
 
-<a id="freud-08-08-0155"></a>
-
 <!-- gw-pages: 201 -->
 <!-- gw-status: read -->
 <!-- gw-order: 260 -->
@@ -3140,8 +2654,6 @@ Ein Phantasiegebilde ist wahrscheinlich auch die „Academia Vinciana“, deren 
 Es ist wahrscheinlich, daß dieser Spieltrieb Leonardos in seinen reiferen Jahren schwand, daß auch er in die Forschertätigkeit einmündete, welche die letzte und höchste Entfaltung seiner Persönlichkeit bedeutete. Aber seine lange Erhaltung kann uns lehren, wie langsam sich von seiner Kindheit losreißt, wer in seinen Kinderzeiten die höchste, später nicht wieder erreichte, erotische Seligkeit genossen hat.
 
 <!-- id: freud-08-08-0301 -->
-
-<a id="freud-08-08-0301"></a>
 
 <!-- gw-pages: 202 -->
 <!-- gw-status: read -->
@@ -3152,8 +2664,6 @@ Es ist wahrscheinlich, daß dieser Spieltrieb Leonardos in seinen reiferen Jahre
 
 <!-- id: freud-08-08-0157 -->
 
-<a id="freud-08-08-0157"></a>
-
 <!-- gw-pages: 202,203 -->
 <!-- gw-status: read -->
 <!-- gw-order: 262 -->
@@ -3162,8 +2672,6 @@ Es ist wahrscheinlich, daß dieser Spieltrieb Leonardos in seinen reiferen Jahre
 Es wäre vergeblich, sich darüber zu täuschen, daß die Leser heute alle Pathographie unschmackhaft finden. Die Ablehnung bekleidet sich mit dem Vorwurf, bei einer pathographischen Bearbeitung eines großen Mannes gelange man nie zum Verständnis seiner Bedeutung und seiner Leistung; es sei daher unnützer Mutwillen, an ihm Dinge zu studieren, die man ebensowohl beim erstbesten anderen finden könne. Allein diese Kritik ist so offenbar ungerecht, daß sie nur als Vorwand und Verhüllung verständlich wird. Die Pathographie setzt sich überhaupt nicht das Ziel, die Leistung des großen Mannes verständlich zu machen; man darf doch niemand zum Vorwurf machen, daß er etwas nicht gehalten hat, was er niemals versprochen hatte. Die wirklichen Motive des Widerstrebens sind andere. Man findet sie auf, wenn man in Erwägung zieht, daß Biographen in ganz eigentümlicher Weise an ihren Helden fixiert sind. Sie haben ihn häufig zum Objekt ihrer Studien gewählt, weil sie ihm aus Gründen ihres persönlichen Gefühlslebens von vornherein eine besondere Affektion entgegenbrachten. Sie geben sich dann einer Idealisierungsarbeit hin, die bestrebt ist, den großen Mann in die Reihe ihrer infantilen Vorbilder einzutragen, etwa die kindliche Vorstellung des Vaters in ihm neu zu beleben. Sie löschen diesem Wunsche zuliebe die individuellen Züge in seiner Physiognomie aus, glätten die Spuren seines Lebenskampfes mit inneren und äußeren Widerständen, dulden an ihm keinen Rest von menschlicher Schwäche oder Unvollkommenheit und geben uns dann wirklich eine kalte, fremde Idealgestalt anstatt des Menschen, dem wir uns entfernt verwandt fühlen könnten. Es ist zu bedauern, daß sie dies tun, denn sie opfern damit die Wahrheit einer Illusion und verzichten zugunsten ihrer infantilen Phantasien auf die Gelegenheit, in die reizvollsten Geheimnisse der menschlichen Natur einzudringen.[⁸⁸](#freud-08-08-0302)
 
 <!-- id: freud-08-08-0302 -->
-
-<a id="freud-08-08-0302"></a>
 
 <!-- gw-pages: 203 -->
 <!-- gw-status: read -->
@@ -3177,8 +2685,6 @@ Es wäre vergeblich, sich darüber zu täuschen, daß die Leser heute alle Patho
 
 <!-- id: freud-08-08-0158 -->
 
-<a id="freud-08-08-0158"></a>
-
 <!-- gw-pages: 203 -->
 <!-- gw-status: read -->
 <!-- gw-order: 264 -->
@@ -3187,8 +2693,6 @@ Es wäre vergeblich, sich darüber zu täuschen, daß die Leser heute alle Patho
 Leonardo selbst hätte in seiner Wahrheitsliebe und seinem Wissensdrange den Versuch nicht abgewehrt, aus den kleinen Seltsamkeiten und Rätseln seines Wesens die Bedingungen seiner seelischen und intellektuellen Entwicklung zu erraten. Wir huldigen ihm, indem wir an ihm lernen. Es beeinträchtigt seine Größe nicht, wenn wir die Opfer studieren, die seine Entwicklung aus dem Kinde kosten mußte, und die Momente zusammentragen, die seiner Person den tragischen Zug des Mißglückens eingeprägt haben.
 
 <!-- id: freud-08-08-0159 -->
-
-<a id="freud-08-08-0159"></a>
 
 <!-- gw-pages: 203,204 -->
 <!-- gw-status: read -->
@@ -3199,8 +2703,6 @@ Heben wir ausdrücklich hervor, daß wir Leonardo niemals zu den Neurotikern ode
 
 <!-- id: freud-08-08-0160 -->
 
-<a id="freud-08-08-0160"></a>
-
 <!-- gw-pages: 204 -->
 <!-- gw-status: read -->
 <!-- gw-order: 266 -->
@@ -3209,8 +2711,6 @@ Heben wir ausdrücklich hervor, daß wir Leonardo niemals zu den Neurotikern ode
 Das Ziel unserer Arbeit war die Erklärung der Hemmungen in Leonardos Sexualleben und in seiner künstlerischen Tätigkeit. Es ist uns gestattet, zu diesem Zwecke zusammenzufassen, was wir über den Verlauf seiner psychischen Entwicklung erraten konnten.
 
 <!-- id: freud-08-08-0161 -->
-
-<a id="freud-08-08-0161"></a>
 
 <!-- gw-pages: 204 -->
 <!-- gw-status: read -->
@@ -3221,8 +2721,6 @@ Die Einsicht in seine hereditären Verhältnisse ist uns versagt, dagegen erkenn
 
 <!-- id: freud-08-08-0162 -->
 
-<a id="freud-08-08-0162"></a>
-
 <!-- gw-pages: 204,205 -->
 <!-- gw-status: read -->
 <!-- gw-order: 268 -->
@@ -3232,8 +2730,6 @@ Ein energischer Verdrängungsschub bereitet diesem kindlichen Übermaß ein Ende
 
 <!-- id: freud-08-08-0163 -->
 
-<a id="freud-08-08-0163"></a>
-
 <!-- gw-pages: 205,206 -->
 <!-- gw-status: read -->
 <!-- gw-order: 269 -->
@@ -3242,8 +2738,6 @@ Ein energischer Verdrängungsschub bereitet diesem kindlichen Übermaß ein Ende
 Aus dunkler Knabenzeit taucht Leonardo als Künstler, Maler und Plastiker vor uns auf, dank einer spezifischen Begabung, die der frühzeitigen Erweckung des Schautriebes in den ersten Kinderjahren eine Verstärkung schulden mag. Gerne würden wir angeben wollen, in welcher Weise sich die künstlerische Betätigung auf die seelischen Urtriebe zurückführt, wenn nicht gerade hier unsere Mittel versagen würden. Wir bescheiden uns, die kaum mehr zweifelhafte Tatsache hervorzuheben, daß das Schaffen des Künstlers auch seinem sexuellen Begehren Ableitung gibt, und für Leonardo auf die von Vasari übermittelte Nachricht hinzuweisen, daß Köpfe von lächelnden Frauen und schönen Knaben, also Darstellungen seiner Sexualobjekte, unter seinen ersten künstlerischen Versuchen auffielen. In aufblühender Jugend scheint Leonardo zunächst ungehemmt zu arbeiten. Wie er in seiner äußeren Lebensführung den Vater zum Vorbild nimmt, so durchlebt er eine Zeit von männlicher Schaffenskraft und künstlerischer Produktivität in Mailand, wo ihn die Gunst des Schicksals im Herzog Lodovico Moro einen Vaterersatz finden läßt. Aber bald bewährt sich an ihm die Erfahrung, daß die fast völlige Unterdrückung des realen Sexuallebens nicht die günstigsten Bedingungen für die Betätigung der sublimierten sexuellen Strebungen ergibt. Die Vorbildlichkeit des Sexuallebens macht sich geltend, die Aktivität und die Fähigkeit zu raschem Entschluß beginnen zu erlahmen, die Neigung zum Erwägen und Verzögern wird schon beim heiligen Abendmahl störend bemerkbar und bestimmt durch die Beeinflussung der Technik das Schicksal dieses großartigen Werkes. Langsam vollzieht sich nun bei ihm ein Vorgang, den man nur den Regressionen bei Neurotikern an die Seite stellen kann. Die Pubertätsentfaltung seines Wesens zum Künstler wird durch die frühinfantil bedingte zum Forscher überholt, die zweite Sublimierung seiner erotischen Triebe tritt gegen die uranfängliche, bei der ersten Verdrängung vorbereitete zurück. Er wird zum Forscher, zuerst noch im Dienste seiner Kunst, später unabhängig von ihr und von ihr weg. Mit dem Verlust des den Vater ersetzenden Gönners und der zunehmenden Verdüsterung im Leben greift diese regressive Ersetzung immer mehr um sich. Er wird „impacientissimo al pennello“, wie ein Korrespondent der Markgräfin Isabella d’Este berichtet, die durchaus noch ein Bild von seiner Hand besitzen will.[⁸⁹](#freud-08-08-0303) Seine kindliche Vergangenheit hat Macht über ihn bekommen. Das Forschen aber, das ihm nun das künstlerische Schaffen ersetzt, scheint einige der Züge an sich zu tragen, welche die Betätigung unbewußter Triebe kennzeichnen, die Unersättlichkeit, die rücksichtslose Starrheit, den Mangel an Fähigkeit, sich realen Verhältnissen anzupassen.
 
 <!-- id: freud-08-08-0303 -->
-
-<a id="freud-08-08-0303"></a>
 
 <!-- gw-pages: 206 -->
 <!-- gw-status: read -->
@@ -3257,8 +2751,6 @@ Aus dunkler Knabenzeit taucht Leonardo als Künstler, Maler und Plastiker vor un
 
 <!-- id: freud-08-08-0164 -->
 
-<a id="freud-08-08-0164"></a>
-
 <!-- gw-pages: 206,207 -->
 <!-- gw-status: read -->
 <!-- gw-order: 271 -->
@@ -3267,8 +2759,6 @@ Aus dunkler Knabenzeit taucht Leonardo als Künstler, Maler und Plastiker vor un
 Auf der Höhe seines Lebens, in den ersten Fünfzigerjahren, zu einer Zeit, da beim Weibe die Geschlechtscharaktere bereits rückgebildet sind, beim Manne nicht selten die Libido noch einen energischen Vorstoß wagt, kommt eine neue Wandlung über ihn. Noch tiefere Schichten seines seelischen Inhaltes werden von neuem aktiv; aber diese weitere Regression kommt seiner Kunst zugute, die im Verkümmern war. Er begegnet dem Weibe, welches die Erinnerung an das glückliche und sinnlich verzückte Lächeln der Mutter bei ihm weckt, und unter dem Einfluß dieser Erweckung gewinnt er den Antrieb wieder, der ihn zu Beginn seiner künstlerischen Versuche, als er die lächelnden Frauen bildete, geleitet. Er malt die Monna Lisa, die heilige Anna selbdritt und die Reihe der geheimnisvollen, durch das rätselhafte Lächeln ausgezeichneten Bilder. Mit Hilfe seiner urältesten erotischen Regungen feiert er den Triumph, die Hemmung in seiner Kunst noch einmal zu überwinden. Diese letzte Entwicklung verschwimmt für uns im Dunkel des herannahenden Alters. Sein Intellekt hat sich noch vorher zu den höchsten Leistungen einer seine Zeit weit hinter sich lassenden Weltanschauung aufgeschwungen.
 
 <!-- id: freud-08-08-0165 -->
-
-<a id="freud-08-08-0165"></a>
 
 <!-- gw-pages: 207 -->
 <!-- gw-status: read -->
@@ -3279,8 +2769,6 @@ Ich habe in den voranstehenden Abschnitten angeführt, was zu einer solchen Dars
 
 <!-- id: freud-08-08-0166 -->
 
-<a id="freud-08-08-0166"></a>
-
 <!-- gw-pages: 207,208 -->
 <!-- gw-status: read -->
 <!-- gw-order: 273 -->
@@ -3289,8 +2777,6 @@ Ich habe in den voranstehenden Abschnitten angeführt, was zu einer solchen Dars
 Was immer aber die Wahrheit über Leonardos Leben sein mag, wir können von unserem Versuche, sie psychoanalytisch zu ergründen, nicht eher ablassen, als bis wir eine andere Aufgabe erledigt haben. Wir müssen ganz allgemein die Grenzen abstecken, welche der Leistungsfähigkeit der Psychoanalyse in der Biographik gesetzt sind, damit uns nicht jede unterbliebene Erklärung als ein Mißerfolg ausgelegt werde. Der psychoanalytischen Untersuchung stehen als Material die Daten der Lebensgeschichte zur Verfügung, einerseits die Zufälligkeiten der Begebenheiten und Milieueinflüsse, anderseits die berichteten Reaktionen des Individuums. Gestützt auf ihre Kenntnis der psychischen Mechanismen sucht sie nun das Wesen des Individuums aus seinen Reaktionen dynamisch zu ergründen, seine ursprünglichen seelischen Triebkräfte aufzudecken sowie deren spätere Umwandlungen und Entwicklungen. Gelingt dies, so ist das Lebensverhalten der Persönlichkeit durch das Zusammenwirken von Konstitution und Schicksal, inneren Kräften und äußeren Mächten aufgeklärt. Wenn ein solches Unternehmen, wie vielleicht im Falle Leonardos, keine gesicherten Resultate ergibt, so liegt die Schuld nicht an der fehlerhaften oder unzulänglichen Methodik der Psychoanalyse, sondern an der Unsicherheit und Lückenhaftigkeit des Materials, welches die Überlieferung für diese Person beistellt. Für das Mißglücken ist also nur der Autor verantwortlich zu machen, der die Psychoanalyse genötigt hat, auf so unzureichendes Material hin ein Gutachten abzugeben.
 
 <!-- id: freud-08-08-0167 -->
-
-<a id="freud-08-08-0167"></a>
 
 <!-- gw-pages: 208,209 -->
 <!-- gw-status: read -->
@@ -3301,8 +2787,6 @@ Aber selbst bei ausgiebigster Verfügung über das historische Material und bei 
 
 <!-- id: freud-08-08-0168 -->
 
-<a id="freud-08-08-0168"></a>
-
 <!-- gw-pages: 209,210 -->
 <!-- gw-status: read -->
 <!-- gw-order: 275 -->
@@ -3311,8 +2795,6 @@ Aber selbst bei ausgiebigster Verfügung über das historische Material und bei 
 Die Triebe und ihre Umwandlungen sind das letzte, das die Psychoanalyse erkennen kann. Von da an räumt sie der biologischen Forschung den Platz. Verdrängungsneigung sowie Sublimierungsfähigkeit sind wir genötigt, auf die organischen Grundlagen des Charakters zurückzuführen, über welche erst sich das seelische Gebäude erhebt. Da die künstlerische Begabung und Leistungsfähigkeit mit der Sublimierung innig zusammenhängt, müssen wir zugestehen, daß auch das Wesen der künstlerischen Leistung uns psychoanalytisch unzugänglich ist. Die biologische Forschung unserer Zeit neigt dazu, die Hauptzüge der organischen Konstitution eines Menschen durch die Vermengung männlicher und weiblicher Anlagen im stofflichen Sinne zu erklären; die Körperschönheit wie die Linkshändigkeit Leonardos gestatteten hier manche Anlehnung. Doch wir wollen den Boden rein psychologischer Forschung nicht verlassen. Unser Ziel bleibt der Nachweis des Zusammenhanges zwischen äußeren Erlebnissen und Reaktionen der Person über den Weg der Triebbetätigung. Wenn uns die Psychoanalyse auch die Tatsache der Künstlerschaft Leonardos nicht aufklärt, so macht sie uns doch die Äußerungen und die Einschränkungen derselben verständlich. Scheint es doch, als hätte nur ein Mann mit den Kindheitserlebnissen Leonardos die Monna Lisa und die heilige Anna selbdritt malen, seinen Werken jenes traurige Schicksal bereiten und so unerhörten Aufschwung als Naturforscher nehmen können, als läge der Schlüssel zu all seinen Leistungen und seinem Mißgeschick in der Kindheitsphantasie vom Geier verborgen.
 
 <!-- id: freud-08-08-0169 -->
-
-<a id="freud-08-08-0169"></a>
 
 <!-- gw-pages: 210,211 -->
 <!-- gw-status: read -->

@@ -14,8 +14,6 @@ GW XVI, 250–257 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n
 
 <!-- id: freud-16-09-0002 -->
 
-<a id="freud-16-09-0002"></a>
-
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XVI, 250–257 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n
 Verehrter Freund!
 
 <!-- id: freud-16-09-0003 -->
-
-<a id="freud-16-09-0003"></a>
 
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Dringend aufgefordert, etwas Geschriebenes zur Feier Ihres siebzigsten Geburtsta
 
 <!-- id: freud-16-09-0004 -->
 
-<a id="freud-16-09-0004"></a>
-
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Dringend aufgefordert, etwas Geschriebenes zur Feier Ihres siebzigsten Geburtsta
 Sie wissen, meine wissenschaftliche Arbeit hatte sich das Ziel gesetzt, ungewöhnliche, abnorme, pathologische Erscheinungen des Seelenlebens aufzuklären, das heißt, sie auf die hinter ihnen wirkenden psychischen Kräfte zurückzuführen und die dabei tätigen Mechanismen aufzuzeigen. Ich versuchte dies zunächst an der eigenen Person, dann auch an anderen, und endlich in kühnem Übergriff auch am Menschengeschlecht im Ganzen. Ein solches Phänomen, das ich vor einem Menschenalter, im Jahre 1904, an mir erlebt und nie verstanden hatte, tauchte in den letzten Jahren in meiner Erinnerung immer wieder auf; ich wußte zunächst nicht warum. Ich entschloß mich endlich, das kleine Erlebnis zu analysieren, und teile Ihnen hier das Ergebnis dieser Studie mit. Dabei muß ich Sie natürlich bitten, den Angaben aus meinem persönlichen Leben mehr Aufmerksamkeit zu schenken, als sie sonst verdienten.
 
 <!-- id: freud-16-09-0001 -->
-
-<a id="freud-16-09-0001"></a>
 
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Sie wissen, meine wissenschaftliche Arbeit hatte sich das Ziel gesetzt, ungewöh
 
 <!-- id: freud-16-09-0006 -->
 
-<a id="freud-16-09-0006"></a>
-
 <!-- gw-pages: 250,251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Sie wissen, meine wissenschaftliche Arbeit hatte sich das Ziel gesetzt, ungewöh
 Ich pflegte damals alljährlich Ende August oder Anfang September mit meinem jüngeren Bruder eine Ferienreise anzutreten, die mehrere Wochen dauerte und uns nach Rom, irgendeiner Gegend des Landes Italien oder an eine Küste des Mittelmeeres führte. Mein Bruder ist zehn Jahre jünger als ich, also gleichaltrig mit Ihnen, — ein Zusammentreffen, das mir erst jetzt auffällt. In diesem Jahr erklärte mein Bruder, seine Geschäfte erlaubten ihm keine längere Abwesenheit, er könnte höchstens eine Woche ausbleiben, wir müßten unsere Reise abkürzen. So beschlossen wir, über Triest nach der Insel Korfu zu fahren und unsere wenigen Urlaubstage dort zu verbringen. In Triest besuchte er einen dort ansässigen Geschäftsfreund, ich begleitete ihn. Der freundliche Mann erkundigte sich auch nach unseren weiteren Absichten, und als er hörte, daß wir nach Korfu wollten, riet er uns dringend ab. „Was wollen Sie um diese Zeit dort machen? Es ist so heiß, daß Sie nichts unternehmen können. Gehen Sie doch lieber nach Athen. Der Lloyddampfer geht heute nachmittags ab, läßt Ihnen drei Tage Zeit, um die Stadt zu sehen, und holt Sie auf seiner Rückfahrt ab. Das wird lohnender und angenehmer sein.‘
 
 <!-- id: freud-16-09-0007 -->
-
-<a id="freud-16-09-0007"></a>
 
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Als wir den Triestiner verlassen hatten, waren wir beide in merkwürdig übler S
 
 <!-- id: freud-16-09-0008 -->
 
-<a id="freud-16-09-0008"></a>
-
 <!-- gw-pages: 251,252 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Als wir den Triestiner verlassen hatten, waren wir beide in merkwürdig übler S
 Als ich dann am Nachmittag nach der Ankunft auf der Akropolis stand und mein Blick die Landschaft umfaßte, kam mir plötzlich der merkwürdige Gedanke: Also existiert das alles wirklich so wie wir es auf der Schule gelernt haben?! Genauer beschrieben, die Person, die eine Äußerung tat, sonderte sich, weit schärfer als sonst merklich, von einer anderen, die diese Äußerung wahrnahm, und beide waren verwundert, wenn auch nicht über das Gleiche. Die eine benahm sich so, als müßte sie unter dem Eindruck einer unzweifelhaften Beobachtung an etwas glauben, dessen Realität ihr bis dahin unsicher erschienen war. Mit einer mäßigen Übertreibung: als ob jemand, entlang des schottischen Loch Ness spazierend, plötzlich den ans Land gespülten Leib des vielberedeten Ungeheuers vor sich sähe und sich zum Zugeständnis gezwungen fände: Also existiert sie wirklich, die Seeschlange, an die wir nicht geglaubt haben! Die andere Person war aber mit Recht erstaunt, weil sie nicht gewußt hatte, daß die reale Existenz von Athen, der Akropolis und dieser Landschaft jemals ein Gegenstand des Zweifels gewesen war. Sie war eher auf eine Äußerung der Entzückung und Erhebung vorbereitet.
 
 <!-- id: freud-16-09-0009 -->
-
-<a id="freud-16-09-0009"></a>
 
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Es liegt nun nahe zu sagen, der befremdliche Gedanke auf der Akropolis wolle nur
 
 <!-- id: freud-16-09-0010 -->
 
-<a id="freud-16-09-0010"></a>
-
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Es liegt nun nahe zu sagen, der befremdliche Gedanke auf der Akropolis wolle nur
 Das Erlebnis in Triest ist, wie ich merke, auch nur der Ausdruck eines Unglaubens. „Wir sollen Athen zu sehen bekommen? Aber das geht ja nicht, es wird zu schwierig sein.‘‘ Die begleitende Verstimmung entspricht dann dem Bedauern darüber, daß es nicht geht. Es wäre ja so schön gewesen! Und nun versteht man, woran man ist. Es ist ein Fall von „too good to be true“, wie er uns so geläufig ist. Ein Fall von jenem Unglauben, der sich so häufig zeigt, wenn man durch eine glückbringende Nachricht überrascht wird, daß man einen Treffer gemacht, einen Preis gewonnen hat, für ein Mädchen, daß der heimlich geliebte Mann bei den Eltern als Bewerber aufgetreten ist, u. dgl.
 
 <!-- id: freud-16-09-0011 -->
-
-<a id="freud-16-09-0011"></a>
 
 <!-- gw-pages: 252,253 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Ein Phänomen konstatieren, läßt natürlich sofort die Frage nach seiner Verur
 
 <!-- id: freud-16-09-0012 -->
 
-<a id="freud-16-09-0012"></a>
-
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Ein Phänomen konstatieren, läßt natürlich sofort die Frage nach seiner Verur
 Damit wäre, meine ich, unser Benehmen in Triest erklärt. Wir konnten nicht glauben, daß uns die Freude bestimmt sein sollte, Athen zu sehen. Daß das Stück Realität, das wir ablehnen wollten, zunächst nur eine Möglichkeit war, bestimmte die Eigentümlichkeiten unserer damaligen Reaktion. Als wir dann auf der Akropolis standen, war die Möglichkeit zur Wirklichkeit geworden, und derselbe Unglaube fand nun einen veränderten, aber weit deutlicheren Ausdruck. Dieser hätte ohne Entstellung lauten sollen: Ich hätte wirklich nicht geglaubt, daß es mir je gegönnt sein würde, Athen mit meinen eigenen Augen zu sehen, wie es doch jetzt unzweifelhaft der Fall ist! Wenn ich mich erinnere, welche glühende Sehnsucht, zu reisen und die Welt zu sehen, mich in der Gymnasialzeit und später beherrscht hatte, und wie spät sie sich in Erfüllung umzusetzen begann, verwundere ich mich dieser Nachwirkung auf der Akropolis nicht; ich war damals achtundvierzig Jahre alt. Ich habe meinen jüngeren Bruder nicht befragt, ob er ähnliches wie ich verspürt. Eine gewisse Scheu lag über dem ganzen Erlebnis, sie hatte schon in Triest unseren Gedankenaustausch behindert.
 
 <!-- id: freud-16-09-0013 -->
-
-<a id="freud-16-09-0013"></a>
 
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Wenn ich aber den Sinn meines Einfalls auf der Akropolis richtig erraten habe, e
 
 <!-- id: freud-16-09-0014 -->
 
-<a id="freud-16-09-0014"></a>
-
 <!-- gw-pages: 253,254 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Wenn ich aber den Sinn meines Einfalls auf der Akropolis richtig erraten habe, e
 Der wesentliche Inhalt des Gedankens ist auch in der Entstellung erhalten geblieben, es ist ein Unglaube. „Nach dem Zeugnis meiner Sinne stehe ich jetzt auf der Akropolis, allein ich kann es nicht glauben‘“‘. Dieser Unglaube, dieser Zweifel an einem Stück der Realität, wird aber in der Äußerung in zweifacher Weise verschoben, erstens in die Vergangenheit gerückt und zweitens von meiner Beziehung zur Akropolis weg auf die Existenz der Akropolis selbst verlegt. So kommt etwas zustande, was der Behauptung gleichkommt, ich hätte früher einmal an der realen Existenz der Akropolis gezweifelt, was meine Erinnerung aber als unrichtig, ja als unmöglich ablehnt.
 
 <!-- id: freud-16-09-0015 -->
-
-<a id="freud-16-09-0015"></a>
 
 <!-- gw-pages: 254 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ Die beiden Entstellungen bedeuten zwei von einander unabhängige Probleme. Man k
 
 <!-- id: freud-16-09-0016 -->
 
-<a id="freud-16-09-0016"></a>
-
 <!-- gw-pages: 254,255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Die beiden Entstellungen bedeuten zwei von einander unabhängige Probleme. Man k
 Diese Entfremdungen sind sehr merkwürdige, noch wenig verstandene Phänomene. Man beschreibt sie als „Empfindungen“, aber es sind offenbar komplizierte Vorgänge, an bestimmte Inhalte geknüpft und mit Entscheidungen über diese Inhalte verbunden. Bei gewissen psychischen Erkrankungen sehr häufig, sind sie doch auch dem normalen Menschen nicht unbekannt, etwa wie die gelegentlichen Halluzinationen der Gesunden. Aber sie sind doch gewiß Fehlleistungen, von abnormem Aufbau wie die Träume, die ungeachtet ihres regelmäßigen Vorkommens beim Gesunden uns als Vorbilder seelischer Störung gelten. Man beobachtet sie in zweierlei Formen; entweder erscheint uns ein Stück der Realität als fremd oder ein Stück des eigenen Ichs. In letzterem Fall spricht man von ‚‚Depersonalisation‘‘; Entfremdungen und Depersonalisationen gehören innig zusammen. Es gibt andere Phänomene, in denen wir gleichsam die positiven Gegenstücke zu ihnen erkennen mögen, die sog. „Fausse Reconnaissance‘‘, das „Deja vu“, „Deja raconté“‘, Täuschungen, in denen wir etwas als zu unserem Ich gehörig annehmen wollen, wie wir bei den Entfremdungen etwas von uns auszuschließen bemüht sind. Ein naiv-mystischer, unpsychologischer Erklärungsversuch will die Phänomene des Déjà vu als Beweise für frühere Existenzen unseres seelischen Ichs verwerten. Von der Depersonalisation führt der Weg zu der höchst merkwürdigen „Double Conscience‘‘, die man richtiger „Persönlichkeitsspaltung‘ benennt. Das ist alles noch so dunkel, so wenig wissenschaftlich bezwungen, daß ich mir verbieten muß, es vor Ihnen weiter zu erörtern.
 
 <!-- id: freud-16-09-0017 -->
-
-<a id="freud-16-09-0017"></a>
 
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Es genügt meiner Absicht, wenn ich auf zwei allgemeine Charaktere der Entfremdu
 
 <!-- id: freud-16-09-0026 -->
 
-<a id="freud-16-09-0026"></a>
-
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Es genügt meiner Absicht, wenn ich auf zwei allgemeine Charaktere der Entfremdu
 Cartas le fueron venidas,
 
 <!-- id: freud-16-09-0027 -->
-
-<a id="freud-16-09-0027"></a>
 
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ de que Alhama era ganada.
 
 <!-- id: freud-16-09-0018 -->
 
-<a id="freud-16-09-0018"></a>
-
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ de que Alhama era ganada.
 Las cartas echó en el fuego
 
 <!-- id: freud-16-09-0028 -->
-
-<a id="freud-16-09-0028"></a>
 
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
@@ -234,8 +194,6 @@ y al mensagero mataba.
 
 <!-- id: freud-16-09-0019 -->
 
-<a id="freud-16-09-0019"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ y al mensagero mataba.
 Man errät leicht, daß an diesem Benehmen des Königs das Bedürfnis mitbeteiligt ist, dem Gefühl seiner Ohnmacht zu widerstreiten. Indem er die Briefe verbrennt und den Boten töten läßt, sucht er noch seine Machtvollkommenheit zu demonstrieren.
 
 <!-- id: freud-16-09-0020 -->
-
-<a id="freud-16-09-0020"></a>
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
@@ -256,8 +212,6 @@ Der andere allgemeine Charakter der Entfremdungen, ihre Abhängigkeit von der Ve
 
 <!-- id: freud-16-09-0021 -->
 
-<a id="freud-16-09-0021"></a>
-
 <!-- gw-pages: 256,257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Der andere allgemeine Charakter der Entfremdungen, ihre Abhängigkeit von der Ve
 Hier stoßen wir aber auf die Lösung des kleinen Problems, warum wir uns schon in Triest das Vergnügen an der Reise nach Athen verstört hatten. Es muß so sein, daß sich an die Befriedigung, es so weit gebracht zu haben, ein Schuldgefühl knüpft; es ist etwas dabei, was unrecht, was von alters her verboten ist. Das hat mit der kindlichen Kritik am Vater zu tun, mit der Geringschätzung, welche die frühkindliche Überschätzung seiner Person abgelöst hatte. Es sieht aus, als wäre es das Wesentliche am Erfolg, es weiter zu bringen als der Vater, und als wäre es noch immer unerlaubt, den Vater übertreffen zu wollen.
 
 <!-- id: freud-16-09-0022 -->
-
-<a id="freud-16-09-0022"></a>
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
@@ -278,8 +230,6 @@ Zu dieser allgemein giltigen Motivierung kommt noch für unseren Fall das besond
 
 <!-- id: freud-16-09-0023 -->
 
-<a id="freud-16-09-0023"></a>
-
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Zu dieser allgemein giltigen Motivierung kommt noch für unseren Fall das besond
 Ich grüße Sie herzlich, Ihr
 
 <!-- id: freud-16-09-0029 -->
-
-<a id="freud-16-09-0029"></a>
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->

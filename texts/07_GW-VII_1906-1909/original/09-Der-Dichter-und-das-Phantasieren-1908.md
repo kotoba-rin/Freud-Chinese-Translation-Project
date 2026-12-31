@@ -14,8 +14,6 @@ GW VII, 211–223 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n2
 
 <!-- id: freud-07-09-0001 -->
 
-<a id="freud-07-09-0001"></a>
-
 <!-- gw-pages: 213 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VII, 211–223 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n2
 Uns Laien hat es immer mächtig gereizt zu wissen, woher diese merkwürdige Persönlichkeit, der Dichter, seine Stoffe nimmt, — etwa im Sinne der Frage, die jener Kardinal an den Ariosto richtete, — und wie er es zustande bringt, uns mit ihnen so zu ergreifen, Erregungen in uns hervorzurufen, deren wir uns vielleicht nicht einmal für fähig gehalten hätten. Unser Interesse hiefür wird nur gesteigert durch den Umstand, daß der Dichter selbst, wenn wir ihn befragen, uns keine oder keine befriedigende Auskunft gibt, und wird gar nicht gestört durch unser Wissen, daß die beste Einsicht in die Bedingungen der dichterischen Stoffwahl und in das Wesen der poetischen Gestaltungskunst nichts dazu beitragen würde, uns selbst zu Dichtern zu machen.
 
 <!-- id: freud-07-09-0002 -->
-
-<a id="freud-07-09-0002"></a>
 
 <!-- gw-pages: 213 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Wenn wir wenigstens bei uns oder bei unsergleichen eine dem Dichten irgendwie ve
 
 <!-- id: freud-07-09-0003 -->
 
-<a id="freud-07-09-0003"></a>
-
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Wenn wir wenigstens bei uns oder bei unsergleichen eine dem Dichten irgendwie ve
 Sollten wir die ersten Spuren dichterischer Betätigung nicht schon beim Kinde suchen? Die liebste und intensivste Beschäftigung des Kindes ist das Spiel. Vielleicht dürfen wir sagen: Jedes spielende Kind benimmt sich wie ein Dichter, indem es sich eine eigene Welt erschafft oder, richtiger gesagt, die Dinge seiner Welt in eine neue, ihm gefällige Ordnung versetzt. Es wäre dann unrecht zu meinen, es nähme diese Welt nicht ernst; im Gegenteil, es nimmt sein Spiel sehr ernst, es verwendet große Affektbeträge darauf. Der Gegensatz zu Spiel ist nicht Ernst, sondern — Wirklichkeit. Das Kind unterscheidet seine Spielwelt sehr wohl, trotz aller Affektbesetzung, von der Wirklichkeit und lehnt seine imaginierten Objekte und Verhältnisse gerne an greifbare und sichtbare Dinge der wirklichen Welt an. Nichts anderes als diese Anlehnung unterscheidet das „Spielen“ des Kindes noch vom „Phantasieren“.
 
 <!-- id: freud-07-09-0004 -->
-
-<a id="freud-07-09-0004"></a>
 
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Der Dichter tut nun dasselbe wie das spielende Kind; er erschafft eine Phantasie
 
 <!-- id: freud-07-09-0005 -->
 
-<a id="freud-07-09-0005"></a>
-
 <!-- gw-pages: 214,215 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Der Dichter tut nun dasselbe wie das spielende Kind; er erschafft eine Phantasie
 Verweilen wir einer anderen Beziehung wegen noch einen Augenblick bei dem Gegensatze von Wirklichkeit und Spiel! Wenn das Kind herangewachsen ist und aufgehört hat zu spielen, wenn es sich durch Jahrzehnte seelisch bemüht hat, die Wirklichkeiten des Lebens mit dem erforderlichen Ernste zu erfassen, so kann es eines Tages in eine seelische Disposition geraten, welche den Gegensatz zwischen Spiel und Wirklichkeit wieder aufhebt. Der Erwachsene kann sich darauf besinnen, mit welchem hohen Ernst er einst seine Kinderspiele betrieb, und indem er nun seine vorgeblich ernsten Beschäftigungen jenen Kinderspielen gleichstellt, wirft er die allzu schwere Bedrückung durch das Leben ab und erringt sich den hohen Lustgewinn des Humors.
 
 <!-- id: freud-07-09-0006 -->
-
-<a id="freud-07-09-0006"></a>
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Der Heranwachsende hört also auf zu spielen, er verzichtet scheinbar auf den Lu
 
 <!-- id: freud-07-09-0007 -->
 
-<a id="freud-07-09-0007"></a>
-
 <!-- gw-pages: 215,216 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Der Heranwachsende hört also auf zu spielen, er verzichtet scheinbar auf den Lu
 Das Phantasieren der Menschen ist weniger leicht zu beobachten als das Spielen der Kinder. Das Kind spielt zwar auch allein oder es bildet mit anderen Kindern ein geschlossenes psychisches System zum Zwecke des Spieles, aber wenn es auch den Erwachsenen nichts vorspielt, so verbirgt es doch sein Spielen nicht vor ihnen. Der Erwachsene aber schämt sich seiner Phantasien und versteckt sie vor anderen, er hegt sie als seine eigensten Intimitäten, er würde in der Regel lieber seine Vergehungen eingestehen als seine Phantasien mitteilen. Es mag vorkommen, daß er sich darum für den einzigen hält, der solche Phantasien bildet, und von der allgemeinen Verbreitung ganz ähnlicher Schöpfungen bei anderen nichts ahnt. Dies verschiedene Verhalten des Spielenden und des Phantasierenden findet seine gute Begründung in den Motiven der beiden einander doch fortsetzenden Tätigkeiten.
 
 <!-- id: freud-07-09-0008 -->
-
-<a id="freud-07-09-0008"></a>
 
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Das Spielen des Kindes wurde von Wünschen dirigiert, eigentlich von dem einen W
 
 <!-- id: freud-07-09-0009 -->
 
-<a id="freud-07-09-0009"></a>
-
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Das Spielen des Kindes wurde von Wünschen dirigiert, eigentlich von dem einen W
 Sie werden fragen, woher man denn über das Phantasieren der Menschen so genau Bescheid wisse, wenn es von ihnen mit soviel Geheimtun verhüllt wird. Nun, es gibt eine Gattung von Menschen, denen zwar nicht ein Gott, aber eine strenge Göttin — die Notwendigkeit — den Auftrag erteilt hat zu sagen, was sie leiden und woran sie sich erfreuen. Es sind dies die Nervösen, die dem Arzte, von dem sie Herstellung durch psychische Behandlung erwarten, auch ihre Phantasien eingestehen müssen; aus dieser Quelle stammt unsere beste Kenntnis, und wir sind dann zu der wohl begründeten Vermutung gelangt, daß unsere Kranken uns nichts anderes mitteilen, als was wir auch von den Gesunden erfahren könnten.
 
 <!-- id: freud-07-09-0010 -->
-
-<a id="freud-07-09-0010"></a>
 
 <!-- gw-pages: 216,217 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Gehen wir daran, einige der Charaktere des Phantasierens kennen zu lernen. Man d
 
 <!-- id: freud-07-09-0011 -->
 
-<a id="freud-07-09-0011"></a>
-
 <!-- gw-pages: 217,218 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Gehen wir daran, einige der Charaktere des Phantasierens kennen zu lernen. Man d
 Die Produkte dieser phantasierenden Tätigkeit, die einzelnen Phantasien, Luftschlösser oder Tagträume dürfen wir uns nicht als starr und unveränderlich vorstellen. Sie schmiegen sich vielmehr den wechselnden Lebenseindrücken an, verändern sich mit jeder Schwankung der Lebenslage, empfangen von jedem wirksamen neuen Eindrucke eine sogenannte „Zeitmarke“. Das Verhältnis der Phantasie zur Zeit ist überhaupt sehr bedeutsam. Man darf sagen: eine Phantasie schwebt gleichsam zwischen drei Zeiten, den drei Zeitmomenten unseres Vorstellens. Die seelische Arbeit knüpft an einen aktuellen Eindruck, einen Anlaß in der Gegenwart an, der imstande war, einen der großen Wünsche der Person zu wecken, greift von da aus auf die Erinnerung eines früheren, meist infantilen, Erlebnisses zurück, in dem jener Wunsch erfüllt war, und schafft nun eine auf die Zukunft bezogene Situation, welche sich als die Erfüllung jenes Wunsches darstellt, eben den Tagtraum oder die Phantasie, die nun die Spuren ihrer Herkunft vom Anlasse und von der Erinnerung an sich trägt. Also Vergangenes, Gegenwärtiges, Zukünftiges wie an der Schnur des durchlaufenden Wunsches aneinandergereiht.
 
 <!-- id: freud-07-09-0012 -->
-
-<a id="freud-07-09-0012"></a>
 
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Das banalste Beispiel mag Ihnen meine Aufstellung erläutern. Nehmen Sie den Fal
 
 <!-- id: freud-07-09-0013 -->
 
-<a id="freud-07-09-0013"></a>
-
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -157,8 +131,6 @@ Es wäre noch vielerlei über die Phantasien zu sagen; ich will mich aber auf di
 
 <!-- id: freud-07-09-0014 -->
 
-<a id="freud-07-09-0014"></a>
-
 <!-- gw-pages: 218,219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -167,8 +139,6 @@ Es wäre noch vielerlei über die Phantasien zu sagen; ich will mich aber auf di
 Nicht übergehen kann ich aber die Beziehung der Phantasien zum Traume. Auch unsere nächtlichen Träume sind nichts anderes als solche Phantasien, wie wir durch die Deutung der Träume evident machen können.[¹](#freud-07-09-0024) Die Sprache hat in ihrer unübertrefflichen Weisheit die Frage nach dem Wesen der Träume längst entschieden, indem sie die luftigen Schöpfungen Phantasierender auch „Tagträume“ nennen ließ. Wenn trotz dieses Fingerzeiges der Sinn unserer Träume uns zumeist undeutlich bleibt, so rührt dies von dem einen Umstande her, daß nächtlicherweise auch solche Wünsche in uns rege werden, deren wir uns schämen und die wir vor uns selbst verbergen müssen, die eben darum verdrängt, ins Unbewußte geschoben wurden. Solchen verdrängten Wünschen und ihren Abkömmlingen kann nun kein anderer als ein arg entstellter Ausdruck gegönnt werden. Nachdem die Aufklärung der Traumentstellung der wissenschaftlichen Arbeit gelungen war, fiel es nicht mehr schwer zu erkennen, daß die nächtlichen Träume ebensolche Wunscherfüllungen sind wie die Tagträume, die uns allen so wohlbekannten Phantasien.
 
 <!-- id: freud-07-09-0024 -->
-
-<a id="freud-07-09-0024"></a>
 
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
@@ -182,8 +152,6 @@ Nicht übergehen kann ich aber die Beziehung der Phantasien zum Traume. Auch uns
 
 <!-- id: freud-07-09-0015 -->
 
-<a id="freud-07-09-0015"></a>
-
 <!-- gw-pages: 219,220 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -192,8 +160,6 @@ Nicht übergehen kann ich aber die Beziehung der Phantasien zum Traume. Auch uns
 Soviel von den Phantasien, und nun zum Dichter! Dürfen wir wirklich den Versuch machen, den Dichter mit dem „Träumer am hellichten Tag“, seine Schöpfungen mit Tagträumen zu vergleichen? Da drängt sich wohl eine erste Unterscheidung auf; wir müssen die Dichter, die fertige Stoffe übernehmen wie die alten Epiker und Tragiker, sondern von jenen, die ihre Stoffe frei zu schaffen scheinen. Halten wir uns an die letzteren und suchen wir für unsere Vergleichung nicht gerade jene Dichter aus, die von der Kritik am höchsten geschätzt werden, sondern die anspruchsloseren Erzähler von Romanen, Novellen und Geschichten, die dafür die zahlreichsten und eifrigsten Leser und Leserinnen finden. An den Schöpfungen dieser Erzähler muß uns vor allem ein Zug auffällig werden; sie alle haben einen Helden, der im Mittelpunkt des Interesses steht, für den der Dichter unsere Sympathie mit allen Mitteln zu gewinnen sucht, und den er wie mit einer besonderen Vorsehung zu beschützen scheint. Wenn ich am Ende eines Romankapitels den Helden bewußtlos, aus schweren Wunden blutend verlassen habe, so bin ich sicher, ihn zu Beginn des nächsten in sorgsamster Pflege und auf dem Wege der Herstellung zu finden, und wenn der erste Band mit dem Untergange des Schiffes im Seesturme geendigt hat, auf dem unser Held sich befand, so bin ich sicher, zu Anfang des zweiten Bandes von seiner wunderbaren Rettung zu lesen, ohne die der Roman ja keinen Fortgang hätte. Das Gefühl der Sicherheit, mit dem ich den Helden durch seine gefährlichen Schicksale begleite, ist das nämliche, mit dem ein wirklicher Held sich ins Wasser stürzt, um einen Ertrinkenden zu retten, oder sich dem feindlichen Feuer aussetzt, um eine Batterie zu stürmen, jenes eigentliche Heldengefühl, dem einer unserer besten Dichter den köstlichen Ausdruck geschenkt hat: „Es kann dir nix g’schehen." (Anzengruber.) Ich meine aber, an diesem verräterischen Merkmal der Unverletzlichkeit erkennt man ohne Mühe — Seine Majestät das Ich, den Helden aller Tagträume wie aller Romane.
 
 <!-- id: freud-07-09-0016 -->
-
-<a id="freud-07-09-0016"></a>
 
 <!-- gw-pages: 220 -->
 <!-- gw-status: collated -->
@@ -204,8 +170,6 @@ Noch andere typische Züge dieser egozentrischen Erzählungen deuten auf die gle
 
 <!-- id: freud-07-09-0017 -->
 
-<a id="freud-07-09-0017"></a>
-
 <!-- gw-pages: 220,221 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -214,8 +178,6 @@ Noch andere typische Züge dieser egozentrischen Erzählungen deuten auf die gle
 Wir verkennen nun keineswegs, daß sehr viele dichterische Schöpfungen sich von dem Vorbilde des naiven Tagtraumes weit entfernt halten, aber ich kann doch die Vermutung nicht unterdrücken, daß auch die extremsten Abweichungen durch eine lückenlose Reihe von Übergängen mit diesem Modelle in Beziehung gesetzt werden könnten. Noch in vielen der sogenannten psychologischen Romane ist mir aufgefallen, daß nur eine Person, wiederum der Held, von innen geschildert wird; in ihrer Seele sitzt gleichsam der Dichter und schaut die anderen Personen von außen an. Der psychologische Roman verdankt im ganzen wohl seine Besonderheit der Neigung des modernen Dichters, sein Ich durch Selbstbeobachtung in Partial-Ichs zu zerspalten und demzufolge die Konfliktströmungen seines Seelenlebens in mehreren Helden zu personifizieren. In einem ganz besonderen Gegensatze zum Typus des Tagtraumes scheinen die Romane zu stehen, die man als „exzentrische“ bezeichnen könnte, in denen die als Held eingeführte Person die geringste tätige Rolle spielt, vielmehr wie ein Zuschauer die Taten und Leiden der anderen an sich vorüberziehen sieht. Solcher Art sind mehrere der späteren Romane Zolas. Doch muß ich bemerken, daß die psychologische Analyse nicht dichtender, in manchen Stücken von der sogenannten Norm abweichender Individuen uns analoge Variationen der Tagträume kennen gelehrt hat, in denen sich das Ich mit der Rolle des Zuschauers bescheidet.
 
 <!-- id: freud-07-09-0018 -->
-
-<a id="freud-07-09-0018"></a>
 
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
@@ -226,8 +188,6 @@ Wenn unsere Gleichstellung des Dichters mit dem Tagträumer, der poetischen Sch�
 
 <!-- id: freud-07-09-0019 -->
 
-<a id="freud-07-09-0019"></a>
-
 <!-- gw-pages: 221,222 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -236,8 +196,6 @@ Wenn unsere Gleichstellung des Dichters mit dem Tagträumer, der poetischen Sch�
 Erschrecken Sie nicht über die Kompliziertheit dieser Formel; ich vermute, daß sie sich in Wirklichkeit als ein zu dürftiges Schema erweisen wird, aber eine erste Annäherung an den realen Sachverhalt könnte doch in ihr enthalten sein, und nach einigen Versuchen, die ich unternommen habe, sollte ich meinen, daß eine solche Betrachtungsweise dichterischer Produktionen nicht unfruchtbar ausfallen kann. Sie vergessen nicht, daß die vielleicht befremdende Betonung der Kindheitserinnerung im Leben des Dichters sich in letzter Linie von der Voraussetzung ableitet, daß die Dichtung wie der Tagtraum Fortsetzung und Ersatz des einstigen kindlichen Spielens ist.
 
 <!-- id: freud-07-09-0020 -->
-
-<a id="freud-07-09-0020"></a>
 
 <!-- gw-pages: 222 -->
 <!-- gw-status: collated -->
@@ -248,8 +206,6 @@ Versäumen wir nicht, auf jene Klasse von Dichtungen zurückzugreifen, in denen 
 
 <!-- id: freud-07-09-0021 -->
 
-<a id="freud-07-09-0021"></a>
-
 <!-- gw-pages: 222 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -258,8 +214,6 @@ Versäumen wir nicht, auf jene Klasse von Dichtungen zurückzugreifen, in denen 
 Sie werden sagen, daß ich Ihnen von den Phantasien weit mehr erzählt habe als vom Dichter, den ich doch im Titel meines Vortrages vorangestellt. Ich weiß das und versuche es durch den Hinweis auf den heutigen Stand unserer Erkenntnis zu entschuldigen. Ich konnte Ihnen nur Anregungen und Aufforderungen bringen, die von dem Studium der Phantasien her auf das Problem der dichterischen Stoffwahl übergreifen. Das andere Problem, mit welchen Mitteln der Dichter bei uns die Affektwirkungen erziele, die er durch seine Schöpfungen hervorruft, haben wir überhaupt noch nicht berührt. Ich möchte Ihnen wenigstens noch zeigen, welcher Weg von unseren Erörterungen über die Phantasien zu den Problemen der poetischen Effekte führt.
 
 <!-- id: freud-07-09-0022 -->
-
-<a id="freud-07-09-0022"></a>
 
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->

@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-03-0001 -->
 
-<a id="freud-nb-03-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/03-Vorwort-des-%C3%9Cbersetzers-zu-Charcots-Le%C3%A7ons-1886.pdf#page=1)
 
 <!-- id: freud-nb-03-0002 -->
-
-<a id="freud-nb-03-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-03-0003 -->
 
-<a id="freud-nb-03-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -47,8 +41,6 @@
 [↗](../../../sources/nb/03-Vorwort-des-%C3%9Cbersetzers-zu-Charcots-Le%C3%A7ons-1886.pdf#page=1)
 
 <!-- id: freud-nb-03-0004 -->
-
-<a id="freud-nb-03-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -61,8 +53,6 @@
 
 <!-- id: freud-nb-03-0005 -->
 
-<a id="freud-nb-03-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -73,8 +63,6 @@
 [↗](../../../sources/nb/03-Vorwort-des-%C3%9Cbersetzers-zu-Charcots-Le%C3%A7ons-1886.pdf#page=2)
 
 <!-- id: freud-nb-03-0006 -->
-
-<a id="freud-nb-03-0006"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
@@ -89,8 +77,6 @@
 
 <!-- id: freud-nb-03-0007 -->
 
-<a id="freud-nb-03-0007"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
@@ -101,8 +87,6 @@
 [↗](../../../sources/nb/03-Vorwort-des-%C3%9Cbersetzers-zu-Charcots-Le%C3%A7ons-1886.pdf#page=2)
 
 <!-- id: freud-nb-03-0008 -->
-
-<a id="freud-nb-03-0008"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->

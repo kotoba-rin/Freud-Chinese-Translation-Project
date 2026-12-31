@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-91-0001 -->
 
-<a id="freud-nb-91-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-note-number: 1 -->

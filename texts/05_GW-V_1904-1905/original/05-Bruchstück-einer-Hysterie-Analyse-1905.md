@@ -14,8 +14,6 @@ GW V, 161–286 · [Imago](https://archive.org/details/freud-1942-gw-5/page/n170
 
 <!-- id: freud-05-05-0229 -->
 
-<a id="freud-05-05-0229"></a>
-
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW V, 161–286 · [Imago](https://archive.org/details/freud-1942-gw-5/page/n170
 ## VORWORT
 
 <!-- id: freud-05-05-0001 -->
-
-<a id="freud-05-05-0001"></a>
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Wenn ich nach längerer Pause daran gehe, meine in den Jahren 1895 und 1896 aufg
 
 <!-- id: freud-05-05-0002 -->
 
-<a id="freud-05-05-0002"></a>
-
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Wenn ich nach längerer Pause daran gehe, meine in den Jahren 1895 und 1896 aufg
 Es war sicherlich mißlich, daß ich Forschungsergebnisse, und zwar solche von überraschender und wenig einschmeichelnder Art, veröffentlichen mußte, denen die Nachprüfung von seiten der Fachgenossen notwendigerweise versagt blieb. Es ist aber kaum weniger mißlich, wenn ich jetzt beginne, etwas von dem Material dem allgemeinen Urteil zugänglich zu machen, aus dem ich jene Ergebnisse gewonnen hatte. Ich werde dem Vorwurfe nicht entgehen. Hatte er damals gelautet, daß ich nichts von meinen Kranken mitgeteilt, so wird er nun lauten, daß ich von meinen Kranken mitgeteilt, was man nicht mitteilen soll. Ich hoffe, es werden die nämlichen Personen sein, welche in solcher Art den Vorwand für ihren Vorwurf wechseln werden, und gebe es von vornherein auf, diesen Kritikern jemals ihren Vorwurf zu entreißen.
 
 <!-- id: freud-05-05-0003 -->
-
-<a id="freud-05-05-0003"></a>
 
 <!-- gw-pages: 163,164,165 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Die Veröffentlichung meiner Krankengeschichten bleibt für mich eine schwer zu 
 
 <!-- id: freud-05-05-0004 -->
 
-<a id="freud-05-05-0004"></a>
-
 <!-- gw-pages: 165 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Die Veröffentlichung meiner Krankengeschichten bleibt für mich eine schwer zu 
 Ich weiß, daß es — in dieser Stadt wenigstens — viele Ärzte gibt, die — ekelhaft genug — eine solche Krankengeschichte nicht als einen Beitrag zur Psychopathologie der Neurose, sondern als einen zu ihrer Belustigung bestimmten Schlüsselroman lesen wollen. Dieser Gattung von Lesern gebe ich die Versicherung, daß alle meine etwa später mitzuteilenden Krankengeschichten durch ähnliche Garantien des Geheimnisses vor ihrem Scharfsinn behütet sein werden, obwohl meine Verfügung über mein Material durch diesen Vorsatz eine ganz außerordentliche Einschränkung erfahren muß.
 
 <!-- id: freud-05-05-0005 -->
-
-<a id="freud-05-05-0005"></a>
 
 <!-- gw-pages: 165,166 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ In dieser einen Krankengeschichte, die ich bisher den Einschränkungen der ärzt
 
 <!-- id: freud-05-05-0006 -->
 
-<a id="freud-05-05-0006"></a>
-
 <!-- gw-pages: 166 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ In dieser einen Krankengeschichte, die ich bisher den Einschränkungen der ärzt
 „Es ist jämmerlich, solchen Verwahrungen und Beteuerungen einen Platz in einem wissenschaftlichen Werke einräumen zu müssen, aber man mache mir darob keine Vorwürfe, sondern klage den Zeitgeist an, durch den wir glücklich dahin gekommen sind, daß kein ernstes Buch mehr seines Lebens sicher ist.“[¹](#freud-05-05-0230)
 
 <!-- id: freud-05-05-0230 -->
-
-<a id="freud-05-05-0230"></a>
 
 <!-- gw-pages: 166 -->
 <!-- gw-status: collated -->
@@ -105,8 +89,6 @@ In dieser einen Krankengeschichte, die ich bisher den Einschränkungen der ärzt
 
 <!-- id: freud-05-05-0007 -->
 
-<a id="freud-05-05-0007"></a>
-
 <!-- gw-pages: 166,167 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -116,8 +98,6 @@ Ich werde nun mitteilen, auf welche Weise ich für diese Krankengeschichte die t
 
 <!-- id: freud-05-05-0008 -->
 
-<a id="freud-05-05-0008"></a>
-
 <!-- gw-pages: 167,168 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -126,8 +106,6 @@ Ich werde nun mitteilen, auf welche Weise ich für diese Krankengeschichte die t
 Ich gehe daran, hervorzuheben, was man in diesem Berichte finden und was man in ihm vermissen wird. Die Arbeit führte ursprünglich den Namen „Traum und Hysterie“, weil sie mir ganz besonders geeignet schien, zu zeigen, wie sich die Traumdeutung in die Behandlungsgeschichte einflicht und wie mit deren Hilfe die Ausfüllung der Amnesien und die Aufklärung der Symptome gewonnen werden kann. Ich habe nicht ohne gute Gründe im Jahre 1900 eine mühselige und tief eindringende Studie über den Traum meinen beabsichtigten Publikationen zur Psychologie der Neurosen vorausgeschickt[²](#freud-05-05-0231), allerdings auch aus deren Aufnahme ersehen können, ein wie unzureichendes Verständnis derzeit noch die Fachgenossen solchen Bemühungen entgegenbringen. In diesem Falle war auch der Einwand nicht stichhaltig, daß meine Aufstellungen wegen Zurückhaltung des Materials eine auf Nachprüfung gegründete Überzeugung nicht gewinnen lassen, denn seine eigenen Träume kann jedermann zur analytischen Untersuchung heranziehen, und die Technik der Traumdeutung ist nach den von mir gegebenen Anweisungen und Beispielen leicht zu erlernen. Ich muß heute wie damals behaupten, daß die Vertiefung in die Probleme des Traumes eine unerläßliche Vorbedingung für das Verständnis der psychischen Vorgänge bei der Hysterie und den anderen Psychoneurosen ist, und daß niemand Aussicht hat, auf diesem Gebiete auch nur einige Schritte weit vorzudringen, der sich jene vorbereitende Arbeit ersparen will. Da also diese Krankengeschichte die Kenntnis der Traumdeutung voraussetzt, wird ihre Lektüre für jedermann höchst unbefriedigend ausfallen, bei dem solche Voraussetzung nicht zutrifft. Er wird nur Befremden anstatt der gesuchten Aufklärung in ihr finden und gewiß geneigt sein, die Ursache dieses Befremdens auf den für phantastisch erklärten Autor zu projizieren. In Wirklichkeit haftet solches Befremden an den Erscheinungen der Neurose selbst; es wird dort nur durch unsere ärztliche Gewöhnung verdeckt und kommt beim Erklärungsversuch wieder zum Vorschein. Gänzlich zu bannen wäre es ja nur, wenn es gelänge, die Neurose restlos von Momenten, die uns bereits bekannt geworden sind, abzuleiten. Aber alle Wahrscheinlichkeit spricht dafür, daß wir im Gegenteil aus dem Studium der Neurose den Antrieb empfangen werden, sehr vieles Neue anzunehmen, was dann allmählich Gegenstand sicherer Erkenntnis werden kann. Das Neue hat aber immer Befremden und Widerstand erregt.
 
 <!-- id: freud-05-05-0231 -->
-
-<a id="freud-05-05-0231"></a>
 
 <!-- gw-pages: 167 -->
 <!-- gw-status: collated -->
@@ -141,8 +119,6 @@ Ich gehe daran, hervorzuheben, was man in diesem Berichte finden und was man in 
 
 <!-- id: freud-05-05-0009 -->
 
-<a id="freud-05-05-0009"></a>
-
 <!-- gw-pages: 168 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -151,8 +127,6 @@ Ich gehe daran, hervorzuheben, was man in diesem Berichte finden und was man in 
 Irrtümlich wäre es, wenn jemand glauben würde, daß Träume und deren Deutung in allen Psychoanalysen eine so hervorragende Stellung einnehmen wie in diesem Beispiel.
 
 <!-- id: freud-05-05-0010 -->
-
-<a id="freud-05-05-0010"></a>
 
 <!-- gw-pages: 168,169 -->
 <!-- gw-status: collated -->
@@ -163,8 +137,6 @@ Erscheint die vorliegende Krankengeschichte betreffs der Verwertung der Träume 
 
 <!-- id: freud-05-05-0011 -->
 
-<a id="freud-05-05-0011"></a>
-
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -173,8 +145,6 @@ Erscheint die vorliegende Krankengeschichte betreffs der Verwertung der Träume 
 Vielleicht wird ein Leser, der mit der in den „Studien über Hysterie“ dargelegten Technik der Analyse vertraut ist, sich darüber verwundern, daß sich in drei Monaten nicht die Möglichkeit fand, wenigstens die in Angriff genommenen Symptome zu ihrer letzten Lösung zu bringen. Dies wird aber verständlich, wenn ich mitteile, daß seit den „Studien“ die psychoanalytische Technik eine gründliche Umwälzung erfahren hat. Damals ging die Arbeit von den Symptomen aus und setzte sich die Auflösung derselben der Reihe nach zum Ziel. Ich habe diese Technik seither aufgegeben, weil ich sie der feineren Struktur der Neurose völlig unangemessen fand. Ich lasse nun den Kranken selbst das Thema der täglichen Arbeit bestimmen und gehe also von der jeweiligen Oberfläche aus, welche das Unbewußte in ihm seiner Aufmerksamkeit entgegenbringt. Dann erhalte ich aber, was zu einer Symptomlösung zusammengehört, zerstückelt, in verschiedene Zusammenhänge verflochten und auf weit auseinanderliegende Zeiten verteilt. Trotz dieses scheinbaren Nachteils ist die neue Technik der alten weit überlegen, ohne Widerspruch die einzig mögliche.
 
 <!-- id: freud-05-05-0012 -->
-
-<a id="freud-05-05-0012"></a>
 
 <!-- gw-pages: 169,170 -->
 <!-- gw-status: collated -->
@@ -185,8 +155,6 @@ Angesichts der Unvollständigkeit meiner analytischen Ergebnisse blieb mir nicht
 
 <!-- id: freud-05-05-0013 -->
 
-<a id="freud-05-05-0013"></a>
-
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -196,8 +164,6 @@ Eine andere Art von Unvollständigkeit habe ich selbst mit Absicht herbeigeführ
 
 <!-- id: freud-05-05-0014 -->
 
-<a id="freud-05-05-0014"></a>
-
 <!-- gw-pages: 170,171 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -206,8 +172,6 @@ Eine andere Art von Unvollständigkeit habe ich selbst mit Absicht herbeigeführ
 An einer dritten Art von Unvollständigkeit dieses Berichtes tragen weder die Kranke noch der Autor die Schuld. Es ist vielmehr selbstverständlich, daß eine einzige Krankengeschichte, selbst wenn sie vollständig und keiner Anzweiflung ausgesetzt wäre, nicht Antwort auf alle Fragen geben kann, die sich aus dem Hysterieproblem erheben. Sie kann nicht alle Typen der Erkrankung, nicht alle Gestaltungen der inneren Struktur der Neurose, nicht alle bei der Hysterie möglichen Arten des Zusammenhanges zwischen Psychischem und Somatischem kennen lehren. Man darf billigerweise von dem einen Fall nicht mehr fordern, als er zu gewähren vermag. Auch wird, wer bisher nicht an die allgemeine und ausnahmslose Gültigkeit der psychosexuellen Ätiologie für die Hysterie glauben wollte, diese Überzeugung durch die Kenntnisnahme einer Krankengeschichte kaum gewinnen, sondern am besten sein Urteil aufschieben, bis er sich durch eigene Arbeit ein Recht auf eine Überzeugung erworben hat[³](#freud-05-05-0232).
 
 <!-- id: freud-05-05-0232 -->
-
-<a id="freud-05-05-0232"></a>
 
 <!-- gw-pages: 171 -->
 <!-- gw-status: collated -->
@@ -221,8 +185,6 @@ An einer dritten Art von Unvollständigkeit dieses Berichtes tragen weder die Kr
 
 <!-- id: freud-05-05-0233 -->
 
-<a id="freud-05-05-0233"></a>
-
 <!-- gw-pages: 171 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -235,8 +197,6 @@ An einer dritten Art von Unvollständigkeit dieses Berichtes tragen weder die Kr
 
 <!-- id: freud-05-05-0234 -->
 
-<a id="freud-05-05-0234"></a>
-
 <!-- gw-pages: 172 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -245,8 +205,6 @@ An einer dritten Art von Unvollständigkeit dieses Berichtes tragen weder die Kr
 ## I
 
 <!-- id: freud-05-05-0235 -->
-
-<a id="freud-05-05-0235"></a>
 
 <!-- gw-pages: 172 -->
 <!-- gw-status: collated -->
@@ -257,8 +215,6 @@ An einer dritten Art von Unvollständigkeit dieses Berichtes tragen weder die Kr
 
 <!-- id: freud-05-05-0016 -->
 
-<a id="freud-05-05-0016"></a>
-
 <!-- gw-pages: 172,173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -267,8 +223,6 @@ An einer dritten Art von Unvollständigkeit dieses Berichtes tragen weder die Kr
 Nachdem ich in meiner 1900 veröffentlichten „Traumdeutung“ nachgewiesen habe, daß Träume im allgemeinen deutbar sind, und daß sie nach vollendeter Deutungsarbeit sich durch tadellos gebildete, an bekannter Stelle in den seelischen Zusammenhang einfügbare Gedanken ersetzen lassen, möchte ich auf den nachfolgenden Seiten ein Beispiel von jener einzigen praktischen Verwendung geben, welche die Kunst des Traumdeutens zuzulassen scheint. Ich habe schon in meinem Buche[⁵](#freud-05-05-0236) erwähnt, auf welche Weise ich an die Traumprobleme geraten bin. Ich fand sie auf meinem Wege, während ich Psychoneurosen durch ein besonderes Verfahren der Psychotherapie zu heilen bemüht war, indem mir die Kranken unter anderen Vorfällen aus ihrem Seelenleben auch Träume berichteten, welche nach Einreihung in den lange ausgesponnenen Zusammenhang zwischen Leidenssymptom und pathogener Idee zu verlangen schienen. Ich erlernte damals, wie man aus der Sprache des Traumes in die ohne weitere Nachhilfe verständliche Ausdrucksweise unserer Denksprache übersetzen muß. Diese Kenntnis, darf ich behaupten, ist für den Psychoanalytiker unentbehrlich, denn der Traum stellt einen der Wege dar, wie dasjenige psychische Material zum Bewußtsein gelangen kann, welches kraft des Widerstrebens, das sein Inhalt rege macht, vom Bewußtsein abgesperrt, verdrängt und somit pathogen geworden ist. Der Traum ist, kürzer gesagt, einer der Umwege zur Umgehung der Verdrängung, eines der Hauptmittel der sogenannten indirekten Darstellungsweise im Psychischen. Wie die Traumdeutung in die Arbeit der Analyse eingreift, soll nun das vorliegende Bruchstück aus der Behandlungsgeschichte eines hysterischen Mädchens dartun. Es soll mir gleichzeitig Anlaß bieten, von meinen Ansichten über die psychischen Vorgänge und über die organischen Bedingungen der Hysterie zum ersten Male in nicht mehr mißverständlicher Breite einen Anteil öffentlich zu vertreten. Der Breite wegen brauche ich mich wohl nicht mehr zu entschuldigen, seitdem es zugegeben wird, daß man nur durch liebevollste Vertiefung, aber nicht durch vornehmtuende Geringschätzung den großen Ansprüchen nachkommen kann, welche die Hysterie an den Arzt und Forscher stellt. Freilich:
 
 <!-- id: freud-05-05-0236 -->
-
-<a id="freud-05-05-0236"></a>
 
 <!-- gw-pages: 172 -->
 <!-- gw-status: collated -->
@@ -282,8 +236,6 @@ Nachdem ich in meiner 1900 veröffentlichten „Traumdeutung“ nachgewiesen hab
 
 <!-- id: freud-05-05-0017 -->
 
-<a id="freud-05-05-0017"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -292,8 +244,6 @@ Nachdem ich in meiner 1900 veröffentlichten „Traumdeutung“ nachgewiesen hab
 „Nicht Kunst und Wissenschaft allein,
 
 <!-- id: freud-05-05-0237 -->
-
-<a id="freud-05-05-0237"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
@@ -304,8 +254,6 @@ Geduld will bei dem Werke sein!“
 
 <!-- id: freud-05-05-0018 -->
 
-<a id="freud-05-05-0018"></a>
-
 <!-- gw-pages: 173,174,175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -314,8 +262,6 @@ Geduld will bei dem Werke sein!“
 Eine lückenlose und abgerundete Krankengeschichte voranschicken, hieße den Leser von vornherein unter ganz andere Bedingungen versetzen, als die des ärztlichen Beobachters waren. Was die Angehörigen des Kranken — in diesem Falle der Vater des 18jährigen Mädchens — berichten, gibt zumeist ein sehr unkenntliches Bild des Krankheitsverlaufs. Ich beginne dann zwar die Behandlung mit der Aufforderung, mir die ganze Lebens- und Krankheitsgeschichte zu erzählen, aber was ich darauf zu hören bekomme, ist zur Orientierung noch immer nicht genügend. Diese erste Erzählung ist einem nicht schiffbaren Strom vergleichbar, dessen Bett bald durch Felsmassen verlegt, bald durch Sandbänke zerteilt und untief gemacht wird. Ich kann mich nur verwundern, wie die glatten und exakten Krankengeschichten Hysterischer bei den Autoren entstanden sind. In Wirklichkeit sind die Kranken unfähig, derartige Berichte über sich zu geben. Sie können zwar über diese oder jene Lebenszeit den Arzt ausreichend und zusammenhängend informieren, dann folgt aber eine andere Periode, in der ihre Auskünfte seicht werden, Lücken und Rätsel lassen, und ein andermal steht man wieder vor ganz dunkeln, durch keine brauchbare Mitteilung erhellten Zeiten. Die Zusammenhänge, auch die scheinbaren, sind meist zerrissen, die Aufeinanderfolge verschiedener Begebenheiten unsicher; während der Erzählung selbst korrigiert die Kranke wiederholt eine Angabe, ein Datum, um dann nach längerem Schwanken etwa wieder auf die erste Aussage zurückzugreifen. Die Unfähigkeit der Kranken zur geordneten Darstellung ihrer Lebensgeschichte, soweit sie mit der Krankheitsgeschichte zusammenfällt, ist nicht nur charakteristisch für die Neurose[⁶](#freud-05-05-0238), sie entbehrt auch nicht einer großen theoretischen Bedeutsamkeit. Dieser Mangel hat nämlich folgende Begründungen: Erstens hält die Kranke einen Teil dessen, was ihr wohlbekannt ist und was sie erzählen sollte, bewußt und absichtlich aus den noch nicht überwundenen Motiven der Scheu und Scham (Diskretion, wenn andere Personen in Betracht kommen) zurück; dies wäre der Anteil der bewußten Unaufrichtigkeit. Zweitens bleibt ein Teil ihres anamnestischen Wissens, über welchen die Kranke sonst verfügt, während dieser Erzählung aus, ohne daß die Kranke einen Vorsatz auf diese Zurückhaltung verwendet: Anteil der unbewußten Unaufrichtigkeit. Drittens fehlt es nie an wirklichen Amnesien, Gedächtnislücken, in welche nicht nur alte, sondern selbst ganz rezente Erinnerungen hineingeraten sind, und an Erinnerungstäuschungen, welche sekundär zur Ausfüllung dieser Lücken gebildet wurden[⁷](#freud-05-05-0239). Wo die Begebenheiten selbst dem Gedächtnis erhalten geblieben, da wird die den Amnesien zugrunde liegende Absicht ebenso sicher durch Aufhebung eines Zusammenhanges erreicht, und der Zusammenhang wird am sichersten zerrissen, wenn die Zeitfolge der Begebenheiten verändert wird. Letztere erweist sich auch stets als der vulnerabelste, der Verdrängung am ehesten unterliegende Bestandteil des Erinnerungsschatzes. Manche Erinnerungen trifft man sozusagen in einem ersten Stadium der Verdrängung, sie zeigen sich mit Zweifel behaftet. Eine gewisse Zeit später wäre dieser Zweifel durch Vergessen oder Fehlerinnern ersetzt[⁸](#freud-05-05-0240).
 
 <!-- id: freud-05-05-0238 -->
-
-<a id="freud-05-05-0238"></a>
 
 <!-- gw-pages: 174 -->
 <!-- gw-status: collated -->
@@ -329,8 +275,6 @@ Eine lückenlose und abgerundete Krankengeschichte voranschicken, hieße den Les
 
 <!-- id: freud-05-05-0239 -->
 
-<a id="freud-05-05-0239"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -342,8 +286,6 @@ Eine lückenlose und abgerundete Krankengeschichte voranschicken, hieße den Les
 > [7)](#freud-05-05-0018) Amnesien und Erinnerungstäuschungen stehen im komplementären Verhältnis zueinander. Wo sich große Erinnerungslücken ergeben, wird man auf wenig Erinnerungstäuschungen stoßen. Umgekehrt können letztere das Vorhandensein von Amnesien für den ersten Anschein völlig verdecken.
 
 <!-- id: freud-05-05-0240 -->
-
-<a id="freud-05-05-0240"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
@@ -357,8 +299,6 @@ Eine lückenlose und abgerundete Krankengeschichte voranschicken, hieße den Les
 
 <!-- id: freud-05-05-0019 -->
 
-<a id="freud-05-05-0019"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -367,8 +307,6 @@ Eine lückenlose und abgerundete Krankengeschichte voranschicken, hieße den Les
 Ein solcher Zustand der auf die Krankheitsgeschichte bezüglichen Erinnerungen ist das notwendige, theoretisch geforderte Korrelat der Krankheitssymptome. Im Verlaufe der Behandlung trägt dann der Kranke nach, was er zurückgehalten oder was ihm nicht eingefallen ist, obwohl er es immer gewußt hat. Die Erinnerungstäuschungen erweisen sich als unhaltbar, die Lücken der Erinnerung werden ausgefüllt. Gegen Ende der Behandlung erst kann man eine in sich konsequente, verständliche und lückenlose Krankengeschichte überblicken. Wenn das praktische Ziel der Behandlung dahin geht, alle möglichen Symptome aufzuheben und durch bewußte Gedanken zu ersetzen, so kann man als ein anderes, theoretisches Ziel die Aufgabe aufstellen, alle Gedächtnisschäden des Kranken zu heilen. Die beiden Ziele fallen zusammen; wenn das eine erreicht ist, ist auch das andere gewonnen; der nämliche Weg führt zu beiden.
 
 <!-- id: freud-05-05-0020 -->
-
-<a id="freud-05-05-0020"></a>
 
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
@@ -379,8 +317,6 @@ Aus der Natur der Dinge, welche das Material der Psychoanalyse bilden, folgt, da
 
 <!-- id: freud-05-05-0021 -->
 
-<a id="freud-05-05-0021"></a>
-
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -389,8 +325,6 @@ Aus der Natur der Dinge, welche das Material der Psychoanalyse bilden, folgt, da
 Der Familienkreis der 18jährigen Patientin umfaßte außer ihrer Person das Elternpaar und einen um $1\frac{1}{2}$ Jahre älteren Bruder. Die dominierende Person war der Vater, sowohl durch seine Intelligenz und Charaktereigenschaften wie durch seine Lebensumstände, welche das Gerüst für die Kindheits- und Krankengeschichte der Patientin abgeben. Er war zur Zeit, als ich das Mädchen in Behandlung nahm, ein Mann in der zweiten Hälfte der Vierzigerjahre, von nicht ganz gewöhnlicher Rührigkeit und Begabung,. Großindustrieller in sehr behäbiger materieller Situation. Die Tochter hing an ihm mit besonderer Zärtlichkeit und ihre frühzeitig erwachte Kritik nahm umso stärkeren Anstoß an manchen seiner Handlungen und Eigentümlichkeiten.
 
 <!-- id: freud-05-05-0022 -->
-
-<a id="freud-05-05-0022"></a>
 
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
@@ -401,8 +335,6 @@ Diese Zärtlichkeit war überdies durch die vielen und schweren Erkrankungen ges
 
 <!-- id: freud-05-05-0023 -->
 
-<a id="freud-05-05-0023"></a>
-
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -411,8 +343,6 @@ Diese Zärtlichkeit war überdies durch die vielen und schweren Erkrankungen ges
 Als das Mädchen etwa zehn Jahre alt war, machte eine Netzhautablösung beim Vater eine Dunkelkur notwendig. Bleibende Einschränkung des Sehvermögens war die Folge dieses Krankheitszufalles. Die ernsteste Erkrankung ereignete sich etwa zwei Jahre später; sie bestand in einem Anfalle von Verworrenheit, an den sich Lähmungserscheinungen und leichte psychische Störungen anschlossen. Ein Freund des Kranken, dessen Rolle uns noch später beschäftigen wird, bewog damals den nur wenig Gebesserten, mit seinem Arzte nach Wien zu reisen, um meinen Rat einzuholen. Ich schwankte eine Weile, ob ich nicht bei ihm eine Taboparalyse annehmen sollte, entschloß mich aber dann zur Diagnose diffuser vaskulärer Affektion und ließ, nachdem eine spezifische Infektion vor der Ehe vom Kranken zugestanden war, eine energische antiluetische Kur vornehmen, infolge deren sich alle noch vorhandenen Störungen zurückbildeten. Diesem glücklichen Eingreifen verdankte ich wohl, daß mir der Vater vier Jahre später seine deutlich neurotisch gewordene Tochter vorstellte und nach weiteren zwei Jahren zur psychotherapeutischen Behandlung übergab.
 
 <!-- id: freud-05-05-0024 -->
-
-<a id="freud-05-05-0024"></a>
 
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
@@ -423,8 +353,6 @@ Ich hatte unterdes auch eine wenig ältere Schwester des Patienten in Wien kenne
 
 <!-- id: freud-05-05-0025 -->
 
-<a id="freud-05-05-0025"></a>
-
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -434,8 +362,6 @@ Ein älterer Bruder des Patienten, den ich gelegentlich zu Gesichte bekam, war e
 
 <!-- id: freud-05-05-0026 -->
 
-<a id="freud-05-05-0026"></a>
-
 <!-- gw-pages: 177,178 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -444,8 +370,6 @@ Ein älterer Bruder des Patienten, den ich gelegentlich zu Gesichte bekam, war e
 Das Mädchen, das im Alter von 18 Jahren meine Patientin wurde, hatte von jeher mit seinen Sympathien auf Seite der väterlichen Familie gestanden und, seitdem sie erkrankt war, ihr Vorbild in der erwähnten Tante gesehen. Es war auch mir nicht zweifelhaft, daß sie sowohl mit ihrer Begabung und intellektuellen Frühreife als auch mit ihrer Krankheitsveranlagung dieser Familie angehörte. Die Mutter habe ich nicht kennen gelernt. Nach den Mitteilungen des Vaters und des Mädchens mußte ich mir die Vorstellung machen, sie sei eine wenig gebildete, vor allem aber unkluge Frau, die besonders seit der Erkrankung und der ihr folgenden Entfremdung ihres Mannes alle ihre Interessen auf die Hauswirtschaft konzentriere und so das Bild dessen biete, was man die „Hausfrauenpsychose“ nennen kann. Ohne Verständnis für die regeren Interessen ihrer Kinder, war sie den ganzen Tag mit Reinmachen und Reinhalten der Wohnung, Möbel und Gerätschaften in einem Maße beschäftigt, welches Gebrauch und Genuß derselben fast unmöglich machte. Man kann nicht umhin, diesen Zustand, von dem sich Andeutungen häufig genug bei normalen Hausfrauen finden, den Formen von Wasch- und anderem Reinlichkeitszwang an die Seite zu stellen; doch fehlt es bei solchen Frauen, wie auch bei der Mutter unserer Patientin, völlig an der Krankheitserkenntnis und somit an einem wesentlichen Merkmal der „Zwangsneurose“. Das Verhältnis zwischen Mutter und Tochter war seit Jahren ein sehr unfreundliches. Die Tochter übersah die Mutter, kritisierte sie hart und hatte sich ihrem Einfluß völlig entzogen[⁹](#freud-05-05-0241).
 
 <!-- id: freud-05-05-0241 -->
-
-<a id="freud-05-05-0241"></a>
 
 <!-- gw-pages: 178,179 -->
 <!-- gw-status: collated -->
@@ -459,8 +383,6 @@ Das Mädchen, das im Alter von 18 Jahren meine Patientin wurde, hatte von jeher 
 
 <!-- id: freud-05-05-0027 -->
 
-<a id="freud-05-05-0027"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -470,8 +392,6 @@ Der einzige, um $1\frac{1}{2}$ Jahre ältere Bruder des Mädchens war ihr in fr�
 
 <!-- id: freud-05-05-0028 -->
 
-<a id="freud-05-05-0028"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -480,8 +400,6 @@ Der einzige, um $1\frac{1}{2}$ Jahre ältere Bruder des Mädchens war ihr in fr�
 Unsere Patientin, der ich fortan ihren Namen Dora geben will, zeigte schon im Alter von acht Jahren nervöse Symptome. Sie erkrankte damals an permanenter, anfallsweise sehr gesteigerter Atemnot, die zuerst nach einer kleinen Bergpartie auftrat und darum auf Überanstrengung bezogen wurde. Der Zustand klang im Laufe eines halben Jahres langsam unter der ihr aufgenötigten Ruhe und Schonung ab. Der Hausarzt der Familie scheint bei der Diagnose einer rein nervösen Störung und beim Ausschluß einer organischen Verursachung der Dyspnoe keinen Moment geschwankt zu haben, aber er hielt offenbar solche Diagnose für vereinbar mit der Ätiologie der Überanstrengung[¹⁰](#freud-05-05-0242).
 
 <!-- id: freud-05-05-0242 -->
-
-<a id="freud-05-05-0242"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
@@ -497,8 +415,6 @@ Unsere Patientin, der ich fortan ihren Namen Dora geben will, zeigte schon im Al
 
 <!-- id: freud-05-05-0029 -->
 
-<a id="freud-05-05-0029"></a>
-
 <!-- gw-pages: 179,180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
@@ -508,8 +424,6 @@ Die Kleine machte die gewöhnlichen Kinderinfektionskrankheiten ohne bleibende S
 
 <!-- id: freud-05-05-0030 -->
 
-<a id="freud-05-05-0030"></a>
-
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -518,8 +432,6 @@ Die Kleine machte die gewöhnlichen Kinderinfektionskrankheiten ohne bleibende S
 Ich sah sie zuerst im Frühsommer ihres 16. Jahres mit Husten und Heiserkeit behaftet und schlug schon damals eine psychische Kur vor, von der dann Abstand genommen wurde, als auch dieser länger dauernde Anfall spontan verging. Im Winter des nächsten Jahres war sie nach dem Tode ihrer geliebten Tante in Wien im Hause des Onkels und seiner Töchter und erkrankte hier fieberhaft an einem Zustand, der damals als Blinddarmentzündung diagnostiziert wurde[¹¹](#freud-05-05-0243). In dem darauffolgenden Herbst verließ die Familie endgültig den Kurort B., da die Gesundheit des Vaters dies zu gestatten schien, nahm zuerst in dem Orte, wo sich die Fabrik des Vaters befand, und kaum ein Jahr später in Wien dauernden Aufenthalt.
 
 <!-- id: freud-05-05-0243 -->
-
-<a id="freud-05-05-0243"></a>
 
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
@@ -533,8 +445,6 @@ Ich sah sie zuerst im Frühsommer ihres 16. Jahres mit Husten und Heiserkeit beh
 
 <!-- id: freud-05-05-0031 -->
 
-<a id="freud-05-05-0031"></a>
-
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -543,8 +453,6 @@ Ich sah sie zuerst im Frühsommer ihres 16. Jahres mit Husten und Heiserkeit beh
 Dora war unterdes zu einem blühenden Mädchen von intelligenten und gefälligen Gesichtszügen herangewachsen, das ihren Eltern aber schwere Sorge bereitete. Das Hauptzeichen ihres Krankseins war Verstimmung und Charakterveränderung geworden. Sie war offenbar weder mit sich noch mit den Ihrigen zufrieden, begegnete ihrem Vater unfreundlich und vertrug sich gar nicht mehr mit ihrer Mutter, die sie durchaus zur Teilnahme an der Wirtschaft heranziehen wollte. Verkehr suchte sie zu vermeiden; soweit die Müdigkeit und Zerstreutheit, über die sie klagte, es zuließen, beschäftigte sie sich mit dem Anhören von Vorträgen für Damen und trieb ernstere Studien. Eines Tages wurden die Eltern in Schreck versetzt durch einen Brief, den sie auf oder in dem Schreibtisch des Mädchens fanden, in dem sie Abschied von ihnen nahm, weil sie das Leben nicht mehr ertragen könne[¹²](#freud-05-05-0244). Die nicht geringe Einsicht des Vaters ließ ihn zwar annehmen, daß kein ernsthafter Selbstmordvorsatz das Mädchen beherrsche, aber er blieb erschüttert, und als sich eines Tages nach einem geringfügigen Wortwechsel zwischen Vater und Tochter bei letzterer ein erster Anfall von Bewußtlosigkeit[¹³](#freud-05-05-0245) einstellte, für den dann auch Amnesie bestand, wurde trotz ihres Sträubens bestimmt, daß sie in meine Behandlung treten solle.
 
 <!-- id: freud-05-05-0244 -->
-
-<a id="freud-05-05-0244"></a>
 
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
@@ -558,8 +466,6 @@ Dora war unterdes zu einem blühenden Mädchen von intelligenten und gefälligen
 
 <!-- id: freud-05-05-0245 -->
 
-<a id="freud-05-05-0245"></a>
-
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -572,8 +478,6 @@ Dora war unterdes zu einem blühenden Mädchen von intelligenten und gefälligen
 
 <!-- id: freud-05-05-0032 -->
 
-<a id="freud-05-05-0032"></a>
-
 <!-- gw-pages: 181,182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 48 -->
@@ -583,8 +487,6 @@ Die Krankengeschichte, die ich bisher skizziert, erscheint wohl im ganzen nicht 
 
 <!-- id: freud-05-05-0033 -->
 
-<a id="freud-05-05-0033"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -593,8 +495,6 @@ Die Krankengeschichte, die ich bisher skizziert, erscheint wohl im ganzen nicht 
 Im Jahre 1896, kurz nach der Veröffentlichung meiner „Studien über Hysterie“ mit Dr. J. Breuer bat ich einen hervorragenden Fachgenossen um sein Urteil über die darin vertretene psychologische Theorie der Hysterie. Er antwortete unumwunden, er halte sie für eine unberechtigte Verallgemeinerung von Schlüssen, die für einige wenige Fälle richtig sein mögen. Seither habe ich reichlich Fälle von Hysterie gesehen, habe mich einige Tage, Wochen oder Jahre mit jedem Falle beschäftigt und in keinem einzigen Falle habe ich jene psychischen Bedingungen vermißt, welche die „Studien“ postulieren, das psychische Trauma, den Konflikt der Affekte und, wie ich in späteren Publikationen hinzugefügt habe, die Ergriffenheit der Sexualsphäre. Man darf bei Dingen, welche durch ihr Bestreben, sich zu verbergen, pathogen geworden sind, freilich nicht erwarten, daß die Kranken sie dem Arzt entgegentragen werden, oder darf sich nicht bei dem ersten „Nein“, das sich der Forschung entgegensetzt, bescheiden[¹⁴](#freud-05-05-0246).
 
 <!-- id: freud-05-05-0246 -->
-
-<a id="freud-05-05-0246"></a>
 
 <!-- gw-pages: 182,183 -->
 <!-- gw-status: collated -->
@@ -608,8 +508,6 @@ Im Jahre 1896, kurz nach der Veröffentlichung meiner „Studien über Hysterie�
 
 <!-- id: freud-05-05-0034 -->
 
-<a id="freud-05-05-0034"></a>
-
 <!-- gw-pages: 183,184 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 51 -->
@@ -618,8 +516,6 @@ Im Jahre 1896, kurz nach der Veröffentlichung meiner „Studien über Hysterie�
 Bei meiner Patientin Dora dankte ich es dem schon mehrmals hervorgehobenen Verständnis des Vaters, daß ich nicht selbst nach der Lebensanknüpfung, wenigstens für die letzte Gestaltung der Krankheit, zu suchen brauchte. Der Vater berichtete mir, daß er wie seine Familie in B. intime Freundschaft mit einem Ehepaar geschlossen hätten, welches seit mehreren Jahren dort ansässig war. Frau K. habe ihn während seiner großen Krankheit gepflegt und sich dadurch einen unvergänglichen Anspruch auf seine Dankbarkeit erworben. Herr K. sei stets sehr liebenswürdig gegen seine Tochter Dora gewesen, habe Spaziergänge mit ihr unternommen, wenn er in B. anwesend war, ihr kleine Geschenke gemacht, doch hätte niemand etwas Arges daran gefunden. Dora habe die zwei kleinen Kinder des Ehepaares K. in der sorgsamsten Weise betreut, gleichsam Mutterstelle an ihnen vertreten. Als Vater und Tochter mich im Sommer vor zwei Jahren aufsuchten, waren sie eben auf der Reise zu Herrn und Frau K. begriffen, die Sommeraufenthalt an einem unserer Alpenseen genommen hatten. Dora sollte mehrere Wochen im Hause K. bleiben, der Vater wollte nach wenigen Tagen zurückreisen. Herr K. war in diesen Tagen auch zugegen. Als der Vater aber zur Abreise rüstete, erklärte das Mädchen plötzlich mit größter Entschiedenheit, sie reise mit, und sie hatte es auch so durchgesetzt. Einige Tage später gab sie erst die Aufklärung für ihr auffälliges Benehmen, indem sie der Mutter zur Weiterbeförderung an den Vater erzählte, Herr K. habe auf einem Spaziergang nach einer Seefahrt gewagt, ihr einen Liebesantrag zu machen. Der Beschuldigte, beim nächsten Zusammentreffen von Vater und Onkel zur Rede gestellt, leugnete aufs Nachdrücklichste jeden Schritt seinerseits, der solche Auslegung verdient hätte, und begann das Mädchen zu verdächtigen, das nach der Mitteilung der Frau K. nur für sexuelle Dinge Interesse zeige und in ihrem Hause am See selbst Mantegazzas „Physiologie der Liebe“ und ähnliche Bücher gelesen habe. Wahrscheinlich habe sie, durch solche Lektüre erhitzt, sich die ganze Szene, von der sie erzählt, „eingebildet“.
 
 <!-- id: freud-05-05-0035 -->
-
-<a id="freud-05-05-0035"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
@@ -630,8 +526,6 @@ Bei meiner Patientin Dora dankte ich es dem schon mehrmals hervorgehobenen Verst
 
 <!-- id: freud-05-05-0036 -->
 
-<a id="freud-05-05-0036"></a>
-
 <!-- gw-pages: 184,185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -641,8 +535,6 @@ Nicht ganz im Einklang mit diesen Eröffnungen stand es, daß der Vater in ander
 
 <!-- id: freud-05-05-0037 -->
 
-<a id="freud-05-05-0037"></a>
-
 <!-- gw-pages: 185,186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 54 -->
@@ -651,8 +543,6 @@ Nicht ganz im Einklang mit diesen Eröffnungen stand es, daß der Vater in ander
 In dem Erlebnis mit Herrn K. — in der Liebeswerbung und der darauffolgenden Ehrenkränkung — wäre also für unsere Patientin Dora das psychische Trauma gegeben, welches seinerzeit Breuer und ich als unerläßliche Vorbedingung für die Entstehung eines hysterischen Krankheitszustandes hingestellt haben. Dieser neue Fall zeigt aber auch alle die Schwierigkeiten, die mich seither veranlaßt haben, über diese Theorie hinaus zu gehen[¹⁵](#freud-05-05-0248), vermehrt durch eine neue Schwierigkeit besonderer Art. Das uns bekannte Trauma der Lebensgeschichte ist nämlich, wie so oft in den hysterischen Krankengeschichten, untauglich, um die Eigenart der Symptome zu erklären, sie zu determinieren; wir würden ebensoviel oder ebensowenig vom Zusammenhang erfassen, wenn andere Symptome als Tussis nervosa, Aphonie, Verstimmung und Taedium vitae der Erfolg des Traumas gewesen wären. Nun kommt aber hinzu, daß ein Teil dieser Symptome — der Husten und die Stimmlosigkeit — schon Jahre vor dem Trauma von der Kranken produziert worden sind, und daß die ersten Erscheinungen überhaupt der Kindheit angehören, da sie in das achte Lebensjahr fallen. Wir müssen also, wenn wir die traumatische Theorie nicht aufgeben wollen, bis auf die Kindheit zurückgreifen, um dort nach Einflüssen oder Eindrücken zu suchen, welche analog einem Trauma wirken können, und dann ist es recht bemerkenswert, daß mich auch die Untersuchung von Fällen, deren erste Symptome nicht bereits in der Kindheit einsetzten, zur Verfolgung der Lebensgeschichte bis in die ersten Kinderjahre angeregt hat.[¹⁶](#freud-05-05-0249)
 
 <!-- id: freud-05-05-0248 -->
-
-<a id="freud-05-05-0248"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -666,8 +556,6 @@ In dem Erlebnis mit Herrn K. — in der Liebeswerbung und der darauffolgenden Eh
 
 <!-- id: freud-05-05-0249 -->
 
-<a id="freud-05-05-0249"></a>
-
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
@@ -680,8 +568,6 @@ In dem Erlebnis mit Herrn K. — in der Liebeswerbung und der darauffolgenden Eh
 
 <!-- id: freud-05-05-0038 -->
 
-<a id="freud-05-05-0038"></a>
-
 <!-- gw-pages: 186,187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
@@ -690,8 +576,6 @@ In dem Erlebnis mit Herrn K. — in der Liebeswerbung und der darauffolgenden Eh
 Nachdem die ersten Schwierigkeiten der Kur überwunden waren, machte mir Dora Mitteilung von einem früheren Erlebnisse mit Herrn K., welches sogar besser geeignet war, als sexuelles Trauma zu wirken. Sie war damals 14 Jahre alt. Herr K. hatte mit ihr und seiner Frau verabredet, daß die Damen am Nachmittag in seinen Geschäftsladen auf dem Hauptplatz von B. kommen sollten, um von dort aus eine kirchliche Feierlichkeit mitanzusehen. Er bewog aber seine Frau, zu Hause zu bleiben, entließ die Kommis und war allein, als das Mädchen ins Geschäft trat. Als die Zeit der Prozession herannahte, ersuchte er das Mädchen, ihn bei der Türe, die aus dem Laden zur Treppe ins höhere Stockwerk führte, zu erwarten, während er die Rollbalken herunterließ. Er kam dann zurück, und anstatt durch die offene Türe hinauszugehen, preßte er plötzlich das Mädchen an sich und drückte ihm einen Kuß auf die Lippen. Das war wohl die Situation, um bei einem 14jährigen unberührten Mädchen eine deutliche Empfindung sexueller Erregtheit hervorzurufen. Dora empfand aber in diesem Moment einen heftigen Ekel, riß sich los und eilte an dem Manne vorbei zur Treppe und von dort zum Haustor. Der Verkehr mit Herrn K. dauerte nichtsdestoweniger fort; keiner von ihnen tat dieser kleinen Szene je Erwähnung, auch will sie dieselbe bis zur Beichte in der Kur als Geheimnis bewahrt haben. In der nächsten Zeit vermied sie übrigens die Gelegenheit, mit Herrn K. allein zu sein. Das Ehepaar K. hatte damals einen mehrtägigen Ausflug verabredet, an dem auch Dora teilnehmen sollte. Nach dem Kuß. im Laden sagte sie ihre Beteiligung ab, ohne Gründe anzugeben.
 
 <!-- id: freud-05-05-0039 -->
-
-<a id="freud-05-05-0039"></a>
 
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
@@ -702,8 +586,6 @@ In dieser, der Reihe nach zweiten, der Zeit nach früheren Szene ist das Benehme
 
 <!-- id: freud-05-05-0040 -->
 
-<a id="freud-05-05-0040"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 59 -->
@@ -712,8 +594,6 @@ In dieser, der Reihe nach zweiten, der Zeit nach früheren Szene ist das Benehme
 Der Fall unserer Patientin Dora ist durch die Hervorhebung der Affektverkehrung noch nicht genügend charakterisiert; man muß außerdem sagen, hier hat eine Verschiebung der Empfindung stattgefunden. Anstatt der Genitalsensation, die bei einem gesunden Mädchen unter solchen Umständen[¹⁷](#freud-05-05-0251) gewiß nicht gefehlt hätte, stellt sich bei ihr die Unlustempfindung ein, welche dem Schleimhauttrakt des Einganges in den Verdauungskanal zugehört, der Ekel. Gewiß hat auf diese Lokalisation die Lippenerregung durch den Kuß Einfluß genommen; ich glaube aber auch noch die Wirkung eines anderen Moments zu erkennen[¹⁸](#freud-05-05-0252).
 
 <!-- id: freud-05-05-0251 -->
-
-<a id="freud-05-05-0251"></a>
 
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
@@ -727,8 +607,6 @@ Der Fall unserer Patientin Dora ist durch die Hervorhebung der Affektverkehrung 
 
 <!-- id: freud-05-05-0252 -->
 
-<a id="freud-05-05-0252"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
@@ -741,8 +619,6 @@ Der Fall unserer Patientin Dora ist durch die Hervorhebung der Affektverkehrung 
 
 <!-- id: freud-05-05-0041 -->
 
-<a id="freud-05-05-0041"></a>
-
 <!-- gw-pages: 187,188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
@@ -751,8 +627,6 @@ Der Fall unserer Patientin Dora ist durch die Hervorhebung der Affektverkehrung 
 Der damals verspürte Ekel ist bei Dora nicht zum bleibenden Symptom geworden, auch zur Zeit der Behandlung war er nur gleichsam potentiell vorhanden. Sie aß schlecht und gestand eine gelinde Abneigung gegen Speisen zu. Dagegen hatte jene Szene eine andere Folge zurückgelassen, eine Empfindungshalluzination, die von Zeit zu Zeit auch während ihrer Erzählung wieder auftrat. Sie sagte, sie verspüre jetzt noch den Druck auf den Oberkörper von jener Umarmung. Nach gewissen Regeln der Symptombildung, die mir bekannt geworden sind, im Zusammenhalt mit anderen, sonst unerklärlichen Eigentümlichkeiten der Kranken, die z. B. an keinem Manne vorbeigehen wollte, den sie in eifrigem oder zärtlichem Gespräch mit einer Dame stehen sah, habe ich mir von dem Hergang in jener Szene folgende Rekonstruktion geschaffen. Ich denke, sie verspürte in der stürmischen Umarmung nicht bloß den Kuß auf ihren Lippen, sondern auch das Andrängen des erigierten Gliedes gegen ihren Leib. Diese ihr anstößige Wahrnehmung wurde für die Erinnerung beseitigt, verdrängt und durch die harmlose Sensation des Druckes am Thorax ersetzt, die aus der verdrängten Quelle ihre übergroße Intensität bezieht. Eine neuerliche Verschiebung also vom Unterkörper auf den Oberkörper[¹⁹](#freud-05-05-0253). Der Zwang in ihrem Benehmen ist hingegen so gebildet, als ginge er von der unveränderten Erinnerung aus. Sie mag an keinem Manne, den sie in sexueller Erregung glaubt, vorbeigehen, weil sie das somatische Zeichen derselben nicht wieder sehen will.
 
 <!-- id: freud-05-05-0253 -->
-
-<a id="freud-05-05-0253"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -766,8 +640,6 @@ Der damals verspürte Ekel ist bei Dora nicht zum bleibenden Symptom geworden, a
 
 <!-- id: freud-05-05-0042 -->
 
-<a id="freud-05-05-0042"></a>
-
 <!-- gw-pages: 188,189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 64 -->
@@ -777,8 +649,6 @@ Es ist bemerkenswert, wie hier drei Symptome — der Ekel, die Drucksensation am
 
 <!-- id: freud-05-05-0043 -->
 
-<a id="freud-05-05-0043"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
@@ -787,8 +657,6 @@ Es ist bemerkenswert, wie hier drei Symptome — der Ekel, die Drucksensation am
 Um die Möglichkeit dieser Ergänzung darzutun, habe ich in der vorsichtigsten Weise bei der Patientin angefragt, ob ihr von körperlichen Zeichen der Erregtheit am Leibe des Mannes etwas bekannt sei. Die Antwort lautete für heute: ja, für damals: sie glaube nicht. Ich habe bei dieser Patientin von Anfang an die größte Sorgfalt aufgewendet, um ihr keinen neuen Wissensstoff aus dem Gebiete des Geschlechtslebens zuzuführen, und dies nicht aus Gründen der Gewissenhaftigkeit, sondern weil ich meine Voraussetzungen an diesem Falle einer harten Probe unterziehen wollte. Ich nannte ein Ding also erst dann beim Namen, wenn ihre allzu deutlichen Anspielungen die Übersetzung ins Direkte als ein sehr geringfügiges Wagstück erscheinen ließen. Ihre prompte und ehrliche Antwort ging auch regelmäßig dahin, das sei ihr bereits bekannt, aber das Rätsel, woher sie es denn wisse, war durch ihre Erinnerungen nicht zu lösen. Die Herkunft all dieser Kenntnisse hatte sie vergessen[²⁰](#freud-05-05-0254).
 
 <!-- id: freud-05-05-0254 -->
-
-<a id="freud-05-05-0254"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -802,8 +670,6 @@ Um die Möglichkeit dieser Ergänzung darzutun, habe ich in der vorsichtigsten W
 
 <!-- id: freud-05-05-0044 -->
 
-<a id="freud-05-05-0044"></a>
-
 <!-- gw-pages: 189,190 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
@@ -812,8 +678,6 @@ Um die Möglichkeit dieser Ergänzung darzutun, habe ich in der vorsichtigsten W
 Wenn ich mir die Szene des Kusses im Laden so vorstellen darf, so gelange ich zu folgender Ableitung für den Ekel[²¹](#freud-05-05-0255). Die Ekelempfindung scheint ja ursprünglich die Reaktion auf den Geruch (später auch auf den Anblick) der Exkremente zu sein. An die exkrementellen Funktionen können die Genitalien und speziell das männliche Glied aber erinnern, weil hier das Organ außer der sexuellen auch der Funktion der Harnentleerung dient. Ja, diese Verrichtung ist die älter bekannte und die in der vorsexuellen Zeit einzig bekannte. So gelangt der Ekel unter die Affektäußerungen des Sexuallebens. Es ist das inter urinas et faeces nascimur des Kirchenvaters, welches dem Sexualleben anhaftet und aller idealisierenden Bemühung zum Trotze von ihm nicht abzulösen ist. Ich will es aber ausdrücklich als meinen Standpunkt hervorheben, daß ich das Problem durch den Nachweis dieses Assoziationsweges nicht für gelöst halte. Wenn diese Assoziation wachgerufen werden kann, so ist damit noch nicht erklärt, daß sie auch wachgerufen wird. Sie wird es nicht unter normalen Verhältnissen. Die Kenntnis der Wege macht die Kenntnis der Kräfte nicht überflüssig, welche diese Wege wandeln[²²](#freud-05-05-0256).
 
 <!-- id: freud-05-05-0255 -->
-
-<a id="freud-05-05-0255"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -827,8 +691,6 @@ Wenn ich mir die Szene des Kusses im Laden so vorstellen darf, so gelange ich zu
 
 <!-- id: freud-05-05-0256 -->
 
-<a id="freud-05-05-0256"></a>
-
 <!-- gw-pages: 190 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 69 -->
@@ -841,8 +703,6 @@ Wenn ich mir die Szene des Kusses im Laden so vorstellen darf, so gelange ich zu
 
 <!-- id: freud-05-05-0045 -->
 
-<a id="freud-05-05-0045"></a>
-
 <!-- gw-pages: 190,191,192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 70 -->
@@ -851,8 +711,6 @@ Wenn ich mir die Szene des Kusses im Laden so vorstellen darf, so gelange ich zu
 Im übrigen fand ich es nicht leicht, die Aufmerksamkeit meiner Patientin auf ihren Verkehr mit Herrn K. zu lenken. Sie behauptete, mit dieser Person abgeschlossen zu haben. Die oberste Schicht all ihrer Einfälle in den Sitzungen, alles was ihr leicht bewußt wurde und was sie als bewußt vom Vortag erinnerte, bezog sich immer auf den Vater. Es war ganz richtig, daß sie dem Vater die Fortsetzung des Verkehres mit Herrn und besonders mit Frau K. nicht verzeihen konnte. Ihre Auffassung dieses Verkehrs war allerdings eine andere, als die der Vater selbst gehegt wissen wollte. Für sie bestand kein Zweifel, daß es ein gewöhnliches Liebesverhältnis sei, das ihren Vater an die junge und schöne Frau knüpfe. Nichts was dazu beitragen konnte, diesen Satz zu erhärten, war ihrer hierin unerbitterlich scharfen Wahrnehmung entgangen, hier fand sich keine Lücke in ihrem Gedächtnisse. Die Bekanntschaft mit den K. hatte schon vor der schweren Erkrankung des Vaters begonnen; sie wurde aber erst intim, als sich während dieser Krankheit die junge Frau förmlich zur Pflegerin aufwarf, während die Mutter sich vom Bette des Kranken ferne hielt. In dem ersten Sommeraufenthalte nach der Genesung ereigneten sich Dinge, die jedermann über die wirkliche Natur dieser „Freundschaft“ die Augen öffnen mußten. Die beiden Familien hatten gemeinsam einen Trakt im Hotel gemietet, und da geschah es eines Tages, daß Frau K. erklärte, sie könne das Schlafzimmer nicht beibehalten, welches sie bisher mit einem ihrer Kinder geteilt hatte, und wenige Tage nachher gab ihr Vater sein Schlafzimmer auf und beide bezogen neue Zimmer, die Endzimmer, die nur durch den Korridor getrennt waren, während die aufgegebenen Räume solche Garantie gegen Störung nicht geboten hatten. Wenn sie dem Vater später Vorwürfe wegen der Frau K. machte, so pflegte er zu sagen, er begreife diese Feindschaft nicht, die Kinder hätten vielmehr allen Grund, der Frau K. dankbar zu sein. Die Mama, an welche sie sich dann um Aufklärung dieser dunkeln Rede wandte, teilte ihr mit, der Papa sei damals so unglücklich gewesen, daß er im Walde einen Selbstmord habe verüben wollen; Frau K., die es geahnt, sei ihm aber nachgekommen und habe ihn durch ihr Bitten bestimmt, sich den Seinigen zu erhalten. Sie glaube natürlich nicht daran, man habe wohl die beiden im Walde mitsammen gesehen und da habe der Papa dies Märchen vom Selbstmord erfunden, um das Rendezvous zu rechtfertigen[²³](#freud-05-05-0257). Als sie dann nach B. zurückkehrten, war der Papa täglich zu bestimmten Stunden bei Frau K., während der Mann im Geschäft war. Alle Leute hätten darüber gesprochen und sie in bezeichnender Weise danach gefragt. Herr K. selbst habe oft gegen ihre Mama bitter geklagt, sie selbst aber mit Anspielungen auf den Gegenstand verschont, was sie ihm als Zartgefühl anzurechnen schien. Bei gemeinsamen Spaziergängen wußten Papa und Frau K. es regelmäßig so einzurichten, daß er mit Frau K. allein blieb. Es war kein Zweifel, daß sie Geld von ihm nahm, denn sie machte Ausgaben, die sie unmöglich aus eigenen Mitteln oder aus denen ihres Mannes bestreiten konnte. Der Papa begann auch, ihr große Geschenke zu machen; um diese zu verdecken, wurde er gleichzeitig besonders freigiebig gegen die Mutter und gegen sie (Dora) selbst. Die bis dahin kränkliche Frau, die selbst für Monate eine Nervenheilanstalt aufsuchen mußte, weil sie nicht gehen konnte, war seither gesund und lebensfrisch.
 
 <!-- id: freud-05-05-0257 -->
-
-<a id="freud-05-05-0257"></a>
 
 <!-- gw-pages: 191 -->
 <!-- gw-status: collated -->
@@ -866,8 +724,6 @@ Im übrigen fand ich es nicht leicht, die Aufmerksamkeit meiner Patientin auf ih
 
 <!-- id: freud-05-05-0046 -->
 
-<a id="freud-05-05-0046"></a>
-
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 72 -->
@@ -876,8 +732,6 @@ Im übrigen fand ich es nicht leicht, die Aufmerksamkeit meiner Patientin auf ih
 Auch nachdem sie B. verlassen hatten, setzte sich der, mehrjährige Verkehr fort, indem der Vater von Zeit zu Zeit erklärte, er vertrage das rauhe Klima nicht, müsse etwas für sich tun, zu husten und zu klagen begann, bis er plötzlich nach B. abgereist war, von wo aus er die heitersten Briefe schrieb. All diese Krankheiten waren nur Vorwände, um seine Freundin wiederzusehen. Dann hieß es eines Tages, sie übersiedelten nach Wien, und sie fing an, einen Zusammenhang zu vermuten. Wirklich waren sie kaum drei Wochen in Wien, als sie hörte, K. seien gleichfalls nach Wien übersiedelt. Sie befänden sich auch gegenwärtig hier und sie träfe den Papa häufig mit Frau K. auf der Straße. Auch Herrn K. begegne sie öfters, er blicke ihr immer nach, und als er sie einmal alleingehend getroffen, sei er ihr ein großes Stück weit nachgegangen, um sich zu überzeugen, wohin sie gehe, ob sie nicht etwa ein Rendezvous habe.
 
 <!-- id: freud-05-05-0047 -->
-
-<a id="freud-05-05-0047"></a>
 
 <!-- gw-pages: 192,193 -->
 <!-- gw-status: collated -->
@@ -888,8 +742,6 @@ Daß der Papa unaufrichtig sei, einen Zug von Falschheit in seinem Charakter hab
 
 <!-- id: freud-05-05-0048 -->
 
-<a id="freud-05-05-0048"></a>
-
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 74 -->
@@ -898,8 +750,6 @@ Daß der Papa unaufrichtig sei, einen Zug von Falschheit in seinem Charakter hab
 Ich konnte die Charakteristik des Vaters im allgemeinen nicht bestreiten; es war auch leicht zu sehen, mit welchem besonderen Vorwurf Dora im Rechte war. Wenn sie in erbitterter Stimmung war, drängte sich ihr die Auffassung auf, daß sie Herrn K. ausgeliefert worden sei als Preis für seine Duldung der Beziehungen zwischen Doras Vater und seiner Frau, und man konnte hinter ihrer Zärtlichkeit für den Vater die Wut über solche Verwendung ahnen. Zu anderen Zeiten wußte sie wohl, daß sie sich mit solchen Reden einer Übertreibung schuldig gemacht hatte. Einen förmlichen Pakt, in dem sie als Tauschobjekt behandelt worden, hatten die beiden Männer natürlich niemals geschlossen; der Vater zumal wäre vor einer solchen Zumutung entsetzt zurückgewichen. Aber er gehörte zu jenen Männern, die einem Konflikt dadurch die Spitze abzubrechen verstehen, daß sie ihr Urteil über das eine der zum Gegensatze gekommenen Themata verfälschen. Auf die Möglichkeit aufmerksam gemacht, daß einem heranwachsenden Mädchen aus dem beständigen und unbeaufsichtigten Verkehr mit dem von seiner Frau unbefriedigten Manne Gefahr erwachsen könne, hätte er sicherlich geantwortet: Auf seine Tochter könne er sich verlassen, der könne ein Mann wie K. nie gefährlich werden, und sein Freund selbst sei solcher Absichten unfähig. Oder: Dora sei noch ein Kind und werde von K. als Kind behandelt. Es war aber in Wirklichkeit so gekommen, daß jeder der beiden Männer es vermied, aus dem Benehmen des andern jene Konsequenz zu ziehen, welche für seine eigenen Begehrungen unbequem war. Herr K. durfte Dora alle Tage seiner Anwesenheit ein Jahr hindurch Blumen schicken, jede Gelegenheit zu kostbaren Geschenken benutzen und alle seine freie Zeit in ihrer Gesellschaft zubringen, ohne daß ihre Eltern in diesem Benehmen den Charakter der Liebeswerbung erkannt hätten.
 
 <!-- id: freud-05-05-0049 -->
-
-<a id="freud-05-05-0049"></a>
 
 <!-- gw-pages: 194 -->
 <!-- gw-status: collated -->
@@ -910,8 +760,6 @@ Wenn in der psychoanalytischen Behandlung eine korrekt begründete und einwandfr
 
 <!-- id: freud-05-05-0050 -->
 
-<a id="freud-05-05-0050"></a>
-
 <!-- gw-pages: 194,195,196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 76 -->
@@ -920,8 +768,6 @@ Wenn in der psychoanalytischen Behandlung eine korrekt begründete und einwandfr
 Auch die Vorwürfe Doras gegen ihren Vater waren mit Selbstvorwürfen durchwegs des nämlichen Inhalts „unterfüttert“, „doubliert“, wie wir im einzelnen zeigen werden: Sie hatte recht darin, daß der Vater sich Herrn K.s Benehmen gegen seine Tochter nicht klar machen wollte, um nicht in seinem Verhältnis zu Frau K. gestört zu werden. Aber sie hatte genau das nämliche getan. Sie hatte sich zur Mitschuldigen dieses Verhältnisses gemacht und alle Anzeichen abgewiesen, welche sich für die wahre Natur desselben ergaben. Erst seit dem Abenteuer am See datierte ihre Klarheit darüber und ihre strengen Anforderungen an den Vater. All die Jahre vorher hatte sie dem Verkehr des Vaters mit Frau K. jeden möglichen Vorschub geleistet. Sie ging nie zu Frau K., wenn sie den Vater dort vermutete. Sie wußte, dann würden die Kinder weggeschickt worden sein, richtete ihren Weg so ein, daß sie die Kinder antraf, und ging mit ihnen spazieren. Es hatte eine Person im Hause gegeben, welche ihr frühzeitig die Augen über die Beziehungen des Vaters zur Frau K. öffnen und sie zur Parteinahme gegen diese Frau anreizen wollte. Dies war ihre letzte Gouvernante, ein älteres, sehr belesenes Mädchen von freien Ansichten[²⁴](#freud-05-05-0258). Lehrerin und Schülerin standen eine Weile recht gut miteinander, bis Dora sich plötzlich mit ihr verfeindete, und auf ihrer Entlassung bestand. So lange das Fräulein Einfluß besaß, benutzte sie ihn dazu, gegen Frau K. zu hetzen. Sie setzte der Mama auseinander, daß es, mit ihrer Würde unvereinbar sei, solche Intimität ihres Mannes mit einer Fremden zu dulden; sie machte auch Dora auf alles aufmerksam, was an diesem Verkehr auffällig war. Ihre Bemühungen waren aber vergebens, Dora blieb Frau K. zärtlich zugetan und wollte von keinem Anlaß wissen, den Verkehr des Vaters mit ihr anstößig zu finden. Sie gab sich anderseits sehr wohl Rechenschaft über die Motive, die ihre Gouvernante bewegten. Blind nach der einen Seite, war sie scharfsichtig genug nach der anderen. Sie merkte, daß das Fräulein in den Papa verliebt sei. Wenn der Papa anwesend war, schien sie eine ganz andere Person, dann konnte sie amüsant und dienstfertig sein. Zur Zeit, als die Familie in der Fabrikstadt weilte und Frau K. außer dem Horizonte war, hetzte sie gegen die Mama als die jetzt in Betracht kommende Nebenbuhlerin. Das alles nahm ihr Dora noch nicht übel. Erbost wurde sie erst, als sie merkte, daß sie selbst der Gouvernante ganz gleichgültig sei, und daß die ihr erwiesene Liebe tatsächlich dem Papa gelte. Während der Abwesenheit des Papas von der Fabrikstadt hatte das Fräulein keine Zeit für sie, wollte nicht mit ihr spazieren gehen, interessierte sich nicht für ihre Arbeiten. Kaum daß der Papa von B. zurückgekommen war, zeigte sie sich wieder zu allen Dienst- und Hilfeleistungen bereit. Da ließ sie sie fallen.
 
 <!-- id: freud-05-05-0258 -->
-
-<a id="freud-05-05-0258"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
@@ -935,8 +781,6 @@ Auch die Vorwürfe Doras gegen ihren Vater waren mit Selbstvorwürfen durchwegs 
 
 <!-- id: freud-05-05-0051 -->
 
-<a id="freud-05-05-0051"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 78 -->
@@ -946,8 +790,6 @@ Die Arme hatte ihr mit unerwünschter Klarheit ein Stück ihres eigenen Benehmen
 
 <!-- id: freud-05-05-0052 -->
 
-<a id="freud-05-05-0052"></a>
-
 <!-- gw-pages: 196,197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
@@ -956,8 +798,6 @@ Die Arme hatte ihr mit unerwünschter Klarheit ein Stück ihres eigenen Benehmen
 Aus ihrem Benehmen gegen die Kinder, wie es durch das Benehmen des Fräuleins gegen sie selbst erläutert wurde, ergab sich dieselbe Folgerung wie aus ihrer stillschweigenden Einwilligung in den Verkehr des Vaters mit Frau K., nämlich, daß sie all die Jahre über in Herrn K. verliebt gewesen war. Als ich diese Folgerung aussprach, fand ich keine Zustimmung bei ihr. Sie berichtete zwar sofort, daß auch andere Personen, z. B. eine Cousine, die eine Weile in B. auf Besuch war, ihr gesagt hätten: „Du bist ja ganz vernarrt in den Mann“; sie selbst wollte sich aber an diese Gefühle nicht erinnern. Späterhin, als die Fülle des auftauchenden Materials ein Ableugnen erschwerte, gab sie zu, sie könne Herrn K. in B. geliebt haben, aber seit der Szene am See sei das vorüber[²⁵](#freud-05-05-0259). Jedenfalls stand es fest, daß der Vorwurf, sich gegen unabweisliche Pflichten taub gemacht und sich die Dinge so zurecht gelegt zu haben, wie es der eigenen verliebten Regung bequem war, der Vorwurf, den sie gegen den Vater erhob, auf ihre eigene Person zurückfiel[²⁶](#freud-05-05-0261).
 
 <!-- id: freud-05-05-0259 -->
-
-<a id="freud-05-05-0259"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
@@ -971,8 +811,6 @@ Aus ihrem Benehmen gegen die Kinder, wie es durch das Benehmen des Fräuleins ge
 
 <!-- id: freud-05-05-0261 -->
 
-<a id="freud-05-05-0261"></a>
-
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 81 -->
@@ -985,8 +823,6 @@ Aus ihrem Benehmen gegen die Kinder, wie es durch das Benehmen des Fräuleins ge
 
 <!-- id: freud-05-05-0053 -->
 
-<a id="freud-05-05-0053"></a>
-
 <!-- gw-pages: 197,198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 82 -->
@@ -995,8 +831,6 @@ Aus ihrem Benehmen gegen die Kinder, wie es durch das Benehmen des Fräuleins ge
 Der andere Vorwurf, daß er seine Krankheiten als Vorwände schaffe und als Mittel benütze, deckt wiederum ein ganzes Stück ihrer eigenen geheimen Geschichte. Sie klagte eines Tages über ein angeblich neues Symptom, schneidende Magenschmerzen, und als ich fragte: „Wen kopieren Sie damit?“ hatte ich es getroffen. Sie hatte am Tage vorher ihre Cousinen, die Töchter der verstorbenen Tante, besucht. Die jüngere war Braut geworden, die ältere war zu diesem Anlaß an Magenschmerzen erkrankt und sollte auf den Semmering gebracht werden. Sie meinte, das sei bei der Älteren nur Neid, die werde immer krank, wenn sie etwas erreichen wolle, und jetzt wolle sie eben vom Hause weg, um das Glück der Schwester nicht mit anzusehen[²⁷](#freud-05-05-0262). Ihre eigenen Magenschmerzen sagten aber aus, daß sie sich mit der für eine Simulantin erklärten Cousine identifiziere, sei es, weil sie gleichfalls die Glücklichere um ihre Liebe beneidete, oder weil sie im Schicksal der älteren Schwester, der kurz vorher eine Liebesaffäre unglücklich ausgegangen war, das eigene gespiegelt sah[²⁸](#freud-05-05-0263). Wie nützlich sich Krankheiten verwenden lassen, hatte sie aber auch durch die Beobachtung der Frau K. erfahren. Herr K. war einen Teil des Jahres auf Reisen; so oft er zurückkam, fand er die Frau leidend, die einen Tag vorher noch, wie Dora wußte, wohlauf gewesen war. Dora verstand, daß die Gegenwart des Mannes krankmachend auf die Frau wirkte, und daß dieser das Kranksein willkommen war, um sich den verhaßten ehelichen Pflichten zu entziehen. Eine Bemerkung über ihre eigene Abwechslung von Leiden und Gesundheit während der ersten in B. verbrachten Mädchenjahre, die sich an dieser Stelle plötzlich einfügte, mußte mich auf die Vermutung bringen, daß ihre eigenen Zustände in einer ähnlichen Abhängigkeit wie die der Frau K. zu betrachten seien. In der Technik der Psychoanalyse gilt es nämlich als Regel, daß sich ein innerer, aber noch verborgener Zusammenhang durch die Kontiguität, die zeitliche Nachbarschaft der Einfälle kundtut, genau so wie in der Schrift a und b nebeneinander gesetzt bedeutet, daß daraus die Silbe ab gebildet werden soll. Dora hatte eine Unzahl von Anfällen von Husten mit Stimmlosigkeit gezeigt; sollte die Anwesenheit oder Abwesenheit des Geliebten auf dieses Kommen und Schwinden der Krankheitserscheinungen Einfluß geübt haben? Wenn dies der Fall war, so mußte sich irgendwo eine verräterische Übereinstimmung nachweisen lassen. Ich fragte, welches die mittlere Zeitdauer dieser Anfälle gewesen war. Etwa drei bis sechs Wochen. Wie lange die Abwesenheiten des Herrn K. gedauert hätten? Sie mußte zugeben, gleichfalls zwischen drei und sechs Wochen. Sie demonstrierte also mit ihrem Kranksein ihre Liebe für K. wie dessen Frau ihre Abneigung. Nur durfte man annehmen, daß sie sich umgekehrt wie die Frau benommen hätte, krank gewesen wäre, wenn er abwesend, und gesund, nachdem er zurückgekehrt. Es schien auch wirklich so zu stimmen, wenigstens für eine erste Periode der Anfälle; in späteren Zeiten ergab sich ja wohl eine Nötigung, das Zusammentreffen von Krankheitsanfall und Abwesenheit des heimlich geliebten Mannes zu verwischen, damit das Geheimnis nicht durch die Konstanz desselben verraten würde. Dann blieb die Zeitdauer des Anfalls als Marke seiner ursprünglichen Bedeutung übrig.
 
 <!-- id: freud-05-05-0262 -->
-
-<a id="freud-05-05-0262"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
@@ -1010,8 +844,6 @@ Der andere Vorwurf, daß er seine Krankheiten als Vorwände schaffe und als Mitt
 
 <!-- id: freud-05-05-0263 -->
 
-<a id="freud-05-05-0263"></a>
-
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 84 -->
@@ -1024,8 +856,6 @@ Der andere Vorwurf, daß er seine Krankheiten als Vorwände schaffe und als Mitt
 
 <!-- id: freud-05-05-0054 -->
 
-<a id="freud-05-05-0054"></a>
-
 <!-- gw-pages: 198,199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
@@ -1034,8 +864,6 @@ Der andere Vorwurf, daß er seine Krankheiten als Vorwände schaffe und als Mitt
 Ich erinnerte mich, seinerzeit auf der Charcotschen Klinik gesehen und gehört zu haben, daß bei den Personen mit hysterischem Mutismus das Schreiben vikariierend für das Sprechen eintrat. Sie schrieben geläufiger, rascher und besser als andere und als vorhin. Dasselbe war bei Dora der Fall gewesen. In den ersten Tagen ihrer Aphonie war ihr „das Schreiben immer besonders leicht von der Hand gegangen“. Diese Eigentümlichkeit erforderte als der Ausdruck einer physiologischen Ersatzfunktion, welche sich das Bedürfnis schafft, ja eigentlich keine psychologische Aufklärung; es war aber bemerkenswert, daß eine solche doch leicht zu haben war. Herr K. schrieb ihr reichlich von der Reise, schickte Ansichtskarten; es kam vor, daß sie allein von dem Termine seiner Rückkehr unterrichtet war, die Frau von ihm überrascht wurde. Daß man mit dem Abwesenden, den man nicht sprechen kann, korrespondiert, ist übrigens kaum weniger naheliegend, als daß man sich beim Versagen der Stimme durch die Schrift zu verständigen sucht. Die Aphonie Doras ließ also folgende symbolische Deutung zu: Wenn der Geliebte ferne war, verzichtete sie auf das Sprechen; es hatte seinen Wert verloren, da sie mit ihm nicht sprechen konnte. Dafür bekam das Schreiben Bedeutung als das einzige Mittel, sich mit dem Abwesenden in Verkehr zu setzen.
 
 <!-- id: freud-05-05-0055 -->
-
-<a id="freud-05-05-0055"></a>
 
 <!-- gw-pages: 199,200,201 -->
 <!-- gw-status: collated -->
@@ -1046,8 +874,6 @@ Werde ich nun etwa die Behauptung aufstellen, daß in allen Fällen von periodis
 
 <!-- id: freud-05-05-0056 -->
 
-<a id="freud-05-05-0056"></a>
-
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
@@ -1056,8 +882,6 @@ Werde ich nun etwa die Behauptung aufstellen, daß in allen Fällen von periodis
 Ich bin nun darauf vorbereitet zu hören, daß es einen recht mäßigen Gewinn bedeutet, wenn wir also, dank der Psychoanalyse, das Rätsel der Hysterie nicht mehr in der „besonderen Labilität der Nervenmoleküle“ oder in der Möglichkeit hypnoider Zustände, sondern im „somatischen Entgegenkommen“ suchen sollen.
 
 <!-- id: freud-05-05-0057 -->
-
-<a id="freud-05-05-0057"></a>
 
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
@@ -1068,8 +892,6 @@ Gegen diese Bemerkung will ich doch betonen, daß das Rätsel so nicht nur um ei
 
 <!-- id: freud-05-05-0058 -->
 
-<a id="freud-05-05-0058"></a>
-
 <!-- gw-pages: 201,202 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 89 -->
@@ -1079,8 +901,6 @@ Ich kehre zu dem Vorwurf der „Simulation“ von Krankheiten zurück, den Dora 
 
 <!-- id: freud-05-05-0059 -->
 
-<a id="freud-05-05-0059"></a>
-
 <!-- gw-pages: 202,203 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 90 -->
@@ -1089,8 +909,6 @@ Ich kehre zu dem Vorwurf der „Simulation“ von Krankheiten zurück, den Dora 
 Ich übergehe die Einzelheiten, aus denen sich ergab, wie vollkommen richtig dies alles war, und ziehe es vor, einige allgemeine Bemerkungen über die Rolle der Krankheitsmotive bei der Hysterie anzuschließen.. Die Motive zum Kranksein sind begrifflich scharf zu scheiden von den Krankheitsmöglichkeiten, von dem Material, aus dem die Symptome gefertigt werden. Sie haben keinen Anteil an der Symptombildung, sind auch zu Anfang der Krankheit nicht vorhanden; sie treten erst sekundär hinzu, aber erst mit ihrem Auftreten ist die Krankheit voll konstituiert[²⁹](#freud-05-05-0264). Man kann auf ihr Vorhandensein in jedem Falle rechnen, der ein wirkliches Leiden bedeutet und von längerem Bestande ist. Das Symptom ist zuerst dem psychischen Leben ein unwillkommener Gast, es hat alles gegen sich und verschwindet darum auch so leicht von selbst, wie es den Anschein hat, durch den Einfluß der Zeit. Es hat anfangs keine nützliche Verwendung im psychischen Haushalt, aber sehr häufig gelangt es sekundär zu einer solchen; irgend eine psychische Strömung findet es bequem, sich des Symptoms zu bedienen, und damit ist dieses zu einer Sekundärfunktion gelangt und im Seelenleben wie verankert. Wer den Kranken gesund machen will, stößt dann zu seinem Erstaunen auf einen großen Widerstand, der ihn belehrt, daß es dem Kranken mit der Absicht, das Leiden aufzugeben, nicht so ganz, so voll ernst ist[³⁰](#freud-05-05-0265). Man stelle sich einen Arbeiter, etwa einen Dachdecker ‘vor, der sich zum Krüppel gefallen hat und nun an der Straßenecke bettelnd sein Leben fristet. Man komme nun als Wundertäter und verspreche ihm, das krumme Bein gerade und gehfähig herzustellen. Ich meine, man darf sich nicht auf den Ausdruck besonderer Seligkeit in seiner Miene gefaßt machen. Gewiß fühlte er sich äußerst unglücklich, als er die Verletzung erlitt, merkte, er werde nie wieder arbeiten können und müsse verhungern oder von Almosen leben. Aber seither ist, was ihn zunächst erwerblos machte, seine Einnahmsquelle geworden; er lebt von seiner Krüppelhaftigkeit. Nimmt man ihm die, so macht man ihn vielleicht ganz hilflos; er hat sein Handwerk unterdessen vergessen, seine Arbeitsgewohnheiten verloren, hat sich an den Müßiggang, vielleicht auch ans Trinken gewöhnt.
 
 <!-- id: freud-05-05-0264 -->
-
-<a id="freud-05-05-0264"></a>
 
 <!-- gw-pages: 202,203 -->
 <!-- gw-status: collated -->
@@ -1104,8 +922,6 @@ Ich übergehe die Einzelheiten, aus denen sich ergab, wie vollkommen richtig die
 
 <!-- id: freud-05-05-0265 -->
 
-<a id="freud-05-05-0265"></a>
-
 <!-- gw-pages: 203 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 92 -->
@@ -1118,8 +934,6 @@ Ich übergehe die Einzelheiten, aus denen sich ergab, wie vollkommen richtig die
 
 <!-- id: freud-05-05-0060 -->
 
-<a id="freud-05-05-0060"></a>
-
 <!-- gw-pages: 203,204 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 93 -->
@@ -1128,8 +942,6 @@ Ich übergehe die Einzelheiten, aus denen sich ergab, wie vollkommen richtig die
 Die Motive zum Kranksein beginnen sich häufig schon in der Kindheit zu regen. Das liebeshungrige Kind, welches die Zärtlichkeit der Eltern ungern mit seinen Geschwistern teilt, bemerkt, daß diese ihm voll wieder zuströmt, wenn die Eltern durch seine Erkrankung in Sorge versetzt werden. Es kennt jetzt ein Mittel, die Liebe der Eltern hervorzulocken, und wird sich dessen bedienen, sobald ihm das psychische Material zu Gebote steht, um Kranksein zu produzieren. Wenn das Kind dann Frau geworden und ganz im Widerspruche zu den Anforderungen seiner Kinderzeit mit einem wenig rücksichtsvollen Manne verheiratet ist, der ihren Willen unterdrückt, ihre Arbeitskraft schonungslos ausnützt und weder Zärtlichkeit noch Ausgaben an sie wendet, so wird das Kranksein ihre einzige Waffe in der Lebensbehauptung. Es verschafft ihr die ersehnte Schonung, es zwingt den Mann zu Opfern an Geld und Rücksicht, die er der Gesunden nicht gebracht hätte, es nötigt ihn zur vorsichtigen Behandlung im Falle der Genesung, denn sonst ist der Rückfall bereit. Das anscheinend Objektive, Ungewollte des Krankheitszustandes, für das auch der behandelnde Arzt eintreten muß, ermöglicht ihr ohne bewußte Vorwürfe diese zweckmäßige Verwendung eines Mittels, das sie in den Kinderjahren wirksam gefunden hat.
 
 <!-- id: freud-05-05-0061 -->
-
-<a id="freud-05-05-0061"></a>
 
 <!-- gw-pages: 204,205 -->
 <!-- gw-status: collated -->
@@ -1140,8 +952,6 @@ Und doch ist dieses Kranksein Werk der Absicht! Die Krankheitszustände sind in 
 
 <!-- id: freud-05-05-0062 -->
 
-<a id="freud-05-05-0062"></a>
-
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
@@ -1150,8 +960,6 @@ Und doch ist dieses Kranksein Werk der Absicht! Die Krankheitszustände sind in 
 In der Bekämpfung der Krankheitsmotive liegt bei der Hysterie ganz allgemein die Schwäche einer jeden Therapie, auch der psychoanalytischen. Das Schicksal hat es hierin leichter, es braucht weder die Konstitution noch das pathogene Material des Kranken anzugreifen; es nimmt ein Motiv zum Kranksein weg und der Kranke ist zeitweilig, vielleicht selbst dauernd von der Krankheit befreit. Wieviel weniger Wunderheilungen und spontanes Verschwinden von Symptomen würden wir Ärzte bei der Hysterie gelten lassen, wenn wir häufiger Einsicht in die uns verheimlichten Lebensinteressen der Kranken bekämen! Hier ist ein Termin abgelaufen, die Rücksicht auf eine zweite Person entfallen, eine Situation hat sich durch äußeres Geschehen gründlich verändert und das bisher hartnäckige Leiden ist mit einem Schlage behoben, anscheinend spontan, in Wahrheit, weil ihm das stärkste Motiv, eine seiner Verwendungen im Leben, entzogen worden ist.
 
 <!-- id: freud-05-05-0063 -->
-
-<a id="freud-05-05-0063"></a>
 
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->
@@ -1162,8 +970,6 @@ Motive, die das Kranksein stützen, wird man wahrscheinlich in allen vollentwick
 
 <!-- id: freud-05-05-0064 -->
 
-<a id="freud-05-05-0064"></a>
-
 <!-- gw-pages: 205,206 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
@@ -1172,8 +978,6 @@ Motive, die das Kranksein stützen, wird man wahrscheinlich in allen vollentwick
 Keine seiner Handlungen schien sie übrigens so erbittert zu haben wie seine Bereitwilligkeit, die Szene am See für ein Produkt ihrer Phantasie zu Halten. Sie geriet außer sich, wenn sie daran dachte, sie sollte sich damals etwas eingebildet haben. Ich war lange Zeit in Verlegenheit zu erraten, welcher Selbstvorwurf sich hinter der leidenschaftlichen Abweisung dieser Erklärung verberge. Man war im Rechte, etwas Verborgenes dahinter zu vermuten, denn ein Vorwurf, der nicht zutrifft, der beleidigt auch nicht nachhaltig. Anderseits kam ich zum Schlusse, daß die Erzählung Doras durchaus der Wahrheit entsprechen müsse. Nachdem sie nur Herrn K.s Absicht verstanden, hatte sie ihn nicht ausreden lassen, hatte ihm einen Schlag ins Gesicht versetzt und war davongeeilt. Ihr Benehmen erschien dem zurückbleibenden Manne damals wohl ebenso unverständlich wie uns, denn er mußte längst aus unzähligen kleinen Anzeichen geschlossen haben, daß er der Neigung des Mädchens sicher sei. In der Diskussion über den zweiten Traum werden wir dann sowohl der Lösung dieses Rätsels als auch dem zunächst vergeblich gesuchten Selbstvorwurf begegnen.
 
 <!-- id: freud-05-05-0065 -->
-
-<a id="freud-05-05-0065"></a>
 
 <!-- gw-pages: 206 -->
 <!-- gw-status: collated -->
@@ -1184,8 +988,6 @@ Als die Anklagen gegen den Vater mit ermüdender Monotonie wiederkehrten und der
 
 <!-- id: freud-05-05-0066 -->
 
-<a id="freud-05-05-0066"></a>
-
 <!-- gw-pages: 206,207 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1194,8 +996,6 @@ Als die Anklagen gegen den Vater mit ermüdender Monotonie wiederkehrten und der
 Die Gelegenheit, dem nervösen Husten eine solche Deutung durch eine phantasierte sexuelle Situation zuzuweisen, ergab sich sehr bald. Als sie wieder einmal betonte, Frau K. liebe den Papa nur, weil er ein vermögender Mann sei, merkte ich aus gewissen Nebenumständen ihres Ausdrucks, die ich hier wie das meiste rein Technische der Analysenarbeit übergehe, daß sich hinter dem Satze sein Gegenteil verberge: Der Vater sei ein unvermögender Mann. Dies konnte nur sexuell gemeint sein, also: Der Vater sei als Mann unvermögend, impotent. Nachdem sie diese Deutung aus bewußter Kenntnis bestätigt, hielt ich ihr vor, in welchen Widerspruch sie verfalle, wenn sie einerseits daran festhalte, das Verhältnis mit Frau K. sei ein gewöhnliches Liebesverhältnis, und anderseits behaupte, der Vater sei impotent, also unfähig, ein solches Verhältnis auszunützen. Ihre Antwort zeigte, daß sie den Widerspruch nicht anzuerkennen brauchte. Es sei ihr wohl bekannt, sagte sie, daß es mehr als eine Art der sexuellen Befriedigung gebe. Die Quelle dieser Kenntnis war ihr allerdings wieder unauffindbar. Als ich weiter fragte, ob sie die Inanspruchnahme anderer Organe als der Genitalien für den sexuellen Verkehr meine, bejahte sie, und ich konnte fortsetzen: dann denke sie gerade an jene Körperteile, die sich bei ihr in gereiztem Zustande befänden (Hals, Mundhöhle). Soweit wollte sie freilich von ihren Gedanken nichts wissen, aber sie durfte es sich auch gar nicht völlig klargemacht haben, wenn das Symptom ermöglicht sein sollte. Die Ergänzung war doch unabweisbar, daß sie sich mit ihrem stoßweise erfolgenden Husten, der wie gewöhnlich einen Kitzel im Halse als Reizanlaß angab, eine Situation von sexueller Befriedigung per os zwischen den zwei Personen vorstellte, deren Liebesbeziehung sie unausgesetzt beschäftigte. Daß die kürzeste Zeit nach dieser stillschweigend hingenommenen Aufklärung der Husten verschwunden war, stimmte natürlich recht gut; wir wollten aber nicht zu viel Wert auf diese Veränderung legen, weil sie ja schon so oft spontan eingetreten war.
 
 <!-- id: freud-05-05-0067 -->
-
-<a id="freud-05-05-0067"></a>
 
 <!-- gw-pages: 207,208,209 -->
 <!-- gw-status: collated -->
@@ -1206,8 +1006,6 @@ Wenn dieses Stückchen der Analyse bei dem ärztlichen Leser, außer dem Unglaub
 
 <!-- id: freud-05-05-0068 -->
 
-<a id="freud-05-05-0068"></a>
-
 <!-- gw-pages: 209 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1217,8 +1015,6 @@ Von der Unvermeidlichkeit der Berührung sexueller Themata muß man überzeugt s
 
 <!-- id: freud-05-05-0069 -->
 
-<a id="freud-05-05-0069"></a>
-
 <!-- gw-pages: 209,210,211 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 102 -->
@@ -1227,8 +1023,6 @@ Von der Unvermeidlichkeit der Berührung sexueller Themata muß man überzeugt s
 Was die zweite Gefühlsreaktion betrifft, die sich nicht mehr gegen mich, sondern gegen die Patientin, im Falle, daß ich recht haben sollte, richtet und den perversen Charakter von deren Phantasien grauenhaft findet, so möchte ich betonen, daß solche Leidenschaftlichkeit im Verurteilen dem Arzte nicht ansteht. Ich finde es auch unter anderem überflüssig, daß ein Arzt, der über die Verirrungen der sexuellen Triebe schreibt, jede Gelegenheit benutze, um in den Text den Ausdruck seines persönlichen Abscheus vor so widrigen Dingen einzuschalten. Hier liegt eine Tatsache vor, an die wir uns, mit Unterdrückung unserer Geschmacksrichtungen, hoffentlich gewöhnen werden. Was wir die sexuellen Perversionen heißen, die Überschreitungen der Sexualfunktion nach Körpergebiet und Sexualobjekt, davon muß man ohne Entrüstung reden können. Schon die Unbestimmtheit der Grenzen für das normal zu nennende Sexualleben bei verschiedenen Rassen und in verschiedenen Zeitepochen sollte die Eiferer abkühlen. Wir dürfen doch nicht vergessen, daß die uns widrigste dieser Perversionen, die sinnliche Liebe des Mannes für den Mann, bei einem uns so sehr kulturüberlegenen Volke wie den Griechen nicht nur geduldet, sondern selbst mit wichtigen sozialen Funktionen betraut war. Ein Stückchen weit, bald hier, bald dort, überschreitet jeder von uns die fürs Normale gezogenen engen Grenzen in seinem eigenen Sexualleben. Die Perversionen sind weder Bestialitäten noch Entartungen im pathetischen Sinne des Wortes. Es sind Entwicklungen von Keimen, die sämtlich in der indifferenzierten sexuellen Anlage des Kindes enthalten sind, deren Unterdrückung oder Wendung auf höhere, asexuelle Ziele —:; deren Sublimierung,, — die Kräfte für eine gute Anzahl unserer Kulturleistungen abzugeben bestimmt ist. Wo also jemand grob und manifest pervers geworden ist, da kann man richtiger sagen, er sei es geblieben, er stellt ein Stadium einer Entwicklungshemmung dar. Die Psychoneurotiker sind sämtlich Personen mit stark ausgebildeten, aber im Laufe der Entwicklung verdrängt und unbewußt gewordenen perversen Neigungen. Ihre unbewußten Phantasien weisen daher genau den nämlichen Inhalt auf wie die aktenmäßig festgestellten Handlungen der Perversen, auch wenn sie die „Psychopathia sexualis“ von v. Krafft-Ebing, der naive Menschen soviel Mitschuld an der Entstehung perverser Neigungen zumessen, nicht gelesen haben. Die Psychoneurosen sind sozusagen das Negativ der Perversionen. Die sexuelle Konstitution, in welcher der Ausdruck der Heredität mitenthalten ist, wirkt bei den Neurotikern zusammen mit akzidentellen Lebenseinflüssen, welche die Entfaltung der normalen Sexualität stören. Die Gewässer, die in dem einen Strombett ein Hindernis finden, werden in ältere, zum Verlassen bestimmte Stromläufe zurückgestaut. Die Triebkräfte für die Bildung hysterischer Symptome werden nicht nur von der verdrängten normalen Sexualität, sondern auch von den unbewußten perversen Regungen beigestellt[³¹](#freud-05-05-0266).
 
 <!-- id: freud-05-05-0266 -->
-
-<a id="freud-05-05-0266"></a>
 
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
@@ -1242,8 +1036,6 @@ Was die zweite Gefühlsreaktion betrifft, die sich nicht mehr gegen mich, sonder
 
 <!-- id: freud-05-05-0070 -->
 
-<a id="freud-05-05-0070"></a>
-
 <!-- gw-pages: 211,212 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 104 -->
@@ -1252,8 +1044,6 @@ Was die zweite Gefühlsreaktion betrifft, die sich nicht mehr gegen mich, sonder
 Die minder abstoßenden unter den sogenannten sexuellen Perversionen erfreuen sich der größten Verbreitung unter unserer Bevölkerung, wie jedermann mit Ausnahme des ärztlichen Autors über diese Gegenstände weiß. Oder vielmehr der Autor weiß es auch; er bemüht sich nur, es zu vergessen in dem Moment, da er die Feder zur Hand nimmt, um darüber zu schreiben. Es ist also nicht wunderbar, wenn unsere bald 19jährige Hysterika, die von dem Vorkommen eines solchen Sexualverkehrs (des Saugens am Gliede) gehört hat, eine solche unbewußte Phantasie entwickelt und durch die Sensation von Reiz im Halse und durch Husten zum Ausdruck bringt. Es wäre auch nicht wunderbar, wenn sie ohne äußere Aufklärung zu solcher Phantasie gekommen wäre, wie ich es bei anderen Patientinnen mit Sicherheit festgestellt habe. Die somatische Vorbedingung für solche selbständige Schöpfung einer Phantasie, die sich dann mit dem Tun der Perversen deckt, war nämlich bei ihr durch eine beachtenswerte Tatsache gegeben. Sie erinnerte sich sehr wohl, daß sie in ihren Kinderjahren eine „Lutscherin“ gewesen war. Auch der Vater erinnerte sich, daß er es ihr abgewöhnt hatte, als es sich bis ins vierte oder fünfte Lebensjahr fortsetzte. Dora selbst hatte ein Bild aus ihren Kleinkinderjahren in klarem Gedächtnis, wie sie in einem Winkel auf dem Boden saß, an ihrem linken Daumen lutschend, während sie dabei mit der rechten Hand den ruhig dasitzenden Bruder am Ohrläppchen zupfte. Es ist dies die vollständige Art der Selbstbefriedigung durch Lutschen, die mir auch andere — später anästhetische und hysterische — Patienten berichtet haben. Von einer derselben habe ich eine Angabe erhalten, die ein helles Licht auf die Herkunft dieser sonderbaren Gewohnheit wirft. Die junge Frau, die sich das Lutschen überhaupt nie abgewöhnt hatte, sah sich in einer Kindererinnerung, angeblich aus der ersten Hälfte des zweiten Lebensjahres, an der Ammenbrust trinken und dabei die Amme rhythmisch am Ohrläppchen ziehen. Ich meine, es wird niemand bestreiten wollen, daß die Lippen- und Mundschleimhaut für eine primäre erogene Zone erklärt werden darf, da sie einen Teil dieser Bedeutung noch für den Kuß, der als normal gilt, beibehalten hat. Die frühzeitige ausgiebige Betätigung dieser erogenen Zone ist also die Bedingung für das spätere somatische Entgegenkommen von seiten des mit den Lippen beginnenden Schleimhauttraktes. Wenn dann zu einer Zeit, wo das eigentliche Sexualobjekt, das männliche Glied, schon bekannt ist, sich Verhältnisse ergeben, welche die Erregung der erhalten gebliebenen erogenen Mundzone wieder steigern, so gehört kein großer Aufwand von schöpferischer Kraft dazu, um an Stelle der ursprünglichen Brustwarze und des für sie vikariierenden Fingers das aktuelle Sexualobjekt, den Penis, in die Befriedigungssituation einzusetzen. So hat diese überaus anstößige perverse Phantasie vom Saugen am Penis den harmlosesten Ursprung; sie ist die Umarbeitung eines prähistorisch zu nennenden Eindruckes vom Saugen an der Mutter- oder Ammenbrust, der gewöhnlich durch den Umgang mit gesäugten Kindern wieder belebt worden ist. Meist hat dabei das Euter der Kuh als passende Mittelvorstellung zwischen Brustwarze und Penis Dienste geleistet.
 
 <!-- id: freud-05-05-0071 -->
-
-<a id="freud-05-05-0071"></a>
 
 <!-- gw-pages: 212,213,214 -->
 <!-- gw-status: collated -->
@@ -1264,8 +1054,6 @@ Die eben besprochene Deutung der Halssymptome Doras kann auch noch zu einer ande
 
 <!-- id: freud-05-05-0072 -->
 
-<a id="freud-05-05-0072"></a>
-
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 106 -->
@@ -1275,8 +1063,6 @@ Die unablässige Wiederholung derselben Gedanken über das Verhältnis ihres Vat
 
 <!-- id: freud-05-05-0073 -->
 
-<a id="freud-05-05-0073"></a>
-
 <!-- gw-pages: 214,215 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1285,8 +1071,6 @@ Die unablässige Wiederholung derselben Gedanken über das Verhältnis ihres Vat
 Ein solcher Gedankenzug darf ein überstarker, besser ein verstärkter, überwertiger im Sinne Wernickes, genannt werden. Er erweist sich als krankhaft, trotz seines anscheinend korrekten Inhalts, durch die eine Eigentümlichkeit, daß er trotz aller bewußten und willkürlichen Denkbemühungen der Person nicht zersetzt und nicht beseitigt werden kann. Mit einem normalen, noch so intensiven Gedankenzuge wird man endlich fertig. Dora fühlte ganz richtig, daß ihre Gedanken über den Papa eine besondere Beurteilung herausforderten. „Ich kann an nichts anderes denken,“ klagte sie wiederholt. „Mein Bruder sagt mir wohl, wir Kinder haben kein Recht, diese Handlungen des Papas zu kritisieren. Wir sollen uns darum nicht kümmern und uns vielleicht sogar freuen, daß er eine Frau gefunden hat, an die er sein Herz hängen kann, da ihn die Mama doch so wenig versteht. Ich sehe das ein und möchte auch so denken wie mein Bruder, aber ich kann nicht. Ich kann es ihm nicht verzeihen.“[³²](#freud-05-05-0267)
 
 <!-- id: freud-05-05-0267 -->
-
-<a id="freud-05-05-0267"></a>
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
@@ -1300,8 +1084,6 @@ Ein solcher Gedankenzug darf ein überstarker, besser ein verstärkter, überwer
 
 <!-- id: freud-05-05-0074 -->
 
-<a id="freud-05-05-0074"></a>
-
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1310,8 +1092,6 @@ Ein solcher Gedankenzug darf ein überstarker, besser ein verstärkter, überwer
 Was tut man nun angesichts eines solchen überwertigen Gedankens, nachdem man dessen bewußte Begründung sowie die erfolglosen Einwendungen gegen ihn mitangehört hat? Man sagt sich, daß dieser überstarke Gedankenzug seine Verstärkung dem Unbewußten verdankt. Er ist unauflösbar für die Denkarbeit, entweder weil er selbst mit seiner Wurzel bis ins unbewußte, verdrängte Material reicht, oder weil sich ein anderer unbewußter Gedanke hinter ihm verbirgt. Letzterer ist dann meist sein direkter Gegensatz. Gegensätze sind immer eng miteinander verknüpft und häufig so gepaart, daß der eine Gedanke überstark bewußt, sein Widerpart aber verdrängt und unbewußt ist. Dieses Verhältnis ist ein Erfolg des Verdrängungsvorganges. Die Verdrängung nämlich ist häufig in der Weise bewerkstelligt worden, daß der Gegensatz des zu verdrängenden Gedankens übermäßig verstärkt wurde. Ich heiße dies Reaktionsverstärkung, und den einen Gedanken, der sich im Bewußten überstark behauptet und nach Art eines Vorurteils unzersetzbar zeigt, den Reaktionsgedanken. Die beiden Gedanken verhalten sich dann zueinander ungefähr wie die beiden Nadeln eines astatischen Nadelpaares. Mit einem gewissen Überschusse an Intensität hält der Reaktionsgedanke den anstößigen in der Verdrängung zurück; er ist aber dadurch selbst „gedämpft“ und gegen die bewußte Denkarbeit gefeit. Das Bewußtmachen des verdrängten Gegensatzes ist dann der Weg, um dem überstarken Gedanken seine Verstärkung zu entziehen.
 
 <!-- id: freud-05-05-0075 -->
-
-<a id="freud-05-05-0075"></a>
 
 <!-- gw-pages: 215,216 -->
 <!-- gw-status: collated -->
@@ -1322,8 +1102,6 @@ Man darf aus seinen Erwartungen auch den Fall nicht ausschließen, daß nicht ei
 
 <!-- id: freud-05-05-0076 -->
 
-<a id="freud-05-05-0076"></a>
-
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1333,8 +1111,6 @@ Versuchen wir es bei dem Beispiele, das uns Dora bietet, zunächst mit der erste
 
 <!-- id: freud-05-05-0077 -->
 
-<a id="freud-05-05-0077"></a>
-
 <!-- gw-pages: 216,217 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 112 -->
@@ -1343,8 +1119,6 @@ Versuchen wir es bei dem Beispiele, das uns Dora bietet, zunächst mit der erste
 Solche unbewußte, an ihren abnormen Konsequenzen kenntliche Liebesbeziehungen zwischen Vater und Tochter, Mutter und Sohn habe ich als Auffrischung infantiler Empfindungskeime auffassen gelernt. Ich habe an anderer Stelle[³³](#freud-05-05-0268) ausgeführt, wie frühzeitig die sexuelle Attraktion sich zwischen Eltern und Kindern geltend macht, und gezeigt, daß die Ödipusfabel wahrscheinlich als die dichterische Bearbeitung des Typischen an diesen Beziehungen zu verstehen ist. Diese frühzeitige Neigung der Tochter zum Vater, des Sohnes zur Mutter, von der sich wahrscheinlich bei den meisten Menschen eine deutliche Spur findet, muß bei den konstitutionell zur Neurose bestimmten, frühreifen und nach Liebe hungrigen Kindern schon anfänglich intensiver angenommen werden. Es kommen dann gewisse hier nicht zu besprechende Einflüsse zur Geltung, welche die rudimentäre Liebesregung fixieren oder so verstärken, daß noch in den Kinderjahren oder erst zur Zeit der Pubertät etwas aus ihr wird, was einer sexuellen Neigung gleichzustellen ist und was, wie diese, die Libido für sich in Anspruch nimmt[³⁴](#freud-05-05-0269). Die äußeren Verhältnisse bei unserer Patientin sind einer solchen Annahme nicht gerade ungünstig. Ihre Anlage hatte sie immer zum Vater hingezogen, seine vielen Erkrankungen mußten ihre Zärtlichkeit für ihn steigern; in manchen Krankheiten wurde niemand anders als sie von ihm zu den kleinen Leistungen der Krankenpflege zugelassen; stolz auf ihre frühzeitig entwickelte Intelligenz hatte er sie schon als Kind zur Vertrauten herangezogen. Durch das Auftreten von Frau K. war wirklich nicht die Mutter, sondern sie aus mehr als einer Stellung verdrängt worden.
 
 <!-- id: freud-05-05-0268 -->
-
-<a id="freud-05-05-0268"></a>
 
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
@@ -1358,8 +1132,6 @@ Solche unbewußte, an ihren abnormen Konsequenzen kenntliche Liebesbeziehungen z
 
 <!-- id: freud-05-05-0269 -->
 
-<a id="freud-05-05-0269"></a>
-
 <!-- gw-pages: 217 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 114 -->
@@ -1372,8 +1144,6 @@ Solche unbewußte, an ihren abnormen Konsequenzen kenntliche Liebesbeziehungen z
 
 <!-- id: freud-05-05-0078 -->
 
-<a id="freud-05-05-0078"></a>
-
 <!-- gw-pages: 217,218 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 115 -->
@@ -1382,8 +1152,6 @@ Solche unbewußte, an ihren abnormen Konsequenzen kenntliche Liebesbeziehungen z
 Als ich Dora mitteilte, ich müßte annehmen, daß ihre Neigung zum Vater schon frühzeitig den Charakter voller Verliebtheit besessen habe, gab sie zwar ihre gewöhnliche Antwort: „Ich erinnere mich nicht daran,“ berichtete aber sofort etwas Analoges von ihrer 7jährigen Cousine (von Mutterseite), in der sie häufig wie eine Spiegelung ihrer eigenen Kindheit zu sehen meinte. Die Kleine war wieder einmal Zeugin einer erregten Auseinandersetzung zwischen den Eltern gewesen und hatte Dora, die darauf zu Besuch kam, ins Ohr geflüstert: „Du kannst dir nicht denken, wie ich diese Person (auf die Mutter deutend) hasse! Und wenn sie einmal stirbt, heirate ich den Papa.“ Ich bin gewohnt, in solchen Einfällen, die etwas zum Inhalte meiner Behauptung Stimmendes vorbringen, eine Bestätigung aus dem Unbewußten zu sehen. Ein anderes „Ja“ läßt sich aus dem Unbewußten nicht vernehmen; ein unbewußtes „Nein“ gibt es überhaupt nicht.[³⁵](#freud-05-05-0270)
 
 <!-- id: freud-05-05-0270 -->
-
-<a id="freud-05-05-0270"></a>
 
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
@@ -1397,8 +1165,6 @@ Als ich Dora mitteilte, ich müßte annehmen, daß ihre Neigung zum Vater schon 
 
 <!-- id: freud-05-05-0079 -->
 
-<a id="freud-05-05-0079"></a>
-
 <!-- gw-pages: 218,219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 117 -->
@@ -1407,8 +1173,6 @@ Als ich Dora mitteilte, ich müßte annehmen, daß ihre Neigung zum Vater schon 
 Diese Verliebtheit in den Vater hatte sich Jahre hindurch nicht geäußert; vielmehr war sie mit derselben Frau, die sie beim Vater verdrängt hatte, eine lange Zeit im herzlichsten Einvernehmen gestanden und hatte deren Verhältnis mit dem Vater, wie wir aus ihren Selbstvorwürfen wissen, noch begünstigt. Diese Liebe war also neuerdings aufgefrischt worden, und wenn dies der Fall war, dürfen wir fragen, zu welchem Zwecke es geschah. Offenbar als Reaktionssymptom, um etwas anderes zu unterdrücken, was also im Unbewußten noch mächtig war. Wie die Dinge lagen, mußte ich in erster Linie daran denken, daß die Liebe zu Herrn K. dieses Unterdrückte sei. Ich mußte annehmen, ihre Verliebtheit dauere noch fort, habe aber seit der Szene am See — aus unbekannten Motiven — ein heftiges Sträuben gegen sich, und das Mädchen habe die alte Neigung zum Vater hervorgeholt und verstärkt, um von der ihr peinlich gewordenen Liebe ihrer ersten Mädchenjahre in ihrem Bewußtsein nichts mehr merken zu müssen. Dann bekam ich auch Einsicht in einen Konflikt, der geeignet war, das Seelenleben des Mädchens zu zerrütten. Sie war wohl einerseits voll Bedauern, den Antrag des Mannes zurückgewiesen zu haben, voll Sehnsucht nach seiner Person und den kleinen Zeichen seiner Zärtlichkeit; anderseits sträubten sich mächtige Motive, unter denen ihr Stolz leicht zu erraten war, gegen diese zärtlichen und sehnsüchtigen Regungen. So war sie dazugekommen, sich einzureden, sie sei mit der Person des Herrn K. fertig — dies war ihr Gewinn bei diesem typischen Verdrängungsvorgange, — und doch mußte sie zum Schutze gegen die beständig zum Bewußtsein andrängende Verliebtheit die infantile Neigung zum Vater anrufen und übertreiben. Daß sie dann fast unausgesetzt von eifersüchtiger Erbitterung beherrscht war, schien noch einer weiteren Determinierung fähig[³⁶](#freud-05-05-0271).
 
 <!-- id: freud-05-05-0271 -->
-
-<a id="freud-05-05-0271"></a>
 
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
@@ -1422,8 +1186,6 @@ Diese Verliebtheit in den Vater hatte sich Jahre hindurch nicht geäußert; viel
 
 <!-- id: freud-05-05-0080 -->
 
-<a id="freud-05-05-0080"></a>
-
 <!-- gw-pages: 219,220 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 119 -->
@@ -1432,8 +1194,6 @@ Diese Verliebtheit in den Vater hatte sich Jahre hindurch nicht geäußert; viel
 Es widersprach keineswegs meiner Erwartung, daß ich mit dieser Darlegung bei Dora den entschiedensten Widerspruch hervorrief. Das „Nein“, das man vom Patienten hört, nachdem man seiner bewußten Wahrnehmung zuerst den verdrängten Gedanken vorgelegt hat, konstatiert bloß die Verdrängung und deren Entschiedenheit, mißt gleichsam die Stärke derselben. Wenn man dieses Nein nicht als den Ausdruck eines unparteiischen Urteils, dessen der Kranke ja nicht fähig ist, auffaßt, sondern darüber hinweggeht und die Arbeit fortsetzt, so stellen sich bald die ersten Beweise ein, daß Nein in solchem Falle das gewünschte Ja bedeutet. Sie gab zu, daß sie Herrn K. nicht in dem Maße böse sein könne, wie er es um sie verdient habe. Sie erzählte, daß sie eines Tages auf der Straße Herrn K. begegnet sei, während sie in Begleitung einer Cousine war, die ihn nicht kannte. Die Cousine rief plötzlich: „Dora, was ist dir denn? Du bist ja totenbleich geworden!“ Sie hatte nichts von dieser Veränderung an sich gefühlt, mußte aber von mir hören, daß Mienenspiel und Affektausdruck eher dem Unbewußten gehorchen als dem Bewußten und für das erstere verräterisch seien[³⁷](#freud-05-05-0272). Ein andermal kam sie nach mehreren Tagen gleichmäßig heiterer Stimmung in der bösesten Laune zu mir, für die sie eine Erklärung nicht wußte. Sie sei heute so zuwider, erklärte sie; es sei der Geburtstag des Onkels und sie bringe es nicht über sich, ihm zu gratulieren; sie wisse nicht, warum. Meine Deutungskunst war an dem Tage stumpf; ich ließ sie weitersprechen und sie erinnerte sich plötzlich, daß heute ja auch Herr K. Geburtstag habe, was ich nicht versäumte, gegen sie zu verwerten. Es war dann auch nicht schwer zu erklären, warum die reichen Geschenke zu ihrem eigenen Geburtstage einige Tage vorher ihr keine Freude bereitet hatten. Es fehlte das eine Geschenk, das von Herrn K., welches ihr offenbar früher das wertvollste gewesen war.
 
 <!-- id: freud-05-05-0272 -->
-
-<a id="freud-05-05-0272"></a>
 
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
@@ -1447,8 +1207,6 @@ Es widersprach keineswegs meiner Erwartung, daß ich mit dieser Darlegung bei Do
 
 <!-- id: freud-05-05-0081 -->
 
-<a id="freud-05-05-0081"></a>
-
 <!-- gw-pages: 220 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 121 -->
@@ -1457,8 +1215,6 @@ Es widersprach keineswegs meiner Erwartung, daß ich mit dieser Darlegung bei Do
 Indes hielt sie noch längere Zeit an ihrem Widerspruche gegen meine Behauptung fest, bis gegen Ende der Analyse der entscheidende Beweis für deren Richtigkeit geliefert wurde.
 
 <!-- id: freud-05-05-0082 -->
-
-<a id="freud-05-05-0082"></a>
 
 <!-- gw-pages: 220,221 -->
 <!-- gw-status: collated -->
@@ -1469,8 +1225,6 @@ Ich muß nun einer weiteren Komplikation gedenken, der ich gewiß keinen Raum g�
 
 <!-- id: freud-05-05-0083 -->
 
-<a id="freud-05-05-0083"></a>
-
 <!-- gw-pages: 221,222 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 123 -->
@@ -1479,8 +1233,6 @@ Ich muß nun einer weiteren Komplikation gedenken, der ich gewiß keinen Raum g�
 Ich werde dieses wichtige und besonders für die Hysterie des Mannes zum Verständnis unentbehrliche Thema hier nicht weiter behandeln, weil die Analyse Doras zu Ende kam, ehe sie über diese Verhältnisse bei ihr Licht verbreiten konnte. Ich erinnere aber an jene Gouvernante, mit der sie anfangs in intimem Gedankenaustausch lebte, bis sie merkte, daß sie von ihr nicht ihrer eigenen Person, sondern des Vaters wegen geschätzt und gut behandelt worden sei. Dann zwang sie dieselbe, das Haus zu verlassen. Sie verweilte auch auffällig häufig und mit besonderer Betonung bei der Erzählung einer anderen Entfremdung, die ihr selbst rätselhaft vorkam. Mit ihrer zweiten Cousine, derselben, die später Braut wurde, hatte sie sich immer besonders gut verstanden und allerlei Geheimnisse mit ihr geteilt. Als nun der Vater zum erstenmal nach dem abgebrochenen Besuch am See wieder nach B. fuhr und Dora es natürlich ablehnte, ihn zu begleiten, wurde diese Cousine aufgefordert, mit dem Vater zu reisen, und nahm es an. Dora fühlte sich von da an erkaltet gegen sie und verwunderte sich selbst, wie gleichgültig sie ihr geworden war, obwohl sie ja zugestand, sie könne ihr keinen großen Vorwurf machen. Diese Empfindlichkeiten veranlaßten mich zu fragen, welches ihr Verhältnis zu Frau K. bis zum Zerwürfnis gewesen war. Ich erfuhr dann, daß die junge Frau und das kaum erwachsene Mädchen Jahre hindurch in der größten Vertraulichkeit gelebt hatten. Wenn Dora bei den K. wohnte, teilte sie das Schlafzimmer mit der Frau; der Mann wurde ausquartiert. Sie war die Vertraute und Beraterin der Frau in allen Schwierigkeiten ihres ehelichen Lebens gewesen; es gab nichts, worüber sie nicht gesprochen hatten. Medea war ganz zufrieden damit, daß Kreusa die beiden Kinder an sich zog; sie tat gewiß auch nichts dazu, um den Verkehr des Vaters dieser Kinder mit dem Mädchen zu stören. Wie Dora es zustande brachte, den Mann zu lieben, über den ihre geliebte Freundin so viel Schlechtes zu sagen wußte, ist ein interessantes psychologisches Problem, das wohl lösbar wird durch die Einsicht, daß im Unbewußten die Gedanken besonders bequem nebeneinander wohnen, auch Gegensätze sich ohne Widerstreit vertragen, was ja oft genug auch noch im Bewußten so bleibt.
 
 <!-- id: freud-05-05-0084 -->
-
-<a id="freud-05-05-0084"></a>
 
 <!-- gw-pages: 222,223 -->
 <!-- gw-status: collated -->
@@ -1491,8 +1243,6 @@ Wenn Dora von Frau K. erzählte, so lobte sie deren „entzückend weißen Körp
 
 <!-- id: freud-05-05-0085 -->
 
-<a id="freud-05-05-0085"></a>
-
 <!-- gw-pages: 223,224 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 125 -->
@@ -1501,8 +1251,6 @@ Wenn Dora von Frau K. erzählte, so lobte sie deren „entzückend weißen Körp
 Ich glaube also mit der Annahme nicht irre zu gehen, daß der überwertige Gedankenzug Doras, der sich mit dem Verhältnis des Vaters zur Frau K. beschäftigte, bestimmt war nicht nur zur Unterdrückung der einst bewußt gewesenen Liebe zu Herrn K., sondern auch die in tieferem Sinne unbewußte Liebe zu Frau K. zu verdecken hatte. Zu letzterer Strömung stand er im Verhältnis des direkten Gegensatzes. Sie sagte sich unablässig vor, daß der Papa sie dieser Frau geopfert habe, demonstrierte geräuschvoll, daß sie ihr den Besitz des Papas nicht gönne, und verbarg sich so das Gegenteil, daß sie dem Papa die Liebe dieser Frau nicht gönnen konnte und der geliebten Frau die Enttäuschung über ihren Verrat nicht vergeben hatte. Die eifersüchtige Regung des Weibes war im Unbewußten an eine wie von einem Mann empfundene Eifersucht gekoppelt. Diese männlichen oder, wie man besser sagt, gynäkophilen Gefühlsströmungen sind für das unbewußte Liebesleben der hysterischen Mädchen als typisch zu betrachten.
 
 <!-- id: freud-05-05-0274 -->
-
-<a id="freud-05-05-0274"></a>
 
 <!-- gw-pages: 225 -->
 <!-- gw-status: collated -->
@@ -1513,8 +1261,6 @@ Ich glaube also mit der Annahme nicht irre zu gehen, daß der überwertige Gedan
 
 <!-- id: freud-05-05-0275 -->
 
-<a id="freud-05-05-0275"></a>
-
 <!-- gw-pages: 225 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 127 -->
@@ -1523,8 +1269,6 @@ Ich glaube also mit der Annahme nicht irre zu gehen, daß der überwertige Gedan
 ## DER ERSTE TRAUM
 
 <!-- id: freud-05-05-0087 -->
-
-<a id="freud-05-05-0087"></a>
 
 <!-- gw-pages: 225 -->
 <!-- gw-status: collated -->
@@ -1535,8 +1279,6 @@ Als wir gerade Aussicht hatten, einen dunkeln Punkt in dem Kinderleben Doras dur
 
 <!-- id: freud-05-05-0088 -->
 
-<a id="freud-05-05-0088"></a>
-
 <!-- gw-pages: 225 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 129 -->
@@ -1545,8 +1287,6 @@ Als wir gerade Aussicht hatten, einen dunkeln Punkt in dem Kinderleben Doras dur
 I. Traum: „In einem Haus brennt es[³⁸](#freud-05-05-0276), erzählte Dora, der Vater steht vor meinem Bett und weckt mich auf. Ich kleide mich schnell an. Die Mama will noch ihr Schmuckkästchen retten, der Papa sagt aber: Ich will nicht, daß ich und meine beiden Kinder wegen deines Schmuckkästchens verbrennen. Wir eilen herunter, und sowie ich draußen bin, wache ich auf.“
 
 <!-- id: freud-05-05-0276 -->
-
-<a id="freud-05-05-0276"></a>
 
 <!-- gw-pages: 225 -->
 <!-- gw-status: collated -->
@@ -1560,8 +1300,6 @@ I. Traum: „In einem Haus brennt es[³⁸](#freud-05-05-0276), erzählte Dora, 
 
 <!-- id: freud-05-05-0089 -->
 
-<a id="freud-05-05-0089"></a>
-
 <!-- gw-pages: 225,226 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 131 -->
@@ -1570,8 +1308,6 @@ I. Traum: „In einem Haus brennt es[³⁸](#freud-05-05-0276), erzählte Dora, 
 Da es ein wiederkehrender Traum ist, frage ich natürlich, wann sie ihn zuerst geträumt. — Das weiß sie nicht. Sie erinnert sich aber, daß sie den Traum in L. (dem Orte am See, wo die Szene mit Herrn K. vorfiel) in drei Nächten hintereinander gehabt, dann kam er vor einigen Tagen hier wieder.[³⁹](#freud-05-05-0277) — Die so hergestellte Verknüpfung des Traumes mit den Ereignissen in L. erhöht natürlich meine Erwartungen in betreff der Traumlösung. Ich möchte aber zunächst den Anlaß für seine letzte Wiederkehr erfahren und fordere darum Dora, die bereits durch einige kleine, vorher analysierte Beispiele für die Traumdeutung geschult ist, auf, sich den Traum zu zerlegen und mir mitzuteilen, was ihr zu ihm einfällt.
 
 <!-- id: freud-05-05-0277 -->
-
-<a id="freud-05-05-0277"></a>
 
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
@@ -1585,8 +1321,6 @@ Da es ein wiederkehrender Traum ist, frage ich natürlich, wann sie ihn zuerst g
 
 <!-- id: freud-05-05-0090 -->
 
-<a id="freud-05-05-0090"></a>
-
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 133 -->
@@ -1595,8 +1329,6 @@ Da es ein wiederkehrender Traum ist, frage ich natürlich, wann sie ihn zuerst g
 Sie sagt: „Etwas, was aber nicht dazu gehören kann, denn es ist ganz frisch, während ich den Traum gewiß schon früher gehabt habe.“
 
 <!-- id: freud-05-05-0091 -->
-
-<a id="freud-05-05-0091"></a>
 
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
@@ -1607,8 +1339,6 @@ Das macht nichts, nur zu; es wird eben das letzte dazu Passende sein.
 
 <!-- id: freud-05-05-0092 -->
 
-<a id="freud-05-05-0092"></a>
-
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 135 -->
@@ -1617,8 +1347,6 @@ Das macht nichts, nur zu; es wird eben das letzte dazu Passende sein.
 „Also der Papa hat in diesen Tagen mit der Mama einen Streit gehabt, weil sie nachts das Speisezimmer absperrt. Das Zimmer meines Bruders hat nämlich keinen eigenen Ausgang, sondern ist nur durchs Speisezimmer zugänglich. Der Papa will nicht, daß der Bruder bei Nacht so abgesperrt sein soll. Er hat gesagt, das ginge nicht; es könnte doch bei Nacht etwas passieren, daß man hinaus muß.“
 
 <!-- id: freud-05-05-0093 -->
-
-<a id="freud-05-05-0093"></a>
 
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
@@ -1629,8 +1357,6 @@ Das haben sie nun auf Feuersgefahr bezogen?
 
 <!-- id: freud-05-05-0094 -->
 
-<a id="freud-05-05-0094"></a>
-
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 137 -->
@@ -1640,8 +1366,6 @@ Das haben sie nun auf Feuersgefahr bezogen?
 
 <!-- id: freud-05-05-0095 -->
 
-<a id="freud-05-05-0095"></a>
-
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 138 -->
@@ -1650,8 +1374,6 @@ Das haben sie nun auf Feuersgefahr bezogen?
 Ich bitte Sie, merken Sie sich ihre eigenen Ausdrücke wohl. Wir werden sie vielleicht brauchen. Sie haben gesagt: Daß bei Nacht etwas passieren kann, daß man hinaus muß[⁴⁰](#freud-05-05-0278).
 
 <!-- id: freud-05-05-0278 -->
-
-<a id="freud-05-05-0278"></a>
 
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
@@ -1665,8 +1387,6 @@ Ich bitte Sie, merken Sie sich ihre eigenen Ausdrücke wohl. Wir werden sie viel
 
 <!-- id: freud-05-05-0096 -->
 
-<a id="freud-05-05-0096"></a>
-
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 140 -->
@@ -1675,8 +1395,6 @@ Ich bitte Sie, merken Sie sich ihre eigenen Ausdrücke wohl. Wir werden sie viel
 Dora hat nun aber die Verbindung zwischen dem rezenten und den damaligen Anlässen für den Traum gefunden, denn sie fährt fort:
 
 <!-- id: freud-05-05-0097 -->
-
-<a id="freud-05-05-0097"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
@@ -1687,8 +1405,6 @@ Dora hat nun aber die Verbindung zwischen dem rezenten und den damaligen Anläss
 
 <!-- id: freud-05-05-0098 -->
 
-<a id="freud-05-05-0098"></a>
-
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 142 -->
@@ -1697,8 +1413,6 @@ Dora hat nun aber die Verbindung zwischen dem rezenten und den damaligen Anläss
 Es liegt mir nun daran, die Beziehung zwischen den Ereignissen in L. und den damaligen gleichlautenden Träumen zu ergründen. Ich frage also: Haben Sie den Traum in den ersten Nächten in L. gehabt oder in den letzten vor Ihrer Abreise, also vor oder nach der bekannten Szene im Walde? (Ich weiß nämlich, daß die Szene nicht gleich am ersten Tage vorfiel, und daß sie nach derselben noch einige Tage in L. verblieb, ohne etwas von dem Vorfalle merken zu lassen.)
 
 <!-- id: freud-05-05-0099 -->
-
-<a id="freud-05-05-0099"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
@@ -1709,8 +1423,6 @@ Sie antwortet zuerst: Ich weiß nicht. Nach einer Weile: Ich glaube doch, nachhe
 
 <!-- id: freud-05-05-0100 -->
 
-<a id="freud-05-05-0100"></a>
-
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 144 -->
@@ -1719,8 +1431,6 @@ Sie antwortet zuerst: Ich weiß nicht. Nach einer Weile: Ich glaube doch, nachhe
 Nun wußte ich also, daß der Traum eine Reaktion auf jenes Erlebnis war. Warum kehrte er aber dort dreimal wieder? Ich fragte weiter: Wie lange sind Sie noch nach der Szene in L. geblieben?
 
 <!-- id: freud-05-05-0334 -->
-
-<a id="freud-05-05-0334"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
@@ -1731,8 +1441,6 @@ Nun wußte ich also, daß der Traum eine Reaktion auf jenes Erlebnis war. Warum 
 
 <!-- id: freud-05-05-0102 -->
 
-<a id="freud-05-05-0102"></a>
-
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 146 -->
@@ -1741,8 +1449,6 @@ Nun wußte ich also, daß der Traum eine Reaktion auf jenes Erlebnis war. Warum 
 Jetzt bin ich sicher, daß der Traum die unmittelbare Wirkung des Erlebnisses mit Herrn K. war. Sie haben ihn dort zuerst geträumt, nicht früher. Sie haben die Unsicherheit im Erinnern nur hinzugefügt, um sich den Zusammenhang zu verwischen[⁴¹](#freud-05-05-0279). Es stimmt mir aber noch nicht ganz mit den Zahlen. Wenn Sie noch vier Nächte in L. blieben, können Sie den Traum viermal wiederholt haben. Vielleicht war es so?
 
 <!-- id: freud-05-05-0279 -->
-
-<a id="freud-05-05-0279"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
@@ -1756,8 +1462,6 @@ Jetzt bin ich sicher, daß der Traum die unmittelbare Wirkung des Erlebnisses mi
 
 <!-- id: freud-05-05-0103 -->
 
-<a id="freud-05-05-0103"></a>
-
 <!-- gw-pages: 227,228 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 148 -->
@@ -1766,8 +1470,6 @@ Jetzt bin ich sicher, daß der Traum die unmittelbare Wirkung des Erlebnisses mi
 Sie widerspricht nicht mehr meiner Behauptung, setzt aber, anstatt auf meine Frage zu antworten, fort[⁴²](#freud-05-05-0280): „Am Nachmittag nach unserer Seefahrt, von der wir, Herr K. und ich, mittags zurückkamen, hatte ich mich wie gewöhnlich auf das Sofa im Schlafzimmer gelegt, um kurz zu schlafen. Ich erwachte plötzlich und sah Herrn K. vor mir stehen...“
 
 <!-- id: freud-05-05-0280 -->
-
-<a id="freud-05-05-0280"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
@@ -1781,8 +1483,6 @@ Sie widerspricht nicht mehr meiner Behauptung, setzt aber, anstatt auf meine Fra
 
 <!-- id: freud-05-05-0104 -->
 
-<a id="freud-05-05-0104"></a>
-
 <!-- gw-pages: 228 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 150 -->
@@ -1791,8 +1491,6 @@ Sie widerspricht nicht mehr meiner Behauptung, setzt aber, anstatt auf meine Fra
 Also wie Sie im Traume den Papa vor Ihrem Bette stehen sehen?
 
 <!-- id: freud-05-05-0105 -->
-
-<a id="freud-05-05-0105"></a>
 
 <!-- gw-pages: 228 -->
 <!-- gw-status: collated -->
@@ -1803,8 +1501,6 @@ Also wie Sie im Traume den Papa vor Ihrem Bette stehen sehen?
 
 <!-- id: freud-05-05-0106 -->
 
-<a id="freud-05-05-0106"></a>
-
 <!-- gw-pages: 228 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 152 -->
@@ -1813,8 +1509,6 @@ Also wie Sie im Traume den Papa vor Ihrem Bette stehen sehen?
 Das ist also das Thema vom Verschließen oder Nichtverschließen des Zimmers, das im ersten Einfall zum Traume vorkommt und das zufällig auch im frischen Anlaß zum Traum eine Rolle gespielt hat[⁴³](#freud-05-05-0281). Sollte der Satz: ich kleide mich schnell an, auch in diesen Zusammenhang gehören?
 
 <!-- id: freud-05-05-0281 -->
-
-<a id="freud-05-05-0281"></a>
 
 <!-- gw-pages: 228 -->
 <!-- gw-status: collated -->
@@ -1828,8 +1522,6 @@ Das ist also das Thema vom Verschließen oder Nichtverschließen des Zimmers, da
 
 <!-- id: freud-05-05-0107 -->
 
-<a id="freud-05-05-0107"></a>
-
 <!-- gw-pages: 228 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 154 -->
@@ -1838,8 +1530,6 @@ Das ist also das Thema vom Verschließen oder Nichtverschließen des Zimmers, da
 „Damals nahm ich mir vor, nicht ohne den Papa bei K. zu bleiben. An den nächsten Morgen mußte ich fürchten, daß mich Herr K. bei der Toilette überrasche, und kleidete mich darum immer sehr schnell an. Der Papa wohnte ja im Hotel, und Frau K. war immer schon früh weggegangen, um mit dem Papa eine Partie zu machen. Herr K. belästigte mich aber nicht wieder.“
 
 <!-- id: freud-05-05-0108 -->
-
-<a id="freud-05-05-0108"></a>
 
 <!-- gw-pages: 228,229 -->
 <!-- gw-status: collated -->
@@ -1850,8 +1540,6 @@ Ich verstehe, Sie faßten am Nachmittag des zweiten Tages den Vorsatz, sich dies
 
 <!-- id: freud-05-05-0109 -->
 
-<a id="freud-05-05-0109"></a>
-
 <!-- gw-pages: 229,230 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 156 -->
@@ -1860,8 +1548,6 @@ Ich verstehe, Sie faßten am Nachmittag des zweiten Tages den Vorsatz, sich dies
 Ich unterbreche hier die Mitteilung der Analyse, um dieses Stückchen einer Traumdeutung an meinen allgemeinen Sätzen über den Mechanismus der Traumbildung zu messen. Ich habe in meinem Buche[⁴⁴](#freud-05-05-0282) ausgeführt, jeder Traum sei ein als erfüllt dargestellter Wunsch, die Darstellung sei eine verhüllende, wenn der Wunsch ein verdrängter, dem Unbewußten angehöriger sei, und außer bei den Kinderträumen habe nur der unbewußte oder bis ins Unbewußte reichende Wunsch die Kraft, einen Traum zu bilden. Ich glaube, die allgemeine Zustimmung wäre mir sicherer gewesen, wenn ich mich begnügt hätte zu behaupten, daß jeder Traum einen Sinn habe, der durch eine gewisse Deutungsarbeit aufzudecken sei. Nach vollzogener Deutung könne man den Traum durch Gedanken ersetzen, die sich an leicht kenntlicher Stelle in das Seelenleben des Wachens einfügen. Ich hätte dann fortfahren können, dieser Sinn des Traumes erwiese sich als ebenso mannigfaltig wie eben die Gedankengänge des Wachens. Es sei das eine Mal ein erfüllter Wunsch, das andere Mal eine verwirklichte Befürchtung, dann etwa eine im Schlafe fortgesetzte Überlegung, ein Vorsatz (wie bei Doras Traum), ein Stück geistigen Produzierens im Schlafe usw. Diese Darstellung hätte gewiß durch ihre Faßlichkeit bestochen und hätte sich auf eine große Anzahl gut gedeuteter Beispiele, wie z. B. auf den hier analysierten Traum, stützen können.
 
 <!-- id: freud-05-05-0282 -->
-
-<a id="freud-05-05-0282"></a>
 
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
@@ -1875,8 +1561,6 @@ Ich unterbreche hier die Mitteilung der Analyse, um dieses Stückchen einer Trau
 
 <!-- id: freud-05-05-0110 -->
 
-<a id="freud-05-05-0110"></a>
-
 <!-- gw-pages: 230 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 158 -->
@@ -1885,8 +1569,6 @@ Ich unterbreche hier die Mitteilung der Analyse, um dieses Stückchen einer Trau
 Anstatt dessen habe ich eine allgemeine Behauptung aufgestellt, die den Sinn der Träume auf eine einzige Gedankenform, auf die Darstellung von Wünschen einschränkt, und habe die allgemeinste Neigung zum Widerspruche wachgerufen. Ich muß aber sagen, daß ich weder das Recht noch die Pflicht zu besitzen glaubte, einen Vorgang der Psychologie zur größeren Annehmlichkeit der Leser zu vereinfachen, wenn er meiner Untersuchung eine Komplikation bot, deren Lösung zur Einheitlichkeit erst an anderer Stelle gefunden werden konnte: Es wird mir darum von besonderem Werte sein zu zeigen, daß die scheinbaren Ausnahmen, wie Doras Traum hier, der sich zunächst als ein in den Schlaf fortgesetzter Tagesvorsatz enthüllt, doch die bestrittene Regel neuerdings bekräftigen.
 
 <!-- id: freud-05-05-0111 -->
-
-<a id="freud-05-05-0111"></a>
 
 <!-- gw-pages: 230 -->
 <!-- gw-status: collated -->
@@ -1897,8 +1579,6 @@ Wir haben ja noch ein großes Stück des Traumes zu deuten. Ich fragte weiter: W
 
 <!-- id: freud-05-05-0112 -->
 
-<a id="freud-05-05-0112"></a>
-
 <!-- gw-pages: 230 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 160 -->
@@ -1907,8 +1587,6 @@ Wir haben ja noch ein großes Stück des Traumes zu deuten. Ich fragte weiter: W
 „Die Mama liebt Schmuck sehr und hat viel vom Papa bekommen.“
 
 <!-- id: freud-05-05-0113 -->
-
-<a id="freud-05-05-0113"></a>
 
 <!-- gw-pages: 230 -->
 <!-- gw-status: collated -->
@@ -1919,8 +1597,6 @@ Und Sie?
 
 <!-- id: freud-05-05-0114 -->
 
-<a id="freud-05-05-0114"></a>
-
 <!-- gw-pages: 230 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 162 -->
@@ -1929,8 +1605,6 @@ Und Sie?
 „Ich habe Schmuck früher auch sehr geliebt; seit der Krankheit trage ich keinen mehr. — Da gab es damals vor vier Jahren (ein Jahr vor dem Traum) einen großen Streit zwischen Papa und Mama wegen eines Schmuckes. Die Mama wünschte sich etwas Bestimmtes, Tropfen von Perlen im Ohre zu tragen. Der Papa liebt aber dergleichen nicht und brachte ihr anstatt der Tropfen ein Armband. Sie war wütend und sagte ihm, wenn er schon soviel Geld ausgegeben habe, um etwas zu schenken, was sie nicht möge, so solle er es nur einer anderen schenken.“
 
 <!-- id: freud-05-05-0115 -->
-
-<a id="freud-05-05-0115"></a>
 
 <!-- gw-pages: 230 -->
 <!-- gw-status: collated -->
@@ -1941,8 +1615,6 @@ Da werden Sie sich gedacht haben, Sie nähmen es gerne?
 
 <!-- id: freud-05-05-0116 -->
 
-<a id="freud-05-05-0116"></a>
-
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 164 -->
@@ -1951,8 +1623,6 @@ Da werden Sie sich gedacht haben, Sie nähmen es gerne?
 „Ich weiß nicht,[⁴⁵](#freud-05-05-0283) weiß überhaupt nicht, wie die Mama in den Traum kommt; Sie war doch damals nicht mit in L.“[⁴⁶](#freud-05-05-0284)
 
 <!-- id: freud-05-05-0283 -->
-
-<a id="freud-05-05-0283"></a>
 
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
@@ -1966,8 +1636,6 @@ Da werden Sie sich gedacht haben, Sie nähmen es gerne?
 
 <!-- id: freud-05-05-0284 -->
 
-<a id="freud-05-05-0284"></a>
-
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 166 -->
@@ -1980,8 +1648,6 @@ Da werden Sie sich gedacht haben, Sie nähmen es gerne?
 
 <!-- id: freud-05-05-0117 -->
 
-<a id="freud-05-05-0117"></a>
-
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 167 -->
@@ -1990,8 +1656,6 @@ Da werden Sie sich gedacht haben, Sie nähmen es gerne?
 Ich werde es Ihnen später erklären. Fällt Ihnen denn nichts anderes zum Schmuckkästchen ein? Bis jetzt haben Sie nur von Schmuck und nichts von einem Kästchen gesprochen.
 
 <!-- id: freud-05-05-0118 -->
-
-<a id="freud-05-05-0118"></a>
 
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
@@ -2002,8 +1666,6 @@ Ich werde es Ihnen später erklären. Fällt Ihnen denn nichts anderes zum Schmu
 
 <!-- id: freud-05-05-0119 -->
 
-<a id="freud-05-05-0119"></a>
-
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 169 -->
@@ -2012,8 +1674,6 @@ Ich werde es Ihnen später erklären. Fällt Ihnen denn nichts anderes zum Schmu
 Da war das Gegengeschenk also wohl am Platze. Sie wissen vielleicht nicht, daß „Schmuckkästchen“ eine beliebte Bezeichnung für dasselbe ist, was Sie unlängst mit dem angehängten Täschchen angedeutet haben,[⁴⁷](#freud-05-05-0285) für das weibliche Genitale.
 
 <!-- id: freud-05-05-0285 -->
-
-<a id="freud-05-05-0285"></a>
 
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
@@ -2027,8 +1687,6 @@ Da war das Gegengeschenk also wohl am Platze. Sie wissen vielleicht nicht, daß 
 
 <!-- id: freud-05-05-0120 -->
 
-<a id="freud-05-05-0120"></a>
-
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 171 -->
@@ -2037,8 +1695,6 @@ Da war das Gegengeschenk also wohl am Platze. Sie wissen vielleicht nicht, daß 
 „Ich wußte, daß Sie das sagen würden.“[⁴⁸](#freud-05-05-0286)
 
 <!-- id: freud-05-05-0286 -->
-
-<a id="freud-05-05-0286"></a>
 
 <!-- gw-pages: 231 -->
 <!-- gw-status: collated -->
@@ -2052,8 +1708,6 @@ Da war das Gegengeschenk also wohl am Platze. Sie wissen vielleicht nicht, daß 
 
 <!-- id: freud-05-05-0121 -->
 
-<a id="freud-05-05-0121"></a>
-
 <!-- gw-pages: 231,232 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 173 -->
@@ -2062,8 +1716,6 @@ Da war das Gegengeschenk also wohl am Platze. Sie wissen vielleicht nicht, daß 
 Das heißt, Sie wußten es. — Der Sinn des Traumes wird nun noch deutlicher. Sie sagten sich: Der Mann stellt mir nach, er will in mein Zimmer dringen, meinem „Schmuckkästchen“ droht Gefahr, und wenn da ein Malheur passiert, wird es die Schuld des Papa sein. Darum haben Sie in den Traum eine Situation genommen, die das Gegenteil ausdrückt, eine Gefahr, aus welcher der Papa Sie rettet. In dieser Region des Traumes ist überhaupt alles ins Gegenteil verwandelt; Sie werden bald hören, warum. Das Geheimnis liegt allerdings bei der Mama. Wie die Mama dazu kommt? Sie ist, wie Sie wissen, Ihre frühere Konkurrentin in der Gunst des Papas. Bei der Begebenheit mit dem Armbande wollten Sie gerne annehmen, was die Mama zurückgewiesen hat. Nun lassen Sie uns einmal „annehmen“ durch „geben“, „zurückweisen“ durch „verweigern“ ersetzen. Das heißt dann, Sie waren bereit, dem Papa zu geben, was die Mama ihm verweigert, und das, um was es sich handelt, hätte mit Schmuck zu tun[⁴⁹](#freud-05-05-0287). Nun erinnern Sie sich an das Schmuckkästchen, das Herr K. Ihnen geschenkt hat. Sie haben da den Anfang einer parallelen Gedankenreihe, in der wie in der Situation des vor Ihrem Bette Stehens Herr K. anstatt des Papas einzusetzen ist. Er hat Ihnen ein Schmuckkästchen geschenkt, Sie sollen ihm also Ihr Schmuckkästchen schenken; darum sprach ich vorhin vom „Gegengeschenke“. In dieser Gedankenreihe wird Ihre Mama durch Frau K. zu ersetzen sein, die doch wohl damals anwesend war. Sie sind also bereit, Herrn K. das zu schenken, was ihm seine Frau verweigert. Hier haben Sie den Gedanken, der mit soviel Anstrengung verdrängt werden muß, der die Verwandlung aller Elemente in ihr Gegenteil notwendig macht. Wie ich’s Ihnen schon vor diesem Traume gesagt habe, der Traum bestätigt wieder, daß Sie die alte Liebe zum Papa wachrufen, um sich gegen die Liebe zu K. zu schützen. Was beweisen aber alle diese Bemühungen? Nicht nur, daß Sie sich vor Herrn K. fürchten, noch mehr fürchten Sie sich vor sich selber, vor Ihrer Versuchung, ihm nachzugeben. Sie bestätigen also dadurch, wie intensiv die Liebe zu ihm war[⁵⁰](#freud-05-05-0288).
 
 <!-- id: freud-05-05-0287 -->
-
-<a id="freud-05-05-0287"></a>
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
@@ -2077,8 +1729,6 @@ Das heißt, Sie wußten es. — Der Sinn des Traumes wird nun noch deutlicher. S
 
 <!-- id: freud-05-05-0288 -->
 
-<a id="freud-05-05-0288"></a>
-
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 175 -->
@@ -2091,8 +1741,6 @@ Das heißt, Sie wußten es. — Der Sinn des Traumes wird nun noch deutlicher. S
 
 <!-- id: freud-05-05-0335 -->
 
-<a id="freud-05-05-0335"></a>
-
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 176 -->
@@ -2101,8 +1749,6 @@ Das heißt, Sie wußten es. — Der Sinn des Traumes wird nun noch deutlicher. S
 Dieses Stück der Deutung wollte sie natürlich nicht mitmachen.
 
 <!-- id: freud-05-05-0123 -->
-
-<a id="freud-05-05-0123"></a>
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
@@ -2113,8 +1759,6 @@ Mir hatte sich aber auch eine Fortsetzung der Traumdeutung ergeben, die ebensowo
 
 <!-- id: freud-05-05-0124 -->
 
-<a id="freud-05-05-0124"></a>
-
 <!-- gw-pages: 233 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 178 -->
@@ -2123,8 +1767,6 @@ Mir hatte sich aber auch eine Fortsetzung der Traumdeutung ergeben, die ebensowo
 Ich konnte nämlich den Hinweis nicht vergessen, der sich aus den angemerkten zweideutigen Worten zu ergeben schien (daß man hinaus muß, daß bei Nacht ein Malheur passieren kann). Dem reihte sich an, daß mir die Aufklärung des Traumes unvollständig schien, solange nicht eine gewisse Forderung erfüllt war, die ich zwar nicht allgemein aufstellen will, nach deren Erfüllung ich aber mit Vorliebe suche. Ein ordentlicher Traum steht gleichsam auf zwei Beinen, von denen das eine den wesentlichen aktuellen Anlaß, das andere eine folgenschwere Begebenheit der Kinderjahre berührt. Zwischen diesen beiden, dem Kindererlebnisse und dem gegenwärtigen, stellt der Traum eine Verbindung her, er sucht die Gegenwart nach dem Vorbilde der frühesten Vergangenheit umzugestalten. Der Wunsch, der den Traum schafft, kommt ja immer aus der Kindheit, er will die Kindheit immer wieder von neuem zur Realität erwecken, die Gegenwart nach der Kindheit korrigieren. Die Stücke, die sich zu einer Anspielung auf ein Kinderereignis zusammensetzen lassen, glaubte ich in dem Trauminhalte bereits deutlich zu erkennen.
 
 <!-- id: freud-05-05-0125 -->
-
-<a id="freud-05-05-0125"></a>
 
 <!-- gw-pages: 233 -->
 <!-- gw-status: collated -->
@@ -2135,8 +1777,6 @@ Ich begann die Erörterung hierüber mit einem kleinen Experimente, das wie gew�
 
 <!-- id: freud-05-05-0126 -->
 
-<a id="freud-05-05-0126"></a>
-
 <!-- gw-pages: 233 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 180 -->
@@ -2145,8 +1785,6 @@ Ich begann die Erörterung hierüber mit einem kleinen Experimente, das wie gew�
 „Ja, wegen der Feuersgefahr. Die Kinder meines Onkels spielen so gerne mit Zündhölzchen.“
 
 <!-- id: freud-05-05-0127 -->
-
-<a id="freud-05-05-0127"></a>
 
 <!-- gw-pages: 233 -->
 <!-- gw-status: collated -->
@@ -2157,8 +1795,6 @@ Nicht allein deswegen. Man warnt sie: „Nicht zündeln“ und knüpft daran ein
 
 <!-- id: freud-05-05-0128 -->
 
-<a id="freud-05-05-0128"></a>
-
 <!-- gw-pages: 233,234 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 182 -->
@@ -2167,8 +1803,6 @@ Nicht allein deswegen. Man warnt sie: „Nicht zündeln“ und knüpft daran ein
 Sie wußte nichts darüber. — Also man fürchtet, daß sie dann das Bett naß machen werden. Dem liegt wohl der Gegensatz von Wasser und Feuer zugrunde. Etwa, daß sie vom Feuer träumen und dann versuchen werden, mit Wasser zu löschen. Das weiß ich nicht genau zu sagen. Aber ich sehe, daß Ihnen der Gegensatz von Wasser und Feuer im Traume ausgezeichnete Dienste leistet. Die Mama will das Schmuckkästchen retten, damit es nicht verbrennt, in den Traumgedanken kommt es darauf an, daß das „Schmuckkästchen“ nicht naß wird. Feuer ist aber nicht nur als Gegensatz zu Wasser verwendet, es dient auch zur direkten Vertretung von Liebe, Verliebt-, Verbranntsein. Von Feuer geht also das eine Geleise über diese symbolische Bedeutung zu den Liebesgedanken, das andere führt über den Gegensatz Wasser, nachdem noch die eine Beziehung zur Liebe, die auch naß macht, abgezweigt hat, anderswohin. Wohin nun? Denken Sie an Ihre Ausdrücke: daß bei Nacht ein Malheur passiert, daß man hinaus muß. Bedeutet das nicht ein körperliches Bedürfnis, und wenn Sie das Malheur in die Kindheit versetzen, kann es ein anderes sein, als daß das Bett naß wird? Was tut man aber, um die Kinder vor dem Bettnässen zu hüten? Nicht wahr, man weckt sie in der Nacht aus dem Schlafe, ganz so, wie es im Traume der Papa mit Ihnen tut? Dieses wäre also die wirkliche Begebenheit, aus welcher Sie sich das Recht nehmen, Herrn K., der Sie aus dem Schlafe weckt, durch den Papa zu ersetzen. Ich muß also schließen, daß Sie an Bettnässen länger, als es sich sonst bei Kindern erhält, gelitten haben. Dasselbe muß bei Ihrem Bruder der Fall gewesen sein. Der Papa sagt ja: Ich will nicht, daß meine beiden Kinder... zugrunde gehen. Der Bruder hat mit der aktuellen Situation bei K. sonst nichts zu tun, er war auch nicht nach L. mitgekommen. Was sagen nun Ihre Erinnerungen dazu?
 
 <!-- id: freud-05-05-0129 -->
-
-<a id="freud-05-05-0129"></a>
 
 <!-- gw-pages: 234 -->
 <!-- gw-status: collated -->
@@ -2179,8 +1813,6 @@ Sie wußte nichts darüber. — Also man fürchtet, daß sie dann das Bett naß 
 
 <!-- id: freud-05-05-0130 -->
 
-<a id="freud-05-05-0130"></a>
-
 <!-- gw-pages: 234,235 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 184 -->
@@ -2189,8 +1821,6 @@ Sie wußte nichts darüber. — Also man fürchtet, daß sie dann das Bett naß 
 Ich wollte sie eben aufmerksam machen, wieviel leichter man sich an derartiges von seinem Bruder als von sich erinnert, als sie mit der wiedergewonnenen Erinnerung fortsetzte: „Ja, ich habe es auch gehabt, aber erst im siebenten oder achten Jahre eine Zeitlang. Es muß arg gewesen sein, denn ich weiß jetzt, daß der Doktor um Rat gefragt wurde. Es war bis kurz vor dem nervösen Asthma."
 
 <!-- id: freud-05-05-0289 -->
-
-<a id="freud-05-05-0289"></a>
 
 <!-- gw-pages: 235 -->
 <!-- gw-status: collated -->
@@ -2201,8 +1831,6 @@ Was sagte der Doktor dazu?
 
 <!-- id: freud-05-05-0131 -->
 
-<a id="freud-05-05-0131"></a>
-
 <!-- gw-pages: 235 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 186 -->
@@ -2211,8 +1839,6 @@ Was sagte der Doktor dazu?
 „Er erklärte es für eine nervöse Schwäche: es werde sich schon verlieren, meinte er, und verschrieb stärkende Mittel[⁵¹](#freud-05-05-0290).“
 
 <!-- id: freud-05-05-0290 -->
-
-<a id="freud-05-05-0290"></a>
 
 <!-- gw-pages: 235 -->
 <!-- gw-status: collated -->
@@ -2226,8 +1852,6 @@ Was sagte der Doktor dazu?
 
 <!-- id: freud-05-05-0132 -->
 
-<a id="freud-05-05-0132"></a>
-
 <!-- gw-pages: 235,236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 188 -->
@@ -2236,8 +1860,6 @@ Was sagte der Doktor dazu?
 Die Traumdeutung schien mir nun vollendet[⁵²](#freud-05-05-0291). Einen Nachtrag zum Traume brachte sie noch tags darauf. Sie habe vergessen zu erzählen, daß sie nach dem Erwachen jedesmal Rauch gerochen. Der Rauch paßte ja wohl zum Feuer, er wies auch darauf hin, daß der Traum eine besondere Beziehung zu meiner Person habe, denn ich pflegte ihr, wenn sie behauptet hatte, da oder dort stecke nichts dahinter, oft entgegenzuhalten: „Wo Rauch ist, ist auch Feuer.“ Sie wandte aber gegen diese ausschließlich persönliche Deutung ein, daß Herr K. und der Papa leidenschaftliche Raucher seien, wie übrigens auch ich. Sie rauchte selbst am See, und Herr K. hatte ihr, ehe er damals mit seiner unglücklichen Werbung begann, eine Zigarette gedreht. Sie glaubte sich auch sicher zu erinnern, daß der Geruch nach Rauch nicht erst im letzten, sondern schon in dem dreimaligen Träumen in L. aufgetreten war. Da sie weitere Auskünfte verweigerte, blieb es mir überlassen, wie ich mir diesen Nachtrag in das Gefüge der Traumgedanken eintragen wolle. Als Anhaltspunkt konnte mir dienen, daß die Sensation des Rauches als Nachtrag kam, also eine besondere Anstrengung der Verdrängung hatte überwinden müssen. Demnach gehörte sie wahrscheinlich zu dem im Traume am dunkelsten dargestellten und bestverdrängten Gedanken, also dem der Versuchung, sich dem Manne willig zu erweisen. Sie konnte dann kaum etwas anderes bedeuten als die Sehnsucht nach einem Kusse, der beim Raucher notwendigerweise nach Rauch schmeckt; ein Kuß war aber etwa zwei Jahre vorher zwischen den beiden vorgefallen und hätte sich sicherlich mehr als einmal wiederholt, wenn das Mädchen nun der Werbung nachgegeben hätte. Die Versuchungsgedanken scheinen so auf die frühere Szene zurückgegriffen und die Erinnerung an den Kuß aufgeweckt zu haben, gegen dessen Verlockung sich die Lutscherin seinerzeit durch den Ekel schützte. Nehme ich endlich die Anzeichen zusammen, die eine Übertragung auf mich, weil ich auch Raucher bin, wahrscheinlich machen, so komme ich zur Ansicht, daß ihr eines Tages wahrscheinlich während der Sitzung eingefallen, sich einen Kuß von mir zu wünschen. Dies war für sie der Anlaß, sich den Warnungstraum zu wiederholen und den Vorsatz zu fassen, aus der Kur zu gehen. So stimmt es sehr gut zusammen, aber vermöge der Eigentümlichkeiten der „Übertragung“ entzieht es sich dem Beweise.
 
 <!-- id: freud-05-05-0291 -->
-
-<a id="freud-05-05-0291"></a>
 
 <!-- gw-pages: 235 -->
 <!-- gw-status: collated -->
@@ -2251,8 +1873,6 @@ Die Traumdeutung schien mir nun vollendet[⁵²](#freud-05-05-0291). Einen Nacht
 
 <!-- id: freud-05-05-0133 -->
 
-<a id="freud-05-05-0133"></a>
-
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 190 -->
@@ -2261,8 +1881,6 @@ Die Traumdeutung schien mir nun vollendet[⁵²](#freud-05-05-0291). Einen Nacht
 Ich könnte nun schwanken, ob ich zuerst die Ausbeute dieses Traumes für die Krankengeschichte des Falles in Angriff nehmen oder lieber den aus ihm gegen die Traumtheorie gewonnenen Einwand erledigen soll. Ich wähle das erstere.
 
 <!-- id: freud-05-05-0134 -->
-
-<a id="freud-05-05-0134"></a>
 
 <!-- gw-pages: 236,237 -->
 <!-- gw-status: collated -->
@@ -2273,8 +1891,6 @@ Es verlohnt sich, auf die Bedeutung des Bettnässens in der Vorgeschichte der Ne
 
 <!-- id: freud-05-05-0135 -->
 
-<a id="freud-05-05-0135"></a>
-
 <!-- gw-pages: 237,238 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 192 -->
@@ -2284,8 +1900,6 @@ Der Vater war also durch leichtsinnigen Lebenswandel krank geworden, und sie nah
 
 <!-- id: freud-05-05-0136 -->
 
-<a id="freud-05-05-0136"></a>
-
 <!-- gw-pages: 238,239 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 193 -->
@@ -2294,8 +1908,6 @@ Der Vater war also durch leichtsinnigen Lebenswandel krank geworden, und sie nah
 Ich verstand nun, daß hinter dem Gedankengange, der laut den Vater anklagte, wie gewöhnlich eine Selbstbeschuldigung verborgen sei, und kam ihr entgegen, indem ich ihr versicherte, daß der Fluor der jungen Mädchen in meinen Augen vorzugsweise auf Masturbation deute, und daß ich alle anderen Ursachen, die gewöhnlich für solch ein Leiden angeführt werden, neben der Masturbation in den Hintergrund treten lasse[⁵³](#freud-05-05-0292). Sie sei also auf dem Wege, ihre Frage, warum gerade sie erkrankt sei, durch das Eingeständnis der Masturbation, wahrscheinlich in den Kinderjahren, zu beantworten. Sie leugnete entschiedenst, sich an etwas Derartiges erinnern zu können. Aber einige Tage später führte sie etwas auf, was ich als weitere Annäherung an das Geständnis betrachten mußte. Sie hatte an diesem Tage nämlich, was weder früher noch später je der Fall war, ein Portemonnaietäschchen von der Form, die eben modern wurde, umgehängt und spielte damit, während sie im Liegen sprach. indem sie es öffnete, einen Finger hineinsteckte, es wieder schloß, usw. Ich sah ihr eine Weile zu und erklärte ihr dann, was eine Symptomhandlung[⁵⁴](#freud-05-05-0293) sei. Symptomhandlungen nenne ich jene Verrichtungen, die der Mensch, wie man sagt, automatisch, unbewußt, ohne darauf zu achten, wie spielend, vollzieht, denen er jede Bedeutung absprechen möchte, und die er für gleichgültig und zufällig erklärt, wenn er nach ihnen gefragt wird. Sorgfältigere Beobachtung zeigt dann, daß solche Handlungen, von denen das Bewußtsein nichts weiß oder nichts wissen will, unbewußten Gedanken und Impulsen Ausdruck geben, somit als zugelassene Äußerungen des Unbewußten wertvoll und lehrreich sind. Es gibt zwei Arten des bewußten Verhaltens gegen die Symptomhandlungen. Kann man sie unauffällig motivieren, so nimmt man auch Kenntnis von ihnen; fehlt ein solcher Vorwand vor dem Bewußten, so merkt man in der Regel gar nicht, daß man sie ausführt. Im Falle Doras war die Motivierung leicht: „Warum soll ich nicht ein solches Täschchen tragen, wie es jetzt modern ist?“ Aber eine solche Rechtfertigung hebt die Möglichkeit der unbewußten Herkunft der betreffenden Handlung nicht auf. Anderseits läßt sich diese Herkunft und der Sinn, den man der Handlung beilegt, nicht zwingend erweisen. Man muß sich begnügen zu konstatieren, daß ein solcher Sinn in den Zusammenhang der vorliegenden Situation, in die Tagesordnung des Unbewußten ganz ausgezeichnet hineinpaßt.
 
 <!-- id: freud-05-05-0292 -->
-
-<a id="freud-05-05-0292"></a>
 
 <!-- gw-pages: 238 -->
 <!-- gw-status: collated -->
@@ -2309,8 +1921,6 @@ Ich verstand nun, daß hinter dem Gedankengange, der laut den Vater anklagte, wi
 
 <!-- id: freud-05-05-0293 -->
 
-<a id="freud-05-05-0293"></a>
-
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 195 -->
@@ -2323,8 +1933,6 @@ Ich verstand nun, daß hinter dem Gedankengange, der laut den Vater anklagte, wi
 
 <!-- id: freud-05-05-0137 -->
 
-<a id="freud-05-05-0137"></a>
-
 <!-- gw-pages: 239,240 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 196 -->
@@ -2333,8 +1941,6 @@ Ich verstand nun, daß hinter dem Gedankengange, der laut den Vater anklagte, wi
 Ich werde ein anderes Mal eine Sammlung solcher Symptomhandlungen vorlegen, wie man sie bei Gesunden und Nervösen beobachten kann. Die Deutungen sind manchmal sehr leicht. Das zweiblättrige Täschchen Doras ist nichts anderes als eine Darstellung des Genitales, und ihr Spielen damit, ihr Öffnen und Fingerhineinstecken eine recht ungenierte, aber unverkennbare pantomimische Mitteilung dessen, was sie damit tun möchte, die der Masturbation. Vor kurzem ist mir ein ähnlicher Fall vorgekommen, der sehr erheiternd wirkte. Eine ältere Dame zieht mitten in der Sitzung, angeblich um sich durch ein Bonbon anzufeuchten, eine kleine beinerne Dose hervor, bemüht sich sie zu öffnen, und reicht sie dann mir, damit ich mich überzeuge, wie schwer sie aufgeht. Ich äußere mein Mißtrauen, daß diese Dose etwas Besonderes bedeuten müsse, ich sehe sie heute doch zum ersten Male, obwohl die Eigentümerin mich schon länger als ein Jahr besucht. Darauf die Dame im Eifer: „Diese Dose trage ich immer bei mir, ich nehme sie überall mit, wohin ich gehe!“ Sie beruhigt sich erst, nachdem ich sie lachend aufmerksam gemacht, wie gut ihre Worte auch zu einer anderen Bedeutung passen. Die Dose — box, πύξις — ist wie das Täschchen, wie das Schmuckkästchen wieder nur eine Vertreterin der Venusmuschel, des weiblichen Genitales!
 
 <!-- id: freud-05-05-0138 -->
-
-<a id="freud-05-05-0138"></a>
 
 <!-- gw-pages: 240 -->
 <!-- gw-status: collated -->
@@ -2345,8 +1951,6 @@ Es gibt viel solcher Symbolik im Leben, an der wir gewöhnlich achtlos vorüberg
 
 <!-- id: freud-05-05-0139 -->
 
-<a id="freud-05-05-0139"></a>
-
 <!-- gw-pages: 240,241 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 198 -->
@@ -2356,8 +1960,6 @@ Doras Symptomhandlung mit dem Täschchen war nicht der nächste Vorläufer des T
 
 <!-- id: freud-05-05-0140 -->
 
-<a id="freud-05-05-0140"></a>
-
 <!-- gw-pages: 241,242 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 199 -->
@@ -2366,8 +1968,6 @@ Doras Symptomhandlung mit dem Täschchen war nicht der nächste Vorläufer des T
 Anklagen gegen den Vater, daß er sie krank gemacht, mit der Selbstanklage dahinter — Fluor albus — Spielen mit dem Täschchen — Bettnässen nach dem sechsten Jahre — Geheimnis, das sie sich von den Ärzten nicht entreißen lassen will: ich halte den Indizienbeweis für die kindliche Masturbation für lückenlos hergestellt. Ich hatte in diesem Falle die Masturbation zu ahnen begonnen, als sie mir von den Magenkrämpfen der Cousine erzählte (siehe Seite 197) und sich dann mit dieser identifizierte, indem sie tagelang über die nämlichen schmerzhaften Sensationen klagte. Es ist bekannt, wie häufig Magenkrämpfe gerade bei Masturbanten auftreten. Nach einer persönlichen Mitteilung von W. Fließ sind es gerade solche Gastralgien, die durch Kokainisierung der von ihm gefundenen „Magenstelle“ in der Nase unterbrochen und durch deren Ätzung geheilt werden können. Dora bestätigte mir bewußterweise zweierlei, daß sie selbst häufig an Magenkrämpfen gelitten, und daß sie die Cousine mit guten Gründen für eine Masturbantin gehalten habe. Es ist bei den Kranken sehr gewöhnlich, daß sie einen Zusammenhang bei anderen erkennen, dessen Erkenntnis ihnen bei der eigenen Person durch Gefühlswiderstände unmöglich wird. Sie leugnete auch nicht mehr, obwohl sie noch nichts erinnerte. Auch die Zeitbestimmung des Bettnässens „bis kurz vor dem Auftreten des nervösen Asthmas“ halte ich für klinisch verwertbar. Die hysterischen Symptome treten fast niemals auf, solange die Kinder masturbieren, sondern erst in der Abstinenz[⁵⁵](#freud-05-05-0294), sie drücken einen Ersatz für die masturbatorische Befriedigung aus, nach der das Verlangen im Unbewußten erhalten bleibt, solange nicht andersartige normalere Befriedigung eintritt, wo diese noch möglich geblieben ist. Letztere Bedingung ist die Wende für mögliche Heilung der Hysterie durch Ehe und normalen Geschlechtsverkehr. Wird die Befriedigung in der Ehe wieder aufgehoben, etwa durch Coitus interruptus, psychische Entfremdung u. dgl., so sucht die Libido ihr altes Strombett wieder auf und äußert sich wiederum in hysterischen Symptomen.
 
 <!-- id: freud-05-05-0294 -->
-
-<a id="freud-05-05-0294"></a>
 
 <!-- gw-pages: 242 -->
 <!-- gw-status: collated -->
@@ -2381,8 +1981,6 @@ Anklagen gegen den Vater, daß er sie krank gemacht, mit der Selbstanklage dahin
 
 <!-- id: freud-05-05-0141 -->
 
-<a id="freud-05-05-0141"></a>
-
 <!-- gw-pages: 242,243 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 201 -->
@@ -2391,8 +1989,6 @@ Anklagen gegen den Vater, daß er sie krank gemacht, mit der Selbstanklage dahin
 Ich möchte gerne noch die sichere Auskunft anfügen, wann und durch welchen besonderen Einfluß die Masturbation bei Dora unterdrückt wurde, aber die Unvollständigkeit der Analyse nötigt mich, hier lückenhaftes Material vorzubringen. Wir haben gehört, daß das Bettnässen bis nahe an die erste Erkrankung an Dyspnoe heranreichte. Nun war das einzige, was sie zur Aufklärung dieses ersten Zustandes anzugeben wußte, daß der Papa damals das erstemal nach seiner Besserung verreist gewesen sei. In diesem erhaltenen Stückchen Erinnerung mußte eine Beziehung zur Ätiologie der Dyspnoe angedeutet sein. Ich bekam nun durch Symptomhandlungen und andere Anzeichen guten Grund zur Annahme, daß das Kind, dessen Schlafzimmer sich neben dem der Eltern befand, einen nächtlichen Besuch des Vaters bei seiner Ehefrau belauscht und das Keuchen des ohnedies kurzatmigen Mannes beim Koitus gehört habe. Die Kinder ahnen in solchen Fällen das Sexuelle in dem unheimlichen Geräusche. Die Ausdrucksbewegungen für die sexuelle Erregung liegen ja als mitgeborene Mechanismen in ihnen bereit. Daß die Dyspnoe und das Herzklopfen der Hysterie und Angstneurose nur losgelöste Stücke aus der Koitusaktion sind, habe ich vor Jahren bereits ausgeführt, und in vielen Fällen, wie dem Doras, konnte ich das Symptom der Dyspnoe, des nervösen Asthmas, auf die gleiche Veranlassung, auf das Belauschen des sexuellen Verkehres Erwachsener, zurückführen. Unter dem Einflusse der damals gesetzten Miterregung konnte sehr wohl der Umschwung in der Sexualität der Kleinen eintreten, welcher die Masturbationsneigung durch die Neigung zur Angst ersetzte. Eine Weile später, als der Vater abwesend war und das verliebte Kind seiner sehnsüchtig gedachte, wiederholte sie dann den Eindruck als Asthmaanfall. Aus dem in der Erinnerung bewahrten Anlasse zu dieser Erkrankung läßt sich noch der angstvolle Gedankengang erraten, der den Anfall begleitete. Sie bekam ihn zuerst, nachdem sie sich auf einer Bergpartie überangestrengt, wahrscheinlich etwas reale Atemnot verspürt hatte. Zu dieser trat die Idee, daß dem Vater Bergsteigen verboten sei, daß er sich nicht überanstrengen dürfe, weil er kurzen Atem habe, dann die Erinnerung, wie sehr er sich in der Nacht bei der Mama angestrengt, ob ihm das nicht geschadet habe, dann die Sorge, ob sie sich nicht überangestrengt habe bei der gleichfalls zum sexuellen Orgasmus mit etwas Dyspnoe führenden Masturbation, und dann die verstärkte Wiederkehr dieser Dyspnoe als Symptom. Einen Teil dieses Materials konnte ich noch der Analyse entnehmen, den andern mußte ich ergänzen. Aus der Konstatierung der Masturbation haben wir ja gesehen, daß das Material für ein Thema erst stückweise zu verschiedenen Zeiten und in verschiedenen Zusammenhängen zusammengebracht wird[⁵⁶](#freud-05-05-0295).
 
 <!-- id: freud-05-05-0295 -->
-
-<a id="freud-05-05-0295"></a>
 
 <!-- gw-pages: 243,244 -->
 <!-- gw-status: collated -->
@@ -2406,8 +2002,6 @@ Ich möchte gerne noch die sichere Auskunft anfügen, wann und durch welchen bes
 
 <!-- id: freud-05-05-0142 -->
 
-<a id="freud-05-05-0142"></a>
-
 <!-- gw-pages: 244,245 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 203 -->
@@ -2416,8 +2010,6 @@ Ich möchte gerne noch die sichere Auskunft anfügen, wann und durch welchen bes
 Es erheben sich nun eine Reihe der gewichtigsten Fragen zur Ätiologie der Hysterie, ob man den Fall Doras als typisch für die Ätiologie ansehen darf, ob er den einzigen Typus der Verursachung darstellt usw. Allein ich tue gewiß recht daran, die Beantwortung dieser Fragen erst auf die Mitteilung einer größeren Reihe von ähnlich analysierten Fällen warten zu lassen. Ich müßte überdies damit beginnen, die Fragestellung zurechtzurücken. Anstatt mich mit Ja oder Nein darüber zu äußern, ob die Ätiologie dieses Krankheitsfalles in der kindlichen Masturbation zu suchen ist, würde ich zunächst den Begriff der Ätiologie bei den Psychoneurosen zu erörtern haben. Der Standpunkt, von dem aus ich antworten könnte, würde sich als wesentlich verschoben gegen den Standpunkt erweisen, von dem aus die Frage an mich gestellt wird. Genug, wenn wir für diesen Fall zur Überzeugung gelangen, daß hier Kindermasturbation nachweisbar ist, daß sie nichts Zufälliges und nichts für die Gestaltung des Krankheitsbildes Gleichgültiges sein kann[⁵⁷](#freud-05-05-0296). Uns winkt ein weiteres Verständnis der Symptome bei Dora, wenn wir die Bedeutung des von ihr eingestandenen Fluor albus ins Auge fassen. Das Wort „Katarrh", mit dem sie ihre Affektion bezeichnen lernte, als ein ähnliches Leiden der Mutter Franzensbad nötig machte, ist wiederum ein „Wechsel“, welcher der ganzen Reihe von Gedanken über die Krankheitsverschuldung des Papas den Zugang zur Äußerung in dem Symptom des Hustens öffneten. Dieser Husten, der gewiß ursprünglich von einem geringfügigen realen Katarrh herstammte, war ohnedies Nachahmung des auch mit einem Lungenleiden behafteten Vaters und konnte ihrem Mitleid und ihrer Sorge für ihn Ausdruck geben. Außerdem aber rief er gleichsam in die Welt hinaus, was ihr damals vielleicht noch nicht bewußt geworden war: „Ich bin die Tochter von Papa. Ich habe einen Katarrh wie er. Er hat mich krank gemacht, wie er die Mama krank gemacht hat. Von ihm habe ich die bösen Leidenschaften, die sich durch Krankheit strafen.“[⁵⁸](#freud-05-05-0297)
 
 <!-- id: freud-05-05-0296 -->
-
-<a id="freud-05-05-0296"></a>
 
 <!-- gw-pages: 244 -->
 <!-- gw-status: collated -->
@@ -2431,8 +2023,6 @@ Es erheben sich nun eine Reihe der gewichtigsten Fragen zur Ätiologie der Hyste
 
 <!-- id: freud-05-05-0297 -->
 
-<a id="freud-05-05-0297"></a>
-
 <!-- gw-pages: 245 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 205 -->
@@ -2445,8 +2035,6 @@ Es erheben sich nun eine Reihe der gewichtigsten Fragen zur Ätiologie der Hyste
 
 <!-- id: freud-05-05-0143 -->
 
-<a id="freud-05-05-0143"></a>
-
 <!-- gw-pages: 245,246 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 206 -->
@@ -2455,8 +2043,6 @@ Es erheben sich nun eine Reihe der gewichtigsten Fragen zur Ätiologie der Hyste
 Wir können nun den Versuch machen, die verschiedenen Determinierungen, die wir für die Anfälle von Husten und Heiserkeit gefunden haben, zusammenzustellen. Zu unterst in der Schichtung ist ein realer, organisch bedingter Hustenreiz anzunehmen, das Sandkorn also, um welches das Muscheltier die Perle bildet. Dieser Reiz ist fixierbar, weil er eine Körperregion betrifft, welche die Bedeutung einer erogenen Zone bei dem Mädchen in hohem Grade bewahrt hat. Er ist also geeignet dazu, der erregten Libido Ausdruck zu geben. Er wird fixiert durch die wahrscheinlich erste psychische Umkleidung, die Mitleidsimitation für den kranken Vater und dann durch die Selbstvorwürfe wegen des „Katarrhs“. Dieselbe Symptomgruppe zeigt sich ferner fähig, die Beziehungen zu Herrn K. darzustellen, seine Abwesenheit zu bedauern und den Wunsch auszudrücken, ihm eine bessere Frau zu sein. Nachdem ein Teil der Libido sich wieder dem Vater zugewendet, gewinnt das Symptom seine vielleicht letzte Bedeutung zur Darstellung des sexuellen Verkehres mit dem Vater in der Identifizierung mit Frau K. Ich möchte dafür bürgen, daß diese Reihe keineswegs vollständig ist. Leider ist die unvollständige Analyse nicht imstande, dem Wechsel der Bedeutung zeitlich zu folgen, die Reihenfolge und die Koexistenz verschiedener Bedeutungen klarzulegen. An eine vollständige darf man diese Forderungen stellen.
 
 <!-- id: freud-05-05-0144 -->
-
-<a id="freud-05-05-0144"></a>
 
 <!-- gw-pages: 246,247 -->
 <!-- gw-status: collated -->
@@ -2467,8 +2053,6 @@ Ich darf nun nicht versäumen, auf weitere Beziehungen des Genitalkatarrhs zu de
 
 <!-- id: freud-05-05-0145 -->
 
-<a id="freud-05-05-0145"></a>
-
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 208 -->
@@ -2477,8 +2061,6 @@ Ich darf nun nicht versäumen, auf weitere Beziehungen des Genitalkatarrhs zu de
 Erinnern wir uns, daß bei Dora nach dem Kusse des Herrn K. eine lebhafte Ekelempfindung eintrat, und daß wir Grund fanden, uns ihre Erzählung dieser Kußszene dahin zu vervollständigen, daß sie den Druck des erigierten Gliedes gegen ihren Leib in der Umarmung verspürte. Wir erfahren nun ferner, daß dieselbe Gouvernante, welche sie wegen ihrer Untreue von sich gestoßen hatte, ihr aus eigener Lebenserfahrung vorgetragen hatte, alle Männer seien leichtsinnig und unverläßlich. Für Dora mußte das heißen, alle Männer seien wie der Papa. Ihren Vater hielt sie aber für geschlechtskrank, hatte er doch diese Krankheit auf sie und auf die Mutter übertragen. Sie konnte sich also vorstellen, alle Männer seien geschlechtskrank, und ihr Begriff von Geschlechtskrankheit war natürlich nach ihrer einzigen und dazu persönlichen Erfahrung gebildet. Geschlechtskrank hieß ihr also mit einem ekelhaften Ausflusse behaftet — ob dies nicht eine weitere Motivierung des Ekels war, den sie im Moment der Umarmung empfand? Dieser auf die Berührung des Mannes übertragene Ekel wäre dann ein nach dem erwähnten primitiven Mechanismus (siehe Seite 194) projizierter, der sich in letzter Linie auf ihren eigenen Fluor bezog.
 
 <!-- id: freud-05-05-0146 -->
-
-<a id="freud-05-05-0146"></a>
 
 <!-- gw-pages: 247,248 -->
 <!-- gw-status: collated -->
@@ -2489,8 +2071,6 @@ Ich vermute, daß es sich hiebei inn unbewußte Gedankengänge handelt, welche �
 
 <!-- id: freud-05-05-0147 -->
 
-<a id="freud-05-05-0147"></a>
-
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 210 -->
@@ -2499,8 +2079,6 @@ Ich vermute, daß es sich hiebei inn unbewußte Gedankengänge handelt, welche �
 Der Traum, durch dessen Analyse wir die vorstehenden Aufschlüsse gewonnen haben, entspricht, wie wir fanden, einem Vorsatze, den Dora in den Schlaf mitnimmt. Er wird darum jede Nacht wiederholt, bis der Vorsatz erfüllt ist, und er tritt Jahre später wieder auf, sowie sich ein Anlaß ergibt, einen analogen Vorsatz zu fassen. Der Vorsatz läßt sich bewußt etwa folgendermaßen aussprechen: Fort aus diesem Hause, in dem, wie ich gesehen habe, meiner Jungfräulichkeit Gefahr droht; ich reise mit dem Papa ab und morgens bei der Toilette will ich meine Vorsichten treffen, nicht überrascht zu werden. Diese Gedanken finden ihren deutlichen Ausdruck im Traume; sie gehören einer Strömung an, die im Wachleben zum Bewußtsein und zur Herrschaft gelangt ist. Hinter ihnen läßt sich ein dunkler vertretener Gedankenzug erraten, welcher der gegenteiligen Strömung entspricht und darum der Unterdrückung verfallen ist. Er gipfelt in der Versuchung, sich dem Manne zum Danke für die ihr in den letzten Jahren bewiesene Liebe und Zärtlichkeit hinzugeben, und ruft vielleicht die Erinnerung an den einzigen Kuß auf, den sie bisher von ihm empfangen hat. Aber nach der in meiner Traumdeutung entwickelten Theorie reichen solche Elemente nicht hin, um einen Traum zu bilden. Ein Traum sei kein Vorsatz, der als ausgeführt, sondern ein Wunsch, der als erfüllt dargestellt wird, und zwar womöglich ein Wunsch aus dem Kinderleben. Wir haben die Verpflichtung zu prüfen, ob dieser Satz nicht durch unseren Traum widerlegt wird.
 
 <!-- id: freud-05-05-0148 -->
-
-<a id="freud-05-05-0148"></a>
 
 <!-- gw-pages: 248,249 -->
 <!-- gw-status: collated -->
@@ -2511,8 +2089,6 @@ Der Traum enthält in der Tat infantiles Material, welches in keiner auf den ers
 
 <!-- id: freud-05-05-0149 -->
 
-<a id="freud-05-05-0149"></a>
-
 <!-- gw-pages: 249,250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 212 -->
@@ -2522,8 +2098,6 @@ Der Traum enthält in der Tat infantiles Material, welches in keiner auf den ers
 
 <!-- id: freud-05-05-0150 -->
 
-<a id="freud-05-05-0150"></a>
-
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 213 -->
@@ -2532,8 +2106,6 @@ Der Traum enthält in der Tat infantiles Material, welches in keiner auf den ers
 „Ich will zugeben, daß es eine ganze Klasse von Träumen gibt, zu denen die Anregung vorwiegend oder selbst ausschließlich aus den Resten des Tageslebens stammt und ich meine, selbst mein Wunsch, endlich einmal Professor extraordinarius zu werden[⁵⁹](#freud-05-05-0298), hätte mich diese Nacht ruhig schlafen lassen können, wäre nicht die Sorge um die Gesundheit meines Freundes vom Tage her noch rührig gewesen. Aber diese Sorge hätte noch keinen Traum gemacht; die Triebkraft, die der Traum bedurfte, mußte von einem Wunsche beigesteuert werden; es war Sache der Besorgnis, sich einen solchen Wunsch als Triebkraft des Traumes zu verschaffen. Um es in einem Gleichnisse zu sagen: Es ist sehr wohl möglich, daß ein Tagesgedanke die Rolle des Unternehmers für den Traum spielt; aber der Unternehmer, der, wie man sagt, die Idee hat und den Drang, sie in Tat umzusetzen, kann doch ohne Kapital nichts machen; er braucht einen Kapitalisten, der den Aufwand bestreitet, und dieser Kapitalist, der den psychischen Aufwand für den Traum beistellt, ist allemal und unweigerlich, was immer auch der Tagesgedanke sein mag, ein Wunsch aus dem Unbewußten.“
 
 <!-- id: freud-05-05-0298 -->
-
-<a id="freud-05-05-0298"></a>
 
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
@@ -2547,8 +2119,6 @@ Der Traum enthält in der Tat infantiles Material, welches in keiner auf den ers
 
 <!-- id: freud-05-05-0151 -->
 
-<a id="freud-05-05-0151"></a>
-
 <!-- gw-pages: 250,251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 215 -->
@@ -2557,8 +2127,6 @@ Der Traum enthält in der Tat infantiles Material, welches in keiner auf den ers
 Wer die Feinheit in der Struktur solcher Gebilde wie der Träume kennen gelernt hat, wird nicht überrascht sein, zu finden, daß der Wunsch, der Vater möge die Stelle des versuchenden Mannes einnehmen, nicht etwa beliebiges Kindheitsmaterial zur Erinnerung bringt, sondern gerade solches, das auch die intimsten Beziehungen zur Unterdrückung dieser Versuchung unterhält, Denn wenn Dora sich unfähig fühlt, der Liebe zu diesem Manne nachzugeben, wenn es zur Verdrängung dieser Liebe anstatt zur Hingebung kommt, so hängt diese Entscheidung mit keinem anderen Moment inniger zusammen als mit ihrem vorzeitigen Sexualgenusse und mit dessen Folgen, dem Bettnässen, dem Katarrh und dem Ekel. Eine solche Vorgeschichte kann je nach der Summation der konstitutionellen Bedingungen zweierlei Verhalten gegen die Liebesanforderung in reifer Zeit. begründen, entweder die volle widerstandslose, ins Perverse greifende Hingebung an die Sexualität oder in der Reaktion die Ablehnung derselben unter neurotischer Erkrankung. Konstitution und die Höhe der intellektuellen und moralischen Erziehung hatten bei unserer Patientin für das letztere den Ausschlag gegeben.
 
 <!-- id: freud-05-05-0152 -->
-
-<a id="freud-05-05-0152"></a>
 
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
@@ -2569,8 +2137,6 @@ Ich will noch besonders darauf aufmerksam machen, daß wir von der Analyse diese
 
 <!-- id: freud-05-05-0153 -->
 
-<a id="freud-05-05-0153"></a>
-
 <!-- gw-pages: 251,252 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 217 -->
@@ -2579,8 +2145,6 @@ Ich will noch besonders darauf aufmerksam machen, daß wir von der Analyse diese
 Noch einige Bemerkungen zur Synthese dieses Traumes. Die Traumarbeit nimmt ihren Anfang am Nachmittage des zweiten Tages nach der Szene im Walde, nachdem sie bemerkt, daß sie ihr Zimmer nicht mehr verschließen kann. Da sagt sie sich: Hier droht mir ernste Gefahr, und bildet den Vorsatz, nicht allein im Hause zu bleiben, sondern mit dem Papa abzureisen. Dieser Vorsatz wird traumbildungsfähig, weil er sich ins Unbewußte fortzusetzen vermag. Dort entspricht ihm, daß sie die infantile Liebe zum Vater als Schutz gegen die aktuelle Versuchung aufruft. Die Wendung, die sich dabei in ihr vollzieht, fixiert sich und führt sie auf den Standpunkt, den ihr überwertiger Gedankengang vertritt (Eifersucht gegen Frau K. wegen des Vaters, als ob sie in ihn verliebt wäre). Es kämpfen in ihr die Versuchung, dem werbenden Manne nachzugeben, und das zusammengesetzte Sträuben dagegen. Letzteres ist zusammengesetzt aus Motiven der Wohlanständigkeit und Besonnenheit, aus feindseligen Regungen infolge der Eröffnung der Gouvernante (Eifersucht, gekränkter Stolz, siehe unten) und aus einem neurotischen Elemente, dem in ihr vorbereiteten Stücke Sexualabneigung, welches auf ihrer Kindergeschichte fußt. Die zum Schutze gegen die Versuchung wachgerufene Liebe zum Vater stammt aus dieser Kindergeschichte.
 
 <!-- id: freud-05-05-0154 -->
-
-<a id="freud-05-05-0154"></a>
 
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
@@ -2591,8 +2155,6 @@ Der Traum verwandelt den im Unbewußten vertieften Vorsatz, sich zum Vater zu fl
 
 <!-- id: freud-05-05-0155 -->
 
-<a id="freud-05-05-0155"></a>
-
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 219 -->
@@ -2601,8 +2163,6 @@ Der Traum verwandelt den im Unbewußten vertieften Vorsatz, sich zum Vater zu fl
 Nach den Bedingungen der Traumbildung wird die phantasierte Situation so gewählt, daß sie eine infantile Situation wiederholt. Ein besonderer Triumph ist es, wenn es gelingt, eine rezente, etwa gerade die Situation des Traumanlasses, in eine infantile zu verwandeln. Das gelingt hier durch reine Zufälligkeit des Materials. So wie Herr K. vor ihrem Lager gestanden und sie geweckt, so tat es oft in Kinderjahren der Vater. Ihre ganze Wendung läßt sich treffend symbolisieren, indem sie in dieser Situation Herrn K. durch den Vater ersetzt.
 
 <!-- id: freud-05-05-0336 -->
-
-<a id="freud-05-05-0336"></a>
 
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
@@ -2613,8 +2173,6 @@ Der Vater weckte sie aber seinerzeit, damit sie das Bett nicht naß mache.
 
 <!-- id: freud-05-05-0157 -->
 
-<a id="freud-05-05-0157"></a>
-
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 221 -->
@@ -2623,8 +2181,6 @@ Der Vater weckte sie aber seinerzeit, damit sie das Bett nicht naß mache.
 Dieses „Naß“ wird bestimmend für den weiteren Trauminhalt, in welchem es aber nur durch eine entfernte Anspielung und durch seinen Gegensatz vertreten ist.
 
 <!-- id: freud-05-05-0158 -->
-
-<a id="freud-05-05-0158"></a>
 
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
@@ -2635,8 +2191,6 @@ Der Gegensatz von „Naß“, „Wasser“ kann leicht „Feuer“, „Brennen�
 
 <!-- id: freud-05-05-0159 -->
 
-<a id="freud-05-05-0159"></a>
-
 <!-- gw-pages: 252,253 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 223 -->
@@ -2645,8 +2199,6 @@ Der Gegensatz von „Naß“, „Wasser“ kann leicht „Feuer“, „Brennen�
 In den Traumgedanken fällt dem „Naß“ infolge leicht herstellbarer Beziehungen die Rolle eines Knotenpunktes für mehrere Vorstellungskreise zu. „Naß“ gehört nicht allein dem Bettnässen an, sondern auch dem Kreise der sexuellen Versuchungsgedanken die unterdrückt hinter diesem Trauminhalte stehen. Sie weiß, daß es auch ein Naßwerden beim sexuellen Verkehre gibt, daß der Mann dem Weib etwas Flüssiges in Tropfenform bei der Begattung schenkt. Sie weiß, daß gerade darin die Gefahr besteht, daß ihr die Aufgabe gestellt wird, das Genitale vor dem Benetztwerden zu hüten.
 
 <!-- id: freud-05-05-0160 -->
-
-<a id="freud-05-05-0160"></a>
 
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
@@ -2657,8 +2209,6 @@ Mit „Naß“ und „Tropfen“ erschließt sich gleichzeitig der andere Assozi
 
 <!-- id: freud-05-05-0161 -->
 
-<a id="freud-05-05-0161"></a>
-
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 225 -->
@@ -2667,8 +2217,6 @@ Mit „Naß“ und „Tropfen“ erschließt sich gleichzeitig der andere Assozi
 Beide Kreise treffen in dem einen zusammen: Die Mama hat beides vom Papa bekommen, das sexuelle Naß und den verunreinigenden Fluor. Die Eifersucht gegen die Mama ist untrennbar von dem Gedankenkreise der hier zum Schutze aufgerufenen infantilen Liebe zum Vater. Aber darstellungsfähig ist dieses Material noch nicht. Läßt sich aber eine Erinnerung finden, die mit beiden Kreisen des „Naß“ in ähnlich guter Beziehung steht, aber das Anstößige vermeidet, so wird diese die Vertretung im Trauminhalte übernehmen können.
 
 <!-- id: freud-05-05-0162 -->
-
-<a id="freud-05-05-0162"></a>
 
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
@@ -2679,8 +2227,6 @@ Eine solche findet sich in der Begebenheit von den „Tropfen“, die sich die M
 
 <!-- id: freud-05-05-0163 -->
 
-<a id="freud-05-05-0163"></a>
-
 <!-- gw-pages: 253,254 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 227 -->
@@ -2689,8 +2235,6 @@ Eine solche findet sich in der Begebenheit von den „Tropfen“, die sich die M
 Doch muß noch eine weitere Verschiebung für den Trauminhalt Platz greifen. Nicht das dem ursprünglichen „Naß“ nähere „Tropfen“, sondern das entferntere „Schmuck“ gelangt zur Aufnahme in den Traum. Es hätte also heißen können, wenn dieses Element in die vorher fixierte Traumsituation eingefügt wird: Die Mama will noch ihren Schmuck retten. In der neuen Abänderung „Schmuckkästchen“ macht sich nun nachträglich der Einfluß von Elementen aus dem unterliegenden Kreise der Versuchung durch Herrn K. geltend. Schmuck hat ihr Herr K. nicht geschenkt, wohl aber ein „Kästchen“ dafür, die Vertretung all der Auszeichnungen und Zärtlichkeiten, für die sie jetzt dankbar sein sollte. Und das jetzt entstandene Kompositum „Schmuckkästchen“ hat noch einen besonderen vertretenden Wert. Ist „Schmuckkästchen“ nicht ein gebräuchliches Bild für das unbefleckte, unversehrte, weibliche Genitale? Und anderseits ein harmloses Wort, also vortrefflich geeignet, die sexuellen Gedanken hinter dem Traum ebensosehr anzudeuten wie zu verstecken?
 
 <!-- id: freud-05-05-0164 -->
-
-<a id="freud-05-05-0164"></a>
 
 <!-- gw-pages: 254 -->
 <!-- gw-status: collated -->
@@ -2701,8 +2245,6 @@ So heißt es also im Trauminhalte an zwei Stellen: „Schmuckkästchen der Mama�
 
 <!-- id: freud-05-05-0165 -->
 
-<a id="freud-05-05-0165"></a>
-
 <!-- gw-pages: 254 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 229 -->
@@ -2711,8 +2253,6 @@ So heißt es also im Trauminhalte an zwei Stellen: „Schmuckkästchen der Mama�
 Der Traum ist die Reaktion auf ein frisches, erregend wirkendes Erlebnis, welches notwendigerweise die Erinnerung an das einzige analoge Erlebnis früherer Jahre wecken muß. Dies ist die Szene mit dem Kusse im Laden, bei dem der Ekel auftrat. Dieselbe Szene ist aber assoziativ von anderswoher zugänglich, von dem Gedankenkreise des Katarrhs (vgl. S. 246) und von dem der aktuellen Versuchung aus. Sie liefert also einen eigenen Beitrag zum Trauminhalte, der sich der vorgebildeten Situation anpassen muß. Es brennt ..., der Kuß hat wohl nach Rauch geschmeckt, sie riecht also Rauch im Trauminhalte, der sich hier über das Erwachen fortsetzt.
 
 <!-- id: freud-05-05-0166 -->
-
-<a id="freud-05-05-0166"></a>
 
 <!-- gw-pages: 254,255 -->
 <!-- gw-status: collated -->
@@ -2723,8 +2263,6 @@ In der Analyse dieses Traumes habe ich leider aus Unachtsamkeit eine Lücke gela
 
 <!-- id: freud-05-05-0167 -->
 
-<a id="freud-05-05-0167"></a>
-
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 231 -->
@@ -2733,8 +2271,6 @@ In der Analyse dieses Traumes habe ich leider aus Unachtsamkeit eine Lücke gela
 Soll man annehmen, daß dieser Traum damals in L. genau den nämlichen Inhalt gehabt hat wie bei seiner Wiederholung während der Kur? Es scheint nicht notwendig. Die Erfahrung zeigt, daß die Menschen häufig behaupten, sie hätten denselben Traum gehabt, während sich die einzelnen Erscheinungen des wiederkehrenden Traumes durch zahlreiche Details und sonst weitgehende Abänderungen unterscheiden. So berichtet eine meiner Patientinnen, sie habe heute wieder ihren stets in gleicher Weise wiederkehrenden Lieblingstraum gehabt, daß sie im blauen Meere schwimme, mit Genuß die Wogen teile usw. Nähere Nachforschung ergibt, daß auf dem gemeinsamen Untergrunde das eine Mal dies, das andere Mal jenes Detail aufgetragen ist; ja, einmal schwamm sie im Meere, während es gefroren war, mitten zwischen Eisbergen. Andere Träume, die sie selbst nicht mehr für die nämlichen auszugeben versucht, zeigen sich mit diesen wiederkehrenden innig verknüpft. Sie sieht z. B. nach einer Photographie gleichzeitig das Ober- und das Unterland von Helgoland in realen Dimensionen, auf dem Meere ein Schiff, in dem sich zwei Jugendbekannte von ihr befinden usw.
 
 <!-- id: freud-05-05-0168 -->
-
-<a id="freud-05-05-0168"></a>
 
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
@@ -2745,8 +2281,6 @@ Sicher ist, daß der während der Kur vorfallende Traum Doras — vielleicht ohn
 
 <!-- id: freud-05-05-0299 -->
 
-<a id="freud-05-05-0299"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 233 -->
@@ -2755,8 +2289,6 @@ Sicher ist, daß der während der Kur vorfallende Traum Doras — vielleicht ohn
 ## III
 
 <!-- id: freud-05-05-0300 -->
-
-<a id="freud-05-05-0300"></a>
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
@@ -2767,8 +2299,6 @@ Sicher ist, daß der während der Kur vorfallende Traum Doras — vielleicht ohn
 
 <!-- id: freud-05-05-0170 -->
 
-<a id="freud-05-05-0170"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 235 -->
@@ -2778,8 +2308,6 @@ Wenige Wochen nach dem ersten fiel der zweite Traum vor, mit dessen Erledigung d
 
 <!-- id: freud-05-05-0171 -->
 
-<a id="freud-05-05-0171"></a>
-
 <!-- gw-pages: 256,257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 236 -->
@@ -2788,8 +2316,6 @@ Wenige Wochen nach dem ersten fiel der zweite Traum vor, mit dessen Erledigung d
 Dora erzählte: Ich gehe in einer Stadt, die ich nicht kenne, spazieren, sehe Straßen und Plätze, die mir fremd sind.[⁶⁰](#freud-05-05-0301) Ich komme dann in ein Haus, wo ich wohne, gehe auf mein Zimmer und finde dort einen Brief der Mama liegen. Sie schreibt: Da ich ohne Wissen der Eltern vom Hause fort bin, wollte sie mir nicht schreiben, daß der Papa erkrankt ist. Jetzt ist er gestorben, und wenn Du willst,[⁶¹](#freud-05-05-0302) kannst Du kommen. Ich gehe nun zum Bahnhofe und frage etwa 100mal: Wo ist der Bahnhof? Ich bekomme immer die Antwort: Fünf Minuten. Ich sehe dann einen dichten Wald vor mir, in den ich hineingehe, und frage dort einen Mann, dem ich begegne. Er sagt mir: Noch $2\frac{1}{2}$ Stunden.[⁶²](#freud-05-05-0303) Er bietet mir an, mich zu begleiten. Ich lehne ab und gehe allein. Ich sehe den Bahnhof vor mir und kann ihn nicht erreichen. Dabei ist das gewöhnliche Angstgefühl, wenn man im Traume nicht weiter kommt. Dann bin ich zu Hause, dazwischen muß ich gefahren sein, davon weiß ich aber nichts. — Trete in die Portierloge und frage ihn nach unserer Wohnung. Das Dienstmädchen öffnet mir und antwortet: Die Mama und die anderen sind schon auf dem Friedhofe[⁶³](#freud-05-05-0304):
 
 <!-- id: freud-05-05-0301 -->
-
-<a id="freud-05-05-0301"></a>
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
@@ -2803,8 +2329,6 @@ Dora erzählte: Ich gehe in einer Stadt, die ich nicht kenne, spazieren, sehe St
 
 <!-- id: freud-05-05-0302 -->
 
-<a id="freud-05-05-0302"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 238 -->
@@ -2816,8 +2340,6 @@ Dora erzählte: Ich gehe in einer Stadt, die ich nicht kenne, spazieren, sehe St
 > [61)](#freud-05-05-0171) Dazu der Nachtrag: Bei diesem Worte stand ein Fragezeichen: willst?
 
 <!-- id: freud-05-05-0303 -->
-
-<a id="freud-05-05-0303"></a>
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
@@ -2831,8 +2353,6 @@ Dora erzählte: Ich gehe in einer Stadt, die ich nicht kenne, spazieren, sehe St
 
 <!-- id: freud-05-05-0304 -->
 
-<a id="freud-05-05-0304"></a>
-
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 240 -->
@@ -2845,8 +2365,6 @@ Dora erzählte: Ich gehe in einer Stadt, die ich nicht kenne, spazieren, sehe St
 
 <!-- id: freud-05-05-0172 -->
 
-<a id="freud-05-05-0172"></a>
-
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 241 -->
@@ -2855,8 +2373,6 @@ Dora erzählte: Ich gehe in einer Stadt, die ich nicht kenne, spazieren, sehe St
 Die Deutung dieses Traumes ging nicht ohne Schwierigkeiten vor sich. Infolge der eigentümlichen, mit seinem Inhalte verknüpften Umstände, unter denen wir abbrachen, ist nicht alles geklärt worden, und damit hängt wieder zusammen, daß meine Erinnerung die Reihenfolge der Erschließungen nicht überall gleich sicher bewahrt hat. Ich schicke noch voraus, welches Thema der fortlaufenden Analyse unterlag, als sich der Traum einmengte. Dora warf seit einiger Zeit selbst Fragen über den Zusammenhang ihrer Handlungen mit den zu vermutenden Motiven auf. Eine dieser Fragen war: Warum habe ich die ersten Tage nach der Szene am See noch darüber geschwiegen? Die zweite: Warum habe ich dann plötzlich den Eltern davon erzählt? Ich fand es überhaupt noch der Erklärung bedürftig, daß sie sich durch die Werbung K.s so schwer gekränkt gefühlt, zumal da mir die Einsicht aufzugehen begann, daß die Werbung um Dora auch für Herrn K. keinen leichtsinnigen Verführungsversuch bedeutet hatte. Daß sie von dem Vorfalle ihre Eltern in Kenntnis gesetzt, legte ich als eine Handlung aus, die bereits unter dem Einflusse krankhafter Rachsucht stand. Ein normales Mädchen wird, so sollte ich meinen, allein mit solchen Angelegenheiten fertig.
 
 <!-- id: freud-05-05-0173 -->
-
-<a id="freud-05-05-0173"></a>
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
@@ -2867,8 +2383,6 @@ Ich werde also das Material, welches sich zur Analyse dieses Traumes einstellte,
 
 <!-- id: freud-05-05-0174 -->
 
-<a id="freud-05-05-0174"></a>
-
 <!-- gw-pages: 258 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 243 -->
@@ -2877,8 +2391,6 @@ Ich werde also das Material, welches sich zur Analyse dieses Traumes einstellte,
 Sie irrt allein in einer fremden Stadt, sieht Straßen und Plätze. Sie versichert, es war gewiß nicht B., worauf ich zuerst geraten hatte. sondern eine Stadt, in der sie nie gewesen war. Es lag nahe, fortzusetzen: Sie können ja Bilder oder Photographien gesehen haben, denen Sie die Traumbilder entnehmen. Nach dieser Bemerkung stellte sich der Nachtrag von dem Monumente auf einem Platze ein und dann sofort die Kenntnis der Quelle, Sie hatte zu den Weihnachtsfeiertagen ein Album mit Stadtansichten aus einem deutschen Kurorte bekommen und dasselbe gerade gestern hervorgesucht, um es den Verwandten, die bei ihnen zu Gast waren, zu zeigen. Es lag in einer Bilderschachtel, die sich nicht gleich vorfand, und sie fragte die Mama: Wo ist die Schachtel?[⁶⁴](#freud-05-05-0305) Eines der Bilder zeigte einen Platz mit einem Monumente. Der Spender aber war ein junger Ingenieur, dessen flüchtige Bekanntschaft sie einst in der Fabrikstadt gemacht hatte. Der junge Mann hatte eine Stellung in Deutschland angenommen, um rascher zur Selbständigkeit zu kommen, benützte jede Gelegenheit, um sich in Erinnerung zu bringen, und es war leicht zu erraten, daß er vorhabe, seinerzeit, wenn sich seine Position gebessert, mit einer Werbung um Dora hervorzutreten. Aber das brauchte noch Zeit, da hieß es warten.
 
 <!-- id: freud-05-05-0305 -->
-
-<a id="freud-05-05-0305"></a>
 
 <!-- gw-pages: 258 -->
 <!-- gw-status: collated -->
@@ -2892,8 +2404,6 @@ Sie irrt allein in einer fremden Stadt, sieht Straßen und Plätze. Sie versiche
 
 <!-- id: freud-05-05-0175 -->
 
-<a id="freud-05-05-0175"></a>
-
 <!-- gw-pages: 258,259 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 245 -->
@@ -2902,8 +2412,6 @@ Sie irrt allein in einer fremden Stadt, sieht Straßen und Plätze. Sie versiche
 Das Umherwandern in einer fremden Stadt war überdeterminiert. Es führte zu einem der Tagesanlässe. Zu den Feiertagen war ein jugendlicher Cousin auf Besuch gekommen, dem sie jetzt die Stadt Wien zeigen mußte. Dieser Tagesanlaß war freilich ein höchst indifferenter, Der Vetter erinnerte sie aber an einen kurzen ersten Aufenthalt in Dresden. Damals wanderte sie als Fremde herum, versäumte natürlich nicht, die berühmte Galerie zu besuchen. Ein anderer Vetter, der mit ihnen war und Dresden kannte, wollte den Führer durch die Galerie machen. Aber sie wies ihn ab und ging allein, blieb vor den Bildern stehen, die ihr gefielen. Vor der Sixtina verweilte sie zwei Stunden lang in still träumender Bewunderung. Auf die Frage, was ihr an dem Bilde so sehr gefallen, wußte sie nichts Klares zu antworten. Endlich sagte sie: Die Madonna.
 
 <!-- id: freud-05-05-0176 -->
-
-<a id="freud-05-05-0176"></a>
 
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
@@ -2914,8 +2422,6 @@ Daß diese Einfälle wirklich dem traumbildenden Material angehören, ist doch g
 
 <!-- id: freud-05-05-0177 -->
 
-<a id="freud-05-05-0177"></a>
-
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 247 -->
@@ -2924,8 +2430,6 @@ Daß diese Einfälle wirklich dem traumbildenden Material angehören, ist doch g
 Sie fragt wohl hundertmal... Das führt zu einer anderen, minder indifferenten Veranlassung des Traumes. Gestern abends nach der Gesellschaft bat sie der Vater, ihm den Cognac zu holen; er schlafe nicht, wenn er nicht vorher Cognac getrunken. Sie verlangte den Schlüssel zum Speisekasten von der Mutter, aber die war in ein Gespräch verwickelt und gab ihr keine Antwort, bis sie mit der ungeduldigen Übertreibung herausfuhr: Jetzt habe ich dich schon hundertmal gefragt, wo der Schlüssel ist. In Wirklichkeit hatte sie die Frage natürlich nur etwa fünfmal wiederholt[⁶⁵](#freud-05-05-0306).
 
 <!-- id: freud-05-05-0306 -->
-
-<a id="freud-05-05-0306"></a>
 
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
@@ -2939,8 +2443,6 @@ Sie fragt wohl hundertmal... Das führt zu einer anderen, minder indifferenten V
 
 <!-- id: freud-05-05-0178 -->
 
-<a id="freud-05-05-0178"></a>
-
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 249 -->
@@ -2949,8 +2451,6 @@ Sie fragt wohl hundertmal... Das führt zu einer anderen, minder indifferenten V
 Wo ist der Schlüssel? scheint mir das männliche Gegenstück zur Frage: Wo ist die Schachtel? (siehe den ersten Traum, Seite 228) Es sind also Fragen — nach den Genitalien.
 
 <!-- id: freud-05-05-0179 -->
-
-<a id="freud-05-05-0179"></a>
 
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
@@ -2961,8 +2461,6 @@ In derselben Versammlung Verwandter hatte jemand einen Trinkspruch auf den Papa 
 
 <!-- id: freud-05-05-0180 -->
 
-<a id="freud-05-05-0180"></a>
-
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 251 -->
@@ -2971,8 +2469,6 @@ In derselben Versammlung Verwandter hatte jemand einen Trinkspruch auf den Papa 
 Damit sind wir beim Inhalte des Briefes im Traume angelangt. Der Vater war gestorben, sie hatte sich eigenmächtig vom Haus entfernt. Ich mahnte sie bei dem Briefe im Traume sofort an den Abschiedsbrief, den sie den Eltern geschrieben oder wenigstens für die Eltern aufgesetzt hatte. Dieser Brief war bestimmt, den Vater in Schrecken zu versetzen, damit er von Frau K. ablasse, oder wenigstens an ihm Rache zu nehmen, wenn er dazu nicht zu bewegen sei. Wir stehen beim Thema ihres Todes und beim Tode ihres Vaters (Friedhof später im Traume). Gehen wir irre, wenn wir annehmen, daß die Situation, welche die Fassade des Traumes bildet, einer Rachephantasie gegen den Vater entspricht? Die mitleidigen Gedanken vom Tage vorher würden gut dazu stimmen. Die Phantasie aber lautete: Sie ginge von Haus weg in die Fremde, und dem Vater würde aus Kummer darüber, vor Sehnsucht nach ihr das Herz brechen. Dann wäre sie gerächt. Sie verstand ja sehr gut, was dem Vater fehlte, der jetzt nicht ohne Cognac schlafen konnte[⁶⁶](#freud-05-05-0307).
 
 <!-- id: freud-05-05-0307 -->
-
-<a id="freud-05-05-0307"></a>
 
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
@@ -2986,8 +2482,6 @@ Damit sind wir beim Inhalte des Briefes im Traume angelangt. Der Vater war gesto
 
 <!-- id: freud-05-05-0181 -->
 
-<a id="freud-05-05-0181"></a>
-
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 253 -->
@@ -2996,8 +2490,6 @@ Damit sind wir beim Inhalte des Briefes im Traume angelangt. Der Vater war gesto
 Wir wollen uns die Rachsucht als ein neues Element für eine spätere Synthese der Traumgedanken merken.
 
 <!-- id: freud-05-05-0182 -->
-
-<a id="freud-05-05-0182"></a>
 
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
@@ -3008,8 +2500,6 @@ Der Inhalt des Briefes mußte aber weitere Determinierung zulassen. Woher stammt
 
 <!-- id: freud-05-05-0183 -->
 
-<a id="freud-05-05-0183"></a>
-
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 255 -->
@@ -3019,8 +2509,6 @@ Da fiel ihr der Nachtrag ein, daß hinter dem Worte .„willst“ ein Fragezeich
 
 <!-- id: freud-05-05-0184 -->
 
-<a id="freud-05-05-0184"></a>
-
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 256 -->
@@ -3029,8 +2517,6 @@ Da fiel ihr der Nachtrag ein, daß hinter dem Worte .„willst“ ein Fragezeich
 Da wären wir also wieder bei der Szene am See und bei den Rätseln, die sich an sie knüpften. Ich bat sie, mir diese Szene einmal ausführlich zu erzählen. Sie brachte zuerst nicht viel Neues. Herr K. hatte eine einigermaßen ernsthafte Einleitung vorgebracht; sie ließ ihn aber nicht ausreden. Sobald sie nur verstanden hatte, um was es sich handle, schlug sie ihm ins Gesicht und eilte davon. Ich wollte wissen, welche Worte er gebraucht; sie erinnert sich nur an seine Begründung: „Sie wissen, ich habe nichts an meiner Frau[⁶⁷](#freud-05-05-0308).“ Sie wollte dann, um nicht mehr mit ihm zusammenzutreffen, den Weg nach L. zu Fuß um den See machen und fragte einen Mann, der ihr begegnete, wie weit sie dahin habe. Auf seine Antwort: „$2\frac{1}{2}$ Stunden“ gab sie diese Absicht auf und suchte doch wieder das Schiff auf, das bald nachher abfuhr. Herr K. war auch wieder da, näherte sich ihr, bat sie, ihn zu entschuldigen und nichts von dem Vorfalle zu erzählen. Sie gab aber keine Antwort. — Ja, der Wald im Traume war ganz ähnlich dem Walde am Seeufer, in dem sich die eben von neuem beschriebene Szene abgespielt hatte. Genau den nämlichen dichten Wald hatte sie aber gestern auf einem Gemälde in der Sezessionsausstellung gesehen. Im Hintergrunde des Bildes sah man Nymphen[⁶⁸](#freud-05-05-0309).
 
 <!-- id: freud-05-05-0308 -->
-
-<a id="freud-05-05-0308"></a>
 
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
@@ -3044,8 +2530,6 @@ Da wären wir also wieder bei der Szene am See und bei den Rätseln, die sich an
 
 <!-- id: freud-05-05-0309 -->
 
-<a id="freud-05-05-0309"></a>
-
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 258 -->
@@ -3058,8 +2542,6 @@ Da wären wir also wieder bei der Szene am See und bei den Rätseln, die sich an
 
 <!-- id: freud-05-05-0185 -->
 
-<a id="freud-05-05-0185"></a>
-
 <!-- gw-pages: 262 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 259 -->
@@ -3068,8 +2550,6 @@ Da wären wir also wieder bei der Szene am See und bei den Rätseln, die sich an
 Jetzt wurde ein Verdacht bei mir zur Gewißheit. Bahnhof[⁶⁹](#freud-05-05-0310) und Friedhof, an Stelle von weiblichen Genitalien, war auffällig genug, hatte aber meine geschärfte Aufmerksamkeit auf das ähnlich gebildete „Vorhof“ gelenkt, einen anatomischen Terminus für eine bestimmte Region der weiblichen Genitalien. Aber das konnte ein witziger Irrtum sein. Nun, da die „Nymphen“ dazu kamen, die man im Hintergrunde des „dichten Waldes“ sieht, war ein Zweifel nicht mehr gestattet. Das war symbolische Sexualgeographie! Nymphen nennt man, wie dem Arzte, aber nicht dem Laien bekannt, wie übrigens auch ersterem nicht sehr gebräuchlich, die kleinen Labien im Hintergrunde des „dichten Waldes“ von Schamhaaren. Wer aber solche technische Namen wie „Vorhof“ und „Nymphen“ gebrauchte, der mußte seine Kenntnis aus Büchern geschöpft haben, und zwar nicht aus populären, sondern aus anatomischen Lehrbüchern oder aus einem Konversationslexikon, der gewöhnlichen Zuflucht der von sexueller Neugierde verzehrten Jugend. Hinter der ersten Situation des Traumes verbarg sich also, wenn diese Deutung richtig war, eine Deflorationsphantasie, wie ein Mann sich bemüht, ins weibliche Genitale einzudringen[⁷⁰](#freud-05-05-0311).
 
 <!-- id: freud-05-05-0310 -->
-
-<a id="freud-05-05-0310"></a>
 
 <!-- gw-pages: 262 -->
 <!-- gw-status: collated -->
@@ -3083,8 +2563,6 @@ Jetzt wurde ein Verdacht bei mir zur Gewißheit. Bahnhof[⁶⁹](#freud-05-05-03
 
 <!-- id: freud-05-05-0311 -->
 
-<a id="freud-05-05-0311"></a>
-
 <!-- gw-pages: 262 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 261 -->
@@ -3097,8 +2575,6 @@ Jetzt wurde ein Verdacht bei mir zur Gewißheit. Bahnhof[⁶⁹](#freud-05-05-03
 
 <!-- id: freud-05-05-0186 -->
 
-<a id="freud-05-05-0186"></a>
-
 <!-- gw-pages: 262,263 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 262 -->
@@ -3107,8 +2583,6 @@ Jetzt wurde ein Verdacht bei mir zur Gewißheit. Bahnhof[⁶⁹](#freud-05-05-03
 Ich teilte ihr meine Schlüsse mit. Der Eindruck muß zwingend gewesen sein, denn es kam sofort ein vergessenes Stückchen des Traumes nach: Daß sie ruhig[⁷¹](#freud-05-05-0312) auf ihr Zimmer geht und in einem großen Buch liest, welches auf ihrem Schreibtische liegt. Der Nachdruck liegt hier auf den beiden Details: ruhig und groß bei Buch. Ich fragte: War es Lexikonformat? Sie bejahte. Nun lesen Kinder über verbotene Materien niemals ruhig im Lexikon nach. Sie zittern und bangen dabei und schauen sich ängstlich um, ob wohl jemand kommt. Die Eltern sind bei solcher Lektüre sehr im Wege. Aber die wunscherfüllende Kraft des Traumes hatte die unbehagliche Situation gründlich verbessert. Der Vater war tot und die anderen schon auf den Friedhof gefahren. Sie konnte ruhig lesen, was ihr beliebte. Sollte das nicht heißen, daß einer ihrer Gründe zur Rache auch die Auflehnung gegen den Zwang der Eltern war? Wenn der Vater tot war, dann konnte sie lesen oder lieben, wie sie wollte. Zunächst wollte sie sich nun nicht erinnern, daß sie je im Konversationslexikon gelesen, dann gab sie zu, daß eine solche Erinnerung in ihr auftauchte, freilich harmlosen Inhaltes. Zur Zeit, als die geliebte Tante so schwer krank und ihre Reise nach Wien schon beschlossen war, kam von einem anderen Onkel ein Brief, sie könnten nicht nach Wien reisen, ein Kind, also ein Vetter Doras, sei gefährlich an Blinddarmentzündung erkrankt. Damals las sie im Lexikon nach, welches die Symptome einer Blinddarmentzündung seien. Von dem, was sie gelesen, erinnert sie noch den charakteristisch lokalisierten Schmerz im Leibe.
 
 <!-- id: freud-05-05-0312 -->
-
-<a id="freud-05-05-0312"></a>
 
 <!-- gw-pages: 262,263 -->
 <!-- gw-status: collated -->
@@ -3122,8 +2596,6 @@ Ich teilte ihr meine Schlüsse mit. Der Eindruck muß zwingend gewesen sein, den
 
 <!-- id: freud-05-05-0187 -->
 
-<a id="freud-05-05-0187"></a>
-
 <!-- gw-pages: 263,264 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 264 -->
@@ -3132,8 +2604,6 @@ Ich teilte ihr meine Schlüsse mit. Der Eindruck muß zwingend gewesen sein, den
 Nun erinnerte ich, daß sie kurz nach dem Tode der Tante eine angebliche Blinddarmentzündung in Wien durchgemacht. Ich hatte mich bisher nicht getraut, diese Erkrankung zu ihren hysterischen Leistungen zu rechnen. Sie erzählte, daß sie die ersten Tage hoch gefiebert und denselben Schmerz im Unterleibe verspürt, von dem sie im Lexikon gelesen. Sie habe kalte Umschläge bekommen, sie aber nicht vertragen; am zweiten Tage sei unter heftigen Schmerzen die seit ihrem Kranksein sehr unregelmäßige Periode eingetreten. An Stuhlverstopfung habe sie damals konstant gelitten.
 
 <!-- id: freud-05-05-0188 -->
-
-<a id="freud-05-05-0188"></a>
 
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
@@ -3144,8 +2614,6 @@ Es ging nicht recht an, diesen Zustand als einen rein hysterischen aufzufassen. 
 
 <!-- id: freud-05-05-0189 -->
 
-<a id="freud-05-05-0189"></a>
-
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 266 -->
@@ -3154,8 +2622,6 @@ Es ging nicht recht an, diesen Zustand als einen rein hysterischen aufzufassen. 
 Dafür verlangte ich natürlich eine besondere Determinierung. Ihren wohl nicht ernsthaft gemeinten Einwand, daß sie ja die Treppe hinaufgehen müsse, wenn sie in ihre im Stocke gelegene Wohnung wolle, konnte ich leicht mit der Bemerkung abweisen, wenn sie im Traume von der fremden Stadt nach Wien reisen und dabei die Eisenbahnfahrt übergehen könne, so dürfe sie sich auch über die Stufen der Treppe im Traume hinwegsetzen. Sie erzählte dann weiter: Nach der Blinddarmentzündung habe sie schlecht gehen können, weil sie den rechten Fuß nachgezogen. Das sei lange so geblieben, und sie hätte darum besonders Treppen gerne vermieden. Noch jetzt bleibe der Fuß manchmal zurück. Die Ärzte, die sie auf Verlangen des Vaters konsultierte, hätten sich über diesen ganz ungewöhnlichen Rest nach einer Blinddarmentzündung sehr verwundert, besonders da der Schmerz im Leibe nicht wieder aufgetreten sei und keineswegs das Nachziehen des Fußes begleitete[⁷²](#freud-05-05-0313).
 
 <!-- id: freud-05-05-0313 -->
-
-<a id="freud-05-05-0313"></a>
 
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
@@ -3169,8 +2635,6 @@ Dafür verlangte ich natürlich eine besondere Determinierung. Ihren wohl nicht 
 
 <!-- id: freud-05-05-0190 -->
 
-<a id="freud-05-05-0190"></a>
-
 <!-- gw-pages: 264,265 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 268 -->
@@ -3179,8 +2643,6 @@ Dafür verlangte ich natürlich eine besondere Determinierung. Ihren wohl nicht 
 Das war also ein richtiges hysterisches Symptom. Mochte auch das Fieber damals organisch bedingt gewesen sein — etwa durch eine der so häufigen Influenza-Erkrankungen ohne besondere Lokalisation — so war doch sichergestellt, daß sich die Neurose des Zufalles bemächtigte, um ihn für eine ihrer Äußerungen zu verwerten. Sie hatte sich also eine Krankheit angeschafft, über die sie im Lexikon nachgelesen, sich für diese Lektüre bestraft und mußte sich sagen, die Strafe konnte unmöglich der Lektüre des harmlosen Artikels gelten, sondern war durch eine Verschiebung zustande gekommen, nachdem an diese Lektüre sich eine andere schuldvollere angeschlossen hatte, die sich heute in der Erinnerung hinter der gleichzeitigen harmlosen verbarg[⁷³](#freud-05-05-0314). Vielleicht ließ sich noch erforschen, über welche Themata sie damals gelesen hatte.
 
 <!-- id: freud-05-05-0314 -->
-
-<a id="freud-05-05-0314"></a>
 
 <!-- gw-pages: 265 -->
 <!-- gw-status: collated -->
@@ -3194,8 +2656,6 @@ Das war also ein richtiges hysterisches Symptom. Mochte auch das Fieber damals o
 
 <!-- id: freud-05-05-0191 -->
 
-<a id="freud-05-05-0191"></a>
-
 <!-- gw-pages: 265,266 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 270 -->
@@ -3204,8 +2664,6 @@ Das war also ein richtiges hysterisches Symptom. Mochte auch das Fieber damals o
 Was bedeutete denn der Zustand, der eine Perityphlitis nachahmen wollte? Der Rest der Affektion, das Nachziehen eines Beines, der zu einer Perityphlitis so gar nicht stimmte, mußte sich besser zu der geheimen, etwa sexuellen Bedeutung des Krankheitsbildes schicken und konnte seinerseits, wenn man ihn aufklärte, ein Licht auf diese gesuchte Bedeutung werfen. Ich versuchte, einen Zugang zu diesem Rätsel zu finden. Es waren im Traume Zeiten vorgekommen; die Zeit ist wahrlich nichts Gleichgültiges bei allem biologischen Geschehen. Ich fragte also, wann diese Blinddarmentzündung sich ereignet, ob früher oder später als die Szene am See. Die prompte, alle Schwierigkeiten mit einem Schlage lösende Antwort war: neun Monate nachher. Dieser Termin ist wohl charakteristisch. Die angebliche Blinddarmentzündung hatte also die Phantasie einer Entbindung realisiert mit den bescheidenen Mitteln, die der Patientin zu Gebote standen, den Schmerzen und der Periodenblutung[⁷⁴](#freud-05-05-0315). Sie kannte natürlich die Bedeutung dieses Termins und konnte die Wahrscheinlichkeit nicht in Abrede stellen, daß sie damals im Lexikon über Schwangerschaft und Geburt gelesen. Was war aber mit dem nachgezogenen Beine? Ich durfte jetzt ein Erraten versuchen. So geht man doch, wenn man sich den Fuß übertreten hat. Sie hatte also einen „Fehltritt“ getan, ganz richtig, wenn sie neun Monate nach der Szene am See entbinden konnte. Nur mußte ich eine weitere Forderung aufstellen. Man kann — nach meiner Überzeugung — solche Symptome nur dann bekommen, wenn man ein infantiles Vorbild für sie hat. Die Erinnerungen, die man von Eindrücken späterer Zeit hat, besitzen, wie ich nach meinen bisherigen Erfahrungen strenge festhalten muß, nicht die Kraft, sich als Symptome durchzusetzen. Ich wagte kaum zu hoffen, daß sie mir das gewünschte Material aus der Kinderzeit liefern würde, denn ich kann in Wirklichkeit obigen Satz, an den ich gerne glauben möchte, noch nicht allgemein aufstellen. Aber hier kam die Bestätigung sofort. Ja, sie hatte sich als Kind einmal denselben Fuß übertreten, sie war in B. beim Heruntergehen auf der Treppe über eine Stufe gerutscht; der Fuß, es war sogar der nämliche, den sie später nachzog, schwoll an, mußte bandagiert werden, sie lag einige Wochen ruhig. Es war kurze Zeit vor dem nervösen Asthma im achten Lebensjahre.
 
 <!-- id: freud-05-05-0315 -->
-
-<a id="freud-05-05-0315"></a>
 
 <!-- gw-pages: 265 -->
 <!-- gw-status: collated -->
@@ -3219,8 +2677,6 @@ Was bedeutete denn der Zustand, der eine Perityphlitis nachahmen wollte? Der Res
 
 <!-- id: freud-05-05-0192 -->
 
-<a id="freud-05-05-0192"></a>
-
 <!-- gw-pages: 266,267 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 272 -->
@@ -3229,8 +2685,6 @@ Was bedeutete denn der Zustand, der eine Perityphlitis nachahmen wollte? Der Res
 Nun galt es, den Nachweis dieser Phantasie zu verwerten: Wenn Sie neun Monate nach der Szene am See eine Entbindung durchmachen und dann mit den Folgen des Fehltrittes bis zum heutigen Tage herumgehen, so beweist dies, daß Sie im Unbewußten den Ausgang der Szene bedauert haben. Sie haben ihn also in ihrem unbewußten Denken korrigiert. Die Voraussetzung Ihrer Entbindungsphantasie ist ja, daß damals etwas vorgegangen ist[⁷⁵](#freud-05-05-0316), daß Sie damals all das erlebt und erfahren haben, was Sie später aus dem Lexikon entnehmen mußten. Sie sehen, daß Ihre Liebe zu Herrn K. mit jener Szene nicht beendet war, daß sie sich, wie ich behauptet habe, bis auf den heutigen Tag — allerdings Ihnen unbewußt — fortsetzt. — Sie widersprach dem auch nicht mehr[⁷⁶](#freud-05-05-0317).
 
 <!-- id: freud-05-05-0316 -->
-
-<a id="freud-05-05-0316"></a>
 
 <!-- gw-pages: 266 -->
 <!-- gw-status: collated -->
@@ -3243,8 +2697,6 @@ Nun galt es, den Nachweis dieser Phantasie zu verwerten: Wenn Sie neun Monate na
 > [75)](#freud-05-05-0192) Die Deflorationsphantasie findet also ihre Anwendung auf Herrn K., und es wird klar, warum dieselbe Region des Trauminhalts Material aus der Szene am See enthält. (Ablehnung, $2\frac{1}{2}$ Stunden, der Wald, Einladung nach L.)
 
 <!-- id: freud-05-05-0317 -->
-
-<a id="freud-05-05-0317"></a>
 
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
@@ -3263,11 +2715,9 @@ Nun galt es, den Nachweis dieser Phantasie zu verwerten: Wenn Sie neun Monate na
 > <!-- gw-note-anchor: freud-05-05-0192 -->
 > <!-- gw-note-head: freud-05-05-0317 -->
 > <!-- gw-type: note -->
-> <a id="freud-05-05-0318"></a>Die mütterliche Sehnsucht nach einem Kinde wäre bei Fortsetzung der Analyse wahrscheinlich als dunkles aber mächtiges Motiv ihres Handelns aufzudecken gewesen. — Die vielen Fragen, die sie in letzter Zeit aufgeworfen hatte, erscheinen wie Spätabkömmlinge der Fragen sexueller Wißbegierde, welche sie aus dem Lexikon zu befriedigen gesucht. Es ist anzunehmen, daß sie über Schwangerschaft, Entbindung, Jungfräulichkeit und ähnliche Themata nachgelesen. — Eine der Fragen, die in den Zusammenhang der zweiten Traumsituation einzufügen sind, hatte sie bei der Reproduktion des Traumes vergessen. Es konnte nur die Frage sein: Wohnt hier der Herr &#42;&#42;&#42;? oder: Wo wohnt der Herr &#42;&#42;&#42;? Es muß seinen Grund haben, daß sie diese scheinbar harmlose Frage vergessen, nachdem sie sie überhaupt in den Traum aufgenommen. Ich finde diesen Grund in dem Familiennamen selbst, der gleichzeitig Gegenstandsbedeutung hat, und zwar mehrfache, also einem „zweideutigen‘“ Worte gleichgesetzt werden kann. Ich kann diesen Namen leider nicht mitteilen, um zu zeigen, wie geschickt er verwendet worden ist, um „Zweideutiges“ und „Unanständiges“ zu bezeichnen. Es stützt diese Deutung, wenn wir in anderer Region des Traumes, wo das Material aus den Erinnerungen an den Tod der Tante stammt, in dem Satze „Sie sind schon auf den Friedhof gefahren“ gleichfalls eine Wortanspielung auf den Namen der Tante finden. In diesen unanständigen Worten wäre wohl der Hinweis auf eine zweite mündliche Quelle gelegen, da für sie das Wörterbuch nicht ausreicht. Ich wäre nicht erstaunt gewesen zu hören, daß Frau K. selbst, die Verleumderin, diese Quelle war. Dora hätte dann gerade sie edelmütig verschont, während sie die anderen Personen mit nahezu tückischer Rache verfolgte; hinter der schier unübersehbaren Reihe von Verschiebungen, die sich so ergeben, könnte man ein einfaches Moment, die tief wurzelnde homosexuelle Liebe zu Frau K., vermuten.
+> Die mütterliche Sehnsucht nach einem Kinde wäre bei Fortsetzung der Analyse wahrscheinlich als dunkles aber mächtiges Motiv ihres Handelns aufzudecken gewesen. — Die vielen Fragen, die sie in letzter Zeit aufgeworfen hatte, erscheinen wie Spätabkömmlinge der Fragen sexueller Wißbegierde, welche sie aus dem Lexikon zu befriedigen gesucht. Es ist anzunehmen, daß sie über Schwangerschaft, Entbindung, Jungfräulichkeit und ähnliche Themata nachgelesen. — Eine der Fragen, die in den Zusammenhang der zweiten Traumsituation einzufügen sind, hatte sie bei der Reproduktion des Traumes vergessen. Es konnte nur die Frage sein: Wohnt hier der Herr &#42;&#42;&#42;? oder: Wo wohnt der Herr &#42;&#42;&#42;? Es muß seinen Grund haben, daß sie diese scheinbar harmlose Frage vergessen, nachdem sie sie überhaupt in den Traum aufgenommen. Ich finde diesen Grund in dem Familiennamen selbst, der gleichzeitig Gegenstandsbedeutung hat, und zwar mehrfache, also einem „zweideutigen‘“ Worte gleichgesetzt werden kann. Ich kann diesen Namen leider nicht mitteilen, um zu zeigen, wie geschickt er verwendet worden ist, um „Zweideutiges“ und „Unanständiges“ zu bezeichnen. Es stützt diese Deutung, wenn wir in anderer Region des Traumes, wo das Material aus den Erinnerungen an den Tod der Tante stammt, in dem Satze „Sie sind schon auf den Friedhof gefahren“ gleichfalls eine Wortanspielung auf den Namen der Tante finden. In diesen unanständigen Worten wäre wohl der Hinweis auf eine zweite mündliche Quelle gelegen, da für sie das Wörterbuch nicht ausreicht. Ich wäre nicht erstaunt gewesen zu hören, daß Frau K. selbst, die Verleumderin, diese Quelle war. Dora hätte dann gerade sie edelmütig verschont, während sie die anderen Personen mit nahezu tückischer Rache verfolgte; hinter der schier unübersehbaren Reihe von Verschiebungen, die sich so ergeben, könnte man ein einfaches Moment, die tief wurzelnde homosexuelle Liebe zu Frau K., vermuten.
 
 <!-- id: freud-05-05-0193 -->
-
-<a id="freud-05-05-0193"></a>
 
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
@@ -3278,8 +2728,6 @@ Diese Arbeiten zur Aufklärung des zweiten Traumes hatten zwei Stunden in Anspru
 
 <!-- id: freud-05-05-0194 -->
 
-<a id="freud-05-05-0194"></a>
-
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 277 -->
@@ -3288,8 +2736,6 @@ Diese Arbeiten zur Aufklärung des zweiten Traumes hatten zwei Stunden in Anspru
 Zur dritten Sitzung trat sie mit den Worten an: „Wissen Sie, Herr Doktor, daß ich heute das letzte Mal hier bin?“ — Ich kann es nicht wissen, da Sie mir nichts davon gesagt haben. — „Ja, ich habe mir vorgenommen, bis Neujahr[⁷⁷](#freud-05-05-0319) halte ich es noch aus; länger will ich aber auf die Heilung nicht warten.“ — Sie wissen, daß Sie die Freiheit auszutreten, immer haben. Heute wollen wir aber noch arbeiten. Wann haben Sie den Entschluß gefaßt? — „Vor 14 Tagen, glaube ich.“ — Das klingt ja wie von einem Dienstmädchen, einer Gouvernante, 14tägige Kündigung. — „Eine Gouvernante, die gekündigt hat, war auch damals bei K., als ich sie in L. am See besuchte.“ — So? von der haben Sie noch nie erzählt. Bitte, erzählen Sie.
 
 <!-- id: freud-05-05-0319 -->
-
-<a id="freud-05-05-0319"></a>
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
@@ -3303,8 +2749,6 @@ Zur dritten Sitzung trat sie mit den Worten an: „Wissen Sie, Herr Doktor, daß
 
 <!-- id: freud-05-05-0195 -->
 
-<a id="freud-05-05-0195"></a>
-
 <!-- gw-pages: 268,269 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 279 -->
@@ -3314,8 +2758,6 @@ Zur dritten Sitzung trat sie mit den Worten an: „Wissen Sie, Herr Doktor, daß
 
 <!-- id: freud-05-05-0196 -->
 
-<a id="freud-05-05-0196"></a>
-
 <!-- gw-pages: 269,270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 280 -->
@@ -3324,8 +2766,6 @@ Zur dritten Sitzung trat sie mit den Worten an: „Wissen Sie, Herr Doktor, daß
 Da war also — wie übrigens ganz regelrecht — inmitten der Analyse ein Stück tatsächlichen Materials zum Vorscheine gekommen, das früher aufgeworfene Probleme lösen half. Ich konnte Dora sagen: Jetzt kenne ich das Motiv jenes Schlages, mit dem Sie die Werbung beantwortet haben. Es war nicht Kränkung über die an Sie gestellte Zumutung, sondern eifersüchtige Rache. Als Ihnen das Fräulein seine Geschichte erzählte, machten Sie noch von Ihrer Kunst Gebrauch, alles beiseite zu schieben, was Ihren Gefühlen nicht paßte. In dem Moment, da Herr K. die Worte gebrauchte: Ich habe nichts an meiner Frau, die er auch zu dem Fräulein gesagt, wurden neue Regungen in Ihnen wachgerufen, und die Wagschale kippte um. Sie sagten sich: Er wagt es, mich zu behandeln wie eine Gouvernante, eine dienende Person? Diese Hochmutskränkung zur Eifersucht und zu den bewußten besonnenen Motiven hinzu: das war endlich zu viel[⁷⁸](#freud-05-05-0320). Zum Beweise, wie sehr Sie unter dem Eindrucke der Geschichte des Fräuleins stehen, halte ich Ihnen die wiederholten Identifizierungen mit ihr im Traume und in Ihrem Benehmen vor. Sie sagen es den Eltern, was wir bisher nicht verstanden haben, wie das Fräulein es den Eltern geschrieben hat. Sie kündigen mir wie eine Gouvernante mit 14tägiger Kündigung. Der Brief im Traume, der Ihnen erlaubt, nach Hause zu kommen, ist ein Gegenstück zum Briefe der Eltern des Fräuleins, die es ihr verboten hatten.
 
 <!-- id: freud-05-05-0320 -->
-
-<a id="freud-05-05-0320"></a>
 
 <!-- gw-pages: 269 -->
 <!-- gw-status: collated -->
@@ -3339,8 +2779,6 @@ Da war also — wie übrigens ganz regelrecht — inmitten der Analyse ein Stüc
 
 <!-- id: freud-05-05-0197 -->
 
-<a id="freud-05-05-0197"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 282 -->
@@ -3349,8 +2787,6 @@ Da war also — wie übrigens ganz regelrecht — inmitten der Analyse ein Stüc
 „Warum habe ich es dann den Eltern nicht gleich erzählt?“
 
 <!-- id: freud-05-05-0337 -->
-
-<a id="freud-05-05-0337"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
@@ -3361,8 +2797,6 @@ Welche Zeit haben Sie denn verstreichen lassen?
 
 <!-- id: freud-05-05-0199 -->
 
-<a id="freud-05-05-0199"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 284 -->
@@ -3371,8 +2805,6 @@ Welche Zeit haben Sie denn verstreichen lassen?
 „Am letzten Juni fiel die Szene vor; am 14. Juli habe ich's der Mutter erzählt.“
 
 <!-- id: freud-05-05-0200 -->
-
-<a id="freud-05-05-0200"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
@@ -3383,8 +2815,6 @@ Also wieder 14 Tage, der für eine dienende Person charakteristische Termin! Ihr
 
 <!-- id: freud-05-05-0201 -->
 
-<a id="freud-05-05-0201"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 286 -->
@@ -3393,8 +2823,6 @@ Also wieder 14 Tage, der für eine dienende Person charakteristische Termin! Ihr
 „In den ersten Tagen nach der Abreise schickte er noch eine Ansichtskarte[⁷⁹](#freud-05-05-0321).“
 
 <!-- id: freud-05-05-0321 -->
-
-<a id="freud-05-05-0321"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
@@ -3408,8 +2836,6 @@ Also wieder 14 Tage, der für eine dienende Person charakteristische Termin! Ihr
 
 <!-- id: freud-05-05-0202 -->
 
-<a id="freud-05-05-0202"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 288 -->
@@ -3418,8 +2844,6 @@ Also wieder 14 Tage, der für eine dienende Person charakteristische Termin! Ihr
 Ja, als aber dann nichts weiter kam, da ließen Sie Ihrer Rache freien Lauf. Ich kann mir sogar vorstellen, daß damals noch Raum für die Nebenabsicht war, ihn durch die Anklage zum Hinreisen nach Ihrem Aufenthalte zu bewegen.
 
 <!-- id: freud-05-05-0203 -->
-
-<a id="freud-05-05-0203"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
@@ -3430,8 +2854,6 @@ Ja, als aber dann nichts weiter kam, da ließen Sie Ihrer Rache freien Lauf. Ich
 
 <!-- id: freud-05-05-0204 -->
 
-<a id="freud-05-05-0204"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 290 -->
@@ -3440,8 +2862,6 @@ Ja, als aber dann nichts weiter kam, da ließen Sie Ihrer Rache freien Lauf. Ich
 „Welche Genugtuung?“
 
 <!-- id: freud-05-05-0205 -->
-
-<a id="freud-05-05-0205"></a>
 
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
@@ -3452,8 +2872,6 @@ Ich fange nämlich an zu ahnen, daß Sie die Angelegenheit mit Herrn K. viel ern
 
 <!-- id: freud-05-05-0206 -->
 
-<a id="freud-05-05-0206"></a>
-
 <!-- gw-pages: 270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 292 -->
@@ -3463,8 +2881,6 @@ Ich fange nämlich an zu ahnen, daß Sie die Angelegenheit mit Herrn K. viel ern
 
 <!-- id: freud-05-05-0207 -->
 
-<a id="freud-05-05-0207"></a>
-
 <!-- gw-pages: 271,272 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 293 -->
@@ -3473,8 +2889,6 @@ Ich fange nämlich an zu ahnen, daß Sie die Angelegenheit mit Herrn K. viel ern
 Sollten Sie nicht gedacht haben, daß er sich von seiner Frau scheiden lassen will, um Sie zu heiraten? Und daß er jetzt nicht mehr will, weil er keinen Ersatz hat? Sie waren freilich vor zwei Jahren sehr jung, aber Sie haben mir selbst von der Mama erzählt, daß sie mit 17 Jahren verlobt war und dann zwei Jahre auf ihren Mann gewartet hat. Die Liebesgeschichte der Mutter wird gewöhnlich zum Vorbilde für die Tochter. Sie wollten also auch auf ihn warten und nahmen an, daß er nur warte, bis Sie reif genug seien, seine Frau zu werden[⁸⁰](#freud-05-05-0322). Ich stelle mir vor, daß es ein ganz ernsthafter Lebensplan bei Ihnen war. Sie haben nicht einmal das Recht zu behaupten, daß eine solche Absicht bei Herrn K. ausgeschlossen war, und haben mir genug von ihm erzählt, was direkt auf eine solche Absicht deutet[⁸¹](#freud-05-05-0323). Auch sein Benehmen in L. widerspricht dem nicht. Sie haben ihn ja nicht ausreden lassen und wissen nicht, was er Ihnen sagen wollte. Nebstbei wäre der Plan gar nicht so unmöglich auszuführen gewesen. Die Beziehungen des Papa zu Frau K., die Sie wahrscheinlich nur darum so lange unterstützt haben, boten Ihnen die Sicherheit, daß die Einwilligung der Frau zur Scheidung zu erreichen wäre, und beim Papa setzen Sie durch, was Sie wollen. Ja, wenn die Versuchung in L. einen anderen Ausgang genommen hätte, wäre dies für alle Teile die einzig mögliche Lösung gewesen. Ich meine auch, darum haben Sie den anderen Ausgang so bedauert und ihn in der Phantasie, die als Blinddarmentzündung auftrat, korrigiert. Es mußte also eine schwere Enttäuschung für Sie sein, als anstatt einer erneuten Werbung das Leugnen und die Schmähungen von seiten des Herrn K. der Erfolg Ihrer Anklage wurden. Sie gestehen zu, daß nichts Sie so sehr in Wut bringen kann, als wenn man glaubt, Sie hätten sich die Szene am See eingebildet. Ich weiß nun, woran Sie nicht erinnert werden wollen, daß Sie sich eingebildet, die Werbung sei ernsthaft und Herr K. werde nicht ablassen, bis Sie ihn geheiratet.
 
 <!-- id: freud-05-05-0322 -->
-
-<a id="freud-05-05-0322"></a>
 
 <!-- gw-pages: 271 -->
 <!-- gw-status: collated -->
@@ -3488,8 +2902,6 @@ Sollten Sie nicht gedacht haben, daß er sich von seiner Frau scheiden lassen wi
 
 <!-- id: freud-05-05-0323 -->
 
-<a id="freud-05-05-0323"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 295 -->
@@ -3502,8 +2914,6 @@ Sollten Sie nicht gedacht haben, daß er sich von seiner Frau scheiden lassen wi
 
 <!-- id: freud-05-05-0208 -->
 
-<a id="freud-05-05-0208"></a>
-
 <!-- gw-pages: 272,273 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 296 -->
@@ -3513,8 +2923,6 @@ Sie hatte zugehört, ohne wie sonst zu widersprechen. Sie schien ergriffen, nahm
 
 <!-- id: freud-05-05-0209 -->
 
-<a id="freud-05-05-0209"></a>
-
 <!-- gw-pages: 273 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 297 -->
@@ -3523,8 +2931,6 @@ Sie hatte zugehört, ohne wie sonst zu widersprechen. Sie schien ergriffen, nahm
 Ich weiß auch nicht, ob Herr K. mehr erreicht hätte, wäre ihm verraten worden, daß jener Schlag ins Gesicht keineswegs ein endgültiges „Nein“ Doras bedeutete, sondern der zuletzt geweckten Eifersucht entsprach, während noch die stärksten Regungen ihres Seelenlebens für ihn Partei nahmen. Würde er dieses erste „Nein“ überhört und seine Werbung mit überzeugender Leidenschaft fortgesetzt haben, so hätte der Erfolg leicht sein können, daß die Neigung des Mädchens sich über alle inneren Schwierigkeiten hinweggesetzt hätte. Aber ich meine, vielleicht ebenso leicht wäre sie nur gereizt worden, ihre Rachsucht um so ausgiebiger an ihm zu befriedigen. Auf welche Seite sich in dem Widerstreite der Motive die Entscheidung neigt, ob zur Aufhebung oder zur Verstärkung der Verdrängung, das ist niemals zu berechnen. Die Unfähigkeit zur Erfüllung der realen Liebesforderung ist einer der wesentlichsten Charakterzüge der Neurose; die Kranken sind vom Gegensatze zwischen der Realität und der Phantasie beherrscht. Was sie in ihren Phantasien am intensivsten ersehnen, davor fliehen sie doch, wenn es ihnen in Wirklichkeit entgegentritt, und den Phantasien überlassen sie sich am liebsten, wo sie eine Realisierung nicht mehr zu befürchten brauchen. Die Schranke, welche die Verdrängung aufgerichtet hat, kann allerdings unter dem Ansturme heftiger, real veranlaßter Erregungen fallen, die Neurose kann noch durch die Wirklichkeit überwunden werden. Wir können aber nicht allgemein berechnen, bei wem und wodurch diese Heilung möglich wäre[⁸²](#freud-05-05-0324).
 
 <!-- id: freud-05-05-0324 -->
-
-<a id="freud-05-05-0324"></a>
 
 <!-- gw-pages: 273,274 -->
 <!-- gw-status: collated -->
@@ -3538,8 +2944,6 @@ Ich weiß auch nicht, ob Herr K. mehr erreicht hätte, wäre ihm verraten worden
 
 <!-- id: freud-05-05-0326 -->
 
-<a id="freud-05-05-0326"></a>
-
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 299 -->
@@ -3548,8 +2952,6 @@ Ich weiß auch nicht, ob Herr K. mehr erreicht hätte, wäre ihm verraten worden
 ## IV
 
 <!-- id: freud-05-05-0327 -->
-
-<a id="freud-05-05-0327"></a>
 
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
@@ -3560,8 +2962,6 @@ Ich weiß auch nicht, ob Herr K. mehr erreicht hätte, wäre ihm verraten worden
 
 <!-- id: freud-05-05-0211 -->
 
-<a id="freud-05-05-0211"></a>
-
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 301 -->
@@ -3570,8 +2970,6 @@ Ich weiß auch nicht, ob Herr K. mehr erreicht hätte, wäre ihm verraten worden
 Ich habe diese Mitteilung zwar als Bruchstück einer Analyse angekündigt; man wird aber gefunden haben, daß sie in viel weiterem Umfange unvollständig ist, als sich nach diesem ihrem Titel erwarten ließ. Es geziemt sich wohl, daß ich versuche, diese keinesfalls zufälligen Auslassungen zu motivieren.
 
 <!-- id: freud-05-05-0212 -->
-
-<a id="freud-05-05-0212"></a>
 
 <!-- gw-pages: 275,276 -->
 <!-- gw-status: collated -->
@@ -3582,8 +2980,6 @@ Eine Reihe von Ergebnissen der Analyse ist weggeblieben, weil sie beim Abbruch d
 
 <!-- id: freud-05-05-0213 -->
 
-<a id="freud-05-05-0213"></a>
-
 <!-- gw-pages: 276,277 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 303 -->
@@ -3592,8 +2988,6 @@ Eine Reihe von Ergebnissen der Analyse ist weggeblieben, weil sie beim Abbruch d
 Diejenigen Fachgenossen, welche meine Theorie der Hysterie für eine rein psychologische gehalten und darum von vornherein für unfähig erklärt haben, ein pathologisches Problem zu lösen, werden aus dieser Abhandlung wohl entnehmen, daß ihr Vorwurf einen Charakter der Technik ungerechterweise auf die Theorie überträgt. Nur die therapeutische Technik ist rein psychologisch; die Theorie versäumt es keineswegs, auf die organische Grundlage der Neurose hinzuweisen, wenngleich sie dieselbe nicht in einer pathologisch-anatomischen Veränderung sucht und die zu erwartende chemische Veränderung als derzeit noch unfaßbar durch die Vorläufigkeit der organischen Funktion ersetzt. Der Sexualfunktion, in welcher ich die Begründung der Hysterie wie der Psychoneurosen überhaupt sehe, wird den Charakter eines organischen Faktors wohl niemand absprechen wollen. Eine. Theorie des Sexuallebens wird, wie ich vermute, der Annahme bestimmter, erregend wirkender Sexualstoffe nicht entbehren können. Die Intoxikationen und Abstinenzen beim Gebrauch gewisser chronischer Gifte stehen ja unter allen Krankheitsbildern, welche uns die Klinik kennen lehrt, den genuinen Psychoneurosen am nächsten.
 
 <!-- id: freud-05-05-0328 -->
-
-<a id="freud-05-05-0328"></a>
 
 <!-- gw-pages: 277 -->
 <!-- gw-status: collated -->
@@ -3604,8 +2998,6 @@ Was sich aber über das „somatische Entgegenkommen", über die infantilen Keim
 
 <!-- id: freud-05-05-0214 -->
 
-<a id="freud-05-05-0214"></a>
-
 <!-- gw-pages: 277,278 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 305 -->
@@ -3614,8 +3006,6 @@ Was sich aber über das „somatische Entgegenkommen", über die infantilen Keim
 Mit dieser soweit unvollständigen Veröffentlichung wollte ich doch zweierlei erreichen. Erstens als Ergänzung zu meinem Buche über die Traumdeutung zeigen, wie diese sonst unnütze Kunst zur Aufdeckung des Verborgenen und Verdrängten im Seelenleben verwendet werden kann; bei der Analyse der beiden hier mitgeteilten Träume ist dann auch die Technik des Traumdeutens, welche der psychoanalytischen ähnlich ist, berücksichtigt werden. Zweitens wollte ich Interesse für eine Reihe von Verhältnissen erwecken, welche heute der Wissenschaft noch völlig unbekannt sind, weil sie sich nur bei Anwendung dieses bestimmten Verfahrens entdecken lassen. Von der Komplikation der psychischen Vorgänge bei der Hysterie, dem Nebeneinander der verschiedenartigsten Regungen, der gegenseitigen Bindung der Gegensätze, den Verdrängungen und Verschiebungen u. a. m. hat wohl niemand eine richtige Ahnung haben könnnen. Janets Hervorhebung der idée fixe, die sich in das Symptom umsetzt, bedeutet nichts als eine wahrhaft kümmerliche Schematisierung. Man wird sich auch der Vermutung nicht erwehren können, daß Erregungen, deren zugehörige Vorstellungen der Bewußtseinsfähigkeit ermangeln, anders aufeinander einwirken, anders verlaufen und zu anderen Äußerungen führen als die von uns „normal“ genannten, deren Vorstellungsinhalt uns bewußt wird. Ist man soweit aufgeklärt, so steht dem Verständnis einer Therapie nichts mehr im Wege, welche neurotische Symptome aufhebt, indem sie Vorstellungen der ersteren Art in normale verwandelt.
 
 <!-- id: freud-05-05-0215 -->
-
-<a id="freud-05-05-0215"></a>
 
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
@@ -3626,8 +3016,6 @@ Es lag mir auch daran zu zeigen, daß die Sexualität nicht bloß als einmal auf
 
 <!-- id: freud-05-05-0216 -->
 
-<a id="freud-05-05-0216"></a>
-
 <!-- gw-pages: 278,279 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 307 -->
@@ -3636,8 +3024,6 @@ Es lag mir auch daran zu zeigen, daß die Sexualität nicht bloß als einmal auf
 Der Fall, aus dessen Kranken- und Behandlungsgeschichte ich hier ein Bruchstück veröffentlicht habe, ist auch nicht geeignet, den Wert der psychoanalytischen Therapie ins rechte Licht zu setzen. Nicht nur die Kürze der Behandlungsdauer, die kaum drei Monate betrug, sondern noch ein anderes dem Falle innewohnendes Moment haben es verhindert, daß die Kur mit der sonst zu erreichenden, vom Kranken und seinen Angehörigen zugestandenen Besserung abschloß, die mehr oder weniger nahe an vollkommene Heilung heranreicht. Solche erfreuliche Erfolge erzielt man, wo die Krankheitserscheinungen allein durch den inneren Konflikt zwischen den auf die Sexualität bezüglichen Regungen gehalten werden. Man sieht in diesen Fällen das Befinden der Kranken in dem Maße sich bessern, in dem man durch Übersetzung des pathogenen Materials in normales zur Lösung ihrer psychischen Aufgaben beigetragen hat. Anders ist der Verlauf, wo sich die Symptome in den Dienst äußerer Motive des Lebens gestellt haben, wie es auch bei Dora seit den letzten zwei Jahren geschehen war. Man ist überrascht und könnte leicht irre werden, wenn man erfährt, daß das Befinden der Kranken durch die selbst weit vorgeschrittene Arbeit nicht merklich geändert wird. In Wirklichkeit steht es nicht so arg; die Symptome schwinden zwar nicht unter der Arbeit, wohl aber eine Zeit lang nach derselben, wenn die Beziehungen zum Arzte gelöst sind. Der Aufschub der Heilung oder Besserung ist wirklich nur durch die Person der Arztes verursacht.
 
 <!-- id: freud-05-05-0217 -->
-
-<a id="freud-05-05-0217"></a>
 
 <!-- gw-pages: 279 -->
 <!-- gw-status: collated -->
@@ -3648,8 +3034,6 @@ Ich muß etwas weiter ausholen, um diesen Sachverhalt verständlich zu machen. W
 
 <!-- id: freud-05-05-0218 -->
 
-<a id="freud-05-05-0218"></a>
-
 <!-- gw-pages: 279,280 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 309 -->
@@ -3658,8 +3042,6 @@ Ich muß etwas weiter ausholen, um diesen Sachverhalt verständlich zu machen. W
 Was sind die Übertragungen? Es sind Neuauflagen, Nachbildungen von den Regungen und Phantasien, die während des Vordringens der Analyse erweckt und bewußt gemacht werden sollen, mit einer für die Gattung charakteristischen Ersetzung einer früheren Person durch die Person des Arztes. Um es anders zu sagen: eine ganze Reihe früherer psychischer Erlebnisse wird nicht als vergangen, sondern als aktuelle Beziehung zur Person des Arztes wieder lebendig. Es gibt solche Übertragungen, die sich im Inhalt von ihrem Vorbilde in gar nichts bis auf die Ersetzung unterscheiden. Das sind also, um in dem Gleichnisse zu bleiben, einfache Neudrucke, unveränderte Neuauflagen. Andere sind kunstvoller gemacht, sie haben eine Milderung ihres Inhaltes, eine Sublimierung, wie ich sage, erfahren und vermögen selbst bewußt Zu werden, indem sie sich an irgend eine geschickt verwertete reale Besonderheit an der Person oder in den Verhältnissen des Arztes anlehnen. Das sind also Neubearbeitungen, nicht mehr Neudrucke.
 
 <!-- id: freud-05-05-0219 -->
-
-<a id="freud-05-05-0219"></a>
 
 <!-- gw-pages: 280 -->
 <!-- gw-status: collated -->
@@ -3670,8 +3052,6 @@ Wenn man sich in die Theorie der analytischen Technik einläßt, kommt man zu de
 
 <!-- id: freud-05-05-0220 -->
 
-<a id="freud-05-05-0220"></a>
-
 <!-- gw-pages: 280,281 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 311 -->
@@ -3680,8 +3060,6 @@ Wenn man sich in die Theorie der analytischen Technik einläßt, kommt man zu de
 Man wird geneigt sein, es für einen schweren Nachteil des ohnehin unbequemen Verfahrens zu halten, daß dasselbe die Arbeit des Arztes durch Schöpfung einer neuen Gattung von krankhaften psychischen Produkten noch vermehrt, ja, wird vielleicht eine Schädigung des Kranken durch die analytische Kur aus der Existenz der Übertragungen ableiten wollen. Beides wäre irrig. Die Arbeit des Arztes wird durch die Übertragung nicht vermehrt; es kann ihm ja gleichgültig sein, ob er die betreffende Regung des Kranken in Verbindung mit seiner Person oder mit einer anderen zu überwinden hat. Die Kur nötigt aber auch dem Kranken mit der Übertragung keine neue Leistung auf, die er nicht auch sonst vollzogen hätte. Wenn Heilungen von Neurosen auch in Anstalten zustande kommen, wo psycho-analytische Behandlung ausgeschlossen ist, wenn man sagen konnte, daß die Hysterie nicht durch die Methode, sondern durch den Arzt geheilt wird, wenn sich eine Art von blinder Abhängigkeit und dauernder Fesselung des Kranken an den Arzt zu ergeben pflegt, der ihn durch hypnotische Suggestion von seinen Symptomen befreit hat, so ist die wissenschaftliche Erklärung für all dies in „Übertragungen“ zu sehen, die der Kranke regelmäßig auf die Person des Arztes vornimmt. Die psychoanalytische Kur schafft die Übertragung nicht, sie deckt sie bloß, wie anderes im Seelenleben Verborgene, auf. Der Unterschied äußert sich nur darin, daß der Kranke spontan bloß zärtliche und freundschaftliche Übertragungen zu seiner Heilung wachruft; wo dies nicht der Fall sein kann, reißt er sich so schnell wie möglich, unbeeinflußt vom Arzte, der ihm nicht „sympathisch“ ist, los. In der Psychoanalyse werden hingegen, entsprechend einer veränderten Motivenanlage, alle Regungen, auch die feindseligen, geweckt, durch Bewußtmachen für die Analyse verwertet, und dabei wird die Übertragung immer wieder vernichtet. Die Übertragung, die das größte Hindernis für die Psychoanalyse zu werden bestimmt ist, wird zum mächtigsten Hilfsmittel derselben, wenn es gelingt, sie jedesmal zu erraten und dem Kranken zu übersetzen[⁸³](#freud-05-05-0330).
 
 <!-- id: freud-05-05-0330 -->
-
-<a id="freud-05-05-0330"></a>
 
 <!-- gw-pages: 281 -->
 <!-- gw-status: collated -->
@@ -3695,8 +3073,6 @@ Man wird geneigt sein, es für einen schweren Nachteil des ohnehin unbequemen Ve
 
 <!-- id: freud-05-05-0221 -->
 
-<a id="freud-05-05-0221"></a>
-
 <!-- gw-pages: 282,283 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 313 -->
@@ -3706,8 +3082,6 @@ Ich mußte von der Übertragung sprechen, weil ich die Besonderheiten der Analys
 
 <!-- id: freud-05-05-0222 -->
 
-<a id="freud-05-05-0222"></a>
-
 <!-- gw-pages: 283,284 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 314 -->
@@ -3716,8 +3090,6 @@ Ich mußte von der Übertragung sprechen, weil ich die Besonderheiten der Analys
 In dem zweiten Traume Doras ist die Übertragung durch mehrere deutliche Anspielungen vertreten. Als sie ihn mir erzählte, wußte ich noch nicht, erfuhr es erst zwei Tage später, daß wir nur noch zwei Stunden Arbeit vor uns hatten, dieselbe Zeit, die sie vor dem Bilde der Sixtinischen Madonna verbracht, und die sie auch vermittelst einer Korrektur (zwei Stunden anstatt zweieinhalb Stunden) zum Maße des von ihr nicht zurückgelegten Weges um den See gemacht hatte. Das Streben und Warten im Traume, das sich auf den jungen Mann in Deutschland bezog und von ihrem Warten, bis Herr K. sie heiraten könne, herstammte, hatte sich schon einige Tage vorher in der Übertragung geäußert: Die Kur dauere ihr zu lange, sie werde nicht die Geduld haben, so lange zu warten, während sie in den ersten Wochen Einsicht genug gezeigt hatte, meine Ankündigung, ihre volle Herstellung werde etwa ein Jahr in Anspruch nehmen, ohne solchen Einspruch anzuhören. Die Ablehnung der Begleitung im Traume, sie wolle lieber allein gehen, die gleichfalls aus dem Besuche in der Dresdener Galerie herrührte, sollte ich ja an dem hiefür bestimmten Tage erfahren. Sie hatte wohl den Sinn: Da alle Männer so abscheulich sind, so will ich lieber nicht heiraten. Dies meine Rache.[⁸⁴](#freud-05-05-0331)
 
 <!-- id: freud-05-05-0331 -->
-
-<a id="freud-05-05-0331"></a>
 
 <!-- gw-pages: 284 -->
 <!-- gw-status: collated -->
@@ -3731,8 +3103,6 @@ In dem zweiten Traume Doras ist die Übertragung durch mehrere deutliche Anspiel
 
 <!-- id: freud-05-05-0223 -->
 
-<a id="freud-05-05-0223"></a>
-
 <!-- gw-pages: 284 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 316 -->
@@ -3741,8 +3111,6 @@ In dem zweiten Traume Doras ist die Übertragung durch mehrere deutliche Anspiel
 Wo Regungen der Grausamkeit und Motive der Rache, die schon im Leben zur Aufrechthaltung der Symptome verwendet worden sind, sich während der Kur auf den Arzt übertragen, ehe er Zeit gehabt hat, dieselben durch Rückführung auf ihre Quellen von seiner Person abzulösen, da darf es nicht Wunder nehmen, daß das Befinden der Kranken nicht den Einfluß seiner therapeutischen Bemühung zeigt. Denn wodurch könnte die Kranke sich wirksamer rächen, als indem sie an ihrer Person dartut, wie ohnmächtig und unfähig der Arzt ist? Dennoch bin ich geneigt, den therapeutischen Wert auch so fragmentarischer Behandlungen, wie die Doras war, nicht gering zu veranschlagen.
 
 <!-- id: freud-05-05-0224 -->
-
-<a id="freud-05-05-0224"></a>
 
 <!-- gw-pages: 284,285 -->
 <!-- gw-status: collated -->
@@ -3753,8 +3121,6 @@ Erst fünf Vierteljahre nach Abschluß der Behandlung und dieser Niederschrift e
 
 <!-- id: freud-05-05-0225 -->
 
-<a id="freud-05-05-0225"></a>
-
 <!-- gw-pages: 285,286 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 318 -->
@@ -3763,8 +3129,6 @@ Erst fünf Vierteljahre nach Abschluß der Behandlung und dieser Niederschrift e
 Es ging ihr dann ganz gut bis Mitte Oktober, um welche Zeit sich wieder ein Anfall von Stimmlosigkeit einstellte, der sechs Wochen lang anhielt. Über diese Mitteilung überrascht, frage ich, ob dafür ein Anlaß vorhanden war, und höre, daß der Anfall an ein heftiges Erschrecken' anschloß. Sie mußte zusehen, wie jemand von einem Wagen überfahren wurde. Endlich rückte sie damit heraus, daß der Unfall keinen anderen als Herrn K. betroffen hatte. Sie traf ihn eines Tages auf der Straße; er kam ihr an einer Stelle lebhaften Verkehres entgegen, blieb wie verworren vor ihr stehen und ließ sich in der Selbstvergessenheit von einem Wagen niederwerfen[⁸⁵](#freud-05-05-0332). Sie überzeugte sich übrigens, daß er ohne erheblichen Schaden davonkam. Es rege sich noch leise in ihr, wenn sie von dem Verhältnisse des Papas zu Frau K. reden höre, in welches sie sich sonst nicht mehr menge. Sie lebe ihren Studien, gedenke nicht zu heiraten.
 
 <!-- id: freud-05-05-0332 -->
-
-<a id="freud-05-05-0332"></a>
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
@@ -3778,8 +3142,6 @@ Es ging ihr dann ganz gut bis Mitte Oktober, um welche Zeit sich wieder ein Anfa
 
 <!-- id: freud-05-05-0226 -->
 
-<a id="freud-05-05-0226"></a>
-
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 320 -->
@@ -3788,8 +3150,6 @@ Es ging ihr dann ganz gut bis Mitte Oktober, um welche Zeit sich wieder ein Anfa
 Meine Hilfe suchte sie wegen einer rechtsseitigen Gesichtsneuralgie, die jetzt Tag und Nacht anhalte. Seit wann? „Seit genau vierzehn Tagen[⁸⁶](#freud-05-05-0333).“ — Ich mußte lächeln, da ich ihr nachweisen konnte, daß sie vor genau vierzehn Tagen eine mich betreffende Nachricht in der Zeitung gelesen, was sie auch bestätigte (1902).
 
 <!-- id: freud-05-05-0333 -->
-
-<a id="freud-05-05-0333"></a>
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
@@ -3803,8 +3163,6 @@ Meine Hilfe suchte sie wegen einer rechtsseitigen Gesichtsneuralgie, die jetzt T
 
 <!-- id: freud-05-05-0227 -->
 
-<a id="freud-05-05-0227"></a>
-
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 322 -->
@@ -3813,8 +3171,6 @@ Meine Hilfe suchte sie wegen einer rechtsseitigen Gesichtsneuralgie, die jetzt T
 Die angebliche Gesichtsneuralgie entsprach also einer Selbstbestrafung, der Reue wegen der Ohrfeige, die sie damals Herrn K. gegeben, und der daraus auf mich bezogenen Racheübertragung. Welche Art Hilfe sie von mir verlangen wollte, weiß ich nicht, aber ich versprach, ihr zu verzeihen, daß sie mich um die Befriedigung gebracht, sie weit gründlicher von ihrem Leiden zu befreien.
 
 <!-- id: freud-05-05-0228 -->
-
-<a id="freud-05-05-0228"></a>
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->

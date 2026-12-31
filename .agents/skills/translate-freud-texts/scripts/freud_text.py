@@ -65,7 +65,7 @@ def template(work):
              f"<!-- source-language: {work.language} -->", "<!-- target-language: zh -->",
              f"<!-- gw-volume: {work.volume} -->"]
     for b in work.blocks:
-        lines.extend(["", f"<!-- id: {b.id} -->", "", f'<a id="{b.id}"></a>', ""])
+        lines.extend(["", f"<!-- id: {b.id} -->", ""])
         lines.extend(f"<!-- {k}: {v} -->" for k, v in b.mapping().items())
         lines.extend(["", "> " + PENDING if b.meta["gw-type"] == "note" else PENDING])
     return join_notes("\n".join(lines) + "\n")
@@ -143,8 +143,8 @@ def additional_notes(text):
 
 
 def compare_block(src, dst, numbers):
-    if not dst.raw.strip().startswith(f'<a id="{src.id}"></a>') or dst.meta != src.mapping():
-        yield "锚点、段序、页码、类型、语种或注释归属改变"
+    if dst.id != src.id or dst.meta != src.mapping():
+        yield "段号、段序、页码、类型、语种或注释归属改变"
     if dst.body == PENDING:
         if dst.anchors != [src.id]:
             yield "未译段含多余锚点"

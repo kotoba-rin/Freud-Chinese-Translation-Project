@@ -14,8 +14,6 @@ GW XII, 303–306 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 
 <!-- id: freud-12-09-0001 -->
 
-<a id="freud-12-09-0001"></a>
-
 <!-- gw-pages: 305 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ Aus dem Brief einer amerikanischen Mutter: „Ich muß Dir erzählen, was die Kl
 
 <!-- id: freud-12-09-0002 -->
 
-<a id="freud-12-09-0002"></a>
-
 <!-- gw-pages: 305 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ Aus dem Brief einer amerikanischen Mutter: „Ich muß Dir erzählen, was die Kl
 Es scheint, daß die Mutter den Übergang von der ersten Äußerung des Kindes zur zweiten selbst verstanden hat. Das Kind will sagen: Ich weiß, daß die Kinder in der Mutter wachsen, und drückt dies Wissen nicht direkt, sondern symbolisch aus, indem es die Mutter durch die Mutter Erde ersetzt. Wir haben bereits aus vielen unzweifelhaften Beobachtungen erfahren, wie frühzeitig sich die Kinder der Symbole zu bedienen wissen.
 
 <!-- id: freud-12-09-0003 -->
-
-<a id="freud-12-09-0003"></a>
 
 <!-- gw-pages: 306 -->
 <!-- gw-status: read -->

@@ -14,8 +14,6 @@ GW XIV, 17–30 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n26
 
 <!-- id: freud-14-03-0001 -->
 
-<a id="freud-14-03-0001"></a>
-
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 17–30 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n26
 Meine und meiner Schüler Arbeiten vertreten mit stetig wachsender Entschiedenheit die Forderung, daß die Analyse der Neurotiker auch die erste Kindheitsperiode, die Zeit der Frühblüte des Sexuallebens, durchdringen müsse. Nur wenn man die ersten Äußerungen der mitgebrachten Triebkonstitution und die Wirkungen der frühesten Lebenseindrücke erforscht, kann man die Triebkräfte der späteren Neurose richtig erkennen und ist gesichert gegen die Irrtümer, zu denen man durch die Umbildungen und Überlagerungen der Reifezeit verlockt würde. Diese Forderung ist nicht nur theoretisch bedeutsam, sie hat auch praktische Wichtigkeit, denn sie scheidet unsere Bemühungen von der Arbeit solcher Ärzte, die, nur therapeutisch orientiert, sich eine Strecke weit analytischer Methoden bedienen. Solch eine Frühzeitanalyse ist langwierig, mühselig und stellt Ansprüche an Arzt und Patient, deren Erfüllung die Praxis nicht immer entgegenkommt. Sie führt ferner in Dunkelheiten, durch welche uns noch immer die Wegweiser fehlen. Ja, ich meine, man darf den Analytikern die Versicherung geben, daß ihrer wissenschaftlichen Arbeit die Gefahr, mechanisiert und damit uninteressant zu werden, auch für die nächsten Jahrzehnte nicht droht.
 
 <!-- id: freud-14-03-0002 -->
-
-<a id="freud-14-03-0002"></a>
 
 <!-- gw-pages: 20 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Im folgenden teile ich ein Ergebnis der analytischen Forschung mit, das sehr wic
 
 <!-- id: freud-14-03-0003 -->
 
-<a id="freud-14-03-0003"></a>
-
 <!-- gw-pages: 20 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Im folgenden teile ich ein Ergebnis der analytischen Forschung mit, das sehr wic
 Das ist nun alles anders geworden. Die Zeit vor mir ist begrenzt, sie wird nicht mehr vollständig von der Arbeit ausgenützt; die Gelegenheiten, neue Erfahrungen zu machen, kommen also nicht so reichlich. Wenn ich etwas Neues zu sehen glaube, bleibt es mir unsicher, ob ich die Bestätigung abwarten kann. Auch ist alles bereits abgeschöpft, was an der Oberfläche dahintrieb; das übrige muß in langsamer Bemühung aus der Tiefe geholt werden. Endlich bin ich nicht mehr allein, eine Schar von eifrigen Mitarbeitern ist bereit, sich auch das Unfertige, unsicher Erkannte zunutze zu machen, ich darf ihnen den Anteil der Arbeit überlassen, den ich sonst selbst besorgt hätte. So fühle ich mich gerechtfertigt, diesmal etwas mitzuteilen, was dringend der Nachprüfung bedarf, ehe es in seinem Wert oder Unwert erkannt werden kann.
 
 <!-- id: freud-14-03-0004 -->
-
-<a id="freud-14-03-0004"></a>
 
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Wenn wir die ersten psychischen Gestaltungen des Sexuallebens beim Kinde untersu
 
 <!-- id: freud-14-03-0005 -->
 
-<a id="freud-14-03-0005"></a>
-
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Wenn wir die ersten psychischen Gestaltungen des Sexuallebens beim Kinde untersu
 Die Situation des Ödipus-Komplexes ist die erste Station, die wir beim Knaben mit Sicherheit erkennen. Sie ist uns leicht verständlich, weil in ihr das Kind an demselben Objekt festhält, das es bereits in der vorhergehenden Säuglings- und Pflegeperiode mit seiner noch nicht genitalen Libido besetzt hatte. Auch daß es dabei den Vater als störenden Rivalen empfindet, den es beseitigen und ersetzen möchte, leitet sich glatt aus den realen Verhältnissen ab. Daß die Ödipus-Einstellung des Knaben der phallischen Phase angehört und an der Kastrationsangst, also am narzißtischen Interesse für das Genitale, zugrunde geht, habe ich an anderer Stelle[¹](#freud-14-03-0024) ausgeführt. Eine Erschwerung des Verständnisses ergibt sich aus der Komplikation, daß der Ödipus-Komplex selbst beim Knaben doppelsinnig angelegt ist, aktiv und passiv, der bisexuellen Anlage entsprechend. Der Knabe will auch als Liebesobjekt des Vaters die Mutter ersetzen, was wir als feminine Einstellung bezeichnen.
 
 <!-- id: freud-14-03-0024 -->
-
-<a id="freud-14-03-0024"></a>
 
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
@@ -83,8 +71,6 @@ Die Situation des Ödipus-Komplexes ist die erste Station, die wir beim Knaben m
 
 <!-- id: freud-14-03-0006 -->
 
-<a id="freud-14-03-0006"></a>
-
 <!-- gw-pages: 21,22 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ Die Situation des Ödipus-Komplexes ist die erste Station, die wir beim Knaben m
 An der Vorgeschichte des Ödipus-Komplexes beim Knaben ist uns noch lange nicht alles klar. Wir kennen aus ihr eine Identifizierung mit dem Vater zärtlicher Natur, welcher der Sinn der Rivalität bei der Mutter noch abgeht. Ein anderes Element dieser Vorzeit ist die, wie ich meine, nie ausbleibende masturbatorische Betätigung am Genitale, die frühkindliche Onanie, deren mehr oder minder gewalttätige Unterdrückung von seiten der Pflegepersonen den Kastrationskomplex aktiviert. Wir nehmen an, daß diese Onanie am Ödipus-Komplex hängt und die Abfuhr seiner Sexualerregung bedeutet. Ob sie von Anfang an diese Beziehung hat oder nicht vielmehr spontan als Organbetätigung auftritt und erst später den Anschluß an den Ödipuskomplex gewinnt, ist unsicher; die letztere Möglichkeit ist die weitaus wahrscheinlichere. Fraglich ist auch noch die Rolle des Bettnässens und seiner Abgewöhnung durch die Eingriffe der Erziehung. Wir bevorzugen die einfache Synthese, das fortgesetzte Bettnässen sei der Erfolg der Onanie, seine Unterdrückung werde vom Knaben wie eine Hemmung der Genitaltätigkeit, also im Sinne einer Kastrationsdrohung gewertet, aber ob wir damit jedesmal recht haben, steht dahin. Endlich läßt uns die Analyse schattenhaft erkennen, wie eine Belauschung des elterlichen Koitus in sehr früher Kinderzeit die erste sexuelle Erregung setzen und durch ihre nachträglichen Wirkungen der Ausgangspunkt für die ganze Sexualentwicklung werden kann. Die Onanie sowie die beiden Einstellungen des Ödipus-Komplexes knüpfen späterhin an den in der Folge gedeuteten Eindruck an. Allein wir können nicht annehmen, daß solche Koitusbeobachtungen ein regelmäßiges Vorkommnis sind, und stoßen hier mit dem Problem der „Urphantasien“ zusammen. So vieles ist also auch in der Vorgeschichte des Ödipus-Komplexes beim Knaben noch ungeklärt, harrt der Sichtung und der Entscheidung, ob immer der nämliche Hergang anzunehmen ist, oder ob nicht sehr verschiedenartige Vorstadien zum Treffpunkt der gleichen Endsituation führen.
 
 <!-- id: freud-14-03-0007 -->
-
-<a id="freud-14-03-0007"></a>
 
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
@@ -105,8 +89,6 @@ Der Ödipus-Komplex des kleinen Mädchens birgt ein Problem mehr als der des Kna
 
 <!-- id: freud-14-03-0008 -->
 
-<a id="freud-14-03-0008"></a>
-
 <!-- gw-pages: 22,23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -116,8 +98,6 @@ Jeder Analytiker hat die Frauen kennengelernt, die mit besonderer Intensität un
 
 <!-- id: freud-14-03-0009 -->
 
-<a id="freud-14-03-0009"></a>
-
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -126,8 +106,6 @@ Jeder Analytiker hat die Frauen kennengelernt, die mit besonderer Intensität un
 Nach einer Bemerkung des alten Kinderarztes Lindner[²](#freud-14-03-0025) entdeckt das Kind die lustspendende Genitalzone — Penis oder Klitoris — während des Wonnesaugens (Lutschens). Ich will es dahingestellt sein lassen, ob das Kind diese neugewonnene Lustquelle wirklich zum Ersatz für die kürzlich verlorene Brustwarze der Mutter nimmt, worauf spätere Phantasien (Fellatio) deuten mögen. Kurz, die Genitalzone wird irgendeinmal entdeckt und es scheint unberechtigt, den ersten Betätigungen an ihr einen psychischen Inhalt unterzulegen. Der nächste Schritt in der so beginnenden phallischen Phase ist aber nicht die Verknüpfung dieser Onanie mit den Objektbesetzungen des Ödipus-Komplexes, sondern eine folgenschwere Entdeckung, die dem kleinen Mädchen beschieden ist. Es bemerkt den auffällig sichtbaren, groß angelegten Penis eines Bruders oder Gespielen, erkennt ihn sofort als überlegenes Gegenstück seines eigenen, kleinen und versteckten Organs und ist von da an dem Penisneid verfallen.
 
 <!-- id: freud-14-03-0025 -->
-
-<a id="freud-14-03-0025"></a>
 
 <!-- gw-pages: 23 -->
 <!-- gw-status: collated -->
@@ -141,8 +119,6 @@ Nach einer Bemerkung des alten Kinderarztes Lindner[²](#freud-14-03-0025) entde
 
 <!-- id: freud-14-03-0010 -->
 
-<a id="freud-14-03-0010"></a>
-
 <!-- gw-pages: 23,24 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -152,8 +128,6 @@ Ein interessanter Gegensatz im Verhalten der beiden Geschlechter: Im analogen Fa
 
 <!-- id: freud-14-03-0011 -->
 
-<a id="freud-14-03-0011"></a>
-
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -162,8 +136,6 @@ Ein interessanter Gegensatz im Verhalten der beiden Geschlechter: Im analogen Fa
 Anders das kleine Mädchen. Sie ist im Nu fertig mit ihrem Urteil und ihrem Entschluß. Sie hat es gesehen, weiß, daß sie es nicht hat, und will es haben.[³](#freud-14-03-0026)
 
 <!-- id: freud-14-03-0026 -->
-
-<a id="freud-14-03-0026"></a>
 
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
@@ -177,8 +149,6 @@ Anders das kleine Mädchen. Sie ist im Nu fertig mit ihrem Urteil und ihrem Ents
 
 <!-- id: freud-14-03-0012 -->
 
-<a id="freud-14-03-0012"></a>
-
 <!-- gw-pages: 24 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -188,8 +158,6 @@ An dieser Stelle zweigt der sogenannte Männlichkeitskomplex des Weibes ab, welc
 
 <!-- id: freud-14-03-0013 -->
 
-<a id="freud-14-03-0013"></a>
-
 <!-- gw-pages: 25 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -198,8 +166,6 @@ An dieser Stelle zweigt der sogenannte Männlichkeitskomplex des Weibes ab, welc
 Die psychischen Folgen des Penisneides, so weit er nicht in der Reaktionsbildung des Männlichkeitskomplexes aufgeht, sind vielfältige und weittragende. Mit der Anerkennung seiner narzißtischen Wunde stellt sich — gleichsam als Narbe — ein Minderwertigkeitsgefühl beim Weibe her. Nachdem es den ersten Versuch, seinen Penismangel als persönliche Strafe zu erklären, überwunden und die Allgemeinheit dieses Geschlechtscharakters erfaßt hat, beginnt es, die Geringschätzung des Mannes für das in einem entscheidenden Punkt verkürzte Geschlecht zu teilen und hält wenigstens in diesem Urteil an der eigenen Gleichstellung mit dem Manne fest.[⁴](#freud-14-03-0027)
 
 <!-- id: freud-14-03-0027 -->
-
-<a id="freud-14-03-0027"></a>
 
 <!-- gw-pages: 25 -->
 <!-- gw-status: collated -->
@@ -213,8 +179,6 @@ Die psychischen Folgen des Penisneides, so weit er nicht in der Reaktionsbildung
 
 <!-- id: freud-14-03-0014 -->
 
-<a id="freud-14-03-0014"></a>
-
 <!-- gw-pages: 25,26 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -223,8 +187,6 @@ Die psychischen Folgen des Penisneides, so weit er nicht in der Reaktionsbildung
 Auch wenn der Penisneid auf sein eigentliches Objekt verzichtet hat, hört er nicht auf zu existieren, er lebt in der Charaktereigenschaft der Eifersucht mit leichter Verschiebung fort. Gewiß ist die Eifersucht nicht allein einem Geschlecht eigen und begründet sich auf einer breiteren Basis, aber ich meine, daß sie doch im Seelenleben des Weibes eine weitaus größere Rolle spielt, weil sie aus der Quelle des abgelenkten Penisneides eine ungeheure Verstärkung bezieht. Ehe ich noch diese Ableitung der Eifersucht kannte, hatte ich für die bei Mädchen so häufige Onaniephantasie „Ein Kind wird geschlagen“ eine erste Phase konstruiert, in der sie die Bedeutung hat, ein anderes Kind, auf das man als Rivalen eifersüchtig ist, soll geschlagen werden.[⁵](#freud-14-03-0028) Diese Phantasie scheint ein Relikt aus der phallischen Periode der Mädchen; die eigentümliche Starrheit, die mir an der monotonen Formel: Ein Kind wird geschlagen, auffiel, läßt wahrscheinlich noch eine besondere Deutung zu. Das Kind, das da geschlagen — geliebkost wird, mag im Grunde nichts anderes sein, als die Klitoris selbst, so daß die Aussage zu allertiefst das Eingeständnis der Masturbation enthält, die sich vom Anfang in der phallischen Phase bis in späte Zeiten an den Inhalt der Formel knüpft.
 
 <!-- id: freud-14-03-0028 -->
-
-<a id="freud-14-03-0028"></a>
 
 <!-- gw-pages: 25 -->
 <!-- gw-status: collated -->
@@ -238,8 +200,6 @@ Auch wenn der Penisneid auf sein eigentliches Objekt verzichtet hat, hört er ni
 
 <!-- id: freud-14-03-0015 -->
 
-<a id="freud-14-03-0015"></a>
-
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -248,8 +208,6 @@ Auch wenn der Penisneid auf sein eigentliches Objekt verzichtet hat, hört er ni
 Eine dritte Abfolge des Penisneides scheint die Lockerung des zärtlichen Verhältnisses zum Mutterobjekt. Man versteht den Zusammenhang nicht sehr gut, überzeugt sich aber, daß am Ende fast immer die Mutter für den Penismangel verantwortlich gemacht wird, die das Kind mit so ungenügender Ausrüstung in die Welt geschickt hat. Der historische Hergang ist oft der, daß bald nach der Entdeckung der Benachteiligung am Genitale Eifersucht gegen ein anderes Kind auftritt, das von der Mutter angeblich mehr geliebt wird, wodurch eine Motivierung für die Lösung von der Mutterbindung gewonnen ist. Dazu stimmt es dann, wenn dies von der Mutter bevorzugte Kind das erste Objekt der in Masturbation auslaufenden Schlagephantasie wird.
 
 <!-- id: freud-14-03-0016 -->
-
-<a id="freud-14-03-0016"></a>
 
 <!-- gw-pages: 26,27 -->
 <!-- gw-status: collated -->
@@ -260,8 +218,6 @@ Eine andere überraschende Wirkung des Penisneides — oder der Entdeckung der M
 
 <!-- id: freud-14-03-0017 -->
 
-<a id="freud-14-03-0017"></a>
-
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -270,8 +226,6 @@ Eine andere überraschende Wirkung des Penisneides — oder der Entdeckung der M
 Ich kann mir diese Auflehnung des kleinen Mädchens gegen die phallische Onanie nicht anders als durch die Annahme erklären, daß ihm diese lustbringende Betätigung durch ein nebenher gehendes Moment arg verleidet wird. Dieses Moment brauchte man dann nicht weit weg zu suchen; es müßte die mit dem Penisneid verknüpfte narzißtische Kränkung sein, die Mahnung, daß man es in diesem Punkte doch nicht mit dem Knaben aufnehmen kann und darum die Konkurrenz mit ihm am besten unterläßt. In solcher Weise drängt die Erkenntnis des anatomischen Geschlechtsunterschieds das kleine Mädchen von der Männlichkeit und von der männlichen Onanie weg in neue Bahnen, die zur Entfaltung der Weiblichkeit führen.
 
 <!-- id: freud-14-03-0018 -->
-
-<a id="freud-14-03-0018"></a>
 
 <!-- gw-pages: 27,28 -->
 <!-- gw-status: collated -->
@@ -282,8 +236,6 @@ Vom Ödipus-Komplex war bisher nicht die Rede, er hatte auch soweit keine Rolle 
 
 <!-- id: freud-14-03-0019 -->
 
-<a id="freud-14-03-0019"></a>
-
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -292,8 +244,6 @@ Vom Ödipus-Komplex war bisher nicht die Rede, er hatte auch soweit keine Rolle 
 Ich habe nun das Wesentliche gesagt, das ich zu sagen hatte, und mache halt, um das Ergebnis zu überblicken. Wir haben Einsicht in die Vorgeschichte des Ödipus-Komplexes beim Mädchen bekommen. Das Entsprechende beim Knaben ist ziemlich unbekannt. Beim Mädchen ist der Ödipus-Komplex eine sekundäre Bildung. Die Auswirkungen des Kastrationskomplexes gehen ihm vorher und bereiten ihn vor. Für das Verhältnis zwischen Ödipus- und Kastrationskomplex stellt sich ein fundamentaler Gegensatz der beiden Geschlechter her. Während der Ödipus-Komplex des Knaben am Kastrationskomplex zugrunde geht,[⁶](#freud-14-03-0029) wird der des Mädchens durch den Kastrationskomplex ermöglicht und eingeleitet. Dieser Widerspruch erhält seine Aufklärung, wenn man erwägt, daß der Kastrationskomplex dabei immer im Sinne seines Inhaltes wirkt, hemmend und einschränkend für die Männlichkeit, befördernd auf die Weiblichkeit. Die Differenz in diesem Stück der Sexualentwicklung beim Mann und Weib ist eine begreifliche Folge der anatomischen Verschiedenheit der Genitalien und der damit verknüpften psychischen Situation, sie entspricht dem Unterschied von vollzogener und bloß angedrohter Kastration. Unser Ergebnis ist also im Grunde eine Selbstverständlichkeit, die man hätte vorhersehen können.
 
 <!-- id: freud-14-03-0029 -->
-
-<a id="freud-14-03-0029"></a>
 
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
@@ -307,8 +257,6 @@ Ich habe nun das Wesentliche gesagt, das ich zu sagen hatte, und mache halt, um 
 
 <!-- id: freud-14-03-0020 -->
 
-<a id="freud-14-03-0020"></a>
-
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -317,8 +265,6 @@ Ich habe nun das Wesentliche gesagt, das ich zu sagen hatte, und mache halt, um 
 Indes der Ödipus-Komplex ist etwas so Bedeutsames, daß es auch nicht folgenlos bleiben kann, auf welche Weise man in ihn hineingeraten und von ihm losgekommen ist. Beim Knaben — so habe ich in der letzterwähnten Publikation ausgeführt, an die ich hier überhaupt anknüpfe — wird der Komplex nicht einfach verdrängt, er zerschellt förmlich unter dem Schock der Kastrationsdrohung. Seine libidinösen Besetzungen werden aufgegeben, desexualisiert und zum Teil sublimiert, seine Objekte dem Ich einverleibt, wo sie den Kern des Über-Ichs bilden und dieser Neuformation charakteristische Eigenschaften verleihen. Im normalen, besser gesagt: im idealen Falle besteht dann auch im Unbewußten kein Ödipus-Komplex mehr, das Über-Ich ist sein Erbe geworden. Da der Penis — im Sinne Ferenczis — seine außerordentlich hohe narzißtische Besetzung seiner organischen Bedeutung für die Fortsetzung der Art verdankt, kann man die Katastrophe des Ödipus-Komplexes — die Abwendung vom Inzest, die Einsetzung von Gewissen und Moral — als einen Sieg der Generation über das Individuum auffassen. Ein interessanter Gesichtspunkt, wenn man erwägt, daß die Neurose auf einem Sträuben des Ichs gegen den Anspruch der Sexualfunktion beruht. Aber das Verlassen des Standpunktes der individuellen Psychologie führt zunächst nicht zur Klärung der verschlungenen Beziehungen.
 
 <!-- id: freud-14-03-0021 -->
-
-<a id="freud-14-03-0021"></a>
 
 <!-- gw-pages: 29,30 -->
 <!-- gw-status: collated -->
@@ -329,8 +275,6 @@ Beim Mädchen entfällt das Motiv für die Zertrümmerung des Ödipus-Komplexes.
 
 <!-- id: freud-14-03-0022 -->
 
-<a id="freud-14-03-0022"></a>
-
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -339,8 +283,6 @@ Beim Mädchen entfällt das Motiv für die Zertrümmerung des Ödipus-Komplexes.
 Ich bin geneigt, den hier vorgebrachten Ausführungen über die psychischen Folgen des anatomischen Geschlechtsunterschieds Wert beizulegen, aber ich weiß, daß diese Schätzung nur aufrechtzuhalten ist, wenn sich die an einer Handvoll Fällen gemachten Funde allgemein bestätigen und als typisch herausstellen. Sonst bliebe es eben ein Beitrag zur Kenntnis der mannigfaltigen Wege in der Entwicklung des Sexuallebens.
 
 <!-- id: freud-14-03-0023 -->
-
-<a id="freud-14-03-0023"></a>
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->

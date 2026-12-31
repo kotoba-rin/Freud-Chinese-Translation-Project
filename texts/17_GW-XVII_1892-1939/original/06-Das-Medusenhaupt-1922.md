@@ -16,8 +16,6 @@ GW XVII, 45–48 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n6
 
 <!-- id: freud-17-06-0001 -->
 
-<a id="freud-17-06-0001"></a>
-
 <!-- gw-pages: 46 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XVII, 45–48 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n6
 
 <!-- id: freud-17-06-0002 -->
 
-<a id="freud-17-06-0002"></a>
-
 <!-- gw-pages: 47 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -38,8 +34,6 @@ GW XVII, 45–48 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n6
 Die Deutung einzelner mythologischer Gebilde ist von uns nicht oft versucht worden. Sie liegt für das abgeschnittene, Grauen erweckende Haupt der Meduse nahe.
 
 <!-- id: freud-17-06-0003 -->
-
-<a id="freud-17-06-0003"></a>
 
 <!-- gw-pages: 47 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ Kopfabschneiden=Kastrieren. Der Schreck der Meduse ist also Kastrationsschreck, 
 
 <!-- id: freud-17-06-0004 -->
 
-<a id="freud-17-06-0004"></a>
-
 <!-- gw-pages: 47 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ Kopfabschneiden=Kastrieren. Der Schreck der Meduse ist also Kastrationsschreck, 
 Wenn die Haare des Medusenhauptes von der Kunst so oft als Schlangen gebildet werden, so stammen diese wieder aus dem Kastrationskomplex und merkwürdig, so schrecklich sie an sich wirken, dienen sie doch eigentlich der Milderung des Grauens, denn sie ersetzen den Penis, dessen Fehlen die Ursache des Grauens ist. — Eine technische Regel: Vervielfältigung der Penissymbole bedeutet Kastration, ist hier bestätigt.
 
 <!-- id: freud-17-06-0005 -->
-
-<a id="freud-17-06-0005"></a>
 
 <!-- gw-pages: 47 -->
 <!-- gw-status: read -->
@@ -72,8 +62,6 @@ Der Anblick des Medusenhaupts macht starr vor Schreck, verwandelt den Beschauer 
 
 <!-- id: freud-17-06-0006 -->
 
-<a id="freud-17-06-0006"></a>
-
 <!-- gw-pages: 47,48 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Der Anblick des Medusenhaupts macht starr vor Schreck, verwandelt den Beschauer 
 Dies Symbol des Grauens trägt die jungfräuliche Göttin Athene an ihrem Gewand. Mit Recht, sie wird dadurch zum unnahbaren, jedes sexuelle Gelüste abwehrenden Weib. Sie trägt doch das erschreckende Genitale der Mutter zur Schau. Den durchgängig stark homosexuellen Griechen konnte die Darstellung des durch seine Kastration abschreckenden Weibes nicht fehlen.
 
 <!-- id: freud-17-06-0007 -->
-
-<a id="freud-17-06-0007"></a>
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@ Wenn das Medusenhaupt die Darstellung des weiblichen Genitales ersetzt, vielmehr
 
 <!-- id: freud-17-06-0008 -->
 
-<a id="freud-17-06-0008"></a>
-
 <!-- gw-pages: 48 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ Wenn das Medusenhaupt die Darstellung des weiblichen Genitales ersetzt, vielmehr
 Auch das erigierte männliche Glied dient als Apotropaeon, aber kraft eines anderen Mechanismus. Das Zeigen des Penis — und all seine Surrogate — will sagen: Ich fürchte mich nicht vor dir, ich trotze dir, ich habe einen Penis. Das ist also ein anderer Weg zur Einschüchterung des bösen Geistes.
 
 <!-- id: freud-17-06-0009 -->
-
-<a id="freud-17-06-0009"></a>
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: read -->

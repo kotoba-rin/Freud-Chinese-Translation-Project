@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-02-0001 -->
 
-<a id="gw-bib-02-0001"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -22,8 +20,6 @@
 ## DIE TRAUMDEUTUNG
 
 <!-- id: gw-bib-02-0002 -->
-
-<a id="gw-bib-02-0002"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -35,8 +31,6 @@
 
 <!-- id: gw-bib-02-0003 -->
 
-<a id="gw-bib-02-0003"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -46,8 +40,6 @@
 1900 Im Verlag Franz Deuticke, Leipzig und Wien.
 
 <!-- id: gw-bib-02-0004 -->
-
-<a id="gw-bib-02-0004"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -59,8 +51,6 @@
 
 <!-- id: gw-bib-02-0005 -->
 
-<a id="gw-bib-02-0005"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -70,8 +60,6 @@
 1911 Dritte, vermehrte Auflage, im gleichen Verlag.
 
 <!-- id: gw-bib-02-0006 -->
-
-<a id="gw-bib-02-0006"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -83,8 +71,6 @@
 
 <!-- id: gw-bib-02-0007 -->
 
-<a id="gw-bib-02-0007"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@
 1919 Fünfte, vermehrte Auflage. Mit Beiträgen von Dr. Otto Rank. Im gleichen Verlag.
 
 <!-- id: gw-bib-02-0008 -->
-
-<a id="gw-bib-02-0008"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -107,8 +91,6 @@
 
 <!-- id: gw-bib-02-0009 -->
 
-<a id="gw-bib-02-0009"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -118,8 +100,6 @@
 1922 Siebente Auflage. Mit Beiträgen von Dr. Otto Rank. Im gleichen Verlag.
 
 <!-- id: gw-bib-02-0010 -->
-
-<a id="gw-bib-02-0010"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -131,8 +111,6 @@
 
 <!-- id: gw-bib-02-0011 -->
 
-<a id="gw-bib-02-0011"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -142,8 +120,6 @@
 1930 Achte, veränderte, Auflage. Verlag Franz Deuticke, Leipzig und Wien.
 
 <!-- id: gw-bib-02-0012 -->
-
-<a id="gw-bib-02-0012"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -155,8 +131,6 @@
 
 <!-- id: gw-bib-02-0013 -->
 
-<a id="gw-bib-02-0013"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -166,8 +140,6 @@
 1913 Übersetzt von A. A. Brill. George Allen & Co. Ltd., London.
 
 <!-- id: gw-bib-02-0014 -->
-
-<a id="gw-bib-02-0014"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -179,8 +151,6 @@
 
 <!-- id: gw-bib-02-0015 -->
 
-<a id="gw-bib-02-0015"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -190,8 +160,6 @@
 1932 Dritte, durchgesehene Auflage, George Allen & Unwin, Ltd., London, The Macmillan Company, New York.
 
 <!-- id: gw-bib-02-0016 -->
-
-<a id="gw-bib-02-0016"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -203,8 +171,6 @@
 
 <!-- id: gw-bib-02-0017 -->
 
-<a id="gw-bib-02-0017"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -214,8 +180,6 @@
 1926 Übersetzt von J. Meyerson. Bibliotheque de Philosophie Contemporaine. Librairie Felix Alcan, Paris.
 
 <!-- id: gw-bib-02-0018 -->
-
-<a id="gw-bib-02-0018"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -227,8 +191,6 @@
 
 <!-- id: gw-bib-02-0019 -->
 
-<a id="gw-bib-02-0019"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -238,8 +200,6 @@
 1930 Übersetzt von Shiuseki Riozo, Verlag „Ars“, Tokio.
 
 <!-- id: gw-bib-02-0020 -->
-
-<a id="gw-bib-02-0020"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -251,8 +211,6 @@
 
 <!-- id: gw-bib-02-0021 -->
 
-<a id="gw-bib-02-0021"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -262,8 +220,6 @@
 1913 Übersetzt von Dr. Kotik, Moskau.
 
 <!-- id: gw-bib-02-0022 -->
-
-<a id="gw-bib-02-0022"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -275,8 +231,6 @@
 
 <!-- id: gw-bib-02-0023 -->
 
-<a id="gw-bib-02-0023"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -286,8 +240,6 @@
 1927 Übersetzt von John Landquist. Verlag Albert Bonnier, Stockholm.
 
 <!-- id: gw-bib-02-0024 -->
-
-<a id="gw-bib-02-0024"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -299,8 +251,6 @@
 
 <!-- id: gw-bib-02-0025 -->
 
-<a id="gw-bib-02-0025"></a>
-
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -310,8 +260,6 @@
 1922 Übersetzt von Luis Lopez-Ballesteros y de Torres. Als Band VI und VII der „Obras Completas“, Biblioteca Nueva, Madrid.
 
 <!-- id: gw-bib-02-0026 -->
-
-<a id="gw-bib-02-0026"></a>
 
 <!-- gw-pages: 701 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -325,8 +273,6 @@
 
 <!-- id: gw-bib-02-0027 -->
 
-<a id="gw-bib-02-0027"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -336,8 +282,6 @@
 *In tschechischer Sprache:*
 
 <!-- id: gw-bib-02-0028 -->
-
-<a id="gw-bib-02-0028"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -349,8 +293,6 @@
 
 <!-- id: gw-bib-02-0029 -->
 
-<a id="gw-bib-02-0029"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -360,8 +302,6 @@
 *In ungarischer Sprache:*
 
 <!-- id: gw-bib-02-0030 -->
-
-<a id="gw-bib-02-0030"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -373,8 +313,6 @@
 
 <!-- id: gw-bib-02-0031 -->
 
-<a id="gw-bib-02-0031"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -384,8 +322,6 @@
 ## ÜBER DEN TRAUM
 
 <!-- id: gw-bib-02-0032 -->
-
-<a id="gw-bib-02-0032"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -397,8 +333,6 @@
 
 <!-- id: gw-bib-02-0033 -->
 
-<a id="gw-bib-02-0033"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -408,8 +342,6 @@
 1901 In „Grenzfragen des Nerven- und Seelenlebens“, herausgegeben von Löwenfeld und Kurella, Verlag J. F. Bergmann, Wiesbaden.
 
 <!-- id: gw-bib-02-0034 -->
-
-<a id="gw-bib-02-0034"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -421,8 +353,6 @@
 
 <!-- id: gw-bib-02-0035 -->
 
-<a id="gw-bib-02-0035"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -432,8 +362,6 @@
 1922 Dritte Auflage, im gleichen Verlag.
 
 <!-- id: gw-bib-02-0036 -->
-
-<a id="gw-bib-02-0036"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -445,8 +373,6 @@
 
 <!-- id: gw-bib-02-0037 -->
 
-<a id="gw-bib-02-0037"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -456,8 +382,6 @@
 1931 In „Kleine Schriften zur Sexualtheorie und zur Traumlehre“ Kleinoktavausgabe, im gleichen Verlag.
 
 <!-- id: gw-bib-02-0038 -->
-
-<a id="gw-bib-02-0038"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -469,8 +393,6 @@
 
 <!-- id: gw-bib-02-0039 -->
 
-<a id="gw-bib-02-0039"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -480,8 +402,6 @@
 1914 Übersetzt von M. D. Eder, Verlag W. Heinemann, London.
 
 <!-- id: gw-bib-02-0040 -->
-
-<a id="gw-bib-02-0040"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -493,8 +413,6 @@
 
 <!-- id: gw-bib-02-0041 -->
 
-<a id="gw-bib-02-0041"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -504,8 +422,6 @@
 1925 Übersetzt von Hélène Legros. In „Les Documents Bleus“, Paris.
 
 <!-- id: gw-bib-02-0042 -->
-
-<a id="gw-bib-02-0042"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -517,8 +433,6 @@
 
 <!-- id: gw-bib-02-0043 -->
 
-<a id="gw-bib-02-0043"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -528,8 +442,6 @@
 1920 Übersetzt von Otto Gelsted. In einem Sammelband (zusammen mit „Das Unbewusste“ und „Über Psychoanalyse“), Martins Verlag, Kopenhagen.
 
 <!-- id: gw-bib-02-0044 -->
-
-<a id="gw-bib-02-0044"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -541,8 +453,6 @@
 
 <!-- id: gw-bib-02-0045 -->
 
-<a id="gw-bib-02-0045"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -552,8 +462,6 @@
 1913 Übersetzt von J. Stärcke. Verlag S. C. van Doesburgn, Leiden.
 
 <!-- id: gw-bib-02-0046 -->
-
-<a id="gw-bib-02-0046"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -565,8 +473,6 @@
 
 <!-- id: gw-bib-02-0047 -->
 
-<a id="gw-bib-02-0047"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -576,8 +482,6 @@
 *In italienischer Sprache:*
 
 <!-- id: gw-bib-02-0048 -->
-
-<a id="gw-bib-02-0048"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -589,8 +493,6 @@
 
 <!-- id: gw-bib-02-0049 -->
 
-<a id="gw-bib-02-0049"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -600,8 +502,6 @@
 *In japanischer Sprache:*
 
 <!-- id: gw-bib-02-0050 -->
-
-<a id="gw-bib-02-0050"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -613,8 +513,6 @@
 
 <!-- id: gw-bib-02-0051 -->
 
-<a id="gw-bib-02-0051"></a>
-
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -624,8 +522,6 @@
 *In polnischer Sprache:*
 
 <!-- id: gw-bib-02-0052 -->
-
-<a id="gw-bib-02-0052"></a>
 
 <!-- gw-pages: 702 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -639,8 +535,6 @@
 
 <!-- id: gw-bib-02-0053 -->
 
-<a id="gw-bib-02-0053"></a>
-
 <!-- gw-pages: 703 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -650,8 +544,6 @@
 *In russischer Sprache:*
 
 <!-- id: gw-bib-02-0054 -->
-
-<a id="gw-bib-02-0054"></a>
 
 <!-- gw-pages: 703 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -663,8 +555,6 @@
 
 <!-- id: gw-bib-02-0055 -->
 
-<a id="gw-bib-02-0055"></a>
-
 <!-- gw-pages: 703 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -674,8 +564,6 @@
 *In schwedischer Sprache:*
 
 <!-- id: gw-bib-02-0056 -->
-
-<a id="gw-bib-02-0056"></a>
 
 <!-- gw-pages: 703 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -687,8 +575,6 @@
 
 <!-- id: gw-bib-02-0057 -->
 
-<a id="gw-bib-02-0057"></a>
-
 <!-- gw-pages: 703 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -698,8 +584,6 @@
 *In spanischer Sprache:*
 
 <!-- id: gw-bib-02-0058 -->
-
-<a id="gw-bib-02-0058"></a>
 
 <!-- gw-pages: 703 -->
 <!-- gw-scan: GW-02.pdf -->
@@ -711,8 +595,6 @@
 
 <!-- id: gw-bib-02-0059 -->
 
-<a id="gw-bib-02-0059"></a>
-
 <!-- gw-pages: 703 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -723,8 +605,6 @@
 
 <!-- id: gw-bib-02-0060 -->
 
-<a id="gw-bib-02-0060"></a>
-
 <!-- gw-pages: 703 -->
 <!-- gw-scan: GW-02.pdf -->
 <!-- gw-status: read -->
@@ -734,8 +614,6 @@
 1915 Übersetzt von S. Ferenczi, Verlag Mano Dick, Budapest.
 
 <!-- id: gw-bib-02-0061 -->
-
-<a id="gw-bib-02-0061"></a>
 
 <!-- gw-pages: 703 -->
 <!-- gw-scan: GW-02.pdf -->

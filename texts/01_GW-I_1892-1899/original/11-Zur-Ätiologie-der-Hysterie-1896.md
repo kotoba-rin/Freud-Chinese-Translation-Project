@@ -14,8 +14,6 @@ GW I, 423–459 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n436
 
 <!-- id: freud-01-11-0001 -->
 
-<a id="freud-01-11-0001"></a>
-
 <!-- gw-pages: 425,426 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW I, 423–459 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n436
 Meine Herren! Wenn wir daran gehen, uns eine Meinung über die Verursachung eines krankhaften Zustandes wie die Hysterie zu bilden, betreten wir zunächst den Weg der anamnestischen Forschung, indem wir den Kranken oder dessen Umgebung ins Verhör darüber nehmen, auf welche schadlichen Einflüsse sie selbst die Erkrankung an jenen neurotischen Symptomen zurückführen. Was wir so in Erfahrung bringen, ist selbstverständlich durch alle jene Momente verfälscht, die einem Kranken die Erkenntnis des eigenen Zustandes zu verhüllen pflegen, durch seinen Mangel an wissenschaftlichem Verständnis für ätiologische Wirkungen, durch den Fehlschluß des post hoc, ergo propter hoc, durch die Unlust, gewisser Noxen und Traumen zu gedenken oder ihrer Erwähnung zu tun. Wir halten darum bei solcher anamnestischer Forschung an dem Vorsatze fest, den Glauben der Kranken nicht ohne eingehende kritische Prüfung zu dem unserigen zu machen, nicht zuzulassen, daß die Patienten uns unsere wissenschaftliche Meinung über die Ätiologie der Neurose zurechtmachen. Wenn wir einerseits gewisse konstant wiederkehrende Angaben anerkennen, wie die, daß der hysterische Zustand eine lang andauernde Nachwirkung einer einmal erfolgten Gemütsbewegung sei, so haben wir anderseits in die Ätiologie der Hysterie ein Moment eingeführt, welches der Kranke selbst niemals vorbringt und nur ungern gelten läßt, die hereditäre Veranlagung von seiten der Erzeuger. Sie wissen, daß nach der Meinung der einflußreichen Schule Charcots die Heredität allein als wirkliche Ursache der Hysterie Anerkennung verdient, während alle anderen Schädlichkeiten verschiedenartigster Natur und Intensität nur die Rolle von Gelegenheitsursachen, von „agents provocateurs“ spielen sollen.
 
 <!-- id: freud-01-11-0002 -->
-
-<a id="freud-01-11-0002"></a>
 
 <!-- gw-pages: 426 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Sie werden mir ohneweiters zugeben, daß es wünschenswert wäre, es gäbe einen
 
 <!-- id: freud-01-11-0003 -->
 
-<a id="freud-01-11-0003"></a>
-
 <!-- gw-pages: 426,427 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Sie werden mir ohneweiters zugeben, daß es wünschenswert wäre, es gäbe einen
 Nehmen Sie an, ein reisender Forscher käme in eine wenig bekannte Gegend, in welcher ein Trümmerfeld mit Mauerresten, Bruchstücken von Säulen, von Tafeln mit verwischten und unlesbaren Schriftzeichen sein Interesse erweckte. Er kann sich damit begnügen zu beschauen, was frei zutage liegt, dann die in der Nähe hausenden, etwa halbbarbarischen Einwohner ausfragen, was ihnen die Tradition über die Geschichte und Bedeutung jener monumentalen Reste kundgegeben hat, ihre Auskünfte aufzeichnen und — weiterreisen. Er kann aber auch anders vorgehen; er kann Hacken, Schaufeln und Spaten mitgebracht haben, die Anwohner für die Arbeit mit diesen Werkzeugen bestimmen, mit ihnen das Trümmerfeld in Angriff nehmen, den Schutt wegschaffen und von den sichtbaren Resten aus das Vergrabene aufdecken. Lohnt der Erfolg seine Arbeit, so erläutern die Funde sich selbst; die Mauerreste gehören zur Umwallung eines Palastes oder Schatzhauses, aus den Säulentrümmern ergänzt sich ein Tempel, die zahlreich gefundenen, im glücklichen Falle bilinguen Inschriften enthüllen ein Alphabet und eine Sprache, und deren Entzifferung und Übersetzung ergibt ungeahnte Aufschlüsse über die Ereignisse der Vorzeit, zu deren Gedächtnis jene Monumente erbaut worden sind. Saxa loquuntur!
 
 <!-- id: freud-01-11-0004 -->
-
-<a id="freud-01-11-0004"></a>
 
 <!-- gw-pages: 427 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Will man in annähernd ähnlicher Weise die Symptome einer Hysterie als Zeugen f
 
 <!-- id: freud-01-11-0005 -->
 
-<a id="freud-01-11-0005"></a>
-
 <!-- gw-pages: 427,428 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Will man in annähernd ähnlicher Weise die Symptome einer Hysterie als Zeugen f
 Es liegt heute meiner Absicht völlig ferne, die schwierige Technik dieses therapeutischen Verfahrens oder die dabei gewonnenen psychologischen Aufklärungen zu behandeln. Ich mußte nur an dieser Stelle anknüpfen, weil die nach Breuer vorgenommenen Analysen gleichzeitig den Zugang zu den Ursachen der Hysterie zu eröffnen scheinen. Wenn wir eine größere Reihe von Symptomen bei zahlreichen Personen dieser Analyse unterziehen, so werden wir ja zur Kenntnis einer entsprechend großen Reihe von traumatisch wirksamen Szenen geleitet werden. In diesen Erlebnissen sind die wirksamen Ursachen der Hysterie zur Geltung gekommen; wir dürfen also 'hoffen, aus dem Studium der traumatischen Szenen zu erfahren, welche Einflüsse hysterische Symptome erzeugen und auf welche Weise.
 
 <!-- id: freud-01-11-0006 -->
-
-<a id="freud-01-11-0006"></a>
 
 <!-- gw-pages: 428 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Diese Erwartung trifft zu, notwendigerweise, da ja die Sätze von Breuer sich be
 
 <!-- id: freud-01-11-0007 -->
 
-<a id="freud-01-11-0007"></a>
-
 <!-- gw-pages: 428,429 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Diese Erwartung trifft zu, notwendigerweise, da ja die Sätze von Breuer sich be
 Wir wollen uns nämlich klar machen, daß die Zurückführung eines hysterischen Symptoms auf eine traumatische Szene nur dann einen Gewinn für unser Verständnis mit sich bringt, wenn diese Szene zwei Bedingungen genügt, wenn sie die betreffende determinierende Eignung besitzt, und wenn ihr die nötige traumatische Kraft zuerkannt werden muß. Ein Beispiel anstatt jeder Worterklärung! Es handle sich um das Symptom des hysterischen Erbrechens; dann glauben wir dessen Verursachung (bis auf einen gewissen Rest) durchschauen zu können, wenn die Analyse das Symptom auf ein Erlebnis zurückführt, welches berechtigterweise ein hohes Maß von Ekel erzeugt hat, wie etwa der Anblick eines verwesenden menschlichen Leichnams. Ergibt die Analyse anstatt dessen, daß das Erbrechen von einem großen Schreck, z. B. bei einem Eisenbahnunfall, herrührt, so wird man sich unbefriedigt fragen müssen, wieso denn der Schreck gerade zum Erbrechen geführt hat. Es fehlt dieser Ableitung an der Eignung zur Determinierung. Ein anderer Fall von ungenügender Aufklärung liegt vor, wenn das Erbrechen etwa von dem Genuß einer Frucht herrühren soll, die eine faule Stelle zeigte. Dann ist zwar das Erbrechen durch den Ekel determiniert, aber man versteht nicht, wie der Ekel in diesem Falle so mächtig werden konnte, sich durch ein hysterisches Symptom zu verewigen; es mangelt diesem Erlebnisse an traumatischer Kraft.
 
 <!-- id: freud-01-11-0008 -->
-
-<a id="freud-01-11-0008"></a>
 
 <!-- gw-pages: 429 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Sehen wir nun nach, inwieweit die durch die Analyse aufgedeckten traumatischen S
 
 <!-- id: freud-01-11-0009 -->
 
-<a id="freud-01-11-0009"></a>
-
 <!-- gw-pages: 429,430 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Sehen wir nun nach, inwieweit die durch die Analyse aufgedeckten traumatischen S
 (Ich bemerke hier nebenbei, daß Breuers Auffassung von der Entstehung hysterischer Symptome durch die Auffindung traumatischer Szenen, die an sich bedeutungslosen Erlebnissen entsprechen, nicht gestört worden ist. Breuer nahm nämlich — im Anschlusse an Charcot — an, daß auch ein harmloses Erlebnis zum Trauma erhoben werden und determinierende Kraft entfalten kann, wenn es die Person in einer besonderen psychischen Verfassung, im sogenannten hypnoiden Zustand, betrifft. Allein ich finde, daß zur Voraussetzung solcher hypnoider Zustände oftmals jeder Anhalt fehlt. Entscheidend bleibt, daß die Lehre von den hypnoiden Zuständen nichts zur Lösung der anderen Schwierigkeiten leistet, daß nämlich den traumatischen Szenen so häufig die determinierende Eignung abgeht.)
 
 <!-- id: freud-01-11-0010 -->
-
-<a id="freud-01-11-0010"></a>
 
 <!-- gw-pages: 430 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Fügen Sie hinzu, meine Herren, daß diese erste Enttäuschung beim Verfolg der 
 
 <!-- id: freud-01-11-0011 -->
 
-<a id="freud-01-11-0011"></a>
-
 <!-- gw-pages: 430,431 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Fügen Sie hinzu, meine Herren, daß diese erste Enttäuschung beim Verfolg der 
 Vielleicht aber bedarf es nur eines neuen Einfalles, um uns aus der Klemme zu helfen und zu wertvollen Resultaten zu führen! Der Einfall ist folgender: Wir wissen ja durch Breuer, daß die hysterischen Symptome zu lösen sind, wenn wir von ihnen aus den Weg zur Erinnerung eines traumatischen Erlebnisses finden können. Wenn nun die aufgefundene Erinnerung unseren Erwartungen nicht entspricht, vielleicht ist derselbe Weg ein Stück weiter zu verfolgen, vielleicht verbirgt sich hinter der ersten traumatischen Szene die Erinnerung an eine zweite, die unseren Ansprüchen besser genügt, und deren Reproduktion mehr therapeutische Wirkung entfaltet, so daß die erstgefundene Szene nur die Bedeutung eines Bindegliedes in der Assoziationsverkettung hat? Und vielleicht wiederholt sich dieses Verhältnis, die Einschiebung unwirksamer Szenen als notwendiger Übergänge bei der Reproduktion mehrmals, bis man vom hysterischen Symptom aus endlich zur eigentlich traumatisch wirksamen, in jeder Hinsicht, therapeutisch wie analytisch, befriedigenden Szene gelangt? Nun, meine Herren, diese Vermutung ist richtig. Wo die erstaufgefundene Szene unbefriedigend ist, sagen wir dem Kranken, dieses Erlebnis erkläre nichts, es müsse sich aber hinter ihm ein bedeutsameres, früheres Erlebnis verbergen, und lenken seine Aufmerksamkeit nach derselben Technik auf den Assoziationsfaden, welcher beide Erinnerungen, die aufgefundene und die aufzufindende verknüpft.[¹](#freud-01-11-0060) Die Fortsetzung der Analyse führt dann jedesmal zur Reproduktion neuer Szenen von den erwarteten Charakteren. Wenn ich z. B. den vorhin ausgewählten Fall von hysterischem Erbrechen wieder aufnehme, den die Analyse zunächst auf einen Schreck bei einem Eisenbahnunfall zurückgeführt hat, welcher der determinierenden Eignung entbehrt, so erfahre ich aus weitergehender Analyse, daß dieser Unfall die Erinnerung an einen andern, früher vorgekommenen, geweckt hat, den der Kranke zwar nicht selbst erlebte, der ihm aber Gelegenheit zu dem Grauen und Ekel erregenden Anblick eines Leichnams bot. Es ist, als ob das Zusammenwirken beider Szenen die Erfüllung unserer Postulate ermöglichte, indem das eine Erlebnis durch den Schreck die traumatische Kraft, das andere durch seinen Inhalt die determinierende Wirkung beistellt. Der andere Fall, daß das Erbrechen auf den Genuß eines Apfels zurückgeführt wird, an dem sich eine faule Stelle befindet, wird durch die Analyse etwa in folgender Weise ergänzt: Der faulende Apfel erinnert an ein früheres Erlebnis, an das Sammeln abgefallener Äpfel in einem Garten, wobei der Kranke zufällig auf einen ekelhaften Tierkadaver stieß.
 
 <!-- id: freud-01-11-0060 -->
-
-<a id="freud-01-11-0060"></a>
 
 <!-- gw-pages: 431 -->
 <!-- gw-status: collated -->
@@ -149,8 +125,6 @@ Vielleicht aber bedarf es nur eines neuen Einfalles, um uns aus der Klemme zu he
 
 <!-- id: freud-01-11-0012 -->
 
-<a id="freud-01-11-0012"></a>
-
 <!-- gw-pages: 431,432 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -159,8 +133,6 @@ Vielleicht aber bedarf es nur eines neuen Einfalles, um uns aus der Klemme zu he
 Ich will auf diese Beispiele nicht mehr zurückkommen, denn ich muß das Geständnis ablegen, daß sie keinem Falle meiner Erfahrung entstammen, daß sie von mir erfunden sind; höchstwahrscheinlich sind sie auch schlecht erfunden; derartige Auflösungen hysterischer Symptome halte ich selbst für unmöglich. Aber der Zwang, Beispiele zu fingieren, erwächst mir aus mehreren Momenten, von denen ich eines unmittelbar. anführen kann. Die wirklichen Beispiele sind alle unvergleichlich komplizierter; eine einzige ausführliche Mitteilung würde diese Vortragsstunde ausfüllen. Die Assoziationskette besteht immer aus mehr als zwei Gliedern, die traumatischen Szenen bilden nicht etwa einfache, perlschnurartige Reihen, sondern verzweigte, stammbaumartige Zusammenhänge, indem bei einem neuen Erlebnis zwei und mehr frühere als Erinnerungen zur Wirkung kommen; kurz, die Auflösung eines einzelnen Symptoms mitteilen, fällt eigentlich zusammen mit der Aufgabe, eine Krankengeschichte vollständig darzustellen.
 
 <!-- id: freud-01-11-0013 -->
-
-<a id="freud-01-11-0013"></a>
 
 <!-- gw-pages: 432 -->
 <!-- gw-status: collated -->
@@ -171,8 +143,6 @@ Wir wollen es nun aber nicht versäumen, den einen Satz nachdrücklich hervorzuh
 
 <!-- id: freud-01-11-0014 -->
 
-<a id="freud-01-11-0014"></a>
-
 <!-- gw-pages: 432 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -181,8 +151,6 @@ Wir wollen es nun aber nicht versäumen, den einen Satz nachdrücklich hervorzuh
 Sie könnten meinen, jene seltenen Fälle, in welchen die Analyse das Symptom sofort auf eine traumatische Szene von guter determinierender Eignung und traumatischer Kraft zurückführt und es durch solche Zurückführung gleichzeitig wegschafft, wie dies in Breuers Krankengeschichte der Anna O. geschildert wird, seien doch mächtige Einwände gegen die allgemeine Geltung des eben aufgestellten Satzes. Das sieht in der Tat so aus; allein ich muß Sie versichern, ich habe die triftigsten Gründe, anzunehmen, daß selbst in diesen Fällen eine Verkettung wirksamer Erinnerungen vorliegt, die weit hinter die erste traumatische Szene zurückreicht, wenngleich die Reproduktion der letzteren allein die Aufhebung des Symptoms zur Folge haben kann.
 
 <!-- id: freud-01-11-0015 -->
-
-<a id="freud-01-11-0015"></a>
 
 <!-- gw-pages: 433 -->
 <!-- gw-status: collated -->
@@ -193,8 +161,6 @@ Ich meine, es ist wirklich überraschend, daß hysterische Symptome nur unter Mi
 
 <!-- id: freud-01-11-0016 -->
 
-<a id="freud-01-11-0016"></a>
-
 <!-- gw-pages: 433,434 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -203,8 +169,6 @@ Ich meine, es ist wirklich überraschend, daß hysterische Symptome nur unter Mi
 Meine bisherige Erfahrung gestattet mir bereits, diese Fragen zu beantworten. Wenn man von einem Falle ausgeht, der mehrere Symptome bietet, so gelangt man mittels der Analyse von jedem Symptom aus zu einer Reihe von Erlebnissen, deren Erinnerungen in der Assoziation miteinander verkettet sind. Die einzelnen Erinnerungsketten verlaufen zunächst distinkt voneinander nach rückwärts, sind aber, wie bereits erwähnt, verzweigt; von einer Szene aus sind gleichzeitig zwei oder mehr Erinnerungen erreicht, von denen nun Seitenketten ausgehen, deren einzelne Glieder wieder mit Gliedern der Hauptkette assoziativ verknüpft sein mögen. Der Vergleich mit dem Stammbaum einer Familie, deren Mitglieder auch untereinander geheiratet haben, paßt hier wirklich nicht übel. Andere Komplikationen der Verkettung ergeben sich daraus, daß eine einzelne Szene in derselben Kette mehrmals erweckt werden kann, so daß sie zu einer späteren Szene mehrfache Beziehungen hat, eine direkte Verknüpfung mit ihr aufweist und eine durch Mittelglieder hergestellte. Kurz, der Zusammenhang ist keineswegs ein einfacher und die Aufdeckung der Szenen in umgekehrter chronologischer Folge (die eben den Vergleich mit der Aufgrabung eines geschichteten Trümmerfeldes rechtfertigt) trägt zum rascheren Verständnis des Herganges gewiß nichts bei.
 
 <!-- id: freud-01-11-0017 -->
-
-<a id="freud-01-11-0017"></a>
 
 <!-- gw-pages: 434 -->
 <!-- gw-status: collated -->
@@ -215,8 +179,6 @@ Neue Verwicklungen ergeben sich, wenn man die Analyse weiter fortsetzt. Die Asso
 
 <!-- id: freud-01-11-0018 -->
 
-<a id="freud-01-11-0018"></a>
-
 <!-- gw-pages: 434 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -225,8 +187,6 @@ Neue Verwicklungen ergeben sich, wenn man die Analyse weiter fortsetzt. Die Asso
 Das wichtigste Ergebnis aber, auf welches man bei solcher konsequenten Verfolgung der Analyse stößt, ist dieses: Von welchem Fall und von welchem Symptom immer man seinen Ausgang genommen hat, endlich gelangt man unfehlbar auf das Gebiet des sexuellen Erlebens. Hiemit wäre also zuerst eine ätiologische Bedingung hysterischer Symptome aufgedeckt.
 
 <!-- id: freud-01-11-0019 -->
-
-<a id="freud-01-11-0019"></a>
 
 <!-- gw-pages: 434,435 -->
 <!-- gw-status: collated -->
@@ -237,8 +197,6 @@ Ich kann nach früheren Erfahrungen voraussehen, daß gerade gegen diesen Satz o
 
 <!-- id: freud-01-11-0020 -->
 
-<a id="freud-01-11-0020"></a>
-
 <!-- gw-pages: 435,436,437 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -247,8 +205,6 @@ Ich kann nach früheren Erfahrungen voraussehen, daß gerade gegen diesen Satz o
 Also man gelangt endlich, nachdem die Erinnerungsketten konvergiert haben, auf sexuelles Gebiet und zu einigen wenigen Erlebnissen, die zumeist in die nämliche Lebensperiode, in das Alter der Pubertät fallen. Aus diesen Erlebnissen soll man die Ätiologie der Hysterie entnehmen und durch sie die Entstehung hysterischer Symptome verstehen lernen. Hier erlebt man aber eine neue und schwerwiegende Enttäuschung! Die mit so viel Mühe aufgefundenen, aus allem Erinnerungsmaterial extrahierten, anscheinend letzten traumatischen Erlebnisse haben zwar die beiden Charaktere: Sexualität und Pubertätszeit gemein, sind aber sonst so sehr disparat und ungleichwertig. In einigen Fällen handelt es sich wohl um Erlebnisse, die wir' als schwere Traumen anerkennen müssen, um einen Versuch der Vergewaltigung, der dem unreifen Mädchen mit einem Schlage die ganze Brutalität der Geschlechtslust enthüllt, um eine unfreiwillige Zeugenschaft bei sexuellen Akten der Eltern, die in einem ungeahntes Häßliches aufdeckt und das kindliche wie das moralische Gefühl verletzt u. dgl. In anderen Fällen sind diese Erlebnisse von erstaunlicher Geringfügigkeit. Eine meiner Patientinnen zeigte zugrunde ihrer Neurose das Erlebnis, daß ein ihr befreundeter Knabe zärtlich ihre Hand streichelte und ein andermal seinen Unterschenkel an ihr Kleid drängte, während sie nebeneinander bei Tische saßen, wobei noch seine Miene sie erraten ließ, es handle sich um etwas Unerlaubtes. Bei einer andern jungen Dame hatte gar das Anhören einer Scherzfrage, die eine obszöne Beantwortung ahnen ließ, hingereicht, den ersten Angstanfall hervorzurufen und damit die Erkrankung zu eröffnen. Solche Ergebnisse sind offenbar einem Verständnis für die Verursachung hysterischer Symptome nicht günstig. Wenn es ebensowohl schwere wie geringfügige Erlebnisse, ebensowohl Erfahrungen am eigenen Leib wie visuelle Eindrücke und durch das Gehör empfangene Mitteilungen sind, die sich als die letzten Traumen der Hysterie erkennen lassen, so kann man etwa die Deutung versuchen, die Hysterischen seien besonders geartete Menschenkinder — wahrscheinlich infolge erblicher Veranlagung oder degenerativer Verkümmerung — bei denen die Scheu vor der Sexualität, die im Pubertätsalter normalerweise eine gewisse Rolle spielt, ins Pathologische gesteigert und dauernd festgehalten wird; gewissermaßen Personen, die den Anforderungen der Sexualität psychisch nicht Genüge leisten können. Man vernachlässigt bei dieser Aufstellung allerdings die Hysterie der Männer; aber auch, wenn es derartige grobe Einwände nicht gäbe, wäre die Versuchung kaum sehr groß, bei dieser Lösung stehen zu bleiben. Man verspürt hier nur zu deutlich die intellektuelle Empfindung des Halbverstandenen, Unklaren und Unzureichenden.
 
 <!-- id: freud-01-11-0021 -->
-
-<a id="freud-01-11-0021"></a>
 
 <!-- gw-pages: 437,438 -->
 <!-- gw-status: collated -->
@@ -259,8 +215,6 @@ Zum Glück für unsere Aufklärung zeigen einzelne der sexuellen Pubertätserleb
 
 <!-- id: freud-01-11-0022 -->
 
-<a id="freud-01-11-0022"></a>
-
 <!-- gw-pages: 438 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -269,8 +223,6 @@ Zum Glück für unsere Aufklärung zeigen einzelne der sexuellen Pubertätserleb
 ## II
 
 <!-- id: freud-01-11-0023 -->
-
-<a id="freud-01-11-0023"></a>
 
 <!-- gw-pages: 438,439 -->
 <!-- gw-status: collated -->
@@ -281,8 +233,6 @@ Sie erraten es wohl, meine Herren, daß ich jenen letzten Gedankengang nicht so 
 
 <!-- id: freud-01-11-0024 -->
 
-<a id="freud-01-11-0024"></a>
-
 <!-- gw-pages: 439 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -291,8 +241,6 @@ Sie erraten es wohl, meine Herren, daß ich jenen letzten Gedankengang nicht so 
 Ich stelle also die Behauptung auf, zugrunde jedes Falles von Hysterie befinden sich — durch die analytische Arbeit reproduzierbar, trotz des Dezennien umfassenden Zeitintervalles — ein oder mehrere Erlebnisse von vorzeitiger sexueller Erfahrung, die der frühesten Jugend angehören.[²](#freud-01-11-0061) Ich halte dies für eine wichtige Enthüllung, für die Auffindung eines caput Nili der Neuropathologie, aber ich weiß kaum, wo anzuknüpfen, um die Erörterung dieser Verhältnisse fortzuführen. Soll ich mein aus den Analysen gewonnenes tatsächliches Material vor Ihnen ausbreiten, oder soll ich nicht lieber vorerst der Masse von Einwänden und Zweifeln zu begegnen suchen, die jetzt von Ihrer Aufmerksamkeit Besitz ergriffen haben, wie ich wohl mit Recht vermuten darf? Ich wähle das letztere; vielleicht können wir dann um so ruhiger beim Tatsächlichen verweilen:
 
 <!-- id: freud-01-11-0061 -->
-
-<a id="freud-01-11-0061"></a>
 
 <!-- gw-pages: 439 -->
 <!-- gw-status: collated -->
@@ -306,8 +254,6 @@ Ich stelle also die Behauptung auf, zugrunde jedes Falles von Hysterie befinden 
 
 <!-- id: freud-01-11-0025 -->
 
-<a id="freud-01-11-0025"></a>
-
 <!-- gw-pages: 439 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -317,8 +263,6 @@ a) Wer der psychologischen Auffassung der Hysterie überhaupt feindlich entgegen
 
 <!-- id: freud-01-11-0026 -->
 
-<a id="freud-01-11-0026"></a>
-
 <!-- gw-pages: 440 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -327,8 +271,6 @@ a) Wer der psychologischen Auffassung der Hysterie überhaupt feindlich entgegen
 Aber auch ein anderer, der sich minder abweisend gegen die psychologischen Theorien der Hysterie verhält, wird angesichts unserer analytischen Ergebnisse die Frage aufzuwerfen versucht sein, welche Sicherheit die Anwendung der Psychoanalyse mit sich bringt, ob es denn nicht sehr wohl möglich sei, daß entweder der Arzt solche Szenen als angebliche Erinnerung dem gefälligen Kranken aufdrängt, oder daß der Kranke ihm absichtliche Erfindungen und freie Phantasien vorträgt, die jener für echt annimmt. Nun, ich habe darauf zu erwidern, die allgemeinen Bedenken gegen die Verläßlichkeit der psychoanalytischen Methode können erst gewürdigt und beseitigt werden, wenn eine vollständige Darstellung ihrer Technik und ihrer Resultate vorliegen wird; die Bedenken gegen die Echtheit der infantilen Sexualszenen aber kann man bereits heute durch mehr als ein Argument entkräften. Zunächst ist das Benehmen der Kranken, während sie diese infantilen Erlebnisse reproduzieren, nach allen Richtungen hin unvereinbar mit der Annahme, die Szenen seien etwas anderes als peinlich empfundene und höchst ungern erinnerte Realität. Die Kranken wissen vor Anwendung der Analyse nichts von diesen Szenen, sie pflegen sich zu empören, wenn man ihnen etwa das Auftauchen derselben ankündigt; sie können nur durch den stärksten Zwang der Behandlung bewogen werden, sich in deren Reproduktion einzulassen, sie leiden unter den heftigsten Sensationen, deren sie sich schämen und die sie zu verbergen trachten, während sie sich diese infantilen Erlebnisse ins Bewußtsein rufen, und noch, nachdem sie dieselben in so überzeugender Weise wieder durchgemacht haben, versuchen sie es, ihnen den Glauben zu versagen, indem sie betonen, daß sich hiefür nicht wie bei anderem Vergessenen ein Erinnerungsgefühl eingestellt hat.[³](#freud-01-11-0062)
 
 <!-- id: freud-01-11-0062 -->
-
-<a id="freud-01-11-0062"></a>
 
 <!-- gw-pages: 440 -->
 <!-- gw-status: collated -->
@@ -342,8 +284,6 @@ Aber auch ein anderer, der sich minder abweisend gegen die psychologischen Theor
 
 <!-- id: freud-01-11-0027 -->
 
-<a id="freud-01-11-0027"></a>
-
 <!-- gw-pages: 441 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -352,8 +292,6 @@ Aber auch ein anderer, der sich minder abweisend gegen die psychologischen Theor
 Letzteres Verhalten scheint nun absolut beweiskräftig zu sein. Wozu sollten die Kranken mich so entschieden ihres Unglaubens versichern, wenn sie aus irgend einem Motiv die Dinge, die sie entwerten wollen, selbst erfunden haben?
 
 <!-- id: freud-01-11-0028 -->
-
-<a id="freud-01-11-0028"></a>
 
 <!-- gw-pages: 441 -->
 <!-- gw-status: collated -->
@@ -364,8 +302,6 @@ Daß der Arzt dem Kranken derartige Reminiszenzen aufdränge, ihn zu ihrer Vorst
 
 <!-- id: freud-01-11-0029 -->
 
-<a id="freud-01-11-0029"></a>
-
 <!-- gw-pages: 441 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -374,8 +310,6 @@ Daß der Arzt dem Kranken derartige Reminiszenzen aufdränge, ihn zu ihrer Vorst
 Es gibt aber noch eine ganze Reihe anderer Bürgschaften für die Realität der infantilen Sexualszenen. Zunächst deren Uniformität in gewissen Einzelheiten, wie sie sich aus den gleichartig wiederkehrenden Voraussetzungen dieser Erlebnisse ergeben muß, während man sonst geheime Verabredungen zwischen den einzelnen Kranken für glaubhaft halten müßte. Sodann, daß die Kranken gelegentlich wie harmlos Vorgänge beschreiben, deren Bedeutung sie offenbar nicht verstehen, weil sie sonst entsetzt sein müßten, oder daß sie, ohne Wert darauf zu legen, Einzelheiten berühren, die nur ein Lebenserfahrener kennt und als feine Charakterzüge des Realen zu schätzen versteht.
 
 <!-- id: freud-01-11-0030 -->
-
-<a id="freud-01-11-0030"></a>
 
 <!-- gw-pages: 441,442 -->
 <!-- gw-status: collated -->
@@ -386,8 +320,6 @@ Verstärken solche Vorkommnisse den Eindruck, daß die Kranken wirklich erlebt h
 
 <!-- id: freud-01-11-0031 -->
 
-<a id="freud-01-11-0031"></a>
-
 <!-- gw-pages: 442 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -396,8 +328,6 @@ Verstärken solche Vorkommnisse den Eindruck, daß die Kranken wirklich erlebt h
 Daß auch der therapeutische Beweis für die Echtheit der Infantilszenen in einer Reihe von Fällen zu erbringen ist, füge ich hinzu, ohne diesen in den Vordergrund drängen zu wollen. Es gibt Fälle, in denen ein vollständiger oder partieller Heilerfolg zu erreichen ist, ohne daß man bis zu den Infantilerlebnissen herabsteigen muß; andere, in welchen jeder Erfolg ausbleibt, ehe die Analyse ihr natürliches Ende mit der Aufdeckung der frühesten Traumen gefunden hat. Ich meine, im ersteren Falle sei man vor Rezidiven nicht gesichert; ich erwarte, daß eine vollständige Psychoanalyse die radikale Heilung einer Hysterie bedeutet. Indes, greifen wir hier den Lehren der Erfahrung nicht vor!
 
 <!-- id: freud-01-11-0032 -->
-
-<a id="freud-01-11-0032"></a>
 
 <!-- gw-pages: 442,443 -->
 <!-- gw-status: collated -->
@@ -408,8 +338,6 @@ Es gäbe noch einen, einen wirklich unantastbaren Beweis für die Echtheit der s
 
 <!-- id: freud-01-11-0033 -->
 
-<a id="freud-01-11-0033"></a>
-
 <!-- gw-pages: 443 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -418,8 +346,6 @@ Es gäbe noch einen, einen wirklich unantastbaren Beweis für die Echtheit der s
 b) Sexuelle Erfahrungen der Kindheit, die in Reizungen der Genitalien, koitusähnlichen Handlungen usw. bestehen, sollen also in letzter Analyse als jene Traumen anerkannt werden, von denen die hysterische Reaktion gegen Pubertätserlebnisse und die Entwicklung hysterischer Symptome ausgeht. Gegen diesen Ausspruch werden sicherlich von verschiedenen Seiten zwei zueinander gegensätzliche Einwendungen erhoben werden. Die einen werden sagen, derartige sexuelle Mißbräuche, an Kindern verübt oder von Kindern untereinander, kämen zu selten vor, als daß man mit ihnen die Bedingtheit einer so häufigen Neurose wie der Hysterie decken könnte; andere werden vielleicht geltend machen, dergleichen Erlebnisse seien im Gegenteil sehr häufig, allzu häufig, als daß man ihrer Feststellung eine ätiologische Bedeutung zusprechen könnte. Sie werden ferner anführen, daß es bei einiger Umfrage leicht fällt, Personen aufzufinden, die sich an Szenen von sexueller Verführung und sexuellem Mißbrauche in ihren Kinderjahren erinnern, und die doch niemals hysterisch gewesen sind. Endlich werden wir als schwerwiegendes Argument zu hören bekommen, daß in den niederen Schichten der Bevölkerung die Hysterie gewiß nicht häufiger vorkommt als in den höchsten, während doch alles dafür spricht, daß das Gebot der sexuellen Schonung des Kindesalters an den Proletarierkindern ungleich häufiger übertreten wird.
 
 <!-- id: freud-01-11-0034 -->
-
-<a id="freud-01-11-0034"></a>
 
 <!-- gw-pages: 443,444 -->
 <!-- gw-status: collated -->
@@ -430,8 +356,6 @@ Beginnen wir unsere Verteidigung mit dem leichteren Teil der Aufgabe. Es scheint
 
 <!-- id: freud-01-11-0035 -->
 
-<a id="freud-01-11-0035"></a>
-
 <!-- gw-pages: 444,445 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -440,8 +364,6 @@ Beginnen wir unsere Verteidigung mit dem leichteren Teil der Aufgabe. Es scheint
 Schließlich sind die Ergebnisse meiner Analyse imstande, für sich selbst zu sprechen. In sämtlichen achtzehn Fällen (von reiner Hysterie und Hysterie mit Zwangsvorstellungen kombiniert, sechs Männer und zwölf Frauen) bin ich, wie erwähnt, zur Kenntnis solcher sexueller Erlebnisse des Kindesalters gelangt. Ich kann meine Fälle in drei Gruppen bringen, je nach der Herkunft der sexuellen Reizung. In der ersten Gruppe handelt es sich um Attentate, einmaligen oder doch vereinzelten Mißbrauch meist weiblicher Kinder von seiten erwachsener, fremder Individuen (die dabei groben, mechanischen Insult zu vermeiden verstanden), wobei die Einwilligung der Kinder nicht in Frage kam und als nächste Folge des Erlebnisses der Schreck überwog. Eine zweite Gruppe bilden jene weit zahlreicheren Fälle, in denen eine das Kind wartende erwachsene Person — Kindermädchen, Kindsfrau, Gouvernante, Lehrer, leider auch allzuhäufig ein naher Verwandter — das Kind in den sexuellen Verkehr einführte und ein — auch nach der seelischen Richtung ausgebildetes — förmliches Liebesverhältnis, oft durch Jahre, mit ihm unterhielt. In die dritte Gruppe endlich gehören die eigentlichen Kinderverhältnisse, sexuelle Beziehungen zwischen zwei Kindern verschiedenen Geschlechtes, zumeist zwischen Geschwistern, die oft über die Pubertät hinaus fortgesetzt werden, und die nachhaltigsten Folgen für das betreffende Paar mit sich bringen. In den meisten meiner Fälle ergab sich kombinierte Wirkung von zwei oder mehreren solcher Ätiologien; in einzelnen war die Häufung der sexuellen Erlebnisse von verschiedenen Seiten her geradezu erstaunlich. Sie verstehen aber diese Eigentümlichkeit meiner Beobachtungen leicht, wenn Sie in Betracht ziehen, daß ich durchweg Fälle von schwerer neurotischer Erkrankung, die mit Existenzunfähigkeit drohte, zu behandeln hatte.
 
 <!-- id: freud-01-11-0036 -->
-
-<a id="freud-01-11-0036"></a>
 
 <!-- gw-pages: 445 -->
 <!-- gw-status: collated -->
@@ -452,8 +374,6 @@ Wo ein Verhältnis zwischen zwei Kindern vorlag, gelang nun einige Male der Nach
 
 <!-- id: freud-01-11-0037 -->
 
-<a id="freud-01-11-0037"></a>
-
 <!-- gw-pages: 445 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -462,8 +382,6 @@ Wo ein Verhältnis zwischen zwei Kindern vorlag, gelang nun einige Male der Nach
 Ich bin daher geneigt anzunehmen, daß ohne vorherige Verführung Kinder den Weg zu Akten sexueller Aggression nicht zu finden vermögen. Der Grund zur Neurose würde demnach im Kindesalter immer von seiten Erwachsener gelegt, und die Kinder selbst übertragen einander die Disposition, später an Hysterie zu erkranken. Ich bitte, verweilen Sie noch einen Moment bei der besonderen Häufigkeit sexueller Beziehungen im Kindesalter gerade zwischen Geschwistern und Vettern infolge der Gelegenheit zu häufigem Beisammensein, stellen Sie sich vor, daß zehn oder fünfzehn Jahre später in dieser Familie mehrere Individuen der jungen Generation krank gefunden werden, und fragen Sie sich, ob dieses familiäre Auftreten der Neurose nicht geeignet ist, zur Annahme einer erblichen Disposition zu verleiten, wo doch nur eine Pseudoheredität vorliegt und in Wirklichkeit eine Übertragung, eine Infektion in der Kindheit stattgefunden hat.
 
 <!-- id: freud-01-11-0038 -->
-
-<a id="freud-01-11-0038"></a>
 
 <!-- gw-pages: 445,446 -->
 <!-- gw-status: collated -->
@@ -474,8 +392,6 @@ Nun wenden wir uns zu dem andern Einwand, welcher gerade auf der zugestandenen H
 
 <!-- id: freud-01-11-0039 -->
 
-<a id="freud-01-11-0039"></a>
-
 <!-- gw-pages: 446 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
@@ -484,8 +400,6 @@ Nun wenden wir uns zu dem andern Einwand, welcher gerade auf der zugestandenen H
 Freilich, wenn infantile Betätigung der Sexualität ein fast allgemeines Vorkommnis wäre, dann fiele auf deren Nachweis in allen Fällen kein Gewicht. Aber erstens wäre eine derartige Behauptung sicherlich eine arge Übertreibung, und zweitens ruht der ätiologische Anspruch der infantilen Szenen nicht allein auf der Beständigkeit ihres Vorkommens in der Anamnese der Hysterischen, sondern vor allem auf dem Nachweis der assoziativen und logischen Bande zwischen ihnen und den hysterischen Symptomen, der Ihnen aus einer vollständig mitgeteilten Krankengeschichte sonnenklar einleuchten würde.
 
 <!-- id: freud-01-11-0040 -->
-
-<a id="freud-01-11-0040"></a>
 
 <!-- gw-pages: 446,447,448 -->
 <!-- gw-status: collated -->
@@ -496,8 +410,6 @@ Welches mögen die anderen Momente sein, deren die „spezifische Ätiologie“ 
 
 <!-- id: freud-01-11-0041 -->
 
-<a id="freud-01-11-0041"></a>
-
 <!-- gw-pages: 448 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -506,8 +418,6 @@ Welches mögen die anderen Momente sein, deren die „spezifische Ätiologie“ 
 Da das Abwehrbestreben des Ichs von der gesamten moralischen und intellektuellen Ausbildung der Person abhängt, sind wir nun nicht mehr ohne jedes Verständnis für die Tatsache, daß die Hysterie beim niederen Volk so viel seltener ist als ihre spezifische Ätiologie gestatten würde.
 
 <!-- id: freud-01-11-0042 -->
-
-<a id="freud-01-11-0042"></a>
 
 <!-- gw-pages: 448 -->
 <!-- gw-status: collated -->
@@ -518,8 +428,6 @@ Meine Herren, kehren wir noch einmal zurück zu jener letzten Gruppe von Einwän
 
 <!-- id: freud-01-11-0043 -->
 
-<a id="freud-01-11-0043"></a>
-
 <!-- gw-pages: 449 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 46 -->
@@ -528,8 +436,6 @@ Meine Herren, kehren wir noch einmal zurück zu jener letzten Gruppe von Einwän
 c) Wenn wir daran festhalten, infantile Sexualerlebnisse seien die Grundbedingung, sozusagen die Disposition der Hysterie, sie erzeugen die hysterischen Symptome aber nicht unmittelbar, sondern bleiben zunächst wirkungslos und wirken pathogen erst später, wenn sie im Alter nach der Pubertät als unbewußte Erinnerungen geweckt werden, so haben wir uns mit den zahlreichen Beobachtungen auseinanderzusetzen, welche das Auftreten hysterischer Erkrankung bereits im Kindesalter und vor der Pubertät erweisen. Indes löst sich die Schwierigkeit wieder, wenn wir die aus den Analysen gewonnenen Daten über die zeitlichen Umstände der infantilen Sexualerlebnisse naher betrachten. Man erfährt dann, daß in unseren schweren Fällen die Bildung hysterischer Symptome nicht etwa ausnahmsweise, sondern eher regelmäßig mit dem achten Jahr beginnt, und daß die Sexualerlebnisse, die keine unmittelbare Wirkung äußern, jedesmal weiter zurückreichen, ins dritte, vierte, selbst ins zweite Lebensjahr. Da in keinem einzigen Fall die Kette der wirksamen Erlebnisse mit dem achten Jahr abbricht, muß ich annehmen, daß diese Lebensperiode, in welcher der Wachstumsschub der zweiten Dentition erfolgt, für die Hysterie eine Grenze bildet, von welcher an ihre Verursachung unmöglich wird. Wer nicht frühere Sexualerlebnisse hat, kann von da an nicht mehr zur Hysterie disponiert werden; wer solche hat, kann nun bereits hysterische Symptome entwickeln. Das. vereinzelte Vorkommen von Hysterie auch jenseits dieser Altersgrenze (vor acht Jahren) ließe sich noch als Erscheinung der Frühreife deuten. Die Existenz dieser Grenze hängt sehr wahrscheinlich mit Entwicklungsvorgängen im Sexualsystem zusammen. Verfrühung der somatischen Sexualentwicklung kommt häufig zur Beobachtung, und es ist selbst denkbar, daß sie durch vorzeitige sexuelle Reizung befördert werden kann.
 
 <!-- id: freud-01-11-0044 -->
-
-<a id="freud-01-11-0044"></a>
 
 <!-- gw-pages: 449,450 -->
 <!-- gw-status: collated -->
@@ -540,8 +446,6 @@ Man gewinnt so einen Hinweis darauf, daß ein gewisser infantiler Zustand der ps
 
 <!-- id: freud-01-11-0045 -->
 
-<a id="freud-01-11-0045"></a>
-
 <!-- gw-pages: 450 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 48 -->
@@ -550,8 +454,6 @@ Man gewinnt so einen Hinweis darauf, daß ein gewisser infantiler Zustand der ps
 d) Eine weitere Einwendung könnte etwa daran Anstoß nehmen, daß die Erinnerung der infantilen Sexualerlebnisse so großartige pathogene Wirkung äußern soll, während das Erleben derselben selbst wirkungslos geblieben ist. Wir sind ja in der Tat nicht daran gewöhnt, daß von einem Erinnerungsbild Kräfte ausgehen, welche dem realen Eindruck gefehlt haben. Sie bemerken hier übrigens, mit welcher Konsequenz bei der Hysterie der Satz durchgeführt ist, daß Symptome nur aus Erinnerungen hervorgehen können. Alle die späteren Szenen, bei denen die Symptome entstehen, sind nicht die wirksamen, und die eigentlich wirksamen Erlebnisse erzeugen zunächst keinen Effekt. Wir stehen aber hier vor einem Problem, welches wir mit gutem Recht von unserem Thema sondern können. Man fühlt sich freilich zu einer Synthese aufgefordert, wenn man die Reihe von auffälligen Bedingungen überdenkt, zu deren Kenntnis wir gelangt sind: daß, um ein hysterisches Symptom zu bilden, ein Abwehrbestreben gegen eine peinliche Vorstellung vorhanden sein muß; daß diese eine logische oder assoziative Verknüpfung aufweisen muß mit einer unbewußten Erinnerung durch wenige oder zahlreiche Mittelglieder, die in diesem Moment gleichfalls unbewußt bleiben; daß jene unbewußte Erinnerung nur sexuellen Inhalts sein kann; daß sie ein Erlebnis zum Inhalt hat, welches sich in einer gewissen infantilen Lebensperiode zugetragen hat; und man kann nicht umhin, sich zu fragen, wie es zugeht, daß diese Erinnerung an ein seinerzeit harmloses Erlebnis posthum die abnorme Wirkung äußert, einen psychischen Vorgang wie das Abwehren zu einem pathologischen Resultat zu leiten, während sie selbst dabei unbewußt bleibt?
 
 <!-- id: freud-01-11-0046 -->
-
-<a id="freud-01-11-0046"></a>
 
 <!-- gw-pages: 450,451 -->
 <!-- gw-status: collated -->
@@ -562,8 +464,6 @@ Man wird sich aber sagen müssen, dies sei ein rein psychologisches Problem, des
 
 <!-- id: freud-01-11-0047 -->
 
-<a id="freud-01-11-0047"></a>
-
 <!-- gw-pages: 451 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 50 -->
@@ -572,8 +472,6 @@ Man wird sich aber sagen müssen, dies sei ein rein psychologisches Problem, des
 ## III
 
 <!-- id: freud-01-11-0048 -->
-
-<a id="freud-01-11-0048"></a>
 
 <!-- gw-pages: 451 -->
 <!-- gw-status: collated -->
@@ -584,8 +482,6 @@ Meine Herren, das Problem, dessen Ansätze ich soeben formuliert habe, betrifft 
 
 <!-- id: freud-01-11-0049 -->
 
-<a id="freud-01-11-0049"></a>
-
 <!-- gw-pages: 451,452 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 52 -->
@@ -594,8 +490,6 @@ Meine Herren, das Problem, dessen Ansätze ich soeben formuliert habe, betrifft 
 Eine andere Reihe überaus gemeiner hysterischer Phänomene, der schmerzhafte Harndrang, die Sensation bei der Defäkation, Störungen der Darmtätigkeit, das Würgen und Erbrechen, Magenbeschwerden und Speiseekel, gab sich in meinen Analysen gleichfalls — und zwar mit überraschender Regelmäßigkeit — als Derivat derselben Kindererlebnisse zu erkennen und erklärte sich mühelos aus konstanten Eigentümlichkeiten derselben. Die infantilen Sexualszenen sind nämlich arge Zumutungen für das Gefühl eines sexuell normalen Menschen; sie enthalten alle Ausschreitungen, die von Wüstlingen und Impotenten bekannt sind, bei denen Mundhöhle und Darmausgang mißbräuchlich zu sexueller Verwendung gelangen. Die Verwunderung hierüber weicht beim Arzte alsbald einem völligen Verständnis. Von Personen, die kein Bedenken tragen, ihre sexuellen Bedürfnisse an Kindern zu befriedigen, kann man nicht erwarten, daß sie an Nuancen in der Weise dieser Befriedigung Anstoß nehmen, und die dem Kindesalter anhaftende sexuelle Impotenz drängt unausbleiblich zu denselben Surrogathandlungen, zu denen sich der Erwachsene im Falle erworbener Impotenz erniedrigt. Alle die seltsamen Bedingungen, unter denen das ungleiche Paar sein Liebesverhältnis fortführt: der Erwachsene, der sich seinem Anteil an der gegenseitigen Abhängigkeit nicht entziehen kann, wie sie aus einer sexuellen Beziehung notwendig hervorgeht, der dabei doch mit aller Autorität und dem Rechte der Züchtigung ausgerüstet ist und zur ungehemmten Befriedigung seiner Launen die eine Rolle mit der anderen vertauscht; das Kind, dieser Willkür in seiner Hilflosigkeit preisgegeben, vorzeitig zu allen Empfindlichkeiten erweckt und allen Enttäuschungen ausgesetzt, häufig in der Ausübung der ihm zugewiesenen sexuellen Leistungen durch seine unvollkommene Beherrschung der natürlichen Bedürfnisse unterbrochen — alle diese grotesken und doch tragischen Mißverhältnisse prägen sich in der ferneren Entwicklung des Individuums und seiner Neurose in einer Unzahl von Dauereffekten aus, die der eingehendsten Verfolgung würdig wären. Wo sich das Verhältnis zwischen zwei Kindern abspielt, bleibt der Charakter der Sexualszenen doch der nämliche abstoßende, da ja jedes Kinderverhältnis eine vorausgegangene Verführung des einen Kindes durch einen Erwachsenen postuliert. Die psychischen Folgen eines solchen Kinderverhältnisses sind ganz außerordentlich tiefgreifende; die beiden Personen bleiben für ihre ganze Lebenszeit durch ein unsichtbares Band miteinander verknüpft.
 
 <!-- id: freud-01-11-0050 -->
-
-<a id="freud-01-11-0050"></a>
 
 <!-- gw-pages: 453 -->
 <!-- gw-status: collated -->
@@ -606,8 +500,6 @@ Gelegentlich sind es Nebenumstände dieser infantilen Sexualszenen, welche in sp
 
 <!-- id: freud-01-11-0051 -->
 
-<a id="freud-01-11-0051"></a>
-
 <!-- gw-pages: 453 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 54 -->
@@ -616,8 +508,6 @@ Gelegentlich sind es Nebenumstände dieser infantilen Sexualszenen, welche in sp
 Es kommt vor, daß die determinierende Kraft der Infantilszenen sich so sehr verbirgt, daß sie bei oberflächlicher Analyse übersehen werden muß. Man vermeint dann, man habe die Erklärung eines gewissen Symptoms im Inhalt einer der späteren Szenen gefunden und stößt im Verlaufe der Arbeit auf denselben Inhalt in einer der Infantilszenen, so daß man sich schließlich sagen muß, die spätere Szene verdanke ihre Kraft, Symptome zu determinieren, doch nur ihrer Übereinstimmung mit der früheren. Ich will darum die spätere Szene nicht als bedeutungslos hinstellen; wenn ich die Aufgabe hätte, die Regeln der hysterischen Symptombildung vor Ihnen zu erörtern, würde ich als eine dieser Regeln anerkennen müssen, daß zum Symptom jene Vorstellung auserwählt wird, zu deren Hebung mehrere Momente zusammenwirken, die von verschiedenen Seiten her gleichzeitig geweckt wird, was ich an anderer Stelle durch den Satz auszudrücken versucht habe: Die hysterischen Symptome seien überdeterminiert.
 
 <!-- id: freud-01-11-0052 -->
-
-<a id="freud-01-11-0052"></a>
 
 <!-- gw-pages: 453,454 -->
 <!-- gw-status: collated -->
@@ -628,8 +518,6 @@ Noch eines, meine Herren; ich habe zwar vorhin das Verhältnis der rezenten Äti
 
 <!-- id: freud-01-11-0053 -->
 
-<a id="freud-01-11-0053"></a>
-
 <!-- gw-pages: 454 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
@@ -638,8 +526,6 @@ Noch eines, meine Herren; ich habe zwar vorhin das Verhältnis der rezenten Äti
 In Wirklichkeit ist diese Reaktion proportional dem erregenden Reiz, also normal und psychologisch verständlich. Wir sehen dies sofort ein, wenn die Analyse zu den manifesten, dem Kranken bewußten Motiven jene anderen Motive hinzugefügt hat, die gewirkt haben, ohne daß der Kranke um sie wußte, die er uns also nicht mitteilen konnte.
 
 <!-- id: freud-01-11-0054 -->
-
-<a id="freud-01-11-0054"></a>
 
 <!-- gw-pages: 454,455 -->
 <!-- gw-status: collated -->
@@ -650,8 +536,6 @@ Ich könnte Stunden damit ausfüllen, Ihnen diesen wichtigen Satz für den ganze
 
 <!-- id: freud-01-11-0055 -->
 
-<a id="freud-01-11-0055"></a>
-
 <!-- gw-pages: 455,456 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
@@ -660,8 +544,6 @@ Ich könnte Stunden damit ausfüllen, Ihnen diesen wichtigen Satz für den ganze
 Bitte, übertragen Sie denselben Gedankengang auf die Hysterischen. Nicht die letzte, an sich minimale Kränkung ist es, die den Weinkrampf, den Ausbruch von Verzweiflung, den Selbstmordversuch erzeugt, mit Mißachtung des Satzes von der Proportionalität des Effekts und der Ursache, sondern diese kleine aktuelle Kränkung hat die Erinnerungen so vieler und intensiverer früherer Kränkungen geweckt und zur Wirkung gebracht, hinter denen allen noch die Erinnerung an eine schwere, nie verwundene Kränkung im Kindesalter steckt. Oder: wenn ein junges Mädchen sich die entsetzlichsten Vorwürfe macht, weil sie geduldet, daß ein Knabe zärtlich im geheimen über ihre Hand gestrichen, und von da ab der Neurose verfällt, so können Sie zwar dem Rätsel mit dem Urteil begegnen, das sei eine abnorme, exzentrisch angelegte, hypersensitive Person; aber Sie werden anders denken, wenn Ihnen die Analyse zeigt, daß jene Berührung an eine andere, ähnliche, erinnerte, die in sehr früher Jugend vorfiel und die ein Stück aus einem minder harmlosen Ganzen war, so daß eigentlich die Vorwürfe jenem alten Anlaß gelten. Schließlich ist das Rätsel der hysterogenen Punkte auch kein anderes; wenn Sie die eine ausgezeichnete Stelle berühren, tun Sie etwas, was Sie nicht beabsichtigt haben; Sie wecken eine Erinnerung auf, die einen Krampfanfall auszulösen vermag, und da Sie von diesem psychischen Mittelglied nichts wissen, beziehen Sie den Anfall als Wirkung direkt auf Ihre Berührung als Ursache. Die Kranken befinden sich in derselben Unwissenheit und verfallen darum in ähnliche Irrtümer, sie stellen beständig „falsche Verknüpfungen“ her zwischen dem letztbewußten Anlaß und dem von so viel Mittelgliedern abhängigen Effekt. Ist es dem Arzte aber möglich geworden, zur Erklärung einer hysterischen Reaktion die bewußten und die unbewußten Motive zusammenzufassen, so muß er diese scheinbar übermäßige Reaktion fast immer als eine angemessene, nur in der Form abnorme anerkennen.
 
 <!-- id: freud-01-11-0056 -->
-
-<a id="freud-01-11-0056"></a>
 
 <!-- gw-pages: 456 -->
 <!-- gw-status: collated -->
@@ -673,8 +555,6 @@ Sie werden nun gegen diese Rechtfertigung der hysterischen Reaktion auf psychisc
 
 <!-- id: freud-01-11-0057 -->
 
-<a id="freud-01-11-0057"></a>
-
 <!-- gw-pages: 456,457 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
@@ -684,8 +564,6 @@ Auf diese Psychologie, die für unsere Bedürfnisse erst zu erschaffen ist, — 
 
 <!-- id: freud-01-11-0058 -->
 
-<a id="freud-01-11-0058"></a>
-
 <!-- gw-pages: 457,458 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
@@ -694,8 +572,6 @@ Auf diese Psychologie, die für unsere Bedürfnisse erst zu erschaffen ist, — 
 Ich bin noch nicht in der Lage, meine Herren, eine verläßliche Antwort auf diese Frage zu geben. Die Anzahl meiner analysierten Fälle, die Mannigfaltigkeit der Bedingungen in ihnen, ist nicht groß genug hiefür. Ich merke bis jetzt, daß die Zwangsvorstellungen bei der Analyse regelmäßig als verkappte und verwandelte Vorwürfe wegen sexueller Aggressionen im Kindesalter zu entlarven sind, daß sie darum bei Männern häufiger gefunden werden als bei Frauen, und häufiger bei ihnen sich entwickeln als Hysterie. Ich könnte daraus schließen, daß der Charakter der Infantilszenen, ob sie mit Lust oder nur passiv erlebt werden, einen bestimmenden Einfluß auf die Auswahl der späteren Neurose hat, aber ich möchte auch den Einfluß des Alters, in dem diese Kinderaktionen vorfallen, und anderer Momente nicht unterschätzen. Hierüber muß erst die Diskussion weiterer Analysen Aufschluß geben; wenn es aber klar sein wird, welche Momente die Entscheidung zwischen den möglichen Formen der Abwehr-Neuropsychosen beherrschen, wird es wiederum ein rein psychologisches Problem sein, kraft welches Mechanismus die einzelne Form gestaltet wird.
 
 <!-- id: freud-01-11-0059 -->
-
-<a id="freud-01-11-0059"></a>
 
 <!-- gw-pages: 458,459 -->
 <!-- gw-status: collated -->

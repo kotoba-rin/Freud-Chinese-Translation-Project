@@ -14,8 +14,6 @@ GW X, 401–410 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n41
 
 <!-- id: freud-10-21-0001 -->
 
-<a id="freud-10-21-0001"></a>
-
 <!-- gw-pages: 402 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 401–410 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n41
 Vor einer Reihe von Jahren habe ich aus der psychoanalytischen Beobachtung die Vermutung geschöpft, daß das konstante Zusammentreffen der drei Charaktereigenschaften: ordentlich, sparsam und eigensinnig auf eine Verstärkung der analerotischen Komponente in der Sexualkonstitution solcher Personen hindeute, bei denen es aber im Laufe der Entwicklung durch Aufzehrung ihrer Analerotik zur Ausbildung solcher bevorzugter Reaktionsweisen des Ichs gekommen ist.[¹](#freud-10-21-0019)
 
 <!-- id: freud-10-21-0019 -->
-
-<a id="freud-10-21-0019"></a>
 
 <!-- gw-pages: 402 -->
 <!-- gw-status: collated -->
@@ -39,8 +35,6 @@ Vor einer Reihe von Jahren habe ich aus der psychoanalytischen Beobachtung die V
 
 <!-- id: freud-10-21-0002 -->
 
-<a id="freud-10-21-0002"></a>
-
 <!-- gw-pages: 402 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -50,8 +44,6 @@ Es lag mir damals daran, eine als tatsächlich erkannte Beziehung bekanntzugeben
 
 <!-- id: freud-10-21-0003 -->
 
-<a id="freud-10-21-0003"></a>
-
 <!-- gw-pages: 403 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ Es lag mir damals daran, eine als tatsächlich erkannte Beziehung bekanntzugeben
 Einige Jahre später habe ich aus einer Fülle von Eindrücken, geleitet durch eine besonders zwingende analytische Erfahrung, den Schluß gezogen, daß in der Entwicklung der menschlichen Libido vor der Phase des Genitalprimats eine „prägenitale Organisation“ anzunehmen ist, in welcher der Sadismus und die Analerotik die leitenden Rollen spielen.[²](#freud-10-21-0020)
 
 <!-- id: freud-10-21-0020 -->
-
-<a id="freud-10-21-0020"></a>
 
 <!-- gw-pages: 403 -->
 <!-- gw-status: collated -->
@@ -75,8 +65,6 @@ Einige Jahre später habe ich aus einer Fülle von Eindrücken, geleitet durch e
 
 <!-- id: freud-10-21-0004 -->
 
-<a id="freud-10-21-0004"></a>
-
 <!-- gw-pages: 403 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -85,8 +73,6 @@ Einige Jahre später habe ich aus einer Fülle von Eindrücken, geleitet durch e
 Die Frage nach dem weiteren Verbleib der analerotischen Triebregungen war von da an unabweisbar. Welches wurde ihr Schicksal, nachdem sie durch die Herstellung der endgültigen Genitalorganisation ihre Bedeutung für das Sexualleben eingebüßt hatten? Blieben sie als solche, aber nun im Zustande der Verdrängung, fortbestehen, unterlagen sie der Sublimierung oder der Aufzehrung unter Umsetzung in Eigenschaften des Charakters, oder fanden sie Aufnahme in die neue, vom Primat der Genitalien bestimmte Gestaltung der Sexualität? Oder besser, da wahrscheinlich keines dieser Schicksale der Analerotik das ausschließliche sein dürfte, in welchem Ausmaß und in welcher Weise teilen sich diese verschiedenen Möglichkeiten in die Entscheidung über die Schicksale der Analerotik, deren organische Quellen ja durch das Auftreten der Genitalorganisation nicht verschüttet werden konnten’?
 
 <!-- id: freud-10-21-0005 -->
-
-<a id="freud-10-21-0005"></a>
 
 <!-- gw-pages: 403,404 -->
 <!-- gw-status: collated -->
@@ -97,8 +83,6 @@ Man sollte meinen, es könnte an Material für die Beantwortung dieser Fragen ni
 
 <!-- id: freud-10-21-0006 -->
 
-<a id="freud-10-21-0006"></a>
-
 <!-- gw-pages: 404 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -107,8 +91,6 @@ Man sollte meinen, es könnte an Material für die Beantwortung dieser Fragen ni
 Ausgangspunkt dieser Erörterungen kann der Anschein werden, daß in den Produktionen des Unbewußten — Einfällen, Phantasien und Symptomen — die Begriffe Kot (Geld, Geschenk), Kind und Penis schlecht auseinandergehalten und leicht miteinander vertauscht werden. Wenn wir uns so ausdrücken, wissen wir natürlich, daß wir Bezeichnungen, die für andere Gebiete des Seelenlebens gebräuchlich sind, mit Unrecht auf das Unbewußte übertragen und uns durch den Vorteil, welchen ein Vergleich mit sich bringt, verleiten lassen. Wiederholen wir also in einwandfreierer Form, daß diese Elemente im Unbewußten häufig behandelt werden, als wären sie einander äquivalent und dürften einander unbedenklich ersetzen.
 
 <!-- id: freud-10-21-0007 -->
-
-<a id="freud-10-21-0007"></a>
 
 <!-- gw-pages: 404 -->
 <!-- gw-status: collated -->
@@ -119,8 +101,6 @@ Für die Beziehungen von „Kind“ und „Penis“ ist dies am leichtesten zu s
 
 <!-- id: freud-10-21-0008 -->
 
-<a id="freud-10-21-0008"></a>
-
 <!-- gw-pages: 404,405 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -129,8 +109,6 @@ Für die Beziehungen von „Kind“ und „Penis“ ist dies am leichtesten zu s
 Forscht man tief genug in der Neurose einer Frau, so stößt man nicht selten auf den, verdrängten Wunsch, einen Penis wie der Mann zu besitzen. Akzidentelles Mißgeschick im Frauenleben, oft genug selbst Folge einer stark männlichen Anlage, hat diesen Kinderwunsch, den wir als „Penisneid“ dem Kastrationskomplex einordnen, wieder aktiviert und ihn durch die Rückströmung der Libido zum Hauptträger der neurotischen Symptome werden lassen. Bei anderen Frauen läßt sich von diesem Wunsch nach dem Penis nichts nachweisen; seine Stelle nimmt der Wunsch nach dem Kind ein, dessen Versagung im Leben dann die Neurose auslösen kann. Es ist so, als ob diese Frauen begriffen hätten — was als Motiv doch unmöglich gewesen sein kann, — daß die Natur dem Weibe das Kind zum Ersatz für das andere gegeben hat, was sie ihm versagen mußte. Bei noch anderen Frauen erfährt man, daß beide Wünsche in der Kindheit vorhanden waren und einander abgelöst haben. Zuerst wollten sie einen Penis haben wie der Mann, und in einer späteren, immer noch infantilen Epoche trat der Wunsch nach einem Kind an die Stelle. Man kann den Eindruck nicht abweisen, daß akzidentelle Momente des Kinderlebens, die Anwesenheit oder das Fehlen von Brüdern, das Erleben der Geburt‘ eines neuen Kindes zu günstiger Lebenszeit, die Schuld an dieser Mannigfaltigkeit tragen, so daß der Wunsch nach dem Penis doch im Grunde identisch wäre mit dem nach dem Kinde.
 
 <!-- id: freud-10-21-0009 -->
-
-<a id="freud-10-21-0009"></a>
 
 <!-- gw-pages: 405 -->
 <!-- gw-status: collated -->
@@ -141,8 +119,6 @@ Wir können angeben, welches Schicksal der infantile Wunsch nach dem Penis erfä
 
 <!-- id: freud-10-21-0010 -->
 
-<a id="freud-10-21-0010"></a>
-
 <!-- gw-pages: 405,406 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -151,8 +127,6 @@ Wir können angeben, welches Schicksal der infantile Wunsch nach dem Penis erfä
 Ich hatte einigemal Gelegenheit, Träume von Frauen nach den ersten Kohabitationen zu erfahren. Diese deckten unverkennbar den Wunsch auf, den Penis, den sie verspürt hatten, bei sich zu behalten, entsprachen also, von der libidinösen Begründung abgesehen, einer flüchtigen Regression vom Manne auf den Penis als Wunschobjekt. Man wird gewiß geneigt sein, den Wunsch nach dem Manne in rein rationalistischer Weise auf den Wunsch nach dem Kinde zurückführen, da ja irgend einmal verstanden wird, daß man ohne Dazutun des Mannes ein Kind nicht bekommen kann. Es dürfte aber eher so zugehen, daß der Wunsch nach dem Manne unabhängig vom Kindwunsch entsteht und daß, wenn er aus begreiflichen Motiven, die durchaus der Ichpsychologie angehören, auftaucht, der alte Wunsch nach dem Penis sich ihm als unbewußte libidinöse Verstärkung beigesellt.
 
 <!-- id: freud-10-21-0011 -->
-
-<a id="freud-10-21-0011"></a>
 
 <!-- gw-pages: 406,407 -->
 <!-- gw-status: collated -->
@@ -163,8 +137,6 @@ Die Bedeutung des beschriebenen Vorganges liegt darin, daß er ein Stück der na
 
 <!-- id: freud-10-21-0012 -->
 
-<a id="freud-10-21-0012"></a>
-
 <!-- gw-pages: 407 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -173,8 +145,6 @@ Die Bedeutung des beschriebenen Vorganges liegt darin, daß er ein Stück der na
 Es ist wahrscheinlich, daß nicht Gold—Geld, sondern Geschenk die nächste Bedeutung ist, zu welcher das Kotinteresse fortschreitet. Das Kind kennt kein anderes Geld, als was ihm geschenkt wird, kein erworbenes und auch kein eigenes, ererbtes. Da Kot sein erstes Geschenk ist, überträgt es leicht sein Interesse von diesem Stoff auf jenen neuen, der ihm als wichtigstes Geschenk im Leben entgegentritt. Wer an dieser Herleitung des Geschenkes zweifelt, möge seine Erfahrung in der psychoanalytischen Behandlung zu Rate ziehen, die Geschenke studieren, die er als Arzt vom Kranken erhält, und die Übertragungsstürme beachten, welche er durch ein Geschenk an den Patienten hervorrufen kann.
 
 <!-- id: freud-10-21-0013 -->
-
-<a id="freud-10-21-0013"></a>
 
 <!-- gw-pages: 407,408 -->
 <!-- gw-status: collated -->
@@ -185,8 +155,6 @@ Das Kotinteresse wird also zum Teil als Geldinteresse fortgesetzt, zum anderen T
 
 <!-- id: freud-10-21-0014 -->
 
-<a id="freud-10-21-0014"></a>
-
 <!-- gw-pages: 408 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -195,8 +163,6 @@ Das Kotinteresse wird also zum Teil als Geldinteresse fortgesetzt, zum anderen T
 Wenn das Kotinteresse in normaler Weise zurückgeht, so wirkt die hier dargelegte organische Analogie dahin, daß es sich auf den Penis überträgt. Erfährt man später in der Sexualforschung, daß das Kind aus dem Darm geboren wird, so wird dieses zum Haupterben der Analerotik, aber der Vorgänger des Kindes war der Penis gewesen, in diesem wie in einem anderen Sinne.
 
 <!-- id: freud-10-21-0015 -->
-
-<a id="freud-10-21-0015"></a>
 
 <!-- gw-pages: 408 -->
 <!-- gw-status: collated -->
@@ -212,8 +178,6 @@ Objektliebe · GW X, 408
 
 <!-- id: freud-10-21-0016 -->
 
-<a id="freud-10-21-0016"></a>
-
 <!-- gw-pages: 409 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -222,8 +186,6 @@ Objektliebe · GW X, 408
 Aus der Analerotik geht in narzißtischer Verwendung der Trotz hervor als eine bedeutsame Reaktion des Ichs gegen Anforderungen der anderen; das dem Kot zugewendete Interesse übergeht in Interesse für das Geschenk und dann für das Geld. Mit dem Auftreten des Penis entsteht beim Mädchen der Penisneid, der sich später in den Wunsch nach dem Mann als Träger eines Penis umsetzt. Vorher noch hat sich der Wunsch nach dem Penis in den Wunsch nach dem Kind verwandelt, oder der Kindwunsch ist an die Stelle des Peniswunsches getreten. Eine organische Analogie zwischen Penis und Kind (punktierte Linie) drückt sich durch den Besitz eines beiden gemeinsamen Symbols aus („das Kleine“). Vom Kindwunsch führt dann ein rationeller Weg (doppelte Linie) zum Wunsch nach dem Mann. Die Bedeutung dieser Triebumsetzung haben wir bereits gewürdigt.
 
 <!-- id: freud-10-21-0017 -->
-
-<a id="freud-10-21-0017"></a>
 
 <!-- gw-pages: 409 -->
 <!-- gw-status: collated -->
@@ -234,8 +196,6 @@ Ein anderes Stück des Zusammenhanges ist weit deutlicher beim Manne zu erkennen
 
 <!-- id: freud-10-21-0018 -->
 
-<a id="freud-10-21-0018"></a>
-
 <!-- gw-pages: 409,410 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -244,8 +204,6 @@ Ein anderes Stück des Zusammenhanges ist weit deutlicher beim Manne zu erkennen
 Wenn das Kind auftritt, wird es durch die Sexualforschung als „Lumpf“ erkannt und mit mächtigem, analerotischem Interesse besetzt. Einen zweiten Zuzug aus gleicher Quelle erhält der Kindwunsch, wenn die soziale Erfahrung lehrt, daß das Kind als Liebesbeweis, als Geschenk, aufgefaßt werden kann. Alle drei, Kotsäule, Penis und Kind, sind feste Körper, welche ein Schleimhautrohr (den Enddarm und die ihm nach einem guten Worte von Lou Andreas-Salomé gleichsam abgemietete Vagina)[³](#freud-10-21-0030) bei ihrem Eindringen oder Herausdringen erregen. Der infantilen Sexualforschung kann von diesem Sachverhalt nur bekannt werden, daß das Kind denselben Weg nimmt wie die Kotsäule; die Funktion des Penis wird von der kindlichen Forschung in der Regel nicht aufgedeckt. Doch ist es interessant zu sehen, daß eine organische Übereinstimmung nach so vielen Umwegen wieder im Psychischen als eine unbewußte Identität zum Vorschein kommt.
 
 <!-- id: freud-10-21-0030 -->
-
-<a id="freud-10-21-0030"></a>
 
 <!-- gw-pages: 409 -->
 <!-- gw-status: collated -->

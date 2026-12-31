@@ -14,8 +14,6 @@ GW XVI, 1–9 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n10/m
 
 <!-- id: freud-16-01-0001 -->
 
-<a id="freud-16-01-0001"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XVI, 1–9 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n10/m
 In einer Anmerkung meiner Schrift „Das Unbehagen in der Kultur“ (S. 449, Bd. XIV) habe ich — eher beiläufig — erwähnt, welche Vermutung über die Gewinnung des Feuers durch den Urmenschen man sich auf Grund des psychoanalytischen Materials bilden könnte. Der Widerspruch von Albrecht Schaeffer (‚Die Psychoanalytische Bewegung‘, Jahrgang II, 1950, S. 251) und der überraschende Hinweis in vorstehender Mitteilung von Erlenmeyer[¹](#freud-16-01-0012) über das mongolische Verbot, auf Asche zu pissen[²](#freud-16-01-0013), veranlassen mich, das Thema wieder aufzunehmen.[³](#freud-16-01-0014)
 
 <!-- id: freud-16-01-0012 -->
-
-<a id="freud-16-01-0012"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
@@ -39,8 +35,6 @@ In einer Anmerkung meiner Schrift „Das Unbehagen in der Kultur“ (S. 449, Bd.
 
 <!-- id: freud-16-01-0013 -->
 
-<a id="freud-16-01-0013"></a>
-
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -52,8 +46,6 @@ In einer Anmerkung meiner Schrift „Das Unbehagen in der Kultur“ (S. 449, Bd.
 > [2)](#freud-16-01-0001) Wohl auf heiße Asche, aus der man noch Feuer gewinnen kann, nicht auf erloschene.
 
 <!-- id: freud-16-01-0014 -->
-
-<a id="freud-16-01-0014"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
@@ -67,8 +59,6 @@ In einer Anmerkung meiner Schrift „Das Unbehagen in der Kultur“ (S. 449, Bd.
 
 <!-- id: freud-16-01-0002 -->
 
-<a id="freud-16-01-0002"></a>
-
 <!-- gw-pages: 3,4 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -78,8 +68,6 @@ Ich meine nämlich, daß meine Annahme, die Vorbedingung der Bemächtigung des F
 
 <!-- id: freud-16-01-0003 -->
 
-<a id="freud-16-01-0003"></a>
-
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -88,8 +76,6 @@ Ich meine nämlich, daß meine Annahme, die Vorbedingung der Bemächtigung des F
 Der Titane Prometheus, ein noch göttlicher Kulturheros,[⁴](#freud-16-01-0015) vielleicht selbst ursprünglich ein Demiurg und Menschenschöpfer, bringt also den Menschen das Feuer, das er den Göttern entwendet hat, versteckt in einem hohlen Stock, Fenchelrohr. Einen solchen Gegenstand würden wir in einer Traumdeutung gern als Penissymbol verstehen wollen, wenngleich die nicht gewöhnliche Betonung der Höhlung uns dabei stört. Aber wie bringen wir dieses Penisrohr mit der Aufbewahrung des Feuers zusammen? Das scheint aussichtslos, bis wir uns an den im Traum so häufigen Vorgang der Verkehrung, Verwandlung ins Gegenteil, Umkehrung der Beziehungen erinnern, der uns so oft den Sinn des Traumes verbirgt. Nicht das Feuer beherbergt der Mensch in seinem Penisrohr, sondern im Gegenteil das Mittel, um das Feuer zu löschen, das Wasser seines Harnstrahls. An diese Beziehung zwischen Feuer und Wasser knüpft dann reiches, wohlbekanntes analytisches Material an.
 
 <!-- id: freud-16-01-0015 -->
-
-<a id="freud-16-01-0015"></a>
 
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
@@ -103,8 +89,6 @@ Der Titane Prometheus, ein noch göttlicher Kulturheros,[⁴](#freud-16-01-0015)
 
 <!-- id: freud-16-01-0004 -->
 
-<a id="freud-16-01-0004"></a>
-
 <!-- gw-pages: 4,5 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -113,8 +97,6 @@ Der Titane Prometheus, ein noch göttlicher Kulturheros,[⁴](#freud-16-01-0015)
 Zweitens, der Erwerb des Feuers ist ein Frevel, es wird durch Raub oder Diebstahl gewonnen. Dies ist ein konstanter Zug aller Sagen über die Gewinnung des Feuers, er findet sich bei den verschiedensten und entlegensten Völkern, nicht nur in der griechischen Sage vom Feuerbringer Prometheus. Hier muß also der wesentliche Inhalt der entstellten Menschheitsreminiszenz enthalten sein. Aber warum ist die Feuergewinnung untrennbar mit der Vorstellung eines Frevels verknüpft? Wer ist dabei der Geschädigte, Betrogene? Die Sage bei Hesiod gibt eine direkte Antwort, indem sie in einer anderen Erzählung, die nicht direkt mit dem Feuer zusammenhängt, Prometheus bei der Einrichtung der Opfer Zeus zugunsten der Menschen übervorteilen läßt. Also die Götter sind die Betrogenen! Den Göttern teilt der Mythus bekanntlich die Befriedigung aller Gelüste zu, auf die das Menschenkind verzichten muß, wie wir es vom Inzest her kennen. Wir würden in analytischer Ausdrucksweise sagen, das Triebleben, das Es, sei der durch die Feuerlöschentsagung betrogene Gott, ein menschliches Gelüste ist in der Sage in ein göttliches Vorrecht umgewandelt. Aber die Gottheit hat in der Sage nichts vom Charakter eines Über-Ichs, sie ist noch Repräsentant des übermächtigen Trieblebens.
 
 <!-- id: freud-16-01-0005 -->
-
-<a id="freud-16-01-0005"></a>
 
 <!-- gw-pages: 5,6 -->
 <!-- gw-status: collated -->
@@ -125,8 +107,6 @@ Die Umwandlung ins Gegenteil ist am gründlichsten in einem dritten Zug der Sage
 
 <!-- id: freud-16-01-0016 -->
 
-<a id="freud-16-01-0016"></a>
-
 <!-- gw-pages: 6 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -135,8 +115,6 @@ Die Umwandlung ins Gegenteil ist am gründlichsten in einem dritten Zug der Sage
 Die Undurchsichtigkeit der Prometheussage wie anderer Feuermythen wird durch den Umstand gesteigert, daß das Feuer dem Primitiven als etwas der verliebten Leidenschaft Analoges — wir würden sagen: als Symbol der Libido — erscheinen mußte. Die Wärme, die das Feuer ausstrahlt, ruft dieselbe Empfindung hervor, die den Zustand sexueller Erregtheit begleitet, und die Flamme mahnt in Form und Bewegungen an den tätigen Phallus. Daß die Flamme dem mythischen Sinn als Phallus erschien, kann nicht zweifelhaft sein, noch die Abkunftsage des römischen Königs Servius Tullius zeugt dafür. Wenn wir selbst von dem zehrenden Feuer der Leidenschaft und von den züngelnden Flammen reden, also die Flamme einer Zunge vergleichen, haben wir uns vom Denken unserer primitiven Ahnen nicht so sehr weit entfernt. In unserer Herleitung der Feuergewinnung war ja auch die Voraussetzung enthalten, daß dem Urmenschen der Versuch, das Feuer durch sein eigenes Wasser zu löschen, ein lustvolles Ringen mit einem anderen Phallus bedeutete.
 
 <!-- id: freud-16-01-0006 -->
-
-<a id="freud-16-01-0006"></a>
 
 <!-- gw-pages: 6,7 -->
 <!-- gw-status: collated -->
@@ -147,8 +125,6 @@ Auf dem Wege dieser symbolischen Angleichung mögen also auch andere, rein phant
 
 <!-- id: freud-16-01-0007 -->
 
-<a id="freud-16-01-0007"></a>
-
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -157,8 +133,6 @@ Auf dem Wege dieser symbolischen Angleichung mögen also auch andere, rein phant
 Man darf die Frage aufwerfen, ob man es der mythenbildenden Tätigkeit zumuten darf, sich — gleichsam spielerisch — in der verkleideten Darstellung allgemeinbekannter, wenn auch höchst interessanter seelischer Vorgänge mit körperlicher Äußerung zu versuchen ohne anderes Motiv als bloße Darstellungslust. Darauf kann man gewiß keine sichere Antwort geben, ohne das Wesen des Mythus verstanden zu haben, aber für unsere beiden Fälle ist es leicht, den nämlichen Inhalt und damit eine bestimmte Tendenz zu erkennen. Sie beschreiben die Wiederherstellung der libidinösen Gelüste nach ihrem Erlöschen durch eine Sättigung, also ihre Unzerstörbarkeit, und diese Hervorhebung ist als Trost durchaus an ihrem Platz, wenn der historische Kern des Mythus eine Niederlage des Trieblebens, einen notwendig gewordenen Triebverzicht behandelt. Es ist wie das zweite Stück der begreiflichen Reaktion des in seinem Triebleben gekränkten Urmenschen; nach der Bestrafung des Frevlers die Versicherung, daß er im Grunde doch nichts ausgerichtet hat.
 
 <!-- id: freud-16-01-0008 -->
-
-<a id="freud-16-01-0008"></a>
 
 <!-- gw-pages: 7,8 -->
 <!-- gw-status: collated -->
@@ -169,8 +143,6 @@ An unerwarteter Stelle begegnen wir der Verkehrung ins Gegenteil in einem andere
 
 <!-- id: freud-16-01-0009 -->
 
-<a id="freud-16-01-0009"></a>
-
 <!-- gw-pages: 8 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -179,8 +151,6 @@ An unerwarteter Stelle begegnen wir der Verkehrung ins Gegenteil in einem andere
 Für den Gegensatz von Feuer und Wasser, der das ganze Gebiet dieser Mythen beherrscht, ist außer dem historischen und dem symbolisch-phantastischen noch ein drittes Moment aufzeigbar, eine physiologische Tatsache, die der Dichter in den Zeilen beschreibt:
 
 <!-- id: freud-16-01-0017 -->
-
-<a id="freud-16-01-0017"></a>
 
 <!-- gw-pages: 8 -->
 <!-- gw-status: collated -->
@@ -191,8 +161,6 @@ Für den Gegensatz von Feuer und Wasser, der das ganze Gebiet dieser Mythen behe
 
 <!-- id: freud-16-01-0010 -->
 
-<a id="freud-16-01-0010"></a>
-
 <!-- gw-pages: 8 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -201,8 +169,6 @@ Für den Gegensatz von Feuer und Wasser, der das ganze Gebiet dieser Mythen behe
 Damit schafft er Seinesgleichen.“ (Heine).
 
 <!-- id: freud-16-01-0011 -->
-
-<a id="freud-16-01-0011"></a>
 
 <!-- gw-pages: 8,9 -->
 <!-- gw-status: collated -->

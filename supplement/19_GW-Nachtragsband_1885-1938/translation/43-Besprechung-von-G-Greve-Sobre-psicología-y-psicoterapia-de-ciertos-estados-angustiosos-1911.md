@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-43-0001 -->
 
-<a id="freud-nb-43-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -21,8 +19,6 @@ G. 格雷韦。《论某些焦虑状态的心理学和心理治疗》。（1910 
 [↗](../../../sources/nb/43-Besprechung-von-G-Greve-Sobre-psicolog%C3%ADa-y-psicoterapia-de-ciertos-estados-angustiosos-1911.pdf#page=1)
 
 <!-- id: freud-nb-43-0002 -->
-
-<a id="freud-nb-43-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -37,8 +33,6 @@ G. 格雷韦。《论某些焦虑状态的心理学和心理治疗》。（1910 
 
 <!-- id: freud-nb-43-0003 -->
 
-<a id="freud-nb-43-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -51,8 +45,6 @@ G. 格雷韦。《论某些焦虑状态的心理学和心理治疗》。（1910 
 [↗](../../../sources/nb/43-Besprechung-von-G-Greve-Sobre-psicolog%C3%ADa-y-psicoterapia-de-ciertos-estados-angustiosos-1911.pdf#page=2)
 
 <!-- id: freud-nb-43-0004 -->
-
-<a id="freud-nb-43-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->

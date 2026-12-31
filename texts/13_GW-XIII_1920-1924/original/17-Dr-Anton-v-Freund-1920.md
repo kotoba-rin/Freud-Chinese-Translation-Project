@@ -14,8 +14,6 @@ GW XIII, 435–436 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-17-0001 -->
 
-<a id="freud-13-17-0001"></a>
-
 <!-- gw-pages: 435 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 435–436 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 Am 20. Jänner 1920, wenige Tage nach vollendetem vierzigsten Lebensjahr, starb in einem Wiener Sanatorium Dr. Anton v. Freund, seit dem Budapester Kongreß im September 1918 Generalsekretär der Internationalen Psychoanalytischen Vereinigung. Er war der stärkste Förderer und eine der schönsten Hoffnungen unserer Wissenschaft! In Budapest 1880 geboren, erwarb er das Doktorat der Philosophie und bestimmte sich selbst zum Lehramt, ließ sich aber dann bewegen, in die industriellen Unternehmungen seines Vaters einzutreten. Die großen Erfolge, die er als Fabrikant und Organisator erzielte, konnten aber die beiden, aus der Tiefe seines Wesens drängenden Bedürfnisse nach sozialer Hilfeleistung und nach wissenschaftlicher Betätigung nicht befriedigen. Für seine eigene Person anspruchslos, mit allen Gaben ausgestattet, durch die man die Menschen bezaubert und ihre Liebe gewinnt, verwendete er seine materiellen Machtmittel dazu, um andere zu fördern, die Härten ihres Schicksals zu mildern und überall den Sinn für soziale Gerechtigkeit zu schärfen. Er erwarb sich so einen großen Kreis von Freunden, die seinen Verlust schwer empfinden werden.
 
 <!-- id: freud-13-17-0002 -->
-
-<a id="freud-13-17-0002"></a>
 
 <!-- gw-pages: 435,436 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Als er in den letzten Jahren seines Lebens die Psychoanalyse kennen lernte, schi
 
 <!-- id: freud-13-17-0003 -->
 
-<a id="freud-13-17-0003"></a>
-
 <!-- gw-pages: 436 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ Aber „Was sind Hoffnungen, was sind Entwürfe,<br>die der Mensch, der vergäng
 
 <!-- id: freud-13-17-0004 -->
 
-<a id="freud-13-17-0004"></a>
-
 <!-- gw-pages: 436 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -57,8 +49,6 @@ Aber „Was sind Hoffnungen, was sind Entwürfe,<br>die der Mensch, der vergäng
 v. Freunds vorzeitiger Tod hat diesen menschenfreundlichen und für die Wissenschaft so hoffnungsvollen Plänen ein Ende gesetzt. Obwohl der von ihm gesammelte Fonds noch vorhanden ist, läßt doch die Haltung der gegenwärtigen Machthaber in der ungarischen Hauptstadt die Verwirklichung seiner Absichten nicht erwarten. Nur der psychoanalytische Verlag ist in Wien ins Leben getreten.
 
 <!-- id: freud-13-17-0005 -->
-
-<a id="freud-13-17-0005"></a>
 
 <!-- gw-pages: 436 -->
 <!-- gw-status: read -->

@@ -14,8 +14,6 @@ GW I, 313–342 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n326
 
 <!-- id: freud-01-06-0001 -->
 
-<a id="freud-01-06-0001"></a>
-
 <!-- gw-pages: 315,316 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ Es ist schwierig, etwas Allgemeingültiges von der Neurasthenie auszusagen, sola
 
 <!-- id: freud-01-06-0002 -->
 
-<a id="freud-01-06-0002"></a>
-
 <!-- gw-pages: 316,317 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ Es ist schwierig, etwas Allgemeingültiges von der Neurasthenie auszusagen, sola
 Ich nenne diesen Symptomenkomplex „Angstneurose“, weil dessen sämtliche Bestandteile sich um das Hauptsymptom der Angst gruppieren lassen, weil jeder einzelne von ihnen eine bestimmte Beziehung zur Angst besitzt. Ich glaubte, mit dieser Auffassung der Symptome der Angstneurose originell zu sein, bis mir ein interessanter Vortrag von E. Hecker[¹](#freud-01-06-0087) in die Hände fiel, in welchem ich die nämliche Deutung mit aller wünschenswerten Klarheit und Vollständigkeit dargelegt fand. Hecker löst die von ihm als Äquivalente oder Rudimente des Angstanfalles erkannten Symptome allerdings nicht aus dem Zusammenhange der Neurasthenie, wie ich es beabsichtige; allein dies rührt offenbar daher, daß er auf die Verschiedenheit der ätiologischen Bedingungen hier und dort keine Rücksicht genommen hat. Mit der Kenntnis dieser letzteren Differenz entfällt jeder Zwang, die Angstsymptome mit demselben Namen wie die echt neurasthenischen zu bezeichnen, denn die sonst willkürliche Namengebung hat vor allem den Zweck, uns die Aufstellung allgemeiner Behauptungen zu erleichtern.
 
 <!-- id: freud-01-06-0087 -->
-
-<a id="freud-01-06-0087"></a>
 
 <!-- gw-pages: 316 -->
 <!-- gw-status: collated -->
@@ -50,8 +44,6 @@ Ich nenne diesen Symptomenkomplex „Angstneurose“, weil dessen sämtliche Bes
 
 <!-- id: freud-01-06-0088 -->
 
-<a id="freud-01-06-0088"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ Ich nenne diesen Symptomenkomplex „Angstneurose“, weil dessen sämtliche Bes
 ## I
 
 <!-- id: freud-01-06-0089 -->
-
-<a id="freud-01-06-0089"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-status: collated -->
@@ -72,8 +62,6 @@ Ich nenne diesen Symptomenkomplex „Angstneurose“, weil dessen sämtliche Bes
 
 <!-- id: freud-01-06-0004 -->
 
-<a id="freud-01-06-0004"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Ich nenne diesen Symptomenkomplex „Angstneurose“, weil dessen sämtliche Bes
 Was ich „Angstneurose“ nenne, kommt in vollständiger oder rudimentärer Ausbildung, isoliert oder in Kombination mit anderen Neurosen zur Beobachtung. Die einigermaßen vollständigen und dabei isolierten Fälle sind natürlich diejenigen, welche den Eindruck, daß die Angstneurose klinische Selbständigkeit besitze, besonders unterstützen. In anderen Fällen steht man vor der Aufgabe, aus einem Symptomenkomplex, welcher einer „gemischten Neurose“ entspricht, diejenigen herauszuklauben und zu sondern, die nicht der Neurasthenie, Hysterie u. dgl., sondern der Angstneurose zugehören.
 
 <!-- id: freud-01-06-0005 -->
-
-<a id="freud-01-06-0005"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-status: collated -->
@@ -94,8 +80,6 @@ Das klinische Bild der Angstneurose umfaßt folgende Symptome:
 
 <!-- id: freud-01-06-0006 -->
 
-<a id="freud-01-06-0006"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ Das klinische Bild der Angstneurose umfaßt folgende Symptome:
 1&#41; Die allgemeine Reizbarkeit. Diese ist ein häufiges nervöses Symptom, als solches vielen Status nervosi eigen. Ich führe sie hier an, weil sie bei der Angstneurose konstant vorkommt und theoretisch bedeutsam ist. Gesteigerte Reizbarkeit deutet ja stets auf Anhäufung von Erregung oder auf Unfähigkeit, Anhäufung zu ertragen, also auf absolute oder relative Reizanhäufung. Einer besonderen Hervorhebung wert finde ich den Ausdruck dieser gesteigerten Reizbarkeit durch eine Gehörshyperästhesie, eine Überempfindlichkeit gegen Geräusche, welches Symptom sicherlich durch die mitgeborene innige Beziehung zwischen Gehörseindrücken und Erschrecken zu erklären ist. Die Gehörshyperästhesie findet sich häufig als Ursache der Schlaflosigkeit, von welcher mehr als eine Form zur Angstneurose gehört.
 
 <!-- id: freud-01-06-0007 -->
-
-<a id="freud-01-06-0007"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
@@ -116,8 +98,6 @@ Das klinische Bild der Angstneurose umfaßt folgende Symptome:
 
 <!-- id: freud-01-06-0008 -->
 
-<a id="freud-01-06-0008"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
@@ -126,8 +106,6 @@ Das klinische Bild der Angstneurose umfaßt folgende Symptome:
 Die ängstliche Erwartung klingt natürlich stetig ins Normale ab, umfaßt alles, was man gemeinhin als „Ängstlichkeit, Neigung zu pessimistischer Auffassung der Dinge“ bezeichnet, geht aber so oft als möglich über solche plausible Ängstlichkeit hinaus und ist häufig selbst für den Kranken als eine Art von Zwang erkenntlich. Für eine Form der ängstlichen Erwartung, nämlich für die in bezug auf die eigene Gesundheit, kann man den alten Krankheitsnamen Hypochondrie reservieren. Die Hypochondrie geht nicht immer der Höhe der allgemeinen ängstlichen Erwartung parallel, sie verlangt als Vorbedingung die Existenz von Parästhesien und peinlichen Körperempfindungen, und so wird die Hypochondrie die Form, welche die echten Neurastheniker bevorzugen, sobald sie, was häufig geschieht, der Angstneurose verfallen.
 
 <!-- id: freud-01-06-0009 -->
-
-<a id="freud-01-06-0009"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
@@ -138,8 +116,6 @@ Eine weitere Äußerung der ängstlichen Erwartung dürfte die bei moralisch emp
 
 <!-- id: freud-01-06-0010 -->
 
-<a id="freud-01-06-0010"></a>
-
 <!-- gw-pages: 318,319 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -148,8 +124,6 @@ Eine weitere Äußerung der ängstlichen Erwartung dürfte die bei moralisch emp
 Die ängstliche Erwartung ist das Kernsymptom der Neurose; in ihr liegt auch ein Stück von der Theorie derselben frei zutage. Man kann etwa sagen, daß hier ein Quantum Angst frei flottierend vorhanden ist, welches bei der Erwartung die Auswahl der Vorstellungen beherrscht und jederzeit bereit ist, sich mit irgend einem passenden Vorstellungsinhalt zu verbinden.
 
 <!-- id: freud-01-06-0011 -->
-
-<a id="freud-01-06-0011"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-status: collated -->
@@ -160,8 +134,6 @@ Die ängstliche Erwartung ist das Kernsymptom der Neurose; in ihr liegt auch ein
 
 <!-- id: freud-01-06-0012 -->
 
-<a id="freud-01-06-0012"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -170,8 +142,6 @@ Die ängstliche Erwartung ist das Kernsymptom der Neurose; in ihr liegt auch ein
 4&#41; Interessant und diagnostisch bedeutsam ist nun, daß das Maß der Mischung dieser Elemente im Angstanfalle ungemein variiert, und daß nahezu jedes begleitende Symptom den Anfall ebensowohl allein konstituieren kann wie die Angst selbst. Es gibt demnach rudimentäre Angstanfälle und Äquivalente des Angstanfalles, wahrscheinlich alle von der gleichen Bedeutung, die einen großen und bis jetzt wenig gewürdigten Reichtum an Formen zeigen. Das genauere Studium dieser larvierten Angstzustände (Hecker) und ihre diagnostische Trennung von anderen Anfällen dürfte bald zur notwendigen Arbeit für den Neuropathologen werden.
 
 <!-- id: freud-01-06-0013 -->
-
-<a id="freud-01-06-0013"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-status: collated -->
@@ -182,8 +152,6 @@ Ich füge hier nur die Liste der mir bekannten Formen des Angstanfalles an:
 
 <!-- id: freud-01-06-0014 -->
 
-<a id="freud-01-06-0014"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
@@ -192,8 +160,6 @@ Ich füge hier nur die Liste der mir bekannten Formen des Angstanfalles an:
 a) Mit Störungen der Herztätigkeit, Herzklopfen, mit kurzer Arrhythmie, mit länger anhaltender Tachykardie bis zu schweren Schwächezuständen des Herzens, deren Unterscheidung von organischer Herzaffektion nicht immer leicht ist; Pseudoangina pectoris, ein diagnostisch heikles Gebiet!
 
 <!-- id: freud-01-06-0015 -->
-
-<a id="freud-01-06-0015"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
@@ -204,8 +170,6 @@ b) Mit Störungen der Atmung, mehrere Formen von nervöser Dyspnoë, asthmaartig
 
 <!-- id: freud-01-06-0016 -->
 
-<a id="freud-01-06-0016"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
@@ -214,8 +178,6 @@ b) Mit Störungen der Atmung, mehrere Formen von nervöser Dyspnoë, asthmaartig
 c) Anfälle von Schweißausbrüchen, oft nächtlich.
 
 <!-- id: freud-01-06-0017 -->
-
-<a id="freud-01-06-0017"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
@@ -226,8 +188,6 @@ d) Anfälle von Zittern und Schütteln, die nur zu leicht mit hysterischen verwe
 
 <!-- id: freud-01-06-0018 -->
 
-<a id="freud-01-06-0018"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
@@ -236,8 +196,6 @@ d) Anfälle von Zittern und Schütteln, die nur zu leicht mit hysterischen verwe
 e) Anfälle von Heißhunger, oft mit Schwindel verbunden.
 
 <!-- id: freud-01-06-0099 -->
-
-<a id="freud-01-06-0099"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
@@ -248,8 +206,6 @@ f) Anfallsweise auftretende Diarrhöen.
 
 <!-- id: freud-01-06-0020 -->
 
-<a id="freud-01-06-0020"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -258,8 +214,6 @@ f) Anfallsweise auftretende Diarrhöen.
 g) Anfälle von lokomotorischem Schwindel.
 
 <!-- id: freud-01-06-0021 -->
-
-<a id="freud-01-06-0021"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
@@ -270,8 +224,6 @@ h) Anfälle von sogenannten Kongestionen, so ziemlich alles, was man vasomotoris
 
 <!-- id: freud-01-06-0022 -->
 
-<a id="freud-01-06-0022"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -280,8 +232,6 @@ h) Anfälle von sogenannten Kongestionen, so ziemlich alles, was man vasomotoris
 i) Anfälle von Parästhesien (diese aber selten ohne Angst oder ein ähnliches Unbehagen).
 
 <!-- id: freud-01-06-0023 -->
-
-<a id="freud-01-06-0023"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
@@ -292,8 +242,6 @@ i) Anfälle von Parästhesien (diese aber selten ohne Angst oder ein ähnliches 
 
 <!-- id: freud-01-06-0024 -->
 
-<a id="freud-01-06-0024"></a>
-
 <!-- gw-pages: 320,321 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -302,8 +250,6 @@ i) Anfälle von Parästhesien (diese aber selten ohne Angst oder ein ähnliches 
 6&#41; Eine hervorragende Stellung in der Symptomengruppe der Angstneurose nimmt der „Schwindel“ ein, der in seinen leichtesten Formen besser als „Taumel“ zu bezeichnen ist, in schwererer Ausbildung als „Schwindelanfall“ mit oder ohne Angst zu den folgenschwersten Symptomen der Neurose gehört. Der Schwindel der Angstneurose ist weder ein Drehschwindel, noch läßt er, wie der Menièresche Schwindel, einzelne Ebenen und Richtungen hervorheben. Er gehört dem lokomotorischen oder koordinatorischen Schwindel an wie der Schwindel bei Augenmuskellähmung; er besteht in einem spezifischen Mißbehagen, begleitet von den Empfindungen, daß der Boden wogt, die Beine versinken, daß es unmöglich ist, sich weiter aufrecht zu halten, und dabei sind die Beine bleischwer, zittern oder knicken ein. Zum Hinstürzen führt dieser Schwindel nie. Dagegen möchte ich behaupten, daß ein solcher Schwindelanfall auch durch einen Anfall von tiefer Ohnmacht vertreten werden kann. Andere ohnmachtartige Zustände bei der Angstneurose scheinen von einem Herzkollaps abzuhängen.
 
 <!-- id: freud-01-06-0025 -->
-
-<a id="freud-01-06-0025"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-status: collated -->
@@ -314,8 +260,6 @@ Der Schwindelanfall ist nicht selten von der schlimmsten Art von Angst begleitet
 
 <!-- id: freud-01-06-0026 -->
 
-<a id="freud-01-06-0026"></a>
-
 <!-- gw-pages: 321,322 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -324,8 +268,6 @@ Der Schwindelanfall ist nicht selten von der schlimmsten Art von Angst begleitet
 7&#41; Auf Grund der chronischen Ängstlichkeit (ängstliche Erwartung) einerseits, der Neigung zum Schwindelangstanfalle anderseits entwickeln sich zwei Gruppen von typischen Phobien, die erste auf die allgemein physiologischen Bedrohungen, die andere auf die Lokomotion bezüglich. Zur ersten Gruppe gehören die Angst vor Schlangen, Gewitter, Dunkelheit, Ungeziefer u. dgl., sowie die typische moralische Überbedenklichkeit, Formen der Zweifelsucht; hier wird die disponible Angst einfach zur Verstärkung von Abneigungen verwendet, die jedem Menschen instinktiv eingepflanzt sind. Gewöhnlich bildet sich eine zwangsartig wirkende Phobie aber erst dann, wenn eine Reminiszenz an ein Erlebnis hinzukommt, bei welchem diese Angst sich äußern konnte, z. B. nachdem der Kranke ein Gewitter im Freien mitgemacht hat. Man tut Unrecht, solche Fälle einfach als Fortdauer starker Eindrücke erklären zu wollen; was diese Erlebnisse bedeutsam und ihre Erinnerung dauerhaft macht, ist doch nur die Angst, die damals hervortreten konnte und heute ebenso hervortreten kann. Mit anderen Worten, solche Eindrücke bleiben kräftig nur bei Personen mit „ängstlicher Erwartung“.
 
 <!-- id: freud-01-06-0027 -->
-
-<a id="freud-01-06-0027"></a>
 
 <!-- gw-pages: 322 -->
 <!-- gw-status: collated -->
@@ -336,8 +278,6 @@ Die andere Gruppe enthält die Agoraphobie mit allen ihren Nebenarten, sämtlich
 
 <!-- id: freud-01-06-0028 -->
 
-<a id="freud-01-06-0028"></a>
-
 <!-- gw-pages: 322 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -346,8 +286,6 @@ Die andere Gruppe enthält die Agoraphobie mit allen ihren Nebenarten, sämtlich
 Das Verhältnis dieser Phobien zu den Phobien der Zwangsneurose, deren Mechanismus ich in einem früheren Aufsatze[²](#freud-01-06-0090) in diesem Blatte aufgedeckt habe, ist folgender Art: Die Übereinstimmung liegt darin, daß hier wie dort eine Vorstellung zwangsartig wird durch die Verknüpfung mit einem disponiblen Affekt. Der Mechanismus der Affektversetzung gilt also für beide Arten von Phobien. Bei den Phobien der Angstneurose ist aber 1 ) dieser Affekt ein monotoner, stets der der Angst; 2) stammt er nicht von einer verdrängten Vorstellung her, sondern erweist sich bei psychologischer Analyse als nicht weiter reduzierbar, wie er auch durch Psychotherapie nicht anfechtbar ist. Der Mechanismus der Substitution gilt also für die Phobien der Angstneurose nicht.
 
 <!-- id: freud-01-06-0090 -->
-
-<a id="freud-01-06-0090"></a>
 
 <!-- gw-pages: 322 -->
 <!-- gw-status: collated -->
@@ -361,8 +299,6 @@ Das Verhältnis dieser Phobien zu den Phobien der Zwangsneurose, deren Mechanism
 
 <!-- id: freud-01-06-0029 -->
 
-<a id="freud-01-06-0029"></a>
-
 <!-- gw-pages: 322,323 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -371,8 +307,6 @@ Das Verhältnis dieser Phobien zu den Phobien der Zwangsneurose, deren Mechanism
 Beiderlei Arten von Phobien (oder Zwangsvorstellungen) kommen häufig nebeneinander vor, obwohl die atypischen Phobien, die auf Zwangsvorstellungen beruhen, nicht notwendig auf dem Boden der Angstneurose erwachsen müssen. Ein sehr häufiger, anscheinend komplizierter Mechanismus stellt sich heraus, wenn bei einer ursprünglich einfachen Phobie der Angstneurose der Inhalt der Phobie durch eine andere Vorstellung substituiert wird, die Substitution also nachträglich zur Phobie hinzukommt. Zur Substitution werden am häufigsten die „Schutzmaßregeln“ benützt, die ursprünglich zur Bekämpfung der Phobie versucht worden sind. So entsteht z. B. die Grübelsucht aus dem Bestreben, sich den Gegenbeweis zu liefern, daß man nicht verrückt ist, wie die hypochondrische Phobie behauptet: das Zaudern und Zweifeln, noch vielmehr das Repetieren der folie de doute entspringt dem berechtigten Zweifel in die Sicherheit des eigenen Gedankenablaufes, da man sich doch so hartnäckiger Störung durch die zwangsartige Vorstellung bewußt ist u. dgl. Man kann daher behaupten, daß auch viele Syndrome der Zwangsneurose, wie die folie de doute und Ähnliches, klinisch, wenn auch nicht begrifflich, der Angstneurose zuzurechnen sind.[³](#freud-01-06-0091)
 
 <!-- id: freud-01-06-0091 -->
-
-<a id="freud-01-06-0091"></a>
 
 <!-- gw-pages: 323 -->
 <!-- gw-status: collated -->
@@ -386,8 +320,6 @@ Beiderlei Arten von Phobien (oder Zwangsvorstellungen) kommen häufig nebeneinan
 
 <!-- id: freud-01-06-0030 -->
 
-<a id="freud-01-06-0030"></a>
-
 <!-- gw-pages: 323,324 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -396,8 +328,6 @@ Beiderlei Arten von Phobien (oder Zwangsvorstellungen) kommen häufig nebeneinan
 8&#41; Die Verdauungstätigkeit erfährt bei der Angstneurose nur wenige, aber charakteristische Störungen. Sensationen wie Brechneigung und Übligkeiten sind nichts Seltenes, und das Symptom des Heißhungers kann allein oder mit anderen (Kongestionen) einen rudimentären Angstanfall abgeben; als chronische Veränderung, analog der ängstlichen Erwartung, findet man eine Neigung zur Diarrhöe, die zu den seltsamsten diagnostischen Irrtümern Anlaß gegeben hat. Wenn ich nicht irre, ist es diese Diarrhöe, auf welche Möbius[⁴](#freud-01-06-0092) unlängst in einem kleinen Aufsatze die Aufmerksamkeit gelenkt hat. Ich vermute ferner, Peyers reflektorische Diarrhöe, die er von Erkrankungen der Prostata ableitet,[⁵](#freud-01-06-0093) ist nichts anderes als diese Diarrhöe der Angstneurose. Eine reflektorische Beziehung wird dadurch vorgetäuscht, daß in der Ätiologie der Angstneurose dieselben Faktoren ins Spiel kommen, die bei der Entstehung von solchen Prostataaffektionen u. dgl. tätig sind.
 
 <!-- id: freud-01-06-0092 -->
-
-<a id="freud-01-06-0092"></a>
 
 <!-- gw-pages: 323 -->
 <!-- gw-status: collated -->
@@ -411,8 +341,6 @@ Beiderlei Arten von Phobien (oder Zwangsvorstellungen) kommen häufig nebeneinan
 
 <!-- id: freud-01-06-0093 -->
 
-<a id="freud-01-06-0093"></a>
-
 <!-- gw-pages: 323 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -425,8 +353,6 @@ Beiderlei Arten von Phobien (oder Zwangsvorstellungen) kommen häufig nebeneinan
 
 <!-- id: freud-01-06-0031 -->
 
-<a id="freud-01-06-0031"></a>
-
 <!-- gw-pages: 324 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -436,8 +362,6 @@ Das Verhalten der Magendarmtätigkeit bei der Angstneurose zeigt einen scharfen 
 
 <!-- id: freud-01-06-0032 -->
 
-<a id="freud-01-06-0032"></a>
-
 <!-- gw-pages: 324 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -446,8 +370,6 @@ Das Verhalten der Magendarmtätigkeit bei der Angstneurose zeigt einen scharfen 
 9&#41; Die Parästhesien, die den Schwindel- oder Angstanfall begleiten können, werden dadurch interessant, daß sie sich, ähnlich wie die Sensationen der hysterischen Aura, zu einer festen Reihenfolge assoziieren; doch finde ich diese assoziierten Empfindungen im Gegensatze zu den hysterischen atypisch und wechselnd. Eine weitere Ähnlichkeit mit der Hysterie wird dadurch erzeugt, daß bei der Angstneurose eine Art von Konversion[⁶](#freud-01-06-0094) auf körperliche Sensationen stattfindet, die sonst nach Belieben übersehen werden können, z. B. auf die rheumatischen Muskeln. Eine ganze Anzahl sogenannter Rheumatiker, die übrigens auch als solche nachweisbar sind, leidet eigentlich an — Angstneurose. Neben dieser Steigerung der Schmerzempfindlichkeit habe ich bei einer Anzahl von Fällen der Angstneurose eine Neigung zu Halluzinationen beobachtet, welch letztere sich nicht als hysterische deuten ließen.
 
 <!-- id: freud-01-06-0094 -->
-
-<a id="freud-01-06-0094"></a>
 
 <!-- gw-pages: 324 -->
 <!-- gw-status: collated -->
@@ -461,8 +383,6 @@ Das Verhalten der Magendarmtätigkeit bei der Angstneurose zeigt einen scharfen 
 
 <!-- id: freud-01-06-0033 -->
 
-<a id="freud-01-06-0033"></a>
-
 <!-- gw-pages: 324 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -471,8 +391,6 @@ Das Verhalten der Magendarmtätigkeit bei der Angstneurose zeigt einen scharfen 
 10&#41; Mehrere der genannten Symptome, welche den Angstanfall begleiten oder vertreten, kommen auch in chronischer Weise vor. Sie sind dann noch weniger leicht kenntlich, da die sie begleitende ängstliche Empfindung undeutlicher ausfällt als beim Angstanfall. Dies gilt besonders für die Diarrhöe, den Schwindel und die Parästhesien. Wie der Schwindelanfall durch einen Ohnmachtsanfall, so kann der chronische Schwindel durch die andauernde Empfindung großer Hinfälligkeit, Mattigkeit u. dgl. vertreten werden.
 
 <!-- id: freud-01-06-0095 -->
-
-<a id="freud-01-06-0095"></a>
 
 <!-- gw-pages: 325 -->
 <!-- gw-status: collated -->
@@ -483,8 +401,6 @@ Das Verhalten der Magendarmtätigkeit bei der Angstneurose zeigt einen scharfen 
 
 <!-- id: freud-01-06-0034 -->
 
-<a id="freud-01-06-0034"></a>
-
 <!-- gw-pages: 325 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
@@ -493,8 +409,6 @@ Das Verhalten der Magendarmtätigkeit bei der Angstneurose zeigt einen scharfen 
 ## Vorkommen und Ätiologie der Angstneurose
 
 <!-- id: freud-01-06-0035 -->
-
-<a id="freud-01-06-0035"></a>
 
 <!-- gw-pages: 325 -->
 <!-- gw-status: collated -->
@@ -505,8 +419,6 @@ In manchen Fällen von Angstneurose läßt sich eine Ätiologie überhaupt nicht
 
 <!-- id: freud-01-06-0036 -->
 
-<a id="freud-01-06-0036"></a>
-
 <!-- gw-pages: 325 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -515,8 +427,6 @@ In manchen Fällen von Angstneurose läßt sich eine Ätiologie überhaupt nicht
 Wo man aber Grund hat, die Neurose für eine erworbene zu halten, da findet man bei sorgfältigem, dahin zielendem Examen als ätiologisch wirksame Momente eine Reihe von Schädlichkeiten und Einflüssen aus dem Sexualleben. Dieselben scheinen zunächst mannigfaltiger Natur, lassen aber leicht den gemeinsamen Charakter herausfinden, der ihre gleichartige Wirkung auf das Nervensystem erklärt; sie finden sich ferner entweder allein oder neben anderen banalen Schädlichkeiten, denen man eine unterstützende Wirkung zuschreiben darf. Diese sexuelle Ätiologie der Angstneurose ist so überwiegend häufig nachzuweisen, daß ich mich getraue, für die Zwecke dieser kurzen Mitteilung die Fälle mit zweifelhafter oder andersartiger Ätiologie beiseite zu lassen.
 
 <!-- id: freud-01-06-0037 -->
-
-<a id="freud-01-06-0037"></a>
 
 <!-- gw-pages: 325 -->
 <!-- gw-status: collated -->
@@ -527,8 +437,6 @@ Für die genauere Darstellung der ätiologischen Bedingungen, unter denen die An
 
 <!-- id: freud-01-06-0038 -->
 
-<a id="freud-01-06-0038"></a>
-
 <!-- gw-pages: 325 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 46 -->
@@ -537,8 +445,6 @@ Für die genauere Darstellung der ätiologischen Bedingungen, unter denen die An
 a) als virginale Angst oder Angst der Adoleszenten. Eine Anzahl von unzweideutigen Beobachtungen hat mir gezeigt, daß ein erstes Zusammentreffen mit dem sexuellen Problem, eine einigermaßen plötzliche Enthüllung des bisher Verschleierten, z. B. durch den Anblick eines sexuellen Aktes, eine Mitteilung oder Lektüre, bei heranreifenden Mädchen eine Angstneurose hervorrufen kann, die fast in typischer Weise mit Hysterie kombiniert ist;
 
 <!-- id: freud-01-06-0039 -->
-
-<a id="freud-01-06-0039"></a>
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
@@ -549,8 +455,6 @@ b) als Angst der Neuvermählten. Junge Frauen, die bei den ersten Kohabitationen
 
 <!-- id: freud-01-06-0040 -->
 
-<a id="freud-01-06-0040"></a>
-
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 48 -->
@@ -559,8 +463,6 @@ b) als Angst der Neuvermählten. Junge Frauen, die bei den ersten Kohabitationen
 c) als Angst der Frauen, deren Männer Ejaculatio praecox oder sehr herabgesetzte Potenz zeigen; und
 
 <!-- id: freud-01-06-0041 -->
-
-<a id="freud-01-06-0041"></a>
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
@@ -571,8 +473,6 @@ d) deren Männer den Coitus interruptus oder reservatus üben. Diese Fälle geh�
 
 <!-- id: freud-01-06-0042 -->
 
-<a id="freud-01-06-0042"></a>
-
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 50 -->
@@ -581,8 +481,6 @@ d) deren Männer den Coitus interruptus oder reservatus üben. Diese Fälle geh�
 e) als Angst der Witwen und absichtlich Abstinenten, nicht selten in typischer Kombination mit Zwangsvorstellungen;
 
 <!-- id: freud-01-06-0043 -->
-
-<a id="freud-01-06-0043"></a>
 
 <!-- gw-pages: 327 -->
 <!-- gw-status: collated -->
@@ -593,8 +491,6 @@ f) als Angst im Klimakterium während der letzten großen Steigerung der sexuell
 
 <!-- id: freud-01-06-0044 -->
 
-<a id="freud-01-06-0044"></a>
-
 <!-- gw-pages: 327 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 52 -->
@@ -603,8 +499,6 @@ f) als Angst im Klimakterium während der letzten großen Steigerung der sexuell
 Die Fälle c, d und e enthalten die Bedingungen, unter denen die Angstneurose beim weiblichen Geschlecht am häufigsten und am ehesten unabhängig von hereditärer Disposition entsteht. An diesen — heilbaren, erworbenen — Fällen von Angstneurose werde ich den Nachweis zu führen versuchen, daß die aufgefundene sexuelle Schädlichkeit wirklich das ätiologische Moment der Neurose darstellt. Ich will nur vorher auf die sexuellen Bedingungen der Angstneurose bei Männern eingehen. Hier möchte ich folgende Gruppen aufstellen, die sämtlich ihre Analogien bei den Frauen finden.
 
 <!-- id: freud-01-06-0045 -->
-
-<a id="freud-01-06-0045"></a>
 
 <!-- gw-pages: 327 -->
 <!-- gw-status: collated -->
@@ -615,8 +509,6 @@ a) Angst der absichtlich Abstinenten, häufig mit Symptomen der Abwehr (Zwangsvo
 
 <!-- id: freud-01-06-0046 -->
 
-<a id="freud-01-06-0046"></a>
-
 <!-- gw-pages: 327 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 54 -->
@@ -625,8 +517,6 @@ a) Angst der absichtlich Abstinenten, häufig mit Symptomen der Abwehr (Zwangsvo
 b) Angst der Männer mit frustraner Erregung (während des Brautstandes), Personen, die (aus Furcht vor den Folgen des sexuellen Verkehrs) sich mit Betasten oder Beschauen des Weibes begnügen. Diese Gruppe von Bedingungen (die übrigens unverändert auf das andere Geschlecht zu übertragen ist — Brautschaft, Verhältnisse mit sexueller Schonung) liefert die reinsten Fälle der Neurose.
 
 <!-- id: freud-01-06-0047 -->
-
-<a id="freud-01-06-0047"></a>
 
 <!-- gw-pages: 327 -->
 <!-- gw-status: collated -->
@@ -637,8 +527,6 @@ c) Angst der Männer, die Coitus interruptus üben. Wie schon bemerkt, schädigt
 
 <!-- id: freud-01-06-0048 -->
 
-<a id="freud-01-06-0048"></a>
-
 <!-- gw-pages: 328 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
@@ -647,8 +535,6 @@ c) Angst der Männer, die Coitus interruptus üben. Wie schon bemerkt, schädigt
 d) Angst der Männer im Senium. Es gibt Männer, die wie die Frauen ein Klimakterium zeigen und zur Zeit ihrer abnehmenden Potenz und steigenden Libido Angstneurose produzieren.
 
 <!-- id: freud-01-06-0049 -->
-
-<a id="freud-01-06-0049"></a>
 
 <!-- gw-pages: 328 -->
 <!-- gw-status: collated -->
@@ -659,8 +545,6 @@ Endlich muß ich noch zwei Fälle anschließen, die für beide Geschlechter gelt
 
 <!-- id: freud-01-06-0050 -->
 
-<a id="freud-01-06-0050"></a>
-
 <!-- gw-pages: 328 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
@@ -669,8 +553,6 @@ Endlich muß ich noch zwei Fälle anschließen, die für beide Geschlechter gelt
 α) Die Neurastheniker infolge von Masturbation verfallen in Angstneurose, sobald sie von ihrer Art der sexuellen Befriedigung ablassen. Diese Personen haben sich besonders unfähig gemacht, die Abstinenz zu ertragen.
 
 <!-- id: freud-01-06-0051 -->
-
-<a id="freud-01-06-0051"></a>
 
 <!-- gw-pages: 328 -->
 <!-- gw-status: collated -->
@@ -681,8 +563,6 @@ Ich bemerke hier als wichtig für das Verständnis der Angstneurose, daß eine i
 
 <!-- id: freud-01-06-0052 -->
 
-<a id="freud-01-06-0052"></a>
-
 <!-- gw-pages: 328 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
@@ -691,8 +571,6 @@ Ich bemerke hier als wichtig für das Verständnis der Angstneurose, daß eine i
 Wieweit man etwa sonst berechtigt ist, konstante Beziehungen zwischen einzelnen ätiologischen Momenten und einzelnen Symptomen aus dem Komplex der Angstneurose anzunehmen, möchte ich hier noch nicht erörtern.
 
 <!-- id: freud-01-06-0053 -->
-
-<a id="freud-01-06-0053"></a>
 
 <!-- gw-pages: 328 -->
 <!-- gw-status: collated -->
@@ -703,8 +581,6 @@ Wieweit man etwa sonst berechtigt ist, konstante Beziehungen zwischen einzelnen 
 
 <!-- id: freud-01-06-0054 -->
 
-<a id="freud-01-06-0054"></a>
-
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
@@ -713,8 +589,6 @@ Wieweit man etwa sonst berechtigt ist, konstante Beziehungen zwischen einzelnen 
 Der Haupteinwand gegen meine Aufstellung einer sexuellen Ätiologie der Angstneurose wird wohl dahin lauten: derartige abnorme Verhältnisse des Sexuallebens fänden sich so überaus häufig, daß sie überall zur Hand sein müssen, wo man nach ihnen sucht. Ihr Vorkommen in den angeführten Fällen von Angstneurose beweise also nicht, daß in ihnen die Ätiologie der Neurose aufgedeckt sei. Übrigens sei die Anzahl der Personen, die Coitus interruptus u. dgl. treiben, unvergleichlich größer als die Anzahl der mit Angstneurose Behafteten, und die überwiegende Menge der ersteren befände sich bei dieser Schädlichkeit recht wohl.
 
 <!-- id: freud-01-06-0055 -->
-
-<a id="freud-01-06-0055"></a>
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
@@ -725,8 +599,6 @@ Ich habe darauf zu erwidern, daß man bei der anerkannt übergroßen Häufigkeit
 
 <!-- id: freud-01-06-0056 -->
 
-<a id="freud-01-06-0056"></a>
-
 <!-- gw-pages: 329,330 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 64 -->
@@ -735,8 +607,6 @@ Ich habe darauf zu erwidern, daß man bei der anerkannt übergroßen Häufigkeit
 1&#41; Solange die Angstneurose bei jungen Frauen noch nicht konstituiert ist, sondern in Ansätzen hervortritt, die immer wieder spontan verschwinden, läßt sich nachweisen, daß jeder solche Schub der Neurose auf einen Koitus mit mangelnder Befriedigung zurückgeht. Zwei Tage nach dieser Einwirkung, bei wenig resistenten Personen am Tage nachher, tritt regelmäßig der Angst- oder Schwindelanfall auf, an den sich andere Symptome der Neurose schließen, um — bei seltenerem ehelichen Verkehr — wieder miteinander abzuklingen. Eine zufällige Reise des Mannes, ein Aufenthalt im Gebirge, der mit Trennung des Ehepaares verbunden ist; tun gut; die zumeist in erster Linie eingeleitete gynäkologische Behandlung nützt dadurch, daß während ihrer Dauer der eheliche Verkehr aufgehoben ist. Merkwürdigerweise ist der Erfolg der lokalen Behandlung ein vorübergehender, stellt sich die Neurose noch im Gebirge wieder ein, sobald der Mann seinerseits in die Ferien tritt u. dgl. Läßt man als ein dieser Ätiologie kundiger Arzt bei noch nicht konstituierter Neurose den Coitus interruptus durch normalen Verkehr ersetzen, so ergibt sich die therapeutische Probe auf die hier aufgestellte Behauptung. Die Angst ist behoben und kehrt ohne neuen, ähnlichen Anlaß nicht wieder.
 
 <!-- id: freud-01-06-0057 -->
-
-<a id="freud-01-06-0057"></a>
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
@@ -747,8 +617,6 @@ Ich habe darauf zu erwidern, daß man bei der anerkannt übergroßen Häufigkeit
 
 <!-- id: freud-01-06-0058 -->
 
-<a id="freud-01-06-0058"></a>
-
 <!-- gw-pages: 330,331 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 66 -->
@@ -757,8 +625,6 @@ Ich habe darauf zu erwidern, daß man bei der anerkannt übergroßen Häufigkeit
 3&#41; Aus der Anamnese der Kranken ergibt sich häufig, daß die Symptome der Angstneurose zu einer bestimmten Zeit die einer andern Neurose, etwa der Neurasthenie, abgelöst und sich an deren Stelle gesetzt haben. Es läßt sich dann ganz regelmäßig nachweisen, daß kurz vor diesem Wechsel des Bildes ein entsprechender Wechsel in der Art der sexuellen Schädigung stattgefunden hat.
 
 <!-- id: freud-01-06-0059 -->
-
-<a id="freud-01-06-0059"></a>
 
 <!-- gw-pages: 331,332 -->
 <!-- gw-status: collated -->
@@ -769,8 +635,6 @@ Während derartige, nach Belieben zu vermehrende Erfahrungen dem Arzte für eine
 
 <!-- id: freud-01-06-0060 -->
 
-<a id="freud-01-06-0060"></a>
-
 <!-- gw-pages: 332 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 68 -->
@@ -779,8 +643,6 @@ Während derartige, nach Belieben zu vermehrende Erfahrungen dem Arzte für eine
 Diese Ausführungen laufen auf die Behauptung hinaus, daß die spezifische sexuelle Schädlichkeit des Coitus interruptus dort, wo sie nicht imstande ist, für sich allein die Angstneurose hervorzurufen, doch wenigstens zu ihrer Erwerbung disponiert. Die Angstneurose bricht dann aus, sobald zur latenten Wirkung des spezifischen Moments die Wirkung einer anderen, banalen Schädlichkeit hinzutritt. Letztere kann das spezifische Moment quantitativ vertreten, aber nicht qualitativ ersetzen. Das spezifische Moment bleibt stets dasjenige, welches die Form der Neurose bestimmt. Ich hoffe, diesen Satz für die Ätiologie der Neurosen auch in größerem Umfang erweisen zu können.
 
 <!-- id: freud-01-06-0061 -->
-
-<a id="freud-01-06-0061"></a>
 
 <!-- gw-pages: 332 -->
 <!-- gw-status: collated -->
@@ -791,8 +653,6 @@ Ferner ist in den letzten Erörterungen die an sich nicht unwahrscheinliche Anna
 
 <!-- id: freud-01-06-0096 -->
 
-<a id="freud-01-06-0096"></a>
-
 <!-- gw-pages: 333 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 70 -->
@@ -801,8 +661,6 @@ Ferner ist in den letzten Erörterungen die an sich nicht unwahrscheinliche Anna
 ## III
 
 <!-- id: freud-01-06-0062 -->
-
-<a id="freud-01-06-0062"></a>
 
 <!-- gw-pages: 333 -->
 <!-- gw-status: collated -->
@@ -813,8 +671,6 @@ Ferner ist in den letzten Erörterungen die an sich nicht unwahrscheinliche Anna
 
 <!-- id: freud-01-06-0063 -->
 
-<a id="freud-01-06-0063"></a>
-
 <!-- gw-pages: 333 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 72 -->
@@ -823,8 +679,6 @@ Ferner ist in den letzten Erörterungen die an sich nicht unwahrscheinliche Anna
 Die nachstehenden Ausführungen beanspruchen nichts als den Wert eines ersten, tastenden Versuches, dessen Beurteilung die Aufnahme der im vorigen enthaltenen Tatsachen nicht beeinflussen sollte. Die Würdigung dieser „Theorie der Angstneurose“ wird ferner noch dadurch erschwert, daß sie bloß einem Bruchstücke aus einer umfassenderen Darstellung der Neurosen entspricht.
 
 <!-- id: freud-01-06-0064 -->
-
-<a id="freud-01-06-0064"></a>
 
 <!-- gw-pages: 333 -->
 <!-- gw-status: collated -->
@@ -835,8 +689,6 @@ In dem bisher über die Angstneurose Vorgebrachten sind bereits einige Anhaltspu
 
 <!-- id: freud-01-06-0065 -->
 
-<a id="freud-01-06-0065"></a>
-
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 74 -->
@@ -845,8 +697,6 @@ In dem bisher über die Angstneurose Vorgebrachten sind bereits einige Anhaltspu
 Einen weiteren Anhaltspunkt bietet die noch nicht erwähnte Beobachtung, daß in ganzen Reihen von Fällen die Angstneurose mit der deutlichsten Verminderung der sexuellen Libido, der psychischen Lust, einhergeht, so daß die Kranken auf die Eröffnung, ihr Leiden rühre von „ungenügender Befriedigung“, regelmäßig antworten: Das sei unmöglich, gerade jetzt sei alles Bedürfnis bei ihnen erloschen. Aus all diesen Andeutungen, daß es sich um Anhäufung von Erregung handle, daß die Angst, welche solcher angehäuften Erregung wahrscheinlich entspricht, somatischer Herkunft sei, so daß also somatische Erregung angehäuft werde, ferner daß diese somatische Erregung sexueller Natur sei und daß eine Abnahme der psychischen Beteiligung an den Sexualvorgängen nebenher gehe — alle diese Andeutungen, sage ich, begünstigen die Erwartung, der Mechanismus der Angstneurose sei in der Ablenkung der somatischen Sexualerregung vom Psychischen und einer dadurch verursachten abnormen Verwendung dieser Erregung zu suchen.
 
 <!-- id: freud-01-06-0066 -->
-
-<a id="freud-01-06-0066"></a>
 
 <!-- gw-pages: 334,335 -->
 <!-- gw-status: collated -->
@@ -857,8 +707,6 @@ Man kann sich diese Vorstellung vom Mechanismus der Angstneurose klarer machen, 
 
 <!-- id: freud-01-06-0067 -->
 
-<a id="freud-01-06-0067"></a>
-
 <!-- gw-pages: 335 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 76 -->
@@ -867,8 +715,6 @@ Man kann sich diese Vorstellung vom Mechanismus der Angstneurose klarer machen, 
 Ich werde es mir versagen, kompliziertere Fälle des Sexualvorganges in ähnlicher Weise darzustellen. Ich will nur noch die Behauptung aufstellen, daß dieses Schema im wesentlichen auch auf die Frau zu übertragen ist, trotz aller das Problem verwirrenden, artefiziellen Verzögerung und Verkümmerung des weiblichen Geschlechtstriebes. Es ist auch bei der Frau eine somatische Sexualerregung anzunehmen und ein Zustand, in dem diese Erregung psychischer Reiz wird, Libido, und den Drang nach der spezifischen Aktion hervorruft, an welche sich das Wollustgefühl knüpft. Nur ist man bei der Frau nicht imstande anzugeben, was etwa der Entspannung der Samenbläschen hier analog wäre.
 
 <!-- id: freud-01-06-0068 -->
-
-<a id="freud-01-06-0068"></a>
 
 <!-- gw-pages: 335,336 -->
 <!-- gw-status: collated -->
@@ -879,8 +725,6 @@ In den Rahmen dieser Darstellung des Sexualvorganges läßt sich nun sowohl die 
 
 <!-- id: freud-01-06-0069 -->
 
-<a id="freud-01-06-0069"></a>
-
 <!-- gw-pages: 336 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 78 -->
@@ -889,8 +733,6 @@ In den Rahmen dieser Darstellung des Sexualvorganges läßt sich nun sowohl die 
 Ich will es nun versuchen, die vorhin angegebenen ätiologischen Bedingungen der Angstneurose daraufhin zu prüfen, ob sie den von mir aufgestellten gemeinsamen Charakter erkennen lassen. Als erstes ätiologisches Moment habe ich für den Mann die absichtliche Abstinenz angeführt. Abstinenz besteht in der Versagung der spezifischen Aktion, die sonst auf die Libido erfolgt. Eine solche Versagung wird zwei Konsequenzen haben können, nämlich, daß die somatische Erregung sich anhäuft, und dann zunächst, daß sie auf andere Wege abgelenkt wird, auf denen ihr eher Entladung winkt als auf dem Wege über die Psyche. Es wird also die Libido endlich sinken und die Erregung subkortikal als Angst sich äußern. Wo die Libido nicht verringert wird, oder die somatische Erregung auf kurzem Wege in Pollutionen verausgabt wird oder infolge der Zurückdrängung wirklich versiegt, da entsteht eben alles andere als Angstneurose. Auf solche Weise führt die Abstinenz zur Angstneurose. Die Abstinenz ist aber auch das Wirksame an der zweiten ätiologischen Gruppe, der frustranen Erregung. Der dritte Fall, der des rücksichtsvollen Coitus reservatus, wirkt dadurch, daß er die psychische Bereitschaft für den Sexualablauf stört, indem er neben der Bewältigung des Sexualaffekts eine andere, ablenkende, psychische Aufgabe einführt. Auch durch diese psychische Ablenkung schwindet allmählich die Libido, der weitere Verlauf ist dann derselbe wie im Falle der Abstinenz. Die Angst im Senium (Klimakterium der Männer) erfordert eine andere Erklärung. Hier läßt die Libido nicht nach; es findet aber, wie während des Klimakteriums der Weiber, eine solche Steigerung in der Produktion der somatischen Erregung statt, daß die Psyche für die Bewältigung derselben sich als relativ insuffizient erweist.
 
 <!-- id: freud-01-06-0070 -->
-
-<a id="freud-01-06-0070"></a>
 
 <!-- gw-pages: 337 -->
 <!-- gw-status: collated -->
@@ -901,8 +743,6 @@ Keine größeren Schwierigkeiten bereitet die Subsumierung der ätiologischen Be
 
 <!-- id: freud-01-06-0071 -->
 
-<a id="freud-01-06-0071"></a>
-
 <!-- gw-pages: 337 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 80 -->
@@ -911,8 +751,6 @@ Keine größeren Schwierigkeiten bereitet die Subsumierung der ätiologischen Be
 Auch die beiden zuletzt angeführten ätiologischen Bedingungen scheinen sich ohne Schwierigkeit einzuordnen.
 
 <!-- id: freud-01-06-0072 -->
-
-<a id="freud-01-06-0072"></a>
 
 <!-- gw-pages: 337,338 -->
 <!-- gw-status: collated -->
@@ -923,8 +761,6 @@ Die Angstneigung der neurasthenisch gewordenen Masturbanten erklärt sich daraus
 
 <!-- id: freud-01-06-0073 -->
 
-<a id="freud-01-06-0073"></a>
-
 <!-- gw-pages: 338 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 82 -->
@@ -933,8 +769,6 @@ Die Angstneigung der neurasthenisch gewordenen Masturbanten erklärt sich daraus
 Die hier entwickelte Auffassung stellt die Symptome der Angstneurose gewissermaßen als Surrogate der unterlassenen spezifischen Aktion auf die Sexualerregung dar. Ich erinnere zur weiteren Unterstützung derselben daran, daß auch beim normalen Koitus die Erregung sich nebstbei als Atembeschleunigung, Herzklopfen, Schweißausbruch, Kongestion u. dgl. ausgibt. Im entsprechenden Angstanfalle unserer Neurose hat man die Dyspnoe, das Herzklopfen u. dgl. des Koitus isoliert und gesteigert vor sich.
 
 <!-- id: freud-01-06-0074 -->
-
-<a id="freud-01-06-0074"></a>
 
 <!-- gw-pages: 338,339 -->
 <!-- gw-status: collated -->
@@ -945,8 +779,6 @@ Es könnte noch gefragt werden: Warum gerät denn das Nervensystem unter solchen
 
 <!-- id: freud-01-06-0097 -->
 
-<a id="freud-01-06-0097"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 84 -->
@@ -955,8 +787,6 @@ Es könnte noch gefragt werden: Warum gerät denn das Nervensystem unter solchen
 ## IV
 
 <!-- id: freud-01-06-0098 -->
-
-<a id="freud-01-06-0098"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-status: collated -->
@@ -967,8 +797,6 @@ Es könnte noch gefragt werden: Warum gerät denn das Nervensystem unter solchen
 
 <!-- id: freud-01-06-0076 -->
 
-<a id="freud-01-06-0076"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 86 -->
@@ -977,8 +805,6 @@ Es könnte noch gefragt werden: Warum gerät denn das Nervensystem unter solchen
 Es erübrigen noch einige Bemerkungen über die Beziehungen der Angstneurose zu den anderen Neurosen nach Vorkommen und innerer Verwandtschaft.
 
 <!-- id: freud-01-06-0077 -->
-
-<a id="freud-01-06-0077"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-status: collated -->
@@ -989,8 +815,6 @@ Die reinsten Fälle von Angstneurose sind auch meist die ausgeprägtesten. Sie f
 
 <!-- id: freud-01-06-0078 -->
 
-<a id="freud-01-06-0078"></a>
-
 <!-- gw-pages: 339 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 88 -->
@@ -999,8 +823,6 @@ Die reinsten Fälle von Angstneurose sind auch meist die ausgeprägtesten. Sie f
 Häufiger ist allerdings das gleichzeitige und gemeinsame Vorkommen von Angstsymptomen mit solchen der Neurasthenie, Hysterie, der Zwangsvorstellungen, der Melancholie. Wollte man sich durch solche klinische Vermengung abhalten lassen, die Angstneurose als eine selbständige Einheit anzuerkennen, so müßte man konsequenterweise auch auf die mühsam erworbene Trennung von Hysterie und Neurasthenie wieder verzichten.
 
 <!-- id: freud-01-06-0079 -->
-
-<a id="freud-01-06-0079"></a>
 
 <!-- gw-pages: 339 -->
 <!-- gw-status: collated -->
@@ -1011,8 +833,6 @@ Für die Analyse der „gemischten Neurosen“ kann ich den wichtigen Satz vertr
 
 <!-- id: freud-01-06-0080 -->
 
-<a id="freud-01-06-0080"></a>
-
 <!-- gw-pages: 339,340 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 90 -->
@@ -1021,8 +841,6 @@ Für die Analyse der „gemischten Neurosen“ kann ich den wichtigen Satz vertr
 Eine solche Vielheit ätiologischer Momente, die eine gemischte Neurose bedingt, kann bloß zufällig zustande kommen, etwa indem eine neu hinzutretende Schädlichkeit ihre Wirkungen zu denen einer früher vorhandenen addiert; z. B. eine Frau, die von jeher Hysterica war, tritt zu einer gewissen Zeit ihrer Ehe in den Coitus reservatus ein und erwirbt jetzt zu ihrer Hysterie eine Angstneurose; ein Mann, der bisher masturbiert hatte und neurasthenisch wurde, wird Bräutigam, erregt sich bei seiner Braut, und jetzt gesellt sich zur Neurasthenie eine frische Angstneurose hinzu.
 
 <!-- id: freud-01-06-0081 -->
-
-<a id="freud-01-06-0081"></a>
 
 <!-- gw-pages: 340 -->
 <!-- gw-status: collated -->
@@ -1033,8 +851,6 @@ In anderen Fällen ist die Mehrheit ätiologischer Momente keine zufällige, son
 
 <!-- id: freud-01-06-0082 -->
 
-<a id="freud-01-06-0082"></a>
-
 <!-- gw-pages: 340 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 92 -->
@@ -1043,8 +859,6 @@ In anderen Fällen ist die Mehrheit ätiologischer Momente keine zufällige, son
 In einer dritten Kategorie von gemischten Neurosen ist der Zusammenhang der Symptome ein noch innigerer, indem die nämliche ätiologische Bedingung gesetzmäßig und gleichzeitig beide Neurosen hervorruft. So z. B. erzeugt die plötzliche sexuelle Aufklärung, die wir bei der virginalen Angst gefunden haben, immer auch Hysterie; die allermeisten Fälle von absichtlicher Abstinenz verknüpfen sich von Anfang an mit echten Zwangsvorstellungen; der Coitus interruptus der Männer scheint mir niemals reine Angstneurose provozieren zu können, sondern stets eine Vermengung derselben mit Neurasthenie u. dgl.
 
 <!-- id: freud-01-06-0083 -->
-
-<a id="freud-01-06-0083"></a>
 
 <!-- gw-pages: 340,341 -->
 <!-- gw-status: collated -->
@@ -1055,8 +869,6 @@ Es geht aus diesen Erörterungen hervor, daß man die ätiologischen Bedingungen
 
 <!-- id: freud-01-06-0084 -->
 
-<a id="freud-01-06-0084"></a>
-
 <!-- gw-pages: 341 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 94 -->
@@ -1066,8 +878,6 @@ Ihrem inneren Wesen nach zeigt die Angstneurose die interessantesten Übereinsti
 
 <!-- id: freud-01-06-0085 -->
 
-<a id="freud-01-06-0085"></a>
-
 <!-- gw-pages: 341,342 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
@@ -1076,8 +886,6 @@ Ihrem inneren Wesen nach zeigt die Angstneurose die interessantesten Übereinsti
 Mit der Hysterie zeigt die Angstneurose zunächst eine Reihe von Übereinstimmungen in der Symptomatologie, deren genauere Würdigung noch aussteht. Das Auftreten der Erscheinungen als Dauersymptome oder in Anfällen, die auraartig gruppierten Parästhesien, die Hyperästhesien und Druckpunkte, die sich bei gewissen Surrogaten des Angstanfalles, bei der Dyspnoë und dem Herzanfalle finden, die Steigerung der etwa organisch berechtigten Schmerzen (durch Konversion): — diese und andere gemeinschaftliche Züge lassen sogar vermuten, daß manches, was man der Hysterie zurechnet, mit mehr Fug und Recht zur Angstneurose geschlagen werden dürfte. Geht man auf den Mechanismus der beiden Neurosen ein, soweit er sich bis jetzt hat durchschauen lassen, so ergeben sich Gesichtspunkte, welche die Angstneurose geradezu als das somatische Seitenstück zur Hysterie erscheinen lassen. Hier wie dort Anhäufung von Erregung — worin vielleicht die vorhin geschilderte Ähnlichkeit der Symptome gegründet ist; — hier wie dort eine psychische Unzulänglichkeit, der zufolge abnorme somatische Vorgänge zustandekommen. Hier wie dort tritt an Stelle einer psychischen Verarbeitung eine Ablenkung der Erregung in das Somatische ein; der Unterschied liegt bloß darin, daß die Erregung, in deren Verschiebung sich die Neurose äußert, bei der Angstneurose eine rein somatische (die somatische Sexualerregung), bei der Hysterie eine psychische (durch Konflikt hervorgerufene) ist. Es kann daher nicht wundernehmen, daß Hysterie und Angstneurose sich gesetzmäßig miteinander kombinieren wie bei der „virginalen Angst“ oder der „sexuellen Hysterie“, daß die Hysterie eine Anzahl von Symptomen einfach der Angstneurose entlehnt u. dgl. Diese innigen Beziehungen der Angstneurose zur Hysterie geben auch ein neues Argument ab, um die Trennung der Angstneurose von der Neurasthenie zu fordern; denn verweigert man diese, so kann man auch die so mühsam erworbene und für die Theorie der Neurosen so unentbehrliche Unterscheidung von Neurasthenie und Hysterie nicht mehr aufrecht erhalten.
 
 <!-- id: freud-01-06-0086 -->
-
-<a id="freud-01-06-0086"></a>
 
 <!-- gw-pages: 342 -->
 <!-- gw-status: collated -->

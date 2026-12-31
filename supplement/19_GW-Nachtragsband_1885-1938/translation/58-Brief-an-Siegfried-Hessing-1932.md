@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-58-0001 -->
 
-<a id="freud-nb-58-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -22,8 +20,6 @@
 
 <!-- id: freud-nb-58-0002 -->
 
-<a id="freud-nb-58-0002"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
@@ -34,8 +30,6 @@
 [↗](../../../sources/nb/58-Brief-an-Siegfried-Hessing-1932.pdf#page=1)
 
 <!-- id: freud-nb-58-0003 -->
-
-<a id="freud-nb-58-0003"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
@@ -49,8 +43,6 @@
 [↗](../../../sources/nb/58-Brief-an-Siegfried-Hessing-1932.pdf#page=1) [↗](../../../sources/nb/58-Brief-an-Siegfried-Hessing-1932.pdf#page=2)
 
 <!-- id: freud-nb-58-0004 -->
-
-<a id="freud-nb-58-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->

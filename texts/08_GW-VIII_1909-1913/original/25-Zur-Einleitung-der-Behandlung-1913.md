@@ -14,8 +14,6 @@ GW VIII, 453–478 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 <!-- id: freud-08-25-0002 -->
 
-<a id="freud-08-25-0002"></a>
-
 <!-- gw-pages: 454 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VIII, 453–478 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 Wer das edle Schachspiel aus Büchern erlernen will, der wird bald erfahren, daß nur die Eröffnungen und Endspiele eine erschöpfende systematische Darstellung gestatten, während die unübersehbare Mannigfaltigkeit der nach der Eröffnung beginnenden Spiele sich einer solchen versagt. Eifriges Studium von Partien, in denen Meister miteinander gekämpft haben, kann allein die Lücke in der Unterweisung ausfüllen. Ähnlichen Einschränkungen unterliegen wohl die Regeln, die man für die Ausübung der psychoanalytischen Behandlung geben kann.
 
 <!-- id: freud-08-25-0003 -->
-
-<a id="freud-08-25-0003"></a>
 
 <!-- gw-pages: 454,455 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Ich werde im folgenden versuchen, einige dieser Regeln für die Einleitung der K
 
 <!-- id: freud-08-25-0004 -->
 
-<a id="freud-08-25-0004"></a>
-
 <!-- gw-pages: 455 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Ich werde im folgenden versuchen, einige dieser Regeln für die Einleitung der K
 Die wichtigsten Indikationen für die Auswahl der Kranken habe ich bereits vor Jahren an anderer Stelle angegeben.[¹](#freud-08-25-0049) Ich wiederhole sie darum hier nicht; sie haben unterdes die Zustimmung anderer Psychoanalytiker gefunden. Ich füge aber hinzu, daß ich mich seither gewöhnt habe, Kranke, von denen ich wenig weiß, vorerst nur provisorisch, für die Dauer von einer bis zwei Wochen, anzunehmen. Bricht man innerhalb dieser Zeit ab, so erspart man dem Kranken den peinlichen Eindruck eines verunglückten Heilungsversuches. Man hat eben nur eine Sondierung vorgenommen, um den Fall kennen zu lernen und um zu entscheiden, ob er für die Psychoanalyse geeignet ist. Eine andere Art der Erprobung als einen solchen Versuch hat man nicht zur Verfügung; noch so lange fortgesetzte Unterhaltungen und Ausfragungen in der Sprechstunde würden keinen Ersatz bieten. Dieser Vorversuch aber ist bereits der Beginn der Psychoanalyse und soll den Regeln derselben folgen. Man kann ihn etwa dadurch gesondert halten, daß man hauptsächlich den Patienten reden läßt und ihm von Aufklärungen nicht mehr mitteilt, als zur Fortführung seiner Erzählung durchaus unerläßlich ist.
 
 <!-- id: freud-08-25-0049 -->
-
-<a id="freud-08-25-0049"></a>
 
 <!-- gw-pages: 455 -->
 <!-- gw-status: collated -->
@@ -61,8 +53,6 @@ Die wichtigsten Indikationen für die Auswahl der Kranken habe ich bereits vor J
 
 <!-- id: freud-08-25-0005 -->
 
-<a id="freud-08-25-0005"></a>
-
 <!-- gw-pages: 455,456 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -71,8 +61,6 @@ Die wichtigsten Indikationen für die Auswahl der Kranken habe ich bereits vor J
 Die Einleitung der Behandlung mit einer solchen für einige Wochen angesetzten Probezeit hat übrigens auch eine diagnostische Motivierung. Oft genug, wenn man eine Neurose mit hysterischen oder Zwangssymptomen vor sich hat, von nicht exzessiver Ausprägung und von kürzerem Bestande, also gerade solche Formen, die man als günstig für die Behandlung ansehen wollte, muß man dem Zweifel Raum geben, ob der Fall nicht einem Vorstadium einer sogenannten Dementia praecox (Schizophrenie nach Bleuler, Paraphrenie nach meinem Vorschlage) entspricht und nach kürzerer oder längerer Zeit ein ausgesprochenes Bild dieser Affektion zeigen wird. Ich bestreite es, daß es immer so leicht möglich ist, die Unterscheidung zu treffen. Ich weiß, daß es Psychiater gibt, die in der Differentialdiagnose seltener schwanken, aber ich habe mich überzeugt, daß sie ebenso häufig irren. Der Irrtum ist nur für den Psychoanalytiker verhängnisvoller als für den sogenannten klinischen Psychiater. Denn der letztere unternimmt in dem einen Falle so wenig wie in dem anderen etwas Ersprießliches; er läuft nur die Gefahr eines theoretischen Irrtums und seine Diagnose hat nur akademisches Interesse. Der Psychoanalytiker hat aber im ungünstigen Falle einen praktischen Mißgriff begangen, er hat einen vergeblichen Aufwand verschuldet und sein Heilverfahren diskreditiert. Er kann sein Heilungsversprechen nicht halten, wenn der Kranke nicht an Hysterie oder Zwangsneurose, sondern an Paraphrenie leidet, und hat darum besonders starke Motive, den diagnostischen Irrtum zu vermeiden. In einer Probebehandlung von einigen Wochen wird er oft verdächtige Wahrnehmungen machen, die ihn bestimmen können, den Versuch nicht weiter fortzusetzen. Ich kann leider nicht behaupten, daß ein solcher Versuch regelmäßig eine sichere Entscheidung ermöglicht; es ist nur eine gute Vorsicht mehr.[²](#freud-08-25-0050)
 
 <!-- id: freud-08-25-0050 -->
-
-<a id="freud-08-25-0050"></a>
 
 <!-- gw-pages: 456 -->
 <!-- gw-status: collated -->
@@ -86,8 +74,6 @@ Die Einleitung der Behandlung mit einer solchen für einige Wochen angesetzten P
 
 <!-- id: freud-08-25-0006 -->
 
-<a id="freud-08-25-0006"></a>
-
 <!-- gw-pages: 456,457 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -96,8 +82,6 @@ Die Einleitung der Behandlung mit einer solchen für einige Wochen angesetzten P
 Lange Vorbesprechungen vor Beginn der analytischen Behandlung, eine andersartige Therapie vorher, sowie frühere Bekanntschaft zwischen dem Arzte und dem zu Analysierenden haben bestimmte ungünstige Folgen, auf die man vorbereitet sein muß. Sie machen nämlich, daß der Patient dem Arzte in einer fertigen Übertragungseinstellung gegenübertritt, die der Arzt erst langsam aufdecken muß, anstatt daß er die Gelegenheit hat, das Wachsen und Werden der Übertragung von Anfang an zu beobachten. Der Patient hat so eine Zeitlang einen Vorsprung, den man ihm in der Kur nur ungern gönnt.
 
 <!-- id: freud-08-25-0007 -->
-
-<a id="freud-08-25-0007"></a>
 
 <!-- gw-pages: 457 -->
 <!-- gw-status: collated -->
@@ -108,8 +92,6 @@ Gegen alle die, welche die Kur mit einem Aufschube beginnen wollen, sei man miß
 
 <!-- id: freud-08-25-0008 -->
 
-<a id="freud-08-25-0008"></a>
-
 <!-- gw-pages: 457 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -118,8 +100,6 @@ Gegen alle die, welche die Kur mit einem Aufschube beginnen wollen, sei man miß
 Besondere Schwierigkeiten ergeben sich, wenn zwischen dem Arzte und dem in die Analyse eintretenden Patienten oder deren Familien freundschaftliche oder gesellschaftliche Beziehungen bestanden haben. Der Psychoanalytiker, von dem verlangt wird, daß er die Ehefrau oder das Kind eines Freundes in Behandlung nehme, darf sich darauf vorbereiten, daß ihn das Unternehmen, wie immer es ausgehe, die Freundschaft kosten wird. Er muß doch das Opfer bringen, wenn er nicht einen vertrauenswürdigen Vertreter stellen kann.
 
 <!-- id: freud-08-25-0009 -->
-
-<a id="freud-08-25-0009"></a>
 
 <!-- gw-pages: 457,458 -->
 <!-- gw-status: collated -->
@@ -130,8 +110,6 @@ Laien wie Ärzte, welche die Psychoanalyse immer noch gern mit einer Suggestivbe
 
 <!-- id: freud-08-25-0010 -->
 
-<a id="freud-08-25-0010"></a>
-
 <!-- gw-pages: 458 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -140,8 +118,6 @@ Laien wie Ärzte, welche die Psychoanalyse immer noch gern mit einer Suggestivbe
 Wer mit dem Wesen der Neurose vertraut ist, wird nicht erstaunt sein zu hören, daß auch derjenige, der sehr wohl befähigt ist, die Psychoanalyse an anderen auszuüben, sich benehmen kann wie ein anderer Sterblicher und die intensivsten Widerstände zu produzieren imstande ist, sobald er selbst zum Objekte der Psychoanalyse gemacht wird. Man bekommt dann wieder einmal den Eindruck der psychischen Tiefendimension und findet nichts Überraschendes daran, daß die Neurose in psychischen Schichten wurzelt, bis zu denen die analytische Bildung nicht hinabgedrungen ist.
 
 <!-- id: freud-08-25-0011 -->
-
-<a id="freud-08-25-0011"></a>
 
 <!-- gw-pages: 458 -->
 <!-- gw-status: collated -->
@@ -152,8 +128,6 @@ Wichtige Punkte zu Beginn der analytischen Kur sind die Bestimmungen über Zeit 
 
 <!-- id: freud-08-25-0012 -->
 
-<a id="freud-08-25-0012"></a>
-
 <!-- gw-pages: 458,459 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -162,8 +136,6 @@ Wichtige Punkte zu Beginn der analytischen Kur sind die Bestimmungen über Zeit 
 In betreff der Zeit befolge ich ausschließlich das Prinzip des Vermietens einer bestimmten Stunde. Jeder Patient erhält eine gewisse Stunde meines verfügbaren Arbeitstages zugewiesen; sie ist die seine und er bleibt für sie haftbar, auch wenn er sie nicht benützt. Diese Bestimmung, die für den Musik- oder Sprachlehrer in unserer guten Gesellschaft als selbstverständlich gilt, erscheint beim Arzte vielleicht hart oder selbst standesunwürdig. Man wird geneigt sein, auf die vielen Zufälligkeiten hinzuweisen, die den Patienten hindern mögen, jedesmal zu derselben Stunde beim Arzte zu erscheinen, und wird verlangen, daß den zahlreichen interkurrenten Erkrankungen Rechnung getragen werde, die im Verlaufe einer längeren analytischen Behandlung vorfallen können. Allein meine Antwort ist: es geht nicht anders. Bei milderer Praxis häufen sich die „gelegentlichen“ Absagen so sehr, daß der Arzt seine materielle Existenz gefährdet findet. Bei strenger Einhaltung dieser Bestimmung stellt sich dagegen heraus, daß hinderliche Zufälligkeiten überhaupt nicht vorkommen und interkurrente Erkrankungen nur sehr selten. Man kommt kaum je in die Lage, eine Muße zu genießen, deren man sich als Erwerbender zu schämen hätte; man kann die Arbeit ungestört fortsetzen und entgeht der peinlichen, verwirrenden Erfahrung, daß gerade dann immer eine unverschuldete Pause in der Arbeit eintreten muß, wenn sie besonders wichtig und inhaltsreich zu werden versprach. Von der Bedeutung der Psychogenie im täglichen Leben der Menschen, von der Häufigkeit der „Schulkrankheiten“ und der Nichtigkeit des Zufalls gewinnt man erst eine ordentliche Überzeugung, wenn man einige Jahre hindurch Psychoanalyse betrieben hat unter strenger Befolgung des Prinzips der Stundenmiete. Bei unzweifelhaften organischen Affektionen, die durch das psychische Interesse doch nicht ausgeschlossen werden können, unterbreche ich die Behandlung, halte mich für berechtigt, die frei gewordene Stunde anders zu vergeben, und nehme den Patienten wieder auf, sobald er hergestellt ist, und ich eine andere Stunde frei bekommen habe.
 
 <!-- id: freud-08-25-0013 -->
-
-<a id="freud-08-25-0013"></a>
 
 <!-- gw-pages: 459,460 -->
 <!-- gw-status: collated -->
@@ -174,8 +146,6 @@ Ich arbeite mit meinen Patienten täglich mit Ausnahme der Sonntage und der gro�
 
 <!-- id: freud-08-25-0014 -->
 
-<a id="freud-08-25-0014"></a>
-
 <!-- gw-pages: 460 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -184,8 +154,6 @@ Ich arbeite mit meinen Patienten täglich mit Ausnahme der Sonntage und der gro�
 Eine dem Arzte unliebsame Frage, die der Kranke zu allem Anfange an ihn richtet, lautet: Wie lange Zeit wird die Behandlung dauern? Welche Zeit brauchen Sie, um mich von meinem Leiden zu befreien? Wenn man eine Probebehandlung von einigen Wochen vorgeschlagen hat, entzieht man sich der direkten Beantwortung dieser Frage, indem man verspricht, nach Ablauf der Probezeit eine zuverlässigere Aussage abgeben zu können. Man antwortet gleichsam wie der Äsop der Fabel dem Wanderer, der nach der Länge des Weges fragt, mit der Aufforderung: Geh, und erläutert den Bescheid durch die Begründung, man müsse zuerst den Schritt des Wanderers kennen lernen, ehe man die Dauer seiner Wanderung berechnen könne. Mit dieser Auskunft hilft man sich über die ersten Schwierigkeiten hinweg, aber der Vergleich ist nicht gut, denn der Neurotiker kann leicht sein Tempo verändern und zu Zeiten nur sehr langsame Fortschritte machen. Die Frage nach der voraussichtlichen Dauer der Behandlung ist in Wahrheit kaum zu beantworten.
 
 <!-- id: freud-08-25-0015 -->
-
-<a id="freud-08-25-0015"></a>
 
 <!-- gw-pages: 460,461 -->
 <!-- gw-status: collated -->
@@ -196,8 +164,6 @@ Die Einsichtslosigkeit der Kranken und die Unaufrichtigkeit der Ärzte vereinige
 
 <!-- id: freud-08-25-0016 -->
 
-<a id="freud-08-25-0016"></a>
-
 <!-- gw-pages: 461 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -206,8 +172,6 @@ Die Einsichtslosigkeit der Kranken und die Unaufrichtigkeit der Ärzte vereinige
 Die Ärzte unterstützen diese Vertrauensseligkeit; auch wissende unter ihnen schätzen häufig. die Schwere der neurotischen Erkrankungen nicht ordentlich ein. Ein befreundeter Kollege, dem ich es hoch anrechne, daß er sich nach mehreren Dezennien wissenschaftlicher Arbeit auf anderen Voraussetzungen zur Würdigung der Psychoanalyse bekehrt hat, schrieb mir einmal: Was uns nottut, ist eine kurze, bequeme, ambulatorische Behandlung der Zwangsneurosen. Ich konnte damit nicht dienen, schämte mich und suchte mich mit der Bemerkung zu entschuldigen, daß wahrscheinlich auch die Internisten mit einer Therapie der Tuberkulose oder des Karzinoms, welche ‘diese Vorzüge vereinte, sehr zufrieden sein würden.
 
 <!-- id: freud-08-25-0017 -->
-
-<a id="freud-08-25-0017"></a>
 
 <!-- gw-pages: 462 -->
 <!-- gw-status: collated -->
@@ -218,8 +182,6 @@ Um es direkter zu sagen, es handelt sich bei der Psychoanalyse immer um lange Ze
 
 <!-- id: freud-08-25-0018 -->
 
-<a id="freud-08-25-0018"></a>
-
 <!-- gw-pages: 462 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -228,8 +190,6 @@ Um es direkter zu sagen, es handelt sich bei der Psychoanalyse immer um lange Ze
 Ich lehne es ab, die Patienten auf eine gewisse Dauer des Ausharrens in der Behandlung zu verpflichten, gestatte jedem, die Kur abzubrechen, wann es ihm beliebt, verhehle ihm aber nicht, daß ein Abbruch nach kurzer Arbeit keinen Erfolg zurücklassen wird, und ihn leicht wie eine unvollendete Operation in einen unbefriedigenden Zustand versetzen kann. In den ersten Jahren meiner psychoanalytischen Tätigkeit fand ich die größte Schwierigkeit, die Kranken zum Verbleiben zu bewegen; diese Schwierigkeit hat sich längst verschoben, ich muß jetzt ängstlich bemüht sein, sie auch zum Aufhören zu nötigen.
 
 <!-- id: freud-08-25-0019 -->
-
-<a id="freud-08-25-0019"></a>
 
 <!-- gw-pages: 462,463,464 -->
 <!-- gw-status: collated -->
@@ -240,8 +200,6 @@ Die Abkürzung der analytischen Kur bleibt ein berechtigter Wunsch, dessen Erfü
 
 <!-- id: freud-08-25-0020 -->
 
-<a id="freud-08-25-0020"></a>
-
 <!-- gw-pages: 464,465 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -250,8 +208,6 @@ Die Abkürzung der analytischen Kur bleibt ein berechtigter Wunsch, dessen Erfü
 Der nächste Punkt, über den zu Beginn einer Kur entschieden werden soll, ist das Geld, das Honorar des Arztes. Der Analytiker stellt nicht in Abrede, daß Geld in erster Linie als Mittel zur Selbsterhaltung und Machtgewinnung zu. betrachten ist, aber er behauptet, daß mächtige sexuelle Faktoren an der Schätzung des Geldes mitbeteiligt sind. Er kann sich dann darauf berufen, daß Geldangelegenheiten von den Kulturmenschen in ganz ähnlicher Weise behandelt werden wie sexuelle Dinge, mit derselben Zwiespältigkeit, Prüderie und Heuchelei. Er ist also von vornherein entschlossen, dabei nicht mitzutun, sondern Geldbeziehungen mit der nämlichen selbstverständlichen Aufrichtigkeit vor dem Patienten zu behandeln, zu der er ihn in Sachen des Sexuallebens erziehen will. Er beweist ihm, daß er selbst eine falsche Scham abgelegt hat, indem er unaufgefordert mitteilt, wie er seine Zeit einschätzt. Menschliche Klugheit gebietet dann, nicht große Summen zusammenkommen zu lassen, sondern nach kürzeren regelmäßigen Zeiträumen (etwa monatlich) Zahlung zu nehmen. (Man erhöht, wie bekannt, die Schätzung der Behandlung beim Patienten nicht, wenn man sie sehr wohlfeil gibt.) Das ist, wie man weiß, nicht die gewöhnliche Praxis des Nervenarztes oder des Internisten in unserer europäischen Gesellschaft. Aber der Psychoanalytiker darf sich in die Lage des Chirurgen versetzen, der aufrichtig und kostspielig ist, weil er über Behandlungen verfügt, welche helfen können. Ich meine, es ist doch würdiger und ethisch unbedenklicher, sich zu seinen wirklichen Ansprüchen und Bedürfnissen zu bekennen, als, wie es jetzt noch unter Ärzten gebräuchlich ist, den uneigennützigen Menschenfreund zu agieren, dessen Situation einem doch versagt ist, und sich dafür im Stillen über die Rücksichtslosigkeit und die Ausbeutungssucht der Patienten zu grämen oder laut darüber zu schimpfen. Der Analytiker wird für seinen Anspruch auf Bezahlung noch geltend machen, daß er bei schwerer Arbeit nie so viel erwerben kann wie andere medizinische Spezialisten.
 
 <!-- id: freud-08-25-0021 -->
-
-<a id="freud-08-25-0021"></a>
 
 <!-- gw-pages: 465 -->
 <!-- gw-status: collated -->
@@ -262,8 +218,6 @@ Aus denselben Gründen wird er es auch ablehnen dürfen, ohne Honorar zu behande
 
 <!-- id: freud-08-25-0022 -->
 
-<a id="freud-08-25-0022"></a>
-
 <!-- gw-pages: 465,466 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -272,8 +226,6 @@ Aus denselben Gründen wird er es auch ablehnen dürfen, ohne Honorar zu behande
 Es fragt sich dann, ob der Vorteil für den Kranken das Opfer des Arztes einigermaßen aufwiegt. Ich darf mir wohl ein Urteil darüber zutrauen, denn ich habe durch etwa zehn Jahre täglich eine Stunde, zeitweise auch zwei, Gratisbehandlungen gewidmet, weil ich zum Zwecke der Orientierung in der Neurose möglichst widerstandsfrei arbeiten wollte. Ich fand dabei die Vorteile nicht, die ich suchte. Manche der Widerstände des Neurotikers werden durch die Gratisbehandlung enorm gesteigert, so beim jungen Weibe die Versuchung, die in der Übertragungsbeziehung enthalten ist, beim jungen Manne das aus dem Vaterkomplex stammende Sträuben gegen die Verpflichtung der Dankbarkeit, das zu den widrigsten Erschwerungen der ärztlichen Hilfeleistung gehört. Der Wegfall der Regulierung, die doch durch die Bezahlung an den Arzt gegeben ist, macht sich sehr peinlich fühlbar; das ganze Verhältnis rückt aus der realen Welt heraus; ein gutes Motiv, die Beendigung der Kur anzustreben, wird dem Patienten entzogen.
 
 <!-- id: freud-08-25-0023 -->
-
-<a id="freud-08-25-0023"></a>
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: collated -->
@@ -284,8 +236,6 @@ Man kann der asketischen Verdammung des Geldes ganz ferne stehen und darf es doc
 
 <!-- id: freud-08-25-0024 -->
 
-<a id="freud-08-25-0024"></a>
-
 <!-- gw-pages: 466,467 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -294,8 +244,6 @@ Man kann der asketischen Verdammung des Geldes ganz ferne stehen und darf es doc
 Für den Mittelstand ist der für die Psychoanalyse benötigte Geldaufwand nur scheinbar ein übermäßiger. Ganz abgesehen davon, daß Gesundheit und Leistungsfähigkeit einerseits, ein mäßiger Geldaufwand anderseits überhaupt inkommensurabel sind: wenn man die nie aufhörenden Ausgaben für Sanatorien und ärztliche Behandlung zusammenrechnet und ihnen die Steigerung der Leistungs- und Erwerbsfähigkeit nach glücklich beendeter analytischer Kur gegenüberstellt, darf man sagen, daß die Kranken einen guten Handel gemacht haben. Es ist nichts Kostspieligeres im Leben als die Krankheit und — die Dummheit.
 
 <!-- id: freud-08-25-0025 -->
-
-<a id="freud-08-25-0025"></a>
 
 <!-- gw-pages: 467 -->
 <!-- gw-status: collated -->
@@ -306,8 +254,6 @@ Ehe ich diese Bemerkungen zur Einleitung der analytischen Behandlung beschließe
 
 <!-- id: freud-08-25-0026 -->
 
-<a id="freud-08-25-0026"></a>
-
 <!-- gw-pages: 467 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -316,8 +262,6 @@ Ehe ich diese Bemerkungen zur Einleitung der analytischen Behandlung beschließe
 Wenn nun die Bedingungen der Kur in solcher Weise geregelt sind, erhebt sich die Frage, an welchem Punkte und mit welchem Materiale soll man die Behandlung beginnen?
 
 <!-- id: freud-08-25-0027 -->
-
-<a id="freud-08-25-0027"></a>
 
 <!-- gw-pages: 467,468 -->
 <!-- gw-status: collated -->
@@ -328,8 +272,6 @@ Es ist im ganzen gleichgültig, mit welchem Stoffe man die Behandlung beginnt, o
 
 <!-- id: freud-08-25-0028 -->
 
-<a id="freud-08-25-0028"></a>
-
 <!-- gw-pages: 468 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -338,8 +280,6 @@ Es ist im ganzen gleichgültig, mit welchem Stoffe man die Behandlung beginnt, o
 Nur für die Grundregel der psychoanalytischen Technik, die der Patient zu beobachten hat, macht man eine Ausnahme. Mit dieser macht man ihn von allem Anfang an bekannt: Noch eines, ehe Sie beginnen. Ihre Erzählung soll sich doch in einem Punkte von einer gewöhnlichen Konversation unterscheiden. Während Sie sonst mit Recht versuchen, in Ihrer Darstellung den Faden des Zusammenhanges festzuhalten und alle störenden Einfälle und Nebengedanken abweisen, um nicht, wie man sagt, aus dem Hundertsten ins Tausendste zu kommen, sollen Sie hier anders vorgehen. Sie werden beobachten, daß Ihnen während Ihrer Erzählung verschiedene Gedanken kommen, welche Sie mit gewissen kritischen Einwendungen zurückweisen möchten. Sie werden versucht sein, sich zu sagen: Dies oder jenes gehört nicht hieher, oder es ist ganz unwichtig, oder es ist unsinnig, man braucht es darum nicht zu sagen. Geben Sie dieser Kritik niemals nach und sagen Sie es trotzdem, ja gerade darum, weil Sie eine Abneigung dagegen verspüren. Den Grund für diese Vorschrift — eigentlich die einzige, die Sie befolgen sollen — werden Sie später erfahren und einsehen lernen. Sagen Sie also alles, was Ihnen durch den Sinn geht. Benehmen Sie sich so, wie zum Beispiel ein Reisender, der am Fensterplatze des Eisenbahnwagens sitzt und dem im Inneren Untergebrachten beschreibt, wie sich vor seinen Blicken die Aussicht verändert. Endlich vergessen Sie nie daran, daß Sie volle Aufrichtigkeit versprochen haben, und gehen Sie nie über etwas hinweg, weil Ihnen dessen Mitteilung aus irgendeinem Grunde unangenehm ist.[³](#freud-08-25-0051)
 
 <!-- id: freud-08-25-0051 -->
-
-<a id="freud-08-25-0051"></a>
 
 <!-- gw-pages: 468,469 -->
 <!-- gw-status: collated -->
@@ -353,8 +293,6 @@ Nur für die Grundregel der psychoanalytischen Technik, die der Patient zu beoba
 
 <!-- id: freud-08-25-0029 -->
 
-<a id="freud-08-25-0029"></a>
-
 <!-- gw-pages: 469 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -364,8 +302,6 @@ Patienten, die ihr Kranksein von einem bestimmten Momente an rechnen, stellen si
 
 <!-- id: freud-08-25-0030 -->
 
-<a id="freud-08-25-0030"></a>
-
 <!-- gw-pages: 469,470 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -374,8 +310,6 @@ Patienten, die ihr Kranksein von einem bestimmten Momente an rechnen, stellen si
 Es gibt Patienten, die sich von den ersten Stunden an sorgfältig auf ihre Erzählung vorbereiten, angeblich um so die bessere Ausnützung der Behandlungszeit zu sichern. Was sich so als Eifer drapiert, ist Widerstand. Man widerrate solche Vorbereitung, die nur zum Schutze gegen das Auftauchen unerwünschter Einfälle geübt wird.[⁴](#freud-08-25-0052) Mag der Kranke noch so aufrichtig an seine löbliche Absicht glauben, der Widerstand wird seinen Anteil an der absichtlichen Vorbereitungsart fordern und es durchsetzen, daß das wertvollste Material der Mitteilung entschlüpft. Man wird bald merken, daß der Patient noch andere Methoden erfindet, um der Behandlung das Verlangte zu entziehen. Er wird sich etwa täglich mit einem intimen Freunde über die Kur besprechen und in dieser Unterhaltung alle die Gedanken unterbringen, die sich ihm im Beisein des Arztes aufdrängen sollten. Die Kur hat dann ein Leck, durch das gerade das Beste verrinnt. Es wird dann bald an der Zeit sein, dem Patienten anzuraten, daß er seine analytische Kur als eine Angelegenheit zwischen seinem Arzte und ihm selbst behandle und alle anderen Personen, mögen sie noch so nahestehend oder noch so neugierig sein, von der Mitwisserschaft ausschließe. In späteren Stadien der Behandlung ist der Patient in der Regel solchen Versuchungen nicht unterworfen.
 
 <!-- id: freud-08-25-0052 -->
-
-<a id="freud-08-25-0052"></a>
 
 <!-- gw-pages: 470 -->
 <!-- gw-status: collated -->
@@ -389,8 +323,6 @@ Es gibt Patienten, die sich von den ersten Stunden an sorgfältig auf ihre Erzä
 
 <!-- id: freud-08-25-0031 -->
 
-<a id="freud-08-25-0031"></a>
-
 <!-- gw-pages: 470 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -399,8 +331,6 @@ Es gibt Patienten, die sich von den ersten Stunden an sorgfältig auf ihre Erzä
 Kranken, die ihre Behandlung geheim halten wollen, oft darum, weil sie auch ihre Neurose geheim gehalten haben, lege ich keine Schwierigkeiten in den Weg. Es kommt natürlich nicht in Betracht, wenn infolge dieser Reservation einige der schönsten Heilerfolge ihre Wirkung auf die Mitwelt verfehlen. Die Entscheidung der Patienten für das Geheimnis bringt selbstverständlich bereits einen Zug ihrer Geheimgeschichte ans Licht.
 
 <!-- id: freud-08-25-0032 -->
-
-<a id="freud-08-25-0032"></a>
 
 <!-- gw-pages: 470,471 -->
 <!-- gw-status: collated -->
@@ -411,8 +341,6 @@ Wenn man den Kranken einschärft, zu Beginn ihrer Behandlung möglichst wenig Pe
 
 <!-- id: freud-08-25-0033 -->
 
-<a id="freud-08-25-0033"></a>
-
 <!-- gw-pages: 471 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -421,8 +349,6 @@ Wenn man den Kranken einschärft, zu Beginn ihrer Behandlung möglichst wenig Pe
 Bedarf der Patient während der analytischen Behandlung vorübergehend einer anderen, internen oder spezialistischen Therapie, so ist es weit zweckmäßiger, einen nicht analytischen Kollegen in Anspruch zu nehmen, als diese andere Hilfeleistung selbst zu besorgen. Kombinierte Behandlungen wegen neurotischer Leiden mit starker organischer Anlehnung sind meist undurchführbar. Die Patienten lenken ihr Interesse von der Analyse ab, sowie man ihnen mehr als einen Weg zeigt, der zur Heilung führen soll. Am besten schiebt man die organische Behandlung bis nach Abschluß der psychischen auf; würde man die erstere voranschicken, so bliebe sie in den meisten Fällen erfolglos.
 
 <!-- id: freud-08-25-0034 -->
-
-<a id="freud-08-25-0034"></a>
 
 <!-- gw-pages: 471,472 -->
 <!-- gw-status: collated -->
@@ -433,8 +359,6 @@ Kehren wir zur Einleitung der Behandlung zurück. Man wird gelegentlich Patiente
 
 <!-- id: freud-08-25-0035 -->
 
-<a id="freud-08-25-0035"></a>
-
 <!-- gw-pages: 472 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -443,8 +367,6 @@ Kehren wir zur Einleitung der Behandlung zurück. Man wird gelegentlich Patiente
 Wie der erste Widerstand, so können auch die ersten Symptome oder Zufallshandlungen der Patienten ein besonderes Interesse beanspruchen und einen ihre Neurose beherrschenden Komplex verraten. Ein geistreicher junger Philosoph, mit exquisiten ästhetischen Einstellungen, beeilt sich, den Hosenstreif zurechtzuzupfen, ehe er sich zur ersten Behandlung niederlegt; er erweist sich als dereinstiger Koprophile von höchstem Raffinement, wie es für den späteren Ästheten zu erwarten stand. Ein junges Mädchen zieht in der gleichen Situation hastig den Saum ihres Rockes über den vorschauenden Knöchel; sie hat damit das Beste verraten, was die spätere Analyse aufdecken wird, ihren narzißtischen Stolz auf ihre Körperschönheit und ihre Exhibitionsneigungen.
 
 <!-- id: freud-08-25-0036 -->
-
-<a id="freud-08-25-0036"></a>
 
 <!-- gw-pages: 472,473 -->
 <!-- gw-status: collated -->
@@ -455,8 +377,6 @@ Besonders viele Patienten sträuben sich gegen die ihnen vorgeschlagene Lagerung
 
 <!-- id: freud-08-25-0037 -->
 
-<a id="freud-08-25-0037"></a>
-
 <!-- gw-pages: 473 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -465,8 +385,6 @@ Besonders viele Patienten sträuben sich gegen die ihnen vorgeschlagene Lagerung
 Solange nun die Mitteilungen und Einfälle des Patienten ohne Stockung erfolgen, lasse man das Thema der Übertragung unberührt. Man warte mit dieser heikelsten aller Prozeduren, bis die Übertragung zum Widerstande geworden ist.
 
 <!-- id: freud-08-25-0038 -->
-
-<a id="freud-08-25-0038"></a>
 
 <!-- gw-pages: 473 -->
 <!-- gw-status: collated -->
@@ -477,8 +395,6 @@ Die nächste Frage, vor die wir uns gestellt finden, ist eine prinzipielle. Sie 
 
 <!-- id: freud-08-25-0039 -->
 
-<a id="freud-08-25-0039"></a>
-
 <!-- gw-pages: 473,474 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
@@ -487,8 +403,6 @@ Die nächste Frage, vor die wir uns gestellt finden, ist eine prinzipielle. Sie 
 Die Antwort hierauf kann nur lauten: Nicht eher, als bis sich eine leistungsfähige Übertragung, ein ordentlicher Rapport, bei dem Patienten hergestellt hat. Das erste Ziel der Behandlung bleibt, ihn an die Kur und an die Person des Arztes zu attachieren. Man braucht nichts anderes dazu zu tun, als ihm Zeit zu lassen. Wenn man ihm ernstes Interesse bezeugt, die anfangs auftauchenden Widerstände sorgfältig beseitigt und gewisse Mißgriffe vermeidet, stellt der Patient ein solches Attachement von selbst her und reiht den Arzt an eine der Imagines jener Personen an, von denen er Liebes zu empfangen gewohnt war. Man kann sich diesen ersten Erfolg allerdings verscherzen, wenn man von Anfang an einen anderen Standpunkt einnimmt als den der Einfühlung, etwa einen moralisierenden, oder wenn man sich als Vertreter oder Mandatar einer Partei gebärdet, des anderen Eheteiles etwa usw.
 
 <!-- id: freud-08-25-0040 -->
-
-<a id="freud-08-25-0040"></a>
 
 <!-- gw-pages: 474,475 -->
 <!-- gw-status: collated -->
@@ -499,8 +413,6 @@ Diese Antwort schließt natürlich die Verurteilung eines Verfahrens ein, welche
 
 <!-- id: freud-08-25-0041 -->
 
-<a id="freud-08-25-0041"></a>
-
 <!-- gw-pages: 475 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -509,8 +421,6 @@ Diese Antwort schließt natürlich die Verurteilung eines Verfahrens ein, welche
 Man wird hier die Einwendung machen: Ist es denn unsere Aufgabe, die Behandlung zu verlängern, und nicht vielmehr, sie so rasch wie möglich zu Ende zu führen? Leidet der Kranke nicht infolge seines Nichtwissens und Nichtverstehens und ist es nicht Pflicht, ihn so bald als möglich wissend zu machen, also sobald der Arzt selbst wissend geworden ist?
 
 <!-- id: freud-08-25-0042 -->
-
-<a id="freud-08-25-0042"></a>
 
 <!-- gw-pages: 475 -->
 <!-- gw-status: collated -->
@@ -521,8 +431,6 @@ Die Beantwortung dieser Frage fordert zu einem kleinen Exkurs auf, über die Bed
 
 <!-- id: freud-08-25-0043 -->
 
-<a id="freud-08-25-0043"></a>
-
 <!-- gw-pages: 475,476 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 46 -->
@@ -531,8 +439,6 @@ Die Beantwortung dieser Frage fordert zu einem kleinen Exkurs auf, über die Bed
 In den frühesten Zeiten der analytischen Technik haben wir allerdings in intellektualistischer Denkeinstellung das Wissen des Kranken um das von ihm Vergessene hoch eingeschätzt und dabei kaum zwischen unserem Wissen und dem seinigen unterschieden. Wir hielten es für einen besonderen Glücksfall, wenn es gelang, Kunde von dem vergessenen Kindheitstrauma von anderer Seite her zu bekommen, zum Beispiel von Eltern, Pflegepersonen oder dem Verführer selbst, wie es in einzelnen Fällen möglich wurde, und beeilten uns, dem Kranken die Nachricht und die Beweise für ihre Richtigkeit zur Kenntnis zu bringen in der sicheren Erwartung, so Neurose und Behandlung zu einem schnellen Ende zu führen. Es war eine schwere Enttäuschung, als der erwartete Erfolg ausblieb. Wie konnte es nur zugehen, daß der Kranke, der jetzt von seinem traumatischen Erlebnis wußte, sich doch benahm, als wisse er nicht mehr davon als früher? Nicht einmal die Erinnerung an das verdrängte Trauma wollte infolge der Mitteilung und Beschreibung desselben auftauchen.
 
 <!-- id: freud-08-25-0044 -->
-
-<a id="freud-08-25-0044"></a>
 
 <!-- gw-pages: 476 -->
 <!-- gw-status: collated -->
@@ -543,8 +449,6 @@ In einem bestimmten Falle hatte mir die Mutter eines hysterischen Mädchens das 
 
 <!-- id: freud-08-25-0045 -->
 
-<a id="freud-08-25-0045"></a>
-
 <!-- gw-pages: 476,477 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 48 -->
@@ -554,8 +458,6 @@ Das befremdende Verhalten der Kranken, die ein bewußtes Wissen mit dem Nichtwis
 
 <!-- id: freud-08-25-0046 -->
 
-<a id="freud-08-25-0046"></a>
-
 <!-- gw-pages: 477,478 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -564,8 +466,6 @@ Das befremdende Verhalten der Kranken, die ein bewußtes Wissen mit dem Nichtwis
 Es ist jetzt an der Zeit, eine Übersicht des Kräftespieles zu gewinnen, welches wir durch die Behandlung in Gang bringen. Der nächste Motor der Therapie ist das Leiden des Patienten und sein daraus entspringender Heilungswunsch. Von der Größe dieser Triebkraft zieht sich mancherlei ab, was erst im Laufe der Analyse aufgedeckt wird, vor allem der sekundäre Krankheitsgewinn, aber die Triebkraft selbst muß bis zum Ende der Behandlung erhalten bleiben; jede Besserung ruft eine Verringerung derselben hervor. Für sich allein ist sie aber unfähig, die Krankheit zu beseitigen; es fehlt ihr zweierlei dazu: sie kennt die Wege nicht, die zu diesem Ende einzuschlagen sind, und sie bringt die notwendigen Energiebeträge gegen die Widerstände nicht auf. Beiden Mängeln hilft die analytische Behandlung ab. Die zur Überwindung der Widerstände erforderten Affektgrößen stellt sie durch die Mobilmachung der Energien bei, welche für die Übertragung bereit liegen; durch die rechtzeitigen Mitteilungen zeigt sie dem Kranken die Wege, auf welche er diese Energien leiten soll. Die Übertragung kann häufig genug die Leidenssymptome allein beseitigen, aber dann nur vorübergehend, solange sie eben selbst Bestand hat. Das ist dann eine Suggestivbehandlung, keine Psychoanalyse. Den letzteren Namen verdient die Behandlung nur dann, wenn die Übertragung ihre Intensität zur Überwindung der Widerstände verwendet hat. Dann allein ist das Kranksein unmöglich geworden, auch wenn die Übertragung wieder aufgelöst worden ist, wie ihre Bestimmung es verlangt.
 
 <!-- id: freud-08-25-0047 -->
-
-<a id="freud-08-25-0047"></a>
 
 <!-- gw-pages: 478 -->
 <!-- gw-status: collated -->

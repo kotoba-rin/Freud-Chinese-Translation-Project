@@ -11,8 +11,6 @@
 
 <!-- id: gw-bib-05-0001 -->
 
-<a id="gw-bib-05-0001"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -20,8 +18,6 @@
 ## 弗洛伊德的精神分析方法
 
 <!-- id: gw-bib-05-0002 -->
-
-<a id="gw-bib-05-0002"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-order: 2 -->
@@ -31,8 +27,6 @@
 
 <!-- id: gw-bib-05-0003 -->
 
-<a id="gw-bib-05-0003"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-order: 3 -->
 <!-- gw-type: entry -->
@@ -40,8 +34,6 @@
 1904 年　载勒文费尔德《心理上的强迫现象》，J. F. 贝格曼出版社，威斯巴登。
 
 <!-- id: gw-bib-05-0004 -->
-
-<a id="gw-bib-05-0004"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-order: 4 -->
@@ -51,8 +43,6 @@
 
 <!-- id: gw-bib-05-0005 -->
 
-<a id="gw-bib-05-0005"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-order: 5 -->
 <!-- gw-type: entry -->
@@ -60,8 +50,6 @@
 1911 年　第二版，同一出版社。
 
 <!-- id: gw-bib-05-0006 -->
-
-<a id="gw-bib-05-0006"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-order: 6 -->
@@ -71,8 +59,6 @@
 
 <!-- id: gw-bib-05-0007 -->
 
-<a id="gw-bib-05-0007"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-order: 7 -->
 <!-- gw-type: entry -->
@@ -80,8 +66,6 @@
 1922 年　第四版，同一出版社。
 
 <!-- id: gw-bib-05-0008 -->
-
-<a id="gw-bib-05-0008"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-order: 8 -->
@@ -91,8 +75,6 @@
 
 <!-- id: gw-bib-05-0009 -->
 
-<a id="gw-bib-05-0009"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-order: 9 -->
 <!-- gw-type: language -->
@@ -100,8 +82,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-05-0010 -->
-
-<a id="gw-bib-05-0010"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-order: 10 -->
@@ -111,8 +91,6 @@
 
 <!-- id: gw-bib-05-0011 -->
 
-<a id="gw-bib-05-0011"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-order: 11 -->
 <!-- gw-type: language -->
@@ -120,8 +98,6 @@
 <em>日文</em>
 
 <!-- id: gw-bib-05-0012 -->
-
-<a id="gw-bib-05-0012"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-order: 12 -->
@@ -131,8 +107,6 @@
 
 <!-- id: gw-bib-05-0013 -->
 
-<a id="gw-bib-05-0013"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-order: 13 -->
 <!-- gw-type: entry -->
@@ -141,8 +115,6 @@
 
 <!-- id: gw-bib-05-0014 -->
 
-<a id="gw-bib-05-0014"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-order: 14 -->
 <!-- gw-type: language -->
@@ -150,8 +122,6 @@
 <em>俄文</em>
 
 <!-- id: gw-bib-05-0015 -->
-
-<a id="gw-bib-05-0015"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-order: 15 -->
@@ -163,8 +133,6 @@
 
 <!-- id: gw-bib-05-0016 -->
 
-<a id="gw-bib-05-0016"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 16 -->
 <!-- gw-type: heading -->
@@ -172,8 +140,6 @@
 ## 论心理治疗
 
 <!-- id: gw-bib-05-0017 -->
-
-<a id="gw-bib-05-0017"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 17 -->
@@ -183,8 +149,6 @@
 
 <!-- id: gw-bib-05-0018 -->
 
-<a id="gw-bib-05-0018"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 18 -->
 <!-- gw-type: entry -->
@@ -192,8 +156,6 @@
 1905 年　载《维也纳医学新闻》（Wiener Medizinische Presse）第 1 期。
 
 <!-- id: gw-bib-05-0019 -->
-
-<a id="gw-bib-05-0019"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 19 -->
@@ -203,8 +165,6 @@
 
 <!-- id: gw-bib-05-0020 -->
 
-<a id="gw-bib-05-0020"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 20 -->
 <!-- gw-type: entry -->
@@ -212,8 +172,6 @@
 1911 年　第二版，同一出版社。
 
 <!-- id: gw-bib-05-0021 -->
-
-<a id="gw-bib-05-0021"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 21 -->
@@ -223,8 +181,6 @@
 
 <!-- id: gw-bib-05-0022 -->
 
-<a id="gw-bib-05-0022"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 22 -->
 <!-- gw-type: entry -->
@@ -232,8 +188,6 @@
 1922 年　第四版，同一出版社。
 
 <!-- id: gw-bib-05-0023 -->
-
-<a id="gw-bib-05-0023"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 23 -->
@@ -243,8 +197,6 @@
 
 <!-- id: gw-bib-05-0024 -->
 
-<a id="gw-bib-05-0024"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 24 -->
 <!-- gw-type: language -->
@@ -252,8 +204,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-05-0025 -->
-
-<a id="gw-bib-05-0025"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 25 -->
@@ -263,8 +213,6 @@
 
 <!-- id: gw-bib-05-0026 -->
 
-<a id="gw-bib-05-0026"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 26 -->
 <!-- gw-type: entry -->
@@ -272,8 +220,6 @@
 1924 年　J. Bernays 译，收入《论文集》（Collected Papers）第 I 卷，《国际精神分析丛书》第 7 种，霍加斯出版社，伦敦。
 
 <!-- id: gw-bib-05-0027 -->
-
-<a id="gw-bib-05-0027"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 27 -->
@@ -283,8 +229,6 @@
 
 <!-- id: gw-bib-05-0028 -->
 
-<a id="gw-bib-05-0028"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 28 -->
 <!-- gw-type: entry -->
@@ -292,8 +236,6 @@
 ——　M. Wulff 译，收入《弗洛伊德——精神分析的方法与技术》合集，即《心理学与精神分析丛书》第 IV 卷，国家出版社，莫斯科。
 
 <!-- id: gw-bib-05-0029 -->
-
-<a id="gw-bib-05-0029"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 29 -->
@@ -303,8 +245,6 @@
 
 <!-- id: gw-bib-05-0030 -->
 
-<a id="gw-bib-05-0030"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 30 -->
 <!-- gw-type: entry -->
@@ -312,8 +252,6 @@
 1930 年　Yasuda Tokutaro 译，Ars 出版社，东京。
 
 <!-- id: gw-bib-05-0031 -->
-
-<a id="gw-bib-05-0031"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 31 -->
@@ -323,8 +261,6 @@
 
 <!-- id: gw-bib-05-0032 -->
 
-<a id="gw-bib-05-0032"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 32 -->
 <!-- gw-type: language -->
@@ -332,8 +268,6 @@
 <em>德文</em>
 
 <!-- id: gw-bib-05-0033 -->
-
-<a id="gw-bib-05-0033"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 33 -->
@@ -343,8 +277,6 @@
 
 <!-- id: gw-bib-05-0034 -->
 
-<a id="gw-bib-05-0034"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 34 -->
 <!-- gw-type: entry -->
@@ -352,8 +284,6 @@
 1910 年　第二版，同一出版社。
 
 <!-- id: gw-bib-05-0035 -->
-
-<a id="gw-bib-05-0035"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 35 -->
@@ -363,8 +293,6 @@
 
 <!-- id: gw-bib-05-0036 -->
 
-<a id="gw-bib-05-0036"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 36 -->
 <!-- gw-type: entry -->
@@ -372,8 +300,6 @@
 1920 年　第四版，同一出版社。
 
 <!-- id: gw-bib-05-0037 -->
-
-<a id="gw-bib-05-0037"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 37 -->
@@ -383,8 +309,6 @@
 
 <!-- id: gw-bib-05-0038 -->
 
-<a id="gw-bib-05-0038"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-order: 38 -->
 <!-- gw-type: entry -->
@@ -392,8 +316,6 @@
 1924 年　收入《著作集》第 V 卷，国际精神分析出版社，莱比锡、维也纳、苏黎世。
 
 <!-- id: gw-bib-05-0039 -->
-
-<a id="gw-bib-05-0039"></a>
 
 <!-- gw-pages: 318 -->
 <!-- gw-order: 39 -->
@@ -405,8 +327,6 @@
 
 <!-- id: gw-bib-05-0040 -->
 
-<a id="gw-bib-05-0040"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-order: 40 -->
 <!-- gw-type: language -->
@@ -414,8 +334,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-05-0041 -->
-
-<a id="gw-bib-05-0041"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-order: 41 -->
@@ -425,8 +343,6 @@
 
 <!-- id: gw-bib-05-0042 -->
 
-<a id="gw-bib-05-0042"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-order: 42 -->
 <!-- gw-type: entry -->
@@ -434,8 +350,6 @@
 1912 年　第二版，同一出版社。
 
 <!-- id: gw-bib-05-0043 -->
-
-<a id="gw-bib-05-0043"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-order: 43 -->
@@ -445,8 +359,6 @@
 
 <!-- id: gw-bib-05-0044 -->
 
-<a id="gw-bib-05-0044"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-order: 44 -->
 <!-- gw-type: entry -->
@@ -454,8 +366,6 @@
 1930 年　第四版，同一出版社。
 
 <!-- id: gw-bib-05-0045 -->
-
-<a id="gw-bib-05-0045"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-order: 45 -->
@@ -465,8 +375,6 @@
 
 <!-- id: gw-bib-05-0046 -->
 
-<a id="gw-bib-05-0046"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-order: 46 -->
 <!-- gw-type: language -->
@@ -474,8 +382,6 @@
 <em>法文</em>
 
 <!-- id: gw-bib-05-0047 -->
-
-<a id="gw-bib-05-0047"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-order: 47 -->
@@ -485,8 +391,6 @@
 
 <!-- id: gw-bib-05-0048 -->
 
-<a id="gw-bib-05-0048"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-order: 48 -->
 <!-- gw-type: entry -->
@@ -494,8 +398,6 @@
 1925 年　第二版，同一出版社。
 
 <!-- id: gw-bib-05-0049 -->
-
-<a id="gw-bib-05-0049"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-order: 49 -->
@@ -505,8 +407,6 @@
 
 <!-- id: gw-bib-05-0050 -->
 
-<a id="gw-bib-05-0050"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-order: 50 -->
 <!-- gw-type: entry -->
@@ -514,8 +414,6 @@
 1921 年　M. Levi-Bianchini 教授译，列为《意大利精神分析丛书》第 3 种。
 
 <!-- id: gw-bib-05-0051 -->
-
-<a id="gw-bib-05-0051"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-order: 51 -->
@@ -525,8 +423,6 @@
 
 <!-- id: gw-bib-05-0052 -->
 
-<a id="gw-bib-05-0052"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-order: 52 -->
 <!-- gw-type: entry -->
@@ -534,8 +430,6 @@
 1931 年　Y. K. Yabe 和 K. Ohtski 译，收入春阳堂版《性学说与抑制学说》合集，春阳堂，东京。
 
 <!-- id: gw-bib-05-0053 -->
-
-<a id="gw-bib-05-0053"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-order: 53 -->
@@ -545,8 +439,6 @@
 
 <!-- id: gw-bib-05-0054 -->
 
-<a id="gw-bib-05-0054"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-order: 54 -->
 <!-- gw-type: language -->
@@ -554,8 +446,6 @@
 <em>丹麦文</em>
 
 <!-- id: gw-bib-05-0055 -->
-
-<a id="gw-bib-05-0055"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-order: 55 -->
@@ -565,8 +455,6 @@
 
 <!-- id: gw-bib-05-0056 -->
 
-<a id="gw-bib-05-0056"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-order: 56 -->
 <!-- gw-type: language -->
@@ -574,8 +462,6 @@
 <em>波兰文</em>
 
 <!-- id: gw-bib-05-0057 -->
-
-<a id="gw-bib-05-0057"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-order: 57 -->
@@ -585,8 +471,6 @@
 
 <!-- id: gw-bib-05-0058 -->
 
-<a id="gw-bib-05-0058"></a>
-
 <!-- gw-pages: 319 -->
 <!-- gw-order: 58 -->
 <!-- gw-type: language -->
@@ -594,8 +478,6 @@
 <em>西班牙文</em>
 
 <!-- id: gw-bib-05-0059 -->
-
-<a id="gw-bib-05-0059"></a>
 
 <!-- gw-pages: 319 -->
 <!-- gw-order: 59 -->
@@ -607,8 +489,6 @@
 
 <!-- id: gw-bib-05-0060 -->
 
-<a id="gw-bib-05-0060"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-order: 60 -->
 <!-- gw-type: language -->
@@ -616,8 +496,6 @@
 <em>捷克文</em>
 
 <!-- id: gw-bib-05-0061 -->
-
-<a id="gw-bib-05-0061"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-order: 61 -->
@@ -627,8 +505,6 @@
 
 <!-- id: gw-bib-05-0062 -->
 
-<a id="gw-bib-05-0062"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-order: 62 -->
 <!-- gw-type: language -->
@@ -636,8 +512,6 @@
 <em>匈牙利文</em>
 
 <!-- id: gw-bib-05-0063 -->
-
-<a id="gw-bib-05-0063"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-order: 63 -->
@@ -647,8 +521,6 @@
 
 <!-- id: gw-bib-05-0064 -->
 
-<a id="gw-bib-05-0064"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-order: 64 -->
 <!-- gw-type: entry -->
@@ -656,8 +528,6 @@
 1919 年　第二版，同一出版社。
 
 <!-- id: gw-bib-05-0065 -->
-
-<a id="gw-bib-05-0065"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-order: 65 -->
@@ -667,8 +537,6 @@
 
 <!-- id: gw-bib-05-0066 -->
 
-<a id="gw-bib-05-0066"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-order: 66 -->
 <!-- gw-type: language -->
@@ -676,8 +544,6 @@
 <em>德文</em>
 
 <!-- id: gw-bib-05-0067 -->
-
-<a id="gw-bib-05-0067"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-order: 67 -->
@@ -687,8 +553,6 @@
 
 <!-- id: gw-bib-05-0068 -->
 
-<a id="gw-bib-05-0068"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-order: 68 -->
 <!-- gw-type: entry -->
@@ -696,8 +560,6 @@
 1906 年　载勒文费尔德《性生活与神经疾患》第 IV 版。
 
 <!-- id: gw-bib-05-0069 -->
-
-<a id="gw-bib-05-0069"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-order: 69 -->
@@ -707,8 +569,6 @@
 
 <!-- id: gw-bib-05-0070 -->
 
-<a id="gw-bib-05-0070"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-order: 70 -->
 <!-- gw-type: entry -->
@@ -716,8 +576,6 @@
 1911 年　第二版，同一出版社。
 
 <!-- id: gw-bib-05-0071 -->
-
-<a id="gw-bib-05-0071"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-order: 71 -->
@@ -727,8 +585,6 @@
 
 <!-- id: gw-bib-05-0072 -->
 
-<a id="gw-bib-05-0072"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-order: 72 -->
 <!-- gw-type: entry -->
@@ -736,8 +592,6 @@
 1922 年　第四版，同一出版社。
 
 <!-- id: gw-bib-05-0073 -->
-
-<a id="gw-bib-05-0073"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-order: 73 -->
@@ -747,8 +601,6 @@
 
 <!-- id: gw-bib-05-0074 -->
 
-<a id="gw-bib-05-0074"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-order: 74 -->
 <!-- gw-type: language -->
@@ -756,8 +608,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-05-0075 -->
-
-<a id="gw-bib-05-0075"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-order: 75 -->
@@ -767,8 +617,6 @@
 
 <!-- id: gw-bib-05-0076 -->
 
-<a id="gw-bib-05-0076"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-order: 76 -->
 <!-- gw-type: entry -->
@@ -776,8 +624,6 @@
 1924 年　J. Bernays 译，收入《论文集》（Collected Papers）第 I 卷，《国际精神分析丛书》第 7 种，霍加斯出版社，伦敦。
 
 <!-- id: gw-bib-05-0077 -->
-
-<a id="gw-bib-05-0077"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-order: 77 -->
@@ -787,8 +633,6 @@
 
 <!-- id: gw-bib-05-0078 -->
 
-<a id="gw-bib-05-0078"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-order: 78 -->
 <!-- gw-type: language -->
@@ -796,8 +640,6 @@
 <em>德文</em>
 
 <!-- id: gw-bib-05-0079 -->
-
-<a id="gw-bib-05-0079"></a>
 
 <!-- gw-pages: 320 -->
 <!-- gw-order: 79 -->
@@ -809,8 +651,6 @@
 
 <!-- id: gw-bib-05-0080 -->
 
-<a id="gw-bib-05-0080"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-order: 80 -->
 <!-- gw-type: entry -->
@@ -821,8 +661,6 @@
 
 <!-- id: gw-bib-05-0081 -->
 
-<a id="gw-bib-05-0081"></a>
-
 <!-- gw-pages: 321 -->
 <!-- gw-order: 81 -->
 <!-- gw-type: entry -->
@@ -830,8 +668,6 @@
 1912 年　第二版，同一出版社。
 
 <!-- id: gw-bib-05-0082 -->
-
-<a id="gw-bib-05-0082"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-order: 82 -->
@@ -841,8 +677,6 @@
 
 <!-- id: gw-bib-05-0083 -->
 
-<a id="gw-bib-05-0083"></a>
-
 <!-- gw-pages: 321 -->
 <!-- gw-order: 83 -->
 <!-- gw-type: entry -->
@@ -850,8 +684,6 @@
 1924 年　收入《著作集》第 VIII 卷，国际精神分析出版社，莱比锡、维也纳、苏黎世。
 
 <!-- id: gw-bib-05-0084 -->
-
-<a id="gw-bib-05-0084"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-order: 84 -->
@@ -861,8 +693,6 @@
 
 <!-- id: gw-bib-05-0085 -->
 
-<a id="gw-bib-05-0085"></a>
-
 <!-- gw-pages: 321 -->
 <!-- gw-order: 85 -->
 <!-- gw-type: language -->
@@ -870,8 +700,6 @@
 <em>英文</em>
 
 <!-- id: gw-bib-05-0086 -->
-
-<a id="gw-bib-05-0086"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-order: 86 -->
@@ -881,8 +709,6 @@
 
 <!-- id: gw-bib-05-0087 -->
 
-<a id="gw-bib-05-0087"></a>
-
 <!-- gw-pages: 321 -->
 <!-- gw-order: 87 -->
 <!-- gw-type: language -->
@@ -890,8 +716,6 @@
 <em>法文</em>
 
 <!-- id: gw-bib-05-0088 -->
-
-<a id="gw-bib-05-0088"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-order: 88 -->
@@ -901,8 +725,6 @@
 
 <!-- id: gw-bib-05-0089 -->
 
-<a id="gw-bib-05-0089"></a>
-
 <!-- gw-pages: 321 -->
 <!-- gw-order: 89 -->
 <!-- gw-type: language -->
@@ -910,8 +732,6 @@
 <em>日文</em>
 
 <!-- id: gw-bib-05-0090 -->
-
-<a id="gw-bib-05-0090"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-order: 90 -->
@@ -921,8 +741,6 @@
 
 <!-- id: gw-bib-05-0091 -->
 
-<a id="gw-bib-05-0091"></a>
-
 <!-- gw-pages: 321 -->
 <!-- gw-order: 91 -->
 <!-- gw-type: language -->
@@ -930,8 +748,6 @@
 <em>西班牙文</em>
 
 <!-- id: gw-bib-05-0092 -->
-
-<a id="gw-bib-05-0092"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-order: 92 -->
@@ -941,8 +757,6 @@
 
 <!-- id: gw-bib-05-0093 -->
 
-<a id="gw-bib-05-0093"></a>
-
 <!-- gw-pages: 321 -->
 <!-- gw-order: 93 -->
 <!-- gw-type: language -->
@@ -950,8 +764,6 @@
 <em>捷克文</em>
 
 <!-- id: gw-bib-05-0094 -->
-
-<a id="gw-bib-05-0094"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-order: 94 -->
@@ -961,8 +773,6 @@
 
 <!-- id: gw-bib-05-0095 -->
 
-<a id="gw-bib-05-0095"></a>
-
 <!-- gw-pages: 321 -->
 <!-- gw-order: 95 -->
 <!-- gw-type: heading -->
@@ -970,8 +780,6 @@
 ## 心理治疗（心灵治疗）
 
 <!-- id: gw-bib-05-0096 -->
-
-<a id="gw-bib-05-0096"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-order: 96 -->

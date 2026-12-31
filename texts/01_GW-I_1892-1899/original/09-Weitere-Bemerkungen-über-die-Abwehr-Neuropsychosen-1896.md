@@ -14,8 +14,6 @@ GW I, 377–403 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n390
 
 <!-- id: freud-01-09-0001 -->
 
-<a id="freud-01-09-0001"></a>
-
 <!-- gw-pages: 379 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW I, 377–403 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n390
 Als „Abwehr-Neuropsychosen“ habe ich 1894 in einem kleinen Aufsatze (Neurologisches Zentralblatt, Nr. 10 und 11) Hysterie, Zwangsvorstellungen, sowie gewisse Fälle von akuter halluzinatorischer Verworrenheit zusammengefaßt, weil sich für diese Affektionen der gemeinsame Gesichtspunkt ergeben hatte, ihre Symptome entstünden durch den psychischen Mechanismus der (unbewußten) Abwehr, d. h. bei dem Versuche, eine unverträgliche Vorstellung zu verdrängen, die in peinlichen Gegensatz zum Ich der Kranken getreten war. An einzelnen Stellen eines seither erschienenen Buches „Studien über Hysterie“ von Dr. J. Breuer und mir, habe ich dann erläutern und an Krankenbeobachtungen darlegen können, in welchem Sinne dieser psychische Vorgang der „Abwehr“ oder „Verdrängung“ zu verstehen ist. Ebendaselbst finden sich auch Angaben über die mühselige, aber vollkommen verläßliche Methode der Psychoanalyse, deren ich mich bei diesen Untersuchungen, die gleichzeitig eine Therapie darstellen, bediene.
 
 <!-- id: freud-01-09-0002 -->
-
-<a id="freud-01-09-0002"></a>
 
 <!-- gw-pages: 379,380 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Meine Erfahrungen in den beiden letzten Arbeitsjahren haben mich nun in der Neig
 
 <!-- id: freud-01-09-0003 -->
 
-<a id="freud-01-09-0003"></a>
-
 <!-- gw-pages: 380 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Meine Erfahrungen in den beiden letzten Arbeitsjahren haben mich nun in der Neig
 ## I
 
 <!-- id: freud-01-09-0004 -->
-
-<a id="freud-01-09-0004"></a>
 
 <!-- gw-pages: 380 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Meine Erfahrungen in den beiden letzten Arbeitsjahren haben mich nun in der Neig
 
 <!-- id: freud-01-09-0005 -->
 
-<a id="freud-01-09-0005"></a>
-
 <!-- gw-pages: 380 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Meine Erfahrungen in den beiden letzten Arbeitsjahren haben mich nun in der Neig
 Daß die Symptome der Hysterie erst durch Zurückführung auf „traumatisch“ wirksame Erlebnisse verständlich werden, und daß diese psychischen Traumen sich auf das Sexualleben beziehen, ist von Breuer und mir bereits in früheren Veröffentlichungen ausgesprochen worden. Was ich heute als einförmiges Ergebnis meiner an 13 Fällen von Hysterie durchgeführten Analysen hinzuzufügen habe, betrifft einerseits die Natur dieser sexuellen Traumen, anderseits die Lebensperiode, in der sie vorfallen. Es reicht für die Verursachung der Hysterie nicht hin, daß zu irgend einer Zeit des Lebens ein Erlebnis auftrete, welches das Sexualleben irgendwie streift und durch die Entbindung und Unterdrückung eines peinlichen Affekts pathogen wird. Es müssen vielmehr diese sexuellen Traumen der frühen Kindheit (der Lebenszeit vor der Pubertät) angehören, und ihr Inhalt muß in wirklicher Irritation der Genitalien (koitusähnlichen Vorgängen) bestehen.
 
 <!-- id: freud-01-09-0006 -->
-
-<a id="freud-01-09-0006"></a>
 
 <!-- gw-pages: 380,381 -->
 <!-- gw-status: read -->
@@ -80,8 +68,6 @@ Diese spezifische Bedingung der Hysterie — sexuelle Passivität in vorsexuelle
 
 <!-- id: freud-01-09-0007 -->
 
-<a id="freud-01-09-0007"></a>
-
 <!-- gw-pages: 381 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Diese spezifische Bedingung der Hysterie — sexuelle Passivität in vorsexuelle
 Die nächstliegendsten Einwendungen gegen dieses Resultat dürften lauten, daß sexuelle Angriffe gegen kleine Kinder zu häufig vorfallen, als daß ihrer Konstatierung ein ätiologischer Wert zukäme, oder daß solche Erlebnisse gerade darum wirkungslos bleiben müssen, weil sie ein sexuell unentwickeltes Wesen betreffen; ferner daß man sich hüten müsse, derlei angebliche Reminiszenzen den Kranken durchs Examen aufzudrängen, oder an die Romane, die sie selbst erdichten, zu glauben. Den letzteren Einwendungen ist die Bitte entgegenzuhalten, daß doch niemand allzu sicher auf diesem dunkeln Gebiete urteilen möge, der sich noch nicht der einzigen Methode bedient hat, welche es zu erhellen vermag (der Psychoanalyse zur Bewußtmachung des bisher Unbewußten).[¹](#freud-01-09-0009) Das Wesentliche an den ersteren Zweifeln erledigt sich durch die Bemerkung, daß ja nicht die Erlebnisse selbst traumatisch wirken, sondern deren Wiederbelebung als Erinnerung, nachdem das Individuum in die sexuelle Reife eingetreten ist.
 
 <!-- id: freud-01-09-0009 -->
-
-<a id="freud-01-09-0009"></a>
 
 <!-- gw-pages: 381 -->
 <!-- gw-status: read -->
@@ -105,8 +89,6 @@ Die nächstliegendsten Einwendungen gegen dieses Resultat dürften lauten, daß 
 
 <!-- id: freud-01-09-0008 -->
 
-<a id="freud-01-09-0008"></a>
-
 <!-- gw-pages: 381,382 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -115,8 +97,6 @@ Die nächstliegendsten Einwendungen gegen dieses Resultat dürften lauten, daß 
 Meine dreizehn Fälle von Hysterie waren durchwegs von schwerer Art, alle mit vieljähriger Krankheitsdauer, einige nach längerer und erfolgloser Anstaltsbehandlung. Die Kindertraumen, welche die Analyse für diese schweren Fälle aufdeckte, mußten sämtlich als schwere sexuelle Schädigungen bezeichnet werden; gelegentlich waren es geradezu abscheuliche Dinge. Unter den Personen, welche sich eines solchen folgenschweren Abusus schuldig machten, stehen obenan Kinderfrauen, Gouvernanten und andere Dienstboten, denen man allzu sorglos die Kinder überläßt, ferner sind in bedauerlicher Häufigkeit lehrende Personen vertreten; in sieben von jenen dreizehn Fällen handelte es sich aber auch um schuldlose kindliche Attentäter, meist Brüder, die mit ihren um wenig jüngeren Schwestern Jahre hindurch sexuelle Beziehungen unterhalten hatten. Der Hergang war wohl jedesmal ähnlich, wie man ihn in einzelnen Fällen mit Sicherheit verfolgen konnte, daß nämlich der Knabe von einer Person weiblichen Geschlechts mißbraucht worden war, daß dadurch in ihm vorzeitig die Libido geweckt wurde, und daß er dann einige Jahre später in sexueller Aggression gegen seine Schwester genau die nämlichen Prozeduren wiederholte, denen man ihn selbst unterzogen hatte.
 
 <!-- id: freud-01-09-0010 -->
-
-<a id="freud-01-09-0010"></a>
 
 <!-- gw-pages: 382 -->
 <!-- gw-status: read -->
@@ -127,8 +107,6 @@ Aktive Masturbation muß ich aus der Liste der für Hysterie pathogenen sexuelle
 
 <!-- id: freud-01-09-0011 -->
 
-<a id="freud-01-09-0011"></a>
-
 <!-- gw-pages: 382,383 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -138,8 +116,6 @@ Die obere Altersgrenze, bis zu welcher sexuelle Schädigung in die Ätiologie de
 
 <!-- id: freud-01-09-0012 -->
 
-<a id="freud-01-09-0012"></a>
-
 <!-- gw-pages: 383 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -148,8 +124,6 @@ Die obere Altersgrenze, bis zu welcher sexuelle Schädigung in die Ätiologie de
 Alle die Erlebnisse und Erregungen, welche in der Lebensperiode nach der Pubertät den Ausbruch der Hysterie vorbereiten oder veranlassen, wirken nachweisbar nur dadurch, daß sie die Erinnerungsspur jener Kindheitstraumen erwecken, welche dann nicht bewußt wird, sondern zur Affektentbindung und Verdrängung führt. Es steht mit dieser Rolle der späteren Traumen in gutem Einklange, daß sie nicht der strengen Bedingtheit der Kindertraumen unterliegen, sondern nach Intensität und Beschaffenheit variieren können, von wirklicher sexueller Überwältigung bis zu bloßen sexuellen Annäherungen und zur Sinneswahrnehmung sexueller Akte bei anderen oder Aufnahme von Mitteilungen über geschlechtliche Vorgänge.[²](#freud-01-09-0013)
 
 <!-- id: freud-01-09-0013 -->
-
-<a id="freud-01-09-0013"></a>
 
 <!-- gw-pages: 383,384 -->
 <!-- gw-status: read -->
@@ -163,8 +137,6 @@ Alle die Erlebnisse und Erregungen, welche in der Lebensperiode nach der Pubert�
 
 <!-- id: freud-01-09-0014 -->
 
-<a id="freud-01-09-0014"></a>
-
 <!-- gw-pages: 384 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -174,8 +146,6 @@ In meiner ersten Mitteilung über die Abwehrneurosen blieb es unaufgeklärt, wie
 
 <!-- id: freud-01-09-0015 -->
 
-<a id="freud-01-09-0015"></a>
-
 <!-- gw-pages: 384 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -184,8 +154,6 @@ In meiner ersten Mitteilung über die Abwehrneurosen blieb es unaufgeklärt, wie
 An Stelle dieser unbestimmten hysterischen Disposition kann nun ganz oder teilweise die posthume Wirkung des sexuellen Kindertraumas treten. Die „Verdrängung“ der Erinnerung an ein peinliches sexuelles Erlebnis reiferer Jahre gelingt nur solchen Personen, bei denen dies Erlebnis die Erinnerungsspur eines Kindertraumas zur Wirkung bringen kann.[³](#freud-01-09-0016)
 
 <!-- id: freud-01-09-0016 -->
-
-<a id="freud-01-09-0016"></a>
 
 <!-- gw-pages: 384 -->
 <!-- gw-status: read -->
@@ -199,8 +167,6 @@ An Stelle dieser unbestimmten hysterischen Disposition kann nun ganz oder teilwe
 
 <!-- id: freud-01-09-0017 -->
 
-<a id="freud-01-09-0017"></a>
-
 <!-- gw-pages: 385 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -209,8 +175,6 @@ An Stelle dieser unbestimmten hysterischen Disposition kann nun ganz oder teilwe
 Zwangsvorstellungen haben gleichfalls ein sexuelles Kindererlebnis (anderer Natur als bei Hysterie) zur Voraussetzung. Die Ätiologie der beiden Abwehr-Neuropsychosen bietet nun folgende Beziehung zur Ätiologie der beiden einfachen Neurosen, Neurasthenie und Angstneurose. Die beiden letzteren Affektionen sind unmittelbare Wirkungen der sexuellen Noxen selbst, wie ich es in einem Aufsatze über die Angstneurose 1895 dargelegt habe; die beiden Abwehrneurosen sind mittelbare Folgen sexueller Schädlichkeiten, die vor Eintritt der Geschlechtsreife eingewirkt haben, nämlich Folgen der psychischen Erinnerungsspuren an diese Noxen. Die aktuellen Ursachen, welche Neurasthenie und Angstneurose erzeugen, spielen häufig gleichzeitig die Rolle von erweckenden Ursachen für die Abwehrneurosen; anderseits können die spezifischen Ursachen der Abwehrneurose, die Kindertraumen, gleichzeitig den Grund für die später sich entwickelnde Neurasthenie legen. Endlich ist auch der Fall nicht selten, daß eine Neurasthenie oder Angstneurose anstatt durch aktuelle sexuelle Schädlichkeiten nur durch fortwirkende Erinnerung an Kindertraumen in ihrem Bestande erhalten wird.[⁴](#freud-01-09-0021)
 
 <!-- id: freud-01-09-0021 -->
-
-<a id="freud-01-09-0021"></a>
 
 <!-- gw-pages: 385 -->
 <!-- gw-status: read -->
@@ -224,8 +188,6 @@ Zwangsvorstellungen haben gleichfalls ein sexuelles Kindererlebnis (anderer Natu
 
 <!-- id: freud-01-09-0018 -->
 
-<a id="freud-01-09-0018"></a>
-
 <!-- gw-pages: 385 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -234,8 +196,6 @@ Zwangsvorstellungen haben gleichfalls ein sexuelles Kindererlebnis (anderer Natu
 ## II
 
 <!-- id: freud-01-09-0019 -->
-
-<a id="freud-01-09-0019"></a>
 
 <!-- gw-pages: 385 -->
 <!-- gw-status: read -->
@@ -246,8 +206,6 @@ Zwangsvorstellungen haben gleichfalls ein sexuelles Kindererlebnis (anderer Natu
 
 <!-- id: freud-01-09-0020 -->
 
-<a id="freud-01-09-0020"></a>
-
 <!-- gw-pages: 385,386 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -256,8 +214,6 @@ Zwangsvorstellungen haben gleichfalls ein sexuelles Kindererlebnis (anderer Natu
 In der Ätiologie der Zwangsneurose haben sexuelle Erlebnisse der frühen Kinderzeit dieselbe Bedeutung wie bei Hysterie, doch handelt es sich hier nicht mehr um sexuelle Passivität, sondern um mit Lust ausgeführte Aggressionen und mit Lust empfundene Teilnahme an sexuellen Akten, also um sexuelle Aktivität. Mit dieser Differenz der ätiologischen Verhältnisse hängt es zusammen, daß bei der Zwangsneurose das männliche Geschlecht bevorzugt erscheint.
 
 <!-- id: freud-01-09-0022 -->
-
-<a id="freud-01-09-0022"></a>
 
 <!-- gw-pages: 386 -->
 <!-- gw-status: read -->
@@ -268,8 +224,6 @@ Ich habe übrigens in all meinen Fällen von Zwangsneurose einen Untergrund von 
 
 <!-- id: freud-01-09-0023 -->
 
-<a id="freud-01-09-0023"></a>
-
 <!-- gw-pages: 386 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -278,8 +232,6 @@ Ich habe übrigens in all meinen Fällen von Zwangsneurose einen Untergrund von 
 Das Wesen der Zwangsneurose läßt sich in einer einfachen Formel aussprechen: Zwangsvorstellungen sind jedesmal verwandelte, aus der Verdrängung wiederkehrende Vorwürfe, die sich immer auf eine sexuelle, mit Lust ausgeführte Aktion der Kinderzeit beziehen. Zur Erläuterung dieses Satzes ist es notwendig, den typischen Verlauf einer Zwangsneurose zu beschreiben.
 
 <!-- id: freud-01-09-0024 -->
-
-<a id="freud-01-09-0024"></a>
 
 <!-- gw-pages: 386 -->
 <!-- gw-status: read -->
@@ -290,8 +242,6 @@ In einer ersten Periode — Periode der kindlichen Immoralität — fallen die E
 
 <!-- id: freud-01-09-0025 -->
 
-<a id="freud-01-09-0025"></a>
-
 <!-- gw-pages: 386,387 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -300,8 +250,6 @@ In einer ersten Periode — Periode der kindlichen Immoralität — fallen die E
 Dieser Periode wird ein Ende bereitet durch den — oft selbst verfrühten — Eintritt der sexuellen „Reifung“. Nun knüpft sich an die Erinnerung jener Lustaktionen ein Vorwurf, und der Zusammenhang mit dem initialen Erlebnisse von Passivität ermöglicht es — oft erst nach bewußter und erinnerter Anstrengung — diesen zu verdrängen und durch ein primäres Abwehrsymptom zu ersetzen. Gewissenhaftigkeit, Scham, Selbstmißtrauen sind solche Symptome, mit denen die dritte Periode, die der scheinbaren Gesundheit, eigentlich der gelungenen Abwehr, beginnt.
 
 <!-- id: freud-01-09-0026 -->
-
-<a id="freud-01-09-0026"></a>
 
 <!-- gw-pages: 387 -->
 <!-- gw-status: read -->
@@ -312,8 +260,6 @@ Die nächste Periode, die der Krankheit, ist ausgezeichnet durch die Wiederkehr 
 
 <!-- id: freud-01-09-0027 -->
 
-<a id="freud-01-09-0027"></a>
-
 <!-- gw-pages: 387,388 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -322,8 +268,6 @@ Die nächste Periode, die der Krankheit, ist ausgezeichnet durch die Wiederkehr 
 Um die Vorgänge der Verdrängung, der Wiederkehr des Verdrängten und der Bildung der pathologischen Kompromißvorstellungen anschaulich und wahrscheinlich zutreffend zu beschreiben, müßte man sich zu ganz bestimmten Annahmen über das Substrat des psychischen Geschehens und des Bewußtseins entschließen. So lange man dies vermeiden will, muß man sich mit folgenden, eher bildlich verstandenen Bemerkungen bescheiden: Es gibt zwei Formen der Zwangsneurose, je nachdem allein der Erinnerungsinhalt der Vorwurfshandlung sich den Eingang ins Bewußtsein erzwingt oder auch der an sie geknüpfte Vorwurfsaffekt. Der erstere Fall ist der der typischen Zwangsvorstellungen, bei denen der Inhalt die Aufmerksamkeit des Kranken auf sich zieht, als Affekt nur eine unbestimmte Unlust empfunden wird, während zum Inhalt der Zwangsvorstellung nur der Affekt des Vorwurfs passen würde. Der Inhalt der Zwangsvorstellung ist gegen den der Zwangshandlung im Kindesalter in zweifacher Weise entstellt: erstens, indem etwas Aktuelles an die Stelle des Vergangenen gesetzt ist, zweitens, indem das Sexuelle durch Analoges, nicht Sexuelles, substituiert wird. Diese beiden Abänderungen sind die Wirkung der immer noch in Kraft stehenden Verdrängungsneigung, die wir dem „Ich“ zuschreiben wollen. Der Einfluß der wiederbelebten pathogenen Erinnerung zeigt sich darin, daß der Inhalt der Zwangsvorstellung noch stückweise mit dem Verdrängten identisch ist oder sich durch korrekte Gedankenfolge von ihm ableitet. Rekonstruiert man mit Hilfe der psychoanalytischen Methode die Entstehung einer einzelnen Zwangsvorstellung, so findet man, daß von einem aktuellen Eindrucke aus zwei verschiedene Gedankengänge angeregt worden sind; der eine davon, der über die verdrängte Erinnerung gegangen ist, erweist sich als ebenso korrekt logisch gebildet wie der andere, obwohl er bewußtseinsunfähig und unkorrigierbar ist. Stimmen die Resultate der beiden psychischen Operationen nicht zusammen, so kommt es nicht etwa zur logischen Ausgleichung des Widerspruches zwischen beiden, sondern neben dem normalen Denkergebnisse tritt als Kompromiß zwischen dem Widerstande und dem pathologischen Denkresultate eine absurd erscheinende Zwangsvorstellung ins Bewußtsein. Wenn die beiden Gedankengänge den gleichen Schluß ergeben, verstärken sie einander, so daß ein normal gewonnenes Denkresultat sich nun psychologisch wie eine Zwangsvorstellung verhält. Wo immer neurotischer Zwang im Psychischen auftritt, rührt er von Verdrängung her. Die Zwangsvorstellungen haben sozusagen psychischen Zwangskurs nicht wegen ihrer eigenen Geltung, sondern wegen der Quelle, aus der sie stammen, oder die zu ihrer Geltung einen Beitrag geliefert hat.
 
 <!-- id: freud-01-09-0028 -->
-
-<a id="freud-01-09-0028"></a>
 
 <!-- gw-pages: 388,389 -->
 <!-- gw-status: read -->
@@ -334,8 +278,6 @@ Eine zweite Gestaltung der Zwangsneurose ergibt sich, wenn nicht der verdrängte
 
 <!-- id: freud-01-09-0029 -->
 
-<a id="freud-01-09-0029"></a>
-
 <!-- gw-pages: 389,390 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -344,8 +286,6 @@ Eine zweite Gestaltung der Zwangsneurose ergibt sich, wenn nicht der verdrängte
 Neben diesen Kompromißsymptomen, welche die Wiederkehr des Verdrängten und somit ein Scheitern der ursprünglich erzielten Abwehr bedeuten, bildet die Zwangsneurose eine Reihe weiterer Symptome von ganz anderer Herkunft. Das Ich sucht sich nämlich jener Abkömmlinge der initial verdrängten Erinnerung zu erwehren und schafft in diesem Abwehrkampfe Symptome, die man als „sekundäre Abwehr“ zusammenfassen könnte. Es sind dies durchwegs „Schutzmaßregeln“, die bei der Bekämpfung der Zwangsvorstellungen und Zwangsaffekte gute Dienste geleistet haben. Gelingt es diesen Hilfen im Abwehrkampfe wirklich, die dem Ich aufgedrängten Symptome der Wiederkehr neuerdings zu verdrängen, so überträgt sich der Zwang auf die Schutzmaßregeln selbst und schafft eine dritte Gestaltung der „Zwangsneurose“, die Zwangshandlungen. Niemals sind diese primär, niemals enthalten sie etwas anderes als eine Abwehr, nie eine Aggression; die psychische Analyse weist von ihnen nach, daß sie — trotz ihrer Sonderbarkeit — durch Zurückführung auf die Zwangserinnerung, die sie bekämpfen, jedesmal voll aufzuklären sind.[⁵](#freud-01-09-0031)
 
 <!-- id: freud-01-09-0031 -->
-
-<a id="freud-01-09-0031"></a>
 
 <!-- gw-pages: 390 -->
 <!-- gw-status: read -->
@@ -359,8 +299,6 @@ Neben diesen Kompromißsymptomen, welche die Wiederkehr des Verdrängten und som
 
 <!-- id: freud-01-09-0030 -->
 
-<a id="freud-01-09-0030"></a>
-
 <!-- gw-pages: 390,391 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -369,8 +307,6 @@ Neben diesen Kompromißsymptomen, welche die Wiederkehr des Verdrängten und som
 Die sekundäre Abwehr der Zwangsvorstellungen kann erfolgen durch gewaltsame Ablenkung auf andere Gedanken möglichst konträren Inhaltes; daher im Falle des Gelingens der Grübelzwang, regelmäßig über abstrakte, übersinnliche Dinge, weil die verdrängten Vorstellungen sich immer mit der Sinnlichkeit beschäftigten. Oder der Kranke versucht, jeder einzelnen Zwangsidee durch logische Arbeit und Berufung auf seine bewußten Erinnerungen Herr zu werden; dies führt zum Denk- und Prüfungszwange und zur Zweifelsucht. Der Vorzug der Wahrnehmung vor der Erinnerung bei diesen Prüfungen veranlaßt den Kranken zuerst und zwingt ihn später, alle Objekte, mit denen er in Berührung getreten ist, zu sammeln und aufzubewahren. Die sekundäre Abwehr gegen die Zwangsaffekte ergibt eine noch größere Reihe von Schutzmaßregeln, die der Verwandlung in Zwangshandlungen fähig sind. Man kann dieselben nach ihrer Tendenz gruppieren: Maßregeln der Buße (lästiges Zeremoniell, Zahlenbeobachtung), der Vorbeugung (allerlei Phobien, Aberglauben, Pedanterie, Steigerung des Primärsymptoms der Gewissenhaftigkeit), der Furcht vor Verrat (Papiersammeln, Menschenscheu), der Betäubung (Dipsomanie). Unter diesen Zwangshandlungen und -impulsen spielen die Phobien als Existenzbeschränkungen des Kranken die größte Rolle.
 
 <!-- id: freud-01-09-0032 -->
-
-<a id="freud-01-09-0032"></a>
 
 <!-- gw-pages: 391 -->
 <!-- gw-status: read -->
@@ -381,8 +317,6 @@ Es gibt Fälle, in welchen man beobachten kann, wie sich der Zwang von der Vorst
 
 <!-- id: freud-01-09-0033 -->
 
-<a id="freud-01-09-0033"></a>
-
 <!-- gw-pages: 391,392 -->
 <!-- gw-status: read -->
 <!-- gw-order: 33 -->
@@ -391,8 +325,6 @@ Es gibt Fälle, in welchen man beobachten kann, wie sich der Zwang von der Vorst
 Daß die Zwangsvorstellung und alles von ihr Abgeleitete keinen Glauben findet, rührt wohl daher, daß bei der ersten Verdrängung das Abwehrsymptom der Gewissenhaftigkeit gebildet worden ist, das gleichfalls Zwangsgeltung gewonnen hat. Die Sicherheit, in der ganzen Periode der gelungenen Abwehr moralisch gelebt zu haben, macht es unmöglich, dem Vorwurfe, welchen ja die Zwangsvorstellung involviert, Glauben zu schenken. Nur vorübergehend beim Auftreten einer neuen Zwangsvorstellung und hie und da bei melancholischen Erschöpfungszuständen des Ichs erzwingen die krankhaften Symptome der Wiederkehr auch den Glauben. Der „Zwang“ der hier beschriebenen psychischen Bildungen hat ganz allgemein mit der Anerkennung durch den Glauben nichts zu tun, und ist auch mit jenem Moment, das man als „Stärke“ oder „Intensität“ einer Vorstellung bezeichnet, nicht zu verwechseln. Sein wesentlicher Charakter ist vielmehr die Unauflösbarkeit durch die bewußtseinsfähige psychische Tätigkeit, und dieser Charakter erfährt keine Änderung, ob nun die Vorstellung, an der der Zwang haftet, stärker oder schwächer, intensiver oder geringer „beleuchtet“, „mit Energie besetzt“ wird u. dgl.
 
 <!-- id: freud-01-09-0034 -->
-
-<a id="freud-01-09-0034"></a>
 
 <!-- gw-pages: 392 -->
 <!-- gw-status: read -->
@@ -403,8 +335,6 @@ Ursache dieser Unangreifbarkeit der Zwangsvorstellung oder ihrer Derivate ist ab
 
 <!-- id: freud-01-09-0035 -->
 
-<a id="freud-01-09-0035"></a>
-
 <!-- gw-pages: 392 -->
 <!-- gw-status: read -->
 <!-- gw-order: 35 -->
@@ -414,8 +344,6 @@ Ursache dieser Unangreifbarkeit der Zwangsvorstellung oder ihrer Derivate ist ab
 
 <!-- id: freud-01-09-0036 -->
 
-<a id="freud-01-09-0036"></a>
-
 <!-- gw-pages: 392 -->
 <!-- gw-status: read -->
 <!-- gw-order: 36 -->
@@ -424,8 +352,6 @@ Ursache dieser Unangreifbarkeit der Zwangsvorstellung oder ihrer Derivate ist ab
 ## Analyse eines Falles von chronischer Paranoia[⁶](#freud-01-09-0038)
 
 <!-- id: freud-01-09-0038 -->
-
-<a id="freud-01-09-0038"></a>
 
 <!-- gw-pages: 392 -->
 <!-- gw-status: read -->
@@ -439,8 +365,6 @@ Ursache dieser Unangreifbarkeit der Zwangsvorstellung oder ihrer Derivate ist ab
 
 <!-- id: freud-01-09-0037 -->
 
-<a id="freud-01-09-0037"></a>
-
 <!-- gw-pages: 392,393 -->
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
@@ -449,8 +373,6 @@ Ursache dieser Unangreifbarkeit der Zwangsvorstellung oder ihrer Derivate ist ab
 Seit längerer Zeit schon hege ich die Vermutung, daß auch die Paranoia — oder Gruppen von Fällen, die zur Paranoia gehören — eine Abwehrpsychose ist, d. h. daß sie wie Hysterie und Zwangsvorstellungen hervorgeht aus der Verdrängung peinlicher Erinnerungen, und daß ihre Symptome durch den Inhalt des Verdrängten in ihrer Form determiniert werden. Eigentümlich müsse der Paranoia ein besonderer Weg oder Mechanismus der Verdrängung sein, etwa wie die Hysterie die Verdrängung auf dem Wege der Konversion in die Körperinnervation, die Zwangsneurose durch Substitution (Verschiebung längs gewisser assoziativer Kategorien) bewerkstelligt. Ich beobachtete mehrere Fälle, die dieser Deutung günstig waren, hatte aber keinen gefunden, der sie erwies, bis mir durch die Güte des Herrn Dr. J. Breuer vor einigen Monaten ermöglicht wurde, den Fall einer intelligenten zweiunddreißigjährigen Frau, dem man die Bezeichnung als chronische Paranoia nicht wird versagen können, in therapeutischer Absicht einer Psychoanalyse zu unterziehen. Ich berichte schon hier über einige bei dieser Arbeit gewonnene Aufklärungen, weil ich keine Aussicht habe, die Paranoia anders als in sehr vereinzelten Beispielen zu studieren, und weil ich es für möglich halte, daß diese Bemerkungen einen hierin günstiger gestellten Psychiater veranlassen könnten, in der jetzt so regen Diskussion über Natur und psychischen Mechanismus der Paranoia das Moment der „Abwehr“ zu seinem Rechte zu bringen. Natürlich liegt es mir fern, mit der nachstehenden einzigen Beobachtung etwas anderes sagen zu wollen, als: dieser Fall ist eine Abwehrpsychose, und es dürfte in der Gruppe „Paranoia“ noch andere geben, die es gleichfalls sind.
 
 <!-- id: freud-01-09-0039 -->
-
-<a id="freud-01-09-0039"></a>
 
 <!-- gw-pages: 393,394 -->
 <!-- gw-status: read -->
@@ -461,8 +383,6 @@ Frau P., zweiunddreißig Jahre alt, seit drei Jahren verheiratet, Mutter eines z
 
 <!-- id: freud-01-09-0040 -->
 
-<a id="freud-01-09-0040"></a>
-
 <!-- gw-pages: 394 -->
 <!-- gw-status: read -->
 <!-- gw-order: 40 -->
@@ -471,8 +391,6 @@ Frau P., zweiunddreißig Jahre alt, seit drei Jahren verheiratet, Mutter eines z
 Dies erfuhr ich von ihr, als sie im Winter 1895 nach Wien in meine Behandlung kam. Ich habe es ausführlich dargestellt, um den Eindruck zu erwecken, daß es sich hier wirklich um eine recht häufige Form von chronischer Paranoia handle, zu welchem Urteil die noch später anzuführenden Details der Symptome und ihres Verhaltens stimmen werden. Wahnbildungen zur Deutung der Halluzinationen verbarg sie mir damals oder sie waren wirklich noch nicht vorgefallen; ihre Intelligenz war unvermindert; als auffällig wurde mir nur berichtet, daß sie ihrem in der Nachbarschaft lebenden Bruder wiederholt Rendezvous gegeben, um ihm etwas anzuvertrauen, ihm aber nie etwas mitgeteilt habe. Sie sprach nie über ihre Halluzinationen und zuletzt auch nicht mehr viel über die Kränkungen und Verfolgungen, unter denen sie litt.
 
 <!-- id: freud-01-09-0041 -->
-
-<a id="freud-01-09-0041"></a>
 
 <!-- gw-pages: 394,395 -->
 <!-- gw-status: read -->
@@ -483,8 +401,6 @@ Was ich nun von dieser Kranken zu berichten habe, betrifft die Ätiologie des Fa
 
 <!-- id: freud-01-09-0042 -->
 
-<a id="freud-01-09-0042"></a>
-
 <!-- gw-pages: 395 -->
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
@@ -493,8 +409,6 @@ Was ich nun von dieser Kranken zu berichten habe, betrifft die Ätiologie des Fa
 Über die Herkunft der Gesichtshalluzinationen oder wenigstens der lebhaften Bilder erfuhr ich folgendes: Das Bild des weiblichen Schoßes kam fast immer mit der Organempfindung im Schoße zusammen, letztere war aber viel konstanter und sehr oft ohne das Bild.
 
 <!-- id: freud-01-09-0043 -->
-
-<a id="freud-01-09-0043"></a>
 
 <!-- gw-pages: 395,396 -->
 <!-- gw-status: read -->
@@ -505,8 +419,6 @@ Die ersten Bilder von weiblichen Schößen waren aufgetreten in der Wasserheilan
 
 <!-- id: freud-01-09-0044 -->
 
-<a id="freud-01-09-0044"></a>
-
 <!-- gw-pages: 396,397 -->
 <!-- gw-status: read -->
 <!-- gw-order: 44 -->
@@ -515,8 +427,6 @@ Die ersten Bilder von weiblichen Schößen waren aufgetreten in der Wasserheilan
 Die Vermutung, daß es sich hier um ein Kinderverhältnis handle, wie auch in der Ätiologie der Hysterie so häufig, wurde durch weitere Fortschritte der Analyse bekräftigt, bei denen sich gleichzeitig Lösungen für einzelne im Bild der Paranoia häufig wiederkehrende Details ergaben. Der Anfang ihrer Verstimmung fiel zusammen mit einem Zwiste zwischen ihrem Manne und ihrem Bruder, infolgedessen der letztere ihr Haus nicht mehr betrat. Sie hatte diesen Bruder immer sehr geliebt und entbehrte ihn um diese Zeit sehr. Sie sprach aber außerdem von einem Moment ihrer Krankengeschichte, in dem ihr zuerst „alles klar wurde“, d. h. in dem sie zur Überzeugung gelangte, daß ihre Vermutung, allgemein mißachtet und mit Absicht gekränkt zu werden, Wahrheit sei. Diese Sicherheit gewann sie durch den Besuch einer Schwägerin, welche im Verlauf des Gesprächs die Worte fallen ließ: „Wenn mir etwas Derartiges passiert, nehme ich es auf die leichte Achsel!“ Frau P. nahm diese Äußerung zunächst arglos hin; nachdem aber ihr Besuch sie verlassen hatte, kam es ihr vor, als sei in diesen Worten ein Vorwurf für sie enthalten gewesen, als ob sie gewohnt sei, ernste Dinge leicht zu nehmen, und von dieser Stunde an war sie sicher, daß sie ein Opfer der allgemeinen Nachrede sei. Als ich sie examinierte, wodurch sie sich berechtigt gefühlt, jene Worte auf sich zu beziehen, antwortete sie, der Ton, in dem die Schwägerin gesprochen, habe sie — allerdings nachträglich — davon überzeugt, was doch ein für Paranoia charakteristisches Detail ist. Ich zwang sie nun, sich an die Reden der Schwägerin vor der angeschuldigten Äußerung zu erinnern, und es ergab sich, daß diese erzählt hatte, im Vaterhause habe es mit den Brüdern allerlei Schwierigkeiten gegeben, und daran die weise Bemerkung geknüpft: „In jeder Familie gehe allerlei vor, worüber man gerne eine Decke breite. Wenn ihr aber Derartiges passiere, dann nehme sie es leicht.“ Frau P. mußte nun bekennen, daß an diese Sätze vor der letzten Äußerung ihre Verstimmung angeknüpft hatte. Da sie diese beiden Sätze, die eine Erinnerung an ihr Verhältnis zum Bruder wecken konnten, verdrängt hatte und nur den bedeutungslosen letzten Satz behalten, mußte sie die Empfindung, als mache ihr die Schwägerin einen Vorwurf, an diesen knüpfen, und da der Inhalt desselben keine Anlehnung hiefür bot, warf sie sich vom Inhalte auf den Ten, mit dem diese Worte gesprochen worden waren. Ein wahrscheinlich typischer Beleg dafür, daß die Mißdeutungen der Paranoia auf einer Verdrängung beruhen.
 
 <!-- id: freud-01-09-0045 -->
-
-<a id="freud-01-09-0045"></a>
 
 <!-- gw-pages: 397,398 -->
 <!-- gw-status: read -->
@@ -527,8 +437,6 @@ In überraschender Weise löste sich auch ihr sonderbares Verfahren, ihren Brude
 
 <!-- id: freud-01-09-0046 -->
 
-<a id="freud-01-09-0046"></a>
-
 <!-- gw-pages: 398 -->
 <!-- gw-status: read -->
 <!-- gw-order: 46 -->
@@ -537,8 +445,6 @@ In überraschender Weise löste sich auch ihr sonderbares Verfahren, ihren Brude
 Es gelang mir dann, sie zur Reproduktion der verschiedenen Szenen zu veranlassen, in denen der sexuelle Verkehr mit dem Bruder (mindestens vom sechsten bis zum zehnten Jahre) gegipfelt hatte. Während dieser Reproduktionsarbeit sprach die Organempfindung im Schoße mit, wie es bei der Analyse hysterischer Erinnerungsreste regelmäßig beobachtet wird. Das Bild eines nackten weiblichen Schoßes (jetzt aber auf kindliche Proportionen reduziert und ohne Behaarung) stellte sich dabei gleichfalls ein oder blieb weg, je nachdem die betreffende Szene bei hellem Lichte oder im Dunkeln vorgefallen war. Auch der Eßekel fand in einem abstoßenden Detail dieser Vorgänge eine Erklärung. Nachdem wir die Reihe dieser Szenen durchgemacht hatten, waren die halluzinatorischen Empfindungen und Bilder verschwunden, um (wenigstens bis heute) nicht wiederzukehren.[⁷](#freud-01-09-0050)
 
 <!-- id: freud-01-09-0050 -->
-
-<a id="freud-01-09-0050"></a>
 
 <!-- gw-pages: 398 -->
 <!-- gw-status: read -->
@@ -552,8 +458,6 @@ Es gelang mir dann, sie zur Reproduktion der verschiedenen Szenen zu veranlassen
 
 <!-- id: freud-01-09-0047 -->
 
-<a id="freud-01-09-0047"></a>
-
 <!-- gw-pages: 398 -->
 <!-- gw-status: read -->
 <!-- gw-order: 48 -->
@@ -562,8 +466,6 @@ Es gelang mir dann, sie zur Reproduktion der verschiedenen Szenen zu veranlassen
 Ich hatte also gelernt, daß diese Halluzinationen nichts anderes als Stücke aus dem Inhalt der verdrängten Kindererlebnisse waren, Symptome der Wiederkehr des Verdrängten.
 
 <!-- id: freud-01-09-0048 -->
-
-<a id="freud-01-09-0048"></a>
 
 <!-- gw-pages: 398 -->
 <!-- gw-status: read -->
@@ -574,8 +476,6 @@ Nun wandte ich mich an die Analyse der Stimmen. Hier war vor allem zu erklären,
 
 <!-- id: freud-01-09-0049 -->
 
-<a id="freud-01-09-0049"></a>
-
 <!-- gw-pages: 398,399,400 -->
 <!-- gw-status: read -->
 <!-- gw-order: 50 -->
@@ -584,8 +484,6 @@ Nun wandte ich mich an die Analyse der Stimmen. Hier war vor allem zu erklären,
 Das erstemal, als sie Stimmen hörte, geschah es unter folgenden Umständen: Sie hatte mit großer Spannung die schöne Erzählung von O. Ludwig, „Die Heiterethei“ gelesen und bemerkt, daß sie bei der Lektüre von aufsteigenden Gedanken in Anspruch genommen wurde. Unmittelbar darauf ging sie auf der Landstraße spazieren, und nun sagten ihr plötzlich die Stimmen, als sie an einem Bauernhäuschen vorüberging: „So hat das Haus der Heiterethei ausgesehen! Da ist der Brunnen und da der Strauch! Wie glücklich war sie doch bei all ihrer Armut!“ Dann wiederholten ihr die Stimmen ganze Abschnitte, die sie eben gelesen hatte; aber es blieb unverständlich, warum Haus, Strauch und Brunnen der Heiterethei und gerade die belang- und beziehungslosesten Stellen der Dichtung sich ihrer Aufmerksamkeit mit pathologischer Stärke aufdrängen mußten. Indes war die Lösung des Rätsels nicht schwer. Die Analyse ergab, daß sie während der Lektüre auch andere Gedanken gehabt hatte und durch ganz andere Stellen des Buches angeregt worden war. Gegen dieses Material — Analogien zwischen dem Paare der Dichtung und ihr und ihrem Manne, Erinnerungen an Intimitäten ihres Ehelebens und an Familiengeheimnisse — gegen dies alles hatte sich ein verdrängender Widerstand erhoben, weil es auf leicht nachweisbaren Gedankenwegen mit ihrer sexuellen Scheu zusammenhing und so in letzter Linie auf die Erweckung der alten Kindererlebnisse hinauskam. Infolge dieser von der Verdrängung geübten Zensur gewannen die harmlosen und idyllischen Stellen, die mit den beanstandeten durch Kontrast und auch durch Vizinität verknüpft waren, die Verstärkung für das Bewußtsein, die ihnen das Lautwerden ermöglichte. Der erste der verdrängten Einfälle bezog sich z. B. auf die Nachrede, der die vereinsamt lebende Heldin von seiten der Nachbarn ausgesetzt war. Die Analogie mit ihrer eigenen Person wurde von ihr leicht gefunden. Auch sie lebte in einem kleinen Orte, verkehrte mit niemand und glaubte sich von den Nachbarn mißachtet. Dies Mißtrauen gegen ihre Nachbarn hatte seinen wirklichen Grund darin, daß sie anfangs genötigt war, sich mit einer kleinen Wohnung zu begnügen, in welcher die Schlafzimmerwand, an der die Ehebetten des jungen Paares standen, an ein Zimmer der Nachbarn stieß. Mit dem Beginn ihrer Ehe erwachte in ihr — offenbar durch unbewußte Erweckung ihres Kinderverhältnisses, in dem sie Mann und Frau gespielt hatten — eine große sexuelle Scheu; sie besorgte beständig, daß die Nachbarn Worte und Geräusche durch die trennende Wand vernehmen könnten, und diese Scham verwandelte sich bei ihr in Argwohn gegen die Nachbarn.
 
 <!-- id: freud-01-09-0051 -->
-
-<a id="freud-01-09-0051"></a>
 
 <!-- gw-pages: 400 -->
 <!-- gw-status: read -->
@@ -596,8 +494,6 @@ Die Stimmen verdankten also ihre Entstehung der Verdrängung von Gedanken, die i
 
 <!-- id: freud-01-09-0052 -->
 
-<a id="freud-01-09-0052"></a>
-
 <!-- gw-pages: 400,401 -->
 <!-- gw-status: read -->
 <!-- gw-order: 52 -->
@@ -606,8 +502,6 @@ Die Stimmen verdankten also ihre Entstehung der Verdrängung von Gedanken, die i
 In einzelnen Fällen vernahm Frau P. auch deutlichere Drohungen, z. B. in betreff der Verwandten ihres Mannes, deren zurückhaltender Ausdruck aber immer noch mit der Qual kontrastierte, welche ihr solche Stimmen bereiteten. Nach dem, was man sonst von Paranoikern weiß, bin ich geneigt, ein allmähliches Erlahmen jenes die Vorwürfe abschwächenden Widerstandes anzunehmen, so daß endlich die Abwehr voll mißlingt, und der ursprüngliche Vorwurf, das Schimpfwort, welches man sich ersparen wollte, in unveränderter Form zurückkehrt. Indes weiß ich nicht, ob dies ein konstanter Ablauf ist, ob die Zensur der Vorwurfsreden nicht von Anfang an ausbleiben oder bis zum Ende ausharren kann.
 
 <!-- id: freud-01-09-0053 -->
-
-<a id="freud-01-09-0053"></a>
 
 <!-- gw-pages: 401 -->
 <!-- gw-status: read -->
@@ -618,8 +512,6 @@ Es erübrigt mir nur noch, die an diesem Falle von Paranoia gewonnenen Aufkläru
 
 <!-- id: freud-01-09-0054 -->
 
-<a id="freud-01-09-0054"></a>
-
 <!-- gw-pages: 401,402 -->
 <!-- gw-status: read -->
 <!-- gw-order: 54 -->
@@ -628,8 +520,6 @@ Es erübrigt mir nur noch, die an diesem Falle von Paranoia gewonnenen Aufkläru
 Andere Symptome meines Falles von Paranoia sind als Symptome der Wiederkehr des Verdrängten zu bezeichnen und tragen auch, wie die der Zwangsneurose, die Spuren des Kompromisses an sich, der ihnen allein den Eintritt ins Bewußtsein gestattet. So die Wahnidee, beim Auskleiden beobachtet zu werden, die visuellen, die Empfindungshalluzinationen und das Stimmenhören. Nahezu unveränderter, nur durch Auslassung unbestimmt gewordener Erinnerungsinhalt findet sich in der erwähnten Wahnidee vor. Die Wiederkehr des Verdrängten in visuellen Bildern nähert sich eher dem Charakter der Hysterie als dem der Zwangsneurose, doch pflegt die Hysterie ihre Erinnerungssymbole ohne Modifikation zu wiederholen, während die paranoische Erinnerungshalluzination eine Entstellung erfährt, wie sie der Zwangsneurose zukommt; ein analoges modernes Bild setzt sich an die Stelle des verdrängten (Schoß einer erwachsenen Frau anstatt des eines Kindes; daran sogar die Behaarung besonders deutlich, weil diese dem ursprünglichen Eindruck fehlte). Ganz der Paranoia eigentümlich und in dieser Vergleichung weiter nicht zu beleuchten ist der Umstand, daß die verdrängten Vorwürfe als lautgewordene Gedanken wiederkehren, wobei sie sich eine zweifache Entstellung gefallen lassen müssen, eine Zensur, die zur Ersetzung durch andere assoziierte Gedanken oder zur Verhüllung durch unbestimmte Ausdrucksweise führt, und die Beziehung auf rezente, den alten bloß analoge Erlebnisse.
 
 <!-- id: freud-01-09-0055 -->
-
-<a id="freud-01-09-0055"></a>
 
 <!-- gw-pages: 402,403 -->
 <!-- gw-status: read -->

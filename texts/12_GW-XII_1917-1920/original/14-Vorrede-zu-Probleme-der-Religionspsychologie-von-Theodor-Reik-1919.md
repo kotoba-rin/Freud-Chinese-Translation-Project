@@ -14,8 +14,6 @@ GW XII, 325–329 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 
 <!-- id: freud-12-14-0001 -->
 
-<a id="freud-12-14-0001"></a>
-
 <!-- gw-pages: 325 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XII, 325–329 · [Imago](https://archive.org/details/freud-1947-gw-12/page/n
 ## zu PROBLEME DER RELIGIONSPSYCHOLOGIE von Dr. THEODOR REIK, I. Teil: DAS RITUAL (Internationale Psychoanalytische Bibliothek, Nr. V). Internationaler Psychoanalytischer Verlag, Leipzig und Wien 1919.
 
 <!-- id: freud-12-14-0002 -->
-
-<a id="freud-12-14-0002"></a>
 
 <!-- gw-pages: 325 -->
 <!-- gw-status: read -->
@@ -36,8 +32,6 @@ Die Psychoanalyse wurde aus der ärztlichen Not geboren, sie entsprang dem Bedü
 
 <!-- id: freud-12-14-0003 -->
 
-<a id="freud-12-14-0003"></a>
-
 <!-- gw-pages: 325 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Die Psychoanalyse wurde aus der ärztlichen Not geboren, sie entsprang dem Bedü
 Ihr weiterer Weg lenkte sie von dem Studium der körperlichen Bedingungen des nervösen Krankseins in einem für den Arzt befremdenden Maße ab. Dafür bekam sie es mit allem seelischen Inhalt zu tun, der das menschliche Leben erfüllt, auch das der Gesunden, der Normalen und Übernormalen. Sie mußte sich um Affekte und Leidenschaften kümmern, vor allen um jene, welche die Dichter darzustellen und zu verherrlichen nicht müde werden, um die Affekte des Liebeslebens, lernte die Macht der Erinnerungen kennen, die ungeahnte Bedeutung der frühen Kindheitsjahre für die Gestaltung der späteren Reife, die Stärke der Wünsche, die das Urteil des Menschen verfälschen und seinem Streben feste Bahnen vorschreiben. Eine Zeitlang schien es ihr beschieden, in Psychologie aufzugehen, ohne angeben zu können, warum sich die Psychologie des Kranken von der des Normalen unterscheide.
 
 <!-- id: freud-12-14-0004 -->
-
-<a id="freud-12-14-0004"></a>
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: read -->
@@ -58,8 +50,6 @@ Auf ihrem Wege stieß sie aber auf das Problem des Traumes, der ein abnormes see
 
 <!-- id: freud-12-14-0005 -->
 
-<a id="freud-12-14-0005"></a>
-
 <!-- gw-pages: 326,327 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -69,8 +59,6 @@ Die nächste Überlegung mußte sagen, daß eine solche Auffassung vom Leben der
 
 <!-- id: freud-12-14-0006 -->
 
-<a id="freud-12-14-0006"></a>
-
 <!-- gw-pages: 327,328 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -79,8 +67,6 @@ Die nächste Überlegung mußte sagen, daß eine solche Auffassung vom Leben der
 O. Rank und H. Sachs haben 1913 in einer überaus gedankenreichen Schrift („Die Bedeutung der Psychoanalyse für die Geisteswissenschaften“) zusammengestellt, welche Ergebnisse die Anwendung der Psychoanalyse auf die Geisteswissenschaften bis dahin geliefert hatte. Mythologie, Literatur- und Religionsgeschichte scheinen die am leichtesten zugänglichen Gebiete zu sein. Für den Mythus ist die endgültige Formel, welche ihm seinen Platz in solchem Zusammenhange anweist, noch nicht gefunden. In einem großen Buche über den Inzestkomplex hat Otto Rank[¹](#freud-12-14-0007) den überraschenden Nachweis erbracht, daß die Stoffwahl insbesondere der dramatischen Dichtung vorwiegend durch den Umfang des von der Psychoanalyse so genannten Ödipus-Komplexes bestimmt wird, durch dessen Bearbeitung in den mannigfachsten Abänderungen, Entstellungen und Verhüllungen der Dichter sein eigenes, persönlichstes Verhältnis zu diesem affektiven Thema zu erledigen sucht. Der Ödipus-Komplex, d. i. die affektive Einstellung zur Familie, im engeren Sinne zu Vater und Mutter, ist jener Stoff, an dessen Bewältigung der einzelne Neurotiker scheitert, und der darum regelmäßig den Kern seiner Neurose bildet. Er verdankt aber seine Bedeutung keineswegs einem uns unverständlichen Zusammentreffen, sondern die biologischen Tatsachen der langen Unselbständigkeit und langsamen Reifung des jungen Menschen, sowie des komplizierten Entwicklungsganges seiner Liebesfähigkeit drücken sich in dieser Betonung des Verhältnisses zu den Eltern aus und haben zur Folge, daß die Überwindung des Ödipus-Komplexes mit der zweckmäßigsten Bewältigung der archaischen, animalischen Erbschaft des Menschen zusammenfällt. In dieser sind zwar alle Kräfte enthalten, welche für die spätere Kulturentwicklung des Einzelnen benötigt werden, aber sie müssen erst ausgesondert und verarbeitet werden. So wie es der einzelne Mensch mitbringt, ist dieses archaische Erbgut für die Zwecke des sozialen Kulturlebens nicht zu brauchen.
 
 <!-- id: freud-12-14-0007 -->
-
-<a id="freud-12-14-0007"></a>
 
 <!-- gw-pages: 327 -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@ O. Rank und H. Sachs haben 1913 in einer überaus gedankenreichen Schrift („Di
 
 <!-- id: freud-12-14-0008 -->
 
-<a id="freud-12-14-0008"></a>
-
 <!-- gw-pages: 328 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ O. Rank und H. Sachs haben 1913 in einer überaus gedankenreichen Schrift („Di
 Es bedarf eines Schrittes weiter, um den Ausgangspunkt für die psychoanalytische Betrachtung des religiösen Lebens zu finden. Was heute für den Einzelnen Erbgut ist, das war einmal vor einer langen Reihe von Generationen, die es einander übertragen haben, Neuerwerb. Auch der Ödipus-Komplex kann also seine Entwicklungsgeschichte haben und das Studium der Prähistorie kann dazu führen, diese zu erraten. Die Forschung nimmt an, daß das menschliche Familienleben sich in entlegenen Urzeiten ganz anders gestaltet hatte, als wir es heute kennen, und bestätigt diese Vermutung durch Befunde bei den heute lebenden Primitiven. Unterzieht man das prähistorische und ethnologische Material darüber einer psychoanalytischen Bearbeitung, so stellt sich ein unerwartet präzises Ergebnis heraus: daß Gottvater dereinst leibhaftig auf Erden gewandelt und als Häuptling der Urmenschenhorde seine Herrschermacht gebraucht hat, bis ihn seine Söhne im Vereine erschlugen. Ferner, daß durch die Wirkung dieser befreienden Untat und in der Reaktion auf dieselbe die ersten sozialen Bindungen entstanden, die grundlegenden moralischen Beschränkungen und die älteste Form einer Religion, der Totemismus. Daß aber auch die späteren Religionen von demselben Inhalt erfüllt und bemüht sind, einerseits die Spuren jenes Verbrechens zu verwischen oder es zu sühnen, indem sie andere Lösungen für den Kampf zwischen Vater und Söhnen einsetzen, anderseits aber nicht umhin können, die Beseitigung des Vaters von neuem zu wiederholen. Dabei läßt sich auch im Mythus der Nachhall jenes, die ganze Menschheitsentwicklung riesengroß überschattenden Ereignisses erkennen.
 
 <!-- id: freud-12-14-0009 -->
-
-<a id="freud-12-14-0009"></a>
 
 <!-- gw-pages: 328,329 -->
 <!-- gw-status: read -->

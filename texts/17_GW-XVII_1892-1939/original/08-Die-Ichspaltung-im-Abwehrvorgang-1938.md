@@ -16,8 +16,6 @@ GW XVII, 57–62 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n7
 
 <!-- id: freud-17-08-0006 -->
 
-<a id="freud-17-08-0006"></a>
-
 <!-- gw-pages: 58 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XVII, 57–62 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n7
 
 <!-- id: freud-17-08-0001 -->
 
-<a id="freud-17-08-0001"></a>
-
 <!-- gw-pages: 59 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -38,8 +34,6 @@ GW XVII, 57–62 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n7
 Ich befinde mich einen Moment lang in der interessanten Lage nicht zu wissen, ob das, was ich mitteilen will, als längst bekannt und selbstverständlich oder als völlig neu und befremdend gewertet werden soll. Ich glaube aber eher das letztere.
 
 <!-- id: freud-17-08-0002 -->
-
-<a id="freud-17-08-0002"></a>
 
 <!-- gw-pages: 59,60 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ Es ist mir endlich aufgefallen, dass das jugendliche Ich der Person, die man Jah
 
 <!-- id: freud-17-08-0003 -->
 
-<a id="freud-17-08-0003"></a>
-
 <!-- gw-pages: 60,61 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -61,8 +53,6 @@ Es kann nur von Vorteil sein, wenn ich in diese schematische Darstellung die Dat
 
 <!-- id: freud-17-08-0004 -->
 
-<a id="freud-17-08-0004"></a>
-
 <!-- gw-pages: 61 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -71,8 +61,6 @@ Es kann nur von Vorteil sein, wenn ich in diese schematische Darstellung die Dat
 Die gewöhnliche, die als normal geltende Folge des Kastrationsschrecks ist nun, dass der Knabe der Drohung nachgibt, im vollen oder wenigstens im partiellen Gehorsam — indem er nicht mehr die Hand ans Genitale führt — entweder sofort oder nach längerem Kampf, also auf die Befriedigung des Triebes ganz oder teilweise verzichtet. Wir sind aber darauf vorbereitet, dass unser Patient sich anders zu helfen wusste. Er schuf sich einen Ersatz für den vermissten Penis des Weibes, einen Fetisch. Damit hatte er zwar die Realität verleugnet, aber seinen eigenen Penis gerettet. Wenn er nicht anerkennen musste, dass das Weib ihren Penis verloren hatte, so büsste die ihm erteilte Drohung ihre Glaubwürdigkeit ein, dann brauchte er auch für seinen Penis nicht zu fürchten, konnte ungestört seine Masturbation fortsetzen. Dieser Akt unseres Patienten imponiert uns als eine Abwendung von der Realität, als ein Vorgang, den wir gern der Psychose vorbehalten möchten. Er ist auch nicht viel anders, aber wir wollen doch unser Urteil suspendieren, denn bei näherer Betrachtung entdecken wir einen nicht unwichtigen Unterschied. Der Knabe hat nicht einfach seiner Wahrnehmung widersprochen, einen Penis dorthin halluziniert, wo keiner zu sehen war, sondern er hat nur eine Wertverschiebung vorgenommen, die Penisbedeutung einem anderen Körperteil übertragen, wobei ihm — in hier nicht anzuführender Weise — der Mechanismus der Regression zu Hilfe kam. Freilich betraf diese Verschiebung nur den Körper des Weibes, für den eigenen Penis änderte sich nichts.
 
 <!-- id: freud-17-08-0005 -->
-
-<a id="freud-17-08-0005"></a>
 
 <!-- gw-pages: 61,62 -->
 <!-- gw-status: read -->

@@ -24,7 +24,8 @@ python3 -B "$tr_tool" check freud-12-07 --allow-incomplete
 ## 保留映射
 
 - 原稿与译稿按 `id-prefix` 和实际 `<!-- id: … -->` 配对，译稿篇首 `source-original` 填仓库相对路径。`source-language` 指底本文字，`target-language` 为 `zh`。标题与署名翻译按任务范围处理，保留篇名上的注号和 `-title` 锚点。
-- 沿用骨架中的 `gw-pages`、`gw-order`、`gw-type`、段内 `source-language`、`gw-note-anchor`、`gw-note-head`、`gw-note-number`、`gw-note-print` 和主锚点。原稿的 `gw-status`、`gw-review` 等只供校读。跨页不拆段。`freud-12-07-0003` 后接 `0091` 和它的原注 `0092`，再接 `0004`。`freud-01-05-0958` 是 `0409` 的段内旧锚点，完整翻译该段时把旧锚点留在对应话语处。
+- 段号只用 `<!-- id: … -->`。不要在稿件中重复写同名 HTML 锚点或 `^freud-…` 块号。合并过的段落仍保留旧段号，例如在 `freud-01-05-0409` 的对应话语处保留 `<!-- gw-alias: freud-01-05-0958 -->`。保留书目引注和补遗注号的专用锚点。
+- 沿用骨架中的 `gw-pages`、`gw-order`、`gw-type`、段内 `source-language`、`gw-note-anchor`、`gw-note-head`、`gw-note-number` 和 `gw-note-print`。原稿的 `gw-status`、`gw-review` 等只供校读。跨页不拆段。`freud-12-07-0003` 后接 `0091` 和它的原注 `0092`，再接 `0004`。
 - 只用译文替换目标段的未译标记。段内可断句、分行，不合并段号或增造 `ids`。用户另要求调整原文段界时，先核对现有映射与所有引用。若改动需要另一种映射方式，不能用本工具的一对一结果来证明其正确。
 - 原图、图题及 `<!-- gw-figure -->` 留在相应段和原注。保持图片目标、`<!-- gw-formula -->`、行内和块级 LaTeX。检查排版构成论据的例词和图中标记。确需另译公式文字时单独说明，检查器会报告公式差异。
 
@@ -67,12 +68,10 @@ python3 -B "$tr_tool" check freud-12-07 --allow-incomplete
 
 一条注释从注首到末段只用一个引用块。仅遇翻页就接着写，原书另起自然段时才用单独一行 `>` 隔开。注首编号兼作返回链接。删除旧版的 `↪`、`↩`、专供这些箭头的 `<!-- gw-navigation -->` 和“注N（续）”等排版标记。补遗的 `↗` 指向扫描件，保留在注释块外。
 
-下面节录《诡异》第 5 注及所引段落。省略号代替部分文字，实际写入时保留全文。续段的元数据各行都带 `> `，`gw-note-anchor` 指向所引正文，`gw-note-head` 指向注首。续段的锚点紧贴首字。
+下面节录《诡异》第 5 注及所引段落。省略号代替部分文字，实际写入时保留全文。续段的元数据各行都带 `> `，`gw-note-anchor` 指向所引正文，`gw-note-head` 指向注首。续段正文紧接在 `gw-type` 的下一行，保留引用前缀。
 
 ```markdown
 <!-- id: freud-12-07-0048 -->
-
-<a id="freud-12-07-0048"></a>
 
 <!-- gw-pages: 243,244 -->
 <!-- gw-order: 51 -->
@@ -81,8 +80,6 @@ python3 -B "$tr_tool" check freud-12-07 --allow-incomplete
 ……这些地方就都意味深长了。<a href="#freud-12-07-0097">[注5]</a>
 
 <!-- id: freud-12-07-0097 -->
-
-<a id="freud-12-07-0097"></a>
 
 <!-- gw-pages: 244,245 -->
 <!-- gw-order: 52 -->
@@ -99,7 +96,7 @@ python3 -B "$tr_tool" check freud-12-07 --allow-incomplete
 > <!-- gw-note-anchor: freud-12-07-0048 -->
 > <!-- gw-note-head: freud-12-07-0097 -->
 > <!-- gw-type: note -->
-> <a id="freud-12-07-0098"></a>E. T. A. 霍夫曼出生在一个婚姻不幸的家庭。……
+> E. T. A. 霍夫曼出生在一个婚姻不幸的家庭。……
 ```
 
 合排保留每个自然段的 ID。注内图片、图题和公式留在原位置，跨段之间的图文各行也加引用前缀。未译骨架已有引用前缀，填入译文时只替换未译标记。可用 `show freud-09-01-0468` 查看《图腾与禁忌》第 3 注的三个自然段。

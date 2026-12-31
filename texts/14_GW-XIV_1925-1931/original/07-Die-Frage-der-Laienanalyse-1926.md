@@ -14,8 +14,6 @@ GW XIV, 207–296 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-07-0001 -->
 
-<a id="freud-14-07-0001"></a>
-
 <!-- gw-pages: 209 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 207–296 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 ## EINLEITUNG
 
 <!-- id: freud-14-07-0002 -->
-
-<a id="freud-14-07-0002"></a>
 
 <!-- gw-pages: 209 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Der Titel dieser kleinen Schrift ist nicht ohne weiteres verständlich. Ich werd
 
 <!-- id: freud-14-07-0003 -->
 
-<a id="freud-14-07-0003"></a>
-
 <!-- gw-pages: 210 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Der Titel dieser kleinen Schrift ist nicht ohne weiteres verständlich. Ich werd
 Örtlich bedingt ist diese Frage, weil sie nicht für alle Länder mit gleicher Tragweite in Betracht kommt. In Deutschland und Amerika bedeutet sie eine akademische Diskussion, denn in diesen Ländern kann sich jeder Kranke behandeln lassen, wie und von wem er will, kann jeder, der will, als „Kurpfuscher“ beliebige Kranke behandeln, wenn er nur die Verantwortlichkeit für sein Tun übernimmt. Das Gesetz mengt sich nicht früher ein, als bis man es zur Sühne einer Schädigung des Kranken angerufen hat. In Österreich aber, in dem und für das ich schreibe, ist das Gesetz präventiv, es verbietet dem Nichtarzt, Behandlungen an Kranken zu unternehmen, ohne deren Ausgang abzuwarten.[¹](#freud-14-07-0234) Hier hat also die Frage, ob Laien = Nichtärzte Kranke mit Psychoanalyse behandeln dürfen, einen praktischen Sinn. Sie scheint aber auch, sobald sie aufgeworfen wird, durch den Wortlaut des Gesetzes entschieden zu sein. Nervöse sind Kranke, Laien sind Nichtärzte, die Psychoanalyse ist ein Verfahren zur Heilung oder Besserung der nervösen Leiden, alle solche Behandlungen sind den Ärzten vorbehalten; folglich ist es nicht gestattet, daß Laien die Analyse an Nervösen üben, und strafbar, wenn es doch geschieht. Bei so einfacher Sachlage wagt man es kaum, sich mit der Frage der Laienanalyse zu beschäftigen. Indes liegen einige Komplikationen vor, um die sich das Gesetz nicht kümmert, die aber darum doch Berücksichtigung verlangen. Es wird sich vielleicht ergeben, daß die Kranken in diesem Falle nicht sind wie andere Kranke, die Laien nicht eigentlich Laien und die Ärzte nicht gerade das, was man von Ärzten erwarten darf und worauf sie ihre Ansprüche gründen dürfen. Läßt sich das erweisen, so wird es eine berechtigte Forderung, das Gesetz nicht ohne Modifikation auf den vorliegenden Fall anzuwenden.
 
 <!-- id: freud-14-07-0234 -->
-
-<a id="freud-14-07-0234"></a>
 
 <!-- gw-pages: 210 -->
 <!-- gw-status: collated -->
@@ -61,8 +53,6 @@ Der Titel dieser kleinen Schrift ist nicht ohne weiteres verständlich. Ich werd
 
 <!-- id: freud-14-07-0235 -->
 
-<a id="freud-14-07-0235"></a>
-
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -71,8 +61,6 @@ Der Titel dieser kleinen Schrift ist nicht ohne weiteres verständlich. Ich werd
 ## I
 
 <!-- id: freud-14-07-0005 -->
-
-<a id="freud-14-07-0005"></a>
 
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
@@ -83,8 +71,6 @@ Ob dies geschehen wird, wird von Personen abhängen, die nicht dazu verpflichtet
 
 <!-- id: freud-14-07-0006 -->
 
-<a id="freud-14-07-0006"></a>
-
 <!-- gw-pages: 211,212 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ Ob dies geschehen wird, wird von Personen abhängen, die nicht dazu verpflichtet
 Der Kranke möge also an Stimmungsschwankungen leiden, die er nicht beherrscht, oder an kleinmütiger Verzagtheit, durch die er seine Energie gelähmt fühlt, da er sich nichts Rechtes zutraut, oder an ängstlicher Befangenheit unter Fremden. Er mag ohne Verständnis wahrnehmen, daß ihm die Erledigung seiner Berufsarbeit Schwierigkeiten macht, aber auch jeder ernstere Entschluß und jede Unternehmung. Er hat eines Tages — unbekannt, woher — einen peinlichen Anfall von Angstgefühlen erlitten und kann seither nicht ohne Überwindung allein über die Straße gehen oder Eisenbahn fahren, hat beides vielleicht überhaupt aufgeben müssen. Oder, was sehr merkwürdig ist, seine Gedanken gehen ihre eigenen Wege und lassen sich nicht von seinem Willen lenken. Sie verfolgen Probleme, die ihm sehr gleichgiltig sind, von denen er sich aber nicht losreißen kann. Es sind ihm auch höchst lächerliche Aufgaben auferlegt, wie die Anzahl der Fenster an den Häuserfronten zusammenzuzählen, und bei einfachen Verrichtungen, wie Briefe in ein Postfach werfen, oder eine Gasflamme abdrehen, gerät er einen Moment später in Zweifel, ob er es auch wirklich getan hat. Das ist vielleicht nur ärgerlich und lästig, aber der Zustand wird unerträglich, wenn er sich plötzlich der Idee nicht erwehren kann, daß er ein Kind unter die Räder eines Wagens gestoßen, einen Unbekannten von der Brücke ins Wasser geworfen hat, oder wenn er sich fragen muß, ob er nicht der Mörder ist, den die Polizei als den Urheber eines heute entdeckten Verbrechens sucht. Es ist ja offenbarer Unsinn, er weiß es selbst, er hat nie einem Menschen etwas Böses getan, aber wenn er wirklich der gesuchte Mörder wäre, könnte die Empfindung — das Schuldgefühl — nicht stärker sein.
 
 <!-- id: freud-14-07-0007 -->
-
-<a id="freud-14-07-0007"></a>
 
 <!-- gw-pages: 212 -->
 <!-- gw-status: collated -->
@@ -105,8 +89,6 @@ Oder aber, unser Patient — sei es diesmal eine Patientin — leidet in anderer
 
 <!-- id: freud-14-07-0008 -->
 
-<a id="freud-14-07-0008"></a>
-
 <!-- gw-pages: 212,213 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -115,8 +97,6 @@ Oder aber, unser Patient — sei es diesmal eine Patientin — leidet in anderer
 Noch andere Kranke fühlen sich gestört in einem besonderen Gebiet, auf dem das Gefühlsleben mit Ansprüchen an den Körper zusammentrifft. Als Männer finden sie sich unfähig, den zärtlichsten Regungen gegen das andere Geschlecht körperlichen Ausdruck zu geben, während ihnen vielleicht gegen wenig geliebte Objekte alle Reaktionen zu Gebote stehen. Oder ihre Sinnlichkeit bindet sie an Personen, die sie verachten, von denen sie frei werden möchten. Oder sie stellt ihnen Bedingungen, deren Erfüllung ihnen selbst widerlich ist. Als Frauen fühlen sie sich durch Angst und Ekel oder durch unbekannte Hemmnisse verhindert, den Anforderungen des Geschlechtslebens nachzukommen, oder wenn sie der Liebe nachgegeben haben, finden sie sich um den Genuß betrogen, den die Natur als Prämie auf solche Gefügigkeit gesetzt hat.
 
 <!-- id: freud-14-07-0009 -->
-
-<a id="freud-14-07-0009"></a>
 
 <!-- gw-pages: 213 -->
 <!-- gw-status: collated -->
@@ -127,8 +107,6 @@ Alle diese Personen erkennen sich als krank und suchen Ärzte auf, von denen man
 
 <!-- id: freud-14-07-0010 -->
 
-<a id="freud-14-07-0010"></a>
-
 <!-- gw-pages: 213 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -137,8 +115,6 @@ Alle diese Personen erkennen sich als krank und suchen Ärzte auf, von denen man
 Unser Unparteiischer, den ich als gegenwärtig vorstelle, hat während der Auseinandersetzung über die Krankheitserscheinungen der Nervösen Zeichen von Ungeduld von sich gegeben. Nun wird er aufmerksam, gespannt, und äußert sich auch so: „Jetzt werden wir also erfahren, was der Analytiker mit dem Patienten vornimmt, dem der Arzt nicht helfen konnte.“
 
 <!-- id: freud-14-07-0011 -->
-
-<a id="freud-14-07-0011"></a>
 
 <!-- gw-pages: 213 -->
 <!-- gw-status: collated -->
@@ -149,8 +125,6 @@ Es geht nichts anderes zwischen ihnen vor, als daß sie miteinander reden. Der A
 
 <!-- id: freud-14-07-0012 -->
 
-<a id="freud-14-07-0012"></a>
-
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -159,8 +133,6 @@ Es geht nichts anderes zwischen ihnen vor, als daß sie miteinander reden. Der A
 Die Miene unseres Unparteiischen zeugt nun von unverkennbarer Erleichterung und Entspannung, verrät aber auch deutlich eine gewisse Geringschätzung. Es ist, als ob er denken würde: Weiter nichts als das? Worte, Worte und wiederum Worte, wie Prinz Hamlet sagt. Es geht ihm gewiß auch die Spottrede Mephistos durch den Sinn, wie bequem sich mit Worten wirtschaften läßt, Verse, die kein Deutscher je vergessen wird.
 
 <!-- id: freud-14-07-0013 -->
-
-<a id="freud-14-07-0013"></a>
 
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
@@ -171,8 +143,6 @@ Er sagt auch: „Das ist also eine Art von Zauberei, Sie reden und blasen so sei
 
 <!-- id: freud-14-07-0014 -->
 
-<a id="freud-14-07-0014"></a>
-
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -181,8 +151,6 @@ Er sagt auch: „Das ist also eine Art von Zauberei, Sie reden und blasen so sei
 Ganz richtig, es wäre Zauberei, wenn es rascher wirken würde. Zum Zauber gehört unbedingt die Schnelligkeit, man möchte sagen: Plötzlichkeit des Erfolges. Aber die analytischen Behandlungen brauchen Monate und selbst Jahre; ein so langsamer Zauber verliert den Charakter des Wunderbaren. Wir wollen übrigens das Wort nicht verachten. Es ist doch ein mächtiges Instrument, es ist das Mittel, durch das wir einander unsere Gefühle kundgeben, der Weg, auf den anderen Einfluß zu nehmen. Worte können unsagbar wohltun und fürchterliche Verletzungen zufügen. Gewiß, zu allem Anfang war die Tat, das Wort kam später, es war unter manchen Verhältnissen ein kultureller Fortschritt, wenn sich die Tat zum Wort ermäßigte. Aber das Wort war doch ursprünglich ein Zauber, ein magischer Akt, und es hat noch viel von seiner alten Kraft bewahrt.
 
 <!-- id: freud-14-07-0015 -->
-
-<a id="freud-14-07-0015"></a>
 
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
@@ -193,8 +161,6 @@ Der Unparteiische setzt fort: „Nehmen wir an, daß der Patient nicht besser au
 
 <!-- id: freud-14-07-0016 -->
 
-<a id="freud-14-07-0016"></a>
-
 <!-- gw-pages: 214,215 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -203,8 +169,6 @@ Der Unparteiische setzt fort: „Nehmen wir an, daß der Patient nicht besser au
 Man muß ihm natürlich eine Vorbereitung geben, und es findet sich ein einfacher Weg dazu. Man fordert ihn auf, mit seinem Analytiker ganz aufrichtig zu sein, nichts mit Absicht zurückzuhalten, was ihm in den Sinn kommt, in weiterer Folge sich über alle Abhaltungen hinwegzusetzen, die manche Gedanken oder Erinnerungen von der Mitteilung ausschließen möchten. Jeder Mensch weiß, daß es bei ihm solche Dinge gibt, die er anderen nur sehr ungern mitteilen würde, oder deren Mitteilung er überhaupt für ausgeschlossen hält. Es sind seine „Intimitäten“. Er ahnt auch, was einen großen Fortschritt in der psychologischen Selbsterkenntnis bedeutet, daß es andere Dinge gibt, die man sich selbst nicht eingestehen möchte, die man gerne vor sich selbst verbirgt, die man darum kurz abbricht und aus seinem Denken verjagt, wenn sie doch auftauchen. Vielleicht bemerkt er selbst den Ansatz eines sehr merkwürdigen psychologischen Problems in der Situation, daß ein eigener Gedanke vor dem eigenen Selbst geheim gehalten werden soll. Das ist ja, als ob sein Selbst nicht mehr die Einheit wäre, für die er es immer hält, als ob es noch etwas anderes in ihm gäbe, was sich diesem Selbst entgegenstellen kann. Etwas wie ein Gegensatz zwischen dem Selbst und einem Seelenleben im weiteren Sinne mag sich ihm dunkel anzeigen. Wenn er nun die Forderung der Analyse, alles zu sagen, annimmt, wird er leicht der Erwartung zugänglich, daß ein Verkehr und Gedankenaustausch unter so ungewöhnlichen Voraussetzungen auch zu eigenartigen Wirkungen führen könnte.
 
 <!-- id: freud-14-07-0017 -->
-
-<a id="freud-14-07-0017"></a>
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
@@ -215,8 +179,6 @@ Man muß ihm natürlich eine Vorbereitung geben, und es findet sich ein einfache
 
 <!-- id: freud-14-07-0018 -->
 
-<a id="freud-14-07-0018"></a>
-
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -225,8 +187,6 @@ Man muß ihm natürlich eine Vorbereitung geben, und es findet sich ein einfache
 Ja und nein, müssen wir antworten. Die Beichte geht wohl in die Analyse ein, als ihre Einleitung gleichsam. Aber weit davon entfernt, daß sie das Wesen der Analyse träfe oder ihre Wirkung erklärte. In der Beichte sagt der Sünder, was er weiß, in der Analyse soll der Neurotiker mehr sagen. Auch wissen wir nichts davon, daß die Beichte je die Kraft entwickelt hätte, direkte Krankheitssymptome zu beseitigen.
 
 <!-- id: freud-14-07-0019 -->
-
-<a id="freud-14-07-0019"></a>
 
 <!-- gw-pages: 215,216 -->
 <!-- gw-status: collated -->
@@ -237,8 +197,6 @@ Ja und nein, müssen wir antworten. Die Beichte geht wohl in die Analyse ein, al
 
 <!-- id: freud-14-07-0020 -->
 
-<a id="freud-14-07-0020"></a>
-
 <!-- gw-pages: 216 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -247,8 +205,6 @@ Ja und nein, müssen wir antworten. Die Beichte geht wohl in die Analyse ein, al
 Unser Unparteiischer ist weder so unwissend noch so ratlos, wie wir ihn anfangs eingeschätzt hatten. Es ist unverkennbar, daß er sich bemüht, die Psychoanalyse mit Hilfe seiner früheren Kenntnisse zu begreifen, sie an etwas anderes anzuschließen, was er schon weiß. Wir haben jetzt die schwierige Aufgabe, ihm klarzumachen, daß dies nicht gelingen wird, daß die Analyse ein Verfahren sui generis ist, etwas Neues und Eigenartiges, was nur mit Hilfe neuer Einsichten — oder wenn man will, Annahmen — begriffen werden kann. Aber wir sind ihm auch noch die Antwort auf seine letzten Bemerkungen schuldig.
 
 <!-- id: freud-14-07-0021 -->
-
-<a id="freud-14-07-0021"></a>
 
 <!-- gw-pages: 216,217 -->
 <!-- gw-status: collated -->
@@ -259,8 +215,6 @@ Was Sie von dem besonderen persönlichen Einfluß des Analytikers gesagt haben, 
 
 <!-- id: freud-14-07-0022 -->
 
-<a id="freud-14-07-0022"></a>
-
 <!-- gw-pages: 217 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -269,8 +223,6 @@ Was Sie von dem besonderen persönlichen Einfluß des Analytikers gesagt haben, 
 „Es sollte mich wundern,“ meint der Unparteiische, „wenn Sie durch solches Zustimmen das Schuldgefühl Ihres Patienten beschwichtigen könnten. Aber was sind denn Ihre analytischen Absichten und was nehmen Sie mit dem Patienten vor?“
 
 <!-- id: freud-14-07-0023 -->
-
-<a id="freud-14-07-0023"></a>
 
 <!-- gw-pages: 217 -->
 <!-- gw-status: collated -->
@@ -281,8 +233,6 @@ Was Sie von dem besonderen persönlichen Einfluß des Analytikers gesagt haben, 
 
 <!-- id: freud-14-07-0024 -->
 
-<a id="freud-14-07-0024"></a>
-
 <!-- gw-pages: 217,218 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -291,8 +241,6 @@ Was Sie von dem besonderen persönlichen Einfluß des Analytikers gesagt haben, 
 Wenn ich Ihnen etwas Verständliches sagen soll, so muß ich Ihnen wohl ein Stück einer psychologischen Lehre mitteilen, die außerhalb der analytischen Kreise nicht bekannt ist oder nicht gewürdigt wird. Aus dieser Theorie wird sich leicht ableiten lassen, was wir von dem Kranken wollen und auf welche Art wir es erreichen. Ich trage sie Ihnen dogmatisch vor, als ob sie ein fertiges Lehrgebäude wäre. Glauben Sie aber nicht, daß sie gleich als solches wie ein philosophisches System entstanden ist. Wir haben sie sehr langsam entwickelt, um jedes Stückchen lange gerungen, sie in stetem Kontakt mit der Beobachtung fortwährend modifiziert, bis sie endlich eine Form gewonnen hat, in der sie uns für unsere Zwecke zu genügen scheint. Noch vor einigen Jahren hätte ich diese Lehre in andere Ausdrücke kleiden müssen. Ich kann Ihnen natürlich nicht dafür einstehen, daß die heutige Ausdrucksform die definitive bleiben wird. Sie wissen, Wissenschaft ist keine Offenbarung, sie entbehrt, lange über ihre Anfänge hinaus, der Charaktere der Bestimmtheit, Unwandelbarkeit, Unfehlbarkeit, nach denen sich das menschliche Denken so sehr sehnt. Aber so wie sie ist, ist sie alles, was wir haben können. Nehmen Sie hinzu, daß unsere Wissenschaft sehr jung ist, kaum so alt wie das Jahrhundert, und daß sie sich ungefähr mit dem schwierigsten Stoff beschäftigt, der menschlicher Forschung vorgelegt werden kann, so werden Sie sich leicht in die richtige Einstellung zu meinem Vortrag versetzen können. Unterbrechen Sie mich aber nach Ihrem Belieben jedesmal, wenn Sie mir nicht folgen können oder wenn Sie weitere Aufklärungen wünschen.
 
 <!-- id: freud-14-07-0025 -->
-
-<a id="freud-14-07-0025"></a>
 
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
@@ -303,8 +251,6 @@ Wenn ich Ihnen etwas Verständliches sagen soll, so muß ich Ihnen wohl ein Stü
 
 <!-- id: freud-14-07-0026 -->
 
-<a id="freud-14-07-0026"></a>
-
 <!-- gw-pages: 218,219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -313,8 +259,6 @@ Wenn ich Ihnen etwas Verständliches sagen soll, so muß ich Ihnen wohl ein Stü
 Die ich nicht zu bestreiten gedenke. Aber wenn Sie näher prüfen; werden Sie diese großen Leistungen eher der Sinnesphysiologie einordnen müssen. Die Lehre vom Seelenleben konnte sich nicht entwickeln, weil sie durch eine einzige wesentliche Verkennung gehemmt war. Was umfaßt sie heute, wie sie an den Schulen gelehrt wird? Außer jenen wertvollen sinnesphysiologischen Einsichten eine Anzahl von Einteilungen und Definitionen unserer seelischen Vorgänge, die dank dem Sprachgebrauch Gemeingut aller Gebildeten geworden sind. Das reicht offenbar für die Auffassung unseres Seelenlebens nicht aus. Haben Sie nicht bemerkt, daß jeder Philosoph, Dichter, Historiker und Biograph sich seine eigene Psychologie zurecht macht, seine besonderen Voraussetzungen über den Zusammenhang und die Zwecke der seelischen Akte vorbringt, alle mehr oder minder ansprechend und alle gleich unzuverlässig? Da fehlt offenbar ein gemeinsames Fundament. Und daher kommt es auch, daß es auf psychologischem Boden sozusagen keinen Respekt und keine Autorität gibt. Jedermann kann da nach Belieben „wildern“. Wenn Sie eine physikalische oder chemische Frage aufwerfen, wird ein jeder schweigen, der sich nicht im Besitz von „Fachkenntnissen“ weiß. Aber wenn Sie eine psychologische Behauptung wagen, müssen Sie auf Urteil und Widerspruch von jedermann gefaßt sein. Wahrscheinlich gibt es auf diesem Gebiet keine „Fachkenntnisse“. Jedermann hat sein Seelenleben und darum hält sich jedermann für einen Psychologen. Aber das scheint mir kein genügender Rechtstitel zu sein. Man erzählt, daß eine Person, die sich zur „Kinderfrau" anbot, gefragt wurde, ob sie auch mit kleinen Kindern umzugehen verstehe. Gewiß, gab sie zur Antwort, ich war doch selbst einmal ein kleines Kind.
 
 <!-- id: freud-14-07-0027 -->
-
-<a id="freud-14-07-0027"></a>
 
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
@@ -325,8 +269,6 @@ Die ich nicht zu bestreiten gedenke. Aber wenn Sie näher prüfen; werden Sie di
 
 <!-- id: freud-14-07-0028 -->
 
-<a id="freud-14-07-0028"></a>
-
 <!-- gw-pages: 219,220 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -335,8 +277,6 @@ Die ich nicht zu bestreiten gedenke. Aber wenn Sie näher prüfen; werden Sie di
 Ich glaube nicht, daß diese Herkunft unsere Befunde entwertet. Die Embryologie z. B. verdiente kein Vertrauen, wenn sie nicht die Entstehung der angeborenen Mißbildungen glatt aufklären könnte. Aber ich habe Ihnen von Personen erzählt, deren Gedanken ihre eigenen Wege gehen, so daß sie gezwungen sind, über Probleme zu grübeln, die ihnen furchtbar gleichgiltig sind. Glauben Sie, daß die Schulpsychologie jemals den mindesten Beitrag zur Aufklärung einer solchen Anomalie leisten konnte? Und endlich geschieht es uns allen, daß nächtlicherweile unser Denken eigene Wege geht und Dinge schafft, die wir dann nicht verstehen, die uns befremden und in bedenklicher Weise an krankhafte Produkte erinnern. Ich meine unsere Träume. Das Volk hat immer an dem Glauben festgehalten, daß Träume einen Sinn, einen Wert haben, etwas bedeuten. Diesen Sinn der Träume hat die Schulpsychologie nie angeben können. Sie wußte mit dem Traum nichts anzufangen; wenn sie Erklärungen versucht hat, waren es unpsychologische, wie Zurückführungen auf Sinnesreize, auf eine ungleiche Schlaftiefe verschiedener Hirnpartien u. dgl. Man darf aber sagen, eine Psychologie, die den Traum nicht erklären kann, ist auch für das Verständnis des normalen Seelenlebens nicht brauchbar, hat keinen Anspruch, eine Wissenschaft zu heißen.
 
 <!-- id: freud-14-07-0029 -->
-
-<a id="freud-14-07-0029"></a>
 
 <!-- gw-pages: 220 -->
 <!-- gw-status: collated -->
@@ -347,8 +287,6 @@ Ich glaube nicht, daß diese Herkunft unsere Befunde entwertet. Die Embryologie 
 
 <!-- id: freud-14-07-0030 -->
 
-<a id="freud-14-07-0030"></a>
-
 <!-- gw-pages: 220 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -357,8 +295,6 @@ Ich glaube nicht, daß diese Herkunft unsere Befunde entwertet. Die Embryologie 
 Sie haben da wirklich viel Richtiges gesagt. Es ist wahr, daß die Traumdeutung für die Theorie wie für die Praxis der Analyse eine unvergleichliche Wichtigkeit gewonnen hat. Wenn ich aggressiv erscheine, so ist das für mich nur ein Weg der Verteidigung. Wenn ich aber an all den Unfug denke, den manche Analytiker mit der Deutung der Träume angestellt haben, könnte ich verzagt werden und dem pessimistischen Ausspruch unseres großen Satirikers Nestroy recht geben, der lautet: Ein jeder Fortschritt ist immer nur halb so groß als er zuerst ausschaut! Aber haben Sie es je anders erfahren, als daß die Menschen alles verwirren und verzerren, was in ihre Hände fällt? Mit etwas Vorsicht und Selbstzucht kann man die meisten der Gefahren der Traumdeutung sicher vermeiden. Aber glauben Sie nicht, daß ich nie zu meinem Vortrag kommen werde, wenn wir uns so ablenken lassen??
 
 <!-- id: freud-14-07-0031 -->
-
-<a id="freud-14-07-0031"></a>
 
 <!-- gw-pages: 220 -->
 <!-- gw-status: collated -->
@@ -369,8 +305,6 @@ Sie haben da wirklich viel Richtiges gesagt. Es ist wahr, daß die Traumdeutung 
 
 <!-- id: freud-14-07-0032 -->
 
-<a id="freud-14-07-0032"></a>
-
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -379,8 +313,6 @@ Sie haben da wirklich viel Richtiges gesagt. Es ist wahr, daß die Traumdeutung 
 Damit wollte ich nicht beginnen. Ich habe die Absicht, Sie hören zu lassen, welche Vorstellung von der Struktur des seelischen Apparats wir uns während der analytischen Studien gebildet haben.
 
 <!-- id: freud-14-07-0033 -->
-
-<a id="freud-14-07-0033"></a>
 
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
@@ -391,8 +323,6 @@ Damit wollte ich nicht beginnen. Ich habe die Absicht, Sie hören zu lassen, wel
 
 <!-- id: freud-14-07-0034 -->
 
-<a id="freud-14-07-0034"></a>
-
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -401,8 +331,6 @@ Damit wollte ich nicht beginnen. Ich habe die Absicht, Sie hören zu lassen, wel
 Was der seelische Apparat ist, wird bald klar werden. Aus welchem Material er gebaut ist, danach bitte ich nicht zu fragen. Es ist kein psychologisches Interesse, kann der Psychologie ebenso gleichgiltig sein wie der Optik die Frage, ob die Wände des Fernrohrs aus Metall oder aus Pappendeckel gemacht sind. Wir werden den stofflichen Gesichtspunkt überhaupt bei Seite lassen, den räumlichen aber nicht. Wir stellen uns den unbekannten Apparat, der den seelischen Verrichtungen dient, nämlich wirklich wie ein Instrument vor, aus mehreren Teilen aufgebaut, — die wir Instanzen heißen, — die ein jeder eine besondere Funktion versehen, und die eine feste räumliche Beziehung zueinander haben, d. h. die räumliche Beziehung, das „vor“ und „hinter", „oberflächlich“ und „tief“ hat für uns zunächst nur den Sinn einer Darstellung der regelmäßigen Aufeinanderfolge der Funktionen. Bin ich noch verständlich?
 
 <!-- id: freud-14-07-0035 -->
-
-<a id="freud-14-07-0035"></a>
 
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
@@ -413,8 +341,6 @@ Was der seelische Apparat ist, wird bald klar werden. Aus welchem Material er ge
 
 <!-- id: freud-14-07-0036 -->
 
-<a id="freud-14-07-0036"></a>
-
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -423,8 +349,6 @@ Was der seelische Apparat ist, wird bald klar werden. Aus welchem Material er ge
 Was wollen Sie, es ist eine Hilfsvorstellung wie soviele in den Wissenschaften. Die allerersten sind immer ziemlich roh gewesen. Open to revision, kann man in solchen Fällen sagen. Ich halte es für überflüssig, mich hier auf das populär gewordene „Als ob" zu berufen. Der Wert einer solchen — „Fiktion“ würde der Philosoph Vaihinger sie nennen — hängt davon ab, wieviel man mit ihr ausrichten kann.
 
 <!-- id: freud-14-07-0037 -->
-
-<a id="freud-14-07-0037"></a>
 
 <!-- gw-pages: 221,222 -->
 <!-- gw-status: collated -->
@@ -435,8 +359,6 @@ Also um fortzusetzen: Wir stellen uns auf den Boden der Alltagsweisheit und aner
 
 <!-- id: freud-14-07-0038 -->
 
-<a id="freud-14-07-0038"></a>
-
 <!-- gw-pages: 222 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -445,8 +367,6 @@ Also um fortzusetzen: Wir stellen uns auf den Boden der Alltagsweisheit und aner
 Sie werden es wahrscheinlich beanständen, daß wir zur Bezeichnung unserer beiden seelischen Instanzen oder Provinzen einfache Fürwörter gewählt haben, anstatt vollautende griechische Namen für sie einzuführen. Allein wir lieben es in der Psychoanalyse, im Kontakt mit der populären Denkweise zu bleiben und ziehen es vor, deren Begriffe wissenschaftlich brauchbar zu machen, anstatt sie zu verwerfen. Es ist kein Verdienst daran, wir müssen so vorgehen, weil unsere Lehren von unseren Patienten verstanden werden sollen, die oft sehr intelligent sind, aber nicht immer gelehrt. Das unpersönliche Es schließt sich unmittelbar an gewisse Ausdrucksweisen des normalen Menschen an. „Es hat mich durchzuckt,“ sagt man; „es war etwas in mir, was in diesem Augenblick stärker war als ich.“ „C’était plus fort que moi.“
 
 <!-- id: freud-14-07-0039 -->
-
-<a id="freud-14-07-0039"></a>
 
 <!-- gw-pages: 222,223 -->
 <!-- gw-status: collated -->
@@ -457,8 +377,6 @@ In der Psychologie können wir nur mit Hilfe von Vergleichungen beschreiben. Das
 
 <!-- id: freud-14-07-0040 -->
 
-<a id="freud-14-07-0040"></a>
-
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -467,8 +385,6 @@ In der Psychologie können wir nur mit Hilfe von Vergleichungen beschreiben. Das
 „Ich will Sie noch gar nicht fragen, woher man das alles wissen kann. Sagen Sie mir zunächst, was haben Sie von dieser Trennung eines Ich und eines Es, was nötigt Sie dazu?"
 
 <!-- id: freud-14-07-0041 -->
-
-<a id="freud-14-07-0041"></a>
 
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
@@ -479,8 +395,6 @@ Ihre Frage weist mir den Weg zur richtigen Fortsetzung. Das Wichtige und Wertvol
 
 <!-- id: freud-14-07-0042 -->
 
-<a id="freud-14-07-0042"></a>
-
 <!-- gw-pages: 224 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -489,8 +403,6 @@ Ihre Frage weist mir den Weg zur richtigen Fortsetzung. Das Wichtige und Wertvol
 „Und wenn ein so wichtiges seelisches Hinterland existiert, wie können Sie mir begreiflich machen, daß es bis zur Zeit der Analyse übersehen wurde?"
 
 <!-- id: freud-14-07-0043 -->
-
-<a id="freud-14-07-0043"></a>
 
 <!-- gw-pages: 224 -->
 <!-- gw-status: collated -->
@@ -501,8 +413,6 @@ Damit sind wir zu einer Ihrer früheren Fragen zurückgekehrt. Die Psychologie h
 
 <!-- id: freud-14-07-0044 -->
 
-<a id="freud-14-07-0044"></a>
-
 <!-- gw-pages: 224 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -511,8 +421,6 @@ Damit sind wir zu einer Ihrer früheren Fragen zurückgekehrt. Die Psychologie h
 „Ich meine, das ist doch selbstverständlich.“
 
 <!-- id: freud-14-07-0045 -->
-
-<a id="freud-14-07-0045"></a>
 
 <!-- gw-pages: 224 -->
 <!-- gw-status: collated -->
@@ -523,8 +431,6 @@ Ja, das meinen die Psychologen auch, aber es ist doch leicht zu zeigen, daß es 
 
 <!-- id: freud-14-07-0046 -->
 
-<a id="freud-14-07-0046"></a>
-
 <!-- gw-pages: 224 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -533,8 +439,6 @@ Ja, das meinen die Psychologen auch, aber es ist doch leicht zu zeigen, daß es 
 „Wahrscheinlich war die Aufmerksamkeit abgelenkt, so daß man diese Vorbereitungen nicht bemerkt hat.“
 
 <!-- id: freud-14-07-0047 -->
-
-<a id="freud-14-07-0047"></a>
 
 <!-- gw-pages: 224 -->
 <!-- gw-status: collated -->
@@ -545,8 +449,6 @@ Ausflüchte! Sie kommen so um die Tatsache nicht herum, daß in Ihnen Akte seeli
 
 <!-- id: freud-14-07-0048 -->
 
-<a id="freud-14-07-0048"></a>
-
 <!-- gw-pages: 224,225 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -555,8 +457,6 @@ Ausflüchte! Sie kommen so um die Tatsache nicht herum, daß in Ihnen Akte seeli
 „Ich will nicht leugnen, aber ich glaube, ich verstehe Sie endlich. Was Sie Ich heißen, ist das Bewußtsein und Ihr Es ist das sogenannte Unterbewußtsein, von dem jetzt so viel die Rede ist. Aber wozu die Maskerade durch die neuen Namen?“
 
 <!-- id: freud-14-07-0049 -->
-
-<a id="freud-14-07-0049"></a>
 
 <!-- gw-pages: 225 -->
 <!-- gw-status: collated -->
@@ -567,8 +467,6 @@ Es ist keine Maskerade, diese anderen Namen sind unbrauchbar. Und versuchen Sie 
 
 <!-- id: freud-14-07-0050 -->
 
-<a id="freud-14-07-0050"></a>
-
 <!-- gw-pages: 225 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 51 -->
@@ -577,8 +475,6 @@ Es ist keine Maskerade, diese anderen Namen sind unbrauchbar. Und versuchen Sie 
 Mit dem Bewußtwerden eines seelischen Vorganges ist es eine komplizierte Sache. Ich kann es mir nicht versagen, Ihnen — wiederum dogmatisch — darzustellen, was wir darüber annehmen. Sie erinnern sich, das Ich ist die äußere, peripherische Schicht des Es. Nun glauben wir, an der äußersten Oberfläche dieses Ichs befinde sich eine besondere, der Außenwelt direkt zugewendete Instanz, ein System, ein Organ, durch dessen Erregung allein das Phänomen, das wir Bewußtsein heißen, zustande kommt. Dies Organ kann ebensowohl von außen erregt werden, nimmt also mit Hilfe der Sinnesorgane die Reize der Außenwelt auf, wie auch von innen her, wo es zuerst die Sensationen im Es und dann auch die Vorgänge im Ich zur Kenntnis nehmen kann.
 
 <!-- id: freud-14-07-0051 -->
-
-<a id="freud-14-07-0051"></a>
 
 <!-- gw-pages: 225,226 -->
 <!-- gw-status: collated -->
@@ -589,8 +485,6 @@ Mit dem Bewußtwerden eines seelischen Vorganges ist es eine komplizierte Sache.
 
 <!-- id: freud-14-07-0052 -->
 
-<a id="freud-14-07-0052"></a>
-
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -599,8 +493,6 @@ Mit dem Bewußtwerden eines seelischen Vorganges ist es eine komplizierte Sache.
 Ich weiß, daß ich Sie nicht überzeugen kann. Es liegt außerhalb jeder Möglichkeit und darum auch außerhalb meiner Absicht. Wenn wir unseren Schülern theoretischen Unterricht in der Psychoanalyse geben, so können wir beobachten, wie wenig Eindruck wir ihnen zunächst machen. Sie nehmen die analytischen Lehren mit derselben Kühle hin wie andere Abstraktionen, mit denen sie genährt wurden. Einige wollen vielleicht überzeugt werden, aber keine Spur davon, daß sie es sind. Nun verlangen wir auch, daß jeder, der die Analyse an anderen ausüben will, sich vorher selbst einer Analyse unterwerfe. Erst im Verlauf dieser „Selbstanalyse“ (wie sie mißverständlich genannt wird), wenn sie die von der Analyse behaupteten Vorgänge am eigenen Leib — richtiger: an der eigenen Seele — tatsächlich erleben, erwerben sie sich die Überzeugungen, von denen sie später als Analytiker geleitet werden. Wie darf ich also erwarten, Sie, den Unparteiischen, von der Richtigkeit unserer Theorien zu überzeugen, dem ich nur eine unvollständige, verkürzte und darum undurchsichtige Darstellung derselben ohne Bekräftigung durch Ihre eigenen Erfahrungen vorlegen kann?
 
 <!-- id: freud-14-07-0053 -->
-
-<a id="freud-14-07-0053"></a>
 
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
@@ -611,8 +503,6 @@ Ich handle in anderer Absicht. Es ist zwischen uns gar nicht die Frage, ob die A
 
 <!-- id: freud-14-07-0054 -->
 
-<a id="freud-14-07-0054"></a>
-
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
@@ -621,8 +511,6 @@ Ich handle in anderer Absicht. Es ist zwischen uns gar nicht die Frage, ob die A
 ## III
 
 <!-- id: freud-14-07-0055 -->
-
-<a id="freud-14-07-0055"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
@@ -633,8 +521,6 @@ Ich handle in anderer Absicht. Es ist zwischen uns gar nicht die Frage, ob die A
 
 <!-- id: freud-14-07-0056 -->
 
-<a id="freud-14-07-0056"></a>
-
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
@@ -643,8 +529,6 @@ Ich handle in anderer Absicht. Es ist zwischen uns gar nicht die Frage, ob die A
 Ich will es versuchen. Zu dem Zweck müssen wir aber unser Ich und unser Es von einem neuen Gesichtspunkt aus studieren, vom dynamischen, d. h. mit Rücksicht auf die Kräfte, die in und zwischen ihnen spielen. Vorhin hatten wir uns ja mit der Beschreibung des seelischen Apparats begnügt.
 
 <!-- id: freud-14-07-0057 -->
-
-<a id="freud-14-07-0057"></a>
 
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
@@ -655,8 +539,6 @@ Ich will es versuchen. Zu dem Zweck müssen wir aber unser Ich und unser Es von 
 
 <!-- id: freud-14-07-0058 -->
 
-<a id="freud-14-07-0058"></a>
-
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 59 -->
@@ -665,8 +547,6 @@ Ich will es versuchen. Zu dem Zweck müssen wir aber unser Ich und unser Es von 
 Ich hoffe, nicht. Sie werden sich bald zurechtfinden. Also wir nehmen an, daß die Kräfte, welche den seelischen Apparat zur Tätigkeit treiben, in den Organen des Körpers erzeugt werden als Ausdruck der großen Körperbedürfnisse. Sie erinnern sich an das Wort unseres Dichterphilosophen: Hunger und Liebe. Übrigens ein ganz respektables Kräftepaar! Wir heißen diese Körperbedürfnisse, insofern sie Anreize für seelische Tätigkeit darstellen, Triebe, ein Wort, um das uns viele moderne Sprachen beneiden. Diese Triebe erfüllen nun das Es; alle Energie im Es, können wir abkürzend sagen, stammt von ihnen. Die Kräfte im Ich haben auch keine andere Herkunft, sie sind von denen im Es abgeleitet. Was wollen nun die Triebe? Befriedigung, d. h. die Herstellung solcher Situationen, in denen die Körperbedürfnisse erlöschen können. Das Herabsinken der Bedürfnisspannung wird von unserem Bewußtseinsorgan als lustvoll empfunden, eine Steigerung derselben bald als Unlust. Aus diesen Schwankungen entsteht die Reihe von Lust-Unlustempfindungen, nach der der ganze seelische Apparat seine Tätigkeit reguliert. Wir sprechen da von einer „Herrschaft des Lustprinzips“.
 
 <!-- id: freud-14-07-0059 -->
-
-<a id="freud-14-07-0059"></a>
 
 <!-- gw-pages: 227,228 -->
 <!-- gw-status: collated -->
@@ -677,8 +557,6 @@ Es kommt zu unerträglichen Zuständen, wenn die Triebansprüche des Es keine Be
 
 <!-- id: freud-14-07-0060 -->
 
-<a id="freud-14-07-0060"></a>
-
 <!-- gw-pages: 228 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
@@ -687,8 +565,6 @@ Es kommt zu unerträglichen Zuständen, wenn die Triebansprüche des Es keine Be
 „Und läßt sich das Es eine solche Beherrschung durch das Ich gefallen, wo es doch, wenn ich Sie recht verstehe, der stärkere Teil ist?"
 
 <!-- id: freud-14-07-0061 -->
-
-<a id="freud-14-07-0061"></a>
 
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
@@ -699,8 +575,6 @@ Ja, es geht gut, wenn das Ich seine volle Organisation und Leistungsfähigkeit b
 
 <!-- id: freud-14-07-0062 -->
 
-<a id="freud-14-07-0062"></a>
-
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 63 -->
@@ -709,8 +583,6 @@ Ja, es geht gut, wenn das Ich seine volle Organisation und Leistungsfähigkeit b
 „Das läßt sich alles hören, aber ich sehe nicht, wo sich in diesem idealen Verhältnis ein Plätzchen für die Krankheitsstörung findet.“
 
 <!-- id: freud-14-07-0063 -->
-
-<a id="freud-14-07-0063"></a>
 
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
@@ -721,8 +593,6 @@ Sie haben recht; solange das Ich und seine Beziehungen zum Es diese idealen Anfo
 
 <!-- id: freud-14-07-0064 -->
 
-<a id="freud-14-07-0064"></a>
-
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
@@ -731,8 +601,6 @@ Sie haben recht; solange das Ich und seine Beziehungen zum Es diese idealen Anfo
 „Sie werden zu gelehrt, ich verstehe Sie nicht.“
 
 <!-- id: freud-14-07-0065 -->
-
-<a id="freud-14-07-0065"></a>
 
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
@@ -743,8 +611,6 @@ Ich muß ein bißchen weiter ausholen. Nicht wahr, das kleine Lebewesen ist ein 
 
 <!-- id: freud-14-07-0066 -->
 
-<a id="freud-14-07-0066"></a>
-
 <!-- gw-pages: 229 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
@@ -753,8 +619,6 @@ Ich muß ein bißchen weiter ausholen. Nicht wahr, das kleine Lebewesen ist ein 
 „Das ist alles sehr weit weg von dem, was Sie versprochen haben."
 
 <!-- id: freud-14-07-0067 -->
-
-<a id="freud-14-07-0067"></a>
 
 <!-- gw-pages: 230,231 -->
 <!-- gw-status: collated -->
@@ -765,8 +629,6 @@ Sie ahnen nicht, wie nah ich der Erfüllung meines Versprechens gekommen bin. Au
 
 <!-- id: freud-14-07-0068 -->
 
-<a id="freud-14-07-0068"></a>
-
 <!-- gw-pages: 231,232 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 69 -->
@@ -775,8 +637,6 @@ Sie ahnen nicht, wie nah ich der Erfüllung meines Versprechens gekommen bin. Au
 „Welch ein merkwürdiger Weg! Ich folge Ihrem Rat, nicht zu kritisieren, da Sie mir ja nur zeigen wollen, was die Psychoanalyse von der Entstehung der Neurose glaubt, um daran zu knüpfen, was sie zu ihrer Bekämpfung unternimmt. Ich hätte verschiedenes zu fragen, werde einiges auch später vorbringen. Zunächst verspüre ich auch einmal die Versuchung, auf Grund Ihrer Gedankengänge weiter zu bauen und selbst eine Theorie zu wagen. Sie haben die Relation Außenwelt-Ich-Es entwickelt und als die Bedingung der Neurose hingestellt, daß das Ich in seiner Abhängigkeit von der Außenwelt das Es bekämpft. Ist nicht auch der andere Fall denkbar, daß das Ich in einem solchen Konflikt sich vom Es fortreißen läßt und seine Rücksicht auf die Außenwelt verleugnet? Was geschieht in einem solchen Falle? Nach meinen laienhaften Vorstellungen von der Natur einer Geisteskrankheit könnte diese Entscheidung des Ichs die Bedingung der Geisteskrankheit sein. Solch eine Abwendung von der Wirklichkeit scheint doch das Wesentliche an der Geisteskrankheit.“
 
 <!-- id: freud-14-07-0069 -->
-
-<a id="freud-14-07-0069"></a>
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
@@ -787,8 +647,6 @@ Ja, daran habe ich selbst gedacht, und halte es sogar für zutreffend, wenngleic
 
 <!-- id: freud-14-07-0070 -->
 
-<a id="freud-14-07-0070"></a>
-
 <!-- gw-pages: 232 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
@@ -797,8 +655,6 @@ Ja, daran habe ich selbst gedacht, und halte es sogar für zutreffend, wenngleic
 „Nun setzen Sie fort. Welche Winke gibt Ihre Theorie für die Behandlung der neurotischen Erkrankungen?"
 
 <!-- id: freud-14-07-0071 -->
-
-<a id="freud-14-07-0071"></a>
 
 <!-- gw-pages: 232,233 -->
 <!-- gw-status: collated -->
@@ -809,8 +665,6 @@ Unser therapeutisches Ziel ist jetzt leicht zu umschreiben. Wir wollen das Ich h
 
 <!-- id: freud-14-07-0072 -->
 
-<a id="freud-14-07-0072"></a>
-
 <!-- gw-pages: 233 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 73 -->
@@ -819,8 +673,6 @@ Unser therapeutisches Ziel ist jetzt leicht zu umschreiben. Wir wollen das Ich h
 ## IV
 
 <!-- id: freud-14-07-0073 -->
-
-<a id="freud-14-07-0073"></a>
 
 <!-- gw-pages: 233 -->
 <!-- gw-status: collated -->
@@ -831,8 +683,6 @@ Unser therapeutisches Ziel ist jetzt leicht zu umschreiben. Wir wollen das Ich h
 
 <!-- id: freud-14-07-0074 -->
 
-<a id="freud-14-07-0074"></a>
-
 <!-- gw-pages: 234 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 75 -->
@@ -841,8 +691,6 @@ Unser therapeutisches Ziel ist jetzt leicht zu umschreiben. Wir wollen das Ich h
 Sie vermissen also in unseren bisherigen Besprechungen die Berücksichtigung des Niedrigsten wie des Höchsten. Das kommt aber daher, daß wir von den Inhalten des Seelenlebens überhaupt noch nicht gehandelt haben. Lassen Sie mich aber jetzt einmal selbst die Rolle des Unterbrechers spielen, der den Fortschritt der Unterredung aufhält. Ich habe Ihnen soviel Psychologie erzählt, weil ich wünschte, daß Sie den Eindruck empfangen, die analytische Arbeit sei ein Stück angewandter Psychologie, und zwar einer Psychologie, die außerhalb der Analyse nicht bekannt ist. Der Analytiker muß also vor allem diese Psychologie, die Tiefenpsychologie oder Psychologie des Unbewußten, gelernt haben, wenigstens soviel als heute davon bekannt ist. Wir werden das für unsere späteren Folgerungen brauchen. Aber jetzt, was meinten Sie mit der Anspielung auf die Reinlichkeit?
 
 <!-- id: freud-14-07-0075 -->
-
-<a id="freud-14-07-0075"></a>
 
 <!-- gw-pages: 234 -->
 <!-- gw-status: collated -->
@@ -853,8 +701,6 @@ Sie vermissen also in unseren bisherigen Besprechungen die Berücksichtigung des
 
 <!-- id: freud-14-07-0076 -->
 
-<a id="freud-14-07-0076"></a>
-
 <!-- gw-pages: 234 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 77 -->
@@ -863,8 +709,6 @@ Sie vermissen also in unseren bisherigen Besprechungen die Berücksichtigung des
 Es ist wahr, die Ärzte genießen auf sexuellem Gebiet gewisse Vorrechte; sie dürfen ja auch die Genitalien inspizieren. Obwohl sie es im Orient nicht durften; auch manche Idealreformer — Sie wissen, wen ich meine — haben diese Vorrechte bekämpft. Aber Sie wollen zunächst wissen, ob es in der Analyse so ist und warum es so sein muß? — Ja, es ist so.
 
 <!-- id: freud-14-07-0077 -->
-
-<a id="freud-14-07-0077"></a>
 
 <!-- gw-pages: 234,235 -->
 <!-- gw-status: collated -->
@@ -875,8 +719,6 @@ Es muß aber so sein, erstens weil die Analyse überhaupt auf volle Aufrichtigke
 
 <!-- id: freud-14-07-0078 -->
 
-<a id="freud-14-07-0078"></a>
-
 <!-- gw-pages: 235,236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
@@ -885,8 +727,6 @@ Es muß aber so sein, erstens weil die Analyse überhaupt auf volle Aufrichtigke
 Ich weiß natürlich, daß unsere Anerkennung der Sexualität — eingestandener oder uneingestandener Maßen — das stärkste Motiv für die Feindseligkeit der anderen gegen die Analyse geworden ist. Kann uns das irre machen? Es zeigt uns nur, wie neurotisch unser ganzes Kulturleben ist, da sich die angeblich Normalen nicht viel anders benehmen als die Nervösen. Zur Zeit als in gelehrten Gesellschaften Deutschlands feierlich Gericht über die Psychoanalyse gehalten wurde, — heute ist es wesentlich stiller geworden, — beanspruchte ein Redner besondere Autorität, weil er nach seiner Mitteilung auch die Kranken sich äußern lasse. Offenbar in diagnostischer Absicht und um die Behauptungen der Analytiker zu prüfen. Aber, setzte er hinzu, wenn sie anfangen von sexuellen Dingen zu reden, dann verschließe ich ihnen den Mund. Was denken Sie von einem solchen Beweisverfahren? Die gelehrte Gesellschaft jubelte dem Redner Beifall zu, anstatt sich gebührenderweise für ihn zu schämen. Nur die triumphierende Sicherheit, welche das Bewußtsein gemeinsamer Vorurteile verleiht, kann die logische Sorglosigkeit dieses Redners erklären. Jahre später haben einige meiner damaligen Schüler dem Bedürfnis nachgegeben, die menschliche Gesellschaft vom Joch der Sexualität, das ihr die Psychoanalyse auferlegen will, zu befreien. Der eine hat erklärt, das Sexuelle bedeute gar nicht die Sexualität, sondern etwas anderes, Abstraktes, Mystisches; ein zweiter gar, das Sexualleben sei nur eines der Gebiete, auf dem der Mensch das ihn treibende Bedürfnis nach Macht und Herrschaft betätigen wolle. Sie haben sehr viel Beifall gefunden, für die nächste Zeit wenigstens.
 
 <!-- id: freud-14-07-0079 -->
-
-<a id="freud-14-07-0079"></a>
 
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
@@ -897,8 +737,6 @@ Ich weiß natürlich, daß unsere Anerkennung der Sexualität — eingestandener
 
 <!-- id: freud-14-07-0080 -->
 
-<a id="freud-14-07-0080"></a>
-
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 81 -->
@@ -907,8 +745,6 @@ Ich weiß natürlich, daß unsere Anerkennung der Sexualität — eingestandener
 Das macht nichts. Es gibt keine, noch so absurde Mixtur, die die Gesellschaft nicht bereitwillig schlucken würde, wenn sie nur als Gegenmittel gegen die gefürchtete Übermacht der Sexualität ausgerufen wird.
 
 <!-- id: freud-14-07-0081 -->
-
-<a id="freud-14-07-0081"></a>
 
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
@@ -919,8 +755,6 @@ Ich gestehe Ihnen übrigens, daß mir die Abneigung, die Sie selbst verraten hab
 
 <!-- id: freud-14-07-0082 -->
 
-<a id="freud-14-07-0082"></a>
-
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -929,8 +763,6 @@ Ich gestehe Ihnen übrigens, daß mir die Abneigung, die Sie selbst verraten hab
 „Es tut mir leid, daß Sie das sagen. Ihr Vertrauen zu mir scheint erschüttert. Warum haben Sie dann nicht einen anderen zum Unparteiischen gewählt?"
 
 <!-- id: freud-14-07-0083 -->
-
-<a id="freud-14-07-0083"></a>
 
 <!-- gw-pages: 236,237 -->
 <!-- gw-status: collated -->
@@ -941,8 +773,6 @@ Weil dieser andere auch nicht anders gedacht hätte als Sie. Wenn er aber von vo
 
 <!-- id: freud-14-07-0084 -->
 
-<a id="freud-14-07-0084"></a>
-
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
@@ -951,8 +781,6 @@ Weil dieser andere auch nicht anders gedacht hätte als Sie. Wenn er aber von vo
 „Es fehlt mir doch die Erfahrung, welche Ihnen eine so unerschütterliche Sicherheit geschaffen hat.“
 
 <!-- id: freud-14-07-0085 -->
-
-<a id="freud-14-07-0085"></a>
 
 <!-- gw-pages: 237 -->
 <!-- gw-status: collated -->
@@ -963,8 +791,6 @@ Gut, ich darf jetzt in meiner Darstellung fortfahren. Das Geschlechtsleben ist n
 
 <!-- id: freud-14-07-0086 -->
 
-<a id="freud-14-07-0086"></a>
-
 <!-- gw-pages: 237,238 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
@@ -973,8 +799,6 @@ Gut, ich darf jetzt in meiner Darstellung fortfahren. Das Geschlechtsleben ist n
 Die Entdeckung der kindlichen Sexualität gehört zu jenen Funden, deren man sich zu schämen hat. Einige Kinderärzte haben immer darum gewußt, wie es scheint, auch einige Kinderpflegerinnen. Geistreiche Männer, die sich Kinderpsychologen heißen, haben dann in vorwurfsvollem Ton von einer „Entharmlosung der Kindheit“ gesprochen. Immer wieder Sentimente an Stelle von Argumenten! In unseren politischen Körperschaften sind solche Vorkommnisse alltäglich. Irgendwer von der Opposition steht auf und denunziert eine Mißwirtschaft in der Verwaltung, Armee, Justiz u. dgl. Darauf erklärt ein anderer, am liebsten einer von der Regierung, solche Konstatierungen beleidigen das staatliche, militärische, dynastische oder gar das nationale Ehrgefühl. Sie seien also so gut wie nicht wahr. Diese Gefühle vertragen keine Beleidigung.
 
 <!-- id: freud-14-07-0087 -->
-
-<a id="freud-14-07-0087"></a>
 
 <!-- gw-pages: 238,239 -->
 <!-- gw-status: collated -->
@@ -985,8 +809,6 @@ Das Geschlechtsleben des Kindes ist natürlich ein anderes als das des Erwachsen
 
 <!-- id: freud-14-07-0088 -->
 
-<a id="freud-14-07-0088"></a>
-
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 89 -->
@@ -995,8 +817,6 @@ Das Geschlechtsleben des Kindes ist natürlich ein anderes als das des Erwachsen
 „Nach alledem kann ich mir vom Geschlechtsleben des Kindes doch keine Vorstellung machen."
 
 <!-- id: freud-14-07-0089 -->
-
-<a id="freud-14-07-0089"></a>
 
 <!-- gw-pages: 239 -->
 <!-- gw-status: collated -->
@@ -1007,8 +827,6 @@ So will ich noch länger bei dem Thema verweilen; es fällt mir ohnedies nicht l
 
 <!-- id: freud-14-07-0090 -->
 
-<a id="freud-14-07-0090"></a>
-
 <!-- gw-pages: 239,240 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 91 -->
@@ -1017,8 +835,6 @@ So will ich noch länger bei dem Thema verweilen; es fällt mir ohnedies nicht l
 Von den Inhalten, Änderungen und Leistungen dieser Frühzeit der Sexualität wäre sehr viel zu berichten, worauf die Erwartung nicht vorbereitet ist. Zum Beispiel: Sie werden gewiß erstaunt sein, zu hören, daß sich das Knäblein so häufig davor ängstigt, vom Vater aufgefressen zu werden. (Wundern Sie sich nicht auch, daß ich diese Angst unter die Äußerungen des Sexuallebens versetze?) Aber ich darf Sie an die mythologische Erzählung erinnern, die Sie vielleicht aus Ihren Schuljahren noch nicht vergessen haben, daß auch der Gott Kronos seine Kinder verschlingt. Wie sonderbar muß Ihnen dieser Mythus erschienen sein, als Sie zuerst von ihm hörten! Aber ich glaube, wir haben uns alle damals nichts dabei gedacht. Heute können wir auch mancher Märchen gedenken, in denen ein fressendes Tier, wie der Wolf, auftritt, und werden in diesem eine Verkleidung des Vaters erkennen. Ich ergreife diese Gelegenheit, um Ihnen zu versichern, daß Mythologie und Märchenwelt überhaupt erst durch die Kenntnis des kindlichen Sexuallebens verständlich werden. Es ist das so ein Nebengewinn der analytischen Studien.
 
 <!-- id: freud-14-07-0091 -->
-
-<a id="freud-14-07-0091"></a>
 
 <!-- gw-pages: 240 -->
 <!-- gw-status: collated -->
@@ -1029,8 +845,6 @@ Nicht minder groß wird Ihre Überraschung sein zu hören, daß das männliche K
 
 <!-- id: freud-14-07-0092 -->
 
-<a id="freud-14-07-0092"></a>
-
 <!-- gw-pages: 241 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 93 -->
@@ -1039,8 +853,6 @@ Nicht minder groß wird Ihre Überraschung sein zu hören, daß das männliche K
 Ein weiterer Charakter der frühkindlichen Sexualität ist, daß das eigentlich weibliche Geschlechtsglied in ihr noch keine Rolle spielt — es ist für das Kind noch nicht entdeckt. Aller Akzent fällt auf das männliche Glied, alles Interesse richtet sich darauf, ob dies vorhanden ist oder nicht. Vom Geschlechtsleben des kleinen Mädchens wissen wir weniger als von dem des Knaben. Wir brauchen uns dieser Differenz nicht zu schämen; ist doch auch das Geschlechtsleben des erwachsenen Weibes ein dark continent für die Psychologie. Aber wir haben erkannt, daß das Mädchen den Mangel eines dem männlichen gleichwertigen Geschlechtsgliedes schwer empfindet, sich darum für minderwertig hält, und daß dieser „Penisneid“ einer ganzen Reihe charakteristisch weiblicher Reaktionen den Ursprung gibt.
 
 <!-- id: freud-14-07-0093 -->
-
-<a id="freud-14-07-0093"></a>
 
 <!-- gw-pages: 241 -->
 <!-- gw-status: collated -->
@@ -1051,8 +863,6 @@ Den: Kind eigen ist es auch, daß die beiden exkrementellen Bedürfnisse mit sex
 
 <!-- id: freud-14-07-0094 -->
 
-<a id="freud-14-07-0094"></a>
-
 <!-- gw-pages: 241,242 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
@@ -1061,8 +871,6 @@ Den: Kind eigen ist es auch, daß die beiden exkrementellen Bedürfnisse mit sex
 Keine andere Tatsache hat aber mehr Anspruch auf unsere Beachtung, als daß das Kind seine sexuellen Wünsche regelmäßig auf die ihm verwandtschaftlich nächsten Personen richtet, also in erster Linie auf Vater und Mutter, in weiterer Folge auf seine Geschwister. Für den Knaben ist die Mutter das erste Liebesobjekt, für das Mädchen der Vater, soweit nicht eine bisexuelle Anlage auch gleichzeitig die gegenteilige Einstellung begünstigt. Der andere Elternteil wird als störender Rivale empfunden und nicht selten mit starker Feindseligkeit bedacht. Verstehen Sie mich recht, ich will nicht sagen, daß das Kind sich nur jene Art von Zärtlichkeit vom bevorzugten Elternteil wünscht, in der wir Erwachsene so gern das Wesen der Eltern-Kind-Beziehung sehen. Nein, die Analyse läßt keinen Zweifel darüber, daß die Wünsche des Kindes über diese Zärtlichkeit hinaus alles anstreben, was wir als sinnliche Befriedigung begreifen, soweit eben das Vorstellungsvermögen des Kindes reicht. Es ist leicht zu verstehen, daß das Kind den wirklichen Sachverhalt der Vereinigung der Geschlechter niemals errät, es setzt dafür andere aus seinen Erfahrungen und Empfindungen abgeleitete Vorstellungen ein. Gewöhnlich gipfeln seine Wünsche in der Absicht, ein Kind zu gebären oder — in unbestimmbarer Weise — zu zeugen. Von dem Wunsche, ein Kind zu gebären, schließt sich in seiner Unwissenheit auch der Knabe nicht aus. Diesen ganzen seelischen Aufbau heißen wir nach der bekannten griechischen Sage den Ödipuskomplex. Er soll normalerweise mit dem Ende der sexuellen Frühzeit verlassen, gründlich abgebaut und umgewandelt werden und die Ergebnisse dieser Verwandlung sind zu großen Leistungen im späteren Seelenleben bestimmt. Aber es geschieht in der Regel nicht gründlich genug und die Pubertät ruft dann eine Wiederbelebung des Komplexes hervor, die schwere Folgen haben kann.
 
 <!-- id: freud-14-07-0095 -->
-
-<a id="freud-14-07-0095"></a>
 
 <!-- gw-pages: 242 -->
 <!-- gw-status: collated -->
@@ -1073,8 +881,6 @@ Ich wundere mich, daß Sie noch schweigen. Das kann kaum Zustimmung bedeuten. �
 
 <!-- id: freud-14-07-0096 -->
 
-<a id="freud-14-07-0096"></a>
-
 <!-- gw-pages: 242,243 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
@@ -1083,8 +889,6 @@ Ich wundere mich, daß Sie noch schweigen. Das kann kaum Zustimmung bedeuten. �
 Zunächst soll uns die Geschichte zu Hilfe kommen. Als C. Julius Cäsar Ägypten betrat, fand er die jugendliche Königin Kleopatra, die ihm bald so bedeutungsvoll werden sollte, vermählt mit ihrem noch jüngeren Bruder Ptolemäus. Das war in der ägyptischen Dynastie nichts Besonderes; die ursprünglich griechischen Ptolemäer hatten nur den Brauch fortgesetzt, den seit einigen Jahrtausenden ihre Vorgänger, die alten Pharaonen, geübt hatten. Aber das ist ja nur Geschwisterinzest, der noch in der Jetztzeit milder beurteilt wird. Wenden wir uns darum an unsere Kronzeugin für die Verhältnisse der Urzeit, die Mythologie. Sie hat uns zu berichten, daß die Mythen aller Völker, nicht nur der Griechen, überreich sind an Liebesbeziehungen zwischen Vater und Tochter und selbst Mutter und Sohn. Die Kosmologie wie die Genealogie der königlichen Geschlechter ist auf dem Inzest begründet. In welcher Absicht, meinen Sie, sind diese Dichtungen geschaffen worden? Um Götter und Könige als Verbrecher zu brandmarken, den Abscheu des Menschengeschlechts auf sie zu lenken? Eher doch, weil die Inzestwünsche uraltes menschliches Erbgut sind und niemals völlig überwunden wurden, so daß man ihre Erfüllung den Göttern und ihren Abkömmlingen noch gönnte, als die Mehrheit der gewöhnlichen Menschenkinder bereits darauf verzichten mußte. Im vollsten Einklang mit diesen Lehren der Geschichte und der Mythologie finden wir den Inzestwunsch in der Kindheit des Einzelnen noch heute vorhanden und wirksam.
 
 <!-- id: freud-14-07-0097 -->
-
-<a id="freud-14-07-0097"></a>
 
 <!-- gw-pages: 243 -->
 <!-- gw-status: collated -->
@@ -1095,8 +899,6 @@ Zunächst soll uns die Geschichte zu Hilfe kommen. Als C. Julius Cäsar Ägypten
 
 <!-- id: freud-14-07-0098 -->
 
-<a id="freud-14-07-0098"></a>
-
 <!-- gw-pages: 243 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1105,8 +907,6 @@ Zunächst soll uns die Geschichte zu Hilfe kommen. Als C. Julius Cäsar Ägypten
 Ich fürchtete, es würde uns zu weit von unserer Absicht abführen. Aber vielleicht wird es doch seinen Vorteil haben.
 
 <!-- id: freud-14-07-0099 -->
-
-<a id="freud-14-07-0099"></a>
 
 <!-- gw-pages: 243 -->
 <!-- gw-status: collated -->
@@ -1117,8 +917,6 @@ Ich fürchtete, es würde uns zu weit von unserer Absicht abführen. Aber vielle
 
 <!-- id: freud-14-07-0100 -->
 
-<a id="freud-14-07-0100"></a>
-
 <!-- gw-pages: 243,244 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1127,8 +925,6 @@ Ich fürchtete, es würde uns zu weit von unserer Absicht abführen. Aber vielle
 Oh, keineswegs. Sie ruht auf unmittelbarer Beobachtung. Es ging so zu: Wir hatten zunächst den Inhalt der sexuellen Kindheit aus den Analysen Erwachsener, also zwanzig bis vierzig Jahre später, erschlossen. Später haben wir die Analysen an den Kindern selbst unternommen, und es war kein geringer Triumph, als sich an ihnen alles so bestätigen ließ, wie wir es trotz der Überlagerungen und Entstellungen der Zwischenzeit erraten hatten.
 
 <!-- id: freud-14-07-0101 -->
-
-<a id="freud-14-07-0101"></a>
 
 <!-- gw-pages: 244 -->
 <!-- gw-status: collated -->
@@ -1139,8 +935,6 @@ Oh, keineswegs. Sie ruht auf unmittelbarer Beobachtung. Es ging so zu: Wir hatte
 
 <!-- id: freud-14-07-0102 -->
 
-<a id="freud-14-07-0102"></a>
-
 <!-- gw-pages: 244,245 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 103 -->
@@ -1149,8 +943,6 @@ Oh, keineswegs. Sie ruht auf unmittelbarer Beobachtung. Es ging so zu: Wir hatte
 Es geht sehr gut. Es ist kaum zu glauben, was in einem solchen Kind von vier bis fünf Jahren schon alles vorgeht. Die Kinder sind geistig sehr regsam in diesem Alter, die sexuelle Frühzeit ist für sie auch eine intellektuelle Blüteperiode. Ich habe den Eindruck, daß sie mit dem Eintritt’ in die Latenzzeit auch geistig gehemmt, dümmer, werden. Viele Kinder verlieren auch von da an ihren körperlichen Reiz. Und was den Schaden der Frühanalyse betrifft, so kann ich Ihnen berichten, daß das erste Kind, an dem dies Experiment vor nahezu zwanzig Jahren gewagt wurde, seither ein gesunder und leistungsfähiger junger Mann geworden ist, der seine Pubertät trotz schwerer psychischer Traumen klaglos durchgemacht hat. Den anderen „Opfern“ der Frühanalyse wird es hoffentlich nicht schlechter ergehen. An diese Kinderanalysen knüpfen sich mancherlei Interessen; es ist möglich, daß sie in der Zukunft zu noch größerer Bedeutung kommen werden. Ihr Wert für die Theorie steht ja außer Frage. Sie geben unzweideutige Auskünfte über Fragen, die in den Analysen Erwachsener unentschieden bleiben, und schützen den Analytiker so vor Irrtümern, die für ihn folgenschwer wären. Man überrascht eben die Momente, welche die Neurose gestalten, bei ihrer Arbeit und kann sie nicht verkennen. Im Interesse des Kindes muß allerdings die analytische Beeinflussung mit erzieherischen Maßnahmen verquickt werden. Diese Technik harrt noch ihrer Ausgestaltung. Ein praktisches Interesse wird aber durch die Beobachtung geweckt, daß eine sehr große Anzahl unserer Kinder in ihrer Entwicklung eine deutlich neurotische Phase durchmachen. Seitdem wir schärfer zu sehen verstehen, sind wir versucht zu sagen, die Kinderneurose sei nicht die Ausnahme, sondern die Regel, als ob sie sich auf dem Weg von der infantilen Anlage bis zur gesellschaftlichen Kultur kaum vermeiden ließe. In den meisten Fällen wird diese neurotische Anwandlung der Kinderjahre spontan überwunden; ob sie nicht doch regelmäßig ihre Spuren auch beim durchschnittlich Gesunden hinterläßt? Hingegen vermissen wir bei keinem der späteren Neurotiker die Anknüpfung an die kindliche Erkrankung, die ihrerzeit nicht sehr auffällig gewesen zu sein braucht. In ganz analoger Weise, glaube ich, behaupten heute die Internisten, daß jeder Mensch einmal in seiner Kindheit eine Erkrankung an Tuberkulose durchgemacht hat. Für die Neurosen kommt allerdings der Gesichtspunkt der Impfung nicht in Betracht, nur der der Prädisposition..
 
 <!-- id: freud-14-07-0103 -->
-
-<a id="freud-14-07-0103"></a>
 
 <!-- gw-pages: 245,246 -->
 <!-- gw-status: collated -->
@@ -1161,8 +953,6 @@ Ich will zu Ihrer Frage nach den Sicherheiten zurückkehren. Wir haben uns also 
 
 <!-- id: freud-14-07-0104 -->
 
-<a id="freud-14-07-0104"></a>
-
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 105 -->
@@ -1171,8 +961,6 @@ Ich will zu Ihrer Frage nach den Sicherheiten zurückkehren. Wir haben uns also 
 „Um was für Ereignisse kann es sich da handeln, die man durch die Analyse aufzufinden hat?"
 
 <!-- id: freud-14-07-0105 -->
-
-<a id="freud-14-07-0105"></a>
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
@@ -1183,8 +971,6 @@ Um Verschiedenartiges. In erster Linie um Eindrücke, die imstande waren, das ke
 
 <!-- id: freud-14-07-0106 -->
 
-<a id="freud-14-07-0106"></a>
-
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1193,8 +979,6 @@ Um Verschiedenartiges. In erster Linie um Eindrücke, die imstande waren, das ke
 „Das ist jetzt für mich der Anlaß, eine Frage vorzubringen, die ich längst stellen wollte. Worin besteht also die ,Sexualbetätigung‘ des Kindes während dieser Frühzeit, die man, wie Sie sagen, vor der Zeit der Analyse übersehen hatte?"
 
 <!-- id: freud-14-07-0107 -->
-
-<a id="freud-14-07-0107"></a>
 
 <!-- gw-pages: 246,247 -->
 <!-- gw-status: collated -->
@@ -1205,8 +989,6 @@ Das Regelmäßige und Wesentliche an dieser Sexualbetätigung hatte man merkwür
 
 <!-- id: freud-14-07-0108 -->
 
-<a id="freud-14-07-0108"></a>
-
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1215,8 +997,6 @@ Das Regelmäßige und Wesentliche an dieser Sexualbetätigung hatte man merkwür
 Ob aber die Interessen, die durch das Studium des Sexuallebens bei den Neurotikern angeregt werden, eine für die Erweckung der Lüsternheit günstige Atmosphäre schaffen, getraue ich mich doch Ihrem eigenen Urteil zu überlassen.
 
 <!-- id: freud-14-07-0237 -->
-
-<a id="freud-14-07-0237"></a>
 
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
@@ -1227,8 +1007,6 @@ Ob aber die Interessen, die durch das Studium des Sexuallebens bei den Neurotike
 
 <!-- id: freud-14-07-0110 -->
 
-<a id="freud-14-07-0110"></a>
-
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1237,8 +1015,6 @@ Ob aber die Interessen, die durch das Studium des Sexuallebens bei den Neurotike
 „Ich glaube, Ihre Absicht zu verstehen. Sie wollen mir zeigen, was für Kenntnisse man für die Ausübung der Analyse braucht, damit ich urteilen kann, ob der Arzt allein zu ihr berechtigt sein soll. Nun, bisher ist wenig Ärztliches vorgekommen, viel Psychologie und ein Stück Biologie oder Sexualwissenschaft. Aber vielleicht haben wir noch nicht das Ende gesehen?“
 
 <!-- id: freud-14-07-0111 -->
-
-<a id="freud-14-07-0111"></a>
 
 <!-- gw-pages: 247 -->
 <!-- gw-status: collated -->
@@ -1249,8 +1025,6 @@ Gewiß nicht, es bleiben noch Lücken auszufüllen. Darf ich Sie um etwas bitten
 
 <!-- id: freud-14-07-0112 -->
 
-<a id="freud-14-07-0112"></a>
-
 <!-- gw-pages: 247,248 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 113 -->
@@ -1259,8 +1033,6 @@ Gewiß nicht, es bleiben noch Lücken auszufüllen. Darf ich Sie um etwas bitten
 „Nun, das kann gut werden. Ich habe wirklich nicht die Absicht, unsere Streitfrage durch ein solches Experiment zu entscheiden. Aber ich will Ihnen den Gefallen tun, die Verantwortlichkeit fiele ja auf Sie. Also ich nehme an, der Kranke kommt zu mir und beklagt sich über seine Beschwerden. Ich verspreche ihm Heilung oder Besserung, wenn er meinen Anweisungen folgen will. Ich fordere ihn auf, mir in vollster Aufrichtigkeit alles zu sagen, was er weiß und was ihm einfällt, und sich von diesem Vorsatz nicht abhalten zu lassen, auch wenn manches ihm zu sagen unangenehm sein sollte. Habe ich mir diese Regel gut gemerkt?"
 
 <!-- id: freud-14-07-0113 -->
-
-<a id="freud-14-07-0113"></a>
 
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
@@ -1271,8 +1043,6 @@ Ja, Sie sollten noch hinzufügen, auch wenn er meint, daß das, was ihm einfäll
 
 <!-- id: freud-14-07-0114 -->
 
-<a id="freud-14-07-0114"></a>
-
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 115 -->
@@ -1281,8 +1051,6 @@ Ja, Sie sollten noch hinzufügen, auch wenn er meint, daß das, was ihm einfäll
 „Auch das. Dann beginnt er zu erzählen und ich höre zu. Ja und dann? Aus seinen Mitteilungen errate ich, was er für Eindrücke, Erlebnisse, Wunschregungen verdrängt hat, weil sie ihm zu einer Zeit entgegengetreten sind, da sein Ich noch schwach war und sich vor ihnen fürchtete, anstatt sich mit ihnen abzugeben. Wenn er das von mir erfahren hat, versetzt er sich in die Situationen von damals und macht es jetzt mit meiner Hilfe besser. Dann verschwinden die Einschränkungen, zu denen sein Ich genötigt war, und er ist hergestellt. Ist es so recht?"
 
 <!-- id: freud-14-07-0115 -->
-
-<a id="freud-14-07-0115"></a>
 
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
@@ -1293,8 +1061,6 @@ Bravo, bravo! Ich sehe, man wird mir wieder den Vorwurf machen können, daß ich
 
 <!-- id: freud-14-07-0116 -->
 
-<a id="freud-14-07-0116"></a>
-
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 117 -->
@@ -1303,8 +1069,6 @@ Bravo, bravo! Ich sehe, man wird mir wieder den Vorwurf machen können, daß ich
 „Ich habe nur wiederholt, was ich von Ihnen gehört habe, wie wenn man etwas Auswendiggelerntes hersagt. Ich kann mir ja doch nicht vorstellen, wie ich's machen würde, und verstehe gar nicht, warum eine solche Arbeit soviele Monate hindurch täglich eine Stunde brauchen sollte. Ein gewöhnlicher Mensch hat doch in der Regel nicht soviel erlebt, und was in der Kindheit verdrängt wird, das ist doch wahrscheinlich in allen Fällen das nämliche."
 
 <!-- id: freud-14-07-0117 -->
-
-<a id="freud-14-07-0117"></a>
 
 <!-- gw-pages: 248,249 -->
 <!-- gw-status: collated -->
@@ -1315,8 +1079,6 @@ Man lernt noch allerlei bei der wirklichen Ausübung der Analyse. Zum Beispiel: 
 
 <!-- id: freud-14-07-0118 -->
 
-<a id="freud-14-07-0118"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 119 -->
@@ -1325,8 +1087,6 @@ Man lernt noch allerlei bei der wirklichen Ausübung der Analyse. Zum Beispiel: 
 „Wie verarbeitet man aber diesen Rohstoff, um in Ihrem Gleichnis zu bleiben?"
 
 <!-- id: freud-14-07-0119 -->
-
-<a id="freud-14-07-0119"></a>
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
@@ -1337,8 +1097,6 @@ Indem man annimmt, daß die Mitteilungen und Einfälle des Kranken nur Entstellu
 
 <!-- id: freud-14-07-0120 -->
 
-<a id="freud-14-07-0120"></a>
-
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 121 -->
@@ -1347,8 +1105,6 @@ Indem man annimmt, daß die Mitteilungen und Einfälle des Kranken nur Entstellu
 „Deuten! Das ist ein garstiges Wort. Das höre ich nicht gerne, damit bringen Sie mich um alle Sicherheit. Wenn alles von meiner Deutung abhängt, wer steht mir dafür ein, daß ich richtig deute? Dann ist doch alles meiner Willkür überlassen."
 
 <!-- id: freud-14-07-0121 -->
-
-<a id="freud-14-07-0121"></a>
 
 <!-- gw-pages: 249,250 -->
 <!-- gw-status: collated -->
@@ -1359,8 +1115,6 @@ Gemach, es steht nicht so schlimm. Warum wollen Sie Ihre eigenen seelischen Vorg
 
 <!-- id: freud-14-07-0122 -->
 
-<a id="freud-14-07-0122"></a>
-
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 123 -->
@@ -1369,8 +1123,6 @@ Gemach, es steht nicht so schlimm. Warum wollen Sie Ihre eigenen seelischen Vorg
 „Nun, ich habe keine Lust mehr, auch nur in Gedanken eine analytische Behandlung zu unternehmen. Wer weiß, was für Überraschungen da noch auf mich warten würden.“
 
 <!-- id: freud-14-07-0123 -->
-
-<a id="freud-14-07-0123"></a>
 
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
@@ -1381,8 +1133,6 @@ Sie tun recht daran, eine solche Absicht aufzugeben. Sie merken, wieviel Schulun
 
 <!-- id: freud-14-07-0124 -->
 
-<a id="freud-14-07-0124"></a>
-
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 125 -->
@@ -1391,8 +1141,6 @@ Sie tun recht daran, eine solche Absicht aufzugeben. Sie merken, wieviel Schulun
 „Woran erkennt man jedesmal den richtigen Moment?"
 
 <!-- id: freud-14-07-0125 -->
-
-<a id="freud-14-07-0125"></a>
 
 <!-- gw-pages: 250,251 -->
 <!-- gw-status: collated -->
@@ -1403,8 +1151,6 @@ Das ist Sache eines Takts, der durch Erfahrung sehr verfeinert werden kann. Sie 
 
 <!-- id: freud-14-07-0126 -->
 
-<a id="freud-14-07-0126"></a>
-
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 127 -->
@@ -1413,8 +1159,6 @@ Das ist Sache eines Takts, der durch Erfahrung sehr verfeinert werden kann. Sie 
 „Ich glaube, das würde ich nie erlernen. Und wenn ich diese Vorsichten bei der Deutung befolgt habe, was dann?“
 
 <!-- id: freud-14-07-0127 -->
-
-<a id="freud-14-07-0127"></a>
 
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
@@ -1425,8 +1169,6 @@ Dann ist es Ihnen bestimmt, eine Entdeckung zu machen, auf die Sie nicht vorbere
 
 <!-- id: freud-14-07-0128 -->
 
-<a id="freud-14-07-0128"></a>
-
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 129 -->
@@ -1435,8 +1177,6 @@ Dann ist es Ihnen bestimmt, eine Entdeckung zu machen, auf die Sie nicht vorbere
 „Die wäre?"
 
 <!-- id: freud-14-07-0129 -->
-
-<a id="freud-14-07-0129"></a>
 
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
@@ -1447,8 +1187,6 @@ Daß Sie sich in Ihrem Patienten getäuscht haben, daß Sie gar nicht auf seine 
 
 <!-- id: freud-14-07-0130 -->
 
-<a id="freud-14-07-0130"></a>
-
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 131 -->
@@ -1457,8 +1195,6 @@ Daß Sie sich in Ihrem Patienten getäuscht haben, daß Sie gar nicht auf seine 
 „Nein, das ist das Tollste, das Sie mir bisher erzählt haben! Ich glaube es auch nicht. Der Kranke, der so schwer leidet, der so ergreifend über seine Beschwerden klagt, der so große Opfer für die Behandlung bringt, der soll nicht gesund werden wollen! Sie meinen es auch gewiß nicht so."
 
 <!-- id: freud-14-07-0131 -->
-
-<a id="freud-14-07-0131"></a>
 
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
@@ -1469,8 +1205,6 @@ Fassen Sie sich, ich meine es. Was ich sagte, ist die Wahrheit, nicht die ganze 
 
 <!-- id: freud-14-07-0132 -->
 
-<a id="freud-14-07-0132"></a>
-
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 133 -->
@@ -1479,8 +1213,6 @@ Fassen Sie sich, ich meine es. Was ich sagte, ist die Wahrheit, nicht die ganze 
 „Wär’ ich besonnen, hieß ich nicht der Tell.“
 
 <!-- id: freud-14-07-0133 -->
-
-<a id="freud-14-07-0133"></a>
 
 <!-- gw-pages: 251,252 -->
 <!-- gw-status: collated -->
@@ -1491,8 +1223,6 @@ Die Abkömmlinge des Verdrängten sind in sein Ich durchgebrochen, behaupten sic
 
 <!-- id: freud-14-07-0134 -->
 
-<a id="freud-14-07-0134"></a>
-
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 135 -->
@@ -1501,8 +1231,6 @@ Die Abkömmlinge des Verdrängten sind in sein Ich durchgebrochen, behaupten sic
 „Aber, wäre es dann nicht das Beste, wenn man diese schwierigen Leute gar nicht behandelte, sondern sich selbst überließe? Ich kann nicht glauben, daß es der Mühe lohnt, auf jeden einzelnen dieser Kranken so viel Anstrengung zu verwenden, wie ich nach Ihren Andeutungen annehmen muß.“
 
 <!-- id: freud-14-07-0135 -->
-
-<a id="freud-14-07-0135"></a>
 
 <!-- gw-pages: 252,253 -->
 <!-- gw-status: collated -->
@@ -1513,8 +1241,6 @@ Ich kann Ihren Vorschlag nicht gutheißen. Es ist gewiß richtiger, die Komplika
 
 <!-- id: freud-14-07-0136 -->
 
-<a id="freud-14-07-0136"></a>
-
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 137 -->
@@ -1523,8 +1249,6 @@ Ich kann Ihren Vorschlag nicht gutheißen. Es ist gewiß richtiger, die Komplika
 „Wenn sich aber im Ich des Kranken eine Willensregung gebildet hat, welche die Krankheit behalten will, so muß sich diese auch auf Gründe und Motive berufen, sich durch etwas rechtfertigen können. Es ist aber gar nicht einzusehen, wozu ein Mensch krank sein wollte, was er davon hat."
 
 <!-- id: freud-14-07-0137 -->
-
-<a id="freud-14-07-0137"></a>
 
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
@@ -1535,8 +1259,6 @@ O doch, das liegt nicht so ferne. Denken Sie an die Kriegsneurotiker, die eben k
 
 <!-- id: freud-14-07-0138 -->
 
-<a id="freud-14-07-0138"></a>
-
 <!-- gw-pages: 253 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 139 -->
@@ -1545,8 +1267,6 @@ O doch, das liegt nicht so ferne. Denken Sie an die Kriegsneurotiker, die eben k
 „Erzählen Sie nur weiter, auf ein bißchen Theorie mehr kommt es jetzt schon nicht an."
 
 <!-- id: freud-14-07-0139 -->
-
-<a id="freud-14-07-0139"></a>
 
 <!-- gw-pages: 253,254 -->
 <!-- gw-status: collated -->
@@ -1557,8 +1277,6 @@ Als ich Ihnen das Verhältnis von Ich und Es auseinandersetzte, habe ich Ihnen e
 
 <!-- id: freud-14-07-0140 -->
 
-<a id="freud-14-07-0140"></a>
-
 <!-- gw-pages: 254 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 141 -->
@@ -1567,8 +1285,6 @@ Als ich Ihnen das Verhältnis von Ich und Es auseinandersetzte, habe ich Ihnen e
 „Das klingt wirklich sehr geheimnisvoll. Das Merkwürdigste daran ist, daß dem Kranken auch diese Macht seines Gewissens nicht zum Bewußtsein kommen soll.“
 
 <!-- id: freud-14-07-0141 -->
-
-<a id="freud-14-07-0141"></a>
 
 <!-- gw-pages: 254,255 -->
 <!-- gw-status: collated -->
@@ -1579,8 +1295,6 @@ Ja, wir fangen erst an, die Bedeutung all dieser wichtigen Verhältnisse zu wür
 
 <!-- id: freud-14-07-0142 -->
 
-<a id="freud-14-07-0142"></a>
-
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 143 -->
@@ -1589,8 +1303,6 @@ Ja, wir fangen erst an, die Bedeutung all dieser wichtigen Verhältnisse zu wür
 „Wenn ich je Lust verspürt hätte, Ihnen ins Handwerk zu pfuschen und selbst eine Analyse an einem anderen zu versuchen, Ihre Mitteilungen über die Widerstände würden mich davon geheilt haben. Aber wie steht es mit dem besonderen persönlichen Einfluß, den Sie doch zugestanden haben? Kommt der nicht gegen die Widerstände auf?"
 
 <!-- id: freud-14-07-0143 -->
-
-<a id="freud-14-07-0143"></a>
 
 <!-- gw-pages: 255,256 -->
 <!-- gw-status: collated -->
@@ -1601,8 +1313,6 @@ Es ist gut, daß Sie jetzt danach fragen. Dieser persönliche Einfluß ist unser
 
 <!-- id: freud-14-07-0243 -->
 
-<a id="freud-14-07-0243"></a>
-
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 145 -->
@@ -1611,8 +1321,6 @@ Es ist gut, daß Sie jetzt danach fragen. Dieser persönliche Einfluß ist unser
 „Nun, und wenn das gelingt, geht dann nicht alles glatt?"
 
 <!-- id: freud-14-07-0145 -->
-
-<a id="freud-14-07-0145"></a>
 
 <!-- gw-pages: 256,257 -->
 <!-- gw-status: collated -->
@@ -1623,8 +1331,6 @@ Ja, es sollte. Aber es stellt sich eine unerwartete Komplikation heraus. Es war 
 
 <!-- id: freud-14-07-0146 -->
 
-<a id="freud-14-07-0146"></a>
-
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 147 -->
@@ -1633,8 +1339,6 @@ Ja, es sollte. Aber es stellt sich eine unerwartete Komplikation heraus. Es war 
 „Nun, ich sollte meinen, das ist doch für Ihre analytischen Absichten günstig. Wenn man liebt, ist man gefügig und tut dem anderen Teil alles mögliche zu Liebe."
 
 <!-- id: freud-14-07-0147 -->
-
-<a id="freud-14-07-0147"></a>
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
@@ -1645,8 +1349,6 @@ Ja, zu Anfang ist es auch günstig, aber späterhin, wenn sich diese Verliebthei
 
 <!-- id: freud-14-07-0148 -->
 
-<a id="freud-14-07-0148"></a>
-
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 149 -->
@@ -1655,8 +1357,6 @@ Ja, zu Anfang ist es auch günstig, aber späterhin, wenn sich diese Verliebthei
 „Das klingt nun trostlos. Was macht man da? Man sollte die Analyse aufgeben, aber da, wie Sie sagen, ein solcher Erfolg in jedem Fall eintritt, so könnte man ja überhaupt keine Analyse durchführen."
 
 <!-- id: freud-14-07-0149 -->
-
-<a id="freud-14-07-0149"></a>
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
@@ -1667,8 +1367,6 @@ Wir wollen zuerst die Situation ausnützen, um aus ihr zu lernen. Was wir so gew
 
 <!-- id: freud-14-07-0150 -->
 
-<a id="freud-14-07-0150"></a>
-
 <!-- gw-pages: 257,258 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 151 -->
@@ -1677,8 +1375,6 @@ Wir wollen zuerst die Situation ausnützen, um aus ihr zu lernen. Was wir so gew
 Unsere Überzeugung, daß der Neurose ein Stück abnorm verwendeten Liebeslebens zugrunde liegt, muß doch durch diese Erfahrung unerschütterlich befestigt werden. Mit dieser Einsicht fassen wir wieder festen Fuß, wir getrauen uns nun, diese Verliebtheit selbst zum Objekt der Analyse zu nehmen. Wir machen auch eine andere Beobachtung. Nicht in allen Fällen äußert sich die analytische Verliebtheit so klar und so grell, wie ich's zu schildern versuchte. Warum aber geschieht das nicht? Man sieht es bald ein. In dem Maß, als die vollsinnlichen und die feindseligen Seiten seiner Verliebtheit sich zeigen wollen, erwacht auch das Widerstreben des Patienten gegen dieselben. Er kämpft mit ihnen, sucht sie zu verdrängen, unter unseren Augen. Und nun verstehen wir den Vorgang. Der Patient wiederholt in der Form der Verliebtheit in den Analytiker seelische Erlebnisse, die er bereits früher einmal durchgemacht hat, — er hat seelische Einstellungen, die in ihm bereit lagen und mit der Entstehung seiner Neurose innig verknüpft waren, auf den Analytiker übertragen. Er wiederholt auch seine damaligen Abwehraktionen vor unseren Augen, möchte am liebsten alle Schicksale jener vergessenen Lebensperiode in seinem Verhältnis zum Analytiker wiederholen. Was er uns zeigt, ist also der Kern seiner intimen Lebensgeschichte, er reproduziert ihn greifbar, wie gegenwärtig, anstatt ihn zu erinnern. Damit ist das Rätsel der Übertragungsliebe gelöst und die Analyse kann gerade mit Hilfe der neuen Situation, die für sie so bedrohlich schien, fortgesetzt werden.
 
 <!-- id: freud-14-07-0151 -->
-
-<a id="freud-14-07-0151"></a>
 
 <!-- gw-pages: 258 -->
 <!-- gw-status: collated -->
@@ -1689,8 +1385,6 @@ Unsere Überzeugung, daß der Neurose ein Stück abnorm verwendeten Liebeslebens
 
 <!-- id: freud-14-07-0152 -->
 
-<a id="freud-14-07-0152"></a>
-
 <!-- gw-pages: 258,259 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 153 -->
@@ -1699,8 +1393,6 @@ Unsere Überzeugung, daß der Neurose ein Stück abnorm verwendeten Liebeslebens
 Alles kommt jetzt darauf an und die volle Geschicklichkeit in der Handhabung der „Übertragung“ gehört dazu, es zu erreichen. Sie sehen, daß die Anforderungen an die analytische Technik an dieser Stelle die höchste Steigerung erfahren. Hier kann man die schwersten Fehler begehen oder sich der größten Erfolge versichern. Der Versuch, sich den Schwierigkeiten zu entziehen, indem man die Übertragung unterdrückt oder vernachlässigt, wäre unsinnig; was immer man sonst getan hat, es verdiente nicht den Namen einer Analyse. Den Kranken wegzuschicken, sobald sich die Unannehmlichkeiten seiner Übertragungsneurose herstellen, ist nicht sinnreicher und außerdem eine Feigheit; es wäre ungefähr so, als ob man Geister beschworen hätte und dann davongerannt wäre, sobald sie erscheinen. Zwar manchmal kann man wirklich nicht anders; es gibt Fälle, in denen man der entfesselten Übertragung nicht Herr wird und die Analyse abbrechen muß, aber man soll wenigstens mit den bösen Geistern nach Kräften gerungen haben. Den Anforderungen der Übertragung nachgeben, die Wünsche des Patienten nach zärtlicher und sinnlicher Befriedigung erfüllen, ist nicht nur berechtigterweise durch moralische Rücksichten versagt, sondern auch als technisches Mittel zur Erreichung der analytischen Absicht völlig unzureichend. Der Neurotiker kann dadurch, daß man ihm die unkorrigierte Wiederholung eines in ihm vorbereiteten unbewußten Klischees ermöglicht hat, nicht geheilt werden. Wenn man sich auf Kompromisse mit ihm einläßt, indem man ihm partielle Befriedigungen zum Austausch gegen seine weitere Mitarbeit an der Analyse bietet, muß man achthaben, daß man nicht in die lächerliche Situation des Geistlichen gerät, der den kranken Versicherungsagenten bekehren soll. Der Kranke bleibt unbekehrt, aber der Geistliche zieht versichert ab. Der einzig mögliche Ausweg aus der Situation der Übertragung ist die Rückführung auf die Vergangenheit des Kranken, wie er sie wirklich erlebt oder durch die wunscherfüllende Tätigkeit seiner Phantasie gestaltet hat. Und dies erfordert beim Analytiker viel Geschick, Geduld, Ruhe und Selbstverleugnung.
 
 <!-- id: freud-14-07-0153 -->
-
-<a id="freud-14-07-0153"></a>
 
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
@@ -1711,8 +1403,6 @@ Alles kommt jetzt darauf an und die volle Geschicklichkeit in der Handhabung der
 
 <!-- id: freud-14-07-0154 -->
 
-<a id="freud-14-07-0154"></a>
-
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 155 -->
@@ -1721,8 +1411,6 @@ Alles kommt jetzt darauf an und die volle Geschicklichkeit in der Handhabung der
 In seiner Kindheit, in der Regel in der Beziehung zu einem Elternteil. Sie erinnern sich, welche Wichtigkeit wir diesen frühesten Gefühlsbeziehungen zuschreiben mußten. Hier schließt sich also der Kreis.
 
 <!-- id: freud-14-07-0155 -->
-
-<a id="freud-14-07-0155"></a>
 
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
@@ -1733,8 +1421,6 @@ In seiner Kindheit, in der Regel in der Beziehung zu einem Elternteil. Sie erinn
 
 <!-- id: freud-14-07-0156 -->
 
-<a id="freud-14-07-0156"></a>
-
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 157 -->
@@ -1743,8 +1429,6 @@ In seiner Kindheit, in der Regel in der Beziehung zu einem Elternteil. Sie erinn
 Es gibt derzeit zwei Institute, an denen Unterricht in der Psychoanalyse erteilt wird. Das erste in Berlin hat Dr. Max Eitingon der dortigen Vereinigung eingerichtet. Das zweite erhält die „Wiener Psychoanalytische Vereinigung“ aus eigenen Mitteln unter beträchtlichen Opfern. Die Anteilnahme der Behörden erschöpft sich vorläufig in den mancherlei Schwierigkeiten, die sie dem jungen Unternehmen bereiten. Ein drittes Lehrinstitut soll eben jetzt in London von der dortigen Gesellschaft unter der Leitung von Dr. E. Jones eröffnet werden. An diesen Instituten werden die Kandidaten selbst in Analyse genommen, erhalten theoretischen Unterricht durch Vorlesungen in allen für sie wichtigen Gegenständen und genießen die Aufsicht älterer, erfahrener Analytiker, wenn sie zu ihren ersten Versuchen an leichteren Fällen zugelassen werden. Man rechnet für eine solche Ausbildung etwa zwei Jahre. Natürlich ist man auch nach dieser Zeit nur ein Anfänger, noch kein Meister. Was noch mangelt, muß durch Übung und durch den Gedankenaustausch in den psychoanalytischen Gesellschaften, in denen jüngere Mitglieder mit älteren zusammentreffen, erworben werden. Die Vorbereitung für die analytische Tätigkeit ist gar nicht so leicht und einfach, die Arbeit ist schwer, die Verantwortlichkeit groß. Aber wer eine solche Unterweisung durchgemacht hat, selbst analysiert worden ist, von der Psychologie des Unbewußten erfaßt hat, was sich heute eben lehren läßt, in der Wissenschaft des Sexuallebens Bescheid weiß, und die heikle Technik der Psychoanalyse erlernt hat, die Deutungskunst, die Bekämpfung der Widerstände und die Handhabung der Übertragung, der ist kein Laie mehr auf dem Gebiet der Psychoanalyse. Er ist dazu befähigt, die Behandlung neurotischer Störungen zu unternehmen, und wird mit der Zeit darin alles leisten können, was man von dieser Therapie verlangen kann.
 
 <!-- id: freud-14-07-0157 -->
-
-<a id="freud-14-07-0157"></a>
 
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
@@ -1755,8 +1439,6 @@ Es gibt derzeit zwei Institute, an denen Unterricht in der Psychoanalyse erteilt
 
 <!-- id: freud-14-07-0158 -->
 
-<a id="freud-14-07-0158"></a>
-
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 159 -->
@@ -1765,8 +1447,6 @@ Es gibt derzeit zwei Institute, an denen Unterricht in der Psychoanalyse erteilt
 „Sie haben einen großen Aufwand gemacht, um mir zu zeigen, was die Psychoanalyse ist und was für Kenntnisse man braucht, um sie mit Aussicht auf Erfolg zu betreiben. Gut, es kann mir nichts schaden, Sie angehört zu haben. Aber ich weiß nicht, welchen Einfluß auf mein Urteil Sie von Ihren Ausführungen erwarten. Ich sehe einen Fall vor mir, der nichts Außergewöhnliches an sich hat. Die Neurosen sind eine besondere Art von Erkrankung, die Analyse ist eine besondere Methode zu ihrer Behandlung, eine medizinische Spezialität. Es ist auch sonst die Regel, daß ein Arzt, der ein Spezialfach der Medizin gewählt hat, sich nicht mit der durch das Diplom bestätigten Ausbildung begnügt. Besonders, wenn er sich in einer größeren Stadt niederlassen will, die allein Spezialisten ernähren kann. Wer Chirurg werden will, sucht einige Jahre an einer chirurgischen Klinik zu dienen, ebenso der Augenarzt, Laryngolog usw., gar der Psychiater, der vielleicht überhaupt niemals von einer staatlichen Anstalt oder einem Sanatorium frei kommen wird. So wird es auch mit dem Psychoanalytiker werden; wer sich für diese neue ärztliche Spezialität entscheidet, wird nach Vollendung seiner Studien die zwei Jahre Ausbildung im Lehrinstitut auf sich nehmen, von denen Sie sprachen, wenn es wirklich eine so lange Zeit in Anspruch nehmen sollte. Er wird dann auch merken, daß es sein Vorteil ist, in einer psychoanalytischen Gesellschaft den Kontakt mit den Kollegen zu pflegen, und alles wird in schönster Ordnung vor sich gehen. Ich verstehe nicht, wo da Platz für die Frage der Laienanalyse ist.“
 
 <!-- id: freud-14-07-0159 -->
-
-<a id="freud-14-07-0159"></a>
 
 <!-- gw-pages: 261,262 -->
 <!-- gw-status: collated -->
@@ -1777,8 +1457,6 @@ Der Arzt, der das tut, was Sie in seinem Namen versprochen haben, wird uns allen
 
 <!-- id: freud-14-07-0160 -->
 
-<a id="freud-14-07-0160"></a>
-
 <!-- gw-pages: 262 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 161 -->
@@ -1787,8 +1465,6 @@ Der Arzt, der das tut, was Sie in seinem Namen versprochen haben, wird uns allen
 Erlauben Sie, daß ich dem Wort „Kurpfuscher“ den Sinn gebe, auf den es Anspruch hat an Stelle der legalen Bedeutung. Für das Gesetz ist der ein Kurpfuscher, der Kranke behandelt, ohne sich durch den Besitz eines staatlichen Diploms als Arzt ausweisen zu können. Ich würde eine andere Definition bevorzugen: Kurpfuscher ist, wer eine Behandlung unternimmt, ohne die dazu erforderlichen Kenntnisse und Fähigkeiten zu besitzen. Auf dieser Definition fußend, wage ich die Behauptung, daß — nicht nur in den europäischen Ländern — die Ärzte zu den Kurpfuschern in der Analyse ein überwiegendes Kontingent stellen. Sie üben sehr häufig die analytische Behandlung aus, ohne sie gelernt zu haben und ohne sie zu verstehen.
 
 <!-- id: freud-14-07-0161 -->
-
-<a id="freud-14-07-0161"></a>
 
 <!-- gw-pages: 262 -->
 <!-- gw-status: collated -->
@@ -1799,8 +1475,6 @@ Es ist vergeblich, daß Sie mir einwenden wollen, das sei gewissenlos, das möch
 
 <!-- id: freud-14-07-0162 -->
 
-<a id="freud-14-07-0162"></a>
-
 <!-- gw-pages: 262 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 163 -->
@@ -1809,8 +1483,6 @@ Es ist vergeblich, daß Sie mir einwenden wollen, das sei gewissenlos, das möch
 Die Tatsachen bestehen; wir wollen hoffen, daß sie sich so aufklären lassen, wie Sie es meinen. Ich will versuchen, Ihnen auseinanderzusetzen, wie es möglich wird, daß ein Arzt sich in den Dingen der Psychoanalyse so benimmt, wie er es auf jedem anderen Gebiet sorgfältig vermeiden würde.
 
 <!-- id: freud-14-07-0163 -->
-
-<a id="freud-14-07-0163"></a>
 
 <!-- gw-pages: 262,263 -->
 <!-- gw-status: collated -->
@@ -1821,8 +1493,6 @@ Hier kommt in erster Linie in Betracht, daß der Arzt in der medizinischen Schul
 
 <!-- id: freud-14-07-0164 -->
 
-<a id="freud-14-07-0164"></a>
-
 <!-- gw-pages: 263 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 165 -->
@@ -1831,8 +1501,6 @@ Hier kommt in erster Linie in Betracht, daß der Arzt in der medizinischen Schul
 Die Psychiatrie hat darin recht und die medizinische Ausbildung ist offenbar ausgezeichnet. Wenn man von ihr aussagt, sie sei einseitig, so muß man erst den Standpunkt ausfindig machen, von dem aus diese Charakteristik zum Vorwurf wird. An sich ist ja jede Wissenschaft einseitig, sie muß es sein, indem sie sich auf bestimmte Inhalte, Gesichtspunkte, Methoden einschränkt. Es ist ein Widersinn, an dem ich keinen Anteil haben möchte, daß man eine Wissenschaft gegen eine andere ausspielt. Die Physik entwertet doch nicht die Chemie, sie kann sie nicht ersetzen, aber auch von ihr nicht vertreten werden. Die Psychoanalyse ist gewiß ganz besonders einseitig, als die Wissenschaft vom seelisch Unbewußten. Das Recht auf Einseitigkeit soll also den medizinischen Wissenschaften nicht bestritten werden.
 
 <!-- id: freud-14-07-0165 -->
-
-<a id="freud-14-07-0165"></a>
 
 <!-- gw-pages: 263,264 -->
 <!-- gw-status: collated -->
@@ -1843,8 +1511,6 @@ Der gesuchte Standpunkt findet sich erst, wenn man von der wissenschaftlichen Me
 
 <!-- id: freud-14-07-0166 -->
 
-<a id="freud-14-07-0166"></a>
-
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 167 -->
@@ -1853,8 +1519,6 @@ Der gesuchte Standpunkt findet sich erst, wenn man von der wissenschaftlichen Me
 Es wäre zu ertragen, wenn die medizinische Schulung den Ärzten bloß die Orientierung auf dem Gebiete der Neurosen versagte. Sie tut mehr; sie gibt ihnen eine falsche und schädliche Einstellung mit. Die Ärzte, deren Interesse für die psychischen Faktoren des Lebens nicht geweckt worden ist, sind nun allzu bereit, dieselben gering zu schätzen und als unwissenschaftlich zu bespötteln. Deshalb können sie nichts recht ernst nehmen, was mit ihnen zu tun hat, und fühlen die Verpflichtungen nicht, die sich von ihnen ableiten. Darum verfallen sie der laienhaften Respektlosigkeit vor der psychologischen Forschung und machen sich ihre Aufgabe leicht. Man muß ja die Neurotiker behandeln, weil sie Kranke sind und sich an den Arzt wenden, muß auch immer Neues versuchen. Aber wozu sich die Mühe einer langwierigen Vorbereitung auferlegen? Es wird auch so gehen; wer weiß, was das wert ist, was in den analytischen Instituten gelehrt wird. Je weniger sie vom Gegenstand verstehen, desto unternehmender werden sie. Nur der wirklich Wissende wird bescheiden, denn er weiß, wie unzulänglich dies Wissen ist.
 
 <!-- id: freud-14-07-0167 -->
-
-<a id="freud-14-07-0167"></a>
 
 <!-- gw-pages: 264,265 -->
 <!-- gw-status: collated -->
@@ -1865,8 +1529,6 @@ Der Vergleich der analytischen Spezialität mit anderen medizinischen Fächern, 
 
 <!-- id: freud-14-07-0168 -->
 
-<a id="freud-14-07-0168"></a>
-
 <!-- gw-pages: 265,266 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 169 -->
@@ -1875,8 +1537,6 @@ Der Vergleich der analytischen Spezialität mit anderen medizinischen Fächern, 
 Es gibt noch andere Verhältnisse, die sein Auftreten als analytischer Kurpfuscher begünstigen. Wenn er ohne ausreichende Vorbereitung Augenoperationen unternehmen wollte, so würde der Mißerfolg seiner Staarextraktionen und Iridektomien und das Wegbleiben der Patienten seinem Wagestück bald ein Ende bereiten. Die Ausübung der Analyse ist für ihn vergleichsweise ungefährlich. Das Publikum ist durch die durchschnittlich günstigen Ausgänge der Augenoperationen verwöhnt und erwartet sich Heilung vom Operateur. Wenn aber der „Nervenarzt“ seine Kranken nicht herstellt, so verwundert sich niemand darüber. Man ist durch die Erfolge der Therapie bei den Nervösen nicht verwöhnt worden, der Nervenarzt hat sich wenigstens „viel mit ihnen abgegeben“. Da läßt sich eben nicht viel machen, die Natur muß helfen oder die Zeit. Also beim Weib zuerst die Menstruation, dann die Heirat, später die Menopause. Am Ende hilft wirklich der Tod. Auch ist das, was der ärztliche Analytiker mit dem Nervösen vorgenommen hat, so unauffällig, daß sich daran kein Vorwurf klammern kann. Er hat ja keine Instrumente oder Medikamente verwendet, nur mit ihm geredet, versucht, ihm etwas ein- oder auszureden. Das kann doch nicht schaden, besonders wenn dabei vermieden wurde, peinliche oder aufregende Dinge zu berühren. Der ärztliche Analytiker, der sich von der strengen Unterweisung frei gemacht hat, wird gewiß den Versuch nicht unterlassen haben, die Analyse zu verbessern, ihr die Giftzähne auszubrechen und sie den Kranken angenehm zu machen. Und wie gut, wenn er bei diesem Versuch stehen geblieben, denn wenn er wirklich gewagt hat, Widerstände wachzurufen, und dann nicht wußte, wie ihnen zu begegnen ist, ja, dann kann er sich wirklich unbeliebt gemacht haben.
 
 <!-- id: freud-14-07-0169 -->
-
-<a id="freud-14-07-0169"></a>
 
 <!-- gw-pages: 266 -->
 <!-- gw-status: collated -->
@@ -1887,8 +1547,6 @@ Die Gerechtigkeit erfordert das Zugeständnis, daß die Tätigkeit des ungeschul
 
 <!-- id: freud-14-07-0170 -->
 
-<a id="freud-14-07-0170"></a>
-
 <!-- gw-pages: 266 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 171 -->
@@ -1897,8 +1555,6 @@ Die Gerechtigkeit erfordert das Zugeständnis, daß die Tätigkeit des ungeschul
 „Ich habe Ihre Schilderung des ärztlichen Kurpfuschers in der Analyse angehört, ohne Sie zu unterbrechen, nicht ohne den Eindruck zu empfangen, daß Sie von einer Feindseligkeit gegen die Ärzteschaft beherrscht werden, zu deren historischer Erklärung Sie mir selbst den Weg gezeigt haben. Aber ich gebe Ihnen eines zu: wenn schon Analysen gemacht werden sollen, so sollen sie von Leuten gemacht werden, die sich dafür gründlich ausgebildet haben. Und Sie glauben nicht, daß die Ärzte, die sich der Analyse zuwenden, mit der Zeit alles tun werden, um sich diese Ausbildung zu eigen zu machen?"
 
 <!-- id: freud-14-07-0171 -->
-
-<a id="freud-14-07-0171"></a>
 
 <!-- gw-pages: 266 -->
 <!-- gw-status: collated -->
@@ -1909,8 +1565,6 @@ Ich fürchte, nicht. Solange das Verhältnis der Schule zum analytischen Lehrins
 
 <!-- id: freud-14-07-0172 -->
 
-<a id="freud-14-07-0172"></a>
-
 <!-- gw-pages: 266,267 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 173 -->
@@ -1919,8 +1573,6 @@ Ich fürchte, nicht. Solange das Verhältnis der Schule zum analytischen Lehrins
 „Aber einer direkten Äußerung über die Frage der Laienanalyse scheinen Sie konsequent auszuweichen. Ich soll jetzt erraten, daß Sie vorschlagen, weil man die Ärzte, die analysieren wollen, nicht kontrollieren kann, soll man, gewissermaßen aus Rache, zu ihrer Bestrafung, ihnen das Monopol der Analyse abnehmen und diese ärztliche Tätigkeit auch den Laien eröffnen.“
 
 <!-- id: freud-14-07-0173 -->
-
-<a id="freud-14-07-0173"></a>
 
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
@@ -1931,8 +1583,6 @@ Ich weiß nicht, ob Sie meine Motive richtig erraten haben. Vielleicht kann ich 
 
 <!-- id: freud-14-07-0244 -->
 
-<a id="freud-14-07-0244"></a>
-
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 175 -->
@@ -1941,8 +1591,6 @@ Ich weiß nicht, ob Sie meine Motive richtig erraten haben. Vielleicht kann ich 
 „Was für bestimmte Vorschläge haben Sie also zu machen?"
 
 <!-- id: freud-14-07-0175 -->
-
-<a id="freud-14-07-0175"></a>
 
 <!-- gw-pages: 267,268 -->
 <!-- gw-status: collated -->
@@ -1953,8 +1601,6 @@ Ich bin noch nicht soweit, weiß auch nicht, ob ich überhaupt dahin kommen werd
 
 <!-- id: freud-14-07-0176 -->
 
-<a id="freud-14-07-0176"></a>
-
 <!-- gw-pages: 268,269,270 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 177 -->
@@ -1963,8 +1609,6 @@ Ich bin noch nicht soweit, weiß auch nicht, ob ich überhaupt dahin kommen werd
 Ich komme zu der Frage, deren Diskussion mir wichtiger erscheint. Ist die Ausübung der Psychoanalyse überhaupt ein Gegenstand, der behördlichem Eingreifen unterworfen werden soll, oder ist es zweckmäßiger, ihn der natürlichen Entwicklung zu überlassen? Ich werde gewiß hier keine Entscheidung treffen, aber ich nehme mir die Freiheit, Ihnen dieses Problem zur Überlegung vorzulegen. In unserem Vaterlande herrscht von alters her ein wahrer furor prohibendi, eine Neigung zum Bevormunden, Eingreifen und Verbieten, die, wie wir alle wissen, nicht gerade gute Früchte getragen hat. Es scheint, daß es im neuen, republikanischen Österreich noch nicht viel anders geworden ist. Ich vermute, daß Sie bei der Entscheidung über den Fall der Psychoanalyse, der uns jetzt beschäftigt, ein gewichtiges Wort mitzureden haben; ich weiß nicht, ob Sie die Lust oder den Einfluß haben werden, sich den bureaukratischen Neigungen zu widersetzen. Meine unmaßgeblichen Gedanken zu unserer Frage will ich Ihnen jedenfalls nicht ersparen. Ich meine, daß ein Überfluß an Verordnungen und Verboten der Autorität des Gesetzes schadet. Man kann beobachten: wo nur wenige Verbote bestehen, da werden sie sorgfältig eingehalten; wo man auf Schritt und Tritt von Verboten begleitet wird, da fühlt man förmlich die Versuchung, sich über sie hinwegzusetzen. Ferner, man ist noch kein Anarchist, wenn man bereit ist einzusehen, daß Gesetze und Verordnungen nach ihrer Herkunft nicht auf den Charakter der Heiligkeit und Unverletzlichkeit Anspruch haben können, daß sie oft inhaltlich unzulänglich und für unser Rechtsgefühl verletzend sind oder nach einiger Zeit so werden, und daß es bei der Schwerfälligkeit der die Gesellschaft leitenden Personen oft kein anderes Mittel zur Korrektur solch unzweckmäßiger Gesetze gibt, als sie herzhaft zu übertreten. Auch ist es ratsam, wenn man den Respekt vor Gesetzen und Verordnungen erhalten will, keine zu erlassen, deren Einhaltung und Übertretung schwer zu überwachen ist. Manches, was wir über die Ausübung der Analyse durch Ärzte gesagt haben, wäre hier für die eigentliche Laienanalyse, die das Gesetz unterdrücken will, zu wiederholen. Der Hergang der Analyse ist ein recht unscheinbarer, sie wendet weder Medikamente noch Instrumente an, besteht nur in Gesprächen und Austausch von Mitteilungen; es wird nicht leicht sein, einer Laienperson nachzuweisen, sie übe „Analyse“ aus, wenn sie behauptet, sie gebe nur Zuspruch, teile Aufklärungen aus und suche einen heilsamen menschlichen Einfluß auf seelisch Hilfsbedürftige zu gewinnen; das könne man ihr doch nicht verbieten, bloß darum, weil auch der Arzt es manchmal tue. In den Englisch sprechenden Ländern haben die Praktiken der „Christian Science“ eine große Verbreitung; eine Art von dialektischer Verleugnung der Übel im Leben durch Berufung auf die Lehren der christlichen Religion. Ich stehe nicht an zu behaupten, daß dies Verfahren eine bedauerliche Verirrung des menschlichen Geistes darstellt, aber wer würde in Amerika oder England daran denken, es zu verbieten und unter Strafe zu setzen? Fühlt sich denn die hohe Obrigkeit bei uns des rechten Weges zur Seligkeit so sicher, daß sie es wagen darf zu verhindern, daß jeder versuche „nach seiner Fasson selig zu werden“? Und zugegeben, daß viele sich selbst überlassen in Gefahren geraten und zu Schaden kommen, tut die Obrigkeit nicht besser daran, die Gebiete, die als unbetretbar gelten sollen, sorgfältig abzugrenzen und im übrigen, soweit es nur angeht, die Menschenkinder ihrer Erziehung durch Erfahrung und gegenseitige Beeinflussung zu überlassen? Die Psychoanalyse ist etwas so Neues in der Welt, die große Menge ist so wenig über sie orientiert, die Stellung der offiziellen Wissenschaft zu ihr noch so schwankend, daß es mir voreilig erscheint, jetzt schon mit gesetzlichen Vorschriften in die Entwicklung einzugreifen. Lassen wir die Kranken selbst die Entdeckung machen, daß es schädlich für sie ist, seelische Hilfe bei Personen zu suchen, die nicht gelernt haben, wie man sie leistet. Klären wir sie darüber auf und warnen sie davor, dann werden wir uns erspart haben, es ihnen zu verbieten. Auf italienischen Landstraßen zeigen die Leitungsträger die knappe und eindrucksvolle Aufschrift: Chi tocca, muore. Das reicht vollkommen hin, um das Benehmen der Passanten gegen herabhängende Drähte zu regeln. Die entsprechenden deutschen Warnungen sind von einer überflüssigen und beleidigenden Weitschweifigkeit: Das Berühren der Leitungsdrähte ist, weil lebensgefährlich, strengstens verboten. Wozu das Verbot? Wem sein Leben lieb ist, der erteilt es sich selbst, und wer sich auf diesem Wege umbringen will, der fragt nicht nach Erlaubnis.
 
 <!-- id: freud-14-07-0239 -->
-
-<a id="freud-14-07-0239"></a>
 
 <!-- gw-pages: 270,271 -->
 <!-- gw-status: collated -->
@@ -1975,8 +1619,6 @@ Ich komme zu der Frage, deren Diskussion mir wichtiger erscheint. Ist die Ausüb
 
 <!-- id: freud-14-07-0178 -->
 
-<a id="freud-14-07-0178"></a>
-
 <!-- gw-pages: 271 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 179 -->
@@ -1985,8 +1627,6 @@ Ich komme zu der Frage, deren Diskussion mir wichtiger erscheint. Ist die Ausüb
 Ich kann nicht sagen, daß ich ein Bewunderer dieser Maßnahmen bin. Die letztere ist ein ganz unzweifelhafter Übergriff der polizeilichen Bevormundung zum Schaden der intellektuellen Freiheit. Ich bin außer dem Verdacht, den sogenannt okkulten Phänomenen viel Glauben entgegenzubringen oder gar Sehnsucht nach ihrer Anerkennung zu verspüren; aber durch solche Verbote wird man das Interesse der Menschen für diese angebliche Geheimwelt nicht ersticken. Vielleicht hat man im Gegenteil etwas sehr Schädliches getan, der unparteiischen Wißbegierde den Weg verschlossen, zu einem befreienden Urteil über diese bedrückenden Möglichkeiten zu kommen. Aber dies auch nur wieder für Österreich. In anderen Ländern stößt auch die „parapsychische“ Forschung auf keine gesetzlichen Hindernisse. Der Fall der Hypnose liegt etwas anders als der der Analyse. Die Hypnose ist die Hervorrufung eines abnormen Seelenzustandes und dient den Laien heute nur als Mittel zur Schaustellung. Hätte sich die anfänglich so hoffnungsvolle hypnotische Therapie gehalten, so wären ähnliche Verhältnisse wie die der Analyse entstanden. Übrigens erbringt die Geschichte der Hypnose ein Präzedenz zum Schicksal der Analyse nach anderer Richtung. Als ich ein junger Dozent der Neuropathologie war, eiferten die Ärzte in der leidenschaftlichsten Weise gegen die Hypnose, erklärten sie für einen Schwindel, ein Blendwerk des Teufels und einen höchst gefährlichen Eingriff. Heute haben sie dieselbe Hypnose monopolisiert, - bedienen sich ihrer ungescheut als Untersuchungsmethode und für manche Nervenärzte ist sie noch immer das Hauptmittel ihrer Therapie.
 
 <!-- id: freud-14-07-0179 -->
-
-<a id="freud-14-07-0179"></a>
 
 <!-- gw-pages: 271,272 -->
 <!-- gw-status: collated -->
@@ -1997,8 +1637,6 @@ Ich habe Ihnen aber bereits gesagt, ich denke nicht daran, Vorschläge zu machen
 
 <!-- id: freud-14-07-0180 -->
 
-<a id="freud-14-07-0180"></a>
-
 <!-- gw-pages: 272 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 181 -->
@@ -2007,8 +1645,6 @@ Ich habe Ihnen aber bereits gesagt, ich denke nicht daran, Vorschläge zu machen
 ## VII
 
 <!-- id: freud-14-07-0181 -->
-
-<a id="freud-14-07-0181"></a>
 
 <!-- gw-pages: 272 -->
 <!-- gw-status: collated -->
@@ -2019,8 +1655,6 @@ Ich habe Ihnen aber bereits gesagt, ich denke nicht daran, Vorschläge zu machen
 
 <!-- id: freud-14-07-0182 -->
 
-<a id="freud-14-07-0182"></a>
-
 <!-- gw-pages: 273 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 183 -->
@@ -2029,8 +1663,6 @@ Ich habe Ihnen aber bereits gesagt, ich denke nicht daran, Vorschläge zu machen
 Ich sehe, Sie sind gut informiert, es ist so. Zwar nicht alle, aber ein guter Teil meiner ärztlichen Mitarbeiter hält in dieser Sache nicht zu mir, tritt für das ausschließliche Anrecht der Ärzte auf die analytische Behandlung der Neurotiker ein. Sie ersehen daraus, daß es auch in unserem Lager Meinungsverschiedenheiten geben darf. Meine Parteinahme ist bekannt und der Gegensatz im Punkte der Laienanalyse hebt unser Einvernehmen nicht auf. Wie ich Ihnen das Verhalten dieser meiner Schüler erklären kann? Sicher weiß ich es nicht, ich denke, es wird die Macht des Standesbewußtseins sein. Sie haben eine andere Entwicklung gehabt als ich, fühlen sich noch unbehaglich in der Isolierung von den Kollegen, möchten gerne als vollberechtigt von der profession aufgenommen werden und sind bereit, für diese Toleranz ein Opfer zu bringen, an einer Stelle, deren Lebenswichtigkeit ihnen nicht einleuchtet. Vielleicht ist es anders; ihnen Motive der Konkurrenz unterzuschieben, hieße nicht nur sie einer niedrigen Gesinnung zu beschuldigen, sondern auch ihnen eine sonderbare Kurzsichtigkeit zuzutrauen. Sie sind ja immer bereit, andere Ärzte in die Analyse einzuführen, und ob sie die verfügbaren Patienten mit Kollegen oder mit Laien zu teilen haben, kann für ihre materielle Lage nur gleichgiltig sein. Wahrscheinlich kommt aber noch etwas anderes in Betracht. Diese meine Schüler mögen unter dem Einfluß gewisser Momente stehen, welche dem Arzt in der analytischen Praxis den unzweifelhaften Vorzug vor dem Laien sichern.
 
 <!-- id: freud-14-07-0183 -->
-
-<a id="freud-14-07-0183"></a>
 
 <!-- gw-pages: 273 -->
 <!-- gw-status: collated -->
@@ -2041,8 +1673,6 @@ Ich sehe, Sie sind gut informiert, es ist so. Zwar nicht alle, aber ein guter Te
 
 <!-- id: freud-14-07-0184 -->
 
-<a id="freud-14-07-0184"></a>
-
 <!-- gw-pages: 273 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 185 -->
@@ -2051,8 +1681,6 @@ Ich sehe, Sie sind gut informiert, es ist so. Zwar nicht alle, aber ein guter Te
 Das Zugeständnis wird mir nicht schwer. Es mag Ihnen zeigen, daß ich nicht so leidenschaftlich verblendet bin, wie Sie annehmen. Ich habe die Erwähnung dieser Verhältnisse aufgeschoben, weil ihre Diskussion wiederum theoretische Erörterungen nötig machen wird.
 
 <!-- id: freud-14-07-0185 -->
-
-<a id="freud-14-07-0185"></a>
 
 <!-- gw-pages: 273 -->
 <!-- gw-status: collated -->
@@ -2063,8 +1691,6 @@ Das Zugeständnis wird mir nicht schwer. Es mag Ihnen zeigen, daß ich nicht so 
 
 <!-- id: freud-14-07-0186 -->
 
-<a id="freud-14-07-0186"></a>
-
 <!-- gw-pages: 273,274 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 187 -->
@@ -2073,8 +1699,6 @@ Das Zugeständnis wird mir nicht schwer. Es mag Ihnen zeigen, daß ich nicht so 
 Da ist zuerst die Frage der Diagnose. Wenn man einen Kranken, der an sogenannt nervösen Störungen leidet, in analytische Behandlung nimmt, will man vorher die Sicherheit haben, — soweit sie eben erreichbar ist, — daß er sich für diese Therapie eignet, daß man ihm also auf diesem Wege helfen kann. Das ist aber nur der Fall, wenn er wirklich eine Neurose hat.
 
 <!-- id: freud-14-07-0187 -->
-
-<a id="freud-14-07-0187"></a>
 
 <!-- gw-pages: 274 -->
 <!-- gw-status: collated -->
@@ -2085,8 +1709,6 @@ Da ist zuerst die Frage der Diagnose. Wenn man einen Kranken, der an sogenannt n
 
 <!-- id: freud-14-07-0188 -->
 
-<a id="freud-14-07-0188"></a>
-
 <!-- gw-pages: 274 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 189 -->
@@ -2095,8 +1717,6 @@ Da ist zuerst die Frage der Diagnose. Wenn man einen Kranken, der an sogenannt n
 Hier ist eben die Stelle für eine neue Komplikation. Man erkennt es nicht immer mit voller Sicherheit. Der Kranke kann das äußere Bild einer Neurose zeigen, und doch kann es etwas anderes sein, der Beginn einer unheilbaren Geisteskrankheit, die Vorbereitung eines zerstörenden Gehirnprozesses. Die Unterscheidung — Differentialdiagnose — ist nicht immer leicht und nicht in jeder Phase sofort zu machen. Die Verantwortlichkeit für eine solche Entscheidung kann natürlich nur der Arzt übernehmen. Sie wird ihm, wie gesagt, nicht immer leicht gemacht. Der Krankheitsfall kann längere Zeit ein harmloses Gepräge tragen, bis sich endlich doch seine böse Natur herausstellt. Es ist ja auch eine regelmäßige Befürchtung der Nervösen, ob sie nicht geisteskrank werden können. Wenn der Arzt aber einen solchen Fall eine Zeitlang verkannt hat oder im unklaren über ihn geblieben ist, so macht es nicht viel aus, es ist kein Schaden angestellt worden und nichts Überflüssiges geschehen. Die analytische Behandlung dieses Kranken hätte ihm zwar auch keinen Schaden gebracht, aber sie wäre als überflüssiger Aufwand bloßgestellt. Überdies würden sich gewiß genug Leute finden, die den schlechten Ausgang der Analyse zur Last legen werden. Mit Unrecht freilich, aber solche Anlässe sollten vermieden werden.
 
 <!-- id: freud-14-07-0189 -->
-
-<a id="freud-14-07-0189"></a>
 
 <!-- gw-pages: 274 -->
 <!-- gw-status: collated -->
@@ -2107,8 +1727,6 @@ Hier ist eben die Stelle für eine neue Komplikation. Man erkennt es nicht immer
 
 <!-- id: freud-14-07-0190 -->
 
-<a id="freud-14-07-0190"></a>
-
 <!-- gw-pages: 274,275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 191 -->
@@ -2117,8 +1735,6 @@ Hier ist eben die Stelle für eine neue Komplikation. Man erkennt es nicht immer
 Durchaus nicht. Es bekräftigt nur von neuem, daß die Neurotiker ein Ärgernis und eine Verlegenheit sind, für alle Parteien, also auch für die Analytiker. Vielleicht löse ich aber Ihre Verwirrung wieder, wenn ich meine neuen Mitteilungen in korrekteren Ausdruck kleide. Es ist wahrscheinlich richtiger, von den Fällen, die uns jetzt beschäftigen, auszusagen, sie haben wirklich eine Neurose entwickelt, aber diese sei nicht psychogen, sondern somatogen, habe nicht seelische, sondern körperliche Ursachen. Können Sie mich verstehen?
 
 <!-- id: freud-14-07-0191 -->
-
-<a id="freud-14-07-0191"></a>
 
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
@@ -2129,8 +1745,6 @@ Durchaus nicht. Es bekräftigt nur von neuem, daß die Neurotiker ein Ärgernis 
 
 <!-- id: freud-14-07-0192 -->
 
-<a id="freud-14-07-0192"></a>
-
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 193 -->
@@ -2139,8 +1753,6 @@ Durchaus nicht. Es bekräftigt nur von neuem, daß die Neurotiker ein Ärgernis 
 Nun, das läßt sich doch machen, wenn man nur den Komplikationen der lebenden Substanz Rechnung tragen will. Worin fanden wir das Wesen einer Neurose? Darin, daß das Ich, die durch den Einfluß der Außenwelt emporgezüchtete höhere Organisation des seelischen Apparats, nicht imstande ist, seine Funktion der Vermittlung zwischen Es und Realität zu erfüllen, daß es sich in seiner Schwäche von Triebanteilen des Es zurückzieht und sich dafür die Folgen dieses Verzichts in Form von Einschränkungen, Symptomen und erfolglosen Reaktionsbildungen gefallen lassen muß.
 
 <!-- id: freud-14-07-0193 -->
-
-<a id="freud-14-07-0193"></a>
 
 <!-- gw-pages: 275,276 -->
 <!-- gw-status: collated -->
@@ -2151,8 +1763,6 @@ Eine solche Schwäche des Ichs hat bei uns allen regelmäßig in der Kindheit st
 
 <!-- id: freud-14-07-0194 -->
 
-<a id="freud-14-07-0194"></a>
-
 <!-- gw-pages: 276 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 195 -->
@@ -2161,8 +1771,6 @@ Eine solche Schwäche des Ichs hat bei uns allen regelmäßig in der Kindheit st
 Halten wir nur daran fest: der Knoten- und Drehpunkt der ganzen Situation ist die relative Stärke der Ichorganisation. Wir haben es dann leicht, unsere ätiologische Übersicht zu vervollständigen. Als die sozusagen normalen Ursachen der Nervosität kennen wir bereits die kindliche Ichschwäche, die Aufgabe der Bewältigung der Frühregungen der Sexualität und die Einwirkungen der eher zufälligen Kindheitserlebnisse. Ist es aber nicht möglich, daß auch andere Momente eine Rolle spielen, die aus der Zeit vor dem Kinderleben stammen? Zum Beispiel eine angeborene Stärke und Unbändigkeit des Trieblebens im Es, die dem Ich von vornherein zu große Aufgaben stellt? Oder eine besondere Entwicklungsschwäche des Ichs aus unbekannten Gründen? Selbstverständlich müssen diese Momente zu einer ätiologischen Bedeutung kommen, in manchen Fällen zu einer überragenden. Mit der Triebstärke im Es haben wir jedesmal zu rechnen; wo sie exzessiv entwickelt ist, steht es schlecht um die Aussichten unserer Therapie. Von den Ursachen einer Entwicklungshemmung des Ichs wissen wir noch zu wenig. Dies wären also die Fälle von Neurose mit wesentlich konstitutioneller Grundlage. Ohne irgendeine solche konstitutionelle, kongenitale Begünstigung kommt wohl kaum eine Neurose zustande.
 
 <!-- id: freud-14-07-0195 -->
-
-<a id="freud-14-07-0195"></a>
 
 <!-- gw-pages: 276,277 -->
 <!-- gw-status: collated -->
@@ -2173,8 +1781,6 @@ Wenn aber die relative Schwäche des Ichs das für die Entstehung der Neurose en
 
 <!-- id: freud-14-07-0196 -->
 
-<a id="freud-14-07-0196"></a>
-
 <!-- gw-pages: 277 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 197 -->
@@ -2183,8 +1789,6 @@ Wenn aber die relative Schwäche des Ichs das für die Entstehung der Neurose en
 „Jetzt gefallen Sie mir besser, Sie haben endlich gesprochen wie ein Arzt. Nun erwarte ich das Zugeständnis, daß eine so komplizierte ärztliche Sache wie eine Neurose nur von einem Arzt gehandhabt werden kann.“
 
 <!-- id: freud-14-07-0197 -->
-
-<a id="freud-14-07-0197"></a>
 
 <!-- gw-pages: 277 -->
 <!-- gw-status: collated -->
@@ -2195,8 +1799,6 @@ Ich besorge, Sie schießen damit über das Ziel hinaus. Was wir besprochen haben
 
 <!-- id: freud-14-07-0198 -->
 
-<a id="freud-14-07-0198"></a>
-
 <!-- gw-pages: 277 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 199 -->
@@ -2205,8 +1807,6 @@ Ich besorge, Sie schießen damit über das Ziel hinaus. Was wir besprochen haben
 „Also kann der Laienanalytiker auch während der Analyse den Arzt nicht entbehren. Ein neues Argument gegen seine Brauchbarkeit."
 
 <!-- id: freud-14-07-0199 -->
-
-<a id="freud-14-07-0199"></a>
 
 <!-- gw-pages: 277,278 -->
 <!-- gw-status: collated -->
@@ -2217,8 +1817,6 @@ Nein, aus dieser Möglichkeit läßt sich kein Argument gegen den Laienanalytike
 
 <!-- id: freud-14-07-0200 -->
 
-<a id="freud-14-07-0200"></a>
-
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 201 -->
@@ -2227,8 +1825,6 @@ Nein, aus dieser Möglichkeit läßt sich kein Argument gegen den Laienanalytike
 „Das verstehe ich nicht.“
 
 <!-- id: freud-14-07-0201 -->
-
-<a id="freud-14-07-0201"></a>
 
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
@@ -2239,8 +1835,6 @@ Es besteht nämlich die technische Vorschrift, daß der Analytiker, wenn solch z
 
 <!-- id: freud-14-07-0202 -->
 
-<a id="freud-14-07-0202"></a>
-
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 203 -->
@@ -2249,8 +1843,6 @@ Es besteht nämlich die technische Vorschrift, daß der Analytiker, wenn solch z
 „Und warum ist etwas, was mir so überflüssig erscheint, vorgeschrieben?"
 
 <!-- id: freud-14-07-0203 -->
-
-<a id="freud-14-07-0203"></a>
 
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
@@ -2261,8 +1853,6 @@ Es ist nicht überflüssig, hat sogar mehrere Begründungen. Erstens läßt sich
 
 <!-- id: freud-14-07-0204 -->
 
-<a id="freud-14-07-0204"></a>
-
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 205 -->
@@ -2271,8 +1861,6 @@ Es ist nicht überflüssig, hat sogar mehrere Begründungen. Erstens läßt sich
 „Ihre Stellung zur Laienanalyse wird mir jetzt klar. Sie beharren dabei, daß es Laienanalytiker geben muß. Da Sie deren Unzulänglichkeit für ihre Aufgabe aber nicht bestreiten können, tragen Sie alles zusammen, was zur Entschuldigung und Erleichterung ihrer Existenz dienen kann. Ich sehe aber überhaupt nicht ein, wozu es Laienanalytiker geben soll, die doch nur Therapeuten zweiter Klasse sein können. Ich will meinetwegen von den paar Laien absehen, die bereits zu Analytikern ausgebildet sind, aber neue sollten nicht geschaffen werden und die Lehrinstitute müßten sich verpflichten, Laien nicht mehr zur Ausbildung anzunehmen."
 
 <!-- id: freud-14-07-0205 -->
-
-<a id="freud-14-07-0205"></a>
 
 <!-- gw-pages: 278,279 -->
 <!-- gw-status: collated -->
@@ -2283,8 +1871,6 @@ Ich bin mit Ihnen einverstanden, wenn sich zeigen läßt, daß durch diese Einsc
 
 <!-- id: freud-14-07-0206 -->
 
-<a id="freud-14-07-0206"></a>
-
 <!-- gw-pages: 279 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 207 -->
@@ -2293,8 +1879,6 @@ Ich bin mit Ihnen einverstanden, wenn sich zeigen läßt, daß durch diese Einsc
 Nun, für den Kranken ist es gleichgiltig, ob der Analytiker Arzt ist oder nicht, wenn nur die Gefahr einer Verkennung seines Zustandes durch die angeforderte ärztliche Begutachtung vor Beginn der Behandlung und bei gewissen Zwischenfällen während derselben ausgeschaltet wird. Für ihn ist es ungleich wichtiger, daß der Analytiker über die persönlichen Eigenschaften verfügt, die ihn vertrauenswürdig machen, und daß er jene Kenntnisse und Einsichten sowie jene Erfahrungen erworben hat, die ihn allein zur Erfüllung seiner Aufgabe befähigen. Man könnte meinen, daß es der Autorität des Analytikers schaden muß, wenn der Patient weiß, daß er kein Arzt ist und in manchen Situationen der Anlehnung an den Arzt nicht entbehren kann. Wir haben es selbstverständlich niemals unterlassen, die Patienten über die Qualifikation des Analytikers zu unterrichten, und konnten uns überzeugen, daß die Standesvorurteile bei ihnen keinen Anklang finden, daß sie bereit sind, die Heilung anzunehmen, von welcher Seite immer sie ihnen geboten wird, was übrigens der Ärztestand zu seiner lebhaften Kränkung längst erfahren hat. Auch sind ja die Laienanalytiker, die heute Analyse ausüben, keine beliebigen, hergelaufenen Individuen, sondern Personen von akademischer Bildung, Doktoren der Philosophie, Pädagogen und einzelne Frauen von großer Lebenserfahrung und überragender Persönlichkeit. Die Analyse, der sich alle Kandidaten eines analytischen Lehrinstituts unterziehen müssen, ist gleichzeitig der beste Weg, um über ihre persönliche Eignung zur Ausübung der anspruchsvollen Tätigkeit Aufschluß zu gewinnen.
 
 <!-- id: freud-14-07-0207 -->
-
-<a id="freud-14-07-0207"></a>
 
 <!-- gw-pages: 279,280 -->
 <!-- gw-status: collated -->
@@ -2305,8 +1889,6 @@ Nun zum Interesse der Ärzte. Ich kann nicht glauben, daß es durch die Einverle
 
 <!-- id: freud-14-07-0208 -->
 
-<a id="freud-14-07-0208"></a>
-
 <!-- gw-pages: 280 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 209 -->
@@ -2315,8 +1897,6 @@ Nun zum Interesse der Ärzte. Ich kann nicht glauben, daß es durch die Einverle
 Sie wollen aber vielleicht das ärztliche Studium nicht mit der Vorbereitung für die analytische Praxis belasten und halten es für zweckmäßiger, daß die zukünftigen Analytiker sich erst nach Vollendung ihrer medizinischen Studien um die erforderliche Ausbildung bekümmern. Sie können sagen, daß der dadurch verursachte Zeitverlust praktisch nicht in Betracht kommt, weil ein junger Mann vor dreißig Jahren doch niemals das Zutrauen beim Patienten genießen wird, welches die Bedingung einer seelischen Hilfeleistung ist. Darauf wäre zwar zu antworten, daß auch der neugebackene Arzt für körperliche Leiden nicht auf allzu großen Respekt bei den Kranken zu rechnen hat, und daß der junge Analytiker seine Zeit sehr wohl damit ausfüllen könnte, an einer psychoanalytischen Poliklinik unter der Kontrolle erfahrener Praktiker zu arbeiten.
 
 <!-- id: freud-14-07-0209 -->
-
-<a id="freud-14-07-0209"></a>
 
 <!-- gw-pages: 280,281,282 -->
 <!-- gw-status: collated -->
@@ -2327,8 +1907,6 @@ Wichtiger erscheint mir aber, daß Sie mit diesem Vorschlag eine Kraftvergeudung
 
 <!-- id: freud-14-07-0210 -->
 
-<a id="freud-14-07-0210"></a>
-
 <!-- gw-pages: 282 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 211 -->
@@ -2337,8 +1915,6 @@ Wichtiger erscheint mir aber, daß Sie mit diesem Vorschlag eine Kraftvergeudung
 Es ist ungerecht und unzweckmäßig, einen Menschen, der den andern von der Pein einer Phobie oder einer Zwangsvorstellung befreien will, zum Umweg über das medizinische Studium zu zwingen. Es wird auch keinen Erfolg haben, wenn es nicht gelingt, die Analyse überhaupt zu unterdrücken. Stellen Sie sich eine Landschaft vor, in der zu einem gewissen Aussichtspunkt zwei Wege führen, der eine kurz und geradlinig, der andere lang, gewunden und umwegig. Den kurzen Weg versuchen Sie durch eine Verbottafel zu sperren, vielleicht, weil er an einigen Blumenbeeten vorbeiführt, die Sie geschont wissen wollen. Sie haben nur dann Aussicht, daß Ihr Verbot respektiert wird, wenn der kurze Weg steil und mühselig ist, während der längere sanft aufwärts führt. Verhält es sich aber anders und ist im Gegenteil der Umweg der beschwerlichere, so können Sie leicht den Nutzen Ihres Verbots und das Schicksal Ihrer Blumenbeete erraten. Ich besorge, Sie werden die Laien ebensowenig zwingen können, Medizin zu studieren, wie es mir gelingen wird, die Ärzte zu bewegen, daß sie Analyse lernen. Sie kennen ja auch die menschliche Natur.
 
 <!-- id: freud-14-07-0211 -->
-
-<a id="freud-14-07-0211"></a>
 
 <!-- gw-pages: 282 -->
 <!-- gw-status: collated -->
@@ -2349,8 +1925,6 @@ Es ist ungerecht und unzweckmäßig, einen Menschen, der den andern von der Pein
 
 <!-- id: freud-14-07-0212 -->
 
-<a id="freud-14-07-0212"></a>
-
 <!-- gw-pages: 282,283 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 213 -->
@@ -2359,8 +1933,6 @@ Es ist ungerecht und unzweckmäßig, einen Menschen, der den andern von der Pein
 Ich kann nicht vorhersehen, welcher der Ausweg aus diesen Schwierigkeiten sein wird, bin auch nicht dazu berufen, ihn anzugeben. Ich sehe nur zweierlei, erstens, daß die Analyse für Sie eine Verlegenheit ist, sie sollte am besten nicht existieren, — gewiß, auch der Neurotiker ist eine Verlegenheit, — und zweitens, daß vorläufig allen Interessen Rechnung getragen wird, wenn sich die Ärzte entschließen, eine Klasse von Therapeuten zu tolerieren, die ihnen die mühselige Behandlung der so enorm häufigen psychogenen Neurosen abnimmt und zum Vorteil dieser Kranken in steter Fühlung mit ihnen bleibt.
 
 <!-- id: freud-14-07-0213 -->
-
-<a id="freud-14-07-0213"></a>
 
 <!-- gw-pages: 283 -->
 <!-- gw-status: collated -->
@@ -2371,8 +1943,6 @@ Ich kann nicht vorhersehen, welcher der Ausweg aus diesen Schwierigkeiten sein w
 
 <!-- id: freud-14-07-0214 -->
 
-<a id="freud-14-07-0214"></a>
-
 <!-- gw-pages: 283 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 215 -->
@@ -2381,8 +1951,6 @@ Ich kann nicht vorhersehen, welcher der Ausweg aus diesen Schwierigkeiten sein w
 Gewiß, ich wollte ja noch ein drittes Interesse in Betracht ziehen, das der Wissenschaft. Was ich da zu sagen habe, wird Ihnen wenig nahe gehen, desto mehr bedeutet es mir.
 
 <!-- id: freud-14-07-0215 -->
-
-<a id="freud-14-07-0215"></a>
 
 <!-- gw-pages: 283,284 -->
 <!-- gw-status: collated -->
@@ -2393,8 +1961,6 @@ Wir halten es nämlich gar nicht für wünschenswert, daß die Psychoanalyse von
 
 <!-- id: freud-14-07-0216 -->
 
-<a id="freud-14-07-0216"></a>
-
 <!-- gw-pages: 284 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 217 -->
@@ -2403,8 +1969,6 @@ Wir halten es nämlich gar nicht für wünschenswert, daß die Psychoanalyse von
 Denn hier entrollt sich ein weiter Zusammenhang, in den man nicht ohne Schaden eingreifen kann. Wenn die Vertreter der verschiedenen Geisteswissenschaften die Psychoanalyse erlernen sollen, um deren Methoden und Gesichtspunkte auf ihr Material anzuwenden, so reicht es nicht aus, daß sie sich an die Ergebnisse halten, die in der analytischen Literatur niedergelegt sind. Sie werden die Analyse verstehen lernen müssen auf dem einzigen Weg, der dazu offen steht, indem sie sich selbst einer Analyse unterziehen. Zu den Neurotikern, die der Analyse bedürfen, käme so eine zweite Klasse von Personen hinzu, die die Analyse aus intellektuellen Motiven annehmen, die nebenbei erzielte Erhöhung ihrer Leistungsfähigkeit aber gewiß gerne begrüßen werden. Zur Durchführung dieser Analysen bedarf es einer Anzahl von Analytikern, für die etwaige Kenntnisse in der Medizin besonders geringe Bedeutung haben werden. Aber diese — Lehranalytiker wollen wir sie heißen — müssen eine besonders sorgfältige Ausbildung erfahren haben. Will man ihnen diese nicht verkümmern, so muß man ihnen Gelegenheit geben, Erfahrungen an lehrreichen und beweisenden Fällen zu sammeln, und da gesunde Menschen, denen auch das Motiv der Wißbegierde abgeht, sich nicht einer Analyse unterziehen, können es wiederum nur Neurotiker sein, an denen — unter sorgsamer Kontrolle — die Lehranalytiker für ihre spätere, nichtärztliche Tätigkeit erzogen werden. Das Ganze erfordert aber ein gewisses Maß von Bewegungsfreiheit und verträgt keine kleinlichen Beschränkungen.
 
 <!-- id: freud-14-07-0217 -->
-
-<a id="freud-14-07-0217"></a>
 
 <!-- gw-pages: 284,285 -->
 <!-- gw-status: collated -->
@@ -2415,8 +1979,6 @@ Vielleicht glauben Sie nicht an diese rein theoretischen Interessen der Psychoan
 
 <!-- id: freud-14-07-0218 -->
 
-<a id="freud-14-07-0218"></a>
-
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 219 -->
@@ -2425,8 +1987,6 @@ Vielleicht glauben Sie nicht an diese rein theoretischen Interessen der Psychoan
 Übrigens, um zu unserer Frage der analytischen Behandlung erwachsener Nervöser zurückzukehren, auch hier haben wir noch nicht alle Gesichtspunkte erschöpft. Unsere Kultur übt einen fast unerträglichen Druck auf uns aus, sie verlangt nach einem Korrektiv. Ist es zu phantastisch zu erwarten, daß die Psychoanalyse trotz ihrer Schwierigkeiten zur Leistung berufen sein könnte, die Menschen für ein solches Korrektiv vorzubereiten? Vielleicht kommt noch einmal ein Amerikaner auf den Einfall, es sich ein Stück Geld kosten zu lassen, um die social workers seines Landes analytisch zu schulen und eine Hilfstruppe zur Bekämpfung der kulturellen Neurosen aus ihnen zu machen.
 
 <!-- id: freud-14-07-0219 -->
-
-<a id="freud-14-07-0219"></a>
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
@@ -2437,8 +1997,6 @@ Vielleicht glauben Sie nicht an diese rein theoretischen Interessen der Psychoan
 
 <!-- id: freud-14-07-0220 -->
 
-<a id="freud-14-07-0220"></a>
-
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 221 -->
@@ -2447,8 +2005,6 @@ Vielleicht glauben Sie nicht an diese rein theoretischen Interessen der Psychoan
 Warum nicht, unsere Phantasie arbeitet ja immer nach Mustern. Der Strom von Lernbegierigen, der dann nach Europa fluten wird, wird an Wien vorbeigehen müssen, denn hier mag die analytische Entwicklung einem frühzeitigen Verbottrauma erlegen sein. Sie lächeln? Ich sage das nicht, um Ihr Urteil zu bestechen, gewiß nicht. Ich weiß ja, Sie schenken mir keinen Glauben, kann Ihnen auch nicht dafür einstehen, daß es so kommen wird. Aber eines weiß ich. Es ist nicht gar so wichtig, welche Entscheidung Sie in der Frage der Laienanalyse fällen. Es kann eine lokale Wirkung haben. Aber das, worauf es ankommt, die inneren Entwicklungsmöglichkeiten der Psychoanalyse, sind doch durch Verordnungen und Verbote nicht zu treffen.
 
 <!-- id: freud-14-07-0241 -->
-
-<a id="freud-14-07-0241"></a>
 
 <!-- gw-pages: 287 -->
 <!-- gw-status: collated -->
@@ -2459,8 +2015,6 @@ Warum nicht, unsere Phantasie arbeitet ja immer nach Mustern. Der Strom von Lern
 
 <!-- id: freud-14-07-0222 -->
 
-<a id="freud-14-07-0222"></a>
-
 <!-- gw-pages: 287,288 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 223 -->
@@ -2470,8 +2024,6 @@ Warum nicht, unsere Phantasie arbeitet ja immer nach Mustern. Der Strom von Lern
 Der unmittelbare Anlaß zur Abfassung meiner kleinen Schrift, an welche die hier vorstehenden Diskussionen[²](#freud-14-07-0242) anknüpfen, war die Anklage unseres nichtärztlichen Kollegen Dr. Th. Reik wegen Kurpfuscherei bei der Wiener Behörde. Es dürfte allgemein bekannt geworden sein, daß diese Klage fallen gelassen wurde, nachdem alle Vorerhebungen durchgeführt und verschiedene Gutachten eingeholt worden waren. Ich glaube nicht, daß dies ein Erfolg meines Buches war; der Fall lag wohl zu ungünstig für die Klageführung und die Person, die sich als geschädigt beschwert hatte, erwies sich als wenig vertrauenswürdig. Die Einstellung des Verfahrens gegen Dr. Reik hat wahrscheinlich nicht die Bedeutung einer prinzipiellen Entscheidung des Wiener Gerichts in der Frage der Laienanalyse. Als ich die Figur des „unparteiischen“ Partners in meiner Tendenzschrift schuf, schwebte mir die Person eines unserer hohen Funktionäre vor, eines Mannes von wohlwollender Gesinnung und nicht gewöhnlicher Integrität, mit dem ich selbst ein Gespräch über die Causa Reik geführt und dem ich dann, wie er gewünscht, ein privates Gutachten darüber überreicht hatte. Ich wußte, daß es mir nicht gelungen war, ihn zu meiner Ansicht zu bekehren, und darum ließ ich auch meinen Dialog mit dem Unparteiischen nicht in eine Einigung ausgehen.
 
 <!-- id: freud-14-07-0242 -->
-
-<a id="freud-14-07-0242"></a>
 
 <!-- gw-pages: 287 -->
 <!-- gw-status: collated -->
@@ -2485,8 +2037,6 @@ Der unmittelbare Anlaß zur Abfassung meiner kleinen Schrift, an welche die hier
 
 <!-- id: freud-14-07-0223 -->
 
-<a id="freud-14-07-0223"></a>
-
 <!-- gw-pages: 288 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 225 -->
@@ -2495,8 +2045,6 @@ Der unmittelbare Anlaß zur Abfassung meiner kleinen Schrift, an welche die hier
 Ich habe auch nicht erwartet, daß es mir gelingen werde, eine einheitliche Stellungnahme zum Problem der Laienanalyse bei den Analytikern selbst herbeizuführen. Wer in dieser Sammlung die Äußerung der Ungarischen Gesellschaft mit der der New Yorker Gruppe zusammenhält, wird vielleicht annehmen, meine Schrift habe gar nichts ausgerichtet, jedermann halte den Standpunkt fest, den er auch vorher vertreten. Allein auch dies glaube ich nicht. Ich meine, viele Kollegen werden ihre extreme Parteinahme ermäßigt haben, die meisten haben meine Auffassung angenommen, daß das Problem der Laienanalyse nicht nach hergebrachten Gepflogenheiten entschieden werden darf, sondern einer neuartigen Situation entspringt und darum eine neue Urteilsfällung fordert.
 
 <!-- id: freud-14-07-0224 -->
-
-<a id="freud-14-07-0224"></a>
 
 <!-- gw-pages: 288,289 -->
 <!-- gw-status: collated -->
@@ -2507,8 +2055,6 @@ Auch die Wendung, die ich der ganzen Frage gegeben, scheint Beifall gefunden zu 
 
 <!-- id: freud-14-07-0225 -->
 
-<a id="freud-14-07-0225"></a>
-
 <!-- gw-pages: 289,290 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 227 -->
@@ -2517,8 +2063,6 @@ Auch die Wendung, die ich der ganzen Frage gegeben, scheint Beifall gefunden zu 
 Es wird meinen Lesern nicht entgangen sein, daß ich im vorstehenden etwas wie selbstverständlich vorausgesetzt habe, was in den Diskussionen noch heftig umstritten wird. Nämlich, daß die Psychoanalyse kein Spezialfach der Medizin ist. Ich sehe nicht, wie man sich sträuben kann, das zu erkennen. Die Psychoanalyse ist ein Stück Psychologie, auch nicht medizinische Psychologie im alten Sinne oder Psychologie der krankhaften Vorgänge, sondern Psychologie schlechtweg, gewiß nicht das Ganze der Psychologie, sondern ihr Unterbau, vielleicht überhaupt ihr Fundament. Man lasse sich durch die Möglichkeit ihrer Anwendung zu medizinischen Zwecken nicht irreführen, auch die Elektrizität und die Röntgenstrahlen haben Verwendung in der Medizin gefunden, aber die Wissenschaft von beiden ist doch die Physik. Auch historische Argumente können an dieser Zugehörigkeit nichts ändern. Die ganze Lehre von der Elektrizität hat ihren Ausgang von einer Beobachtung am Nervmuskelpräparat genommen, darum fällt es heute doch niemand ein zu behaupten, sie sei ein Stück der Physiologie. Für die Psychoanalyse bringt man vor, sie sei doch von einem Arzt erfunden worden bei seinen Bemühungen Kranken zu helfen. Aber das ist für ihre Beurteilung offenbar gleichgiltig. Auch ist dies historische Argument recht gefährlich. In seiner Fortsetzung könnte man daran erinnern, wie unfreundlich, ja, wie gehässig abweisend sich die Ärzteschaft von Anfang an gegen die Analyse benommen hat; daraus würde folgern, daß sie auch heute kein Anrecht auf die Analyse hat. Und wirklich — obwohl ich eine solche Folgerung zurückweise — ich bin noch heute mißtrauisch, ob die Werbung der Ärzte um die Psychoanalyse vom Standpunkt der Libidotheorie auf die erste oder die zweite der Abrahamschen Unterstufen zurückzuführen ist, ob es sich dabei um eine Besitzergreifung mit der Absicht der Zerstörung oder der Erhaltung des Objekts handelt.
 
 <!-- id: freud-14-07-0226 -->
-
-<a id="freud-14-07-0226"></a>
 
 <!-- gw-pages: 290,291 -->
 <!-- gw-status: collated -->
@@ -2529,8 +2073,6 @@ Um beim historischen Argument noch einen Augenblick zu verweilen: da es sich um 
 
 <!-- id: freud-14-07-0227 -->
 
-<a id="freud-14-07-0227"></a>
-
 <!-- gw-pages: 291,292 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 229 -->
@@ -2539,8 +2081,6 @@ Um beim historischen Argument noch einen Augenblick zu verweilen: da es sich um 
 Der vorstehende Bericht hat gewiß wenig zur Klärung des Problems der Laienanalyse beigetragen. Er sollte bloß meine persönliche Legitimation bekräftigen, wenn gerade ich für den Eigenwert der Psychoanalyse und ihre Unabhängigkeit von ihrer medizinischen Anwendung eintrete. Man wird mir aber hier entgegenhalten, ob die Psychoanalyse als Wissenschaft ein Teilgebiet der Medizin oder der Psychologie ist, sei eine Doktorfrage, praktisch ganz uninteressant. Was in Rede stehe, sei etwas anderes, eben die Verwendung der Analyse zur Behandlung von Kranken, und insofern sie dies beanspruche, müsse sie sich's gefallen lassen, als Spezialfach in die Medizin aufgenommen zu werden, wie z. B. die Röntgenologie, und sich den für alle therapeutischen Methoden geltenden Vorschriften unterwerfen. Ich anerkenne das, gestehe es zu, ich will nur verhütet wissen, daß die Therapie die Wissenschaft erschlägt. Leider reichen alle Vergleiche nur ein Stück weit, es kommt dann ein Punkt, von dem an die beiden Verglichenen auseinandergehen. Der Fall der Analyse liegt anders als der der Röntgenologie; die Physiker brauchen den kranken Menschen nicht, um die Gesetze der Röntgenstrahlen zu studieren. Die Analyse aber hat kein anderes Material als die seelischen Vorgänge des Menschen, kann nur am Menschen studiert werden; infolge besonderer leicht begreiflicher Verhältnisse ist der neurotische Mensch weit lehrreicheres und zugänglicheres Material als der Normale, und wenn man einem, der die Analyse erlernen und anwenden will, dies Material entzieht, hat man ihn um die gute Hälfte seiner Bildungsmöglichkeiten verkürzt. Es liegt mir natürlich ferne zu fordern, daß das Interesse des neurotisch Kranken dem des Unterrichts und der wissenschaftlichen Forschung zum Opfer gebracht werde. Meine kleine Schrift zur Frage der Laienanalyse bemüht sich eben zu zeigen, daß unter Beobachtung gewisser Kautelen beiderlei Interessen sehr wohl in Einklang gebracht werden können, und daß eine solche Lösung nicht zuletzt auch dem richtig verstandenen ärztlichen Interesse dient.
 
 <!-- id: freud-14-07-0228 -->
-
-<a id="freud-14-07-0228"></a>
 
 <!-- gw-pages: 292 -->
 <!-- gw-status: collated -->
@@ -2551,8 +2091,6 @@ Diese Kautelen habe ich alle selbst angeführt; ich darf sagen, die Diskussion h
 
 <!-- id: freud-14-07-0229 -->
 
-<a id="freud-14-07-0229"></a>
-
 <!-- gw-pages: 292,293,294 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 231 -->
@@ -2561,8 +2099,6 @@ Diese Kautelen habe ich alle selbst angeführt; ich darf sagen, die Diskussion h
 Auch das Argument, daß der Laienanalytiker, weil er bereit sein muß, den Arzt zu konsultieren, beim Kranken keine Autorität erwerben und kein höheres Ansehen als das eines Heilgehilfen, Masseurs u. dgl. erreichen kann, schätze ich nicht hoch ein. Die Analogie dürfte wiederum nicht zutreffen, abgesehen davon, daß der Kranke die Autorität nach seiner Gefühlsübertragung zu verleihen pflegt, und daß der Besitz eines ärztlichen Diploms ihm lange nicht so imponiert, wie der Arzt glaubt. Der berufsmäßige Laienanalytiker wird es nicht schwer haben, sich das Ansehen zu verschaffen, das ihm als einem weltlichen Seelsorger gebührt. Mit der Formel „Weltliche Seelsorge“ könnte man überhaupt die Funktion beschreiben, die der Analytiker, sei er nun Arzt oder Laie, dem Publikum gegenüber zu erfüllen hat. Unsere Freunde unter den protestantischen und neuerlich auch katholischen Geistlichen befreien oft ihre Pfarrkinder von ihren Lebenshemmungen, indem sie ihre Gläubigkeit herstellen, nachdem sie ihnen ein Stück analytischer Aufklärung über ihre Konflikte geboten haben. Unsere Gegner, die Adlerschen Individualpsychologen, erstreben dieselbe Änderung bei den haltlos und untüchtig Gewordenen, indem sie ihr Interesse für soziale Gemeinschaft wecken, nachdem sie ihnen einen einzigen Winkel ihres Seelenlebens beleuchtet und ihnen gezeigt haben, welchen Anteil ihre egoistischen und mißtrauischen Regungen an ihrem Kranksein haben. Beide Verfahren, die ihre Kraft der Anlehnung an die Analyse verdanken, haben ihren Platz in der Psychotherapie. Wir Analytiker setzen uns eine möglichst vollständige und tiefreichende Analyse des Patienten zum Ziel, wir wollen ihn nicht durch die Aufnahme in die katholische, protestantische oder sozialistische Gemeinschaft entlasten, sondern ihn aus seinem eigenen Inneren bereichern, indem wir seinem Ich die Energien zuführen, die durch Verdrängung unzugänglich in seinem Unbewußten gebunden sind, und jene anderen, die das Ich in unfruchtbarer Weise zur Aufrechterhaltung der Verdrängungen verschwenden muß. Was wir so treiben, ist Seelsorge im besten Sinne. Ob wir uns damit ein zu hohes Ziel gesteckt haben? Ob auch nur die Mehrzahl unserer Patienten der Mühe wert ist, die wir für diese Arbeit verbrauchen? Ob es nicht ökonomischer ist, das Defekte von außen zu stützen, als von innen zu reformieren? Ich kann es nicht sagen, aber etwas anderes weiß ich. In der Psychoanalyse bestand von Anfang ein Junktim zwischen Heilen und Forschen, die Erkenntnis brachte den Erfolg, man konnte nicht behandeln, ohne etwas Neues zu erfahren, man gewann keine Aufklärung, ohne ihre wohltätige Wirkung zu erleben. Unser analytisches Verfahren ist das einzige, bei dem dies kostbare Zusammentreffen gewahrt bleibt. Nur wenn wir analytische Seelsorge treiben, vertiefen wir unsere eben aufdämmernde Einsicht in das menschliche Seelenleben. Diese Aussicht auf wissenschaftlichen Gewinn war der vornehmste, erfreulichste Zug der analytischen Arbeit; dürfen wir sie irgendwelchen praktischen Erwägungen zum Opfer bringen?
 
 <!-- id: freud-14-07-0230 -->
-
-<a id="freud-14-07-0230"></a>
 
 <!-- gw-pages: 294,295 -->
 <!-- gw-status: collated -->
@@ -2573,8 +2109,6 @@ Einige Äußerungen in dieser Diskussion erwecken in mir den Verdacht, als wäre
 
 <!-- id: freud-14-07-0231 -->
 
-<a id="freud-14-07-0231"></a>
-
 <!-- gw-pages: 295 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 233 -->
@@ -2583,8 +2117,6 @@ Einige Äußerungen in dieser Diskussion erwecken in mir den Verdacht, als wäre
 Die schroffste Ablehnung der Laienanalyse wird in diesen Diskussionen von unseren amerikanischen Kollegen vertreten. Ich halte es nicht für überflüssig, ihnen durch einige Bemerkungen zu erwidern. Es ist kaum ein Mißbrauch der Analyse zu polemischen Zwecken, wenn ich die Meinung ausdrücke, daß ihr Widerstand sich ausschließlich auf praktische Momente zurückführt. Sie sehen in ihrem Lande, daß die Laienanalytiker viel Unfug und Mißbrauch mit der Analyse treiben und infolgedessen die Patienten, wie den Ruf der Analyse schädigen. Es ist dann begreiflich, daß sie in ihrer Empörung weit von diesen gewissenlosen Schädlingen abrücken und die Laien von jedem Anteil an der Analyse ausschließen wollen. Aber dieser Sachverhalt reicht bereits aus, um die Bedeutung ihrer Stellungnahme herabzudrücken. Denn die Frage der Laienanalyse darf nicht allein nach praktischen Erwägungen entschieden werden und die lokalen Verhältnisse Amerikas können für uns nicht allein maßgebend sein.
 
 <!-- id: freud-14-07-0232 -->
-
-<a id="freud-14-07-0232"></a>
 
 <!-- gw-pages: 295,296 -->
 <!-- gw-status: collated -->

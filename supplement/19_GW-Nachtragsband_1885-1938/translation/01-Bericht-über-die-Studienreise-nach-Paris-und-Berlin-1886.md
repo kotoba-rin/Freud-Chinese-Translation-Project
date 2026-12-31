@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-01-0001 -->
 
-<a id="freud-nb-01-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=1)
 
 <!-- id: freud-nb-01-0002 -->
-
-<a id="freud-nb-01-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-01-0003 -->
 
-<a id="freud-nb-01-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -48,8 +42,6 @@
 
 <!-- id: freud-nb-01-0004 -->
 
-<a id="freud-nb-01-0004"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
 <!-- gw-type: heading -->
@@ -60,8 +52,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=2)
 
 <!-- id: freud-nb-01-0005 -->
-
-<a id="freud-nb-01-0005"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
@@ -76,8 +66,6 @@
 
 <!-- id: freud-nb-01-0006 -->
 
-<a id="freud-nb-01-0006"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
@@ -88,8 +76,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=3)
 
 <!-- id: freud-nb-01-0007 -->
-
-<a id="freud-nb-01-0007"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
@@ -106,8 +92,6 @@
 
 <!-- id: freud-nb-01-0008 -->
 
-<a id="freud-nb-01-0008"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
@@ -118,8 +102,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=4) [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=5)
 
 <!-- id: freud-nb-01-0009 -->
-
-<a id="freud-nb-01-0009"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
@@ -132,8 +114,6 @@
 
 <!-- id: freud-nb-01-0010 -->
 
-<a id="freud-nb-01-0010"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
@@ -144,8 +124,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=5) [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=6)
 
 <!-- id: freud-nb-01-0012 -->
-
-<a id="freud-nb-01-0012"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
@@ -160,14 +138,12 @@
 > <!-- gw-note-anchor: freud-nb-01-0010 -->
 > <!-- gw-note-head: freud-nb-01-0012 -->
 > <!-- gw-type: note -->
-> <a id="freud-nb-01-0013"></a>〔利韦里·奥西波维奇·达尔克舍维奇、西格蒙德·弗洛伊德（1886-002，1886b）。《论绳状体同后索及后索核的关系，附论延髓的两个区》。《神经病学中央杂志》，1886 年，第 5 卷第 6 期，第 121 页。〕
+> 〔利韦里·奥西波维奇·达尔克舍维奇、西格蒙德·弗洛伊德（1886-002，1886b）。《论绳状体同后索及后索核的关系，附论延髓的两个区》。《神经病学中央杂志》，1886 年，第 5 卷第 6 期，第 121 页。〕
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=6)
 
 <!-- id: freud-nb-01-0011 -->
-
-<a id="freud-nb-01-0011"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 13 -->
@@ -180,8 +156,6 @@
 
 <!-- id: freud-nb-01-0014 -->
 
-<a id="freud-nb-01-0014"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 14 -->
 <!-- gw-type: body -->
@@ -192,8 +166,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=7)
 
 <!-- id: freud-nb-01-0015 -->
-
-<a id="freud-nb-01-0015"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 15 -->
@@ -208,8 +180,6 @@
 
 <!-- id: freud-nb-01-0016 -->
 
-<a id="freud-nb-01-0016"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 16 -->
 <!-- gw-type: body -->
@@ -220,8 +190,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=8)
 
 <!-- id: freud-nb-01-0017 -->
-
-<a id="freud-nb-01-0017"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 17 -->
@@ -234,8 +202,6 @@
 
 <!-- id: freud-nb-01-0018 -->
 
-<a id="freud-nb-01-0018"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
@@ -246,8 +212,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=9)
 
 <!-- id: freud-nb-01-0019 -->
-
-<a id="freud-nb-01-0019"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 19 -->
@@ -260,8 +224,6 @@
 
 <!-- id: freud-nb-01-0020 -->
 
-<a id="freud-nb-01-0020"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 20 -->
 <!-- gw-type: body -->
@@ -272,8 +234,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=9) [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=10)
 
 <!-- id: freud-nb-01-0021 -->
-
-<a id="freud-nb-01-0021"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 21 -->
@@ -286,8 +246,6 @@
 
 <!-- id: freud-nb-01-0022 -->
 
-<a id="freud-nb-01-0022"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 22 -->
 <!-- gw-type: body -->
@@ -298,8 +256,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=10)
 
 <!-- id: freud-nb-01-0023 -->
-
-<a id="freud-nb-01-0023"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 23 -->
@@ -312,8 +268,6 @@
 
 <!-- id: freud-nb-01-0024 -->
 
-<a id="freud-nb-01-0024"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 24 -->
 <!-- gw-type: body -->
@@ -324,8 +278,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=11)
 
 <!-- id: freud-nb-01-0025 -->
-
-<a id="freud-nb-01-0025"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 25 -->
@@ -338,8 +290,6 @@
 
 <!-- id: freud-nb-01-0026 -->
 
-<a id="freud-nb-01-0026"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 26 -->
 <!-- gw-type: body -->
@@ -350,8 +300,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=12)
 
 <!-- id: freud-nb-01-0027 -->
-
-<a id="freud-nb-01-0027"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 27 -->
@@ -364,8 +312,6 @@
 
 <!-- id: freud-nb-01-0028 -->
 
-<a id="freud-nb-01-0028"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
@@ -376,8 +322,6 @@
 [↗](../../../sources/nb/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.pdf#page=12)
 
 <!-- id: freud-nb-01-0029 -->
-
-<a id="freud-nb-01-0029"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 29 -->

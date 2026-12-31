@@ -18,8 +18,6 @@ GW XIV, 556–557 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-23-0001 -->
 
-<a id="freud-14-23-0001"></a>
-
 <!-- gw-pages: 556 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XIV, 556–557 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 Historians have told us that our small nation withstood the destruction of its independence as a State only because it began to transfer in its estimation of values the highest rank to its spiritual possessions, to its religion and its literature.
 
 <!-- id: freud-14-23-0002 -->
-
-<a id="freud-14-23-0002"></a>
 
 <!-- gw-pages: 557 -->
 <!-- gw-status: read -->
@@ -40,8 +36,6 @@ We are now living in a time when this people has a prospect of again winning the
 
 <!-- id: freud-14-23-0003 -->
 
-<a id="freud-14-23-0003"></a>
-
 <!-- gw-pages: 557 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -51,8 +45,6 @@ A University is a place in which knowledge is taught above all differences of re
 
 <!-- id: freud-14-23-0004 -->
 
-<a id="freud-14-23-0004"></a>
-
 <!-- gw-pages: 557 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -61,8 +53,6 @@ A University is a place in which knowledge is taught above all differences of re
 Such an undertaking is a noble witness to the development to which our people has forced its way in two thousand years of unhappy fortune.
 
 <!-- id: freud-14-23-0005 -->
-
-<a id="freud-14-23-0005"></a>
 
 <!-- gw-pages: 557 -->
 <!-- gw-status: read -->

@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-44-0001 -->
 
-<a id="freud-nb-44-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
@@ -23,8 +21,6 @@
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
 
 <!-- id: freud-nb-44-0002 -->
-
-<a id="freud-nb-44-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -39,8 +35,6 @@
 
 <!-- id: freud-nb-44-0003 -->
 
-<a id="freud-nb-44-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -53,8 +47,6 @@
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
 
 <!-- id: freud-nb-44-0004 -->
-
-<a id="freud-nb-44-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -69,8 +61,6 @@
 
 <!-- id: freud-nb-44-0005 -->
 
-<a id="freud-nb-44-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -82,8 +72,6 @@
 
 <!-- id: freud-nb-44-0006 -->
 
-<a id="freud-nb-44-0006"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
@@ -94,8 +82,6 @@
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
 
 <!-- id: freud-nb-44-0007 -->
-
-<a id="freud-nb-44-0007"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
@@ -110,8 +96,6 @@
 
 <!-- id: freud-nb-44-0008 -->
 
-<a id="freud-nb-44-0008"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
@@ -122,8 +106,6 @@
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
 
 <!-- id: freud-nb-44-0009 -->
-
-<a id="freud-nb-44-0009"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
@@ -136,8 +118,6 @@
 
 <!-- id: freud-nb-44-0010 -->
 
-<a id="freud-nb-44-0010"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
@@ -149,8 +129,6 @@
 
 <!-- id: freud-nb-44-0011 -->
 
-<a id="freud-nb-44-0011"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
@@ -161,8 +139,6 @@
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
 
 <!-- id: freud-nb-44-0012 -->
-
-<a id="freud-nb-44-0012"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->

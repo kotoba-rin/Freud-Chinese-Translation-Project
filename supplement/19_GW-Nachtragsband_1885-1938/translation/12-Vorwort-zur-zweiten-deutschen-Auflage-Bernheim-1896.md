@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-12-0001 -->
 
-<a id="freud-nb-12-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/12-Vorwort-zur-zweiten-deutschen-Auflage-Bernheim-1896.pdf#page=1)
 
 <!-- id: freud-nb-12-0002 -->
-
-<a id="freud-nb-12-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-12-0003 -->
 
-<a id="freud-nb-12-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -47,8 +41,6 @@
 [↗](../../../sources/nb/12-Vorwort-zur-zweiten-deutschen-Auflage-Bernheim-1896.pdf#page=1)
 
 <!-- id: freud-nb-12-0004 -->
-
-<a id="freud-nb-12-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -62,8 +54,6 @@
 [↗](../../../sources/nb/12-Vorwort-zur-zweiten-deutschen-Auflage-Bernheim-1896.pdf#page=1) [↗](../../../sources/nb/12-Vorwort-zur-zweiten-deutschen-Auflage-Bernheim-1896.pdf#page=2)
 
 <!-- id: freud-nb-12-0005 -->
-
-<a id="freud-nb-12-0005"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->

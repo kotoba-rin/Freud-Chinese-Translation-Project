@@ -14,8 +14,6 @@ GW XIV, 111–205 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 <!-- id: freud-14-06-0001 -->
 
-<a id="freud-14-06-0001"></a>
-
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIV, 111–205 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 ## I
 
 <!-- id: freud-14-06-0002 -->
-
-<a id="freud-14-06-0002"></a>
 
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Unser Sprachgebrauch läßt uns in der Beschreibung pathologischer Phänomene Sy
 
 <!-- id: freud-14-06-0003 -->
 
-<a id="freud-14-06-0003"></a>
-
 <!-- gw-pages: 113 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Unser Sprachgebrauch läßt uns in der Beschreibung pathologischer Phänomene Sy
 Die beiden sind nicht auf dem nämlichen Boden erwachsen. Hemmung hat eine besondere Beziehung zur Funktion und bedeutet nicht notwendig etwas Pathologisches, man kann auch eine normale Einschränkung einer Funktion eine Hemmung derselben nennen. Symptom hingegen heißt soviel wie Anzeichen eines krankhaften Vorganges. Es kann also auch eine Hemmung ein Symptom sein. Der Sprachgebrauch verfährt dann so, daß er von Hemmung spricht, wo eine einfache Herabsetzung der Funktion vorliegt, von Symptom, wo es sich um eine ungewöhnliche Abänderung derselben oder um eine neue Leistung handelt. In vielen Fällen scheint es der Willkür überlassen, ob man die positive oder die negative Seite des pathologischen Vorgangs betonen, seinen Erfolg als Symptom oder als Hemmung bezeichnen will. Das alles ist wirklich nicht interessant und die Fragestellung, von der wir ausgingen, erweist sich als wenig fruchtbar.
 
 <!-- id: freud-14-06-0004 -->
-
-<a id="freud-14-06-0004"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Da die Hemmung begrifflich so innig an die Funktion geknüpft ist, kann man auf 
 
 <!-- id: freud-14-06-0005 -->
 
-<a id="freud-14-06-0005"></a>
-
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Da die Hemmung begrifflich so innig an die Funktion geknüpft ist, kann man auf 
 a) Die Sexualfunktion unterliegt sehr mannigfaltigen Störungen, von denen die meisten den Charakter einfacher Hemmungen zeigen. Diese werden als psychische Impotenz zusammengefaßt. Das Zustandekommen der normalen Sexualleistung setzt einen sehr komplizierten Ablauf voraus, die Störung kann an jeder Stelle desselben eingreifen. Die Hauptstationen der Hemmung sind beim Manne: die Abwendung der Libido zur Einleitung des Vorgangs (psychische Unlust), das Ausbleiben der physischen Vorbereitung (Erektionslosigkeit), die Abkürzung des Aktes (Ejaculatio praecox), die ebensowohl als positives Symptom beschrieben werden kann, die Aufhaltung desselben vor dem natürlichen Ausgang (Ejakulationsmangel), das Nichtzustandekommen des psychischen Effekts (der Lustempfindung des Orgasmus). Andere Störungen erfolgen durch die Verknüpfung der Funktion mit besonderen Bedingungen, perverser oder fetischistischer Natur.
 
 <!-- id: freud-14-06-0006 -->
-
-<a id="freud-14-06-0006"></a>
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Eine Beziehung der Hemmung zur Angst kann uns nicht lange entgehen. Manche Hemmu
 
 <!-- id: freud-14-06-0007 -->
 
-<a id="freud-14-06-0007"></a>
-
 <!-- gw-pages: 114,115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Eine Beziehung der Hemmung zur Angst kann uns nicht lange entgehen. Manche Hemmu
 Man kommt da im Verständnis nicht sehr weit; man merkt nur, daß sehr verschiedene Verfahren verwendet werden, um die Funktion zu stören: 1) die bloße Abwendung der Libido, die am ehesten zu ergeben scheint, was wir eine reine Hemmung heißen, 2) die Verschlechterung in der Ausführung der Funktion, 3) die Erschwerung derselben durch besondere Bedingungen und ihre Modifikation durch Ablenkung auf andere Ziele, 4) ihre Vorbeugung durch Sicherungsmaßregeln, 5) ihre Unterbrechung durch Angstentwicklung, sowie sich ihr Ansatz nicht mehr verhindern läßt, endlich 6) eine nachträgliche Reaktion, die dagegen protestiert und das Geschehene rückgängig machen will, wenn die Funktion doch durchgeführt wurde.
 
 <!-- id: freud-14-06-0008 -->
-
-<a id="freud-14-06-0008"></a>
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ b) Die häufigste Störung der Nahrungsfunktion ist die Eßunlust durch Abziehun
 
 <!-- id: freud-14-06-0009 -->
 
-<a id="freud-14-06-0009"></a>
-
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ b) Die häufigste Störung der Nahrungsfunktion ist die Eßunlust durch Abziehun
 c) Die Lokomotion wird bei manchen neurotischen Zuständen durch Gehunlust und Gehschwäche gehemmt, die hysterische Behinderung bedient sich der motorischen Lähmung des Bewegungsapparates oder schafft eine spezialisierte Aufhebung dieser einen Funktion desselben (Abasie). Besonders charakteristisch sind die Erschwerungen der Lokomotion durch Einschaltung bestimmter Bedingungen, bei deren Nichterfüllung Angst auftritt (Phobie).
 
 <!-- id: freud-14-06-0010 -->
-
-<a id="freud-14-06-0010"></a>
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ d) Die Arbeitshemmung, die so oft als isoliertes Symptom Gegenstand der Behandlu
 
 <!-- id: freud-14-06-0011 -->
 
-<a id="freud-14-06-0011"></a>
-
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ d) Die Arbeitshemmung, die so oft als isoliertes Symptom Gegenstand der Behandlu
 Wir könnten diese Übersicht noch auf andere Funktionen ausdehnen, aber wir dürfen nicht erwarten, dabei mehr zu erreichen. Wir kämen nicht über die Oberfläche der Erscheinungen hinaus. Entschließen wir uns darum zu einer Auffassung, die dem Begriff der Hemmung nicht mehr viel Rätselhaftes beläßt. Die Hemmung ist der Ausdruck einer Funktionseinschränkung des Ichs, die selbst sehr verschiedene Ursachen haben kann. Manche der Mechanismen dieses Verzichts auf Funktion und eine allgemeine Tendenz desselben sind uns wohlbekannt.
 
 <!-- id: freud-14-06-0012 -->
-
-<a id="freud-14-06-0012"></a>
 
 <!-- gw-pages: 116 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ An den spezialisierten Hemmungen ist die Tendenz leichter zu erkennen. Wenn das 
 
 <!-- id: freud-14-06-0013 -->
 
-<a id="freud-14-06-0013"></a>
-
 <!-- gw-pages: 116,117 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ An den spezialisierten Hemmungen ist die Tendenz leichter zu erkennen. Wenn das 
 Andere Hemmungen erfolgen offenbar im Dienste der Selbstbestrafung, wie nicht selten die der beruflichen Tätigkeiten. Das Ich darf diese Dinge nicht tun, weil sie ihm Nutzen und Erfolg bringen würden, was das gestrenge Über-Ich versagt hat. Dann verzichtet das Ich auch auf diese Leistungen, um nicht in Konflikt mit dem Über-Ich zu geraten.
 
 <!-- id: freud-14-06-0014 -->
-
-<a id="freud-14-06-0014"></a>
 
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ Die allgemeineren Hemmungen des Ichs folgen einem anderen, einfachen, Mechanismu
 
 <!-- id: freud-14-06-0015 -->
 
-<a id="freud-14-06-0015"></a>
-
 <!-- gw-pages: 117 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Die allgemeineren Hemmungen des Ichs folgen einem anderen, einfachen, Mechanismu
 Man kann also abschließend über die Hemmungen sagen, sie seien Einschränkungen der Ichfunktionen, entweder aus Vorsicht oder infolge von Energieverarmung. Es ist nun leicht zu erkennen, worin sich die Hemmung vom Symptom unterscheidet. Das Symptom kann nicht mehr als ein Vorgang im oder am Ich beschrieben werden.
 
 <!-- id: freud-14-06-0016 -->
-
-<a id="freud-14-06-0016"></a>
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Man kann also abschließend über die Hemmungen sagen, sie seien Einschränkunge
 
 <!-- id: freud-14-06-0017 -->
 
-<a id="freud-14-06-0017"></a>
-
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Man kann also abschließend über die Hemmungen sagen, sie seien Einschränkunge
 Die Grundzüge der Symptombildung sind längst studiert und in hoffentlich unanfechtbarer Weise ausgesprochen worden. Das Symptom sei Anzeichen und Ersatz einer unterbliebenen Triebbefriedigung, ein Erfolg des Verdrängungsvorganges. Die Verdrängung geht vom Ich aus, das, eventuell im Auftrage des Über-Ichs, eine im Es angeregte Triebbesetzung nicht mitmachen will. Das Ich erreicht durch die Verdrängung, daß die Vorstellung, welche der Träger der unliebsamen Regung war, vom Bewußtwerden abgehalten wird. Die Analyse weist oftmals nach, daß sie als unbewußte Formation erhalten geblieben ist. So weit wäre es klar, aber bald beginnen die unerledigten Schwierigkeiten.
 
 <!-- id: freud-14-06-0018 -->
-
-<a id="freud-14-06-0018"></a>
 
 <!-- gw-pages: 118,119 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ Unsere bisherigen Beschreibungen des Vorganges bei der Verdrängung haben den Er
 
 <!-- id: freud-14-06-0019 -->
 
-<a id="freud-14-06-0019"></a>
-
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Unsere bisherigen Beschreibungen des Vorganges bei der Verdrängung haben den Er
 Ich glaube, dieser Einfluß fällt dem Ich zu infolge seiner innigen Beziehungen zum Wahrnehmungssystem, die ja sein Wesen ausmachen und der Grund seiner Differenzierung vom Es geworden sind. Die Funktion dieses Systems, das wir W-Bw genannt haben, ist mit dem Phänomen des Bewußtseins verbunden; es empfängt Erregungen nicht nur von außen, sondern auch von innen her und mittels der Lust-Unlustempfindungen, die es von daher erreichen, versucht es, alle Abläufe des seelischen Geschehens im Sinne des Lustprinzips zu lenken. Wir stellen uns das Ich so gerne als ohnmächtig gegen das Es vor, aber wenn es sich gegen einen Triebvorgang im Es sträubt, so braucht es bloß ein Unlustsignal zu geben, um seine Absicht durch die Hilfe der beinahe allmächtigen Instanz des Lustprinzips zu erreichen. Wenn wir diese Situation für einen Augenblick isoliert betrachten, können wir sie durch ein Beispiel aus einer anderen Sphäre illustrieren. In einem Staate wehre sich eine gewisse Clique gegen eine Maßregel, deren Beschluß den Neigungen der Masse entsprechen würde. Diese Minderzahl bemächtigt sich dann der Presse, bearbeitet durch sie die souveräne „öffentliche Meinung“ und setzt es so durch, daß der geplante Beschluß unterbleibt.
 
 <!-- id: freud-14-06-0020 -->
-
-<a id="freud-14-06-0020"></a>
 
 <!-- gw-pages: 119,120 -->
 <!-- gw-status: collated -->
@@ -234,8 +194,6 @@ An die eine Beantwortung knüpfen weitere Fragestellungen an. Woher rührt die E
 
 <!-- id: freud-14-06-0021 -->
 
-<a id="freud-14-06-0021"></a>
-
 <!-- gw-pages: 120,121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -244,8 +202,6 @@ An die eine Beantwortung knüpfen weitere Fragestellungen an. Woher rührt die E
 Aus dem Gesagten leitet sich die neue Frage ab, wie es ökonomisch möglich ist, daß ein bloßer Abziehungs- und Abfuhrvorgang wie beim Rückzug der vorbewußten Ichbesetzung Unlust oder Angst erzeugen könne, die nach unseren Voraussetzungen nur Folge gesteigerter Besetzung sein kann. Ich antworte, diese Verursachung soll nicht ökonomisch erklärt werden, die Angst wird bei der Verdrängung nicht neu erzeugt, sondern als Affektzustand nach einem vorhandenen Erinnerungsbild reproduziert. Mit der weiteren Frage nach der Herkunft dieser Angst — wie der Affekte überhaupt — verlassen wir aber den unbestritten psychologischen Boden und betreten das Grenzgebiet der Physiologie. Die Affektzustände sind dem Seelenleben als Niederschläge uralter traumatischer Erlebnisse einverleibt und werden in ähnlichen Situationen wie Erinnerungssymbole wachgerufen. Ich meine, ich hatte nicht Unrecht, sie den spät und individuell erworbenen hysterischen Anfällen gleichzusetzen und als deren Normalvorbilder zu betrachten. Beim Menschen und ihm verwandten Geschöpfen scheint der Geburtsakt als das erste individuelle Angsterlebnis dem Ausdruck des Angstaffekts charakteristische Züge geliehen zu haben. Wir sollen aber diesen Zusammenhang nicht überschätzen und in seiner Anerkennung nicht übersehen, daß ein Affektsymbol für die Situation der Gefahr eine biologische Notwendigkeit ist und auf jeden Fall geschaffen worden wäre. Ich halte es auch für unberechtigt anzunehmen, daß bei jedem Angstausbruch etwas im Seelenleben vor sich geht, was einer Reproduktion der Geburtssituation gleichkommt. Es ist nicht einmal sicher, ob die hysterischen Anfälle, die ursprünglich solche traumatische Reproduktionen sind, diesen Charakter dauernd bewahren.
 
 <!-- id: freud-14-06-0022 -->
-
-<a id="freud-14-06-0022"></a>
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
@@ -256,8 +212,6 @@ Ich habe an anderer Stelle ausgeführt, daß die meisten Verdrängungen, mit den
 
 <!-- id: freud-14-06-0023 -->
 
-<a id="freud-14-06-0023"></a>
-
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -266,8 +220,6 @@ Ich habe an anderer Stelle ausgeführt, daß die meisten Verdrängungen, mit den
 Die Erwähnung des Reizschutzes mahnt uns wie ein Stichwort, daß die Verdrängungen in zwei unterschiedenen Situationen auftreten, nämlich wenn eine unliebsame Triebregung durch eine äußere Wahrnehmung wachgerufen wird, und wenn sie ohne solche Provokation im Innern auftaucht. Wir werden später auf diese Verschiedenheit zurückkommen. Reizschutz gibt es aber nur gegen äußere Reize, nicht gegen innere Triebansprüche.
 
 <!-- id: freud-14-06-0024 -->
-
-<a id="freud-14-06-0024"></a>
 
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
@@ -278,8 +230,6 @@ Solange wir den Fluchtversuch des Ichs studieren, bleiben wir der Symptombildung
 
 <!-- id: freud-14-06-0025 -->
 
-<a id="freud-14-06-0025"></a>
-
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -288,8 +238,6 @@ Solange wir den Fluchtversuch des Ichs studieren, bleiben wir der Symptombildung
 Dann stellt es sich im allgemeinen so dar, daß die Triebregung zwar trotz der Verdrängung einen Ersatz gefunden hat, aber einen stark verkümmerten, verschobenen, gehemmten. Er ist auch als Befriedigung nicht mehr kenntlich. Wenn er vollzogen wird, kommt keine Lustempfindung zustande, dafür hat dieser Vollzug den Charakter des Zwanges angenommen. Aber bei dieser Erniedrigung des Befriedigungsablaufes zum Symptom zeigt die Verdrängung ihre Macht noch in einem anderen Punkte. Der Ersatzvorgang wird womöglich von der Abfuhr durch die Motilität ferngehalten; auch wo dies nicht gelingt, muß er sich in der Veränderung des eigenen Körpers erschöpfen und darf nicht auf die Außenwelt übergreifen; es wird ihm verwehrt, sich in Handlung umzusetzen. Wir verstehen, bei der Verdrängung arbeitet das Ich unter dem Einfluß der äußeren Realität und schließt darum den Erfolg des Ersatzvorganges von dieser Realität ab.
 
 <!-- id: freud-14-06-0026 -->
-
-<a id="freud-14-06-0026"></a>
 
 <!-- gw-pages: 122,123 -->
 <!-- gw-status: collated -->
@@ -300,8 +248,6 @@ Das Ich beherrscht den Zugang zum Bewußtsein wie den Übergang zur Handlung geg
 
 <!-- id: freud-14-06-0027 -->
 
-<a id="freud-14-06-0027"></a>
-
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -310,8 +256,6 @@ Das Ich beherrscht den Zugang zum Bewußtsein wie den Übergang zur Handlung geg
 Ich bin überhaupt nicht für die Fabrikation von Weltanschauungen. Die überlasse man den Philosophen, die eingestandenermaßen die Lebensreise ohne einen solchen Baedeker, der über alles Auskunft gibt, nicht ausführbar finden. Nehmen wir demütig die Verachtung auf uns, mit der die Philosophen vom Standpunkt ihrer höheren Bedürftigkeit auf uns herabschauen. Da auch wir unseren narzißtischen Stolz nicht verleugnen können, wollen wir unseren Trost in der Erwägung suchen, daß alle diese „Lebensführer“ rasch veralten, daß es gerade unsere kurzsichtig beschränkte Kleinarbeit ist, welche deren Neuauflagen notwendig macht, und daß selbst die modernsten dieser Baedeker Versuche sind, den alten, so bequemen und so vollständigen Katechismus zu ersetzen. Wir wissen genau, wie wenig Licht die Wissenschaft bisher über die Rätsel dieser Welt verbreiten konnte; alles Poltern der Philosophen kann daran nichts ändern, nur geduldige Fortsetzung der Arbeit, die alles der einen Forderung nach Gewißheit unterordnet, kann langsam Wandel schaffen. Wenn der Wanderer in der Dunkelheit singt, verleugnet er seine Ängstlichkeit, aber er sieht darum um nichts heller.
 
 <!-- id: freud-14-06-0028 -->
-
-<a id="freud-14-06-0028"></a>
 
 <!-- gw-pages: 124 -->
 <!-- gw-status: collated -->
@@ -322,8 +266,6 @@ Ich bin überhaupt nicht für die Fabrikation von Weltanschauungen. Die überlas
 
 <!-- id: freud-14-06-0029 -->
 
-<a id="freud-14-06-0029"></a>
-
 <!-- gw-pages: 124,125 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -332,8 +274,6 @@ Ich bin überhaupt nicht für die Fabrikation von Weltanschauungen. Die überlas
 Um zum Problem des Ichs zurückzukehren: Der Anschein des Widerspruchs kommt daher, daß wir Abstraktionen zu starr nehmen und aus einem komplizierten Sachverhalt bald die eine, bald die andere Seite allein herausgreifen. Die Scheidung des Ichs vom Es scheint gerechtfertigt, sie wird uns durch bestimmte Verhältnisse aufgedrängt. Aber anderseits ist das Ich mit dem Es identisch, nur ein besonders differenzierter Anteil desselben. Stellen wir dieses Stück in Gedanken dem Ganzen gegenüber, oder hat sich ein wirklicher Zwiespalt zwischen den beiden ergeben, so wird uns die Schwäche dieses Ichs offenbar. Bleibt das Ich aber mit dem Es verbunden, von ihm nicht unterscheidbar, so zeigt sich seine Stärke. Ähnlich ist das Verhältnis des Ichs zum Über-Ich; für viele Situationen fließen uns die beiden zusammen, meistens können wir sie nur unterscheiden, wenn sich eine Spannung, ein Konflikt zwischen ihnen hergestellt hat. Für den Fall der Verdrängung wird die Tatsache entscheidend, daß das Ich eine Organisation ist, das Es aber keine; das Ich ist eben der organisierte Anteil des Es. Es wäre ganz ungerechtfertigt, wenn man sich vorstellte, Ich und Es seien wie zwei verschiedene Heerlager; durch die Verdrängung suche das Ich ein Stück des Es zu unterdrücken, nun komme das übrige Es dem Angegriffenen zu Hilfe und messe seine Stärke mit der des Ichs. Das mag oft zustande kommen, aber es ist gewiß nicht die Eingangssituation der Verdrängung; in der Regel bleibt die zu verdrängende Triebregung isoliert. Hat der Akt der Verdrängung uns die Stärke des Ichs gezeigt, so legt er doch in einem auch Zeugnis ab für dessen Ohnmacht und für die Unbeeinflußbarkeit der einzelnen Triebregung des Es. Denn der Vorgang, der durch die Verdrängung zum Symptom geworden ist, behauptet nun seine Existenz außerhalb der Ichorganisation und unabhängig von ihr. Und nicht er allein, auch alle seine Abkömmlinge genießen dasselbe Vorrecht, man möchte sagen: der Exterritorialität, und wo sie mit Anteilen der Ichorganisation assoziativ zusammentreffen, wird es fraglich, ob sie diese nicht zu sich herüberziehen und sich mit diesem Gewinn auf Kosten des Ichs ausbreiten werden. Ein uns längst vertrauter Vergleich betrachtet das Symptom als einen Fremdkörper, der unaufhörlich Reiz- und Reaktionserscheinungen in dem Gewebe unterhält, in das er sich eingebettet hat. Es kommt zwar vor, daß der Abwehrkampf gegen die unliebsame Triebregung durch die Symptombildung abgeschlossen wird; soweit wir sehen, ist dies am ehesten bei der hysterischen Konversion möglich, aber in der Regel ist der Verlauf ein anderer; nach dem ersten Akt der Verdrängung folgt ein langwieriges oder nie zu beendendes Nachspiel, der Kampf gegen die Triebregung findet seine Fortsetzung in dem Kampf gegen das Symptom.
 
 <!-- id: freud-14-06-0030 -->
-
-<a id="freud-14-06-0030"></a>
 
 <!-- gw-pages: 125,126 -->
 <!-- gw-status: collated -->
@@ -344,8 +284,6 @@ Dieser sekundäre Abwehrkampf zeigt uns zwei Gesichter — mit widersprechendem 
 
 <!-- id: freud-14-06-0031 -->
 
-<a id="freud-14-06-0031"></a>
-
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
@@ -354,8 +292,6 @@ Dieser sekundäre Abwehrkampf zeigt uns zwei Gesichter — mit widersprechendem 
 Andere Symptomgestaltungen, die der Zwangsneurose und der Paranoia, bekommen einen hohen Wert für das Ich, nicht weil sie ihm Vorteile, sondern weil sie ihm eine sonst entbehrte narzißtische Befriedigung bringen. Die Systembildungen der Zwangsneurotiker schmeicheln ihrer Eigenliebe durch die Vorspiegelung, sie seien als besonders reinliche oder gewissenhafte Menschen besser als andere; die Wahnbildungen der Paranoia eröffnen dem Scharfsinn und der Phantasie dieser Kranken ein Feld zur Betätigung, das ihnen nicht leicht ersetzt werden kann. Aus all den erwähnten Beziehungen resultiert, was uns als der (sekundäre) Krankheitsgewinn der Neurose bekannt ist. Er kommt dem Bestreben des Ichs, sich das Symptom einzuverleiben, zu Hilfe und verstärkt die Fixierung des letzteren. Wenn wir dann den Versuch machen, dem Ich in seinem Kampf gegen das Symptom analytischen Beistand zu leisten, finden wir diese versöhnlichen Bindungen zwischen Ich und Symptom auf der Seite der Widerstände wirksam. Es wird uns nicht leicht gemacht, sie zu lösen. Die beiden Verfahren, die das Ich gegen das Symptom anwendet, stehen wirklich in Widerspruch zueinander.
 
 <!-- id: freud-14-06-0032 -->
-
-<a id="freud-14-06-0032"></a>
 
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
@@ -366,8 +302,6 @@ Das andere Verfahren hat weniger freundlichen Charakter, es setzt die Richtung d
 
 <!-- id: freud-14-06-0033 -->
 
-<a id="freud-14-06-0033"></a>
-
 <!-- gw-pages: 127,128 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 33 -->
@@ -376,8 +310,6 @@ Das andere Verfahren hat weniger freundlichen Charakter, es setzt die Richtung d
 Der sekundäre Abwehrkampf gegen das Symptom ist vielgestaltig, spielt sich auf verschiedenen Schauplätzen ab und bedient sich mannigfaltiger Mittel. Wir werden nicht viel über ihn aussagen können, wenn wir nicht die einzelnen Fälle der Symptombildung zum Gegenstand der Untersuchung nehmen. Dabei werden wir Anlaß finden, auf das Problem der Angst einzugehen, das wir längst wie im Hintergrunde lauernd verspüren. Es empfiehlt sich, von den Symptomen, welche die hysterische Neurose schafft, auszugehen; auf die Voraussetzungen der Symptombildung bei der Zwangsneurose, Paranoia und anderen Neurosen sind wir noch nicht vorbereitet.
 
 <!-- id: freud-14-06-0034 -->
-
-<a id="freud-14-06-0034"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -388,8 +320,6 @@ Der sekundäre Abwehrkampf gegen das Symptom ist vielgestaltig, spielt sich auf 
 
 <!-- id: freud-14-06-0035 -->
 
-<a id="freud-14-06-0035"></a>
-
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -398,8 +328,6 @@ Der sekundäre Abwehrkampf gegen das Symptom ist vielgestaltig, spielt sich auf 
 Der erste Fall, den wir betrachten, sei der einer infantilen hysterischen Tierphobie, also z. B. der gewiß in allen Hauptzügen typische Fall der Pferdephobie des „Kleinen Hans“.[¹](#freud-14-06-0172) Schon der erste Blick läßt uns erkennen, daß die Verhältnisse eines realen Falles von neurotischer Erkrankung weit komplizierter sind als unsere Erwartung, solange wir mit Abstraktionen arbeiten, sich vorstellt. Es gehört einige Arbeit dazu, sich zu orientieren, welches die verdrängte Regung, was ihr Symptomersatz ist, wo das Motiv der Verdrängung kenntlich wird.
 
 <!-- id: freud-14-06-0172 -->
-
-<a id="freud-14-06-0172"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
@@ -413,8 +341,6 @@ Der erste Fall, den wir betrachten, sei der einer infantilen hysterischen Tierph
 
 <!-- id: freud-14-06-0036 -->
 
-<a id="freud-14-06-0036"></a>
-
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 37 -->
@@ -423,8 +349,6 @@ Der erste Fall, den wir betrachten, sei der einer infantilen hysterischen Tierph
 Der kleine Hans weigert sich, auf die Straße zu gehen, weil er Angst vor dem Pferd hat. Dies ist der Rohstoff. Was ist nun daran das Symptom: die Angstentwicklung, die Wahl des Angstobjekts, oder der Verzicht auf die freie Beweglichkeit, oder mehreres davon zugleich? Wo ist die Befriedigung, die er sich versagt? Warum muß er sich diese versagen?
 
 <!-- id: freud-14-06-0037 -->
-
-<a id="freud-14-06-0037"></a>
 
 <!-- gw-pages: 129,130 -->
 <!-- gw-status: collated -->
@@ -435,8 +359,6 @@ Es liegt nahe zu antworten, an dem Falle sei nicht so viel rätselhaft. Die unve
 
 <!-- id: freud-14-06-0038 -->
 
-<a id="freud-14-06-0038"></a>
-
 <!-- gw-pages: 130 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 39 -->
@@ -445,8 +367,6 @@ Es liegt nahe zu antworten, an dem Falle sei nicht so viel rätselhaft. Die unve
 Wir kommen keinen Schritt weiter, solange wir nicht die ganze psychische Situation des Kleinen in Betracht ziehen, wie sie uns während der analytischen Arbeit enthüllt wird. Er befindet sich in der eifersüchtigen und feindseligen Ödipus-Einstellung zu seinem Vater, den er doch, soweit die Mutter nicht als Ursache der Entzweiung in Betracht kommt, herzlich liebt. Also ein Ambivalenzkonflikt, gut begründete Liebe und nicht minder berechtigter Haß, beide auf dieselbe Person gerichtet. Seine Phobie muß ein Versuch zur Lösung dieses Konflikts sein. Solche Ambivalenzkonflikte sind sehr häufig, wir kennen einen anderen typischen Ausgang derselben. Bei diesem wird die eine der beiden miteinander ringenden Regungen, in der Regel die zärtliche, enorm verstärkt, die andere verschwindet. Nur das Übermaß und das Zwangsmäßige der Zärtlichkeit verrät uns, daß diese Einstellung nicht die einzig vorhandene ist, daß sie ständig auf der Hut ist, ihr Gegenteil in Unterdrückung zu halten, und läßt uns einen Hergang konstruieren, den wir als Verdrängung durch Reaktionsbildung (im Ich) beschreiben. Fälle wie der kleine Hans zeigen nichts von solcher Reaktionsbildung; es gibt offenbar verschiedene Wege, die aus einem Ambivalenzkonflikt herausführen.
 
 <!-- id: freud-14-06-0039 -->
-
-<a id="freud-14-06-0039"></a>
 
 <!-- gw-pages: 130,131 -->
 <!-- gw-status: collated -->
@@ -457,8 +377,6 @@ Etwas anderes haben wir unterdes mit Sicherheit erkannt. Die Triebregung, die de
 
 <!-- id: freud-14-06-0040 -->
 
-<a id="freud-14-06-0040"></a>
-
 <!-- gw-pages: 131,132 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -467,8 +385,6 @@ Etwas anderes haben wir unterdes mit Sicherheit erkannt. Die Triebregung, die de
 Von dieser verdrängten Triebregung führt bis jetzt kein Weg zu dem Ersatz für sie, den wir in der Pferdephobie vermuten. Vereinfachen wir nun die psychische Situation des kleinen Hans, indem wir das infantile Moment und die Ambivalenz wegräumen; er sei etwa ein jüngerer Diener in einem Haushalt, der in die Herrin verliebt ist und sich gewisser Gunstbezeugungen von ihrer Seite erfreue. Erhalten bleibt, daß er den stärkeren Hausherrn haßt und ihn beseitigt wissen möchte; dann ist es die natürlichste Folge dieser Situation, daß er die Rache dieses Herrn fürchtet, daß sich bei ihm ein Zustand von Angst vor diesem einstellt — ganz ähnlich wie die Phobie des kleinen Hans vor dem. Pferd. Das heißt, wir können die Angst dieser Phobie nicht als Symptom bezeichnen; wenn der kleine Hans, der in seine Mutter verliebt ist, Angst vor dem Vater zeigen würde, hätten wir kein Recht, ihm eine Neurose, eine Phobie, zuzuschreiben. Wir hätten eine durchaus begreifliche affektive Reaktion vor uns. Was diese zur Neurose macht, ist einzig und allein ein anderer Zug, die Ersetzung des Vaters durch das Pferd. Diese Verschiebung stellt also das her, was auf den Namen eines Symptoms Anspruch hat. Sie ist jener andere Mechanismus, der die Erledigung des Ambivalenzkonflikts ohne die Hilfe der Reaktionsbildung gestattet. Ermöglicht oder erleichtert wird sie durch den Umstand, daß die mitgeborenen Spuren totemistischer Denkweise in diesem zarten Alter noch leicht zu beleben sind. Die Kluft zwischen Mensch und Tier ist noch nicht anerkannt, gewiß nicht so überbetont wie später. Der erwachsene, bewunderte, aber auch gefürchtete Mann steht noch in einer Reihe mit dem großen Tier, das man um so vielerlei beneidet, vor dem man aber auch gewarnt worden ist, weil es gefährlich werden kann. Der Ambivalenzkonflikt wird also nicht an derselben Person erledigt, sondern gleichsam umgangen, indem man einer seiner Regungen eine andere Person als Ersatzobjekt unterschiebt.
 
 <!-- id: freud-14-06-0041 -->
-
-<a id="freud-14-06-0041"></a>
 
 <!-- gw-pages: 132 -->
 <!-- gw-status: collated -->
@@ -479,8 +395,6 @@ Soweit sehen wir ja klar, aber in einem anderen Punkte hat uns die Analyse der P
 
 <!-- id: freud-14-06-0042 -->
 
-<a id="freud-14-06-0042"></a>
-
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -490,8 +404,6 @@ Es ist ganz sicher, daß es Fälle von Verdrängung gibt, die nicht mehr leisten
 
 <!-- id: freud-14-06-0043 -->
 
-<a id="freud-14-06-0043"></a>
-
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
@@ -500,8 +412,6 @@ Es ist ganz sicher, daß es Fälle von Verdrängung gibt, die nicht mehr leisten
 Wir haben bereits gehört, daß der kleine Hans als den Inhalt seiner Phobie die Vorstellung angab, vom Pferd gebissen zu werden. Nun haben wir später Einblick in die Genese eines anderen Falles von Tierphobie bekommen, in der der Wolf das Angsttier war, aber gleichfalls die Bedeutung eines Vaterersatzes hatte.[²](#freud-14-06-0173) Im Anschluß an einen Traum, den die Analyse durchsichtig machen konnte, entwickelte sich bei diesem Knaben die Angst, vom Wolf gefressen zu werden, wie eines der sieben Geißlein im Märchen. Daß der Vater des kleinen Hans nachweisbar „Pferdl“ mit ihm gespielt hatte, war gewiß bestimmend für die Wahl des Angsttieres geworden; ebenso ließ sich wenigstens sehr wahrscheinlich machen, daß der Vater meines erst im dritten Jahrzehnt analysierten Russen in den Spielen mit dem Kleinen den Wolf gemimt und scherzend mit dem Auffressen gedroht hatte. Seither habe ich als dritten Fall einen jungen Amerikaner gefunden, bei dem sich zwar keine Tierphobie ausbildete, der aber gerade durch diesen Ausfall die anderen Fälle verstehen hilft. Seine sexuelle Erregung hatte sich an einer phantastischen Kindergeschichte entzündet, die man ihm vorlas, von einem arabischen Häuptling, der einer aus eßbarer Substanz bestehenden Person (dem Gingerbreadman), nachjagt, um ihn zu verzehren. Mit diesem eßbaren Menschen identifizierte er sich selbst, der Häuptling war als Vaterersatz leicht kenntlich und diese Phantasie wurde die erste Unterlage seiner autoerotischen Betätigung. Die Vorstellung, vom Vater gefressen zu werden, ist aber typisches uraltes Kindergut; die Analogien aus der Mythologie (Kronos) und dem Tierleben sind allgemein bekannt.
 
 <!-- id: freud-14-06-0173 -->
-
-<a id="freud-14-06-0173"></a>
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
@@ -515,8 +425,6 @@ Wir haben bereits gehört, daß der kleine Hans als den Inhalt seiner Phobie die
 
 <!-- id: freud-14-06-0044 -->
 
-<a id="freud-14-06-0044"></a>
-
 <!-- gw-pages: 133,134 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 46 -->
@@ -525,8 +433,6 @@ Wir haben bereits gehört, daß der kleine Hans als den Inhalt seiner Phobie die
 Trotz solcher Erleichterungen ist dieser Vorstellungsinhalt uns so fremdartig, daß wir ihn dem Kinde nur ungläubig zugestehen können. Wir wissen auch nicht, ob er wirklich das bedeutet, was er auszusagen scheint, und verstehen nicht, wie er Gegenstand einer Phobie werden kann. Die analytische Erfahrung gibt uns allerdings die erforderlichen Auskünfte. Sie lehrt uns, daß die Vorstellung, vom Vater gefressen zu werden, der regressiv erniedrigte Ausdruck für eine passive zärtliche Regung ist, die vom Vater als Objekt im Sinne der Genitalerotik geliebt zu werden begehrt. Die Verfolgung der Geschichte des Falles läßt keinen Zweifel an der Richtigkeit dieser Deutung aufkommen. Die genitale Regung verrät freilich nichts mehr von ihrer zärtlichen Absicht, wenn sie in der Sprache der überwundenen Übergangsphase von der oralen zur sadistischen Libidoorganisation ausgedrückt wird. Handelt es sich übrigens nur um eine Ersetzung der Repräsentanz durch einen regressiven Ausdruck oder um eine wirkliche regressive Erniedrigung der genitalgerichteten Regung im Es? Das scheint gar nicht so leicht zu entscheiden. Die Krankengeschichte des russischen&#93;, „Wolfsmannes spricht ganz entschieden für die letztere ernstere Möglichkeit, denn er benimmt sich von dem entscheidenden Traum an „schlimm“, quälerisch, sadistisch und entwickelt bald darauf eine richtige Zwangsneurose. Jedenfalls gewinnen wir die Einsicht, daß die Verdrängung nicht das einzige Mittel ist, das dem Ich zur Abwehr einer unliebsamen Triebregung zu Gebote steht. Wenn es ihm gelingt, den Trieb zur Regression zu bringen, so hat es ihn im Grunde energischer beeinträchtigt, als durch die Verdrängung möglich wäre. Allerdings läßt es manchmal der zuerst erzwungenen Regression die Verdrängung folgen.
 
 <!-- id: freud-14-06-0045 -->
-
-<a id="freud-14-06-0045"></a>
 
 <!-- gw-pages: 134,135 -->
 <!-- gw-status: collated -->
@@ -537,8 +443,6 @@ Der Sachverhalt beim Wolfsmann und der etwas einfachere beim kleinen Hans regen 
 
 <!-- id: freud-14-06-0046 -->
 
-<a id="freud-14-06-0046"></a>
-
 <!-- gw-pages: 135,136,137 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 48 -->
@@ -547,8 +451,6 @@ Der Sachverhalt beim Wolfsmann und der etwas einfachere beim kleinen Hans regen 
 Das sind unerwünschte Komplikationen für uns, die wir nur einfache Fälle von Symptombildung infolge von Verdrängung studieren wollten und uns in dieser Absicht an die frühesten und anscheinend durchsichtigsten Neurosen der Kindheit gewendet hatten. Anstatt einer einzigen Verdrängung fanden wir eine Häufung von solchen vor und überdies bekamen wir es mit der Regression zu tun. Vielleicht haben wir die Verwirrung dadurch gesteigert, daß wir die beiden verfügbaren Analysen von Tierphobien — die des kleinen Hans und des Wolfsmannes — durchaus auf denselben Leisten schlagen wollten. Nun fallen uns gewisse Unterschiede der beiden auf. Nur vom kleinen Hans kann man mit Bestimmtheit aussagen, daß er durch seine Phobie die beiden Hauptregungen des Ödipus-Komplexes, die aggressive gegen den Vater und die überzärtliche gegen die Mutter, erledigt; die zärtliche für den Vater ist gewiß auch vorhanden, sie spielt ihre Rolle bei der Verdrängung ihres Gegensatzes, aber es ist weder nachweisbar, daß sie stark genug war, um eine Verdrängung zu provozieren, noch daß sie nachher aufgehoben ist. Hans scheint eben ein normaler Junge mit sogenanntem „positiven“ Ödipus-Komplex gewesen zu sein. Möglich, daß die Momente, die wir vermissen, auch bei ihm mittätig waren, aber wir können sie nicht aufzeigen, das Material selbst unserer eingehendsten Analysen ist eben lückenhaft, unsere Dokumentierung unvollständig. Beim Russen ist der Defekt an anderer Stelle; seine Beziehung zum weiblichen Objekt ist durch eine frühzeitige Verführung gestört worden, die passive, feminine Seite ist bei ihm stark ausgebildet und die Analyse seines Wolfstraumes enthüllt wenig von beabsichtigter Aggression gegen den Vater, erbringt dafür die unzweideutigsten Beweise, daß die Verdrängung die passive, zärtliche Einstellung zum Vater betrifft. Auch hier mögen die anderen Faktoren beteiligt gewesen sein, sie treten aber nicht vor. Wenn trotz dieser Unterschiede der beiden Fälle, die sich nahezu einer Gegensätzlichkeit nähern, der Enderfolg der Phobie nahezu der nämliche ist, so muß uns die Erklärung dafür von anderer Seite kommen; sie kommt von dem zweiten Ergebnis unserer kleinen vergleichenden Untersuchung. Wir glauben den Motor der Verdrängung in beiden Fällen zu kennen und sehen seine Rolle durch den Verlauf bestätigt, den die Entwicklung der zwei Kinder nimmt. Er ist in beiden Fällen der nämliche, die Angst vor einer drohenden Kastration. Aus Kastrationsangst gibt der kleine Hans die Aggression gegen den Vater auf; seine Angst, das Pferd werde ihn beißen, kann zwanglos vervollständigt werden, das Pferd werde ihm das Genitale abbeißen, ihn kastrieren. Aber aus Kastrationsangst verzichtet auch der kleine Russe auf den Wunsch, vom Vater als Sexualobjekt geliebt zu werden, denn er hat verstanden, eine solche Beziehung hätte zur Voraussetzung, daß er sein Genitale aufopfert, das, was ihn vom Weib unterscheidet. Beide Gestaltungen des Ödipus-Komplexes, die normale, aktive, wie die invertierte, scheitern ja am Kastrationskomplex. Die Angstidee des Russen, vom Wolf gefressen zu werden, enthält zwar keine Andeutung der Kastration, sie hat sich durch orale Regression zu weit von der phallischen Phase entfernt, aber die Analyse seines Traumes macht jeden anderen Beweis überflüssig. Es ist auch ein voller Triumph der Verdrängung, daß im Wortlaut der Phobie nichts mehr auf die Kastration hindeutet.
 
 <!-- id: freud-14-06-0047 -->
-
-<a id="freud-14-06-0047"></a>
 
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
@@ -559,8 +461,6 @@ Hier nun das unerwartete Ergebnis: In beiden Fällen ist der Motor der Verdräng
 
 <!-- id: freud-14-06-0048 -->
 
-<a id="freud-14-06-0048"></a>
-
 <!-- gw-pages: 137,138 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 50 -->
@@ -569,8 +469,6 @@ Hier nun das unerwartete Ergebnis: In beiden Fällen ist der Motor der Verdräng
 Es ist nicht angenehm, daran zu denken, aber es hilft nichts, es zu verleugnen, ich habe oftmals den Satz vertreten, durch die Verdrängung werde die Triebrepräsentanz entstellt, verschoben u. dgl., die Libido der Triebregung aber in Angst verwandelt. Die Untersuchung der Phobien, die vor allem berufen sein sollte, diesen Satz zu erweisen, bestätigt ihn also nicht, sie scheint ihm vielmehr direkt zu widersprechen. Die Angst der Tierphobien ist die Kastrationsangst des Ichs, die der weniger gründlich studierten Agoraphobie scheint Versuchungsangst zu sein, die ja genetisch mit der Kastrationsangst zusammenhängen muß. Die meisten Phobien gehen, so weit wir es heute übersehen, auf eine solche Angst des Ichs vor den Ansprüchen der Libido zurück. Immer ist dabei die Angsteinstellung des Ichs das Primäre und der Antrieb zur Verdrängung. Niemals geht die Angst aus der verdrängten Libido hervor. Wenn ich mich früher begnügt hätte zu sagen, nach der Verdrängung erscheint an Stelle der zu erwartenden Äußerung von Libido ein Maß von Angst, so hätte ich heute nichts zurückzunehmen. Die Beschreibung ist richtig und zwischen der Stärke der zu verdrängenden Regung und der Intensität der resultierenden Angst besteht wohl die behauptete Entsprechung. Aber ich gestehe, ich glaubte mehr als eine bloße Beschreibung zu geben, ich nahm an, daß ich den metapsychologischen Vorgang einer direkten Umsetzung der Libido in Angst erkannt hatte; das kann ich also heute nicht mehr festhalten. Ich konnte auch früher nicht angeben, wie sich eine solche Umwandlung vollzieht.
 
 <!-- id: freud-14-06-0049 -->
-
-<a id="freud-14-06-0049"></a>
 
 <!-- gw-pages: 138,139 -->
 <!-- gw-status: collated -->
@@ -581,8 +479,6 @@ Woher schöpfte ich überhaupt die Idee dieser Umsetzung? Zur Zeit, als es uns n
 
 <!-- id: freud-14-06-0050 -->
 
-<a id="freud-14-06-0050"></a>
-
 <!-- gw-pages: 140 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 52 -->
@@ -591,8 +487,6 @@ Woher schöpfte ich überhaupt die Idee dieser Umsetzung? Zur Zeit, als es uns n
 ## V
 
 <!-- id: freud-14-06-0051 -->
-
-<a id="freud-14-06-0051"></a>
 
 <!-- gw-pages: 140 -->
 <!-- gw-status: collated -->
@@ -603,8 +497,6 @@ Wir wollten die Symptombildung und den sekundären Kampf des Ichs gegen das Symp
 
 <!-- id: freud-14-06-0052 -->
 
-<a id="freud-14-06-0052"></a>
-
 <!-- gw-pages: 140,141 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 54 -->
@@ -613,8 +505,6 @@ Wir wollten die Symptombildung und den sekundären Kampf des Ichs gegen das Symp
 Die häufigsten Symptome der Konversionshysterie, eine motorische Lähmung, Kontraktur oder unwillkürliche Aktion oder Entladung, ein Schmerz, eine Halluzination, sind entweder permanent festgehaltene oder intermittierende Besetzungsvorgänge, was der Erklärung neue Schwierigkeiten bereitet. Man weiß eigentlich nicht viel über solche Symptome zu sagen. Durch die Analyse kann man erfahren, welchen gestörten Erregungsablauf sie ersetzen. Zumeist ergibt sich, daß sie selbst einen Anteil an diesem haben, so als ob sich die gesamte Energie desselben auf dies eine Stück konzentriert hätte. Der Schmerz war in der Situation, in welcher die Verdrängung vorfiel, vorhanden; die Halluzination war damals Wahrnehmung, die motorische Lähmung ist die Abwehr einer Aktion, die in jener Situation hätte ausgeführt werden sollen, aber gehemmt wurde, die Kontraktur gewöhnlich eine Verschiebung für eine damals intendierte Muskelinnervation an anderer Stelle, der Krampfanfall Ausdruck eines Affektausbruches, der sich der normalen Kontrolle des Ichs entzogen hat. In ganz auffälligem Maße wechselnd ist die Unlustempfindung, die das Auftreten der Symptome begleitet. Bei den permanenten, auf die Motilität verschobenen Symptomen, wie Lähmungen und Kontrakturen, fehlt sie meistens gänzlich, das Ich verhält sich gegen sie wie unbeteiligt; bei den intermittierenden und den Symptomen der sensorischen Sphäre werden in der Regel deutliche Unlustempfindungen verspürt, die sich im Falle des Schmerzsymptoms zu exzessiver Höhe steigern können. Es ist sehr schwer, in dieser Mannigfaltigkeit das Moment herauszufinden, das solche Differenzen ermöglicht und sie doch einheitlich erklären läßt. Auch vom Kampf des Ichs gegen das einmal gebildete Symptom ist bei der Konversionshysterie wenig zu merken. Nur wenn die Schmerzempfindlichkeit einer Körperstelle zum Symptom geworden ist, wird diese in den Stand gesetzt, eine Doppelrolle zu spielen. Das Schmerzsymptom tritt ebenso sicher auf, wenn diese Stelle von außen berührt wird, wie wenn die von ihr vertretene pathogene Situation von innen her assoziativ aktiviert wird, und das Ich ergreift Vorsichtsmaßregeln, um die Erweckung des Symptoms durch äußere Wahrnehmung hintanzuhalten. Woher die besondere Undurchsichtigkeit der Symptombildung bei der Konversionshysterie rührt, können wir nicht erraten, aber sie gibt uns ein Motiv, das unfruchtbare Gebiet bald zu verlassen.
 
 <!-- id: freud-14-06-0053 -->
-
-<a id="freud-14-06-0053"></a>
 
 <!-- gw-pages: 141,142 -->
 <!-- gw-status: collated -->
@@ -625,8 +515,6 @@ Wir wenden uns zur Zwangsneurose in der Erwartung, hier mehr über die Symptombi
 
 <!-- id: freud-14-06-0054 -->
 
-<a id="freud-14-06-0054"></a>
-
 <!-- gw-pages: 142 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
@@ -635,8 +523,6 @@ Wir wenden uns zur Zwangsneurose in der Erwartung, hier mehr über die Symptombi
 Zwei Eindrücke ergeben sich sofort aus dieser flüchtigen Überschau der Zwangssymptome. Der erste, daß hier ein fortgesetzter Kampf gegen das Verdrängte unterhalten wird, der sich immer mehr zu Ungunsten der verdrängenden Kräfte wendet, und zweitens, daß Ich und Über-Ich hier einen besonders großen Anteil an der Symptombildung nehmen.
 
 <!-- id: freud-14-06-0055 -->
-
-<a id="freud-14-06-0055"></a>
 
 <!-- gw-pages: 142,143 -->
 <!-- gw-status: collated -->
@@ -647,8 +533,6 @@ Die Zwangsneurose ist wohl das interessanteste und dankbarste Objekt der analyti
 
 <!-- id: freud-14-06-0056 -->
 
-<a id="freud-14-06-0056"></a>
-
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
@@ -657,8 +541,6 @@ Die Zwangsneurose ist wohl das interessanteste und dankbarste Objekt der analyti
 Man kann noch eine andere Möglichkeit in Erwägung ziehen. Vielleicht ist die Regression nicht die Folge eines konstitutionellen, sondern eines zeitlichen Faktors. Sie wird nicht darum ermöglicht werden, weil die Genitalorganisation der Libido zu schwächlich geraten, sondern weil das Sträuben des Ichs zu frühzeitig, noch während der Blüte der sadistischen Phase eingesetzt hat. Einer sicheren Entscheidung getraue ich mich auch in diesem Punkte nicht, aber die analytische Beobachtung begünstigt diese Annahme nicht. Sie zeigt eher, daß bei der Wendung zur Zwangsneurose die phallische Stufe bereits erreicht ist. Auch ist das Lebensalter für den Ausbruch dieser Neurose ein späteres als das der Hysterie (die zweite Kindheitsperiode, nach dem Termin der Latenzzeit), und in einem Fall von sehr später Entwicklung dieser Affektion, den ich studieren konnte, ergab es sich klar, daß eine reale Entwertung des bis dahin intakten Genitallebens die Bedingung für die Regression und die Entstehung der Zwangsneurose schuf.[³](#freud-14-06-0174)
 
 <!-- id: freud-14-06-0174 -->
-
-<a id="freud-14-06-0174"></a>
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
@@ -672,8 +554,6 @@ Man kann noch eine andere Möglichkeit in Erwägung ziehen. Vielleicht ist die R
 
 <!-- id: freud-14-06-0057 -->
 
-<a id="freud-14-06-0057"></a>
-
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
@@ -682,8 +562,6 @@ Man kann noch eine andere Möglichkeit in Erwägung ziehen. Vielleicht ist die R
 Die metapsychologische Erklärung der Regression suche ich in einer „Triebentmischung“, in der Absonderung der erotischen Komponenten, die mit Beginn der genitalen Phase zu den destruktiven Besetzungen der sadistischen Phase hinzugetreten waren.
 
 <!-- id: freud-14-06-0058 -->
-
-<a id="freud-14-06-0058"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
@@ -694,8 +572,6 @@ Die Erzwingung der Regression bedeutet den ersten Erfolg des Ichs im Abwehrkampf
 
 <!-- id: freud-14-06-0059 -->
 
-<a id="freud-14-06-0059"></a>
-
 <!-- gw-pages: 144,145 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
@@ -704,8 +580,6 @@ Die Erzwingung der Regression bedeutet den ersten Erfolg des Ichs im Abwehrkampf
 Die Reaktionsbildungen im Ich der Zwangsneurotiker, die wir als Übertreibungen der normalen Charakterbildung erkennen, dürfen wir als einen neuen Mechanismus der Abwehr neben die Regression und die Verdrängung hinstellen. Sie scheinen bei der Hysterie zu fehlen oder weit schwächer zu sein. Rückschauend gewinnen wir so eine Vermutung, wodurch der Abwehrvorgang der Hysterie ausgezeichnet ist. Es scheint, daß er sich auf die Verdrängung einschränkt, indem das Ich sich von der unliebsamen Triebregung abwendet, sie dem Ablauf im Unbewußten überläßt und an ihren Schicksalen keinen weiteren Anteil nimmt. So ganz ausschließend richtig kann das zwar nicht sein, denn wir kennen ja den Fall, daß das hysterische Symptom gleichzeitig die Erfüllung einer Strafanforderung des Über-Ichs bedeutet, aber es mag einen allgemeinen Charakter im Verhalten des Ichs bei der Hysterie beschreiben.
 
 <!-- id: freud-14-06-0060 -->
-
-<a id="freud-14-06-0060"></a>
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
@@ -716,8 +590,6 @@ Man kann es einfach als Tatsache hinnehmen, daß sich bei der Zwangsneurose ein 
 
 <!-- id: freud-14-06-0061 -->
 
-<a id="freud-14-06-0061"></a>
-
 <!-- gw-pages: 145,146 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 64 -->
@@ -726,8 +598,6 @@ Man kann es einfach als Tatsache hinnehmen, daß sich bei der Zwangsneurose ein 
 Während der Latenzzeit scheint die Abwehr der Onanieversuchung als Hauptaufgabe behandelt zu werden. Dieser Kampf erzeugt eine Reihe von Symptomen, die bei den verschiedensten Personen in typischer Weise wiederkehren und im allgemeinen den Charakter des Zeremoniells tragen. Es ist sehr zu bedauern, daß sie noch nicht gesammelt und systematisch analysiert worden sind; als früheste Leistungen der Neurose würden sie über den hier verwendeten Mechanismus der Symptombildung am ehesten Licht verbreiten. Sie zeigen bereits die Züge, welche in einer späteren schweren Erkrankung so verhängnisvoll hervortreten werden: die Unterbringung an den Verrichtungen, die später wie automatisch ausgeführt werden sollen, am Schlafengehen, Waschen und Ankleiden, an der Lokomotion, die Neigung zur Wiederholung und zum Zeitaufwand. Warum das so geschieht, ist noch keineswegs verständlich; die Sublimierung analerotischer Komponenten spielt dabei eine deutliche Rolle.
 
 <!-- id: freud-14-06-0062 -->
-
-<a id="freud-14-06-0062"></a>
 
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
@@ -738,8 +608,6 @@ Die Pubertät macht in der Entwicklung der Zwangsneurose einen entscheidenden Ab
 
 <!-- id: freud-14-06-0063 -->
 
-<a id="freud-14-06-0063"></a>
-
 <!-- gw-pages: 146,147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 66 -->
@@ -749,8 +617,6 @@ Man könnte einen Widerspruch gegen manche unserer Voraussetzungen darin finden,
 
 <!-- id: freud-14-06-0064 -->
 
-<a id="freud-14-06-0064"></a>
-
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
@@ -759,8 +625,6 @@ Man könnte einen Widerspruch gegen manche unserer Voraussetzungen darin finden,
 Der bei der Wahrnehmung der Zwangsvorstellung ersparte Affekt kommt nämlich an anderer Stelle zum Vorschein. Das Über-Ich benimmt sich so, als hätte keine Verdrängung stattgefunden, als wäre ihm die aggressive Regung in ihrem richtigen Wortlaut und mit ihrem vollen Affektcharakter bekannt, und behandelt das Ich auf Grund dieser Voraussetzung. Das Ich, das sich einerseits schuldlos weiß, muß anderseits ein Schuldgefühl verspüren und eine Verantwortlichkeit tragen, die es sich nicht zu erklären weiß. Das Rätsel, das uns hiemit aufgegeben wird, ist aber nicht so groß, als es zuerst erscheint. Das Verhalten des Über-ichs ist durchaus verständlich, der Widerspruch im Ich beweist uns nur, daß es sich mittels der Verdrängung gegen das Es verschlossen hat, während es den Einflüssen aus dem Über-Ich voll zugänglich geblieben ist.[⁴](#freud-14-06-0175) Der weiteren Frage, warum das Ich sich nicht auch der peinigenden Kritik des Über-Ichs zu entziehen sucht, macht die Nachricht ein Ende, daß dies wirklich in einer großen Reihe von Fällen so geschieht. Es gibt auch Zwangsneurosen ganz ohne Schuldbewußtsein; soweit wir es verstehen, hat sich das Ich die Wahrnehmung desselben durch eine neue Reihe von Symptomen, Bußhandlungen, Einschränkungen zur Selbstbestrafung, erspart. Diese Symptome bedeuten aber gleichzeitig Befriedigungen masochistischer Triebregungen, die ebenfalls aus der Regression eine Verstärkung bezogen haben.
 
 <!-- id: freud-14-06-0175 -->
-
-<a id="freud-14-06-0175"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
@@ -774,8 +638,6 @@ Der bei der Wahrnehmung der Zwangsvorstellung ersparte Affekt kommt nämlich an 
 
 <!-- id: freud-14-06-0065 -->
 
-<a id="freud-14-06-0065"></a>
-
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 69 -->
@@ -784,8 +646,6 @@ Der bei der Wahrnehmung der Zwangsvorstellung ersparte Affekt kommt nämlich an 
 Die Mannigfaltigkeit in den Erscheinungen der Zwangsneurose ist eine so großartige, daß es noch keiner Bemühung gelungen ist, eine zusammenhängende Synthese aller ihrer Variationen zu geben. Man ist bestrebt, typische Beziehungen herauszuheben und dabei immer in Sorge, andere nicht minder wichtige Regelmäßigkeiten zu übersehen.
 
 <!-- id: freud-14-06-0066 -->
-
-<a id="freud-14-06-0066"></a>
 
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
@@ -796,8 +656,6 @@ Die allgemeine Tendenz der Symptombildung bei der Zwangsneurose habe ich bereits
 
 <!-- id: freud-14-06-0067 -->
 
-<a id="freud-14-06-0067"></a>
-
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
@@ -806,8 +664,6 @@ Die allgemeine Tendenz der Symptombildung bei der Zwangsneurose habe ich bereits
 ## VI
 
 <!-- id: freud-14-06-0068 -->
-
-<a id="freud-14-06-0068"></a>
 
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
@@ -818,8 +674,6 @@ Während dieser Kämpfe kann man zwei symptombildende Tätigkeiten des Ichs beob
 
 <!-- id: freud-14-06-0069 -->
 
-<a id="freud-14-06-0069"></a>
-
 <!-- gw-pages: 149,150 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 73 -->
@@ -828,8 +682,6 @@ Während dieser Kämpfe kann man zwei symptombildende Tätigkeiten des Ichs beob
 Die beiden angedeuteten Techniken sind das Ungeschehenmachen und das Isolieren. Die erstere hat ein großes Anwendungsgebiet und reicht weit zurück. Sie ist sozusagen negative Magie, sie will durch motorische Symbolik nicht die Folgen eines Ereignisses (Eindruckes, Erlebnisses), sondern dieses selbst „wegblasen“. Mit der Wahl dieses letzten Ausdruckes ist darauf hingewiesen, welche Rolle diese Technik nicht nur in der Neurose, sondern auch in den Zauberhandlungen, Volksgebräuchen und im religiösen Zeremoniell spielt. In der Zwangsneurose begegnet man dem Ungeschehenmachen zuerst bei den zweizeitigen Symptomen, wo der zweite Akt den ersten aufhebt, so, als ob nichts geschehen wäre, wo in Wirklichkeit beides geschehen ist. Das zwangsneurotische Zeremoniell hat in der Absicht des Ungeschehenmachens seine zweite Wurzel. Die erste ist die Verhütung, die Vorsicht, damit etwas Bestimmtes nicht geschehe, sich nicht wiederhole. Der Unterschied ist leicht zu fassen; die Vorsichtsmaßregeln sind rationell, die „Aufhebungen“ durch Ungeschehenmachen irrationell, magischer Natur. Natürlich muß man vermuten, daß diese zweite Wurzel die ältere, aus der animistischen Einstellung zur Umwelt stammende ist. Seine Abschattung zum Normalen findet das Streben zum Ungeschehenmachen in dem Entschluß ein Ereignis als „non arrivé“ zu behandeln, aber dann unternimmt man nichts dagegen, kümmert sich weder um das Ereignis noch um seine Folgen, während man in der Neurose die Vergangenheit selbst aufzuheben, motorisch zu verdrängen sucht. Dieselbe Tendenz kann auch die Erklärung des in der Neurose so häufigen Zwanges zur Wiederholung geben, bei dessen Ausführung sich dann mancherlei einander widerstreitende Absichten zusammenfinden. Was nicht in solcher Weise geschehen ist, wie es dem Wunsch gemäß hätte geschehen sollen, wird durch die Wiederholung in anderer Weise ungeschehen gemacht, wozu nun alle die Motive hinzutreten, bei diesen Wiederholungen zu verweilen. Im weiteren Verlauf der Neurose enthüllt sich oft die Tendenz, ein traumatisches Erlebnis ungeschehen zu machen, als ein symptombildendes Motiv von erstem Range. Wir erhalten so unerwarteten Einblick in eine neue, motorische Technik der Abwehr oder, wie wir hier mit geringerer Ungenauigkeit sagen können, der Verdrängung.
 
 <!-- id: freud-14-06-0070 -->
-
-<a id="freud-14-06-0070"></a>
 
 <!-- gw-pages: 150,151 -->
 <!-- gw-status: collated -->
@@ -840,8 +692,6 @@ Die andere der neu zu beschreibenden Techniken ist das der Zwangsneurose eigent�
 
 <!-- id: freud-14-06-0071 -->
 
-<a id="freud-14-06-0071"></a>
-
 <!-- gw-pages: 151,152 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 75 -->
@@ -850,8 +700,6 @@ Die andere der neu zu beschreibenden Techniken ist das der Zwangsneurose eigent�
 Wir haben alle die Erfahrung gemacht, daß es dem Zwangsneurotiker besonders schwer wird, die psychoanalytische Grundregel zu befolgen. Wahrscheinlich infolge der hohen Konfliktspannung zwischen seinem Über-Ich und seinem Es ist sein Ich wachsamer, dessen Isolierungen schärfer. Es hat während seiner Denkarbeit zuviel abzuwehren, die Einmengung unbewußter Phantasien, die Äußerung der ambivalenten Strebungen. Es darf sich nicht gehen lassen, befindet sich fortwährend in Kampfbereitschaft. Diesen Zwang zur Konzentration und Isolierung unterstüzt es dann durch die magischen Isolierungsaktionen, die als Symptome so auffällig und praktisch so bedeutsam werden, an sich natürlich nutzlos sind und den Charakter des Zeremoniells haben.
 
 <!-- id: freud-14-06-0072 -->
-
-<a id="freud-14-06-0072"></a>
 
 <!-- gw-pages: 152 -->
 <!-- gw-status: collated -->
@@ -862,8 +710,6 @@ Indem es aber Assoziationen, Verbindung in Gedanken, zu verhindern sucht, befolg
 
 <!-- id: freud-14-06-0073 -->
 
-<a id="freud-14-06-0073"></a>
-
 <!-- gw-pages: 153 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 77 -->
@@ -872,8 +718,6 @@ Indem es aber Assoziationen, Verbindung in Gedanken, zu verhindern sucht, befolg
 So weit reichen unsere Untersuchungen über die Symptombildung. Es verlohnt sich kaum, sie zu resumieren, sie sind ergebnisarm und unvollständig geblieben, haben auch wenig gebracht, was nicht schon früher bekannt gewesen wäre. Die Symptombildung bei anderen Affektionen als bei den Phobien, der Konversionshysterie und der Zwangsneurose in Betracht zu ziehen, wäre aussichtslos; es ist zu wenig darüber bekannt. Aber auch schon aus der Zusammenstellung dieser drei Neurosen erhebt sich ein schwerwiegendes, nicht mehr aufzuschiebendes Problem. Für alle drei ist die Zerstörung des Ödipus-Komplexes der Ausgang, in allen, nehmen wir an, die Kastrationsangst der Motor des Ichsträubens. Aber nur in den Phobien kommt solche Angst zum Vorschein, wird sie eingestanden. Was ist bei den zwei anderen Formen aus ihr geworden, wie hat das Ich sich solche Angst erspart? Das Problem verschärft sich noch, wenn wir an die vorhin erwähnte Möglichkeit denken, daß die Angst durch eine Art Vergärung aus der im Ablauf gestörten Libidobesetzung selbst hervorgeht, und weiters: steht es fest, daß die Kastrationsangst der einzige Motor der Verdrängung (oder Abwehr) ist? Wenn man an die Neurosen der Frauen denkt, muß man das bezweifeln, denn so sicher sich der Kastrationskomplex bei ihnen konstatieren läßt, von einer Kastrationsangst im richtigen Sinne kann man bei bereits vollzogener Kastration doch nicht sprechen.
 
 <!-- id: freud-14-06-0074 -->
-
-<a id="freud-14-06-0074"></a>
 
 <!-- gw-pages: 154 -->
 <!-- gw-status: collated -->
@@ -884,8 +728,6 @@ So weit reichen unsere Untersuchungen über die Symptombildung. Es verlohnt sich
 
 <!-- id: freud-14-06-0075 -->
 
-<a id="freud-14-06-0075"></a>
-
 <!-- gw-pages: 154 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
@@ -894,8 +736,6 @@ So weit reichen unsere Untersuchungen über die Symptombildung. Es verlohnt sich
 Kehren wir zu den infantilen Tierphobien zurück, wir verstehen diese Fälle doch besser als alle anderen. Das Ich muß also hier gegen eine libidinöse Objektbesetzung des Es (die des positiven oder des negativen Ödipus-Komplexes) einschreiten, weil es verstanden hat, ihr nachzugeben brächte die Gefahr der Kastration mit sich. Wir haben das schon erörtert und finden noch Anlaß, uns einen Zweifel klar zu machen, der von dieser ersten Diskussion erübrigt ist. Sollen wir beim kleinen Hans (also im Falle des positiven Ödipus-Komplexes) annehmen, daß es die zärtliche Regung für die Mutter oder die aggressive gegen den Vater ist, welche die Abwehr des Ichs herausfordert? Praktisch schiene das gleichgültig, besonders da die beiden Regungen einander bedingen, aber ein theoretisches Interesse knüpft sich an die Frage, weil nur die zärtliche Strömung für die Mutter als eine rein erotische gelten kann. Die aggressive ist wesentlich vom Destruktionstrieb abhängig, und wir haben immer geglaubt, bei der Neurose wehre sich das Ich gegen Ansprüche der Libido, nicht der anderen Triebe. In der Tat sehen wir, daß nach der Bildung der Phobie die zärtliche Mutterbindung wie verschwunden ist, sie ist durch die Verdrängung gründlich erledigt worden, an der aggressiven Regung hat sich aber die Symptom- (Ersatz-) Bildung vollzogen. Im Falle des Wolfsmannes liegt es einfacher, die verdrängte Regung ist wirklich eine erotische, die feminine Einstellung zum Vater, und an ihr vollzieht sich auch die Symptombildung.
 
 <!-- id: freud-14-06-0076 -->
-
-<a id="freud-14-06-0076"></a>
 
 <!-- gw-pages: 155 -->
 <!-- gw-status: collated -->
@@ -906,8 +746,6 @@ Es ist fast beschämend, daß wir nach so langer Arbeit noch immer Schwierigkeit
 
 <!-- id: freud-14-06-0077 -->
 
-<a id="freud-14-06-0077"></a>
-
 <!-- gw-pages: 155,156 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 81 -->
@@ -916,8 +754,6 @@ Es ist fast beschämend, daß wir nach so langer Arbeit noch immer Schwierigkeit
 Wir wollen diesmal die Beziehung zur Angst nicht aus den Augen lassen. Wir sagten, so wie das Ich die Kastrationsgefahr erkannt hat, gibt es das Angstsignal und inhibiert mittels der Lust-Unlust-Instanz auf eine weiter nicht einsichtliche Weise den bedrohlichen Besetzungsvorgang im Es. Gleichzeitig vollzieht sich die Bildung der Phobie. Die Kastrationsangst erhält ein anderes Objekt und einen entstellten Ausdruck: vom Pferd gebissen (vom Wolf gefressen), anstatt vom Vater kastriert zu werden. Die Ersatzbildung hat zwei offenkundige Vorteile, erstens, daß sie einem Ambivalenzkonflikt ausweicht, denn der Vater ist ein gleichzeitig geliebtes Objekt, und zweitens, daß sie dem Ich gestattet, die Angstentwicklung einzustellen. Die Angst der Phobie ist nämlich eine fakultative, sie tritt nur auf, wenn ihr Objekt Gegenstand der Wahrnehmung wird. Das ist ganz korrekt; nur dann ist nämlich die Gefahrsituation vorhanden. Von einem abwesenden Vater braucht man auch die Kastration nicht zu befürchten. Nun kann man den Vater nicht wegschaffen, er zeigt sich immer, wann er will. Ist er aber durch das Tier ersetzt, so braucht man nur den Anblick, d. h. die Gegenwart des Tieres zu vermeiden, um frei von Gefahr und Angst zu sein. Der kleine Hans legt seinem Ich also eine Einschränkung auf, er produziert die Hemmung nicht auszugehen, um nicht mit Pferden zusammenzutreffen. Der kleine Russe hat es noch bequemer, es ist kaum ein Verzicht für ihn, daß er ein gewisses Bilderbuch nicht mehr zur Hand nimmt. Wenn die schlimme Schwester ihm nicht immer wieder das Bild des aufrechtstehenden Wolfes in diesem Buch vor Augen halten würde, dürfte er sich vor seiner Angst gesichert fühlen.
 
 <!-- id: freud-14-06-0078 -->
-
-<a id="freud-14-06-0078"></a>
 
 <!-- gw-pages: 156,157 -->
 <!-- gw-status: collated -->
@@ -928,8 +764,6 @@ Ich habe früher einmal der Phobie den Charakter einer Projektion zugeschrieben,
 
 <!-- id: freud-14-06-0079 -->
 
-<a id="freud-14-06-0079"></a>
-
 <!-- gw-pages: 157 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
@@ -938,8 +772,6 @@ Ich habe früher einmal der Phobie den Charakter einer Projektion zugeschrieben,
 Die Angst der Tierphobien ist also eine Affektreaktion des Ichs auf die Gefahr; die Gefahr, die hier signalisiert wird, die der Kastration. Kein anderer Unterschied von der Realangst, die das Ich normalerweise in Gefahrsituationen äußert, als daß der Inhalt der Angst unbewußt bleibt und nur in einer Entstellung bewußt wird.
 
 <!-- id: freud-14-06-0080 -->
-
-<a id="freud-14-06-0080"></a>
 
 <!-- gw-pages: 157 -->
 <!-- gw-status: collated -->
@@ -950,8 +782,6 @@ Dieselbe Auffassung wird sich uns, glaube ich, auch für die Phobien Erwachsener
 
 <!-- id: freud-14-06-0081 -->
 
-<a id="freud-14-06-0081"></a>
-
 <!-- gw-pages: 157,158 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
@@ -960,8 +790,6 @@ Dieselbe Auffassung wird sich uns, glaube ich, auch für die Phobien Erwachsener
 Ich weiß wohl, daß viele Fälle eine kompliziertere Struktur zeigen, und daß viele andere verdrängte Triebregungen in die Phobie einmünden können, aber diese sind nur auxiliär und haben sich meist nachträglich mit dem Kern der Neurose in Verbindung gesetzt. Die Symptomatik der Agoraphobie wird dadurch kompliziert, daß das Ich sich nicht damit begnügt, auf etwas zu verzichten; es tut noch etwas hinzu, um der Situation ihre Gefahr zu benehmen. Diese Zutat ist gewöhnlich eine zeitliche Regression in die Kinderjahre (im extremen Fall bis in den Mutterleib, in Zeiten, in denen man gegen die heute drohenden Gefahren geschützt war) und tritt als die Bedingung auf, unter der der Verzicht unterbleiben kann. So kann der Agoraphobe auf die Straße gehen, wenn er wie ein kleines Kind von einer Person seines Vertrauens begleitet wird. Dieselbe Rücksicht mag ihm auch gestatten, allein auszugehen, wenn er sich nur nicht über eine bestimmte Strecke von seinem Haus entfernt, nicht in Gegenden geht, die er nicht gut kennt und wo er den Leuten nicht bekannt ist. In der Auswahl dieser Bestimmungen zeigt sich der Einfluß der infantilen Momente, die ihn durch seine Neurose beherrschen. Ganz eindeutig, auch ohne solche infantile Regression, ist die Phobie vor dem Alleinsein, die im Grunde der Versuchung zur einsamen Onanie ausweichen will. Die Bedingung dieser infantilen Regression ist natürlich die zeitliche Entfernung von der Kindheit.
 
 <!-- id: freud-14-06-0082 -->
-
-<a id="freud-14-06-0082"></a>
 
 <!-- gw-pages: 158 -->
 <!-- gw-status: collated -->
@@ -972,8 +800,6 @@ Die Phobie stellt sich in der Regel her, nachdem unter gewissen Umständen — a
 
 <!-- id: freud-14-06-0083 -->
 
-<a id="freud-14-06-0083"></a>
-
 <!-- gw-pages: 158,159 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
@@ -982,8 +808,6 @@ Die Phobie stellt sich in der Regel her, nachdem unter gewissen Umständen — a
 Was wir über die Angst bei den Phobien erfahren haben, bleibt noch für die Zwangsneurose verwertbar. Es ist nicht schwierig, die Situation der Zwangsneurose auf die der Phobie zu reduzieren. Der Motor aller späteren Symptombildung ist hier offenbar die Angst des Ichs vor seinem Über-Ich. Die Feindseligkeit des Über-Ichs ist die Gefahrsituation, der sich das Ich entziehen muß. Hier fehlt jeder Anschein einer Projektion, die Gefahr ist durchaus verinnerlicht. Aber wenn wir uns fragen, was das Ich von seiten des Über-Ichs befürchtet, so drängt sich die Auffassung auf, daß die Strafe des Über-Ichs eine Fortbildung der Kastrationsstrafe ist. Wie das Über-Ich der unpersönlich gewordene Vater ist, so hat sich die Angst vor der durch ihn drohenden Kastration zur unbestimmten sozialen oder Gewissensangst umgewandelt. Aber diese Angst ist gedeckt, das Ich entzieht sich ihr, indem es die ihm auferlegten Gebote, Vorschriften und Bußhandlungen gehorsam ausführt. Wenn es daran gehindert wird, dann tritt sofort ein äußerst peinliches Unbehagen auf, in dem wir das Äquivalent der Angst erblicken dürfen, das die Kranken selbst der Angst gleichstellen. Unser Ergebnis lautet also: Die Angst ist die Reaktion auf die Gefahrsituation; sie wird dadurch erspart, daß das Ich etwas tut, um die Situation zu vermeiden oder sich ihr zu entziehen. Man könnte nun sagen, die Symptome werden geschaffen, um die Angstentwicklung zu vermeiden, aber das läßt nicht tief blicken. Es ist richtiger zu sagen, die Symptome werden geschaffen, um die Gefahrsituation zu vermeiden, die durch die Angstentwicklung signalisiert wird. Diese Gefahr war aber in den bisher betrachteten Fällen die Kastration oder etwas von ihr Abgeleitetes.
 
 <!-- id: freud-14-06-0084 -->
-
-<a id="freud-14-06-0084"></a>
 
 <!-- gw-pages: 159,160 -->
 <!-- gw-status: collated -->
@@ -994,8 +818,6 @@ Wenn die Angst die Reaktion des Ichs auf die Gefahr ist, so liegt es nahe, die t
 
 <!-- id: freud-14-06-0085 -->
 
-<a id="freud-14-06-0085"></a>
-
 <!-- gw-pages: 160,161 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 89 -->
@@ -1004,8 +826,6 @@ Wenn die Angst die Reaktion des Ichs auf die Gefahr ist, so liegt es nahe, die t
 Durch die letzte Bemerkung, das Ich sei durch regelmäßig wiederholte Objektverluste auf die Kastration vorbereitet worden, haben wir eine neue Auffassung der Angst gewonnen. Betrachteten wir sie bisher als Affektsignal der Gefahr, so erscheint sie uns nun, da es sich so oft um die Gefahr der Kastration handelt, als die Reaktion auf einen Verlust, eine Trennung. Mag auch mancherlei, was sich sofort ergibt, gegen diesen Schluß sprechen, so muß uns doch eine sehr merkwürdige Übereinstimmung auffallen. Das erste Angsterlebnis des Menschen wenigstens ist die Geburt und diese bedeutet objektiv die Trennung von der Mutter, könnte einer Kastration der Mutter (nach der Gleichung Kind = Penis) verglichen werden. Nun wäre es sehr befriedigend, wenn die Angst als Symbol einer Trennung bei jeder späteren Trennung wiederholt würde, aber leider steht einer Verwertung dieses Zusammenstimmens im Wege, daß ja die Geburt subjektiv nicht als Trennung von der Mutter erlebt wird, da diese als Objekt dem durchaus narzißtischen Fötus völlig unbekannt ist. Ein anderes Bedenken wird lauten, daß uns die Affektreaktionen auf eine Trennung bekannt sind, und daß wir sie als Schmerz und Trauer, nicht als Angst empfinden. Allerdings erinnern wir uns, wir haben bei der Diskussion der Trauer auch nicht verstehen können, warum sie so schmerzhaft ist.
 
 <!-- id: freud-14-06-0086 -->
-
-<a id="freud-14-06-0086"></a>
 
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
@@ -1016,8 +836,6 @@ Durch die letzte Bemerkung, das Ich sei durch regelmäßig wiederholte Objektver
 
 <!-- id: freud-14-06-0087 -->
 
-<a id="freud-14-06-0087"></a>
-
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 91 -->
@@ -1026,8 +844,6 @@ Durch die letzte Bemerkung, das Ich sei durch regelmäßig wiederholte Objektver
 Es ist Zeit, sich zu besinnen. Wir suchen offenbar nach einer Einsicht, die uns das Wesen der Angst erschließt, nach einem Entweder—Oder, das die Wahrheit über sie vom Irrtum scheidet. Aber das ist schwer zu haben, die Angst ist nicht einfach zu erfassen. Bisher haben wir nichts erreicht als Widersprüche, zwischen denen ohne Vorurteil keine Wahl möglich war. Ich schlage jetzt vor, es anders zu machen; wir wollen unparteiisch alles zusammentragen, was wir von der Angst aussagen können, und dabei auf die Erwartung einer neuen Synthese verzichten.
 
 <!-- id: freud-14-06-0088 -->
-
-<a id="freud-14-06-0088"></a>
 
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
@@ -1038,8 +854,6 @@ Die Angst ist also in erster Linie etwas Empfundenes. Wir heißen sie einen Affe
 
 <!-- id: freud-14-06-0176 -->
 
-<a id="freud-14-06-0176"></a>
-
 <!-- gw-pages: 162,163 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 93 -->
@@ -1048,8 +862,6 @@ Die Angst ist also in erster Linie etwas Empfundenes. Wir heißen sie einen Affe
 Aus der Empfindung der Angst können wir immerhin etwas entnehmen. Ihr Unlustcharakter scheint eine besondere Note zu haben; das ist schwer zu beweisen, aber wahrscheinlich; es wäre nichts Auffälliges. Aber außer diesem schwer isolierbaren Eigencharakter nehmen wir an der Angst bestimmtere körperliche Sensationen wahr, die wir auf bestimmte Organe beziehen. Da uns die Physiologie der Angst hier nicht interessiert, genügt es uns, einzelne Repräsentanten dieser Sensationen hervorzuheben, also die häufigsten und deutlichsten an den Atmungsorganen und am Herzen. Sie sind uns Beweise dafür, daß motorische Innervationen, also Abfuhrvorgänge an dem Ganzen der Angst Anteil haben. Die Analyse des Angstzustandes ergibt also 1) einen spezifischen Unlustcharakter, 2) Abfuhraktionen, 3) Wahrnehmungen derselben.
 
 <!-- id: freud-14-06-0089 -->
-
-<a id="freud-14-06-0089"></a>
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
@@ -1060,8 +872,6 @@ Die Punkte 2 und 3 ergeben uns bereits einen Unterschied gegen die ähnlichen Zu
 
 <!-- id: freud-14-06-0090 -->
 
-<a id="freud-14-06-0090"></a>
-
 <!-- gw-pages: 163,164 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
@@ -1070,8 +880,6 @@ Die Punkte 2 und 3 ergeben uns bereits einen Unterschied gegen die ähnlichen Zu
 Wir haben damit nichts behauptet, was der Angst eine Ausnahmsstellung unter den Affektzuständen einräumen würde. Wir meinen, auch die anderen Affekte sind Reproduktionen alter, lebenswichtiger, eventuell vorindividueller Ereignisse und wir bringen sie als allgemeine, typische, mitgeborene hysterische Anfälle in Vergleich mit den spät und individuell erworbenen Attacken der hysterischen Neurose, deren Genese und Bedeutung als Erinnerungssymbole uns durch die Analyse deutlich geworden ist. Natürlich wäre es sehr wünschenswert, diese Auffassung für eine Reihe anderer Affekte beweisend durchführen zu können, wovon wir heute weit entfernt sind.
 
 <!-- id: freud-14-06-0091 -->
-
-<a id="freud-14-06-0091"></a>
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
@@ -1082,8 +890,6 @@ Die Zurückführung der Angst auf das Geburtsereignis hat sich gegen naheliegend
 
 <!-- id: freud-14-06-0092 -->
 
-<a id="freud-14-06-0092"></a>
-
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
@@ -1092,8 +898,6 @@ Die Zurückführung der Angst auf das Geburtsereignis hat sich gegen naheliegend
 Wenn dies die Struktur und die Herkunft der Angst ist, so lautet die weitere Frage: Was ist ihre Funktion? Bei welchen Gelegenheiten wird sie reproduziert? Die Antwort scheint naheliegend und zwingend zu sein. Die Angst entstand als Reaktion auf einen Zustand der Gefahr, sie wird nun regelmäßig reproduziert, wenn sich ein solcher Zustand wieder einstellt.
 
 <!-- id: freud-14-06-0093 -->
-
-<a id="freud-14-06-0093"></a>
 
 <!-- gw-pages: 164,165 -->
 <!-- gw-status: collated -->
@@ -1104,8 +908,6 @@ Dazu ist aber einiges zu bemerken. Die Innervationen des ursprünglichen Angstzu
 
 <!-- id: freud-14-06-0094 -->
 
-<a id="freud-14-06-0094"></a>
-
 <!-- gw-pages: 165 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 99 -->
@@ -1114,8 +916,6 @@ Dazu ist aber einiges zu bemerken. Die Innervationen des ursprünglichen Angstzu
 Was aber ist eine „Gefahr“? Im Geburtsakt besteht eine objektive Gefahr für die Erhaltung des Lebens, wir wissen, was das in der Realität bedeutet. Aber psychologisch sagt es uns gar nichts. Die Gefahr der Geburt hat noch keinen psychischen Inhalt. Sicherlich dürfen wir beim Fötus nichts voraussetzen, was sich irgendwie einer Art von Wissen um die Möglichkeit eines Ausgangs in Lebensvernichtung annähert. Der Fötus kann nichts anderes bemerken als eine großartige Störung in der Ökonomie seiner narzißtischen Libido. Große Erregungssummen dringen zu ihm, erzeugen neuartige Unlustempfindungen, manche Organe erzwingen sich erhöhte Besetzungen, was wie ein Vorspiel der bald beginnenden Objektbesetzung ist; was davon wird als Merkzeichen einer „Gefahrsituation" Verwertung finden?
 
 <!-- id: freud-14-06-0095 -->
-
-<a id="freud-14-06-0095"></a>
 
 <!-- gw-pages: 165,166 -->
 <!-- gw-status: collated -->
@@ -1126,8 +926,6 @@ Wir wissen leider viel zu wenig von der seelischen Verfassung des Neugeborenen, 
 
 <!-- id: freud-14-06-0096 -->
 
-<a id="freud-14-06-0096"></a>
-
 <!-- gw-pages: 166,167 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 101 -->
@@ -1136,8 +934,6 @@ Wir wissen leider viel zu wenig von der seelischen Verfassung des Neugeborenen, 
 Es bleibt uns kaum etwas anderes übrig, als die Anlässe zu studieren, bei denen der Säugling oder das ein wenig ältere Kind sich zur Angstentwicklung bereit zeigt. Rank hat in seinem Buch „Das Trauma der Geburt“[⁵](#freud-14-06-0177) einen sehr energischen Versuch gemacht, die Beziehungen der frühesten Phobien des Kindes zum Eindruck des Geburtsereignisses zu erweisen, allein ich kann ihn nicht für geglückt halten. Man kann ihm zweierlei vorwerfen: Erstens, daß er auf der Voraussetzung beruht, das Kind habe bestimmte Sinneseindrücke, insbesondere visueller Natur, bei seiner Geburt empfangen, deren Erneuerung die Erinnerung an das Geburtstrauma und somit die Angstreaktion hervorrufen kann. Diese Annahme ist völlig unbewiesen und sehr unwahrscheinlich; es ist nicht glaubhaft, daß das Kind andere als taktile und Allgemeinsensationen vom Geburtsvorgang bewahrt hat. Wenn es also später Angst vor kleinen Tieren zeigt, die in Löchern verschwinden oder aus diesen herauskommen, so erklärt Rank diese Reaktion durch die Wahrnehmung einer Analogie, die aber dem Kinde nicht auffällig werden kann. Zweitens, daß Rank in der Würdigung dieser späteren Angstsituationen je nach Bedürfnis die Erinnerung an die glückliche intrauterine Existenz oder an deren traumatische Störung wirksam werden läßt, womit der Willkür in der Deutung Tür und Tor geöffnet wird. Einzelne Fälle dieser Kinderangst widersetzen sich direkt der Anwendung des Rankschen Prinzips. Wenn das Kind in Dunkelheit und Einsamkeit gebracht wird, so sollten wir erwarten, daß es diese Wiederherstellung der intrauterinen Situation mit Befriedigung aufnimmt, und wenn die Tatsache, daß es gerade dann mit Angst reagiert, auf die Erinnerung an die Störung dieses Glücks durch die Geburt zurückgeführt wird, so kann man das Gezwungene dieses Erklärungsversuches nicht länger verkennen.
 
 <!-- id: freud-14-06-0177 -->
-
-<a id="freud-14-06-0177"></a>
 
 <!-- gw-pages: 166 -->
 <!-- gw-status: collated -->
@@ -1151,8 +947,6 @@ Es bleibt uns kaum etwas anderes übrig, als die Anlässe zu studieren, bei dene
 
 <!-- id: freud-14-06-0097 -->
 
-<a id="freud-14-06-0097"></a>
-
 <!-- gw-pages: 167 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 103 -->
@@ -1161,8 +955,6 @@ Es bleibt uns kaum etwas anderes übrig, als die Anlässe zu studieren, bei dene
 Ich muß den Schluß ziehen, daß die frühesten Kindheitsphobien eine direkte Rückführung auf den Eindruck des Geburtsaktes nicht zulassen und sich überhaupt bis jetzt der Erklärung entzogen haben. Eine gewisse Angstbereitschaft des Säuglings ist unverkennbar. Sie ist nicht etwa unmittelbar nach der Geburt am stärksten, um dann langsam abzunehmen, sondern tritt erst später mit dem Fortschritt der seelischen Entwicklung hervor und hält über eine gewisse Periode der Kinderzeit an. Wenn sich solche Frühphobien über diese Zeit hinaus erstrecken, erwecken sie den Verdacht einer neurotischen Störung, wiewohl uns ihre Beziehung zu den späteren deutlichen Neurosen der Kindheit keineswegs einsichtlich ist.
 
 <!-- id: freud-14-06-0098 -->
-
-<a id="freud-14-06-0098"></a>
 
 <!-- gw-pages: 167 -->
 <!-- gw-status: collated -->
@@ -1173,8 +965,6 @@ Nur wenige Fälle der kindlichen Angstäußerung sind uns verständlich; an dies
 
 <!-- id: freud-14-06-0099 -->
 
-<a id="freud-14-06-0099"></a>
-
 <!-- gw-pages: 167 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 105 -->
@@ -1183,8 +973,6 @@ Nur wenige Fälle der kindlichen Angstäußerung sind uns verständlich; an dies
 Das Erinnerungsbild der ersehnten Person wird gewiß intensiv, wahrscheinlich zunächst halluzinatorisch besetzt. Aber das hat keinen Erfolg und nun hat es den Anschein, als ob diese Sehnsucht in Angst umschlüge. Es macht geradezu den Eindruck, als wäre diese Angst ein Ausdruck der Ratlosigkeit, als wüßte das noch sehr unentwickelte Wesen mit dieser sehnsüchtigen Besetzung nichts Besseres anzufangen. Die Angst erscheint so als Reaktion auf das Vermissen des Objekts und es drängen sich uns die Analogien auf, daß auch die Kastrationsangst die Trennung von einem hochgeschätzten Objekt zum Inhalt hat, und daß die ursprünglichste Angst (die „Urangst“ der Geburt) bei der Trennung von der Mutter entstand.
 
 <!-- id: freud-14-06-0100 -->
-
-<a id="freud-14-06-0100"></a>
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: collated -->
@@ -1195,8 +983,6 @@ Die nächste Überlegung führt über diese Betonung des Objektverlustes hinaus.
 
 <!-- id: freud-14-06-0101 -->
 
-<a id="freud-14-06-0101"></a>
-
 <!-- gw-pages: 168 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
@@ -1205,8 +991,6 @@ Die nächste Überlegung führt über diese Betonung des Objektverlustes hinaus.
 Mit der Erfahrung, daß ein äußeres, durch Wahrnehmung erfaßbares Objekt der an die Geburt mahnenden gefährlichen Situation ein Ende machen kann, verschiebt sich nun der Inhalt der Gefahr von der ökonomischen Situation auf seine Bedingung, den Objektverlust. Das Vermissen der Mutter wird nun die Gefahr, bei deren Eintritt der Säugling das Angstsignal gibt, noch ehe die gefürchtete ökonomische Situation eingetreten ist. Diese Wandlung bedeutet einen ersten großen Fortschritt in der Fürsorge für die Selbsterhaltung, sie schließt gleichzeitig den Übergang von der automatisch ungewollten Neuentstehung der Angst zu ihrer beabsichtigten Reproduktion als Signal der Gefahr ein.
 
 <!-- id: freud-14-06-0102 -->
-
-<a id="freud-14-06-0102"></a>
 
 <!-- gw-pages: 168,169 -->
 <!-- gw-status: collated -->
@@ -1217,8 +1001,6 @@ In beiden Hinsichten, sowohl als automatisches Phänomen wie als rettendes Signa
 
 <!-- id: freud-14-06-0103 -->
 
-<a id="freud-14-06-0103"></a>
-
 <!-- gw-pages: 169,170 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
@@ -1227,8 +1009,6 @@ In beiden Hinsichten, sowohl als automatisches Phänomen wie als rettendes Signa
 Es ist leicht zu sehen, daß es in diesem Zusammenhange keinen Raum für ein Abreagieren des Geburtstraumas gibt, und daß eine andere Funktion der Angst als die eines Signals zur Vermeidung der Gefahrsituation nicht aufzufinden ist. Die Angstbedingung des Objektverlustes trägt nun noch ein ganzes Stück weiter. Auch die nächste Wandlung der Angst, die in der phallischen Phase auftretende Kastrationsangst, ist eine Trennungsangst und an dieselbe Bedingung gebunden. Die Gefahr ist hier die Trennung von dem Genitale. Ein vollberechtigt scheinender Gedankengang von Ferenczi läßt uns hier die Linie des Zusammenhanges mit den früheren Inhalten der Gefahrsituation deutlich erkennen. Die hohe narzißtische Einschätzung des Penis kann sich darauf berufen, daß der Besitz dieses Organs die Gewähr für eine Wiedervereinigung mit der Mutter (dem Mutterersatz) im Akt des Koitus enthält. Die Beraubung dieses Gliedes ist soviel wie eine neuerliche Trennung von der Mutter, bedeutet also wiederum, einer unlustvollen Bedürfnisspannung (wie bei der Geburt) hilflos ausgeliefert zu sein. Das Bedürfnis, dessen Ansteigen gefürchtet wird, ist aber nun ein spezialisiertes, das der genitalen Libido, nicht mehr ein beliebiges wie in der Säuglingszeit. Ich füge hier an, daß die Phantasie der Rückkehr in den Mutterleib der Koitusersatz des Impotenten (durch die Kastrationsdrohung Gehemmten) ist. Im Sinne Ferenczis kann man sagen, das Individuum, das sich zur Rückkehr in den Mutterleib durch sein Genitalorgan vertreten lassen wollte, ersetzt nun regressiv dies Organ durch seine ganze Person.
 
 <!-- id: freud-14-06-0104 -->
-
-<a id="freud-14-06-0104"></a>
 
 <!-- gw-pages: 170 -->
 <!-- gw-status: collated -->
@@ -1239,8 +1019,6 @@ Die Fortschritte in der Entwicklung des Kindes, die Zunahme seiner Unabhängigke
 
 <!-- id: freud-14-06-0105 -->
 
-<a id="freud-14-06-0105"></a>
-
 <!-- gw-pages: 170,171 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
@@ -1249,8 +1027,6 @@ Die Fortschritte in der Entwicklung des Kindes, die Zunahme seiner Unabhängigke
 Ich habe früher einmal einen gewissen Wert auf die Darstellung gelegt, daß es die bei der Verdrängung abgezogene Besetzung ist, welche die Verwendung als Angstabfuhr erfährt. Das erscheint mir nun heute kaum wissenswert. Der Unterschied liegt darin, daß ich vormals die Angst in jedem Falle durch einen ökonomischen Vorgang automatisch entstanden glaubte, während die jetzige Auffassung der Angst als eines vom Ich beabsichtigten Signals zum Zweck der Beeinflussung der Lust-Unlustinstanz uns von diesem ökonomischen Zwange unabhängig macht. Es ist natürlich nichts gegen die Annahme zu sagen, daß das Ich gerade die durch die Abziehung bei der Verdrängung frei gewordene Energie zur Erweckung des Affekts verwendet, aber es ist bedeutungslos geworden, mit welchem Anteil Energie dies geschieht.
 
 <!-- id: freud-14-06-0106 -->
-
-<a id="freud-14-06-0106"></a>
 
 <!-- gw-pages: 171 -->
 <!-- gw-status: collated -->
@@ -1261,8 +1037,6 @@ Ein anderer Satz, den ich einmal ausgesprochen, verlangt nun nach Überprüfung 
 
 <!-- id: freud-14-06-0107 -->
 
-<a id="freud-14-06-0107"></a>
-
 <!-- gw-pages: 172 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 113 -->
@@ -1272,8 +1046,6 @@ Wir sehen nun, daß wir frühere Ermittlungen nicht zu entwerten, sondern bloß 
 
 <!-- id: freud-14-06-0108 -->
 
-<a id="freud-14-06-0108"></a>
-
 <!-- gw-pages: 172,173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 114 -->
@@ -1282,8 +1054,6 @@ Wir sehen nun, daß wir frühere Ermittlungen nicht zu entwerten, sondern bloß 
 Als wir die Entwicklung der verschiedenen Gefahrsituationen aus dem ursprünglichen Geburtsvorbild darstellten, lag es uns ferne zu behaupten, daß jede spätere Angstbedingung die frühere einfach außer Kraft setzt. Die Fortschritte der Ichentwicklung tragen allerdings dazu bei, die frühere Gefahrsituation zu entwerten und beiseite zu schieben, so daß man sagen kann, einem bestimmten Entwicklungsalter sei eine gewisse Angstbedingung wie adäquat zugeteilt. Die Gefahr der psychischen Hilflosigkeit paßt zur Lebenszeit der Unreife des Ichs, wie die Gefahr des Objektverlustes zur Unselbständigkeit der ersten Kinderjahre, die Kastrationsgefahr zur phallischen Phase, die Über-Ichangst zur Latenzzeit. Aber es können doch alle diese Gefahrsituationen und Angstbedingungen nebeneinander fortbestehen bleiben und das Ich auch zu späteren als den adäquaten Zeiten zur Angstreaktion veranlassen, oder es können mehrere von ihnen gleichzeitig in Wirksamkeit treten. Möglicherweise bestehen auch engere Beziehungen zwischen der wirksamen Gefahrsituation und der Form der auf sie folgenden Neurose.[⁶](#freud-14-06-0178)
 
 <!-- id: freud-14-06-0178 -->
-
-<a id="freud-14-06-0178"></a>
 
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
@@ -1297,8 +1067,6 @@ Als wir die Entwicklung der verschiedenen Gefahrsituationen aus dem ursprünglic
 
 <!-- id: freud-14-06-0109 -->
 
-<a id="freud-14-06-0109"></a>
-
 <!-- gw-pages: 173,174 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 116 -->
@@ -1307,8 +1075,6 @@ Als wir die Entwicklung der verschiedenen Gefahrsituationen aus dem ursprünglic
 Als wir in einem früheren Stück dieser Untersuchungen auf die Bedeutung der Kastrationsgefahr bei mehr als einer neurotischen Affektion stießen, erteilten wir uns die Mahnung, dies Moment doch nicht zu überschätzen, da es bei dem gewiß mehr zur Neurose disponierten weiblichen Geschlecht doch nicht ausschlaggebend sein könnte. Wir sehen jetzt, daß wir nicht in Gefahr sind, die Kastrationsangst für den einzigen Motor der zur Neurose führenden Abwehrvorgänge zu erklären. Ich habe an anderer Stelle auseinandergesetzt, wie die Entwicklung des kleinen Mädchens durch den Kastrationskomplex zur zärtlichen Objektbesetzung gelenkt wird. Gerade beim Weibe scheint die Gefahrsituation des Objektverlustes die wirksamste geblieben zu sein. Wir dürfen an ihrer Angstbedingung die kleine Modifikation anbringen, daß es sich nicht mehr um das Vermissen oder den realen Verlust des Objekts handelt, sondern um den Liebesverlust von seiten des Objekts. Da es sicher steht, daß die Hysterie eine größere Affinität zur Weiblichkeit hat, ebenso wie die Zwangsneurose zur Männlichkeit, so liegt die Vermutung nahe, die Angstbedingung des Liebesverlustes spiele bei Hysterie eine ähnliche Rolle wie die Kastrationsdrohung bei den Phobien, die Über-Ichangst bei der Zwangsneurose.
 
 <!-- id: freud-14-06-0110 -->
-
-<a id="freud-14-06-0110"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
@@ -1319,8 +1085,6 @@ Als wir in einem früheren Stück dieser Untersuchungen auf die Bedeutung der Ka
 
 <!-- id: freud-14-06-0111 -->
 
-<a id="freud-14-06-0111"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 118 -->
@@ -1329,8 +1093,6 @@ Als wir in einem früheren Stück dieser Untersuchungen auf die Bedeutung der Ka
 Was jetzt erübrigt, ist die Behandlung der Beziehungen zwischen Symptombildung und Angstentwicklung.
 
 <!-- id: freud-14-06-0112 -->
-
-<a id="freud-14-06-0112"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
@@ -1341,8 +1103,6 @@ Zwei Meinungen darüber scheinen weit verbreitet zu sein. Die eine nennt die Ang
 
 <!-- id: freud-14-06-0113 -->
 
-<a id="freud-14-06-0113"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 120 -->
@@ -1351,8 +1111,6 @@ Zwei Meinungen darüber scheinen weit verbreitet zu sein. Die eine nennt die Ang
 Die zumindest partielle Berechtigung der zweiten Behauptung läßt sich durch schlagende Beispiele erweisen. Wenn man einen Agoraphoben, den man auf die Straße begleitet hat, dort sich selbst überläßt, produziert er einen Angstanfall; wenn man einen Zwangsneurotiker daran hindern läßt, sich nach einer Berührung die Hände zu waschen, wird er die Beute einer fast unerträglichen Angst. Es ist also klar, die Bedingung des Begleitetwerdens und die Zwangshandlung des Waschens hatten die Absicht und auch den Erfolg, solche Angstausbrüche zu verhüten. In diesem Sinne kann auch jede Hemmung, die sich das Ich auferlegt, Symptom genannt werden.
 
 <!-- id: freud-14-06-0114 -->
-
-<a id="freud-14-06-0114"></a>
 
 <!-- gw-pages: 175,176 -->
 <!-- gw-status: collated -->
@@ -1363,8 +1121,6 @@ Da wir die Angstentwicklung auf die Gefahrsituation zurückgeführt haben, werde
 
 <!-- id: freud-14-06-0115 -->
 
-<a id="freud-14-06-0115"></a>
-
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 122 -->
@@ -1373,8 +1129,6 @@ Da wir die Angstentwicklung auf die Gefahrsituation zurückgeführt haben, werde
 Die Symptombildung hat also den wirklichen Erfolg, die Gefahrsituation aufzuheben. Sie hat zwei Seiten; die eine, die uns verborgen bleibt, stellt im Es jene Abänderung her, mittels deren das Ich der Gefahr entzogen wird, die andere uns zugewendete zeigt, was sie an Stelle des beeinflußten Triebvorganges geschaffen hat, die Ersatzbildung.
 
 <!-- id: freud-14-06-0116 -->
-
-<a id="freud-14-06-0116"></a>
 
 <!-- gw-pages: 176,177 -->
 <!-- gw-status: collated -->
@@ -1385,8 +1139,6 @@ Wir sollten uns aber korrekter ausdrücken, dem Abwehrvorgang zuschreiben, was w
 
 <!-- id: freud-14-06-0117 -->
 
-<a id="freud-14-06-0117"></a>
-
 <!-- gw-pages: 177,178 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 124 -->
@@ -1395,8 +1147,6 @@ Wir sollten uns aber korrekter ausdrücken, dem Abwehrvorgang zuschreiben, was w
 Ein zweiter Einwand sagt, beim Fluchtversuch vor einer drohenden äußeren Gefahr tun wir ja nichts anderes, als daß wir die Raumdistanz zwischen uns und dem Drohenden vergrößern. Wir setzen uns ja nicht gegen die Gefahr zur Wehr, suchen nichts an ihr selbst zu ändern, wie in dem anderen Falle, daß wir mit einem Knüttel auf den Wolf losgehen oder mit einem Gewehr auf ihn schießen. Der Abwehrvorgang scheint aber mehr zu tun, als einem Fluchtversuch entspricht. Er greift ja in den drohenden Triebablauf ein, unterdrückt ihn irgendwie, lenkt ihn von seinem Ziel ab, macht ihn dadurch ungefährlich. Dieser Einwand scheint unabweisbar, wir müssen ihm Rechnung tragen. Wir meinen, es wird wohl so sein, daß es Abwehrvorgänge gibt, die man mit gutem Recht einem Fluchtversuch vergleichen kann, während sich das Ich bei anderen weit aktiver zur Wehre setzt, energische Gegenaktionen vornimmt. Wenn der Vergleich der Abwehr mit der Flucht nicht überhaupt durch den Umstand gestört wird, daß das Ich und der Trieb im Es ja Teile derselben Organisation sind, nicht getrennte Existenzen, wie der Wolf und das Kind, so daß jede Art Verhaltens des Ichs auch abändernd auf den Triebvorgang einwirken muß.
 
 <!-- id: freud-14-06-0118 -->
-
-<a id="freud-14-06-0118"></a>
 
 <!-- gw-pages: 178 -->
 <!-- gw-status: collated -->
@@ -1407,8 +1157,6 @@ Durch das Studium der Angstbedingungen haben wir das Verhalten des Ichs bei der 
 
 <!-- id: freud-14-06-0119 -->
 
-<a id="freud-14-06-0119"></a>
-
 <!-- gw-pages: 178,179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 126 -->
@@ -1417,8 +1165,6 @@ Durch das Studium der Angstbedingungen haben wir das Verhalten des Ichs bei der 
 Versuchen wir es, den Angstaffekt für eine Weile durch einen anderen, z. B. den Schmerzaffekt, zu ersetzen. Wir halten es für durchaus normal, daß das Mädchen von vier Jahren schmerzlich weint, wenn ihm eine Puppe zerbricht, mit sechs Jahren, wenn ihm die Lehrerin einen Verweis gibt, mit sechzehn Jahren, wenn der Geliebte sich nicht um sie bekümmert, mit fünfundzwanzig Jahren vielleicht, wenn sie ein Kind begräbt. Jede dieser Schmerzbedingungen hat ihre Zeit und erlischt mit deren Ablauf; die letzten, definitiven, erhalten sich dann durchs Leben. Es würde uns aber auffallen, wenn dies Mädchen als Frau und Mutter über die Beschädigung einer Nippsache weinen würde. So benehmen sich aber die Neurotiker. In ihrem seelischen Apparat sind längst alle Instanzen zur Reizbewältigung innerhalb weiter Grenzen ausgebildet, sie sind erwachsen genug, um die meisten ihrer Bedürfnisse selbst zu befriedigen, sie wissen längst, daß die Kastration nicht mehr als Strafe geübt wird, und doch benehmen sie sich, als bestünden die alten Gefahrsituationen noch, sie halten an allen früheren Angstbedingungen fest.
 
 <!-- id: freud-14-06-0120 -->
-
-<a id="freud-14-06-0120"></a>
 
 <!-- gw-pages: 179,180 -->
 <!-- gw-status: collated -->
@@ -1429,8 +1175,6 @@ Die Antwort hierauf wird etwas weitläufig ausfallen. Sie wird vor allem den Tat
 
 <!-- id: freud-14-06-0121 -->
 
-<a id="freud-14-06-0121"></a>
-
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 128 -->
@@ -1439,8 +1183,6 @@ Die Antwort hierauf wird etwas weitläufig ausfallen. Sie wird vor allem den Tat
 Diese kleinen Berichtigungen können unmöglich die Bestimmung haben, an der Tatsache zu rütteln, die hier erörtert wird, der Tatsache, daß so viele Menschen in ihrem Verhalten zur Gefahr infantil bleiben und verjährte Angstbedingungen nicht überwinden; dies bestreiten, hieße die Tatsache der Neurose leugnen, denn solche Personen heißt man eben Neurotiker. Wie ist das aber möglich? Warum sind nicht alle Neurosen Episoden der Entwicklung, die mit Erreichung der nächsten Phase abgeschlossen werden? Woher das Dauermoment in diesen Reaktionen auf die Gefahr? Woher der Vorzug, den der Angstaffekt vor allen anderen Affekten zu genießen scheint, daß er allein Reaktionen hervorruft, die sich als abnorm von den anderen sondern und sich als unzweckmäßig dem Strom des Lebens entgegenstellen? Mit anderen Worten, wir finden uns unversehens wieder vor der so oft gestellten Vexierfrage, woher kommt die Neurose, was ist ihr letztes, das ihr besondere Motiv? Nach jahrzehntelangen analytischen Bemühungen erhebt sich dies Problem vor uns, unangetastet, wie zu Anfang.
 
 <!-- id: freud-14-06-0122 -->
-
-<a id="freud-14-06-0122"></a>
 
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
@@ -1451,8 +1193,6 @@ Diese kleinen Berichtigungen können unmöglich die Bestimmung haben, an der Tat
 
 <!-- id: freud-14-06-0123 -->
 
-<a id="freud-14-06-0123"></a>
-
 <!-- gw-pages: 181,182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 130 -->
@@ -1461,8 +1201,6 @@ Diese kleinen Berichtigungen können unmöglich die Bestimmung haben, an der Tat
 Die Angst ist die Reaktion auf die Gefahr. Man kann doch die Idee nicht abweisen, daß es mit dem Wesen der Gefahr zusammenhängt, wenn sich der Angstaffekt eine Ausnahmsstellung in der seelischen Ökonomie erzwingen kann. Aber die Gefahren sind allgemein menschliche, für alle Individuen die nämlichen; was wir brauchen und nicht zur Verfügung haben, ist ein Moment, das uns die Auslese der Individuen verständlich macht, die den Angstaffekt trotz seiner Besonderheit dem normalen seelischen Betrieb unterwerfen können, oder das bestimmt, wer an dieser Aufgabe scheitern muß. Ich sehe zwei Versuche vor mir, ein solches Moment aufzudecken; es ist begreiflich, daß jeder solche Versuch eine sympathische Aufnahme erwarten darf, da er einem quälenden Bedürfnis Abhilfe verspricht. Die beiden Versuche ergänzen einander, indem sie das Problem an entgegengesetzten Enden angreifen. Der erste ist vor mehr als zehn Jahren von Alfred Adler unternommen worden; er behauptet, auf seinen innersten Kern reduziert, daß diejenigen Menschen an der Bewältigung der durch die Gefahr gestellten Aufgabe scheitern, denen die Minderwertigkeit ihrer Organe zu große Schwierigkeiten bereitet. Bestünde der Satz Simplex sigillum veri zurecht, so müßte man eine solche Lösung wie eine Erlösung begrüßen. Aber im Gegenteile, die Kritik des abgelaufenen Jahrzehnts hat die volle Unzulänglichkeit dieser Erklärung, die sich überdies über den ganzen Reichtum der von der Psychoanalyse aufgedeckten Tatbestände hinaussetzt, beweisend dargetan.
 
 <!-- id: freud-14-06-0124 -->
-
-<a id="freud-14-06-0124"></a>
 
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
@@ -1473,8 +1211,6 @@ Den zweiten Versuch hat Otto Rank 1923 in seinem Buch „Das Trauma der Geburt�
 
 <!-- id: freud-14-06-0125 -->
 
-<a id="freud-14-06-0125"></a>
-
 <!-- gw-pages: 182,183 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 132 -->
@@ -1483,8 +1219,6 @@ Den zweiten Versuch hat Otto Rank 1923 in seinem Buch „Das Trauma der Geburt�
 Die Einzelkritik der Rankschen Aufstellungen ist nicht unsere Aufgabe, bloß deren Prüfung, ob sie zur Lösung unseres Problems brauchbar sind. Die Formel Ranks, Neurotiker werde der, dem es wegen der Stärke des Geburtstraumas niemals gelinge, dieses völlig abzureagieren, ist theoretisch höchst anfechtbar. Man weiß nicht recht, was mit dem Abreagieren des Traumas gemeint ist. Versteht man es wörtlich, so kommt man zu dem unhaltbaren Schluß, daß der Neurotiker sich um so mehr der Gesundung nähert, je häufiger und intensiver er den Angstaffekt reproduziert. Wegen dieses Widerspruches mit der Wirklichkeit hatte ich ja seinerzeit die Theorie des Abreagierens aufgegeben, die in der Katharsis eine so große Rolle spielte. Die Betonung der wechselnden Stärke des Geburtstraumas läßt keinen Raum für den berechtigten ätiologischen Anspruch der hereditären Konstitution. Sie ist ja ein organisches Moment, welches sich gegen die Konstitution wie eine Zufälligkeit verhält und selbst von vielen, zufällig zu nennenden Einflüssen, z. B. von der rechtzeitigen Hilfeleistung bei der Geburt abhängig ist. Die Ranksche Lehre hat konstitutionelle wie phylogenetische Faktoren überhaupt außer Betracht gelassen. Will man aber für die Bedeutung der Konstitution Raum schaffen, etwa durch die Modifikation, es käme vielmehr darauf an, wie ausgiebig das Individuum auf die variable Intensität des Geburtstraumas reagiere, so hat man der Theorie ihre Bedeutung geraubt und den neu eingeführten Faktor auf eine Nebenrolle eingeschränkt. Die Entscheidung über den Ausgang in Neurose liegt dann doch auf einem anderen, wiederum auf einem unbekannten Gebiet.
 
 <!-- id: freud-14-06-0126 -->
-
-<a id="freud-14-06-0126"></a>
 
 <!-- gw-pages: 183,184 -->
 <!-- gw-status: collated -->
@@ -1495,8 +1229,6 @@ Die Tatsache, daß der Mensch den Geburtsvorgang mit den anderen Säugetieren ge
 
 <!-- id: freud-14-06-0127 -->
 
-<a id="freud-14-06-0127"></a>
-
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 134 -->
@@ -1505,8 +1237,6 @@ Die Tatsache, daß der Mensch den Geburtsvorgang mit den anderen Säugetieren ge
 Dagegen kann ich mich der Meinung nicht anschließen, daß die Ranksche Lehre der bisher in der Psychoanalyse anerkannten ätiologischen Bedeutung der Sexualtriebe widerspricht; denn sie bezieht sich nur auf das Verhältnis des Individuums zur Gefahrsituation und läßt die gute Auskunft offen, daß, wer die anfänglichen Gefahren nicht bewältigen konnte, auch in den später auftauchenden Situationen sexueller Gefahr versagen muß und dadurch in die Neurose gedrängt wird.
 
 <!-- id: freud-14-06-0128 -->
-
-<a id="freud-14-06-0128"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
@@ -1517,8 +1247,6 @@ Ich glaube also nicht, daß der Ranksche Versuch uns die Antwort auf die Frage n
 
 <!-- id: freud-14-06-0129 -->
 
-<a id="freud-14-06-0129"></a>
-
 <!-- gw-pages: 184,185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 136 -->
@@ -1527,8 +1255,6 @@ Ich glaube also nicht, daß der Ranksche Versuch uns die Antwort auf die Frage n
 Die Psychoanalyse führt zu weniger einfachen, minder befriedigenden Auskünften. Ich habe hier nur längst Bekanntes zu wiederholen, nichts Neues hinzuzufügen. Wenn es dem Ich gelungen ist, sich einer gefährlichen Triebregung zu erwehren, z. B. durch den Vorgang der Verdrängung, so hat es diesen Teil des Es zwar gehemmt und geschädigt, aber ihm gleichzeitig auch ein Stück Unabhängigkeit gegeben und auf ein Stück seiner eigenen Souveränität verzichtet. Das folgt aus der Natur der Verdrängung, die im Grunde ein Fluchtversuch ist. Das Verdrängte ist nun „vogelfrei“, ausgeschlossen aus der großen Organisation des Ichs, nur den Gesetzen unterworfen, die im Bereich des Unbewußten herrschen. Ändert sich nun die Gefahrsituation, so daß das Ich kein Motiv zur Abwehr einer neuerlichen, der verdrängten analogen Triebregung hat, so werden die Folgen der Icheinschränkung manifest. Der neuerliche Triebablauf vollzieht sich unter dem Einfluß des Automatismus, — ich zöge vor zu sagen: des Wiederholungszwanges — er wandelt dieselben Wege wie der früher verdrängte, als ob die überwundene Gefahrsituation noch bestünde. Das fixierende Moment an der Verdrängung ist also der Wiederholungszwang des unbewußten Es, der normalerweise nur durch die frei bewegliche Funktion des Ichs aufgehoben wird. Nun mag es dem Ich mitunter gelingen, die Schranken der Verdrängung, die es selbst aufgerichtet, wieder einzureißen, seinen Einfluß auf die Triebregung wiederzugewinnen und den neuerlichen Triebablauf im Sinne der veränderten Gefahrsituation zu lenken. Tatsache ist, daß es ihm so oft mißlingt, und daß es seine Verdrängungen nicht rückgängig machen kann. Quantitative Relationen mögen für den Ausgang dieses Kampfes maßgebend sein. In manchen Fällen haben wir den Eindruck, daß die Entscheidung eine zwangsläufige ist, die regressive Anziehung der verdrängten Regung und die Stärke der Verdrängung sind so groß, daß die neuerliche Regung nur dem Wiederholungszwange folgen kann. In anderen Fällen nehmen wir den Beitrag eines anderen Kräftespiels wahr, die Anziehung des verdrängten Vorbilds wird verstärkt durch die Abstoßung von seiten der realen Schwierigkeiten, die sich einem anderen Ablauf der neuerlichen Triebregung entgegensetzen.
 
 <!-- id: freud-14-06-0130 -->
-
-<a id="freud-14-06-0130"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
@@ -1539,8 +1265,6 @@ Daß dies der Hergang der Fixierung an die Verdrängung und der Erhaltung der ni
 
 <!-- id: freud-14-06-0131 -->
 
-<a id="freud-14-06-0131"></a>
-
 <!-- gw-pages: 186,187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 138 -->
@@ -1549,8 +1273,6 @@ Daß dies der Hergang der Fixierung an die Verdrängung und der Erhaltung der ni
 Die bisherigen Erwägungen lehren uns, es sind quantitative Relationen, nicht direkt aufzuzeigen, nur auf dem Wege des Rückschlusses faßbar, die darüber entscheiden, ob die alten Gefahrsituationen festgehalten werden, ob die Verdrängungen des Ichs erhalten bleiben, ob die Kinderneurosen ihre Fortsetzung finden oder nicht. Von den Faktoren, die an der Verursachung der Neurosen beteiligt sind, die die Bedingungen geschaffen haben, unter denen sich die psychischen Kräfte miteinander messen, heben sich für unser Verständnis drei hervor, ein biologischer, ein phylogenetischer und ein rein psychologischer. Der biologische ist die lang hingezogene Hilflosigkeit und Abhängigkeit des kleinen Menschenkindes. Die Intrauterinexistenz des Menschen erscheint gegen die der meisten Tiere relativ verkürzt; es wird unfertiger als diese in die Welt geschickt. Dadurch wird der Einfluß der realen Außenwelt verstärkt, die Differenzierung des Ichs vom Es frühzeitig gefördert, die Gefahren der Außenwelt in ihrer Bedeutung erhöht und der Wert des Objekts, das allein gegen diese Gefahren schützen und das verlorene Intrauterinleben ersetzen kann, enorm gesteigert. Dies biologische Moment stellt also die ersten Gefahrsituationen her und schafft das Bedürfnis, geliebt zu werden, das den Menschen nicht mehr verlassen wird.
 
 <!-- id: freud-14-06-0132 -->
-
-<a id="freud-14-06-0132"></a>
 
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
@@ -1561,8 +1283,6 @@ Der zweite, phylogenetische, Faktor ist von uns nur erschlossen worden; eine seh
 
 <!-- id: freud-14-06-0133 -->
 
-<a id="freud-14-06-0133"></a>
-
 <!-- gw-pages: 187,188 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 140 -->
@@ -1571,8 +1291,6 @@ Der zweite, phylogenetische, Faktor ist von uns nur erschlossen worden; eine seh
 Der dritte oder psychologische Faktor ist in einer Unvollkommenheit unseres seelischen Apparates zu finden, die gerade mit seiner Differenzierung in ein Ich und ein Es zusammenhängt, also in letzter Linie auch auf den Einfluß der Außenwelt zurückgeht. Durch die Rücksicht auf die Gefahren der Realität wird das Ich genötigt, sich gegen gewisse Triebregungen des Es zur Wehre zu setzen, sie als Gefahren zu behandeln. Das Ich kann sich aber gegen innere Triebgefahren nicht in so wirksamer Weise schützen wie gegen ein Stück der ihm fremden Realität. Mit dem Es selbst innig verbunden, kann es die Triebgefahr nur abwehren, indem es seine eigene Organisation einschränkt und sich die Symptombildung als Ersatz für seine Beeinträchtigung des Triebes gefallen läßt. Erneuert sich dann der Andrang des abgewiesenen Triebes, so ergeben sich für das Ich alle die Schwierigkeiten, die wir als das neurotische Leiden kennen.
 
 <!-- id: freud-14-06-0134 -->
-
-<a id="freud-14-06-0134"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -1583,8 +1301,6 @@ Weiter muß ich glauben, ist unsere Einsicht in das Wesen und die Verursachung d
 
 <!-- id: freud-14-06-0179 -->
 
-<a id="freud-14-06-0179"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 142 -->
@@ -1593,8 +1309,6 @@ Weiter muß ich glauben, ist unsere Einsicht in das Wesen und die Verursachung d
 ## XI
 
 <!-- id: freud-14-06-0180 -->
-
-<a id="freud-14-06-0180"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -1605,8 +1319,6 @@ Weiter muß ich glauben, ist unsere Einsicht in das Wesen und die Verursachung d
 
 <!-- id: freud-14-06-0136 -->
 
-<a id="freud-14-06-0136"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 144 -->
@@ -1615,8 +1327,6 @@ Weiter muß ich glauben, ist unsere Einsicht in das Wesen und die Verursachung d
 Im Laufe dieser Erörterungen sind verschiedene Themen berührt worden, die vorzeitig verlassen werden mußten und die jetzt gesammelt werden sollen, um den Anteil Aufmerksamkeit zu erhalten, auf den sie Anspruch haben.
 
 <!-- id: freud-14-06-0181 -->
-
-<a id="freud-14-06-0181"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -1627,8 +1337,6 @@ Im Laufe dieser Erörterungen sind verschiedene Themen berührt worden, die vorz
 
 <!-- id: freud-14-06-0182 -->
 
-<a id="freud-14-06-0182"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 146 -->
@@ -1637,8 +1345,6 @@ Im Laufe dieser Erörterungen sind verschiedene Themen berührt worden, die vorz
 ## MODIFIKATIONEN FRÜHER GEÄUSSERTER ANSICHTEN
 
 <!-- id: freud-14-06-0183 -->
-
-<a id="freud-14-06-0183"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -1649,8 +1355,6 @@ Im Laufe dieser Erörterungen sind verschiedene Themen berührt worden, die vorz
 
 <!-- id: freud-14-06-0139 -->
 
-<a id="freud-14-06-0139"></a>
-
 <!-- gw-pages: 189,190 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 148 -->
@@ -1659,8 +1363,6 @@ Im Laufe dieser Erörterungen sind verschiedene Themen berührt worden, die vorz
 Es ist ein wichtiges Stück der Theorie der Verdrängung, daß sie nicht einen einmaligen Vorgang darstellt, sondern einen dauernden Aufwand erfordert. Wenn dieser entfiele, würde der verdrängte Trieb, der kontinuierlich Zuflüsse aus seinen Quellen erhält, ein nächstes Mal denselben Weg einschlagen, von dem er abgedrängt wurde, die Verdrängung würde um ihren Erfolg gebracht oder sie müßte unbestimmt oft wiederholt werden. So folgt aus der kontinuierlichen Natur des Triebes die Anforderung an das Ich, seine Abwehraktion durch einen Daueraufwand zu versichern. Diese Aktion zum Schutz der Verdrängung ist es, die wir bei der therapeutischen Bemühung als Widerstand verspüren. Widerstand setzt das voraus, was ich als Gegenbesetzung bezeichnet habe. Eine solche Gegenbesetzung wird bei der Zwangsneurose greifbar. Sie erscheint hier als Ichveränderung, als Reaktionsbildung im Ich, durch Verstärkung jener Einstellung, welche der zu verdrängenden Triebrichtung gegensätzlich ist (Mitleid, Gewissenhaftigkeit, Reinlichkeit). Diese Reaktionsbildungen der Zwangsneurose sind durchweg Übertreibungen normaler, im Verlauf der Latenzzeit entwickelter Charakterzüge. Es ist weit schwieriger, die Gegenbesetzung bei der Hysterie aufzuweisen, wo sie nach der theoretischen Erwartung ebenso unentbehrlich ist. Auch hier ist ein gewisses Maß von Ichveränderung durch Reaktionsbildung unverkennbar und wird in manchen Verhältnissen so auffällig, daß es sich der Aufmerksamkeit als das Hauptsymptom des Zustandes aufdrängt. In solcher Weise wird z. B. der Ambivalenzkonflikt der Hysterie gelöst, der Haß gegen eine geliebte Person wird durch ein Übermaß von Zärtlichkeit für sie und Ängstlichkeit um sie niedergehalten. Man muß aber als Unterschiede gegen die Zwangsneurose hervorheben, daß solche Reaktionsbildungen nicht die allgemeine Natur von Charakterzügen zeigen, sondern sich auf ganz spezielle Relationen einschränken. Die Hysterika z. B., die ihre im Grunde gehaßten Kinder mit exzessiver Zärtlichkeit behandelt, wird darum nicht im ganzen liebesbereiter als andere Frauen, nicht einmal zärtlicher für andere Kinder. Die Reaktionsbildung der Hysterie hält an einem bestimmten Objekt zähe fest und erhebt sich nicht zu einer allgemeinen Disposition des Ichs. Für die Zwangsneurose ist gerade diese Verallgemeinerung, die Lockerung der Objektbeziehungen, die Erleichterung der Verschiebung in der Objektwahl charakteristisch.
 
 <!-- id: freud-14-06-0140 -->
-
-<a id="freud-14-06-0140"></a>
 
 <!-- gw-pages: 190,191 -->
 <!-- gw-status: collated -->
@@ -1671,8 +1373,6 @@ Eine andere Art der Gegenbesetzung scheint der Eigenart der Hysterie gemäßer z
 
 <!-- id: freud-14-06-0141 -->
 
-<a id="freud-14-06-0141"></a>
-
 <!-- gw-pages: 191,192 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 150 -->
@@ -1681,8 +1381,6 @@ Eine andere Art der Gegenbesetzung scheint der Eigenart der Hysterie gemäßer z
 Wir haben uns früher einmal klargemacht, daß der Widerstand, den wir in der Analyse zu überwinden haben, vom Ich geleistet wird, das an seinen Gegenbesetzungen festhält. Das Ich hat es schwer, seine Aufmerksamkeit Wahrnehmungen und Vorstellungen zuzuwenden, deren Vermeidung es sich bisher zur Vorschrift gemacht hatte, oder Regungen als die seinigen anzuerkennen, die den vollsten Gegensatz zu den ihm als eigen vertrauten bilden. Unsere Bekämpfung des Widerstandes in der Analyse gründet sich auf eine solche Auffassung desselben. Wir machen den Widerstand bewußt, wo er, wie so häufig, infolge des Zusammenhanges mit dem Verdrängten selbst unbewußt ist; wir setzen ihm logische Argumente entgegen, wenn oder nachdem er bewußt geworden ist, versprechen dem Ich Nutzen und Prämien, wenn es auf den Widerstand verzichtet. An dem Widerstand des Ichs ist also nichts zu bezweifeln oder zu berichtigen. Dagegen fragt es sich, ob er allein den Sachverhalt deckt, der uns in der Analyse entgegentritt. Wir machen die Erfahrung, daß das Ich noch immer Schwierigkeiten findet, die Verdrängungen rückgängig zu machen, auch nachdem es den Vorsatz gefaßt hat, seine Widerstände aufzugeben, und haben die Phase anstrengender Bemühung, die nach solchem löblichen Vorsatz folgt, als die des „Durcharbeitens“ bezeichnet. Es liegt nun nahe, das dynamische Moment anzuerkennen, das ein solches Durcharbeiten notwendig und verständlich macht. Es kann kaum anders sein, als daß nach Aufhebung des Ichwiderstandes noch die Macht des Wiederholungszwanges, die Anziehung der unbewußten Vorbilder auf den verdrängten Triebvorgang, zu überwinden ist, und es ist nichts dagegen zu sagen, wenn man dies Moment als den Widerstand des Unbewußten bezeichnen will. Lassen wir uns solche Korrekturen nicht verdrießen; sie sind erwünscht, wenn sie unser Verständnis um ein Stück fördern, und keine Schande, wenn sie das frühere nicht widerlegen, sondern bereichern, eventuell eine Allgemeinheit einschränken, eine zu enge Auffassung erweitern.
 
 <!-- id: freud-14-06-0142 -->
-
-<a id="freud-14-06-0142"></a>
 
 <!-- gw-pages: 192,193 -->
 <!-- gw-status: collated -->
@@ -1693,8 +1391,6 @@ Es ist nicht anzunehmen, daß wir durch diese Korrektur eine vollständige Über
 
 <!-- id: freud-14-06-0143 -->
 
-<a id="freud-14-06-0143"></a>
-
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 152 -->
@@ -1703,8 +1399,6 @@ Es ist nicht anzunehmen, daß wir durch diese Korrektur eine vollständige Über
 ## b) Angst aus Umwandlung von Libido
 
 <!-- id: freud-14-06-0144 -->
-
-<a id="freud-14-06-0144"></a>
 
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
@@ -1715,8 +1409,6 @@ Die in diesem Aufsatz vertretene Auffassung der Angst entfernt sich ein Stück w
 
 <!-- id: freud-14-06-0145 -->
 
-<a id="freud-14-06-0145"></a>
-
 <!-- gw-pages: 193,194 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 154 -->
@@ -1725,8 +1417,6 @@ Die in diesem Aufsatz vertretene Auffassung der Angst entfernt sich ein Stück w
 Der Einspruch gegen diese Auffassung ging von der Tendenz aus, das Ich zur alleinigen Angststätte zu machen, war also eine der Folgen der im „Ich und Es“ versuchten Gliederung des seelischen Apparates. Der früheren Auffassung lag es nahe, die Libido der verdrängten Triebregung als die Quelle der Angst zu betrachten; nach der neueren hatte vielmehr das Ich für diese Angst aufzukommen. Also Ich-Angst oder Trieb - (Es-) Angst. Da das Ich mit desexualisierter Energie arbeitet, wurde in der Neuerung auch der intime Zusammenhang von Angst und Libido gelockert. Ich hoffe, es ist mir gelungen, wenigstens den Widerspruch klar zu machen, die Umrisse der Unsicherheit scharf zu zeichnen.
 
 <!-- id: freud-14-06-0146 -->
-
-<a id="freud-14-06-0146"></a>
 
 <!-- gw-pages: 194,195 -->
 <!-- gw-status: collated -->
@@ -1737,8 +1427,6 @@ Die Ranksche Mahnung, der Angstaffekt sei, wie ich selbst zuerst behauptete, ein
 
 <!-- id: freud-14-06-0147 -->
 
-<a id="freud-14-06-0147"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 156 -->
@@ -1747,8 +1435,6 @@ Die Ranksche Mahnung, der Angstaffekt sei, wie ich selbst zuerst behauptete, ein
 Die früher behauptete direkte Umsetzung der Libido in Angst ist unserem Interesse nun weniger bedeutsam geworden. Ziehen wir sie doch in Erwägung, so haben wir mehrere Fälle zu unterscheiden. Für die Angst, die das Ich als Signal provoziert, kommt sie nicht in Betracht; also auch nicht in all den Gefahrsituationen, die das Ich zur Einleitung einer Verdrängung bewegen. Die libidinöse Besetzung der verdrängten Triebregung erfährt, wie man es am deutlichsten bei der Konversionshysterie sieht, eine andere Verwendung als die Umsetzung in und Abfuhr als Angst. Hingegen werden wir bei der weiteren Diskussion der Gefahrsituation auf jenen Fall der Angstentwicklung stoßen, der wahrscheinlich anders zu beurteilen ist.
 
 <!-- id: freud-14-06-0184 -->
-
-<a id="freud-14-06-0184"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
@@ -1759,8 +1445,6 @@ Die früher behauptete direkte Umsetzung der Libido in Angst ist unserem Interes
 
 <!-- id: freud-14-06-0149 -->
 
-<a id="freud-14-06-0149"></a>
-
 <!-- gw-pages: 195,196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 158 -->
@@ -1769,8 +1453,6 @@ Die früher behauptete direkte Umsetzung der Libido in Angst ist unserem Interes
 In Zusammenhange der Erörterungen über das Angstproblem habe ich einen Begriff — oder bescheidener ausgedrückt: einen Terminus — wieder aufgenommen, dessen ich mich zu Anfang meiner Studien vor dreißig Jahren ausschließend bedient und den ich späterhin fallen gelassen hatte. Ich meine den des Abwehrvorganges.[⁷](#freud-14-06-0185) Ich ersetzte ihn in der Folge durch den der Verdrängung, das Verhältnis zwischen beiden blieb aber unbestimmt. Ich meine nun, es bringt einen sicheren Vorteil, auf den alten Begriff der Abwehr zurückzugreifen, wenn man dabei festsetzt, daß er die allgemeine Bezeichnung für alle die Techniken sein soll, deren sich das Ich in seinen eventuell zur Neurose führenden Konflikten bedient, während Verdrängung der Name einer bestimmten solchen Abwehrmethode bleibt, die uns infolge der Richtung unserer Untersuchungen zuerst besser bekannt worden ist.
 
 <!-- id: freud-14-06-0185 -->
-
-<a id="freud-14-06-0185"></a>
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
@@ -1784,8 +1466,6 @@ In Zusammenhange der Erörterungen über das Angstproblem habe ich einen Begriff
 
 <!-- id: freud-14-06-0150 -->
 
-<a id="freud-14-06-0150"></a>
-
 <!-- gw-pages: 196,197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 160 -->
@@ -1794,8 +1474,6 @@ In Zusammenhange der Erörterungen über das Angstproblem habe ich einen Begriff
 Auch eine bloß terminologische Neuerung will gerechtfertigt werden, soll der Ausdruck einer neuen Betrachtungsweise oder einer Erweiterung unserer Einsichten sein. Die Wiederaufnahme des Begriffes Abwehr und die Einschränkung des Begriffes der Verdrängung trägt nun einer Tatsache Rechnung, die längst bekannt ist, aber durch einige neuere Funde an Bedeutung gewonnen hat. Unsere ersten Erfahrungen über Verdrängung und Symptombildung machten wir an der Hysterie; wir sahen, daß der Wahrnehmungsinhalt erregender Erlebnisse, der Vorstellungsinhalt pathogener Gedankenbildungen, vergessen und von der Reproduktion im Gedächtnis ausgeschlossen wird, und haben darum in der Abhaltung vom Bewußtsein einen Hauptcharakter der hysterischen Verdrängung erkannt. Später haben wir die Zwangsneurose studiert und gefunden, daß bei dieser Affektion die pathogenen Vorfälle nicht vergessen werden. Sie bleiben bewußt, werden aber auf eine noch nicht' vorstellbare Weise „isoliert",. so daß ungefähr derselbe Erfolg erzielt wird wie durch die hysterische Amnesie. Aber die Differenz ist groß genug, um unsere Meinung zu berechtigen, der Vorgang, mittels dessen die Zwangsneurose einen Triebanspruch beseitigt, könne nicht der nämliche sein wie bei Hysterie. Weitere Untersuchungen haben uns gelehrt, daß bei der Zwangsneurose unter dem Einfluß des Ichsträubens eine Regression der Triebregungen auf eine frühere Libidophase erzielt wird, die zwar eine Verdrängung nicht überflüssig macht, aber offenbar in demselben Sinne wirkt wie die Verdrängung. Wir haben ferner gesehen, daß die auch bei Hysterie anzunehmende Gegenbesetzung bei der Zwangsneurose als reaktive Ichveränderung eine besonders große Rolle beim Ichschutz spielt, wir sind auf ein Verfahren der „Isolierung“ aufmerksam worden, dessen Technik wir noch nicht angeben können, das sich einen direkten symptomatischen Ausdruck schafft, und auf die magisch zu nennende Prozedur des „Ungeschehenmachens“, über deren abwehrende Tendenz kein Zweifel sein kann, die aber mit dem Vorgang der „Verdrängung“ keine Ähnlichkeit mehr hat. Diese Erfahrungen sind Grund genug, den alten Begriff der Abwehr wieder einzusetzen, der alle diese Vorgänge mit gleicher Tendenz — Schutz des Ichs gegen Triebansprüche — umfassen kann, und ihm die Verdrängung als einen Spezialfall zu subsumieren. Die Bedeutung einer solchen Namengebung wird erhöht, wenn man die Möglichkeit erwägt, daß eine Vertiefung unserer Studien eine innige Zusammengehörigkeit zwischen besonderen Formen der Abwehr und bestimmten Affektionen ergeben könnte, z. B. zwischen Verdrängung und Hysterie. Unsere Erwartung richtet sich ferner auf die Möglichkeit einer anderen bedeutsamen Abhängigkeit. Es kann leicht sein, daß der seelische Apparat vor der scharfen Sonderung von Ich und Es, vor der Ausbildung eines Über-Ichs, andere Methoden der Abwehr übt als nach der Erreichung dieser Organisationsstufen.
 
 <!-- id: freud-14-06-0186 -->
-
-<a id="freud-14-06-0186"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
@@ -1806,8 +1484,6 @@ Auch eine bloß terminologische Neuerung will gerechtfertigt werden, soll der Au
 
 <!-- id: freud-14-06-0187 -->
 
-<a id="freud-14-06-0187"></a>
-
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 162 -->
@@ -1816,8 +1492,6 @@ Auch eine bloß terminologische Neuerung will gerechtfertigt werden, soll der Au
 ## ERGÄNZUNG ZUR ANGST
 
 <!-- id: freud-14-06-0152 -->
-
-<a id="freud-14-06-0152"></a>
 
 <!-- gw-pages: 197,198 -->
 <!-- gw-status: collated -->
@@ -1828,8 +1502,6 @@ Der Angstaffekt zeigt einige Züge, deren Untersuchung weitere Aufklärung versp
 
 <!-- id: freud-14-06-0153 -->
 
-<a id="freud-14-06-0153"></a>
-
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 164 -->
@@ -1838,8 +1510,6 @@ Der Angstaffekt zeigt einige Züge, deren Untersuchung weitere Aufklärung versp
 Gehen wir von der letzteren Aufgabe aus. Unser Fortschritt bestand in dem Rückgreifen von der Reaktion der Angst auf die Situation der Gefahr. Nehmen wir dieselbe Veränderung an dem Problem der Realangst vor, so wird uns dessen Lösung leicht. Realgefahr ist eine Gefahr, die wir kennen, Realangst die Angst vor einer solchen bekannten Gefahr. Die neurotische Angst ist Angst vor einer Gefahr, die wir nicht kennen. Die neurotische Gefahr muß also erst gesucht werden; die Analyse hat uns gelehrt, sie ist eine Triebgefahr. Indem wir diese dem Ich unbekannte Gefahr zum Bewußtsein bringen, verwischen wir den Unterschied zwischen Realangst und neurotischer Angst, können wir die letztere wie die erstere behandeln.
 
 <!-- id: freud-14-06-0154 -->
-
-<a id="freud-14-06-0154"></a>
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
@@ -1850,8 +1520,6 @@ In der Realgefahr entwickeln wir zwei Reaktionen, die affektive, den Angstausbru
 
 <!-- id: freud-14-06-0155 -->
 
-<a id="freud-14-06-0155"></a>
-
 <!-- gw-pages: 198,199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 166 -->
@@ -1860,8 +1528,6 @@ In der Realgefahr entwickeln wir zwei Reaktionen, die affektive, den Angstausbru
 Es gibt Fälle, in denen sich die Charaktere von Realangst und neurotischer Angst vermengt zeigen. Die Gefahr ist bekannt und real, aber die Angst vor ihr übermäßig groß, größer als sie nach unserem Urteil sein dürfte. In diesem Mehr verrät sich das neurotische Element. Aber diese Fälle bringen nichts prinzipiell Neues. Die Analyse zeigt, daß an die bekannte Realgefahr eine unerkannte Triebgefahr geknüpft ist.
 
 <!-- id: freud-14-06-0156 -->
-
-<a id="freud-14-06-0156"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
@@ -1872,8 +1538,6 @@ Wir kommen weiter, wenn wir uns auch mit der Zurückführung der Angst auf die G
 
 <!-- id: freud-14-06-0157 -->
 
-<a id="freud-14-06-0157"></a>
-
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 168 -->
@@ -1882,8 +1546,6 @@ Wir kommen weiter, wenn wir uns auch mit der Zurückführung der Angst auf die G
 Es ist nun ein wichtiger Fortschritt in unserer Selbstbewahrung, wenn eine solche traumatische Situation von Hilflosigkeit nicht abgewartet, sondern vorhergesehen, erwartet, wird. Die Situation, in der die Bedingung für solche Erwartung enthalten ist, heiße die Gefahrsituation, in ihr wird das Angstsignal gegeben. Dies will besagen: ich erwarte, daß sich eine Situation von Hilflosigkeit ergeben wird, oder die gegenwärtige Situation erinnert mich an eines der früher erfahrenen traumatischen Erlebnisse. Daher antizipiere ich dieses Trauma, will mich benehmen, als ob es schon da wäre, solange noch Zeit ist, es abzuwenden. Die Angst ist also einerseits Erwartung des Traumas, anderseits eine gemilderte Wiederholung desselben. Die beiden Charaktere, die uns an der Angst aufgefallen sind, haben also verschiedenen Ursprung. Ihre Beziehung zur Erwartung gehört zur Gefahrsituation, ihre Unbestimmtheit und Objektlosigkeit zur traumatischen Situation der Hilflosigkeit, die in der Gefahrsituation antizipiert wird.
 
 <!-- id: freud-14-06-0158 -->
-
-<a id="freud-14-06-0158"></a>
 
 <!-- gw-pages: 199,200 -->
 <!-- gw-status: collated -->
@@ -1894,8 +1556,6 @@ Nach der Entwicklung der Reihe: Angst — Gefahr — Hilflosigkeit (Trauma) kön
 
 <!-- id: freud-14-06-0159 -->
 
-<a id="freud-14-06-0159"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 170 -->
@@ -1904,8 +1564,6 @@ Nach der Entwicklung der Reihe: Angst — Gefahr — Hilflosigkeit (Trauma) kön
 Die „Verwöhnung“ des kleinen Kindes hat die unerwünschte Folge, daß die Gefahr des Objektverlustes — das Objekt als Schutz gegen alle Situationen der Hilflosigkeit — gegen alle anderen Gefahren übersteigert wird. Sie begünstigt also die Zurückhaltung in der Kindheit, der die motorische wie die psychische Hilflosigkeit eigen sind.
 
 <!-- id: freud-14-06-0160 -->
-
-<a id="freud-14-06-0160"></a>
 
 <!-- gw-pages: 200,201 -->
 <!-- gw-status: collated -->
@@ -1916,8 +1574,6 @@ Wir haben bisher keinen Anlaß gehabt, die Realangst anders zu betrachten als di
 
 <!-- id: freud-14-06-0161 -->
 
-<a id="freud-14-06-0161"></a>
-
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 172 -->
@@ -1926,8 +1582,6 @@ Wir haben bisher keinen Anlaß gehabt, die Realangst anders zu betrachten als di
 Anderseits muß auch die äußere (Real-) Gefahr eine Verinnerlichung gefunden haben, wenn sie für das Ich bedeutsam werden soll; sie muß in ihrer Beziehung zu einer erlebten Situation von Hilflosigkeit erkannt werden.[⁸](#freud-14-06-0188) Eine instinktive Erkenntnis von außen drohender Gefahren scheint dem Menschen nicht oder nur in sehr bescheidenem Ausmaß mitgegeben worden zu sein. Kleine Kinder tun unaufhörlich Dinge, die sie in Lebensgefahr bringen, und können gerade darum das schützende Objekt nicht entbehren. In der Beziehung zur traumatischen Situation, gegen die man hilflos ist, treffen äußere und innere Gefahr, Realgefahr und Triebanspruch zusammen. Mag das Ich in dem einen Falle einen Schmerz, der nicht aufhören will, erleben, im anderen Falle eine Bedürfnisstauung, die keine Befriedigung finden kann, die ökonomische Situation ist für beide Fälle die nämliche und die motorische Hilflosigkeit findet in der psychischen Hilflosigkeit ihren Ausdruck.
 
 <!-- id: freud-14-06-0188 -->
-
-<a id="freud-14-06-0188"></a>
 
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
@@ -1941,8 +1595,6 @@ Anderseits muß auch die äußere (Real-) Gefahr eine Verinnerlichung gefunden h
 
 <!-- id: freud-14-06-0162 -->
 
-<a id="freud-14-06-0162"></a>
-
 <!-- gw-pages: 201,202 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 174 -->
@@ -1951,8 +1603,6 @@ Anderseits muß auch die äußere (Real-) Gefahr eine Verinnerlichung gefunden h
 Die rätselhaften Phobien der frühen Kinderzeit verdienen an dieser Stelle nochmalige Erwähnung. Die einen von ihnen — Alleinsein, Dunkelheit, fremde Personen — konnten wir als Reaktionen auf die Gefahr des Objektverlusts verstehen; für andere — kleine Tiere, Gewitter u. dgl. — bietet sich vielleicht die Auskunft, sie seien die verkümmerten Reste einer kongenitalen Vorbereitung auf die Realgefahren, die bei anderen Tieren so deutlich ausgebildet ist. Für den Menschen zweckmäßig ist allein der Anteil dieser archaischen Erbschaft, der sich auf den Objektverlust bezieht. Wenn solche Kinderphobien sich fixieren, stärker werden und bis in späte Lebensjahre anhalten, weist die Analyse nach, daß ihr Inhalt sich mit Triebansprüchen in Verbindung gesetzt hat, zur Vertretung auch innerer Gefahren geworden ist.
 
 <!-- id: freud-14-06-0189 -->
-
-<a id="freud-14-06-0189"></a>
 
 <!-- gw-pages: 202 -->
 <!-- gw-status: collated -->
@@ -1963,8 +1613,6 @@ Die rätselhaften Phobien der frühen Kinderzeit verdienen an dieser Stelle noch
 
 <!-- id: freud-14-06-0190 -->
 
-<a id="freud-14-06-0190"></a>
-
 <!-- gw-pages: 202 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 176 -->
@@ -1974,8 +1622,6 @@ Die rätselhaften Phobien der frühen Kinderzeit verdienen an dieser Stelle noch
 
 <!-- id: freud-14-06-0164 -->
 
-<a id="freud-14-06-0164"></a>
-
 <!-- gw-pages: 202 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 177 -->
@@ -1984,8 +1630,6 @@ Die rätselhaften Phobien der frühen Kinderzeit verdienen an dieser Stelle noch
 Zur Psychologie der Gefühlsvorgänge liegt so wenig vor, daß die nachstehenden schüchternen Bemerkungen auf die nachsichtigste Beurteilung Anspruch erheben dürfen. An folgender Stelle erhebt sich für uns das Problem. Wir mußten sagen, die Angst werde zur Reaktion auf die Gefahr des Objektverlusts. Nun kennen wir bereits eine solche Reaktion auf den Objektverlust, es ist die Trauer. Also wann kommt es zur einen, wann zur anderen? An der Trauer, mit der wir uns bereits früher beschäftigt haben,[⁹](#freud-14-06-0191) blieb ein Zug völlig unverstanden, ihre besondere Schmerzlichkeit. Daß die Trennung vom Objekt schmerzlich ist, erscheint uns trotzdem selbstverständlich. Also kompliziert sich das Problem weiter: Wann macht die Trennung vom Objekt Angst, wann Trauer und. wann vielleicht nur Schmerz?
 
 <!-- id: freud-14-06-0191 -->
-
-<a id="freud-14-06-0191"></a>
 
 <!-- gw-pages: 202 -->
 <!-- gw-status: collated -->
@@ -1999,8 +1643,6 @@ Zur Psychologie der Gefühlsvorgänge liegt so wenig vor, daß die nachstehenden
 
 <!-- id: freud-14-06-0165 -->
 
-<a id="freud-14-06-0165"></a>
-
 <!-- gw-pages: 202 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 179 -->
@@ -2009,8 +1651,6 @@ Zur Psychologie der Gefühlsvorgänge liegt so wenig vor, daß die nachstehenden
 Sagen wir es gleich, es ist keine Aussicht vorhanden, Antworten auf diese Fragen zu geben. Wir werden uns dabei bescheiden, einige Abgrenzungen und einige Andeutungen zu finden.
 
 <!-- id: freud-14-06-0166 -->
-
-<a id="freud-14-06-0166"></a>
 
 <!-- gw-pages: 202,203 -->
 <!-- gw-status: collated -->
@@ -2021,8 +1661,6 @@ Unser Ausgangspunkt sei wiederum die eine Situation, die wir zu verstehen glaube
 
 <!-- id: freud-14-06-0167 -->
 
-<a id="freud-14-06-0167"></a>
-
 <!-- gw-pages: 203 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 181 -->
@@ -2031,8 +1669,6 @@ Unser Ausgangspunkt sei wiederum die eine Situation, die wir zu verstehen glaube
 Die Situation, in der er die Mutter vermißt, ist infolge seines Mißverständnisses für ihn keine Gefahrsituation, sondern eine traumatische, oder richtiger, sie ist eine traumatische, wenn er in diesem Moment ein Bedürfnis verspürt, das die Mutter befriedigen soll; sie wandelt sich zur Gefahrsituation, wenn dies Bedürfnis nicht aktuell ist. Die erste Angstbedingung, die das Ich selbst einführt, ist also die des Wahrnehmungsverlustes, die der des Objektverlustes gleichgestellt wird. Ein Liebesverlust kommt noch nicht in Betracht. Später lehrt die Erfahrung, daß das Objekt vorhanden bleiben, aber auf das Kind böse geworden sein kann, und nun wird der Verlust der Liebe von seiten des Objekts zur neuen, weit beständigeren Gefahr und Angstbedingung.
 
 <!-- id: freud-14-06-0168 -->
-
-<a id="freud-14-06-0168"></a>
 
 <!-- gw-pages: 203,204 -->
 <!-- gw-status: collated -->
@@ -2043,8 +1679,6 @@ Die traumatische Situation des Vermissens der Mutter weicht in einem entscheiden
 
 <!-- id: freud-14-06-0169 -->
 
-<a id="freud-14-06-0169"></a>
-
 <!-- gw-pages: 204 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 183 -->
@@ -2054,8 +1688,6 @@ Auch vom Schmerz wissen wir sehr wenig. Den einzig sicheren Inhalt gibt die Tats
 
 <!-- id: freud-14-06-0170 -->
 
-<a id="freud-14-06-0170"></a>
-
 <!-- gw-pages: 204,205 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 184 -->
@@ -2064,8 +1696,6 @@ Auch vom Schmerz wissen wir sehr wenig. Den einzig sicheren Inhalt gibt die Tats
 Beim körperlichen Schmerz entsteht eine hohe, narzißtisch zu nennende Besetzung der schmerzenden Körperstelle, die immer mehr zunimmt und sozusagen entleerend auf das Ich wirkt. Es ist bekannt, daß wir, bei Schmerzen in inneren Organen, räumliche und andere Vorstellungen von solchen Körperteilen bekommen, die sonst im bewußten Vorstellen gar nicht vertreten sind. Auch die merkwürdige Tatsache, daß die intensivsten Körperschmerzen bei psychischer Ablenkung durch ein andersartiges Interesse nicht zustande kommen (man darf hier nicht sagen: unbewußt bleiben), findet in der Tatsache der Konzentration der Besetzung auf die psychische Repräsentanz der schmerzenden Körperstelle ihre Erklärung. Nun scheint in diesem Punkt die Analogie zu liegen, die die Übertragung der Schmerzempfindung auf das seelische Gebiet gestattet hat. Die intensive, infolge ihrer Unstillbarkeit stets anwachsende Sehnsuchtsbesetzung des vermißten (verlorenen) Objekts schafft dieselben ökonomischen Bedingungen wie die Schmerzbesetzung der verletzten Körperstelle und macht es möglich, von der peripherischen Bedingtheit des Körperschmerzes abzusehen! Der Übergang vom Körperschmerz zum Seelenschmerz entspricht dem Wandel von narzißtischer zur Objektbesetzung. Die vom Bedürfnis hochbesetzte Objektvorstellung spielt die Rolle der von dem Reizzuwachs besetzten Körperstelle. Die Kontinuität und Unhemmbarkeit des Besetzungsvorganges bringen den gleichen Zustand der psychischen Hilflosigkeit hervor. Wenn die dann entstehende Unlustempfindung den spezifischen, nicht näher zu beschreibenden Charakter des Schmerzes trägt, anstatt sich in der Reaktionsform der Angst zu äußern, so liegt es nahe, dafür ein Moment verantwortlich zu machen, das sonst von der Erklärung noch zu wenig in Anspruch genommen wurde, das hohe Niveau der Besetzungs- und Bindungsverhältnisse, auf dem sich diese zur Unlustempfindung führenden Vorgänge vollziehen.
 
 <!-- id: freud-14-06-0171 -->
-
-<a id="freud-14-06-0171"></a>
 
 <!-- gw-pages: 205 -->
 <!-- gw-status: collated -->

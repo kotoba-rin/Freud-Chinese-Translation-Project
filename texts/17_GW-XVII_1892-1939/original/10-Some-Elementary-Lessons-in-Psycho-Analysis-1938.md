@@ -16,8 +16,6 @@ GW XVII, 139–147 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 
 <!-- id: freud-17-10-0001 -->
 
-<a id="freud-17-10-0001"></a>
-
 <!-- gw-pages: 140 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XVII, 139–147 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 
 <!-- id: freud-17-10-0002 -->
 
-<a id="freud-17-10-0002"></a>
-
 <!-- gw-pages: 141 -->
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
@@ -38,8 +34,6 @@ GW XVII, 139–147 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 Wenn man ein bestimmtes Gebiet des Wissens — oder bescheidener ausgedrückt, der Forschung — für den Unkundigen darstellen will, hat man offenbar die Wahl zwischen zwei Methoden oder Techniken. Die eine wäre, von dem auszugehen, was jedermann weiss oder zu wissen glaubt und für selbstverständlich hält, ohne ihm zunächst zu widersprechen. Dann findet sich bald Gelegenheit, ihn auf Tatsachen aus demselben Gebiet aufmerksam zu machen, die er zwar kennt, aber bisher vernachlässigt oder nicht genügend gewürdigt hat. Anschliessend an diese kann man ihn dann mit anderen Tatsachen bekannt machen, von denen er nichts gewusst hat, und bereitet ihn so auf die Notwendigkeit vor, über sein bisheriges Urteil hinauszugehen, nach neuen Gesichtspunkten zu suchen und neue Annahmen zur Erklärung anzuhören. Auf diese Art beteiligt man den Anderen an dem Aufbau einer neuen Theorie des Gegenstandes und kann seine Einwendungen gegen sie bereits während der gemeinsamen Arbeit erledigt haben.
 
 <!-- id: freud-17-10-0003 -->
-
-<a id="freud-17-10-0003"></a>
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: read -->
@@ -50,8 +44,6 @@ Eine solche Darstellung verdient den Namen einer genetischen, sie wiederholt den
 
 <!-- id: freud-17-10-0004 -->
 
-<a id="freud-17-10-0004"></a>
-
 <!-- gw-pages: 141,142 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ Eine solche Darstellung verdient den Namen einer genetischen, sie wiederholt den
 Die andere Darstellung, die grade dieses leistet, ist die dogmatische, sie stellt ihre Ergebnisse voran, verlangt Aufmerksamkeit und Glauben für ihre Voraussetzungen, gibt wenig Auskünfte zu deren Begründung. Allerdings entsteht dann die Gefahr, dass ein kritischer Zuhörer sich kopfschüttelnd sagt: das klingt doch alles recht sonderbar; woher der Mann das nur weiss!
 
 <!-- id: freud-17-10-0005 -->
-
-<a id="freud-17-10-0005"></a>
 
 <!-- gw-pages: 142 -->
 <!-- gw-status: read -->
@@ -72,8 +62,6 @@ Ich werde mich in meiner Darstellung keiner der beiden Methoden ausschliessend b
 
 <!-- id: freud-17-10-0006 -->
 
-<a id="freud-17-10-0006"></a>
-
 <!-- gw-pages: 142 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Ich werde mich in meiner Darstellung keiner der beiden Methoden ausschliessend b
 ## Die Natur des Psychischen.
 
 <!-- id: freud-17-10-0007 -->
-
-<a id="freud-17-10-0007"></a>
 
 <!-- gw-pages: 142 -->
 <!-- gw-status: read -->
@@ -94,8 +80,6 @@ Die Psychoanalyse ist ein Stück der Seelenkunde der Psychologie. Man nennt sie 
 
 <!-- id: freud-17-10-0008 -->
 
-<a id="freud-17-10-0008"></a>
-
 <!-- gw-pages: 142,143 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -104,8 +88,6 @@ Die Psychoanalyse ist ein Stück der Seelenkunde der Psychologie. Man nennt sie 
 Wenn man eine analoge Frage an einen Physiker gerichtet hätte, z.B. nach dem Wesen der Elektrizität, so würde seine Antwort — noch vor kurzem — gelautet haben: Zur Erklärung gewisser Erscheinungen nehmen wir elektrische Kräfte an, die den Dingen innewohnen und von ihnen ausgehen. Wir studieren diese Erscheinungen, finden ihre Gesetze und machen selbst praktische Anwendungen von ihnen. Das genügt uns vorläufig. Das Wesen der Elektrizität kennen wir nicht, vielleicht erfahren wir es später im Fortschritt unserer Arbeit. Wir geben zu, dass unsere Unwissenheit gerade das Wichtigste und Interessanteste des ganzen Gegenstandes betrifft, aber das stört uns zunächst nicht. Es ist nun einmal nicht anders in den Naturwissenschaften.
 
 <!-- id: freud-17-10-0009 -->
-
-<a id="freud-17-10-0009"></a>
 
 <!-- gw-pages: 143,144 -->
 <!-- gw-status: read -->
@@ -116,8 +98,6 @@ Die Psychologie ist auch eine Naturwissenschaft. Was sollte sie denn sonst sein?
 
 <!-- id: freud-17-10-0010 -->
 
-<a id="freud-17-10-0010"></a>
-
 <!-- gw-pages: 144 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -126,8 +106,6 @@ Die Psychologie ist auch eine Naturwissenschaft. Was sollte sie denn sonst sein?
 Solchen Schwierigkeiten entzog sich die Psychoanalyse, indem sie der Gleichstellung des Psychischen mit dem Bewussten energisch widersprach. Nein, die Bewusstheit kann nicht das Wesen des Psychischen sein, sie ist nur eine Qualität desselben und zwar eine inkonstante Qualität, die viel häufiger vermisst wird, als sie vorhanden ist. Das Psychische an sich, was immer seine Natur sein mag, ist unbewusst, wahrscheinlich von ähnlicher Art wie alle anderen Vorgänge in der Natur, von denen wir Kenntnis gewonnen haben.
 
 <!-- id: freud-17-10-0011 -->
-
-<a id="freud-17-10-0011"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: read -->
@@ -138,8 +116,6 @@ Zur Begründung ihrer Aussage beruft sich die Psychoanalyse auf eine Anzahl von 
 
 <!-- id: freud-17-10-0012 -->
 
-<a id="freud-17-10-0012"></a>
-
 <!-- gw-pages: 144,145 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -148,8 +124,6 @@ Zur Begründung ihrer Aussage beruft sich die Psychoanalyse auf eine Anzahl von 
 Zweitens: Aus einer unübersehbar grossen Gruppe von Erscheinungen hebe ich ein einzelnes Beispiel heraus, das uns alle anderen vertreten soll. Der Präsident einer Versammlung (des österreichischen Abgeordnetenhauses) eröffnet einmal die Sitzung mit folgenden Worten: „Ich konstatiere die Anwesenheit von soundsoviel Herren und erkläre somit die Sitzung für geschlossen.“[¹](#freud-17-10-0013)) Es war ein Fall von Versprechen, kein Zweifel, dass der Präsident sagen wollte: eröffnet. Warum also sagte er das Gegenteil? Man ist darauf vorbereitet, die Antwort zu hören: das war ein zufälliger Irrtum, ein Fehlgreifen der Intention, wie er sich unter allerlei Einflüssen leicht ereignet. Es hat nichts zu bedeuten und überdies ist es besonders leicht, gerade Gegenteile miteinander zu vertauschen. Wenn man aber die Situation erwägt, in welcher das Versprechen vorfiel, wird man geneigt, eine andere Auffassung zu bevorzugen. Soviel frühere Sitzungen des Hauses waren unerquicklich stürmisch und erfolglos verlaufen und es wäre nur zu begreiflich, wenn der Präsident im Moment der Eröffnung gedacht hätte: „Wär’ die Sitzung, die jetzt beginnen soll, doch schon vorüber. Ich würde sie lieber schliessen als eröffnen.“ Dieser Wunsch war ihm, als er zu sprechen begann, wahrscheinlich nicht gegenwärtig, nicht bewusst, aber er war gewiss vorhanden gewesen und es gelang ihm, sich gegen die Absicht des Sprechers in seinem anscheinenden Irrtum durchzusetzen. In unserem Schwanken zwischen zwei so verschiedenen Erklärungen wird ein einzelner Fall kaum die Erklärung bringen können. Aber wie, wenn alle anderen Fälle von Versprechen die nämliche Aufklärung zuliessen und ebenso die ähnlichen Irrtümer im Verschreiben, Verlesen, Verhören und Vergreifen? Wenn in all diesen Fällen — eigentlich ohne Ausnahme — ein psychischer Akt, ein Gedanke, Wunsch, eine Absicht nachweisbar wäre, die den angeblichen Irrtum rechtfertigen kann, und die zur Zeit, da sie ihre Wirkung äusserte, unbewusst war, obwohl sie vorher bewusst gewesen sein mag? Dann könnte man wirklich nicht mehr bestreiten, dass es psychische Akte gibt, die unbewusst sind, ja dass sie mitunter aktiv werden können, während sie unbewusst sind und dass sie dann sogar mitunter bewusste Absichten überwinden können. Das Individuum selbst kann sich gegen eine solche Fehlleistung verschieden verhalten. Es kann sie völlig übersehen, oder sie selbst bemerken, verlegen werden, sich ihrer schämen; es kann in der Regel die Erklärung des Irrtums nicht selbst finden, bedarf hiezu einer Nachhilfe, und sträubt sich oft gegen die ihm mitgeteilte Lösung — wenigstens für eine Weile.
 
 <!-- id: freud-17-10-0013 -->
-
-<a id="freud-17-10-0013"></a>
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: read -->
@@ -163,8 +137,6 @@ Zweitens: Aus einer unübersehbar grossen Gruppe von Erscheinungen hebe ich ein 
 
 <!-- id: freud-17-10-0014 -->
 
-<a id="freud-17-10-0014"></a>
-
 <!-- gw-pages: 145,146 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -173,8 +145,6 @@ Zweitens: Aus einer unübersehbar grossen Gruppe von Erscheinungen hebe ich ein 
 Endlich drittens: Man kann an hypnotisierten Personen experimentell nachweisen, dass es unbewusste psychische Akte gibt und dass die Bewusstheit keine unentbehrliche Bedingung der Aktivität ist. Wer einen solchen Versuch mitangesehen, hat von ihm einen unvergesslichen Eindruck empfangen und eine unerschütterliche Überzeugung gewonnen. Es geht ungefähr vor sich: Der Arzt betritt das Krankenzimmer im Spital, stellt seinen Regenschirm in eine Zimmerecke, versetzt einen der Patienten in Hypnose und sagt ihm: Ich gehe jetzt fort, wenn ich wiederkomme, werden Sie mir mit aufgespanntem Schirm entgegengehen und ihn über meinen Kopf halten. Arzt und Begleiter verlassen darauf den Raum. Sobald sie wiedergekommen sind, vollzieht der jetzt wache Kranke genau das, was ihm in der Hypnose aufgetragen wurde. Der Arzt stellt ihn zur Rede: Ja was machen Sie denn da? Was hat das für einen Sinn? Der Patient ist offenbar verlegen, er stammelt etwas wie: Ich dachte nur, Herr Doktor, da es draussen regnet, würden Sie den Schirm schon im Zimmer aufspannen. — Eine offenbar unzulängliche Auskunft, im Augenblick erfunden, um sein unsinniges Benehmen irgendwie zu motivieren. Aber uns Zuschauern ist es klar, dass er sein wirkliches Motiv nicht kennt. Wir kennen es, denn wir waren zugegen, als er die Suggestion erhielt, die er jetzt befolgt hat, während er von ihrem Vorhandensein in ihm nichts weiss.[²](#freud-17-10-0016)
 
 <!-- id: freud-17-10-0016 -->
-
-<a id="freud-17-10-0016"></a>
 
 <!-- gw-pages: 146 -->
 <!-- gw-status: read -->
@@ -188,8 +158,6 @@ Endlich drittens: Man kann an hypnotisierten Personen experimentell nachweisen, 
 
 <!-- id: freud-17-10-0015 -->
 
-<a id="freud-17-10-0015"></a>
-
 <!-- gw-pages: 146 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
@@ -198,8 +166,6 @@ Endlich drittens: Man kann an hypnotisierten Personen experimentell nachweisen, 
 Wir halten jetzt die Frage nach dem Verhältnis des Bewussten zum Psychischen für erledigt: Das Bewusstsein ist nur eine — überdies inkonstante — Qualität (Eigenschaft) des Psychischen. Wir haben uns noch gegen eine Einwendung zu verwahren, die uns sagt, es sei ungeachtet der erwähnten Tatsachen nicht notwendig, die Identität des Bewussten mit dem Psychischen aufzugeben. Die sogenannten unbewussten psychischen Vorgänge seien eben die längst zugestandenen organischen Parallelvorgänge des Seelischen. Dies würde unser Problem allerdings zu einer scheinbar gleichgültigen Frage der Definition herabsetzen. Unsere Antwort lautet, es wäre unberechtigt und sehr unzweckmässig, die Einheit des Seelenlebens zu Gunsten einer Definition zu zerbrechen, wenn wir doch sehen, dass das Bewusstsein uns nur unvollständige und lückenhafte Erscheinungsreihen liefern kann. Auch ist es kaum zufällig, dass es erst nach der Wandlung in der Definition des Psychischen möglich wurde, eine umfassende und zusammenhängende Theorie des seelischen Lebens zu schaffen.
 
 <!-- id: freud-17-10-0017 -->
-
-<a id="freud-17-10-0017"></a>
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: read -->

@@ -14,8 +14,6 @@ GW VII, 201–209 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n2
 
 <!-- id: freud-07-08-0001 -->
 
-<a id="freud-07-08-0001"></a>
-
 <!-- gw-pages: 203 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW VII, 201–209 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n2
 Unter den Personen, denen man durch psychoanalytische Bemühung Hilfe zu leisten sucht, begegnet man eigentlich fecht häufig einem Typus, der durch das Zusammentreffen bestimmter Charaktereigenschaften ausgezeichnet ist, während das Verhalten einer gewissen Körperfunktion und der an ihr beteiligten Organe in der Kindheit dieser Personen die Aufmerksamkeit auf sich zieht. Ich weiß heute nicht mehr anzugeben, aus welchen einzelnen Veranlassungen mir der Eindruck erwuchs, daß zwischen jenem Charakter und diesem Organverhalten ein organischer Zusammenhang bestehe, aber ich kann versichern, daß theoretische Erwartung keinen Anteil an diesem Eindrucke hatte.
 
 <!-- id: freud-07-08-0002 -->
-
-<a id="freud-07-08-0002"></a>
 
 <!-- gw-pages: 203 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Infolge gehäufter Erfahrung hat sich der Glaube an solchen Zusammenhang bei mir
 
 <!-- id: freud-07-08-0003 -->
 
-<a id="freud-07-08-0003"></a>
-
 <!-- gw-pages: 203,204 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -47,8 +41,6 @@ Die Personen, die ich beschreiben will, fallen dadurch auf, daß sie in regelmä
 
 <!-- id: freud-07-08-0004 -->
 
-<a id="freud-07-08-0004"></a>
-
 <!-- gw-pages: 204 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -57,8 +49,6 @@ Die Personen, die ich beschreiben will, fallen dadurch auf, daß sie in regelmä
 Aus der Kleinkindergeschichte dieser Personen erfährt man leicht, daß sie verhältnismäßig lange dazu gebraucht haben, bis sie der infantilen incontinentia alvi Herr geworden sind, und daß sie vereinzeltes Mißglücken dieser Funktion noch in späteren Kinderjahren zu beklagen hatten. Sie scheinen zu jenen Säuglingen gehört zu haben, die sich weigern, den Darm zu entleeren, wenn sie auf den Topf gesetzt werden, weil sie aus der Defäkation einen Lustnebengewinn beziehen;[¹](#freud-07-08-0012) denn sie geben an, daß es ihnen noch in etwas späteren Jahren Vergnügen bereitet hat, den Stuhl zurückzuhalten, und erinnern, wenngleich eher und leichter von ihren Geschwistern als von der eigenen Person, allerlei unziemliche Beschäftigungen mit dem zutage geförderten Kote. Wir schließen aus diesen Anzeichen auf eine überdeutliche erogene Betonung der Afterzone in der von ihnen mitgebrachten Sexualkonstitution; da sich aber nach abgelaufener Kindheit bei diesen Personen nichts mehr von diesen Schwächen und Eigenheiten auffinden läßt, müssen wir annehmen, daß die Analzone ihre erogene Bedeutung im Laufe der Entwicklung eingebüßt hat, und vermuten dann, daß die Konstanz jener Trias von Eigenschaften in ihrem Charakter mit der Aufzehrung der Analerotik in Verbindung gebracht werden darf.
 
 <!-- id: freud-07-08-0012 -->
-
-<a id="freud-07-08-0012"></a>
 
 <!-- gw-pages: 204 -->
 <!-- gw-status: collated -->
@@ -72,8 +62,6 @@ Aus der Kleinkindergeschichte dieser Personen erfährt man leicht, daß sie verh
 
 <!-- id: freud-07-08-0005 -->
 
-<a id="freud-07-08-0005"></a>
-
 <!-- gw-pages: 204,205 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -82,8 +70,6 @@ Aus der Kleinkindergeschichte dieser Personen erfährt man leicht, daß sie verh
 Ich weiß, daß man sich nicht getraut, an einen Sachverhalt zu glauben, solange er unbegreiflich erscheint, der Erklärung nicht irgendeine Anknüpfung bietet. Wenigstens das Grundlegende desselben können wir nun unserem Verständnisse mit Hilfe der Voraussetzungen näher bringen, die in den „Drei Abhandlungen zur Sexualtheorie“ 1905 dargelegt sind. Ich suche dort zu zeigen, daß der Sexualtrieb des Menschen hoch zusammengesetzt ist, aus Beiträgen zahlreicher Komponenten und Partialtriebe entsteht Wesentliche Beiträge zur „Sexualerregung“ leisten die peripherischen Erregungen gewisser ausgezeichneter Körperstellen (Genitalien, Mund, After, Blasenausgang), welche den Namen „erogene Zonen“ verdienen. Die von diesen Stellen her eintreffenden Erregungsgrößen erfahren aber nicht alle und nicht zu jeder Lebenszeit das gleiche Schicksal. Allgemein gesprochen kommt nur ein Teil von ihnen dem Sexualleben zugute; ein anderer Teil wird von den sexuellen Zielen abgelenkt und auf andere Ziele gewendet, ein Prozeß, der den Namen „Sublimierung“ verdient. Um die Lebenszeit, welche als „sexuelle Latenzperiode“ bezeichnet werden darf, vom vollendeten fünften Jahre bis zu den ersten Äußerungen der Pubertät (ums elfte Jahr) werden sogar auf Kosten dieser von erogenen Zonen gelieferten Erregungen im Seelenleben Reaktionsbildungen, Gegenmächte, geschaffen wie Scham, Ekel und Moral, die sich gleichwie Dämme der späteren Betätigung der Sexualtriebe entgegensetzen. Da nun die Analerotik zu jenen Komponenten des Triebes gehört, die im Laufe der Entwicklung und im Sinne unserer heutigen Kulturerziehung für sexuelle Zwecke unverwendbar werden, läge es nahe, in den bei ehemaligen Analerotikern so häufig hervortretenden Charaktereigenschaften — Ordentlichkeit, Sparsamkeit und Eigensinn — die nächsten und konstantesten Ergebnisse der Sublimierung der Analerotik zu erkennen.[²](#freud-07-08-0014)
 
 <!-- id: freud-07-08-0014 -->
-
-<a id="freud-07-08-0014"></a>
 
 <!-- gw-pages: 205,206 -->
 <!-- gw-status: collated -->
@@ -97,8 +83,6 @@ Ich weiß, daß man sich nicht getraut, an einen Sachverhalt zu glauben, solange
 
 <!-- id: freud-07-08-0006 -->
 
-<a id="freud-07-08-0006"></a>
-
 <!-- gw-pages: 206,207 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
@@ -108,8 +92,6 @@ Die innere Notwendigkeit dieses Zusammenhanges ist mir natürlich selbst nicht d
 
 <!-- id: freud-07-08-0007 -->
 
-<a id="freud-07-08-0007"></a>
-
 <!-- gw-pages: 207,208 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -118,8 +100,6 @@ Die innere Notwendigkeit dieses Zusammenhanges ist mir natürlich selbst nicht d
 Am ausgiebigsten erscheinen die Beziehungen, welche sich zwischen den anscheinend so disparaten Komplexen des Geldinteresses und der Defäkation ergeben. Jedem Arzte, der die Psychoanalyse geübt hat, ist es wohl bekannt geworden, daß sich auf diesem Wege die hartnäckigsten und langdauerndsten sogenannten habituellen Stuhlverstopfungen Nervöser beseitigen lassen. Das Erstaunen hierüber wird durch die Erinnerung gemäßigt, daß diese Funktion sich ähnlich gefügig auch gegen die hypnotische Suggestion erwiesen hat. In der Psychoanalyse erzielt man diese Wirkung aber nur dann, wenn man den Geldkomplex der Betreffenden berührt und sie veranlaßt, denselben mit all seinen Beziehungen zum Bewußtsein zu bringen. Man könnte meinen, daß die Neurose hierbei nur einem Winke des Sprachgebrauchs folgt, der eine Person, die das Geld allzu ängstlich zurückhält, „schmutzig“ oder „filzig“ (englisch: filthy = schmutzig) nennt. Allein dieses wäre eine allzu Oberflächliche Würdigung. In Wahrheit ist überall, wo die archaische Denkweise herrschend war oder geblieben ist, in den alten Kulturen, im Mythus, Märchen, Aberglauben, im unbewußten Denken, im Traume und in der Neurose das Geld in innigste Beziehungen zum Drecke gebracht. Es ist bekannt, daß das Gold, welches der Teufel seinen Buhlen schenkt, sich nach seinem Weggehen in Dreck verwandelt, und der Teufel ist doch gewiß nichts anderes als die Personifikation des verdrängten unbewußten Trieblebens.[³](#freud-07-08-0017) Bekannt ist ferner der Aberglaube, der die Auffindung von Schätzen mit der Defäkation zusammenbringt, und jedermann vertraut ist die Figur des „Dukatenscheißers“. Ja, schon in der altbabylonischen Lehre ist Gold der Kot der Hölle, Mammon = ilu manman.[⁴](#freud-07-08-0018) Wenn also die Neurose dem Sprachgebrauche folgt, so nimmt sie hier wie anderwärts die Worte in ihrem ursprünglichen, bedeutungsvollen Sinne, und wo sie ein Wort bildlich darzustellen scheint, stellt sie in der Regel nur die alte Bedeutung des Wortes wieder her.
 
 <!-- id: freud-07-08-0017 -->
-
-<a id="freud-07-08-0017"></a>
 
 <!-- gw-pages: 208 -->
 <!-- gw-status: collated -->
@@ -133,8 +113,6 @@ Am ausgiebigsten erscheinen die Beziehungen, welche sich zwischen den anscheinen
 
 <!-- id: freud-07-08-0018 -->
 
-<a id="freud-07-08-0018"></a>
-
 <!-- gw-pages: 208 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -147,8 +125,6 @@ Am ausgiebigsten erscheinen die Beziehungen, welche sich zwischen den anscheinen
 
 <!-- id: freud-07-08-0008 -->
 
-<a id="freud-07-08-0008"></a>
-
 <!-- gw-pages: 208 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 12 -->
@@ -157,8 +133,6 @@ Am ausgiebigsten erscheinen die Beziehungen, welche sich zwischen den anscheinen
 Es ist möglich, daß der Gegensatz zwischen dem Wertvollsten, das der Mensch kennen gelernt hat, und dem Wertlosesten, das er als Abfall („refuse“) von sich wirft, zu dieser bedingten Identifizierung von Gold und Kot geführt hat.
 
 <!-- id: freud-07-08-0009 -->
-
-<a id="freud-07-08-0009"></a>
 
 <!-- gw-pages: 208 -->
 <!-- gw-status: collated -->
@@ -169,8 +143,6 @@ Im Denken der Neurose kommt dieser Gleichstellung wohl noch ein anderer Umstand 
 
 <!-- id: freud-07-08-0010 -->
 
-<a id="freud-07-08-0010"></a>
-
 <!-- gw-pages: 208,209 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -179,8 +151,6 @@ Im Denken der Neurose kommt dieser Gleichstellung wohl noch ein anderer Umstand 
 Wenn den hier behaupteten Beziehungen zwischen der Analerotik und jener Trias von Charaktereigenschaften etwas Tatsächliches zugrunde liegt, so wird man keine besondere Ausprägung des „Analcharakters“ bei Personen erwarten dürfen, die sich die erogene Eignung der Analzone für das reife Leben bewahrt haben, wie z. B. gewisse Homosexuelle. Wenn ich nicht sehr irre, befindet sich die Erfahrung zumeist in guter Übereinstimmung mit diesem Schlusse.
 
 <!-- id: freud-07-08-0011 -->
-
-<a id="freud-07-08-0011"></a>
 
 <!-- gw-pages: 209 -->
 <!-- gw-status: collated -->

@@ -14,8 +14,6 @@ GW XVI, 41–56 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n50
 
 <!-- id: freud-16-05-0001 -->
 
-<a id="freud-16-05-0001"></a>
-
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XVI, 41–56 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n50
 ## I
 
 <!-- id: freud-16-05-0002 -->
-
-<a id="freud-16-05-0002"></a>
 
 <!-- gw-pages: 43,44 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Ein sehr verdienter Forscher, dem ich es immer hoch angerechnet, daß er der Psy
 
 <!-- id: freud-16-05-0003 -->
 
-<a id="freud-16-05-0003"></a>
-
 <!-- gw-pages: 44 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Ein sehr verdienter Forscher, dem ich es immer hoch angerechnet, daß er der Psy
 Es ist bekanntlich die Absicht der analytischen Arbeit, den Patienten dahin zu bringen, daß er die Verdrängungen — im weitesten Sinne verstanden — seiner Frühentwicklung wieder aufhebe, um sie durch Reaktionen zu ersetzen, wie sie einem Zustand von psychischer Gereiftheit entsprechen würden. Zu diesem Zwecke soll er bestimmte Erlebnisse und die durch sie hervorgerufenen Affektregungen wieder erinnern, die derzeit bei ihm vergessen sind. Wir wissen, daß seine gegenwärtigen Symptome und Hemmungen die Folgen solcher Verdrängungen, also der Ersatz für jenes Vergessene sind. Was für Materialien stellt er uns zur Verfügung, durch deren Ausnützung wir ihn auf den Weg führen können, die verlorenen Erinnerungen wieder zu gewinnen? Mancherlei, Bruchstücke dieser Erinnerungen in seinen Träumen, an sich von unvergleichlichem Wert, aber in der Regel schwer entstellt durch alle die Faktoren, die an der Traumbildung Anteil haben; Einfälle, die er produziert, wenn er sich der „freien Assoziation‘‘ überläßt, aus denen wir Anspielungen auf die verdrängten Erlebnisse und Abkömmlinge der unterdrückten Affektregungen sowie der Reaktionen gegen sie herauszufinden vermögen; endlich Andeutung von Wiederholungen der dem Verdrängten zugehörigen Affekte in wichtigeren oder geringfügigen Handlungen des Patienten innerhalb wie außerhalb der analytischen Situation. Wir haben die Erfahrung gemacht, daß das Verhältnis der Übertragung, das sich zum Analytiker herstellt, besonders geeignet ist, um die Wiederkehr solcher Affektbeziehungen zu begünstigen. Aus diesem Rohstoff — sozusagen — sollen wir das Gewünschte herstellen.
 
 <!-- id: freud-16-05-0004 -->
-
-<a id="freud-16-05-0004"></a>
 
 <!-- gw-pages: 44,45 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Das Gewünschte ist ein zuverlässiges und in allen wesentlichen Stücken vollst
 
 <!-- id: freud-16-05-0005 -->
 
-<a id="freud-16-05-0005"></a>
-
 <!-- gw-pages: 45,46 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Das Gewünschte ist ein zuverlässiges und in allen wesentlichen Stücken vollst
 Seine Arbeit der Konstruktion oder, wenn man es so lieber hört, der Rekonstruktion, zeigt eine weitgehende Übereinstimmung mit der des Archäologen, der eine zerstörte und verschüttete Wohnstätte oder ein Bauwerk der Vergangenheit ausgräbt. Sie ist eigentlich damit identisch, nur daß der Analytiker unter besseren Bedingungen arbeitet, über mehr Hilfsmaterial verfügt, weil er sich um etwas noch Lebendes bemüht, nicht um ein zerstörtes Objekt, und vielleicht auch noch aus einem anderen Grunde. Aber wie der Archäologe aus stehengebliebenen Mauerresten die Wandungen des Gebäudes aufbaut, aus Vertiefungen im Boden die Anzahl und Stellung von Säulen bestimmt, aus den im Schutt gefundenen Resten die einstigen Wandverzierungen und Wandgemälde wiederherstellt, genau so geht der Analytiker vor, wenn er seine Schlüsse aus Erinnerungsbrocken, Assoziationen und aktiven Äußerungen des Analysierten zieht. Beiden bleibt das Recht zur Rekonstruktion durch Ergänzung und Zusammenfügung der erhaltenen Reste unbestritten. Auch manche Schwierigkeiten und Fehlerquellen sind für beide Fälle die nämlichen. Eine der heikelsten Aufgaben der Archäologie ist bekanntlich die Bestimmung des relativen Alters eines Fundes, und wenn ein Objekt in einer bestimmten Schicht zum Vorschein kommt, bleibt es oft zu entscheiden, ob es dieser Schicht angehört oder durch eine spätere Störung in die Tiefe geraten ist. Es ist leicht zu erraten, was bei den analytischen Konstruktionen diesem Zweifel entspricht.
 
 <!-- id: freud-16-05-0006 -->
-
-<a id="freud-16-05-0006"></a>
 
 <!-- gw-pages: 46,47 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Wir haben gesagt, der Analytiker arbeite unter günstigeren Verhältnissen als d
 
 <!-- id: freud-16-05-0007 -->
 
-<a id="freud-16-05-0007"></a>
-
 <!-- gw-pages: 47 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Wir haben gesagt, der Analytiker arbeite unter günstigeren Verhältnissen als d
 ## II
 
 <!-- id: freud-16-05-0008 -->
-
-<a id="freud-16-05-0008"></a>
 
 <!-- gw-pages: 47,48 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Vorarbeit allerdings nicht in dem Sinne, daß sie zuerst als Ganzes erledigt wer
 
 <!-- id: freud-16-05-0009 -->
 
-<a id="freud-16-05-0009"></a>
-
 <!-- gw-pages: 48,49 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Vorarbeit allerdings nicht in dem Sinne, daß sie zuerst als Ganzes erledigt wer
 In unserem Aufsatz ist unsere Aufmerksamkeit ausschließlich dieser Vorarbeit der Konstruktionen zugewendet. Und da erhebt sich zu allererst die Frage, welche Garantien haben wir während der Arbeit an den Konstruktionen, daß wir nicht irre gehen und den Erfolg der Behandlung durch die Vertretung einer unrichtigen Konstruktion aufs Spiel setzen? Es mag uns scheinen, daß diese Frage eine allgemeine Beantwortung überhaupt nicht zuläßt, aber noch vor dieser Erörterung wollen wir einer trostreichen Auskunft lauschen, die uns die analytische Erfahrung gibt. Die lehrt uns nämlich, es bringt keinen Schaden, wenn wir uns einmal geirrt und dem Patienten eine unrichtige Konstruktion als die wahrscheinliche historische Wahrheit vorgetragen haben. Es bedeutet natürlich einen Zeitverlust, und wer dem Patienten immer nur irrige Kombinationen zu erzählen weiß, wird ihm keinen guten Eindruck machen und es in seiner Behandlung nicht weit bringen, aber ein einzelner solcher Irrtum ist harmlos. Was in solchem Falle geschieht, ist vielmehr, daß der Patient wie unberührt bleibt, weder mit Ja noch mit Nein darauf reagiert. Das kann möglicherweise nur ein Aufschub seiner Reaktion sein; bleibt es aber so, dann dürfen wir den Schluß ziehen, daß wir uns geirrt haben, und werden dies ohne Einbuße an unserer Autorität bei passender Gelegenheit dem Patienten eingestehen. Diese Gelegenheit ist gegeben, wenn neues Material zum Vorschein gekommen ist, das eine bessere Konstruktion und somit die Korrektur des Irrtums gestattet. Die falsche Konstruktion fällt in solcher Art heraus, als ob sie nie gemacht worden wäre, ja in manchen Fällen gewinnt man den Eindruck, als hätte man, mit Polonius zu reden, den Wahrheitskarpfen grade mit Hilfe des Lügenköders gefangen. Die Gefahr, den Patienten durch Suggestion irre zu führen, indem man ihm Dinge „einredet‘, an die man selbst glaubt, die er aber nicht annehmen sollte, ist sicherlich maßlos übertrieben worden. Der Analytiker müßte sich sehr inkorrekt benommen haben, wenn ihm ein solches Mißgeschick zustoßen könnte; vor allem hätte er sich vorzuwerfen, daß er den Patienten nicht zu Wort kommen ließ. Ich kann ohne Ruhmredigkeit behaupten, daß ein solcher Mißbrauch der „Suggestion‘ in meiner Tätigkeit sich niemals ereignet hat.
 
 <!-- id: freud-16-05-0010 -->
-
-<a id="freud-16-05-0010"></a>
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Aus dem Vorstehenden geht bereits hervor, daß wir keineswegs geneigt sind, die 
 
 <!-- id: freud-16-05-0011 -->
 
-<a id="freud-16-05-0011"></a>
-
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Aus dem Vorstehenden geht bereits hervor, daß wir keineswegs geneigt sind, die 
 Das direkte ‚‚Ja‘‘ des Analysierten ist vieldeutig. Es kann in der Tat anzeigen, daß er die vernommene Konstruktion als richtig anerkennt, es kann aber auch bedeutungslos sein oder selbst, was wir „heuchlerisch‘‘ heißen können, indem es seinem Widerstand bequem ist, die nicht aufgedeckte Wahrheit durch eine solche Zustimmung weiterhin zu verbergen. Einen Wert hat dies Ja nur, wenn es von indirekten Bestätigungen gefolgt wird, wenn der Patient in unmittelbarem Anschluß an sein Ja neue Erinnerungen produziert, welche die Konstruktion ergänzen und erweitern. Nur in diesem Falle anerkennen wir das „Ja‘‘ als die volle Erledigung des betreffenden Punktes.
 
 <!-- id: freud-16-05-0012 -->
-
-<a id="freud-16-05-0012"></a>
 
 <!-- gw-pages: 49,50 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Das Nein des Analysierten ist ebenso vieldeutig und eigentlich noch weniger verw
 
 <!-- id: freud-16-05-0013 -->
 
-<a id="freud-16-05-0013"></a>
-
 <!-- gw-pages: 50,51 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -156,8 +130,6 @@ Das Nein des Analysierten ist ebenso vieldeutig und eigentlich noch weniger verw
 Es ergibt sich also, daß man aus den direkten Äußerungen des Patienten nach der Mitteilung einer Konstruktion wenig Anhaltspunkte gewinnen kann, ob man richtig oder unrichtig geraten hat. Umso interessanter ist es, daß es indirekte Arten der Bestätigung gibt, die durchaus zuverlässig sind. Eine derselben ist eine Redensart, die man in wenig abgeänderten Worten von den verschiedensten Personen wie über Verabredung zu hören bekommt. Sie lautet: Das (daran) habe ich (oder: hätte ich) nie gedacht. Man kann diese Äußerung unbedenklich übersetzen: Ja, Sie haben das Unbewußte in diesem Falle richtig getroffen. Leider hört man die dem Analytiker so erwünschte Formel häufiger nach Einzeldeutungen als nach der Mitteilung umfangreicher Konstruktionen. Eine ebenso wertvolle Bestätigung, diesmal positiv ausgedrückt, ist es, wenn der Analysierte mit einer Assoziation antwortet, die etwas dem Inhalt der Konstruktion Ähnliches oder Analoges enthält. Anstatt eines Beispieles hiefür aus einer Analyse, das leicht aufzufinden, aber weitläufig darzustellen wäre, möchte ich hier ein kleines außeranalytisches Erlebnis erzählen, das einen solchen Sachverhalt mit beinahe komisch wirkender Eindringlichkeit darstellt. Es handelte sich um einen Kollegen, der mich — es ist lange her — zum Konsiliarius in seiner ärztlichen Tätigkeit gewählt hatte. Eines Tages aber brachte er mir seine junge Frau, die ihm Ungelegenheiten bereitete. Sie verweigerte ihm unter allerlei Vorwänden den sexuellen Verkehr, und er erwartete offenbar von mir, daß ich sie über die Folgen ihres unzweckmäßigen Benehmens aufklären sollte. Ich ging darauf ein und setzte ihr auseinander, daß ihre Weigerung bei ihrem Mann wahrscheinlich bedauerliche Gesundheitsstörungen oder Versuchungen hervorrufen würde, die zum Verfall ihrer Ehe führen könnten. Dabei unterbrach er mich plötzlich, um mir zu sagen: Der Engländer, bei dem Sie einen Hirntumor diagnostiziert haben, ist auch schon gestorben. Die Rede schien zuerst unverständlich, das auch im Satze rätselhaft, es war von keinem anderen Gestorbenen gesprochen worden. Eine kurze Weile später verstand ich. Der Mann wollte mich offenbar bekräftigen, er wollte sagen: Ja, Sie haben ganz gewiß recht, Ihre Diagnose bei dem Patienten hat sich auch bestätigt. Es war ein volles Gegenstück zu den indirekten Bestätigungen durch Assoziationen, die wir in den Analysen erhalten. Daß an der Äußerung des Kollegen auch andere, von ihm beiseite geschobene Gedanken einen Anteil gehabt haben, will ich nicht bestreiten.
 
 <!-- id: freud-16-05-0014 -->
-
-<a id="freud-16-05-0014"></a>
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
@@ -168,8 +140,6 @@ Die indirekte Bestätigung durch Assoziationen, die zum Inhalt der Konstruktion 
 
 <!-- id: freud-16-05-0015 -->
 
-<a id="freud-16-05-0015"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -178,8 +148,6 @@ Die indirekte Bestätigung durch Assoziationen, die zum Inhalt der Konstruktion 
 Wenn die Analyse unter dem Druck starker Momente steht, die eine negative therapeutische Reaktion erzwingen, wie Schuldbewußtsein, masochistisches Leidensbedürfnis, Sträuben gegen die Hilfeleistung des Analytikers, macht das Verhalten des Patienten nach der Mitteilung der Konstruktion uns oft die gesuchte Entscheidung sehr leicht. Ist die Konstruktion falsch, so ändert sich nichts beim Patienten; wenn sie aber richtig ist oder eine Annäherung an die Wahrheit bringt, so reagiert er auf sie mit einer unverkennbaren Verschlimmerung seiner Symptome und seines Allgemeinbefindens.
 
 <!-- id: freud-16-05-0016 -->
-
-<a id="freud-16-05-0016"></a>
 
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
@@ -190,8 +158,6 @@ Zusammenfassend werden wir feststellen, wir verdienen nicht den Vorwurf, daß wi
 
 <!-- id: freud-16-05-0024 -->
 
-<a id="freud-16-05-0024"></a>
-
 <!-- gw-pages: 52 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -200,8 +166,6 @@ Zusammenfassend werden wir feststellen, wir verdienen nicht den Vorwurf, daß wi
 ## III
 
 <!-- id: freud-16-05-0018 -->
-
-<a id="freud-16-05-0018"></a>
 
 <!-- gw-pages: 52,53 -->
 <!-- gw-status: collated -->
@@ -212,8 +176,6 @@ Wie dies in der Fortsetzung der Analyse vor sich geht, auf welchen Wegen sich un
 
 <!-- id: freud-16-05-0019 -->
 
-<a id="freud-16-05-0019"></a>
-
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -222,8 +184,6 @@ Wie dies in der Fortsetzung der Analyse vor sich geht, auf welchen Wegen sich un
 Ich werde diese kleine Mitteilung mit einigen Bemerkungen beschließen, die eine weitere Perspektive eröffnen. Es ist mir in einigen Analysen aufgefallen, daß die Mitteilung einer offenbar zutreffenden Konstruktion ein überraschendes und zunächst unverständliches Phänomen bei den Analysierten zum Vorschein brachte. Sie bekamen lebhafte Erinnerungen, von ihnen selbst als „überdeutlich‘ bezeichnet, aber sie erinnerten nicht etwa die Begebenheit, die der Inhalt der Konstruktion war, sondern Details, die diesem Inhalt nahestanden, z. B. die Gesichter der darin genannten Personen überscharf, oder die Räume, in denen sich Ähnliches hätte zutragen können, oder, ein Stück weiter weg, die Einrichtungsgegenstände dieser Räumlichkeiten, von denen die Konstruktion natürlich nichts hatte wissen können. Dies geschah ebensowohl in Träumen unmittelbar nach der Mitteilung als auch im Wachen in phantasieartigen Zuständen. An diese Erinnerungen selbst schloß weiter nichts an; es lag dann nahe, sie als Ergebnis eines Kompromisses aufzufassen. Der „Auftrieb‘‘ des Verdrängten, durch die Mitteilung der Konstruktion rege geworden, hatte jene bedeutsamen Erinnerungsspuren zum Bewußtsein tragen wollen; einem Widerstand war es gelungen, zwar nicht die Bewegung aufzuhalten, aber wohl sie auf benachbarte, nebensächliche Objekte zu verschieben.
 
 <!-- id: freud-16-05-0020 -->
-
-<a id="freud-16-05-0020"></a>
 
 <!-- gw-pages: 53,54 -->
 <!-- gw-status: collated -->
@@ -234,8 +194,6 @@ Diese Erinnerungen hätte man Halluzinationen nennen können, wenn zu ihrer Deut
 
 <!-- id: freud-16-05-0021 -->
 
-<a id="freud-16-05-0021"></a>
-
 <!-- gw-pages: 54,55 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -245,8 +203,6 @@ Ich glaube nicht, daß diese Auffassung des Wahns vollkommen neu ist, aber sie b
 
 <!-- id: freud-16-05-0022 -->
 
-<a id="freud-16-05-0022"></a>
-
 <!-- gw-pages: 55,56 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -255,8 +211,6 @@ Ich glaube nicht, daß diese Auffassung des Wahns vollkommen neu ist, aber sie b
 Ich weiß, daß es nicht verdienstlich ist, ein so wichtiges Thema so beiläufig zu behandeln, wie es hier geschieht. Ich bin dabei der Verlockung einer Analogie gefolgt. Die Wahnbildungen der Kranken erscheinen mir als Äquivalente der Konstruktionen, die wir in den analytischen Behandlungen aufbauen, Versuche zur Erklärung und Wiederherstellung, die unter den Bedingungen der Psychose allerdings nur dazu führen können, das Stück Realität, das man in der Gegenwart verleugnet, durch ein anderes Stück zu ersetzen, das man in früher Vorzeit gleichfalls verleugnet hatte. Die intimen Beziehungen zwischen dem Stoff der gegenwärtigen Verleugnung und dem der damaligen Verdrängung aufzudecken, wird die Aufgabe der Einzeluntersuchung. Wie unsere Konstruktion nur dadurch wirkt, daß sie ein Stück verlorengegangener Lebensgeschichte wiederbringt, so dankt auch der Wahn seine überzeugende Kraft dem Anteil historischer Wahrheit, den er an die Stelle der abgewiesenen Realität einsetzt. In solcher Art würde auch der Wahn sich dem Satze unterwerfen, den ich früher einmal nur für die Hysterie ausgesprochen habe, der Kranke leide an seinen Reminiszenzen. Diese kurze Formel wollte auch damals nicht die Komplikation der Krankheitsverursachung bestreiten und die Wirkung so vieler anderer Momente ausschließen.
 
 <!-- id: freud-16-05-0023 -->
-
-<a id="freud-16-05-0023"></a>
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->

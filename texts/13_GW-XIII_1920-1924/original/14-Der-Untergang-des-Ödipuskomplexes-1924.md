@@ -14,8 +14,6 @@ GW XIII, 393–402 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-14-0001 -->
 
-<a id="freud-13-14-0001"></a>
-
 <!-- gw-pages: 395 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW XIII, 393–402 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 Immer mehr enthüllt der Ödipuskomplex seine Bedeutung als das zentrale Phänomen der frühkindlichen Sexualperiode. Dann geht er unter, er erliegt der Verdrängung, wie wir sagen, und ihm folgt die Latenzzeit. Es ist aber noch nicht klar geworden, woran er zugrunde geht; die Analysen scheinen zu lehren: an den vorfallenden schmerzhaften Enttäuschungen. Das kleine Mädchen, das sich für die bevorzugte Geliebte des Vaters halten will, muß einmal eine harte Züchtigung durch den Vater erleben und sieht sich aus allen Himmeln gestürzt. Der Knabe, der die Mutter als sein Eigentum betrachtet, macht die Erfahrung, daß sie Liebe und Sorgfalt von ihm weg auf einen neu Angekommenen richtet. Die Überlegung vertieft den Wert dieser Einwirkungen, indem sie betont, daß solche peinliche Erfahrungen, die dem Inhalt des Komplexes widerstreiten, unvermeidlich sind. Auch wo nicht besondere Ereignisse, wie die als Proben erwähnten, vorfallen, muß das Ausbleiben der erhofften Befriedigung, die fortgesetzte Versagung des gewünschten Kindes, es dahin bringen, daß sich der kleine Verliebte von seiner hoffnungslosen Neigung abwendet. Der Ödipuskomplex ginge so zugrunde an seinem Mißerfolg, dem Ergebnis seiner inneren Unmöglichkeit.
 
 <!-- id: freud-13-14-0002 -->
-
-<a id="freud-13-14-0002"></a>
 
 <!-- gw-pages: 395,396 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Eine andere Auffassung wird sagen, der Ödipuskomplex muß fallen, weil die Zeit
 
 <!-- id: freud-13-14-0003 -->
 
-<a id="freud-13-14-0003"></a>
-
 <!-- gw-pages: 396 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Eine andere Auffassung wird sagen, der Ödipuskomplex muß fallen, weil die Zeit
 Beiden Auffassungen kann man ihr Recht nicht abstreiten. Sie vertragen sich aber auch miteinander; es bleibt Raum für die ontogenetische neben der weiter schauenden phylogenetischen. Auch dem ganzen Individuum ist es ja schon bei seiner Geburt bestimmt zu sterben und seine Organanlage enthält vielleicht bereits den Hinweis, woran. Doch bleibt es von Interesse zu verfolgen, wie dies mitgebrachte Programm ausgeführt wird, in welcher Weise zufällige Schädlichkeiten die Disposition ausnützen.
 
 <!-- id: freud-13-14-0004 -->
-
-<a id="freud-13-14-0004"></a>
 
 <!-- gw-pages: 396 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Unser Sinn ist neuerlich für die Wahrnehmung geschärft worden, daß die Sexual
 
 <!-- id: freud-13-14-0005 -->
 
-<a id="freud-13-14-0005"></a>
-
 <!-- gw-pages: 396,397 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Unser Sinn ist neuerlich für die Wahrnehmung geschärft worden, daß die Sexual
 Wenn das (männliche) Kind sein Interesse dem Genitale zugewendet hat, so verrät es dies auch durch ausgiebige manuelle Beschäftigung mit demselben und muß dann die Erfahrung machen, daß die Erwachsenen mit diesem Tun nicht einverstanden sind. Es tritt mehr oder minder deutlich, mehr oder weniger brutal, die Drohung auf, daß man ihn dieses von ihm hochgeschätzten Teiles berauben werde. Meist sind es Frauen, von denen die Kastrationsdrohung ausgeht, häufig suchen sie ihre Autorität dadurch zu verstärken, daß sie sich auf den Vater oder den Doktor berufen, der nach ihrer Versicherung die Strafe vollziehen wird. In einer Anzahl von Fällen nehmen die Frauen selbst eine symbolische Milderung der Androhung vor, indem sie nicht die Beseitigung des eigentlich passiven Genitales, sondern die der aktiv sündigenden Hand ankündigen. Ganz besonders häufig geschieht es, daß das Knäblein nicht darum von der Kastrationsdrohung betroffen wird, weil es mit der Hand am Penis spielt, sondern weil es allnächtlich sein Lager näßt und nicht rein zu bekommen ist. Die Pflegepersonen benehmen sich so, als wäre diese nächtliche Inkontinenz Folge von und Beweis für allzueifrige Beschäftigung mit dem Penis und haben wahrscheinlich Recht darin. Jedenfalls ist das andauernde Bettnässen der Pollution des Erwachsenen gleichzustellen, ein Ausdruck der nämlichen Genitalerregung, welche das Kind um diese Zeit zur Masturbation gedrängt hat.
 
 <!-- id: freud-13-14-0006 -->
-
-<a id="freud-13-14-0006"></a>
 
 <!-- gw-pages: 397 -->
 <!-- gw-status: collated -->
@@ -80,8 +68,6 @@ Die Behauptung ist nun, daß die phallische Genitalorganisation des Kindes an di
 
 <!-- id: freud-13-14-0007 -->
 
-<a id="freud-13-14-0007"></a>
-
 <!-- gw-pages: 397,398 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -90,8 +76,6 @@ Die Behauptung ist nun, daß die phallische Genitalorganisation des Kindes an di
 Die Beobachtung, welche den Unglauben des Kindes endlich bricht, ist die des weiblichen Genitales. Irgend einmal bekommt das auf seinen Penisbesitz stolze Kind die Genitalregion eines kleinen Mädchens zu Gesicht und muß sich von dem Mangel eines Penis bei einem ihm so ähnlichen Wesen überzeugen. Damit ist auch der eigene Penisverlust vorstellbar geworden, die Kastrationsdrohung gelangt nachträglich zur Wirkung.
 
 <!-- id: freud-13-14-0008 -->
-
-<a id="freud-13-14-0008"></a>
 
 <!-- gw-pages: 398 -->
 <!-- gw-status: collated -->
@@ -102,8 +86,6 @@ Wir dürfen nicht so kurzsichtig sein wie die mit der Kastration drohende Pflege
 
 <!-- id: freud-13-14-0009 -->
 
-<a id="freud-13-14-0009"></a>
-
 <!-- gw-pages: 399 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -112,8 +94,6 @@ Wir dürfen nicht so kurzsichtig sein wie die mit der Kastration drohende Pflege
 Ich habe an anderer Stelle ausgeführt, in welcher Weise dies vor sich geht. Die Objektbesetzungen werden aufgegeben und durch Identifizierung ersetzt. Die ins Ich introjizierte Vater- oder Elternautorität bildet dort den Kern des Über-Ichs, welches vom Vater die Strenge entlehnt, sein Inzestverbot perpetuiert und so das Ich gegen die Wiederkehr der libidinösen Objektbesetzung versichert. Die dem Ödipuskomplex zugehörigen libidinösen Strebungen werden zum Teil desexualisiert und sublimiert, was wahrscheinlich bei jeder Umsetzung in Identifizierung geschieht, zum Teil zielgehemmt und in zärtliche Regungen verwandelt. Der ganze Prozeß hat einerseits das Genitale gerettet, die Gefahr des Verlustes von ihm abgewendet, anderseits es lahmgelegt, seine Funktion aufgehoben. Mit ihm setzt die Latenzzeit ein, die nun die Sexualentwicklung des Kindes unterbricht.
 
 <!-- id: freud-13-14-0010 -->
-
-<a id="freud-13-14-0010"></a>
 
 <!-- gw-pages: 399 -->
 <!-- gw-status: collated -->
@@ -124,8 +104,6 @@ Ich sehe keinen Grund, der Abwendung des Ichs vom Ödipuskomplex den Namen einer
 
 <!-- id: freud-13-14-0011 -->
 
-<a id="freud-13-14-0011"></a>
-
 <!-- gw-pages: 399,400 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -134,8 +112,6 @@ Ich sehe keinen Grund, der Abwendung des Ichs vom Ödipuskomplex den Namen einer
 Solche Zusammenhänge zwischen phallischer Organisation, Ödipuskomplex, Kastrationsdrohung, Über-Ichbildung und Latenzperiode läßt die analytische Beobachtung erkennen oder erraten. Sie rechtfertigen den Satz, daß der Ödipuskomplex an der Kastrationsdrohung zugrunde geht. Aber damit ist das Problem nicht erledigt, es bleibt Raum für eine theoretische Spekulation, welche das gewonnene Resultat umwerfen oder in ein neues Licht rücken kann. Ehe wir aber diesen Weg beschreiten, müssen wir uns einer Frage zuwenden, welche sich während unserer bisherigen Erörterungen erhoben hat und so lange zur Seite gedrängt wurde. Der beschriebene Vorgang bezieht sich, wie ausdrücklich gesagt, nur auf das männliche Kind. Wie vollzieht sich die entsprechende Entwicklung beim kleinen Mädchen?
 
 <!-- id: freud-13-14-0012 -->
-
-<a id="freud-13-14-0012"></a>
 
 <!-- gw-pages: 400 -->
 <!-- gw-status: collated -->
@@ -146,8 +122,6 @@ Unser Material wird hier — unverständlicherweise — weit dunkler und lücken
 
 <!-- id: freud-13-14-0013 -->
 
-<a id="freud-13-14-0013"></a>
-
 <!-- gw-pages: 401 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -157,8 +131,6 @@ Mit der Ausschaltung der Kastrationsangst entfällt auch ein mächtiges Motiv zu
 
 <!-- id: freud-13-14-0014 -->
 
-<a id="freud-13-14-0014"></a>
-
 <!-- gw-pages: 401 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
@@ -167,8 +139,6 @@ Mit der Ausschaltung der Kastrationsangst entfällt auch ein mächtiges Motiv zu
 Ich zweifle nicht daran, daß die hier beschriebenen zeitlichen und kausalen Beziehungen zwischen Ödipuskomplex, Sexualeinschüchterung (Kastrationsdrohung), Über-Ichbildung und Eintritt der Latenzzeit von typischer Art sind; ich will aber nicht behaupten, daß dieser Typus der einzig mögliche ist. Abänderungen in der Zeitfolge und in der Verkettung dieser Vorgänge müssen für die Entwicklung des Individuums sehr bedeutungsvoll werden.
 
 <!-- id: freud-13-14-0015 -->
-
-<a id="freud-13-14-0015"></a>
 
 <!-- gw-pages: 402 -->
 <!-- gw-status: collated -->

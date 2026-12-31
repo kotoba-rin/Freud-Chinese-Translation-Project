@@ -9,8 +9,6 @@
 
 <!-- id: freud-nb-53-0001 -->
 
-<a id="freud-nb-53-0001"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: heading -->
@@ -21,8 +19,6 @@
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
 
 <!-- id: freud-nb-53-0002 -->
-
-<a id="freud-nb-53-0002"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@
 
 <!-- id: freud-nb-53-0003 -->
 
-<a id="freud-nb-53-0003"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
@@ -47,8 +41,6 @@
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
 
 <!-- id: freud-nb-53-0004 -->
-
-<a id="freud-nb-53-0004"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
@@ -63,8 +55,6 @@
 
 <!-- id: freud-nb-53-0005 -->
 
-<a id="freud-nb-53-0005"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
@@ -75,8 +65,6 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
 
 <!-- id: freud-nb-53-0006 -->
-
-<a id="freud-nb-53-0006"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
@@ -89,8 +77,6 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 
 <!-- id: freud-nb-53-0007 -->
 
-<a id="freud-nb-53-0007"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
@@ -101,8 +87,6 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
 
 <!-- id: freud-nb-53-0008 -->
-
-<a id="freud-nb-53-0008"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
@@ -115,8 +99,6 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 
 <!-- id: freud-nb-53-0009 -->
 
-<a id="freud-nb-53-0009"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
@@ -127,8 +109,6 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=2)
 
 <!-- id: freud-nb-53-0010 -->
-
-<a id="freud-nb-53-0010"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
@@ -141,8 +121,6 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 
 <!-- id: freud-nb-53-0011 -->
 
-<a id="freud-nb-53-0011"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
@@ -153,8 +131,6 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=2)
 
 <!-- id: freud-nb-53-0012 -->
-
-<a id="freud-nb-53-0012"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->
@@ -167,8 +143,6 @@ b) ⟦替代形成和症状形成。⟧反投注
 
 <!-- id: freud-nb-53-0013 -->
 
-<a id="freud-nb-53-0013"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 13 -->
 <!-- gw-type: body -->
@@ -179,8 +153,6 @@ b) ⟦替代形成和症状形成。⟧反投注
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=2)
 
 <!-- id: freud-nb-53-0014 -->
-
-<a id="freud-nb-53-0014"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 14 -->
@@ -193,8 +165,6 @@ b) ⟦替代形成和症状形成。⟧反投注
 
 <!-- id: freud-nb-53-0015 -->
 
-<a id="freud-nb-53-0015"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 15 -->
 <!-- gw-type: body -->
@@ -205,8 +175,6 @@ b) ⟦替代形成和症状形成。⟧反投注
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
 
 <!-- id: freud-nb-53-0016 -->
-
-<a id="freud-nb-53-0016"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 16 -->
@@ -219,8 +187,6 @@ c) 替代形成和症状形成
 
 <!-- id: freud-nb-53-0017 -->
 
-<a id="freud-nb-53-0017"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 17 -->
 <!-- gw-type: body -->
@@ -231,8 +197,6 @@ c) 替代形成和症状形成
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
 
 <!-- id: freud-nb-53-0018 -->
-
-<a id="freud-nb-53-0018"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 18 -->
@@ -245,8 +209,6 @@ c) 替代形成和症状形成
 
 <!-- id: freud-nb-53-0019 -->
 
-<a id="freud-nb-53-0019"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 19 -->
 <!-- gw-type: body -->
@@ -257,8 +219,6 @@ c) 替代形成和症状形成
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
 
 <!-- id: freud-nb-53-0020 -->
-
-<a id="freud-nb-53-0020"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 20 -->
@@ -273,8 +233,6 @@ c) 替代形成和症状形成
 
 <!-- id: freud-nb-53-0021 -->
 
-<a id="freud-nb-53-0021"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 21 -->
 <!-- gw-type: body -->
@@ -285,8 +243,6 @@ c) 替代形成和症状形成
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
 
 <!-- id: freud-nb-53-0022 -->
-
-<a id="freud-nb-53-0022"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 22 -->
@@ -299,8 +255,6 @@ d) 与性机能的关系
 
 <!-- id: freud-nb-53-0023 -->
 
-<a id="freud-nb-53-0023"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 23 -->
 <!-- gw-type: body -->
@@ -311,8 +265,6 @@ d) 与性机能的关系
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
 
 <!-- id: freud-nb-53-0024 -->
-
-<a id="freud-nb-53-0024"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 24 -->
@@ -327,8 +279,6 @@ d) 与性机能的关系
 
 <!-- id: freud-nb-53-0025 -->
 
-<a id="freud-nb-53-0025"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 25 -->
 <!-- gw-type: body -->
@@ -339,8 +289,6 @@ d) 与性机能的关系
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=4)
 
 <!-- id: freud-nb-53-0026 -->
-
-<a id="freud-nb-53-0026"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 26 -->
@@ -353,8 +301,6 @@ d) 与性机能的关系
 
 <!-- id: freud-nb-53-0027 -->
 
-<a id="freud-nb-53-0027"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 27 -->
 <!-- gw-type: body -->
@@ -365,8 +311,6 @@ d) 与性机能的关系
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=5)
 
 <!-- id: freud-nb-53-0028 -->
-
-<a id="freud-nb-53-0028"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 28 -->
@@ -381,8 +325,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0029 -->
 
-<a id="freud-nb-53-0029"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 29 -->
 <!-- gw-type: body -->
@@ -393,8 +335,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=7)
 
 <!-- id: freud-nb-53-0030 -->
-
-<a id="freud-nb-53-0030"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 30 -->
@@ -409,8 +349,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0031 -->
 
-<a id="freud-nb-53-0031"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 31 -->
 <!-- gw-type: body -->
@@ -422,8 +360,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0032 -->
 
-<a id="freud-nb-53-0032"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 32 -->
 <!-- gw-type: body -->
@@ -434,8 +370,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=8)
 
 <!-- id: freud-nb-53-0033 -->
-
-<a id="freud-nb-53-0033"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 33 -->
@@ -450,8 +384,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0034 -->
 
-<a id="freud-nb-53-0034"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 34 -->
 <!-- gw-type: body -->
@@ -462,8 +394,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=8)
 
 <!-- id: freud-nb-53-0035 -->
-
-<a id="freud-nb-53-0035"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 35 -->
@@ -476,8 +406,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0036 -->
 
-<a id="freud-nb-53-0036"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 36 -->
 <!-- gw-type: body -->
@@ -488,8 +416,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=9) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=10)
 
 <!-- id: freud-nb-53-0037 -->
-
-<a id="freud-nb-53-0037"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 37 -->
@@ -502,8 +428,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0038 -->
 
-<a id="freud-nb-53-0038"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 38 -->
 <!-- gw-type: body -->
@@ -514,8 +438,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=10)
 
 <!-- id: freud-nb-53-0039 -->
-
-<a id="freud-nb-53-0039"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 39 -->
@@ -528,8 +450,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0040 -->
 
-<a id="freud-nb-53-0040"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 40 -->
 <!-- gw-type: body -->
@@ -540,8 +460,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=11)
 
 <!-- id: freud-nb-53-0041 -->
-
-<a id="freud-nb-53-0041"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 41 -->
@@ -556,8 +474,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0042 -->
 
-<a id="freud-nb-53-0042"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 42 -->
 <!-- gw-type: body -->
@@ -568,8 +484,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=11) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=12)
 
 <!-- id: freud-nb-53-0043 -->
-
-<a id="freud-nb-53-0043"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 43 -->
@@ -584,8 +498,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0044 -->
 
-<a id="freud-nb-53-0044"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 44 -->
 <!-- gw-type: body -->
@@ -596,8 +508,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=14) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=15)
 
 <!-- id: freud-nb-53-0045 -->
-
-<a id="freud-nb-53-0045"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 45 -->
@@ -610,8 +520,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0046 -->
 
-<a id="freud-nb-53-0046"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 46 -->
 <!-- gw-type: body -->
@@ -623,8 +531,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0047 -->
 
-<a id="freud-nb-53-0047"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 47 -->
 <!-- gw-type: body -->
@@ -635,8 +541,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=16) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=17)
 
 <!-- id: freud-nb-53-0048 -->
-
-<a id="freud-nb-53-0048"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 48 -->
@@ -651,8 +555,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0049 -->
 
-<a id="freud-nb-53-0049"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 49 -->
 <!-- gw-type: body -->
@@ -663,8 +565,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=17)
 
 <!-- id: freud-nb-53-0050 -->
-
-<a id="freud-nb-53-0050"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 50 -->
@@ -677,8 +577,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0051 -->
 
-<a id="freud-nb-53-0051"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 51 -->
 <!-- gw-type: body -->
@@ -689,8 +587,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=18) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=19)
 
 <!-- id: freud-nb-53-0052 -->
-
-<a id="freud-nb-53-0052"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 52 -->
@@ -705,8 +601,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0053 -->
 
-<a id="freud-nb-53-0053"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 53 -->
 <!-- gw-type: body -->
@@ -717,8 +611,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=20)
 
 <!-- id: freud-nb-53-0054 -->
-
-<a id="freud-nb-53-0054"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 54 -->
@@ -733,8 +625,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0055 -->
 
-<a id="freud-nb-53-0055"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 55 -->
 <!-- gw-type: body -->
@@ -745,8 +635,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=21)
 
 <!-- id: freud-nb-53-0056 -->
-
-<a id="freud-nb-53-0056"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 56 -->
@@ -759,8 +647,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0057 -->
 
-<a id="freud-nb-53-0057"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 57 -->
 <!-- gw-type: body -->
@@ -772,8 +658,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 
 <!-- id: freud-nb-53-0058 -->
 
-<a id="freud-nb-53-0058"></a>
-
 <!-- gw-pages: pending -->
 <!-- gw-order: 58 -->
 <!-- gw-type: body -->
@@ -784,8 +668,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=22)
 
 <!-- id: freud-nb-53-0059 -->
-
-<a id="freud-nb-53-0059"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 59 -->
@@ -799,8 +681,6 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=22)
 
 <!-- id: freud-nb-53-0060 -->
-
-<a id="freud-nb-53-0060"></a>
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 60 -->

@@ -14,8 +14,6 @@ GW I, 355–376 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n368
 
 <!-- id: freud-01-08-0001 -->
 
-<a id="freud-01-08-0001"></a>
-
 <!-- gw-pages: 357,358 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW I, 355–376 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n368
 In Nummer 2 des „Neurologischen Zentralblattes“ von Mendel, 1895, habe ich einen kleinen Aufsatz veröffentlicht, in welchem ich den Versuch wage, eine Reihe von nervösen Zuständen von der Neurasthenie abzutrennen und unter dem Namen „Angstneurose“ selbständig zu machen.[¹](#freud-01-08-0002) Ich ließ mich hiezu bewegen durch ein konstantes Zusammentreffen klinischer und ätiologischer Charaktere, das ja überhaupt für eine Sonderung maßgebend sein darf. Ich fand nämlich, worin mir E. Hecker[²](#freud-01-08-0003) zuvorgekommen war, daß die in Rede stehenden neurotischen Symptome sich sämtlich zusammenfassen ließen als zum Ausdruck der Angst gehörig, und ich konnte aus meinen Bemühungen um die Ätiologie der Neurosen hinzufügen, daß diese Teilstücke des Komplexes „Angstneurose“ besondere ätiologische Bedingungen erkennen lassen, die der Ätiologie der Neurasthenie nahezu gegensätzlich sind. Meine Erfahrungen hatten mich gelehrt, daß in der Ätiologie der Neurosen (wenigstens der erworbenen Fälle und erwerbbaren Formen) sexuelle Momente eine hervorragende und viel zu wenig gewürdigte Rolle spielen, so daß etwa die Behauptung, „die Ätiologie der Neurosen liege in der Sexualität“, bei all ihrer notwendigen Unrichtigkeit per excessum et defectum doch der Wahrheit näher kommt als die anderen, gegenwärtig herrschenden Lehren. Ein weiterer Satz, zu dem mich die Erfahrung drängte, ging dahin, daß die verschiedenen sexuellen Noxen nicht etwa unterschiedslos in der Ätiologie aller Neurosen zu finden seien, sondern daß unverkennbar besondere Beziehungen einzelner Noxen zu einzelnen Neurosen beständen. Ich durfte so annehmen, daß ich die spezifischen Ursachen der einzelnen Neurosen aufgedeckt hatte. Ich suchte dann die Besonderheit der sexuellen Noxen, welche die Ätiologie der Angstneurose ausmachen, in eine kurze Formel zu fassen, und gelangte (in Anlehnung an meine Auffassung des Sexualvorganges, l. c. p. 61) zu dem Satze: Angstneurose schaffe alles, was die somatische Sexualspannung vom Psychischen abhalte, an ihrer psychischen Verarbeitung störe. Wenn man auf die konkreten Verhältnisse zurückgeht, in denen sich dieses Moment zur Geltung bringt, so ergibt sich die Behauptung, daß freiwillige oder unfreiwillige Abstinenz, sexueller Verkehr mit unvollständiger Befriedigung, Coitus interruptus, Ablenkung des psychischen Interesses von der Sexualität u. dgl. m., die spezifischen ätiologischen Faktoren der von mir Angstneurose genannten Zustände seien.
 
 <!-- id: freud-01-08-0002 -->
-
-<a id="freud-01-08-0002"></a>
 
 <!-- gw-pages: 357 -->
 <!-- gw-status: read -->
@@ -39,8 +35,6 @@ In Nummer 2 des „Neurologischen Zentralblattes“ von Mendel, 1895, habe ich e
 
 <!-- id: freud-01-08-0003 -->
 
-<a id="freud-01-08-0003"></a>
-
 <!-- gw-pages: 357 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -53,8 +47,6 @@ In Nummer 2 des „Neurologischen Zentralblattes“ von Mendel, 1895, habe ich e
 
 <!-- id: freud-01-08-0004 -->
 
-<a id="freud-01-08-0004"></a>
-
 <!-- gw-pages: 358,359 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -63,8 +55,6 @@ In Nummer 2 des „Neurologischen Zentralblattes“ von Mendel, 1895, habe ich e
 Als ich meine hier erwähnte Mitteilung zur Veröffentlichung brachte, täuschte ich mich keineswegs über deren Macht, Überzeugung zu erwecken. Zunächst konnte ich mir ja sagen, daß ich nur eine knappe, unvollständige, stellenweise sogar schwer verständliche Darstellung gegeben hatte, vielleicht gerade genügend, um die Erwartung der Leser vorzubereiten. Sonst hatte ich kaum Beispiele angeführt und keine Zahlen genannt, die Technik der Erhebung der Anamnese nicht gestreift, zur Verhütung von Mißverständnissen nichts vorgesorgt, andere als die naheliegendsten Einwände nicht berücksichtigt und von der Lehre selbst eben nur den Hauptsatz und nicht die Einschränkungen hervorgehoben. Demnach konnte auch wirklich ein jeder sich seine eigene Meinung von der Verbindlichkeit der ganzen Aufstellung bilden. Ich konnte aber noch auf eine andere Erschwerung der Zustimmung rechnen. Ich weiß sehr wohl, daß ich mit der „sexuellen Ätiologie“ der Neurosen nichts Neues vorgebracht habe, daß die Unterströmungen in der medizinischen Literatur, welche diesen Tatsachen Rechnung getragen, nie ausgegangen sind, und daß die offizielle Medizin der Schulen sie eigentlich auch gekannt hat. Allein die letztere hat so getan, als wüßte sie nichts davon; sie hat von ihrer Kenntnis keinen Gebrauch gemacht, keine Folgerung aus ihr gezogen. Solches Verhalten muß wohl eine tiefgehende Begründung haben, etwa in einer Art von Scheu, sexuelle Verhältnisse ins Auge zu fassen, oder in einer Reaktion gegen ältere, als überwunden betrachtete Erklärungsversuche. Jedenfalls mußte man vorbereitet sein, auf Widerstand zu stoßen, wenn man den Versuch wagte, anderen etwas glaubwürdig zu machen, was diese ohne jede Mühe auch selbst hätten entdecken können.
 
 <!-- id: freud-01-08-0005 -->
-
-<a id="freud-01-08-0005"></a>
 
 <!-- gw-pages: 359 -->
 <!-- gw-status: read -->
@@ -75,8 +65,6 @@ Es wäre bei solcher Sachlage vielleicht zweckmäßiger, auf kritische Einwendun
 
 <!-- id: freud-01-08-0006 -->
 
-<a id="freud-01-08-0006"></a>
-
 <!-- gw-pages: 360 -->
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
@@ -85,8 +73,6 @@ Es wäre bei solcher Sachlage vielleicht zweckmäßiger, auf kritische Einwendun
 Löwenfeld[³](#freud-01-08-0010) findet mit sicherem Blick als das Wesentliche meiner Arbeit heraus, daß ich für die Angstsymptome eine spezifische und einheitliche Ätiologie sexueller Natur behaupte. Ist dies nicht als Tatsache festzustellen, so entfällt auch der Hauptgrund für die Abtrennung einer selbständigen Angstneurose von der Neurasthenie. Es erübrigt dann allerdings eine Schwierigkeit, auf die ich aufmerksam gemacht habe, daß nämlich die Angstsymptome so unverkennbare Beziehungen auch zur Hysterie haben, so daß durch die Entscheidung im Sinne Löwenfelds die Sonderung von Hysterie und Neurasthenie zu Schaden kommt; allein dieser Schwierigkeit wird durch die später zu würdigende Berufung auf die Heredität als gemeinsame Ursache all dieser Neurosen begegnet.
 
 <!-- id: freud-01-08-0010 -->
-
-<a id="freud-01-08-0010"></a>
 
 <!-- gw-pages: 360 -->
 <!-- gw-status: read -->
@@ -100,8 +86,6 @@ Löwenfeld[³](#freud-01-08-0010) findet mit sicherem Blick als das Wesentliche 
 
 <!-- id: freud-01-08-0007 -->
 
-<a id="freud-01-08-0007"></a>
-
 <!-- gw-pages: 360 -->
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
@@ -110,8 +94,6 @@ Löwenfeld[³](#freud-01-08-0010) findet mit sicherem Blick als das Wesentliche 
 Durch welche Argumente stützt nun Löwenfeld den Einspruch gegen meine Lehre?
 
 <!-- id: freud-01-08-0008 -->
-
-<a id="freud-01-08-0008"></a>
 
 <!-- gw-pages: 360 -->
 <!-- gw-status: read -->
@@ -122,8 +104,6 @@ Durch welche Argumente stützt nun Löwenfeld den Einspruch gegen meine Lehre?
 
 <!-- id: freud-01-08-0009 -->
 
-<a id="freud-01-08-0009"></a>
-
 <!-- gw-pages: 360,361 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
@@ -132,8 +112,6 @@ Durch welche Argumente stützt nun Löwenfeld den Einspruch gegen meine Lehre?
 Dagegen betont nun Löwenfeld, daß in einer Anzahl von Fällen „Angstzustände unmittelbar oder einige Zeit nach einem psychischen Schock (bloßem Schreck oder Unfällen, die mit Schrecken verbunden waren) auftreten, und daß zum Teil hiebei Verhältnisse bestehen, welche die Mitwirkung sexueller Schädlichkeiten der angegebenen Art höchst unwahrscheinlich machen“. Er teilt als besonders prägnantes Beispiel eine Krankenbeobachtung (anstatt vieler) in Kürze mit. In diesem Beispiel handelt es sich um eine dreißigjährige, seit vier Jahren verheiratete Frau, erblich belastet, die vor einem Jahre eine erste schwierige Entbindung hatte. Wenige Wochen nach ihrer Niederkunft erschrak sie über einen Krankheitsanfall ihres Mannes, lief in ihrer Aufregung im Hemd im kalten Zimmer herum. Von da an krank, zuerst mit abendlichen Angstzuständen und Herzklopfen, später kamen Anfälle von konvulsivischem Zittern und in weiterer Folge Phobien u. dgl.: das Bild einer voll entwickelten Angstneurose. „Hier sind die Angstzustände“, schließt Löwenfeld, „offenbar psychisch abgeleitet, durch den einmaligen Schrecken herbeigeführt.“
 
 <!-- id: freud-01-08-0011 -->
-
-<a id="freud-01-08-0011"></a>
 
 <!-- gw-pages: 361,362 -->
 <!-- gw-status: read -->
@@ -144,8 +122,6 @@ Ich bezweifle nicht, daß der geehrte Autor über viele ähnliche Fälle verfüg
 
 <!-- id: freud-01-08-0012 -->
 
-<a id="freud-01-08-0012"></a>
-
 <!-- gw-pages: 362 -->
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
@@ -154,8 +130,6 @@ Ich bezweifle nicht, daß der geehrte Autor über viele ähnliche Fälle verfüg
 Wohl aber an ihrer Deutung. Es fragt sich, soll man hier ohneweiters auf das post hoc ergo propter hoc eingehen, sich jede kritische Verarbeitung des Rohmaterials ersparen? Man kennt ja Beispiele genug dafür, daß die letzte auslösende Ursache sich vor der kritischen Analyse nicht als causa efficiens bewähren konnte. Man denke an das Verhältnis von Trauma und Gicht beispielsweise! Die Rolle des Traumas ist hier, bei der Provokation eines Gichtanfalles in dem vom Trauma betroffenen Glied, wahrscheinlich keine andere, als sie in der Ätiologie der Tabes und der Paralyse sein dürfte; nur scheint im Beispiel der Gicht bereits für jede Einsicht absurd, daß das Trauma die Gicht „verursacht“ anstatt provoziert haben sollte. Man muß doch nachdenklich werden, wenn man ätiologische Momente solcher Art — banale möchte ich sie nennen — in der Ätiologie der mannigfaltigsten Krankheitszustände antrifft. Gemütsbewegung, Schreck ist auch solch ein banales Moment; Chorea, Apoplexie, Paralysis agitans und was nicht alles sonst kann der Schreck geradeso hervorrufen wie eine Angstneurose. Nun darf ich freilich nicht weiter argumentieren, wegen dieser Ubiquität genügten die banalen Ursachen unseren Anforderungen nicht, es müßte außerdem spezifische Ursachen geben. Das hieße den Satz, den ich erweisen will, vorwegnehmen. Ich bin aber berechtigt, folgenderart zu schließen: Wenn sich die nämliche spezifische Ursache in der Ätiologie aller oder der allermeisten Fälle von Angstneurose nachweisen läßt, dann braucht sich unsere Auffassung nicht dadurch beirren lassen, daß der Ausbruch der Krankheit erst nach der Einwirkung des einen oder anderen banalen Moments, wie es Gemütsbewegung ist, erfolgt.
 
 <!-- id: freud-01-08-0013 -->
-
-<a id="freud-01-08-0013"></a>
 
 <!-- gw-pages: 363 -->
 <!-- gw-status: read -->
@@ -166,8 +140,6 @@ So war es nun in meinen Fällen von Angstneurose. Der Mann, der — rätselhafte
 
 <!-- id: freud-01-08-0014 -->
 
-<a id="freud-01-08-0014"></a>
-
 <!-- gw-pages: 363,364 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
@@ -176,8 +148,6 @@ So war es nun in meinen Fällen von Angstneurose. Der Mann, der — rätselhafte
 Wenn mir jemand nachweisen will, daß ich in vorstehender Betrachtung die Bedeutung der banalen ätiologischen Momente ungebührlich zurückgesetzt habe, so muß er mir Beobachtungen entgegenhalten, in denen mein spezifisches Moment vermißt wird, also Fälle von Entstehung der Angstneurose nach psychischem Schock bei (im ganzen) normaler vita sexualis. Man urteile nun, ob der Fall von Löwenfeld diese Bedingung erfüllt Mein geehrter Gegner hat sich diese Anforderung offenbar nicht klar gemacht, sonst würde er uns über die vita sexualis seiner Patientin nicht so völlig im unklaren lassen. Ich will es beiseite lassen, daß der Fall einer dreißigjährigen Dame offenbar mit einer Hysterie kompliziert ist, an deren psychischer Ableitbarkeit ich am wenigsten zweifle; ich gebe die Angstneurose neben dieser Hysterie natürlich ohne Einspruch zu. Aber ehe ich einen Fall für oder gegen die Lehre von der sexuellen Ätiologie der Neurosen verwerte, muß ich das sexuelle Verhalten der Patientin eingehender als Löwenfeld hier studiert haben. Ich werde mich nicht mit dem Schlusse begnügen: da die Dame zur Zeit des psychischen Schocks kurz nach einer Entbindung war, dürfte der Coitus interruptus im letzten Jahre keine Rolle gespielt haben und somit sexuelle Noxen hier entfallen. Ich kenne Fälle von Angstneurose bei jährlich wiederholter Gravidität, weil (unglaublicherweise) von dem befruchtenden Koitus an jeder Verkehr eingestellt wurde, so daß die kinderreiche Frau all die Jahre über an Entbehrung litt. Es ist keinem Arzte unbekannt, daß Frauen von sehr wenig potenten Männern konzipieren, die nicht imstande sind, ihnen Befriedigung zu verschaffen, und endlich gibt es, womit gerade die Vertreter der Hereditätsätiologie rechnen sollten, Frauen genug, die mit einer kongenitalen Angstneurose behaftet sind, d. h. die eine solche vita sexualis mitbringen respektive ohne nachweisbare äußere Störung entwickeln, wie man sie sonst durch Coitus interruptus und ähnliche Noxen erwirbt. Bei einer Anzahl dieser Frauen kann man eine hysterische Erkrankung der Jugendjahre eruieren, seit welcher die vita sexualis gestört und eine Ablenkung der Sexualspannung vom Psychischen hergestellt ist. Frauen mit solcher Sexualität sind einer wirklichen Befriedigung selbst durch normalen Koitus unfähig und entwickeln Angstneurose entweder spontan oder nach dem Zutritt weiterer wirksamer Momente. Was von alledem mag in dem Falle Löwenfelds vorgelegen haben? Ich weiß es nicht, aber ich wiederhole, gegen mich beweisend ist dieser Fall nur, wenn die Dame, die auf einmaligen Schreck mit einer Angstneurose antwortet, sich vorher einer normalen vita sexualis erfreut hat.
 
 <!-- id: freud-01-08-0015 -->
-
-<a id="freud-01-08-0015"></a>
 
 <!-- gw-pages: 365 -->
 <!-- gw-status: read -->
@@ -188,8 +158,6 @@ Wir können unmöglich ätiologische Forschungen aus der Anamnese betreiben, wem
 
 <!-- id: freud-01-08-0016 -->
 
-<a id="freud-01-08-0016"></a>
-
 <!-- gw-pages: 365 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
@@ -198,8 +166,6 @@ Wir können unmöglich ätiologische Forschungen aus der Anamnese betreiben, wem
 2&#41; Ferner sagt Löwenfeld, er habe wiederholt Angstzustände auftauchen und verschwinden gesehen, wo eine Änderung im sexuellen Leben sicher nicht statthatte, dagegen andere Faktoren im Spiele waren.
 
 <!-- id: freud-01-08-0017 -->
-
-<a id="freud-01-08-0017"></a>
 
 <!-- gw-pages: 365,366 -->
 <!-- gw-status: read -->
@@ -210,8 +176,6 @@ Ganz dieselbe Erfahrung habe ich auch gemacht, ohne daß sie mich beirrt hätte.
 
 <!-- id: freud-01-08-0018 -->
 
-<a id="freud-01-08-0018"></a>
-
 <!-- gw-pages: 366 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
@@ -221,8 +185,6 @@ Das sind doch gewiß einwurfsfreie und gesicherte Erwägungen. Wem sie noch nich
 
 <!-- id: freud-01-08-0019 -->
 
-<a id="freud-01-08-0019"></a>
-
 <!-- gw-pages: 366,367 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -231,8 +193,6 @@ Das sind doch gewiß einwurfsfreie und gesicherte Erwägungen. Wem sie noch nich
 Übrigens, ich hätte mir die Verteidigung gegen die beiden angeführten Einwände von Löwenfeld ersparen können, wenn mein geehrter Gegner meiner Arbeit selbst größere Aufmerksamkeit geschenkt hätte. Die beiden Einwendungen sind in meiner Arbeit selbst vorgesehen und beantwortet (S. 68 ff.)[⁴](#freud-01-08-0020); ich könnte die Ausführungen von dort hier nur wiederholen, ich habe mit Absicht selbst die nämlichen Krankheitsfälle hier neuerdings analysiert. Auch die ätiologischen Formeln, auf die ich eben vorhin Wert legte, sind im Texte meiner Abhandlung enthalten. Ich will sie hier nochmals wiederholen. Ich behaupte: Es gibt für die Angstneurose ein spezifisches ätiologisches Moment, welches in seiner Wirkung von banalen Schädlichkeiten zwar quantitativ vertreten, aber nicht qualitativ ersetzt werden kann. Ferner: Dieses spezifische Moment bestimmt vor allem die Form der Neurose; ob eine neurotische Erkrankung überhaupt zustande kommt, hängt von der Gesamtbelastung des Nervensystems (im Verhältnis zu dessen Tragfähigkeit) ab. In der Regel sind die Neurosen überdeterminiert, d. h. es wirken in ihrer Ätiologie mehrere Faktoren zusammen.
 
 <!-- id: freud-01-08-0020 -->
-
-<a id="freud-01-08-0020"></a>
 
 <!-- gw-pages: 366 -->
 <!-- gw-status: read -->
@@ -246,8 +206,6 @@ Das sind doch gewiß einwurfsfreie und gesicherte Erwägungen. Wem sie noch nich
 
 <!-- id: freud-01-08-0021 -->
 
-<a id="freud-01-08-0021"></a>
-
 <!-- gw-pages: 367,368 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -256,8 +214,6 @@ Das sind doch gewiß einwurfsfreie und gesicherte Erwägungen. Wem sie noch nich
 3&#41; Um die Widerlegung der nächsten Bemerkungen Löwenfelds brauche ich mich weniger zu bemühen, da dieselben einerseits meiner Lehre wenig anhaben, anderseits Schwierigkeiten hervorheben, die ich als vorhanden anerkenne. Löwenfeld sagt: „Die Freudsche Theorie ist aber ganz und gar ungenügend, das Auftreten und Ausbleiben der Angstanfälle im einzelnen zu erklären. Wenn die Angstzustände, i. e. die Erscheinungen der Angstneurose, lediglich durch subkortikale Aufspeicherung der somatischen Sexualerregung und abnorme Verwendung derselben zustande kommen würden, so müßte jeder mit Angstzuständen Behaftete, so lange keine Änderungen in seinem sexuellen Leben eintreten, von Zeit zu Zeit einen Angstanfall haben, wie der Epileptische seinen Anfall von grand und petit mal hat. Dies ist aber, wie die alltägliche Erfahrung zeigt, durchaus nicht der Fall. Die Angstanfälle treten weit überwiegend nur bei bestimmten Anlässen ein; wenn der Patient diese meidet oder durch irgend eine Vorkehrung deren Einfluß zu paralysieren weiß, so bleibt er von Angstanfällen verschont, er mag dem Congressus interruptus oder der Abstinenz andauernd huldigen oder sich einer normalen vita sexualis erfreuen.“
 
 <!-- id: freud-01-08-0022 -->
-
-<a id="freud-01-08-0022"></a>
 
 <!-- gw-pages: 368 -->
 <!-- gw-status: read -->
@@ -268,8 +224,6 @@ Darüber ist nun sehr viel zu sagen. Zunächst, daß Löwenfeld meiner Theorie e
 
 <!-- id: freud-01-08-0023 -->
 
-<a id="freud-01-08-0023"></a>
-
 <!-- gw-pages: 368 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -278,8 +232,6 @@ Darüber ist nun sehr viel zu sagen. Zunächst, daß Löwenfeld meiner Theorie e
 Zuzugeben ist, daß die Verhältnisse hier wohl anders liegen als bei epileptischer Krampfneigung, und daß sie aus der Theorie der Aufspeicherung somatischer Sexualerregung noch nicht im Zusammenhange abzuleiten sind.
 
 <!-- id: freud-01-08-0024 -->
-
-<a id="freud-01-08-0024"></a>
 
 <!-- gw-pages: 368,369 -->
 <!-- gw-status: read -->
@@ -290,8 +242,6 @@ Der weiteren Behauptung Löwenfelds, daß die Angstzustände nur bei gewissen An
 
 <!-- id: freud-01-08-0025 -->
 
-<a id="freud-01-08-0025"></a>
-
 <!-- gw-pages: 369,370 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -300,8 +250,6 @@ Der weiteren Behauptung Löwenfelds, daß die Angstzustände nur bei gewissen An
 Daneben gibt es reichlich Fälle, in denen der einzelne Angstzustand durch das Hinzutreten eines banalen Moments, durch Aufregung beliebiger Art, provoziert wird. Es gilt also für die Ätiologie des einzelnen Angstanfalles dieselbe Vertretung wie für die Verursachung der ganzen Neurose. Daß die Angst der Phobien anderen Bedingungen folgt, ist nicht sehr verwunderlich; die Phobien haben ein komplizierteres Gefüge als die einfach somatischen Angstanfälle. Bei ihnen ist die Angst mit einem bestimmten Vorstellungs- oder Wahrnehmungsinhalt verknüpft, und die Erweckung dieses psychischen Inhalts ist die Hauptbedingung für das Auftreten dieser Angst. Die Angst wird dann „entbunden“, ähnlich wie z. B. die Sexualspannung durch die Erweckung libidinöser Vorstellungen; aber dieser Vorgang ist allerdings in seinem Zusammenhange mit der Theorie der Angstneurose noch nicht aufgeklärt.
 
 <!-- id: freud-01-08-0026 -->
-
-<a id="freud-01-08-0026"></a>
 
 <!-- gw-pages: 370 -->
 <!-- gw-status: read -->
@@ -312,8 +260,6 @@ Ich sehe nicht ein, weshalb ich streben sollte, Lücken und Schwächen meiner Th
 
 <!-- id: freud-01-08-0027 -->
 
-<a id="freud-01-08-0027"></a>
-
 <!-- gw-pages: 370 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -322,8 +268,6 @@ Ich sehe nicht ein, weshalb ich streben sollte, Lücken und Schwächen meiner Th
 4&#41; Ich übergehe nun zu einer Bemerkung, die ich meinem geehrten Herrn Kritiker nicht unwidersprochen lassen darf.
 
 <!-- id: freud-01-08-0028 -->
-
-<a id="freud-01-08-0028"></a>
 
 <!-- gw-pages: 370 -->
 <!-- gw-status: read -->
@@ -334,8 +278,6 @@ Ich hatte in meiner Mitteilung über die Angstneurose (l. c. S. 325) geschrieben
 
 <!-- id: freud-01-08-0029 -->
 
-<a id="freud-01-08-0029"></a>
-
 <!-- gw-pages: 370 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -344,8 +286,6 @@ Ich hatte in meiner Mitteilung über die Angstneurose (l. c. S. 325) geschrieben
 „In manchen Fällen von Angstneurose läßt sich eine Ätiologie überhaupt nicht erkennen. Es ist bemerkenswert, daß in solchen Fällen der Nachweis einer schweren hereditären Belastung selten auf Schwierigkeiten stößt.“
 
 <!-- id: freud-01-08-0030 -->
-
-<a id="freud-01-08-0030"></a>
 
 <!-- gw-pages: 370 -->
 <!-- gw-status: read -->
@@ -356,8 +296,6 @@ Ich hatte in meiner Mitteilung über die Angstneurose (l. c. S. 325) geschrieben
 
 <!-- id: freud-01-08-0031 -->
 
-<a id="freud-01-08-0031"></a>
-
 <!-- gw-pages: 370,371 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -366,8 +304,6 @@ Ich hatte in meiner Mitteilung über die Angstneurose (l. c. S. 325) geschrieben
 Wenn sich dieser Sinn zwanglos aus meinem Texte ableiten läßt, so gibt letzterer meinem Gedanken sehr entstellten Ausdruck. Ich mache darauf aufmerksam, daß ich vorhin in der Wertschätzung der Gelegenheitsursachen mich weit strenger als Löwenfeld erwiesen habe. Sollte ich die Meinung meiner Sätze selbst erläutern, so würde ich es tun, indem ich nach der Bedingung: Wo man aber Grund hat, die Neurose für eine erworbene zu halten . . ., einschalte: weil der (im vorigen Satz erwähnte) Nachweis hereditärer Belastung nicht gelingt. Der Sinn ist: Ich halte den Fall für einen erworbenen, in dem sich Heredität nicht nachweisen läßt. Ich benehme mich dabei wie alle Welt, vielleicht mit dem kleinen Unterschiede, daß andere den Fall auch dann für hereditär bedingt erklären, wo Heredität nicht besteht, so daß sie die ganze Kategorie erworbener Neurosen übersehen. Dieser Unterschied aber läuft zu meinen Gunsten. Ich gestehe jedoch zu, daß ich solches Mißverständnis durch die Redewendung im ersten Satze: „es läßt sich eine Ätiologie überhaupt nicht erkennen“, selbst verschuldet habe. Ich werde sicherlich auch von anderer Seite zu hören bekommen, ich schaffe mir mit der Suche nach den spezifischen Ursachen der Neurosen überflüssige Mühe. Die wirkliche Ätiologie der Angstneurosen wie der Neurosen überhaupt sei ja bekannt, es sei die Heredität, und zwei wirkliche Ursachen könnten nebeneinander nicht bestehen. Die ätiologische Rolle der Heredität leugnete ich wohl nicht? Dann aber seien alle anderen Ätiologien — Gelegenheitsursachen und einander gleichwertig oder gleich minderwertig.
 
 <!-- id: freud-01-08-0032 -->
-
-<a id="freud-01-08-0032"></a>
 
 <!-- gw-pages: 371 -->
 <!-- gw-status: read -->
@@ -378,8 +314,6 @@ Ich teile diese Anschauung über die Rolle der Heredität nicht, und da ich gera
 
 <!-- id: freud-01-08-0033 -->
 
-<a id="freud-01-08-0033"></a>
-
 <!-- gw-pages: 371,372 -->
 <!-- gw-status: read -->
 <!-- gw-order: 33 -->
@@ -388,8 +322,6 @@ Ich teile diese Anschauung über die Rolle der Heredität nicht, und da ich gera
 Ich glaube, man ermöglicht sich eine Darstellung der wahrscheinlich sehr komplizierten ätiologischen Verhältnisse, die in der Pathologie der Neurosen obwalten, wenn man sich folgende ätiologische Begriffe festlegt:
 
 <!-- id: freud-01-08-0034 -->
-
-<a id="freud-01-08-0034"></a>
 
 <!-- gw-pages: 372 -->
 <!-- gw-status: read -->
@@ -400,8 +332,6 @@ a) Bedingung, b) spezifische Ursache, c) konkurrierende Ursache und, als den vor
 
 <!-- id: freud-01-08-0035 -->
 
-<a id="freud-01-08-0035"></a>
-
 <!-- gw-pages: 372 -->
 <!-- gw-status: read -->
 <!-- gw-order: 35 -->
@@ -410,8 +340,6 @@ a) Bedingung, b) spezifische Ursache, c) konkurrierende Ursache und, als den vor
 Um allen Möglichkeiten zu genügen, nehme man an, es handle sich um ätiologische Momente, die einer quantitativen Veränderung, also der Steigerung oder Verringerung fähig sind.
 
 <!-- id: freud-01-08-0036 -->
-
-<a id="freud-01-08-0036"></a>
 
 <!-- gw-pages: 372 -->
 <!-- gw-status: read -->
@@ -422,8 +350,6 @@ Läßt man sich die Vorstellung einer mehrgliedrigen ätiologischen Gleichung ge
 
 <!-- id: freud-01-08-0037 -->
 
-<a id="freud-01-08-0037"></a>
-
 <!-- gw-pages: 372 -->
 <!-- gw-status: read -->
 <!-- gw-order: 37 -->
@@ -432,8 +358,6 @@ Läßt man sich die Vorstellung einer mehrgliedrigen ätiologischen Gleichung ge
 Als Bedingungen sind solche Momente zu bezeichnen, bei deren Abwesenheit der Effekt nie zustande käme, die aber für sich allein auch unfähig sind, den Effekt zu erzeugen, sie mögen in noch so großem Ausmaße vorhanden sein. Es fehlt dazu noch die spezifische Ursache.
 
 <!-- id: freud-01-08-0038 -->
-
-<a id="freud-01-08-0038"></a>
 
 <!-- gw-pages: 372 -->
 <!-- gw-status: read -->
@@ -444,8 +368,6 @@ Als spezifische Ursache gilt diejenige, die in keinem Falle von Verwirklichung d
 
 <!-- id: freud-01-08-0039 -->
 
-<a id="freud-01-08-0039"></a>
-
 <!-- gw-pages: 372 -->
 <!-- gw-status: read -->
 <!-- gw-order: 39 -->
@@ -454,8 +376,6 @@ Als spezifische Ursache gilt diejenige, die in keinem Falle von Verwirklichung d
 Als konkurrierende Ursachen darf man solche Momente auffassen, welche weder jedesmal vorhanden sein müssen, noch imstande sind, in beliebigem Ausmaße ihrer Wirkung für sich allein den Effekt zu erzeugen, welche aber neben den Bedingungen und der spezifischen Ursache zur Erfüllung der ätiologischen Gleichung mitwirken.
 
 <!-- id: freud-01-08-0040 -->
-
-<a id="freud-01-08-0040"></a>
 
 <!-- gw-pages: 372,373 -->
 <!-- gw-status: read -->
@@ -466,8 +386,6 @@ Die Besonderheit der konkurrierenden oder Hilfsursachen scheint klar; wie unters
 
 <!-- id: freud-01-08-0041 -->
 
-<a id="freud-01-08-0041"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: read -->
 <!-- gw-order: 41 -->
@@ -476,8 +394,6 @@ Die Besonderheit der konkurrierenden oder Hilfsursachen scheint klar; wie unters
 Da scheint denn folgendes Verhalten eine Entscheidung zu gestatten. Unter den „notwendigen Ursachen“ findet man mehrere, die auch in den ätiologischen Gleichungen vieler anderer Effekte wiederkehren, daher keine besondere Beziehung zum einzelnen Effekt verraten; eine dieser Ursachen aber stellt sich den anderen gegenüber, dadurch, daß sie in keiner anderen oder in sehr wenigen ätiologischen Formeln aufzufinden ist, und diese hat den Anspruch, spezifische Ursache des betreffenden Effekts zu heißen. Ferner sondern sich Bedingungen und spezifische Ursache besonders deutlich in solchen Fällen, in denen die Bedingungen den Charakter von lange bestehenden und wenig veränderlichen Zuständen haben, die spezifische Ursache einem rezent einwirkenden Faktor entspricht.
 
 <!-- id: freud-01-08-0042 -->
-
-<a id="freud-01-08-0042"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: read -->
@@ -488,8 +404,6 @@ Ich will ein Beispiel für dieses vollständige ätiologische Schema versuchen:
 
 <!-- id: freud-01-08-0043 -->
 
-<a id="freud-01-08-0043"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: read -->
 <!-- gw-order: 43 -->
@@ -498,8 +412,6 @@ Ich will ein Beispiel für dieses vollständige ätiologische Schema versuchen:
 Effekt: Phthisis pulmonum.
 
 <!-- id: freud-01-08-0044 -->
-
-<a id="freud-01-08-0044"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: read -->
@@ -510,8 +422,6 @@ Bedingung: Disposition, meist hereditär durch Organbeschaffenheiten gegeben.
 
 <!-- id: freud-01-08-0045 -->
 
-<a id="freud-01-08-0045"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: read -->
 <!-- gw-order: 45 -->
@@ -520,8 +430,6 @@ Bedingung: Disposition, meist hereditär durch Organbeschaffenheiten gegeben.
 Spezifische Ursache: Der Bazillus Kochii.
 
 <!-- id: freud-01-08-0046 -->
-
-<a id="freud-01-08-0046"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: read -->
@@ -532,8 +440,6 @@ Hilfsursachen: Alles Depotenzierende: Gemütsbewegungen wie Eiterungen oder Erk�
 
 <!-- id: freud-01-08-0047 -->
 
-<a id="freud-01-08-0047"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: read -->
 <!-- gw-order: 47 -->
@@ -542,8 +448,6 @@ Hilfsursachen: Alles Depotenzierende: Gemütsbewegungen wie Eiterungen oder Erk�
 Das Schema für die Ätiologie der Angstneurose scheint mir ähnlich zu lauten:
 
 <!-- id: freud-01-08-0048 -->
-
-<a id="freud-01-08-0048"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: read -->
@@ -554,8 +458,6 @@ Bedingung: Heredität.
 
 <!-- id: freud-01-08-0049 -->
 
-<a id="freud-01-08-0049"></a>
-
 <!-- gw-pages: 373 -->
 <!-- gw-status: read -->
 <!-- gw-order: 49 -->
@@ -564,8 +466,6 @@ Bedingung: Heredität.
 Spezifische Ursache: Ein sexuelles Moment im Sinne einer Ablenkung der Sexualspannung vom Psychischen.
 
 <!-- id: freud-01-08-0050 -->
-
-<a id="freud-01-08-0050"></a>
 
 <!-- gw-pages: 373 -->
 <!-- gw-status: read -->
@@ -576,8 +476,6 @@ Hilfsursachen: Alle banalen Schädigungen: Gemütsbewegung, Schreck, wie physisc
 
 <!-- id: freud-01-08-0051 -->
 
-<a id="freud-01-08-0051"></a>
-
 <!-- gw-pages: 373,374 -->
 <!-- gw-status: read -->
 <!-- gw-order: 51 -->
@@ -586,8 +484,6 @@ Hilfsursachen: Alle banalen Schädigungen: Gemütsbewegung, Schreck, wie physisc
 Wenn ich diese ätiologische Formel für die Angstneurose im einzelnen diskutiere, kann ich noch folgende Bemerkungen hinzufügen: Ob eine besondere persönliche Beschaffenheit (die nicht hereditär bezeugt zu sein brauchte) für die Angstneurose unbedingt erfordert wird, oder ob jeder normale Mensch durch etwaige quantitative Steigerung des spezifischen Momentes zur Angstneurose gebracht werden kann, weiß ich nicht sicher zu entscheiden, neige aber sehr zur letzteren Meinung. — Die hereditäre Disposition ist die wichtigste Bedingung der Angstneurose, aber keine unentbehrliche, da sie in einer Reihe von Grenzfällen vermißt wird. — Das spezifische sexuelle Moment wird in der übergroßen Zahl der Fälle mit Sicherheit nachgewiesen, in einer Reihe von Fällen (kongenitalen) sondert es sich von der Bedingung der Heredität nicht ab, sondern ist durch diese miterfüllt, d. h. die Kranken bringen jene Besonderheit der vita sexualis als Stigma mit (die psychische Unzulänglichkeit zur Bewältigung der somatischen Sexualspannung), über welche sonst der Weg zur Erwerbung der Neurose führt; in einer anderen Reihe von Grenzfällen ist die spezifische Ursache in einer konkurrierenden enthalten, wenn nämlich die besagte psychische Unzulänglichkeit durch Erschöpfung u. dgl. zustande kommt. Alle diese Fälle bilden fließende Reihen, nicht abgesonderte Kategorien; durch alle zieht sich indes das ähnliche Verhalten im Schicksal der Sexualspannung, und für die meisten gilt die Sonderung von Bedingung, spezifischer und Hilfsursache, konform der oben gegebenen Auflösung der ätiologischen Gleichung.
 
 <!-- id: freud-01-08-0052 -->
-
-<a id="freud-01-08-0052"></a>
 
 <!-- gw-pages: 374,375 -->
 <!-- gw-status: read -->
@@ -598,8 +494,6 @@ Ich kann, wenn ich meine Erfahrungen danach befrage, ein gegensätzliches Verhal
 
 <!-- id: freud-01-08-0053 -->
 
-<a id="freud-01-08-0053"></a>
-
 <!-- gw-pages: 375 -->
 <!-- gw-status: read -->
 <!-- gw-order: 53 -->
@@ -608,8 +502,6 @@ Ich kann, wenn ich meine Erfahrungen danach befrage, ein gegensätzliches Verhal
 Ich möchte zum Schlusse die wenigen Sätze wiederholen, durch welche ich in erster Annäherung an die Wirklichkeit die gegenseitigen Beziehungen der verschiedenen ätiologischen Faktoren auszudrücken pflege:
 
 <!-- id: freud-01-08-0054 -->
-
-<a id="freud-01-08-0054"></a>
 
 <!-- gw-pages: 375 -->
 <!-- gw-status: read -->
@@ -620,8 +512,6 @@ Ich möchte zum Schlusse die wenigen Sätze wiederholen, durch welche ich in ers
 
 <!-- id: freud-01-08-0055 -->
 
-<a id="freud-01-08-0055"></a>
-
 <!-- gw-pages: 375 -->
 <!-- gw-status: read -->
 <!-- gw-order: 55 -->
@@ -630,8 +520,6 @@ Ich möchte zum Schlusse die wenigen Sätze wiederholen, durch welche ich in ers
 Was man unter „Gesamtbelastung“, was man unter „Resistenzfähigkeit“ des Nervensystems zu verstehen habe, das ließe sich mit Zugrundelegung gewisser Hypothesen über die Nervenfunktion wohl deutlicher ausführen.
 
 <!-- id: freud-01-08-0056 -->
-
-<a id="freud-01-08-0056"></a>
 
 <!-- gw-pages: 375 -->
 <!-- gw-status: read -->
@@ -642,8 +530,6 @@ Was man unter „Gesamtbelastung“, was man unter „Resistenzfähigkeit“ des
 
 <!-- id: freud-01-08-0057 -->
 
-<a id="freud-01-08-0057"></a>
-
 <!-- gw-pages: 376 -->
 <!-- gw-status: read -->
 <!-- gw-order: 57 -->
@@ -653,8 +539,6 @@ Was man unter „Gesamtbelastung“, was man unter „Resistenzfähigkeit“ des
 
 <!-- id: freud-01-08-0058 -->
 
-<a id="freud-01-08-0058"></a>
-
 <!-- gw-pages: 376 -->
 <!-- gw-status: read -->
 <!-- gw-order: 58 -->
@@ -663,8 +547,6 @@ Was man unter „Gesamtbelastung“, was man unter „Resistenzfähigkeit“ des
 Ich hoffe, daß im ganzen, obwohl ich mir der vielen noch unerledigten Schwierigkeiten des Gegenstandes bewußt bin, meine Aufstellung der Angstneurose sich für das Verständnis der Neurosen fruchtbarer erweisen wird, als Löwenfelds Versuch, denselben Tatsachen Rechnung zu tragen durch die Konstatierung „einer Verknüpfung neurasthenischer und hysterischer Symptome in Anfallsform“.
 
 <!-- id: freud-01-08-0059 -->
-
-<a id="freud-01-08-0059"></a>
 
 <!-- gw-pages: 376 -->
 <!-- gw-status: read -->

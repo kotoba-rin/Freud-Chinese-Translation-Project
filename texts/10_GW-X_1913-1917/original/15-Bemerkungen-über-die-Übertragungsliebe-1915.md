@@ -14,8 +14,6 @@ GW X, 305–321 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n31
 
 <!-- id: freud-10-15-0002 -->
 
-<a id="freud-10-15-0002"></a>
-
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -25,8 +23,6 @@ Jeder Anfänger in der Psychoanalyse bangt wohl zuerst vor den Schwierigkeiten, 
 
 <!-- id: freud-10-15-0003 -->
 
-<a id="freud-10-15-0003"></a>
-
 <!-- gw-pages: 306,307 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 2 -->
@@ -35,8 +31,6 @@ Jeder Anfänger in der Psychoanalyse bangt wohl zuerst vor den Schwierigkeiten, 
 Von den Situationen, die sich hier ergeben, will ich eine einzige, scharf umschriebene, herausgreifen, sowohl wegen ihrer Häufigkeit und realen Bedeutsamkeit als auch wegen ihres theoretischen Interesses. Ich meine den Fall, daß eine weibliche Patientin durch unzweideutige Andeutungen erraten läßt oder es direkt ausspricht, daß sie sich wie ein anderes sterbliches Weib in den sie analysierenden Arzt verliebt hat. Diese Situation hat ihre peinlichen und komischen Seiten wie ihre ernsthaften; sie ist auch so verwickelt und vielseitig bedingt, so unvermeidlich und so schwer lösbar, daß ihre Diskussion längst ein vitales Bedürfnis der analytischen Technik erfüllt hätte. Aber da wir selbst nicht immer frei sind, die wir über die Fehler der anderen spotten, haben wir uns zur Erfüllung dieser Aufgabe bisher nicht eben gedrängt. Immer wieder stoßen wir hier mit der Pflicht der ärztlichen Diskretion zusammen, die im Leben nicht zu entbehren, in unserer Wissenschaft aber nicht zu brauchen ist. Insoferne die Literatur der Psychoanalytik auch dem realen Leben angehört, ergibt sich hier ein unlösbarer Widerspruch. Ich habe mich kürzlich an einer Stelle über die Diskretion hinausgesetzt und angedeutet, daß die nämliche Übertragungssituation die Entwicklung der psychoanalytischen Therapie um ihr erstes Jahrzehnt verzögert hat.[¹](#freud-10-15-0035)
 
 <!-- id: freud-10-15-0035 -->
-
-<a id="freud-10-15-0035"></a>
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
@@ -50,8 +44,6 @@ Von den Situationen, die sich hier ergeben, will ich eine einzige, scharf umschr
 
 <!-- id: freud-10-15-0004 -->
 
-<a id="freud-10-15-0004"></a>
-
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
@@ -60,8 +52,6 @@ Von den Situationen, die sich hier ergeben, will ich eine einzige, scharf umschr
 Für den wohlerzogenen Laien — ein solcher ist wohl der ideale Kulturmensch der Psychoanalyse gegenüber — sind Liebesbegebenheiten mit allem anderen inkommensurabel; sie stehen gleichsam auf einem besonderen Blatte, das keine andere Beschreibung verträgt. Wenn sich also die Patientin in den Arzt verliebt hat, wird er meinen, dann kann es nur zwei Ausgänge haben, den selteneren, daß alle Umstände die dauernde legitime Vereinigung der Beiden gestatten, und den häufigeren, daß Arzt und Patientin auseinandergehen und die begonnene Arbeit, welche der Herstellung dienen sollte, als durch ein Elementarereignis gestört aufgeben. Gewiß ist auch ein dritter Ausgang denkbar, der sich sogar mit der Fortsetzung der Kur zu vertragen scheint, die Anknüpfung illegitimer und nicht für die Ewigkeit bestimmter Liebesbeziehungen; aber dieser ist wohl durch die bürgerliche Moral wie durch die ärztliche Würde unmöglich gemacht. Immerhin würde der Laie bitten, durch eine möglichst deutliche Versicherung des Analytikers über den Ausschluß dieses dritten Falles beruhigt zu werden.
 
 <!-- id: freud-10-15-0005 -->
-
-<a id="freud-10-15-0005"></a>
 
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
@@ -72,8 +62,6 @@ Es ist evident, daß der Standpunkt des Psychoanalytikers ein anderer sein muß.
 
 <!-- id: freud-10-15-0006 -->
 
-<a id="freud-10-15-0006"></a>
-
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
@@ -83,8 +71,6 @@ Setzen wir den Fall des zweiten Ausganges der Situation, die wir besprechen, Arz
 
 <!-- id: freud-10-15-0007 -->
 
-<a id="freud-10-15-0007"></a>
-
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ Setzen wir den Fall des zweiten Ausganges der Situation, die wir besprechen, Arz
 Für den Arzt bedeutet sie eine kostbare Aufklärung und eine gute Warnung vor einer etwa bei ihm bereitliegenden Gegenübertragung. Er muß erkennen, daß das Verlieben der Patientin durch die analytische Situation erzwungen wird und nicht etwa den Vorzügen seiner Person zugeschrieben werden kann, daß er also gar keinen Grund hat, auf eine solche „Eroberung“, wie man sie außerhalb der Analyse heißen würde, stolz zu sein. Und es ist immer gut, daran gemahnt zu werden. Für die Patientin ergibt sich aber eine Alternative: entweder sie muß auf eine psychoanalytische Behandlung verzichten oder sie muß sich die Verliebtheit in den Arzt als unausweichliches Schicksal gefallen lassen.[²](#freud-10-15-0036)
 
 <!-- id: freud-10-15-0036 -->
-
-<a id="freud-10-15-0036"></a>
 
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
@@ -108,8 +92,6 @@ Für den Arzt bedeutet sie eine kostbare Aufklärung und eine gute Warnung vor e
 
 <!-- id: freud-10-15-0008 -->
 
-<a id="freud-10-15-0008"></a>
-
 <!-- gw-pages: 308,309 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -118,8 +100,6 @@ Für den Arzt bedeutet sie eine kostbare Aufklärung und eine gute Warnung vor e
 Ich zweifle nicht daran, daß sich die Angehörigen der Patientin mit ebensolcher Entschiedenheit für die erste der beiden Möglichkeiten erklären werden wie der analysierende Arzt für die zweite. Aber ich meine, es ist dies ein Fall, in welchem: der zärtlichen — oder vielmehr egoistisch eifersüchtigen — Sorge der Angehörigen die Entscheidung nicht überlassen werden kann. Nur das Interesse der Kranken sollte den Ausschlag geben. Die Liebe der Angehörigen kann aber keine Neurose heilen. Der Psychoanalytiker braucht sich nicht aufzudrängen, er darf sich aber als unentbehrlich für gewisse Leistungen hinstellen. Wer als Angehöriger die Stellung Tolstois zu diesem Probleme zu der seinigen macht, mag im ungestörten Besitze seiner Frau oder Tochter bleiben und muß es zu ertragen suchen, daß diese auch ihre Neurose und die mit ihr verknüpfte Störung ihrer Liebesfähigkeit beibehält. Es ist schließlich ein ähnlicher Fall wie der der gynäkologischen Behandlung. Der eifersüchtige Vater oder Gatte irrt übrigens groß, wenn er meint, die Patientin werde der Verliebtheit in den Arzt entgehen, wenn er sie zur Bekämpfung ihrer Neurose eine andere als die analytische Behandlung einschlagen läßt. Der Unterschied wird vielmehr nur sein, daß eine solche Verliebtheit, die dazu bestimmt ist, unausgesprochen und unanalysiert zu bleiben, niemals jenen Beitrag zur Herstellung der Kranken leisten wird, den ihr die Analyse abzwingen würde.
 
 <!-- id: freud-10-15-0009 -->
-
-<a id="freud-10-15-0009"></a>
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
@@ -130,8 +110,6 @@ Es ist mir bekannt geworden, daß einzelne Ärzte, welche die Analyse ausüben, 
 
 <!-- id: freud-10-15-0010 -->
 
-<a id="freud-10-15-0010"></a>
-
 <!-- gw-pages: 309,310 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -140,8 +118,6 @@ Es ist mir bekannt geworden, daß einzelne Ärzte, welche die Analyse ausüben, 
 Zunächst hat es allerdings nicht den Anschein, als ob aus der Verliebtheit in der Übertragung etwas für die Kur Förderliches entstehen könnte. Die Patientin, auch die bisher fügsamste, hat plötzlich Verständnis und Interesse für die Behandlung verloren, will von nichts anderem sprechen und hören als von ihrer Liebe, für die sie Entgegnung fordert; sie hat ihre Symptome aufgegeben oder vernachlässigt sie, ja, sie erklärt sich für gesund. Es gibt einen völligen Wechsel der Szene, wie wenn ein Spiel durch eine plötzlich hereinbrechende Wirklichkeit abgelöst würde, etwa wie wenn sich während einer Theatervorstellung Feuerlärm erhebt. Wer dies als Arzt zum erstenmal erlebt, hat es nicht leicht, die analytische Situation festzuhalten und sich der Täuschung zu entziehen, daß die Behandlung wirklich zu Ende sei.
 
 <!-- id: freud-10-15-0011 -->
-
-<a id="freud-10-15-0011"></a>
 
 <!-- gw-pages: 310 -->
 <!-- gw-status: collated -->
@@ -152,8 +128,6 @@ Mit etwas Besinnung findet man sich dann zurecht. Vor allem gedenkt man des Verd
 
 <!-- id: freud-10-15-0012 -->
 
-<a id="freud-10-15-0012"></a>
-
 <!-- gw-pages: 310,311 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -162,8 +136,6 @@ Mit etwas Besinnung findet man sich dann zurecht. Vor allem gedenkt man des Verd
 Sieht man näher zu, so kann man in der Situation auch den Einfluß komplizierender Motive erkennen, zum Teile solcher, die sich der Verliebtheit anschließen, zum anderen Teile aber besonderer Äußerungen des Widerstandes. Von der ersteren Art ist das Bestreben der Patientin, sich ihrer Unwiderstehlichkeit zu versichern, die Autorität des Arztes durch seine Herabsetzung zum Geliebten zu brechen und was sonst als Nebengewinn bei der Liebesbefriedigung winkt. Vom Widerstande darf man vermuten, daß er gelegentlich die Liebeserklärung als Mittel benützt, um den gestrengen Analytiker auf die Probe zu stellen, worauf er im Falle seiner Willfährigkeit eine Zurechtweisung zu erwarten hätte. Vor allem aber hat man den Eindruck, daß der Widerstand als agent provocateur die Verliebtheit steigert und die Bereitwilligkeit zur sexuellen Hingabe übertreibt, um dann desto nachdrücklicher unter Berufung auf die Gefahren einer solchen Zuchtlosigkeit das Wirken der Verdrängung zu rechtfertigen. All dieses Beiwerk, das in reineren Fällen auch wegbleiben kann, ist von Alf. Adler bekanntlich als das Wesentliche des ganzen Vorganges angesehen worden.
 
 <!-- id: freud-10-15-0013 -->
-
-<a id="freud-10-15-0013"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-status: collated -->
@@ -174,8 +146,6 @@ Wie muß sich aber der Analytiker benehmen, um nicht an dieser Situation zu sche
 
 <!-- id: freud-10-15-0014 -->
 
-<a id="freud-10-15-0014"></a>
-
 <!-- gw-pages: 311 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -184,8 +154,6 @@ Wie muß sich aber der Analytiker benehmen, um nicht an dieser Situation zu sche
 Ich hätte es nun leicht, unter nachdrücklicher Betonung der allgemein gültigen Moral zu postulieren, daß der Analytiker nie und nimmer die ihm angebotene Zärtlichkeit annehmen oder erwidern dürfe. Er müsse vielmehr den Moment für gekommen erachten, um die sittliche Forderung und die Notwendigkeit des Verzichtes vor dem verliebten Weibe zu vertreten und es bei ihr zu erreichen, daß sie von ihrem Verlangen ablasse und mit Überwindung des animalischen Anteils an ihrem Ich die analytische Arbeit fortsetze.
 
 <!-- id: freud-10-15-0015 -->
-
-<a id="freud-10-15-0015"></a>
 
 <!-- gw-pages: 311,312 -->
 <!-- gw-status: collated -->
@@ -196,8 +164,6 @@ Ich werde aber diese Erwartungen nicht erfüllen, weder den ersten noch den zwei
 
 <!-- id: freud-10-15-0016 -->
 
-<a id="freud-10-15-0016"></a>
-
 <!-- gw-pages: 312 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -206,8 +172,6 @@ Ich werde aber diese Erwartungen nicht erfüllen, weder den ersten noch den zwei
 Noch entschiedener werde ich aber dem zweiten Teile der angedeuteten Erwartung absagen. Zur Triebunterdrückung, zum Verzicht und zur Sublimierung auffordern, sobald die Patientin ihre Liebesübertragung eingestanden hat, hieße nicht analytisch, sondern sinnlos handeln. Es wäre nicht anders, als wollte man mit kunstvollen Beschwörungen einen Geist aus der Unterwelt zum Aufsteigen zwingen, um ihn dann ungefragt wieder hinunter zu schicken. Man hätte ja dann das Verdrängte nur zum Bewußtsein gerufen, um es erschreckt von neuem zu verdrängen. Auch über den Erfolg eines solchen Vorgehens braucht man sich nicht zu täuschen. Gegen Leidenschaften richtet man mit sublimen Redensarten bekanntlich wenig aus. Die Patientin wird nur die Verschmähung empfinden und nicht versäumen, sich für sie zu rächen.
 
 <!-- id: freud-10-15-0017 -->
-
-<a id="freud-10-15-0017"></a>
 
 <!-- gw-pages: 312,313 -->
 <!-- gw-status: collated -->
@@ -218,8 +182,6 @@ Ebensowenig kann ich zu einem Mittelwege raten, der sich manchen als besonders k
 
 <!-- id: freud-10-15-0018 -->
 
-<a id="freud-10-15-0018"></a>
-
 <!-- gw-pages: 313 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -228,8 +190,6 @@ Ebensowenig kann ich zu einem Mittelwege raten, der sich manchen als besonders k
 Ich habe auch bereits erraten lassen, daß die analytische Technik es dem Arzte zum Gebote macht, der liebesbedürftigen Patientin die verlangte Befriedigung zu versagen. Die Kur muß in der Abstinenz durchgeführt werden; ich meine dabei nicht allein die körperliche Entbehrung, auch nicht die Entbehrung von allem, was man begehrt, denn dies würde vielleicht kein Kranker vertragen. Sondern ich will den Grundsatz aufstellen, daß man Bedürfnis und Sehnsucht als zur Arbeit und Veränderung treibende Kräfte bei der Kranken bestehen lassen und sich hüten muß, dieselben durch Surrogate zu beschwichtigen. Anderes als Surrogate könnte man ja nicht bieten, da die Kranke infolge ihres Zustandes, solange ihre Verdrängungen nicht behoben sind, einer wirklichen Befriedigung nicht fähig ist.
 
 <!-- id: freud-10-15-0019 -->
-
-<a id="freud-10-15-0019"></a>
 
 <!-- gw-pages: 313 -->
 <!-- gw-status: collated -->
@@ -240,8 +200,6 @@ Gestehen wir zu, daß der Grundsatz, die analytische Kur solle in der Entbehrung
 
 <!-- id: freud-10-15-0020 -->
 
-<a id="freud-10-15-0020"></a>
-
 <!-- gw-pages: 313,314 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -251,8 +209,6 @@ Wenn ihn dabei die Berechnung leiten sollte, durch solches Entgegenkommen würde
 
 <!-- id: freud-10-15-0021 -->
 
-<a id="freud-10-15-0021"></a>
-
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
@@ -261,8 +217,6 @@ Wenn ihn dabei die Berechnung leiten sollte, durch solches Entgegenkommen würde
 Es wäre ein großer Triumph für die Patientin, wenn ihre Liebeswerbung Erwiderung fände, und eine volle Niederlage für die Kur. Die Kranke hätte erreicht, wonach alle Kranken in der Analyse streben, etwas zu agieren, im Leben zu wiederholen, was sie nur erinnern, als psychisches Material reproduzieren und auf psychischem Gebiete erhalten soll.[³](#freud-10-15-0039) Sie würde im weiteren Verlaufe des Liebesverhältnisses alle Hemmungen und pathologischen Reaktionen ihres Liebeslebens zum Vorscheine bringen, ohne daß eine Korrektur derselben möglich wäre, und das peinliche Erlebnis mit Reue und großer Verstärkung ihrer Verdrängungsneigung abschließen. Das Liebesverhältnis macht eben der Beeinflußbarkeit durch die analytische Behandlung ein Ende; eine Vereinigung von beiden ist ein Unding.
 
 <!-- id: freud-10-15-0039 -->
-
-<a id="freud-10-15-0039"></a>
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
@@ -276,8 +230,6 @@ Es wäre ein großer Triumph für die Patientin, wenn ihre Liebeswerbung Erwider
 
 <!-- id: freud-10-15-0022 -->
 
-<a id="freud-10-15-0022"></a>
-
 <!-- gw-pages: 314,315 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
@@ -286,8 +238,6 @@ Es wäre ein großer Triumph für die Patientin, wenn ihre Liebeswerbung Erwider
 Die Gewährung des Liebesverlangens der Patientin ist also ebenso verhängnisvoll für die Analyse wie die Unterdrückung desselben. Der Weg des Analytikers ist ein anderer, ein solcher, für den das reale Leben kein Vorbild liefert. Man hütet sich, von der Liebesübertragung abzulenken, sie zu verscheuchen oder der Patientin zu verleiden; man enthält sich ebenso standhaft jeder Erwiderung derselben. Man hält die Liebesübertragung fest, behandelt sie aber als etwas Unreales, als eine Situation, die in der Kur durchgemacht, auf ihre unbewußten Ursprünge zurückgeleitet werden soll und dazu verhelfen muß, das Verborgenste des Liebeslebens der Kranken dem Bewußtsein und damit der Beherrschung zuzuführen. Je mehr man den Eindruck macht, selbst gegen jede Versuchung gefeit zu sein, desto eher wird man der Situation ihren analytischen Gehalt entziehen können. Die Patientin, deren Sexualverdrängung doch nicht aufgehoben, bloß in den Hintergrund geschoben ist, wird sich dann sicher genug fühlen, um alle Liebesbedingungen, alle Phantasien ihrer Sexualsehnsucht, alle Einzelcharaktere ihrer Verliebtheit zum Vorscheine zu bringen, und von diesen aus dann selbst den Weg zu den infantilen Begründungen ihrer Liebe eröffnen.
 
 <!-- id: freud-10-15-0023 -->
-
-<a id="freud-10-15-0023"></a>
 
 <!-- gw-pages: 315 -->
 <!-- gw-status: collated -->
@@ -298,8 +248,6 @@ Bei einer Klasse von Frauen wird dieser Versuch, die Liebesübertragung für die
 
 <!-- id: freud-10-15-0024 -->
 
-<a id="freud-10-15-0024"></a>
-
 <!-- gw-pages: 315,316 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
@@ -308,8 +256,6 @@ Bei einer Klasse von Frauen wird dieser Versuch, die Liebesübertragung für die
 Die Art, wie man andere, minder gewalttätige Verliebte allmählich zur analytischen Auffassung nötigt, dürfte sich vielen Analytikern in gleicher Weise ergeben haben. Man betont vor allem den unverkennbaren Anteil des Widerstandes an dieser „Liebe“. Eine wirkliche Verliebtheit würde die Patientin gefügig machen und ihre Bereitwilligkeit steigern, um die Probleme ihres Falles zu lösen, bloß darum, weil der geliebte Mann es fordert. Eine solche würde gern den Weg über die Vollendung der Kur wählen, um sich dem Arzte wertvoll zu machen und die Realität vorzubereiten, in welcher die Liebesneigung ihren Platz finden könnte. Anstatt dessen zeige sich die Patientin eigensinnig und ungehorsam, habe alles Interesse für die Behandlung von sich geworfen und offenbar auch keine Achtung vor den tief begründeten Überzeugungen des Arztes. Sie produziere also einen Widerstand in der Erscheinungsform der Verliebtheit und trage überdies kein Bedenken, ihn in die Situation der sogenannten „Zwickmühle“ zu bringen. Denn wenn er ablehne, wozu seine Pflicht und sein Verständnis ihn nötigen, werde sie die Verschmähte spielen können und sich dann aus Rachsucht und Erbitterung der Heilung durch ihn entziehen, wie jetzt infolge der angeblichen Verliebtheit.
 
 <!-- id: freud-10-15-0025 -->
-
-<a id="freud-10-15-0025"></a>
 
 <!-- gw-pages: 316 -->
 <!-- gw-status: collated -->
@@ -320,8 +266,6 @@ Als zweites Argument gegen die Echtheit dieser Liebe führt man die Behauptung e
 
 <!-- id: freud-10-15-0026 -->
 
-<a id="freud-10-15-0026"></a>
-
 <!-- gw-pages: 316 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 28 -->
@@ -330,8 +274,6 @@ Als zweites Argument gegen die Echtheit dieser Liebe führt man die Behauptung e
 Wenn man zu diesen Argumenten noch das erforderliche Maß von Geduld hinzufügt, gelingt es zumeist, die schwierige Situation zu überwinden und entweder mit einer ermäßigten oder mit der „umgeworfenen“ Verliebtheit die Arbeit fortzusetzen, deren Ziel dann die Aufdeckung der infantilen Objektwahl und der sie umspinnenden Phantasien ist. Ich möchte aber die erwähnten Argumente kritisch beleuchten und die Frage aufwerfen, ob wir mit ihnen der Patientin die Wahrheit sagen oder in unserer Notlage zu Verhehlungen und Entstellungen Zuflucht genommen haben. Mit anderen Worten: ist die in der analytischen Kur manifest werdende Verliebtheit wirklich keine reale zu nennen?
 
 <!-- id: freud-10-15-0027 -->
-
-<a id="freud-10-15-0027"></a>
 
 <!-- gw-pages: 317 -->
 <!-- gw-status: collated -->
@@ -342,8 +284,6 @@ Ich meine, wir haben der Patientin die Wahrheit gesagt, aber doch nicht die ganz
 
 <!-- id: freud-10-15-0028 -->
 
-<a id="freud-10-15-0028"></a>
-
 <!-- gw-pages: 317 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -352,8 +292,6 @@ Ich meine, wir haben der Patientin die Wahrheit gesagt, aber doch nicht die ganz
 Woran soll man die Echtheit einer Liebe sonst erkennen? An ihrer Leistungsfähigkeit, ihrer Brauchbarkeit zur Durchsetzung des Liebeszieles? In diesem Punkte scheint die Übertragungsliebe hinter keiner anderen zurückzustehen; man hat den Eindruck, daß man alles von ihr erreichen könnte.
 
 <!-- id: freud-10-15-0029 -->
-
-<a id="freud-10-15-0029"></a>
 
 <!-- gw-pages: 317,318 -->
 <!-- gw-status: collated -->
@@ -364,8 +302,6 @@ Resümieren wir also: Man hat kein Anrecht, der in der analytischen Behandlung z
 
 <!-- id: freud-10-15-0030 -->
 
-<a id="freud-10-15-0030"></a>
-
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -374,8 +310,6 @@ Resümieren wir also: Man hat kein Anrecht, der in der analytischen Behandlung z
 Für das Handeln des Arztes ist die erste der drei erwähnten Eigenheiten der Übertragungsliebe das Maßgebende. Er hat diese Verliebtheit durch die Einleitung der analytischen Behandlung zur Heilung der Neurose hervorgelockt; sie ist für ihn das unvermeidliche Ergebnis einer ärztlichen Situation, ähnlich wie die körperliche Entblößung eines Kranken oder wie die Mitteilung eines lebenswichtigen Geheimnisses. Damit. steht es für ihn fest, daß er keinen persönlichen Vorteil aus ihr ziehen darf. Die Bereitwilligkeit der Patientin ändert nichts daran, wälzt nur die ganze Verantwortlichkeit auf seine eigene Person. Die Kranke war ja, wie er wissen muß, auf keinen anderen Mechanismus der Heilung vorbereitet. Nach glücklicher Überwindung aller Schwierigkeiten gesteht sie oft die Erwartungsphantasie ein, mit der sie in die Kur eingetreten war: Wenn sie sich brav benehme, werde sie am Ende durch die Zärtlichkeit des Arztes belohnt werden.
 
 <!-- id: freud-10-15-0031 -->
-
-<a id="freud-10-15-0031"></a>
 
 <!-- gw-pages: 318,319 -->
 <!-- gw-status: collated -->
@@ -386,8 +320,6 @@ Für den Arzt vereinigen sich nun ethische Motive mit den technischen, um ihn vo
 
 <!-- id: freud-10-15-0032 -->
 
-<a id="freud-10-15-0032"></a>
-
 <!-- gw-pages: 319,320 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -397,8 +329,6 @@ Und doch bleibt für den Analytiker das Nachgeben ausgeschlossen. So hoch er die
 
 <!-- id: freud-10-15-0033 -->
 
-<a id="freud-10-15-0033"></a>
-
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
@@ -407,8 +337,6 @@ Und doch bleibt für den Analytiker das Nachgeben ausgeschlossen. So hoch er die
 Der analytische Psychotherapeut hat so einen dreifachen Kampf zu führen, in seinem Inneren gegen die Mächte, welche ihn von dem analytischen Niveau herabziehen möchten, außerhalb der Analyse gegen die Gegner, die ihm die Bedeutung der sexuellen Triebkräfte bestreiten und es ihm verwehren, sich ihrer in seiner wissenschaftlichen Technik zu bedienen, und in der Analyse gegen seine Patienten, die sich anfangs wie die Gegner gebärden, dann aber die sie beherrschende Überschätzung des Sexuallebens kundgeben und den Arzt mit ihrer sozial ungebändigten Leidenschaftlichkeit gefangen nehmen wollen.
 
 <!-- id: freud-10-15-0034 -->
-
-<a id="freud-10-15-0034"></a>
 
 <!-- gw-pages: 320,321 -->
 <!-- gw-status: collated -->

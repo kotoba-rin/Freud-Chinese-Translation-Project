@@ -16,8 +16,6 @@ GW I, 343–353 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n356
 
 <!-- id: freud-01-07-0001 -->
 
-<a id="freud-01-07-0001"></a>
-
 <!-- gw-pages: 345 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -26,8 +24,6 @@ GW I, 343–353 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n356
 Je commencerai par contester deux assertions, qui se trouvent souvent répétées sur le compte des syndromes: „obsessions et phobies“. Il faut dire: 1° qu’ils ne se rattachent pas à la neurasthénie propre, puisque les malades atteints de ces symptômes sont aussi souvent des neurasthéniques que non; 2° qu’il n’est pas justifié de les faire dépendre de la dégénération mentale, parce qu’ils se trouvent chez des personnes pas plus dégénérées que la plupart des névrosiques en général, parce qu’ils s’amendent quelquefois et qu’on parvient même quelquefois à les guérir.[¹](#freud-01-07-0004)
 
 <!-- id: freud-01-07-0004 -->
-
-<a id="freud-01-07-0004"></a>
 
 <!-- gw-pages: 345 -->
 <!-- gw-status: read -->
@@ -41,8 +37,6 @@ Je commencerai par contester deux assertions, qui se trouvent souvent répétée
 
 <!-- id: freud-01-07-0002 -->
 
-<a id="freud-01-07-0002"></a>
-
 <!-- gw-pages: 345 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -51,8 +45,6 @@ Je commencerai par contester deux assertions, qui se trouvent souvent répétée
 Les obsessions et les phobies sont des névroses à part, d’un mécanisme spécial et d’une étiologie que j’ai réussi à mettre en lumière dans un certain nombre de cas, et qui, je l’espère, se montreront de même dans bon nombre de cas nouveaux.
 
 <!-- id: freud-01-07-0003 -->
-
-<a id="freud-01-07-0003"></a>
 
 <!-- gw-pages: 345,346 -->
 <!-- gw-status: read -->
@@ -63,8 +55,6 @@ Quant à la division du sujet je propose d’abord d’écarter une classe d’o
 
 <!-- id: freud-01-07-0005 -->
 
-<a id="freud-01-07-0005"></a>
-
 <!-- gw-pages: 346 -->
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
@@ -73,8 +63,6 @@ Quant à la division du sujet je propose d’abord d’écarter une classe d’o
 Ce groupe mis à part il faut distinguer: A) les obsessions vraies; B) les phobies. La différence essentielle est la suivante.
 
 <!-- id: freud-01-07-0006 -->
-
-<a id="freud-01-07-0006"></a>
 
 <!-- gw-pages: 346 -->
 <!-- gw-status: read -->
@@ -85,8 +73,6 @@ Il y a dans toute obsession deux choses: 1° une idée qui s’impose au malade;
 
 <!-- id: freud-01-07-0007 -->
 
-<a id="freud-01-07-0007"></a>
-
 <!-- gw-pages: 346 -->
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
@@ -95,8 +81,6 @@ Il y a dans toute obsession deux choses: 1° une idée qui s’impose au malade;
 ## I
 
 <!-- id: freud-01-07-0008 -->
-
-<a id="freud-01-07-0008"></a>
 
 <!-- gw-pages: 346 -->
 <!-- gw-status: read -->
@@ -107,8 +91,6 @@ Dans beaucoup d’obsessions vraies, il est bien évident que l’état émotif 
 
 <!-- id: freud-01-07-0009 -->
 
-<a id="freud-01-07-0009"></a>
-
 <!-- gw-pages: 346,347 -->
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
@@ -117,8 +99,6 @@ Dans beaucoup d’obsessions vraies, il est bien évident que l’état émotif 
 Eh bien, une analyse psychologique scrupuleuse de ces cas montre que l’état émotif, comme tel, est toujours justifié. La fille I, qui a des remords, a de bonnes raisons; les femmes de l’observation III, qui doutaient de leur résistance contre des tentations, savaient bien pourquoi; la fille de l’observation IV, qui détestait les servantes, avait bien le droit de se plaindre, etc. Seulement, et c’est dans ces deux caractères que consiste l’empreinte pathologique: 1) l’état émotif s’est éternisé, 2) l’idée associée n’est plus l’idée juste, l’idée originale, en rapport avec l’étiologie de l’obsession, elle en est un remplaçant, une substitution.
 
 <!-- id: freud-01-07-0010 -->
-
-<a id="freud-01-07-0010"></a>
 
 <!-- gw-pages: 347 -->
 <!-- gw-status: read -->
@@ -129,8 +109,6 @@ La preuve en est qu’on peut toujours trouver dans les antécédents du malade,
 
 <!-- id: freud-01-07-0011 -->
 
-<a id="freud-01-07-0011"></a>
-
 <!-- gw-pages: 347 -->
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
@@ -139,8 +117,6 @@ La preuve en est qu’on peut toujours trouver dans les antécédents du malade,
 Obs. I. — Une fille qui se faissait des reproches, qu’elle savait absurdes, d’avoir volé, fait de la fausse monnaie, de s’être conjurée, etc., selon sa lecture journalière.
 
 <!-- id: freud-01-07-0012 -->
-
-<a id="freud-01-07-0012"></a>
 
 <!-- gw-pages: 347 -->
 <!-- gw-status: read -->
@@ -151,8 +127,6 @@ Redressement de la substitution. — Elle se reprochait l’onanisme qu’elle p
 
 <!-- id: freud-01-07-0013 -->
 
-<a id="freud-01-07-0013"></a>
-
 <!-- gw-pages: 347 -->
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
@@ -161,8 +135,6 @@ Redressement de la substitution. — Elle se reprochait l’onanisme qu’elle p
 Elle fut guérie par une observation scrupuleuse qui l’empêcha de se masturber.
 
 <!-- id: freud-01-07-0014 -->
-
-<a id="freud-01-07-0014"></a>
 
 <!-- gw-pages: 347 -->
 <!-- gw-status: read -->
@@ -173,8 +145,6 @@ Obs. II. — Jeune homme, étudiant en médecine, qui souffrait d’une obsessio
 
 <!-- id: freud-01-07-0015 -->
 
-<a id="freud-01-07-0015"></a>
-
 <!-- gw-pages: 347 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
@@ -183,8 +153,6 @@ Obs. II. — Jeune homme, étudiant en médecine, qui souffrait d’une obsessio
 Redressement de la substitution. — Il avait lu, dans un livre quasi-médical, que l’onanisme, auquel il était sujet, abîmait la morale, et il s’en était ému.
 
 <!-- id: freud-01-07-0016 -->
-
-<a id="freud-01-07-0016"></a>
 
 <!-- gw-pages: 347 -->
 <!-- gw-status: read -->
@@ -195,8 +163,6 @@ Obs. III. — Plusieurs femmes qui se plaignaient de l’obsession de se jeter p
 
 <!-- id: freud-01-07-0017 -->
 
-<a id="freud-01-07-0017"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: read -->
 <!-- gw-order: 17 -->
@@ -205,8 +171,6 @@ Obs. III. — Plusieurs femmes qui se plaignaient de l’obsession de se jeter p
 Redressement. — Obsessions de tentations typiques. C’étaient des femmes qui, pas du tout satisfaites dans le mariage, se débattaient contre les désirs et les idées voluptueuses qui les hantaient à la vue d’autres hommes.
 
 <!-- id: freud-01-07-0018 -->
-
-<a id="freud-01-07-0018"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: read -->
@@ -217,8 +181,6 @@ Obs. IV. — Une fille qui, parfaitement saine d’esprit et très intelligente 
 
 <!-- id: freud-01-07-0019 -->
 
-<a id="freud-01-07-0019"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
@@ -227,8 +189,6 @@ Obs. IV. — Une fille qui, parfaitement saine d’esprit et très intelligente 
 Redressement. — Cette fille avait été témoin involontaire d’un rendez-vous amoureux de sa mère. Elle s’était caché le visage, bouché les oreilles et s’était donné la plus grande peine pour oublier la scène, qui la dégoûtait et l’aurait mise dans l’impossibilité de rester avec sa mère qu’elle aimait tendrement. Elle y réussit, mais la colère, de ce qu’on lui avait souillé l’image de l’amour, persista en elle, et à cet état émotif ne tarda pas à s’associer l’idée d’une personne pouvant remplacer la mère.
 
 <!-- id: freud-01-07-0020 -->
-
-<a id="freud-01-07-0020"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: read -->
@@ -239,8 +199,6 @@ Obs. V. — Une jeune fille s’était presque complètement isolée en conséqu
 
 <!-- id: freud-01-07-0021 -->
 
-<a id="freud-01-07-0021"></a>
-
 <!-- gw-pages: 348 -->
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
@@ -249,8 +207,6 @@ Obs. V. — Une jeune fille s’était presque complètement isolée en conséqu
 Chez elle et en repos complet la peur n’existait pas.
 
 <!-- id: freud-01-07-0022 -->
-
-<a id="freud-01-07-0022"></a>
 
 <!-- gw-pages: 348 -->
 <!-- gw-status: read -->
@@ -261,8 +217,6 @@ Redressement. — C’était une obsession de tentation ou de méfiance. Elle ne
 
 <!-- id: freud-01-07-0023 -->
 
-<a id="freud-01-07-0023"></a>
-
 <!-- gw-pages: 348,349 -->
 <!-- gw-status: read -->
 <!-- gw-order: 23 -->
@@ -271,8 +225,6 @@ Redressement. — C’était une obsession de tentation ou de méfiance. Elle ne
 Les observations énumérées, bien qu’elles montrent un degré variable de complexité, ont ceci de commun, qu’a l’idée originale (inconciliable) s’est substitué une autre idée, idée remplaçante. Dans les observations qui vont suivre maintenant, l’idée originale est aussi remplacée mais non par une autre idée; elle se trouve remplacée par des actes ou impulsions qui ont servi à l’origine comme soulagements ou procédés protecteurs, et qui maintenant se trouvent en association grotesque avec un état émotif qui ne leur convient pas, mais qui est resté le même, et aussi justifié qu’à l’origine.
 
 <!-- id: freud-01-07-0024 -->
-
-<a id="freud-01-07-0024"></a>
 
 <!-- gw-pages: 349 -->
 <!-- gw-status: read -->
@@ -283,8 +235,6 @@ Obs. VI. — Obsession d’arithmomanie. — Une femme avait contracté le besoi
 
 <!-- id: freud-01-07-0025 -->
 
-<a id="freud-01-07-0025"></a>
-
 <!-- gw-pages: 349 -->
 <!-- gw-status: read -->
 <!-- gw-order: 25 -->
@@ -293,8 +243,6 @@ Obs. VI. — Obsession d’arithmomanie. — Une femme avait contracté le besoi
 Redressement. — Elle avait commencé à compter pour se distraire de ses idées obsédantes (de tentation). Elle y avait réussi, mais l’impulsion de compter s’était substituée à l’obsession primitive.
 
 <!-- id: freud-01-07-0026 -->
-
-<a id="freud-01-07-0026"></a>
 
 <!-- gw-pages: 349 -->
 <!-- gw-status: read -->
@@ -305,8 +253,6 @@ Obs. VII. — Obsession de „Grübelsucht“ (folie de spéculation). Une femme
 
 <!-- id: freud-01-07-0027 -->
 
-<a id="freud-01-07-0027"></a>
-
 <!-- gw-pages: 349 -->
 <!-- gw-status: read -->
 <!-- gw-order: 27 -->
@@ -315,8 +261,6 @@ Obs. VII. — Obsession de „Grübelsucht“ (folie de spéculation). Une femme
 Redressement. — Tout d’abord elle avait souffert de la peur de devenir folle, phobie hypochondriaque assez commune chez les femmes non satisfaites par leur mari, comme elle l’était. Pour s’assurer qu’elle n’allait pas devenir folle, qu’elle jouissait encore de son intelligence, elle avait commencé à se poser des questions, à s’occuper de problèmes sérieux. Cela la tranquillisait d’abord, mais avec le temps cette habitude de la spéculation se substituait à la phobie. Depuis plus de quinze ans des périodes de peur (pathophobie) et de folie de spéculation alternaient chez elle.
 
 <!-- id: freud-01-07-0028 -->
-
-<a id="freud-01-07-0028"></a>
 
 <!-- gw-pages: 349 -->
 <!-- gw-status: read -->
@@ -327,8 +271,6 @@ Obs. VIII. — Folie du doute. — Plusieurs cas, qui montraient les symptômes 
 
 <!-- id: freud-01-07-0029 -->
 
-<a id="freud-01-07-0029"></a>
-
 <!-- gw-pages: 349,350 -->
 <!-- gw-status: read -->
 <!-- gw-order: 29 -->
@@ -337,8 +279,6 @@ Obs. VIII. — Folie du doute. — Plusieurs cas, qui montraient les symptômes 
 Obs. IX. — Folie du doute (hésitation). — La fille de l’obs. IV était devenue extrêmement lente dans toutes les actions de la vie ordinaire, particulièrement dans sa toilette. Il lui fallait des heures pour nouer les cordons de ses souliers ou pour se nettoyer les ongles des mains. Elle donnait comme explication qu’elle ne pouvait faire sa toilette ni pendant que les pensées obsédantes la préoccupaient, ni immédiatement après de sorte qu’elle s’était accoutumée à attendre un temps déterminé après chaque retour de l’idée obsédante.
 
 <!-- id: freud-01-07-0030 -->
-
-<a id="freud-01-07-0030"></a>
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
@@ -349,8 +289,6 @@ Obs. X. — Folie du doute, crainte des papiers. — Une jeune femme, qui avait 
 
 <!-- id: freud-01-07-0031 -->
 
-<a id="freud-01-07-0031"></a>
-
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
@@ -359,8 +297,6 @@ Obs. X. — Folie du doute, crainte des papiers. — Une jeune femme, qui avait 
 A force de se répéter sans cesse le nom de son bien-aimé, elle fut saisie par la peur que ce nom se serait glissé sous sa plume, qu’elle l’aurait tracé sur quelque bout de papier dans une minute pensive.[²](#freud-01-07-0039)
 
 <!-- id: freud-01-07-0039 -->
-
-<a id="freud-01-07-0039"></a>
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
@@ -379,7 +315,7 @@ A force de se répéter sans cesse le nom de son bien-aimé, elle fut saisie par
 > <!-- gw-note-anchor: freud-01-07-0031 -->
 > <!-- gw-note-head: freud-01-07-0039 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-07-0040"></a>Auf jedes weiße Blatt Papier möcht ich es schreiben:
+> Auf jedes weiße Blatt Papier möcht ich es schreiben:
 >
 > <!-- id: freud-01-07-0041 -->
 > <!-- gw-pages: 350 -->
@@ -388,11 +324,9 @@ A force de se répéter sans cesse le nom de son bien-aimé, elle fut saisie par
 > <!-- gw-note-anchor: freud-01-07-0031 -->
 > <!-- gw-note-head: freud-01-07-0039 -->
 > <!-- gw-type: note -->
-> <a id="freud-01-07-0041"></a>Dein ist mein Herz und soll es ewig, ewig bleiben.
+> Dein ist mein Herz und soll es ewig, ewig bleiben.
 
 <!-- id: freud-01-07-0032 -->
-
-<a id="freud-01-07-0032"></a>
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
@@ -403,8 +337,6 @@ Obs. XI. — Mysophobie. — Une femme qui se lavait les mains cent fois par jou
 
 <!-- id: freud-01-07-0033 -->
 
-<a id="freud-01-07-0033"></a>
-
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
 <!-- gw-order: 36 -->
@@ -413,8 +345,6 @@ Obs. XI. — Mysophobie. — Une femme qui se lavait les mains cent fois par jou
 Redressement. — C’était le cas de Lady Macbeth. Les lavages étaient symboliques et destinés à substituer la pureté physique à la pureté morale qu’elle regrettait avoir perdue. Elle se tourmentait de remords pour une infidélité conjugale dont elle avait décidé de chasser le souvenir. Elle se lavait aussi les parties génitales.
 
 <!-- id: freud-01-07-0034 -->
-
-<a id="freud-01-07-0034"></a>
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
@@ -425,8 +355,6 @@ Quant à la théorie de cette substitution, je me contenterai de répondre à tr
 
 <!-- id: freud-01-07-0035 -->
 
-<a id="freud-01-07-0035"></a>
-
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
@@ -435,8 +363,6 @@ Quant à la théorie de cette substitution, je me contenterai de répondre à tr
 ## 1° Comment cette substitution peut-elle se faire?
 
 <!-- id: freud-01-07-0036 -->
-
-<a id="freud-01-07-0036"></a>
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
@@ -447,8 +373,6 @@ Il semble qu’elle est l’expression d’une disposition psychique spéciale. 
 
 <!-- id: freud-01-07-0037 -->
 
-<a id="freud-01-07-0037"></a>
-
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
 <!-- gw-order: 40 -->
@@ -457,8 +381,6 @@ Il semble qu’elle est l’expression d’une disposition psychique spéciale. 
 ## 2° Quel est le motif de cette substitution?
 
 <!-- id: freud-01-07-0038 -->
-
-<a id="freud-01-07-0038"></a>
 
 <!-- gw-pages: 350,351 -->
 <!-- gw-status: read -->
@@ -469,8 +391,6 @@ Je crois qu’on peut l’envisager comme un acte de défense (Abwehr) du moi co
 
 <!-- id: freud-01-07-0042 -->
 
-<a id="freud-01-07-0042"></a>
-
 <!-- gw-pages: 351 -->
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
@@ -480,8 +400,6 @@ Je crois qu’on peut l’envisager comme un acte de défense (Abwehr) du moi co
 
 <!-- id: freud-01-07-0043 -->
 
-<a id="freud-01-07-0043"></a>
-
 <!-- gw-pages: 351 -->
 <!-- gw-status: read -->
 <!-- gw-order: 43 -->
@@ -490,8 +408,6 @@ Je crois qu’on peut l’envisager comme un acte de défense (Abwehr) du moi co
 On peut donner cette réponse en s’adressant à la théorie développée pour la genèse des symptômes hystériques par M. Breuer et moi.[³](#freud-01-07-0048) Ici je veux seulement remarquer que, par le fait même de la substitution, la disparition de l’état émotif devient impossible.
 
 <!-- id: freud-01-07-0048 -->
-
-<a id="freud-01-07-0048"></a>
 
 <!-- gw-pages: 351 -->
 <!-- gw-status: read -->
@@ -505,8 +421,6 @@ On peut donner cette réponse en s’adressant à la théorie développée pour 
 
 <!-- id: freud-01-07-0044 -->
 
-<a id="freud-01-07-0044"></a>
-
 <!-- gw-pages: 351 -->
 <!-- gw-status: read -->
 <!-- gw-order: 45 -->
@@ -515,8 +429,6 @@ On peut donner cette réponse en s’adressant à la théorie développée pour 
 ## II
 
 <!-- id: freud-01-07-0045 -->
-
-<a id="freud-01-07-0045"></a>
 
 <!-- gw-pages: 351 -->
 <!-- gw-status: read -->
@@ -527,8 +439,6 @@ A ces deux groupes d’obsessions vraies s’ajoute la classe des „phobies“,
 
 <!-- id: freud-01-07-0046 -->
 
-<a id="freud-01-07-0046"></a>
-
 <!-- gw-pages: 351 -->
 <!-- gw-status: read -->
 <!-- gw-order: 47 -->
@@ -537,8 +447,6 @@ A ces deux groupes d’obsessions vraies s’ajoute la classe des „phobies“,
 Mais ce n’est pas une différence capitale.
 
 <!-- id: freud-01-07-0047 -->
-
-<a id="freud-01-07-0047"></a>
 
 <!-- gw-pages: 351 -->
 <!-- gw-status: read -->
@@ -549,8 +457,6 @@ On peut discerner aussi parmi les phobies deux groupes, caractérisés par l’o
 
 <!-- id: freud-01-07-0049 -->
 
-<a id="freud-01-07-0049"></a>
-
 <!-- gw-pages: 352 -->
 <!-- gw-status: read -->
 <!-- gw-order: 49 -->
@@ -559,8 +465,6 @@ On peut discerner aussi parmi les phobies deux groupes, caractérisés par l’o
 Le mécanisme des phobies est tout à fait différent de celui des obsessions. Ce n’est plus le règne de la substitution. Ici on ne dévoile plus par l’analyse psychique une idée inconciliable, substituée. On ne trouve jamais autre chose que l’état émotif, anxieux, qui par une sorte d’élection a fait ressortir toutes les idées propres à devenir l’objet d’une phobie. Dans le cas de l’agoraphobie, etc., on recontre souvent le souvenir d’une attaque d’angoisse, et en vérité ce que redoute le malade c’est l’événement d’une telle attaque dans les conditions spéciales où il croit ne pouvoir y échapper.
 
 <!-- id: freud-01-07-0050 -->
-
-<a id="freud-01-07-0050"></a>
 
 <!-- gw-pages: 352 -->
 <!-- gw-status: read -->
@@ -571,8 +475,6 @@ L’angoisse de cet état émotif, qui est au fond des phobies, n’est pas dér
 
 <!-- id: freud-01-07-0051 -->
 
-<a id="freud-01-07-0051"></a>
-
 <!-- gw-pages: 352 -->
 <!-- gw-status: read -->
 <!-- gw-order: 51 -->
@@ -581,8 +483,6 @@ L’angoisse de cet état émotif, qui est au fond des phobies, n’est pas dér
 Eh bien j’espère pouvoir démontrer une autre fois qu’il y a lieu de constituer une névrose spéciale, la névrose anxieuse, de laquelle cet état émotif est le symptôme principal; je donnerai l’énumération de ses symptômes variés, et j’insisterai en ce qu’il faut différencier cette névrose de la neurasthénie, avec laquelle elle est maintenant confondue. Ainsi les phobies font partie de la névrose anxieuse, et elles sont presque toujours accompagnées d’autres symptômes de la même série.
 
 <!-- id: freud-01-07-0052 -->
-
-<a id="freud-01-07-0052"></a>
 
 <!-- gw-pages: 352 -->
 <!-- gw-status: read -->
@@ -593,8 +493,6 @@ La névrose anxieuse est d’origine sexuelle, elle aussi, autant que je puis vo
 
 <!-- id: freud-01-07-0053 -->
 
-<a id="freud-01-07-0053"></a>
-
 <!-- gw-pages: 352 -->
 <!-- gw-status: read -->
 <!-- gw-order: 53 -->
@@ -603,8 +501,6 @@ La névrose anxieuse est d’origine sexuelle, elle aussi, autant que je puis vo
 C’est dans de telles conditions extrêmement fréquentes, principalement pour la femme dans la société actuelle, que se développe la névrose anxieuse, de laquelle les phobies sont une manifestation psychique.
 
 <!-- id: freud-01-07-0054 -->
-
-<a id="freud-01-07-0054"></a>
 
 <!-- gw-pages: 353 -->
 <!-- gw-status: read -->

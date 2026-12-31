@@ -18,8 +18,6 @@ GW XIII, 437–438 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 <!-- id: freud-13-18-0001 -->
 
-<a id="freud-13-18-0001"></a>
-
 <!-- gw-pages: 437 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
@@ -28,8 +26,6 @@ GW XIII, 437–438 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 The Editor of this series must feel a special satisfaction in being able to issue as its opening volume this collection of the psycho-analytical writings of Professor James J. Putnam, the distinguished neurologist of Harvard University. Professor Putnam, who died in 1918 at the age of seventy-two, was not only the first American to interest himself in psycho-analysis, but soon became its most decided supporter and its most influential representative in America. In consequence of the established reputation which he had gained through his activities as a teacher, as well as through his important work in the domain of organic nervous disease, and thanks to the universal respect which his personality enjoyed, he was able to do perhaps more than anyone for the spread of psycho-analysis in his own country, and was able to protect it from aspersions which, on the other side of the Atlantic no less than this, would inevitably have been cast upon it. But all such reproaches were bound to be silenced when a man of Putnam’s lofty ethical standards and moral rectitude had ranged himself among the supporters of the new science and of the therapeutics based upon it.
 
 <!-- id: freud-13-18-0002 -->
-
-<a id="freud-13-18-0002"></a>
 
 <!-- gw-pages: 437,438 -->
 <!-- gw-status: read -->
@@ -40,8 +36,6 @@ The papers here collected into a single volume, which were written by Putnam bet
 
 <!-- id: freud-13-18-0003 -->
 
-<a id="freud-13-18-0003"></a>
-
 <!-- gw-pages: 438 -->
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
@@ -51,8 +45,6 @@ So it is not to be wondered at that a mind with such pre-eminently ethical and p
 
 <!-- id: freud-13-18-0004 -->
 
-<a id="freud-13-18-0004"></a>
-
 <!-- gw-pages: 438 -->
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
@@ -61,8 +53,6 @@ So it is not to be wondered at that a mind with such pre-eminently ethical and p
 It is our duty to express our thanks to the author’s widow, Mrs. Putnam, for her assistance with the manuscripts, with the copyrights, and with financial support, without all of which the publication of this volume would have been impossible. No English manuscripts were forthcoming in the case of the papers numbered VI, VII, and X. They have been translated into English by Dr. Katherine Jones from the German text which originated from Putnam himself.
 
 <!-- id: freud-13-18-0005 -->
-
-<a id="freud-13-18-0005"></a>
 
 <!-- gw-pages: 438 -->
 <!-- gw-status: read -->

@@ -267,6 +267,7 @@ body { font-family: var(--freud-elegant-serif); -webkit-font-smoothing: antialia
 .content main .freud-home-actions a:hover { filter: brightness(0.94); }
 
 .content main .knowledge-meta,
+.content main .seminar-links,
 .content main .knowledge-links {
   margin: 1.3em 0; padding-left: 14px; border-left: 2px solid var(--freud-elegant-border);
   color: var(--freud-elegant-muted); overflow-wrap: anywhere;
@@ -275,6 +276,10 @@ body { font-family: var(--freud-elegant-serif); -webkit-font-smoothing: antialia
 .content main .knowledge-links p {
   margin: 0.3em 0; font: 14px/1.85 var(--freud-elegant-sans); text-align: left;
 }
+.content main .seminar-links { font: 14px/1.8 var(--freud-elegant-sans); text-align: left; }
+.content main .seminar-links summary { cursor: pointer; }
+.content main .seminar-links ul { margin: 0.25em 0; padding: 0; list-style: none; }
+.content main .seminar-links li { margin: 0.25em 0; }
 .content main a[id^="kb-"] { scroll-margin-top: var(--freud-reading-offset); }
 .content main .knowledge-topics p { display: flex; flex-wrap: wrap; gap: 0.35em 1.3em; }
 
@@ -350,7 +355,7 @@ body { font-family: var(--freud-elegant-serif); -webkit-font-smoothing: antialia
 @media print {
   html[class] { --freud-elegant-bg: #fff; --freud-elegant-text: #000; --freud-elegant-muted: #444; --freud-elegant-soft: #f5f5f5; --freud-elegant-surface: #fff; --freud-elegant-accent: #326891; --freud-headline: #000; --freud-comment: #000; --freud-editorial-surface: #f0f0f0; --freud-elegant-border: #ccc; --freud-elegant-strong-border: #999; --freud-color-scheme: light; }
   .reading-controls, #mdbook-menu-bar .reading-controls, .freud-sidebar-brand, .freud-home-actions, .nav-wrapper,
-  .freud-nav-overlay { display: none !important; }
+  .freud-nav-overlay, .content main .seminar-links { display: none !important; }
   #mdbook-page-wrapper.page-wrapper { margin-inline-end: 0; }
   .content main { max-width: none; min-height: 0; padding: 0; font-size: 12pt; }
   .content main .parallel-paragraph { break-inside: auto; }

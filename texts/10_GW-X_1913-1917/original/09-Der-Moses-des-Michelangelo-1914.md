@@ -14,8 +14,6 @@ GW X, 171–201 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n18
 
 <!-- id: freud-10-09-0001 -->
 
-<a id="freud-10-09-0001"></a>
-
 <!-- gw-pages: 172 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
@@ -24,8 +22,6 @@ GW X, 171–201 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n18
 Ich schicke voraus, daß ich kein Kunstkenner bin, sondern Laie. Ich habe oft bemerkt, daß mich der Inhalt eines Kunstwerkes stärker anzieht als dessen formale und technische Eigenschaften, auf welche doch der Künstler in erster Linie Wert legt. Für viele Mittel und manche Wirkungen der Kunst fehlt mir eigentlich das richtige Verständnis. Ich muß dies sagen, um mir eine nachsichtige Beurteilung meines Versuches zu sichern.
 
 <!-- id: freud-10-09-0002 -->
-
-<a id="freud-10-09-0002"></a>
 
 <!-- gw-pages: 172 -->
 <!-- gw-status: collated -->
@@ -36,8 +32,6 @@ Aber Kunstwerke üben eine starke Wirkung auf mich aus, insbesondere Dichtungen 
 
 <!-- id: freud-10-09-0003 -->
 
-<a id="freud-10-09-0003"></a>
-
 <!-- gw-pages: 173 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
@@ -46,8 +40,6 @@ Aber Kunstwerke üben eine starke Wirkung auf mich aus, insbesondere Dichtungen 
 Ich bin dabei auf die anscheinend paradoxe Tatsache aufmerksam geworden, daß gerade einige der großartigsten und überwältigendsten Kunstschöpfungen unserem Verständnis dunkel geblieben sind. Man bewundert sie, man fühlt sich von ihnen bezwungen, aber man weiß nicht zu sagen, was sie vorstellen. Ich bin nicht belesen genug, um zu wissen, ob dies schon bemerkt worden ist, oder ob nicht ein Ästhetiker gefunden hat, solche Ratlosigkeit unseres begreifenden Verstandes sei sogar eine notwendige Bedingung für die höchsten Wirkungen, die ein Kunstwerk hervorrufen soll. Ich könnte mich nur schwer entschließen, an diese Bedingung zu glauben.
 
 <!-- id: freud-10-09-0004 -->
-
-<a id="freud-10-09-0004"></a>
 
 <!-- gw-pages: 173,174 -->
 <!-- gw-status: collated -->
@@ -58,8 +50,6 @@ Nicht etwa daß die Kunstkenner oder Enthusiasten keine Worte fänden, wenn sie 
 
 <!-- id: freud-10-09-0005 -->
 
-<a id="freud-10-09-0005"></a>
-
 <!-- gw-pages: 174 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
@@ -68,8 +58,6 @@ Nicht etwa daß die Kunstkenner oder Enthusiasten keine Worte fänden, wenn sie 
 Nun denke man an den Hamlet, das über dreihundert Jahre alte Meisterstück Shakespeares.[¹](#freud-10-09-0066) Ich verfolge die psychoanalytische Literatur und schließe mich der Behauptung an, daß erst die Psychoanalyse durch die Zurückführung des Stoffes auf das Ödipus-Thema das Rätsel der Wirkung dieser Tragödie gelöst hat. Aber vorher, welche Überfülle von verschiedenen, miteinander unverträglichen Deutungsversuchen, welche Auswahl von Meinungen über den Charakter des Helden und die Absichten des Dichters! Hat Shakespeare unsere Teilnahme für einen Kranken in Anspruch genommen oder für einen unzulänglichen Minderwertigen, oder für einen Idealisten, der nur zu gut ist für die reale Welt? Und wie viele dieser Deutungen lassen uns so kalt, daß sie für die Erklärung der Wirkung der Dichtung nichts leisten können, und uns eher darauf verweisen, deren Zauber allein auf den Eindruck der Gedanken und den Glanz der Sprache zu begründen! Und doch, sprechen nicht gerade diese Bemühungen dafür, daß ein Bedürfnis verspürt wird, eine weitere Quelle dieser Wirkung aufzufinden?
 
 <!-- id: freud-10-09-0066 -->
-
-<a id="freud-10-09-0066"></a>
 
 <!-- gw-pages: 174 -->
 <!-- gw-status: collated -->
@@ -83,8 +71,6 @@ Nun denke man an den Hamlet, das über dreihundert Jahre alte Meisterstück Shak
 
 <!-- id: freud-10-09-0006 -->
 
-<a id="freud-10-09-0006"></a>
-
 <!-- gw-pages: 174,175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
@@ -93,8 +79,6 @@ Nun denke man an den Hamlet, das über dreihundert Jahre alte Meisterstück Shak
 Ein anderes dieser rätselvollen und großartigen Kunstwerke ist die Marmorstatue des Moses, in der Kirche von S. Pietro in Vincoli zu Rom von Michelangelo aufgestellt, bekanntlich nur ein Teilstück jenes riesigen Grabdenkmals, welches der Künstler für den gewaltigen Papstherrn Julius II. errichten sollte.[²](#freud-10-09-0067) Ich freue mich jedesmal, wenn ich eine Äußerung über diese Gestalt lese wie: sie sei „die Krone der modernen Skulptur“ (Herman Grimm). Denn ich habe von keinem Bildwerk je eine stärkere Wirkung erfahren. Wie oft bin ich die steile Treppe vom unschönen Corso Cavour hinaufgestiegen zu dem einsamen Platz, auf dem die verlassene Kirche steht, habe immer versucht, dem verächtlichzürnenden Blick des Heros standzuhalten, und manchmal habe ich mich dann behutsam aus dem Halbdunkel des Innenraumes geschlichen, als gehörte ich selbst zu dem Gesindel, auf das sein Auge gerichtet ist, das keine Überzeugung festhalten kann, das. nicht warten und nicht vertrauen will und jubelt, wenn es die Illusion des Götzenbildes wieder bekommen hat.
 
 <!-- id: freud-10-09-0067 -->
-
-<a id="freud-10-09-0067"></a>
 
 <!-- gw-pages: 174 -->
 <!-- gw-status: collated -->
@@ -108,8 +92,6 @@ Ein anderes dieser rätselvollen und großartigen Kunstwerke ist die Marmorstatu
 
 <!-- id: freud-10-09-0008 -->
 
-<a id="freud-10-09-0008"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
@@ -118,8 +100,6 @@ Ein anderes dieser rätselvollen und großartigen Kunstwerke ist die Marmorstatu
 Aber warum nenne ich diese Statue rätselvoll? Es besteht nicht der leiseste Zweifel, daß sie Moses darstellt, den Gesetzgeber der Juden, der die Tafeln mit den heiligen Geboten hält. Soviel ist sicher, aber auch nichts darüber hinaus. Ganz kürzlich erst (1912) hat ein Kunstschriftsteller (Max Sauerlandt) den Ausspruch machen können: „Über kein Kunstwerk der Welt sind so widersprechende Urteile gefällt worden wie über diesen panköpfigen Moses. Schon die einfache Interpretation der Figur bewegt sich in vollkommenen Widersprüchen ...“ An der Hand einer Zusammenstellung, die nur um fünf Jahre zurückliegt, werde ich darlegen, welche Zweifel sich an die Auffassung der Figur des Moses knüpfen, und es wird nicht schwer sein zu zeigen, daß hinter ihnen das Wesentliche und Beste zum Verständnis dieses Kunstwerkes verhüllt liegt.[³](#freud-10-09-0068)
 
 <!-- id: freud-10-09-0068 -->
-
-<a id="freud-10-09-0068"></a>
 
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
@@ -133,8 +113,6 @@ Aber warum nenne ich diese Statue rätselvoll? Es besteht nicht der leiseste Zwe
 
 <!-- id: freud-10-09-0009 -->
 
-<a id="freud-10-09-0009"></a>
-
 <!-- gw-pages: 175 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
@@ -143,8 +121,6 @@ Aber warum nenne ich diese Statue rätselvoll? Es besteht nicht der leiseste Zwe
 ## I
 
 <!-- id: freud-10-09-0010 -->
-
-<a id="freud-10-09-0010"></a>
 
 <!-- gw-pages: 175,176 -->
 <!-- gw-status: collated -->
@@ -155,8 +131,6 @@ Der Moses des Michelangelo ist sitzend dargestellt, den Rumpf nach vorne gericht
 
 <!-- id: freud-10-09-0011 -->
 
-<a id="freud-10-09-0011"></a>
-
 <!-- gw-pages: 176,177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
@@ -165,8 +139,6 @@ Der Moses des Michelangelo ist sitzend dargestellt, den Rumpf nach vorne gericht
 Wenn die Beschreibungen nicht übereinstimmen, werden wir uns über die Verschiedenheit in der Auffassung einzelner Züge der Statue nicht verwundern. Ich meine zwar, wir können den Gesichtsausdruck des Moses nicht besser charakterisieren als Thode, der eine „Mischung von Zorn, Schmerz und Verachtung“ aus ihm las, „den Zorn in den dräuend zusammengezogenen Augenbrauen, den Schmerz in dem Blick der Augen, die Verachtung in der vorgeschobenen Unterlippe und den herabgezogenen Mundwinkeln“. Aber andere Bewunderer müssen mit anderen Augen gesehen haben. So hatte Dupaty geurteilt: Ce front auguste semble n’être qu'un voile transparent, qui couvre à peine un esprit immense.[⁴](#freud-10-09-0069) Dagegen meint Lübke: „In dem Kopfe würde man vergebens den Ausdruck höherer Intelligenz suchen; nichts als die Fähigkeit eines ungeheuren Zornes, einer alles durchsetzenden Energie spricht sich in der zusammengedrängten Stirne aus.“ Noch weiter entfernt sich in der Deutung des Gesichtsausdruckes Guillaume (1875), der keine Erregung darin fand, „nur stolze Einfachheit, beseelte Würde, Energie des Glaubens. Moses’ Blick gehe in die Zukunft, er sehe die Dauer seiner Rasse, die Unveränderlichkeit seines Gesetzes voraus“. Ähnlich läßt Müntz „die Blicke Moses’ weit über das Menschengeschlecht hinschweifen; sie seien auf die Mysterien gerichtet, die er als Einziger gewahrt hat“. Ja, für Steinmann ist dieser Moses „nicht mehr der starre Gesetzgeber, nicht mehr der fürchterliche Feind der Sünde mit dem Jehovazorn, sondern der königliche Priester, welchen das Alter nicht berühren darf, der segnend und weissagend, den Abglanz der Ewigkeit auf der Stirne, von seinem Volke den letzten Abschied nimmt“.
 
 <!-- id: freud-10-09-0069 -->
-
-<a id="freud-10-09-0069"></a>
 
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
@@ -180,8 +152,6 @@ Wenn die Beschreibungen nicht übereinstimmen, werden wir uns über die Verschie
 
 <!-- id: freud-10-09-0012 -->
 
-<a id="freud-10-09-0012"></a>
-
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
@@ -190,8 +160,6 @@ Wenn die Beschreibungen nicht übereinstimmen, werden wir uns über die Verschie
 Es hat noch andere gegeben, denen der Moses des Michelangelo überhaupt nichts sagte, und die ehrlich genug waren, es zu äußern. So ein Rezensent in der „Quarterly Review“ 1858: „There is an absence of meaning in the general conception, which precludes the idea of a self-sufficing whole...“ Und man ist erstaunt zu erfahren, daß noch andere nichts an dem Moses zu bewundern fanden, sondern sich auflehnten gegen ihn, die Brutalität der Gestalt anklagten und die Tierähnlichkeit des Kopfes.
 
 <!-- id: freud-10-09-0013 -->
-
-<a id="freud-10-09-0013"></a>
 
 <!-- gw-pages: 177 -->
 <!-- gw-status: collated -->
@@ -202,8 +170,6 @@ Hat der Meister wirklich so undeutliche oder zweideutige Schrift in den Stein ge
 
 <!-- id: freud-10-09-0014 -->
 
-<a id="freud-10-09-0014"></a>
-
 <!-- gw-pages: 177,178 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
@@ -212,8 +178,6 @@ Hat der Meister wirklich so undeutliche oder zweideutige Schrift in den Stein ge
 Es erhebt sich aber eine andere Frage, welcher sich die erwähnten Unsicherheiten leicht unterordnen. Hat Michelangelo in diesem Moses ein „zeitloses Charakter- und Stimmungsbild“ schaffen wollen oder hat er den Helden in einem bestimmten, dann aber höchst bedeutsamen Moment seines Lebens dargestellt? Eine Mehrzahl von Beurteilern entscheidet sich für das letztere und weiß auch die Szene aus dem Leben Moses’ anzugeben, welche der Künstler für die Ewigkeit festgebannt hat. Es handelt sich hier um die Herabkunft vom Sinai, woselbst er die Gesetzestafeln von Gott in Empfang genommen hat, und um die Wahrnehmung, daß die Juden unterdes ein goldenes Kalb gemacht haben, das sie jubelnd umtanzen. Auf dieses Bild ist sein Blick gerichtet, dieser Anblick ruft die Empfindungen hervor, die in seinen Mienen ausgedrückt sind und die gewaltige Gestalt alsbald in die heftigste Aktion versetzen werden. Michelangelo hat den Moment der letzten Zögerung, der Ruhe vor dem Sturm, zur Darstellung gewählt; im nächsten wird Moses aufspringen — der linke Fuß ist schon vom Boden abgehoben — die Tafeln zu Boden schmettern und seinen Grimm über die Abtrünnigen entladen.
 
 <!-- id: freud-10-09-0015 -->
-
-<a id="freud-10-09-0015"></a>
 
 <!-- gw-pages: 178 -->
 <!-- gw-status: collated -->
@@ -224,8 +188,6 @@ In Einzelheiten dieser Deutung weichen auch deren Vertreter voneinander ab.
 
 <!-- id: freud-10-09-0016 -->
 
-<a id="freud-10-09-0016"></a>
-
 <!-- gw-pages: 178 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
@@ -234,8 +196,6 @@ In Einzelheiten dieser Deutung weichen auch deren Vertreter voneinander ab.
 Jak. Burkhardt: „Moses scheint in dem Momente dargestellt, da er die Verehrung des goldenen Kalbes erblickt und aufspringen will. Es lebt in seiner Gestalt die Vorbereitung zu einer gewaltigen Bewegung, wie man sie von der physischen Macht, mit der er ausgestattet ist, nur mit Zittern erwarten mag.“
 
 <!-- id: freud-10-09-0017 -->
-
-<a id="freud-10-09-0017"></a>
 
 <!-- gw-pages: 178 -->
 <!-- gw-status: collated -->
@@ -246,8 +206,6 @@ W. Lübke: „Als sähen die blitzenden Augen eben den Frevel der Verehrung des 
 
 <!-- id: freud-10-09-0018 -->
 
-<a id="freud-10-09-0018"></a>
-
 <!-- gw-pages: 178,179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
@@ -256,8 +214,6 @@ W. Lübke: „Als sähen die blitzenden Augen eben den Frevel der Verehrung des 
 Springer schließt sich dieser Ansicht an, nicht ohne ein Bedenken vorzutragen, welches weiterhin noch unsere Aufmerksamkeit beanspruchen wird: „Durchglüht von Kraft und Eifer kämpft der Held nur mühsam die innere Erregung nieder... Man denkt daher unwillkürlich an eine dramatische Szene und meint, Moses sei in dem Augenblick dargestellt, wie er die Verehrung des goldenen Kalbes erblickt und im Zorn aufspringen will. Diese Vermutung trifft zwar schwerlich die wahre Absicht des Künstlers, da ja Moses, wie die übrigen fünf sitzenden Statuen des Oberbaues[⁵](#freud-10-09-0070) vorwiegend dekorativ wirken sollte; sie darf aber als ein glänzendes Zeugnis für die Lebensfülle und das persönliche Wesen der Mosesgestalt gelten.“
 
 <!-- id: freud-10-09-0070 -->
-
-<a id="freud-10-09-0070"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
@@ -271,8 +227,6 @@ Springer schließt sich dieser Ansicht an, nicht ohne ein Bedenken vorzutragen, 
 
 <!-- id: freud-10-09-0019 -->
 
-<a id="freud-10-09-0019"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 23 -->
@@ -281,8 +235,6 @@ Springer schließt sich dieser Ansicht an, nicht ohne ein Bedenken vorzutragen, 
 Einige Autoren, die sich nicht gerade für die Szene des goldenen Kalbes entscheiden, treffen doch mit dieser Deutung in dem wesentlichen Punkte zusammen, daß dieser Moses im Begriffe sei aufzuspringen und zur Tat überzugehen.
 
 <!-- id: freud-10-09-0020 -->
-
-<a id="freud-10-09-0020"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
@@ -293,8 +245,6 @@ Herman Grimm: „Eine Hoheit erfüllt sie (diese Gestalt), ein Selbstbewußtsein
 
 <!-- id: freud-10-09-0021 -->
 
-<a id="freud-10-09-0021"></a>
-
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
@@ -303,8 +253,6 @@ Herman Grimm: „Eine Hoheit erfüllt sie (diese Gestalt), ein Selbstbewußtsein
 Heath Wilson sagt, Moses’ Aufmerksamkeit sei durch etwas erregt, er sei im Begriffe aufzuspringen, doch zögere er noch. Der Blick, in dem Entrüstung und Verachtung gemischt seien, könne sich noch in Mitleid verändern.
 
 <!-- id: freud-10-09-0022 -->
-
-<a id="freud-10-09-0022"></a>
 
 <!-- gw-pages: 179 -->
 <!-- gw-status: collated -->
@@ -315,8 +263,6 @@ Wölfflin spricht von „gehemmter Bewegung“. Der Hemmungsgrund liegt hier im 
 
 <!-- id: freud-10-09-0023 -->
 
-<a id="freud-10-09-0023"></a>
-
 <!-- gw-pages: 179,180 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 27 -->
@@ -325,8 +271,6 @@ Wölfflin spricht von „gehemmter Bewegung“. Der Hemmungsgrund liegt hier im 
 Am eingehendsten hat C. Justi die Deutung auf die Wahrnehmung des goldenen Kalbes begründet und sonst nicht beachtete Einzelheiten der Statue in Zusammenhang mit dieser Auffassung gebracht. Er lenkt unseren Blick auf die in der Tat auffällige Stellung der beiden Gesetzestafeln, welche im Begriffe seien, auf den Steinsitz herabzugleiten: „Er (Moses) könnte also entweder in der Richtung des Lärmes schauen mit dem Ausdruck böser Ahnungen, oder es wäre der Anblick des Gräuels selbst, der ihn wie ein betäubender Schlag trifft. Durchbebt von Abscheu und Schmerz hat er sich niedergelassen.[⁶](#freud-10-09-0071) Er war auf dem Berge vierzig Tage und Nächte geblieben, also ermüdet. Das Ungeheure, ein großes Schicksal, Verbrechen, selbst ein Glück kann zwar in einem Augenblick wahrgenommen, aber nicht gefaßt werden nach Wesen, Tiefe, Folgen. Einen Augenblick scheint ihm sein Werk zerstört, er verzweifelt an diesem Volke. In solchen Augenblicken verrät sich der innere Aufruhr in unwillkürlichen kleinen Bewegungen. Er läßt die beiden Tafeln, die er in der Rechten hielt, auf den Steinsitz herabrutschen, sie sind über Eck zu stehen gekommen, vom Unterarm an die Seite der Brust gedrückt. Die Hand aber fährt an Brust und Bart, bei der Wendung des Halses nach rechts muß sie den Bart nach der linken Seite ziehen und die Symmetrie dieser breiten männlichen Zierde aufheben; es sieht aus, als spielten die Finger mit dem Bart, wie der zivilisierte Mensch in der Aufregung mit der Uhrkette. Die Linke gräbt sich in den Rock am Bauch (im alten Testament sind die Eingeweide Sitz der Affekte). Aber das linke Bein ist bereits zurückgezogen und das rechte vorgesetzt; im nächsten Augenblick wird er auffahren, die psychische Kraft von der Empfindung auf den Willen überspringen, der rechte Arm sich bewegen, die Tafeln werden zu Boden fallen und Ströme Blutes die Schmach des Abfalls sühnen ... .“ „Es ist hier noch nicht der Spannungsmoment der Tat. Noch waltet der Seelenschmerz fast lähmend.“
 
 <!-- id: freud-10-09-0071 -->
-
-<a id="freud-10-09-0071"></a>
 
 <!-- gw-pages: 180 -->
 <!-- gw-status: collated -->
@@ -340,8 +284,6 @@ Am eingehendsten hat C. Justi die Deutung auf die Wahrnehmung des goldenen Kalbe
 
 <!-- id: freud-10-09-0024 -->
 
-<a id="freud-10-09-0024"></a>
-
 <!-- gw-pages: 180,181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
@@ -351,8 +293,6 @@ Ganz ähnlich äußert sich Fritz Knapp; nur daß er die Eingangssituation dem v
 
 <!-- id: freud-10-09-0025 -->
 
-<a id="freud-10-09-0025"></a>
-
 <!-- gw-pages: 181,182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
@@ -361,8 +301,6 @@ Ganz ähnlich äußert sich Fritz Knapp; nur daß er die Eingangssituation dem v
 Wir werden nicht in Abrede stellen, daß Deutungsversuche wie die letzterwähnten von Justi und Knapp etwas ungemein Ansprechendes haben. Sie verdanken diese Wirkung dem Umstande, daß sie nicht bei dem Gesamteindruck der Gestalt stehen bleiben, sondern einzelne Charaktere derselben würdigen, welche man sonst, von der Allgemeinwirkung überwältigt und gleichsam gelähmt, zu beachten versäumt. Die entschiedene Seitenwendung von Kopf und Augen der im übrigen nach vorne gerichteten Figur stimmt gut zu der Annahme, daß dort etwas erblickt wird, was plötzlich die Aufmerksamkeit des Ruhenden auf sich zieht. Der vom Boden abgehobene Fuß läßt kaum eine andere Deutung zu, als die einer Vorbereitung zum Aufspringen,[⁷](#freud-10-09-0072) und die ganz sonderbare Haltung der Tafeln, die doch etwas hochheiliges sind und nicht wie ein beliebiges Beiwerk irgendwie im Raum untergebracht werden dürfen, findet ihre gute Aufklärung in der Annahme, sie glitten infolge der Erregung ihres Trägers herab und würden dann zu Boden fallen. So wüßten wir also, daß diese Statue des Moses einen bestimmten bedeutsamen Moment aus dem Leben des Mannes darstellt, und wären auch nicht in Gefahr, diesen Moment zu verkennen.
 
 <!-- id: freud-10-09-0072 -->
-
-<a id="freud-10-09-0072"></a>
 
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
@@ -376,8 +314,6 @@ Wir werden nicht in Abrede stellen, daß Deutungsversuche wie die letzterwähnte
 
 <!-- id: freud-10-09-0026 -->
 
-<a id="freud-10-09-0026"></a>
-
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
@@ -386,8 +322,6 @@ Wir werden nicht in Abrede stellen, daß Deutungsversuche wie die letzterwähnte
 Allein zwei Bemerkungen von Thode entreißen uns wieder, was wir schon zu besitzen glaubten. Dieser Beobachter sagt, er sehe die Tafeln nicht herabgleiten, sondern „fest verharren“. Er konstatiert „die ruhig feste Haltung der rechten Hand auf den aufgestemmten Tafeln“. Blicken wir selbst hin, so müssen wir Thode ohne Rückhalt recht geben. Die Tafeln sind festgestellt und nicht in Gefahr zu gleiten. Die rechte Hand stützt sie oder stützt sich auf sie. Dadurch ist ihre Aufstellung zwar nicht erklärt, aber sie wird für die Deutung von Justi und anderen unverwendbar.
 
 <!-- id: freud-10-09-0027 -->
-
-<a id="freud-10-09-0027"></a>
 
 <!-- gw-pages: 182 -->
 <!-- gw-status: collated -->
@@ -398,8 +332,6 @@ Eine zweite Bemerkung trifft noch entscheidender. Thode mahnt daran, daß „die
 
 <!-- id: freud-10-09-0028 -->
 
-<a id="freud-10-09-0028"></a>
-
 <!-- gw-pages: 182,183 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 34 -->
@@ -408,8 +340,6 @@ Eine zweite Bemerkung trifft noch entscheidender. Thode mahnt daran, daß „die
 Machen wir uns dies Bedenken Thodes zu eigen; ich meine, wir werden seine Kraft noch steigern können. Der Moses sollte mit fünf (in einem späteren Entwurf drei) anderen Statuen das Postament des Grabmals zieren. Sein nächstes Gegenstück hätte ein Paulus werden sollen. Zwei der anderen, die Vita activa und contemplativa sind als Lea und Rahel an dem heute vorhandenen, kläglich verkümmerten Monument ausgeführt worden, allerdings stehend. Diese Zugehörigkeit des Moses zu einem Ensemble macht die Annahme unmöglich, daß die Figur in dem Beschauer die Erwartung erwecken solle, sie werde nun gleich von ihrem Sitze aufspringen, etwa davonstürmen und auf eigene Faust Lärm schlagen. Wenn die anderen Figuren nicht gerade auch in der Vorbereitung zu so heftiger Aktion dargestellt waren, — was sehr unwahrscheinlich ist, — so würde es den übelsten Eindruck machen, wenn gerade die eine uns die Illusion geben könnte, sie werde ihren Platz und ihre Genossen verlassen, also sich ihrer Aufgabe im Gefüge des Denkmals entziehen. Das ergäbe eine grobe Inkohärenz, die man dem großen Künstler nicht ohne die äußerste Nötigung zumuten dürfte. Eine in solcher Art davonstürmende Figur wäre mit der Stimmung, welche das ganze Grabmonument erwecken soll, aufs äußerste unverträglich.
 
 <!-- id: freud-10-09-0029 -->
-
-<a id="freud-10-09-0029"></a>
 
 <!-- gw-pages: 183 -->
 <!-- gw-status: collated -->
@@ -420,8 +350,6 @@ Also dieser Moses darf nicht aufspringen wollen, er muß in hehrer Ruhe verharre
 
 <!-- id: freud-10-09-0030 -->
 
-<a id="freud-10-09-0030"></a>
-
 <!-- gw-pages: 183,184 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
@@ -430,8 +358,6 @@ Also dieser Moses darf nicht aufspringen wollen, er muß in hehrer Ruhe verharre
 Wenn wir aber die Deutung der Statue mit dem Moment vor dem losbrechenden Zorn beim Anblick des Götzenbildes aufgeben müssen, so bleibt uns wenig mehr übrig als eine der Auffassungen anzunehmen, welche in diesem Moses ein Charakterbild erkennen wollen. Am ehesten von Willkür frei und am besten auf die Analyse der Bewegungsmotive der Gestalt gestützt erscheint dann das Urteil von Thode: „Hier, wie immer, ist es ihm um die Gestaltung eines Charaktertypus zu tun. Er schafft das Bild eines leidenschaftlichen Führers der Menschheit, der, seiner göttlichen gesetzgebenden Aufgabe bewußt, dem unverständigen Widerstand der Menschen begegnet. Einen solchen Mann der Tat zu kennzeichnen, gab es kein anderes Mittel, als die Energie des Willens zu verdeutlichen, und dies war möglich durch die Veranschaulichung einer die scheinbare Ruhe durchdringenden Bewegung, wie sie in der Wendung des Kopfes, der Anspannung der Muskeln, der Stellung des linken Beines sich äußert. Es sind dieselben Erscheinungen wie bei dem vir activus der Medicikapelle Giuliano. Diese allgemeine Charakteristik wird weiter vertieft durch die Hervorhebung des Konfliktes, in welchen ein solcher die Menschheit gestaltender Genius zu der Allgemeinheit tritt: die Affekte des Zornes, der Verachtung, des Schmerzes gelangen zu typischem Ausdruck. Ohne diesen war das Wesen eines solchen Übermenschen nicht zu verdeutlichen. Nicht ein Historienbild, sondern einen Charaktertypus unüberwindlicher Energie, welche die widerstrebende Welt bändigt, hat Michelangelo geschaffen, die in der Bibel gegebenen Züge, die eigenen inneren Erlebnisse, Eindrücke der Persönlichkeit Julius’, und wie ich glaube auch solche der Savonarolaschen Kampfestätigkeit gestaltend.“
 
 <!-- id: freud-10-09-0031 -->
-
-<a id="freud-10-09-0031"></a>
 
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
@@ -442,8 +368,6 @@ In die Nähe dieser Ausführungen kann man etwa die Bemerkung von Knackfuß rüc
 
 <!-- id: freud-10-09-0032 -->
 
-<a id="freud-10-09-0032"></a>
-
 <!-- gw-pages: 184 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 38 -->
@@ -452,8 +376,6 @@ In die Nähe dieser Ausführungen kann man etwa die Bemerkung von Knackfuß rüc
 Ich finde nichts in mir, was sich gegen die Erklärung von Thode sträuben würde, aber ich vermisse irgend etwas. Vielleicht, daß sich ein Bedürfnis äußert nach einer innigeren Beziehung zwischen dem Seelenzustand des Helden und dem in seiner Haltung ausgedrückten Gegensatz von „scheinbarer Ruhe“ und „innerer Bewegtheit“,
 
 <!-- id: freud-10-09-0033 -->
-
-<a id="freud-10-09-0033"></a>
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
@@ -464,8 +386,6 @@ Ich finde nichts in mir, was sich gegen die Erklärung von Thode sträuben würd
 
 <!-- id: freud-10-09-0034 -->
 
-<a id="freud-10-09-0034"></a>
-
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 40 -->
@@ -475,8 +395,6 @@ Lange bevor ich etwas von der Psychoanalyse hören konnte, erfuhr ich, daß ein 
 
 <!-- id: freud-10-09-0036 -->
 
-<a id="freud-10-09-0036"></a>
-
 <!-- gw-pages: 185,186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
@@ -485,8 +403,6 @@ Lange bevor ich etwas von der Psychoanalyse hören konnte, erfuhr ich, daß ein 
 An zwei Stellen der Mosesfigur finden sich nun Details, die bisher nicht beachtet, ja eigentlich noch nicht richtig beschrieben worden sind. Sie betreffen die Haltung der rechten Hand und die Stellung der beiden Tafeln. Man darf sagen, daß diese Hand in sehr eigentümlicher, gezwungener, Erklärung heischender Weise zwischen den Tafeln und dem — Bart des zürnenden Helden vermittelt. Es ist gesagt worden, daß sie mit den Fingern im Barte wühlt, mit den Strängen desselben spielt, während sie sich mit dem Kleinfingerrand auf die Tafeln stützt. Aber dies trifft offenbar nicht zu. Es verlohnt sich, sorgfältiger ins Auge zu fassen, was die Finger dieser rechten Hand tun, und den mächtigen Bart, zu dem sie in Beziehung treten, genau zu beschreiben.[⁸](#freud-10-09-0073)
 
 <!-- id: freud-10-09-0073 -->
-
-<a id="freud-10-09-0073"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
@@ -505,8 +421,6 @@ Der Moses des Michelangelo · Imago 1946 · GW X, Tafel
 
 <!-- id: freud-10-09-0037 -->
 
-<a id="freud-10-09-0037"></a>
-
 <!-- gw-pages: 186 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
@@ -515,8 +429,6 @@ Der Moses des Michelangelo · Imago 1946 · GW X, Tafel
 Man sieht dann mit aller Deutlichkeit: Der Daumen dieser Hand ist versteckt, der Zeigefinger und dieser allein ist mit dem Bart in wirksamer Berührung. Er drückt sich so tief in die weichen Haarmassen ein, daß sie ober und unter ihm (kopfwärts und bauchwärts vom drückenden Finger) über sein Niveau hervorquellen. Die anderen drei Finger stemmen sich, in den kleinen Gelenken gebeugt, an die Brustwand, sie werden von der äußersten rechten Flechte des Bartes, die über sie hinwegsetzt, bloß gestreift. Sie haben sich dem Barte sozusagen entzogen. Man kann also nicht sagen, die rechte Hand spiele mit dem Bart oder wühle in ihm; nichts anderes ist richtig, als daß der eine Zeigefinger über einen Teil des Bartes gelegt ist und eine tiefe Rinne in ihm hervorruft. Mit einem Finger auf seinen Bart drücken, ist gewiß eine sonderbare und schwer verständliche Geste.
 
 <!-- id: freud-10-09-0038 -->
-
-<a id="freud-10-09-0038"></a>
 
 <!-- gw-pages: 186,187 -->
 <!-- gw-status: collated -->
@@ -527,8 +439,6 @@ Der viel bewunderte Bart des Moses läuft von Wangen, Oberlippe und Kinn in eine
 
 <!-- id: freud-10-09-0039 -->
 
-<a id="freud-10-09-0039"></a>
-
 <!-- gw-pages: 187 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 45 -->
@@ -537,8 +447,6 @@ Der viel bewunderte Bart des Moses läuft von Wangen, Oberlippe und Kinn in eine
 Ich gebe mich keiner Täuschung über die Einsichtlichkeit meiner Beschreibung hin und getraue mich keines Urteils darüber, ob uns der Künstler die Auflösung jenes Knotens im Bart wirklich leicht gemacht hat. Aber über diesen Zweifel hinweg bleibt die Tatsache bestehen, daß der Druck des Zeigefingers der rechten Hand hauptsächlich Haarstränge der linken Barthälfte betrifft, und daß durch diese übergreifende Einwirkung der Bart zurückgehalten wird, die Wendung des Kopfes und Blickes nach der linken Seite mitzumachen. Nun darf man fragen, was diese Anordnung bedeuten soll und welchen Motiven sie ihr Dasein verdankt. Wenn es wirklich Rücksichten der Linienführung und Raumausfüllung waren, die den Künstler dazu bewogen haben, die herabwallende Bartmasse des nach links schauenden Moses nach rechts herüber zu streichen, wie sonderbar ungeeignet erscheint als Mittel hiefür der Druck des einen Fingers? Und wer, der aus irgend einem Grund seinen Bart auf die andere Seite gedrängt hat, würde dann darauf verfallen, durch den Druck eines Fingers die eine Barthälfte über der anderen zu fixieren? Vielleicht aber bedeuten diese im Grunde geringfügigen Züge nichts und wir zerbrechen uns den Kopf über Dinge, die dem Künstler gleichgültig waren?
 
 <!-- id: freud-10-09-0040 -->
-
-<a id="freud-10-09-0040"></a>
 
 <!-- gw-pages: 188 -->
 <!-- gw-status: collated -->
@@ -549,8 +457,6 @@ Setzen wir unter der Voraussetzung fort, daß auch diese Details eine Bedeutung 
 
 <!-- id: freud-10-09-0041 -->
 
-<a id="freud-10-09-0041"></a>
-
 <!-- gw-pages: 188,189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
@@ -559,8 +465,6 @@ Setzen wir unter der Voraussetzung fort, daß auch diese Details eine Bedeutung 
 So hätten wir also eine Rückbewegung der rechten Hand erschlossen. Die eine Annahme nötigt uns andere wie unvermeidlich auf. Unsere Phantasie vervollständigt den Vorgang, von dem die durch die Bartspur bezeugte Bewegung ein Stück ist, und führt uns zwanglos zur Auffassung zurück, welche den ruhenden Moses durch den Lärm des Volkes und den Anblick des goldenen Kalbes aufschrecken läßt. Er saß ruhig da, den Kopf mit dem herabwallenden Bart nach vorne gerichtet, die Hand hatte wahrscheinlich nichts mit dem Barte zu tun. Da schlägt das Geräusch an sein Ohr, er wendet Kopf und Blick nach der Richtung, aus der die Störung kommt, erschaut die Szene und versteht sie. Nun packen ihn Zorn und Empörung, er möchte aufspringen, die Frevler bestrafen, vernichten. Die Wut, die sich von ihrem Objekt noch entfernt weiß, richtet sich unterdes als Geste gegen den eigenen Leib. Die ungeduldige, zur Tat bereite Hand greift nach vorne in den Bart, welcher der Wendung des Kopfes gefolgt war, preßt ihn mit eisernem Griffe zwischen Daumen und Handfläche mit den zusammenschließenden Fingern, eine Gebärde von einer Kraft und Heftigkeit, die an andere Darstellungen Michelangelos erinnern mag. Dann aber tritt, wir wissen noch nicht wie und warum, eine Änderung ein, die vorgestreckte, in den Bart versenkte Hand wird eilig zurückgezogen, ihr Griff gibt den Bart frei, die Finger lösen sich von ihm, aber so tief waren sie in ihn eingegraben, daß sie bei ihrem Rückzug einen mächtigen Strang von der linken Seite nach rechts herüberziehen, wo er unter dem Druck des einen, längsten und obersten Fingers die rechten Bartflechten überlagern muß. Und diese neue Stellung, die nur durch die Ableitung aus der ihr vorhergehenden verständlich ist, wird jetzt festgehalten.
 
 <!-- id: freud-10-09-0042 -->
-
-<a id="freud-10-09-0042"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -571,8 +475,6 @@ Es ist Zeit, uns zu besinnen. Wir haben angenommen, daß die rechte Hand zuerst 
 
 <!-- id: freud-10-09-0043 -->
 
-<a id="freud-10-09-0043"></a>
-
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 49 -->
@@ -582,8 +484,6 @@ Das sind nun wirklich neue Schwierigkeiten. Allerdings gehört die rechte Hand z
 
 <!-- id: freud-10-09-0044 -->
 
-<a id="freud-10-09-0044"></a>
-
 <!-- gw-pages: 189,190 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 50 -->
@@ -592,8 +492,6 @@ Das sind nun wirklich neue Schwierigkeiten. Allerdings gehört die rechte Hand z
 An diesen Tafeln ist einiges zu bemerken, was bisher der Beobachtung nicht wert gefunden wurde.[⁹](#freud-10-09-0075) Man sagte: Die Hand stützt sich auf die Tafeln oder: die Hand stützt die Tafeln. Man sieht auch ohneweiters die beiden rechteckigen, aneinander gelegten Tafeln auf der Kante stehen. Schaut man näher zu, so findet man, daß der untere Rand der Tafeln anders gebildet ist als der obere, schräg nach vorne geneigte. Dieser obere ist geradlinig begrenzt, der untere aber zeigt in seinem vordern Anteil einen Vorsprung wie ein Horn, und gerade mit diesem Vorsprung berühren die Tafeln den Steinsitz. Was kann die Bedeutung dieses Details sein, welches übrigens an einem großen Gipsabguß in der Sammlung der Wiener Akademie der bildenden Künste ganz unrichtig wiedergegeben ist? Es ist kaum zweifelhaft, daß dieses Horn den der Schrift nach oberen Rand der Tafeln auszeichnen soll. Nur der obere Rand solcher rechteckigen Tafeln pflegt abgerundet oder ausgeschweift zu sein. Die Tafeln stehen also hier auf dem Kopf. Das ist nun eine sonderbare Behandlung so heiliger Gegenstände. Sie sind auf den Kopf gestellt und werden fast auf einer Spitze balanciert. Welches formale Moment kann bei dieser Gestaltung mitwirken? Oder soll auch dieses Detail dem Künstler gleichgültig gewesen sein?
 
 <!-- id: freud-10-09-0075 -->
-
-<a id="freud-10-09-0075"></a>
 
 <!-- gw-pages: 189 -->
 <!-- gw-status: collated -->
@@ -606,8 +504,6 @@ An diesen Tafeln ist einiges zu bemerken, was bisher der Beobachtung nicht wert 
 > [9)](#freud-10-09-0044) Siehe das Detail Figur D.
 
 <!-- id: freud-10-09-0045 -->
-
-<a id="freud-10-09-0045"></a>
 
 <!-- gw-pages: 190,191,192 -->
 <!-- gw-status: collated -->
@@ -628,8 +524,6 @@ Fig. 2 und Fig. 3 · GW X, 192
 
 <!-- id: freud-10-09-0046 -->
 
-<a id="freud-10-09-0046"></a>
-
 <!-- gw-pages: 192,193 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
@@ -638,8 +532,6 @@ Fig. 2 und Fig. 3 · GW X, 192
 Ich habe mir von Künstlerhand drei Zeichnungen machen lassen, welche meine Beschreibung verdeutlichen sollen. Die dritte derselben gibt die Statue wieder, wie wir sie sehen; die beiden anderen stellen die Vorstadien dar, welche meine Deutung postuliert, die erste das der Ruhe, die zweite das der höchsten Spannung, der Bereitschaft zum Aufspringen, der Abwendung der Hand von den Tafeln und des beginnenden Herabgleitens derselben. Es ist nun bemerkenswert, wie die beiden von meinem Zeichner ergänzten Darstellungen die unzutreffenden Beschreibungen früherer Autoren zu Ehren bringen. Ein Zeitgenosse Michelangelos, Condivi, sagte: „Moses, der Herzog und Kapitän der Hebräer, sitzt in der Stellung eines sinnenden Weisen, hält unter dem rechten Arm die Gesetzestafeln und stützt mit der linken Hand das Kinn (!), wie einer, der müde und voll von Sorgen.“ Das ist nun an der Statue Michelangelos nicht zu sehen, aber es deckt sich fast mit der Annahme, welche der ersten Zeichnung zugrunde liegt. W. Lübke hatte wie andere Beobachter geschrieben: „Erschüttert greift er mit der Rechten in den herrlich herabflutenden Bart...“ Das ist nun unrichtig, wenn man es auf die Abbildung der Statue bezieht, trifft aber für unsere zweite Zeichnung zu. Justi und Knapp haben, wie erwähnt, gesehen, daß die Tafeln im Herabgleiten sind und in der Gefahr schweben, zu zerbrechen. Sie mußten sich von Thode berichtigen lassen, daß die Tafeln durch die rechte Hand sicher fixiert seien, aber sie hätten recht, wenn sie nicht die Statue, sondern unser mittleres Stadium beschreiben würden. Man könnte fast meinen, diese Autoren hätten sich von dem Gesichtsbild der Statue frei gemacht und hätten unwissentlich eine Analyse der Bewegungsmotive derselben begonnen, durch welche sie zu denselben Anforderungen geführt wurden, wie wir sie bewußter und ausdrücklicher aufgestellt haben.
 
 <!-- id: freud-10-09-0047 -->
-
-<a id="freud-10-09-0047"></a>
 
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
@@ -650,8 +542,6 @@ Ich habe mir von Künstlerhand drei Zeichnungen machen lassen, welche meine Besc
 
 <!-- id: freud-10-09-0048 -->
 
-<a id="freud-10-09-0048"></a>
-
 <!-- gw-pages: 193,194 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
@@ -660,8 +550,6 @@ Ich habe mir von Künstlerhand drei Zeichnungen machen lassen, welche meine Besc
 Wenn ich nicht irre, wird es uns jetzt gestattet sein, die Früchte unserer Bemühung zu ernten. Wir haben gehört, wie vielen, die unter dem Eindruck der Statue standen, sich die Deutung aufgedrängt hat, sie stelle Moses dar unter der Einwirkung des Anblicks, daß sein Volk abgefallen sei und um ein Götzenbild tanze. Aber diese Deutung mußte aufgegeben werden, denn sie fand ihre Fortsetzung in der Erwartung, er werde im nächsten Moment aufspringen, die Tafeln zertrümmern und das Werk der Rache vollbringen. Dies widersprach aber der Bestimmung der Statue als Teilstück des Grabdenkmals Julius II. neben drei oder fünf anderen sitzenden Figuren. Wir dürfen nun diese verlassene Deutung wieder aufnehmen, denn unser Moses wird nicht aufspringen und die Tafeln nicht von sich schleudern. Was wir an ihm sehen, ist nicht die Einleitung zu einer gewaltsamen Aktion, sondern der Rest einer abgelaufenen Bewegung. Er wollte es in einem Anfall von Zorn, aufspringen, Rache nehmen, an die Tafeln vergessen, aber er hat die Versuchung überwunden, er wird jetzt so sitzen bleiben in gebändigter Wut, in mit Verachtung gemischtem Schmerz. Er wird auch die Tafeln nicht wegwerfen, daß sie am Stein zerschellen, denn gerade ihretwegen hat er seinen Zorn bezwungen, zu ihrer Rettung seine Leidenschaft beherrscht. Als er sich seiner leidenschaftlichen Empörung überließ, mußte er die Tafeln vernachlässigen, die Hand, die sie trug, von ihnen abziehen. Da begannen sie herabzugleiten, gerieten in Gefahr zu zerbrechen. Das mahnte ihn. Er gedachte seiner Mission und verzichtete für sie auf die Befriedigung seines Affekts. Seine Hand fuhr zurück und rettete die sinkenden Tafeln, noch ehe sie fallen konnten. In dieser Stellung blieb er verharrend, und so hat ihn Michelangelo als Wächter des Grabmals dargestellt.
 
 <!-- id: freud-10-09-0049 -->
-
-<a id="freud-10-09-0049"></a>
 
 <!-- gw-pages: 194,195 -->
 <!-- gw-status: collated -->
@@ -672,8 +560,6 @@ Eine dreifache Schichtung drückt sich in seiner Figur in vertikaler Richtung au
 
 <!-- id: freud-10-09-0050 -->
 
-<a id="freud-10-09-0050"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
@@ -682,8 +568,6 @@ Eine dreifache Schichtung drückt sich in seiner Figur in vertikaler Richtung au
 Nun wird man uns aber entgegenhalten: Das ist also doch nicht der Moses der Bibel, der wirklich in Zorn geriet und die Tafeln hinwarf, daß sie zerbrachen. Das wäre ein ganz anderer Moses von der Empfindung des Künstlers, der sich dabei herausgenommen hätte, den heiligen Text zu emendieren und den Charakter des göttlichen Mannes zu verfälschen. Dürfen wir Michelangelo diese Freiheit zumuten, die vielleicht nicht weit von einem Frevel am Heiligen liegt?
 
 <!-- id: freud-10-09-0051 -->
-
-<a id="freud-10-09-0051"></a>
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
@@ -694,8 +578,6 @@ Die Stelle der Heiligen Schrift, in welcher das Benehmen Moses’ bei der Szene 
 
 <!-- id: freud-10-09-0052 -->
 
-<a id="freud-10-09-0052"></a>
-
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 59 -->
@@ -704,8 +586,6 @@ Die Stelle der Heiligen Schrift, in welcher das Benehmen Moses’ bei der Szene 
 (II. B. Kap. 32.) „7) Der Herr sprach aber zu Mose: Geh’, steig hinab; denn dein Volk, das du aus Ägyptenland geführt hast, hat’s verderbt. 8) Sie sind schnell von dem Wege getreten, den ich ihnen geboten habe. Sie haben sich ein gegossen Kalb gemacht, und haben’s angebetet, und ihm geopfert, und gesagt: Das sind deine Götter, Israel, die dich aus Ägyptenland geführt haben. 9) Und der Herr sprach zu Mose: Ich sehe, daß es ein halsstarrig Volk ist. 10) Und nun laß mich, daß mein Zorn über sie ergrimme, und sie vertilge; so will ich dich zum großen Volk machen. 11) Mose aber flehte vor dem Herrn, seinem Gott und sprach: Ach, Herr, warum will dein Zorn ergrimmen über dein Volk, das du mit großer Kraft und starker Hand hast aus Ägyptenland geführt? . . .
 
 <!-- id: freud-10-09-0053 -->
-
-<a id="freud-10-09-0053"></a>
 
 <!-- gw-pages: 195,196 -->
 <!-- gw-status: collated -->
@@ -716,8 +596,6 @@ Die Stelle der Heiligen Schrift, in welcher das Benehmen Moses’ bei der Szene 
 
 <!-- id: freud-10-09-0054 -->
 
-<a id="freud-10-09-0054"></a>
-
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
@@ -726,8 +604,6 @@ Die Stelle der Heiligen Schrift, in welcher das Benehmen Moses’ bei der Szene 
 ... 30) Des Morgens sprach Mose zum Volk: Ihr habt eine große Sünde getan; nun will ich hinaufsteigen zu dem Herrn, ob ich vielleicht eure Sünde versöhnen möge. 31) Als nun Mose wieder zum Herrn kam, sprach er: Ach, das Volk hat eine große Sünde getan, und haben sich güldene Götter gemacht. 32) Nun vergib ihnen ihre Sünde; wo nicht, so tilge mich auch aus deinem Buch, das du geschrieben hast. 33) Der Herr sprach zu Mose: Was? Ich will den aus meinem Buch tilgen, der an mir sündiget. 34) So gehe nun hin und führe das Volk, dahin ich dir gesagt habe. Siehe, mein Engel soll vor dir hergehen. Ich werde ihre Sünde wohl heimsuchen, wenn meine Zeit kommt heimzusuchen. 35) Also strafte der Herr das Volk, daß sie das Kalb hatten gemacht, welches Aaron gemacht hatte.“
 
 <!-- id: freud-10-09-0055 -->
-
-<a id="freud-10-09-0055"></a>
 
 <!-- gw-pages: 196,197 -->
 <!-- gw-status: collated -->
@@ -738,8 +614,6 @@ Unter dem Einfluß der modernen Bibelkritik wird es uns unmöglich, diese Stelle
 
 <!-- id: freud-10-09-0056 -->
 
-<a id="freud-10-09-0056"></a>
-
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 63 -->
@@ -748,8 +622,6 @@ Unter dem Einfluß der modernen Bibelkritik wird es uns unmöglich, diese Stelle
 Für die Menschen der Renaissance gab es solche kritische Einstellung zum Bibeltexte natürlich nicht, sie mußten den Bericht als einen zusammenhängenden auffassen und fanden dann wohl, daß er der darstellenden Kunst keine gute Anknüpfung bot. Der Moses der Bibelstelle war von dem Götzendienst des Volkes bereits unterrichtet worden, hatte sich auf die Seite der Milde und Verzeihung gestellt und erlag dann doch einem plötzlichen Wutanfall, als er des goldenen Kalbes und der tanzenden Menge ansichtig wurde. Es wäre also nicht zu verwundern, wenn der Künstler, der die Reaktion des Helden auf diese schmerzliche Überraschung darstellen wollte, sich aus inneren Motiven von dem Bibeltext unabhängig gemacht hätte. Auch war solche Abweichung vom Wortlaut der Heiligen Schrift aus geringeren Motiven keineswegs ungewöhnlich oder dem Künstler versagt. Ein berühmtes Gemälde des Parmigianino in seiner Vaterstadt zeigt uns den Moses, wie er auf der Höhe eines Berges sitzend die Tafeln zu Boden schleudert, obwohl der Bibelvers ausdrücklich besagt: er zerbrach sie am Fuße des Berges. Schon die Darstellung eines sitzenden Moses findet keinen Anhalt am Bibeltext und scheint eher jenen Beurteilern recht zu geben, welche annahmen, daß die Statue Michelangelos kein bestimmtes Moment aus dem Leben des Helden festzuhalten beabsichtige.
 
 <!-- id: freud-10-09-0057 -->
-
-<a id="freud-10-09-0057"></a>
 
 <!-- gw-pages: 197,198 -->
 <!-- gw-status: collated -->
@@ -760,8 +632,6 @@ Wichtiger als die Untreue gegen den heiligen Text ist wohl die Umwandlung, die M
 
 <!-- id: freud-10-09-0059 -->
 
-<a id="freud-10-09-0059"></a>
-
 <!-- gw-pages: 198,199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
@@ -770,8 +640,6 @@ Wichtiger als die Untreue gegen den heiligen Text ist wohl die Umwandlung, die M
 Hier darf die Deutung der Statue Michelangelos ihr Ende erreichen. Man kann noch die Frage aufwerfen, welche Motive in dem Künstler tätig waren, als er den Moses, und zwar einen so umgewandelten Moses, für das Grabdenkmal des Papstes Julius II. bestimmte. Von vielen Seiten wurde übereinstimmend darauf hingewiesen, daß diese Motive in dem Charakter des Papstes und im Verhältnis des Künstlers zu ihm zu suchen seien. Julius II. war Michelangelo darin verwandt, daß er Großes und Gewaltiges zu verwirklichen suchte, vor allem das Große der Dimension. Er war ein Mann der Tat, sein Ziel war angebbar, er strebte nach der Einigung Italiens unter der Herrschaft des Papsttums. Was erst mehrere Jahrhunderte später einem Zusammenwirken von anderen Mächten gelingen sollte, das wollte er allein erreichen, ein Einzelner in der kurzen Spanne Zeit und Herrschaft, die ihm gegönnt war, ungeduldig mit gewalttätigen Mitteln. Er wußte Michelangelo als seinesgleichen zu schätzen, aber er ließ ihn oft leiden unter seinem Jähzorn und seiner Rücksichtslosigkeit. Der Künstler war sich der gleichen Heftigkeit des Strebens bewußt und mag als tiefer blickender Grübler die Erfolglosigkeit geahnt haben, zu der sie beide verurteilt waren. So brachte er seinen Moses an dem Denkmal des Papstes an, nicht ohne Vorwurf gegen den Verstorbenen, zur Mahnung für sich selbst, sich mit dieser Kritik über die eigene Natur erhebend.
 
 <!-- id: freud-10-09-0060 -->
-
-<a id="freud-10-09-0060"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
@@ -782,8 +650,6 @@ Hier darf die Deutung der Statue Michelangelos ihr Ende erreichen. Man kann noch
 
 <!-- id: freud-10-09-0061 -->
 
-<a id="freud-10-09-0061"></a>
-
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
@@ -792,8 +658,6 @@ Hier darf die Deutung der Statue Michelangelos ihr Ende erreichen. Man kann noch
 Im Jahre 1863 hat ein Engländer W. Watkiss Lloyd dem Moses von Michelangelo ein kleines Büchlein gewidmet.[¹⁰](#freud-10-09-0078) Als es mir gelang, dieser Schrift von 46 Seiten habhaft zu werden, nahm ich ihren Inhalt mit gemischten Empfindungen zur Kenntnis. Es war eine Gelegenheit, wieder an der eigenen Person zu erfahren, was für unwürdige infantile Motive zu unserer Arbeit im Dienste einer großen Sache beizutragen pflegen. Ich bedauerte, daß Lloyd so vieles vorweg genommen hatte, was mir als Ergebnis meiner eigenen Bemühung wertvoll war, und erst in zweiter Instanz konnte ich mich über die unerwartete Bestätigung freuen. An einem entscheidenden Punkte trennen sich allerdings unsere Wege.
 
 <!-- id: freud-10-09-0078 -->
-
-<a id="freud-10-09-0078"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
@@ -807,8 +671,6 @@ Im Jahre 1863 hat ein Engländer W. Watkiss Lloyd dem Moses von Michelangelo ein
 
 <!-- id: freud-10-09-0062 -->
 
-<a id="freud-10-09-0062"></a>
-
 <!-- gw-pages: 199,200 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 69 -->
@@ -817,8 +679,6 @@ Im Jahre 1863 hat ein Engländer W. Watkiss Lloyd dem Moses von Michelangelo ein
 Lloyd hat zuerst bemerkt, daß die gewöhnlichen Beschreibungen der Figur unrichtig sind, daß Moses nicht im Begriffe ist, aufzustehen,[¹¹](#freud-10-09-0079) daß die rechte Hand nicht in den Bart greift, daß nur deren Zeigefinger noch auf dem Barte ruht.[¹²](#freud-10-09-0080) Er hat auch, was weit mehr besagen will, eingesehen, daß die dargestellte Haltung der Gestalt nur durch die Rückbeziehung auf einen früheren, nicht dargestellten, Moment aufgeklärt werden kann, und daß das Herüberziehen der linken Bartstränge nach rechts andeuten solle, die rechte Hand und die linke Hälfte des Bartes seien vorher in inniger, natürlich vermittelter Beziehung gewesen. Aber er schlägt einen anderen Weg ein, um diese mit Notwendigkeit erschlossene Nachbarschaft wieder herzustellen, er läßt nicht die Hand in den Bart gefahren, sondern den Bart bei der Hand gewesen sein. Er erklärt, man müsse sich vorstellen, „der Kopf der Statue sei einen Moment vor der plötzlichen Störung voll nach rechts gewendet gewesen über der Hand, welche damals wie jetzt die Gesetztafeln hält“. Der Druck auf die Hohlhand (durch die Tafeln) läßt deren Finger sich natürlich unter den herabwallenden Locken öffnen, und die plötzliche Wendung des Kopfes nach der anderen Seite hat zur Folge, daß ein Teil der Haarstränge für einen Augenblick von der nicht bewegten Hand zurückgehalten wird und jene Haarguirlande bildet, die als Wegspur („wake“) verstanden werden soll.
 
 <!-- id: freud-10-09-0079 -->
-
-<a id="freud-10-09-0079"></a>
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
@@ -832,8 +692,6 @@ Lloyd hat zuerst bemerkt, daß die gewöhnlichen Beschreibungen der Figur unrich
 
 <!-- id: freud-10-09-0080 -->
 
-<a id="freud-10-09-0080"></a>
-
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
@@ -846,8 +704,6 @@ Lloyd hat zuerst bemerkt, daß die gewöhnlichen Beschreibungen der Figur unrich
 
 <!-- id: freud-10-09-0063 -->
 
-<a id="freud-10-09-0063"></a>
-
 <!-- gw-pages: 200 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 72 -->
@@ -857,8 +713,6 @@ Von der anderen Möglichkeit einer früheren Annäherung von rechter Hand und li
 
 <!-- id: freud-10-09-0064 -->
 
-<a id="freud-10-09-0064"></a>
-
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 73 -->
@@ -867,8 +721,6 @@ Von der anderen Möglichkeit einer früheren Annäherung von rechter Hand und li
 Es ist leicht zu sehen, worin die Versäumnis des Autors liegt. Er hat die Auffälligkeiten des Bartes richtig als Anzeichen einer abgelaufenen Bewegung gedeutet, es aber dann unterlassen, denselben Schluß auf die nicht weniger gezwungenen Einzelheiten in der Stellung der Tafeln anzuwenden. Er verwertet nur die Anzeichen vom Bart, nicht auch die von den Tafeln, deren Stellung er als die ursprüngliche hinnimmt. So verlegt er sich den Weg zu einer Auffassung wie die unsrige, welche durch die Wertung gewisser unscheinbarer Details zu einer überräschenden Deutung der ganzen Figur und ihrer Absichten gelangt.
 
 <!-- id: freud-10-09-0065 -->
-
-<a id="freud-10-09-0065"></a>
 
 <!-- gw-pages: 201 -->
 <!-- gw-status: collated -->
