@@ -33,28 +33,35 @@
   var root = document.documentElement;
   var originalPage = !location.pathname.includes("/translation/");
 
-  // Remember each reader entry independently. A visit via 原文 should not change
-  // how the next chapter opened via 中文译稿 is displayed.
-  function key(name) {
-    var side = name === "original" || name === "translation";
-    var group = side ? (originalPage ? "source-" : "bilingual-") : "";
-    return "freud-toggle-" + group + name;
-  }
-
-  function isEnabled(name) {
+  function isEnabled(name, restoring) {
     var stored;
-    try { stored = localStorage.getItem(key(name)); } catch (_) { /* Private browsing. */ }
+    try {
+      stored = localStorage.getItem("freud-toggle-" + name);
+      // Older readers saved the two entry points separately. Keep their
+      // defaults until the reader explicitly chooses a language combination.
+      if (stored === null && (name === "original" || name === "translation")) {
+        stored = localStorage.getItem("freud-toggle-" + (originalPage ? "source-" : "bilingual-") + name);
+      }
+    } catch (_) {
+      if (restoring) return !root.classList.contains(toggles[name]);
+    }
     if (stored != null) return stored === "true";
     return name !== "translation" || !originalPage;
   }
 
-  function applyToggle(name, enabled, remember) {
+  function applyToggle(name, enabled) {
     root.classList.toggle(toggles[name], !enabled);
     var input = document.querySelector('[data-freud-toggle="' + name + '"]');
     if (input) input.checked = enabled;
-    if (remember) {
-      try { localStorage.setItem(key(name), String(enabled)); } catch (_) { /* Session only. */ }
-    }
+  }
+
+  function rememberToggle(name) {
+    var names = name === "original" || name === "translation" ? ["original", "translation"] : [name];
+    try {
+      names.forEach(function (item) {
+        localStorage.setItem("freud-toggle-" + item, String(!root.classList.contains(toggles[item])));
+      });
+    } catch (_) { /* Session only. */ }
   }
 
   function setupToggles(panel) {
@@ -69,20 +76,19 @@
       var input = document.createElement("input");
       input.type = "checkbox";
       input.dataset.freudToggle = name;
-      input.checked = isEnabled(name);
       label.append(input, title);
       group.append(label);
-      applyToggle(name, input.checked);
       input.addEventListener("change", function () {
         // Keep the paragraph under the toolbar in place on long works.
         var section = document.elementsFromPoint(innerWidth / 2, 100).find(function (node) {
           return node.classList.contains("parallel-paragraph");
         });
         var before = section && section.getBoundingClientRect().top;
-        applyToggle(name, input.checked, true);
+        applyToggle(name, input.checked);
         if (root.classList.contains("hide-original") && root.classList.contains("hide-translation")) {
-          applyToggle(name === "original" ? "translation" : "original", true, true);
+          applyToggle(name === "original" ? "translation" : "original", true);
         }
+        rememberToggle(name);
         if (section && section.getClientRects().length) {
           window.scrollBy(0, section.getBoundingClientRect().top - before);
         }
@@ -93,45 +99,24 @@
     if (document.querySelector(".original-block") && document.querySelector(".translation-block")) {
       add("original", "原文");
       add("translation", "译文");
-      if (root.classList.contains("hide-original") && root.classList.contains("hide-translation")) {
-        applyToggle(originalPage ? "original" : "translation", true);
-      }
     }
     if (document.querySelector(".note-block")) add("notes", "注释");
     if (document.querySelector(".commentary-block")) add("commentary", "笔记");
     if (!group.childElementCount) group.remove();
-  }
 
-  function revealAnchor(hash) {
-    if (!hash) return;
-    var id;
-    try { id = decodeURIComponent(hash.slice(1)); } catch (_) { return; }
-    var target = document.getElementById(id);
-    if (!target) return;
-    var section = target.closest(".parallel-paragraph");
-    if (!section) return;
-    // Reveal deep links and footnotes without overwriting the saved preferences.
-    if (target === section) applyToggle(originalPage ? "original" : "translation", true);
-    if (section.dataset.type === "note" || target.closest(".note-block")) applyToggle("notes", true);
-    if (target.closest(".commentary-block")) applyToggle("commentary", true);
-    if (target.closest(".translation-block")) applyToggle("translation", true);
-    if (target.closest(".original-block")) applyToggle("original", true);
-    section.querySelectorAll("details.original-block").forEach(function (node) {
-      node.open = true;
+    function restoreDisplay(restoring) {
+      group.querySelectorAll("input").forEach(function (input) {
+        var name = input.dataset.freudToggle;
+        applyToggle(name, isEnabled(name, restoring));
+      });
+      if (root.classList.contains("hide-original") && root.classList.contains("hide-translation")) {
+        applyToggle(originalPage ? "original" : "translation", true);
+      }
+    }
+    restoreDisplay();
+    window.addEventListener("pageshow", function (event) {
+      if (event.persisted) restoreDisplay(true);
     });
-    if (shareState.active) updateShareControls();
-    target.scrollIntoView({ block: "start" });
-  }
-
-  function setupAnchorNavigation() {
-    window.addEventListener("hashchange", function () { revealAnchor(location.hash); });
-    // A repeated click on the current hash fires no hashchange event.
-    document.addEventListener("click", function (event) {
-      if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      var link = event.target.closest('a[href^="#"]');
-      if (link && link.hash === location.hash) revealAnchor(link.hash);
-    });
-    revealAnchor(location.hash);
   }
 
   function openNavigationSearch(query) {
@@ -1756,6 +1741,5 @@
     refineThemeMenu();
     if (location.pathname.endsWith("/print.html")) return;
     ensureToolPanel();
-    setupAnchorNavigation();
   });
 })();

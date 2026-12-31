@@ -48,6 +48,9 @@ async function test(page) {
     await page.mouse.click(point.x, point.y);
   };
 
+  await page.goto(work.href.replace("/translation/", "/original/"));
+  assert(await main.locator(".original-block").first().isVisible());
+  assert(await main.locator(".translation-block").first().isHidden());
   await page.goto(work.href);
   const originalBackground = await background();
   const white = "rgb(255, 255, 255)";
@@ -104,18 +107,25 @@ async function test(page) {
   assert(await page.locator("#freud-12-07-0092").isHidden());
 
   await page.goto(work.href + "#freud-12-07-0092");
+  await inView(page, "freud-12-07-0004");
+  assert(await page.locator("#freud-12-07-0092").isHidden());
+  await page.keyboard.press("Escape");
+  await settings.click();
+  assert(!await notes.isChecked());
+  await notes.check();
+  await settings.click();
   await inView(page, "freud-12-07-0092");
   // Hiding the note we landed on should leave us at the following paragraph.
-  await page.keyboard.press("Escape");
   await settings.click();
   await notes.uncheck();
   await settings.click();
   await inView(page, "freud-12-07-0004");
   await page.goto(work.href + "#freud-12-07-0098");
-  await inView(page, "freud-12-07-0098");
+  await inView(page, "freud-12-07-0049");
+  assert(await page.locator("#freud-12-07-0098").isHidden());
   await page.goto(work.href.replace("/translation/", "/original/"));
   assert(await main.locator(".original-block").first().isVisible());
-  assert(await main.locator(".translation-block").first().isHidden());
+  assert(await main.locator(".translation-block").first().isVisible());
   assert(await page.locator("#freud-12-07-0092").isHidden(), "Links must not change saved preferences");
   await page.keyboard.press("Escape");
   await button("退出电子书模式").click();
@@ -123,7 +133,7 @@ async function test(page) {
   assert(await id.isVisible());
   assert.match(await summary.innerText(), /freud-12-07-0001/);
   await settings.click();
-  assert(await original.isChecked() && !await translation.isChecked() && !await notes.isChecked());
+  assert(await original.isChecked() && await translation.isChecked() && !await notes.isChecked());
   await settings.click();
 
   await button("电子书模式").click();
@@ -418,6 +428,74 @@ async function testReaderAssets(page) {
   assert.deepEqual(failed, []);
 }
 
+async function testNavigationSettings(page) {
+  const settings = page.getByRole("button", { name: "设置", exact: true });
+  const display = name => page.locator('[data-freud-toggle="' + name + '"]');
+  const original = work.href.replace("/translation/", "/original/");
+  await page.goto(work.href);
+  for (const mode of ["scroll", "pages", "ordinary"]) {
+    for (const hide of ["original", "translation"]) {
+      const show = hide === "original" ? "translation" : "original";
+      const entry = (hide === "original" ? original : work.href) + "?mode=" + mode;
+      await openReader(page, entry, mode);
+      if (mode !== "ordinary") await page.keyboard.press("Escape");
+      await settings.click();
+      await display(show).check();
+      await display(hide).uncheck();
+      await display("notes").check();
+      if (mode === "scroll" && hide === "original") await page.getByRole("button", { name: "增大字号" }).click();
+      await settings.click();
+      if (mode !== "ordinary") await page.keyboard.press("Escape");
+
+      const preferences = () => page.evaluate(() => ({
+        settings: Array.from(document.querySelectorAll("#freud-ebook-options input"), el => el.checked),
+        classes: Array.from(document.documentElement.classList).filter(c => /^(hide-|freud-ink|freud-ebook$)/.test(c)).sort(),
+        size: getComputedStyle(document.querySelector("main")).fontSize,
+        stored: Object.fromEntries(Object.entries(localStorage).filter(([k]) => /^freud-(toggle-|ebook($|-flow|-size))/.test(k))),
+      }));
+      const before = await preferences();
+      const jump = async (from, to) => {
+        const link = page.locator("#freud-12-07-" + from + " ." + show + '-block a[href="#freud-12-07-' + to + '"]');
+        // Chromium's automation bounds can point at a different column.
+        const point = await link.evaluate(async el => {
+          const frame = () => new Promise(resolve => requestAnimationFrame(resolve));
+          await frame();
+          const main = document.querySelector("main");
+          if (document.documentElement.classList.contains("freud-ebook")) {
+            const step = main.getBoundingClientRect().width + parseFloat(getComputedStyle(main).columnGap);
+            const left = el.getClientRects()[0].left - main.getBoundingClientRect().left;
+            main.scrollLeft += Math.floor((left + 1) / step) * step;
+          } else el.scrollIntoView({ block: "center" });
+          await frame();
+          await frame();
+          const rect = el.getClientRects()[0];
+          const x = rect.left + rect.width / 2, y = rect.top + rect.height / 2;
+          return el.contains(document.elementFromPoint(x, y)) && { x, y };
+        });
+        assert(point, "Note link must be tappable");
+        await page.mouse.click(point.x, point.y);
+        await page.waitForURL("**#freud-12-07-" + to);
+        await inView(page, "freud-12-07-" + to);
+        assert.deepEqual(await preferences(), before, mode + ": link changed preferences with " + hide + " hidden");
+        assert(await page.locator("#freud-12-07-" + to + " ." + hide + "-block").isHidden());
+      };
+      await jump("0091", "0092");
+      await jump("0092", "0091");
+      await page.goBack();
+      await inView(page, "freud-12-07-0092");
+      assert.deepEqual(await preferences(), before, "Back must keep preferences");
+      await page.reload();
+      assert.deepEqual(await preferences(), before, "Loading a deep link must keep preferences");
+
+      const alternate = page.locator(".alternate-title a");
+      const url = await alternate.evaluate(el => el.href);
+      await alternate.evaluate(el => el.click());
+      await page.waitForURL(url);
+      assert.deepEqual(await preferences(), before, "Changing entries must keep explicit language settings");
+    }
+  }
+}
+
 async function run() {
   const webkitCards = process.argv.includes("--webkit-cards");
   const browser = await (webkitCards ? webkit : chromium).launch({
@@ -425,8 +503,8 @@ async function run() {
     executablePath: webkitCards ? undefined : process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined,
   });
   try {
-    const cards = [testCardNavigation, testMobileCardNavigation];
-    for (const check of webkitCards ? cards : [test, testProgress, ...cards, testReaderAssets]) {
+    const navigation = [testNavigationSettings, testCardNavigation, testMobileCardNavigation];
+    for (const check of webkitCards ? navigation : [test, testProgress, ...navigation, testReaderAssets]) {
       const context = await browser.newContext({
         colorScheme: "dark", viewport: { width: 320, height: 568 },
         hasTouch: check === testMobileCardNavigation, isMobile: check === testMobileCardNavigation,
@@ -435,7 +513,7 @@ async function run() {
       await check(await context.newPage());
       await context.close();
     }
-    console.log(webkitCards ? "WebKit knowledge card navigation checks passed" :
+    console.log(webkitCards ? "WebKit reader settings and knowledge card navigation checks passed" :
       "Freud e-book, reading progress and knowledge card navigation checks passed");
   } finally {
     await browser.close();
