@@ -4,9 +4,9 @@
 
 *Nachtragsband. Texte aus den Jahren 1885 bis 1938*（S. Fischer，1987）
 
-[原书目录](https://d-nb.info/880321830/04)共 98 项，这里收录 **64 项**原文初稿和对应的中文译稿，其中德文 63 项、英文 1 项。点击原题读原文，点击中文篇名读译稿。篇号按原书目录顺序编排，未收录的篇目保留空号。
+[原书目录](https://d-nb.info/880321830/04)共 98 项，这里收录 **80 项**原文初稿和对应的中文译稿，其中德文 78 项、英文 2 项。点击原题读原文，点击中文篇名读译稿。篇号按原书目录顺序编排，未另立双语篇目的条目见[逐项查考](#nb-review)。
 
-**原文待校订。** 各篇据手稿、原刊或早期印本等分篇转录。篇首列出底本和取材范围，段后的 ↗ 可打开对应影像。部分篇目为节选，例如[第 44 项“鼠人”病例笔记](#nb-44)仅收第二次会谈。“起页”取自原书目录，各段在 1987 年版中的印刷页码仍待核实。引用时请注明所据版本与段号。
+**原文待校订。** 各篇据手稿、印本或标明出处的电子转录本整理。篇首列出底本和取材范围，段后的 ↗ 可查看所据影像或转录页。部分篇目为节选，例如[第 44 项“鼠人”病例笔记](#nb-44)仅收第二次会谈。“起页”取自原书目录，各段在 1987 年版中的印刷页码仍待核实。引用时请注明所据版本与段号。
 
 <a id="parts"></a>
 
@@ -19,6 +19,7 @@
 | 序号 | 原题 | 中文译稿 | 目录纪年 | 起页 | 底本与范围 |
 | --- | --- | --- | --- | ---: | --- |
 | <a id="nb-01"></a>01 | [Bericht über meine mit Universitäts-Jubiläums-Reisestipendium unternommene Studienreise nach Paris und Berlin Oktober 1885–Ende März 1886](19_GW-Nachtragsband_1885-1938/original/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.md) | [我受领大学校庆游学津贴赴巴黎和柏林游学的报告（1885 年 10 月至 1886 年 3 月底）](19_GW-Nachtragsband_1885-1938/translation/01-Bericht-%C3%BCber-die-Studienreise-nach-Paris-und-Berlin-1886.md) | 1956 [1886] | 31 | 手稿 |
+| <a id="nb-02"></a>02 | [Habilitationsgesuch, Curriculum vitae, ›Lehrplan‹, Reisestipendiumsgesuch](19_GW-Nachtragsband_1885-1938/original/02-Habilitationsgesuch-und-weitere-Dokumente-1885.md) | [大学讲师资格申请书、个人履历、教学计划及游学津贴申请书](19_GW-Nachtragsband_1885-1938/translation/02-Habilitationsgesuch-und-weitere-Dokumente-1885.md) | 1960 [1885] | 45 | 手稿 · 四份文件 |
 | <a id="nb-03"></a>03 | [Vorwort des Übersetzers von J. M. Charcot, Leçons sur les maladies du système nerveux, faites à la Salpêtrière](19_GW-Nachtragsband_1885-1938/original/03-Vorwort-des-%C3%9Cbersetzers-zu-Charcots-Le%C3%A7ons-1886.md) | [J. M. 夏尔科《在萨尔佩特里耶尔医院讲授的神经系统疾病讲义》译者序](19_GW-Nachtragsband_1885-1938/translation/03-Vorwort-des-%C3%9Cbersetzers-zu-Charcots-Le%C3%A7ons-1886.md) | 1886 | 50 | 译者序 |
 | <a id="nb-04"></a>04 | [Beobachtung einer hochgradigen Hemianästhesie bei einem hysterischen Manne](19_GW-Nachtragsband_1885-1938/original/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.md) | [关于一个癔症男子重度偏身感觉缺失的观察](19_GW-Nachtragsband_1885-1938/translation/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.md) | 1886 | 54 | 仅本人部分 |
 | <a id="nb-05"></a>05 | [Referat über Averbeck, Die akute Neurasthenie](19_GW-Nachtragsband_1885-1938/original/05-Referat-%C3%BCber-Averbeck-Die-akute-Neurasthenie-1887.md) | [评阿韦尔贝克的《急性神经衰弱症》](19_GW-Nachtragsband_1885-1938/translation/05-Referat-%C3%BCber-Averbeck-Die-akute-Neurasthenie-1887.md) | 1887 | 65 | 原刊 |
@@ -40,6 +41,7 @@
 | <a id="nb-13"></a>13 | [Rezension von Auguste Forel, Der Hypnotismus](19_GW-Nachtragsband_1885-1938/original/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.md) | [评奥古斯特·福雷尔的《催眠术》](19_GW-Nachtragsband_1885-1938/translation/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.md) | 1889 | 123 | 原刊 |
 | <a id="nb-14"></a>14 | [Hypnose (in Bums Therapeutischem Lexikon)](19_GW-Nachtragsband_1885-1938/original/14-Hypnose-1891.md) | [催眠（布姆《治疗学词典》条目）](19_GW-Nachtragsband_1885-1938/translation/14-Hypnose-1891.md) | 1891 | 140 | 词典条目 |
 | <a id="nb-15"></a>15 | [Vorwort des Übersetzers zu J. M. Charcot, Leçons du mardi à la Salpêtrière](19_GW-Nachtragsband_1885-1938/original/15-Vorwort-des-%C3%9Cbersetzers-zu-J-M-Charcot-Le%C3%A7ons-du-mardi-%C3%A0-la-Salp%C3%AAtri%C3%A8re-1892-1894.md) | [J. M. 夏尔科《萨尔佩特里耶尔医院星期二讲课录》译者序](19_GW-Nachtragsband_1885-1938/translation/15-Vorwort-des-%C3%9Cbersetzers-zu-J-M-Charcot-Le%C3%A7ons-du-mardi-%C3%A0-la-Salp%C3%AAtri%C3%A8re-1892-1894.md) | 1892–94 | 153 | 译者序 |
+| <a id="nb-16"></a>16 | [Auszüge aus Freuds Anmerkungen zu seiner Übersetzung von Charcots Leçons du mardi](19_GW-Nachtragsband_1885-1938/original/16-Ausz%C3%BCge-aus-Freuds-Anmerkungen-zu-seiner-%C3%9Cbersetzung-von-Charcots-Le%C3%A7ons-du-mardi-1892-1894.md) | [弗洛伊德译夏尔科《星期二讲课录》所作注释选摘](19_GW-Nachtragsband_1885-1938/translation/16-Ausz%C3%BCge-aus-Freuds-Anmerkungen-zu-seiner-%C3%9Cbersetzung-von-Charcots-Le%C3%A7ons-du-mardi-1892-1894.md) | 1892–94 | 158 | 选录 · 14 处译者注 |
 
 [返回分部](#parts)
 
@@ -51,6 +53,9 @@
 | --- | --- | --- | --- | ---: | --- |
 | <a id="nb-18"></a>18 | [Vortrag. Über den psychischen Mechanismus hysterischer Phänomene](19_GW-Nachtragsband_1885-1938/original/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.md) | [论癔症现象的心理机制（讲演）](19_GW-Nachtragsband_1885-1938/translation/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.md) | 1893 | 181 | 本人修订的讲演稿 |
 | <a id="nb-20"></a>20 | [Vorwort zur zweiten Auflage [der Studien über Hysterie]](19_GW-Nachtragsband_1885-1938/original/20-Vorwort-zur-zweiten-Auflage-der-Studien-%C3%BCber-Hysterie-1908.md) | [《癔症研究》第二版序言（西格蒙德·弗洛伊德）](19_GW-Nachtragsband_1885-1938/translation/20-Vorwort-zur-zweiten-Auflage-der-Studien-%C3%BCber-Hysterie-1908.md) | 1908 | 219 | 仅本人署名部分 |
+| <a id="nb-23"></a>23 | [Anamnese »Nina R.«](19_GW-Nachtragsband_1885-1938/original/23-Anamnese-Nina-R-1891.md) | [“妮娜·R.”病史记录](19_GW-Nachtragsband_1885-1938/translation/23-Anamnese-Nina-R-1891.md) | 1978 [1891] | 313 | 德文转录本 · 有疑读 |
+| <a id="nb-24"></a>24 | [Krankengeschichte »Nina R.«](19_GW-Nachtragsband_1885-1938/original/24-Krankengeschichte-Nina-R-1893.md) | [“妮娜·R.”病历](19_GW-Nachtragsband_1885-1938/translation/24-Krankengeschichte-Nina-R-1893.md) | 1978 [1893] | 316 | 德文转录本 · 有疑读 |
+| <a id="nb-26"></a>26 | [Brief an Robert Binswanger](19_GW-Nachtragsband_1885-1938/original/26-Brief-an-Robert-Binswanger-1894.md) | [致罗伯特·宾斯旺格的信](19_GW-Nachtragsband_1885-1938/translation/26-Brief-an-Robert-Binswanger-1894.md) | 1978 [1894] | 321 | 德文转录本 · 已比对节录 |
 | <a id="nb-29"></a>29 | [Autoreferat des Vortrags ›Mechanismus der Zwangsvorstellungen und Phobien‹](19_GW-Nachtragsband_1885-1938/original/29-Autoreferat-des-Vortrags-Mechanismus-der-Zwangsvorstellungen-und-Phobien-1895.md) | [《强迫表象和恐怖症的机制》讲演自述](19_GW-Nachtragsband_1885-1938/translation/29-Autoreferat-des-Vortrags-Mechanismus-der-Zwangsvorstellungen-und-Phobien-1895.md) | 1895 | 352 | 自述摘要 |
 | <a id="nb-31"></a>31 | [Besprechung von P. J. Möbius, Die Migräne](19_GW-Nachtragsband_1885-1938/original/31-Besprechung-von-P-J-M%C3%B6bius-Die-Migr%C3%A4ne-1895.md) | [评 P. J. 默比乌斯的《偏头痛》](19_GW-Nachtragsband_1885-1938/translation/31-Besprechung-von-P-J-M%C3%B6bius-Die-Migr%C3%A4ne-1895.md) | 1895 | 360 | 原刊 |
 | <a id="nb-32"></a>32 | [Autobiographische Notiz](19_GW-Nachtragsband_1885-1938/original/32-Autobiographische-Notiz-1899.md) | [自传短记](19_GW-Nachtragsband_1885-1938/translation/32-Autobiographische-Notiz-1899.md) | 1901 [1899] | 370 | 自传条目 |
@@ -92,6 +97,7 @@
 | 序号 | 原题 | 中文译稿 | 目录纪年 | 起页 | 底本与范围 |
 | --- | --- | --- | --- | ---: | --- |
 | <a id="nb-44"></a>44 | [Originalnotizen zu einem Fall von Zwangsneurose (»Rattenmann«)](19_GW-Nachtragsband_1885-1938/original/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.md) | [一例强迫性神经症的原始笔记（“鼠人”）](19_GW-Nachtragsband_1885-1938/translation/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.md) | 1955 [1907–08] | 509 | 仅第二次会谈 |
+| <a id="nb-46"></a>46 | [Anhang. Brief an D. E. Oppenheim](19_GW-Nachtragsband_1885-1938/original/46-Brief-an-D-E-Oppenheim-1909.md) | [附录　致 D. E. 奥本海姆的信](19_GW-Nachtragsband_1885-1938/translation/46-Brief-an-D-E-Oppenheim-1909.md) | 1958 [1909] | 601 | 亲笔信复印件 |
 
 [返回分部](#parts)
 
@@ -106,6 +112,7 @@
 | <a id="nb-49"></a>49 | [Kindheitsträume mit spezieller Bedeutung](19_GW-Nachtragsband_1885-1938/original/49-Kindheitstr%C3%A4ume-mit-spezieller-Bedeutung-1913.md) | [具有特殊意义的童年梦](19_GW-Nachtragsband_1885-1938/translation/49-Kindheitstr%C3%A4ume-mit-spezieller-Bedeutung-1913.md) | 1913 | 613 | 原刊 |
 | <a id="nb-50"></a>50 | [Erfahrungen und Beispiele aus der analytischen Praxis](19_GW-Nachtragsband_1885-1938/original/50-Erfahrungen-und-Beispiele-aus-der-analytischen-Praxis-1913.md) | [分析实践中的经验和例子](19_GW-Nachtragsband_1885-1938/translation/50-Erfahrungen-und-Beispiele-aus-der-analytischen-Praxis-1913.md) | 1913 | 614 | 仅本人署名各则 |
 | <a id="nb-51"></a>51 | [Darstellung der »großen Leistung« im Traum](19_GW-Nachtragsband_1885-1938/original/51-Darstellung-der-gro%C3%9Fen-Leistung-im-Traum-1914.md) | [“大功业”在梦里的表现](19_GW-Nachtragsband_1885-1938/translation/51-Darstellung-der-gro%C3%9Fen-Leistung-im-Traum-1914.md) | 1914 | 620 | 原刊 |
+| <a id="nb-52"></a>52 | [Ergänzungen zur Traumlehre](19_GW-Nachtragsband_1885-1938/original/52-Erg%C3%A4nzungen-zur-Traumlehre-1920.md) | [梦学说的补充](19_GW-Nachtragsband_1885-1938/translation/52-Erg%C3%A4nzungen-zur-Traumlehre-1920.md) | 1920 | 622 | 原刊 · 有亲笔誊清稿 |
 
 [返回分部](#parts)
 
@@ -127,9 +134,12 @@
 | --- | --- | --- | --- | ---: | --- |
 | <a id="nb-54"></a>54 | [Psychopathische Personen auf der Bühne](19_GW-Nachtragsband_1885-1938/original/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.md) | [舞台上的精神病态人物](19_GW-Nachtragsband_1885-1938/translation/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.md) | 1942 [1905–06] | 655 | 手稿 |
 | <a id="nb-55"></a>55 | [Antwort auf eine Rundfrage Vom Lesen und von guten Büchern](19_GW-Nachtragsband_1885-1938/original/55-Antwort-auf-eine-Rundfrage-Vom-Lesen-und-von-guten-B%C3%BCchern-1906.md) | [答《关于读书和好书》的征询](19_GW-Nachtragsband_1885-1938/translation/55-Antwort-auf-eine-Rundfrage-Vom-Lesen-und-von-guten-B%C3%BCchern-1906.md) | 1906 | 662 | 原刊答复 |
+| <a id="nb-56"></a>56 | [Brief an Lytton Strachey](19_GW-Nachtragsband_1885-1938/original/56-Brief-an-Lytton-Strachey-1928.md) | [致利顿·斯特雷奇的信](19_GW-Nachtragsband_1885-1938/translation/56-Brief-an-Lytton-Strachey-1928.md) | 1967 [1928] | 665 | 亲笔信 · 收信人据内容考定 |
 | <a id="nb-57"></a>57 | [Auszug eines Briefs an Theodor Reik](19_GW-Nachtragsband_1885-1938/original/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.md) | [致特奥多尔·赖克的信摘录](19_GW-Nachtragsband_1885-1938/translation/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.md) | 1930 [1929] | 668 | 原刊信段 |
 | <a id="nb-58"></a>58 | [Brief an Siegfried Hessing](19_GW-Nachtragsband_1885-1938/original/58-Brief-an-Siegfried-Hessing-1932.md) | [致齐格弗里德·赫辛的信](19_GW-Nachtragsband_1885-1938/translation/58-Brief-an-Siegfried-Hessing-1932.md) | 1933 [1932] | 670 | 原刊信件 |
+| <a id="nb-59"></a>59 | [Brief an Juliette Boutonier](19_GW-Nachtragsband_1885-1938/original/59-Brief-an-Juliette-Boutonier-1930.md) | [致朱丽叶特·布托尼耶的信](19_GW-Nachtragsband_1885-1938/translation/59-Brief-an-Juliette-Boutonier-1930.md) | 1955 [1930] | 671 | 德文手稿影印 |
 | <a id="nb-61"></a>61 | [Brief an Thomas Mann](19_GW-Nachtragsband_1885-1938/original/61-Brief-an-Thomas-Mann-1936.md) | [致托马斯·曼的信](19_GW-Nachtragsband_1885-1938/translation/61-Brief-an-Thomas-Mann-1936.md) | 1941 [1936] | 679 | 手稿及打字稿 |
+| <a id="nb-62"></a>62 | [Einleitung zu S. Freud und W. C. Bullitt, Thomas Woodrow Wilson](19_GW-Nachtragsband_1885-1938/original/62-Einleitung-zu-S-Freud-und-W-C-Bullitt-Thomas-Woodrow-Wilson-1930.md) | [为弗洛伊德与布利特合著的《托马斯·伍德罗·威尔逊》所作的引言](19_GW-Nachtragsband_1885-1938/translation/62-Einleitung-zu-S-Freud-und-W-C-Bullitt-Thomas-Woodrow-Wilson-1930.md) | 1966 [1930] | 683 | 德文校改打字稿 |
 
 [返回分部](#parts)
 
@@ -176,11 +186,17 @@
 | --- | --- | --- | --- | ---: | --- |
 | <a id="nb-77"></a>77 | [Vorwort zur zweiten Auflage [der Drei Abhandlungen zur Sexualtheorie]](19_GW-Nachtragsband_1885-1938/original/77-Vorwort-zur-zweiten-Auflage-der-Drei-Abhandlungen-zur-Sexualtheorie-1909.md) | [《性学三论》第二版序言](19_GW-Nachtragsband_1885-1938/translation/77-Vorwort-zur-zweiten-Auflage-der-Drei-Abhandlungen-zur-Sexualtheorie-1909.md) | 1910 [1909] | 739 | 原刊 |
 | <a id="nb-78"></a>78 | [Einleitungspassagen zu ›Über einige Übereinstimmungen im Seelenleben der Wilden und der Neurotiker‹](19_GW-Nachtragsband_1885-1938/original/78-Einleitungspassagen-zu-%C3%9Cber-einige-%C3%9Cbereinstimmungen-im-Seelenleben-der-Wilden-und-der-Neurotiker-1912.md) | [《论野蛮人和神经症患者心灵生活中的若干相合之处》导言片段](19_GW-Nachtragsband_1885-1938/translation/78-Einleitungspassagen-zu-%C3%9Cber-einige-%C3%9Cbereinstimmungen-im-Seelenleben-der-Wilden-und-der-Neurotiker-1912.md) | 1912 | 740 | 引言 |
+| <a id="nb-79"></a>79 | [Foreword to the Third English Edition](19_GW-Nachtragsband_1885-1938/original/79-Vorwort-zur-dritten-revidierten-Auflage-der-englischen-Ausgabe-der-Traumdeutung-1931.md) | [《释梦》英文第三版序](19_GW-Nachtragsband_1885-1938/translation/79-Vorwort-zur-dritten-revidierten-Auflage-der-englischen-Ausgabe-der-Traumdeutung-1931.md) | 1932 [1931] | 746 | 英文刊本 · 原稿语言待核 |
 | <a id="nb-81"></a>81 | [Vorwort zum Abriß der Psychoanalyse](19_GW-Nachtragsband_1885-1938/original/81-Vorwort-zum-Abri%C3%9F-der-Psychoanalyse-1938.md) | [《精神分析纲要》序言](19_GW-Nachtragsband_1885-1938/translation/81-Vorwort-zum-Abri%C3%9F-der-Psychoanalyse-1938.md) | 1940 [1938] | 749 | 自序 |
+| <a id="nb-82"></a>82 | [Auszug eines Briefs an Claparède](19_GW-Nachtragsband_1885-1938/original/82-Auszug-eines-Briefs-an-Clapar%C3%A8de-1920.md) | [致克拉帕雷德的一封信节选](19_GW-Nachtragsband_1885-1938/translation/82-Auszug-eines-Briefs-an-Clapar%C3%A8de-1920.md) | 1921 [1920] | 750 | 原信刊本 · 节录 |
 | <a id="nb-83"></a>83 | [Geleitwort zu R. de Saussure, La méthode psychanalytique](19_GW-Nachtragsband_1885-1938/original/83-Geleitwort-zu-R-de-Saussure-La-m%C3%A9thode-psychanalytique-1922.md) | [R. 德·索绪尔《精神分析方法》序言](19_GW-Nachtragsband_1885-1938/translation/83-Geleitwort-zu-R-de-Saussure-La-m%C3%A9thode-psychanalytique-1922.md) | 1922 | 752 | 德文手稿 · 试读 |
+| <a id="nb-84"></a>84 | [Brief an Fritz Wittels (mit Einlage)](19_GW-Nachtragsband_1885-1938/original/84-Brief-an-Fritz-Wittels-mit-Einlage-1923.md) | [致弗里茨·维特尔斯的信（附勘误表）](19_GW-Nachtragsband_1885-1938/translation/84-Brief-an-Fritz-Wittels-mit-Einlage-1923.md) | 1924 [1923] | 754 | 亲笔信及勘误表 |
 | <a id="nb-85"></a>85 | [Auszug eines Briefs an Georg Fuchs](19_GW-Nachtragsband_1885-1938/original/85-Auszug-eines-Briefs-an-Georg-Fuchs-1931.md) | [致格奥尔格·富克斯的信摘录](19_GW-Nachtragsband_1885-1938/translation/85-Auszug-eines-Briefs-an-Georg-Fuchs-1931.md) | 1931 | 759 | 原刊引信 |
 | <a id="nb-86"></a>86 | [Vorwort zu Richard Sterba, Handwörterbuch der Psychoanalyse](19_GW-Nachtragsband_1885-1938/original/86-Vorwort-zu-Richard-Sterba-Handw%C3%B6rterbuch-der-Psychoanalyse-1932.md) | [理查德·施特巴《精神分析简明词典》序言](19_GW-Nachtragsband_1885-1938/translation/86-Vorwort-zu-Richard-Sterba-Handw%C3%B6rterbuch-der-Psychoanalyse-1932.md) | 1936 [1932] | 761 | 手迹试读 |
 | <a id="nb-87"></a>87 | [Ergänzungen zur Selbstdarstellung](19_GW-Nachtragsband_1885-1938/original/87-Erg%C3%A4nzungen-zur-Selbstdarstellung-1935.md) | [《自述》增补](19_GW-Nachtragsband_1885-1938/translation/87-Erg%C3%A4nzungen-zur-Selbstdarstellung-1935.md) | 1935 | 762 | 手写增补稿 |
+| <a id="nb-88"></a>88 | [Anmerkung zu Wilhelm Stekel, ›Zur Psychologie des Exhibitionismus‹](19_GW-Nachtragsband_1885-1938/original/88-Anmerkung-zu-Wilhelm-Stekel-Zur-Psychologie-des-Exhibitionismus-1911.md) | [威廉·施特克尔《论暴露癖的心理学》一文的按语](19_GW-Nachtragsband_1885-1938/translation/88-Anmerkung-zu-Wilhelm-Stekel-Zur-Psychologie-des-Exhibitionismus-1911.md) | 1911 | 765 | 原刊 · 署主编 |
+| <a id="nb-89"></a>89 | [Anmerkung zu James J. Putnam, ›Über Ätiologie und Behandlung der Psychoneurosen‹](19_GW-Nachtragsband_1885-1938/original/89-Anmerkung-zu-James-J-Putnam-%C3%9Cber-%C3%84tiologie-und-Behandlung-der-Psychoneurosen-1911.md) | [詹姆斯·J. 普特南《论精神神经症的病因和治疗》一文的按语](19_GW-Nachtragsband_1885-1938/translation/89-Anmerkung-zu-James-J-Putnam-%C3%9Cber-%C3%84tiologie-und-Behandlung-der-Psychoneurosen-1911.md) | 1911 | 766 | 原刊 · 匿名译注，书目归属 |
+| <a id="nb-90"></a>90 | [Anmerkung zu Ernest Jones, ›Psycho-Analyse Roosevelts‹](19_GW-Nachtragsband_1885-1938/original/90-Anmerkung-zu-Ernest-Jones-Psycho-Analyse-Roosevelts-1912.md) | [欧内斯特·琼斯《对罗斯福的精神分析》一文的按语](19_GW-Nachtragsband_1885-1938/translation/90-Anmerkung-zu-Ernest-Jones-Psycho-Analyse-Roosevelts-1912.md) | 1912 | 767 | 原刊 · 署编辑部，书信佐证 |
 | <a id="nb-91"></a>91 | [Anmerkung zu Ernest Jones, ›Professor Janet über Psychoanalyse‹](19_GW-Nachtragsband_1885-1938/original/91-Anmerkung-zu-Ernest-Jones-Professor-Janet-%C3%BCber-Psychoanalyse-1916-1917.md) | [欧内斯特·琼斯《雅内教授论精神分析》一文的按语](19_GW-Nachtragsband_1885-1938/translation/91-Anmerkung-zu-Ernest-Jones-Professor-Janet-%C3%BCber-Psychoanalyse-1916-1917.md) | 1916/17 | 768 | 本人署名注 |
 | <a id="nb-92"></a>92 | [E. T. A. Hoffmann über die Bewußtseinsfunktion](19_GW-Nachtragsband_1885-1938/original/92-E-T-A-Hoffmann-%C3%BCber-die-Bewu%C3%9Ftseinsfunktion-1919.md) | [E. T. A. 霍夫曼论意识的功能](19_GW-Nachtragsband_1885-1938/translation/92-E-T-A-Hoffmann-%C3%BCber-die-Bewu%C3%9Ftseinsfunktion-1919.md) | 1919 | 769 | 原刊 |
 | <a id="nb-93"></a>93 | [Anmerkung über Ewald Hering](19_GW-Nachtragsband_1885-1938/original/93-Anmerkung-%C3%BCber-Ewald-Hering-1926.md) | [关于埃瓦尔德·赫林的附注](19_GW-Nachtragsband_1885-1938/translation/93-Anmerkung-%C3%BCber-Ewald-Hering-1926.md) | 1926 | 770 | 原刊附注 |
@@ -198,5 +214,50 @@
 | <a id="nb-96"></a>96 | [Brief an die Herausgeberin von Time and Tide](19_GW-Nachtragsband_1885-1938/original/96-Brief-an-die-Herausgeberin-von-Time-and-Tide-1938.md) | [致《时代与潮流》（Time and Tide）主编的信](19_GW-Nachtragsband_1885-1938/translation/96-Brief-an-die-Herausgeberin-von-Time-and-Tide-1938.md) | 1938 | 782 | 英文亲笔信 |
 | <a id="nb-97"></a>97 | [Einführung zu Yisrael Doryon, Lynkeus’ New State](19_GW-Nachtragsband_1885-1938/original/97-Einf%C3%BChrung-zu-Yisrael-Doryon-Lynkeus-New-State-1938.md) | [伊斯拉埃尔·多里翁《林叩斯的新国家》引言](19_GW-Nachtragsband_1885-1938/translation/97-Einf%C3%BChrung-zu-Yisrael-Doryon-Lynkeus-New-State-1938.md) | 1940 [1938] | 784 | 德文原序 |
 | <a id="nb-98"></a>98 | [Auszüge aus zwei Briefen an Yisrael Doryon](19_GW-Nachtragsband_1885-1938/original/98-Ausz%C3%BCge-aus-zwei-Briefen-an-Yisrael-Doryon-1938.md) | [致伊斯拉埃尔·多里翁的两封信摘录](19_GW-Nachtragsband_1885-1938/translation/98-Ausz%C3%BCge-aus-zwei-Briefen-an-Yisrael-Doryon-1938.md) | 1945–46 [1938] | 786 | 信稿及合抄件 |
+
+[返回分部](#parts)
+
+<a id="nb-review"></a>
+
+## 原目录中此前未列入双语目录的 34 项
+
+初次收集时，9 项缺原件或原语印本，14 项的版本、语言或署名待核，另 11 项涉及合著、他人执笔或讲演记录。复查后补入 16 项。下表的“对读”链接指向本卷新增文本。其余各项列出查得的文献、版本关系或缺失范围。起页据原目录。方括号内列写作年或推定写作年，证据和异说见篇首说明。
+
+| 序号 | 篇名 | 处理 | 复核依据与范围 |
+| --- | --- | --- | --- |
+| 02 | 大学讲师资格申请等四份文件 | [对读](#nb-02) · 手稿 | [讲师资格申请、履历、教学计划](https://www.loc.gov/item/mss3999001406/)与[游学津贴申请](https://www.loc.gov/item/mss3999001407/)均见美国国会图书馆藏件。履历另与[奥地利国家档案馆](https://oe99.staatsarchiv.at/20-jh/es-ich-ueber-ich/index.html)对读。 |
+| 08 | 癔痫症 | 归属存疑 | [1888 年原刊](https://www.freudedition.net/werke/hysteroepilepsie-unsigniert/druckschrift)未署名。[补遗卷编者](https://pep-web.org/content/GW.018S.0069A)认为正文出自弗洛伊德的可能性较低，脚注更可能由他执笔。两者分别存查。 |
+| 16 | 夏尔科讲课录的译者注 | [对读](#nb-16) · 选录 | [德译本序言](https://archive.org/details/b21499792/page/n9/mode/1up)可确证译者身份。按原页录入 14 处，[第 107 页](https://archive.org/details/b21499792/page/n116/mode/1up)可与补遗卷第一则对读，其余选段边界待核。 |
+| 17 | 《论催眠与暗示》讲演报道 | 他人报道 | [1892 年第 20 期](https://www.freudedition.net/werke/ueber-hypnose-und-suggestion/druckschrift)和[第 21 期](https://www.freudedition.net/werke/ueber-hypnose-und-suggestion-schluss/druckschrift)为匿名记者转述，未找到弗洛伊德本人讲稿。 |
+| 19 | 《癔症研究》初版序 | 正卷已有 | [1895 年初版](https://de.wikisource.org/wiki/Seite:De_Studien_%C3%BCber_Hysterie_A03.jpg)由布洛伊尔与弗洛伊德合署。正卷第一卷已有[原文](../texts/01_GW-I_1892-1899/original/05-Studien-%C3%BCber-Hysterie-1895.md#freud-01-05-0882)和[译文](../texts/01_GW-I_1892-1899/translation/05-Studien-%C3%BCber-Hysterie-1895.md#freud-01-05-0882)，题头、拼法和标点有异。 |
+| 21 | 安娜·O. 小姐 | 布洛伊尔独著 | [1895 年初版第 15–37 页](https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie/Beobachtung_I._Frl._Anna_O%E2%80%A6)。已取得德文和页图，按原作者另存。 |
+| 22 | 理论部分 | 布洛伊尔独著 | [1895 年初版第 161–221 页](https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie/Theoretisches)。题署 J. Breuer，已取得德文和页图。 |
+| 23 | 妮娜·R. 的病史记录 | [对读](#nb-23) · 转录本 | [三语本德文栏](https://freud2lacan.b-cdn.net/NINA-trilingual.pdf#page=5)载弗洛伊德手书记录的转录。[编者说明](https://pep-web.org/content/GW.018S.0311A)须与病史本身分开。存疑拼法及疑似脱文均标明。 |
+| 24 | 妮娜·R. 的病历 | [对读](#nb-24) · 转录本 | [德文栏](https://freud2lacan.b-cdn.net/NINA-trilingual.pdf#page=10)至弗洛伊德署名为止。前六段另与[公开节录](https://pep-web.org/content/GW.018S.0316A)核对。手稿及原版内页待取。 |
+| 25 | 关于妮娜·R. 的报告 | 布洛伊尔独著 | [德文栏](https://freud2lacan.b-cdn.net/NINA-trilingual.pdf#page=18)与[补遗卷节录](https://pep-web.org/content/GW.018S.0320A)均可核到 J. Breuer 落款，与第 24、26 项分存。 |
+| 26 | 致罗伯特·宾斯旺格的信 | [对读](#nb-26) · 转录本 | [三语本德文栏](https://freud2lacan.b-cdn.net/NINA-trilingual.pdf#page=20)与[补遗卷节录](https://pep-web.org/content/GW.018S.0321A)从信头核至落款，订正四处转录误字。未见手稿。 |
+| 27 | 《维也纳临床评论》所载《论癔症》 | 他人报道 | 《维也纳临床评论》1895 年[第 42](https://www.freudedition.net/werke/s-freud-ueber-hysterie/druckschrift)、[43](https://www.freudedition.net/werke/docent-s-freud-ueber-hysterie-fortsetzung/druckschrift)、[44 期](https://www.freudedition.net/werke/docent-s-freud-ueber-hysterie-schluss/druckschrift)连载。末两期署 A—r.。 |
+| 28 | 《维也纳医学报》所载《论癔症》 | 他人报道 | 《维也纳医学报》1895 年[第 43](https://www.freudedition.net/werke/s-freud-ueber-hysterie/druckschrift-1)、[44 期](https://www.freudedition.net/werke/s-freud-ueber-hysterie-schluss/druckschrift)另有报道。末次日期作 10 月 26 日，第 27 项作 28 日。 |
+| 30 | 强迫观念与恐怖症讲演后的讨论 | 会议记录 | [1895 年原刊第 763 页](https://www.freudedition.net/sites/default/files/handschriften/wkw_18951024_seite_3.jpg)有三段标为弗洛伊德答辩的间接引语，记录者未署名。 |
+| 35 | 附录 B《Q 的性质》 | 编者论述 | [德文开头](https://pep-web.org/content/GW.018S.0480A)以编者口吻探讨弗洛伊德如何设想 Q，并回指编者导言。[对应英文附录 C](https://pep-web.org/content/RSE.001.0417A)及[研究文献](https://etheses.whiterose.ac.uk/id/eprint/1227/1/uk_bl_ethos_525614.pdf#page=80)指向斯特拉奇的编者阐释。暂不把数据库作者栏当作弗洛伊德署名。 |
+| 45 | 民间传说中的梦 | 合著 | [手稿](https://www.freudedition.net/werke/traume-im-folklore/manuskript)与[国会图书馆藏件](https://hdl.loc.gov/loc.mss/ms004017.mss39990.02103)可核合署导言。奥本海姆考察材料，弗洛伊德尝试解释，未据此推分全部段落。另见[德文电子本](https://www.mlang.name/traeume.html)。 |
+| 46 | 致 D. E. 奥本海姆的信 | [对读](#nb-46) · 手稿 | [美国国会图书馆藏件](https://www.loc.gov/item/mss3999001024/)第 2、3 图是 1909 年 10 月 28 日签名信的复印件，另与德文电子本对读。 |
+| 52 | 梦论补遗 | [对读](#nb-52) · 手稿与初刊 | 哥伦比亚大学所藏[亲笔誊清稿](https://www.freudedition.net/werke/erganzungen-zur-traumlehre/reinschrift)同样用第三人称。按 1920 年原刊第 397–398 页取本人摘要。 |
+| 56 | 致利顿·斯特雷奇的信 | [对读](#nb-56) · 手稿 | [英国图书馆 Add MS 81973](https://searcharchives.bl.uk/catalog/040-001987789)著录 1928 年信。收信人据感谢《伊丽莎白与埃塞克斯》作者的内容和[公开节录](https://pep-web.org/content/GW.018S.0665A)核定。 |
+| 59 | 致朱丽叶特·布托尼耶的信 | [对读](#nb-59) · 手稿 | [《心理学公报》1996 年第 139–140 页](https://www.persee.fr/doc/bupsy_0007-4403_1996_num_49_423_14507)有两面德文原信影印。前页法译与后页信封不计入信文。 |
+| 60 | 致格奥尔格·赫尔曼的三封信 | 待取全文 | [德文刊本](https://www.geisteswissenschaften.fu-berlin.de/we03/institut/mitarbeiter/ehemalige/mattenklott/index.html)见《新评论》1987 年第 3 期第 5–21 页。按[法刊摘要](https://pubmed.ncbi.nlm.nih.gov/11633704/)和[通信目录](https://www.freud-biographik.de/Briefverzeichnis.pdf)，三信可能写于 1936 年 2 月 1、16、28 日。仅核得[首信开头](https://pep-web.org/content/GW.018S.0673A)与零星引句。 |
+| 62 | 《托马斯·伍德罗·威尔逊》引言 | [对读](#nb-62) · 德文打字稿 | [美国国会图书馆 OV13/25](https://www.loc.gov/item/mss3999002104/)第 11–19 图为两组德文打字页，保留分界。前面的英文稿与另发现的[1931 年理论文稿](https://pubmed.ncbi.nlm.nih.gov/17354500/)均未混入。 |
+| 63 | 《应用心理学丛书》出版启事 | 联署 | [1907 年初版](https://www.freudedition.net/werke/anzeige/druckschrift-18)由出版社与丛书主编联署，个人撰写范围不明。 |
+| 64 | 出版启事第二稿 | 未署名 | [1908 年广告页](https://www.freudedition.net/werke/schriften-zur-angewandten-seelenkunde-anzeige/druckschrift)列出主编，启事本身未署名。另存丛书宗旨，未录书目、定价。 |
+| 66 | 大学应否教授精神分析 | 原信另有转录 | [德文原信的电子转录](https://www.analisilaica.it/2018/09/28/freud-su-psicanalisi-e-universita/)见意译之后，署 1919 年 3 月 16 日。[施勒特](https://psychosozial-verlag.de/pdfs/leseprobe/9783837927276.pdf#page=15)于 2007 年发现原件，2009 年刊布。转录有疑字，待查原件。另见[匈牙利文初刊](https://www.freudedition.net/en/werke/kell-e-az-egyetemen-psychoanalysist-tanitani/druckschrift)。 |
+| 73 | 论精神分析的基本原理和宗旨 | 待取德稿 | 已取[1913 年澳大拉西亚医学大会论文集英译](https://www.freudedition.net/en/werke/psycho-analysis/druckschrift-4)。[编者说明](https://pep-web.org/content/GW.018S.0723A)称德文稿未寻获，补遗卷德文为安娜·弗洛伊德据英文回译。 |
+| 74 | 无意识略说 | 会议记录 | [1922 年原刊第 486 页](https://www.freudedition.net/werke/etwas-vom-unbewussten/druckschrift)是大会摘要。[作品档案](https://www.freudedition.net/werke/freud-sigmund/vortrag-etwas-vom-unbewussten)归为他人执笔的报道。 |
+| 79 | 《释梦》英文第三版序 | [对读](#nb-79) · 英文刊本 | [1932 年序页](https://www.freudedition.net/en/werke/foreword-third-englisch-edition/druckschrift)与[补遗卷预览](https://pep-web.org/content/GW.018S.0746A)所用语种相同。按英文刊本收录，未见作者手稿。 |
+| 80 | 《精神分析引论》捷克文版序 | 版本待核 | [补遗卷公开页](https://pep-web.org/content/GW.018S.0748A)可见德文正文及落款，另取[1936 年捷克文第 6 页](https://archive.org/details/freud-1936-uvod/page/n11/mode/1up)。德文稿的来源及传承关系尚待确认。 |
+| 82 | 致克拉帕雷德的信 | [对读](#nb-82) · 原信节录 | [1991 年刊布的德文原信](https://mireillecifali.ch/Articles_%281976-1996%29_files/Notes%20sur.pdf#page=8)署于 1920 年 12 月 25 日。按 1921 年法文引信范围节录，两版用字有别。 |
+| 84 | 致弗里茨·维特尔斯的信 | [对读](#nb-84) · 手稿 | [1923 年 12 月 18 日手稿](https://www.freudedition.net/briefe/freud-sigmund/wittels-fritz/1923/12/18)含正文四面和勘误表四面，保留手写疑读。 |
+| 88 | 施特克尔文按语 | [对读](#nb-88) · 职衔署名 | [当期封面](https://archive.org/download/zb119111011/page/n0.jpg)列弗洛伊德为唯一主编，与注末 Der Herausgeber 相合。 |
+| 89 | 普特南文按语 | [对读](#nb-89) · 匿名译注 | [致费伦齐的信](https://www.freudedition.net/briefe/freud-sigmund/ferenczi-sandor/1910/10/06)说明匿名译者身份。[书目 1911j](https://www.thecjc.org/pdf/sf_biblio.pdf#page=8)明确将脚注与译文一并归入弗洛伊德名下。 |
+| 90 | 琼斯论罗斯福一文按语 | [对读](#nb-90) · 编辑部署名 | 原刊署 Die Redaktion。[致荣格信末附言及编注](https://www.freudedition.net/briefe/freud-sigmund/jung-carl-gustav/1912/05/23)指向这条脚注，保留集体署名。 |
 
 [返回分部](#parts)

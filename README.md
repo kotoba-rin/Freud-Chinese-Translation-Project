@@ -8,7 +8,7 @@
 
 本项目以弗洛伊德《全集》（GW）为汉译底本，按卷、篇和自然段整理原文与译文。所收第 I–XVII 卷中，第 II、III 卷合刊，第 XVII 卷为遗稿。
 
-**汉译进度**　已收录 **275 份中文译稿**，包括正卷全部 [194 篇作品](texts/README.md)、[补遗卷 64 项](supplement/README.md)（部分为节译）、[编者序 2 篇](appendices/README.md)和[书目附记 15 份](appendices/bibliography/README.md)。全部译稿已对照现有电子原文逐句校读，核对范围包括 19,231 个段号及各篇的篇题与署名。译文尚未定稿。
+**汉译进度**　已收录 **291 份中文译稿**，包括正卷全部 [194 篇作品](texts/README.md)、[补遗卷 80 项](supplement/README.md)（部分为节译）、[编者序 2 篇](appendices/README.md)和[书目附记 15 份](appendices/bibliography/README.md)。原有 275 份译稿已对照电子原文逐句校读，覆盖 19,231 个段号及各篇的篇题与署名。[本轮补入的 16 项](supplement/README.md#nb-review)为待校订初稿，未计入上述校读数字。译文尚未定稿。
 
 **查阅术语**　[术语总表](术语表/弗洛伊德全集术语表.md)按原词排列。点击篇号可读例证，也可用[离线检索页](术语表/弗洛伊德全集术语表.html)检索中外文、用法和段号，或下载 [CSV](术语表/弗洛伊德全集术语表.csv)。分卷表按原文语境说明译名。例如 *Übertragung* 在分析关系中作“移情”，在《释梦》讨论表象间的心理强度转移时作“转移”。
 
@@ -132,9 +132,9 @@
 
 [《补遗卷》*Nachtragsband. Texte aus den Jahren 1885 bis 1938*](https://www.fischerverlage.de/buch/sigmund-freud-nachtragsband-texte-aus-den-jahren-1885-bis-1938-9783100228055)由 Angela Richards 编，Ilse Grubrich-Simitis 参与编订，S. Fischer 于 1987 年出版。项目据[德国国家图书馆提供的原书目录](https://d-nb.info/880321830/04)分列 98 项，尚未取得该版完整正文扫描。
 
-[补遗卷双语目录](supplement/README.md)另收 64 项原文初稿及其中文译稿，其中德文 63 项、英文 1 项。各篇保留底本链接，均待校订。底本包括 [Sigmund Freud Edition](https://www.freudedition.net/) 和 Internet Archive 所收的手稿、原刊及单行本。致 [Thomas Mann](https://tile.loc.gov/storage-services/service/mss/eadxmlmss/eadpdfmss/2004/ms004017.pdf#page=58)、[Israel Cohen](https://tile.loc.gov/storage-services/service/mss/eadxmlmss/eadpdfmss/2004/ms004017.pdf#page=36) 和 [Yisrael Doryon](https://tile.loc.gov/storage-services/service/mss/eadxmlmss/eadpdfmss/2004/ms004017.pdf#page=37) 的信件据美国国会图书馆藏件录入，链接指向该馆的 *Sigmund Freud Papers* 档案目录。
+[补遗卷双语目录](supplement/README.md)另收 80 项原文初稿及其中文译稿，按所据刊本或手稿计，德文 78 项、英文 2 项。各篇保留底本链接，均待校订。底本包括 [Sigmund Freud Edition](https://www.freudedition.net/) 和 Internet Archive 所收的手稿、原刊及单行本。致 [Thomas Mann](https://tile.loc.gov/storage-services/service/mss/eadxmlmss/eadpdfmss/2004/ms004017.pdf#page=58)、[Israel Cohen](https://tile.loc.gov/storage-services/service/mss/eadxmlmss/eadpdfmss/2004/ms004017.pdf#page=36) 和 [Yisrael Doryon](https://tile.loc.gov/storage-services/service/mss/eadxmlmss/eadpdfmss/2004/ms004017.pdf#page=37) 的信件据美国国会图书馆藏件录入，链接指向该馆的 *Sigmund Freud Papers* 档案目录。
 
-各篇的 ↗ 链接可查所据影像，影印 PDF 留在本地。部分初稿只录节选，例如“鼠人”病例笔记仅录第二次会谈。补遗卷目录起页只用于查找篇目，各段在 1987 年版中的页码待核。
+各篇的 ↗ 链接可查所据影像或转录本，底本 PDF 留在本地。第 23、24、26 项以德文转录本为据。第 79 项使用英文刊本，原稿语言待核。部分初稿只录节选，例如“鼠人”病例笔记仅录第二次会谈。补遗卷目录起页只用于查找篇目，各段在 1987 年版中的页码待核。
 
 ## 定位和引用
 
