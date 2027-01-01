@@ -7,7 +7,7 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
-> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/vorwort/druckschrift-30)。据德文书信手迹初读，存疑字须对原件复核。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/vorwort/druckschrift-30)。据《精神分析简明词典》第一分册卷首所印德文信，写于 1932 年 7 月 3 日，1936 年随该分册刊行。参校美国国会图书馆所藏[信影](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-042:17:0002/full/pct:50/0/default.jpg)、[出版社广告](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-042:17:0003/full/pct:50/0/default.jpg)和[德文打字抄件](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-042:17:0004/full/pct:50/0/default.jpg)。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-86-0001 -->
 
@@ -37,9 +37,9 @@
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-您的简明词典给我的印象是，它对学习的人很有帮助，就它本身说，也是一项出色的〔手稿疑作 schönen，原转录 [unleserlich]〕成就[注]。各个条目的说明既精确又正确，确实值得称许。给词目标出英语和法语译名，虽非必需，却会使这部词典更有价值。
+您的简明词典给我的印象是，它对学习者很有帮助，本身也是一项出色的成就。各条说明都精确无误，实在值得称许。要是给词目加上英语和法语译名[注]，虽非必需，倒能使这部词典更有价值。
 
-> [注] 手稿里这个形容词有几笔同上下行相叠。英译《标准版》第 XXII 卷第 253 页译作 a fine achievement，可以旁证“出色的成就”这一层意思，不能据此确定德文字形。
+> [注] 1936 年问世的第一分册已经给词目配上了英、法译名。[卷首的译名说明](https://archive.org/details/HandwoumlrterbuchDerPsychoanalyse1.lieferungAbasie-Angst/page/n8)分别列出了两种译名的编订者。翻到[正文第一条](https://archive.org/details/HandwoumlrterbuchDerPsychoanalyse1.lieferungAbasie-Angst/page/n10)，德语词目 *Abasie* 后面就注有英语 *abasia* 和法语 *abasie*。
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-115634/images/page-1-202202011732.jpg)
@@ -50,9 +50,9 @@
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
-不过，我也很明白，从字母 A 起，按字母顺序一直编到末尾，路还很长。要走完全程，您得担负多么繁重的工作！因此，您要是感觉不到有一股力量从**内心**催逼着您去做，就**别做**。非得有这股**强迫的力量**[注]才做，千万别只因旁人的提议就动手！
+不过，我也很清楚，从 A 开始，照字母顺序一路编下去，路还长得很。要走完这条路，您得担负多么繁重的工作！所以，您要是并不觉得有一股力量从**内心**催逼着您去做，那就**别做**。非得有**这种**强迫才行[注]，可千万别因为旁人的提议就动手！
 
-> [注] 前句说 innerlich gedrängt，内心催逼着去做。接下来的 Nur unter dem Zwang 把动词省去，只留下“唯有在这股强迫之下”。末句又把这股力量同别人的提议（äußere Anregung）分开，连作者本人的鼓励也不能代替它。
+> [注] *Nur unter dem Zwang* 省去了动词。弗洛伊德在定冠词 *dem* 下面画了线，特指上一句所说的内心的催逼。前面他才给词目译名提了个建议，信末却叮嘱施特巴，要不要走完编词典这条长路，不能只听旁人鼓动。
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-115634/images/page-1-202202011732.jpg)
@@ -63,7 +63,8 @@
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
 
-谨致亲切的问候。您的弗洛伊德
+谨致亲切的问候。<br>
+您的弗洛伊德
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-115634/images/page-1-202202011732.jpg)

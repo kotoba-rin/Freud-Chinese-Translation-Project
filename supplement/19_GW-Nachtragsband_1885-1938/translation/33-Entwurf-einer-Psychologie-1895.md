@@ -7,7 +7,7 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
-> **底本与校订**　[Sigmund Freud Edition（第一、二部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-1-2/manuskript)、[Sigmund Freud Edition（第三部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-3/manuskript)。手稿两组合排。原稿中的涂改、缩写、公式与图示以影印为准。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Sigmund Freud Edition（第一、二部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-1-2/manuskript)、[Sigmund Freud Edition（第三部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-3/manuskript)。手稿两组合排。对照原图、电子转录和校订文本复核删改、缩写与图示。⟦ ⟧ 表示手稿删文，个别连笔仍有疑读。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-33-0001 -->
 
@@ -910,7 +910,7 @@ N 和 Qἠ[注]——近来类似的尝试很多——
 
 此外，ψ 神经元还终止在 φ 神经元中，Qἠ 有一部分传给它们，但只是一部分，约莫是相当于一个细胞间刺激量的一份。这里要问，传给 ψ 的 Qἠ 是否同在 φ 中流动的 Q 成比例地增长，从而较强的刺激也就产生较强的心理作用？这里看来又有一种特别的装置，把 Q 挡在 ψ 之外。原来，φ 的感觉传导通路[注]有一种特殊的构造，它不断分枝，有粗有细，通到许许多多的末端。这大概有如下的意义。强刺激所走的
 
-> [注] 所据转写此处作 ψ。手稿中 sensible 后的字形与本叶下方 Quantität in φ 的 φ 相似，图下接着说分枝减轻了单条 φ 通路的负担，这里据此读作 φ。据费舍尔出版社 1975 年版 Aus den Anfängen der Psychoanalyse 所作的排录（第 322 页）亦作 φ，段首两种神经元的次序同所据转写。英译 Project for a Scientific Psychology 第 375—376 页把段首译为“φ 神经元终止在 ψ 神经元中”，下文的算式也把接受投注的神经元记作 ψ₁、ψ₂、ψ₃。段首仍依转写。
+> [注] 电子转写此处作 ψ。手稿中 sensible 后的字形与本叶下方 Quantität in φ 的 φ 相似，图下接着说分枝减轻了单条 φ 通路的负担，故德文和译文在这里都从手稿读作 φ。据费舍尔出版社 1975 年版 Aus den Anfängen der Psychoanalyse 所作的排录（第 322 页）亦作 φ，段首两种神经元的次序同所据转写。英译 Project for a Scientific Psychology 第 375—376 页把段首译为“φ 神经元终止在 ψ 神经元中”，下文的算式也把接受投注的神经元记作 ψ₁、ψ₂、ψ₃。段首仍依转写。
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-26.jpg)
@@ -923,7 +923,7 @@ N 和 Qἠ[注]——近来类似的尝试很多——
 
 图中各路　I / II / III[注]
 
-> [注] 所据转写把第二、三路都标作 II。手稿图中通向 γ 的一支下方可辨出 III，与下文相合。
+> [注] 电子转写把第二、三路都标作 II。手稿图中通向 γ 的一支下方可辨出 III。图下说“最窄的通路”也经 γ 传递，手稿在这里没有重复路号，电子转写在 Bahn 后用方括号补了 III。
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-26.jpg)
@@ -945,7 +945,7 @@ N 和 Qἠ[注]——近来类似的尝试很多——
 <!-- gw-order: 83 -->
 <!-- gw-type: body -->
 
-途径同弱刺激不同。例如 Qἠ 只走第 I 路，在末端 α 把一份传给 ψ。2(Qἠ) 并不在 α 传递双份，它还能走较窄的第 II 路，开辟第二个通往 ψ 的末端。3(Qἠ) 会开辟最窄的通路〔III〕，也经 γ 传递。这样，单条 φ 通路的负担就减轻了。φ 中的量较大，便表现为它在 ψ 中投注好几个神经元，不只投注一个。各个 ψ 神经元所受的投注量却可以大致相等。如果 φ 中的 Qἠ 在 ψ 中产生一份投注，那么 3(Qἠ) 就表现为在 ψ1 + ψ2 + ψ3 中的投注。可见，φ 中的量是以 ψ 中组合的复杂程度表现出来的。这样就把 Q 挡在 ψ 之外，至少在一定的
+途径同弱刺激不同。例如 Qἠ 只走第 I 路，在末端 α 把一份传给 ψ。2(Qἠ) 并不在 α 传递双份，它还能走较窄的第 II 路，开辟第二个通往 ψ 的末端。3(Qἠ) 会开辟最窄的通路，也经 γ 传递。这样，单条 φ 通路的负担就减轻了。φ 中的量较大，便表现为它在 ψ 中投注好几个神经元，不只投注一个。各个 ψ 神经元所受的投注量却可以大致相等。如果 φ 中的 Qἠ 在 ψ 中产生一份投注，那么 3(Qἠ) 就表现为在 ψ₁ + ψ₂ + ψ₃ 中的投注。可见，φ 中的量是以 ψ 中组合的复杂程度表现出来的。这样就把 Q 挡在 ψ 之外，至少在一定的
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-26.jpg)
@@ -1705,7 +1705,7 @@ N 和 Qἠ[注]——近来类似的尝试很多——
 
 认识性思维或判断性思维寻求与身体投注的同一，再现性思维则寻求与自身心理投注（自己的亲身体验）[注]的同一。判断性思维为再现性思维作准备，向它提供已经易化的通路，供它循着联想继续游走。思维活动结束以后，如果现实标志也被知觉到了，那就获得了现实判断，即确信，整个工作的目标也就达到了。
 
-> [注] 手稿在 psych. Besetzg 一行上方另有这句括注，所据转写漏收。据费舍尔出版社 1975 年版 Aus den Anfängen der Psychoanalyse 所作的排录（第 338 页）作 eigenes Erlebnis。英译 Project for a Scientific Psychology 第 394 页也保留了它。
+> [注] 手稿在 psych. Besetzg 一行上方另有这句括注，电子转写漏收，德文据手稿补入。据费舍尔出版社 1975 年版 Aus den Anfängen der Psychoanalyse 所作的排录（第 338 页）作 eigenes Erlebnis。英译 Project for a Scientific Psychology 第 394 页也保留了它。
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-53.jpg)
@@ -3107,9 +3107,9 @@ B 同 A 有一定的关系。
 <!-- gw-order: 273 -->
 <!-- gw-type: body -->
 
-这就是一个不伴有注意的知觉过程，每天想必要发生无数次。这样的过程走不了多远，分析注意的过程就会表明这一点。由此可以推知 Wz〔或读作 Wq〕[注]很小。
+这就是一个不伴有注意的知觉过程，每天想必要发生无数次。这样的过程走不了多远，分析注意的过程就会表明这一点。由此可以推知，知觉量（Wq）[注]很小。
 
-> [注] 这里末一字母向下伸出一笔，和上一段 der Ablauf der Wq 中的 q 很相近。上文说 Q 一分散，很快就小到流不动了。由传播得不远推知量小，这个量很可能就是知觉所带的量，即 Wq。据费舍尔出版社 1975 年版 Aus den Anfängen der Psychoanalyse 排录的德文本，第 362 页这两处都读作 Wq。
+> [注] 电子转写作 Wz，另在方括号中注明也可读作 Wq。手稿只写了一次，末一字母有长长的下伸笔画和回钩，同上一段 der Ablauf der Wq 中的 q 相合。上文说 Q 一分散，很快就小到流不动了。这里从传播得不远反推知觉所带的量很小，故读作 Wq。据费舍尔出版社 1975 年版 Aus den Anfängen der Psychoanalyse 排录的德文本，第 362 页这两处都读作 Wq。
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-3.jpg)
@@ -3280,9 +3280,9 @@ B 同 A 有一定的关系。
 <!-- gw-order: 288 -->
 <!-- gw-type: body -->
 
-有两个要求看来彼此相反，投注要强，移置要弱。要把两者结合起来，就得假定神经元里有一种可以说受到束缚的状态，虽有很高的投注，却只容许微弱的流动。只要考虑到，一个神经元里的流动显然受着周围各项投注的影响，这个假定就更近情理了。自我本身就是这样一群神经元，它们把自己的投注保持住，也就是说，处在束缚状态，而这大概只有靠相互作用才能做到。于是可以设想，一个知觉有了注意投注，就仿佛暂时被纳入自我，它的 Qἠ 就同一切自我神经元的一样受到了束缚。要是投注加强，流动的量就可能因此减小[注]，并不一定增大。我们不妨设想，由于这种束缚，恰好只剩下外来的 Q 可以自由流动，而注意投注却受了束缚。当然，这种关系未必始终不变。
+有两个要求看来彼此相反，投注要强，移置要弱。要把两者结合起来，就得假定神经元里有一种可以说受到束缚的状态，虽有很高的投注，却只容许微弱的流动。只要考虑到，一个神经元里的流动显然受着周围各项投注的影响，这个假定就更近情理了。自我本身就是这样一群神经元，它们把自己的投注保持住，也就是说，处在束缚状态，而这大概只有靠相互作用才能做到。于是可以设想，一个知觉有了注意投注，就仿佛暂时被纳入自我，它的 Qἠ 就同一切自我神经元的一样受到了束缚。要是投注加强，流动的量就可能因此⟦不⟧减小[注]，并不一定增大。我们不妨设想，由于这种束缚，恰好只剩下外来的 Q ⟦versch⟧ 可以自由流动，而注意投注却受了束缚。当然，这种关系未必始终不变。
 
-> [注] 手稿在 verringert（减小）前划掉了一个 nicht（不），后半句 nicht nothwendig vergrößert（不一定增大）中的否定仍在。上句原稿写到“仿佛暂时……进自我”时省了动词，译文依上下文补出“被纳入”。参看据费舍尔出版社 1975 年版 Aus den Anfängen der Psychoanalyse 所作的排录，第 367 页。
+> [注] 前面写到 gleichsam in das Ich vorübergehend（仿佛暂时……进自我）时，原稿有助动词 wird，却没有写出与它相配的分词。译文依上下文补出“被纳入”。手稿在 verringert（减小）前划掉了一个 nicht（不），后半句 nicht nothwendig vergrößert（不一定增大）中的否定仍在。下一句 externe Q 后面还划掉了一个只写出开头的词，照录为 versch。参看据费舍尔出版社 1975 年版 Aus den Anfängen der Psychoanalyse 所作的排录，第 367 页。
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-6.jpg)
@@ -3925,7 +3925,7 @@ B 同 A 有一定的关系。
 
 简言之，就在于没有遵守支配思维过程的生物学规则。这些规则说明，注意投注每次该朝哪里去，思维过程该在什么时候停下来。它们有不快的威胁作保障，是从经验得来的，径直就可以转为逻辑的规则。这一点还有待逐一证明。因此，检验性的思维过程碰到矛盾就停下来，这时因矛盾而有的那种理智上的不快[注]，无非就是为保护生物学规则而储存起来、由不正确的思维过程唤醒的那种不快。
 
-> [注] 手稿换行处可以读到 Unlust（不快）。所据转写漏去此词，留下了不完整的 die intellektuelle des Widerspruches。下一句也承接着说“犯逻辑错误时的不快感”。
+> [注] 手稿换行后以 Unlust（不快）起笔，词后还有一个逗号。电子转写漏了这个词和逗号，德文据手稿补入。下一句也承接着说“犯逻辑错误时的不快感”。
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-19.jpg)

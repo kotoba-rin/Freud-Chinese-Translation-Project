@@ -14,7 +14,7 @@ Sigmund Freud
 
 [Nachtragsband · IV · 33](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project/blob/main/supplement/README.md#nb-33) · 1950 [1895] · [Inhalt, S. 387](https://d-nb.info/880321830/04#page=4)
 
-> **底本与校订**　[Sigmund Freud Edition（第一、二部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-1-2/manuskript)、[Sigmund Freud Edition（第三部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-3/manuskript)。手稿两组合排。原稿中的涂改、缩写、公式与图示以影印为准。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Sigmund Freud Edition（第一、二部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-1-2/manuskript)、[Sigmund Freud Edition（第三部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-3/manuskript)。手稿两组合排。对照原图、电子转录和校订文本复核删改、缩写与图示。⟦ ⟧ 表示手稿删文，个别连笔仍有疑读。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-33-0001 -->
 
@@ -395,7 +395,7 @@ Wie unwillkürlich denkt man hier an das ursprüngliche durch alle Modifikatione
 <!-- gw-order: 32 -->
 <!-- gw-type: body -->
 
-Noch eines fordert die Anwendg der Gedächtnißforderg auf die Cschrtheorie: Jedem ψN sind im Allgemeinen mehrere Verbindgswege mit anderen N, also mehrere Cschr zuzuschreiben. Darauf beruht ja die Möglichkeit der Auswal, die durch die Bahng determinirt wird. Ganz einleuchtend jetzt, daß der Bahngszustand der einen Cschr unabhängig sein muß von dem aller anderen Cschr desselben ψN; sonst erhielte sich wieder keine Bevorzugg, also kein Motiv. Hieraus ka-n̄ man einen negativen Schluß ziehen auf die Natur des „gebahnten“ Zustandes. Denkt man sich ein N mit Qἠ erfüllt, also besetzt, so kan̄ man diese Q nur gleichmäßig annehmen über alle Regionen des N, also auch über alle Cschr derselben. Dagegen hat es keine Schwierigkeit sich vorzustellen, daß bei strömender Qἠ nur ein bestim̄ter Weg durch das N genom̄en wird, so daß nur eine Cschr der Einwirkg der strömenden Qἠ unterliegt u nachher davon Bahnung übrig behält. Es kann also die Bahng nicht ihren Grund haben in einer zurückgehaltenen Besetzg, dabei ergäben sich nicht die Unterschiede in der Bahng der Cschr desselben N.
+Noch eines fordert die Anwendg der Gedächtnißforderg auf die Cschrtheorie: Jedem ψN sind im Allgemeinen mehrere Verbindgswege mit anderen N, also mehrere Cschr zuzuschreiben. Darauf beruht ja die Möglichkeit der Auswal, die durch die Bahng determinirt wird. Ganz einleuchtend jetzt, daß der Bahngszustand der einen Cschr unabhängig sein muß von dem aller anderen Cschr desselben ψN; sonst erhielte sich wieder keine Bevorzugg, also kein Motiv. Hieraus kan̄ man einen negativen Schluß ziehen auf die Natur des „gebahnten“ Zustandes. Denkt man sich ein N mit Qἠ erfüllt, also besetzt, so kan̄ man diese Q nur gleichmäßig annehmen über alle Regionen des N, also auch über alle Cschr derselben. Dagegen hat es keine Schwierigkeit sich vorzustellen, daß bei strömender Qἠ nur ein bestim̄ter Weg durch das N genom̄en wird, so daß nur eine Cschr der Einwirkg der strömenden Qἠ unterliegt u nachher davon Bahnung übrig behält. Es kann also die Bahng nicht ihren Grund haben in einer zurückgehaltenen Besetzg, dabei ergäben sich nicht die Unterschiede in der Bahng der Cschr desselben N.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/handschriften/Freud%201895%20Entwurf%20einer%20Psychologie%20S.%209%20LOC.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-8.jpg)
@@ -947,7 +947,7 @@ Reize
 <!-- gw-order: 78 -->
 <!-- gw-type: body -->
 
-Der Qualitätscharacter der Reize setzt sich nun ungehindert durch φ über ψ nach ω fort, wo er Empfindg erzeugt er ist dargestellt durch eine besondere Periode der N- bewegg, die gewiß nicht die gleiche ist wie die des Reizes, aber eine gewisse Relation zu ihr hat nach einer uns unbekan̄ten Reduktionsformel. Diese Periode erhält sich nicht lange, schwindet gegen die motorische Seite hin; da sie durchgelassen wird, hinterläßt sie auch kein Gedächtniß.
+Der Qualitätscharacter der Reize setzt sich nun ungehindert durch φ über ψ nach ω fort, wo er Empfindg erzeugt er ist dargestellt durch eine besondere Periode der Nbewegg, die gewiß nicht die gleiche ist wie die des Reizes, aber eine gewisse Relation zu ihr hat nach einer uns unbekan̄ten Reduktionsformel. Diese Periode erhält sich nicht lange, schwindet gegen die motorische Seite hin; da sie durchgelassen wird, hinterläßt sie auch kein Gedächtniß.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-25.jpg)
@@ -971,7 +971,7 @@ Die Quantität des φ Reizes erregt die Abfuhrtendenz des Nervensystems, indem s
 <!-- gw-order: 80 -->
 <!-- gw-type: body -->
 
-In den φN endigen ferner die ψN, auf welche ein Theil der Qἠ übertragen wird, aber nur ein Theil etwa ein Quotient, welcher einer intercellularen Reizgroße entspricht. Es fragt sich hier, ob die auf ψ übertragene Qἠ nicht proportional der in φ strömenden Q wächst, so daß ein größerer Reiz eine stärkere psych Wirkg ausübt. Hier scheint eine besondere Einrichtg vorzuliegen, welche neuerdings Q von ψ abhält. Die sensible ψ Leitg ist nämlich in eigenthümlicher Weise gebaut, sie verzweigt sich fortwährend u zeigt dickere u dün̄ere Bahnen, welche in zahlreichen Endstellen ausgehen, wahrscheinlich von folgender Bedeutung: Ein stärkerer Reiz geht andere
+In den φN endigen ferner die ψN, auf welche ein Theil der Qἠ übertragen wird, aber nur ein Theil etwa ein Quotient, welcher einer intercellularen Reizgroße entspricht. Es fragt sich hier, ob die auf ψ übertragene Qἠ nicht proportional der in φ strömenden Q wächst, so daß ein größerer Reiz eine stärkere psych Wirkg ausübt. Hier scheint eine besondere Einrichtg vorzuliegen, welche neuerdings Q von ψ abhält. Die sensible φ Leitg ist nämlich in eigenthümlicher Weise gebaut, sie verzweigt sich fortwährend u zeigt dickere u dün̄ere Bahnen, welche in zahlreichen Endstellen ausgehen, wahrscheinlich von folgender Bedeutung: Ein stärkerer Reiz geht andere
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-26.jpg)
@@ -983,7 +983,7 @@ In den φN endigen ferner die ψN, auf welche ein Theil der Qἠ übertragen wir
 <!-- gw-order: 81 -->
 <!-- gw-type: body -->
 
-I / II / II
+I / II / III
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-26.jpg)
@@ -1007,7 +1007,7 @@ I / II / II
 <!-- gw-order: 83 -->
 <!-- gw-type: body -->
 
-Wege als ein schwächerer. Qἠ z.B. wird nur den Weg I gehen u bei der Endstelle α einen Quotienten auf ψ übertragen. 2(Qἠ) wird nicht in α den doppelten Quot übertragen, sondern auch den Weg II gehen können, der enger ist u eine zweite Endstelle nach ψ eröffnen, 3(Qἠ) wird die engste Bahn [III] eröffnen u auch durch γ übertragen. So wird die einzelne φ Bahn entlastet, die größere Quantit in φ sich dadurch ausdrücken, daß sie in ψ mehrere N anstatt eines einzigen besetzt. Die einzelnen Besetzgen der ψN können dabei ungefähr gleich sein. Wenn Qἠ in φ eine Besetzg in ψ ergiebt, so drückt sich 3(Qἠ) aus durch Besetzg in ψ1 + ψ2 + ψ3. Quantität in φ drückt sich also aus durch Complication in ψ. Hiedurch ist die Q von ψ abgehalten, bis zu gewißen
+Wege als ein schwächerer. Qἠ z.B. wird nur den Weg I gehen u bei der Endstelle α einen Quotienten auf ψ übertragen. 2(Qἠ) wird nicht in α den doppelten Quot übertragen, sondern auch den Weg II gehen können, der enger ist u eine zweite Endstelle nach ψ eröffnen, 3(Qἠ) wird die engste Bahn eröffnen u auch durch γ übertragen. So wird die einzelne φ Bahn entlastet, die größere Quantit in φ sich dadurch ausdrücken, daß sie in ψ mehrere N anstatt eines einzigen besetzt. Die einzelnen Besetzgen der ψN können dabei ungefähr gleich sein. Wenn Qἠ in φ eine Besetzg in ψ ergiebt, so drückt sich 3(Qἠ) aus durch Besetzg in ψ₁ + ψ₂ + ψ₃. Quantität in φ drückt sich also aus durch Complication in ψ. Hiedurch ist die Q von ψ abgehalten, bis zu gewißen
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-26.jpg)
@@ -1523,7 +1523,7 @@ Wahrscheinlich sind es nun die ωN, welche dieses Zeichen, das Realitätszeichen
 <!-- gw-order: 126 -->
 <!-- gw-type: body -->
 
-Wird das Wunschobjekt ausgiebig besetzt, so daß es hallucinatorisch belebt wird, so erfolgt auch dasselbe Abfuhr- oder Realitätszeichen wie bei äußerer W. Für diesen Fall versagt das Kriterium. Findet aber die Wunschbesetzg unter Hem̄ung statt, wie es bei besetztem Ich möglich wird, so ist ein quantit Fall denkbar, daß die Wunschbesetzg, als nicht intensiv genug, kein Qualitätsz ergibt, während die äußere W es ergeben würde. Für diesen Fall behält das Kriterium also seinen Wert. Der Unterschied ist nämlich, daß das Qualz. von außen her bei jeder Intensität der Besetzg erfolgt, von ψ her nur bei großen Intensitäten. Es ist demnach die Ichhem̄g, welche ein Kriterium zur Unterscheidg zwischen W und Er ermöglicht. Biologische Erfahrg wird dan̄lehren, die Abfuhr nicht eher einzuleiten, als bis das Realz eingetroffen ist, u zu diesem Zwecke die Besetzg von den erwünschten Er nicht über ein gewisses Maß zu treiben.
+Wird das Wunschobjekt ausgiebig besetzt, so daß es hallucinatorisch belebt wird, so erfolgt auch dasselbe Abfuhr- oder Realitätszeichen wie bei äußerer W. Für diesen Fall versagt das Kriterium. Findet aber die Wunschbesetzg unter Hem̄ung statt, wie es bei besetztem Ich möglich wird, so ist ein quantit Fall denkbar, daß die Wunschbesetzg, als nicht intensiv genug, kein Qualitätsz ergibt, während die äußere W es ergeben würde. Für diesen Fall behält das Kriterium also seinen Wert. Der Unterschied ist nämlich, daß das Qualz. von außen her bei jeder Intensität der Besetzg erfolgt, von ψ her nur bei großen Intensitäten. Es ist demnach die Ichhem̄g, welche ein Kriterium zur Unterscheidg zwischen W und Er ermöglicht. Biologische Erfahrg wird dan̄ lehren, die Abfuhr nicht eher einzuleiten, als bis das Realz eingetroffen ist, u zu diesem Zwecke die Besetzg von den erwünschten Er nicht über ein gewisses Maß zu treiben.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-44.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-45.jpg)
@@ -1619,7 +1619,7 @@ Das Urtheilen ist also ein ψ Vorgang, welchen erst die Ichhem̄g ermöglicht, u
 <!-- gw-order: 134 -->
 <!-- gw-type: body -->
 
-Man kan̄ den Vorgang weiter analysieren: Wenn Na zusam̄enfällt, Nc aber anstatt Nb wahrgenom̄en wird, so folgt dieIcharbeit den Verbindungen dieses Nc u läßt durch ⟦Besetzg⟧ Strömg von Qἠ längs dieser Verbindgen neue Besetzgen auftauchen bis sich ein Zugang zu dem fehlenden Nb findet. In der Regel ergibt sich ein Beweggsbild, welches zwischen Nc und Nb eingeschaltet ist, und mit der Neubelebg dieses Bildes durch eine wirklich ausgeführte Bewegg ist die W von Nb u damit die gesuchte Identität hergestellt. Z. B. das gewünschte Er sei das Bild der Mutterbrust u ihrer Warze in Vollansicht, die erste W sei eine Seitenansicht desselben Objektes ohne die Warze. In der Erin̄erg des Kindes befindet sich eine Erfahrg, beim Saugen zufällig gemacht, daß mit einer bestim̄ten Kopfbewegg das Vollbild sich in das Seitenbild verwandelt. Das nun gesehene Seitenbild führt auf die Kopfbewegg, ein Versuch zeigt, daß ihr Gegenstück ausgeführt werden muß, u die W der Vollansicht ist gewonnen.
+Man kan̄ den Vorgang weiter analysieren: Wenn Na zusam̄enfällt, Nc aber anstatt Nb wahrgenom̄en wird, so folgt die Icharbeit den Verbindungen dieses Nc u läßt durch ⟦Besetzg⟧ Strömg von Qἠ längs dieser Verbindgen neue Besetzgen auftauchen bis sich ein Zugang zu dem fehlenden Nb findet. In der Regel ergibt sich ein Beweggsbild, welches zwischen Nc und Nb eingeschaltet ist, und mit der Neubelebg dieses Bildes durch eine wirklich ausgeführte Bewegg ist die W von Nb u damit die gesuchte Identität hergestellt. Z. B. das gewünschte Er sei das Bild der Mutterbrust u ihrer Warze in Vollansicht, die erste W sei eine Seitenansicht desselben Objektes ohne die Warze. In der Erin̄erg des Kindes befindet sich eine Erfahrg, beim Saugen zufällig gemacht, daß mit einer bestim̄ten Kopfbewegg das Vollbild sich in das Seitenbild verwandelt. Das nun gesehene Seitenbild führt auf die Kopfbewegg, ein Versuch zeigt, daß ihr Gegenstück ausgeführt werden muß, u die W der Vollansicht ist gewonnen.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-48.jpg)
@@ -1715,7 +1715,7 @@ Das reproduz Denken hat also einen praktischen Zweck u ein biologisch festgestel
 <!-- gw-order: 142 -->
 <!-- gw-type: body -->
 
-Wir folgen einer dritten Möglichkeit, die sich im Wunschzustande ereignen kann, daß nämlich bei vorhandener Wunschbesetzg eine auftauchende W gar nicht mit dem gewünschten Er (Er +) zusam̄enfällt. Dann entsteht ein Interesse, dieses W zu erkennen, um eventuell doch von ihm einen Weg zu Er + zu finden. Es ist anzunehmen, daß zu diesem Zwecke W auch vom Ich aus überbesetzt wird1, wie im vorigen Falle los der Bestandtheil Nc. Wen̄ nicht absolut neu ist, wird es jetzt an ein Erw erin̄ern, dieses wachrufen, mit welchem es wenigstens theilweise zusam̄enfällt. An diesem Erbild wiederholt sich nun der Denkvorgang von vorhin nur gewißermaßen ohne das Ziel, welches die besetzte Wunschvorstellg vorhin bot.
+Wir folgen einer dritten Möglichkeit, die sich im Wunschzustande ereignen kann, daß nämlich bei vorhandener Wunschbesetzg eine auftauchende W gar nicht mit dem gewünschten Er (Er +) zusam̄enfällt. Dann entsteht ein Interesse, dieses W zu erkennen, um eventuell doch von ihm einen Weg zu Er + zu finden. Es ist anzunehmen, daß zu diesem Zwecke W auch vom Ich aus überbesetzt wird, wie im vorigen Falle blos der Bestandtheil Nc. Wen̄ nicht absolut neu ist, wird es jetzt an ein Erw erin̄ern, dieses wachrufen, mit welchem es wenigstens theilweise zusam̄enfällt. An diesem Erbild wiederholt sich nun der Denkvorgang von vorhin nur gewißermaßen ohne das Ziel, welches die besetzte Wunschvorstellg vorhin bot.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-50.jpg)
@@ -1763,7 +1763,7 @@ Gefüge imponiert, als Ding beisam̄enbleibt, während der andere durch Erin̄er
 <!-- gw-order: 146 -->
 <!-- gw-type: body -->
 
-Man kön̄te von hier aus tief in die Analyse des Urtheilsaktes eingehen, allein dieß führt vom Thema ab. Begnügen wir uns damit festzuhalten, daß es das ursprüngl Interesse an der Herstellg der Befriediggssituation ist, welches in einem Falle das reproducirende Nachdenken im anderen Falle das Beurtheilen als Mittel erzeugt hat, aus der real gegebenen W-situation auf die gewünschte zu gelangen. Voraussetzg dabei bleibt, daß die ψVorgänge nicht ungehem̄t, sondern bei thätigem Ich ablaufen. Der eminent praktische Sinn aller Denkarbeit wäre aber dabei erwiesen.
+Man kön̄te von hier aus tief in die Analyse des Urtheilsaktes eingehen, allein dieß führt vom Thema ab. Begnügen wir uns damit festzuhalten, daß es das ursprüngl Interesse an der Herstellg der Befriediggssituation ist, welches in einem Falle das reproduzirende Nachdenken im anderen Falle das Beurtheilen als Mittel erzeugt hat, aus der real gegebenen W-situation auf die gewünschte zu gelangen. Voraussetzg dabei bleibt, daß die ψVorgänge nicht ungehem̄t, sondern bei thätigem Ich ablaufen. Der eminent praktische Sinn aller Denkarbeit wäre aber dabei erwiesen.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-52.jpg)
@@ -1799,7 +1799,7 @@ Ziel u Ende aller Denkvorgänge ist also die Herbeiführg eines Identitätszusta
 <!-- gw-order: 149 -->
 <!-- gw-type: body -->
 
-Das erken̄ende oder urtheilende Denken sucht eine Identität mit einer Körperbesetzg, das reproducirende Denken mit einer eigenen psych. Besetzg auf. Das urtheilende Denken arbeitet dem reproduzieenden vor, indem es ihm fertige Bahngen zur weiteren Associationswanderg bietet. Kommt nach Abschluß des Denkaktes das Real zur Wahrnehmg, so ist das Realitätsurtheil, der Glaube gewon̄en u das Ziel der ganzen Arbeit erreicht.
+Das erken̄ende oder urtheilende Denken sucht eine Identität mit einer Körperbesetzg, das reproduzirende Denken mit einer eigenen psych. Besetzg (eigenes Erlebniß) auf. Das urtheilende Denken arbeitet dem reproduzirenden vor, indem es ihm fertige Bahngen zur weiteren Associationswanderg bietet. Kommt nach Abschluß des Denkaktes das Real zur Wahrnehmg, so ist das Realitätsurtheil, der Glaube gewon̄en u das Ziel der ganzen Arbeit erreicht.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-53.jpg)
@@ -2171,7 +2171,7 @@ Entbindg) verlaufen. Diese ihre Natur ist aber sehr leicht nachzuweisen. Gerade 
 <!-- gw-order: 180 -->
 <!-- gw-type: body -->
 
-3). Bemerkenswert ist das schlechte Gedächtniß und der geringe Schaden der Träume im Vergleich mit anderen Primärvorgängen. Das erklärt sich aber leicht dardaraus, daß die Träume meist nach alten Bahngen gehen, also keine Veränderg machen, daß die φErlebnisse von ihnen abgehalten sind u daß sie nicht ⟦die ⟧ Abfuhrspuren hinterlassen wegen Motilitätslähmg.
+5). Bemerkenswert ist das schlechte Gedächtniß und der geringe Schaden der Träume im Vergleich mit anderen Primärvorgängen. Das erklärt sich aber leicht daraus, daß die Träume meist nach alten Bahngen gehen, also keine Veränderg machen, daß die φErlebnisse von ihnen abgehalten sind u daß sie nicht ⟦die ⟧ Abfuhrspuren hinterlassen wegen Motilitätslähmg.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-61.jpg)
@@ -2291,7 +2291,7 @@ Es ist sehr rätselhaft, daß nicht auch das Mittelglied (Sexualchemie oder die 
 <!-- gw-order: 190 -->
 <!-- gw-type: body -->
 
-Es ist aus den Traumvorgängen etwa noch zu entnehmen, daß das Bewußtsein während eines Qἠablaufes entsteht, dh nicht durch eine constante1 Besetzg geweckt wird. Ferner sollte man auf die Vermuthung geraten, daß eine intensive Qἠströmung der Entstehg des Bewußtseins nicht günstig ist, da sich dieß an den Erfolg der Bewegg, gewißermaßen an ein ruhigeres Verweilen der Besetzg anschließt. Es ist schwer zwischen diesen ⟦¿n⟧ einander widersprechenden Bestim̄uen zur wirkl Bew. Bedingtheit durchzudringen. Auch wird man dazu die Verhältnisse berücksichtigen müssen, unter denen Bew im Sekvorgang entsteht.
+Es ist aus den Traumvorgängen etwa noch zu entnehmen, daß das Bewußtsein während eines Qἠablaufes entsteht, dh nicht durch eine constante Besetzg geweckt wird. Ferner sollte man auf die Vermuthung geraten, daß eine intensive Qἠströmung der Entstehg des Bewußtseins nicht günstig ist, da sich dieß an den Erfolg der Bewegg, gewißermaßen an ein ruhigeres Verweilen der Besetzg anschließt. Es ist schwer zwischen diesen ⟦¿n⟧ einander widersprechenden Bestim̄gen zur wirkl Bew. Bedingtheit durchzudringen. Auch wird man dazu die Verhältnisse berücksichtigen müssen, unter denen Bew im Sekvorgang entsteht.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-64.jpg)
@@ -2399,7 +2399,7 @@ Ich beginne von Dingen, die sich bei der Hy. finden, ohne daß sie ihr einzig ei
 <!-- gw-order: 199 -->
 <!-- gw-type: body -->
 
-Überstarke Vorstellungen gibt es auch normaler Weise. Sie verleihen dem Ich seine Besonderheit. Wir wundern uns nicht über sie, wen̄wir ihre genetische Entwicklg (Erziehg, Erfahrungen) und ihre Motive kennen. Wir sind gewohnt in solchen überstarken Vorst. das Ergebniß großer u berechtigter Motive zu sehen. Die hysterischen üb.V. fallen uns dagegen durch ihre Sonderbarkeit auf, es sind Vorst, die bei anderen folgenlos sind u von deren Würdigkeit wir nichts verstehen. Sie erscheinen uns als Emporköm̄linge, Usurpatoren, daher als lächerlich.
+Überstarke Vorstellungen gibt es auch normaler Weise. Sie verleihen dem Ich seine Besonderheit. Wir wundern uns nicht über sie, wen̄ wir ihre genetische Entwicklg (Erziehg, Erfahrungen) und ihre Motive kennen. Wir sind gewohnt in solchen überstarken Vorst. das Ergebniß großer u berechtigter Motive zu sehen. Die hysterischen üb.V. fallen uns dagegen durch ihre Sonderbarkeit auf, es sind Vorst, die bei anderen folgenlos sind u von deren Würdigkeit wir nichts verstehen. Sie erscheinen uns als Emporköm̄linge, Usurpatoren, daher als lächerlich.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-65.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-66.jpg)
@@ -2855,7 +2855,7 @@ Com̄is
 <!-- gw-order: 237 -->
 <!-- gw-type: body -->
 
-lachen
+Lachen
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-73.jpg)
@@ -2867,7 +2867,7 @@ lachen
 <!-- gw-order: 238 -->
 <!-- gw-type: body -->
 
-Greisler
+Greisler / Attentat
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-73.jpg)
@@ -2903,7 +2903,7 @@ Kleider
 <!-- gw-order: 241 -->
 <!-- gw-type: body -->
 
-Sexualentbindung
+Sexualentbindg
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-73.jpg)
@@ -3023,7 +3023,7 @@ Dieser Fall ist nun typisch für die Verdrängg bei der Hysterie. Überall finde
 <!-- gw-order: 251 -->
 <!-- gw-type: body -->
 
-77Obwohl es im psych Leben nicht gewöhnlich vorkom̄t, daß eine Er einen Affekt erweckt, den sie als Erlebnis nicht mitgebracht, so ist dies doch für die sexuell. Vorstellg etwas ganz Gewöhnliches, gerade weil die Pubertätsverzögerg ein allgemein Character der Organisation ist. Jede adolescente Person hat Er.spuren, welche erst mit dem Auftreten von sexuellen Eigenempfindgen verstanden werden können, jede sollte also den Keim zur Hysterie in sich tragen. Es bedürfte offenbar noch mitwirkender Momente, sollte diese allgemeine Nötigg sich auf die geringe Anzal von Personen einschränken, welche wirklich hyst. werden. Nun weist die Analyse darauf hin, daß das Störende an einem sex. Trauma offenbar die Affektentbindg ist, u die Erfahrg lehrt die Hyst. als Personen kennen, von denen z. Th. weiß, daß sie durch mech. u Gefühlsreizg vorzeitig sex erregbar geworden sind (Masturb), z. TH. annehmen kan̄, daß eine vorzeitige Sexentbindung in ihrer Anlage liegt. Vorzeitiger Beginn der Sexual.entb. oder vorzeitig stärkere Sexentb. ist aber offenbar gleichwertig. Dieß Moment ist auf einen quantitativen Faktor reduziert.
+Obwohl es im psych Leben nicht gewöhnlich vorkom̄t, daß eine Er einen Affekt erweckt, den sie als Erlebnis nicht mitgebracht, so ist dies doch für die sexuell. Vorstellg etwas ganz Gewöhnliches, gerade weil die Pubertätsverzögerg ein allgemein Character der Organisation ist. Jede adolescente Person hat Er.spuren, welche erst mit dem Auftreten von sexuellen Eigenempfindgen verstanden werden können, jede sollte also den Keim zur Hysterie in sich tragen. Es bedürfte offenbar noch mitwirkender Momente, sollte diese allgemeine Nötigg sich auf die geringe Anzal von Personen einschränken, welche wirklich hyst. werden. Nun weist die Analyse darauf hin, daß das Störende an einem sex. Trauma offenbar die Affektentbindg ist, u die Erfahrg lehrt die Hyst. als Personen kennen, von denen z. Th. weiß, daß sie durch mech. u Gefühlsreizg vorzeitig sex erregbar geworden sind (Masturb), z. TH. annehmen kan̄, daß eine vorzeitige Sexentbindung in ihrer Anlage liegt. Vorzeitiger Beginn der Sexual.entb. oder vorzeitig stärkere Sexentb. ist aber offenbar gleichwertig. Dieß Moment ist auf einen quantitativen Faktor reduziert.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-79.jpg)
@@ -3095,7 +3095,7 @@ Hieraus ist mancherlei zu erschließen. Erstens daß bei der Affektentbindg die 
 <!-- gw-order: 257 -->
 <!-- gw-type: body -->
 
-Ursprünglich hat eine Wbesetzg als Erbe eines Schmerzerlebnißes Unlust entbunden, sich durch die entb. Qἠ verstärkt u ist nun auf den z. Th. vorgebahnten Ablaufwegen zur Abfuhr vorgegangen. Auf bekannte Weise hat sich, nachdem ein besetztes Ich gebildet war, die „Aufmerksamkeit" gegen neue W- besetzgen entwickelt, die nun dem Ablauf von W aus mit Seitenbesegen folgte. Dadurch ist die Unlustentbindung quant eingeschränkt worden u deren Beginn war für das Ich gerade ein Signal normale Abwehr vorzunehmen , so ist verhütet worden, daß neue Schmerzerlebnisse mit ihren Bahngen so leicht entstehen. Je stärker doch die Unlustentbindg, desto schwieriger die Aufgabe für das Ich das mit seinen Seitenbesetzgen doch nur den Qἠ bis zu gewisser Grenze ein Gegengewicht bieten kann, somit einen Primärablauf zulassen muß.
+Ursprünglich hat eine Wbesetzg als Erbe eines Schmerzerlebnißes Unlust entbunden, sich durch die entb. Qἠ verstärkt u ist nun auf den z. Th. vorgebahnten Ablaufwegen zur Abfuhr vorgegangen. Auf bekannte Weise hat sich, nachdem ein besetztes Ich gebildet war, die „Aufmerksamkeit" gegen neue Wbesetzgen entwickelt, die nun dem Ablauf von W aus mit Seitenbesetzgen folgte. Dadurch ist die Unlustentbindung quant eingeschränkt worden u deren Beginn war für das Ich gerade ein Signal normale Abwehr vorzunehmen , so ist verhütet worden, daß neue Schmerzerlebnisse mit ihren Bahngen so leicht entstehen. Je stärker doch die Unlustentbindg, desto schwieriger die Aufgabe für das Ich das mit seinen Seitenbesetzgen doch nur den Qἠ bis zu gewisser Grenze ein Gegengewicht bieten kann, somit einen Primärablauf zulassen muß.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23269/images/page-81.jpg)
@@ -3287,7 +3287,7 @@ Nehmen wir an, aus irgendeinem Grund versagte der Aufmmechanismus, so wird die �
 <!-- gw-order: 273 -->
 <!-- gw-type: body -->
 
-Dies ist ein W.ablauf ohne Aufmerks, wie er täglich ungezählte Male vorkom̄en muß. Er kan̄ nicht weit reichen, wie die Analyse des Aufmvorganges zeigen wird, u daraus kan̄ man auf Kleinheit der Wz [oder: Wq] schließen.
+Dies ist ein W.ablauf ohne Aufmerks, wie er täglich ungezählte Male vorkom̄en muß. Er kan̄ nicht weit reichen, wie die Analyse des Aufmvorganges zeigen wird, u daraus kan̄ man auf Kleinheit der Wq schließen.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-3.jpg)
@@ -3431,7 +3431,7 @@ Der Vorgang der Verfolgg des Qablaufes durch eine Association kann somit unbesti
 <!-- gw-order: 285 -->
 <!-- gw-type: body -->
 
-Nun möchte man gerne etwas Quantit über diesen Erkenntniß- Denkvorgang wissen. Die W ist ja hier im Vergleich zum naiven Assocvorgg überbesetzt, der Vorgang selbst besteht in einer durch die Assoc mit Qualz geregelten Verschiebg von Qἠ; bei jeder Station wird die ψ Besetzg erneuert u endlich entsteht von den motor. N der Sprachbahn aus eine Abfuhr. Man fragt sich nun, geht bei diesem Vorgang viel Qἠ dem Ich verloren oder ist der Denkaufwand ein relativ geringer?
+Nun möchte man gerne etwas Quantit über diesen Erkenntniß-Denkvorgang wissen. Die W ist ja hier im Vergleich zum naiven Assocvorgg überbesetzt, der Vorgang selbst besteht in einer durch die Assoc mit Qualz geregelten Verschiebg von Qἠ; bei jeder Station wird die ψ Besetzg erneuert u endlich entsteht von den motor. N der Sprachbahn aus eine Abfuhr. Man fragt sich nun, geht bei diesem Vorgang viel Qἠ dem Ich verloren oder ist der Denkaufwand ein relativ geringer?
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-5.jpg)
@@ -3467,7 +3467,7 @@ Es ist wahrscheinlich, daß auch die Verschiebgsq nicht groß sind beim Denkvorg
 <!-- gw-order: 288 -->
 <!-- gw-type: body -->
 
-Man hat zwei scheinbar entgegengesetzte Anfordergen: Starke Besetzg u schwache Verschiebg. Will man die beiden vereinigen, so kom̄t man zur Annahme eines gleichsam gebundenen Zustandes im N, der bei hoher Besetzg doch nur eine geringe Strömg gestattet. Man kan̄ sich diese Annahme plausibler machen, wen̄ man bedenkt, daß die Strömg in einem N offenbar von den es umgebenden Besetzgen beeinflußt wird. Nun ist das Ich selbst eine solche Masse von N, welche ihre Besetzg festhalten, dh im gebundenen Zustand sind, u dies kan̄ wol nur durch Einwirkg untereinander geschehen. Man kan̄ sich also vorstellen, ein W, das mit Aufmerks besetzt ist, wird dadurch gleichsam in das Ich vorübergehend u unterliegt jetzt derselben Qἠbindung wie alle Ich N. Wird es stärker besetzt, so kan̄ dadurch die Strömgsq nicht verringert, nicht nothwendig vergrößert werden. Man kan̄ sich etwa vorstellen, daß durch diese Bindg gerade die externe Q versch zur Strömg frei bleibt, während die Aufmerksbesetzg gebunden ist; ein Verhältniß, das natürlich nicht beständig zu sein braucht.
+Man hat zwei scheinbar entgegengesetzte Anfordergen: Starke Besetzg u schwache Verschiebg. Will man die beiden vereinigen, so kom̄t man zur Annahme eines gleichsam gebundenen Zustandes im N, der bei hoher Besetzg doch nur eine geringe Strömg gestattet. Man kan̄ sich diese Annahme plausibler machen, wen̄ man bedenkt, daß die Strömg in einem N offenbar von den es umgebenden Besetzgen beeinflußt wird. Nun ist das Ich selbst eine solche Masse von N, welche ihre Besetzg festhalten, dh im gebundenen Zustand sind, u dies kan̄ wol nur durch Einwirkg untereinander geschehen. Man kan̄ sich also vorstellen, ein W, das mit Aufmerks besetzt ist, wird dadurch gleichsam in das Ich vorübergehend u unterliegt jetzt derselben Qἠbindung wie alle Ich N. Wird es stärker besetzt, so kan̄ dadurch die Strömgsq ⟦nicht⟧ verringert, nicht nothwendig vergrößert werden. Man kan̄ sich etwa vorstellen, daß durch diese Bindg gerade die externe Q ⟦versch⟧ zur Strömg frei bleibt, während die Aufmerksbesetzg gebunden ist; ein Verhältniß, das natürlich nicht beständig zu sein braucht.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-6.jpg)
@@ -3647,7 +3647,7 @@ Aus dem Bisherigen lassen sich auch einige allgemeine Winke für die mechanische
 <!-- gw-order: 303 -->
 <!-- gw-type: body -->
 
-Kehren wir nun zur Beschreibg des beobachtenden oder erkennenden Denkvorganges zurück, der sich vom Erwartungsvorgang dadurch unterscheidet, daß die W nicht auf Wunschbesetzgen fallen. Dann wird also das Ich durch die ersten Realz aufmerks gemacht, welches W gebiet zu besetzen ist. Der Associationsablauf der mitgebrachten Q vollzieht sich über vorbesetzte N u das sich verschiebende Qφ wird jedesmal wieder flott. Während dieses Ablaufes entstehen die Qualz (der Sprache), denen zu Folge der Assocablauf bewußt u reproduziebar wird.
+Kehren wir nun zur Beschreibg des beobachtenden oder erkennenden Denkvorganges zurück, der sich vom Erwartungsvorgang dadurch unterscheidet, daß die W nicht auf Wunschbesetzgen fallen. Dann wird also das Ich durch die ersten Realz aufmerks gemacht, welches W gebiet zu besetzen ist. Der Associationsablauf der mitgebrachten Q vollzieht sich über vorbesetzte N u das sich verschiebende Qφ wird jedesmal wieder flott. Während dieses Ablaufes entstehen die Qualz (der Sprache), denen zu Folge der Assocablauf bewußt u reproduzirbar wird.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-9.jpg)
@@ -3899,7 +3899,7 @@ Die Reproduzirbarkeit der Denkvorgänge geht jedenfalls weit über ihre Qualz hi
 <!-- gw-order: 324 -->
 <!-- gw-type: body -->
 
-Im Denkablauf können allerlei Ereigni0e vorfallen, welche eine Darstellg verdienen, sei es nun erken̄endes, prüfendes oder praktisches Denken. Das Denken kan̄ zur Unlust führen oder zum Widerspruch. Wir folgen dem Falle, daß praktisches Denken mit Zielbesetzgen zur Unlustentbindg führe.
+Im Denkablauf können allerlei Ereigniße vorfallen, welche eine Darstellg verdienen, sei es nun erken̄endes, prüfendes oder praktisches Denken. Das Denken kan̄ zur Unlust führen oder zum Widerspruch. Wir folgen dem Falle, daß praktisches Denken mit Zielbesetzgen zur Unlustentbindg führe.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-15.jpg)
@@ -4043,7 +4043,7 @@ In die Urtheilsschöpfung kan̄ sich bereits der Irrthum eindrängen. Die Ding- 
 <!-- gw-order: 336 -->
 <!-- gw-type: body -->
 
-Nehmen wir jetzt als Material der Denkvorgänge die beurtheilten u geordneten Complexe anstatt der naiven, so ergiebt sich eine Gelegenheit den praktischen Denkvorgang selbst abzukürzen. Hat sich nämlich ergeben, daß der Weg von W zur Identität mit der Wunschbesetzg über ein Beweggsbild M führt, so ist biologisch gesichert, daß nach Eintreffen der Identität dieses M voll in̄erviert werde. Durch die Gleichzeitigkeit der Wu dieses M entsteht eine intensive Bahng zwischen beiden, u ein nächstes W wird das M ohne weiteren Associationsablauf erwecken. Es ist dabei freilich angenom̄en daß es jederzeit möglich ist, Verbindg zwischen 2Besetzgen herzustellen.
+Nehmen wir jetzt als Material der Denkvorgänge die beurtheilten u geordneten Complexe anstatt der naiven, so ergiebt sich eine Gelegenheit den praktischen Denkvorgang selbst abzukürzen. Hat sich nämlich ergeben, daß der Weg von W zur Identität mit der Wunschbesetzg über ein Beweggsbild M führt, so ist biologisch gesichert, daß nach Eintreffen der Identität dieses M voll in̄erviert werde. Durch die Gleichzeitigkeit der W u dieses M entsteht eine intensive Bahng zwischen beiden, u ein nächstes W wird das M ohne weiteren Associationsablauf erwecken. Es ist dabei freilich angenom̄en daß es jederzeit möglich ist, Verbindg zwischen 2 Besetzgen herzustellen.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-18.jpg)
@@ -4055,7 +4055,7 @@ Nehmen wir jetzt als Material der Denkvorgänge die beurtheilten u geordneten Co
 <!-- gw-order: 337 -->
 <!-- gw-type: body -->
 
-Was ursprünglich eine mühselig hergestellte Denkverbindg war, wird durch gleichzeitige Vollbesetzg dan̄ eine [⟦¿¿¿¿⟧] kräftige Bahnung von der es sich nur fragt, ob sie sich stets1 über dem zuerst gefundenen Wege vollzieht oder eine direktere Verbindg begehen kann. Es scheint letzteres wahrscheinlicher, auch zweckmäßiger, weil es die Nothwendigkeit erspart, Denkwege zu fixiren, die ja für die verschiedensten anderen Verbindgen frei bleiben sollen. Fällt für den Denkweg die Wiederholung weg, so ist auch keine Bahng von ihm zu erwarten u das Resultat wird besser durch direkte Verbindg fixiert. Allerdings, woher der neue Weg stam̄t, bleibt dahingestellt; hätten beide Besetzgen, W und M, eine gemeinsame Association mit einem Dritten, so wäre die Aufgabe erleichtert.
+Was ursprünglich eine mühselig hergestellte Denkverbindg war, wird durch gleichzeitige Vollbesetzg dan̄ eine [⟦¿¿¿¿⟧] kräftige Bahnung von der es sich nur fragt, ob sie sich stets über dem zuerst gefundenen Wege vollzieht oder eine direktere Verbindg begehen kann. Es scheint letzteres wahrscheinlicher, auch zweckmäßiger, weil es die Nothwendigkeit erspart, Denkwege zu fixiren, die ja für die verschiedensten anderen Verbindgen frei bleiben sollen. Fällt für den Denkweg die Wiederholung weg, so ist auch keine Bahng von ihm zu erwarten u das Resultat wird besser durch direkte Verbindg fixiert. Allerdings, woher der neue Weg stam̄t, bleibt dahingestellt; hätten beide Besetzgen, W und M, eine gemeinsame Association mit einem Dritten, so wäre die Aufgabe erleichtert.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-18.jpg)
@@ -4139,7 +4139,7 @@ Im theoretischen Denken spielt die Unlust keine Rolle, es ist daher auch bei geb
 <!-- gw-order: 344 -->
 <!-- gw-type: body -->
 
-Wir haben noch eine Art des Denkens zu betrachten, das kritische oder nachprüfende. Dieß ist dadurch veranlaßt, daß trotz Beachtg aller [⟦¿¿¿¿¿¿⟧] Regeln der Erwartgsvorgang mit nachfspecifischer Aktion anstatt zur Befriedigg zur [¿¿] Unlust führt. Das kritische Denken sucht ohne praktisches Ziel in Muße und unter Wachrufg aller Qualz den ganzen Qἠ ablauf zu wiederholen, um einen Denkfehler oder einen psychol Mangel nachzuweisen. Es ist ein erkennendes Denken mit gegebenem Objekt, einer Denkreihe nämlich. Worin letztere bestehen können, haben wir gehört; worin bestehen aber die logischen Fehler?
+Wir haben noch eine Art des Denkens zu betrachten, das kritische oder nachprüfende. Dieß ist dadurch veranlaßt, daß trotz Beachtg aller [⟦¿¿¿¿¿¿⟧] Regeln der Erwartgsvorgang mit nachf specif Aktion anstatt zur Befriedigg zur [¿¿] Unlust führt. Das kritische Denken sucht ohne praktisches Ziel in Muße und unter Wachrufg aller Qualz den ganzen Qἠ ablauf zu wiederholen, um einen Denkfehler oder einen psychol Mangel nachzuweisen. Es ist ein erkennendes Denken mit gegebenem Objekt, einer Denkreihe nämlich. Worin letztere bestehen können, haben wir gehört; worin bestehen aber die logischen Fehler?
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-19.jpg)
@@ -4151,7 +4151,7 @@ Wir haben noch eine Art des Denkens zu betrachten, das kritische oder nachprüfe
 <!-- gw-order: 345 -->
 <!-- gw-type: body -->
 
-Kurz gesagt, in der Nichtbeachtg der biologischen Regeln für den Denkablauf. Diese Regeln besagen, wohin sich jedesmal die Aufmbesetzg zu richten u wan̄ der Denkvorgang halt zu machen hat. Sie sind durch Unlustdrohgen geschützt, aus Erfahrg gewon̄en u laßen sich ohne Weiteres in die Regeln der Logik umsetzen, was im Einzelnen zu erweisen sein wird. Die intellektuelle des Widerspruches, bei der der prüfende Denkablauf halt macht, ist also nichts anderes als die zum Schutz der biolog Regeln aufgespeicherte, die durch den unrichtigen Denkvorgg rege gemacht wird.
+Kurz gesagt, in der Nichtbeachtg der biologischen Regeln für den Denkablauf. Diese Regeln besagen, wohin sich jedesmal die Aufmbesetzg zu richten u wan̄ der Denkvorgang halt zu machen hat. Sie sind durch Unlustdrohgen geschützt, aus Erfahrg gewon̄en u laßen sich ohne Weiteres in die Regeln der Logik umsetzen, was im Einzelnen zu erweisen sein wird. Die intellektuelle Unlust, des Widerspruches, bei der der prüfende Denkablauf halt macht, ist also nichts anderes als die zum Schutz der biolog Regeln aufgespeicherte, die durch den unrichtigen Denkvorgg rege gemacht wird.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-19.jpg)
@@ -4175,7 +4175,7 @@ Die Existenz solcher biologischer Regeln ist eben aus dem Unlustgefühl bei logi
 <!-- gw-order: 347 -->
 <!-- gw-type: body -->
 
-Das Handeln können wir uns nun aber nicht anders vorstellen ubw als die Vollbesetzung jener Bewegungsbilder, die beim Denkvorgang hervorgehoben worden sindetwa dazu noch jener, welche (wen̄ Erwartgszustand war) zum willkürl Antheil der specif. Aktion gehören. Hier ist ein Verzicht auf den gebundenen Zustand, und eine Einziehg der Aufmerkskeitsbesetzgen. Der erstere geht wol so vor sich, daß mit dem ersten Ablauf von den motor N aus das Niveau im Ich unaufhaltsam sinkt. Wol wird nicht eine complete Entladg des Ich bei einzelnen Handlgen zu erwarten sein, sondern nur bei den Befriediggsakten ausgiebigster Art. Die Handlg geschieht lehrreicherweise nicht durch Inversion der Bahn, welche die Beweggsbilder gebracht hat, sondern auf besonderen motorischen Wegen u der Beweggseffekt ist darum nicht auch selbstverständlich der gewollte, wie er bei Inversion derselben Bahn sein müßte. Es muß daher während der Handlung eine neue Vergleichg der ankommenden Beweggsnachrichten mit den vorbesetzten stattfinden und eine Erregg corrigirender Innervationen bis Identität erreicht ist. Es wiederholt sich hier derselbe Fall, der auf der Wseite stattfand, nur in geringerer Man̄igfaltigkeit größerer Raschheit u beständiger voller Abfuhr, was dort ohne solche geschah. Die Analogie ist aber bemerkenswert zwis. praktischem Denken und zweckmäßigem Handeln. Man ersieht daraus, daß die Beweggsbilder sensibel sind. Die Eigenthümlichkeit aber, daß beim Handeln neue Wege eingeschlagen werden anstatt der soviel einfacheren Inversion, scheint zu zeigen, daß die Leitgsrichtg der Nelemente eine wol fixirte ist, ja vielleicht, daß die Nbewegg hier wie dort andere Charactere haben kann.
+Das Handeln können wir uns nun aber nicht anders vorstellen ubw als die Vollbesetzung jener Bewegungsbilder, die beim Denkvorgang hervorgehoben worden sind etwa dazu noch jener, welche (wen̄ Erwartgszustand war) zum willkürl Antheil der specif. Aktion gehören. Hier ist ein Verzicht auf den gebundenen Zustand, und eine Einziehg der Aufmerkskeitsbesetzgen. Der erstere geht wol so vor sich, daß mit dem ersten Ablauf von den motor N aus das Niveau im Ich unaufhaltsam sinkt. Wol wird nicht eine complete Entladg des Ich bei einzelnen Handlgen zu erwarten sein, sondern nur bei den Befriediggsakten ausgiebigster Art. Die Handlg geschieht lehrreicherweise nicht durch Inversion der Bahn, welche die Beweggsbilder gebracht hat, sondern auf besonderen motorischen Wegen u der Beweggseffekt ist darum nicht auch selbstverständlich der gewollte, wie er bei Inversion derselben Bahn sein müßte. Es muß daher während der Handlung eine neue Vergleichg der ankommenden Beweggsnachrichten mit den vorbesetzten stattfinden und eine Erregg corrigirender Innervationen bis Identität erreicht ist. Es wiederholt sich hier derselbe Fall, der auf der Wseite stattfand, nur in geringerer Man̄igfaltigkeit größerer Raschheit u beständiger voller Abfuhr, was dort ohne solche geschah. Die Analogie ist aber bemerkenswert zwis. praktischem Denken und zweckmäßigem Handeln. Man ersieht daraus, daß die Beweggsbilder sensibel sind. Die Eigenthümlichkeit aber, daß beim Handeln neue Wege eingeschlagen werden anstatt der soviel einfacheren Inversion, scheint zu zeigen, daß die Leitgsrichtg der Nelemente eine wol fixirte ist, ja vielleicht, daß die Nbewegg hier wie dort andere Charactere haben kann.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-20.jpg)

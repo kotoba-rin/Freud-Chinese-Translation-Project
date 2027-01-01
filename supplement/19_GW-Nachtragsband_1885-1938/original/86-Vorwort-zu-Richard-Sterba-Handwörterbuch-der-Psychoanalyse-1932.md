@@ -14,7 +14,7 @@ Sigmund Freud
 
 [Nachtragsband · XIII · 86](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project/blob/main/supplement/README.md#nb-86) · 1936 [1932] · [Inhalt, S. 761](https://d-nb.info/880321830/04#page=8) · *Vorläufige Lesung der Handschrift*
 
-> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/vorwort/druckschrift-30)。据德文书信手迹初读，存疑字须对原件复核。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/vorwort/druckschrift-30)。据《精神分析简明词典》第一分册卷首所印德文信，写于 1932 年 7 月 3 日，1936 年随该分册刊行。参校美国国会图书馆所藏[信影](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-042:17:0002/full/pct:50/0/default.jpg)、[出版社广告](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-042:17:0003/full/pct:50/0/default.jpg)和[德文打字抄件](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-042:17:0004/full/pct:50/0/default.jpg)。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-86-0001 -->
 
@@ -47,7 +47,7 @@ Lieber Herr Doktor
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-Ihr Handwörterbuch hat mir den Eindruck einer wertvollen Hilfe für den Lernenden und einer [unleserlich] Leistung an sich gemacht. Die Präzision und Korrektheit der einzelnen Angaben ist in der Tat anerkennenswert. Eine englische u französische Übersetzung der Schlagworte, nicht unerläßlich, würde doch den Wert noch erhöhen.
+Ihr Handwörterbuch hat mir den Eindruck einer wertvollen Hilfe für den Lernenden und einer schönen Leistung an sich gemacht. Die Praezision und Korrektheit der einzelnen Angaben ist in der Tat anerkennenswert. Eine englische u französische Übersetzung der Schlagworte, nicht unerläßlich, würde doch den Wert noch erhöhen.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-115634/images/page-1-202202011732.jpg)
@@ -59,7 +59,7 @@ Ihr Handwörterbuch hat mir den Eindruck einer wertvollen Hilfe für den Lernend
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
-Ich verkenne aber nicht, daß der Weg vom Buchstaben A durchs Alphabet hin sehr lang ist u daß es ein ungeheures Maß von Arbeitsbelastung für Sie bedeutet, ihn zu gehen. Thun Sie es also nicht, wenn Sie sich nicht dazu innerlich gedrängt fühlen. Nur unter dem Zwang, gewiß nicht auf äußere Anregung!
+Ich verkenne aber nicht daß der Weg vom Buchstaben A durchs Alphabet ein sehr langer ist u daß es ein ungeheures Maß von Arbeitsbelastung für Sie bedeutet, ihn zu gehen. Thun Sie es also **nicht**, wenn Sie sich nicht dazu **innerlich** gedrängt fühlen. Nur unter **dem** Zwang, gewiß nicht auf äußere Anregung!
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-115634/images/page-1-202202011732.jpg)
@@ -71,7 +71,8 @@ Ich verkenne aber nicht, daß der Weg vom Buchstaben A durchs Alphabet hin sehr 
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
 
-Herzlich Ihr Freud
+Herzlich Ihr<br>
+Freud
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-115634/images/page-1-202202011732.jpg)
