@@ -61,7 +61,7 @@
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
 
-柏林舍讷贝格区公园街 20 号，山多尔·拉多博士收（Dr. Sándor Radó, Berlin-Schöneberg, Am Park 20）。本刊事务所仍设在维也纳国际精神分析出版社（社长 A. J. 斯托费尔）。
+柏林舍讷贝格区公园街 20 号，山多尔·拉多博士收（Dr. Sándor Radó, Berlin-Schöneberg, Am Park 20）。本刊事务所仍设在维也纳国际精神分析出版社（社长 A. J. 施托尔费尔）。
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-33566/images/page-1-202201251336.jpg)

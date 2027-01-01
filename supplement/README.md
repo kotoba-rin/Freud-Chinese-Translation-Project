@@ -4,7 +4,7 @@
 
 *Nachtragsband. Texte aus den Jahren 1885 bis 1938*（S. Fischer，1987）
 
-[原书目录](https://d-nb.info/880321830/04)共 98 项，这里收录 **80 项**原文初稿和对应的中文译稿，其中德文 78 项、英文 2 项。点击原题读原文，点击中文篇名读译稿。篇号按原书目录顺序编排，未另立双语篇目的条目见[逐项查考](#nb-review)。
+[原书目录](https://d-nb.info/880321830/04)共 98 项，这里收录 **81 项**原文初稿和对应的中文译稿，其中德文 79 项、英文 2 项。点击原题读原文，点击中文篇名读译稿。篇号按原书目录顺序编排，未另立双语篇目的条目见[逐项查考](#nb-review)。
 
 **原文待校订。** 各篇据手稿、印本或标明出处的电子转录本整理。篇首列出底本和取材范围，段后的 ↗ 可查看所据影像或转录页。部分篇目为节选，例如[第 44 项“鼠人”病例笔记](#nb-44)仅收第二次会谈。“起页”取自原书目录，各段在 1987 年版中的印刷页码仍待核实。引用时请注明所据版本与段号。
 
@@ -97,7 +97,6 @@
 | 序号 | 原题 | 中文译稿 | 目录纪年 | 起页 | 底本与范围 |
 | --- | --- | --- | --- | ---: | --- |
 | <a id="nb-44"></a>44 | [Originalnotizen zu einem Fall von Zwangsneurose (»Rattenmann«)](19_GW-Nachtragsband_1885-1938/original/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.md) | [一例强迫性神经症的原始笔记（“鼠人”）](19_GW-Nachtragsband_1885-1938/translation/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.md) | 1955 [1907–08] | 509 | 仅第二次会谈 |
-| <a id="nb-46"></a>46 | [Anhang. Brief an D. E. Oppenheim](19_GW-Nachtragsband_1885-1938/original/46-Brief-an-D-E-Oppenheim-1909.md) | [附录　致 D. E. 奥本海姆的信](19_GW-Nachtragsband_1885-1938/translation/46-Brief-an-D-E-Oppenheim-1909.md) | 1958 [1909] | 601 | 亲笔信复印件 |
 
 [返回分部](#parts)
 
@@ -107,6 +106,8 @@
 
 | 序号 | 原题 | 中文译稿 | 目录纪年 | 起页 | 底本与范围 |
 | --- | --- | --- | --- | ---: | --- |
+| <a id="nb-45"></a>45 | [Träume im Folklore](19_GW-Nachtragsband_1885-1938/original/45-Tr%C3%A4ume-im-Folklore-1911.md) | [民间传说中的梦](19_GW-Nachtragsband_1885-1938/translation/45-Tr%C3%A4ume-im-Folklore-1911.md) | 1958 [1911] | 573 | 与奥本海姆合著 · 手稿及转录本 |
+| <a id="nb-46"></a>46 | [Anhang. Brief an D. E. Oppenheim](19_GW-Nachtragsband_1885-1938/original/46-Brief-an-D-E-Oppenheim-1909.md) | [附录　致 D. E. 奥本海姆的信](19_GW-Nachtragsband_1885-1938/translation/46-Brief-an-D-E-Oppenheim-1909.md) | 1958 [1909] | 601 | 亲笔信复印件 |
 | <a id="nb-47"></a>47 | [Nachträge zur Traumdeutung](19_GW-Nachtragsband_1885-1938/original/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.md) | [《释梦》补遗](19_GW-Nachtragsband_1885-1938/translation/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.md) | 1911 | 604 | 誊清稿 |
 | <a id="nb-48"></a>48 | [Nachfrage des Herausgebers über Kindheitsträume](19_GW-Nachtragsband_1885-1938/original/48-Nachfrage-des-Herausgebers-%C3%BCber-Kindheitstr%C3%A4ume-1912.md) | [编者征询童年梦](19_GW-Nachtragsband_1885-1938/translation/48-Nachfrage-des-Herausgebers-%C3%BCber-Kindheitstr%C3%A4ume-1912.md) | 1912 | 612 | 原刊 |
 | <a id="nb-49"></a>49 | [Kindheitsträume mit spezieller Bedeutung](19_GW-Nachtragsband_1885-1938/original/49-Kindheitstr%C3%A4ume-mit-spezieller-Bedeutung-1913.md) | [具有特殊意义的童年梦](19_GW-Nachtragsband_1885-1938/translation/49-Kindheitstr%C3%A4ume-mit-spezieller-Bedeutung-1913.md) | 1913 | 613 | 原刊 |
@@ -221,7 +222,7 @@
 
 ## 原目录中此前未列入双语目录的 34 项
 
-初次收集时，9 项缺原件或原语印本，14 项的版本、语言或署名待核，另 11 项涉及合著、他人执笔或讲演记录。复查后补入 16 项。下表的“对读”链接指向本卷新增文本。其余各项列出查得的文献、版本关系或缺失范围。起页据原目录。方括号内列写作年或推定写作年，证据和异说见篇首说明。
+初次收集时，9 项缺原件或原语印本，14 项的版本、语言或署名待核，另 11 项涉及合著、他人执笔或讲演记录。复查后先后补入 17 项。其中第 45 项为弗洛伊德与奥本海姆合著。下表的“对读”链接指向本卷新增文本。其余各项列出查得的文献、版本关系或缺失范围。起页据原目录。方括号内列写作年或推定写作年，证据和异说见篇首说明。
 
 | 序号 | 篇名 | 处理 | 复核依据与范围 |
 | --- | --- | --- | --- |
@@ -240,7 +241,7 @@
 | 28 | 《维也纳医学报》所载《论癔症》 | 他人报道 | 《维也纳医学报》1895 年[第 43](https://www.freudedition.net/werke/s-freud-ueber-hysterie/druckschrift-1)、[44 期](https://www.freudedition.net/werke/s-freud-ueber-hysterie-schluss/druckschrift)另有报道。末次日期作 10 月 26 日，第 27 项作 28 日。 |
 | 30 | 强迫观念与恐怖症讲演后的讨论 | 会议记录 | [1895 年原刊第 763 页](https://www.freudedition.net/sites/default/files/handschriften/wkw_18951024_seite_3.jpg)有三段标为弗洛伊德答辩的间接引语，记录者未署名。 |
 | 35 | 附录 B《Q 的性质》 | 编者论述 | [德文开头](https://pep-web.org/content/GW.018S.0480A)以编者口吻探讨弗洛伊德如何设想 Q，并回指编者导言。[对应英文附录 C](https://pep-web.org/content/RSE.001.0417A)及[研究文献](https://etheses.whiterose.ac.uk/id/eprint/1227/1/uk_bl_ethos_525614.pdf#page=80)指向斯特拉奇的编者阐释。暂不把数据库作者栏当作弗洛伊德署名。 |
-| 45 | 民间传说中的梦 | 合著 | [手稿](https://www.freudedition.net/werke/traume-im-folklore/manuskript)与[国会图书馆藏件](https://hdl.loc.gov/loc.mss/ms004017.mss39990.02103)可核合署导言。奥本海姆考察材料，弗洛伊德尝试解释，未据此推分全部段落。另见[德文电子本](https://www.mlang.name/traeume.html)。 |
+| 45 | 民间传说中的梦 | [对读](#nb-45) · 合著 | [馆藏手稿](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:24:0002/full/pct:25/0/default.jpg)保留两人联署、手写评议及插贴的民间故事。[1911 年 3 月 30 日致荣格的信](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-033:09:0037/full/pct:25/0/default.jpg)亦谈到两人合作。取题署、题辞、导言和两节正文，含注释。[德文转录本](https://www.mlang.name/traeume.html)末附书信单列在[第 46 项](#nb-46)。 |
 | 46 | 致 D. E. 奥本海姆的信 | [对读](#nb-46) · 手稿 | [美国国会图书馆藏件](https://www.loc.gov/item/mss3999001024/)第 2、3 图是 1909 年 10 月 28 日签名信的复印件，另与德文电子本对读。 |
 | 52 | 梦论补遗 | [对读](#nb-52) · 手稿与初刊 | 哥伦比亚大学所藏[亲笔誊清稿](https://www.freudedition.net/werke/erganzungen-zur-traumlehre/reinschrift)同样用第三人称。按 1920 年原刊第 397–398 页取本人摘要。 |
 | 56 | 致利顿·斯特雷奇的信 | [对读](#nb-56) · 手稿 | [英国图书馆 Add MS 81973](https://searcharchives.bl.uk/catalog/040-001987789)著录 1928 年信。收信人据感谢《伊丽莎白与埃塞克斯》作者的内容和[公开节录](https://pep-web.org/content/GW.018S.0665A)核定。 |
