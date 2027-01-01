@@ -152,3 +152,9 @@ GitHub Actions 从 GitHub 检出前端，Jenkins 从 GitLab 检出。两者都�
 重新构建并启动上述预览服务后，若本机已安装 Playwright 和 Chromium，可另开终端运行 `node .github/tests/test_ebook.js http://127.0.0.1:8000/`，检查跨模式续读、知识卡往返与来源链接、更新页面、清除进度、翻页、注释定位、原文入口和补遗卷。
 
 安装了 Playwright 的 WebKit 后，可运行 `node .github/tests/test_ebook.js http://127.0.0.1:8000/ --webkit-cards` 单独检查知识卡导航。触屏用例在《诡异》第 16、17 段打开同一张卡片，缩小视口后返回正文，并模拟浏览器从往返缓存恢复页面。
+
+## 文库项目元数据
+
+根目录的 `lctp-project.json` 维护本库的显示名、语言、卷名、可选篇名与分组、术语表路径和公开同步地址。保留稳定的项目编号、目录名和文件名。调整卷目时一并核对原译文配对。知识卡标题、标签、别名和摘录仍由文库快照从原文件提取。
+
+提交到 `main` 后，流水线在同步正文时核对当前 `main` 快照，更新[共享目录](https://kotoba-rin.com/wp-json/lctp/v1/catalog)中的本项目，并回读验证。其他项目和跨库关联由共享目录保留。

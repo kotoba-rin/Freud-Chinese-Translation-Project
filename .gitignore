@@ -107,6 +107,7 @@
 *.zip
 !/theme/vendor/mathjax-4.1.3.zip
 *.json
+!/lctp-project.json
 !/references/
 /references/*
 !/references/lacan.json

@@ -1,0 +1,78 @@
+{
+  "id": "freud",
+  "label": "弗洛伊德全集",
+  "endpoint": "https://kotoba-rin.com/wp-json/lctp/v1/freud",
+  "format": "gw",
+  "language": "de",
+  "glossaryPath": "术语表/弗洛伊德全集术语表.csv",
+  "volumes": [
+    {
+      "slug": "01_GW-I_1892-1899",
+      "title": "GW I · 1892-1899"
+    },
+    {
+      "slug": "02_GW-II-III_1900-1901",
+      "title": "GW II-III · 1900-1901"
+    },
+    {
+      "slug": "04_GW-IV_1904",
+      "title": "GW IV · 1904"
+    },
+    {
+      "slug": "05_GW-V_1904-1905",
+      "title": "GW V · 1904-1905"
+    },
+    {
+      "slug": "06_GW-VI_1905",
+      "title": "GW VI · 1905"
+    },
+    {
+      "slug": "07_GW-VII_1906-1909",
+      "title": "GW VII · 1906-1909"
+    },
+    {
+      "slug": "08_GW-VIII_1909-1913",
+      "title": "GW VIII · 1909-1913"
+    },
+    {
+      "slug": "09_GW-IX_1912",
+      "title": "GW IX · 1912"
+    },
+    {
+      "slug": "10_GW-X_1913-1917",
+      "title": "GW X · 1913-1917"
+    },
+    {
+      "slug": "11_GW-XI_1916-1917",
+      "title": "GW XI · 1916-1917"
+    },
+    {
+      "slug": "12_GW-XII_1917-1920",
+      "title": "GW XII · 1917-1920"
+    },
+    {
+      "slug": "13_GW-XIII_1920-1924",
+      "title": "GW XIII · 1920-1924"
+    },
+    {
+      "slug": "14_GW-XIV_1925-1931",
+      "title": "GW XIV · 1925-1931"
+    },
+    {
+      "slug": "15_GW-XV_1932",
+      "title": "GW XV · 1932"
+    },
+    {
+      "slug": "16_GW-XVI_1932-1939",
+      "title": "GW XVI · 1932-1939"
+    },
+    {
+      "slug": "17_GW-XVII_1892-1939",
+      "title": "GW XVII · 1892-1939"
+    },
+    {
+      "slug": "19_GW-Nachtragsband_1885-1938",
+      "title": "GW 补遗卷 · 1885-1938"
+    }
+  ]
+}
