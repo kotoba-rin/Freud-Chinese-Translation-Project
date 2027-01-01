@@ -23,7 +23,7 @@
 | Archives de Neurologie | 《神经病学档案》 | 期刊。原段标明第 XI 卷、1886 年。Archives 在这里是刊名的一部分，和书目中的《神经病学评论》分开。<br>法语　Archives de Neurologie<br>[freud-nb-11-0015](translation/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.md#freud-nb-11-0015) |
 | Aristoteles | 亚里士多德 | 人名。这里述及自亚里士多德以来关于戏剧唤起恐惧和怜悯、使情感得到净化的说法。与《释梦》所引论梦的著作分读。<br>[freud-nb-54-0001](translation/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.md#freud-nb-54-0001) |
 | August P. | 奥古斯特 P. | 人名。讲示中被介绍给听众的金属雕花工，时年二十九岁。August 是人名，P. 保留首字母，勿按月份理解。<br>[freud-nb-04-0006](translation/04-Beobachtung-einer-hochgradigen-Hemian%C3%A4sthesie-bei-einem-hysterischen-Manne-1886.md#freud-nb-04-0006) |
-| Auszug eines Briefs an Claparède | 《致克拉帕雷德的一封信节选》 | 篇名。1921 [1920]，补遗卷第 750 页起。Auszug 表示摘录。此处只收刊出的信件片段。<br>[freud-nb-82 · 篇首](translation/82-Auszug-eines-Briefs-an-Clapar%C3%A8de-1920.md) |
+| Auszug eines Briefs an Claparède | 《致克拉帕雷德的一封信节选》 | 篇名。1921 [1920]，补遗卷第 750 页起。Auszug 指补遗卷所收节选。本项目据德文刊本补齐全信，另附七件通信。<br>[freud-nb-82 · 篇首](translation/82-Auszug-eines-Briefs-an-Clapar%C3%A8de-1920.md) |
 | Auszug eines Briefs an Georg Fuchs | 《致格奥尔格·富克斯的信摘录》 | 篇名。1931，补遗卷第 759 页起。所收内容取自原刊引信，题中保留选段的范围。<br>[freud-nb-85 · 篇首](translation/85-Auszug-eines-Briefs-an-Georg-Fuchs-1931.md) |
 | Auszug eines Briefs an Theodor Reik | 《致特奥多尔·赖克的信摘录》 | 篇名。1930 [1929]，补遗卷第 668 页起。致赖克的信只录片段。另有 GW XII 弗洛伊德为赖克著作所作的序。<br>[freud-nb-57 · 篇首](translation/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.md) |
 | Auszüge aus Freuds Anmerkungen zu seiner Übersetzung von Charcots Leçons du mardi | 《弗洛伊德译夏尔科〈星期二讲课录〉所作注释选摘》 | 篇名。1892–94，补遗卷第 158 页起。题名保留“选摘”，区分弗洛伊德的译注与夏尔科的讲课原文。<br>[freud-nb-16 · 篇首](translation/16-Ausz%C3%BCge-aus-Freuds-Anmerkungen-zu-seiner-%C3%9Cbersetzung-von-Charcots-Le%C3%A7ons-du-mardi-1892-1894.md) |
@@ -137,7 +137,7 @@
 | Träume im Folklore | 《民间传说中的梦》 | 篇名。1958 [1911]，补遗卷第 573 页起。弗洛伊德与奥本海姆合著。奥本海姆考察民间传说中的梦，弗洛伊德试作解释。致奥本海姆的信另见第 46 项。<br>[freud-nb-45 · 篇首](translation/45-Tr%C3%A4ume-im-Folklore-1911.md) |
 | Übertragung | 应用 | 指把解释某种偏头痛的看法用于其他起因和相似状态，属于论证方法。另见分析实践中的移情。<br>[freud-nb-34-0017](translation/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.md#freud-nb-34-0017) |
 | Übertragung | 移情 | 病人把年轻人看作医生的儿子。通过移情，他在病人心中代表她的哥哥。与早年所说的身体症状的转移有别。<br>法语　transfert<br>英语　transference<br>[freud-nb-50-0017](translation/50-Erfahrungen-und-Beispiele-aus-der-analytischen-Praxis-1913.md#freud-nb-50-0017) |
-| Unterdrückung | 压制 | 本段谈社会文化对爱情的压制，下一段另以 Verdrängg（Verdrängung 的缩写）说明压抑。<br>法语　répression<br>英语　suppression<br>[freud-nb-54-0007](translation/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.md#freud-nb-54-0007) |
+| Unterdrückung | 压制 | 本段用缩写 Unterdrückg 谈社会文化对爱情的压制，下一段另以 Verdrängg（Verdrängung 的缩写）说明压抑。<br>词形　Unterdrückg<br>法语　répression<br>英语　suppression<br>[freud-nb-54-0007](translation/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.md#freud-nb-54-0007) |
 | Urtheil | 判断 | 在知觉复合体中分辨通常保持不变的“物”与可变的属性或活动。手稿使用旧拼法。<br>法语　jugement<br>英语　judgement<br>[freud-nb-33-0132](translation/33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0132) |
 | Verdrängung | 压抑 | 勒文费尔德以能否凭意志排开表象来界定强迫。此处说的是日常的意志活动，须同弗洛伊德所论的无意识防御过程区别开来。<br>[freud-nb-41-0003](translation/41-Besprechung-von-Leopold-L%C3%B6wenfeld-Die-psychischen-Zwangserscheinungen-1904.md#freud-nb-41-0003) |
 | Verständigung | 相互沟通 | 孩子的声音使施助者注意到他的困境，排出通路由此获得次级机能。<br>法语　communication<br>英语　communication<br>[freud-nb-33-0280](translation/33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0280) |
