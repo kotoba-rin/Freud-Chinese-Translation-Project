@@ -14,6 +14,7 @@
 <!-- gw-pages: 558 -->
 <!-- gw-order: 1 -->
 <!-- gw-note-anchor: freud-14-24-title -->
+<!-- source-language: de -->
 <!-- gw-type: note -->
 
 > 注（编者说明） 初刊于马克西姆·勒鲁瓦所著《笛卡尔，戴面具的哲学家》（巴黎，里德出版社，1929 年）一书。马克西姆·勒鲁瓦把笛卡尔的一个梦交给作者，请他评断。<a href="#freud-14-24-0003">[注1]</a>下文这封信就是作者对送交他的材料所作的答复。
@@ -25,6 +26,7 @@
 <!-- gw-note-anchor: freud-14-24-0001 -->
 <!-- gw-note-number: 1 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: de -->
 <!-- gw-type: note -->
 
 > [注1](#freud-14-24-0001) 勒鲁瓦在书中这样叙述这个梦（第 I 卷第六章《施瓦本一夜数梦》）。
@@ -128,6 +130,7 @@
 <!-- gw-note-anchor: freud-14-24-0013 -->
 <!-- gw-note-number: 2 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: de -->
 <!-- gw-type: note -->
 
 > [注2](#freud-14-24-0013) 有关的几段原文如下（M. 勒鲁瓦，前引书，第 85 页及以下各页）。

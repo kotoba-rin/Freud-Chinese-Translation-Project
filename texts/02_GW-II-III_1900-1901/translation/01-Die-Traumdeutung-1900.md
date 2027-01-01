@@ -11,6 +11,7 @@
 
 <!-- gw-pages: VI -->
 <!-- gw-order: 1 -->
+<!-- source-language: la -->
 <!-- gw-type: heading -->
 
 ## “若不能说动天上的诸神，我就要搅动冥河。”（FLECTERE SI NEQUEO SUPEROS, ACHERONTA MOVEBO）[注]
@@ -509,6 +510,7 @@
 
 <!-- gw-pages: 9 -->
 <!-- gw-order: 61 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 各人平日热心所系、流连不舍的事，
@@ -517,6 +519,7 @@
 
 <!-- gw-pages: 9 -->
 <!-- gw-order: 62 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 或是从前我们曾在上面花过许多工夫，
@@ -525,6 +528,7 @@
 
 <!-- gw-pages: 9 -->
 <!-- gw-order: 63 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 心思也格外专注于此的事，
@@ -533,6 +537,7 @@
 
 <!-- gw-pages: 9 -->
 <!-- gw-order: 64 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 在梦中，我们大抵还觉得自己在做这些事，
@@ -541,6 +546,7 @@
 
 <!-- gw-pages: 9 -->
 <!-- gw-order: 65 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 辩护士打着官司，拟订着法律，
@@ -549,6 +555,7 @@
 
 <!-- gw-pages: 9 -->
 <!-- gw-order: 66 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 统帅们交锋作战，亲临沙场……等等，等等。
@@ -824,6 +831,7 @@
 
 <!-- gw-pages: 20 -->
 <!-- gw-order: 100 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 霭理士（Havelock Ellis，第 727 页），“清醒生活中那些深切的感情，那些我们自觉投入主要心力的疑问和难题，通常都不会立即呈现在梦的意识中。就刚刚过去的时日而言，重现在我们梦里的，大半是日常生活中琐碎的、偶然的、‘遗忘了的’印象。醒得最透的那些心理活动，也正是睡得最沉的。”
@@ -4821,6 +4829,7 @@ II. 我眼前看见他的脸，有点变了样。像是给拉长了，围着这�
 
 <!-- gw-pages: 181 -->
 <!-- gw-order: 565 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 “殿下，这件事何须有鬼魂从坟墓里出来
@@ -4829,6 +4838,7 @@ II. 我眼前看见他的脸，有点变了样。像是给拉长了，围着这�
 
 <!-- gw-pages: 181 -->
 <!-- gw-order: 566 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 告诉我们呢。”[注]
@@ -9922,6 +9932,7 @@ b) 主梦。<a href="#freud-02-01-1841">[注140]</a><em>她从高处往下走，
 <!-- gw-note-anchor: freud-02-01-0895 -->
 <!-- gw-note-number: 163 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: la -->
 <!-- gw-type: note -->
 
 > [注163](#freud-02-01-0895) 阴阜（Mons veneris）。
@@ -9933,6 +9944,7 @@ b) 主梦。<a href="#freud-02-01-1841">[注140]</a><em>她从高处往下走，
 <!-- gw-note-anchor: freud-02-01-0895 -->
 <!-- gw-note-number: 164 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: la -->
 <!-- gw-type: note -->
 
 > [注164](#freud-02-01-0895) 阴毛（Crines pubis）。
@@ -11783,6 +11795,7 @@ c) D. 太太梦见老布拉泽尔（Blasel，一位八十岁的维也纳演员�
 
 <!-- gw-pages: 425 -->
 <!-- gw-order: 1343 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Saluti patriae **vixit**　他为祖国的福祉而活，
@@ -11791,6 +11804,7 @@ Saluti patriae **vixit**　他为祖国的福祉而活，
 
 <!-- gw-pages: 425 -->
 <!-- gw-order: 1344 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 **non** diu sed totus.　为时虽短，却尽其全力。<a href="#freud-02-01-1940">[注186]</a>
@@ -13531,6 +13545,7 @@ VIII) 另一个梦里也有一处表示对梦中经历感到惊奇，同时还�
 
 <!-- gw-pages: 506 -->
 <!-- gw-order: 1538 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 “这一解释机能并非梦所独有。我们清醒时对自己的感觉所做的，也是同样的逻辑协调工作。”
@@ -13547,6 +13562,7 @@ J. 萨利也持同样的看法。托博沃尔斯卡也一样，
 
 <!-- gw-pages: 506 -->
 <!-- gw-order: 1540 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 “面对着这些接连出现而彼此不相连贯的幻觉，心灵力图进行与清醒时对感觉所做的同样的逻辑协调工作。它拿一条想象出来的纽带把这些互不衔接的图像全都串在一起，填上图像之间过大的空隙。”（第 93 页）
@@ -13563,6 +13579,7 @@ J. 萨利也持同样的看法。托博沃尔斯卡也一样，
 
 <!-- gw-pages: 506 -->
 <!-- gw-order: 1542 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 “不过，我常常想，梦在记忆里也许会有某种变形，或者更确切地说，重新成形……想象力有把事物组织成系统的倾向，它很可能在醒来以后完成它在睡眠中只勾画了个轮廓的工作。这样，经过醒后想象力的修饰，思维的速度看起来就比实际更快了。”
@@ -13579,6 +13596,7 @@ J. 萨利也持同样的看法。托博沃尔斯卡也一样，
 
 <!-- gw-pages: 506 -->
 <!-- gw-order: 1544 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 “在梦里，情形却相反，解释和协调既靠梦所给的材料来进行，也靠清醒状态所给的材料来进行……”
@@ -15615,6 +15633,7 @@ J. 萨利也持同样的看法。托博沃尔斯卡也一样，
 
 <!-- gw-pages: 613 -->
 <!-- gw-order: 1776 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 *若不能说动天上的诸神，我就要搅动冥河。*（Flectere si nequeo Superos, Acheronta movebo.）[注]

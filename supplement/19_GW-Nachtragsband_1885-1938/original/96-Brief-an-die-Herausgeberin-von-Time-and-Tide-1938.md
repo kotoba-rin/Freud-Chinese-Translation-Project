@@ -69,6 +69,7 @@ In this connection my mind gets hold of an old French saying:
 <!-- gw-pages: pending -->
 <!-- gw-status: witness -->
 <!-- gw-order: 5 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 Le bruit est pour le fat, la plainte est pour le sot ; l’honnête homme trompé s’en va et ne dit mot.

@@ -656,6 +656,7 @@
 <!-- gw-note-anchor: freud-16-07-0046 -->
 <!-- gw-note-number: 19 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [注19](#freud-16-07-0046) A. 魏格尔（前引书）。“阿肯那吞（Akhnaton）不许给阿吞雕刻任何像。国王说，真神没有形体。他一生守着这个见解。”（第 103 页）

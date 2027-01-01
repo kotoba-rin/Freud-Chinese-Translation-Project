@@ -11,6 +11,7 @@
 
 <!-- gw-pages: 44 -->
 <!-- gw-order: 1 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 虽随波颠簸，终不沉没（Fluctuat nec mergitur）
@@ -154,6 +155,7 @@
 
 <!-- gw-pages: 52 -->
 <!-- gw-order: 18 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Rp. 取正常阴茎（Penis normalis）
@@ -162,6 +164,7 @@ Rp. 取正常阴茎（Penis normalis）
 
 <!-- gw-pages: 52 -->
 <!-- gw-order: 19 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 一剂（dosim）
@@ -170,6 +173,7 @@ Rp. 取正常阴茎（Penis normalis）
 
 <!-- gw-pages: 52 -->
 <!-- gw-order: 20 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 照方再用！（Repetatur!）

@@ -686,6 +686,7 @@ Lloyd hat zuerst bemerkt, daß die gewöhnlichen Beschreibungen der Figur unrich
 <!-- gw-note-anchor: freud-10-09-0062 -->
 <!-- gw-note-number: 11 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [11)](#freud-10-09-0062) But he is not rising or preparing to rise; the bust is fully upright, not thrown forward for the alteration of balance preparatory for such a movement ... (p. 10).
@@ -698,6 +699,7 @@ Lloyd hat zuerst bemerkt, daß die gewöhnlichen Beschreibungen der Figur unrich
 <!-- gw-note-anchor: freud-10-09-0062 -->
 <!-- gw-note-number: 12 -->
 <!-- gw-note-print: ³ / 3) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [12)](#freud-10-09-0062) Such a description is altogether erroneous; the fillets of the beard are detained by the right hand, but they are not held, nor grasped, enclosed or taken hold of. They are even detained but momentarily — momentarily engaged, they are on the point of being free for disengagement (p. 11).

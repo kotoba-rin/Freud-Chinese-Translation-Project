@@ -11,6 +11,7 @@
 
 <!-- gw-pages: 442 -->
 <!-- gw-order: 1 -->
+<!-- source-language: de -->
 <!-- gw-type: heading -->
 
 ## 1923 年 5 月 7 日就西班牙文版致译者路易斯·洛佩斯-巴列斯特罗斯·伊·德·托雷斯的信，刊于《S. 弗洛伊德教授全集》（Obras completas del Profesor S. Freud）第 IV 卷，马德里，Biblioteca Nueva，1923 年。

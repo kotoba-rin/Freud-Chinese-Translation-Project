@@ -286,6 +286,7 @@
 > <!-- gw-order: 33 -->
 > <!-- gw-note-anchor: freud-01-07-0031 -->
 > <!-- gw-note-head: freud-01-07-0039 -->
+> <!-- source-language: de -->
 > <!-- gw-type: note -->
 > 每一张白纸上，我都想写下这句话，
 >
@@ -294,6 +295,7 @@
 > <!-- gw-order: 34 -->
 > <!-- gw-note-anchor: freud-01-07-0031 -->
 > <!-- gw-note-head: freud-01-07-0039 -->
+> <!-- source-language: de -->
 > <!-- gw-type: note -->
 > 我的心是你的，愿它永远、永远是你的。
 

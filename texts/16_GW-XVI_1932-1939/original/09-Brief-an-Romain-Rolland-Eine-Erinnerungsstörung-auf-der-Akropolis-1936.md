@@ -161,6 +161,7 @@ Es genügt meiner Absicht, wenn ich auf zwei allgemeine Charaktere der Entfremdu
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
+<!-- source-language: es -->
 <!-- gw-type: body -->
 
 Cartas le fueron venidas,
@@ -170,6 +171,7 @@ Cartas le fueron venidas,
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
+<!-- source-language: es -->
 <!-- gw-type: body -->
 
 de que Alhama era ganada.
@@ -179,6 +181,7 @@ de que Alhama era ganada.
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
+<!-- source-language: es -->
 <!-- gw-type: body -->
 
 Las cartas echó en el fuego
@@ -188,6 +191,7 @@ Las cartas echó en el fuego
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
+<!-- source-language: es -->
 <!-- gw-type: body -->
 
 y al mensagero mataba.

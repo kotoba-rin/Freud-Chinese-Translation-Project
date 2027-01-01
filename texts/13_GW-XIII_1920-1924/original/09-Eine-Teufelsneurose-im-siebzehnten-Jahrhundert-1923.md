@@ -125,6 +125,7 @@ Am 5. September 1677 wurde der Maler Christoph Haitzmann, ein Bayer, mit einem G
 <!-- gw-note-anchor: freud-13-09-0010 -->
 <!-- gw-note-number: 3 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: la -->
 <!-- gw-type: note -->
 
 > [3)](#freud-13-09-0010) quorum et finis 24 mensis hujus futurus appropinquat.
@@ -257,6 +258,7 @@ An dieser Stelle könnte sich bei uns ein Bedenken gegen die Glaubwürdigkeit de
 <!-- gw-note-anchor: freud-13-09-0022 -->
 <!-- gw-note-number: 5 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: la -->
 <!-- gw-type: note -->
 
 > [5)](#freud-13-09-0022) . . . ipsumque Daemonem ad Aram Sac. Cellae per fenestrellam in cornu Epistolae Schedam sibi porrigentem conspexisset eo advolans e Religiosorum manibus, qui eum tenebant, ipsam Schedam ad manum obtinuit, . . .

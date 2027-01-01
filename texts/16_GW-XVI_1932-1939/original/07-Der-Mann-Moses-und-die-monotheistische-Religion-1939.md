@@ -686,6 +686,7 @@ Sodann die Art der Darstellung des Sonnengottes, nicht mehr wie in früher Zeit 
 <!-- gw-note-anchor: freud-16-07-0046 -->
 <!-- gw-note-number: 19 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [19)](#freud-16-07-0046) A. Weigall (l. c.). „Akhnaton did not permit any graven image to be made of the Aton. The true God, said the King, had no form; and he held to this opinion throughout his life.‘ (S. 103).

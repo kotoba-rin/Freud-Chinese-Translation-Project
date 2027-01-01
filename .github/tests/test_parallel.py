@@ -101,6 +101,39 @@ class ReaderTests(unittest.TestCase):
             self.assertIn("GW XII, 229–230", page)
             self.assertIn('<summary data-language="DE">原文<span class="original-ids"> · freud-12-07-0003</span></summary>', page)
 
+    def test_original_language_is_scoped_to_one_paragraph_in_both_entries(self):
+        for path in (SOURCE, ZH):
+            override = "<!-- source-language: en -->\n" if path == SOURCE else ""
+            self.pages[path] = self.pages[path].replace(
+                "<!-- id: freud-12-07-0092 -->",
+                "<!-- id: freud-12-07-0004 -->\n<!-- gw-pages: 230 -->\n"
+                f"{override}<!-- gw-type: body -->\n\n"
+                + ("Quotation" if path == SOURCE else "引文")
+                + "\n\n<!-- id: freud-12-07-0092 -->",
+            )
+        for main, other in ((SOURCE, ZH), (ZH, SOURCE)):
+            with self.subTest(main=main):
+                page = article(self.pages, main, other)
+                self.assertEqual(re.findall(r'<summary data-language="([^"]+)"', page), ["DE", "EN", "DE"])
+                self.assertEqual(re.findall(r'class="original-paragraph" lang="([^"]+)"', page),
+                                 ["de", "en", "de"])
+
+    def test_mixed_note_keeps_one_label_and_the_continuation_anchor(self):
+        for head, continuation, label, lang in (
+            ("", "> <!-- source-language: en -->\n", "DE / EN", "en"),
+            ("<!-- source-language: fr -->\n", "", "FR / DE", "de"),
+        ):
+            pages = {path: text.replace("<!-- gw-type: note -->", head + "<!-- gw-type: note -->", 1)
+                     .replace("> <!-- gw-type: note -->", continuation + "> <!-- gw-type: note -->")
+                     for path, text in self.pages.items()}
+            for main, other, prefix in ((SOURCE, ZH, ""), (ZH, SOURCE, "orig-")):
+                with self.subTest(main=main, label=label):
+                    page = article(pages, main, other)
+                    self.assertEqual(page.count('<summary data-language='), 2)
+                    self.assertIn(f'<summary data-language="{label}">', page)
+                    self.assertIn(f'<span lang="{lang}"><a id="{prefix}freud-12-07-0093"></a>Deutsch</span>', page)
+                    self.assertEqual(page.count("<span lang="), 1)
+
     def test_rendered_checker_uses_manuscript_ids(self):
         with tempfile.TemporaryDirectory() as directory:
             dest = Path(directory) / "page.html"

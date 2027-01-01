@@ -17,6 +17,7 @@ GW II-III, V–642 · [Imago](https://archive.org/details/freud-1942-gw-2-3/page
 <!-- gw-pages: VI -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1 -->
+<!-- source-language: la -->
 <!-- gw-type: heading -->
 
 ## „FLECTERE SI NEQUEO SUPEROS, ACHERONTA MOVEBO“
@@ -569,6 +570,7 @@ Im Lehrgedicht des Lucretius, De rerum natura, findet sich (IV, v. 959) die Stel
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Et quo quisque fere studio devinctus adhaeret,
@@ -578,6 +580,7 @@ Et quo quisque fere studio devinctus adhaeret,
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 aut quibus in rebus multum sumus ante morati
@@ -587,6 +590,7 @@ aut quibus in rebus multum sumus ante morati
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 63 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 atque in ea ratione fuit contenta magis mens,
@@ -596,6 +600,7 @@ atque in ea ratione fuit contenta magis mens,
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 64 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 in somnis eadem plerumque videmur obire;
@@ -605,6 +610,7 @@ in somnis eadem plerumque videmur obire;
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 causidici causas agere et componere leges,
@@ -614,6 +620,7 @@ causidici causas agere et componere leges,
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 66 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 induperatores pugnare ac proelia obire, .... etc. etc.
@@ -923,6 +930,7 @@ Strümpell (S. 39): „...solche Fälle, wo die Zerlegung eines Traumes Bestandt
 <!-- gw-pages: 20 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 100 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 Havelock Ellis (p. 727): The profound emotions of waking life, the questions and problems on which we spread our chief voluntary mental energy, are not those which usually present themselves at once to dream consciousness. It is so far as the immediate past is concerned, mostly the trifling, the incidental, the ‚‚forgotten‘‘ impressions of daily life which reappear in our dreams. The psychic activities that are awake most intensely are those that sleep most profoundly:
@@ -5279,6 +5287,7 @@ Die naheliegendste Erklärung dafür, daß ich doch vom gleichgültigen Tagesein
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 565 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 „There needs no ghost, my lord, come from the grave
@@ -5288,6 +5297,7 @@ Die naheliegendste Erklärung dafür, daß ich doch vom gleichgültigen Tagesein
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 566 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 To tell us this “
@@ -10685,6 +10695,7 @@ Die Einzelheiten, daß auf den ersten Schacht eine längere Plattform folgt und 
 <!-- gw-note-anchor: freud-02-01-0895 -->
 <!-- gw-note-number: 163 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: la -->
 <!-- gw-type: note -->
 
 > [163)](#freud-02-01-0895) Mons veneris.
@@ -10697,6 +10708,7 @@ Die Einzelheiten, daß auf den ersten Schacht eine längere Plattform folgt und 
 <!-- gw-note-anchor: freud-02-01-0895 -->
 <!-- gw-note-number: 164 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: la -->
 <!-- gw-type: note -->
 
 > [164)](#freud-02-01-0895) Crines pubis.
@@ -12655,6 +12667,7 @@ Es wollte mir aber lange nicht gelingen, das ‚Non vixit“ abzuleiten, mit dem
 <!-- gw-pages: 425 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1343 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Saluti patriae vixit
@@ -12664,6 +12677,7 @@ Saluti patriae vixit
 <!-- gw-pages: 425 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1344 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 non diu sed totus.)[¹⁸⁶](#freud-02-01-1940)
@@ -14476,6 +14490,7 @@ Die Identität dieser Arbeitsweise mit der des wachen Denkens wird besonders kla
 <!-- gw-pages: 506 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1538 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 „Cette fonction d’interprétation n’est pas particulière au rêve; c'est le même travail de coordination logique que nous faisons sur nos sensations pendant la veille.“
@@ -14494,6 +14509,7 @@ J. Sully vertritt dieselbe Auffassung. Ebenso Tobowolska:
 <!-- gw-pages: 506 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1540 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 „Sur ces successions incohérentes d’hallucinations, l’esprit s’efforce de faire le même travail de coordination logique qu’il fait pendant la veille sur les sensations. Il relie entre elles par un lien imaginaire toutes ces images décousues et bouche les écarts trop grands qui se trouvaient entre elles‘“ (p. 93).
@@ -14512,6 +14528,7 @@ Einige Autoren lassen diese ordnende und deutende Tätigkeit noch während des T
 <!-- gw-pages: 506 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1542 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 „Cependant j’ai souvent pensé qu'il pouvait y avoir une certaine déformation, ou plutôt reformation du rêve dans le souvenir ... La tendence systématisante de l’imagination pourrait fort bien achever après le réveil ce qu’elle a ébauché pendant le sommeil. De la sorte, la rapidité réelle de la pensée serait augmentée en apparence par les perfectionnements dus à l’imagination éveillée.“
@@ -14530,6 +14547,7 @@ Leroy et Tobowolska (p. 592):
 <!-- gw-pages: 506 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1544 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 „dans le rêve, au contraire, l’interprétation et la coordination se font non seulement à l’aide des données du rêve, mais encore à l’aide de celles de la veille...“
@@ -16738,6 +16756,7 @@ Die Theorie der Psychoneurosen behauptet mit ausschließender Sicherheit, daß e
 <!-- gw-pages: 613 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1776 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Flectere si nequeo Superos, Acheronta movebo.

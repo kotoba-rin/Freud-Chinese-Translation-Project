@@ -816,6 +816,7 @@
 
 <!-- gw-pages: 97 -->
 <!-- gw-order: 94 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 克里斯托弗托着基督，基督却托着大地，<br><em>Christophorus Christum, sed Christus sustulit orbem</em>
@@ -824,6 +825,7 @@
 
 <!-- gw-pages: 97 -->
 <!-- gw-order: 95 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 说呀，克里斯托弗两脚立在哪里？<br><em>Constiterit pedibus dic ubi Christophorus?</em>

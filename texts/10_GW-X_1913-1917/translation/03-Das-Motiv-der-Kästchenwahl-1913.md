@@ -143,6 +143,7 @@
 
 <!-- gw-pages: 28 -->
 <!-- gw-order: 16 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 <em>你的苍白（paleness）比雄辩更能打动我</em>

@@ -1730,6 +1730,7 @@
 > <!-- gw-order: 184 -->
 > <!-- gw-note-anchor: freud-07-13-0120 -->
 > <!-- gw-note-head: freud-07-13-0214 -->
+> <!-- source-language: en -->
 > <!-- gw-type: note -->
 > <em>你尽可怀疑群星是火，<br>尽可怀疑太阳在运行，<br>尽可疑心真理也会撒谎，<br>只千万别怀疑我的爱。</em>（第二幕第二场。）
 

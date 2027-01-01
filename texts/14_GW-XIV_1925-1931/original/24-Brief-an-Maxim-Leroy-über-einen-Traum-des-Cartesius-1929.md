@@ -24,6 +24,7 @@ GW XIV, 558–560 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
 <!-- gw-note-anchor: freud-14-24-title -->
+<!-- source-language: de -->
 <!-- gw-type: note -->
 
 > Zuerst veröffentlicht in dem Werk von Maxim Leroy: Descartes, le philosophe au masque. (Paris, Les Editions Rieder, 1929.) Maxim Leroy hat dem Verfasser einen Traum des Descartes zur Beurteilung vorgelegt;[¹](#freud-14-24-0003) der nachfolgende Brief enthält die Antwort des Verfassers zu dem ihm vorgelegten Material.
@@ -36,6 +37,7 @@ GW XIV, 558–560 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 <!-- gw-note-anchor: freud-14-24-0001 -->
 <!-- gw-note-number: 1 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: de -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-24-0001) Leroy gibt in seinem Buche folgenden Bericht über diesen Traum (Tom. I, Chapitre VI, Les songes d’une nuit de Souabe):
@@ -147,6 +149,7 @@ Notre philosophe les interprète lui-même[²](#freud-14-24-0014) et, nous confo
 <!-- gw-note-anchor: freud-14-24-0013 -->
 <!-- gw-note-number: 2 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: de -->
 <!-- gw-type: note -->
 
 > [2)](#freud-14-24-0013) Die hierauf bezüglichen Textstellen lauten (M. Leroy, l. c., p. 85 ss):

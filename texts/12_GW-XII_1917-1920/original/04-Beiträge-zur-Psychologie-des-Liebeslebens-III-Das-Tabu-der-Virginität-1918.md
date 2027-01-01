@@ -140,6 +140,7 @@ S. 191: „Bei den Dieri und einigen Nachbarstämmen (in Australien) ist es allg
 <!-- gw-note-anchor: freud-12-04-0008 -->
 <!-- gw-note-number: 4 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [4)](#freud-12-04-0008) „Thus in the Dieri and neighbouring tribes it is the universal custom when a girl reaches puberty to rupture the hymen.“ (Journ. Anthrop. Inst., XXIV, 169.) In the Portland and Glenelg tribes this is done to the bride by an old woman; and sometimes white men are asked for this reason to deflower maidens. (Brough Smith, op. cit., II, 319.)
@@ -161,6 +162,7 @@ S. 307: „Die absichtliche Zerreißung des Hymens wird manchmal in der Kindheit
 <!-- gw-note-anchor: freud-12-04-0009 -->
 <!-- gw-note-number: 5 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [5)](#freud-12-04-0009) The artificial rupture of the hymen sometimes takes place in infancy, but generally at puberty . . . It is often combined, as in Australia, with a ceremonial act of intercourse.
@@ -182,6 +184,7 @@ S. 348: (Von australischen Stämmen, bei denen die bekannten exogamischen Heirat
 <!-- gw-note-anchor: freud-12-04-0010 -->
 <!-- gw-note-number: 6 -->
 <!-- gw-note-print: ³ / 3) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [6)](#freud-12-04-0010) The hymen is artificially perforated, and then assisting men have access (ceremonial, be it observed) to the girl in a stated order . . . The act is in two parts, perforation and intercourse.
@@ -203,6 +206,7 @@ S. 349: „Bei den Masai (im äquatorialen Afrika) gehört die Vornahme dieser O
 <!-- gw-note-anchor: freud-12-04-0011 -->
 <!-- gw-note-number: 7 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [7)](#freud-12-04-0011) An important preliminary of marriage amongst the Masai is the performance of this operation on the girl. (J. Thomson, op. cit.. 258.) This defloration is performed by the father of the bride amongst the Sakais, Battas, and Alfoers of Celebes. (Ploß u. Bartels, op. cit. II, 490.) In the Philippines there were certain men whose profession it was to deflower brides, in case the hymen had not been ruptured in childhood by an old woman who was sometimes employed for this. (Featherman, op. cit. II, 474.) The defloration of the bride was amongst some Eskimo tribes entrusted to the angekok, or priest. (id. III, 406.)

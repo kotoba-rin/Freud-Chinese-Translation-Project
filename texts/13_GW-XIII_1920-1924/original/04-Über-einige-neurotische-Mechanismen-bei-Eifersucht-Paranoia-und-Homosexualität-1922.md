@@ -66,6 +66,7 @@ Die Eifersucht der zweiten Schichte oder die projizierte geht beim Manne wie bei
 > <!-- gw-order: 6 -->
 > <!-- gw-note-anchor: freud-13-04-0004 -->
 > <!-- gw-note-head: freud-13-04-0027 -->
+> <!-- source-language: en -->
 > <!-- gw-type: note -->
 > I called him thou false one, what answered he then?<br>If I court more women, you will couch with more men.
 >

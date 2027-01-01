@@ -905,6 +905,7 @@ Damals hin den Fuß gestellt?
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 94 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Christophorus Christum, sed Christus sustulit orbem:
@@ -914,6 +915,7 @@ Christophorus Christum, sed Christus sustulit orbem:
 <!-- gw-pages: 97 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 95 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Constiterit pedibus dic ubi Christophorus?

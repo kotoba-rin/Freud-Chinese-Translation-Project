@@ -229,6 +229,7 @@ Gerne, erwiderte ich und zitierte, wie es richtig lautet:
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 24 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Exoriar(e) aliquis nostris ex ossibus ultor!
@@ -2860,6 +2861,7 @@ Die Verwandtschaft zwischen Witz und Versprechen bekundet sich auch darin, daß 
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 310 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 „Une autre dame que j’ai cogneue, entretenant une autre grand dame plus quelle, et luy louant et exaltant ses beautez, elle luy dit après: ‚Non, madame, ce que je vous en dis: ce n’est point pour vous adultérer; voulant dire adulater, comme elle le rhabilla ainsi: pensez quelle songeoit a adulterer.“
@@ -3850,6 +3852,7 @@ Man gelangt von hier aus zu jenen Redestörungen, die nicht mehr als Versprechen
 <!-- gw-note-anchor: freud-04-01-0100 -->
 <!-- gw-note-number: 28 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: fr -->
 <!-- gw-type: note -->
 
 > [28)](#freud-04-01-0100) Ce qu’on conçoit bien<br>S’annonce clairement<br>Et les mots pour le dire<br>Arrivent aisément. Boileau, Art poétique.
@@ -4306,6 +4309,7 @@ Der Doppelsinn des Wortes „Beförderung“ ist in diesem Falle die Assoziation
 <!-- gw-pages: 123 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 467 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Anno Domini MDCCCL in vigilia exaltacionis sancte crucis ceptus est iste liber et in vigilia pasce anni subsequentis finitus cum adiutorio omnipotentis per me Hartmanum de Krasna tunc temporis ecclesie niwenburgensis custodem.
@@ -5893,6 +5897,7 @@ Eine fast identische Wiederholung meiner Erfahrungen beschreibt A. Maeder (Contr
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 636 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 E. Jones (l. c., p. 509): The use of keys is a fertile source of occurrences of this kind of which two examples may be given. If I am disturbed in the midst of some engrossing work at home by having to go to the hospital to carry out some routine work, I am very apt to find myself trying to open the door of my laboratory there with the key of my desk at home, although the two keys are quite unlike each other. The mistake unconsciously demonstrates where I. would rather be at the moment.
@@ -5902,6 +5907,7 @@ E. Jones (l. c., p. 509): The use of keys is a fertile source of occurrences of 
 <!-- gw-pages: 181 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 637 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 Some years ago I was acting in a subordinate position at a certain institution, the front door of which was kept locked, so that it was necessary to ring for admission. On several occassions I found myself making serious attempts to open the door with my house key. Each one of the permanent visiting staff, of which I aspired to be a member, was provided with a key to avoid the trouble of having to wait at the door. My mistakes thus expressed my desire to be on a similar footing, and to be quite „at home“ there.
@@ -6886,6 +6892,7 @@ Ich möchte hinzufügen, daß auf den Knaben die Stelle aus Lord Lyttons ‚Rich
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 743 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 ‚Beneath the rule of men entirely great
@@ -6895,6 +6902,7 @@ Ich möchte hinzufügen, daß auf den Knaben die Stelle aus Lord Lyttons ‚Rich
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 744 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 The pen is mightier than the sword‘[⁶³](#freud-04-01-0834),
@@ -7108,6 +7116,7 @@ Den beachtenswerten, in französischer Sprache veröffentlichten Arbeiten von A.
 <!-- gw-pages: 227 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 767 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 „Une dame nous racontait recemment qu’elle avait oublié d’essayer sa robe de noce et s’en souvint la veille du mariage à huit heures du soir, la couturiere desesperait de voir sa cliente. Ce détail suffit à montrer que la fiancée ne se sentait pas très heureuse de porter une robe d’épouse, elle cherchait à oublier cette representation penible. Elle est aujourd’hui... divorcee.“

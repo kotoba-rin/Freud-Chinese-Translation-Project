@@ -93,6 +93,7 @@
 <!-- gw-note-anchor: freud-10-23-0008 -->
 <!-- gw-note-number: 2 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [注2](#freud-10-23-0008) 要是每个人都得了他应得的，谁还能逃过一顿鞭子？《哈姆雷特》第二幕第二场。

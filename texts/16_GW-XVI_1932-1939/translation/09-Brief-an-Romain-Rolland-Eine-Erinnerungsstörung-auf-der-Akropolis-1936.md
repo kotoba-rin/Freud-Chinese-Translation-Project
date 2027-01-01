@@ -151,6 +151,7 @@
 
 <!-- gw-pages: 255 -->
 <!-- gw-order: 17 -->
+<!-- source-language: es -->
 <!-- gw-type: body -->
 
 书信送到他手上，
@@ -159,6 +160,7 @@
 
 <!-- gw-pages: 255 -->
 <!-- gw-order: 18 -->
+<!-- source-language: es -->
 <!-- gw-type: body -->
 
 报说阿尔哈马已叫人攻下。
@@ -167,6 +169,7 @@
 
 <!-- gw-pages: 255 -->
 <!-- gw-order: 19 -->
+<!-- source-language: es -->
 <!-- gw-type: body -->
 
 他把书信投进火里，
@@ -175,6 +178,7 @@
 
 <!-- gw-pages: 255 -->
 <!-- gw-order: 20 -->
+<!-- source-language: es -->
 <!-- gw-type: body -->
 
 又把送信的人杀了。

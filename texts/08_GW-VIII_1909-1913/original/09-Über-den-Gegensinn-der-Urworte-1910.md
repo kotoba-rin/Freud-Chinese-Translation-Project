@@ -176,6 +176,7 @@ Abel hebt ferner hervor, daß der Philosoph Bain diesen Doppelsinn der Worte, wi
 <!-- gw-pages: 219 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 18 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 The essential relativity of all knowledge, thought or consciousness cannot but show itself in language. If everything that we can know is viewed as a transition from something else, every experience must have two sides; and either every name must have a double meaning, or else for every meaning there must be two names.

@@ -59,6 +59,7 @@ Als einer der größten Männer der italienischen Renaissance ist Leonardo da Vi
 <!-- gw-note-anchor: freud-08-08-0003 -->
 <!-- gw-note-number: 2 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: it -->
 <!-- gw-type: note -->
 
 > [2)](#freud-08-08-0003) „Egli per reverenza, rizzatosi a sedere sul letto, contando il mal suo e gli accidenti di quello, mostrava tuttavia, quanto aveva offeso Dio e gli uomini del mondo, non avendo operato nell’ arte come si convenia.“ Vasari, Vite etc. LXXXII. 1550—1584.
@@ -149,6 +150,7 @@ So stichhaltig manche dieser Entschuldigungen auch sein mögen, so decken sie do
 <!-- gw-pages: 132 -->
 <!-- gw-status: read -->
 <!-- gw-order: 14 -->
+<!-- source-language: it -->
 <!-- gw-type: body -->
 
 „Protogen che il penel di sue pitture
@@ -158,6 +160,7 @@ So stichhaltig manche dieser Entschuldigungen auch sein mögen, so decken sie do
 <!-- gw-pages: 132 -->
 <!-- gw-status: read -->
 <!-- gw-order: 15 -->
+<!-- source-language: it -->
 <!-- gw-type: body -->
 
 Non levava, agguaglio il Vinci Divo,
@@ -167,6 +170,7 @@ Non levava, agguaglio il Vinci Divo,
 <!-- gw-pages: 132 -->
 <!-- gw-status: read -->
 <!-- gw-order: 16 -->
+<!-- source-language: it -->
 <!-- gw-type: body -->
 
 Di cui opra non è finita pure.“
@@ -472,6 +476,7 @@ Die Eigenart dieses Gefühls- und Geschlechtslebens läßt sich im Zusammenhalt 
 <!-- gw-pages: 140 -->
 <!-- gw-status: read -->
 <!-- gw-order: 45 -->
+<!-- source-language: it -->
 <!-- gw-type: body -->
 
 „Nessuna cosa si può amare nè odiare, se prima non si ha cognition di quella.“[¹⁹](#freud-08-08-0199)
@@ -597,6 +602,7 @@ Leonardo hatte vielleicht, wie Solmi meint, im Dienste seiner Kunst zu forschen 
 <!-- gw-note-anchor: freud-08-08-0033 -->
 <!-- gw-note-number: 22 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: it -->
 <!-- gw-type: note -->
 
 > [22)](#freud-08-08-0033) La resurrezione etc., p. 8: „Leonardo aveva posto, come regola al pittore, lo studio della natura...., poi la passione dello studio era divenuta dominante, egli aveva voluto acquistare non piu la scienza per l’arte, ma la scienza per la scienza.“
@@ -753,6 +759,7 @@ Ein einziges Mal, soviel mir bekannt ist, hat Leonardo in eine seiner wissenscha
 <!-- gw-note-anchor: freud-08-08-0045 -->
 <!-- gw-note-number: 26 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: it -->
 <!-- gw-type: note -->
 
 > [26)](#freud-08-08-0045) „Questo scriver si distintamente del nibio par che sia mio destino, perchè nella mia prima ricordatione della mia infantia e mi parea che essendo io in culla, che un nibio venissi a me e mi aprissi la bocca colla sua coda e molte volte mi percuotesse con tal coda dentro alle labbra.“ (Cod. atlant. F. 65 V. nach Scognamiglio.)
@@ -873,6 +880,7 @@ Ein Einfall bietet sich da, so fernab liegend, daß man versucht wäre, auf ihn 
 <!-- gw-note-anchor: freud-08-08-0053 -->
 <!-- gw-note-number: 30 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: grc -->
 <!-- gw-type: note -->
 
 > [30)](#freud-08-08-0053) Horapollo, Hieroglyphica 1, 11. Μητέρα δὲ γράφοντες . . . . . . γῦπα ζωγραφοῦσιν.
@@ -930,6 +938,7 @@ Man möchte sich dafür interessieren, auf welchem Wege auch nur die alten Ägyp
 <!-- gw-note-anchor: freud-08-08-0054 -->
 <!-- gw-note-number: 34 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: la -->
 <!-- gw-type: note -->
 
 > [34)](#freud-08-08-0054) Plutarch: Veluti scarabaeos mares tantum esse putarunt Aegyptii sic inter vultures mares non inveniri statuerunt.
@@ -2199,6 +2208,7 @@ Er schreibt im Juli 1504:
 <!-- gw-pages: 190 -->
 <!-- gw-status: read -->
 <!-- gw-order: 215 -->
+<!-- source-language: it -->
 <!-- gw-type: body -->
 
 „Adi 9 di Luglio 1504 mercoledi a ore 7 mori Ser Piero da Vinci, notalio al palazzo del Potestà, mio padre, a ore 7. Era d’età d’anni 80, lasciò 10 figlioli maschi e 2 femmine.“[⁷³](#freud-08-08-0284)
@@ -2280,6 +2290,7 @@ Wir heißen eine solche Wiederholung eine Perseveration. Sie ist ein ausgezeichn
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
 <!-- gw-order: 223 -->
+<!-- source-language: it -->
 <!-- gw-type: body -->
 
 „Quegli ch’usurpa in terra il luogo mio,
@@ -2289,6 +2300,7 @@ Wir heißen eine solche Wiederholung eine Perseveration. Sie ist ein ausgezeichn
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
 <!-- gw-order: 224 -->
+<!-- source-language: it -->
 <!-- gw-type: body -->
 
 Il luogo mio, il luogo mio, che vaca
@@ -2298,6 +2310,7 @@ Il luogo mio, il luogo mio, che vaca
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
 <!-- gw-order: 225 -->
+<!-- source-language: it -->
 <!-- gw-type: body -->
 
 Nella presenza del Figliuol di Dio,
@@ -2307,6 +2320,7 @@ Nella presenza del Figliuol di Dio,
 <!-- gw-pages: 191 -->
 <!-- gw-status: read -->
 <!-- gw-order: 226 -->
+<!-- source-language: it -->
 <!-- gw-type: body -->
 
 Fatto ha del cimiterio mio cloaca.“
@@ -2376,6 +2390,7 @@ Zur Zeit der Renaissance bedurfte jeder Künstler — wie auch noch viel später
 <!-- gw-note-anchor: freud-08-08-0138 -->
 <!-- gw-note-number: 77 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: it -->
 <!-- gw-type: note -->
 
 > [77)](#freud-08-08-0138) „Il duca perse lo stato e la roba e libertà e nessuna sua opera si fini per lui.“ — v. Seidlitz, l. c., II, p. 270.
@@ -2409,6 +2424,7 @@ Aber wenn die Nachahmung des Vaters ihn als Künstler schädigte, so war die Auf
 <!-- gw-note-anchor: freud-08-08-0139 -->
 <!-- gw-note-number: 79 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: it -->
 <!-- gw-type: note -->
 
 > [79)](#freud-08-08-0139) Chi disputa allegando l’autorità non adopra l’ingegno ma piuttosto la memoria; Solmi, Conf. fior., p. 13.

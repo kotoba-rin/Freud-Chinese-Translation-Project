@@ -4147,6 +4147,7 @@ J. 冯·法尔克从爱尔兰旅行回来，带回了一个用反面来表现的
 
 <!-- gw-pages: 120 -->
 <!-- gw-order: 485 -->
+<!-- source-language: it -->
 <!-- gw-type: body -->
 
 “<em>Di doman’ non c’è certezza.</em>”（明日之事，谁也说不准。）<a href="#freud-06-01-0794">[注37]</a>
@@ -4958,6 +4959,7 @@ G. Th. 费希纳在《美学预备学校》（第 I 卷，第 V 节）中提出�
 
 <!-- gw-pages: 162 -->
 <!-- gw-order: 580 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 “<em>一句笑话能否奏效，全在耳朵，</em>
@@ -4966,6 +4968,7 @@ G. Th. 费希纳在《美学预备学校》（第 I 卷，第 V 节）中提出�
 
 <!-- gw-pages: 162 -->
 <!-- gw-order: 581 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 <em>在听者的耳朵，决不在舌头，</em>
@@ -4974,6 +4977,7 @@ G. Th. 费希纳在《美学预备学校》（第 I 卷，第 V 节）中提出�
 
 <!-- gw-pages: 162 -->
 <!-- gw-order: 582 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 <em>不在说笑话的人的舌头……</em>”
@@ -6813,6 +6817,7 @@ G. Th. 费希纳在《美学预备学校》（第 I 卷，第 V 节）中提出�
 
 <!-- gw-pages: 262 -->
 <!-- gw-order: 793 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 “<em>我们的头颅有权</em>
@@ -6821,6 +6826,7 @@ G. Th. 费希纳在《美学预备学校》（第 I 卷，第 V 节）中提出�
 
 <!-- gw-pages: 262 -->
 <!-- gw-order: 794 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 <em>戴着帽子，在你面前落地。</em>”[注]

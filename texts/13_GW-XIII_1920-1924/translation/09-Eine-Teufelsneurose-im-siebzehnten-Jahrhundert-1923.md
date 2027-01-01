@@ -110,6 +110,7 @@
 <!-- gw-note-anchor: freud-13-09-0010 -->
 <!-- gw-note-number: 3 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: la -->
 <!-- gw-type: note -->
 
 > [注3](#freud-13-09-0010) “其期限将届，就在本月 24 日。”（<em>quorum et finis 24 mensis hujus futurus appropinquat.</em>）
@@ -232,6 +233,7 @@
 <!-- gw-note-anchor: freud-13-09-0022 -->
 <!-- gw-note-number: 5 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: la -->
 <!-- gw-type: note -->
 
 > [注5](#freud-13-09-0022) ……他看见魔鬼本人在圣堂祭坛旁，从诵读书信一侧的小窗里递给他一张纸，便挣脱拉着他的修士们的手，飞奔过去，把那张纸拿到了手，……（<em>. . . ipsumque Daemonem ad Aram Sac. Cellae per fenestrellam in cornu Epistolae Schedam sibi porrigentem conspexisset eo advolans e Religiosorum manibus, qui eum tenebant, ipsam Schedam ad manum obtinuit, . . .</em>）

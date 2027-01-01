@@ -17,15 +17,18 @@ START = re.compile(rf"(?=^<!-- id: {PARAGRAPH_ID} -->$)", re.M)
 IDS = re.compile(rf"^(?:> )?<!-- id: ({PARAGRAPH_ID}) -->$", re.M)
 ALIASES = re.compile(rf"<!-- gw-alias: ({PARAGRAPH_ID}) -->")
 CONTINUATION = re.compile(
-    rf"^> <!-- id: ({PARAGRAPH_ID}) -->\n(?:> <!-- gw-[^\n]+ -->\n)*> (?!<!--|$)", re.M
+    rf"^> <!-- id: ({PARAGRAPH_ID}) -->\n(?:> <!-- (?:gw-|source-language: )[^\n]+ -->\n)*> (?!<!--|$)", re.M
 )
+CONTINUED_TEXT = re.compile(rf"(?P<meta>{CONTINUATION.pattern})(?P<body>.+(?:\n> .+)*)", re.M)
 INLINE_ID = re.compile(rf'<a id="({PARAGRAPH_ID})"></a>')
 QUOTES = re.compile(r'^(?:<a id="nb-[\w-]+"></a>\n\n)?>(?: [^\n]*)?(?:\n>(?: [^\n]*)?)*', re.M)
 
 
-def field(text, name):
+def field(text, name, default=None):
     match = re.search(rf"^<!-- {name}: (.+?) -->$", text, re.M)
     if not match:
+        if default is not None:
+            return default
         raise ValueError(f"Missing {name} in {text[:100]}")
     return match[1]
 
@@ -119,17 +122,39 @@ def citation(volume, pages):
     return f'<span class="gw-pages">GW {escape(volume)}, {escape(label)}</span>'
 
 
+def original_languages(text, default):
+    """One displayed note can contain several separately tagged paragraphs."""
+    language = field(text, "source-language", default)
+    codes = [language]
+
+    def mark(match):
+        meta = match["meta"]
+        # Each continuation inherits the work's language, not the note head's.
+        code = field(meta.replace("\n> ", "\n"), "source-language", default)
+        if code == language:
+            return match[0]
+        if code not in codes:
+            codes.append(code)
+        return f'{meta}<span lang="{escape(code)}">{match["body"]}</span>'
+
+    if "> <!-- gw-note-head:" in text:
+        text = CONTINUED_TEXT.sub(mark, text)
+    return text, escape(language), escape(" / ".join(codes).upper())
+
+
 def article(pages, path, other=None, backlinks=None, seminars=None):
     """Render a chapter from the selected language's entry point."""
     header, primary = split_article(pages[path], path)
-    language = escape(field(header, "source-language"))
+    source_header = header
     volume = field(header, "gw-volume")
     chinese = path.parent.name == "translation"
     out = [annotations(header)]
     if other:
         if source_ids(pages[path]) != source_ids(pages[other]):
             raise ValueError(f"Paragraph IDs differ: {path}, {other}")
-        _, secondary = split_article(pages[other], other)
+        other_header, secondary = split_article(pages[other], other)
+        if chinese:
+            source_header = other_header
         if primary.keys() != secondary.keys():
             raise ValueError(f"Note continuations differ: {path}, {other}")
         # A reference and the matching note often live in different paragraphs.
@@ -139,6 +164,7 @@ def article(pages, path, other=None, backlinks=None, seminars=None):
         label = "原文" if chinese else "中文译稿"
         out.append(f'<p class="alternate-title">{label} · <a href="{url}">{escape(title(pages[other]))}</a></p>')
 
+    default_language = field(source_header, "source-language")
     out.append('<div class="parallel-text">')
     for pid, first in primary.items():
         ids = " ".join(IDS.findall(first))
@@ -164,10 +190,11 @@ def article(pages, path, other=None, backlinks=None, seminars=None):
             f'<a class="paragraph-id" href="#{pid}">{pid}</a>{ref}'
         )
         if original:
+            original, language, label = original_languages(original, default_language)
             body = original if note else annotations(original)
             out.append(
                 f'<details class="original-block" open>\n'
-                f'<summary data-language="{language.upper()}">原文<span class="original-ids"> · {pid}</span></summary>\n'
+                f'<summary data-language="{label}">原文<span class="original-ids"> · {pid}</span></summary>\n'
                 f'<div class="original-paragraph" lang="{language}">\n\n{body}\n\n</div>\n</details>'
             )
         body = translation if note else annotations(translation)

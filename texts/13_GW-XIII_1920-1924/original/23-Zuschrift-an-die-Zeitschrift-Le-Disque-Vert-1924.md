@@ -21,6 +21,7 @@ GW XIII, 446 · [Imago](https://archive.org/details/freud-1940-gw-13/page/n455/m
 <!-- gw-pages: 446 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
+<!-- source-language: de -->
 <!-- gw-type: heading -->
 
 ## vom 26. Februar 1924 an die Zeitschrift LE DISQUE VERT in Paris und Bruxelles für ihr Sonderheft „Freud et la Psychanalyse“

@@ -104,6 +104,7 @@ Es wäre wissenschaftlich wie therapeutisch gleich unfruchtbar, dem Kranken zu w
 <!-- gw-note-anchor: freud-10-23-0008 -->
 <!-- gw-note-number: 2 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [2)](#freud-10-23-0008) Use every man after his desert, and who should scape whipping? Hamlet, II, 2.

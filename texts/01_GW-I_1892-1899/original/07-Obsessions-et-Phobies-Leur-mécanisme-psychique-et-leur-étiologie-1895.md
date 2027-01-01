@@ -314,6 +314,7 @@ A force de se répéter sans cesse le nom de son bien-aimé, elle fut saisie par
 > <!-- gw-order: 33 -->
 > <!-- gw-note-anchor: freud-01-07-0031 -->
 > <!-- gw-note-head: freud-01-07-0039 -->
+> <!-- source-language: de -->
 > <!-- gw-type: note -->
 > Auf jedes weiße Blatt Papier möcht ich es schreiben:
 >
@@ -323,6 +324,7 @@ A force de se répéter sans cesse le nom de son bien-aimé, elle fut saisie par
 > <!-- gw-order: 34 -->
 > <!-- gw-note-anchor: freud-01-07-0031 -->
 > <!-- gw-note-head: freud-01-07-0039 -->
+> <!-- source-language: de -->
 > <!-- gw-type: note -->
 > Dein ist mein Herz und soll es ewig, ewig bleiben.
 

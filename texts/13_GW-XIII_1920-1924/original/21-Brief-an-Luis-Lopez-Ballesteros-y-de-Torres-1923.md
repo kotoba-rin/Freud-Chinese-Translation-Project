@@ -21,6 +21,7 @@ GW XIII, 442 · [Imago](https://archive.org/details/freud-1940-gw-13/page/n451/m
 <!-- gw-pages: 442 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
+<!-- source-language: de -->
 <!-- gw-type: heading -->
 
 ## vom 7. Mai 1923 uber die spanische Ausgabe an den Ubersetzer LUIS LOPEZ-BALLESTEROS Y DE TORRES, veroffentlicht in Band IV der „OBRAS COMPLETAS del Profesor S. FREUD“, Biblioteca Nueva, Madrid 1923.

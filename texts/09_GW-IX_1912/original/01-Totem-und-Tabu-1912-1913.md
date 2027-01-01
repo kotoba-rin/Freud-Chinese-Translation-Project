@@ -158,6 +158,7 @@ Der Totem ist entweder in mütterlicher oder in väterlicher Linie erblich; die 
 <!-- gw-note-anchor: freud-09-01-0012 -->
 <!-- gw-note-number: 2 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [2)](#freud-09-01-0012) Frazer, Totemism and Exogamy, Bd. I, p. 53. The totem bond is stronger than the bond of blood or family in the modern sense.
@@ -254,6 +255,7 @@ a) Die Übertretung dieses Verbotes wird nicht einer sozusagen automatisch eintr
 <!-- gw-pages: 9 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 „In Australia the regular penalty for sexual intercourse with a person of a forbidden clan is death. It matters not whether the woman be of the same local group or has been captured in war from another tribe; a man of the wrong clan who uses her as his wife is hunted down and killed by his clansmen, and so is the woman; though in some cases, if they succeed in eluding capture for a certain time, the offence may be condoned. In the Ta-Ta-thi tribe, New South Wales, in the rare cases which occur, the man is killed but the woman is only beaten or speared, or both, till she is nearly dead; the reason given for not actually killing her being that she was probably coerced. Even in casual amours the clan prohibitions are strictly observed, any violations of these prohibitions ‘are regarded with the utmost abhorrence and are punished by death’ (Howitt).“
@@ -1879,6 +1881,7 @@ Das Benehmen primitiver Völker gegen ihre Häuptlinge, Könige, Priester wird v
 <!-- gw-note-anchor: freud-09-01-0140 -->
 <!-- gw-note-number: 46 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [46)](#freud-09-01-0140) Frazer, Taboo, p. 132. „He must not only be guarded, he must also be guarded, against.“
@@ -3634,6 +3637,7 @@ Es liegt nun nahe, die von uns aufgefundene Hochschätzung der psychischen Aktio
 <!-- gw-note-anchor: freud-09-01-0252 -->
 <!-- gw-note-number: 106 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [106)](#freud-09-01-0252) „It is almost an axiom with writers on this subject, that a sort of Solipsism or Berkeleianism (as Professor Sully terms it as he finds it in the Child) operates in the savage to make him refuse to recognise death as a fact.“ — Marett, Pre-animistic Religion, Folklore, XI. Bd., 1900, p. 178.
@@ -4525,6 +4529,7 @@ Es ist eine naheliegende Annahme, daß man das Wesen des Totemismus und der Exog
 <!-- gw-note-anchor: freud-09-01-0312 -->
 <!-- gw-note-number: 133 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [133)](#freud-09-01-0312) „By the nature of the case, as the origin of totemism lies far beyond our powers of historical examination or of experiment, we must have recourse as regards this matter to conjecture“, A. Lang, Secret of the Totem, p. 27. — „Nowhere do we see absolutely primitive man, and a totemic system in the making“, p. 29.
@@ -4762,6 +4767,7 @@ A. Lang meint, es sei zunächst gleichgültig, auf welche Weise die Clans zu ihr
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 480 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 „No more than these three things — a group animal name of unknown origin; belief in a transcendental connection between all bearers, human and bestial, of the same name; and belief in the blood superstitions — was needed to give rise to all the totemic creeds and practices, including exogamy.“ (Secret of the Totem, p. 126.)
@@ -4963,6 +4969,7 @@ Indem Frazer sich für die Beurteilung des Totemismus an die Intichiumazeremonie
 <!-- gw-note-anchor: freud-09-01-0342 -->
 <!-- gw-note-number: 147 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [147)](#freud-09-01-0342) „There is nothing vague or mystical about it, nothing of that metaphysical haze which some writers love to conjure up over the humble beginnings of human speculation but which is utterly foreign to the simple, sensuous, and concrete modes of the savage“ (Totemism and Exogamy, I, p. 117).
@@ -5068,6 +5075,7 @@ Als er mit den Beobachtungen von Spencer und Gillen bekannt wurde, stellte er di
 <!-- gw-note-anchor: freud-09-01-0347 -->
 <!-- gw-note-number: 152 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [152)](#freud-09-01-0347) It is unlikely that a community of savages should deliberately parcel out the realm of nature into provinces, assign each province to a particular band of magicians, and bid all the bands to work their magic and weave their spells for the common good. T. and Ex. IV, p. 57.
@@ -5131,6 +5139,7 @@ Der Haupteinwand gegen diese dritte Frazersche Theorie ist derselbe, der bereits
 <!-- gw-note-anchor: freud-09-01-0350 -->
 <!-- gw-note-number: 155 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [155)](#freud-09-01-0350) „That belief is a philosophy far from primitive.“ A. Lang, Secret of the Totem, p. 192.
@@ -5230,6 +5239,7 @@ Die Stellung eines Autors zu den Problemen der Exogamie ist natürlich nicht una
 <!-- gw-pages: 146 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 527 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 „I must request the reader to bear constantly in mind that the two institutions of totemism and exogamy are fundamentally distinct in origin and nature though they have accidentally crossed and blended in many tribes.“ (T. and Ex., I., Vorrede XII.)
@@ -5338,6 +5348,7 @@ Mac Lennan[¹⁶³](#freud-09-01-0649) hatte die Exogamie in geistreicher Weise 
 <!-- gw-note-anchor: freud-09-01-0360 -->
 <!-- gw-note-number: 164 -->
 <!-- gw-note-print: ³ / 3) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [164)](#freud-09-01-0360) „Improper because it was unusual.“
@@ -5557,6 +5568,7 @@ Während man erwarten konnte, auch für die Ableitung der Inzestscheu die Wahl z
 <!-- gw-note-anchor: freud-09-01-0370 -->
 <!-- gw-note-number: 174 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [174)](#freud-09-01-0370) „Thus the ultimate origin of exogamy and with it the law of incest — since exogamy was devised to prevent incest — remains a problem nearly as dark as ever.“ T. and Ex. I, p. 165.
@@ -6019,6 +6031,7 @@ Die Zähmung von Haustieren und das Emporkommen der Viehzucht scheint überall d
 <!-- gw-note-anchor: freud-09-01-0403 -->
 <!-- gw-note-number: 187 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [187)](#freud-09-01-0403) „The inference is that the domestication to which totemism invariably leads (when there are any animals capable of domestication) is fatal to totemism.“ Jevons, An Introduction to the History of Religion 1911, fifth edition. p. 120.
@@ -6307,6 +6320,7 @@ Um, von der Voraussetzung absehend, diese Folgen glaubwürdig zu finden, braucht
 <!-- gw-note-anchor: freud-09-01-0421 -->
 <!-- gw-note-number: 196 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [196)](#freud-09-01-0421) „Murder and incest, or offences of a like kind against the sacred law of blood are in primitive society the only crimes of which the community as such takes cognizance ...“ Religion of the Semites, p. 419.
@@ -6463,6 +6477,7 @@ Solche Veränderungen lassen sich leicht erraten, auch wenn man von dem Beginn e
 <!-- gw-note-anchor: freud-09-01-0432 -->
 <!-- gw-note-number: 200 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [200)](#freud-09-01-0432) „To us moderns for whom the breach which divides the human and the divine has deepened into an impassible gulf such mimicry may appear impious, but it was otherwise with the ancients. To their thinking gods and men were akin, for many families traced their descent from a divinity, and the deification of a man probably seemed as little extraordinary to them as the canonisation of a saint seems to a modern catholic.“ Frazer, Golden Bough, I. The Magic Art und the Evolution of Kings, II, p. 177.
@@ -6541,6 +6556,7 @@ So hatte sich die Erinnerung an jene erste große Opfertat als unzerstörbar erw
 <!-- gw-note-anchor: freud-09-01-0438 -->
 <!-- gw-note-number: 202 -->
 <!-- gw-note-print: ¹ / 1) -->
+<!-- source-language: en -->
 <!-- gw-type: note -->
 
 > [202)](#freud-09-01-0438) Religion of the Semites, p. 412—413. „The mourning is not a spontaneous expression of sympathy with the divine tragedy but obligatory and enforced by fear of supernatural anger. And a chief object of the mourners is to disclaim responsibility for the god’s death — a point which has already come before us in connection with theanthropic sacrifices, such as the ‚oxmurder at Athens‘.“
@@ -6622,6 +6638,7 @@ Die Lehre von der Erbsünde ist orphischer Herkunft; sie wurde in den Mysterien 
 <!-- gw-note-anchor: freud-09-01-0443 -->
 <!-- gw-note-number: 205 -->
 <!-- gw-note-print: ² / 2) -->
+<!-- source-language: fr -->
 <!-- gw-type: note -->
 
 > [205)](#freud-09-01-0443) „Une sorte de péché proethnique“ l. c. p. 76.
@@ -6704,6 +6721,7 @@ Ein Vorgang wie die Beseitigung des Urvaters durch die Brüderschar mußte unver
 > <!-- gw-order: 674 -->
 > <!-- gw-note-anchor: freud-09-01-0447 -->
 > <!-- gw-note-head: freud-09-01-0700 -->
+> <!-- source-language: en -->
 > <!-- gw-type: note -->
 > Full fathom five thy father lies:<br>Of his bones are coral made;<br>Those are pearls that were his eyes;<br>Nothing of him that doth fade<br>But doth suffer a sea-change<br>Into something rich and strange.
 >

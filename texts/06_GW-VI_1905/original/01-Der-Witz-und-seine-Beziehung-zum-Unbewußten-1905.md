@@ -4542,6 +4542,7 @@ Ich erinnere an die beiden Geschichten vom verarmten Gourmand, der bei „Lachs 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 485 -->
+<!-- source-language: it -->
 <!-- gw-type: body -->
 
 „Di doman’ non c’è certezza.“[³⁷](#freud-06-01-0794)
@@ -5424,6 +5425,7 @@ Auch bei der dritten Person des Witzes stößt der Witz auf subjektive Bedingung
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 580 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 „A jest’s prosperity lies in the ear
@@ -5433,6 +5435,7 @@ Auch bei der dritten Person des Witzes stößt der Witz auf subjektive Bedingung
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 581 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 of him that hears it, never in the tongue
@@ -5442,6 +5445,7 @@ of him that hears it, never in the tongue
 <!-- gw-pages: 162 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 582 -->
+<!-- source-language: en -->
 <!-- gw-type: body -->
 
 of him that makes it...“
@@ -7419,6 +7423,7 @@ In Victor Hugos Hernani ist der Bandit, der sich in eine Verschwörung gegen sei
 <!-- gw-pages: 262 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 793 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 „Nos têtes ont le droit
@@ -7428,6 +7433,7 @@ In Victor Hugos Hernani ist der Bandit, der sich in eine Verschwörung gegen sei
 <!-- gw-pages: 262 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 794 -->
+<!-- source-language: fr -->
 <!-- gw-type: body -->
 
 De tomber couvertes devant de toi.“

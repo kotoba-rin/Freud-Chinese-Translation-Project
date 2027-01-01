@@ -17,6 +17,7 @@ GW X, 43–113 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n52/
 <!-- gw-pages: 44 -->
 <!-- gw-status: read -->
 <!-- gw-order: 1 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Fluctuat nec mergitur
@@ -173,6 +174,7 @@ Ein Jahr später hatte ich als Privatdozent für Nervenkrankheiten meine ärztli
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
 <!-- gw-order: 18 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Rp. Penis normalis
@@ -182,6 +184,7 @@ Rp. Penis normalis
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 dosim
@@ -191,6 +194,7 @@ dosim
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
+<!-- source-language: la -->
 <!-- gw-type: body -->
 
 Repetatur!

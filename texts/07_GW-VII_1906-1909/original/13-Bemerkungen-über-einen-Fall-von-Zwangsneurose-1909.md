@@ -1847,6 +1847,7 @@ Damit ist die Herrschaft von Zwang und Zweifel, wie sie uns im Seelenleben der Z
 > <!-- gw-order: 184 -->
 > <!-- gw-note-anchor: freud-07-13-0120 -->
 > <!-- gw-note-head: freud-07-13-0214 -->
+> <!-- source-language: en -->
 > <!-- gw-type: note -->
 > Doubt thou the stars are fire;<br>Doubt that the sun doth move;<br>Doubt truth to be a liar;<br>But never doubt I love. (II, 2.)
 

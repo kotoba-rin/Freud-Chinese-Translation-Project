@@ -57,6 +57,7 @@
 > <!-- gw-order: 6 -->
 > <!-- gw-note-anchor: freud-13-04-0004 -->
 > <!-- gw-note-head: freud-13-04-0027 -->
+> <!-- source-language: en -->
 > <!-- gw-type: note -->
 > <em>我骂他负心汉，他怎么回答我？<br>我若多追几个女人，你就多陪几个男人睡。</em>
 >
