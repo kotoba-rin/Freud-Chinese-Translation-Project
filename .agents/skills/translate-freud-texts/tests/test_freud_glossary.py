@@ -33,6 +33,18 @@ class EvidenceTests(unittest.TestCase):
             f"| Ich | 自我 | 名词用法。<br>[{key}](translation/01-Test.md#{key}) |\n",
             encoding="utf-8")
 
+    def test_heading_requires_exact_pair_and_has_no_synthetic_anchor(self):
+        self.src.write_text("# Ein Buch[¹](#note)\n" + self.src.read_text())
+        self.dst.write_text('# 一本书<a href="#note">[注1]</a>\n' + self.dst.read_text())
+        table = self.src.parents[1] / "glossary.md"
+        table.write_text(table.read_text() +
+                         "| Ein Buch | 《一本书》 | 篇名。按原题。<br>[freud-nb-01 · 篇首](translation/01-Test.md) |\n")
+        entry = collect(self.root)[1]["Ein Buch"][0]
+        self.assertTrue(entry[-1].endswith("/01-Test.md"))
+        self.dst.write_text("# 另一题名\n" + self.dst.read_text())
+        with self.assertRaisesRegex(ValueError, "篇首"):
+            collect(self.root)
+
     def test_example_must_resolve_uniquely(self):
         self.assertEqual(collect(self.root, True)[1]["Ich"][0][0], "自我")
         block = self.start + "自我"
@@ -93,7 +105,9 @@ class GlossaryTests(unittest.TestCase):
         self.assertIn("[【GW02-01·1410】]", md)
         for examples in groups.values():
             for _, _, _, _, key, _ in examples:
-                self.assertIn("#"+key+")", md)
+                if key.count("-") == 3:
+                    self.assertIn("#"+key+")", md)
+        self.assertIn("·篇首】]", md)
 
     def test_mislinked_example_rejected(self):
         table = next(ROOT.glob("texts/16_*/glossary.md"))

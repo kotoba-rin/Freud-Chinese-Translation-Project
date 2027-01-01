@@ -2,7 +2,7 @@
 
 [全项目术语表](../../术语表/弗洛伊德全集术语表.md) · [本卷目录](../README.md#gw-15)
 
-译名依所引原段的义项而定。点击段号可读译文。原文与译文段号相同。“辞典”指迪伦·埃文斯著、李新雨译《拉康精神分析介绍性辞典》。“拉康项目”指《研讨班与拉康选集完整术语表》。法英对照供检索。
+点击段号可读例句，点击“篇首”可核对译题。书名号区分篇名与同名人物或概念。原文与译文段号相同。“辞典”指迪伦·埃文斯著、李新雨译《拉康精神分析介绍性辞典》。“拉康项目”指《研讨班与拉康选集完整术语表》。法英对照供检索。
 
 | 外文 | 统一中文译名 | 备注 |
 | --- | --- | --- |
@@ -13,28 +13,39 @@
 | Angstsignal | 焦虑信号 | 指自我用来启动防御的焦虑信号，须同焦虑的充分发作区分。<br>[freud-15-01-0138](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0138) |
 | das Es | 本我 | 本讲借非人称代词 Es（它）说明这个领域对自我的陌生性。参看辞典〈它／它我〉和拉康项目 Es 条。<br>法语　le ça<br>英语　id<br>辞典　它／它我<br>[freud-15-01-0111](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0111) |
 | das Über-Ich | 超我 | 本讲把自我观察、良心与理想的功能归于超我。超我是自我理想的承担者，二者的关系见本讲 Ichideal 条。<br>法语　le surmoi<br>英语　superego<br>辞典　超我<br>[freud-15-01-0105](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0105) |
-| das Vorbewußte | 前意识 | 在描述意义上也属于无意识。为区别于难以进入意识的另一类过程，弗洛伊德把仅仅潜伏着、易于进入意识的那一类称为前意识。<br>法语　le préconscient<br>英语　the preconscious<br>[freud-15-01-0110](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0110) |
+| das Vorbewußte | 前意识 | 在描述意义上也属于无意识。为区别于难以进入意识的另一类过程，弗洛伊德把仅仅潜伏着、易于进入意识的那一类称为前意识。“前意识”保留了内容可以转入意识这一方向。若与无意识一并称作“潜意识”，便会抹去本段刚刚划出的界线。<br>法语　le préconscient<br>英语　the preconscious<br>[freud-15-01-0110](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0110) |
 | Erwartungsangst | 期待性焦虑 | 指自由浮动、随时可以同新出现的某种可能性暂时联结的焦虑。<br>[freud-15-01-0127](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0127) |
 | Gedankenübertragung | 思想传递 | 指两个人之间可能发生的思想传递，文中把它作为有待检验的假说来讨论。<br>[freud-15-01-0064](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0064) |
 | Gefahrsituation | 危险情境 | 指自我预见满足某一驱力要求可能招致的危险处境。<br>[freud-15-01-0137](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0137) |
 | Gewissensangst | 良心上的焦虑 | 这里从儿童害怕失去父母的爱和受到惩罚，说明后来对良心的畏惧。<br>[freud-15-01-0098](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0098) |
 | Ichideal | 自我理想 | 本段称超我是自我理想的承担者，自我以这个理想衡量自己，并力求达到它。拉康项目和辞典另列“理想自我”，对读第二十六讲 Ideal-Ich 一例。<br>法语　idéal du moi<br>英语　ego ideal<br>辞典　自我理想<br>[freud-15-01-0103](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0103) |
 | Ichtriebe | 自我驱力 | 早期驱力二元论中与性驱力相对，须按当时的自我保存问题理解。<br>法语　pulsions du moi<br>英语　ego drives<br>[freud-15-01-0143](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0143) |
-| Identifizierung | 认同 | 一个自我依照另一个自我的样子发生改变。男孩认同父亲是想成为父亲那样的人，选择父亲为对象则是想占有他。<br>法语　identification<br>英语　identification<br>辞典　认同<br>[freud-15-01-0100](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0100) |
+| Identifizierung | 认同 | 一个自我依照另一个自我的样子发生改变。男孩认同父亲是想成为父亲那样的人，选择父亲为对象则是想占有他。拉康项目 identification 另收“同一化”。这里取“认同”以突出自我依榜样改变的过程，避免把这种关系理解为两人已完全相同。<br>法语　identification<br>英语　identification<br>辞典　认同<br>[freud-15-01-0100](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0100) |
+| Intuition | 直觉 | 哲学。与启示、占卜并举，指被主张为独立知识来源的直觉。这里不取康德术语 Anschauung 的译名“直观”。<br>[freud-15-01-0225](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0225) |
 | Kastrationskomplex | 阉割情结 | 本讲分别讨论男孩和女孩的阉割情结，强调两者的内容不同。须与作为焦虑形式的 Kastrationsangst 区分。<br>法语　complexe de castration<br>英语　castration complex<br>辞典　阉割情结<br>[freud-15-01-0182](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0182) |
 | Kompromißbildung | 妥协形成物 | 此处指梦。梦既通过消除干扰来维持睡眠，又让一个被压抑的驱力冲动在幻觉中获得某种满足。<br>法语　formation de compromis<br>英语　compromise formation<br>[freud-15-01-0031](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0031) |
+| Kulturarbeit | 文化工作 | 精神分析。承接上一段“本我曾在的地方，自我应当生成”。以排干须德海作比，点出改变本我与自我关系所需的工作。依正文 Kultur 取“文化”。<br>[freud-15-01-0123](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0123) |
 | Männlichkeitskomplex | 男性情结 | 这里指女孩发现两性身体差异后可能出现的一种性格发展方向。<br>词形　Männlichkeitskomplexes<br>[freud-15-01-0184](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0184) |
+| Marx | 马克思 | 人名。与拉康项目 Marx 同译。弗洛伊德肯定卡尔·马克思有关社会经济结构的研究所获的权威，随即限定自己判断其结论的能力。<br>[freud-15-01-0260](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0260) |
 | Mutterbindung | 同母亲的联结 | 此处特指女孩在进入俄狄浦斯情境以前与母亲的情感联结。<br>[freud-15-01-0174](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0174) |
+| Neue Folge der Vorlesungen zur Einführung in die Psychoanalyse | 《精神分析引论新编》 | 篇名。1933，第 1–197 页。另见原书引题 freud-15-01-0270。<br>[freud-15-01 · 篇首](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md) |
+| Neue Folge der Vorlesungen zur Einführung in die Psychoanalyse | 《精神分析引论新编》 | 著作。Neue Folge 表明讲次接续先前的《精神分析引论》。用“新编”区别续讲与原书再版。<br>[freud-15-01-0270](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0270) |
+| Nihilismus | 虚无主义 | 哲学。讲者以此指借科学取消科学本身之有效性的立场，同本段另说的政治无政府主义构成类比。不能据此指认某位哲学家的学说。<br>[freud-15-01-0258](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0258) |
 | orale Phase | 口腔阶段 | 本段将这一阶段细分为两期。前期以摄入体内为特征，后期出现咬的活动，开始显露两歧性。<br>[freud-15-01-0146](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0146) |
 | Organlust | 器官快感 | 这里指从个别器官或性感带的活动中取得的快感。<br>[freud-15-01-0145](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0145) |
 | Penisneid | 阴茎羡妒 | 本段写女孩看出两性身体的差异，也想拥有阴茎。辞典〈剥夺〉作“阴茎嫉羡”，拉康项目 Penisneid 条另列“阴茎嫉妒”。保留“羡妒”以区别于 Eifersucht（嫉妒）。<br>法语　envie du pénis<br>英语　penis envy<br>辞典　阴茎嫉羡<br>[freud-15-01-0182](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0182) |
 | Probebesetzung | 试探性的投注 | 自我用少量能量预演危险。试探性的投注与随后可能用来取代它的反投注，分属不同环节。<br>[freud-15-01-0138](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0138) |
+| Psychologie des Unbewußten | 无意识心理学 | 精神分析。与“深层心理学”并列，指以无意识为研究对象的心理学。原文用名词化的 Unbewußtes，译“无意识”可与“前意识”分辨。<br>[freud-15-01-0225](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0225) |
+| Raum und Zeit | 空间和时间 | 哲学。讲者先引哲学家关于心灵活动必要形式的命题，再以本我中缺少时间表象为例外。这里的论证落在时间这一项。<br>[freud-15-01-0113](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0113) |
 | Realangst | 现实焦虑 | 指面对预期来自外部的危险所产生的焦虑，文中与神经症性焦虑相对举。<br>法语　angoisse réelle<br>英语　realistic anxiety<br>[freud-15-01-0126](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0126) |
+| Satz des Widerspruchs | 矛盾律 | 哲学。亦称“不矛盾律”，拉康项目 principe de non-contradiction 条作“非矛盾律”。弗洛伊德说这条逻辑法则不适用于本我，所举的现象是相反的冲动能同时并存。<br>[freud-15-01-0113](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0113) |
 | Schockerlebnis | 剧烈的精神震撼 | 紧接的 ein schweres psychisches Trauma 是同位说明。下文追问，梦一再使人回到这一痛苦情境，怎样能满足愿望。<br>[freud-15-01-0045](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0045) |
 | sekundärer Krankheitsgewinn | 次级疾病获益 | 指自我设法利用已经形成的疾病来取得的好处。<br>词形　sekundären Krankheitsgewinn<br>[freud-15-01-0205](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0205) |
 | Selbstbeobachtung | 自我观察 | 指超我观察自我的功能，须与判断、责备等良心的功能区分。<br>[freud-15-01-0096](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0096) |
 | Strafbedürfnis | 受罚的需要 | 指可使病人执着于疾病及其痛苦的无意识需要。<br>[freud-15-01-0159](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0159) |
 | Tagesreste | 白日残余 | 指梦里可以追溯到前一天的经历、印象或思绪。<br>法语　restes diurnes<br>英语　day’s residues<br>[freud-15-01-0018](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0018) |
+| The Man of Property | 《有产业的人》 | 著作。高尔斯华绥的小说。讲演中从病人对英国文学的兴趣和借书经历谈起，原段作 The man of property。<br>词形　The man of property<br>英语　The Man of Property<br>[freud-15-01-0078](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0078) |
+| Tiefenpsychologie | 深层心理学 | 精神分析。本讲把它同“无意识心理学”并称，借此限定精神分析的研究范围。这里的“深层”没有解剖部位的含义。<br>[freud-15-01-0225](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0225) |
 | Todestrieb | 死亡驱力 | 本段将它与爱欲并举，提出死亡驱力如何经由转向外部而成为攻击、如何服务于爱欲等有待研究的问题。<br>法语　pulsion de mort<br>英语　death drive<br>辞典　死亡冲动<br>[freud-15-01-0158](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0158) |
 | traumatischer Moment | 创伤性时刻 | 兴奋所造成的紧张被体验为不快，又无法通过排出兴奋加以驾驭。须分清此时直接发生的焦虑和预示这种情形可能重现的焦虑信号。<br>词形　traumatischen Moment<br>[freud-15-01-0141](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0141) |
 | Traumzensor | 梦的审查官 | 以拟人化的说法指在梦形成时阻遏、限制表达的心理机构。<br>[freud-15-01-0025](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0025) |
@@ -44,5 +55,8 @@
 | Verdrängungswiderstand | 压抑抵抗 | 在本讲，释梦时遇到的抵抗是梦的审查的迹象。弗洛伊德把这种抵抗追溯到使两个心理机构彼此分开的压抑抵抗。<br>[freud-15-01-0026](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0026) |
 | Versuch einer Wunscherfüllung | 满足一个愿望的尝试 | 创伤性神经症的梦使讲者在定义中加重“尝试”的分量。对读补遗 freud-nb-87-0007 的增注，注意两处冠词的差别。<br>[freud-15-01-0045](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0045) |
 | Verwerfung | 不屑一顾 | 此处与 verächtlich 连用，指讲者对神秘学主张的轻蔑态度。与第十九讲将拒斥同压抑相比较的用法有别。<br>词形　verächtlichen Verwerfung<br>[freud-15-01-0052](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0052) |
-| Wo Es war, soll Ich werden | 本我曾在的地方，自我应当生成 | 上文谈自我扩展知觉范围并把本我的更多部分纳入自身。原句的 Es 和 Ich 都不带冠词。拉康项目还从“它”和“我”这两个代词来读此句，参看辞典〈它／它我〉。<br>辞典　它曾在之处，我必将抵达<br>[freud-15-01-0122](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0122) |
+| Wahrheit | 真理 | 哲学。此处辩论有无真理标准，具体标准是同外部世界相符。拉康项目 Wahrheit 条也用“真理”。叙述某事的真实经过时另按语境取义。<br>[freud-15-01-0258](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0258) |
+| Weltanschauung | 世界观 | 哲学。从一个总假定出发，为生存的一切问题提供统一解答。下一段即指出，科学只把统一解释当作尚待实现的纲领。与 Weltbild“世界图景”分列。<br>[freud-15-01-0224](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0224) |
+| Weltbild | 世界图景 | 哲学。哲学自信能给出一幅完整连贯的图景，新的知识却随时会打破它。保留 Bild 的图像义，以别于同讲论及的“世界观”。<br>[freud-15-01-0229](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0229) |
+| Wo Es war, soll Ich werden | 本我曾在的地方，自我应当生成 | 上文谈自我扩展知觉范围并把本我的更多部分纳入自身。原句的 Es 和 Ich 都不带冠词。拉康项目还从“它”和“我”这两个代词来读此句，参看辞典〈它／它我〉。本讲据上文所说的治疗目的取“本我”“自我”，以“生成”保留 werden 表示的过程。拉康研讨班第七期另译“凡它曾在之处，我应当到那里去”，把重心放在说话者的位置。<br>辞典　它曾在之处，我必将抵达<br>[freud-15-01-0122](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0122) |
 | zielgehemmte Triebe | 目标受抑制的驱力 | 有明确的目标，却在通往满足的路上停下来。弗洛伊德以温情关系为例。<br>法语　pulsions inhibées quant au but<br>英语　aim-inhibited drives<br>[freud-15-01-0144](translation/01-Neue-Folge-der-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1933.md#freud-15-01-0144) |

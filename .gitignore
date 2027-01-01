@@ -25,6 +25,7 @@
 !/.github/tests/
 !/.github/tests/test_navigation.js
 !/.github/tests/test_knowledge.py
+!/.github/tests/test_glossary.py
 !/.github/tests/test_parallel.py
 !/.github/tests/test_supplement.py
 !/.github/tests/test_ebook.js

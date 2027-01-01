@@ -158,3 +158,13 @@ GitHub Actions 从 GitHub 检出前端，Jenkins 从 GitLab 检出。两者都�
 根目录的 `lctp-project.json` 维护本库的显示名、语言、卷名、可选篇名与分组、术语表路径和公开同步地址。保留稳定的项目编号、目录名和文件名。调整卷目时一并核对原译文配对。知识卡标题、标签、别名和摘录仍由文库快照从原文件提取。
 
 提交到 `main` 后，流水线在同步正文时核对当前 `main` 快照，更新[共享目录](https://kotoba-rin.com/wp-json/lctp/v1/catalog)中的本项目，并回读验证。其他项目和跨库关联由共享目录保留。
+
+### 弗洛伊德术语表
+
+先在相应卷的 `glossary.md` 编辑词条，例证指向原译文同一段号。篇首题名没有段号，用“篇首”链接直接指向译稿。区分篇名、正文通称和同名人物。译法有分歧时，说明例句中的区别，再对读拉康项目及其他译法。详见[术语维护规则](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project/blob/main/.agents/skills/translate-freud-texts/references/reading.md#维护分卷表和总表)。
+
+```sh
+python3 -B .agents/skills/translate-freud-texts/scripts/freud_glossary.py --write --require-original
+```
+
+将分卷表与生成的 Markdown、CSV 和离线 HTML 总表一起提交。发布前会核验原词、译名、例证位置及三份总表的一致性。
