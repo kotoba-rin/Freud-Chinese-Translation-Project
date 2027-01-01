@@ -1233,4 +1233,6 @@
 <!-- gw-order: 136 -->
 <!-- gw-type: body -->
 
-经上说，跛着脚走路并不是罪过。”
+经上说，跛着脚走路并不是罪过[注]。”
+
+> [注] 吕克特改写的[《哈里里的玛卡梅集》第二篇](https://projekt-gutenberg.org/authors/friedrich-rueckert/books/friedrich-rueckert-die-makamen-des-hariri/chapter/5/)里，一个装跛行乞的人被识破，拿经文替自己开脱。吕克特注中说，跛者可以免于出征，参看[《古兰经》第 48 章第 17 节](https://quran.com/al-fath/17)。弗洛伊德在[1895 年 10 月 20 日致弗利斯的信](../../../supplement/19_GW-Nachtragsband_1885-1938/translation/33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0356)里也引过这几句，当时写的是“不丢脸”（*keine Schande*），这里同吕克特原诗一样，作“不是罪过”（*keine Sünde*）。

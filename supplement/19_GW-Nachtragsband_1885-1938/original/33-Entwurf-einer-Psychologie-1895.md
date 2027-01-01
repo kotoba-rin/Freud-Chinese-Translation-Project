@@ -14,7 +14,7 @@ Sigmund Freud
 
 [Nachtragsband · IV · 33](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project/blob/main/supplement/README.md#nb-33) · 1950 [1895] · [Inhalt, S. 387](https://d-nb.info/880321830/04#page=4)
 
-> **底本与校订**　[Sigmund Freud Edition（第一、二部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-1-2/manuskript)、[Sigmund Freud Edition（第三部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-3/manuskript)。手稿两组合排。对照原图、电子转录和校订文本复核删改、缩写与图示。⟦ ⟧ 表示手稿删文，个别连笔仍有疑读。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Sigmund Freud Edition（第一、二部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-1-2/manuskript)、[Sigmund Freud Edition（第三部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-3/manuskript)。0001–0348 为《心理学草稿》，据两组手稿合排。⟦ ⟧ 表示删文，个别连笔仍有疑读。本项目另附 1895 年[10 月 20 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/20)、[10 月 31 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/31)、[11 月 2 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/02)、[11 月 8 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/08)、[11 月 29 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/29)致弗利斯的五件通信，分题为本项目所加。11 月 2 日是 10 月 31 日信的续笔。11 月 29 日信首年份误写作“98”，依手迹照录，中文依通信编年。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-33-0001 -->
 
@@ -4191,3 +4191,714 @@ Die Beweggsbilder sind W u haben als solche natürlich Qualität u erwecken Bewu
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-20.jpg)
+
+<!-- id: freud-nb-33-0349 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 349 -->
+<!-- gw-type: heading -->
+
+## [Beilage 1] Wien 20. X. 95.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0634.jpg)
+
+<!-- id: freud-nb-33-0350 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 350 -->
+<!-- gw-type: body -->
+
+Liebster Wilhelm
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0634.jpg)
+
+<!-- id: freud-nb-33-0351 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 351 -->
+<!-- gw-type: body -->
+
+Alles schön bis auf die 3 tägige Migraine. Von diesem Bedauern abgesehen gehört dieser Brief der Wissenschaft.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0634.jpg)
+
+<!-- id: freud-nb-33-0352 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 352 -->
+<!-- gw-type: body -->
+
+Dein Urtheil über die Hy-Zw-Lösg hat mich natürlich wahnsinnig gefreut. Nun höre weiter. In einer fleißigen Nacht der verflossenen Woche bei jenem Grad von Schmerzbelastg, der für meine Hirnthätigkeit das Optimum herstellt, haben sich plötzlich die Schranken gehoben, die Hüllen gesenkt, u man konnte durchschauen vom Neurosendetail bis zu den Bedinggen des Bewußtseins. Es schien alles ineinanderzugreifen, das Räderwerk paßte zusam̄en, man bekam den Eindruck, das Ding sei jetzt wirklich eine Maschine u werde nächstens auch von selber gehen. Die drei Systeme von *N*, der freie u gebundene Zustand von Qἠ, der Primär- u Sekundärvorgang, die Haupttendenz u die Compromißtendenz des Nervensystems, die beiden biolog. Regeln der Aufmerksamkeit u der Abwehr, die Qualitäts- Real- u Denkzeichen, der Zustand der psychosexualen Gruppe, – die Sexualbedingg der Verdrängg, endlich die Bedinggen des Bewußtseins als ω Funktion, – das alles stim̄te u stim̄t heute noch! Ich weiß mich vor Vergnügen natürlich nicht zu fassen.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0634.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0635.jpg)
+
+<!-- id: freud-nb-33-0353 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 353 -->
+<!-- gw-type: body -->
+
+Hätte ich mit der Mittheilg an Dich doch noch 2 Wochen gewartet; es wäre alles so viel klarer ausgefallen. Allein erst bei dem Versuch es Dir mitzutheilen, ist mir die Sache ja erst klar geworden. Es ging also nicht anders. Jetzt werde ich wenig Zeit zu einer ordentlichen Darstellg finden. Die Behandlgen fangen an u die Cerebrallähmgen, die mich gar nicht interessiren, drängen geradezu. Aber Einzelnes werde ich doch für Dich zusam̄enstellen; die quantit Postulate, aus denen Du die Charakteristik der *N*bewegg errathen sollst, u die Darstellg der Neurasth-Angstneurose in den Voraussetzgen der Theorie. Gott erhalte mir Deinen Kopf migrainefrei!
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0635_2.jpg)
+
+<!-- id: freud-nb-33-0354 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 354 -->
+<!-- gw-type: body -->
+
+Wen̄ ich 48 St lang mit Dir über nichts Anderes sprechen könnte, wäre die Sache wahrscheinlich abzuschließen.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0635_2.jpg)
+
+<!-- id: freud-nb-33-0355 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 355 -->
+<!-- gw-type: body -->
+
+Aber das sind Unmöglichkeiten.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0356 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 356 -->
+<!-- gw-type: body -->
+
+„Was man nicht erfliegen kann,<br>
+muss man erhinken;<br>
+die Schrift sagt, es ist keine Schande<br>
+zu hinken.“
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0357 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 357 -->
+<!-- gw-type: body -->
+
+Sonstige neurotische Bestätigg regnen mir – Die Sache ist wirklich wahr u echt.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0358 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 358 -->
+<!-- gw-type: body -->
+
+Heute habe ich einen zweiten Vortrag über Hysterie losgelassen, in dem ich die Verdrängg in den Mittelpunkt gestellt habe. Es hat den Leuten gut gefallen. Laße sie aber nicht publiciren.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0359 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 359 -->
+<!-- gw-type: body -->
+
+Du hast doch nichts dagegen, wen̄ ich meinen nächsten Sohn Wilhelm heiße! Wenn *er* ein Mädchen wird, ist Anna für *sie* vorgemerkt.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0360 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 360 -->
+<!-- gw-type: body -->
+
+Herzliche Grüße<br>
+Dein Sigm
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0361 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 361 -->
+<!-- gw-type: heading -->
+
+## [Beilage 2] Wien 31. Okt 95.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0639.jpg)
+
+<!-- id: freud-nb-33-0362 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 362 -->
+<!-- gw-type: body -->
+
+Liebster Wilhelm
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0639.jpg)
+
+<!-- id: freud-nb-33-0363 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 363 -->
+<!-- gw-type: body -->
+
+Ich bin zwar tothmüde, fühle mich aber verpflichtet, Dir noch in diesem Monat zu schreiben. Zuerst über Deine letzten wissenschaftl Mittheilungen, mir auch als Kopfschmerzmesser willkom̄en.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0639.jpg)
+
+<!-- id: freud-nb-33-0364 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 364 -->
+<!-- gw-type: body -->
+
+Erster Eindruck: Verwunderg, daß es noch einen giebt, der sogar ein größerer Phantast ist als ich u daß dieser gerade mein Freund Wilhelm sein muß. Schlußergebniß: Absicht, Dir die Blätter zurückzuschicken, damit sie nicht verloren gehen. Dazwischen hat mir die Sache eingeleuchtet u ich habe mir gesagt, das kan̄ nur ein Universalspezialist wie Du herausgraben. Der „Kück" über alle die Dächer hat mir ungemein imponirt; ich bin schon einmal zur Claque für Dich geboren.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0639.jpg)
+
+<!-- id: freud-nb-33-0365 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 365 -->
+<!-- gw-type: body -->
+
+Auf meine Million möchte ich noch nichts borgen. Ich glaube zwar wirklich, daß es zusam̄engeht, aber die einzelnen Stücke sind mir noch nicht recht verläßlich. Ich tausche sie unausgesetzt gegen andere aus u getrauhe mich noch nicht, einem Weisen den Bau zu zeigen. Was Du in der Hand hast, ist auch theilweise entwerthet, mehr als Probe gemeint, aber ich hoffe, es wird werden. Jetzt bin ich ziemlich ausgepumpt, muß auch für 2 Monate die Sache bei Seite legen, weil ich die Kinderlähmgen für Nothnagel bis 1896 schreiben muß, von denen bis jetzt kein Wort dasteht.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0640.jpg)
+
+<!-- id: freud-nb-33-0366 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 366 -->
+<!-- gw-type: body -->
+
+Die mit soviel Begeisterg angekündigte Lust-Schmerz-Lösung der Hy und Zw. ist mir zweifelhaft geworden. Es sind die Elemente unfraglich. Aber die richtige Ordng in dem Geduldspiel habe ich nicht.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0640.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0640_2.jpg)
+
+<!-- id: freud-nb-33-0367 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 367 -->
+<!-- gw-type: body -->
+
+Zu meinem Glück müßen ja alle die Theorien in die Klinik der Verdrängg einmünden, die mich täglich berichtigen oder aufklären kann. Bis 96 muß mein „Verschämter" fertig sein, der in der Jugend Hy, später Beachtgswahn gezeigt hat, u dessen beinahe durchsichtige Geschichte mir einige strittige Punkte klären muß. Ein anderer Mann, (der sich wegen homicider Tendenzen nicht auf die Gasse traut) muß mir ein anderes Rätsel lösen helfen.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0640_2.jpg)
+
+<!-- id: freud-nb-33-0368 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 368 -->
+<!-- gw-type: body -->
+
+Ich war zuletzt mit der Darstellg der sexuellen Akte beschäftigt, habe dabei die Lustpumpe (nicht Luftpumpe) u andere Curiosa entdeckt, rede aber für eine Weile nichts. Dann kom̄t die Migraine in einem; ihretwegen habe ich den Ausflug in den Mechanism der Sexualakte unternommen.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0640_2.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0369 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 369 -->
+<!-- gw-type: body -->
+
+Die Freude zu leben ist mir in der letzten Woche weit weniger vergällt worden als vorhin, sogar eine anständige gemeine Migraine habe ich zu Stande gebracht, während welcher das liebe Herz seinen Reim nicht finden konnte.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0370 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 370 -->
+<!-- gw-type: body -->
+
+„Wilhelm" oder „Anna" sind sehr ungebärdig u werden wol Novemberlicht zu sehen verlangen. Ich hoffe Eurem Christkindl geht es sehr gut.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0371 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 371 -->
+<!-- gw-type: body -->
+
+Unlängst habe ich 3 Vorträge über Hy verbrochen, in denen ich sehr frech war. Ich bekäme jetzt Lust zur Arroganz, besonders wenn Du weiterhin so entzückt bleibst.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0372 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 372 -->
+<!-- gw-type: body -->
+
+Mit herzlichen Grüßen an Dich<br>
+Ida u Paulinchen (?)<br>
+Dein Sigm
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0373 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 373 -->
+<!-- gw-type: body -->
+
+Eigentlich sollte ich doch einmal zu den Deinigen in der Johstr. gehen.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0374 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 374 -->
+<!-- gw-type: heading -->
+
+## [Beilage 3] 2. Nov. 95.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0644_2.jpg)
+
+<!-- id: freud-nb-33-0375 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 375 -->
+<!-- gw-type: body -->
+
+Dr. Sigmund Freud<br>
+IX. Berggasse 19.<br>
+Ord. 3–5ʰ.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0644_2.jpg)
+
+<!-- id: freud-nb-33-0376 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 376 -->
+<!-- gw-type: body -->
+
+Es freut mich daß ich den Brief noch warten ließ. Ich kann heute hinzufügen, daß der eine Fall mir das Erwartete ergeben hat (Sex.schreck ie: infantiler Mißbrauch bei *männl* Hy!) u daß gleichzeitig eine Durcharbeitg des strittigen Materials mein Vertrauen in die Triftigkeit der psycholog. Aufstellungen bestärkt hat. Ich habe jetzt wirklich einen zufriedenen Moment.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0644_2.jpg)
+
+<!-- id: freud-nb-33-0377 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 377 -->
+<!-- gw-type: body -->
+
+Es ist indeß noch nicht an der Zeit, jetzt den höchsten Augenblick zu genießen u dan̄ zurückzusinken. Es wartet noch viel Arbeit in den folgenden Theilen der Tragödie
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0645_2.jpg)
+
+<!-- id: freud-nb-33-0378 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 378 -->
+<!-- gw-type: body -->
+
+auf Deinen<br>
+herzlichst grüßenden<br>
+Sigm
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0645_2.jpg)
+
+<!-- id: freud-nb-33-0379 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 379 -->
+<!-- gw-type: heading -->
+
+## [Beilage 4] Wien 8. Nov 95.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0646.jpg)
+
+<!-- id: freud-nb-33-0380 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 380 -->
+<!-- gw-type: body -->
+
+Liebster Wilhelm
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0646.jpg)
+
+<!-- id: freud-nb-33-0381 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 381 -->
+<!-- gw-type: body -->
+
+Deine langen Briefe zeugen mir von Deinem guten Befinden. Möge beides – Symptom u Ursache – keine Unterbrechg mehr erfahren.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0646.jpg)
+
+<!-- id: freud-nb-33-0382 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 382 -->
+<!-- gw-type: body -->
+
+Mir (um daran nicht zu vergeßen u nicht mehr davon sprechen zu müssen) geht es seit den letzten 2 Wochen unvergleichlich besser. Die complete Abstinenz habe ich nicht durchführen können, bei meiner Belastg mit theoretischen u praktischen Sorgen war die Steigerg der psychischen Hyperaesthesie nicht auszuhalten. Ich halte mich sonst an die Vorschrift, nur am Tage von Luegers Nichtbestätigg habe ich aus Freude exzediert.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0646.jpg)
+
+<!-- id: freud-nb-33-0383 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 383 -->
+<!-- gw-type: body -->
+
+Meine Briefe werden jetzt viel von ihrem Inhalt verlieren. Ich habe die psychol. Manuscr. gepackt u in eine Lade geworfen, wo sie bis 1896 schlum̄ern sollen. Das kam so: Ich legte die Psych zunächst bei Seite, um Raum für die Kinderlähmgen zu gewinnen, die bis 1896 fertig sein sollen.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0646.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647.jpg)
+
+<!-- id: freud-nb-33-0384 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 384 -->
+<!-- gw-type: body -->
+
+Daneben – begann ich Migraine. Die ersten Erörtergen führten mich zu einer Einsicht, die wieder an das weggeschobene Thema erin̄erte und ein gutes Stück Umarbeitg erfordert hätte. In dem Moment empörte ich mich gegen meinen Tyran̄en. Ich fand mich überarbeitet, gereizt, verwirrt u unfähig, die Dinge zu meistern. Da warf ich Alles weg.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647.jpg)
+
+<!-- id: freud-nb-33-0385 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 385 -->
+<!-- gw-type: body -->
+
+Es thut mir nun leid, daß Du aus jenen Blättern ein Urtheil schöpfen sollst, das meinem Siegesjubel recht giebt, was Dir doch schwer fallen muß. Plag Dich nicht weiter. Hoffentlich kann ich die Sache nach 2 Monaten klarer machen. Die klinische Lösg der Hy bleibt aber bestehen, sie ist hübsch u einfach; vielleicht raffe ich mich auf, sie Dir nächstens zu schreiben.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647_2.jpg)
+
+<!-- id: freud-nb-33-0386 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 386 -->
+<!-- gw-type: body -->
+
+10. XI. Ich schicke Dir gleichzeitig die Krankengeschichten über Nase u Sexus zu. Brauche nicht zu sagen, daß ich mit Deiner Absicht voll einverstanden bin
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647_2.jpg)
+
+<!-- id: freud-nb-33-0387 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 387 -->
+<!-- gw-type: body -->
+
+Dießmal findest Du wenig von mir, einige rote Striche. Hoffentlich doch mehr, wenn ich den theoret. Theil lese. Deine sexualchem. Hypothesen haben mich wirklich gefesselt. Hoffentlich machst Du damit noch Ernst.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647_2.jpg)
+
+<!-- id: freud-nb-33-0388 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 388 -->
+<!-- gw-type: body -->
+
+Ich stecke ganz in den Kinderlähmgen, die mich gar nicht interessiren. Seitdem ich die Ψ weggelegt, bin ich wie geschlagen u ernüchtert, ich glaube gar kein Recht auf Deinen Glückwunsch zu haben.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647_2.jpg)
+
+<!-- id: freud-nb-33-0389 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 389 -->
+<!-- gw-type: body -->
+
+Es fehlt mir jetzt etwas.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0390 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 390 -->
+<!-- gw-type: body -->
+
+Unlängst im Doktorenkollegium hat Breuer eine große Rede auf mich gehalten u sich als *bekehrten* Anhänger der Sex.aetiologie vorgestellt. Als ich ihm privatim dafür dankte, zerstörte er mir das Vergnügen, indem er sagte: Ich glaub' es ja doch nicht. Verstehst Du das? Ich nicht.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0391 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 391 -->
+<!-- gw-type: body -->
+
+Martha leidet schon recht erbärmlich. Ich wollt', es wäre vorüber.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0392 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 392 -->
+<!-- gw-type: body -->
+
+Neurotisch gibt es sehr viel Interessantes, aber nichts Neues, nur Bestätiggen. Ich wollte, wir könnten darüber sprechen.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0393 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 393 -->
+<!-- gw-type: body -->
+
+Mit herzlichsten Grüßen für<br>
+Dich, Mutter und (Kind)
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0394 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 394 -->
+<!-- gw-type: body -->
+
+Dein<br>
+Sigm
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0395 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 395 -->
+<!-- gw-type: heading -->
+
+## [Beilage 5, 1895] Wien 29.XI.98.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0653.jpg)
+
+<!-- id: freud-nb-33-0396 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 396 -->
+<!-- gw-type: body -->
+
+Theurer Wilhelm
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0653.jpg)
+
+<!-- id: freud-nb-33-0397 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 397 -->
+<!-- gw-type: body -->
+
+Unmöglich Dich warten zu lassen, bis das Kind sich entschloßen hat. Es besteht offenbar auf jedem Tag, für den es nach irgendeiner Rechnung einen Anspruch erheben kann. Martha befindet sich gerade in dieser Zeit vortrefflich. Ich hoffe ähnliches von Dir zu hören, dh. über Deine Frau u Paulinchen, wie sie incognito heißt.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0653.jpg)
+
+<!-- id: freud-nb-33-0398 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 398 -->
+<!-- gw-type: body -->
+
+Mir geht es ganz überraschend wol wie seit Beginn der Geschichte nicht. Ich habe auch keinen Eiter, sondern sehr viel schleimiges Sekret. Habe übrigens nie am Erfolg Deiner kleinen Eingriffe gezweifelt, mir also das Wolbefinden verdint. Ich bin auf der Höhe der Arbeitsfähigkeit, habe 9-11 Stunden schwerer Arbeit, 6-8 analytische Curen im Tag, die schönsten Sachen natürlich, allerlei Neues. Für die Wissenschaft bin ich ganz verloren; wen̄ ich mich um 11ʰ an den Schreibtisch setze, muß ich die Kinderlähmungen kleben und zusam̄enflicken. Hoffe in 2 Monaten fertig zu sein u dann die gewon̄enen Eindrücke aus den Behandlgen weiter zu verwerten.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0653.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0654.jpg)
+
+<!-- id: freud-nb-33-0399 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 399 -->
+<!-- gw-type: body -->
+
+Den Geisteszustand, in dem ich die Psych. ausgebrütet, verstehe ich nicht mehr; kan̄ nicht begreifen, daß ich sie Dir anhängen kon̄te.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0654.jpg)
+
+<!-- id: freud-nb-33-0400 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 400 -->
+<!-- gw-type: body -->
+
+Ich glaube Du bist noch im̄er zu höflich, mir erscheint es als eine Art von Wahnwitz. Die klinische Lösg der beiden Neuros wird sich wol nach irgend welchen Modifik. halten.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0654_2.jpg)
+
+<!-- id: freud-nb-33-0401 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 401 -->
+<!-- gw-type: body -->
+
+Die Kinder haben eine katarrhalische Hausepidemie durchgemacht. Minna ist seit einigen Tagen für die Dauer einiger Monate im Hause. Von der Welt sehe ich nichts u höre ich wenig, leider macht sich gerade in solchen Zeiten die Distanz Wien - Berlin fühlbar, wo mir das Schreiben so mühselig ist.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0654_2.jpg)
+
+<!-- id: freud-nb-33-0402 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 402 -->
+<!-- gw-type: body -->
+
+An die Besserg Deines Kopfes glaube ich wegen der letzten Briefe u bitte um weitere Bestätigungen.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)
+
+<!-- id: freud-nb-33-0403 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 403 -->
+<!-- gw-type: body -->
+
+– Die Schüler *Wernicke's*, Sachs & CS. Freund, haben eine Dum̄heit in Sachen der Hysterie losgelaßen (Über psych. Lähmgen) beinahe ein Plagiat nebenbei an meinen Considerations etc Arch de Neur. Schmerzlicher ist die Aufstellg der Constanz der ps. Energie durch Sachs.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)
+
+<!-- id: freud-nb-33-0404 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 404 -->
+<!-- gw-type: body -->
+
+– Ich hoffe bald von Dir Weib, Kind u Sexualität durch die Nase viel Schönes u Gutes zu hören.
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)
+
+<!-- id: freud-nb-33-0405 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 405 -->
+<!-- gw-type: body -->
+
+Herzlichst Gruß<br>
+Dein<br>
+Sigm
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)
+
+<!-- id: freud-nb-33-0406 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-status: witness -->
+<!-- gw-order: 406 -->
+<!-- gw-type: body -->
+
+Seit der Herzbesserg<br>
+*viel* leichte Migrainen
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)

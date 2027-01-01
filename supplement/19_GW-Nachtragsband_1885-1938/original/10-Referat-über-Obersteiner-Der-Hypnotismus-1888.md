@@ -14,7 +14,7 @@ Sigmund Freud
 
 [Nachtragsband · II · 10](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project/blob/main/supplement/README.md#nb-10) · 1888 · [Inhalt, S. 105](https://d-nb.info/880321830/04#page=2)
 
-> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/rezension-von-obersteiner-heinrich-der-hypnotismus-mit-besonderer-berucksichtigung-seiner)。底本为原刊。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/rezension-von-obersteiner-heinrich-der-hypnotismus-mit-besonderer-berucksichtigung-seiner)。据《生理学中央杂志》（Centralblatt für Physiologie）第 1 卷第 23 期（1888 年 2 月）第 632–633 页“生理心理学”栏校录。书题下的 1887 年是所评著作的出版年。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-10-0001 -->
 
@@ -23,7 +23,7 @@ Sigmund Freud
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
 
-Obersteiner. Der Hypnotismus mit besonderer Berücksichtigung seiner klinischen und forensischen Bedeutung (Klinische Zeit- und Streitfragen, Wien 1887).
+Obersteiner. *Der Hypnotismus mit besonderer Berücksichtigung seiner klinischen und forensischen Bedeutung* (Klinische Zeit- und Streitfragen, Wien 1887).
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/handschriften/bsb11549788_632.jpg)

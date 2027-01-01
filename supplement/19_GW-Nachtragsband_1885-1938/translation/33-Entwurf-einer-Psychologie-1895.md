@@ -7,7 +7,7 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
-> **底本与校订**　[Sigmund Freud Edition（第一、二部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-1-2/manuskript)、[Sigmund Freud Edition（第三部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-3/manuskript)。手稿两组合排。对照原图、电子转录和校订文本复核删改、缩写与图示。⟦ ⟧ 表示手稿删文，个别连笔仍有疑读。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Sigmund Freud Edition（第一、二部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-1-2/manuskript)、[Sigmund Freud Edition（第三部分）](https://www.freudedition.net/werke/entwurf-einer-psychologie-teil-3/manuskript)。0001–0348 为《心理学草稿》，据两组手稿合排。⟦ ⟧ 表示删文，个别连笔仍有疑读。本项目另附 1895 年[10 月 20 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/20)、[10 月 31 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/31)、[11 月 2 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/02)、[11 月 8 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/08)、[11 月 29 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/29)致弗利斯的五件通信，分题为本项目所加。11 月 2 日是 10 月 31 日信的续笔。11 月 29 日信首年份误写作“98”，依手迹照录，中文依通信编年。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-33-0001 -->
 
@@ -3964,3 +3964,744 @@ B 同 A 有一定的关系。
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-23268/images/page-20.jpg)
+
+<!-- id: freud-nb-33-0349 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 349 -->
+<!-- gw-type: heading -->
+
+## 〔附信〕维也纳，1895 年 10 月 20 日
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0634.jpg)
+
+<!-- id: freud-nb-33-0350 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 350 -->
+<!-- gw-type: body -->
+
+最亲爱的威廉，
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0634.jpg)
+
+<!-- id: freud-nb-33-0351 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 351 -->
+<!-- gw-type: body -->
+
+除了你那一连三天的偏头痛，一切都好[注]。撇开这一点遗憾，这封信就归科学了。
+
+> [注] [手迹第一面](https://www.freudedition.net/sites/default/files/faksimile/img_0634.jpg)读 *bis auf die 3 tägige Migraine*。数字版转录作 *leis auf die 3 tätige Migraine*。本信第三面还祝弗利斯不再犯偏头痛。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0634.jpg)
+
+<!-- id: freud-nb-33-0352 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 352 -->
+<!-- gw-type: body -->
+
+你对我那套解释癔症和强迫性神经症的办法[注]所作的评价，自然叫我高兴得发了狂。且听我往下说。上星期有一夜我干得很起劲，身上的疼痛恰好到了最能使我头脑灵活的程度。这时候，拦路的横杆忽然升起，遮眼的帷幕落下，从神经症的细枝末节一直到意识产生的条件，都能一眼看透了。仿佛处处都衔接上了，齿轮彼此咬合，叫人觉得这东西如今真成了一部机器，过不了多久就会自己转起来。神经元（N）的三个系统，Qἠ 的自由状态和受束缚状态[注]，初级过程和次级过程，神经系统的主要倾向和妥协倾向，注意和防御这两条生物学规则[注]，质的标志、现实标志和思维标志，性心理群的状态，压抑在性方面的条件，最后还有意识作为 ω 系统的功能得以产生的条件——所有这些当时全都对得上，今天也还对得上！我自然乐得不知怎么才好。
+
+> [注] *Hy-Zw-Lösg* 是信里连写的缩略语。*Hy* 指癔症（Hysterie），*Zw* 指强迫（Zwang），*Lösg* 即解答（Lösung）。[10 月 31 日的信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/31)又说到用快感和痛苦解释这两种神经症的办法。
+
+> [注] 三个系统指 φ、ψ、ω。信里所用的量的记号依[《心理学草稿》](./33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0006)录作 Qἠ，指神经元中的量。数字版在[这封信的第二面](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/20)排作 Qἡ。参看[弗洛伊德对三个系统的区分](./33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0060)。
+
+> [注] 草稿先写出[注意的规则](./33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0300)，接着才说明[这是第二条，第一条是原初防御的规则](./33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0301)。这封信把注意列在防御之前。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0634.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0635.jpg)
+
+<!-- id: freud-nb-33-0353 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 353 -->
+<!-- gw-type: body -->
+
+我要是再等两个星期才告诉你，那该多好，样样都会讲得清楚得多。可是，恰恰是试着讲给你听，我自己才把事情弄明白的。这样看来，也只好如此了。现在要找出时间来好好写一遍，怕是很难了。治疗工作开始了，论大脑性瘫痪的那篇稿子[注]又催得紧，我对这题目可一点兴趣也没有。不过，有几样东西我总要替你整理出来。一是关于量的几个基本假定，你得从中猜出神经元运动的特征。二是从这个理论的前提出发，说明神经衰弱症和焦虑性神经症[注]。愿上帝为我保佑你这颗脑袋，不再闹偏头痛！
+
+> [注] [10 月 31 日信的第二面](https://www.freudedition.net/sites/default/files/faksimile/img_0640.jpg)说，他得在 1896 年到来以前为诺特纳格尔写完这篇文章。弗洛伊德的著述提要列有[《儿童大脑性瘫痪》](../../../texts/01_GW-I_1892-1899/translation/12-Inhaltsangaben-der-wissenschaftlichen-Arbeiten-des-Privatdocenten-Dr-Sigm-Freud-1897.md#freud-01-12-0182)，载于诺特纳格尔主编的《各科病理学与治疗学手册》（1897 年）。
+
+> [注] 原信把两个病名简写并用短横相连（*Neurasth-Angstneurose*）。参见同年发表的[《论将某一特定的症状群作为“焦虑性神经症”从神经衰弱症中划分出来的理由》](../../../texts/01_GW-I_1892-1899/translation/06-Über-die-Berechtigung-von-der-Neurasthenie-einen-bestimmten-Symptomenkomplex-als-Angstneurose-abzutrennen-1895.md#freud-01-06-0066)，其中谈到性表象群得到能量的条件。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0635_2.jpg)
+
+<!-- id: freud-nb-33-0354 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 354 -->
+<!-- gw-type: body -->
+
+要是能同你一连谈上四十八个钟头，别的什么也不谈，这件事大概就能收尾了。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0635_2.jpg)
+
+<!-- id: freud-nb-33-0355 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 355 -->
+<!-- gw-type: body -->
+
+可这都是办不到的事。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0356 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 356 -->
+<!-- gw-type: body -->
+
+“飞不到的地方，<br>
+跛着脚也得走到[注]。<br>
+经上说，跛着脚走路<br>
+并不丢脸[注]。”
+
+> [注] *erfliegen* 和 *erhinken* 都用前缀 *er-* 表示达到目的。前者靠飞，后者靠跛行。德文又以 *hinken* 接住 *erhinken*，中文让“到”和“跛着脚”各出现两回。
+
+> [注] 吕克特改写的[《哈里里的玛卡梅集》第二篇《两枚古尔登》](https://projekt-gutenberg.org/authors/friedrich-rueckert/books/friedrich-rueckert-die-makamen-des-hariri/chapter/5/)末尾，装跛行乞的人被识破，对方说他“该害臊”（*Du solltest dich schämen*）。他便引经文自辩。诗里说 *keine Sünde*（没有罪过），信里改成 *keine Schande*（不丢脸），恰好接得上那句责备。到《超越快感原则》[末句](../../../texts/13_GW-XIII_1920-1924/translation/01-Jenseits-des-Lustprinzips-1920.md#freud-13-01-0184)，弗洛伊德又用回了 *Sünde*。吕克特所注的经文可对读[《古兰经》第 48 章第 17 节](https://quran.com/al-fath/17)，说的是跛者免于出征。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0357 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 357 -->
+<!-- gw-type: body -->
+
+神经症方面别的佐证也雨点般向我飞来。这件事千真万确，实实在在。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0358 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 358 -->
+<!-- gw-type: body -->
+
+今天我又放了一炮，讲了关于癔症的第二讲。这一讲我把压抑放在了中心。听众很喜欢。可我不打算让人把这几讲印出来[注]。
+
+> [注] 弗洛伊德在维也纳分三次讲《论癔症》，第二讲在 10 月 21 日。这封信开头署 20 日，邮戳为 22 日。[数字校勘版编者注 1、2](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/20)引施勒特的推测，末段可能是 21 日续写的。补遗目录[第 27、28 项](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project/blob/main/supplement/README.md#nb-review)所列两份报刊报道由别人执笔。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0359 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 359 -->
+<!-- gw-type: body -->
+
+我下一个儿子就叫威廉，你总不会反对吧！要是*他*生出来是个女孩儿，安娜这个名字已经给*她*留好了[注]。
+
+> [注] 威廉是收信人的名字。弗洛伊德在 *er*（他）和 *sie*（她）下面都画了线。德文 *Mädchen*（女孩）是中性名词，这里却从预想的儿子直接转到了女儿，代词也当场换了。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0360 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 360 -->
+<!-- gw-type: body -->
+
+亲切问候你<br>
+你的西格蒙德
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0636.jpg)
+
+<!-- id: freud-nb-33-0361 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 361 -->
+<!-- gw-type: heading -->
+
+## 〔附信〕维也纳，1895 年 10 月 31 日
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0639.jpg)
+
+<!-- id: freud-nb-33-0362 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 362 -->
+<!-- gw-type: body -->
+
+最亲爱的威廉，
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0639.jpg)
+
+<!-- id: freud-nb-33-0363 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 363 -->
+<!-- gw-type: body -->
+
+我虽已累得要命，还是觉得有义务趁这个月没过完给你写封信。先谈你最近告诉我的那些研究心得。我也乐得拿它们当作一架“头痛计”[注]。
+
+> [注] 弗利斯常犯偏头痛。弗洛伊德拿朋友写得出多少东西来估量他的头痛有多厉害。[11 月 8 日的信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/08)里，他又把朋友写来长信看作他身体好的征兆。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0639.jpg)
+
+<!-- id: freud-nb-33-0364 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 364 -->
+<!-- gw-type: body -->
+
+起初我很诧异，世上竟还有人比我更能异想天开，而这个人偏偏就是我的朋友威廉。末了呢，我打算把这几页纸寄还给你，免得遗失。就在这一头一尾之间，我倒想明白了其中的道理。我对自己说，这也只有像你这样一位无所不专的专家才挖得出来。越过那么多屋顶的这“一瞅”[注]，着实叫我佩服得五体投地。我这人原就是天生给你当捧场队的。
+
+> [注] 弗洛伊德后来在[《笑话及其与无意识的关系》](../../../texts/06_GW-VI_1905/translation/01-Der-Witz-und-seine-Beziehung-zum-Unbewußten-1905.md#freud-06-01-0234)里讲了个笑话。克拉科夫的拉比说他看见伦贝格的拉比断了气。等到证实那人还活着，门徒却说，“从克拉科夫一直瞅到伦贝格，这一瞅总够了不起的吧。”弗洛伊德[自注](../../../texts/06_GW-VI_1905/translation/01-Der-Witz-und-seine-Beziehung-zum-Unbewußten-1905.md#freud-06-01-0759)，Kück 来自 gucken（瞅）。这一段末句里的 Claque 原指戏院里受雇带头鼓掌的一班人，弗洛伊德也给自己派了个替朋友喝彩的角色。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0639.jpg)
+
+<!-- id: freud-nb-33-0365 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 365 -->
+<!-- gw-type: body -->
+
+拿我那一百万作抵押，我眼下还不想借一文钱[注]。我倒真相信，这些东西能拼成一个整体，可对其中各个部件，我还不大信得过。我不停地拿别的来替换，还不敢把这座建筑拿给一位智者看。你手上的稿子也有一部分已经贬值了，原也只是给你看看样子。不过我总盼着它能成。现在我差不多给抽空了，还得把这件事搁上两个月，因为我得赶在 1896 年以前替诺特纳格尔写完那部讲儿童瘫痪的书[注]，到现在还一个字也没写。
+
+> [注] 弗洛伊德拿手头的心理学草稿打趣，仿佛日后能值“一百万”。[次年 3 月 16 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1896/03/16)，他又把它比作一块尚不知含有多少贵金属的矿石。彼得·布吕克纳在[《弗洛伊德和穆尔塔图利》](https://www.dbnl.org/tekst/_ove006197801_01/_ove006197801_01_0008.php)里推测，这个玩笑或许还牵涉荷兰作家穆尔塔图利的《百万研究》（Millioenenstudiën）。
+
+> [注] 信中简写作 Kinderlähmgen。见弗洛伊德[自编的科学著作提要第三十八项](../../../texts/01_GW-I_1892-1899/translation/12-Inhaltsangaben-der-wissenschaftlichen-Arbeiten-des-Privatdocenten-Dr-Sigm-Freud-1897.md#freud-01-12-0182)。《儿童大脑性瘫痪》于 1897 年收入诺特纳格尔主编的《各科病理学与治疗学手册》第九卷。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0640.jpg)
+
+<!-- id: freud-nb-33-0366 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 366 -->
+<!-- gw-type: body -->
+
+我先前兴冲冲地宣布，靠快感和痛就能解开癔症和强迫性神经症的谜[注]。现在我对这个解答起了疑心。各个拼块本身无可置疑。可这副拼图怎么拼才对，我还没摸着门道。
+
+> [注] 原信把“快感”“痛”和“解答”连成一个词（Lust-Schmerz-Lösung）。Hy 和 Zw. 分别指癔症和强迫性神经症，承接[10 月 20 日信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/20)开头谈的那个解答。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0640.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0640_2.jpg)
+
+<!-- id: freud-nb-33-0367 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 367 -->
+<!-- gw-type: body -->
+
+好在所有这些理论到头来都得汇入对压抑的临床研究。临床观察天天都能纠正我，或给我启发。到九六年以前，我那位“怕羞先生”的治疗就得结束。他早年有过癔症，后来又有被注意妄想。他的病史几乎一眼就能看透，我得靠它弄清几个有争议的问题。还有一个男人（他有杀人的倾向，不敢上街），得靠他帮我解开另一个谜。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0640_2.jpg)
+
+<!-- id: freud-nb-33-0368 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 368 -->
+<!-- gw-type: body -->
+
+近来我忙着描述性行为，竟发现了快感泵（可不是空气泵）[注]，还有些别的稀奇玩意儿，不过我暂且闭口不谈。接下来就把偏头痛一并讲了。我之所以绕道去探究性行为的机制，正是为了偏头痛。
+
+> [注] 德文里把空气泵（Luftpumpe）的 f 换成 s，就造出了“快感泵”（Lustpumpe）。前面说自己给“抽空了”（ausgepumpt），用的也是“泵”这个词根。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0640_2.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0369 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 369 -->
+<!-- gw-type: body -->
+
+上星期，活着的乐趣远不像先前那么受搅扰了。我居然还正正经经地闹了一场普普通通的偏头痛。发作的时候，我这颗可爱的心怎么也押不上韵[注]。
+
+> [注] 德文说心找不着自己的韵脚（seinen Reim nicht finden）。说起心跳来，押不上韵，也就乱了节拍。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0370 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 370 -->
+<!-- gw-type: body -->
+
+“威廉”或“安娜”都闹腾得很，想来非要在十一月见天日不可[注]。盼你们的圣诞宝宝一切都好。
+
+> [注] “威廉”和“安娜”是给同一个孩子预备的两个名字，见[10 月 20 日信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/20)。这里却用了复数，仿佛两人都等不及要出世了。德语把出生说成“见到人世的光”，这里换成了“十一月的光”（Novemberlicht）。安娜实际生在[12 月 3 日](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/12/03)。“圣诞宝宝”是弗利斯夫妇还没出世的孩子。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0371 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 371 -->
+<!-- gw-type: body -->
+
+前不久我又“犯下”了三场谈癔症的讲演[注]，讲得极其放肆。现在我倒有兴致狂妄一番了，尤其是你若一直这么欣喜若狂的话。
+
+> [注] verbrechen 通常说的是犯下什么坏事。弗洛伊德拿自己的讲演当罪过，接着又说自己来了“兴致”（Lust），用的还是上文“快感泵”里的 Lust。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0372 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 372 -->
+<!-- gw-type: body -->
+
+衷心问候你、<br>
+伊达和小保琳（？）[注]<br>
+你的西格蒙德
+
+> [注] 问号就在[原信](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)里。小保琳是上文那个“圣诞宝宝”的暂称，见[11 月 29 日信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/29)。页脚另有一笔“Glaucom ?”（青光眼？），笔迹和墨色都与正文有别。马松编译的《弗洛伊德致弗利斯书信全集》英译本第 149 页第 6 注也说，这个词似乎并非弗洛伊德亲笔。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0373 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 373 -->
+<!-- gw-type: body -->
+
+说起来，我真该找一天到约翰内斯街去看看你家里人[注]。
+
+> [注] 这一句写在末页左边空白处。原信把街名缩写成 Johstr.，这里依马松编译的英译本第 149 页读作 Joh[annes] Street（约翰内斯街）。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)
+
+<!-- id: freud-nb-33-0374 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 374 -->
+<!-- gw-type: heading -->
+
+## 〔续笔〕1895 年 11 月 2 日
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0644_2.jpg)
+
+<!-- id: freud-nb-33-0375 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 375 -->
+<!-- gw-type: body -->
+
+西格蒙德·弗洛伊德博士<br>
+〔维也纳〕第九区，贝格街 19 号<br>
+门诊时间三至五时
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0644_2.jpg)
+
+<!-- id: freud-nb-33-0376 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 376 -->
+<!-- gw-type: body -->
+
+幸好我没急着把信寄出去。今天可以补上一句，那个病例果然给了我预期的结果（性方面的惊吓，也就是说，一位患癔症的*男性*病人幼年曾遭到性侵害！）。同时，我把有争议的材料细细理了一遍，也就更相信那些心理学上的论断确有根据。此刻我着实感到心满意足。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0644_2.jpg)
+
+<!-- id: freud-nb-33-0377 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 377 -->
+<!-- gw-type: body -->
+
+不过，现在还不到享受这至高的一刻、随即向后一倒的时候[注]。这出悲剧接下来的几部里，还有许多工作在等着
+
+> [注] 歌德《浮士德》第二部第五幕里，浮士德临终前的[最后一行诗](https://www.faustedition.net/print/faust.43)是“此刻我正享受这至高的一刻”（第 11586 行）。紧接着的舞台提示说，浮士德向后一倒（*Faust sinkt zurück*）。弗洛伊德把台词和舞台动作接到一起，又把自己的研究说成还有好几部要续演的“悲剧”，正应着《浮士德》的分部题名“悲剧第一部”“悲剧第二部”。最后一句要连下款读，等着干活的正是署名的那个人。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0645_2.jpg)
+
+<!-- id: freud-nb-33-0378 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 378 -->
+<!-- gw-type: body -->
+
+你那向你致以<br>
+最亲切问候的<br>
+西格蒙德
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0645_2.jpg)
+
+<!-- id: freud-nb-33-0379 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 379 -->
+<!-- gw-type: heading -->
+
+## 〔附信〕维也纳，1895 年 11 月 8 日
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0646.jpg)
+
+<!-- id: freud-nb-33-0380 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 380 -->
+<!-- gw-type: body -->
+
+最亲爱的威廉，
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0646.jpg)
+
+<!-- id: freud-nb-33-0381 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 381 -->
+<!-- gw-type: body -->
+
+你能写来这么长的信，我就知道你身体很好。愿这两样——症状和原因——从此都不再中断[注]。
+
+> [注] 弗洛伊德借两位医生的行话打趣。长信是“症状”（Symptom），“原因”（Ursache）是弗利斯身体好。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0646.jpg)
+
+<!-- id: freud-nb-33-0382 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 382 -->
+<!-- gw-type: body -->
+
+至于我（趁还没忘记，先说了，省得再提），这两个星期来可好得多了。烟我没能完全戒掉。既要为理论操心，又要为实际工作操心，负担这样重，心理上的感觉过敏再一加剧，我就实在受不了了。除此以外，我都照你的嘱咐办，只有卢格尔的任命没获批准那天，我一高兴就多抽了些[注]。
+
+> [注] 弗利斯曾嘱弗洛伊德戒烟。鼓吹反犹主义的卡尔·卢格尔（Karl Lueger）于 1895 年 10 月 29 日当选维也纳市长，皇帝弗朗茨·约瑟夫一世拒绝批准这项任命。参见[这件事与戒烟一节的考证](https://www.freud-biographik.de/salten.htm)。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0646.jpg)
+
+<!-- id: freud-nb-33-0383 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 383 -->
+<!-- gw-type: body -->
+
+现在我的信里要少掉不少内容了。我把心理学的那几份手稿收拢来，扔进一个抽屉，就让它们在里面睡到 1896 年吧。事情是这么来的。我先把心理学搁在一边，好腾出空来写那部讲儿童瘫痪的书[注]，这书得赶在 1896 年以前写完。
+
+> [注] 弗洛伊德在[10 月 31 日的信里](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/31)说这部书是为诺特纳格尔写的。信里简写作 Kinderlähmgen。后来出版的《儿童大脑性瘫痪》见[1897 年科学著作提要第三十八项](../../../texts/01_GW-I_1892-1899/translation/12-Inhaltsangaben-der-wissenschaftlichen-Arbeiten-des-Privatdocenten-Dr-Sigm-Freud-1897.md#freud-01-12-0182)。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0646.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647.jpg)
+
+<!-- id: freud-nb-33-0384 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 384 -->
+<!-- gw-type: body -->
+
+与此同时——我又动笔写起偏头痛来。刚一着手探讨，我就想通了一点，这又让我想起了那个推到一旁的题目。照这个想法改下去，原稿就得重写一大截。这下我可起来反抗我的暴君了。我觉得自己累过了头，烦躁不安，头脑混乱，什么也驾驭不了。于是我把一切都扔到一边去了[注]。
+
+> [注] 本来是他把研究题目“推到一旁”（weggeschoben），转眼题目便成了支使他的“暴君”（Tyrann）。这里的“扔到一边”（warf … weg）又接上前面把手稿“扔进”抽屉（geworfen）的动作。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647.jpg)
+
+<!-- id: freud-nb-33-0385 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 385 -->
+<!-- gw-type: body -->
+
+现在想来，叫你单凭那几页纸就得出个结论，认定我当初欢呼胜利确有道理，实在是难为你了，我心里很过意不去。别再费神了。但愿过两个月我能把事情说得更明白些。不过，我对癔症的临床解释依然成立，既漂亮又简单。也许我能打起精神，过几天就写给你。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647_2.jpg)
+
+<!-- id: freud-nb-33-0386 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 386 -->
+<!-- gw-type: body -->
+
+11 月 10 日。我把那些有关鼻子和性的病历随信寄给你[注]。不用说，你的打算[注]我完全赞同。
+
+> [注] 弗利斯当时研究鼻子与性器官的关系。1897 年他出版了[《从生物学意义看鼻与女性生殖器官的关系》](https://wellcomecollection.org/works/gavk9tcn)。
+
+> [注] [手稿第三面](https://www.freudedition.net/sites/default/files/faksimile/img_0647_2.jpg)写的是 Absicht（打算），[1950 年德文节本第 144 页](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n155/mode/1up)印作 Arbeit（工作）。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647_2.jpg)
+
+<!-- id: freud-nb-33-0387 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 387 -->
+<!-- gw-type: body -->
+
+这一回你会发现，我动笔的地方很少，不过是画了几道红线。等我读到理论部分，但愿能多写一点。你那些性化学假说[注]真把我迷住了。但愿你真会着手把这些想法付诸实行。
+
+> [注] *sexualchem.* 是 *sexualchemisch* 的缩写。《心理学草稿》[第 0187 段](./33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0187)也谈到“性化学”，并说弗利斯曾特别提醒他注意三甲胺。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647_2.jpg)
+
+<!-- id: freud-nb-33-0388 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 388 -->
+<!-- gw-type: body -->
+
+我一头扎进了那部讲儿童瘫痪的书里，偏偏这题目我一点也不感兴趣。自从把 Ψ 搁下[注]，我就像打了败仗，也从陶醉中清醒过来了。我觉得自己压根儿不配受你的道贺。
+
+> [注] 这里的 Ψ 承接前面的 *die Psych*，代指手头的心理学研究。《心理学草稿》里另用 [ψ 指一个神经元系统](./33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0060)。上文才说“欢呼胜利”（Siegesjubel），这里已经感到自己像是吃了败仗（wie geschlagen）。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0647_2.jpg)
+
+<!-- id: freud-nb-33-0389 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 389 -->
+<!-- gw-type: body -->
+
+眼下我总觉得少了点什么。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0390 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 390 -->
+<!-- gw-type: body -->
+
+前些天在医学博士会上，布洛伊尔大讲了一番我的好话，自称已经*改信*，成了“病因在于性”这一学说的拥护者[注]。等我私下向他道谢时，他却说了句“可我到底还是不信这一套”，把我的兴致全扫了。你能懂吗？我不懂。
+
+> [注] 原信在 *bekehrten*（改信的）下面画了线，紧接着却是 *Ich glaub’ es ja doch nicht*（我到底还是不信）。1895 年 11 月 4 日，维也纳医学博士会讨论弗洛伊德的《论癔症》讲演。[《维也纳医学报》第 45 期第 1717–1718 栏](https://www.freudedition.net/sites/default/files/handschriften/WMP_1717_0.jpg)记布洛伊尔说自己已转而信服（*bekehrt und überzeugt*）。私下那句话见弗洛伊德此信的转述。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0391 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 391 -->
+<!-- gw-type: body -->
+
+玛尔塔这会儿真是苦不堪言。真盼着赶快过去。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0392 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 392 -->
+<!-- gw-type: body -->
+
+神经症方面很有意思的事倒是很多，可没有什么新东西，都只是些佐证。真盼着我们能谈谈这些事。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0393 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 393 -->
+<!-- gw-type: body -->
+
+向你、孩子的妈妈和（孩子）[注]<br>
+致以最亲切的问候
+
+> [注] 原信只把“孩子”放在括号里。这里问候的是弗利斯夫妇和他们尚未出世的孩子。弗洛伊德在[次年元旦的信](./34-Auszug-aus-dem-Brief-an-Wilhelm-Fließ-vom-1-Januar-1896.md#freud-nb-34-0003)里道贺弗利斯有了儿子。上文说的玛尔塔是弗洛伊德的妻子，他在[12 月 3 日的信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/12/03)里报了女儿安娜出生的喜讯。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0394 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 394 -->
+<!-- gw-type: body -->
+
+你的<br>
+西格蒙德
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0648.jpg)
+
+<!-- id: freud-nb-33-0395 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 395 -->
+<!-- gw-type: heading -->
+
+## 〔附信〕维也纳，1895 年 11 月 29 日[注]
+
+> [注] [手迹第一面](https://www.freudedition.net/sites/default/files/faksimile/img_0653.jpg)的年款末位像是 8，连起来读作“98”。[数字校勘版](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/29)也录作 98，并将信编在 1895 年。[1950 年德文书信集第 145 页](https://archive.org/download/b3135287x/page/n156.jpg)署 95，中译据此系年。信里还等着孩子出生。四天后，[1895 年 12 月 3 日的信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/12/03)就向弗利斯报喜，女儿安娜当天出世了。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0653.jpg)
+
+<!-- id: freud-nb-33-0396 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 396 -->
+<!-- gw-type: body -->
+
+亲爱的威廉，
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0653.jpg)
+
+<!-- id: freud-nb-33-0397 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 397 -->
+<!-- gw-type: body -->
+
+总不能让你一直等到这孩子拿定主意，我才给你写信。看来，不管按哪一种算法，只要是它有权多待的日子，它就一天也不肯少待。玛尔塔偏在这几天身体好得很。盼着从你那里也听到这样的好消息，我是说，你太太和小保琳也都好。“小保琳”是她隐姓埋名时用的名字[注]。
+
+> [注] 开头说的是玛尔塔肚子里的孩子。小保琳（Paulinchen）则是弗利斯夫妇还没出世的孩子的暂称。[10 月 31 日信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/31)末尾问候威廉、伊达和小保琳，名字后面还打了个问号。到[次年元旦](./34-Auszug-aus-dem-Brief-an-Wilhelm-Fließ-vom-1-Januar-1896.md#freud-nb-34-0003)，弗洛伊德便道贺弗利斯得了个儿子。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0653.jpg)
+
+<!-- id: freud-nb-33-0398 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 398 -->
+<!-- gw-type: body -->
+
+我的身体好得出奇，打这场毛病开始以来，还从没这么好过。也没有脓了，倒有许多黏液样的分泌物。话又说回来，我从没怀疑过你那几次小手术会奏效，如今这份舒坦也算是我应得的。眼下我干起活来正是劲头最足的时候，每天苦干九到十一个钟头，做六到八例分析治疗[注]，自然都是再精彩不过的病例，什么新鲜事都有。科学这边可完全指望不上我了。等到夜里十一点我在书桌前坐下，还得给小儿瘫痪那篇稿子东粘西补[注]。希望两个月内能完工，那时就可以把治疗中得来的印象再用起来了。
+
+> [注] [手迹第二面](https://www.freudedition.net/sites/default/files/faksimile/img_0654.jpg)的第二组数字，末位也像 9。这里暂从[数字校勘版](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/29)读作 6–8，[1950 年德文书信集第 145 页](https://archive.org/download/b3135287x/page/n156.jpg)也作六到八。
+
+> [注] 原信把稿子直接称作“小儿瘫痪”（Kinderlähmungen）。[10 月 31 日信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/31)说这是给诺特纳格尔写的稿子。弗洛伊德的[著作提要第三十八项](../../../texts/01_GW-I_1892-1899/translation/12-Inhaltsangaben-der-wissenschaftlichen-Arbeiten-des-Privatdocenten-Dr-Sigm-Freud-1897.md#freud-01-12-0182)将这部书列作《儿童大脑性瘫痪》（Die infantile Cerebrallähmung），1897 年出版。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0653.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_0654.jpg)
+
+<!-- id: freud-nb-33-0399 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 399 -->
+<!-- gw-type: body -->
+
+我把那份心理学手稿[注]孵出来时，自己究竟处在怎样一种精神状态，如今我已经弄不懂了。真想不通，我怎么竟会把它硬塞给你。
+
+> [注] 原信简写作 *Psych.*，指这份《心理学草稿》。在[11 月 8 日信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/08)里，弗洛伊德说他把心理学的手稿收拢来，扔进抽屉，让它们睡到明年。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0654.jpg)
+
+<!-- id: freud-nb-33-0400 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 400 -->
+<!-- gw-type: body -->
+
+我想你还是太客气了。在我看来，那倒像是发了狂。至于那两种神经症的临床解答[注]，略加修改，大概还站得住。
+
+> [注] 这两种神经症指癔症和强迫性神经症。[10 月 31 日信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/10/31)说他对用快感和痛苦来解释癔症和强迫症的办法起了疑心。[12 月 8 日信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/12/08)又把强迫观念中的责备和癔症中的冲突并举，称之为同一“临床解答”的新说法，还提到两种神经症的混合病例。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0654_2.jpg)
+
+<!-- id: freud-nb-33-0401 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 401 -->
+<!-- gw-type: body -->
+
+家里流行了一阵卡他，孩子们都闹过一回了。明娜[注]几天前就来家里了，要住上几个月。外头的事我一件也见不着，听说的也很少。遗憾的是，偏偏在这种写起信来格外费劲的时候，才真觉得维也纳和柏林离得远。
+
+> [注] 明娜·贝尔奈斯（Minna Bernays）是玛尔塔的妹妹。维也纳[弗洛伊德博物馆的家人介绍](https://artsandculture.google.com/story/getting-to-know-sigmund-freud-sigmund-freud-museum/QwWxLsu4_ebbJQ?hl=en)记载，她从 1896 年起与弗洛伊德一家同住。这里说的是前一年来小住几个月。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0654_2.jpg)
+
+<!-- id: freud-nb-33-0402 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 402 -->
+<!-- gw-type: body -->
+
+看了你最近几封信，我相信你的头痛好些了。还望你接着写信来，让我知道果真如此。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)
+
+<!-- id: freud-nb-33-0403 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 403 -->
+<!-- gw-type: body -->
+
+——*韦尔尼克*的学生萨克斯和 C. S. 弗罗因德在癔症问题上放了一通蠢话（《论心理性麻痹》）[注]。顺便说一句，这差不多就是剽窃我登在《神经病学档案》上的那篇《几点思考……》[注]。更叫我痛心的是，萨克斯提出了心理能量恒定的说法[注]。
+
+> [注] [手迹末面](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)两人姓名间的连写符号形似 &，[数字校勘版](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/29)展开为 *und*（和）。《论心理性麻痹》（Ueber psychische Lähmungen）由弗罗因德一人署名，刊于《神经学中心报》（Neurologisches Centralblatt）[1895 年 11 月 1 日第 14 年卷第 21 期](https://archive.org/details/NZ_1895_XIV/page/929/mode/1up)，第 [938](https://archive.org/details/NZ_1895_XIV/page/938/mode/1up)–[946](https://archive.org/details/NZ_1895_XIV/page/946/mode/1up) 页。[1950 年书信集第 145 页注 2](https://archive.org/download/b3135287x/page/n156.jpg)误作 1893 年。
+
+> [注] *Considerations etc* 略去篇名的其余部分，指弗洛伊德 1893 年发表的[《关于器质性与癔症性运动麻痹比较研究的几点思考》](../../../texts/01_GW-I_1892-1899/translation/03-Quelques-considérations-pour-une-étude-comparative-des-paralysies-motrices-organiques-et-hystériques-1893.md#freud-01-03-0001)。弗罗因德在第 946 页列举前人时提到了弗洛伊德，未列这篇文章的题名。“差不多就是剽窃”是弗洛伊德在信里的评价。
+
+> [注] 弗罗因德在[第 942 页](https://archive.org/details/NZ_1895_XIV/page/942/mode/1up)把心理能量总量恒定这条定律归于海因里希·萨克斯（Heinrich Sachs）。弗洛伊德早在[1892 年致布洛伊尔的信](../../../texts/17_GW-XVII_1892-1939/translation/01-Brief-an-Josef-Breuer-1892.md#freud-17-01-0006)中就提到“兴奋总量保持恒定的命题”。他在[1895 年 12 月 8 日致弗利斯的信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/12/08)中又说，他无意争“心理恒定性”的优先权，这个说法可以有很不相同的含义。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)
+
+<!-- id: freud-nb-33-0404 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 404 -->
+<!-- gw-type: body -->
+
+——关于你、太太、孩子，还有性，我盼着很快就能用鼻子听到许多好消息[注]。
+
+> [注] “用鼻子”（*durch die Nase*）紧跟在“性”（*Sexualität*）后面，连起来又像是说“经由鼻子的性”。弗洛伊德在[11 月 8 日信](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/08)的 10 日续笔里说，正把有关“鼻子与性”的病历随信寄给弗利斯。弗利斯后来出了[一本讨论鼻子和女性生殖器官之间关系的书](https://wellcomecollection.org/works/gavk9tcn)。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)
+
+<!-- id: freud-nb-33-0405 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 405 -->
+<!-- gw-type: body -->
+
+向你致以最亲切的问候<br>
+你的<br>
+西格蒙德
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)
+
+<!-- id: freud-nb-33-0406 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 406 -->
+<!-- gw-type: body -->
+
+自从心脏好些以后，<br>
+轻微的偏头痛倒犯了*好多*回[注]。
+
+> [注] 这两行写在[手迹末面](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)署名的左边。弗洛伊德在“多”（*viel*）字下画了线，说的是自己。末词据[10 月 31 日信](https://www.freudedition.net/sites/default/files/faksimile/img_0641.jpg)里的 *Migraine* 暂读 *Migrainen*。[数字校勘版](https://www.freudedition.net/briefe/freud-sigmund/fliess-wilhelm/1895/11/29)录作 *Migränien*。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/faksimile/img_0655.jpg)
