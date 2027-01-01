@@ -14,7 +14,7 @@ Sigmund Freud
 
 [Nachtragsband · XIII · 78](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project/blob/main/supplement/README.md#nb-78) · 1912 · [Inhalt, S. 740](https://d-nb.info/880321830/04#page=8)
 
-> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/i-die-inzestscheu/druckschrift-1)。原刊取至 Einleitung 结束，含第 18 页关于纽伦堡精神分析大会的星号注。正式第一节另见 GW IX。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/i-die-inzestscheu/druckschrift-1)。据 1912 年原刊第 17–18 页。对照《补遗卷》[编者说明](https://pep-web.org/content/GW.018S.0740A)及[正文开头](https://pep-web.org/content/GW.018S.0743A)，五段导言对应 0006–0009 和 0011，另保留原刊旁题和星号注。第 740 页是编者说明的起页，正文始于第 743 页。该版两条编注尚待核录。正式第一节另见 GW IX。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-78-0001 -->
 
@@ -95,7 +95,7 @@ Von allem Anfang an hat die psychoanalytische Forschung auf Ähnlichkeiten und A
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
-In den seither verflossenen anderthalb Jahrzehnten hat die Psychoanalyse aber Zutrauen zu ihrer Arbeit gewonnen, die nicht unansehnliche Schar von Forschern, die der Anregung eines einzelnen gefolgt sind, hat es zu einer befriedigenden Übereinstimmung in ihren Anschauungen gebracht, und nun scheint der Zeitpunkt günstig, um der über die Individualpsychologie hinausgreifenden Arbeit ein neues Ziel zu setzen. Es sollen nicht nur ähnliche Vorkommnisse und Zusammenhänge im Seelenleben der Völker aufgespürt werden, wie sie durch die Psychoanalyse beim Individuum ans Licht gezogen wurden, sondern auch der Versuch gewagt werden, was in der Völkerpsychologie dunkel oder zweifelhaft geblieben ist, durch die Einsichten der Psychoanalyse aufzuhellen. Die junge psychoanalytische Wissenschaft will gleichsam zurückerstatten, was sie in ihren Anfängen anderen Wissensgebieten zu danken hatte, und hofft, mehr wiedergeben zu können, als sie seinerzeit empfing.
+In den seither verflossenen anderthalb Jahrzehnten hat die Psychoanalyse aber Zutrauen zu ihrer Arbeit gewonnen; die nicht unansehnliche Schar von Forschern, die der Anregung eines einzelnen gefolgt sind, hat es zu einer befriedigenden Übereinstimmung in ihren Anschauungen gebracht, und nun scheint der Zeitpunkt günstig, um der über die Individualpsychologie hinausgreifenden Arbeit ein neues Ziel zu setzen. Es sollen nicht nur ähnliche Vorkommnisse und Zusammenhänge im Seelenleben der Völker aufgespürt werden, wie sie durch die Psychoanalyse beim Individuum ans Licht gezogen wurden, sondern auch der Versuch gewagt werden, was in der Völkerpsychologie dunkel oder zweifelhaft geblieben ist, durch die Einsichten der Psychoanalyse aufzuhellen. Die junge psychoanalytische Wissenschaft will gleichsam zurückerstatten, was sie in ihren Anfängen anderen Wissensgebieten zu danken hatte, und hofft, mehr wiedergeben zu können, als sie seinerzeit empfing.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-34401/images/page-1-202512131438.jpg)
@@ -143,7 +143,7 @@ Parallele der ontogenetischen und der phylogenetischen Entwicklung des Seelenleb
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
 
-Für jeden an der Entwicklung der psychoanalytischen Forschung Beteiligten war es ein denkwürdiger Moment, als C. G. Jung auf einer privaten wissenschaftlichen Zusammenkunft durch einen seiner Schüler mitteilen ließ, daß die Phantasiebildungen gewisser Geisteskranker (Dementia praecox) in auffälligster Weise mit den mythologischen Kosmogenien alter Völker zusammenstimmten, von denen die ungebildeten Kranken eine wissenschaftliche Kunde unmöglich erhalten hatten[¹](#freud-nb-78-0012). Es war hiemit nicht nur auf eine neue Ursprungsquelle der sonderbarsten psychischen Krankheitsproduktionen hingewiesen, sondern auch in nachdrücklichster Weise die Bedeutung des Parallelismus zwischen ontogenetischer und phylogenetischer Entwicklung auch für das Seelenleben betont. Der Geisteskranke und der Neurotiker rücken somit in die Nähe des Primitiven, des Menschen entlegener Vorzeit, und wenn die Voraussetzungen der Psychoanalyse richtig sind, muß, was ihnen gemeinsam ist, auf den Typus des kindlichen Seelenlebens zurückführbar sein.
+Für jeden an der Entwicklung der psychoanalytischen Forschung Beteiligten war es ein denkwürdiger Moment, als C. G. Jung auf einer privaten wissenschaftlichen Zusammenkunft durch einen seiner Schüler mitteilen ließ, daß die Phantasiebildungen gewisser Geisteskranker 〈Dementia praecox〉 in auffälligster Weise mit den mythologischen Kosmogenien alter Völker zusammenstimmten, von denen die ungebildeten Kranken eine wissenschaftliche Kunde unmöglich erhalten hatten[¹](#freud-nb-78-0012). Es war hiemit nicht nur auf eine neue Ursprungsquelle der sonderbarsten psychischen Krankheitsproduktionen hingewiesen, sondern auch in nachdrücklichster Weise die Bedeutung des Parallelismus zwischen ontogenetischer und phylogenetischer Entwicklung auch für das Seelenleben betont. Der Geisteskranke und der Neurotiker rücken somit in die Nähe des Primitiven, des Menschen entlegener Vorzeit, und wenn die Voraussetzungen der Psychoanalyse richtig sind, muß, was ihnen gemeinsam ist, auf den Typus des kindlichen Seelenlebens zurückführbar sein.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-34401/images/page-2-202512131438.jpg)

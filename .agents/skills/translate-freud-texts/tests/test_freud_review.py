@@ -73,6 +73,16 @@ class ReviewTests(unittest.TestCase):
         self.assertIn("修订篇首 0，修订段 1，存疑 2", output.getvalue())
         self.assertIn("freud-14-02-title", output.getvalue())
 
+    def test_other_vault_drafts_do_not_enter_the_gw_inventory(self):
+        other = self.root / "texts/s8-le-transfert/translation/Leçon-01.md"
+        other.parent.mkdir(parents=True)
+        other.write_text("<!-- id: s8-01-0001 -->", encoding="utf-8")
+        self.assertEqual(inventory(self.root)[0], self.rows)
+        extra = self.dst.with_name("98-Extra.md")
+        extra.write_text("译稿", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "缺少可配对底本"):
+            inventory(self.root)
+
     def test_changed_and_missing_original(self):
         self.save(self.records)
         self.edit(self.src, self.first)

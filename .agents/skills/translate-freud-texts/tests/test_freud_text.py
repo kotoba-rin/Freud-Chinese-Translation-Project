@@ -12,7 +12,7 @@ SKILL = Path(__file__).resolve().parents[1]
 ROOT = SKILL.parents[2]
 sys.path.insert(0, str(SKILL / "scripts"))
 from freud_corpus import Block, PENDING, Work, files, resolve
-from freud_text import check, compare_block, initialize, show, template
+from freud_text import additional_notes, check, compare_block, initialize, show, template
 from freud_notes import arrange_translator_notes, join_notes, logical_notes
 
 
@@ -207,6 +207,27 @@ class OriginalTests(unittest.TestCase):
         self.assertIn("freud-01-05-0958", seg["inline_anchors"])
         with self.assertRaises(ValueError):
             resolve(ROOT, "freud-12-07-9999")
+
+    def test_numbered_source_call_cannot_move_inside_a_translator_note(self):
+        call = '<a href="#freud-nb-45-0138">[注35]</a>'
+        note = '> [注] 参见<a href="#freud-nb-45-0136">上文</a>。'
+        self.assertEqual(list(additional_notes(f"故事[注]。{call}\n\n{note}")), [])
+        for separator in ("", "\n> "):
+            errors = list(additional_notes(f"故事[注]。\n\n{note}{separator}{call}"))
+            self.assertTrue(any("原注引标" in item for item in errors))
+
+    def test_age_difference_in_words_preserves_the_number_and_relation(self):
+        key = "freud-07-13-0013"
+        work, src = resolve(ROOT, key)
+        draft = work.draft()[1][key]
+        age = "比我小一岁半的弟弟"
+        self.assertIn(age, draft.raw)
+        self.assertEqual(list(compare_block(src, draft, work.note_numbers)), [])
+        for other in ("比我小两岁半的弟弟", "比我大一岁半的哥哥", age + " $2$"):
+            changed = Block(key, draft.raw.replace(age, other))
+            self.assertTrue(any("公式" in m for m in compare_block(src, changed, work.note_numbers)))
+        changed = Block(key, src.raw.replace(r"$1\frac{1}{2}$", r"$2\frac{1}{2}$"))
+        self.assertTrue(any("公式" in m for m in compare_block(changed, draft, work.note_numbers)))
 
     def test_structural_checks_detect_lost_material(self):
         samples = {

@@ -14,7 +14,7 @@ Sigmund Freud
 
 [Nachtragsband · VII · 51](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project/blob/main/supplement/README.md#nb-51) · 1914 · [Inhalt, S. 620](https://d-nb.info/880321830/04#page=5)
 
-> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/darstellung-der-grossen-leistung-im-traum/druckschrift)。底本为原刊。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/darstellung-der-grossen-leistung-im-traum/druckschrift)。据 1914 年原刊第 384–385 页。本篇题名紧接第 384 页费伦齐上一篇的署名，篇末署 Freud。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-51-0001 -->
 
@@ -47,7 +47,7 @@ Der männliche Träumer sieht sich als gravides Weib im Bette liegend. Der Zusta
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-Er deutet ohne Hilfe des Herunterreißens der Leiste als eine große „Leistung“, durch welche er sich aus seiner unbehaglichen Situation (in der Kur) befreit, indem er sich aus seiner weiblichen Einstellung herausreißt. Gegen diese seine Deutung ist nichts einzuwenden; ich würde sie aber darum nicht als eine „funktionale“ bezeichnen, weil sich seine Traumgedanken auf seinen Zustand in der Kur beziehen. Solche Gedanken sind „Material“ für die Traumbildung wie alles andere. Es ist nicht einzusehen, warum die Gedankentätigkeit eines Analysierten sich nicht mit seinem Kurverhalten beschäftigen sollte. Die Unterscheidung von „funktionalem“ und „materialem“ Phänomen nach Silberer hat nur dann einen Wert, wenn — wie in den bekannten Selbstbeobachtungen Silberers beim Einschlafen — die Alternative vorliegt, ob sich die Aufmerksamkeit mit einem gegebenen Denkinhalt oder mit dem psychischen Zustand der Person beschäftigen soll, nicht wenn dieser Zustand selbst der Denkinhalt ist.
+Er deutet ohne Hilfe das Herunterreißen der Leiste als eine große „Leistung“, durch welche er sich aus seiner unbehaglichen Situation (in der Kur) befreit, indem er sich aus seiner weiblichen Einstellung herausreißt. Gegen diese seine Deutung ist nichts einzuwenden; ich würde sie aber darum nicht als eine „funktionale“ bezeichnen, weil sich seine Traumgedanken auf seinen Zustand in der Kur beziehen. Solche Gedanken sind „Material“ für die Traumbildung wie alles andere. Es ist nicht einzusehen, warum die Gedankentätigkeit eines Analysierten sich nicht mit seinem Kurverhalten beschäftigen sollte. Die Unterscheidung von „funktionalem“ und „materialem“ Phänomen nach Silberer hat nur dann einen Wert, wenn — wie in den bekannten Selbstbeobachtungen Silberers beim Einschlafen — die Alternative vorliegt, ob sich die Aufmerksamkeit mit einem gegebenen Denkinhalt oder mit dem psychischen Zustand der Person beschäftigen soll, nicht wenn dieser Zustand selbst der Denkinhalt ist.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-102541/images/page-1-202108062002.jpg)

@@ -7,7 +7,7 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
-> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/darstellung-der-grossen-leistung-im-traum/druckschrift)。底本为原刊。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/darstellung-der-grossen-leistung-im-traum/druckschrift)。据 1914 年原刊第 384–385 页。本篇题名紧接第 384 页费伦齐上一篇的署名，篇末署 Freud。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-51-0001 -->
 

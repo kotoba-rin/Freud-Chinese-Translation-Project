@@ -56,6 +56,17 @@ class EvidenceTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "段号"):
                     collect(self.root)
 
+    def test_emphasis_within_a_term_does_not_break_its_evidence(self):
+        table = self.src.parents[1] / "glossary.md"
+        table.write_text(table.read_text().replace("| Ich | 自我 |", "| Das Ich | 自我 |"))
+        self.src.write_text(self.start + "*Das* Ich")
+        self.dst.write_text(self.start + "自**我**")
+        self.assertIn("Das Ich", collect(self.root, True)[1])
+        for bad in ("*Das* Ichideal", "Das *Ich*-Bewußtsein", "Das [无](Ich)"):
+            self.src.write_text(self.start + bad)
+            with self.assertRaisesRegex(ValueError, "原段未见"):
+                collect(self.root, True)
+
     def test_only_evidence_in_the_segment_counts(self):
         for source in ["Ichideal", "Ideal-Ich", "Ich-Bewußtsein", "![图](../Ich.png)"]:
             self.src.write_text(self.start + source, encoding="utf-8")

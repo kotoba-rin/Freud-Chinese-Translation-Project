@@ -7,148 +7,2579 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
-> **底本与校订**　[Analisi Laica](https://www.analisilaica.it/2018/04/10/la-seconda-seduta-di-freud-con-il-rattenmann/)、[Sigmund Freud Edition](https://www.freudedition.net/werke/originalnotizen-zu-einem-fall-von-zwangsneurose-rattenmann/manuskript)。手稿影像共 52 张，含题签。只录第二次会谈，标注本次会谈所跨的四张图，未细分到单段。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Analisi Laica](https://www.analisilaica.it/2018/04/10/la-seconda-seduta-di-freud-con-il-rattenmann/)、[Sigmund Freud Edition](https://www.freudedition.net/werke/originalnotizen-zu-einem-fall-von-zwangsneurose-rattenmann/manuskript)。现收初诊、前七次晤谈及此后至 1908 年 1 月 20 日的记录。第二次晤谈正文沿用原有手稿转录及 0001–0012 段号，逐段标出手稿和打字稿影像。其余据[美国国会图书馆藏德文打字稿 OV 13/19](https://www.loc.gov/item/mss3999002098/)逐页转录，参校[亲笔稿 OV 13/18](https://www.loc.gov/item/mss3999002097/)。手稿第三次晤谈的续文写在前几页的空白处，依文意和打字稿次序接读。保留打字稿的缩写和可疑字句，异读见译注。手稿边注尚未全部释读。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
-<!-- id: freud-nb-44-0001 -->
+<!-- id: freud-nb-44-0013 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
 
-**第二次晤谈**
+*兰策尔博士*，29 岁半。自述苦于强迫症状[注]，自 1903 年以来尤其厉害，不过从小就有。主要是担心两个他深爱的人会出什么事，一个是父亲，一个是他爱慕的女士。此外还有强迫冲动，譬如要拿剃刀割断自己的喉咙，还有种种禁令，涉及的都是无关紧要的事。为了同自己的这些念头搏斗，他耽搁了好几年的学业，因而直到现在才在法院当上实习生。工作中，只有碰上跟刑法有关的事，这些念头才来作祟。他还受一种冲动的折磨，想加害于自己爱慕的那位女士。她在场时，这冲动大多沉寂下来，她不在时，它就冒了出来。可是，离开这位住在维也纳的女士，对他一向都有好处。试过的种种疗法，除了在慕尼黑做过一次水疗，都对他毫无用处。不过，那次水疗*之所以*对他大有好处，是因为他在那里结识了一个人，从此有了规律的性交。在这里，他几乎没有这样的机会，偶尔碰上机会才有性交，次数很少，也很不规律。他厌恶妓女。他的性生活一向很贫乏。手淫只在十六七岁时起过很小的作用。性能力正常。26 岁初次性交。他给人的印象是头脑清楚，思维敏锐。我把条件告诉他以后，他说得跟母亲商量一下，第二天又来，接受了这些条件。
 
-“我想，今天就从那件直接促使我来找您的事讲起吧。那是八月间，在加利西亚参加军事演习的时候。此前我很不好，给种种强迫思想折磨得够受的，不过演习一开始，这些念头很快就退到后头去了。我倒很有兴致，要给那些军官看看，咱们不光读过点书，也还吃得起点苦。——有一天，我们从斯帕斯出发，作了一次短途行军。歇脚的时候，我丢了夹鼻眼镜，本来很容易找回来，可我到底不愿意耽搁大家上路，就不要了，拍了个电报到维也纳，叫眼镜商马上另寄一副来。就在这次歇脚的时候，我坐到了两个军官中间，其中一个是位有捷克姓氏的上尉，可是个维也纳人，后来对我可要紧了。我有点怕这个人，因为他显然喜欢残酷的事。我不敢说他人坏，不过，譬如军官们一块儿吃饭的时候，他就好几次主张采用棒打的体罚，我有机会坚决反对了他。这一回歇脚，我们攀谈起来，上尉说他在书里读到东方有一种特别可怕的刑罚……”
+> [注] [手稿页首](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-2.jpg)标有“1907 年 10 月 1 日”，打字稿未录日期。这里两稿都只写了缩写 Zw。1909 年刊本作 Zwangsvorstellungen（强迫表象）。笔记接下来分列担忧、强迫冲动和禁令（GW VII，第 384 页）。
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0002/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0003/full/pct:50/0/default.jpg)
 
-<!-- id: freud-nb-44-0002 -->
+<!-- id: freud-nb-44-0014 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 2 -->
-<!-- gw-type: body -->
+<!-- gw-type: heading -->
 
-说到这里，他停下来，站起身，求我饶了他，免得他细讲。我向他保证，我自己丝毫没有残酷的癖好，当然也不愿意折磨他。不过，凡是我无权作主的事，我自然没法送他这个人情（schenken）。真要这样求我，他也大可以求我送（schenken）他两颗彗星[注]了。克服抵抗是治疗的要求，我们自然不能置之不理。〔这次晤谈一开头，他说要把这段经历讲出来，自己心里有许多东西要克服，我就给他讲了抵抗这个概念。〕我接着说，不过只要他露出一点口风，凡是我能替他猜全的，我一定尽力。莫非他说的是穿桩刑？——不是，不是这个。是把判了刑的人捆起来——他说得那么含糊，我一时弄不清是个什么姿势——拿一只罐子倒扣在他臀部，再往里面放进老鼠，老鼠就——他又站了起来，浑身上下都显出惊骇和抵抗来——往里钻。钻进肛门，这下我可以替他补上了。凭他第一次晤谈时说的话，我已认出了其中的同性恋成分。
-
-> [注] 病人先用 erlassen，求免去细说的苦差。弗洛伊德答话时换用 schenken，先指免掉一桩事，紧接着当作赠送一件东西讲。要把克服抵抗这一步免去，就和请他送两颗彗星一样，超出了他能作主的范围。
+## 第一次晤谈
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0003/full/pct:50/0/default.jpg)
 
-<!-- id: freud-nb-44-0003 -->
+<!-- id: freud-nb-44-0015 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-每逢讲到要紧的关节，都能看到他脸上有一种古怪的表情。在我看来，这神情只能解释为他对自己那份快感的惊骇，而这份快感他自己竟毫不知情。他费尽力气，才又说下去。“就在那一刻，我脑中闪过一个表象，仿佛有个我所珍爱的人正遭遇这件事。”〔他说的是“表象”（Vorstellung）。分量更重、也更贴切的“愿望”（Wunsch）一词，显然被审查遮蔽了。可惜他措辞上那种特有的含混，我没法传达出来。我直截了当地问他，他证实，并非由他自己对这个人动刑，只说这个人遭到这样的刑罚——至于谁来执行，话里并未指明[注]。我没猜几下便知道，他这里指的是他爱慕的那位女士。〕
+我把治疗的两项主要条件[注]告诉他，听凭他自己决定从哪里说起，他便这样开了头。
 
-> [注] 先说 dies mit einer mir teuren Person geschehe（这事发生在一个我所珍爱的人身上），追问后改说刑罚 an ihr vollzogen werde（施行在她身上）。前一句只说事情发生，后一句用了被动式，两句都没说施刑者是谁。愿望一词是弗洛伊德添出的解释。
+> [注] 打字稿和手稿都写“两项主要条件”，没有逐项列出。1909 年发表的病史写的是治疗的“唯一条件”，即把脑子里闪过的一切都说出来。接着才说由他自选开头的话题（GW VII，第 385 页）。
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0003/full/pct:50/0/default.jpg)
 
-<!-- id: freud-nb-44-0004 -->
+<!-- id: freud-nb-44-0016 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
-我们停下来，就这些强迫观念谈几句话。他特别说到，这些思想同他对立起来时，他觉得它们多么陌生，多么怀有敌意，而它们本身以及随之而来的一切，在他心里又转得多么快，快得非同寻常。观念一来，“制裁”也就到了。他把防御措施称作“制裁”，也就是为了不让这样的幻想成为事实，他非做不可的事。他没有提到同那些观念一齐冒出来的制裁究竟是什么。不过，他用惯常的两句套语，成功地把两者都挡住了好一阵子。一句是“可是”，说时还要把手一挥，像把什么丢开似的，另一句是“你这想的是什么呀！”[注]
+他说，他有个极其敬重的朋友，加拉策尔博士。每逢他受犯罪冲动的折磨，他总到这位朋友那里去，问朋友是不是把他当作罪犯，瞧不起他。朋友总是这样给他打气，向他保证说，他是个无可指摘的人，大概只是从小就习惯于从这样的角度看自己的生活。从前还有一个人也曾对他有过类似的影响。那是位学医的勒维先生（Loewy）。他自己十四五岁的时候，勒维大约 19 岁，很喜欢他们兄弟俩，大大增强了他的自尊心，简直让他觉得自己是个天才。后来 L. 做了他的家庭教师，态度就变了，把他贬成个傻瓜。有一天，他们和 L. 的一位同学一起散步，L. 叫这位同学编些医学上的瞎话来哄他[注]。等他信以为真，两个人就拿他的愚蠢取笑。他后来才发觉，L. 看上了他姊妹中的一个，跟他们兄弟俩来往，不过是为了能登他家的门。这是他生平头一次受到这么大的震动。
 
-> [注] Was fällt dir denn ein? 是一句斥责，近于“你怎么想得出这种事来！”刚才笔记中说防御措施同时“冒出来”（einfielen），用的也是 einfallen。连责问的套话也照应着那些不由自主冒出的念头。
+> [注] 德语说 jemandem einen Bären aufbinden，字面上是“给人绑上一头熊”，意思是编瞎话骗人。这里把一头熊说成了好几头，还特意加上“医学的”（medizinische Bären）。
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0003/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0004/full/pct:50/0/default.jpg)
 
-<!-- id: freud-nb-44-0005 -->
+<!-- id: freud-nb-44-0017 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
 
-第二天傍晚，那位上尉递给他一个邮局送到的包裹，说，“达维德中尉替你垫了货到应付的那笔钱，你得还给他。”包裹里装的是他订的夹鼻眼镜。就在这一刻，他心里形成了一道制裁，“不许还钱，不然那件事就会发生。”他的意思是，他的幻想就会实现。为了对抗这道制裁，又按照他所熟悉的模式形成了一道誓言般的命令，“你非把这 3 克朗 80 赫勒还给达维德中尉不可。”他对自己念着这句话，几乎要念出声来了。
+他忽然转了话头，接着说，“我的性生活开始得很早。我记得四五岁时的一幕（从六岁起，我的记忆大体上就完整了），是好些年以后才清清楚楚地浮现在我眼前的。我们家有位很美的年轻女家庭教师，鲁道夫小姐。”〔这个名字引起了我的注意。〕“一天晚上，她衣着单薄，躺在沙发上看书。我躺在她身边，求她准我钻到她的裙子底下去。她说只要我不告诉人，就许我这么做。她穿得很少，我摸了她的生殖器和肚子，那肚子我觉得很‘奇怪’[注]。从此，我心里一直有一股火烧火燎、折磨人的好奇心，想看看女人的身体。我还记得，那时还许我跟女教师和姊妹们一道去洗澡，在浴场里，我是怎样紧张地等着女教师脱了衣服下水。六岁以后的事，我记得更多些。那时我们换了一位女教师，也很年轻漂亮，臀部长了脓肿，她常在晚上把脓挤出来。我就守着等这一刻，好满足我的好奇心。洗澡时也是这样，虽然保拉小姐”〔他也说出了她的另一个名字〕“比头一位拘谨些。”〔答我的问话时说〕“我并不总睡在她房里，大多跟父母睡。我记得有那么一幕，当时我准有七岁了。”〔后来他承认，那很可能是在更大些的时候。〕“晚上，女教师、厨娘蕾西、另一个女佣、我和比我小一岁半的弟弟，大家坐在一处。姑娘们正说着话，我忽然听见保拉小姐说，跟小的那个倒是能做那件事，可恩斯特”〔就是他〕“太笨手笨脚，准会弄偏了[注]。我没听明白她指的是什么，倒听得出她看不上我，就哭起来。保拉安慰我，接着告诉我，有个姑娘跟人家交给她照管的男孩做了那一类的事，给关了好几个月。我不相信她在性方面侵犯过我，不过我对她倒很放肆。我到她床上去，就揭开她的被子摸她，她也就安安静静地由着我。她不很聪明，性方面的需要看来很强。她那时 23 岁，已经生过一个孩子，很少有机会见到她的情人。后来那人娶了她，所以她如今是个高级官员的太太了。我现在还常见到她。”
+
+> [注] “奇怪”一词在打字稿中带引号，写作 <em>curios</em>，今作 [<em>kurios</em>](https://www.duden.de/rechtschreibung/kurios)。它[旧时也有“好奇的”一义](https://www.uni-vechta.de/germanistik/sprachwissenschaft/jdw/woerter/03)。孩子先觉得那肚子“奇怪”，紧接着便说起自己的“好奇心”（<em>Neugierde</em>）。
+
+> [注] 保拉先用 das machen（做那件事），接着说 daneben fahren（弄偏、没对准）。孩子还没听明白“那件事”指什么，就已经听懂她说自己不如弟弟。1909 年刊本在这里改用莉娜和保罗两个名字（GW VII，第 386—387 页）。
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0004/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0005/full/pct:50/0/default.jpg)
 
-<!-- id: freud-nb-44-0006 -->
+<!-- id: freud-nb-44-0018 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
-说到这里，他停下来，抱怨找过的医生不懂得他。他只向瓦格纳-尧雷格稍稍透露了一点自己的强迫思想的内容，对方就露出了怜悯的微笑。他举了个例子，说自己有些观念硬逼着他在某个指定的日子去应考，虽说他还没准备好，晚十天考又毫无关系。W. 却说，“这是个有好处的强迫表象。”可据他说，哪儿有什么有好处的强迫表象？任何强迫，哪怕逼他做的是对的事，他也因这种强迫的病态性质而深恶痛绝。
+我把话头停在鲁道夫小姐身上，想知道她叫什么名。他不知道。我问他，平日叫一个女人，几乎只叫她的名，他倒把这个名忘了，却留意到了她的姓，难道自己不觉得奇怪吗？他并不觉得奇怪。可是，根据他的开场白和“鲁道夫”这个妥协[注]，我认定他是个同性恋者。
+
+> [注] 鲁道夫（Rudolf）是这位女教师的姓，也可以是男子的名。病人先讲了两名男子对自己的影响，转到女教师身上时，记得的恰好又是一个男子的名字。弗洛伊德在刊本中把这个姓改成了彼得（Peter），并在原注里说明，当时维也纳市民家庭称呼女家庭教师时，用名比用姓多（GW VII，第 386 页）。
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0005/full/pct:50/0/default.jpg)
 
-<!-- id: freud-nb-44-0007 -->
+<!-- id: freud-nb-44-0019 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
-他说，有一阵子，种种发号施令的强迫冲动折磨得他远比现在厉害，譬如，“你现在马上就要拿刀子往心窝里扎。”他既要同这些冲动作斗争，又要同针对它们的种种防御作斗争，弄得他精疲力竭。有一回，他忽然想到，要是有这么一道命令也变成了强迫呢——“你决不许向任何强迫观念让步。”[注]〔他没有说出来，这本来〔可以〕使他得到解脱。〕可是他马上把这念头撇开了，因为他宁愿斗争，宁愿受苦，也不愿受逼迫去做什么事，哪怕是保护自己。有一回，他精疲力竭，这个观念到底还是攫住了他。说到这带来了什么变化，他却撇开不讲了。
-
-> [注] 两道命令都套用 du wirst …（你将……）的句式。前一道逼他拿刀刺自己，后一道命他决不听从任何强迫观念，连这一道保护他的命令，听从起来也就是屈从于强迫。
+“我六岁就已经苦于勃起，记得有一回为这事去找母亲诉苦。我也知道，那一次得先克服一些顾虑，因为我隐约觉得，这跟我的那些表象和我的好奇心有关。有一阵子，我有个病态的念头，觉得父母知道我想的事。我给自己的解释是，我把心里的念头说出声来了，自己却没听见。我看我的病就是从这里起的。有些人，有些姑娘，我很喜欢她们，心里巴不得能看见她们赤裸的样子。可一有这些愿望，我就有种诡异的感觉，好像我只要这么一想，就一定会出什么事，我得做这做那，好不让它发生。”说到最初的这些担忧，他举了个例子，“譬如，我父亲会死。”〔这例子就是事情本身。〕“我很早就想到父亲会死，这念头在我心里盘桓了许多年，叫我十分伤心。”
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0006/full/pct:50/0/default.jpg)
 
-<!-- id: freud-nb-44-0008 -->
+<!-- id: freud-nb-44-0020 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
 
-这段插话显然涉及他对最后那个强迫观念的抗拒。那是一个肯定式的强迫观念，完全合乎常理。他还得讲下去，却又有了新的困难。要讲到紧接着的事，他说，实在难得很，仿佛有一道禁令拦着。仿佛〔是〕他一说，那件事就非发生不可。这道禁令在治疗以前就有了，等我谈到治疗的条件，它就更严厉了。他立刻想到，“这一关你怎么过得去？”——我说，这个病特别巧妙的地方，就在于能用这样的办法，保护自己不受他的智力的攻击。“狡猾”，他说，这个词用得对，不过有时候看起来，连外面的情势好像也是狡猾的。
+他父亲是（什么时候？）去世的。
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0006/full/pct:50/0/default.jpg)
 
-<!-- id: freud-nb-44-0009 -->
+<!-- id: freud-nb-44-0021 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 9 -->
-<!-- gw-type: body -->
+<!-- gw-type: heading -->
 
-“我去找管账的军士，叫他把那 3 克朗 80 赫勒送给达维德中尉。这一来我就没照那道誓言的命令办，因为誓言说的是，‘你得把那 3.80 还给 D.’也就是说，得我自己还，不能让旁人还。他回来报告说，D. 在前哨。这下我可松了口气，总算没破誓。有个军官要到小城里去，说可以替我把那笔钱交到邮局去，可这次我不肯了，因为我咬定了誓言的字眼。（D. 跟邮局是什么关系，还不清楚。）总算碰见了 D.，我要把他替我垫的那 3.80 给他。他不肯收，‘我没给你垫过钱。’这时有个念头一下子攫住了我，困难来了，‘大家’都要受那种刑罚了。”（因为他没法守誓了。）“大家”主要是指他死去的父亲和那位女士。
+## 第二次晤谈
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0006/full/pct:50/0/default.jpg)
 
-<!-- id: freud-nb-44-0010 -->
+<!-- id: freud-nb-44-0001 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
-他觉得有必要说明一下。他说，有一点得提一提。打从一开始，连从前每次担心他所爱的人会出事时也一样，他都把这些刑罚放在彼岸，放在永恒里，而没有放在短暂的尘世。他直到 14—15 岁还是个极其虔诚、恪守教规的人，从那时起才逐渐成了今天这个自由思想者。他用下面这番自语来调和这个矛盾，“对于彼岸的生活，你知道些什么？别人又知道些什么！说到底谁也没法知道。你又不冒什么险，那就照办吧。”可见，他利用了理智上的不确定性。我叫他注意到，他的宗教虔诚里，幼儿期的因素有多大意义，又向他暗示，他那不由自主的思维同他有意识的正常思维之间的联系，正可以在童年找到。他这才提起，小时候他很喜欢《圣经》故事，可是其中凡涉及刑罚的内容，对他来说，早在当时就已带有强迫的性质。
+“我想，今天就从那件直接促使我来找您的事讲起吧。那是八月间，在加利西亚参加军事演习的时候。此前我难受极了，种种强迫思想把我折磨得够呛，不过演习一开始，这些念头很快就退到后头去了。我倒很有兴致，要给那些军官看看，咱们不光读过点书，也还吃得起点苦。——有一天，我们从斯帕斯出发，作了一次短途行军。歇脚的时候，我丢了夹鼻眼镜，本来很容易找回来，可我到底不愿意耽搁大家上路，就不找了，转而拍了个电报到维也纳，叫眼镜商马上另寄一副来。就在这次歇脚的时候，我坐到了两个军官中间，其中一个是位有捷克姓氏的上尉[注]，可是个维也纳人，后来对我可要紧了。我有点怕这个人，因为他显然喜欢残酷的事。我不敢说他人坏，不过，譬如军官们一块儿吃饭的时候，他就好几次主张采用棒打的体罚，我有机会坚决反对了他。这一回歇脚，我们攀谈起来，上尉说他读到过，东方有一种特别可怕的刑罚……”
+
+> [注] 德文转载本编者注称这位上尉为诺瓦克（Novak）。打字稿在第三次晤谈中写作 Nemezek，后来补记鼠刑故事时又写作 Nemeczek，以下均译作内梅泽克。
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0006/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0007/full/pct:50/0/default.jpg)
 
-<!-- id: freud-nb-44-0011 -->
+<!-- id: freud-nb-44-0002 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
 
-他又提到，听 D. 说了那番话以后，他想出了这样一个办法，好照他誓言的字面去做。他跟 D. 一起上邮局去，在那里由 D. 在柜台上交付那 3.80，他随即把钱还给对方。
+说到这里，他停下来，站起身，求我饶了他，免得他细讲。我向他保证，我自己丝毫没有残酷的癖好，当然也不愿意折磨他。不过，凡是我无权作主的事，我自然没法送他这个人情（schenken）。真要这样求我，他也大可以求我送（schenken）他两颗彗星[注]了。克服抵抗是治疗的要求，我们自然不能置之不理。〔这次晤谈一开头，他说要把这段经历讲出来，自己心里有许多东西要克服，我就给他讲了抵抗这个概念。〕我接着说，不过只要他露出一点口风，凡是我能替他猜全的，我一定尽力。莫非他说的是穿桩刑？——不是，不是这个。是把判了刑的人捆起来——他说得那么含糊，我一时弄不清是个什么姿势——拿一只罐子倒扣在他臀部，再往里面放进老鼠[注]，老鼠就——他又站了起来，浑身上下都显出惊骇和抵抗来——往里钻。钻进肛门，这下我可以替他补上了。凭他第一次晤谈时说的话，我已认出了其中的同性恋成分。
+
+> [注] 病人先用 erlassen，求免去细说的苦差。弗洛伊德答话时换用 schenken，先指免掉一桩事，紧接着当作赠送一件东西讲。要把克服抵抗这一步免去，就和请他送两颗彗星一样，超出了他能作主的范围。
+
+> [注] [意大利文译注第 2 条](https://www.analisilaica.it/2018/04/10/la-seconda-seduta-di-freud-con-il-rattenmann/#nota2)在上段末尾提示参看奥克塔夫·米尔博的小说[《酷刑花园》](https://www.gutenberg.org/cache/epub/57775/pg57775-images.html)（1899）。第二部第六章也写到把装着老鼠的罐子扣在受刑人臀部。小说写的是一只老鼠，笔记中则用了复数 Ratten。笔记没有说明上尉从哪里读到这种刑罚。
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0007/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0008/full/pct:50/0/default.jpg)
 
-<!-- id: freud-nb-44-0012 -->
+<!-- id: freud-nb-44-0003 -->
 
 <!-- gw-pages: pending -->
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
-有一回，我说自己并不残酷，他应声就叫了我一声“上尉先生”[注]。抱怨医生们不懂得他的时候，他很含蓄地称赞了我，又提到他读过我的梦理论的一个节本。
+每逢讲到要紧的关节，都能看到他脸上有一种古怪的表情。在我看来，这神情只能解释为他对自己那份快感的惊骇，而这份快感他自己竟毫不知情。他费尽力气，才又说下去。“就在那一刻，我脑中闪过一个表象，有个我所珍爱的人正遭遇这件事。”〔他说的是“表象”（Vorstellung）。分量更重、也更贴切的“愿望”（Wunsch）一词，显然被审查遮蔽了。〕可惜他措辞上那种特有的含混，我没法传达出来。我直截了当地问他，他证实，并非由他自己对这个人动刑，只说这个人遭到这样的刑罚——至于谁来执行，话里并未指明[注]。我没猜几下便知道，他这里指的是他爱慕的那位女士。
 
-> [注] Herr Hauptman 把前来听他讲述的医生叫成了故事中的军官。前面说上尉喜欢“残酷的事”（das Grausame），医生刚说自己并不“残酷”（grausam），病人就这样称呼他。
+> [注] 先说 dies mit einer mir teuren Person geschehe（这事发生在一个我所珍爱的人身上），追问后又用被动式 an ihr vollzogen werde（施行在这个人身上）。两句都没说谁来动刑。ihr 在语法上承接阴性名词 Person（人），到下一句才点明那位女士。“愿望”一词出自弗洛伊德的解释，1909 年发表的病例在这里还提到“担忧”（Befürchtung），见 GW VII 第 392 页脚注 1（本译本该篇原注 7）。
 
 <!-- gw-navigation -->
-[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-6.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0008/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0009/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0004 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 13 -->
+<!-- gw-type: body -->
+
+我们停下来，就这些强迫观念谈几句话。他特别说到，这些思想同他对立起来时，他觉得它们多么陌生[注]，多么怀有敌意，而它们本身以及随之而来的一切，在他心里又转得多么快，快得非同寻常。观念一来，“制裁”也就到了。他把防御措施称作“制裁”，也就是为了不让这样的幻想成为事实，他非做不可的事。他没有提到同那些观念一齐冒出来的制裁究竟是什么。不过，他用惯常的两句套语，成功地把两者[注]都挡住了好一阵子。一句是“可是”，说时还要把手一挥，像把什么丢开似的，另一句是“你这想的是什么呀！”[注]
+
+> [注] 手稿写的是 fremd（陌生的），与 1909 年刊本相合（GW VII，第 392 页）。打字稿这里却作 freund- und feindselig，成了“既友好又有敌意”。
+
+> [注] 笔记在这里说“两者”（beider），到下文讲还钱的难处时，才把父亲和那位女士并提。1909 年发表的病例在“两者”之后紧接着解释，病人同时起了两个念头，一个是那位女士要受鼠刑，另一个是父亲也要受这种刑罚（GW VII，第 392—393 页）。
+
+> [注] Was fällt dir denn ein? 是一句斥责，近于“你怎么想得出这种事来！”刚才笔记中说防御措施同时“冒出来”（einfielen），用的也是 einfallen。连责问的套话也照应着那些不由自主冒出的念头。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0009/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0005 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 14 -->
+<!-- gw-type: body -->
+
+第二天傍晚，那位上尉递给他一个邮局送到的包裹，说，“达维德中尉替你垫了收包裹时要付的那笔钱，你得还给他。”包裹里装的是他订的夹鼻眼镜。就在这一刻，他心里形成了一道制裁，“不许还钱，不然那件事就会发生。”他的意思是，他的幻想就会实现。为了对抗这道制裁，又按照他所熟悉的模式形成了一道誓言般的命令，“你非把这 3 克朗 80 赫勒还给达维德中尉不可。”他对自己念着这句话，几乎要念出声来了。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0009/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0006 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 15 -->
+<!-- gw-type: body -->
+
+说到这里，他停下来，抱怨他求教过的那些医生不懂得他。他只向瓦格纳-尧雷格稍稍透露了一点自己的强迫思想的内容，对方就露出了怜悯的微笑。他举了个例子，说自己有些观念硬逼着他在某个特定的日子去应考，虽说他还没准备好，晚十天考又毫无关系。W. 却说，“这是个有好处的强迫表象。”可据他说，哪儿有什么有好处的强迫表象？任何强迫，哪怕逼他做的是对的事，他也因这种强迫的病态性质而深恶痛绝。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0009/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0010/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0007 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 16 -->
+<!-- gw-type: body -->
+
+他说，有一阵子，种种发号施令的强迫冲动折磨得他远比现在厉害，譬如，“你这就得拿把刀子往自己心口扎。”他既要同这些冲动作斗争，又要同针对它们的种种防御作斗争，弄得他精疲力竭。有一回，他忽然想到，要是有这么一道命令也变成了强迫呢——“你决不许向任何强迫观念让步。”[注]〔他没有说出来，这本来〔可以〕使他得到解脱。〕可是他马上把这念头撇开了，因为他宁愿斗争，宁愿受苦，也不愿受逼迫去做什么事，哪怕是保护自己。有一回，他精疲力竭，这个观念到底还是攫住了他。说到这带来了什么变化，他却撇开不讲了。
+
+> [注] 两道命令都套用 du wirst …（你将……）的句式。前一道逼他拿刀刺自己，后一道命他决不听从任何强迫观念，连这一道保护他的命令，听从起来也就是屈从于强迫。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-7.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0010/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0008 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 17 -->
+<!-- gw-type: body -->
+
+这段插话显然说的是，他怎样抗拒方才那个肯定式的强迫观念[注]，尽管它完全合乎常理。他还得讲下去，却又有了新的困难。要讲到紧接着的事，他说，实在难得很，仿佛有一道禁令拦着。仿佛〔是〕他一说，那件事就非发生不可。这道禁令在治疗以前就有了，等我谈到治疗的条件，它就更严厉了。他立刻想到，“这一关你怎么过得去？”——我说，这个病特别巧妙的地方，就在于能用这样的办法，使他没法动用自己的智力来对付它。“狡猾”，他说，这个词用得对，不过有时候看起来，连外面的情势好像也是狡猾的。
+
+> [注] 这段插话从考试的例子说起。插话前，病人心里先有一道禁令“不许还钱”，随即又有一道命令“你非把这 3 克朗 80 赫勒还给达维德中尉不可”。后一条叫他去做一件事，因而说是“肯定式的”（positive）。下文接着讲他怎样设法还钱。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0010/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0011/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0009 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 18 -->
+<!-- gw-type: body -->
+
+“我去找管账的军士，叫他把那 3 克朗 80 赫勒送给达维德中尉。这一来我就没照那道誓言的命令办，因为誓言说的是，‘你得把那 3.80 还给 D.’也就是说，得我自己还，不能让旁人还。他回来报告说，D. 在前哨。这下我可松了口气，总算没破誓。有个军官要到小城里去，说可以替我把那笔钱交到邮局去，可这次我不肯了，因为我咬定了誓言的字眼。”（D. 跟邮局是什么关系，还不清楚。）“总算碰见了 D.，我要把他替我垫的那 3.80 给他。他不肯收，‘我没给你垫过钱。’这时有个念头一下子攫住了我，困难来了，‘大家’都要受那种刑罚了。”（因为他没法守誓了。）“大家”主要是指他死去的父亲和那位女士。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0011/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0010 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 19 -->
+<!-- gw-type: body -->
+
+他觉得有必要说明一下。他说，有一点得提一提。打从一开始，连从前每次担心他所爱的人会出事时也一样，他都把这些刑罚放在彼岸，放在永恒里，而没有放在短暂的尘世[注]。他直到 14—15 岁还是个极其虔诚、恪守教规的人，从那时起才逐渐成了今天这个自由思想者。他用下面这番自语来调和这个矛盾，“对于彼岸的生活，你知道些什么？别人又知道些什么！说到底谁也没法知道。你又不冒什么险，那就照办吧。”可见，他利用了理智上的不确定性。我叫他注意到，他的宗教虔诚里，幼儿期的因素有多大意义，又向他暗示，他那不由自主的思维同他有意识的正常思维之间的联系，正可以在童年找到。他这才提起，小时候他很喜欢《圣经》故事，可是其中凡涉及刑罚的内容，对他来说，早在当时就已带有强迫的性质。
+
+> [注] 这里说惩罚只在彼岸。到第三次晤谈一开头，他又说，父亲死后一段时间才把彼岸牵进来。1909 年刊本则说，他把这些刑罚“不只放在尘世，也放在永恒里，放在彼岸”（GW VII，第 394 页）。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-8.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0012/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0011 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 20 -->
+<!-- gw-type: body -->
+
+他又提到，听 D. 说了那番话以后，他想出了这样一个办法，好照他誓言的字面去做。他打算跟 D. 一起上邮局去，让 D. 在窗口交那 3.80，自己随即把钱还给他。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0012/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0012 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 21 -->
+<!-- gw-type: body -->
+
+有一回，我说自己并不残酷，他应声就叫了我一声“上尉先生”[注]。抱怨医生们不懂得他的时候，他很含蓄地称赞了我，又提到他读过我的梦理论的一段摘录。
+
+> [注] 病人用 Herr Hauptman（上尉先生）称呼听他讲述的医生。前面说上尉喜欢“残酷的事”（das Grausame），医生刚说自己并不“残酷”（grausam），病人就这样称呼他。笔记记的是“有一回”（einmal），1909 年刊本说病人“再三”（wiederholt）这样叫他（GW VII，第 394 页）。
+
+<!-- gw-navigation -->
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-9.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0012/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0013/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0022 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 22 -->
+<!-- gw-type: heading -->
+
+## 第三次晤谈
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0013/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0023 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 23 -->
+<!-- gw-type: body -->
+
+答我的问。他 21 岁那年父亲去世。又过了一些时候，他才把彼岸也牵进来[注]。
+
+> [注] 在第二次晤谈里，他说自己“打从一开始”（von Anfang an）就把那种刑罚放在彼岸。这里他说那是父亲去世以后的事。到第四次晤谈，他才把这件事同去巴登吊丧联系起来。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0013/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0024 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 24 -->
+<!-- gw-type: body -->
+
+关于有人愿意上邮局替他交钱这一节，原有些含糊。他这回细说了一遍，果然还有说不清的地方。我自己也趁此更正了几处记得不准的地方。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0013/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0025 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 25 -->
+<!-- gw-type: body -->
+
+那位肯替他交钱的军官是个助理军医。要不要把钱交给这位军医，他犹豫了一下，到底还是给了。命运又来插了一手。军医回来了，他有事耽搁，没能把钱交出去。我问他，当时他不是以为这笔钱不该交给邮局，该还给达维德吗？他答道，他也拿不准，不过为了守誓，他信的是后一种说法。他在这儿记得还是含含糊糊，没个准儿，仿佛事后动过一番手脚似的。他又把事情的开头补说了一遍。原来他向另一位上尉作自我介绍时，那位上尉告诉他，自己在邮局时，有人问他认不认识一位兰策尔少尉，说有一件到付的包裹等这位少尉去取。上尉说不认识，也就没付钱把包裹领出来。这以后才有内梅泽克上尉那段插曲。他还细说了同达维德见面的情形。达维德告诉他，管邮件的不是自己，是*恩格尔*中尉。这下该说到我的健忘了[注]。他是下午睡觉时想出这条出路的，可以说是在梦里想出来的。他要同达维德、恩格尔两位先生一道上邮局去。到了那里，达维德把 3.80 交给邮局的小姐，小姐把这笔钱给恩格尔，他再照着誓言的字面把钱还给达维德。
+
+> [注] 弗洛伊德在上一次晤谈末尾记下的办法里，只有病人和 D. 一同去邮局。这回补记的办法多了恩格尔，钱从达维德手里经邮局小姐转给恩格尔，病人再把钱还给达维德。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0013/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0014/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0026 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 26 -->
+<!-- gw-type: body -->
+
+他这才接着讲下去。他睡过午觉的那天傍晚，军官们为演习结束作了最后一次聚会。有人向预备役军官们敬酒，轮到他致答谢词。他讲得很好，却像在梦游，心底里，对那道誓言的惦念始终折磨着他。这一夜真是可怕，正反两方面的理由相持不下。最有力的一条理由当然是，他发誓的前提，达维德替他付过钱，压根儿就不对。不过他又安慰自己，事情还没完，还来得及，明天骑马去普热梅希尔（Preml）[注]，达维德还要跟他同走一程，他有工夫请达维德陪他上邮局去。结果他没有开口，任由达维德掉转马头走了，不过还是吩咐勤务兵去告诉达维德，说他下午要去拜访。他自己上午九点半到了 Prz. 火车站，把行李寄放在那里。他还有些杂事要进城去办，打算办完了再去拜访达维德。从 Prz. 坐马车到达维德的驻地，约有 1 个钟头的路，到邮局所在的地方，坐火车得花 3 个钟头。他算计，回来赶傍晚开往维也纳的火车，时间还很宽裕。两个念头在他心里相争。一个说，这分明是他胆怯，显然他不肯照着誓言去做，只图省掉那份难堪，免得开口要达维德作这样的牺牲，在达维德面前出一回洋相[注]。另一个说，恰恰相反，真去践誓才是胆怯，因为他这样做只求落个清静，叫强迫表象别再来缠他。他每逢盘算一件事，两边的理由这样势均力敌，通常就听凭偶然发生的事来摆布，像听凭上天裁判一样。所以火车站上有个搬运工问他，“搭十点的车吗？”他应了一声“是”，便进城去办自己的事。十点钟他坐车走了，这下摆在他面前的已是个既成事实（fait accompli）[注]，他大大松了一口气。他还向餐车乘务员领了一张客饭券。到了第一站，他忽然想到，满可以在这里下车，等对开的火车来，坐回达维德中尉驻扎的地方去。只因顾着答应过侍者的话，他才没有下车，打算往后再找一站下车。后来有一站，他觉得这儿决计不能下车，因为有亲戚住在那里。他决定一直坐到维也纳，去找朋友，把事情交给他决定，然后搭夜车回去。两班车中间，他本有半个钟头的空当。到了维也纳，他原指望在一家饭馆里遇见朋友，却没遇上，只遇见一个熟人，请他上自己家里过夜。他谢绝了，因为他想在朋友加拉策尔家过夜。虽说怕惊动朋友的老母亲，他还是在夜里十一点按了那家的门铃，当晚就把事情讲给了朋友听。听说他竟然还不能断定那是个强迫表象，朋友惊得两手一拍。经朋友安慰，他这一夜放下心来，睡得好极了，第二天上午又同朋友上邮局，把那 3 克朗 80 赫勒寄到加茨（Gaz）邮局去。他离开朋友，回到布吕尔同家人在一起，忧虑又冒了出来。朋友的理由跟他自己的原没有两样，他心里清楚，能叫他安心的全是朋友个人的影响。他决定找个医生，请医生开张证明，说他要恢复健康，就非得照他想的办法同达维德一起把那件事办了不可。他深信，有了这张证明，达维德就肯收他的钱了。一件偶然的事使他选中了我。有个学哲学的大学生跟他们同住一所房子，曾借给他们几本书，现在来讨还。还书前，病人又翻了翻其中的一本，是《日常生活心理学》[注]。里面有些地方使他想起自己的思路，他就决定来找我。
+
+> [注] 这里打作 Preml，下文两次简写作“Prz.”。手稿此处近于 Przml。[布伦纳论这段行程的文章](https://web.english.upenn.edu/~cavitch/pdf-library/Brunner_Political_Reading_of_the_Rat_Man.pdf#page=15)把车站定位在普热梅希尔（Przemyśl）。1909 年的病例只写“P.”。
+
+> [注] 打字稿作 als Herr（像个老爷）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-4.jpg)这里可读作 als Narr（像个傻瓜），与 1909 年病例（《全集》第七卷第 395 页）相合，译文从后一读法。
+
+> [注] 打字稿作 fail accompli。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-4.jpg)末行和 1909 年病例均作法语 fait accompli，指木已成舟。
+
+> [注] 这里记作 Psychologie des Alltagslebens。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-5.jpg)中，第一个词是缩写。书的正题是 Zur Psychopathologie des Alltagslebens，即《日常生活的精神病理学》（《全集》第四卷）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0014/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0015/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0016/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0017/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0027 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 27 -->
+<!-- gw-type: body -->
+
+这回记录得不好。这个病例真正精彩的地方，好些漏记了，好些写得模糊了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0017/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0028 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 28 -->
+<!-- gw-type: heading -->
+
+## 第四次晤谈
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0017/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0029 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 29 -->
+<!-- gw-type: body -->
+
+“您打算接着讲什么呢？”——“我下了决心，要把一件我认为极要紧、打从头起就折磨着我的事告诉您。”接着他把父亲的病史讲得很详细，这里可以从简。他父亲于 1899 年死于肺气肿，那年他 21 岁。他讲了父亲的病情怎样逐渐转危，尤其讲了下面这件要紧的事。一天晚上，他以为病情到了危急的关头，就问医生，什么时候才可以算脱离了危险。医生答道，“后天晚上。”父亲也许活不到那个时候，他连想都没想到。因此，夜里十一点半他就上床去，想睡上一个钟头。一点钟起身时，他碰见一位同家里相熟的医生，医生告诉他，父亲已经死了。他责备自己没能在父亲临终时守在跟前。一位看护又告诉他，父亲在最后几天里，有一回叫过他的名字，好像要他来似的，还问走到床前的看护，“您是恩斯特吗？”[注]这使他越发自责。依他看，母亲和他的一个姊妹似乎也有同样的自责。不过她们没谈过这件事。起初这自责还不折磨他，很长时间里，他都没真切地感到父亲已经死了。每逢听见一个好笑话，他总会跟自己说，“这个我得讲给父亲听。”这件事一再使他不安。幻想也让他觉得父亲还在。听到敲门声，他往往想，“这下父亲来了。”走进一间屋子，他便指望在里头见到父亲。虽说他一刻也没忘记父亲已经死去，可是想到亡灵会这样显现，他丝毫不觉得可怕，倒是求之不得。直到一年半以后，1902 年 5 月[注]，他才又记起自己那一次疏忽。这段回忆开始把他折磨得苦不堪言，以至于他把自己当作罪犯。起因是他到巴登的丧家去吊唁，故去的是他一位叔伯或舅父的妻子。从那时起，他又给自己那一整套思想添上了在彼岸的续篇。接下来，他几乎不能工作了。
+
+> [注] [手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-10.jpg)和打字稿都写恩斯特（Ernst）。1909 年发表的病例把这一问中的名字换成了保罗（Paul），下文的“姊妹”也从单数（Schwester）变成了复数（Schwestern），见《全集》第七卷第 398–399 页。
+
+> [注] 1899 年至 1902 年 5 月，间隔不止一年半。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-10.jpg)两处都有改笔，改后的年月同打字稿相合。第七次晤谈也记父亲死于 1899 年。1909 年发表的病例仍说“一年半以后”，没有写出具体年月。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0017/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0018/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0019/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0030 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 30 -->
+<!-- gw-type: body -->
+
+这时我插话了。我从他朋友设法宽慰他的事说起，给他作了一番说明。这里的表象内容同情感不相配，好比一桩门不当户不对的婚事[注]，也就是说，自责的起因同自责的分量不相称。外行人会说，对这个表象来说，情感太强了，未免过了头，从自责得出自己是个罪犯的结论也错了。医生却倒过来说，不，情感有它的道理，罪疚意识无可非议。不过它属于另一个内容，那个内容没有被意识到，还得去找。有意识的表象只是由于错误联结，才占了这个位置。我们不习惯有强烈的情感却没有表象内容，所以原来的内容一缺，就另找一个多少还配得上的表象来顶替，好比警察抓不到真凶，就把旁人当凶手逮起来。有了这层错误联结，逻辑上的努力便无能为力。末了，我指出这一新看法带来的种种大难题。尤其难解的是，他自己总该知道，他其实从没犯过什么罪。
+
+> [注] 打字稿作 Messaliance，1909 年病例作 Mesalliance（《全集》第七卷第 399 页）。这个[法语借词](https://www.duden.de/rechtschreibung/Mesalliance)原指门第不相当的婚配。下文说另找个“多少还配得上的”表象（irgendwie passenden），仍接着婚配的比喻。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0019/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0031 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 31 -->
+<!-- gw-type: heading -->
+
+## 第五次晤谈
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0020/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0032 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 32 -->
+<!-- gw-type: body -->
+
+他很感兴趣，冒昧提出些疑问。告诉他，他的自责，他的罪疚意识有道理，究竟怎么就能治病呢？——光告诉他这句话，起不了这样的作用，得找出这自责里他还不知道的那层内容，才有疗效。——对，他问的就是这个。——意识与无意识的区别。磨损，无意识的不变性。指给他看我房里的古物[注]，都是从墓里出土的。——埋没，才得以保存。庞贝也是到了今天，给发掘出来以后，才开始毁坏的。——找出来的东西，人会怎样对待它，这一点有把握吗？一个人也许能就此克服自责，另一个人却不能。——不，事情的性质使然，到了这一步，情感每回都能克服，还在分析工作进行的时候就克服了。庞贝，人们是要设法保存的，这些折磨人的念头，人却要设法摆脱。——他想过，一个人只有违背了自己内心最切身的道德律，才会自责，违背外在的道德律就不会。（我同意。违背外在的道德律的人，往往还自以为是英雄呢。）这样看来，只有人格打从一开始就处在分崩离析的状态，才可能有这样的事。他还能恢复人格的统一吗？真能这样，他自信能做成很多事，比人家举给他作榜样的那些人做得还多。——我同意人格分裂的说法。他只消把有道德的人格与恶这两个新提出的对立面，跟先前的那一对，即意识与无意识，焊接起来。前者是意识，后者是无意识。——他虽自认是个有道德的人，倒还记得，小时候他确实做过一些事，仿佛是另一个人做的。——我说，这么一来，他无意间倒发现了无意识的一个主要特征，即幼儿期的东西。无意识就是幼儿期的东西，就是人格中当年分离出去、没有随着人格一道继续发展，因而受了压抑的那一部分。这受了压抑的无意识的派生物，就是维持着那种不由自主的思维的要素，他的病便在于这种思维。现在还有一个特征有待发现。我指的是性的东西，他却没找到。倒是提出一个疑问，发生了这么久的变化，还能挽回吗？尤其是那个关于彼岸的念头，从逻辑上又驳不倒它。我不否认他的病情严重，也不否认这些构想的分量。不过，他的年龄十分有利，此外，很大程度上还要看他的人格有多完好。说到这里，我对他这个人很是称许，他听了显然很高兴。他还说，他的病况已大不一样了。1903 年初和随后一段时期，病是一阵一阵发的。那念头猛地袭来，一连八到十天来势都很凶，随后就克服了。他有几天完全没事，直到下次发作。现在不同了。他仿佛已认了命，认定那件事他已经干下了，一面竭力防御，一面又跟自己说，“你又能怎么办呢？你已经犯下了呀。”起初是有个诱惑，引他去做一件做了就有罪的事。如今认定自己早已犯了罪，他觉得这更难熬。——我称赞他能把这些情形说得这样清楚。——这番变化跟什么新的经历有没有关系，他不知道。
+
+> [注] 打字稿作 Autig，手稿此处可读作 Antiq，1909 年刊本（GW VII，第 400–402 页）写全作 Antiquitäten（古物）。笔记只写“磨损”（Usur），刊本才说清，容易磨损的是有意识的内容。古物长埋地下，倒得以保存。病人问起发掘以后怎么办，比喻就转了个方向，古物得保存，折磨人的念头却得摆脱。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0020/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0021/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0022/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0033 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 33 -->
+<!-- gw-type: heading -->
+
+## 第六次晤谈
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0022/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0034 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 34 -->
+<!-- gw-type: body -->
+
+他说，得讲一件小时候的实事。记得大概八岁那年，他怕父母猜出他的心思。其实，这念头往后倒也一直对他不离不弃。十二岁那年，他爱上一个小姑娘，是一个朋友的姊妹。可她待他却不如他盼的那样亲热。（经我一问，说不带肉欲，并没想看她光着身子的样子，她还太小。）他确实记得，当时有过这么个念头，要是他遭了什么不幸，她就会待他很温存了。什么不幸呢？硬挤进他脑子里的是这么个条件，“要是父亲死了”。他立刻就把它撇开了。如今他还极力抗辩，不肯承认可能有个愿望这样流露出来了。这不过是个“思想联结”。我反问，既然没有这个愿望，又何必抗拒？他答道，“嗯，也因为这表象里说的是父亲可能会死。”我说，看他怎样对待这几个字，简直跟对待大不敬的话一样。一个人说“咱们的皇帝是头蠢驴”，或者绕个弯子说“谁要是说……，我就跟谁过不去”，两下里受的罚都一样[注]。我随手就能把这个条件放在一句话里，保准他用不着像现在这样抗拒。譬如说，“要是我父亲死了，我就在他坟上自杀。”
+
+> [注] 后一句省去的是前一句骂皇帝的原话。把这句话套进“谁要是说……”里，说话人分明站到了骂人者的对面。弗洛伊德借这层反差问他，单凭“要是父亲死了”几个字，怎么知道说话人怀的是什么愿望？
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0022/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0023/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0035 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 35 -->
+<!-- gw-type: body -->
+
+他大受震动，这时举出《梦的解析》里那个姑娘的例子。她梦见外甥死了（他说的是外甥女）[注]，那不正是她的一个愿望吗？对，不过在那个例子里，真正的愿望没说出来，于是，那个跟愿望全不相称的条件，就带上了愿望的性质。他自己呢，愿望说得明明白白，给人的印象是，谁盼着达到目的，也就盼着有那达到目的的手段[注]。再说，父亲死的念头那时也不是头一回出现，它起得更早，我们得往更早的时候去追查。他接着说，第二回在父亲死前半年，一个极相似的念头闪电般掠过他心头。他爱上了那位女士，碍于经济情形，谈不到结合。那一回的念头是，父亲一死，他也许就有钱结婚了。他防御这个念头，竟到了一心只盼父亲什么也别留下的地步，免得自己得到一丁点好处，补偿了这么可怕的损失。第三回，在父亲死的前一天，已缓和了许多。念头是，“这下我可能要失去我最心爱的人了。”随即又转念反驳，“不，还有一个人，失了她你会更痛苦。”他说，这就越发奇怪了，因为他敢断定，自己从没想到过，父亲死竟可能是他的一个愿望。这番话他说得斩钉截铁，我觉得有必要给他讲一点理论。按理论说，每一种焦虑都对应着一个从前有过、受了压抑的愿望，因而得作个恰好相反的假定。这样一来，无意识恰恰是意识的反面，这一点也就对了。他大受震动，怎么也不肯相信，还是想不通，天底下他最爱的人偏偏就是父亲，怎么可能有这个愿望呢？毫无疑问，只要能保全父亲的性命，他情愿毫不犹豫地舍弃自己的一切幸福。我回答，恰恰是爱得这样深，恨才受了压抑。换个跟他不相干的人，有些地方叫他有点喜欢，有些地方叫他有点讨厌，这两面的理由摆在一起，想必一点也不难。拿他机关里的长官来说，譬如这人做上司很和气，做法学家却斤斤计较，做法官又不近人情。布鲁图斯说起恺撒，不也说过类似的话吗……[注]可这听来就已经叫人觉得别扭了，因为我们总以为布鲁图斯对恺撒的感情更深些。换个跟他更亲近的人，譬如他的妻子，他就会力求对她只有一种感情。所以，人同此心，她那些足以引起他反感的缺点，他会不去计较，蒙了眼似的看不见。由此可见，这恨（姑且夸大一点，这么称呼它）总有个来处，偏偏又是那深厚的爱不许它留在意识里。问题只在这恨从哪儿来，他自己的话已把我们引到他害怕父母猜出他心思的那个时候。反过来也可以问，相反的冲动常常相互抵消，这么深的爱怎么没把恨一笔勾销呢？那么，这恨必定还跟一个源头、一个起因连着，正是这层联系使它无从受损。一方面，这层联系保住了对父亲的恨，使它不致消亡。另一方面，深厚的爱又拦着它，不让它进入意识。这样，留给它的就只有在无意识中存身，偶尔又从那里闪电般地闯出来。他承认说得对，自然还丝毫没有信服。他想冒昧问一句，这样一个念头，怎么会有这么长的间歇，十二岁时来了一刹那，到二十岁又来一回，再过两年才接连不断地来了？说是中间这段时间敌意熄灭了，他可不信。可在这些间歇里，自责又确实一点动静都没有。我用一条通则回答他，人只要提得出这样的问题，答案就已现成，只消往下说就是了。他接着说下去，跟上文只有些松散的联系。他是父亲最好的朋友，父亲也是他最好的朋友。除开父子俩彼此回避的几个方面（他指的会是什么呢？），他当年跟父亲，比他如今跟最好的朋友还亲密。那位女士，他在念头里为了她把父亲放到了后头。他固然很爱她，倒也谈不上肉欲。他的肉欲冲动小时候比青春期强得多。——我说，这下他已经给了答案，同时还发现了第三个大秘密。这敌意之所以消灭不了，源头显然在肉欲方面的渴求。在这方面，他总觉得父亲有哪一点妨碍了他。肉欲跟孩子对父母的爱起冲突，正是最典型的情形。他之所以有这些间歇，是因为肉欲爆发得过早，在中间那段日子又大为减退[注]。后来重新有了十分强烈的恋爱愿望，虽说在意识里这些愿望仍不沾肉欲，那份恰好合乎当时情势的敌意这才又冒了出来。我请他证实，无论谈到幼儿期，还是谈到性，都是他自己想到的，两件事我都没引他去想。他再问，爱那位女士的时候，自己怎么不干脆在心里下个决断，跟自己对父亲的爱比起来，父亲给这场恋爱添的那点妨碍，根本算不了什么？他得到的回答是，要打死一个人，非得那个人在场不可[注]。要能这样下决断，他所非议的那个愿望就得是那时才头一次冒出来的。可那是个老早就受了压抑的愿望，他对它只能照从前那样，因而也就始终没法用这种办法把它消灭掉。这愿望准是在情势完全不同的时候生出来的。那时，他爱父亲还不比爱他的心上人更深，或者他还不能作出明确的取舍。也就是说，在很小很小的时候，六岁以前，他的记忆正是从六岁起才鲜明起来的。事情也就从此永远定了下来。
+
+> [注] 《梦的解析》第四章（GW II/III，第 157–159 页）。姑娘的外甥奥托死时，她在棺旁重逢心上人。梦见另一个外甥卡尔也死了，就又有了相见的机会。她盼的是重逢，孩子的死只是使重逢成为可能的条件。笔记特地记下病人把外甥（Neffe）说成了外甥女（Nichte）。
+
+> [注] 打字稿作 war Zweck, wünsche auch Mittel，句法不通。手稿在 Zweck 后还有一个动词，整句似可读作 wer Zweck wünscht, wünsche auch Mittel，暂据此译。前面说出的目的是得到小姑娘的温存，父亲死则成了达到目的的手段。这里说的是“给人的印象”。
+
+> [注] 莎士比亚《裘力斯·恺撒》第三幕第二场。布鲁图斯把几件事平列起来，恺撒爱他，他便落泪，恺撒幸运，他便欢喜，恺撒英勇，他便敬重，恺撒野心勃勃，他便动手杀他。笔记以点线略去台词。原剧四次用 as，1909 年刊本（GW VII，第 404 页）所引的德译文四次用 weil（因为），把杀人的理由同前三条并列。
+
+> [注] 打字稿两页交界处连写两次 gedrängt。手稿相应处只有一个词，疑为 gedämpft（减弱）。1909 年刊本（GW VII，第 405 页）这里也用了 Dämpfung（减弱）一词，暂据此译。
+
+> [注] “在场”（Gegenwart）说的是那个受了压抑的愿望。要靠当下的权衡把它消灭，它本身就得出现在眼前。1909 年刊本（GW VII，第 406 页）把这话翻了个面，说要打死一个“不在场”（in absentia）的人可不容易。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0023/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0024/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0025/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0026/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0027/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0036 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 36 -->
+<!-- gw-type: body -->
+
+不过，这会儿也该把理论放下，回到自我观察和回忆上来了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0027/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0037 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 37 -->
+<!-- gw-type: heading -->
+
+## 第七次晤谈
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0027/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0038 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 38 -->
+<!-- gw-type: body -->
+
+他又提起同一个话题。他说，他不能相信自己对父亲起过那个愿望。他想起苏德曼《手足》里的一篇中篇小说[注]，这篇小说曾给他留下很深的印象。妹妹守在垂死的姐姐床边，也起了这么个盼她死的愿望，好嫁给姐夫。后来她自杀了，觉得自己有了这样卑鄙的念头，就不配再活下去。他说他懂得这一点，要是他自己也毁在这些念头上，倒正合他的心意，因为他确信自己活该如此。（这就同他开头那一声“不”矛盾了，那时他说自己没起过这个愿望。）——我说，我很清楚病人的情形，受苦能给他们带来满足，他们心里其实多少有些抗拒，不愿好起来。我请他别忘了，治疗是在不断的抵抗中进行的。我还会再提醒他。——他说现在要讲一桩罪行。这件事他记得一清二楚，可他在这件事上认不出自己来。“尼采说过——”〔这句话我得查一查。〕“‘末了，记忆让步了。’[注]可见在这件事上，我的记忆没有让步。”——正因为您爱折磨自己，还能从自责中得到享受。
+
+> [注] 《手足》（Geschwister）是赫尔曼·苏德曼的小说集。这里说的是其中的《愿望》（Der Wunsch）。妹妹奥尔加觉得，哪怕自己只是盼着姐姐玛尔塔死，也已经犯了罪。
+
+> [注] 尼采《超越善与恶》第四篇第 68 则里，记忆说“这件事我做过”，骄傲却坚持说“这件事我不可能做过”。弗洛伊德在括号里提醒自己查原文，只记下了末句。病人接过“让步”（nachgeben）一词，说自己的记忆偏没让步。下文他讲完弟弟的事，又说“可我确实做了”，正好回到格言的开头。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0027/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0028/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0039 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 39 -->
+<!-- gw-type: body -->
+
+“我跟我弟弟——如今我是真疼他，眼下他正叫我好生担心。他要结一门亲，我看简直荒唐透顶。我甚至动过念头，赶到那儿把那个女人杀了，好叫他娶不成她——我小时候常跟他打架。可我俩又相亲相爱，形影不离。不过，我显然受嫉妒心支配，因为他比我壮实，比我好看，也就比我招人喜欢。”——对，您已经跟我讲过一回这样吃醋的事了，八岁那年，保拉小姐那一回[注]。——“有一回，碰上这么一件事之后，我就干了下面这桩事。准在八岁以前，因为那时我还没上学，我是八岁才上学的。我们有玩具枪，我把通条装进我那支枪里，叫他往枪管里瞧，说有东西可看，接着就扣了扳机。通条打在他额头上，一点也没伤着他，可我存心要让他狠狠地痛一下。那时我简直失了魂，问自己，我怎么做得出这种事来？可我确实做了。”我趁机替自己的主张辩护。这样一桩全然不像是他干得出来的事，他都还记得，那么再早几年，对父亲也许还真有过类似的事，尽管他如今加以否认，自己也记不起来。他说，他还记得自己有过别的报复冲动，是冲着他那么爱慕的那位女士来的。接着是关于她的一些细节。她的名字他还瞒着。是个亲戚，他在 1898 年认识她，1899 年父亲去世。照他的描绘，她这个人性情纯一。她也许不会爱人，她把自己整个儿留给将来要娶她的那个人。“我不爱她。”[注]他确信了这一点，心里便生出一个有意识的幻想。他会发大财，娶另一个女人，然后带着她去拜访那位女士，好伤一伤那位女士的心。可到这儿他就幻想不下去了，因为他不得不承认，另一个女人，他娶来做妻子的那个女人，他压根儿就不在乎。他的思绪乱了，直到末了才有个念头清楚起来，原来他盼着她死。跟他对弟弟做的那件事一样，他在这个幻想里也看出一种让他深恶痛绝的特性，就是怯懦。这一点我还不大能解释。
+
+> [注] 第一次晤谈中，恩斯特讲到保拉小姐拿兄弟俩作比较，先说自己当时七岁，后来也承认可能还要大些。这里弗洛伊德说“八岁”，接着病人说“八岁以前”，说的已是开枪那件事。
+
+> [注] 打字稿作 Ich liebe sie nicht（我不爱她）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-15.jpg)红笔编号第 14 面倒数第二行，这一句开头的字母连在一起，疑作 Ihn。1909 年刊本（GW VII，第 408 页）作 <em>ihn liebe sie nicht</em>（她并不爱他）。这样一来，他确信的便是那位女士不爱他。至于幻想末了他盼着“她”死，刊本写明指的是他另娶的那个女人。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0028/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0029/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0030/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0040 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 40 -->
+<!-- gw-type: body -->
+
+谈话中我提醒他，照理说，他该明白自己全不必为此负责。这些应受谴责的冲动都源于他的童年生活，相当于儿时冲动在无意识（Ubw.）中存留至今的派生物。他也知道，不能要孩子负这种责任。儿童的种种禀赋合在一起，经过逐步发展，才形成一个能负道德责任的人。不过，他怀疑自己那些坏念头是否全都出自这里。我答应他，治疗会把这一点一桩一桩地证明给他看。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0030/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0041 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 41 -->
+<!-- gw-type: body -->
+
+他还提到，父亲去世后，他的病情大大加重了。我在这一点上赞同他，因为在我看来，他的病之所以这样重，主要是由于对父亲的哀悼。这份哀悼在这里就有了病理性的表现。前面有句话可以这样解释，正常的哀悼在一年半到两年内就会结束，像他这种病理性的哀悼，在时间上却没有限度。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0030/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0042 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 42 -->
+<!-- gw-type: body -->
+
+以下几次晤谈，我只想记下几件要紧的事实，不再一一叙述分析是怎样进行的。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0031/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0043 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 43 -->
+<!-- gw-type: body -->
+
+10 月 10 日　他想谈谈自己的强迫表象[注]是从什么时候开始的。说下去才知道，他指的是那些命令的开端。是在用功预备国家考试的时候，跟那位女士有关。起先是些无关紧要的琐碎规矩，在雷声和闪电之间数数，从那一分钟起在房间里跑，等等。他一心要瘦下来，与此相连，便有几道命令逼得他在格蒙登散步时（1902 年夏天）非顶着烈日跑不可。有道命令要他 7 月去应考，朋友劝他，他就顶住了。后来又有道命令，要他选 10 月的第一场，他就照办了。读书的时候，他拿一个幻想来给自己鼓劲，想的是，要娶那位女士就得赶紧。看来这幻想早已是他那道命令的动机了。看来他把这些命令都归到父亲头上。那位女士在这里，叫他耽搁了好几个星期[注]。后来她那年事已高的祖母病了，她就走了。他主动提出也赶去，她不肯——报丧鸟[注]——正用功用得发狠，忽然想到，命令你选 10 月的第一场考试，倒还受得了，可要是来一道命令，叫你割断自己的喉咙呢？他马上发觉这道命令已经下来了，赶到柜子跟前去拿剃刀。这时又想到，不，没那么简单，你得赶到那儿去，把那老太太杀了。他吓得一下子倒在地上。究竟是谁给他下这道命令的呢？那位女士还是个谜。发过的誓，他忘了。为抵御它们作过的斗争，也忘了。
+
+> [注] 打字稿作 Bw.Vorstellungen。手稿这里的缩写可读作 Zwvorst.，与次日写出的 Zwangsvorstellung（强迫表象）相合。
+
+> [注] 笔记说她在场（Anwesenheit）使他耽误了功课。1909 年发表的病例在这里写的却是她不在（Abwesenheit）。
+
+> [注] 1909 年的病例说，谁家死了人，他都格外关切，总要郑重其事地去送葬，兄弟姐妹们便取笑他，叫他“报丧鸟”（Leichenvogel）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0031/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0032/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0044 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 44 -->
+<!-- gw-type: body -->
+
+10 月 11 日　激烈的斗争，不幸的一天。起了抵抗，因为我昨天要他把那位女士的照片带来，也就是说，谈到她不再有所保留。他心里起了冲突，是放弃治疗呢，还是把秘密交出来？他的思想翻腾不已，意识全然驾驭不了。他讲起自己曾怎样设法抵御强迫表象。变得虔诚的时候，他给自己定下了一套祷告，费的时间渐渐长到一个半钟头。因为那些简短的祷词里总有什么东西搀进来，把意思全翻成了反面。譬如“愿上帝保佑他——不。”（倒过来的巴兰[注]）我向他说明，凡是使自己安心的办法，根本上都靠不住，因为你所对付的东西渐渐就溜进这些办法里去了。他说正是这样。有一回正祷告着，他忽然想，不如开口诅咒，那样一来准不会是强迫表象（Zv）了（这正是被压抑的东西原来的意思[注]）。一年半以前，这一套他忽然全停了，哦，他把几篇祷词开头的字母凑成了一个词，大约是 Haheltsamen[注]（还得问个仔细），念得飞快，什么也休想插进来。还有一种迷信在推波助澜，仿佛他那些恶毒的愿望真有力量，他也有几分全能。这迷信又因亲身经历的事而加强了。譬如他头一回住慕尼黑那所疗养院，隔壁住的姑娘后来跟他有了性关系。第二回去，他拿不定主意还要不要原来那间房，房间很大，房钱也贵。等他告诉那姑娘，自己拿定主意要这间房，她说，教授已经要了去了。他恼了，说，“那就叫他中风吧。”14 天以后，睡梦中有一具尸体的形象搅扰他。他摆脱了这个念头，早晨听说那教授果然中了风[注]，人家把他抬回房去，约莫就是那个时候。他说他还有做预言梦的本事，讲了其中的头一个。
+
+> [注] 《民数记》第 23 章第 7 至 11 节，巴勒请巴兰来咒诅以色列人，巴兰一开口却祝福了他们。病人本来在祝福，祷词说完又添了一个 nicht（不），祝福就翻成了反面。
+
+> [注] 打字稿作 *Verds*，[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-17.jpg)此处的缩写也不易辨认。1909 年的病例说，原先受祷告压抑的意图在这句诅咒里找到了出路。这里暂将缩写读作 *Verdrängten*，指被压抑的东西。
+
+> [注] 这里记的是约略的读音。11 月 21 日仔细问起这道护身的套语时，记作 Glejisamen。两次记法的末尾都是 -samen。把 s 接在祷告收尾的 Amen（阿门）之前，就读成了 Samen（精液）。
+
+> [注] 咒骂时他说 soll ihn doch der Schlag treffen（让他中风），后来听说 den Professor wirklich der Schlag getroffen（教授果然中了风）。两次都用 der Schlag（中风）作主语，听来像是那句话原样应验了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0032/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0033/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0045 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 45 -->
+<!-- gw-type: body -->
+
+10 月 12 日　他没讲第二个梦，倒讲了这一天是怎么过的。他高兴起来，到戏院看戏去了。一回到家，命运就把家里收拾房间的女佣送到他面前来。这姑娘既不年轻，也不漂亮，对他献殷勤倒有好些时候了。他也不明白，自己怎么忽然吻了她一下，接着就向她扑了过去。她抵抗起来，大概只是做做样子。这时他清醒过来，逃回了自己的房间。他说他总是这样，每逢美好或重大的时刻，总有点卑鄙的东西来玷污它。我提醒他，这很像密探挑唆出来的行刺事件[注]。他顺着这条思路往下讲，讲到了手淫。说起他的手淫，倒有一段奇特的历史。他活到第 21 个年头才开始手淫（我让他自己弄清，是在父亲死后），因为听人说起过，有几分好奇。以后很少再有，每回过后都十分羞惭。有一天，无缘无故地，他忽然想到，“我拿自己的灵魂能否得救起誓，从今以后把它戒掉。”这誓发得出奇地郑重，他自己听了都好笑，丝毫没把它放在心上，当时却也就此戒掉了。几年后，那位女士的祖母去世，他想赶去，母亲说，“我拿我的灵魂起誓，你去不成的。”[注]这两道誓言说得这么相像，叫他思量起来。他责备自己，竟让母亲的灵魂冒着不能得救的危险，又劝自己，事关自己的灵魂，胆子总不能比事关别人的灵魂还小。要是仍旧打定主意上那位女士那儿去，就该重新手淫。后来那边来信叫他别去，他就放弃了这趟行程。从那以后，手淫又时有发生。引起手淫的，是他亲历的特别美好的时刻，或是读到的优美段落。譬如有个晴好的下午，他在泰因法尔特街听见一位邮车夫吹号，吹得好听极了。可是一个巡警不准吹，邮车夫就住了口。巡警搬出来的大概是从前不知哪一道宫廷敕令，城里不许吹号。又一回，他在《真与诗》里读到，歌德怎样在一阵温情激荡中摆脱了一道诅咒的效力。一个爱他的女子下了咒，咒的是那将要吻他双唇的女人。好长一段时间，他像是犯了迷信，受这道诅咒拘束，这时终于挣断了枷锁，热烈地亲吻自己的心上人（莉莉·舍内曼？）[注]说来叫人难信，病人读到这里竟手淫了。顺带一提，萨尔茨堡有个女佣，他很中意，后来两人也有了来往。这就是他那次手淫的由头。他讲这件事，讲的却是自己怎样因为这次手淫，把那趟满心盼着的维也纳短途旅行给弄糟了。他又谈了些性生活上的事。跟妓女[注]性交叫他恶心。有一回他去找过一个，条件是她得脱掉衣服。她为此要加收 50%，他就付了钱走了，这一切叫他厌恶到了这样的地步。他跟姑娘们有过几次性关系，先是在萨尔茨堡，后来在慕尼黑跟那个女招待，他从来不曾为此自责。他说自己多么容易动情啊。那女招待讲起自己动人的初恋，讲起人家怎样把她唤到垂死的爱人床前，他就后悔跟她约好了夜间相会。只因她执意要践约，他才不得不做下这桩对不起死者的事。他说，凡是单为性交而有的来往，他一向力求跟一切称得上是爱的东西分得一清二楚。一想到“有人那么热烈地爱过她”，在他眼里，她就不再适于做他肉欲的对象了。到这时，我忍不住把手头的材料拼成一桩往事讲给他听。他在 6 岁以前就爱手淫，父亲不准他这样做，吓唬他说，“这样做是要死的”，也许还威胁过要割掉他的阴茎。于是有了读到摆脱诅咒时的手淫，有了无意识（Ubw）里的命令和禁令，还有那句如今又推回到父亲身上去的“是要死的”威胁。他那一再出现的自杀念头，正和他责备自己是个凶手相应。晤谈快结束时他说，听了这话他想起了好些事。
+
+> [注] 打字稿在 Agents 后用铅笔标出手稿第 16 面，据手稿补读 provocateurs。法语 agents provocateurs 指混入对方、诱使人采取暴力或违法行动的密探。这里的比方点出，动手的人背后还有人挑唆。
+
+> [注] 母亲脱口而出的 Meiner Seel 是一句常用的起誓语。病人听出了它同自己誓词里的 meiner Seele（我的灵魂）的呼应。要是他执意出门，就叫母亲破了誓，自己那道戒手淫的誓便也不该守了。10 月 14 日所记姊妹的话又用到 Meiner Seel。
+
+> [注] 歌德的自传通称《诗与真》（*Dichtung und Wahrheit*）。[1860 年斯图加特版《歌德全集》](https://www.e-rara.ch/download/pdf/28264138.pdf#page=2)所收这部自传的第三部开头题作 *Wahrheit und Dichtung*（《真与诗》），同这篇笔记里的写法一致。第九卷写露辛德诅咒继她之后第一个吻歌德双唇的女子，第十一卷写歌德吻了弗里德里克。笔记对心上人的姓名还打了个问号。
+
+> [注] 打字稿在 mit 后用铅笔标出手稿第 17 面。据手稿补读 Puellis，是拉丁语 puella（姑娘）的复数变格。这里说的是付钱的事，篇首又明说他厌恶妓女，因而译出这层意思。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0033/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0034/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0035/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0036/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0046 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 46 -->
+<!-- gw-type: body -->
+
+*补记。*他说自己当真有意自杀，只有两层顾虑拦住他。一层是想到母亲会发现他那血淋淋的尸体，他就受不了。不过这一层他还可以靠幻想来防备。那就到塞默灵去做这件事，留下一封信，要求先通知他的姐夫。（奇怪，第二层顾虑我倒忘了。）
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0036/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0047 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 47 -->
+<!-- gw-type: body -->
+
+先前有三段相连的回忆，我还没提到。是 4 岁那时候的事，他说这是他最早的回忆，都跟姐姐卡米拉的死有关。她年纪还小，却比他大。头一段，她被抱上床去。第二段，他一面问“卡米拉呢”，一面进屋去找父亲。父亲坐在扶手椅里哭。第三段，母亲在哭，父亲俯下身去凑近她。（怪了，我竟拿不准这些回忆是他的，还是塔尔贝格的。）
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0036/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0037/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0048 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 48 -->
+<!-- gw-type: body -->
+
+10 月 14 日　末了这两件事，我的疑惑和遗忘，彼此紧密相连。那些回忆的确是他的。我忘了的第二层顾虑是，早年有一次他们谈起死来，他的一位姊妹对他说，“我拿我的灵魂起誓，你要是死了，我就自杀。”可见两回事都牵涉姊妹的死。我是由于自己的情结才忘掉的。再说，这段最早的回忆也跟我的构拟相合，那时他 3 岁半（姐姐 8 岁）。死亡近在他眼前，他当真相信，手淫是要死人的。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0037/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0049 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 49 -->
+<!-- gw-type: body -->
+
+他想起来的是下面这几件事。割掉阴茎这个表象曾叫他苦恼到极点，正是在他埋头用功的时候。除了当时苦于想手淫，他再找不出这个表象有什么别的来由。第二件，在他看来重要得多。他一生有两次，性交后冒出了同一个念头，一次是初次性交（在的里雅斯特），另一次是在慕尼黑（头一回还有疑问，就情理而论说得通）。“这滋味实在是妙极了，为了这个，什么事都做得出来，譬如把自己的父亲杀了。”这对他毫无意义，父亲早就死了。第三，他讲起一幕情景，人家常讲给他听，父亲自己也讲过，他自己却一点都不记得。他说他一辈子怕挨打怕得要命，很感激父亲，因为在他的记忆中父亲从没打过他。别的孩子挨打，他都吓得躲起来。可据说他还很小，才 3 岁的时候，有一回闯了祸，父亲为这事打了他。这小不点儿竟勃然大怒，骂起父亲来。只是他还不会骂人的话，想得起什么东西的名字就拿来叫父亲，“你这盏灯，你这条毛巾，你这只盘子”[注]，等等。据说父亲当时说了这么一句，“这小子将来要么是个大人物，要么是个大罪犯。”他承认，这就证实了他早年便有的暴怒和报复心。
+
+> [注] 德语里拿一个名词接在 du（你）后面冲着人喊，就可以用来骂人。孩子还不懂骂人的字眼，却已经会把日常器物的名称填进这个句式。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0037/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0038/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0050 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 50 -->
+<!-- gw-type: body -->
+
+我拿维罗纳的阿迪杰河[注]给他讲了个道理，他听了觉得再明白不过。说起他的报复心，还有一件事。有一回弟弟在维也纳，他觉得自己有理由相信，那位女士更喜欢弟弟。他妒忌得连自己都怕会伤害弟弟，就请弟弟跟他摔一跤。直到自己摔输了，他才觉得放心了。
+
+> [注] 阿迪杰河的德语名叫 Etsch。河水流经维罗纳时兜了个大弯，流入和流出处相距很近。笔记只点了这个比方，没有记下弗洛伊德当时怎样讲解。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0038/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0051 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 51 -->
+<!-- gw-type: body -->
+
+说到那位女士，他还讲了一个用不着害臊的报复幻想。在他看来，她似乎很看重显赫的社会地位。于是他幻想她嫁了个这样有地位的官员，自己也进了同一个机关，职位升得比那人还高。这时那人已成了他的下属，有一天，干了一桩不正当的事。那位女士跪倒在他脚下，苦苦哀求他救救她的丈夫。他答应了，向她吐露自己进这个机关全是出于对她的爱，早就料到会有这么一天。如今使命已尽，她丈夫得救了，他就此辞职。他说后来自己又进了一步，最想为她做件好事，帮她一个大忙，还不让她知道是谁帮的。他在这个幻想里只看见了种种爱她的明证，没看出那番基督山伯爵式的宽宏大量[注]原是用来压抑报复心的。
+
+> [注] 大仲马的《基督山伯爵》第三十章写唐泰斯暗中救了濒于破产的莫雷尔一家，连名字也不肯让他们知道。刚报完恩，他就宣告自己要向仇人复仇。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0038/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0039/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0052 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 52 -->
+<!-- gw-type: heading -->
+
+## 10 月 18 日　补记
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0039/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0053 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 53 -->
+<!-- gw-type: body -->
+
+一开头就坦白了自己年纪大些以后怎样骗过一回人。有一回玩二十一点，赢了不少，他宣布下一张牌要把赢来的钱全押上，打完就收手。到了 19 点，他迟疑了一下，拿不定主意还要不要牌，装作无意间把牌翻开一看，下一张果然是个二，亮出来正好 21 点。由此想起一件小时候的事，父亲曾叫他从母亲衣袋里拿出钱包，偷走几个克罗伊策。谈到从那以后他怎样处处讲良心，怎样经管钱财。他没有把自己的那份财产取出来，留在了母亲手里，只从她那里领很少一点零用钱。他本来毫无吝啬的倾向，这么一来，举动也渐渐像个吝啬鬼了。接济朋友也曾叫他很为难。凡是原先归父亲或那位女士所有的东西，他连借给别人用用都做不到。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0039/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0040/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0054 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 54 -->
+<!-- gw-type: body -->
+
+次日，接着联想下去，谈到他对一个叫“蕾瑟尔”的姑娘的举动。她已经订婚，显然却对他很有好感。他怎样偷吻了她一下，同时眼前却活生生地浮现出一个强迫表象，仿佛他爱慕的那位女士要遭什么祸，大致就像内梅泽克上尉那一番幻想里所说的。醒着时只是一闪而过的东西，夜里的梦却说得清楚得多。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0040/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0055 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 55 -->
+<!-- gw-type: body -->
+
+I. 蕾瑟尔在我们家，像着了催眠术似的站起身来，脸色苍白，走到我的椅子背后搂住我。我好像要挣脱她的拥抱，仿佛每逢她伸手抚过我的头，那位女士就要受到损害，连在另一个世界也会受害。就这么自然而然地，仿佛她的手一抚过来，损害就已经造成了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0040/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0056 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 56 -->
+<!-- gw-type: body -->
+
+（这个梦没有作解释。不过，它无非是他白天不敢觉察的那个强迫表象，到了梦里显得更清楚罢了。）
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0040/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0057 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 57 -->
+<!-- gw-type: body -->
+
+II. 今天这个梦[注]使他深受触动。他很看重梦，梦在他的经历中起过很大的作用，甚至直接引发过几次危机。1906 年 10 月，也许是在他读到《真与诗》[注]里那一段而手淫之后。
+
+> [注] 打字稿把 II 放在“今天这个梦”之前。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-21.jpg)却把 II 标在“1906 年 10 月”这一行旁边。照手稿看，“今天这个梦”指上文蕾瑟尔的梦，从“1906 年 10 月”起才说到下文的日本剑梦。
+
+> [注] 这就是他先前谈起手淫时说的那一段。歌德在《诗与真》第九卷写露辛德诅咒继她之后第一个吻他双唇的女子。第十一卷写他在游戏中把这道诅咒抛在脑后，吻了弗里德里克，夜里醒来又怕因此害了她。本篇两处书名都作 *Wahrheit und Dichtung*（《真与诗》），同[1860 年斯图加特版](https://www.e-rara.ch/download/pdf/28264138.pdf#page=2)的题名相合。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0040/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0058 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 58 -->
+<!-- gw-type: body -->
+
+那位女士不知遇到了什么困境。他拿起自己的两把日本剑，把她解救出来。他手握双剑，要到他以为她在的地方去。他知道，这两把剑指的是婚姻和性交。现在两件事都已实现。他发现她靠着墙，拇指给刑具夹住，动弹不得。梦到这里，他觉得好像有了两种意思。或是他用这两把剑，也就是婚姻和性交，救她脱离了困境，或是另一个意思，她恰恰因此才陷入这种困境。（他自己显然没弄明白这两种可能，尽管他的话也只能这样解。）
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0040/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0041/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0059 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 59 -->
+<!-- gw-type: body -->
+
+——真有这么两把日本剑，就挂在他的床头上方，是用许许多多日本小钱币做成的。住在的里雅斯特的大姐送给他的。我问起她，才知道她的婚姻很幸福。女佣惯常趁他还睡着的时候掸灰，也许碰着了钱币，弄出了声响，传进了他的睡梦里。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0041/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0060 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 60 -->
+<!-- gw-type: body -->
+
+III. 第三个梦，他当作至宝一样珍惜。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0041/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0061 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 61 -->
+<!-- gw-type: body -->
+
+12 月／1907 年 1 月。我在林子里，心里很难过。那位女士迎面朝我走来，脸色煞白。“恩斯特，趁还来得及，跟我走吧。咱们俩都在受苦，我知道。”她挽住我的胳膊，硬把我挟走了。我跟她扭打，可她力气太大。我们来到一条宽阔的河边，她停住脚步。我身上裹着些破布，破布掉进河里，给水冲走了。我要游过去追，她却拦住我。“别管那些破布了。”我站在那里，身上穿着光彩夺目的衣裳。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0041/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0042/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0062 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 62 -->
+<!-- gw-type: body -->
+
+他知道那些破布指的是他的病，整个梦都在向他许诺[注]，他会靠那位女士恢复健康。那时他幸福极了，直到后来又做了别的梦，使他陷入深深的不幸。
+
+> [注] 打字稿作 im Gesundheit，[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-21.jpg)末两行作 ihm Gesundheit。这里依手稿读作 ihm（向他）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0042/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0063 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 63 -->
+<!-- gw-type: body -->
+
+他不能不信梦有预兆，因为他亲身遇到过几件十分离奇的事，足以为证。就意识而言，他其实并不信这个。（两种态度并存，不过持批判态度的那一面毫不起作用。）
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0042/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0064 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 64 -->
+<!-- gw-type: body -->
+
+IV. 1904 年夏，他写信请一位同事给他寄 3 克朗的烟斗烟丝。回信和烟丝都迟了约 3 个星期。一天早晨他醒来，说梦见了烟丝，问可有邮差给他送包裹来。没有。10 分钟后，门铃一响，邮差送烟丝来了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0042/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0065 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 65 -->
+<!-- gw-type: body -->
+
+V. 1903 年夏，准备第三次国家考试的时候。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0042/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0066 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 66 -->
+<!-- gw-type: body -->
+
+梦见考试时有人问他，受权代理人同国家机关有什么区别。几个月后，博士口试[注]果真问了他这个问题。这个梦他自己记得清清楚楚，但没有证据表明在这段间隔里他曾把梦告诉过别人。
+
+> [注] 打字稿作 Regorosum，指 Rigorosum，即博士学位口试。按当时奥地利法科的考试制度，这和上文的国家考试是两种考试。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0042/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0067 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 67 -->
+<!-- gw-type: body -->
+
+说到寄烟丝那件事，他试着解释说，那位朋友当时没有钱，而他自己也许知道朋友什么时候会有钱。问不出确切的日期。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0042/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0068 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 68 -->
+<!-- gw-type: body -->
+
+VI. 他大姐有一口很漂亮的牙。可是近 3 年来，牙齿开始一颗接一颗地疼起来，直疼到非拔不可。当地那位牙医是个朋友[注]，他说过，“你的牙齿会全掉光的。”一天他忽然冒出个念头，“不知道海德维希的牙这会儿又怎么了。”也许他自己当时正牙疼。有一天他又手淫了，临睡时，半梦半醒之间，恍惚看见姐姐正受牙病折磨。3 天后来信，说第二颗牙也开始疼了。后来这颗牙也没保住。听到解释说这要归咎于他那次手淫，他很诧异。
+
+> [注] 打字稿在 Zahnarzt（牙医）后面打作 Freud。[手稿这一行](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-22.jpg)的字形近于 *Freund*（朋友），可与上段“那位朋友当时没有钱”里的 *Freund* 对照。译文暂依手稿。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0043/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0069 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 69 -->
+<!-- gw-type: body -->
+
+VII. 在埃尔泽·弗里德兰那里的那个梦，以前他讲过，现在讲得更详细了。这女子算是他儿时爱慕过的人。十四五岁时他很迷恋她。他特别说到她眼界狭窄，又一味要强。1903 年 9 月，他去看她，见到她那个 7 岁的白痴弟弟，给他留下了可怕的印象。12 月，他梦见自己参加了这孩子的葬礼。约莫就在那时候，孩子死了。确切的日期无从查考。梦里他站在埃尔泽·Fr. 身边，给她打气。（他大姐叫他“报丧鸟”[注]。他老是把人弄死，好趁机去讨人欢心。）母亲对这个白痴孩子的溺爱[注]，同她在孩子出生前的举动恰成对照。据说她因为上了年纪还要生孩子，觉得难为情，把腰束得太紧，才害得孩子落下这毛病。——
+
+> [注] Leichenvogel 字面是“尸鸟”。德语民间有个说法，听见这种鸟叫，就预示着有人要死。这里紧接着葬礼（Leichenbegängnis），两个词都以 Leichen- 开头。1909 年发表的病例也说，他常在幻想里把人弄死，好向死者的亲人表示慰问。
+
+> [注] “溺爱”一词，德文是 Affenliebe，字面是“猴子的爱”。阿德隆的德语词典举过一个老说法，说母猴太疼爱幼猴，把它搂得太紧，竟会把它挤死。下文随即说到母亲在孩子出生前把腰束得过紧的传闻。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0043/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0044/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0070 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 70 -->
+<!-- gw-type: body -->
+
+在萨尔茨堡逗留期间，一些奇怪的预感接连应验，老纠缠着他。有个男人，他在饭馆里听见这人同女招待谈起入室行窃的事。他当时想，要是下回再见到这人时，这人竟是个罪犯，他就要把这当作一个预兆。几个月后果真如此，那时他碰巧被调到了刑事庭。——还有，在萨尔茨堡的桥上遇见的人，前一刻他刚想到过。（他姐姐早就给他解释过，说这是眼角的余光先瞥见了。）——他偶然想起在的里雅斯特的一幕。他和姐姐在公共图书馆，有位先生攀谈起来，说了些很蠢的话，还对他说，“论文学，您还在让·保罗说的那个‘顽童时代’[注]呢。”1 小时后，在萨尔茨堡的租书馆，他拿到手的头几本书里就有一本《顽童时代》。（并非头一本。1 小时前，他就已经打算去图书馆，因而才想起在的里雅斯特的那一幕。）
+
+> [注] Flegeljahre 指年轻人举止粗野、不懂规矩的那段年纪，也是让·保罗的小说《顽童时代》的书名。那位先生拿书名挖苦他。说到后来在图书馆里随手拿到的书，还是这同一个词。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0044/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0071 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 71 -->
+<!-- gw-type: body -->
+
+在萨尔茨堡，他觉得自己简直能预知未来。可这些巧合从来都无关紧要，也从来都不是他事先料到的事，尽是些无所谓的事。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0044/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0072 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 72 -->
+<!-- gw-type: body -->
+
+（埃尔泽·Fr. 的故事插在两个关于姐姐的故事之间。）他的强迫思想含糊不清，这一点值得注意。到了梦里就清楚些。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0044/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0073 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 73 -->
+<!-- gw-type: body -->
+
+10 月 18 日　有两个梦，简直跟几次危机连在一起。譬如他说，自己先前就有一回起过不再洗身子的念头，形式跟他平日的禁令一样，“我愿意作出什么样的牺牲，好让……”可是他一下子就把这念头挡回去了。后来（答我的问话。到青春期以前，他其实是个邋遢鬼。后来倒有些过分爱干净了。病起来，爱干净简直到了发狂的地步，这又同他给自己下的那些命令有关）。后来有一天，他同那位女士出去散步——他以为自己在讲些无关紧要的事。那位女士跟一位先生打招呼，那人是个医生。她确实很亲热，亲热得过了头。他承认自己有点吃醋，也说了出来。他们在那位女士家里打牌。晚上他难过起来，第二天早晨做了个梦。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0044/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0045/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0074 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 74 -->
+<!-- gw-type: body -->
+
+VIII. 他和那位女士在一起，她待他很温柔。他把自己的强迫表象和那道关于日本剑的禁令讲给她听。禁令的意思是，他既不许娶她，也不许同她性交。“这简直是胡说，”他说，“照这么说，也可以来一道禁令，叫我往后不许再洗身子。”她微微一笑，朝他点点头。梦里他以为她在向他证实，这两件事都是胡说。可是一醒来他就想到，她的意思是他往后用不着再洗身子了。他的情绪一下子激动得可怕，拿头往床沿上撞。他觉得脑袋里仿佛有个血淋淋的疙瘩。这种时候，他还起过一个念头，想在头上开个漏斗形的洞，好让脑子里有病的那部分流出去，以后自然会以某种方式补上的。至于自己为什么会这样，他并不明白。我想出了谜底，原来是“纽伦堡漏斗”[注]，这果然是他父亲常挂在嘴边的一句话。他父亲还常说，“你脑筋里这个疙瘩，总有一天会解开的。”[注]——我给他解释，他动了怒，出于嫉妒想报复那位女士。这就同散步时那件他看得那么无足轻重的事联系起来了。他承认自己对那位医生动了怒。至于其余的，究竟该不该娶她这一番挣扎，他就不明白了。
+
+> [注] “纽伦堡漏斗”（Nürnberger Trichter）借用十七世纪在纽伦堡出版的《诗艺漏斗》的书名，打趣说只要拿漏斗把学问往头脑里一灌，人就学会了。这里漏斗的方向倒转过来，病人想让脑子里有病的部分从洞里流出去。
+
+> [注] 父亲的话是 der Knopf wird dir schon aufgehen，意思是“你总会开窍的”。在奥地利等地，Knopf 也有 Knoten（结、疙瘩）的意思，aufgehen 可以说结解开了。父亲话里的“结”，在儿子头里成了血淋淋的疙瘩（blutiger Knoten）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0045/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0046/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0075 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 75 -->
+<!-- gw-type: body -->
+
+可他在梦里的确有种解脱的感觉。（依我看，是摆脱了她。）
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0046/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0076 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 76 -->
+<!-- gw-type: body -->
+
+还有，那道叫他不得洗身子的命令，他拖过了期限，后来也就没照办。取代这个念头的又有种种别的念头，头一个就是割喉咙。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0046/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0077 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 77 -->
+<!-- gw-type: body -->
+
+10 月 27 日　补记。只要他还不肯说出那位女士的名字，讲起话来就东一段西一段的。挑出几件来记。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0046/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0078 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 78 -->
+<!-- gw-type: body -->
+
+1907 年 6 月的一天晚上，他在同事克勒家里。克勒的姊妹埃尔维拉在那里奏乐，向他大献殷勤。他心情很沉重，老想着那个日本剑的梦。起了个念头，倘若没有*另一位*，就娶这位女士。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0046/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0079 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 79 -->
+<!-- gw-type: body -->
+
+夜里做梦。格特鲁德（他的妹妹）病得很重，他走到她床前，克勒迎上来，对他说，“你得放弃一切性享受，才能救她。”他听了便说（说来惭愧，他竟感到惊讶），“一切享受。”
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0046/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0080 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 80 -->
+<!-- gw-type: body -->
+
+克勒对他这位妹妹有意。几个月前有一回，她身子不舒服，是克勒送她回家的。他的念头只能是，自己要是娶了埃尔维拉，格特鲁德多半也就能嫁给克勒了。这样他便为她牺牲了自己。梦里他把自己逼到非结婚不可的境地。对那位女士的反抗、背叛她的诱惑，都很明显。他 14 岁时和克勒有过同性恋关系，彼此看过对方的阴茎。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0047/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0081 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 81 -->
+<!-- gw-type: body -->
+
+1906 年在萨尔茨堡，白天他有过这么个念头。假如那位女士说，“在娶我以前，你得放弃一切性享受”，他肯不肯发这个誓呢？心里有个声音说，肯。（在无意识里立下了禁欲的誓言[注]。）夜里梦见自己和那位女士订了婚。她挽着他的胳膊走，他欢天喜地地说，“真没想到，这么快就实现了。”（他说的是那道强迫他禁欲的命令。这一点十分奇特，他说得也对，印证了我上面的看法。）就在这时，他看见那位女士脸上的神情，仿佛订婚跟她毫不相干。他的幸福一下子就烟消云散了。他对自己说，“你订了婚，却一点儿也不幸福。为了哄自己相信，你甚至还装出几分幸福的样子来。”
+
+> [注] 打字稿开头作 oft（常常），[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-24.jpg)此处似作 06。括号里打成 sie klarEid der Abstinenz，手稿中 Eid der Abstinenz（禁欲的誓言）前的简写也难辨。这里的“1906 年”和“在无意识里”采用[法译本](https://www.causefreudienne.org/app/uploads/2021/10/J48-Biblio-Marions-Nous-V6.pdf#page=22)和[西班牙语译本](https://psicopatologiaunounlp.com.ar/bibliografia/tp/neurosis-obsesiva/FREUD_S_1909_A_proposito_de_un_caso_de_neurosis_obsesiva.pdf#page=48)的读法。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0047/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0082 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 82 -->
+<!-- gw-type: body -->
+
+我说动了他。他一吐露吉萨·阿德勒这个名字，把种种关系都讲出来，叙述便清楚而有条理了。在她以前有安娜·卡利内，还有另一个安娜。不过，他向来同时对好几个人感兴趣，性方面也总有好几条线索并行（起因是他有好几个姊妹）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0047/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0048/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0083 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 83 -->
+<!-- gw-type: body -->
+
+*1898 年夏*。20 岁。梦。他和第二个安娜谈着一个抽象的问题。梦里的景象忽然消失，眼前立着一架大机器，由多得数不清的轮子构成，复杂得叫他吃惊。——他说，跟当时他也很爱慕的奥尔加相比，他总觉得这个安娜很复杂，梦指的就是这一点。这位奥尔加刚刚去世[注]。
+
+> [注] 下文说到的妹妹也叫奥尔加。这里说的是他当年爱慕的同名女子，西班牙语译本把两人的名字都换成了朱莉（Julie），见[第 214 页注 10](https://psicopatologiaunounlp.com.ar/bibliografia/tp/neurosis-obsesiva/FREUD_S_1909_A_proposito_de_un_caso_de_neurosis_obsesiva.pdf#page=49)。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0048/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0084 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 84 -->
+<!-- gw-type: body -->
+
+接着，他详详细细地讲了自己跟那位女士的来往经过。她拒绝他的第二天，他做了下面这个梦。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0048/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0085 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 85 -->
+<!-- gw-type: body -->
+
+1900 年 12 月。“我过街，路上有一颗珍珠。我想弯腰去捡，可每次刚要弯下腰去，它就不见了。每走两三步，它又出现了。我对自己说，‘对了，你可不许呀。’”他对这道禁令的解释是，她既然已经拒绝过他一回，他的自尊心就不许他再这么做了。其实，这很可能是父亲下的一道禁令，打他小时候起就有，后来连结婚也在禁止之列。后来他果真想起父亲说过口气相仿的话。“别老往楼上跑了。”“你会惹人笑话的。”——这是另一句拦他的话。说起这个梦，他不久以前在城里看见一串珍珠项链，心想要是有钱，就买来给她。他常说她是“姑娘中的一颗明珠”[注]，这是他们那里常说的一句话。他还觉得，拿珍珠比她也恰当，因为那是件藏起来的宝贝，得在蚌壳里找才找得到。
+
+> [注] 梦里路上的珍珠和他平日称赞姑娘说的“明珠”都是 Perle。德语里 Perle 是阴性名词。梦里说弯腰去捡“它”，代词 sie 既可以指珍珠，也可以指“她”。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0048/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0049/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0086 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 86 -->
+<!-- gw-type: body -->
+
+怀疑他最初接触到性，是从姊妹那里开始的。也许他不是自己开窍的，是受了引诱。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0049/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0087 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 87 -->
+<!-- gw-type: body -->
+
+他在梦里听见的话，未必得追溯到现实中说过的话。无意识的观念以心里的声音出现时，就跟他总在梦里听见的那些实实在在的话有同样的分量[注]。
+
+> [注] “总在梦里”据打字稿 immer im Traum。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-25.jpg)这里作 nur im Tr.，即“他只在梦里听见这些话”。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0049/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0088 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 88 -->
+<!-- gw-type: body -->
+
+10 月 27 日　他爱慕的那位女士的祖母当时得了直肠脱垂[注]。他这次发作，是在那位丧了妻的叔父发了一句牢骚以后。“别的男人在外头寻欢作乐，我这一辈子可是只为这个女人活着的。”他以为叔父指的是他父亲。不过他当下并没这么想，隔了几天才想到。他跟那位“女士”讲起这件事，她笑话他。下次当着他的面跟叔父说话，她就设法把话引到他父亲身上，叔父把他父亲夸得无以复加。这还不能叫他放心。又过了一阵，他非得找叔父当面问个明白，问那句话指的是不是他父亲。叔父很惊讶，说根本没这回事。他对自己这样做尤其诧异，因为即便父亲偶尔有过外遇，他也丝毫不会怪他。说到这里，又提起母亲半开玩笑的一句话，说的是父亲不得不住在普雷斯堡、每星期只能来一次维也纳的那段时候。（头一次讲时，恰恰漏掉了这个很能说明问题的联系。）
+
+> [注] 打字稿作 Mastdarmverfall。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-25.jpg)可读为 Mastdarmvorfall，意为直肠脱垂，译文据手稿。手稿把日期写在下一句“他这次发作”旁边。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0049/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0050/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0089 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 89 -->
+<!-- gw-type: body -->
+
+他准备第二次国家考试时，有过一个奇特的巧合。只有两处他跳了过去没读，每处各四页，偏偏就考到这些。后来准备第三次考试，又做了个预言的梦。其实，正是在准备第三次考试时，他才开始虔信起来，有了些幻想，觉得父亲跟他仍有联系。夜里，他把通往走廊的门打开，确信父亲会站在门外。人的认识到这里有一处空白，他当时的幻想恰恰接在这处空白上。后来他终于振作起来，拿一个合乎情理的理由跟自己斗争。他父亲要是还活着，见了他这番举动，会说什么呢？可这话丝毫打动不了他。直到这个理由换了个谵妄的说法——父亲说不定在彼岸还会因他的幻想而遭殃——他才住了手。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0050/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0090 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 90 -->
+<!-- gw-type: body -->
+
+准备第三次考试时，他生出些强迫观念，觉得自己非得在七月应考不可。这似乎和当时等着康里德[注]从纽约来有关。康里德是那位女士的一位叔父，他嫉妒这人嫉妒得厉害。也许还跟他猜想那位女士就要动身去美国有关。她后来果真去了。
+
+> [注] 打字稿作 Conrud。[这里的手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-26.jpg)和[下文记火车旅行的手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-35.jpg)都说叔父从纽约来，姓都可读作 Conried，译作康里德。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0050/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0091 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 91 -->
+<!-- gw-type: body -->
+
+10 月 29 日　我告诉他，我怀疑是姊妹们引起了他在性方面的好奇心。立刻有了结果。他想起，他最早是在已故的卡米拉（比他大五岁）身上看出两性差别的，那会儿她正坐在便盆上，或是差不多这么个情景。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0050/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0051/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0092 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 92 -->
+<!-- gw-type: body -->
+
+讲了一个准备第三次考试时做的梦。格林胡特[注]每考三四回，总有一回要问一道固定的题，问的是指定异地付款的汇票。等人家答了，他接着就问，“那么，定这条法律的用意是什么？”这时得答，“为了防备汇票的另一方当事人从中刁难。”他梦见的情形一模一样，临到回答，他却说，“为了防备那些非犹太姑娘[注]……”这笑话他醒着也一样说得出来。
+
+> [注] 打字稿作 Grünbeil、ration。译文据[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-26.jpg)的 Grünhut、ratio。[格林胡特](https://www.biographien.ac.at/oebl/oebl_G/Gruenhut_Karl-Samuel_1844_1929.xml)（Carl Samuel Grünhut）在维也纳大学教授商法和票据法。拉丁语 ratio 在这里指立法的理由。
+
+> [注] 标准答案的 Chicanen（刁难，今拼 Schikanen），到了梦里变成了音近的意第绪语 [Schügsenen](https://www.genderopen.de/server/api/core/bitstreams/64e98090-9a9e-49f9-9f01-99aae3baeb5f/content#page=162)（非犹太姑娘）。打字稿原作 Schgoenen，在 h 和 g 之间补打了 ü。译文据手稿。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0051/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0093 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 93 -->
+<!-- gw-type: body -->
+
+他父亲不叫达维德，叫海因里希。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0051/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0094 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 94 -->
+<!-- gw-type: body -->
+
+埃尔维拉并不是克勒的姊妹。这样一来，先前设想的那两桩婚事也就无从说起了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0051/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0095 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 95 -->
+<!-- gw-type: body -->
+
+11 月 8 日　小时候深受肠虫之苦，大概常拿手指抠肛门，跟弟弟一样，是个大邋遢鬼。如今却爱干净过了头。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0051/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0096 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 96 -->
+<!-- gw-type: body -->
+
+临睡前的幻想。倘若跟表亲结了婚，他就会吻她的脚，脚却不干净，有一道道黑印子（这叫他十分恶心）。——那天他自己没能洗得那么仔细[注]，在自己身上看见了这些印子。他把这件事移到了心爱的女人身上。夜里梦见自己舔她的脚，脚却是干净的。脚是干净的，这才是梦的愿望。这种倒错和我们所熟知的、实际表现出来的倒错一模一样。
+
+> [注] [手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-27.jpg)写的是 an dem Tag nicht so sorgfältig（那天没能那么仔细地），打字稿漏了 nicht。译文从手稿。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0051/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0097 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 97 -->
+<!-- gw-type: body -->
+
+只消听他一句玩笑话，就知道屁股特别容易使他兴奋。有个姊妹问他喜欢表亲哪儿，他答道，“屁股呀。”今天他吻了那个做针线活的姑娘。她头一次引起他的性兴奋，是在弯腰向前时，臀部的轮廓显得格外分明。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0051/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0052/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0098 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 98 -->
+<!-- gw-type: body -->
+
+鼠刑那件事的补记。内梅泽克上尉说，“该给几个议员尝尝这种刑罚。”这时他想，可千万别在这会儿说出吉萨的名字来。令他惊骇的是，上尉紧接着就点了阿德勒博士的名。他又觉得这里头有命数。其实，他的表亲就姓阿德勒。他当时已经想到，一听到阿德勒这个姓，自己就非想到表亲不可。他也看清了这一点。他想把表亲同一切肮脏的东西隔开。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0052/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0099 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 99 -->
+<!-- gw-type: body -->
+
+他像修女一样，受着亵渎神明的强迫观念[注]的折磨。有一个梦起因于他的朋友林格开玩笑骂他的话，“婊子养的”、“独眼猴子养的”（《一千零一夜》[注]）。
+
+> [注] 打字稿作 sacribgisch.，据[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-27.jpg)读作 sacrilegisch（亵渎神明的）。
+
+> [注] 《一千零一夜》里，[第二个游方僧](https://textgridrep.de/browse/jncj.0?lang=de)讲自己的身世。他原是王子，被魔鬼变成猿猴，公主同魔鬼斗法时，魔鬼身上迸出的一颗火星烧瞎了他的一只眼，他就成了“独眼猴子”。公主随后才把他变回人形。笔记只标了书名，没说这句骂人话是书里的原话。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0052/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0100 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 100 -->
+<!-- gw-type: body -->
+
+他 11 岁那年，一位男性表亲给他讲了性生活的秘密。他现在恨透了这个人。那人把所有的女人都说成婊子，连病人的母亲和姊妹也不例外。他就反问了一句，“你看你自己的母亲也是这样吗？”
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0052/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0101 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 101 -->
+<!-- gw-type: body -->
+
+11 月 11 日　表亲生病时（咽喉有病，又时常昏睡），恰在他最怜爱、最关切她的时候，有一回她躺在沙发上，他忽然起了个念头。“就让她永远这么躺着吧。”他自己解释说，她老这么病着，自己倒可以松一口气，免得再为她发病而焦虑。好一个钻牛角尖的误解！拿他从前讲过的事来推求，这个念头和他想看她无力反抗的愿望有关，因为她曾拒绝他，以此抗拒他的爱。这大致相当于他一度在意识里有过的一个亵渎尸体的幻想。不过，那个幻想也只敢走到看遍她全身这一步。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0052/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0053/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0102 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 102 -->
+<!-- gw-type: body -->
+
+他这个人由三个人格组成，一个幽默而正常，一个禁欲而虔诚，一个放荡而倒错。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0053/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0103 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 103 -->
+<!-- gw-type: body -->
+
+意识对无意识必然会有的种种误解，更确切地说，审查给无意识愿望造成的种种歪曲——由此生出的种种混杂的思想——
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0053/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0104 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 104 -->
+<!-- gw-type: body -->
+
+11 月 17 日　直到现在一直在好转。快活，自在，活动起来了，对一个姑娘，一个女裁缝，开始有进犯的举动。有个不错的想法，他这么差劲，实在活该挨这场病的惩罚。接着就有了种种坦白，谈到他和姊妹们的关系。在妹妹当中，奥尔加跟他年纪最接近，他几次进犯她，都在父亲死后。大概正是这些事，才解释了他病情上的那个变化——他觉得自己已经犯过一回了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0053/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0105 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 105 -->
+<!-- gw-type: body -->
+
+有一次他梦见自己同奥尔加性交，随即后悔得厉害，吓坏了。他起过誓要离她远远的，如今却破了誓。醒来知道只是一场梦，喜出望外，随即走进奥尔加睡的房间，伸手到被子底下，打了她的屁股。他不明白自己怎么会这样，只能拿读到《诗与真》那一段时手淫的事来相比[注]。我们由此推断，当年父亲打他，同他对姊妹做过的一件错事有关。可究竟是什么过错呢？纯粹是施虐的，还是已经明显带有性的意味了？对姐姐，还是对妹妹？奥尔加比他小三岁，我们要找的那几幕发生在他三四岁之间，几乎可以把她排除在外了。那么，是已故的姐姐卡米拉吗？
+
+> [注] 歌德《诗与真》[第九卷](https://goethecloud.com/de/goethe/werke/dichtung-und-wahrheit/neuntes-buch/)里，一个姑娘诅咒继她之后第一个吻歌德双唇的女人。[第十一卷](https://goethecloud.com/de/goethe/werke/dichtung-und-wahrheit/elftes-buch/)里，歌德在游戏中一时忘了这道禁忌，吻了心上人，事后却又怕诅咒会应验。弗洛伊德在发表的病史中把病人读到这里时的手淫和破禁联系起来（GW VII，第 424—425 页）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0054/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0106 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 106 -->
+<!-- gw-type: body -->
+
+他那道“制裁”，说这样一来父亲在彼岸就要出事，把它看作一个省略句就很容易懂了。意思是，父亲要是还活着，知道了这件事，就会再打我一顿，我也就会再对他发起那通火来。只要我的情感[注]是全能的，这一通火就会要了他的命。也就是说，跟这句笑话是一个样式，“克劳斯要是读到这个，就得挨一记耳光了[注]。”
+
+> [注] 打字稿这里作 Aspekte（方面），[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-28.jpg)可读作 Affekte（情感）。译文据手稿。发表的病史在解释相应的省略句时，说的是“我的愿望的全能”（GW VII，第 443—444 页）。
+
+> [注] 弗洛伊德在《笑话及其与无意识的关系》（GW VI，第 83 页）里用 X 代替这位作家的名字，说他“听见”这件事。笑话省去了中间两步。作家会写文章狠狠挖苦当事人，当事人读了便要动手打他。这里写出了[卡尔·克劳斯](https://api.pageplace.de/preview/DT0400.9783503163595_A41545686/preview-9783503163595_A41545686.pdf#page=48)的姓，把“听见”说成“读到”。弗洛伊德在发表的病史中也引用了这个笑话（GW VII，第 444 页，原注 52）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0054/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0107 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 107 -->
+<!-- gw-type: body -->
+
+对最小的妹妹，就在几年前还有过这么一回。早晨，她睡在他房里，他揭开她的被子，什么都看得见了。接着，母亲出面阻拦他的性活动。父亲死后，这个角色就由她担了起来。女仆安娜一片好心要引诱他，母亲护着他。有一次他颇费心机，竟在睡梦中向这个姑娘露了身子。他病了一场，疲倦得睡着了，就这么露着身子躺在那里。早晨姑娘跟他说话时，疑心他曾在睡梦中笑过，便问他有没有这回事。他确实笑过，是因为做了个美妙极了的梦，梦里有他的表亲。他承认，露身子这件事是特意安排的。早些年他随随便便就露身子。13 岁那年，保拉回来在他家小住，他还当着她的面露身子，理由倒也不假，她从他很小的时候起就再熟悉他不过了（他六岁到十岁时，她都在他家）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0054/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0055/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0108 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 108 -->
+<!-- gw-type: body -->
+
+11 月 18 日　他谈起那位表亲的神经症。他渐渐看清了其中的情形，表亲〔12〕岁[注]时才出现在她生活里的继父，在这里起了作用。此人是个军官，长得很英俊，如今已同她母亲分居。偶尔他来作客，吉萨待他很不好，他还在百般讨好她，只求她能容得下他。从病人讲的种种细节看来，几乎可以断定，这个男人曾对那孩子有过性侵犯。可孩子身上也有某种她自己不曾觉察的东西在回应他，那就是从生父身上移过来的爱，她想念生父已有六年。两人的关系就这么僵住了。看来病人自己早就知道这一点。军事演习时，N. 上尉有一回提到一位女士的名字，吉塞拉·弗卢斯（！！！）[注]，他当时不就已经难受得很，仿佛一心只求别让吉萨和军官有任何牵连吗？一年前他做过一个古怪的梦。一个巴伐利亚中尉向吉萨求婚，吃了闭门羹。这使人想到慕尼黑，想到他同那位女招待的关系。可是“中尉”这一点就没有别的线索了。他又补述了一段有关勤务兵的事，也只指向吉萨那位当中尉的继父。
+
+> [注] 打字稿在 mit 和 Jahren 之间留了空白。年龄据[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-29.jpg)的 12 J 补入。
+
+> [注] 手稿和打字稿都有这三个叹号。吉塞拉·弗卢斯也是[弗洛伊德少年时爱慕过的姑娘](https://www.freud.org.uk/exhibitions/ellen-gallagher-ichthyosaurus/)的姓名。吉萨姓阿德勒。后面的笔记另说，提起“吉塞拉”这个名字的是另一位军官，内梅泽克上尉说的是“阿德勒”。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0055/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0056/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0109 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 109 -->
+<!-- gw-type: body -->
+
+11 月 21 日　他承认，自己也许猜到过表亲有类似的遭遇。他兴致很好，又手淫了，却没为此怎么烦恼（中间插进一段潜伏期）。刚一手淫，他就有个念头，这会害了一个他所爱的人，也就是那位表亲。于是他给自己念起一句防护套语。他用我们已经知道的办法，从几段简短的祷词里各摘了一点，编成这句套语，末了再添上起隔离作用的“阿门”。我们来细看这句套语，念的是
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0056/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0110 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 110 -->
+<!-- gw-type: body -->
+
+Glejisamen　gl = glückliche（幸福的），即 beglücke（赐……幸福），l = 也指 alle（所有人）<br>e = 忘了<br>j = jetzt und immer（现在和永远）<br>（i = 写在旁边，拿不准）<br>s = 忘了
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0056/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0111 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 111 -->
+<!-- gw-type: body -->
+
+现在清楚了，这个词是这样拼成的——<br>Gisela<br>　s　amen[注]<br>他把自己的精液同爱人的身体合在了一起，也就是说，他借着她的表象手淫，这是再寻常不过的了。
+
+> [注] 用作祷词结尾的 amen（阿门）前面一添 s，就成了 Samen（精液）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-29.jpg)在 Gisela（吉塞拉）的 s 正下方又写了一个 s，旁边是 amen。还有一道弧形箭头，从 l 下方回指 G 和 i 之间。把 l 移到那里，就有了咒语开头的 Gl。1909 年发表病例时，弗洛伊德隐去了咒语本身，只说明怎样挪动名字里的 S（GW VII，第 442–443 页）。仅凭这幅图，还解释不了 Glejisamen 里所有字母的次序。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0056/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0112 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 112 -->
+<!-- gw-type: body -->
+
+他自然信服了，又补充说，后来这句套语在他心里有时的确变成了<br>Giselamen<br>不过，他只当是套语向爱人的名字靠拢了（这就把事情理解反了）[注]。
+
+> [注] [手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-29.jpg)这里读作 nur（只），括号里是 umgekehrtes Missverständnis（把事情理解反了）。他以为套语后来才变得像爱人的名字。照弗洛伊德的解释，这个名字从一开始就参与了套语的构成。打字稿作 nie（从未），括号里作 umgekehrtes nichtverständlich（倒过来就不好懂了）。译文据手稿。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0056/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0057/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0113 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 113 -->
+<!-- gw-type: body -->
+
+第二天他来时情绪低落到了极点，想谈些无关紧要的事，没多久便承认又陷入了一场危机。他说，昨天坐电车时，他脑子里冒出了一件可怕至极的事，绝对说不出口。为了治好他的病，犯不上做这样的牺牲。我会把他撵出去的，因为这牵涉到移情。我凭什么要受这个呢？关于移情，我给他作了种种解释，这些话他听着一点也不陌生，却全都无济于事。足足斗争了 40 分钟，他才隐约透露，这事跟我女儿有关。依我看，直到我揭出他要报复我的动机，指给他看，他要是瞒着不说、放弃治疗，那报复我的手段可比说出来还要拙劣，他才肯透露这么一点。这一小时就此结束。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0057/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0114 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 114 -->
+<!-- gw-type: body -->
+
+还是十分艰难。经过一番斗争，他断言[注]，我声称会把一切都追溯到他本人身上，这话听起来倒像是我自己在害怕。他这才吐露了头一个表象。
+
+> [注] 打字稿作 Versuchung（诱惑），照此可译作“他又忍不住想”。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-30.jpg)这里较像 Versicherg，即 Versicherung（断言）。译文取后一读法。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0057/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0115 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 115 -->
+<!-- gw-type: body -->
+
+A.)　一个女人赤裸的臀部，毛上沾着虮子，即虱子的幼虫[注]。
+
+> [注] [Nisse](https://www.duden.de/rechtschreibung/Nisse) 是黏在毛发上的虱卵。笔记在这里用“虱子的幼虫”（Larven von Läusen）来解释它。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0057/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0116 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 116 -->
+<!-- gw-type: body -->
+
+由来。他忘了一件同妹妹奥尔加有关的事，先前坦白时漏过了。嬉闹过后，奥尔加在床上猛地往后一仰，他从正面就看到了这番景象，当然没有虱子。说到虱子，他证实了我的猜想，“虮子”这个词提示我们，早年在孩子们的房里曾发生过一件类似的事。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0057/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0058/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0117 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 117 -->
+<!-- gw-type: body -->
+
+动机很清楚。看了那一眼，得了快感，就得受罚。为了禁欲，便用上叫自己恶心的办法[注]。他又恼恨我，怪我逼他这么做。由此便有了移情，“您的孩子们之间，准也在发生同样的事。”（他听人提过我的女儿，也知道我有儿子。他有许多幻想，想象自己跟我这个女儿好上了，负了吉萨，又因此受到惩罚。）
+
+> [注] 打字稿作 gereift，可解作“禁欲已发展成一套叫自己恶心的办法”。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-30.jpg)作 greift，zur Technik greifen 是说采用这种办法。译文据手稿。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0058/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0118 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 118 -->
+<!-- gw-type: body -->
+
+他平静下来[注]，又经过一番短些的斗争，他才说出更难启齿的第二个表象。这是一整串表象的开头，它们给他的印象却有所不同。他明白，在这件事上他原先并没有用上移情。可是，头一个表象发生了作用，此后就什么都一股脑儿涌到移情里去了。
+
+> [注] 打字稿作 Berichtigung（更正）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-30.jpg)这里较像 Beruhigg，即 Beruhigung（平静下来）。译文取后一读法。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0058/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0119 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 119 -->
+<!-- gw-type: body -->
+
+我母亲赤裸的身体，两把剑从两侧刺入胸口（他后来说，像个装饰，取的是卢克蕾提娅的题材[注]）。下腹，尤其是生殖器，全让我和孩子们吃光了。
+
+> [注] 据李维[《罗马史》第一卷第 58 章](https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0914.phi001.perseus-lat2%3A1.58/)，卢克蕾提娅遭塞克斯图斯·塔克文强暴，向亲人讲明经过后，掏出藏在衣下的短刀，刺入自己的心口。这里借用的是刺胸这一幕。两把剑另有来历，见下文。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0058/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0120 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 120 -->
+<!-- gw-type: body -->
+
+*由来*不难找[注]，就在表亲的祖母身上（对他自己的祖母，他几乎毫无记忆）。有一回他走进房里，她正在穿衣裳，吓得叫出了声。我说，他想必也曾对她的身体感到好奇。有一阵子，他觉得表亲年纪太大，跟他不相配。说到这里，他讲了那时做的一个梦。表亲领他到祖母床边，把祖母的身体和生殖器露出来给他看，叫他瞧瞧，祖母 90 岁了，还这么美（愿望的满足）。
+
+> [注] [手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-30.jpg)在 Quelle（由来）后面写的是 leicht（容易）。打字稿作 Nicht（不是），按此便是“不是表亲的祖母”。译文据手稿。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0058/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0059/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0121 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 121 -->
+<!-- gw-type: body -->
+
+这两把剑就是他梦里的那两把日本剑，婚姻和性交。意思很清楚，他上了一个隐喻的当。这幅画面表现的是一个禁欲的念头，性交和生儿育女会把一个女人的美貌消耗得一干二净[注]！这一回他自己也笑了。
+
+> [注] 说美貌给“消耗尽了”，用的是 aufgezehrt。移情中的那幅画面把这层意思照字面演了出来，母亲的身体给“吃光了”（aufgefressen）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0059/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0122 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 122 -->
+<!-- gw-type: body -->
+
+他所在的法院有个书记员，是个邋遢鬼。他想象这人光着身子，有个女人在给他口交。又是我女儿！那邋遢鬼就是他自己。他正想早些当上书记员，好结婚呀。听人说起口交，他觉得恶心。可有一回，跟的里雅斯特那个姑娘在一起时，他贴着她的身子一路往上挪，挪得那么高，等于示意她给他口交。不过她没做。我又讲了一遍上星期六那堂课，讲的是各种倒错。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0059/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0123 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 123 -->
+<!-- gw-type: body -->
+
+11 月 22 日　兴致很好，可我一把他带回到这个话题上，他就消沉下来。又一次移情。他想到我母亲死了。他想来吊唁，又怕到时候会放肆地笑起来。碰到丧事，他已经好几回这样笑过了。所以他宁愿在名片上写个 p.c.，谁知竟变成了 p.f.[注]。
+
+> [注] 当时在名片上用[法语缩写](https://www.gutenberg.org/files/24056/24056-h/24056-h.htm)表示来意。p.c. 是 pour condoler（致哀），p.f. 是 pour féliciter（道贺）。改动一个字母，吊唁就成了道贺。弗洛伊德在 1909 年发表的病史里明说这是一个梦（GW VII，第 415 页）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0059/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0124 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 124 -->
+<!-- gw-type: body -->
+
+“您就从来没想过，您母亲一死，您便可以结婚，也就能摆脱一切冲突了吗？”他答道，“您这是在报复我。”我说，“是您逼得我这么做的，因为您想报复我。”
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0059/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0060/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0125 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 125 -->
+<!-- gw-type: body -->
+
+他还证实，说这些事时他在房间里走来走去，是怕挨我的打。他原来给自己的解释是，他这人懂得体谅别人，总不能舒舒服服地躺在那里，对我说这么可怕的事。再说，这些事他至今还是很难说出口，一边坦白，还一边动手打自己。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0060/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0126 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 126 -->
+<!-- gw-type: body -->
+
+“这一回您可要把我撵出去了。”他眼前有这么一幅画面，我和妻子躺在床上，我们中间有个死孩子。他知道这幅画面是从哪儿来的。他小时候（时间说不准，可能五六岁）曾这样躺在父母中间，尿湿了床，父亲就揍了他一顿，把他撵了出去。那个死孩子只能是他姐姐卡米拉。她的死一定给他带来了好处。他证实，尿床那一幕发生在她死后。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0060/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0127 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 127 -->
+<!-- gw-type: body -->
+
+这时他的神情动作，活像一个人眼看要挨一顿没轻没重的毒打，情急之下拼命护住自己。他用双手托住头，跑开，抬起胳膊遮住脸，等等。他证实，父亲的脾气很暴躁，发起火来就不知道自己在干什么了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0060/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0128 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 128 -->
+<!-- gw-type: body -->
+
+又一个可怕至极的念头。他想象自己吩咐我把女儿带进房来，好让他舔她，还说，“把那个丑八怪[注]带进来。”
+
+> [注] 打字稿在这里作 Miesfink，下文两处作 Mieveik。[手稿前页](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-31.jpg)和[后页](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-32.jpg)三处看来是同一个意第绪语骂人的词，英译本记作 Miessnick（丑八怪）。他让人把“丑八怪”带进来，朋友却冲着“丑八怪”喊“出来”。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0060/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0129 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 129 -->
+<!-- gw-type: body -->
+
+说到这里，他提起他那位朋友。朋友想叫人把大炮推来，对准他常去的咖啡馆。可他要先救出那个为人厚道、长相极丑的侍者，就冲他下令，“丑八怪，出来！”
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0060/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0061/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0130 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 130 -->
+<!-- gw-type: body -->
+
+跟弟弟一比，他自己就是那个丑八怪。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0061/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0131 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 131 -->
+<!-- gw-type: body -->
+
+此外还拿我的姓开玩笑，说是“快活楼里的姑娘”（Freudenhaus-Mädchen）[注]。
+
+> [注] 德语 [Freudenhaus](https://www.duden.de/rechtschreibung/Freudenhaus) 字面是“欢乐之家”，指妓院。开头几个字母恰好拼成 Freud（弗洛伊德）。这样一来，“弗洛伊德家的姑娘”就成了妓院里的姑娘。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0061/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0132 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 132 -->
+<!-- gw-type: body -->
+
+11 月 23 日　接下来这次晤谈，整个儿让一桩可怕至极的移情占去了。他费了好大的劲才肯讲出来。我的母亲绝望地站在一旁，她的儿女全都给绞死了。这使我想起他父亲的预言，说他会成为一个大罪犯。可是他拿什么来解释这件事，我却怎么也猜不到。他说他知道，我家里有一回出了场大祸，我有个兄弟当侍者，在布达佩斯杀了人，后来被处死了。我笑出声来，问他从哪儿听来的。他那股激动的情绪顿时消了。他说，是他姐夫告诉他的。姐夫认识我的兄弟，拿这件事来证明，教育毫无用处，禀赋决定一切。这位姐夫喜欢把事情凑在一块儿推想，那则消息是他翻阅往年的《新闻报》[注]时找到的。我知道，说的是在火车上行凶的利奥波德·弗洛伊德[注]，那时我念三年级或四年级。我向他保证，我们在布达佩斯从来没有过亲戚。他如释重负，承认当初来我这里，就为这件事带着几分疑心。
+
+> [注] 报纸的名字，打字稿作 Prem，手稿此处可读作 Presse，暂依后一读法译。
+
+> [注] [《布雷斯劳报》（Breslauer Zeitung）1874 年 11 月 7 日晨刊第 521 号第 4 页](https://sbc.org.pl/Content/779163/iv352191-1874-521-0001.pdf#page=4)报道，这起列车劫杀案的嫌疑人名叫利奥波德·弗洛伊德，曾在布吕恩（今布尔诺）当侍者。把此人说成弗洛伊德的兄弟，是病人听来的传闻。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0061/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0133 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 133 -->
+<!-- gw-type: body -->
+
+11 月 25 日　他说，他当时想，倘若我家里有杀人的冲动，我准会像猛兽一样扑到他身上，把他身上的坏处搜出来。今天他轻松愉快地说，姐夫总爱这么东拼西凑地推想，随即又找出了解释。姐夫一直没忘了自家背的那个污点，他父亲因诈骗欠了债，逃到美国去了。姐夫以为，自己没当上大学的植物学讲师就是因为这件事。又过了一会儿，他也找到了自己对我全家怀有那么大敌意的缘由。他说，妹妹奥尔加有一回说过，亚历克斯[注]做表亲吉萨的丈夫再合适不过了。他那股怒气就从这儿来！（军官们那件事也一样。）
+
+> [注] 亚历克斯（Alex）指弗洛伊德的弟弟亚历山大（Alexander Freud）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0061/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0062/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0134 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 134 -->
+<!-- gw-type: body -->
+
+接着是一个梦。他站在山丘上，有一门大炮，他把炮口对准一座城。从那里望去，依稀看得见那座城，前面围着一圈圈横卧的城墙。父亲在他身旁，两人谈起这城大概是什么时代的，是古代东方的城，还是德国中世纪的城。（因为有一点是肯定的，这城并不全然是真的。）随后，横着的城墙变成了竖着的，像细绳结成的一个个圆圈，向上耸立。他想拿这些圈给人演示点什么，可是细绳不够硬，老是塌下来。补记，分析。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0062/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0135 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 135 -->
+<!-- gw-type: body -->
+
+11 月 26 日　他打断了梦的分析，要说一件移情的事。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0062/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0136 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 136 -->
+<!-- gw-type: body -->
+
+一排孩子躺在地上，他挨个儿走过去，往他们嘴里塞东西。其中一个是我的儿子（他的弟弟，两岁时吃过自己的粪便），嘴边还有一圈褐色的印子，他舔着嘴，仿佛吃了什么好东西。接着，情景变了[注]。是我在做这件事，我对我母亲这么做。
+
+> [注] 打字稿作 Dame verändert，手稿可读作 Dann verändert（接着变了）。前文只说往嘴里塞，没说塞的是什么。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0062/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0063/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0137 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 137 -->
+<!-- gw-type: body -->
+
+这使他想起一个幻想。他当时想到一个不听话的女表亲，觉得她还不配让吉萨往她嘴里拉屎[注]，随后这幅情景又颠倒了过来。这里面有高傲，也有看重[注]。说到这里，他又想起父亲爱说粗话，特别喜欢“屁股”“拉屎”这类字眼，母亲总装出一副吓坏了的样子。有一回他试着学父亲，结果干了一件丢脸的事，竟没挨罚。他是个十足的小邋遢鬼，所以在他 11 岁时，母亲决定给他好好洗个澡。他羞得哭了起来，说，“你还要给我搓哪儿呀？该搓到屁股了吧。”要不是母亲救了他，父亲准会狠狠揍他一顿。
+
+> [注] 这里原作 in Mund mache，字面是“往嘴里做”。上一段提到粪便，下文又说父亲爱把“拉屎”挂在嘴边，故把这里的 machen 理解为排便的委婉说法。
+
+> [注] Hochmut（高傲）和 Hochschätzung（看重）都有 hoch（高）一词。下一段又从“看重”说回兰策尔一家自视甚高（Familienhochmut）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0063/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0138 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 138 -->
+<!-- gw-type: body -->
+
+同这种看重连在一起的，大概还有他们一家人的傲气，这一点他笑着承认了。他的一个姊妹说过，“说到底，还是只有咱们兰策尔家的人才讨人喜欢。”他那位年纪最大的姐夫已经习惯了，还拿这件事开玩笑。他说，要是自己偏偏因为两位姐夫的家世就瞧不起他们，他会很难过的。（拿自己的父亲同两位姐夫的父亲作比较。）父亲是母亲的远房表亲，两人都出身寒微。父亲常爱说笑，把他们年轻时候的窘况夸张一番。原来他对我的恨，是他恨姐夫的一个特例。昨天他救助了一个癫痫病人，事后担心自己会大发脾气。他对表亲很恼火，说了好些影射她的话，伤了她的心。哪儿来的这股火？随后他当着她和自己一个姊妹的面，抽抽噎噎地大哭起来。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0063/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0064/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0139 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 139 -->
+<!-- gw-type: body -->
+
+与此有关的又一个梦。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0064/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0140 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 140 -->
+<!-- gw-type: body -->
+
+29 岁[注]。一个绝妙的肛门幻想。他仰面躺在一个姑娘（我女儿）身上，用从肛门垂下来的粪便同她性交。这直接追溯到奥尔加，他曾对她说，“你身上没有一样东西会叫我恶心。”夜里，他着实苦斗了一场，却不知道争的是什么。原来，争的是该娶我的女儿还是娶表亲。他在两者之间的摇摆，很容易追溯到他在两个姊妹之间的摇摆。他幻想自己要是中了头彩，就娶表亲，朝我脸上啐一口。原来他以为，我想招他做女婿。——他在婴儿期大概就爱憋着大便不拉。
+
+> [注] 此处打字稿原作 29.XI.，后将 XI 划去，旁写 J.。手稿也作 29 J.，这里把 J. 读作 Jahre（岁）。下一页另起一条 29.XI.（11 月 29 日）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0064/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0141 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 141 -->
+<!-- gw-type: body -->
+
+今天有人约他见面，他立刻想到老鼠。由此牵出了这么一件事。他头一回见到表亲的继父 Enbr. 中尉时，中尉讲起自己的往事，说他小时候拿着一支弗洛贝尔手枪[注]，见着活物就打，还打中了自己或兄弟的腿。后来有一回去拜访，他看见一只大老鼠，想起了这件事，中尉倒不记得了[注]。中尉嘴上老挂着一句“我要开枪打死你”。内梅泽克上尉一定使他想起了 Enbr.，尤其是他自己服役的那个团，正是当年 E. 待过的团，而 E. 又说过，“我现在该是个上尉了。”——说出吉塞拉这个名字的是另一名军官，说出阿德勒这个姓的是内梅泽克上尉（Hptm. Nem.）[注]。可是 E. 患有梅毒，婚姻也因此破裂了。表亲的母亲，也就是他的姨母，至今还怕自己受了传染。老鼠意味着焦虑。
+
+> [注] 打字稿作 Flaubertpistole。枪名通常拼作 [Flobert](https://collections.tepapa.govt.nz/object/49717)，取自法国制枪师[路易·尼古拉·奥古斯特·弗洛贝尔](https://www.metmuseum.org/art/collection/search/24936)的姓。
+
+> [注] 原文 der Lt. aber nicht 省去了动词。这里按中尉没想起那件事来译，也可理解为中尉没看见那只大老鼠。
+
+> [注] 前面[关于鼠刑的补记](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0052/full/pct:50/0/default.jpg)说，内梅泽克上尉提起的是阿德勒博士，和吉萨同姓。[11 月 18 日的记录](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0055/full/pct:50/0/default.jpg)说，N. 上尉提到过吉塞拉·弗卢斯。这里却把“吉塞拉”这个名字记在另一位军官名下。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0064/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0065/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0142 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 142 -->
+<!-- gw-type: body -->
+
+11 月 29 日　朋友间的金钱往来（作保之类）让他生了不少气。要是这事到头来归结到钱上，他会很不痛快。“老鼠”和钱有特殊的关系。昨天他向一个姊妹借了 2 古尔登（2 fl），心想，“每一古尔登——一只老鼠。”——头一次面谈，我把收费的条件告诉他时，他心里就说，“每一克朗，给孩子们一只老鼠。”原来，老鼠（Ratten）在他那里当真就是——分期付款（Raten）。这两个词他念起来一模一样[注]。他的理由是，拉丁语动词 reor 的词形 ratum 中，a 读短音。有一回，一位法律界人士还纠正过他，说 Ratten 和 Raten 是两回事。一年前他替一位朋友作保，那位朋友有一笔钱得分 20 期偿还。兰策尔让债权人答应，每期款项到期时都通知他，免得人家照契约的规定，要他一次付清全部欠款。这样，钱和梅毒就在老鼠身上碰头了。他如今拿老鼠付账。——老鼠货币。
+
+> [注] Ratten（老鼠）和 Raten（分期偿付的款项）只差一个 t。按德语通常的读法，前一个词的 a 短，后一个的 a 长。兰策尔拿拉丁语 [rătum](https://cld.bbaw.de/lemma/lat/reor) 的短 a 作理由，连 Raten 也读成了短音。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0065/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0143 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 143 -->
+<!-- gw-type: body -->
+
+从梅毒[注]这方面说，还有别的。一想到梅毒会啃噬、吞吃，显然就想起了老鼠。果然，他举出好几个听来这种说法的出处，尤其是他服役期间的事（同生殖器被吃光的那一次移情相似）。他老听人说，军队里人人都有梅毒（所以一听军官说出吉塞拉这个名字就大吃一惊）。在军队里，他想起的不光是 Enbr.，还有他服过那么多年兵役的父亲。他对“父亲自己也得过梅毒（S）”这个念头并不怎么陌生，他常常想到这一点。接着是同事讲的事，父亲在军中的生活。他常想，他们一家人的神经质，没准就因为父亲得过梅毒（S）。这样，他一想到表亲就冒出来的老鼠念头，就是怕她受了继父的传染。背后是怕她的病来自亲生父亲。再往后，才是那合乎情理、有根有据的担心，怕她身为一个进行性麻痹患者的女儿，自己也有病（这层关系他已经知道好些年了）。另一方面，现在也懂得他为什么在听了叔父的抱怨之后发病了。要是父亲也有梅毒，那对他来说，必定是一个愿望得到了满足。这样他就没有什么可责备表亲的了，又可以娶她了。
+
+> [注] 这一段开头的“梅毒”，打字稿两处作 E，手稿两处都像希腊大写字母 Σ，后文则写 S。上段刚说到钱与梅毒（Syphilis）在“老鼠”身上相遇。这里的 E 依上下文作病名解，同上文代指继父的 E. 分开来读。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0065/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0066/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0144 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 144 -->
+<!-- gw-type: body -->
+
+11 月 30 日　又讲了些老鼠的故事。不过他到末了才承认，他搜罗这些故事，只是为了避而不谈这期间冒出来的移情幻想。他看得出来，这些幻想表明，他后悔约了人今天见面。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0066/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0145 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 145 -->
+<!-- gw-type: body -->
+
+补记。表亲和康里德叔父[注]坐火车时，在拿到的小香肠里发现了一条老鼠尾巴，两个人为此吐了好几个钟头。（幸灾乐祸？）
+
+> [注] 打字稿此处作 Prouried，前文提到从纽约来的叔父时作 Conrud。手稿两处的姓都可读作 Conried，此处姓后还有 aus New York（从纽约来）几个字，打字稿漏了。两处当指同一人。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0066/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0067/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0146 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 146 -->
+<!-- gw-type: body -->
+
+新材料。叫人恶心的老鼠故事。他知道老鼠会传播许多传染病。在富格巴赫街，从院子那一面望进罗马浴场的机房，他看过人家捉老鼠，还听说捉来就扔进锅炉里。那儿大概还住着些猫，叫得很凄惨。有一回，他瞧见一个工人把装在麻袋里的一样东西往地上摔。一问，才知道那是一只猫，后来也给扔进锅炉里去了。接着又是些残忍的事，到头来都指向父亲。一见那只猫，他就有个念头，觉得麻袋里装的是他父亲。父亲当兵时，军中还施行笞刑。据父亲自己说，他只有一回没克制住自己，拿枪托捣了一个新兵一下，不料那人就倒了。父亲把不少钱押在彩票上。有个同袍把钱全花在这上头，父亲从他那里捡了张丢掉的纸条，上头写着两个号码，照着一押，两个都中了（Ambo）。他在行军途中领了彩金，古尔登在子弹袋里叮当作响，他就这么跑着去追赶队伍[注]。那位同袍自己却什么也没中过，真是个残酷的讽刺。有一次，父亲身上带着替军队办事用的 10 古尔登（10 fl），和同袍们赌钱，输掉了一些。他一时收不住手，接着赌，把钱输得精光。他向一个同袍诉苦，说自己非开枪自尽不可了。那人说，“对，你只管开枪吧，干出这种事的人就该开枪打死自己。”可随后还是替他垫上了钱。父亲退伍以后去找他，却没找到。（他把钱还给那人了吗？）——母亲从小在萨博尔斯基家当养女，受尽虐待。她说，那家的一个儿子心肠软，为了把心肠练硬，便去砍鸡的脑袋。这显然只是借口，他干这事时兴奋极了。——梦里的一个形象。一只又大又肥的老鼠，有自己的名字，像是家里养的。它立刻使他想起了那两只老鼠中的一只（这回才第一次说，只有两只）。按内梅泽克上尉的讲法，这只老鼠是给放进罐子里去的。说起来，他之所以去了萨尔茨堡，也得怪老鼠。母亲说起萨博尔斯基家这同一个人，有一回他把一只猫“照犹太规矩料理了”[注]，把猫塞进炉子，随后剥了皮。他听得难受极了，姐夫就好言相劝，要他为自己的身体想想办法。他一门心思都在老鼠上，到处都能找到老鼠。那回军事演习归来，他在加拉策尔博士那里碰见一位同行，加拉策尔给他介绍，说这位是拉岑伯克博士[注]。头一回去看戏，看的就是《纽伦堡的名歌手》，在戏里听到有人喊“大卫，大卫”。他把这段呼唤大卫的曲调[注]拿来在家里叫人。从那时起，每回念那句咒语 Glejsamen，他都要添上一句“不要老鼠”（ohne Ratten）。可他心里想的这个词，写起来只有一个 t[注]。这些材料，还有更多别的，他说来很顺，彼此间也有些表面的联系，更深的联系却还藏着。照他自己的供认，显然是他预备了这些材料，好把别的遮掩过去。看来，这里面有钱和残忍这两样东西，一头连着老鼠，一头连着父亲，到头来大概总要归到父亲的婚姻上。因为他又讲了一件事。父亲晚年有一回从格莱兴贝格回来，结婚已经 33 年了，却对母亲说，他见过的坏女人多得简直叫人难以置信，只得请她向他保证，自己从来没有对他不忠过。见她不肯，父亲便说，除非她拿孩子们的性命起誓，他才肯相信。等她依言起了誓，他就放心了。他很赞赏父亲这份率真，就像赞赏父亲肯坦白自己当兵时打了人、赌钱时犯过那桩过失一样。——背后有要紧的东西。老鼠的故事越来越成了种种联系的交汇点。
+
+> [注] 打字稿作 Eng nach，手稿可读作 Zug nach，意为追赶行进中的队伍。前面说行军途中，后面又说子弹袋里装着刚领到的彩金。
+
+> [注] 原文给 gekoschert 加了引号。koscher 指合乎犹太饮食律法。这里借用料理食物的说法，讲的是把猫塞进炉子剥皮的残酷行径。
+
+> [注] 拉岑伯克（Ratzenböck）这个姓一开头就有 Ratz。在[奥地利和德国南部的口语](https://www.duden.de/rechtschreibung/Ratte)里，Ratz 也指老鼠。
+
+> [注] 瓦格纳歌剧[《纽伦堡的名歌手》](https://www.bayreuther-festspiele.de/programm/auffuehrungen/die-meistersinger-von-nuernberg/)里，大卫是鞋匠汉斯·萨克斯的学徒。Davidmotiv 指剧中用来呼唤他的那段曲调。大卫的名字和前文还款誓言里达维德中尉的姓，在德文里都写作 David。
+
+> [注] 把 Ratten 的两个 t 减成一个，便写成了 Raten（分期付款）。11 月 29 日说他把“分期付款”念成“老鼠”，这里正好倒过来，他口里的“老鼠”在心里写成了“分期付款”。本段咒语作 Glejsamen，11 月 21 日拆字时记作 Glejisamen，那时中间的 i 就已注明存疑。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0067/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0068/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0069/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0147 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 147 -->
+<!-- gw-type: body -->
+
+12 月 8 日　一星期里变化很大。同女裁缝幽会，情绪大为振奋，两人发生了性交，不过未免太急了些。随即又郁郁不乐，末了便成了治疗中的移情。同姑娘在一起的当儿，老鼠那道“制裁”只轻轻警告了他几声[注]。他想用摸过姑娘的手指，从表亲送给他的烟盒里取烟来卷。有个念头要拦住他，他却顶住了。再谈父亲，说到他的种种粗俗之处。母亲管他叫粗野的家伙，因为他动不动就当着人的面放屁[注]。绕了许多弯子，才讲出藏在治疗中的移情（C. Übertragung）背后的一桩诱惑。他似乎还没看出其中的意义。萨博尔斯基家有个亲戚，打算等他一拿到博士学位——当时估计只要再过几个月——就在肉用牲畜市场附近替他开间事务所，在那里给他招揽委托人。这又牵连到母亲早有的打算。她要他娶 S. 家的一个女儿，一个如今 17 岁的可爱姑娘。他全没想到，自己为了避开这场冲突，竟逃进了疾病之中。他幼年时（inf.）在姐姐和妹妹之间作过的选择，以及向父亲婚事的退行，已经替他铺平了这条路。父亲一向爱把自己求婚的经过讲得很风趣，母亲偶尔也拿他从前追求过一个屠夫的女儿这件事打趣他。父亲会不会为了同 S. 家攀亲，好给自己谋些实惠，就撇下了自己的心上人？这个念头他似乎受不了。他对我大为恼火，表现在他骂我的那些话里，可这些话他得忍着莫大的痛苦才说得出口。他怪我抠鼻孔，不肯同我握手，说这种猪猡总有法子调教好。他觉得我寄给他的明信片，落款写了“亲切致意”，未免太亲热了。他幻想着撇下自己的表亲，娶我的女儿，显然又在竭力抵挡这个诱惑。他也骂起我的妻子和女儿来。有一次移情，话说得很直，叫 F. 教授夫人去舔他的屁眼。这是对门第较高的那家人的抗拒。另一次他看见我的女儿，两只眼睛的位置上竟是两团粪便[注]，也就是说，他爱上的是她的钱，哪里是她的眼睛。莉齐的眼睛格外漂亮。头几天他倒是条汉子，顶住了母亲。他上个月的零用钱花了 30 古尔登（fl），平常只花 16，母亲正要为这事叫苦。
+
+> [注] 打字稿作 *Rattenfunktion*（老鼠的作用）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-36.jpg)这里可读作 *Rattensanktion*，即他为防鼠刑降临而给自己下的那道“制裁”。12 月 23 日的记录里也有这个词，译文依此读法。
+
+> [注] 打字稿作 *sich ungeniert Lust zu machen*（毫不避人地取乐）。手稿这里可读作 *Luft*（气），同上文所说的粗俗举止相合，译文从这一读法。
+
+> [注] 打字稿换页时把 *zwei*（两）打了两遍，[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-37.jpg)只写一次。德语里说为了一双漂亮眼睛去做一件事，意思是只看情面，不图报偿。弗洛伊德在刊出的病例中把这个梦解释为，娶她图的是她的钱。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0069/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0070/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0071/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0148 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 148 -->
+<!-- gw-type: body -->
+
+说到老鼠，还缺一桩指向母亲的材料。这里很清楚，最强的抵抗（W）来自母亲。他把老鼠（Ratten）和分期付款（Raten）等同起来，同时也拿父亲开了个玩笑。父亲有一回对自己的朋友说，“我不过是个不冷不热的人（Laue）”，本来要说的是“外行（Laie）”[注]。这同父亲身上一切显出没受过教育的地方一样，叫他难为情得要命。父亲偶尔也试着节省开支，连带着试行斯巴达式的管教，可是每回没多久就又松了劲。家里过日子，节俭的倒是母亲，不过她也看重居家的舒适。他暗地里接济朋友，这便是对父亲的认同。父亲当初对家里头一个房客和别的人也是这样，还替那房客付了房租。其实父亲这个人一向粗直风趣，幽默得真切可爱。这一点，他平常很懂得欣赏。可是他自己过于讲究文雅，嫌父亲那股当兵人的朴直劲儿丢脸，这也十分明显。
+
+> [注] *Ratten* 和 *Raten* 的拼法只差一个 *t*，前一个 *a* 短，后一个 *a* 长。父亲把 *Laie* 说成 *Laue*，也是只换了一个字母。父亲说错了一个音，儿子也把一长一短的两个元音念得一模一样。11 月 29 日的记录里，他还拿拉丁语来解释自己的读法。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0071/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0149 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 149 -->
+<!-- gw-type: body -->
+
+12 月 9 日　心情愉快，爱上了那姑娘。——闲谈[注]。——梦里造了个新词，Wlk（波兰语）的军用地形图。明天再追究。vielka＝老，L＝兰策尔（Lanzer），Gl. 是 Glejsamen 的缩写＝吉塞拉·兰策尔（Gisela Lanzer）[注]。
+
+> [注] 打字稿作 *Geylauder*，[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-37.jpg)可读作 *Geplauder*（闲谈）。
+
+> [注] 笔记两次都写 *vielka = alt*（老）。波兰语 [*wielka*](https://sjp.pl/wielka) 是 *wielki*（大）的阴性形式。1935 年波兰军事地理研究所的[地图地名索引](https://rcin.org.pl/Content/29362/PDF/WA51_19924_PTG510-r1935_Skorowidz-miejscow.pdf#page=6)把 *wielki* 缩写成 *Wlk.*，把 *stary*（老）缩写成 *Str.*。*Gl.* 是咒语 *Glejsamen* 的头两个字母。吉塞拉若随兰策尔姓，姓名的首字母也恰好是 G 和 L。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0071/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0150 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 150 -->
+<!-- gw-type: body -->
+
+梦从头到尾讲了一遍[注]，自己却说不出个所以然来，倒是对 Wlk 有些话可说。我猜是 W.C.，厕所，未获证实。至于 W，倒想起他的一位姊妹唱的一支歌，“我心里藏着好大的痛苦（Weh）”。他说过好多次，这一句他听来怪好笑的，听了就非得在心里画出一个大写的拉丁字母 W 来不可[注]。
+
+> [注] [手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-37.jpg)在“梦从头到尾讲了一遍”这行左边另记“10/XII.”（12 月 10 日），打字稿漏记了这个日期。上文“明天再追究”所说的就是这一天。
+
+> [注] 德语的字母名 *W* 同 *Weh*（痛苦）读音相同。*ein grosses Weh*（好大的痛苦）听来也是 *ein grosses W*（一个大写的 W）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0072/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0151 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 151 -->
+<!-- gw-type: body -->
+
+他说，他用来抵挡强迫症状（Zw）的防御套语，就是使劲说一声“可是”（Aber）。近来（才从 lun 起？）[注]却把重音挪了，念成 Abér。他原先给自己的解释是，那个轻得听不见的 e 防不住别的东西掺进来，这才把重音放错地方，好把 e 加强些。可是这会儿他忽然想到，abér 会不会是要说 Abwehr（防御）呢？那缺了的〔W〕，不就在 Wlk 里吗[注]？
+
+> [注] 打字稿括号里作 *erst seit lun?*，*lun* 所指不明。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-37.jpg)这里似可读作 *Kur*，即“从开始治疗才这样的吗？”弗洛伊德后来在刊出的病例里说，*Abwehr*（防御）正是病人听他谈精神分析理论时学来的词（GW VII，第 442–443 页）。
+
+> [注] 通常读 *áber*，重音在第一个音节。他把重音移到第二个音节，念成 *abér*，听来便向 *Abwehr* 靠近了。打字稿在 *das fehlende*（缺了的）之后空出一格，手稿这里写有 *w*。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0072/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0152 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 152 -->
+<!-- gw-type: body -->
+
+他说，在一个幸福的时刻，他曾施了魔法似的，把一样东西牢牢封在 Glejsamen 这句套语里，好让它从此一直作数，永不改变。这句套语固然已经维持了相当长的时间，到底还会遭到敌人的袭击，也就是会反转为对立面。因此他力求把它再缩短些，不知什么缘故，竟拿一个简短的“We”来代替它[注]。
+
+> [注] 按弗洛伊德的解释，*Glejsamen* 里的 *s* 来自吉塞拉（Gisela）的名字。把这个 *s* 移到祷词结尾的 *Amen*（阿门）前面，就拼出了 *Samen*（精液）。这里替代整句咒语的短音，打字稿写作 *We*，[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-38.jpg)则可读作 *Wie*。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0072/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0153 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 153 -->
+<!-- gw-type: body -->
+
+他说，R[注] 对应的是 vielka＝老。此外，这还使他想起上学时的焦虑。每逢考到姓氏以 K 开头的同学，就快轮到他这个 L 了。这样说来，倘若 K 排在 L 后面，轮到 K 时 L 已经过去了，那就合了他的一个心愿。
+
+> [注] 打字稿开头作 *R*，下文却一直在说 *K*。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-38.jpg)段首这一笔难以辨明。字母表里先 K 后 L，梦里的 *Wlk* 却把他的姓氏首字母 L 排到了 K 前面，所以下文的联想支持把段首也读成 *K*。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0072/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0154 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 154 -->
+<!-- gw-type: body -->
+
+治疗中的移情大为减弱[注]。他很怕碰上我的女儿。他毫无顾虑地告诉我，他有一只睾丸留在了腹腔里，性能力却好得很。梦里，奥匈帝国陆军第 4 步兵团的一名军人（Deutschmeister）向他敬礼，军衔标志只佩在一边，右边（R），那边的 3 颗星里还有一颗已经耷拉下来了[注]。由此又想到同表亲那次手术的相似之处。
+
+> [注] 打字稿作 *lasten sehr nach*，[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-38.jpg)可读作 *lassen sehr nach*（大为减弱），译文从这一读法。
+
+> [注] *Deutschmeister* 在这里指[奥匈帝国陆军第 4 步兵团](https://www.deutschmeisterbund.at/tradition-verpflichtet/geschichte-deutschmeisterregiment/)的军人。这个团以德意志骑士团团长的称号 *Hoch- und Deutschmeister* 为名。军衔标志只有一边，又有一颗星垂了下来，同上文一只睾丸没有降下的叙述相呼应。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0072/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0073/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0155 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 155 -->
+<!-- gw-type: body -->
+
+12 月 12 日　那些肮脏的移情还在继续，他说后面还有。原来他是个鼻子极灵的人，年轻时单凭气味就能认出衣裳是谁的。在他闻来，一家人有一家人的气味。女人头发的气味能直接给他快感。还看出，他是因一场自己并未意识到的斗争（ubw. Kampf）而病倒的，如今又在移情中重演了这场斗争。他把对表亲的爱移到女裁缝身上，现在又让女裁缝同我的女儿争起来，我女儿在这里算是一门既有钱又有地位的好亲事。同女裁缝在一起，他的性能力好极了。今天敢向母亲发难了。一段极早的回忆，母亲躺在沙发上，直起身来，从裙子底下取出一样黄东西，搁在椅子上。当时他想去摸，心里又怕得发毛。后来在他的回忆里，那东西成了分泌物。由此引出了一幕移情。各式各样叫人恶心的分泌物汇成汪洋大海，我家里的女人个个都在这海里窒息而死。他原以为女人个个都有恶心的分泌物，后来在同他有过关系的两个女人身上都没发现，吃惊极了。母亲过去患过下腹部的病，现在阴部有股难闻的气味，叫他恼火得很。她自己也说，不勤洗澡身上就发臭，可她又舍不得那么常洗。他听了大为惊骇。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0073/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0156 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 156 -->
+<!-- gw-type: body -->
+
+讲了两则有趣的孩子故事。一个五六岁的小姑娘，一心想看圣尼古拉，就装睡，结果看见爸爸妈妈把鞋子和长袜塞满了苹果和梨。早晨她告诉家庭女教师，“根本没有什么圣尼古拉，那是爸爸妈妈干的。从今往后我什么都不信了，送子鹳我也不信了，那也是爸爸妈妈干的。”[注]
+
+> [注] 12 月 6 日是圣尼古拉节。奥地利有在节日前夜给孩子送礼的习俗，孩子们以为礼物是圣尼古拉（Nikolo）悄悄送来的。大人又告诉孩子，小宝宝是鹳送来的。小姑娘先说 *das machen Pa und Ma*（那是爸爸妈妈干的），指的是放礼物。再说 *das machen auch Pa und Ma*，多了一个 *auch*（也），生孩子也归到爸爸妈妈头上了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0074/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0157 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 157 -->
+<!-- gw-type: body -->
+
+另一个讲的是他七岁的小外甥[注]，胆子小极了，怕狗，挨了爸爸的数落。“要是来了两条狗，你怎么办？”——“两条我倒不怕。它们你闻闻我的屁股，我闻闻你的屁股，闻个没完，人家早就趁这工夫跑掉啦。”
+
+> [注] 德语 [*Neffe*](https://www.duden.de/rechtschreibung/Neffe) 既可指外甥，也可指侄子。兰策尔前面说过，弟弟当时正在议婚，这里暂译“外甥”。笔记没有交代孩子的父母是谁。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0074/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0158 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 158 -->
+<!-- gw-type: body -->
+
+12 月 14 日　他同那姑娘处得很好，喜欢她的自然大方，跟她在一起性能力也很强。这时他比较容易把那些强迫念头（Zw Einfälle）说出来了。从这些念头里可以看清，他心里有一股朝着母亲的敌意，如今却对母亲体贴得过了头，借此来对付自己的敌意。这股敌意来自母亲管教他时对他的责备，尤其是怪他不爱干净。母亲打饱嗝的事。他自称 12 岁（12 J.）时曾抱怨，叫父母弄得饭都吃不下了[注]。
+
+> [注] 打字稿作 *wegen Eltern*（因为父母）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-39.jpg)这里也可读作 *wegen Ekels*，即“恶心得吃不下饭”。同[下页手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-40.jpg)“父母之间的争执”（*Zwist der Eltern*）里的 *Eltern* 相比，这里的词尾更像一个 *s*，尚难确定。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0074/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0159 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 159 -->
+<!-- gw-type: body -->
+
+12 月 16 日　同他的女裁缝在一起时，他想，“每性交一次，就给表亲一只老鼠。”[注]可见老鼠是可以计数的。这句话是友好和敌对两股倾向妥协的产物。a）每一次这样的性交，都给他日后同表亲性交铺了路。b）每一次性交又都是存心同表亲作对，想要惹她生气。——
+
+> [注] 这句话省了动词。*der Cousine* 既可解作“表亲的”，也可解作“给表亲”。下文说他这样做有意惹恼表亲，可见他是把同女裁缝的性交一笔笔记在了表亲账上。11 月 29 日也有这样的算法，“每一古尔登——一只老鼠。”
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0074/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0075/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0160 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 160 -->
+<!-- gw-type: body -->
+
+他的病象由清楚的有意识（bw.）观念、幻想、谵妄和强迫念头，以及移情构成。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0075/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0161 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 161 -->
+<!-- gw-type: body -->
+
+说到老鼠的故事，还有一桩可怕的经历。他还没病倒以前，有一次在父亲墓前，看见一只像老鼠的动物一闪而过。是那里常见的一种鼬鼠。很有理由推想，他当时以为这畜生刚在父亲那里饱餐了一顿[注]。人死后怎样继续存在，在无意识（Ubw.）里，他的想法同古埃及人一样，是彻头彻尾唯物的。还有一桩相应的错觉。听内梅泽克上尉（Hptm. N.）讲了老鼠的事以后，他看见眼前的地面隆起，仿佛底下有只老鼠。他拿这当了个预兆，一点也没觉察这两件事的联系。
+
+> [注] “在父亲那里”（*bei seinem Vater*）吃了顿饭，听来仿佛到父亲家里做客。弗洛伊德在刊出的病例中明说，那畜生刚从父亲坟里钻出来，拿父亲的遗体饱餐了一顿。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0075/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0162 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 162 -->
+<!-- gw-type: body -->
+
+12 月 19 日　他为什么吝啬，清楚了。他深信，父亲为了物质上的好处，抛下自己的心上人，娶了母亲。这份确信或许可以从母亲的一句暗示中找到根据。母亲话里透出的意思是，她同萨博尔斯基家有这层关系，比带一份嫁妆来还值钱[注]。有了这份确信，再加上记得父亲当兵时的窘境，他就憎恨贫穷，因为贫穷会逼人干下这样的罪行。他对母亲的轻蔑也由此得到了满足。可见，他攒钱，是为了免得有朝一日不得不背弃自己的爱情。同样，他把钱一概让给母亲，因为他什么也不愿从她那里拿。钱是她的，这钱不会带来福气。
+
+> [注] 打字稿作 *Mitgefühl*（同情）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-39.jpg)这里可读作 *Mitgift*（嫁妆），同上文父亲为了物质利益娶妻的说法相合，译文从这一读法。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0075/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0076/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0163 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 163 -->
+<!-- gw-type: body -->
+
+他认为，自己天性里一切不好的地方都从母亲那一边得来。外祖父是个粗暴的人，虐待妻子。——他的兄弟姊妹都经历了一场大变化，从淘气的孩子变成十分规矩的人，弟弟变得最少。暴发户气。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0076/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0164 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 164 -->
+<!-- gw-type: body -->
+
+12 月 21 日　他在举止上和治疗中的移情上，都认同于母亲。举止方面，白天说些蠢话，想方设法要对每个兄弟姊妹都说句不中听的话，又挑姨母和表亲的不是。移情方面，心里想，他要说他听不懂我的话。又想，“给这癞皮鬼 20 克朗就够了。[注]”等等。他说起表亲一家时，用的话跟母亲一字不差。他举出这一点，证实了这个构拟。很可能他在批评父亲时也认同于母亲，父母之间的争执就这样在他心里继续下去。他讲了一个（从前做的）梦，在这个梦里，他把自己恨父亲的理由同母亲恨父亲的理由直接并列起来。“父亲回来了，他一点也不觉得奇怪（可见愿望有多强）。他真是欢喜极了。母亲埋怨说，‘海因里希，你怎么这么久也不给个信儿？’他想到，这下可得省着点儿过日子了，家里添了一个人。”他这么想，是为了报复。他听说，他出生时父亲绝望极了，每回家里添孩子，父亲都这样。背后还有一层，父亲喜欢让人求他，仿佛有心滥用自己的权力。其实，家里一切都得由他给，这件事本身就给他带来享受，也许他只是想尽情享受一番。母亲那句话跟她讲过的一件事有关。有一回她在乡下，父亲很少写信，以至于她亲自跑到维也纳来看他究竟怎么了。可见她是在埋怨父亲冷落了她。
+
+> [注] Parch 是意第绪语 פּאַרך（parkh），本指头癣，也用来骂人卑劣可憎。病人盘算付诊费时，心里冒出了这句骂医生的话。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0076/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0077/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0165 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 165 -->
+<!-- gw-type: body -->
+
+12 月 23 日　St. 医生新近病倒了，他大受震动。St. 医生的性情跟父亲相仿，是个粗豪正直的人。眼下他经受的，跟当初父亲自己生病时差不多。两人得的病也一样，都是肺气肿。痛苦藏在心里，其间也杂有报复之意。这一点他从自己的幻想里看得出来，在那些幻想里，St. 已经死了。他想报复 St.，也许是因为家里人有很长一段时间总怪 St. 当初没有极力劝父亲退下来歇歇。老鼠那道制裁也转到 St. 头上了。这时病人想起一件事。父亲去世前几天，St. 说自己身体也很糟，要把诊治的事交给克赖斯勒医生。显然，父亲的病已经没救了，两人又是至交，St. 实在受不了这打击。那时病人心里想，“船要沉，老鼠就跑了。”[注]——他有个念头，他能凭自己的愿望害死 St.，也能叫他活下去。也就是觉得自己是全能的。他当真以为，他曾有两回凭自己的愿望保住了表亲的性命。一回是去年她失眠的时候，他通宵不睡，她果然头一夜就睡得好些了。另一回是在她发病期间，每当她快要昏过去时，他总能说几句她准会感兴趣的话，使她保持清醒。她即使已经昏昏沉沉，也还会对旁人的谈话有反应。他这全能的观念从哪里来？我想，来自家里头一回死了人那件事——卡米拉的死。对于这件事，他留下了三段记忆。他把第一段订正了一下，又添了些细节。他看见有人把她抱到床上去，抱她的不是爸爸。那时大伙儿还没承认她病了，因为爸爸在骂人，有人把她从父母床上抱走。原来她早就在嚷累了，可一直没人理会。有一回 St. 医生给她检查，脸色都变白了。他诊断出她患了癌症（？），后来她果然死于这个病。我正在探讨，什么情形下他会觉得自己对卡米拉的死负有罪责。几种可能还没谈完，他却从另一头接上了话。他先前一直没记起自己有过全能的观念，这一点也使接下来这件事显得很有意味。他 20 岁时，家里有个女裁缝，他好几次向她求欢，其实并不喜欢她，因为她太需要人爱了，老是抱怨没人喜欢她。她简直逼着他向她保证他是喜欢她的。他一口回绝了，她绝望极了。几个星期以后，她从窗口跳了下去。要是他肯跟她相好，她就不会这么做了。可见，只要一个人有本事使另一个人*幸福*，他给对方爱，或是不给对方爱，都能显出自己的全能来。
+
+> [注] “船要沉，老鼠就跑了”（Die Ratten verlassen das sinkende Schiff）是德语俗语，讥讽人在朋友落难时弃之而去。病人刚说到老鼠那道制裁也落到了 St. 医生头上，就想起自己当年已经拿“老鼠”比过这位医生。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0077/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0078/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0079/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0166 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 166 -->
+<!-- gw-type: body -->
+
+第二天，他说，他觉得奇怪，这件事揭开以后，他怎么一点也不懊悔呢？不过，依他看，他早就懊悔过了。[注]（好极了！）现在他想按先后次序讲讲自己的强迫表象是怎样发展起来的。
+
+> [注] 打字稿在 schon（已经）后打作 ck，意思不明。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-41.jpg)这里疑作 da。sie 指前面的 Reue（懊悔），即这种懊悔早已有了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0079/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0167 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 167 -->
+<!-- gw-type: body -->
+
+头一个是在 1902 年 12 月。他忽然想到，自己非得限期去应考不可，期限是 1903 年 1 月，他也果然去考了。（这以前，一位女长辈去世，他以为有人说父亲的坏话，为此自责了一阵。[注]）这是事后才补上的一番用功，他自己很明白。过去，父亲老为他不用功而伤心。他的念头是，父亲要是还活着，他这样懒散就会让父亲受苦，现在也还是一样。我给他指出，整个神经症都有这么一个前提，就是他竭力不肯承认父亲已经死去的现实。1903 年 2 月，一位他并不在意的叔辈亲属去世，他的自责又发作了，怪自己在那一夜睡了过去。他绝望极了，起了自杀的念头，想到自己也会死又不寒而栗。“死”究竟是什么意思？仿佛只消把这个词念一遍，词本身就该告诉他了。[注]看不见，听不见，什么也感觉不到，那该多么可怕！他压根儿没觉察这里推论错了。他认定一定有个彼岸，人一定是不死的，这才把自己从这些念头里解救出来。1903 年夏天，坐船横渡蒙德湖时，他忽然想投水。那时他和奥尔加去看了波拉克医生，正在回来的路上。奥尔加爱上了这位医生。他琢磨着自己肯为父亲做些什么，起先冒出个假设，“要是非得你跳进水里去，他才不会出事呢？”紧接着就成了要他真跳下去的命令。父亲临死前，他也曾考虑过，为了救父亲，自己肯不肯把一切都舍掉。两次的想法连措辞都相仿。大概由此又拿父亲跟表亲作了比较。这年夏天，表亲已是第二次待他不好了。他当时怒不可遏，记得有一回躺在沙发上，忽然想，“她是个婊子。”这念头把他自己吓了一大跳。他已经不再怀疑，自己对父亲也怀过这样的怒气，也得为此赎罪。那时，他所担心会出事的人就已经一会儿是父亲，一会儿是表亲了（婊子＝大概是拿她跟母亲相比）。这样说来，命他跳水的那个念头只可能是从表亲这一头来的，他是个情场失意的人。
+
+> [注] 1909 年发表的病例在这里补叙了丧家的谈话（《全集》第七卷第 399 页）。死者的丈夫哀叹，别的男人什么都肯享受，自己一辈子只为妻子活着。病人以为这话影射父亲对婚姻不忠，丧偶的亲属却坚决否认。下文“那一夜”指父亲临终那一夜。
+
+> [注] 打字稿作 Lauf des Wortes（这个词说出来的过程），[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-41.jpg)末字母疑为 t，即 Laut des Wortes（这个词的声音）。病人仿佛要从 sterben 的读音里听出死是什么滋味。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0079/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0080/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0168 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 168 -->
+<!-- gw-type: body -->
+
+12 月 27 日　从头讲起，先订正一处。1902 年 12 月，他向朋友吐露了自己的种种自责，1 月去考了试。当时还没给自己定下非考不可的期限，这一点他先前记错了。直到 1903 年才有这么个期限，定在 7 月。春天里，他自责得很厉害（打哪儿来的？）。从一个细节上找到了答案。他忽然双膝跪倒，又找回了虔敬之心，决心相信有彼岸，人死而不灭。这样说来，跪下就是要信基督教。他骂表亲是婊子以后，在翁特拉赫进教堂去，也是这个意思。父亲自己从来不肯受洗，却又很遗憾，祖先没替他省掉这件讨厌的事。他常对儿子说，儿子要是想做基督徒，他决不拦阻。那么，当时是不是有个信基督教的姑娘出来跟表亲竞争？没有。萨博尔斯基一家是犹太人吧？是的，还是很虔诚的犹太人。只要他一受洗，S. 家那一头不管有什么打算，都得作罢。这样看来，他下跪一定是为了反对 S. 家的计划，他也一定在下跪那一幕之前就知道了这个计划。[注]他以为没有，不过也承认有一点他拿不准。他说记得清楚的是这件事的结局。他同后来的妹夫（也是他的表亲）雅克·Fr. 一道去拜访 S.，在那里商量过一个办法，让他做见习律师，让 Fr. 做执业律师，两个人在牲畜交易场附近开业。那一回，Fr. 很是侮辱了他一番。谈话间有这么一句，“眼下你只管赶快把书念完。”母亲早在几个月前就把这计划告诉了他，还是大有可能的。
+
+> [注] “之前”据[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-42.jpg)的 vor，打字稿作 von。要是下跪已经是对婚事的反抗，他就得在下跪以前知道家里要他娶 S. 家的女儿。这里追问的正是他何时得知这件事。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0080/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0081/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0169 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 169 -->
+<!-- gw-type: body -->
+
+他接着讲，1903 年这年春天，他的功课念得很不好。他把功课分配好了，却只在晚上用功，念到夜里十二点、一点钟，随后又一连看上几个钟头的书。他自己也完全弄不懂这是怎么回事。这里他插进来一句，大约在 1900 年，他发过誓，永远不再手淫。这是他记得自己发过的唯一一个誓。可是这段日子，他看完书以后，常常还要把前厅和厕所照得通亮，把衣服脱个精光，站在镜子跟前端详自己。他老担心自己的阴茎太小[注]，这么一番摆布，阴茎多少会勃起一点，他这才放了心。有时他还把镜子放在两腿之间。那时他还常有一种错觉，以为外面走廊上有人敲门，是父亲要进家门来。要是不给父亲开门，父亲就会当作这是家里人不要他的表示，转身又走了。父亲还会来敲好几回门。他老是这么闹，后来想到这些念头的病态，自己都害怕了，便把两件事联系起来，“我要这么做，父亲就会遭殃。”他这才摆脱了这些念头。所有这些事，彼此不相干，也都叫人摸不着头脑。只消作个假定，头绪就理出来了。他出于迷信，指望父亲在夜里十二点到一点之间[注]来看他，便把功课挪到夜里做，好让父亲撞见他正在用功。接着他又歇一歇，怕父亲来的时辰不准，还多等了一会儿。[注]然后他就去做一件他自己也认为可以代替手淫的事，存心跟父亲作对。头一点他证实了。他说，提起敲门声[注]，他觉得这里仿佛还牵连着一段模模糊糊的童年记忆，可怎么也想不起来。
+
+> [注] 打字稿作 nie（从不），[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-42.jpg)这里可读作 Sorge um zu kleines Glied（担心阴茎太小），下文说稍有勃起就使他安心，也与此相合。
+
+> [注] 1909 年发表的病例称这一小时为 Geisterstunde，即鬼魂出没的时辰。父亲生前常为儿子不用功而伤心。父亲死后，儿子一面想让父亲看见他用功，一面又做出一件会惹父亲生气的事（《全集》第七卷第 425 至 426 页）。
+
+> [注] 打字稿在 eingeschobener 后留白，铅笔注“S. 42 Manuskript”（见手稿第 42 面）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-43.jpg)这一行末疑作 Erholung u abwarten（歇一歇，等一等），末一词尤其难辨，译文暂依此读。
+
+> [注] 打字稿在 beim 后又留白，铅笔注“s. o.”（见上）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-43.jpg)此处可辨作 Klopfen（敲门声），与同面首行写到父亲来敲门的字形相合。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0081/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0082/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0170 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 170 -->
+<!-- gw-type: body -->
+
+6 月初或月中，动身去乡下的前一天晚上，发生了他同表亲告别的那一幕。当时表亲和康里德一道回家来，他以为她装作不认得他。到翁特拉赫的头一个星期，就有了透过更衣室的缝隙偷看那件事。他看见一个年纪很小的姑娘光着身子，一想到她要是发觉有人偷看，会受什么样的影响，就自责得痛苦万分。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0082/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0083/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0171 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 171 -->
+<!-- gw-type: body -->
+
+这里，他按部就班地追述往事，把眼下别的事全都挤掉了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0083/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0172 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 172 -->
+<!-- gw-type: body -->
+
+12 月 28 日。饿了，给他吃了点东西。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0083/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0173 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 173 -->
+<!-- gw-type: body -->
+
+接上次。在翁特拉赫的强迫症状。他忽然起了个念头，非得瘦下来不可。于是他吃饭便早早离席，甜面点[注]自然不吃了，径自到太阳底下去跑，跑到浑身是汗才停下来，歇一歇又跑一段，连上山也这么跑。到了一处陡坡上，他起了个念头，想从那儿跳下去。跳下去当然就没命了。由此记起当兵的事。服志愿兵役时，他爬起山来很吃力。一次冬天在埃克塞尔山演习，他落在后头，便幻想表亲正站在山顶等着他，想借此给自己鼓劲。可没起作用，他还是一再掉队，最后跟那个走不动的兵凑到了一处。说起当兵那阵子——父亲死的那一年——他说，最初的强迫念头那时全是假设。“要是你现在干出点违抗上级的事来呢？”他给自己设想出种种情形，仿佛要量一量自己对父亲的爱有多深。要是他正在队伍里行进，父亲就在对面倒下去，他会不会出列跑过去扶住他？（想起父亲领了彩金又跑着去追队伍的事[注]。）这幻想是在他随队从兵营开出来，路过自家门前[注]时起的。当时他被禁足在兵营里三个星期，父亲死后开头那几个难熬的星期里，他一直没见到家里人。他在军营里过得不好，无精打采，什么也干不好。有个中尉总是辱骂他们，有几个跳跃动作做得不到家，就拿军刀的平面抽他们。他记得，有一回他鼓起勇气，对那人说，“中尉先生，不动刀也行。”那人一下子泄了气，随后却走近他，说，“下回我带皮鞭来。”那时候，他有满肚子怒火要按下去，常幻想向中尉挑战，跟他决斗，后来还是作罢。从一方面说，他倒庆幸父亲已经不在了。父亲是个老兵，知道了准会很伤心。父亲也替他拉过关系。他把军官名单告诉父亲，父亲从中认出一个熟悉的姓来。原来有个军官是父亲从前一位老长官的儿子。父亲便给那位老长官写了信。说起那位老长官，还有这么一段故事。有一次，奥伦堡[注]积雪挡了道，火车进不了站。他父亲给犹太人一人一把铁锹，谁不肯干就不许谁进市场。当年那位军官正在当地当专员，走上来对他说，“好样的，老战友，这事你干得好！”父亲答道，“你这坏蛋，现在我帮了你的忙，你就叫我老战友了。当初你可不是这么待我的。”
+
+> [注] 打字稿作 Mahlspeise。手稿此处可读作 Mehlspeise，1909 年刊本说他还没等上甜面点（Mehlspeise）就离了席。
+
+> [注] 前面记过，父亲当兵时买彩中了两个号码，行军途中领了钱，跑去追赶队伍，弹药袋里的钱叮当直响。这里想到的是父子俩各自为什么离队，又怎样跑起来。
+
+> [注] 打字稿这里作 an Haufe，下文中尉说“下回我带皮鞭来”又作 bringe in。头一处依[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-43.jpg)读作 an Hause（经过家门），后一处依[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-44.jpg)读作 bringe ich（我带来）。
+
+> [注] 打字稿的地名作 Orenburg，照译。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-44.jpg)此处也可能是 Preßburg（普雷斯堡），[西译本](https://www.psicopsi.com/sobre-la-teoria-contin-5/)作 Presburgo。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0083/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0084/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0085/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0174 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 174 -->
+<!-- gw-type: body -->
+
+（看得出，他想靠跑步讨父亲欢心。）表亲那一回不肯认他，这事在翁特拉赫还引起了别的强迫症状。说话强迫。平日他跟母亲很少说话，可那时候一起出去散步，他强迫自己从一处走到另一处，一路上跟她说个不停，净说些没意思的话。他自己说得更笼统些，不过看他举的例子，显然是从母亲起的。寻常的计数强迫。譬如说，非得在雷鸣和闪电之间数到四十或五十。一种保护强迫。他同表亲坐船，刮起了大风，他非得把自己的帽子给她戴上。这对他简直就是一道命令，不能让她出一点事。非听懂不可的强迫。他逼着自己把人家对他说的每一个音节都听得一清二楚，仿佛不然就得丢掉一大笔财宝似的。于是老问，“你说什么来着？”人家重复一遍，他又觉得头一遍可不是这么说的，闹得很惹人烦[注]。
+
+> [注] 打字稿作 lustig（快活的），手稿可读作 lästig（惹人烦的）。1909 年刊本说，他弄得家里人个个都受不了他。这里从手稿。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0085/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0175 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 175 -->
+<!-- gw-type: body -->
+
+这些事得联系着表亲来排一排先后。说她不肯认他，她给他解释过，自己只想护着他，免得他在康里德面前出丑。这一解释，情形必定全变了。保护强迫显然是悔恨和赎罪。非听懂不可的强迫也得追溯到她，原来对他那样宝贵的是她说的话。果然，表亲来以前，他还没有这种强迫[注]。这样，后来为什么对谁说的话都如此，也就容易明白了。照此看来，其他几种强迫都出在跟表亲把话说开以前。他回想了一下，情形果然如此。那么，遇上雷雨就焦急地数数，也就有了问卜的意味，透露出他对死亡的焦虑，他究竟能活到几岁？这样看来，顶着太阳奔跑，也多少有点因失恋而自杀的意味。这些他一一证实了。动身去翁特拉赫以前，他告诉朋友林格，这一回他有种异样而又确凿的预感，自己再也回不了维也纳了。他从小就有过明明白白的自杀打算。譬如在学校里得了坏分数，得带回家去，他知道父亲会伤心。可是有一回，他十八岁那年，姨妈来做客。姨妈的儿子在一年半以前开枪自杀了，据说是为了失恋。他想，姨妈的儿子当年热恋过海德维希，恐怕到头来还是为了她。这位姨妈看去那么可怜，整个人都垮了。他暗自发誓，今后无论出了什么事，哪怕是失恋，为了母亲他也决不自杀。他说，他跑完步回到家，姐姐罗莎莉就对他说，“恩斯特，你瞧着吧，早晚有一天你要中风的。”
+
+> [注] 打字稿把 Cousine（表亲）提前了，后面又悬着一个 der。据上下文暂按 vor der Zeit der Ankunft der Cousine（在表亲到来以前）读。前一句说他看重表亲的话，所以这里的“这种强迫”专指非听懂不可。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0085/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0086/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0176 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 176 -->
+<!-- gw-type: body -->
+
+可是，倘若把话说开以前那些冲动都是要自杀，那就只能是自我惩罚，因为他盛怒之下盼过表亲死。我把左拉的《生之欢乐》[注]给他读。他又说，表亲离开翁特拉赫那天，他看见路上有块石头，就幻想她的马车会给石头绊一下，她会受伤。于是他把石头搬开。十分钟后[注]他转念一想，这真是胡闹，又走回去，把石头放回原处。可见在这里，对表亲那股怀有敌意的冲动也依然保存着，跟要保护她的冲动并存。
+
+> [注] 法文书名为 La Joie de vivre，1884 年出单行本。手稿写作 Joie de vivre，打字稿把末词打成了 viott。弗洛伊德在《性学三论》里也举过书中那位甘心舍弃一切的姑娘为例。这里他只记下把书给病人读，没有说选这本书的缘故。
+
+> [注] 打字稿作 10 Minuten（十分钟）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-45.jpg)疑作 20 Min（二十分钟），[西译本](https://www.psicopsi.com/sobre-la-teoria-contin-5/)也作二十分钟。1909 年发表的病例只说“几分钟后”。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0086/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0087/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0177 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 177 -->
+<!-- gw-type: body -->
+
+12 月 2 日[注]。因 St. 医生生病、去世而中断。他把这位医生当父亲看待，论私交也确实可以这么待他[注]。其间却露出种种敌意来。有盼他受鼠刑的愿望，追溯起来，是因为他做家庭医生，收过他们家的钱。出殡时，他把钱投进募捐箱，心里说，“有几枚硬币，就有几只老鼠。”他认同了母亲，甚至还找得出恨这位医生本人的理由。母亲就怪医生没有劝父亲歇手不再做生意。去墓地的路上，他脸上还带着那种奇怪的微笑，每回送殡，这微笑总叫他不自在。他还透露了一个幻想，St. 医生强奸了他的妹妹奥尔加（大概是因为医生能给她检查身体，他心生嫉妒）。随之而来的是一段回忆。奥尔加十岁时，爸爸有一回准对她干了什么不规矩的事。他听见屋里有尖叫声，随后爸爸走了出来，说，“这丫头的屁股简直是石头做的。”说来奇怪，道理他全明白，可要他相信自己真对父亲动过那么大的怒气，却丝毫没有进展。
+
+> [注] 这个日期在 12 月 28 日之后、1 月 2 日之前。打字稿作 2.XII.，手稿也可读作 2 Dez.。实际日期存疑，照原记译出。
+
+> [注] 打字稿在 behandelt 之后作 auch so kann nach persönlichen Beziehungen，句法残缺。这里暂把私人交往一语接到上文，医生在什么意义上像父亲，笔记没有说清。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0087/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0088/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0178 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 178 -->
+<!-- gw-type: body -->
+
+接着是一个移情幻想，究竟接的是哪一点，还不清楚。在两个女人——我的妻子和母亲——之间，有一条鲱鱼绷得紧紧的，从一个的肛门一直伸进另一个的肛门。后来有个小姑娘把鱼一剪两半，那两截也就掉了下来（仿佛是给剥出来的）[注]。说到这儿，起初他只肯承认，他一点也不爱吃鲱鱼。上次给他吃东西时就有鲱鱼，他碰也没碰。小姑娘是他在楼梯上见过的一个，他当她是我的女儿。
+
+> [注] “剥出来”（ausgeschält）一语在 1 月 3 日的笔记里又出现了。病人说小姑娘就是弗洛伊德的学问，把他的念头从伪装里“剥出来”（ausschält）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0088/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0179 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 179 -->
+<!-- gw-type: body -->
+
+1 月 2 日。（直接）他今天下午[注]听罗莎莉约他一道去看戏，竟发了那么大的火，自己也觉得奇怪。他当即盼着她受鼠刑，接着就犯了疑，究竟该不该去？两个主意，到底拿定哪一个才算对强迫让了步？她这一来，搅了他跟女裁缝的约会，也耽误了他去探望生病的表亲。顺便说一句，他说的时候用的就是这几个字。他今天心情不好，大概是为表亲生病的缘故。随后他说自己只有些琐事可讲，我今天倒可以跟他讲不少。他一面盼着罗莎莉受鼠刑，一面就觉得有只老鼠在咬自己的肛门，还看得活灵活现。我把这跟另一件事联系起来，老鼠这回又有了新的解释。他不是生过虫吗？给他用过什么药？[注]没给他灌过肠吗？——当然也灌过，他想他还记得。——那他大概抗拒过这种处治，因为背后藏着一种受了压抑的快感。——抗拒过，他也信。——在那以前，他准有一阵子肛门发痒。那条鲱鱼的事很叫我想起这几回灌肠来。（他先前有过这么一句，“都快从嗓子眼儿里长出来了”[注]。）别的虫，譬如绦虫，照当时的治法要给人吃鲱鱼的，他就没生过吗？至少总听说过吧？——这倒没有。不过他接着又想起有关虫的事。（有一回在慕尼黑，他在自己的大便里发现一条又大又圆的虫。在那以前，他做了个梦，梦见自己站在跳板上，跳板带着他打转。那就是虫子蠕动的样子。他每回一醒来，立刻就急着要大便。）十岁时，有一回看见一个表兄弟大便，那人指给他看，大便里有条大虫。恶心得厉害。接着他讲了一件事，据他说，平生再没受过那么大的惊吓。大约六年前[注]，母亲有只原来装饰帽子的鸟，是填了东西撑起来的。他借来玩，手里拿着鸟，一跑，鸟的翅膀也动了起来。他以为鸟又活了，吓得把它扔了。我想到这跟姐姐的死有关系。那一幕肯定要晚些。我提醒他，那回他信鸟会复活，后来也就更容易让父亲复活了。他没反应，我换了个解释，说那是在自己的手的作用下勃起。跟死的联系我也找到了。在他那段“史前”时期，有人吓唬过他，摸自己，把阴茎弄勃起了，就会死。他又把姐姐的死归到了手淫上。这一回他略有响应。他确实觉得奇怪，从小就饱受勃起之苦，怎么到了青春期竟一次手淫也没弄成？有个场面他自己就记得，勃起了，给母亲看。他把自己的性生活总说了一遍。对鲁道夫小姐和别的女人，看看也就满足了。每回想到一个令他动心的女人赤裸的样子，就勃起。他清清楚楚记得女浴场里两个姑娘，一个十二岁，一个十三岁。他那么喜欢她们的大腿，心里明白地盼着自己也能有个大腿这么漂亮的姊妹。随后是一段跟朋友们在一起的同性恋时期，可从来没有彼此触摸，只是互相看，最多不过是想摸。看对他就代替了摸。我提醒他想想夜里温完书以后照镜子的那一幕。照我给他的解释，他为了讨父亲欢心而读书，读罢又跟父亲赌气，故意手淫，恰好像“愿上帝保佑他”后面紧跟着一个“不”字[注]。这些联系，我们就先搁在这儿。他这会儿讲起在慕尼黑做的那个虫梦，随即又讲到他早上大便来得多么急。这又跟鲱鱼的移情幻想接上了。说到那个小孩，凭着一股天才劲儿，玩似的把难题解决了，他便想到米齐·佩尔穆特尔。那是个很讨人喜欢的小姑娘，他跟她家来往时她才八岁，他自己还没拿到博士学位。早上六点动身去萨尔茨堡。他很不痛快，知道自己不一会儿就得大便。等便意真来了，他借故在一个车站下车，倒还赶得上火车，可临了看一眼自己的衣着齐整了没有[注]，偏给 P. 太太撞见了。从这时起，这一天里他在这位太太跟前丢尽了脸。接着他想到一头公牛，就打住了。又一个联想，据他说跟这不相干。在施韦宁格和哈登的讲演会上，他遇到当时十分敬仰的约德尔教授，教授甚至还跟他攀谈了几句。他明明知道，“约德尔”可就是“公牛”呀[注]。当年舍恩坦写过一篇报纸小品，写他做的一个梦。他一个人既是施氏，又是哈氏，就这么回答着人家提给他的问题，直到有人问他，鱼为什么不长毛。他急出一身冷汗，好不容易才想出个答复来，说，“大家都知道，鳞屑[注]多妨碍头发生长呀，所以鱼就长不出毛来。”这下，移情幻想里的鲱鱼就有了着落。先前有一回，他讲到他的姑娘趴着，从后面看，阴毛露在外头。我惋惜现在的女人都不费心料理这些毛，说这样不好看。于是他就替这两个女人操心，让她们身上一根毛也不长。
+
+> [注] 打字稿作 p.m.（下午）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-46.jpg)此处疑作 v. m.（vormittags，上午），[西译本](https://www.psicopsi.com/sobre-la-teoria-contin-5/)也作上午。
+
+> [注] 打字稿在问话和下句“没给他灌过肠吗”之间留白，铅笔注“S. 45”（第 45 面）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-46.jpg)相应处另有一个简短的答语，疑作 Zelteln（药片），[西译本](https://www.psicopsi.com/sobre-la-teoria-contin-5/)作 Pastillas（药片）。
+
+> [注] 德文 wächst ihm zum Halse heraus，字面是“从他的喉咙里长出来”。这句德语俗话是说“腻透了”。上文他说自己最讨厌吃鲱鱼，这里又留下一个东西从体内往外长的形象。接着便谈到肠里的虫。
+
+> [注] 打字稿作 Etwa vor 6 Jahren，通常指“大约六年前”。手稿把年份缩写成 J.，放在这段童年回忆里，[西译本](https://www.psicopsi.com/sobre-la-teoria-contin-5/)读成“还不到六岁的时候”。两种读法差别很大，这里照打字稿译。
+
+> [注] 10 月 11 日的笔记里，这一句祷告后面突然多出一个“不”，祝福立刻变作诅咒。为父亲读书和赌气手淫也按这个次序，一件才做完，下一件就把它翻了个面。
+
+> [注] 德语 Toilette 可以指梳洗穿戴，也可以指厕所。他下车是因为急着大便，回来时 P. 太太偏撞见他在查看自己的衣着，原文一个词就能叫人想到这两件事。
+
+> [注] 打字稿两处都作 Todt，接不上“公牛”。手稿可读作 Jodl，即约德尔，奥地利方言里 Jodl 又指公牛（Stier）。所以他说“跟这不相干”的联想，开头就把上句的公牛带回来了。教授当指维也纳大学哲学教授弗里德里希·约德尔。前后的 Schreninger、Hardm、Schönthau，译文也依手稿分别读作 Schweninger、Harden、Schönthan。
+
+> [注] 德语 Schuppen 既是鱼鳞，也是头皮屑。说它妨碍长头发，听着像说头屑，转眼却拿来解释鱼不长毛。Haare 又可以从头发说到体毛，后面就转到了阴毛。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0088/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0089/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0090/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0091/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0180 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 180 -->
+<!-- gw-type: body -->
+
+我母亲该是指……祖母，他自己从来没见过她，倒是想起了表亲的祖母。一家之事，由两个女人操持。我给他端来那份小点心时，他立刻就想到，是女人们预备的[注]。
+
+> [注] 打字稿只说“女人们”。手稿这里有个“二”字，说的是两个女人，跟上句当家的两个女人相应。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0091/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0092/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0181 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 181 -->
+<!-- gw-type: body -->
+
+1 月 3 日　要是老鼠就是虫子，那也就是阴茎了。我决定把这点告诉他。——这么说，他那道公式无非是力比多要求性交的一种表现，表达方式很古老（以为性交是从肛门进行的那种幼儿性理论[注]），一面是愿望，一面是愤怒。南部斯拉夫人那句说到肏屁股的骂人话，也有这样两面。今天，没等我开口，他就兴冲冲地告诉我，上回那个幻想他解开了。那个孩子就是我这门科学，神情轻松，游刃有余，微微一笑就显出天才来，解开了这道难题，把他的一个个念头从伪装里剥了出来，使那两个女人就此摆脱了他那些鲱鱼愿望。
+
+> [注] 打字稿括号内作 Binol Sexualth.，首词难通。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-48.jpg)这里可读作 kindl. Sexualth.，即 kindliche Sexualtheorie（幼儿性理论）。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0092/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0182 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 182 -->
+<!-- gw-type: body -->
+
+我告诉他，老鼠就是阴茎，把这两样东西联系起来的，一是虫子（他立刻插进一句“小阴茎”），一是老鼠尾巴——尾巴[注]。我刚说完，联想就潮水般涌上他的心头，彼此并不全有联系，大半来自这构成物中属于愿望的一面。先说在老鼠念头形成以前的一件事，他一向觉得这件事同它有干系。早在几个月以前，他在街上遇见一个女人，一眼就看出是个妓女，至少也是个跟同行的男人有了性关系的女人。见她笑得古怪，他起了个怪念头。表亲就在她肚子里，生殖器正好挨在这女人的生殖器后面，每逢性交，表亲也有一份。接着又想，表亲在她肚子里越胀越大，直把这人撑破。这自然只能是说，这女人就是表亲的母亲，莉娜姨母。接着又谈到这些把她说得比婊子好不了多少的念头，末了牵到她的兄弟阿道夫舅父。他当面骂过她，“瞧你扑这一脸粉，活像个婊子[注]。”这位舅父死得痛苦万状。有了抑制以后[注]，他就拿这件事吓唬自己，想了这些念头，也要受同样的惩罚。接着又是好些联想，说他早在有老鼠理论以前就直截了当地希望表亲跟人性交。有时那理论又采取这个形式，他非得亲自把老鼠放到她身上去不可。又谈了许多钱的事。说他从前的理想是随时都能性交，哪怕刚交媾过也能立刻再来。莫非他以为，正因为这样才挪到彼岸去的？父亲去世 2 年后，母亲告诉他，她曾在父亲坟前起誓，要在不久之内省吃俭用，把动用了的本金补足。他不信她起过誓，可是他自己所以节省，主要的动机就在这里。后来他又（照自己的方式）发誓，在萨尔茨堡每个月的花销不超过 30 古尔登[注]。再后来，他自己又拿不准当初有没有加那句“在萨尔茨堡”。这样一来，他就永远不能多花钱，也永远不能娶表亲了。（这和把姨母想成婊子的幻想一样，都出自对表亲怀有敌意的那股倾向。）随即又想到，只要表亲肯就这么委身于他，他也不必结婚。马上又有了反驳，那他每次性交就得像找妓女一样，拿出古尔登来付账。他就这样想到了自己那番谵妄的意思。有多少古尔登，就有多少只老鼠。（有多少根“尾巴”——多少回性交，就有多少古尔登。）
+
+> [注] Rattenschwanz 的后半截 Schwanz 是“尾巴”，也是阴茎的粗俗说法。末句再把同一个词变成复数 Schwänze，一根根数起来，既可数老鼠，又可数性交的次数。
+
+> [注] 叙述里用的是德语 Hure，舅父骂人时换成了意第绪语的 [Chonte](https://www.juedische-allgemeine.de/kultur/die-geheimnisvolle-chonte/)，都是“婊子”的意思。du puderst dich 说的是“你给自己扑粉”，[pudern](https://dictionary.cambridge.org/de/worterbuch/deutsch-englisch/pudern) 在奥地利口语里还可作粗话指性交。
+
+> [注] 打字稿作 Nach seiner Hemmung（有了抑制以后）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-48.jpg)这里似作 Nach seinem Zwang，若从手稿读，便是“依他那套强迫的办法，他就拿这件事吓唬自己”。
+
+> [注] 打字稿作 Post。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-49.jpg)在 nicht mehr als（不超过）之后似作 30 fl，fl 是古尔登的缩写，数额暂依此读。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0092/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0093/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0094/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0183 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 183 -->
+<!-- gw-type: body -->
+
+这整个婊子幻想当然是冲着他母亲的，起因是他 12 岁那年，那个男性表亲故意使坏，哄他说，他母亲是个婊子，也和婊子一样招手。母亲梳头时，他常去拉她那根如今已经细得很的辫子，管它叫“老鼠尾巴”[注]。——小时候有一回，母亲躺在床上，一动弹，不小心露出了屁股，他想，原来结婚就是彼此给对方看小屁股。和弟弟玩同性恋的游戏时，有一回两人在浴室里扭打，弟弟的阴茎正冲着他的肛门，把他吓了一大跳。
+
+> [注] 上一段的老鼠尾巴是 Rattenschwanz。说到母亲的辫子，他换用了另一个说法 Rattenschweif，后半截 Schweif 也指尾巴。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0094/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0184 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 184 -->
+<!-- gw-type: body -->
+
+此外还有许多解释不了的联想，也有些对我的敌意移情。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0094/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0185 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 185 -->
+<!-- gw-type: body -->
+
+1 月 4 日　心情愉快。又有一大批联想、移情等等，眼下我们暂且放着不解释。接着说到那个澄清了鲱鱼这桩诬蔑的孩子，也就是科学。他幻想自己踢了这孩子一脚，接着又打碎了父亲的窗玻璃。随之而来的是一件使他怨恨父亲的事。上中学时，第一堂宗教课他就没去上，赖又赖得那么笨，父亲很难过。他去告状，说罗伯特打他，父亲却说，“好，打得好，尽管踢他一脚。”另一桩踢人的故事牵涉到施泰因贝格医生。他现在的妹夫雅克·Fr. 当初在奥尔加和施医生的女儿之间犹豫了很久，那位小姐现在姓韦尔纳。眼看非拿主意不可了，人家请病人去一道商议。他出主意说，姑娘既然爱雅克，干脆当面问他，到底愿不愿意。施医生说，“好，你爱他，我也赞成。可你要是今儿晚上（约会回来）能让我在你的鞋底上看见他屁股的印子，爸爸就亲你一下。”施医生一点儿也不喜欢雅克。病人忽然又想到，这件婚事跟自己在萨尔茨堡受的诱惑大有关系。施医生[注]娶的是萨博尔斯基家的女儿，倘若雅克娶了他女儿，能得到这家资助的就只剩他一个人了。又谈到妹夫雅克，说雅克很吃他的醋。昨天和姊妹们闹了几场，雅克直截了当地说，连家里的女仆也这么讲，奥尔加爱他＝吻他，活像吻情人，哪像吻哥哥。他自己昨天和妹妹在另一间屋里待了一会儿，出来对妹夫说，“喂，打现在起再过 9 个月，要是奥尔加生个孩子，你可别以为是我的。我是清白的。”他说，自己已经想到，他非得表现得十分卑鄙，免得妹妹在丈夫和哥哥之间挑选时，有什么理由偏爱他。
+
+> [注] 打字稿此处作 Lt.，[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-50.jpg)作 St.，承上文 Dr. Steinberger。打字稿中的 Saborksy 前文也作 Saborsky。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0094/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0095/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0186 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 186 -->
+<!-- gw-type: body -->
+
+早先为了解开一次移情，我已经告诉他，他在我面前扮的是那个卑鄙的家伙，也就是他妹夫。这就是说，他很遗憾没能娶奥尔加为妻。他最近那番说自己得表现得卑鄙的谵妄，就是这个意思，他说出来却绕了许多弯子。那次移情是这么回事。我招待他吃了那顿饭，占便宜的倒是我，因为他耽误了时间，疗程就得拖长。他把诊金预备好时，想起那顿饭也得付钱，而且得付 70 克罗伊策[注]。这 70 克罗伊策出自布达佩斯歌舞厅里演的一出滑稽戏。体弱的新郎跟侍者说，只要他肯替自己跟新娘作头一回性交，就给他这笔钱。
+
+> [注] 打字稿两处金额都打作 Toxe。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-50.jpg)两处看来写的都是 70 xr，xr 是克罗伊策（Kreuzer）的旧写法。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0095/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0096/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0187 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 187 -->
+<!-- gw-type: body -->
+
+他话里透出一点担心，怕朋友加拉策尔对这次治疗的议论会使他打消继续治下去的念头。我一夸他的某个联想，他起先很高兴，跟着却有另一个声音说，“我才不稀罕这称赞呢。”有时说得更明白，“我往上头拉屎！”[注]
+
+> [注] 两句都是表示不屑的口头话。前一句 Ich pfeife auf das Lob 字面是“我冲这称赞吹口哨”，后一句 Ich scheiss darauf 换用“拉屎”，粗俗得多。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0096/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0188 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 188 -->
+<!-- gw-type: body -->
+
+今天没谈到老鼠的性意义。敌意显著得多了，仿佛他做了什么对不起我的事，心里有愧。他心上人的体毛使他想起一张小鼠皮[注]。这只小鼠（Maus），他觉得跟那只老鼠（Ratte）有点关系。他不知道，自己也常拿来叫人的那个爱称“小鼠儿”（Mausi），正是这个意思。有个不正经的男性表亲，14 岁时拿阴茎给他和弟弟看，说，“我这根住在一座原始森林里。”他说的是“住”（hauset），他听成的却是“捉耗子”（mauset）[注]。
+
+> [注] 打字稿作 Mausfalle，末尾的 e 被划去。这里说体毛，[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-50.jpg)相应处似作 ein Mausfell，译文暂依此读。
+
+> [注] hauset 和 mauset 只差开头一个音。前面从 Ratte 换到了 Maus，接下来既有从 Maus 变来的爱称 Mausi，又从这个表亲那句话里听出了带 Maus 音的动词 [mausen](https://www.duden.de/rechtschreibung/mausen)。这个词除了指“捉耗子”，在一些地方还是“性交”的粗俗说法。这位表亲说的是自己的阴茎，这一层意思也就听得出来了。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0096/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0189 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 189 -->
+<!-- gw-type: body -->
+
+1 月 6 日和 7 日　乐呵呵地抿嘴笑着，像是心里打着什么主意。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0097/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0190 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 190 -->
+<!-- gw-type: body -->
+
+一个梦，外加几个片段。他去找牙医拔一颗坏牙。牙医拔出来一颗，拔的却不是该拔的那颗，倒是紧挨着它、只坏了一点儿的一颗。牙一拔出来，他就惊叹这颗牙竟有这么大。（后来又有两条补记。）
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0097/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0191 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 191 -->
+<!-- gw-type: body -->
+
+他有一颗蛀牙，倒也不疼，只是有时隐隐有点感觉。有一回他去找牙医补这颗牙，牙医却说，只有拔掉。他平常一点也不胆小，这时却冒出一个念头拦住了他，拔牙的疼痛不知怎么会害了表亲，他就不肯拔了。夜里大概又有了这点隐隐约约的感觉，所以做了这个梦。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0097/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0192 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 192 -->
+<!-- gw-type: body -->
+
+可是比这强得多的感觉，甚至疼痛，梦也可以不去理会。问他知不知道，梦见牙齿是什么意思。他依稀记得，是亲人要死。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0097/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0193 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 193 -->
+<!-- gw-type: body -->
+
+对，在某种意义上是的。这是手淫梦，从下面挪到上面来了？怎么讲？语言里就把脸面和生殖器等同起来[注]。这个他知道。可下面哪有什么牙齿呀？接着他就明白了，恰恰就为这个。——我又告诉他，从树上扯下树枝来也是这个意思。“给自己扯一个下来”[注]，这话他熟悉。
+
+> [注] 打字稿作 Gefühl（感觉），[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-51.jpg)读作 Gesicht（脸面）。弗洛伊德在《梦的解析》（《全集》第 2、3 合卷，第 391—392 页）列举了嘴唇和阴唇、脸颊和臀瓣等例子。他说，脸上唯独牙齿在下面找不到对应物。正因为有相似处，又有这一点不同，梦才适于在性压抑之下借牙齿来表现生殖器。
+
+> [注] 德语 Ast（树枝）和 Zahn（牙齿）都是阳性名词，前面才说到树枝，“一个”（einen）便可指一根树枝。《梦的解析》同处还列了两句当地指手淫的粗话，sich einen herunterreißen（给自己扯一个下来）和 sich einen ausreißen（给自己拔一个）。弗洛伊德说，他不知道这两种说法从何而来，只觉得给“拔一个”补上“牙”字，再合适不过。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0097/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0194 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 194 -->
+<!-- gw-type: body -->
+
+可这颗牙他没自己动手拔，倒是请别人拔的呀？
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0097/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0098/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0195 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 195 -->
+<!-- gw-type: body -->
+
+他承认，跟女裁缝在一起，他就动了念头，而且他有办法让她伸手去抓他的阴茎。我问他，跟她在一起是不是已经觉得腻了。他很诧异，答道，是的。他承认有些害怕，怕她把他的钱财耗光，又怕自己把本该给心上人的给了她。谈下去才知道，他管钱实在很不得法，连账也没记[注]，以至说不出她每个月花了他多少钱。他还借给朋友 100 古尔登[注]。总之，他承认，照这样下去，眼看自己就要把这段关系弄到令人生厌的地步，重新过起禁欲生活了。
+
+> [注] 打字稿说到“把他的钱财耗光”和“没记账”两处，分别作 motiviert 和 ausgezeichnet。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-51.jpg)相应处似作 materiell（在钱财上）和 aufgezeichnet（记下来），下文也说他报不出每月的开销，译文据此。
+
+> [注] 打字稿作 Frauen（女人们）。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-51.jpg)中 100 fl 前的字可读作 Freund（朋友），和[下一页](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-52.jpg)的 von Freund 写法相同，译文从手稿。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0098/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0196 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 196 -->
+<!-- gw-type: body -->
+
+我说，这还可以作另一种解释，我不想说出来。那颗牙不是该拔的那一颗，这又是什么意思？
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0098/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0197 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 197 -->
+<!-- gw-type: body -->
+
+1 月 7 日　他自己也觉得，这狡猾的病像是心里打着什么主意。他待女裁缝又好了。第二回性交没能射精，忽然害起怕来，怕到时候不射精，反倒撒起尿来。小时候上小学五年级，一个同学告诉他，人就是这么传种接代的，男人往女人身子里撒尿尿。他把〔避孕套〕给忘了[注]。显然，他在想方设法要让自己厌烦这段关系，譬如中断性交、阳痿（不适感）。
+
+> [注] 打字稿在 hatte er vergessen（他忘了）前有手写的 S. 50 u.，指向[手稿第 50 页下部](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-51.jpg)。那里在这几个字前还写着一个词，可读作 Condom（避孕套），译文据此补出。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0098/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0198 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 198 -->
+<!-- gw-type: body -->
+
+昨天他还补了一点。那颗牙看上去压根儿不像牙，倒像个郁金香的鳞茎，他由此想到了切成一片片的洋葱[注]。——再往下，从〔兰花、他自己的隐睾〕[注]到表亲的那次手术，这一路他就不肯跟着走了。说起手术，他说自己当时简直要醋疯了。1899 年，他到疗养院去看她，正碰上一位年轻医生来查房，把手伸进她的被窝里。他不知道这样做合不合规矩。听说她动手术时很勇敢，他就有了个蠢念头，以为她之所以这么勇敢，是因为她乐意把自己那漂亮的身子[注]给医生们看。他很诧异，我竟不肯承认这念头有那么蠢。
+
+> [注] 德语 Zwiebel 可指植物的鳞茎，也指洋葱。从 Tulpenzwiebel（郁金香的鳞茎）想到 Zwiebelscheiben（洋葱片），前一词的末尾又成了后一词的开头。
+
+> [注] 打字稿在这里留白，铅笔写着“第 51 页上部”。括号内据[手稿原页](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-52.jpg)试补，疑作 Orchideen, sein Cryptorchismus。[兰花](https://www.duden.de/rechtschreibung/Orchidee)（Orchidee）得名于形似睾丸的块根。这个词和[隐睾](https://www.duden.de/rechtschreibung/Kryptorchismus)（今写作 Kryptorchismus）都含有希腊语 órchis（睾丸）。前面他曾说到自己有一只睾丸留在腹腔里，当时也连带提起了表亲的手术。这里弗洛伊德特意记下，病人没有跟着他作这一步联想。
+
+> [注] 打字稿作 Frau schönen Körper，语法不通。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-52.jpg)这里可读作 ihren schönen Körper（她那漂亮的身子），译文从手稿。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0099/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0199 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 199 -->
+<!-- gw-type: body -->
+
+1898 年[注]，他爱上表亲的时候，听姐姐海德维希说起过表亲这副漂亮的身子。海德维希自己身段就很美，这话给他的印象也就格外深。说不定，他的爱情就从这里生了根。表亲当时清清楚楚地知道他们在谈什么，脸都红了。后来自杀的那位女裁缝布克斯曼也说，她心里明白着呢。他嘴上总说，表亲是女人里头最美的，心里却明知道还有比她更美的。
+
+> [注] 打字稿记作 1898 年，前文也说他在这一年认识了表亲。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-52.jpg)这里写的是 1896 年。下文女裁缝的姓，打字稿作 Bucksmann，手稿似作 Leichtmann。两处译文都从打字稿。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0099/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0200 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 200 -->
+<!-- gw-type: body -->
+
+对，这颗牙就是阴茎，这他明白了。接着又补了一点，那颗牙上有东西在往下滴。——那么，牙医给他拔了“牙”又是什么意思呢？好不容易才让他想到，动的这个手术是把“尾巴”拔掉[注]。再往下也很简单[注]，那么大一根阴茎只能是父亲的。他终于承认，这是要回敬父亲，向他报仇。要让梦把这么不愉快的一桩回忆带出来，真够难的。
+
+> [注] 德语 Schwanzausreißen（拔掉尾巴）把前面两处说法合在了一起。1 月 3 日说到，Schwanz（尾巴）也是阴茎的俗称。ausreißen 是“拔掉”，既可说拔牙，又见于指手淫的粗话 sich einen ausreißen（给自己拔一个）。
+
+> [注] 打字稿在此先打了一个 gibt，又把它划去，等插入的那句说完，才重写这个动词。句末的 gibt … zu 合起来是“承认”。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0099/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0100/full/pct:50/0/default.jpg)
+
+<!-- id: freud-nb-44-0201 -->
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 201 -->
+<!-- gw-type: body -->
+
+1 月 20 日　隔了很久。心情好极了，材料很多，渐渐接近了。还没解开。偶然弄清了一件事。他为了不发胖（dick）而跑步，同美国表兄的名字迪克（Dick，理查德）有关系。口令[注]。恨这个人。不过这是我的发现，他还没看出它的分量。今天有 5 个梦，4 个是军队里的事。从头一个梦里看出，他对军官们憋着一肚子火，竭力克制着自己，免得找其中一个决斗。照着那个油腻腻的侍者阿道夫的屁股打了一下。（这个阿道夫就是他自己。）由此牵出那副掉了就没找回来的夹鼻眼镜（Zwicker，又叫 Kneifer），便接上了老鼠那一幕，又牵到上大学第一年的一段经历。那时一个朋友疑心他“临阵退缩”（Kneifen）[注]。有个同学扇了他一耳光，他挨了打，听了加拉策尔一句玩笑似的提议，向那同学挑战，事后却没追究下去[注]。对朋友加拉策尔压下去的愤怒，原来加拉策尔的权威就由此而来。对另一个人也压着一股怒气，那人出卖了他，他后来反倒作了不少牺牲去帮那个人。可见，愤怒驱力一步步受到压制，伴随而来的，是那股曾受压抑、能从污秽中取得性兴奋的驱力的回返。
+
+> [注] 德语 dick（胖）和 Richard 的昵称 Dick 读音相同。[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-52.jpg)在 Dick 和 Passwort（口令）底下分别画了线。“口令”在这里似乎就是把“发胖”和情敌的名字联在一起的那个词。1909 年发表的《关于一例强迫性神经症的几点意见》写的是英国表兄，这里手稿和打字稿都写美国表兄。刊本说，病人忽然想起这位表兄，才解开了自己的强迫行为。笔记里，弗洛伊德却特别点出，这个联系是他自己发现的。
+
+> [注] 夹鼻眼镜靠弹簧夹在鼻梁上，德语别名 Kneifer 又把话带到了动词 [kneifen](https://www.duden.de/rechtschreibung/kneifen)。它除了指“夹、捏”，也指“临阵退缩”。后一个用法出自大学生决斗时怕挨剑而缩头的说法，正接着下文那场未遂的决斗。
+
+> [注] 这句的打字稿作 mit Galatzer（和加拉策尔一道），[手稿](https://www.freudedition.net/sites/default/files/manifestationen/node-24489/images/page-52.jpg)里的人名似作属格 Galatzers。译文暂依此读，把加拉策尔理解为出主意的人。
+
+<!-- gw-navigation -->
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:19:0100/full/pct:50/0/default.jpg)

@@ -14,7 +14,7 @@ Sigmund Freud
 
 [Nachtragsband · III · 23](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project/blob/main/supplement/README.md#nb-23) · 1978 [1891] · [Inhalt, S. 313](https://d-nb.info/880321830/04#page=3)
 
-> **底本与校订**　[Freud2Lacan](https://freud2lacan.b-cdn.net/NINA-trilingual.pdf#page=5)。据 Freud2Lacan 三语本德文栏，转录者注明出自《补遗卷》。署 S. Freud，手稿无日期，编者推定作于 1891 年。编者指出，虽为弗洛伊德手书，所记或来自转述，未必都是他的亲自观察。未见手稿影像或原卷内页。德文保留转录本的可疑拼写，Üblichkeit 暂按 Übelkeit 译。wisse sich auch 与 Grübelsucht 之间疑有脱文，未据译本补写。未收入后出的编者注。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Freud2Lacan](https://freud2lacan.b-cdn.net/NINA-trilingual.pdf#page=5)。据 Freud2Lacan 三语本德文栏，转录者注明出自《补遗卷》。三语本在篇名下标有 S. Freud。手稿无日期，编者推定作于 1891 年。编者指出，虽为弗洛伊德手书，所记或来自转述，未必都是他的亲自观察。未见手稿影像或原卷内页。德文保留转录本的可疑拼写，Üblichkeit 暂按 Übelkeit 译。wisse sich auch 与 Grübelsucht 之间疑有脱文，未据译本补写。未收入后出的编者注。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-23-0001 -->
 

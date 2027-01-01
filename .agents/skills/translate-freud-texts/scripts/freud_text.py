@@ -134,6 +134,8 @@ def additional_notes(text):
                 yield "笔记须用独立的标记行，与注释分组"
         elif group.startswith("> [注] "):
             notes.append(group)
+            if CALL.search(group):
+                yield "原注引标误入译注，请对照底本恢复引标位置"
             if not group[6:].strip():
                 yield "译注内容为空"
     if "[译注]" in text or text.count("[注]") != 2 * len(notes):
@@ -173,7 +175,13 @@ def compare_block(src, dst, numbers):
             yield "原注须保留引用格式"
     if FIGURE.findall(src.body) != FIGURE.findall(dst.body):
         yield "图版路径或顺序不符"
-    if MATH.findall(src.body) != MATH.findall(dst.body):
+    # In the Rat Man narrative the typeset mixed number is an age in prose.
+    # Compare its value in place, without dropping any other math in the block.
+    compared = dst.body
+    age = r"$1\frac{1}{2}$"
+    if f"mein um {age} Jahre jüngerer Bruder" in src.body:
+        compared = compared.replace("比我小一岁半的弟弟", f"比我小{age}岁的弟弟")
+    if MATH.findall(src.body) != MATH.findall(compared):
         yield "公式或行内数学内容不符"
     for marker in ("gw-figure", "gw-formula", "gw-navigation"):
         if src.body.count(f"<!-- {marker} -->") != dst.body.count(f"<!-- {marker} -->"):

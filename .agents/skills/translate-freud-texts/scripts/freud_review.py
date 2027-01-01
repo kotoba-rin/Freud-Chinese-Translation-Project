@@ -7,7 +7,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from freud_corpus import LOCATIONS, Work, files, nfc, relative
+from freud_corpus import LOCATIONS, Work, files, nfc, relative, translation_path
 from freud_text import check
 
 KEY = "段号或篇首编号"
@@ -20,9 +20,9 @@ def digest(text):
 
 
 def inventory(root):
-    # Also enumerate drafts independently. Catch missing originals on either side of a checkout.
-    drafts = {relative(root, p) for scope in LOCATIONS
-              for p in (root / scope).rglob("translation/*.md")}
+    # Glob the draft side independently, using the same volume patterns as the originals.
+    drafts = {relative(root, p) for patterns in LOCATIONS.values() for pattern in patterns
+              for p in root.glob(translation_path(Path(pattern)).as_posix())}
     rows = {}
     counts = Counter()
     for path in files(root):

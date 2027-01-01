@@ -50,7 +50,7 @@ Mit zunehmender Kenntnis wurde es nicht schwer, diese gefühlsmässige Einstellu
 <!-- gw-note-print: 1 -->
 <!-- gw-type: note -->
 
-> [1)](#freud-nb-62-0002) Bullitt erklärt diese Aeusserung für durchaus glaubwürdig. <em>Der Betreffende war Mc Combs</em>, Chairman of the Democratic National Committee.
+> [1)](#freud-nb-62-0002) Bullitt erklärt diese Aeusserung für durchaus glaubwürdig. Der <em>Betreffende war Mc Combs</em>, Chairman of the Democratic National Committee.
 
 <!-- gw-navigation -->
 [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:25:0011/full/pct:50/0/default.jpg)
@@ -158,7 +158,7 @@ Endlich muessen wir der Auffassung entgegentreten, es sei die geheime Absicht di
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
-In seiner Charakteristik des todten Brutus laesst Shakespeare den Antonius sagen:
+In seiner Charakteristik des todten <em>Brutus</em> laesst Shakespeare den Antonius sagen:
 
 <!-- gw-navigation -->
 [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-OV13:25:0018/full/pct:50/0/default.jpg)

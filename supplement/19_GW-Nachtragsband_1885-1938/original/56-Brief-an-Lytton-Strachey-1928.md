@@ -14,7 +14,7 @@ Sigmund Freud
 
 [Nachtragsband · IX · 56](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project/blob/main/supplement/README.md#nb-56) · 1967 [1928] · [Inhalt, S. 665](https://d-nb.info/880321830/04#page=6)
 
-> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/briefe/freud-sigmund/strachey-james/1928/12/25)。据[美国国会图书馆藏德文手稿复制件](https://www.loc.gov/item/mss3999001202/)四面。馆藏夹及数字版将收信人列作 James Strachey，信中却向《伊丽莎白与埃塞克斯》的作者致谢，日期与开头均吻合[《补遗卷》公开节录](https://pep-web.org/content/GW.018S.0665A)，[英国图书馆 Add MS 81973 第 6 项](https://searcharchives.bl.uk/catalog/040-001987789)亦著录致 Lytton 的德文原信。部分手迹难辨，疑读加〔？〕，未辨字以〔…〕标出。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/briefe/freud-sigmund/strachey-james/1928/12/25)。据[美国国会图书馆藏德文手稿复制件](https://www.loc.gov/item/mss3999001202/)四面。馆藏夹及数字版将收信人列作 James Strachey，信中却向《伊丽莎白与埃塞克斯》的作者致谢，日期与开头均吻合[《补遗卷》公开节录](https://pep-web.org/content/GW.018S.0665A)，[英国图书馆 Add MS 81973 第 6 项](https://searcharchives.bl.uk/catalog/040-001987789)亦著录致 Lytton 的德文原信。部分手迹难辨，疑读加〔？〕。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
 
 <!-- id: freud-nb-56-0001 -->
 
@@ -131,7 +131,7 @@ Wenn im Akt V.5 der Ruf laut wird: The Queen is dead, so mag der Londoner jener 
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
-Eigentlich hatte auch Elisabeth einen Gast der sich ihr anvertraut (Mary Stuart) tödten lassen und dieser Mord konnte den an Essex decken〔？〕. Soweit es eben möglich ist. Sachlich〔？〕 scheint die Rücksicht〔…〕 durch die Ausarbeitung des Sagenstoffes durch. Shakesp. war genötigt den Charakter der Elisabeth auf zwei Personen, Macbeth u die Lady aufzuteilen, die einander aber ergänzen und damit zeigen daß sie eigentlich nur ein Mensch sind. In dem Paar Macbeths ist Elisabeths Unschlüssigkeit ihre Härte wie ihre Reue dargestellt. Wenn sie wirklich eine Hysterica war, wie L. Str. sie diagnostizirt so hatte der große Psychologe vielleicht nicht Unrecht sie in zwei Personen zu zerlegen.
+Eigentlich hatte auch Elisabeth einen Gast der sich ihr anvertraut (Mary Stuart) tödten lassen und dieser Mord konnte den an Essex decken〔？〕. Soweit es eben möglich ist dachte ich scheint die Zeitgeschichte durch die Ausarbeitung des Sagenstoffes durch. Shakesp. war genötigt den Charakter der Elisabeth auf zwei Personen, Macbeth u die Lady aufzuteilen, die einander aber ergänzen und damit zeigen daß sie eigentlich nur ein Mensch sind. In dem Paar Macbeths ist Elisabeths Unschlüssigkeit ihre Härte wie ihre Reue dargestellt. Wenn sie wirklich eine Hysterica war, wie L. Str. sie diagnostizirt so hatte der große Psychologe vielleicht nicht Unrecht sie in zwei Personen zu zerlegen.
 
 <!-- gw-navigation -->
 [↗](https://www.freudedition.net/sites/default/files/faksimile/img_5866.jpg) [↗](https://www.freudedition.net/sites/default/files/faksimile/img_5867.jpg)

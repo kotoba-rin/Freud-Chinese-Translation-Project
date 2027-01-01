@@ -63,7 +63,9 @@ def sources(path):
         if key in result or anchors[key] != 1:
             raise ValueError(f"{path} {key} 段号重复或与别名冲突")
         # Link destinations and figure filenames are not attestations.
-        result[key] = re.sub(r"\]\([^)\n]+\)", "]", block.translated_text())
+        text = re.sub(r"\]\([^)\n]+\)", "]", block.translated_text())
+        # A printed emphasis can cover just one word of a cited phrase.
+        result[key] = re.sub(r"(?<![*\\])(\*{1,2})(\w+)\1(?!\*)", r"\2", text)
     return result
 
 
